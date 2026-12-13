@@ -62,7 +62,12 @@ def _live_bases(r: dict) -> list[str]:
     """Regulations amended by r that are still in force (an amendment's text lives on in them)."""
     if not r.get("is_amendment"):
         return []
-    return sorted(b for b, st in (r.get("amends") or {}).items() if st and st.get("in_force"))
+    if r.get("amends"):
+        return sorted(b for b, st in r["amends"].items() if st and st.get("in_force"))
+    # No „Predpis mení“ relation: take the base from the title („… ktorou sa dopĺňa vyhláška … č. 67/2002 Z. z.“,
+    # or a výnos known only by its file number „č. 206-2006/02288“); its status is then unknown.
+    m = re.search(r"(?:mení|dopĺňa|menia|dopĺňajú)\s.*?č\.\s*([\d-]+/\d+)", r.get("index_title") or "")
+    return [f"{m.group(1)} (from the title)"] if m else []
 
 
 def is_extension_order(r: dict) -> bool:
@@ -74,15 +79,33 @@ def is_extension_order(r: dict) -> bool:
 _YEAR_IN_TITLE = re.compile(r"\b(?:v|na|za)\s+(?:roku|rok|roky)\s+(\d{4})\b")
 
 
+# „… na akademický rok 2009/2010 sú …“ in the first section: the last year named counts
+_YEAR_IN_BODY = re.compile(r"\bna\s+(?:akademický\s+|kalendárny\s+|školský\s+|hospodársky\s+)?rok\s+(?:\d{4}/)?(\d{4})\b")
+
+
 def past_year_in_title(r: dict) -> int | None:
     """A regulation for one named year („o sumách vianočného príspevku v roku 2010“): spent once the year
     is over, although never formally repealed."""
     from datetime import date
-    m = _YEAR_IN_TITLE.search(r.get("index_title") or "")
+    m = _YEAR_IN_TITLE.search(r.get("index_title") or "") or _YEAR_IN_BODY.search(
+        (r.get("regulation") or {}).get("body", "")[:600])
     return int(m.group(1)) if m and int(m.group(1)) < date.today().year else None
 
 
+_BASIS_CODES = {"BASIS_GONE_WHILE_IN_FORCE", "BASIS_ACT_REPEALED", "BASIS_NO_LONGER_ENABLING",
+                "DELEGATION_CHANGED_BEFORE_EFFECT", "CITED_PROVISION_NOT_ENABLING"}
+
+
 def lint_record(r: dict) -> list[Flag]:
+    flags = _lint_record_inner(r)
+    if _live_bases(r):
+        # An amendment's text now lives in the regulation it amended; a basis problem is judged there.
+        flags = [Flag(f.code, "low", f"[amendment; judge on {', '.join(_live_bases(r))}] {f.detail}")
+                 if f.code in _BASIS_CODES and f.severity in ("medium", "high") else f for f in flags]
+    return flags
+
+
+def _lint_record_inner(r: dict) -> list[Flag]:
     if r.get("in_force") and past_year_in_title(r):
         inner = [f for f in _lint_record(r) if f.severity != "info"]
         if inner:
@@ -141,6 +164,10 @@ def _lint_record(r: dict) -> list[Flag]:
                 f"{label} cited without the paragraph number; the letter exists as "
                 f"{anchor_label(last['found_as'])} (formal imprecision in the opening formula)",
             ))
+        if "[odkaz opravený" in c.get("text", ""):
+            flags.append(Flag("CITATION_LINK_FIXED", "info",
+                              f"{label}: the Slov-Lex link points elsewhere than its text; the text was followed "
+                              f"(„{c['text']}“)"))
         if "[z textu" in c.get("text", ""):
             flags.append(Flag("CITATION_FROM_TEXT", "info",
                               f"{label}: Slov-Lex has no link in the opening formula; citation read from the text"))

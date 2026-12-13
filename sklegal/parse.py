@@ -258,8 +258,16 @@ def _parse_citations(el) -> list[Citation]:
         m = CITE_HREF.search(a.get("href", ""))
         if not m:
             continue
-        cites.append(Citation(target=f"{int(m.group(2))}/{m.group(1)}", anchor=m.group(3) or None,
-                              text=norm(a.text_content())))
+        text, anchor = norm(a.text_content()), m.group(3) or None
+        # Slov-Lex link pointing to a different § than its own text („§ 89 ods. 10“ -> #paragraf-90.odsek-10,
+        # 319/2008): trust the text, which is the published wording.
+        mt = re.match(r"§\s*(\d+[a-z]*)(?:\s+ods\.\s*(\d+[a-z]*))?(?:\s+písm\.\s*([a-z]{1,2})\))?", text)
+        ma = re.match(r"paragraf-(\d+[a-z]*)(?=\.|$)", anchor or "")
+        if mt and ma and mt.group(1) != ma.group(1) and len(re.findall(r"§", text)) == 1:
+            text += f" [odkaz opravený: {anchor}]"
+            anchor = f"paragraf-{mt.group(1)}" + (f".odsek-{mt.group(2)}" if mt.group(2) else "") + \
+                (f".pismeno-{mt.group(3)}" if mt.group(3) else "")
+        cites.append(Citation(target=f"{int(m.group(2))}/{m.group(1)}", anchor=anchor, text=text))
     return cites
 
 
@@ -376,7 +384,9 @@ DELEGATION_RE = re.compile(
     rf"|{_FORM}{_SAME_SENTENCE}{_VERB}"
     # "Vláda môže … nariadením vlády ustanoviť …", "môže ministerstvo … predpisom … obmedziť alebo zakázať"
     rf"|(?:môže|môžu){_SAME_SENTENCE}{_FORM}{_SAME_SENTENCE}\w+ť\b"
-    r"|splnomocňovac\w*)",
+    r"|splnomocňovac\w*"
+    # „ustanoví osobitný predpis, ktorý vydá ministerstvo“ (561/2007 § 18(2))
+    rf"|{_VERB}\s+osobitn\w*\s+(?:právn\w*\s+)?predpis\w*,?\s+ktor\w+\s+vydá)",
     re.I,
 )
 # References to "a regulation issued to implement this act" are not delegations.

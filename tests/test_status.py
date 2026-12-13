@@ -264,3 +264,32 @@ def test_same_letter_renumbering_at_80_percent():
     assert L._moved(c)
     c["current_best_match"] = {"ratio": 0.854, "anchor": "paragraf-6.odsek-6.pismeno-c", "label": "§ 6 ods. 6 písm. c)"}
     assert not L._moved(c)
+
+
+def test_link_pointing_to_wrong_section_follows_text():
+    from sklegal.parse import _parse_citations, _doc
+    el = _doc('<div>podľa <a class="citacnyOdkaz" href="/static/SK/ZZ/2008/245/#paragraf-90.odsek-10">'
+              '§ 89 ods. 10 zákona č. 245/2008 Z. z.</a> ustanovuje:</div>')
+    c = _parse_citations(el)[0]
+    assert c.anchor == "paragraf-89.odsek-10" and "[odkaz opravený: paragraf-90.odsek-10]" in c.text
+
+
+def test_osobitny_predpis_ktory_vyda_is_delegation():
+    from sklegal.parse import is_delegation
+    assert is_delegation("(2) Vzor formulára na získanie investičnej pomoci ustanoví osobitný predpis, ktorý vydá ministerstvo.")
+    assert not is_delegation("Postupuje sa podľa osobitného predpisu.")
+
+
+def test_year_in_body_and_amendment_downgrade():
+    r = _vyhl([OLD], current_found=False, current_version="20260101")
+    r["regulation"]["body"] = "§ 1 Limity súm … pre verejné vysoké školy na akademický rok 2009/2010 sú"
+    assert _codes(r) == {("TIME_LIMITED_BY_TITLE", "info")}
+    r = _vyhl([OLD, NEW])
+    r.update(is_amendment=True, amends={"161/2016": {"in_force": True, "ends_on": None}})
+    assert ("DELEGATION_CHANGED_BEFORE_EFFECT", "low") in _codes(r)
+
+
+def test_link_fix_rebuilds_whole_anchor_from_text():
+    from sklegal.parse import _parse_citations, _doc
+    el = _doc('<div><a class="citacnyOdkaz" href="/static/SK/ZZ/2004/725/#paragraf-32.odsek-5">§ 33 ods. 4</a></div>')
+    assert _parse_citations(el)[0].anchor == "paragraf-33.odsek-4"

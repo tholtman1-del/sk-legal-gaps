@@ -167,6 +167,10 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 365/2009 | `BASIS_GONE_WHILE_IN_FORCE` | 581/2004 § 6(12)(b) became § 6(6)(b) (85% similar, same letter): renumbered. |
 | 246/2009 | `BASIS_GONE_WHILE_IN_FORCE` | Čl. I repealed by NBS measure 180/2012 § 18 before the basis vanished; only a spent amending article remains. **Resolved**. |
 | 323/2009, 324/2009 | `BASIS_ACT_REPEALED` | One-year amounts (academic year 2010/2011; benefit amounts under the replaced 599/2003). **Spent**. |
+| 523/2008, 549–550/2008, 40/2008 | `DELEGATION_CHANGED_BEFORE_EFFECT` / `BASIS_ACT_REPEALED` | Amending regulations: a basis problem is judged on the amended regulation. All basis flags of an amendment are now low; the base is read from the title when Slov-Lex has no „Predpis mení“ relation. |
+| 420/2008, 336/2008 | `BASIS_ACT_REPEALED` | Tuition limits „na akademický rok 2009/2010“ (now recognised from the body) and benefit amounts in Slovak crowns: **spent**. |
+| 319/2008, 48/2008, 57/2015 | `CITED_PROVISION_NOT_ENABLING` / `MISSING` | The Slov-Lex link points to a different § than its own text (§ 89 → #paragraf-90). The text is followed now (`CITATION_LINK_FIXED`). |
+| 342/2008 | `CITED_PROVISION_NOT_ENABLING` | „ustanoví osobitný predpis, ktorý vydá ministerstvo“ is now read as a delegation. |
 | **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
 
 **323/2008 (decree on special educational facilities), as amended by 542/2021.** The decree was
