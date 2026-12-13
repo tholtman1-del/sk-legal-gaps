@@ -1,0 +1,66 @@
+<regulation>
+id: 245/2005 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva pôdohospodárstva Slovenskej republiky
+issued: 2005-05-13 (z 13. mája 2005,)
+effective from: 2005-06-15
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o certifikácii hnojív a uznávaní výsledkov laboratórnych a vegetačných skúšok hnojív
+opening formula: Ministerstvo pôdohospodárstva Slovenskej republiky podľa § 17 písm. a) zákona č. 136/2000 Z. z. o hnojivách v znení zákona č. 555/2004 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 17 text of act 136/2000 (printed as „§ 17 písm. a) zákona č. 136/2000 Z. z.“)
+[version 20041101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+[version 20041101] cited unit:
+Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+[version 20041101] enclosing section:
+  § 17
+  Splnomocňovacie ustanovenia
+  Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+    a) podrobnosti o certifikácii hnojív a uznávaní výsledkov laboratórnych a vegetačných skúšok hnojív podľa § 5,
+    b) typy hnojív, zloženie, balenie, označovanie, analytické metódy skúšania hnojív, rizikové prvky, ich limitné hodnoty pre jednotlivé skupiny hnojív, prípustné odchýlky, ako aj limitné hodnoty pre hospodárske hnojivá,
+    c) podrobnosti postupu pre odber pôdnych vzoriek, spôsob a rozsah vykonávania agrochemického skúšania pôd a zisťovania pôdnych vlastností lesných pozemkov, podrobnosti o pozemku, o vedení evidencie spotreby a použitia hnojív a o spôsobe spracúvania každoročného bilančného porovnania živín a pôdnej organickej hmoty na všetkých pozemkoch podnikateľov v pôdohospodárstve.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 136/2000 o hnojivách (version(s): 20041101)
+- [paragraf-2.odsek-5] Základné pojmy
+  (5) Certifikácia hnojív je činnosť certifikačného orgánu, ktorý po posúdení zhody1) vydá certifikát hnojiva, ktorým potvrdí, že vlastnosti hnojiva a jeho technická dokumentácia sú v súlade s príslušnými technickými normami a so všeobecne záväznými právnymi predpismi.
+- [paragraf-17] Splnomocňovacie ustanovenia
+  § 17
+  Splnomocňovacie ustanovenia
+  Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+    a) podrobnosti o certifikácii hnojív a uznávaní výsledkov laboratórnych a vegetačných skúšok hnojív podľa § 5,
+    b) typy hnojív, zloženie, balenie, označovanie, analytické metódy skúšania hnojív, rizikové prvky, ich limitné hodnoty pre jednotlivé skupiny hnojív, prípustné odchýlky, ako aj limitné hodnoty pre hospodárske hnojivá,
+    c) podrobnosti postupu pre odber pôdnych vzoriek, spôsob a rozsah vykonávania agrochemického skúšania pôd a zisťovania pôdnych vlastností lesných pozemkov, podrobnosti o pozemku, o vedení evidencie spotreby a použitia hnojív a o spôsobe spracúvania každoročného bilančného porovnania živín a pôdnej organickej hmoty na všetkých pozemkoch podnikateľov v pôdohospodárstve.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Certifikácii podľa § 5 zákona podliehajú hnojivá, pôdne pomocné látky a pestovateľské substráty (ďalej len „hnojivá“), ak nie sú označené slovami „HNOJIVO ES“.
+    (2) Žiadosť o certifikáciu hnojiva podľa prílohy č. 1 sa predkladá Ústrednému kontrolnému a skúšobnému ústavu poľnohospodárskemu (ďalej len „kontrolný ústav“).
+    (3) Podmienky certifikácie hnojiva vypracované v súlade so žiadosťou a technickou dokumentáciou a zmluvu o vykonaní certifikácie hnojiva doručí kontrolný ústav žiadateľovi o certifikáciu do 14 dní odo dňa prijatia kompletnej žiadosti o certifikáciu hnojiva.
+    (4) Ak z údajov uvedených v žiadosti o certifikáciu hnojiva vyplynie, že nie sú dôvody na certifikáciu podľa § 5 zákona, kontrolný ústav vydá žiadateľovi o certifikáciu osvedčenie, že výrobok nepodlieha certifikácii.
+  § 2
+    (1) Výsledky laboratórnych skúšok hnojiva vykonaných na účely certifikácie kontrolný ústav uznáva, ak ich vykonala akreditovaná osoba1) a výsledky vegetačných skúšok hnojiva vykonaných na účely certifikácie kontrolný ústav uznáva, ak ich vykonala inštitúcia zaoberajúca sa výskumnou činnosťou zameranou na výživu rastlín. Výsledky nesmú byť staršie ako jeden rok odo dňa skončenia laboratórnych skúšok a vegetačných skúšok.
+    (2) Ak hnojivo obsahuje aj prípravky určené na ochranu rastlín, v certifikačnom konaní sa aplikujú aj ustanovenia osobitného predpisu.2)
+  § 3
+    (1) Ukazovatele kvality hnojív podliehajúcich certifikácii sú uvedené v prílohe č. 2.
+    (2) V certifikačnom konaní posudzuje kontrolný ústav zhodu hnojiva s technickou dokumentáciou3) a na základe zistených skutočností vypracuje záverečný protokol, ktorý doručí žiadateľovi o certifikáciu hnojiva.
+    (3) V záverečnom protokole kontrolný ústav potvrdzuje zhodu hnojiva s technickou dokumentáciou, o čom vydá certifikát. Ak sa zhoda s technickou dokumentáciou nepotvrdí, certifikát nevydá.
+  § 4
+    Zrušuje sa vyhláška Ministerstva pôdohospodárstva Slovenskej republiky č. 20/2001 Z. z., ktorou sa ustanovujú podrobnosti o registrácii hnojív a uznávaní výsledkov laboratórnych a vegetačných skúšok hnojív.
+  § 5
+    Táto vyhláška nadobúda účinnosť 15. júna 2005.
+POZNÁMKY POD ČIAROU
+  1) § 22 až 29 zákona č. 264/1999 Z. z. o technických požiadavkách na výrobky a o posudzovaní zhody a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  2) Zákon Národnej rady Slovenskej republiky č. 285/1995 Z. z. o rastlinolekárskej starostlivosti v znení neskorších predpisov.
+  3) § 23 a 24 zákona č. 163/2001 Z. z. o chemických látkach a chemických prípravkoch v znení neskorších predpisov.
+  1) Nariadenie vlády Slovenskej republiky č. 419/2003 Z. z. o postupoch kontroly vlastností, limitov a odolnosti proti výbuchu pri jednozložkových hnojivách typu dusičnanu amónneho s vysokým obsahom dusíka.
+  2) § 25 zákona č. 163/2001 Z. z. o chemických látkach a chemických prípravkoch v znení neskorších predpisov.
+  3) § 27 zákona č. 163/2001 Z. z. v znení neskorších predpisov.
+</regulation_text>

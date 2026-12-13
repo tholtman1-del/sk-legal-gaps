@@ -1,0 +1,20 @@
+{
+ "regulation_summary": "Ministry of Economy decree adding cobalt (CMR 1B, specific-limit entry) to the toy-chemicals annex of decree 225/2013, transposing Commission Directive (EU) 2026/192.",
+ "basis_assessment": [
+  {
+   "citation": "§ 27a písm. a) zákona č. 78/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "osobitné bezpečnostné požiadavky na chemické látky v hračkách",
+   "notes": "Fits exactly."
+  }
+ ],
+ "findings": [],
+ "limitations": "",
+ "_meta": {
+  "analyst": "in-session Claude Code (not the API pipeline)",
+  "date": "2026-12-13",
+  "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+ }
+}

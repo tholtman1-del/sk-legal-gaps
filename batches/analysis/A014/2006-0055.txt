@@ -1,0 +1,450 @@
+<regulation>
+id: 55/2006 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu jadrového dozoru Slovenskej republiky
+issued: 2006-01-12 (z 12. januára 2006)
+effective from: 2006-03-01
+still in force: True
+title: o podrobnostiach v havarijnom plánovaní pre prípad nehody alebo havárie
+opening formula: Úrad jadrového dozoru Slovenskej republiky (ďalej len „úrad“) podľa § 27 ods. 7 a § 28 ods. 21 zákona č. 541/2004 Z. z. o mierovom využívaní jadrovej energie (atómový zákon) a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 27 ods. 7 of act 541/2004 (printed as „§ 27 ods. 7“)
+[version 20041201] cited unit:
+  (7) Podrobnosti o spôsobe ohlasovania prevádzkových udalostí a udalostí pri preprave, podrobnosti o zisťovaní ich príčin ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[version 20041201] enclosing section:
+  § 27
+  Prevádzkové udalosti na jadrovom zariadení a udalosti pri preprave rádioaktívnych materiálov
+    (1) Prevádzková udalosť je udalosť, pri ktorej došlo na jadrovom zariadení k ohrozeniu alebo porušeniu jadrovej bezpečnosti počas uvádzania jadrového zariadenia do prevádzky, počas jeho prevádzky, počas etapy vyraďovania alebo počas uzatvorenia úložiska.
+    (2) Udalosť pri preprave je udalosť pri preprave rádioaktívnych materiálov, ktorá spôsobila nesúlad s požiadavkami na jadrovú bezpečnosť pri preprave rádioaktívnych materiálov.
+    (3) Prevádzkové udalosti a udalosti pri preprave sa delia na
+      a) poruchu, ktorá spôsobila
+        1. ohrozenie jadrovej bezpečnosti bez priameho ohrozenia plnenia bezpečnostných funkcií,
+        2. narušenie bezpečnostných bariér alebo iných bezpečnostných opatrení bez priamych následkov,
+        3. vyvolanie plynutia limít a podmienok bezpečnej prevádzky a bezpečného vyraďovania,
+        4. porušenie limít a podmienok bez priamych následkov na plnenie bezpečnostných funkcií,
+        5. aktiváciu bezpečnostných systémov alebo ich aktiváciu zo skutočných príčin, ale bez priamych následkov,
+        6. porušenie technických podmienok alebo prepravných predpisov pri preprave bez priamych následkov,
+        7. iné narušenie spoľahlivosti zariadení vyžadujúce nápravné opatrenia na odstránenie následkov,
+        8. únik rádioaktívnych látok alebo ionizujúceho žiarenia, pri ktorom nie sú prekročené limity ožiarenia,2)
+      b) nehodu, ktorá spôsobila
+        1. ohrozenie alebo narušenie plnenia bezpečnostných funkcií,
+        2. zlyhanie bezpečnostných systémov alebo aktiváciu bezpečnostných systémov zo skutočných príčin, ktorá vyžaduje opatrenia na odstránenie následkov,
+        3. závažné narušenie alebo zlyhanie bezpečnostných bariér,
+        4. únik rádioaktívnych látok alebo ionizujúceho žiarenia s prekročením limít ožiarenia,2)
+      c) haváriu, ktorá spôsobila únik rádioaktívnych látok, ktorý vyžaduje uplatnenie opatrení na ochranu obyvateľstva.
+    (4) Držiteľ povolenia je povinný
+      a) vypracovať záväzné postupy na riešenie udalostí podľa odseku 3,
+      b) včas vykonať preventívne a zabezpečovacie opatrenia a bezodkladne odstraňovať stavy, ktoré by mohli ohroziť jadrovú bezpečnosť, život alebo zdravie osôb,
+      c) ohlasovať úradu nedostatky zistené pri prevádzke, údržbe alebo kontrole, ktoré by mohli viesť k vzniku udalostí podľa odseku 3,
+      d) ohlasovať udalosti podľa odseku 3 úradu, a ak ide o nehody a havárie pri uvádzaní jadrového zariadenia do prevádzky, pri prevádzke jadrového zariadenia a jeho vyraďovaní, aj Ministerstvu vnútra Slovenskej republiky a Ministerstvu zdravotníctva Slovenskej republiky, zisťovať ich príčiny a vykonávať nápravné opatrenia,
+      e) na základe zistených príčin vzniku prevádzkových udalostí a udalostí pri preprave uplatňovať opatrenia na zabránenie ich opakovaniu,
+      f) informovať verejnosť o nehode, havárii, opatreniach na ochranu zdravia a o činnostiach, ktoré je potrebné vykonať v prípade takejto nehody alebo havárie.
+    (5) Nehodu alebo haváriu pri preprave je držiteľ povolenia povinný ohlásiť úradu, Ministerstvu vnútra Slovenskej republiky, Ministerstvu dopravy, pôšt a telekomunikácií Slovenskej republiky a Ministerstvu zdravotníctva Slovenskej republiky.
+    (6) Úrad zisťuje príčiny a okolnosti vzniku nehôd a havárií, ako aj vybraných porúch.
+    (7) Podrobnosti o spôsobe ohlasovania prevádzkových udalostí a udalostí pri preprave, podrobnosti o zisťovaní ich príčin ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[current version of the act] provision still exists: False
+
+## § 28 ods. 21 of act 541/2004 (printed as „§ 28 ods. 21 zákona č. 541/2004 Z. z.“)
+[version 20041201] cited unit:
+  (21) Podrobnosti o obsahu havarijných plánov, podrobnosti o postupe pri ich predkladaní a schvaľovaní, opatreniach, postupoch a činnostiach vrátane stanovenia stupňov závažnosti udalostí podľa medzinárodných kritérií, podrobnosti o informovaní úradu a verejnosti, podrobnosti o náležitostiach podkladov potrebných k žiadosti o schválenie veľkosti oblasti ohrozenia, veľkosti spoločnej oblasti ohrozenia vrátane termínu predloženia žiadosti, podrobnosti o systémoch monitorovania, podrobnosti o školeniach, o precvičovaní a o aktualizácii havarijných plánov, podrobnosti o poskytovaných dátach a časovom priebehu nehody alebo havárie na jadrových zariadeniach a pri preprave rádioaktívnych materiálov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[version 20041201] enclosing section:
+  § 28
+  Havarijné plánovanie a havarijná pripravenosť
+    (1) Havarijné plánovanie je súbor opatrení a postupov na zisťovanie a zdolávanie nehôd alebo havárií na jadrových zariadeniach a na zisťovanie a zmierňovanie a odstraňovanie následkov úniku rádioaktívnych látok do životného prostredia pri nakladaní s jadrovými materiálmi, s rádioaktívnymi odpadmi alebo s vyhoretým jadrovým palivom a pri preprave rádioaktívnych materiálov.
+    (2) Havarijné plány sa delia na
+      a) predbežný vnútorný havarijný plán, ktorý obsahuje plánované opatrenia na území jadrového zariadenia alebo viacerých jadrových zariadení počas jeho alebo ich výstavby,
+      b) vnútorný havarijný plán, ktorý obsahuje plánované opatrenia na území jadrového zariadenia alebo viacerých jadrových zariadení, ktoré prevádzkuje jeden držiteľ povolenia, a väzbu na plán ochrany obyvateľstva,38)
+      c) plán ochrany obyvateľstva, ktorý obsahuje opatrenia na ochranu obyvateľstva v oblasti ohrozenia počas úniku rádioaktívnych látok do životného prostredia, ako aj väzbu na vnútorný havarijný plán,
+      d) havarijný dopravný poriadok, ktorý obsahuje opatrenia počas nehody alebo havárie pri preprave rádioaktívnych materiálov.
+    (3) Držiteľ povolenia je povinný prijať preventívne opatrenia, ako aj opatrenia na zdolanie alebo zmiernenie následkov nehôd a havárií jadrového zariadenia alebo pri preprave rádioaktívnych materiálov. O opatreniach a postupoch je držiteľ povolenia povinný informovať verejnosť.
+    (4) Na zabezpečenie povinností podľa odseku 3 je držiteľ povolenia povinný zriadiť osobitné pracovisko a vytvoriť potrebnú organizačnú štruktúru.
+    (5) Úrad schvaľuje veľkosť oblasti ohrozenia jadrovým zariadením pre každé jadrové zariadenie na základe žiadosti v konaní o udelenie príslušného povolenia. Na základe schválenej veľkosti oblasti ohrozenia jadrovým zariadením krajské úrady dotknuté havarijným plánovaním rozhodnutím zaradia obce do oblasti ohrozenia. Ak je jedna osoba žiadateľom o príslušné povolenie vo vzťahu k viacerým jadrovým zariadeniam nachádzajúcim sa na území, pre ktoré bol vypracovaný aj spoločný vnútorný havarijný plán, považujú sa tieto jadrové zariadenia za jedno jadrové zariadenie a oblasť ohrozenia je len jedna spoločná.
+    (6) Držiteľ povolenia na uvádzanie do prevádzky a prevádzku jadrového zariadenia alebo vyraďovanie je povinný zabezpečiť systémy monitorovania jadrového zariadenia, ako aj v oblasti ohrozenia.
+    (7) Orgány štátnej správy, obce, fyzické osoby a právnické osoby dotknuté havarijným plánovaním sú povinné spolupracovať pri vypracúvaní havarijných plánov v rámci svojej pôsobnosti a poskytovať si navzájom potrebné podklady.
+    (8) Žiadateľ o vydanie povolenia je povinný predložiť úradu na schválenie vnútorný havarijný plán po jeho posúdení Ministerstvom zdravotníctva Slovenskej republiky najneskôr osem mesiacov pred plánovaným začiatkom uvádzania jadrového zariadenia do prevádzky a následne každých päť rokov na opätovné schválenie.
+    (9) Plány ochrany obyvateľstva krajov v oblasti ohrozenia sú povinné krajské úrady predložiť úradu na posúdenie najneskôr osem mesiacov pred plánovaným začiatkom uvádzania jadrového zariadenia do prevádzky a následne každých päť rokov na opätovné posúdenie.
+    (10) Žiadateľ o vydanie povolenia na prepravu rádioaktívnych materiálov je povinný predložiť havarijný dopravný poriadok na posúdenie úradu najneskôr šesť mesiacov pred prvým plánovaným uskutočnením prepravy rádioaktívnych materiálov a následne každých päť rokov na opätovné posúdenie.
+    (11) Držitelia povolení alebo krajské úrady sú povinné predložiť havarijné plány na opätovné posúdenie alebo schválenie v termíne kratšom ako päť rokov, ak nastali zmeny jadrového zariadenia podľa § 2 písm. u), organizačnej štruktúry podľa odseku 4 alebo prostriedkov určených na zvládnutie nehody alebo havárie jadrového zariadenia alebo pri preprave rádioaktívnych materiálov, zmeny vo veľkosti oblasti ohrozenia, zmeny vo veľkosti spoločnej oblasti ohrozenia alebo zmeny v zabezpečení prepravy rádioaktívnych materiálov, alebo zmeny na základe výsledkov cvičení a kontrol.
+    (12) Havarijný plán
+      a) podľa odseku 2 písm. c) schvaľuje Ministerstvo vnútra Slovenskej republiky,
+      b) podľa odseku 2 písm. d) schvaľuje Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej republiky.
+    (13) Schválené havarijné plány a schválené veľkosti oblastí ohrozenia jadrovým zariadením sú záväzné pre všetky orgány štátnej správy, obce, ako aj pre všetky fyzické osoby a právnické osoby dotknuté havarijným plánovaním.
+    (14) Držitelia povolenia alebo krajské úrady musia postupy podľa havarijných plánov pred uvedením jadrového zariadenia do prevádzky alebo pred uskutočnením prvej prepravy rádioaktívnych materiálov precvičiť a následne ich musia držitelia povolenia alebo krajské úrady v pravidelných intervaloch precvičovať, cvičenia vyhodnocovať a na základe výsledkov prijímať nápravné opatrenia.
+    (15) Držiteľ povolenia je povinný oboznámiť svojich zamestnancov s predbežným vnútorným havarijným plánom, s vnútorným havarijným plánom a zaškoliť určených zamestnancov na výkon funkcií podľa príslušného vnútorného havarijného plánu. Ostatné osoby nachádzajúce sa na území jadrového zariadenia s vedomím držiteľa povolenia musí držiteľ povolenia poučiť o ich povinnostiach počas vzniku nehody alebo havárie.
+    (16) Držiteľ povolenia na prepravu rádioaktívnych materiálov je povinný oboznámiť osoby podieľajúce sa na preprave rádioaktívnych materiálov s havarijným dopravným poriadkom a zaškoliť určené osoby na výkon funkcií podľa havarijného dopravného poriadku. Ostatné osoby zúčastňujúce sa na preprave rádioaktívnych materiálov musí držiteľ povolenia poučiť o ich povinnostiach, ak vznikne nehoda a havária pri preprave rádioaktívnych materiálov.
+    (17) Dotknuté orgány štátnej správy a obce sú povinné oboznámiť verejnosť v oblasti ohrozenia s opatreniami na ochranu obyvateľstva pre prípad nehody alebo havárie jadrového zariadenia alebo nehody a havárie pri preprave rádioaktívnych materiálov.
+    (18) Dotknuté orgány štátnej správy a obce, ako aj právnické osoby a fyzické osoby sú povinné zúčastňovať sa v rozsahu a spôsobom určeným plánom ochrany obyvateľstva alebo havarijným dopravným poriadkom na precvičovaní a uskutočňovaní ochranných opatrení a v určenom rozsahu aj na likvidácii následkov nehôd alebo havárií jadrových zariadení alebo nehôd alebo havárií pri preprave rádioaktívnych materiálov.
+    (19) Realizáciu cvičení a hodnotenie priebehu a následkov nehôd alebo havárií jadrových zariadení a pri preprave rádioaktívnych materiálov a prípravu návrhov opatrení alebo odporúčaní na ďalší postup zabezpečuje úrad na svojom pracovisku vybavenom potrebnými technickými prostriedkami.
+    (20) Držiteľ povolenia je povinný na vlastné náklady a orgány štátnej správy a ich podriadené organizácie sú povinné bezodplatne poskytovať úradu vo forme, rozsahu a spôsobom, ako sú požadované úradom, údaje potrebné na zabezpečenie havarijnej pripravenosti, na prípravu a realizáciu cvičení, na hodnotenie nehôd alebo havárií na jadrových zariadeniach a pri preprave rádioaktívnych materiálov a na prognózu ich vývoja, ako sú technologické údaje jadrových zariadení, údaje z radiačného monitorovania, meteorologické údaje a ďalšie údaje.
+    (21) Podrobnosti o obsahu havarijných plánov, podrobnosti o postupe pri ich predkladaní a schvaľovaní, opatreniach, postupoch a činnostiach vrátane stanovenia stupňov závažnosti udalostí podľa medzinárodných kritérií, podrobnosti o informovaní úradu a verejnosti, podrobnosti o náležitostiach podkladov potrebných k žiadosti o schválenie veľkosti oblasti ohrozenia, veľkosti spoločnej oblasti ohrozenia vrátane termínu predloženia žiadosti, podrobnosti o systémoch monitorovania, podrobnosti o školeniach, o precvičovaní a o aktualizácii havarijných plánov, podrobnosti o poskytovaných dátach a časovom priebehu nehody alebo havárie na jadrových zariadeniach a pri preprave rádioaktívnych materiálov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 541/2004 o mierovom využívaní jadrovej energie (atómový zákon) a o zmene a doplnení niektorých zákonov (version(s): 20041201)
+- [paragraf-3.odsek-13] Zásady mierového využívania jadrovej energie
+  (13) Podrobnosti o rozsahu, obsahu a spôsobe oznamovania podľa odsekov 11 a 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-11.odsek-4] Jadrové materiály, špeciálne materiály a zariadenia
+  (4) Špeciálne materiály a zariadenia, ktoré spadajú pod dozor úradu, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-12.odsek-8] Nakladanie s jadrovými materiálmi
+  (8) Podrobnosti o požiadavkách pri nakladaní s jadrovými materiálmi ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-13.odsek-2] Evidencia a kontrola jadrových materiálov
+  (2) Podrobnosti o vedení prevádzkových záznamov, podrobnosti o vykonávaní inšpekčnej činnosti úradom, podrobnosti o vypracúvaní a predkladaní správ o zmene inventára a o spôsobe ohlasovania a informovania o udalostiach súvisiacich s činnosťou dozorných zariadení a s jadrovými materiálmi ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-15.odsek-4] Preprava rádioaktívnych materiálov
+  (4) Prepravu rádioaktívnych materiálov možno uskutočňovať len v prepravných zariadeniach, ktorých typy schválil úrad. Úrad rozhodne o žiadosti o schválenie typu prepravného zariadenia v lehote do 12 mesiacov od začatia konania. Držiteľ rozhodnutia o schválenom type prepravného zariadenia je povinný oznámiť úradu výrobné čísla prepravných zariadení. Podrobnosti o náležitostiach žiadosti a o dokladoch, ktoré je nutné k žiadosti doložiť, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-15.odsek-14] Preprava rádioaktívnych materiálov
+  (14) Podrobnosti o požiadavkách pri preprave rádioaktívnych materiálov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-16.odsek-22] Preprava rádioaktívnych odpadov medzi členskými štátmi a do a zo Spoločenstva
+  (22) Ak úrad vydal povolenie na prepravu rádioaktívnych odpadov, umožní ich spätnú prepravu po ich spracovaní alebo úprave, ak nebude možné rádioaktívne odpady prepraviť ich príjemcovi a budú splnené požiadavky ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá úrad, a požiadavky vyplývajúce z medzinárodných zmlúv, ktorými je Slovenská republika viazaná.20)
+- [paragraf-17.odsek-3] Umiestnenie stavieb jadrových zariadení
+  (3) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode A ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-18.odsek-5] Stavebné povolenie na stavby jadrových zariadení
+  (5) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode B ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-19.odsek-9] Uvádzanie jadrových zariadení do prevádzky a prevádzka jadrových zariadení
+  (9) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode C a správy podľa odsekov 4 a 6 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-20.odsek-7] Vyraďovanie
+  (7) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bodoch D a F ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-21.odsek-13] Nakladanie s rádioaktívnymi odpadmi a s vyhoretým jadrovým palivom
+  (13) Podrobnosti o požiadavkách na nakladanie s vyhoretým jadrovým palivom s dôrazom na jeho skladovanie a ukladanie a na nakladanie s rádioaktívnymi odpadmi vrátane ich tvorby, roztriedenia rádioaktívnych odpadov do tried a podrobnosti o požiadavkách pri ich dovoze, o požiadavkách na rozsah a obsah dokumentácie pri nakladaní s rádioaktívnymi odpadmi, o požiadavkách na zariadenia na nakladanie s rádioaktívnymi odpadmi, o požiadavkách na evidenciu nakladania s rádioaktívnymi odpadmi ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-22.odsek-6] Uzatvorenie úložiska a inštitucionálne opatrenia
+  (6) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode E ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-23.odsek-7] Jadrová bezpečnosť
+  (7) Periodické hodnotenie jadrovej bezpečnosti je držiteľ povolenia povinný vykonávať v intervaloch a v rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá úrad.
+- [paragraf-23.odsek-8] Jadrová bezpečnosť
+  (8) Podrobnosti o požiadavkách na jadrovú bezpečnosť jadrových zariadení pri ich umiestňovaní, projektovaní, výstavbe, uvádzaní do prevádzky, prevádzke, vyraďovaní a uzatvorení úložiska, ako aj kritériá pre kategorizáciu vybraných zariadení do bezpečnostných tried ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-24.odsek-9] Odborná spôsobilosť
+  (9) Zamestnanci prevádzkovateľa špecializovaného zariadenia, ktorí vykonávajú odbornú teoretickú prípravu vybraných zamestnancov a ich výcvik na simulátore (ďalej len „lektori“), môžu túto činnosť vykonávať len na základe preukazu o odbornej spôsobilosti v oblasti danej odbornej prípravy. Podrobnosti o overovaní a podmienky overenia odbornej spôsobilosti lektorov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-24.odsek-10] Odborná spôsobilosť
+  (10) Zamestnanci prevádzkovateľa špecializovaného zariadenia, ktorí vykonávajú odbornú prípravu vybraných zamestnancov alebo odborne spôsobilých zamestnancov počas ich stáže a výcviku na pracovnom mieste (ďalej len „inštruktori“), môžu túto činnosť vykonávať po splnení kvalifikačných požiadaviek ustanovených vo všeobecne záväznom právnom predpise, ktorý vydá úrad.
+- [paragraf-24.odsek-18] Odborná spôsobilosť
+  (18) Podrobnosti o odbornej príprave, o činnostiach odborne spôsobilých zamestnancov a vybraných zamestnancov držiteľov povolení podľa § 5 ods. 3 písm. b) až g) a j) a o ich poverovaní na výkon pracovných činností, o podmienkach overovania ich odbornej spôsobilosti a osobitnej odbornej spôsobilosti vrátane vydávaní preukazov o osobitnej odbornej spôsobilosti, o zriaďovaní odbornej komisie a skúšobnej komisie, o dokumentácii potrebnej k žiadosti o vydanie povolenia podľa odseku 8, o požiadavkách na lektorov odbornej prípravy a inštruktorov odbornej prípravy a o podmienkach overovania ich odbornej spôsobilosti vrátane vydávaní preukazov o odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-25.odsek-5] Zabezpečovanie kvality
+  (5) Podrobnosti o požiadavkách na dokumentáciu systému kvality držiteľa povolenia, ako aj podrobnosti o požiadavkách na kvalitu jadrových zariadení, podrobnosti o požiadavkách na kvalitu vybraných zariadení a podrobnosti o rozsahu ich schvaľovania ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-26.odsek-9] Fyzická ochrana
+  (9) Podrobnosti o požiadavkách na zabezpečenie fyzickej ochrany vrátane zaradenia jadrového zariadenia alebo jadrového materiálu do kategórií na zabezpečenie fyzickej ochrany ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-27.odsek-7] Prevádzkové udalosti na jadrovom zariadení a udalosti pri preprave rádioaktívnych materiálov
+  (7) Podrobnosti o spôsobe ohlasovania prevádzkových udalostí a udalostí pri preprave, podrobnosti o zisťovaní ich príčin ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-28.odsek-21] Havarijné plánovanie a havarijná pripravenosť
+  (21) Podrobnosti o obsahu havarijných plánov, podrobnosti o postupe pri ich predkladaní a schvaľovaní, opatreniach, postupoch a činnostiach vrátane stanovenia stupňov závažnosti udalostí podľa medzinárodných kritérií, podrobnosti o informovaní úradu a verejnosti, podrobnosti o náležitostiach podkladov potrebných k žiadosti o schválenie veľkosti oblasti ohrozenia, veľkosti spoločnej oblasti ohrozenia vrátane termínu predloženia žiadosti, podrobnosti o systémoch monitorovania, podrobnosti o školeniach, o precvičovaní a o aktualizácii havarijných plánov, podrobnosti o poskytovaných dátach a časovom priebehu nehody alebo havárie na jadrových zariadeniach a pri preprave rádioaktívnych materiálov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-30.odsek-4] Finančné krytie zodpovednosti za jadrovú škodu
+  (4) Z krytia zodpovednosti za jadrovú škodu sú vyňaté jadrové udalosti spôsobené malými množstvami jadrových materiálov a rádioaktívnych odpadov, pri ktorých sa nepredpokladá spôsobenie vzniku jadrovej škody. Podrobnosti o maximálnych limitách takýchto množstiev ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 27 ods. 7 (541/2004) is now § 27 ods. 6 (100% identical) in the version in force today; the delegation survives
+- BASIS_RENUMBERED (info): § 28 ods. 21 (541/2004) now holds other text; the delegation moved to § 28 ods. 26 (100% identical)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Predmet úpravy
+    Táto vyhláška upravuje podrobnosti o
+      a) obsahu havarijných plánov, postupe pri ich predkladaní a schvaľovaní,
+      b) opatreniach, postupoch a činnostiach vrátane stanovenia stupňov závažnosti udalostí podľa medzinárodných kritérií,
+      c) informovaní úradu a verejnosti,
+      d) náležitostiach podkladov potrebných k žiadosti o schválenie veľkosti oblasti ohrozenia, veľkosti spoločnej oblasti ohrozenia vrátane termínu jej predloženia,
+      e) systémoch monitorovania,
+      f) školeniach, precvičovaní a aktualizácii havarijných plánov,
+      g) poskytovaných dátach a časovom priebehu nehody alebo havárie na jadrových zariadeniach a pri preprave rádioaktívnych materiálov,
+      h) spôsobe ohlasovania prevádzkových udalostí a udalostí pri preprave.
+    § 2
+    Základné pojmy
+    Na účely tejto vyhlášky sa rozumie
+      a) organizáciou havarijnej odozvy zriadenie a usporiadanie útvarov a zaradenie zamestnancov v organizačnej štruktúre držiteľa povolenia alebo dotknutých orgánov štátnej správy a orgánov samosprávy podľa osobitných predpisov1) v takých vzájomných nadväznostiach, ktoré zabezpečia vykonanie činností potrebných na zdolávanie nehôd alebo havárií na jadrových zariadeniach alebo pri preprave rádioaktívnych materiálov, alebo na zmierňovanie a odstraňovanie ich následkov,
+      b) územím jadrového zariadenia územie s jadrovým zariadením ohraničené bariérou stráženého priestoru, ktorá je na účel havarijného plánovania súčasne hranicou jadrového zariadenia,
+      c) okolím jadrového zariadenia územie v oblasti ohrozenia okrem územia jadrového zariadenia,
+      d) oblasťou ohrozenia jadrovým zariadením územie v tvare kruhu, ktorého stred a polomer navrhne žiadateľ v konaní o schválenie veľkosti oblasti ohrozenia alebo jej zmien,
+      e) spoločnou oblasťou ohrozenia pre viaceré jadrové zariadenia zjednotenie oblastí ohrozenia pre jednotlivé jadrové zariadenia a v ktorej hraniciach sú zohľadnené hranice všetkých oblastí ohrozenia; nemusí byť v tvare kruhu,
+    § 3
+    Predbežný vnútorný havarijný plán
+      (1) Predbežný vnútorný havarijný plán je podkladom pre vnútorný havarijný plán a pri jeho vypracúvaní sa zohľadňujú aj nehody alebo havárie, ktoré môžu vzniknúť počas výstavby jadrového zariadenia.
+      (2) Predbežný vnútorný havarijný plán obsahuje
+        a) všeobecnú časť,
+        b) predbežnú organizáciu havarijnej odozvy,
+        c) nejadrové nehody alebo havárie, alebo iné iniciačné javy s vplyvom na jadrovú bezpečnosť (ďalej len „iné riziká“),
+        d) prílohy.
+      (3) Všeobecná časť obsahuje
+        a) cieľ predbežného vnútorného havarijného plánu,
+        b) rozsah záväznosti predbežného vnútorného havarijného plánu,
+        c) opis jednotlivých kapitol,
+        d) určenie zodpovednosti útvarov a jednotlivcov pri riešení nehôd alebo havárií,
+        e) prehľad právnych predpisov dotýkajúcich sa predbežného vnútorného havarijného plánu a zoznam nadväzujúcej a prevádzkovej dokumentácie,
+        f) použité definície, skratky a označenia.
+      (4) Predbežná organizácia havarijnej odozvy obsahuje
+        a) predbežnú klasifikáciu prevádzkových udalostí na jadrovom zariadení, v prípade nehody alebo havárie aj spôsob určenia stupňa ich závažnosti a predpokladaného časového priebehu,
+        b) spôsob vyhlasovania nehôd alebo havárií podľa stupňa ich závažnosti,
+        c) základný opis organizačnej štruktúry organizácie havarijnej odozvy držiteľa povolenia,
+        d) predbežný opis technických, komunikačných a materiálnych prostriedkov určených na zvládnutie nehôd alebo havárií,
+        e) predbežný plán monitorovania územia a okolia jadrového zariadenia,
+        f) spôsob ochrany zamestnancov a ostatných osôb oprávnene sa zdržujúcich na území jadrového zariadenia,
+        g) spôsob vyrozumenia osôb na území jadrového zariadenia a v oblasti ohrozenia a spôsob varovania obyvateľstva,
+        h) dokumentáciu ochrany pred požiarmi,
+        i) spôsob informovania verejnosti o nehodách alebo haváriách,
+        j) zoznam orgánov, právnických osôb a fyzických osôb zúčastnených na činnosti podľa havarijných plánov,
+        k) plán zdravotníckych opatrení.2)
+      (5) Opis iných rizík obsahuje
+        a) ich predbežný prehľad,
+        b) rozsah ich vplyvu na jadrovú bezpečnosť,
+        c) návrh riešenia nimi spôsobených následkov a nadväznosť na príslušné časti predbežného vnútorného havarijného plánu.
+      (6) Prílohy obsahujú
+        a) predbežné štandardné operatívne postupy s opisom činnosti členov organizácie havarijnej odozvy pri všetkých stupňoch závažnosti nehôd alebo havárií vrátane riadenia odozvy a spôsob jej vedenia,
+        b) grafické zobrazenie predbežnej veľkosti oblasti ohrozenia a vytýčenie evakuačných trás,
+        c) opis priestorov zhromaždenia a ukrytia,
+        d) opatrenia pri súčasnej výstavbe jadrového zariadenia a prevádzke iných celkov na území jadrového zariadenia s dopadom na havarijné plánovanie,
+        e) situačný plán jadrového zariadenia a návrh na rozmiestnenie úkrytov,
+        f) pravidlá správania zamestnancov zostávajúcich na pracovisku.
+    § 4
+    Vnútorný havarijný plán
+      (1) Vnútorný havarijný plán obsahuje
+        a) všeobecnú časť,
+        b) organizáciu havarijnej odozvy,
+        c) iné riziká,
+        d) prílohy.
+      (2) Všeobecná časť obsahuje
+        a) cieľ vnútorného havarijného plánu,
+        b) rozsah záväznosti vnútorného havarijného plánu,
+        c) opis jednotlivých kapitol,
+        d) určenie zodpovednosti za výkon opatrení určených vo vnútornom havarijnom pláne v rámci organizačnej štruktúry držiteľa povolenia,
+        e) prehľad právnych predpisov dotýkajúcich sa vnútorného havarijného plánu a nadväzujúcej prevádzkovej dokumentácie,
+        f) použité definície, skratky a označenia.
+      (3) Organizácia havarijnej odozvy obsahuje
+        a) klasifikáciu prevádzkových udalostí na jadrovom zariadení, v prípade nehody alebo havárie spôsob určenia stupňa ich závažnosti a ich predpokladaného časového priebehu,
+        b) spôsob vyhlasovania nehôd alebo havárií podľa stupňa ich závažnosti,
+        c) spôsob vyrozumenia osôb na území jadrového zariadenia a v oblasti ohrozenia, spôsob varovania obyvateľstva a informovanie o nehode alebo havárii,
+        d) štruktúru organizácie havarijnej odozvy držiteľa povolenia,
+        e) technické, komunikačné a materiálne prostriedky určené na zvládnutie nehody alebo havárie alebo zmiernenie ich následkov vrátane ich zálohovania,
+        f) systém spohotovenia,
+        g) monitorovanie územia a okolia jadrového zariadenia,
+        h) ochranu zamestnancov a ostatných osôb oprávnene sa zdržujúcich na území jadrového zariadenia,
+        i) školenia o vnútornom havarijnom pláne a jeho precvičovanie,
+        j) nadväznosti na plán ochrany obyvateľstva3) v oblasti ohrozenia,
+        k) kritériá na odvolanie núdzových stavov a zásady obnovy na jadrovom zariadení,
+        l) spôsob informovania verejnosti,
+        m) zoznam orgánov, právnických osôb a fyzických osôb zúčastnených na činnosti podľa havarijných plánov,
+        n) dokumentáciu ochrany pred požiarmi,
+        o) plán zdravotníckych opatrení.2)
+      (4) Opis iných rizík obsahuje
+        a) ich prehľad,
+        b) rozsah ich vplyvu na jadrovú bezpečnosť,
+        c) návrh riešenia nimi spôsobených následkov a nadväznosť na príslušné časti vnútorného havarijného plánu.
+      (5) Prílohy obsahujú
+        a) štandardné operatívne postupy s opisom činnosti členov organizácie havarijnej odozvy pri všetkých stupňoch závažnosti nehôd alebo havárií vrátane riadenia odozvy a spôsob jej vedenia,
+        b) formuláre pre prvotné a následné priebežné písomné informovanie dozorných orgánov a fyzických osôb a právnických osôb zúčastnených na havarijnom plánovaní podľa § 6,
+        c) príklady vybraných nehôd alebo havárií s klasifikáciou podľa stupňa ich závažnosti vrátane odhadu množstva a časového priebehu úniku rádioaktívnych látok alebo ionizujúceho žiarenia,
+        d) opatrenia pri súčasnej prevádzke jadrového zariadenia a výstavbe iných celkov na území jadrového zariadenia s dopadom na havarijné plánovanie,
+        e) situačný plán jadrového zariadenia, plán rozmiestnenia úkrytov, grafické zobrazenie oblasti ohrozenia s vytýčenými pásmami, sektormi a evakuačnými trasami,
+        f) pravidlá správania zamestnancov zostávajúcich na pracovisku.
+    § 5
+    Klasifikačné stupne závažnosti nehody alebo havárie
+      (1) Stupne závažnosti nehody alebo havárie sú:
+        a) 1. stupeň „pohotovosť“ pre stav, pri ktorom je ohrozené alebo narušené plnenie bezpečnostných funkcií, sú narušené alebo nefunkčné bezpečnostné bariéry, hrozí únik rádioaktívnych látok alebo unikli rádioaktívne látky, čo môže viesť alebo vedie k nedovolenému ožiareniu osôb v stavebných objektoch jadrového zariadenia a v prípade nepriaznivého vývoja udalosti hrozí únik rádioaktívnych látok mimo stavebných objektov jadrového zariadenia,
+        b) 2. stupeň „núdzový stav na území jadrového zariadenia“ pre stav, ktorý môže viesť alebo vedie k úniku rádioaktívnych látok mimo stavebných objektov jadrového zariadenia a na jeho územie,
+        c) 3. stupeň „núdzový stav v okolí jadrového zariadenia“ pre stav, ktorý môže viesť alebo vedie k závažnému úniku rádioaktívnych látok do okolia jadrového zariadenia.
+      (2) Ak dôjde k vyhláseniu jednotlivých stupňov závažnosti, vykonajú sa najmä tieto činnosti:
+        a) pri prvom stupni sa vyrozumejú príslušné útvary organizácie havarijnej odozvy na území jadrového zariadenia, a ak je to potrebné, aj osoby zodpovedné za ochranu obyvateľstva podľa plánu ochrany obyvateľstva; tento stupeň sa rovná obdobiu ohrozenia,4)
+        b) pri druhom stupni sa spohotoví organizácia havarijnej odozvy a prebehne vyrozumenie osôb zodpovedných za ochranu obyvateľstva podľa plánu ochrany obyvateľstva a príprava varovania obyvateľstva; vykonávajú sa opatrenia podľa plánu ochrany obyvateľstva,
+        c) pri treťom stupni sa zavedú a vykonajú opatrenia vyplývajúce z vnútorného havarijného plánu a plánov ochrany obyvateľstva.
+    § 6
+    Vyrozumenie a varovanie
+      (1) Spôsob vyrozumenia osôb na území jadrového zariadenia a v oblasti ohrozenia a spôsob varovania obyvateľstva obsahuje
+        a) opis vyrozumenia osôb činných pri riešení nehôd alebo havárií na jadrovom zariadení a opis varovania osôb na území jadrového zariadenia,
+        b) opis vyrozumenia osôb a varovania obyvateľstva podľa osobitných predpisov,5)
+        c) varovné signály a forma oznamovania nehôd alebo havárií na území jadrového zariadenia,
+        d) varovné signály a doplňujúce hovorené informácie na varovanie obyvateľstva,6)
+        e) postup vyhlasovania varovných signálov.
+      (2) Plány vyrozumenia osôb obsahujú spôsob, postupnosť a časové limity na vyrozumenie osôb na území jadrového zariadenia a v oblasti ohrozenia.
+      (3) Výskyt nehody alebo havárie držiteľ povolenia ohlasuje úradu bezodkladne telefonicky.
+      (4) Držiteľ povolenia doručí prvotnú písomnú informáciu najneskôr do 45 minút od jej zistenia, a to faxom, elektronickou formou alebo osobne podľa času vzniku nehody alebo havárie tak, aby informácia bola úradu preukázateľne ohlásená.
+      (5) Držiteľ povolenia zasiela úradu následné písomné informácie o priebehu nehody alebo havárie v závislosti od jej zmien, a to najneskôr do jednej hodiny po doručení prvotnej písomnej informácie podľa odseku 4 a následne najmenej každé dve hodiny.
+      (6) Minimálny obsah prvotnej a následných písomných informácií podľa odsekov 4 a 5 je uvedený v prílohe č. 1 bodoch A a B.
+    § 7
+    Systém spohotovenia
+    Systém spohotovenia organizácie havarijnej odozvy ustanovuje
+      a) kritériá spohotovenia,
+      b) signály a postupy pri spohotovení,
+      c) povinnosti zložiek organizácie havarijnej odozvy.
+    § 8
+    Monitorovanie územia a okolia jadrového zariadenia
+    Opis spôsobu monitorovania územia jadrového zariadenia a okolia jadrového zariadenia v oblasti ohrozenia podľa § 4 ods. 3 písm. g) obsahuje
+      a) postupy, prostriedky, činnosti a opatrenia pri monitorovaní technologických parametrov jadrového zariadenia,
+      b) postupy, prostriedky, činnosti a opatrenia pri monitorovaní radiačnej situácie na území jadrového zariadenia a v okolí jadrového zariadenia,
+      c) postupy, prostriedky, činnosti a opatrenia pri monitorovaní meteorologickej situácie na území jadrového zariadenia a v okolí jadrového zariadenia.
+    § 9
+    Ochrana osôb na území jadrového zariadenia
+    Opis ochrany zamestnancov a ostatných osôb nachádzajúcich sa na území jadrového zariadenia s vedomím držiteľa povolenia obsahuje
+      a) spôsob evidencie a kontroly ich pohybu,
+      b) zásady ich zhromaždenia, ukrytia a evakuácie,
+      c) spôsob poskytovania prostriedkov ochrany a zdravotníckych prostriedkov vrátane prostriedkov jódovej profylaxie,
+      d) spôsob ich dekontaminácie a prehľad dekontaminačných prostriedkov.
+    § 10
+    Školenia, precvičovanie a aktualizácia
+      (1) Držiteľ povolenia preukázateľne oboznamuje s obsahom predbežného vnútorného havarijného plánu a s obsahom vnútorného havarijného plánu všetkých zamestnancov a ostatné osoby nachádzajúce sa na území jadrového zariadenia s vedomím držiteľa povolenia pri vstupe na územie jadrového zariadenia, pri nástupe do práce a pri zmene pracovnej funkcie a potom najmenej jedenkrát za dva roky v rozsahu ich pracovnej funkcie. Členovia organizácie havarijnej odozvy sa preukázateľne oboznamujú s obsahom predbežného vnútorného havarijného plánu a vnútorného havarijného plánu najmenej jedenkrát ročne. Systém školení držiteľa povolenia zahŕňa aj oboznamovanie zamestnancov a ostatných osôb nachádzajúcich sa na území jadrového zariadenia s vedomím držiteľa povolenia o zmenách v príslušnom havarijnom pláne. O oboznámení a školeniach vedie držiteľ povolenia evidenciu.
+      (2) Zložky organizácie havarijnej odozvy vykonávajú profesijné školenia, nácviky alebo cvičenia najmenej dvakrát za rok.
+      (3) Cvičenie so zapojením celej organizácie havarijnej odozvy držiteľa povolenia sa vykonáva najmenej jedenkrát ročne.
+      (4) Vnútorný havarijný plán sa precvičuje so zložkami určenými v pláne ochrany obyvateľstva jedenkrát za tri roky.
+      (5) O každom cvičení vedie držiteľ povolenia príslušnú dokumentáciu vrátane komplexného vyhodnotenia a opatrení na odstránenie nedostatkov zistených počas cvičenia.
+      (6) Držiteľ povolenia do konca novembra príslušného kalendárneho roka informuje úrad o záväzných termínoch cvičení na nasledujúci kalendárny rok vrátane zamerania cvičení.
+      (7) Držiteľ povolenia predkladá úradu ročné vyhodnotenie cvičení za predchádzajúci kalendárny rok najneskôr do konca februára príslušného kalendárneho roka.
+      (8) Aktualizáciu vnútorného havarijného plánu držiteľ povolenia predkladá úradu v troch vyhotoveniach.
+    § 11
+    Informovanie verejnosti
+      (1) Držiteľ povolenia pravidelne informuje verejnosť o tých činnostiach a dokumentoch v oblasti havarijného plánovania, ktoré súvisia s ochranou obyvateľstva v oblasti ohrozenia. Informácie pre verejnosť obsahujú najmenej tie údaje, ktoré sú uvedené v prílohe č. 2. Uvedené informácie pravidelne aktualizuje v nadväznosti na aktualizáciu vnútorného havarijného plánu.
+      (2) Držiteľ povolenia informuje verejnosť najneskôr do 30 minút o nehode alebo havárii vtedy, ak bola držiteľom povolenia predbežne ohodnotená podľa prílohy č. 1 bodu A písm. c) stupňom 2 alebo vyšším podľa medzinárodnej stupnice jadrových udalostí (ďalej len „INES“) uvedenej v prílohe č. 3.
+      (3) Informácia podľa odseku 2 sa dopĺňa o údaje, ktorých minimálny rozsah je uvedený v prílohe č. 4 bode 1.
+      (4) Na účely informovania verejnosti v oblasti havarijného plánovania sa využíva informačné miesto držiteľa povolenia; funkcia zástupcu informačného miesta pre styk s verejnosťou je zriadená podľa osobitného predpisu7) a je zaradená v rámci organizácie havarijnej odozvy. Držiteľ povolenia spracuje predpis o spôsobe informovania verejnosti.
+    § 12
+    Poskytovanie dát
+      (1) Držiteľ povolenia poskytuje úradu
+        a) technologické dáta z každého jadrového zariadenia alebo jeho časti,
+        b) dáta z radiačného monitorovania objektov jadrového zariadenia, územia jadrového zariadenia a okolia jadrového zariadenia,
+        c) meteorologické dáta z územia jadrového zariadenia a okolia jadrového zariadenia.
+      (2) Orgány štátnej správy alebo ich podriadené organizácie poskytujú úradu
+        a) dáta z radiačného monitorovania okolia jadrového zariadenia, územia Slovenskej republiky a z územia Európy,
+        b) meteorologické dáta z okolia jadrového zariadenia, územia Slovenskej republiky a z územia Európy.
+      (3) Dáta podľa odseku 1 poskytuje držiteľ povolenia na vlastné náklady v elektronickej forme v reálnom čase na špecializované pracovisko úradu.
+      (4) Dáta podľa odseku 2 poskytujú orgány štátnej správy alebo ich podriadené organizácie v elektronickej forme v reálnom čase na špecializované pracovisko úradu.
+    § 13
+    Plán ochrany obyvateľstva
+      (1) Plán ochrany obyvateľstva pre prípad nehody alebo havárie jadrového zariadenia sa vypracúva podľa osobitných predpisov2) v nadväznosti na vnútorný havarijný plán.
+      (2) Plán ochrany obyvateľstva obsahuje najmä požiadavky na opatrenia v nadväznosti na časový priebeh nehody alebo havárie v
+        a) období ohrozenia,
+        b) skorej fáze,
+        c) prechodnej fáze,
+        d) neskorej fáze.
+    § 14
+    Obdobie ohrozenia
+      (1) Obdobie ohrozenia4) je obdobie, počas ktorého je nehoda alebo havária klasifikovaná prvým stupňom závažnosti.
+      (2) Opatrenia v období ohrozenia sú:
+        a) vyrozumenie osôb činných pri riešení nehôd alebo havárií a príprava varovania obyvateľstva,
+        b) príprava na prípadné uskutočnenie neodkladných opatrení v skorej fáze v oblasti ohrozenia,
+        c) informovanie obyvateľstva o opatreniach v období ohrozenia podľa prílohy č. 4.
+    § 15
+    Skorá fáza
+      (1) Skorá fáza je charakterizovaná začiatkom úniku rádioaktívnych látok a pretrvávaním úniku rádioaktívnych látok z jadrového zariadenia do ovzdušia, ktorý vo forme prechádzajúceho rádioaktívneho mraku je zdrojom rádioaktívnej kontaminácie, vonkajšieho a vnútorného ožiarenia obyvateľstva rádioaktívnymi látkami. Tá je klasifikovaná minimálne druhým stupňom závažnosti podľa § 5 ods. 1.
+      (2) Neodkladné opatrenia v skorej fáze sú opatrenia podľa osobitných predpisov:2)
+        a) vyrozumenie osôb činných pri riešení následkov nehôd alebo havárií a varovanie obyvateľstva,
+        b) monitorovanie radiačnej situácie,
+        c) regulácia pohybu osôb a dopravných prostriedkov,
+        d) ukrytie,
+        e) jódová profylaxia,
+        f) evakuácia,
+        g) používanie špeciálnych prostriedkov individuálnej ochrany,
+        h) čiastočná hygienická očista osôb a vecí,
+        i) zákaz spotreby nechránených potravín, vody a krmív.
+      (3) Neodkladné opatrenia podľa odseku 2 písm. d) až f) a písm. i) sa plánujú v súlade s hodnotami zásahových úrovní podľa osobitných predpisov.8)
+      (4) Prognóza prekročenia zásahovej úrovne8) je dôvodom na vykonanie neodkladných opatrení, ktoré sa vykonajú bez čakania na výsledky monitorovania skutočnej radiačnej situácie.
+      (5) Cieľom neodkladných opatrení je zníženie alebo odvrátenie kontaminácie rádioaktívnymi látkami a zníženie alebo odvrátenie ožiarenia jednotlivca z obyvateľstva.
+      (6) O opatreniach je obyvateľstvo informované podľa prílohy č. 4.
+    § 16
+    Prechodná fáza a neskorá fáza
+      (1) Prechodná fáza je charakterizovaná skončením úniku rádioaktívnych látok z jadrového zariadenia. Obyvateľstvo je potenciálne v tejto fáze ohrozované predovšetkým vonkajším ožiarením z rádioaktívne kontaminovaných povrchov alebo vnútorným ožiarením, ktoré je spôsobené vdychovaním rádioaktívnych látok alebo konzumovaním rádioaktívne kontaminovaných potravín a vody.
+      (2) Neskorá fáza je charakterizovaná postupným odvolávaním ochranných opatrení a prechodom k bežnému spôsobu života. Obyvateľstvo môže byť potenciálne v neskorej fáze ohrozované z tých istých zdrojov ako v prechodnej fáze.
+      (3) Následné opatrenia v prechodnej a neskorej fáze, ktoré sa plánujú v súlade s hodnotami zásahových úrovní podľa osobitných predpisov,8) sú:
+        a) regulácia pohybu osôb a dopravných prostriedkov,2)
+        b) regulácia spotreby potravín, vody a krmív rádioaktívne kontaminovaných,2)
+        c) presídlenie obyvateľstva podľa vyhodnotenia aktuálnej radiačnej situácie a prognózy jej vývoja,8)
+        d) dekontaminácia postihnutého územia.2)
+      (4) Cieľom následných opatrení je zníženie ožiarenia jednotlivca z obyvateľstva a zníženie alebo vylúčenie následkov z pôsobenia rádioaktívnych látok na jednotlivca z obyvateľstva.
+      (5) O opatreniach je obyvateľstvo informované podľa prílohy č. 4.
+    § 17
+    Školenia, precvičovanie a aktualizácia
+      (1) Krajské úrady preukázateľne oboznamujú s obsahom plánu ochrany obyvateľstva všetkých zamestnancov začlenených do organizácie havarijnej odozvy na úrovni kraja najmenej jedenkrát ročne. Systém školení zahŕňa aj oboznamovanie zamestnancov zaradených do organizácie havarijnej odozvy so zmenami v pláne ochrany obyvateľstva.
+      (2) Krajské úrady najmenej jedenkrát ročne precvičujú vybrané časti plánu ochrany obyvateľstva.
+      (3) Činnosti uvedené v pláne ochrany obyvateľstva krajské úrady precvičujú komplexne jedenkrát za tri roky spolu s organizáciou havarijnej odozvy držiteľa povolenia.
+      (4) Krajské úrady vedú o každom cvičení príslušnú dokumentáciu vrátane komplexného vyhodnotenia a opatrení na odstránenie nedostatkov zistených počas cvičenia.
+      (5) Krajské úrady do konca kalendárneho roka informujú úrad o záväzných termínoch cvičení na nasledujúci rok vrátane ich zamerania.
+      (6) Krajské úrady predkladajú aktualizáciu plánov ochrany obyvateľstva úradu na posúdenie v jednom vyhotovení.
+    § 18
+    Stanovenie oblastí ohrozenia
+      (1) Podrobnosti žiadosti o schválenie veľkosti oblasti ohrozenia alebo jej zmien sú uvedené v prílohe č. 5.
+      (2) Žiadosť o schválenie návrhu veľkosti oblasti ohrozenia predkladá žiadateľ úradu jeden mesiac pred podaním žiadosti o súhlas na umiestnenie stavby.
+      (3) Žiadosť o schválenie predbežnej veľkosti oblasti ohrozenia predkladá žiadateľ úradu najneskôr tri mesiace pred podaním žiadosti o schválenie predbežného vnútorného havarijného plánu.
+      (4) Žiadosť o schválenie veľkosti oblasti ohrozenia predkladá žiadateľ úradu najneskôr tri mesiace pred podaním žiadosti o schválenie vnútorného havarijného plánu.
+      (5) Žiadosť o schválenie veľkosti oblasti ohrozenia spoločnej pre viaceré jadrové zariadenia predkladá žiadateľ po schválení veľkosti oblasti ohrozenia pre jednotlivé jadrové zariadenia.
+    § 19
+    Havarijný dopravný poriadok
+      (1) Havarijný dopravný poriadok obsahuje
+        a) všeobecnú časť,
+        b) organizáciu havarijnej odozvy,
+        c) iné riziká,
+        d) prílohy.
+      (2) Všeobecná časť obsahuje
+        a) cieľ havarijného dopravného poriadku,
+        b) rozsah záväznosti havarijného dopravného poriadku,
+        c) opis jednotlivých kapitol,
+        d) určenie zodpovednosti za výkon opatrení určených v havarijnom dopravnom poriadku,
+        e) všeobecné zásady prepravy rádioaktívnych materiálov v nadväznosti na opatrenia pre prípad nehody alebo havárie pri preprave,
+        f) prehľad právnych predpisov dotýkajúcich sa havarijného dopravného poriadku a zoznam nadväzujúcej dokumentácie,
+        g) použité definície, skratky a označenia.
+      (3) Opis organizácie havarijnej odozvy obsahuje
+        a) klasifikáciu a opis nehôd alebo havárií pri preprave, ktoré môžu narušiť jadrovú bezpečnosť pri preprave,
+        b) spôsob vyhlasovania nehôd a havárií pri preprave,
+        c) štruktúru organizácie havarijnej odozvy a jej zložiek, ktoré sa zúčastňujú na preprave, a systém ich spohotovenia,
+        d) štruktúru a zabezpečenie havarijnej výjazdovej skupiny,
+        e) plán vyrozumenia osôb činných pri riešení nehôd alebo havárií pri preprave a spôsob informovania o nehode alebo havárii pri preprave,
+        f) spôsob vyrozumenia osôb činných pri riešení udalosti pri preprave v krajoch, cez územie ktorých sa preprava vykonáva, a spôsob varovania obyvateľstva,
+        g) technické, komunikačné a materiálne prostriedky určené na zvládnutie nehody alebo havárie pri preprave,
+        h) monitorovanie prepravovaných rádioaktívnych materiálov a územia pre prípad nehody alebo havárie pri preprave,
+        i) ochranu osôb zabezpečujúcich prepravu a spôsob poskytovania prostriedkov ochrany a zdravotníckych prostriedkov,
+        j) organizáciu, opatrenia a postupy na zdolanie, zmiernenie alebo odstránenie následkov nehody alebo havárie pri preprave vrátane regulácie pohybu osôb a dopravných prostriedkov podľa osobitných predpisov2) v oblasti predpokladaného ohrozenia,
+        k) školenia a precvičovanie havarijného dopravného poriadku,
+        l) prostriedky na zabezpečenie dekontaminácie a spôsob zabezpečenia dekontaminácie,
+        m) spôsob informovania verejnosti pre prípad nehody alebo havárie pri preprave v súlade s požiadavkami podľa osobitných predpisov,9)
+        n) zoznam orgánov, právnických osôb a fyzických osôb zúčastnených na činnosti podľa havarijného dopravného poriadku,
+        o) dokumentáciu ochrany pred požiarmi,
+        p) plán zdravotníckych opatrení.2)
+      (4) Opis iných rizík obsahuje
+        a) ich prehľad,
+        b) rozsah ich vplyvu na jadrovú bezpečnosť,
+        c) návrh riešenia nimi spôsobených následkov a nadväznosť na príslušné časti havarijného dopravného poriadku.
+      (5) Prílohy obsahujú
+        a) štandardné postupy s opisom činnosti členov organizácie havarijnej odozvy,
+        b) formuláre na prvotné a následné priebežné informovanie dozorných orgánov podľa § 20,
+        c) príklady vybraných nehôd alebo havárií pri preprave,
+        d) spôsob vymedzenia zasiahnutého územia, jeho označenia a zabezpečenia.
+    § 20
+    Informovanie o nehode alebo havárii pri preprave
+      (1) Výskyt nehody alebo havárie pri preprave držiteľ povolenia ohlasuje úradu bezodkladne telefonicky.
+      (2) Písomnú informáciu o nehode alebo havárii pri preprave vo forme podľa havarijného dopravného poriadku doručí držiteľ povolenia najneskôr do 45 minút od jej zistenia, a to faxom, elektronickou formou alebo osobne podľa času vzniku udalosti tak, aby informácia bola úradu preukázateľne ohlásená.
+      (3) Minimálny obsah písomných informácií podľa odseku 2 je uvedený v prílohe č. 1 bode C.
+      (4) Držiteľ povolenia informuje verejnosť najneskôr do 30 minút, ak nehoda alebo havária pri preprave bola ohodnotená podľa INES stupňom 2 alebo vyšším, v súlade s požiadavkami podľa osobitných predpisov9) a v rozsahu podľa prílohy č. 4 bodu 1.
+    § 21
+    Školenia, precvičovanie a aktualizácia
+      (1) Držiteľ povolenia na prepravu preukázateľne oboznamuje s obsahom havarijného dopravného poriadku všetky osoby, ktoré zabezpečujú prepravu, najmenej jedenkrát ročne v rozsahu ich pracovného zaradenia.
+      (2) Školenie sa vykonáva aj vždy pred prepravou.
+      (3) Zložky organizácie havarijnej odozvy precvičujú havarijný dopravný poriadok najmenej jedenkrát ročne.
+      (4) Cvičenie so zapojením celej organizácie havarijnej odozvy sa vykonáva najmenej jedenkrát ročne.
+      (5) O každom školení a cvičení vedie držiteľ povolenia na prepravu dokumentáciu vrátane komplexného hodnotenia a opatrení na odstránenie nedostatkov zistených počas cvičenia. Dokumentáciu o cvičení predkladá držiteľ povolenia na prepravu úradu.
+      (6) Držiteľ povolenia na prepravu do konca kalendárneho roka informuje úrad o záväzných termínoch cvičení na nasledujúci kalendárny rok vrátane zameraní cvičení a predkladá úradu ročné vyhodnotenie cvičení za uplynulý kalendárny rok najneskôr do konca februára nasledujúceho kalendárneho roka.
+      (7) Aktualizáciu havarijného dopravného poriadku predkladá držiteľ povolenia na prepravu v jednom vyhotovení.
+    § 22
+    Posudzovanie a schvaľovanie
+      (1) Predbežný vnútorný havarijný plán predkladá žiadateľ o vydanie povolenia na posúdenie Ministerstvu zdravotníctva Slovenskej republiky. Po zapracovaní požiadaviek Ministerstva zdravotníctva Slovenskej republiky predkladá žiadateľ takto upravený predbežný vnútorný havarijný plán úradu na schválenie v troch vyhotoveniach spolu so stanoviskom Ministerstva zdravotníctva Slovenskej republiky najneskôr tri mesiace pred podaním žiadosti o vydanie stavebného povolenia na stavbu jadrového zariadenia.
+      (2) Vnútorný havarijný plán predkladá žiadateľ o vydanie povolenia na schválenie úradu po zapracovaní požiadaviek Ministerstva zdravotníctva Slovenskej republiky v troch vyhotoveniach spolu so stanoviskom Ministerstva zdravotníctva Slovenskej republiky.
+      (3) Plány ochrany obyvateľstva predkladajú krajské úrady na posúdenie úradu v jednom vyhotovení. Po zapracovaní požiadaviek úradu a vydaní stanoviska predložia krajské úrady plány ochrany obyvateľstva na schválenie Ministerstvu vnútra Slovenskej republiky. Po zapracovaní jeho požiadaviek a schválení plánov ochrany obyvateľstva predložia krajské úrady jedno schválené vyhotovenie spolu s kópiou stanoviska o schválení úradu.
+      (4) Havarijný dopravný poriadok predkladá žiadateľ o vydanie povolenia na prepravu na posúdenie úradu v jednom vyhotovení. Po zapracovaní požiadaviek úradu a vydaní stanoviska predloží žiadateľ o vydanie povolenia na prepravu havarijný dopravný poriadok na schválenie Ministerstvu dopravy, pôšt a telekomunikácií Slovenskej republiky. Po zapracovaní jeho požiadaviek a schválení havarijného dopravného poriadku predloží žiadateľ o vydanie povolenia na prepravu jedno schválené vyhotovenie spolu s kópiou stanoviska o schválení úradu.
+    § 23
+      Touto vyhláškou sa preberajú právne akty Európskych spoločenstiev a Európskej únie uvedené v prílohe č. 6.
+    § 24
+      Táto vyhláška bola prijatá v súlade s osobitným predpisom10) pod číslom notifikácie 2005/0465/SK.
+    § 25
+    Účinnosť
+      Táto vyhláška nadobúda účinnosť 1. marca 2006.
+POZNÁMKY POD ČIAROU
+  1) Napríklad zákon č. 387/2002 Z. z. o riadení štátu v krízových situáciách mimo času vojny a vojnového stavu v znení zákona č. 515/2003 Z. z.
+  2) Napríklad zákon Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov, vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 12/2001 Z. z. o požiadavkách na zabezpečenie radiačnej ochrany, zákon Národnej rady Slovenskej republiky č. 42/1994 Z. z. o civilnej ochrane obyvateľstva v znení neskorších predpisov, vyhláška Ministerstva vnútra Slovenskej republiky č. 300/1996 Z. z. o zabezpečovaní ochrany obyvateľstva pri výrobe, preprave, skladovaní a manipulácii s nebezpečnými škodlivinami v znení neskorších predpisov.
+  3) § 3 ods. 17 zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. v znení neskorších predpisov.
+  4) § 3 ods. 4 zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. v znení neskorších predpisov.
+  5) Napríklad vyhláška Ministerstva vnútra Slovenskej republiky č. 348/1998 Z. z. o zabezpečovaní technických a prevádzkových podmienok informačného systému civilnej ochrany v znení neskorších predpisov.
+  6) § 3a ods. 1 až 3 zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. v znení neskorších predpisov.
+  7) § 6 vyhlášky Ministerstva vnútra Slovenskej republiky č. 348/1998 Z. z. v znení neskorších predpisov.
+  8) Napríklad príloha č. 12 k vyhláške Ministerstva zdravotníctva Slovenskej republiky č. 12/2001 Z. z.
+  9) Napríklad zákon č. 215/2004 Z. z. o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov.
+  10) Smernica Európskeho parlamentu a Rady 98/34/ES o postupe pri poskytovaní informácií v oblasti technických noriem a predpisov v platnom znení (Ú. v. ES L 204, 21. 7. 1998).
+  1) § 2 písm. s) vyhlášky Úradu jadrového dozoru Slovenskej republiky č. 50/2006 Z. z., ktorou sa ustanovujú podrobnosti o požiadavkách na jadrovú bezpečnosť jadrových zariadení pri ich umiestňovaní, projektovaní, výstavbe, uvádzaní do prevádzky, prevádzke, vyraďovaní a pri uzatvorení úložiska, ako aj kritériá pre kategorizáciu vybraných zariadení do bezpečnostných tried.
+  2) Napríklad zákon Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov, vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 12/2001 Z. z. o požiadavkách na zabezpečenie radiačnej ochrany, zákon Národnej rady Slovenskej republiky č. 42/1994 Z. z. o civilnej ochrane obyvateľstva v znení neskorších predpisov, vyhláška Ministerstva vnútra Slovenskej republiky č. 300/1996 Z. z. o zabezpečovaní ochrany obyvateľstva pri výrobe, preprave, skladovaní a manipulácii s nebezpečnými škodlivinami v znení neskorších predpisov.
+</regulation_text>

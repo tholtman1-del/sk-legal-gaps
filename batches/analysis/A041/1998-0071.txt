@@ -1,0 +1,73 @@
+<regulation>
+id: 71/1998 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 1998-03-03 (z 3. marca 1998)
+effective from: 1998-04-01
+still in force: True
+title: o rozdelení niektorých obcí, o zmene názvu obce Maršová a o zmene a doplnení nariadenia vlády Slovenskej republiky č. 258/1996 Z. z., ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy v znení nariadenia vlády Slovenskej republiky č. 180/1997 Z. z.
+opening formula: Vláda Slovenskej republiky podľa § 3 ods. 1, § 4 ods. 2 a § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 3 ods. 1 of act 221/1996 (printed as „§ 3 ods. 1“)
+[version 19960724] cited unit:
+  (1) Obec zriaďuje, zrušuje alebo rozdeľuje alebo obce zlučuje vláda Slovenskej republiky (ďalej len „vláda“) nariadením vlády.
+[version 19960724] enclosing section:
+  § 3
+  Územné zmeny
+    (1) Obec zriaďuje, zrušuje alebo rozdeľuje alebo obce zlučuje vláda Slovenskej republiky (ďalej len „vláda“) nariadením vlády.
+    (2) Rozhodnúť podľa odseku 1 možno iba so súhlasom obce5) a na základe stanoviska krajského úradu.
+    (3) Rozhodnúť o inej zmene územia obce, ako sa uvádza v odseku 1, patrí krajskému úradu, ak osobitný zákon neustanovuje inak.6)
+    (4) Rozhodnúť podľa odseku 3 možno iba so súhlasom obce.
+[current version of the act] provision still exists: False
+
+## § 4 ods. 2 of act 221/1996 (printed as „§ 4 ods. 2“)
+[version 19960724] cited unit:
+  (2) Názov obce určuje alebo mení vláda nariadením vlády. Rozhodnúť o zmene názvu obce možno iba so súhlasom obce. Názvy častí obcí určuje a mení Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) na návrh obce.
+[version 19960724] enclosing section:
+  § 4
+    (1) Každá obec a jej časť má svoj názov. Názov obce a jej časti sa určuje v štátnom jazyku.7) Označovanie obce v inom jazyku upravuje osobitný zákon.8) Názov obce sa nesmie nahradiť označením obce.
+    (2) Názov obce určuje alebo mení vláda nariadením vlády. Rozhodnúť o zmene názvu obce možno iba so súhlasom obce. Názvy častí obcí určuje a mení Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) na návrh obce.
+[current version of the act] provision still exists: False
+
+## § 10 of act 221/1996 (printed as „§ 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z.“)
+[version 19960724] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 19960724] cited unit:
+  § 10
+  Zoznam obcí
+    Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 221/1996 o územnom a správnom usporiadaní Slovenskej republiky (version(s): 19960724)
+- [paragraf-10.odsek-1] Zoznam obcí
+  Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+- [paragraf-15.odsek-1] Splnomocňovacie ustanovenie
+  Ministerstvo vnútra ustanoví po dohode s Úradom geodézie, kartografie a katastra Slovenskej republiky všeobecne záväzným právnym predpisom podrobnosti o číslovaní stavieb a označovaní ulíc a iných verejných priestranstiev.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- ONE_OFF_TERRITORIAL_CHANGE (info): Renames, divides, merges or transfers municipalities: a change made once on its effective date, whatever happened to the power since (other checks: BASIS_GONE_WHILE_IN_FORCE, CITED_PROVISION_NOT_ENABLING)
+</automatic_checks>
+
+<regulation_text>
+Čl. I
+    § 1
+      (1) V okrese Levice sa rozdeľuje obec Šahy na obec Šahy a obec Hrkovce.
+      (2) V okrese Bytča sa rozdeľuje obec Bytča na obec Bytča a obec Hlboké nad Váhom.
+      (3) V okrese Poltár sa rozdeľuje obec České Brezovo na obec České Brezovo a obec Zlatno.
+    § 2
+      V okrese Bytča sa mení názov obce Maršová na Maršová-Rašov.
+  Čl. II
+    Nariadenie vlády Slovenskej republiky č. 258/1996 Z. z., ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy v znení nariadenia vlády Slovenskej republiky č. 180/1997 Z. z. sa v prílohe mení a dopĺňa takto:
+    1. V Nitrianskom kraji v okrese Levice sa pod poradové číslo 27 zaraďuje obec Hrkovce; obce pod doterajšími poradovými číslami 27 až 88 sa označujú ako obce pod poradovými číslami 28 až 89.
+    2. V Žilinskom kraji v okrese Bytča sa pod poradové číslo 2 zaraďuje obec Hlboké nad Váhom; obce pod doterajšími poradovými číslami 2 až 11 sa označujú ako obce pod poradovými číslami 3 až 12.
+    3. V Žilinskom kraji v okrese Bytča sa pod poradovým číslom 6 nahrádza slovo „Maršová“ slovami „Maršová-Rašov“.
+    4. V Banskobystrickom kraji v okrese Poltár sa pripája nové poradové číslo 24, pod ktoré sa zaraďuje obec Zlatno.
+  Čl. III
+    Toto nariadenie nadobúda účinnosť 1. apríla 1998.
+</regulation_text>

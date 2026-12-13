@@ -1,0 +1,51 @@
+<regulation>
+id: 283/1993 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva vnútra Slovenskej republiky
+issued: 1993-11-09 (z 9. novembra 1993,)
+effective from: 1994-01-01
+still in force: True
+title: ktorou sa upravujú podrobnosti výkonu služby vojakov pri plnení úloh Policajného zboru
+opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 70 ods. 2 zákona Národnej rady Slovenskej republiky č. 171/1993 Z. z. o Policajnom zbore ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 70 of act 171/1993 (printed as „§ 70 ods. 2 zákona Národnej rady Slovenskej republiky č. 171/1993 Z. z.“)
+[version 19930901] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 19930901] cited unit:
+  § 70
+    (1) Vláda môže na nevyhnutný čas vyčleniť vojakov v činnej službe do podriadenosti Policajného zboru, ak jeho sily a prostriedky nebudú postačovať na zabezpečenie ochrany štátnych hraníc, strážených objektov a verejného poriadku.
+    (2) Na vojakov v činnej službe povolaných podľa odseku 1 sa primerane vzťahujú ustanovenia § 8 až 14, § 17 až 20, § 22, § 23, § 26 až 28, § 33 ods. 1, § 34, § 50 až 61, § 63 až 66 a § 80 tohto zákona. Podrobnosti ustanoví Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) všeobecne záväzným právnym predpisom.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 171/1993 o Policajnom zbore (version(s): 19930901)
+- [paragraf-70.odsek-2] 
+  (2) Na vojakov v činnej službe povolaných podľa odseku 1 sa primerane vzťahujú ustanovenia § 8 až 14, § 17 až 20, § 22, § 23, § 26 až 28, § 33 ods. 1, § 34, § 50 až 61, § 63 až 66 a § 80 tohto zákona. Podrobnosti ustanoví Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) všeobecne záväzným právnym predpisom.
+- [paragraf-78.odsek-2] 
+  (2) Ak došlo k ujme na zdraví alebo k smrti poškodeného, postupuje sa podľa predpisov o odškodňovaní pracovných úrazov pracovníkov. Vláda môže nariadením ustanoviť, v ktorých prípadoch a v akom rozsahu
+    a) patrí poškodenému popri nárokoch podľa pracovnoprávnych predpisov jednorazové mimoriadne odškodnenie,
+    b) sa zvyšuje jednorazové odškodnenie patriace podľa pracovnoprávnych predpisov pozostalým po poškodenom a kedy možno takéto odškodnenie priznať osobám, ktoré boli na poškodeného odkázané výživou.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Vojaci v činnej službe vyčlenení do podriadenosti Policajného zboru1) (ďalej len „vojaci“) počas výkonu policajnej služby podliehajú organizátorskej, riadiacej a kontrolnej činnosti príslušného služobného orgánu Policajného zboru2) podľa miesta služobného zaradenia vojaka.
+  § 2
+    (1) Vojaci musia byť pred zaradením do výkonu policajnej služby vyškolení a poučení o oprávneniach a povinnostiach zodpovedajúcich účelu vyčlenenia.
+    (2) Za vyškolenie a poučenie vojakov podľa odseku 1 zodpovedá príslušný služobný orgán Policajného zboru2) podľa miesta služobného zaradenia vojaka.
+  § 3
+    (1) Vojaci pri zabezpečovaní ochrany štátnych hraníc a strážených objektov môžu vykonávať službu samostatne.
+    (2) Vojaci pri zabezpečovaní verejného poriadku vykonávajú službu len v hliadke, ktorej veliteľom je príslušník Policajného zboru.
+  § 4
+    Vonkajšie označenie „POLÍCIA“3) vojakov tvorí rukávová páska bielej farby, široká 10 cm, s nápisom „POLÍCIA“ z čiernych písmen veľkosti 4,5 cm. Rukávová páska sa nosí na zálaktí ľavej ruky.
+  § 5
+    Táto vyhláška nadobúda účinnosť 1. januárom 1994.
+POZNÁMKY POD ČIAROU
+  1) § 70 ods. 1 zákona Národnej rady Slovenskej republiky č. 171/1993 Z. z. o Policajnom zbore.
+  2) § 2 ods. 3 zákona Slovenskej národnej rady č. 410/1991 Zb. o služobnom pomere príslušníkov Policajného zboru Slovenskej republiky v znení neskorších predpisov.
+  3) § 71 zákona Národnej rady Slovenskej republiky č. 171/1993 Z. z.
+</regulation_text>

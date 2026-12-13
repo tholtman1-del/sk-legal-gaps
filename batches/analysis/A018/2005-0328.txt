@@ -1,0 +1,131 @@
+<regulation>
+id: 328/2005 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre reguláciu sieťových odvetví
+issued: 2005-07-13 (z 13. júla 2005,)
+effective from: 2005-08-01
+still in force: True
+title: ktorou sa určuje spôsob overovania hospodárnosti prevádzky sústavy tepelných zariadení, ukazovatele energetickej účinnosti zariadení na výrobu tepla a distribúciu tepla, normatívne ukazovatele spotreby tepla, rozsah ekonomicky oprávnených nákladov na overenie hospodárnosti prevádzky sústavy tepelných zariadení a spôsob úhrady týchto nákladov
+opening formula: Úrad pre reguláciu sieťových odvetví podľa § 25 ods. 5 zákona č. 657/2004 Z. z. o tepelnej energetike ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 25 ods. 5 of act 657/2004 (printed as „§ 25 ods. 5 zákona č. 657/2004 Z. z.“)
+[version 20050101] cited unit:
+  (5) Spôsob overovania hospodárnosti prevádzky sústavy tepelných zariadení, ukazovatele energetickej účinnosti zariadení na výrobu tepla, distribúcie tepla, normatívne ukazovatele spotreby tepla a rozsah ekonomicky oprávnených nákladov na overenie hospodárnosti prevádzky sústavy tepelných zariadení, ako aj spôsob úhrady týchto nákladov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[version 20050101] enclosing section:
+  § 25
+  Hospodárnosť prevádzky sústavy tepelných zariadení
+    (1) Výrobca tepla, dodávateľ a odberateľ sú povinní dodržiavať zásady hospodárnosti prevádzky sústavy tepelných zariadení. Hospodárnosťou prevádzky sústavy tepelných zariadení na účely tohto zákona sa rozumie také jej prevádzkovanie, ktoré spĺňa ukazovatele energetickej účinnosti zariadení na výrobu tepla a distribúciu tepla a normatívne ukazovatele spotreby tepla; normatívnym ukazovateľom spotreby tepla sa rozumie maximálna spotreba tepla na dosiahnutie optimálnej energetickej účinnosti tepelného zariadenia.
+    (2) Dodávateľ je povinný
+      a) zabezpečiť automatickú reguláciu teploty teplonosnej látky na vykurovanie v závislosti od klimatických podmienok,
+      b) trvale dodržiavať technické parametre teplonosnej látky na dohodnutom odbernom mieste a na odbernom zariadení dohodnuté v zmluve o dodávke a odbere tepla,
+      c) zabezpečiť jedenkrát za tri roky overenie hospodárnosti prevádzky sústavy tepelných zariadení po odberné miesta, ak nedôjde k podstatnej zmene technických parametrov, inštalovaného výkonu, skutočného odberu alebo organizácie prevádzky sústavy tepelných zariadení po odberné miesta; v prípade takýchto zmien je dodávateľ povinný zabezpečiť overenie hospodárnosti prevádzky sústavy tepelných zariadení po odberné miesta najneskôr do šiestich mesiacov od vykonania zmeny.
+    (3) Dodávateľ, ktorý rozpočítava množstvo dodaného tepla konečnému spotrebiteľovi, a odberateľ, ktorý rozpočítava množstvo dodaného tepla konečnému spotrebiteľovi, sú povinní
+      a) trvale zabezpečovať určenú kvalitu dodávky tepla pre konečného spotrebiteľa podľa § 16 ods. 2,
+      b) zabezpečiť jedenkrát za rok, najneskôr však pred začatím vykurovacieho obdobia, technickú prehliadku nimi prevádzkovanej časti sústavy tepelných zariadení a tepelných zariadení za odberným miestom na účel zistenia prevádzkyschopnosti a funkčnosti týchto zariadení.
+    (4) Overovanie hospodárnosti prevádzky sústavy tepelných zariadení podľa odseku 2 písm. c) vykonáva za úhradu vo výške ekonomicky oprávnených nákladov príspevková organizácia zriadená ministerstvom.
+    (5) Spôsob overovania hospodárnosti prevádzky sústavy tepelných zariadení, ukazovatele energetickej účinnosti zariadení na výrobu tepla, distribúcie tepla, normatívne ukazovatele spotreby tepla a rozsah ekonomicky oprávnených nákladov na overenie hospodárnosti prevádzky sústavy tepelných zariadení, ako aj spôsob úhrady týchto nákladov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 657/2004 o tepelnej energetike (version(s): 20050101)
+- [paragraf-4.odsek-6] Odborná spôsobilosť
+  (6) Rozsah odbornej prípravy a požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti skúšobných komisií a obsah osvedčenia o odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-5.odsek-8] 
+  (8) Vzor žiadosti o vydanie povolenia ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-15.odsek-3] 
+  (3) Pravidlá na výrobu tepla a elektriny kombinovanou výrobou tepla a elektriny ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-16.odsek-2] 
+  (2) Určený čas a určenú kvalitu dodávky tepla pre konečného spotrebiteľa ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-17.odsek-6] 
+  (6) Teplotu teplej úžitkovej vody na odbernom mieste a pravidlá rozpočítavania množstva tepla dodaného na prípravu teplej úžitkovej vody ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-18.odsek-8] 
+  (8) Pravidlá rozpočítavania množstva dodaného tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-20.odsek-4] Podmienky skončenia odberu tepla
+  (4) Rozsah ekonomicky oprávnených nákladov vyvolaných odpojením sa odberateľa alebo konečného spotrebiteľa od sústavy tepelných zariadení dodávateľa a spôsob ich výpočtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.3)
+- [paragraf-25.odsek-5] Hospodárnosť prevádzky sústavy tepelných zariadení
+  (5) Spôsob overovania hospodárnosti prevádzky sústavy tepelných zariadení, ukazovatele energetickej účinnosti zariadení na výrobu tepla, distribúcie tepla, normatívne ukazovatele spotreby tepla a rozsah ekonomicky oprávnených nákladov na overenie hospodárnosti prevádzky sústavy tepelných zariadení, ako aj spôsob úhrady týchto nákladov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-28.odsek-6] 
+  (6) Postup pri predchádzaní vzniku a odstraňovaní následkov stavu núdze ustanovuje všeobecne záväzný právny predpis, ktorý vydá ministerstvo po dohode s Ministerstvom vnútra Slovenskej republiky.
+- [paragraf-29.odsek-1.pismeno-d] Ministerstvo
+  d) vydáva všeobecne záväzné právne predpisy na vykonanie ustanovení § 4 ods. 6, § 15 ods. 3, § 16 ods. 2 a § 28 ods. 6 tohto zákona.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 25 ods. 5 (657/2004) now holds other text; the delegation moved to § 25 ods. 6 (100% identical)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+  Predmet úpravy
+  Táto vyhláška upravuje
+    a) spôsob overovania hospodárnosti prevádzky sústavy tepelných zariadení po odberné miesta (ďalej len „overenie hospodárnosti“),
+    b) ukazovatele energetickej účinnosti zariadení na výrobu tepla a distribúciu tepla,
+    c) normatívne ukazovatele spotreby tepla,
+    d) rozsah ekonomicky oprávnených nákladov na overenie hospodárnosti a spôsob úhrady týchto nákladov.
+  § 2
+  Základné pojmy
+  Na účely tejto vyhlášky sa rozumie
+    a) hospodárnosťou prevádzky sústavy tepelných zariadení výsledok porovnania dosiahnutých energetických účinností s ukazovateľmi energetickej účinnosti zariadení na výrobu tepla a distribúciu tepla,
+    b) ukazovateľom energetickej účinnosti požadovaná energetická účinnosť tepelných zariadení,
+    c) dosiahnutou energetickou účinnosťou účinnosť určená energetickou bilanciou zo skutočných údajov predchádzajúceho kalendárneho roka,
+    d) odovzdávacou stanicou tepla časť zariadenia na rozvod tepla, v ktorom sa upravujú parametre teplonosnej látky na hodnoty potrebné na rozvod tepla,
+    e) primárnym rozvodom tepla časť zariadenia na rozvod tepla, ktorá slúži na prepravu tepla zo zariadenia na výrobu tepla alebo z jednej odovzdávacej stanice tepla do druhej odovzdávacej stanice tepla,
+    f) sekundárnym rozvodom tepla časť zariadenia na rozvod tepla, ktorá slúži na prepravu tepla z odovzdávacej stanice tepla do odberného zariadenia.
+  § 3
+  Spôsob overenia hospodárnosti
+    (1) Overenie hospodárnosti sa vykonáva porovnaním skutočne vyrobeného alebo dodaného množstva tepla s normatívnym množstvom vyrobeného alebo dodaného tepla zo sústavy tepelných zariadení po odberné miesto za predchádzajúci kalendárny rok.
+    (2) Normatívne množstvo vyrobeného tepla sa zistí ako súčin ukazovateľov energetickej účinnosti zariadenia na výrobu tepla podľa prílohy č. 1, množstva paliva a výhrevnosti paliva; normatívne množstvo dodaného tepla sa zistí ako súčin ukazovateľov energetickej účinnosti zariadení na distribúciu tepla podľa prílohy č. 1 a množstva vstupujúceho tepla do sústavy tepelných zariadení.
+    (3) Ukazovateľ energetickej účinnosti sústavy tepelných zariadení sa zistí ako súčin ukazovateľov energetických účinností jednotlivých častí sústavy tepelných zariadení.
+    (4) Nadnormatívna strata v sústave tepelných zariadení za kalendárny rok sa zistí zo skutočne nameraného ročného množstva tepla na odbernom mieste a z normatívneho ročného množstva vyrobeného alebo dodaného tepla na tom istom mieste podľa vzťahu
+    (5) Nadnormatívna strata tepla na prípravu a dodávku teplej úžitkovej vody za kalendárny rok sa zistí podľa vzťahu
+    (6) Hospodárnosť prevádzky sústavy tepelných zariadení sa zistí podľa vzťahu
+  § 4
+  Postup pri overení hospodárnosti zariadení na výrobu tepla
+    (1) V zariadeniach na výrobu tepla sa na účely posúdenia technického stavu vykonajú merania kotlov na zistenie ich prevádzkovej účinnosti nepriamou metódou podľa technickej normy.1) Počet meraní na zisťovanie prevádzkovej účinnosti kotlov
+      a) spaľujúcich plynné palivá a kvapalné palivá a spalinových kotlov je
+        1. jedenkrát na kotloch bez regulácie výkonu spaľovacieho zariadenia,
+        2. dvakrát na kotloch so skokovou reguláciou spaľovacieho zariadenia,
+        3. trikrát na kotloch s plynulou reguláciou spaľovacieho zariadenia,
+        4. päťkrát na kotloch s menovitým tepelným výkonom nad 20 MW; ak sú dodatkové plochy kotla rozdelené na viacero samostatných častí, merania sa vykonajú v každej časti osobitne, pričom výkony pri meraní kotla sa určia z intervalu prevádzkových výkonov kotla,
+      b) spaľujúcich tuhé palivá je
+        1. jedenkrát na kotloch s pevným roštom,
+        2. dvakrát na kotloch s plynulou reguláciou s menovitým tepelným výkonom do 5 MW vrátane,
+        3. trikrát na kotloch s plynulou reguláciou s menovitým tepelným výkonom od 5 MW do 20 MW vrátane,
+        4. päťkrát na kotloch s menovitým tepelným výkonom nad 20 MW; ak sú dodatkové plochy kotla rozdelené na viacero samostatných častí, merania sa vykonajú v každej časti osobitne, pričom výkony pri meraní kotla sa určia z intervalu prevádzkových výkonov kotla.
+    (2) Počet laboratórnych rozborov na určenie prevádzkovej účinnosti nepriamou metódou kotlov, ktoré spaľujú tuhé palivá, je
+      a) jeden rozbor vzorky každého druhu tuhého paliva alebo kvapalného paliva,
+      b) jeden rozbor vzorky tuhých zvyškov po vyhorení pri každom meranom výkone.
+    (3) Ukazovateľ energetickej účinnosti zariadenia na výrobu tepla sa určí podľa prílohy č. 1.
+    (4) Na základe údajov o množstve spotrebovaného paliva a vyrobeného tepla za predchádzajúci kalendárny rok sa zostaví ročná energetická bilancia a vypočíta sa skutočná energetická účinnosť zariadenia na výrobu tepla. V zariadení na výrobu tepla sa časť spotrebovaného tepla na vlastnú spotrebu započíta do energetickej bilancie zariadenia na výrobu tepla. V zariadení s kombinovanou výrobou tepla a elektriny sa spotrebované teplo na výrobu elektriny započíta do energetickej bilancie zariadenia na výrobu tepla.
+    (5) Porovnaním ukazovateľa energetickej účinnosti zariadenia na výrobu tepla podľa odseku 3 so skutočnou energetickou účinnosťou podľa odseku 4 sa zistí nadnormatívna strata zariadenia na výrobu tepla.
+    (6) Pri overení hospodárnosti z dôvodu podstatnej zmeny technických parametrov, inštalovaného výkonu, skutočného odberu alebo organizácie prevádzky sústavy tepelných zariadení sa ročná energetická bilancia podľa odseku 4 nevykoná.
+  § 5
+  Postup pri overení hospodárnosti zariadení na distribúciu tepla
+    (1) Ukazovateľ energetickej účinnosti zariadenia na distribúciu tepla, ktoré obsahuje odovzdávaciu stanicu tepla, sa určí podľa prílohy č. 1 a porovná sa so skutočnou energetickou účinnosťou odovzdávacej stanice tepla vypočítanou z údajov za predchádzajúci kalendárny rok.
+    (2) Ukazovateľ energetickej účinnosti zariadenia na distribúciu tepla, ktoré obsahuje primárny rozvod tepla alebo sekundárny rozvod tepla, sa určí podľa prílohy č. 1 a porovná sa so skutočnými stratami vypočítanými z údajov za predchádzajúci kalendárny rok.
+    (3) Porovnaním ukazovateľa energetickej účinnosti zariadenia na distribúciu tepla a skutočnej energetickej účinnosti sa zistí nadnormatívna strata zariadenia na distribúciu tepla.
+  § 6
+  Ukazovatele energetickej účinnosti zariadení na výrobu tepla a distribúciu tepla a normatívne ukazovatele spotreby tepla
+    (1) Ukazovatele energetickej účinnosti tepelných zariadení sú uvedené v prílohe č. 1.
+    (2) Normatívne ukazovatele spotreby tepla sú uvedené v prílohe č. 2.
+  § 7
+  Rozsah ekonomicky oprávnených nákladov na overenie hospodárnosti
+    (1) Ekonomicky oprávnené náklady na overenie hospodárnosti sú náklady nevyhnutne vynaložené na overenie hospodárnosti.
+    (2) Výška ekonomicky oprávnených nákladov na overenie hospodárnosti je uvedená v prílohe č. 3.
+    (3) Výška ekonomicky oprávnených nákladov na overenie hospodárnosti sa medziročne zvyšuje o odôvodnené preukázateľné zvýšenie ekonomických nákladov najviac do úrovne ročného indexu inflácie vykazovaného Štatistickým úradom Slovenskej republiky.
+  § 8
+  Výsledky overenia hospodárnosti a spôsob úhrady ekonomicky oprávnených nákladov
+    (1) Výsledky overenia hospodárnosti sa zaznamenajú v protokole, ktorý obsahuje skutočnosti o stave prevádzky sústavy tepelných zariadení, ukazovatele energetickej účinnosti jednotlivých častí sústavy tepelných zariadení po odberné miesta a hospodárnosť prevádzky sústavy tepelných zariadení.
+    (2) Organizácia,2) ktorá vykonala overenie hospodárnosti, predloží dodávateľovi tepla podklady na úhradu ekonomicky oprávnených nákladov podľa prílohy č. 3.
+  § 9
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. augusta 2005.
+POZNÁMKY POD ČIAROU
+  1) STN 07 0305 Hodnotenie kotlových strát.
+  2) § 25 ods. 4 zákona č. 657/2004 Z. z. o tepelnej energetike.
+</regulation_text>

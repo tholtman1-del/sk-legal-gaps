@@ -1,0 +1,56 @@
+<regulation>
+id: 277/2000 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2000-08-09 (z 9. augusta 2000)
+effective from: 2000-09-01
+still in force: True (repealed by 260/2026)
+title: o úprave náhrady za stratu na zárobku po skončení pracovnej neschopnosti alebo pri invalidite
+opening formula: Vláda Slovenskej republiky podľa § 447 ods. 3 Občianskeho zákonníka nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 447 ods. 3 of act 40/1964 (printed as „§ 447 ods. 3 Občianskeho zákonníka“)
+[version 20000801] cited unit:
+  (3) Vláda Československej socialistickej republiky môže vzhľadom na zmeny, ktoré nastali vo vývoji mzdovej úrovne, upraviť nariadením podmienky, výšku a spôsob náhrady za stratu na zárobku po skončení pracovnej neschopnosti alebo pri invalidite.
+[version 20000801] enclosing section:
+  § 447
+    (1) Náhrada za stratu na zárobku po skončení pracovnej neschopnosti alebo pri invalidite je rozdiel medzi priemerným zárobkom pred poškodením a zárobkom dosahovaným po poškodení s pripočítaním prípadného invalidného dôchodku alebo čiastočného invalidného dôchodku.
+    (2) Náhrada za stratu na zárobku spolu so zárobkom poškodeného a s prípadným invalidným dôchodkom alebo čiastočným invalidným dôchodkom nesmie presahovať sumu určenú predpismi pracovného práva pre náhradu škody pri pracovných úrazoch a chorobách z povolania. Toto obmedzenie neplatí, ak škoda bola spôsobená úmyselne; z dôvodov hodných osobitného zreteľa môže súd určiť vyššiu sumu náhrady aj vtedy, ak škoda bola spôsobená hrubou nedbalosťou.
+    (3) Vláda Československej socialistickej republiky môže vzhľadom na zmeny, ktoré nastali vo vývoji mzdovej úrovne, upraviť nariadením podmienky, výšku a spôsob náhrady za stratu na zárobku po skončení pracovnej neschopnosti alebo pri invalidite.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 40/1964  (version(s): 20000801)
+- [paragraf-447.odsek-3] 
+  (3) Vláda Československej socialistickej republiky môže vzhľadom na zmeny, ktoré nastali vo vývoji mzdovej úrovne, upraviť nariadením podmienky, výšku a spôsob náhrady za stratu na zárobku po skončení pracovnej neschopnosti alebo pri invalidite.
+- [paragraf-502.odsek-1] 
+  (1) Zákon, jeho vykonávací predpis, dohoda účastníkov alebo jednostranné vyhlásenie scudziteľa môžu ustanoviť, v ktorých prípadoch sa zodpovedá za vady, ktoré sa vyskytujú do určenej alebo dojednanej doby po splnení.
+- [paragraf-517.odsek-2] 
+  (2) Ak ide o omeškanie s plnením peňažného dlhu, má veriteľ právo požadovať od dlžníka popri plnení úroky z omeškania, ak nie je podľa tohto zákona povinný platiť poplatok z omeškania; výšku úrokov z omeškania a poplatku z omeškania ustanovuje vykonávací predpis.
+- [paragraf-646.odsek-3] 
+  (3) Pri zhotovení stavby je záručná doba tri roky. Vykonávací predpis môže ustanoviť, že pri niektorých častiach stavieb môže byť záručná doba kratšia, najmenej však osemnásť mesiacov.
+- [paragraf-784.odsek-3] 
+  (3) Vykonávací predpis ustanovuje postup pri umorovaní vkladných knižiek a prípady, kedy môže peňažný ústav vykonať výplatu vkladu alebo vydať novú vkladnú knižku aj bez umorenia pôvodnej vkladnej knižky, ak je oprávnený známy.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- AMOUNT_ADJUSTMENT_SUPERSEDED (info): Adjusts amounts under a power or an act that has since lapsed: a one-off adjustment, spent once applied; later changes follow the new rules (Regulation is still in force, but § 447 ods. 3 (40/1964) no longer exists in the version of the act in force today (2026)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Náhrada za stratu na zárobku po skončení pracovnej neschopnosti alebo pri invalidite patriaca podľa občianskoprávnych predpisov sa upravuje tak, že priemerný zárobok rozhodujúci pri výpočte tejto náhrady sa zvyšuje o 7,2 % za rok 1999.
+  § 2
+    Na zvýšenie invalidného dôchodku, prípadne čiastočného invalidného dôchodku podľa všeobecne záväzných právnych predpisov o sociálnom zabezpečení sa pri úprave náhrady za stratu na zárobku podľa § 1 neprihliada.
+  § 3
+    (1) Náhrada za stratu na zárobku upravená podľa tohto nariadenia patrí od 1. októbra 2000.
+    (2) Na úpravu náhrady za stratu na zárobku pred dňom účinnosti tohto nariadenia sa vzťahujú osobitné predpisy.1)
+  § 4
+    Toto nariadenie nadobúda účinnosť 1. septembra 2000.
+POZNÁMKY POD ČIAROU
+  1) Nariadenie vlády Českej a Slovenskej Federatívnej Republiky č. 128/1992 Zb. o úprave náhrady za stratu na zárobku po skončení pracovnej neschopnosti alebo pri invalidite.Nariadenie vlády Slovenskej republiky č. 312/1997 Z. z. o úprave náhrady za stratu na zárobku po skončení pracovnej neschopnosti alebo pri invalidite.Nariadenie vlády Slovenskej republiky č. 220/1999 Z. z. o úprave náhrady za stratu na zárobku po skončení pracovnej neschopnosti alebo pri invalidite.
+</regulation_text>

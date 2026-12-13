@@ -186,6 +186,22 @@ body is capped at 150k characters, with an explicit marker where text is cut). R
 `sklegal analyze --dry-run` for a character-based token estimate of your selection before
 spending anything.
 
+### Without an API key: session batches
+
+`sklegal batches make analysis` splits the work into batches that Claude Code sessions can do by
+hand. Each batch is a folder under `batches/analysis/` with one prompt file per regulation (the
+exact text the API pipeline would send) and a `TASK.md` checklist. A session reads
+`batches/ANALYST.md` (the same instructions and JSON schema as `analyze`), writes one
+`results/analysis/<year>-<number>.json` per prompt, checks them with
+`python3 -m sklegal.batches check <ID>` (standard library only) and pushes. The full protocol is in
+`batches/README.md`.
+
+The current set: 51 batches (A001–A051) covering the 1,364 regulations in force that are not
+amendments and have no analysis yet, at most 30 regulations or ~300k tokens each. A001–A004 hold
+the 101 lint-flagged regulations. After merging results: `sklegal batches import`, then
+`sklegal batches make verify` for the sceptical second pass (V… batches, best done by a different
+session than the analyst), then `sklegal report`. `sklegal batches status` shows progress.
+
 ## Repository layout
 
 | Path | Purpose |
@@ -197,6 +213,8 @@ spending anything.
 | `sklegal/lint.py` | deterministic checks |
 | `sklegal/areas.py` | area-of-law tagging (family, goods/consumers, business, …) |
 | `sklegal/llm.py` | prompts, JSON schemas, live and batch execution |
+| `sklegal/batches.py` | work packets for running analyze/verify in Claude Code sessions |
+| `batches/`, `results/` | the session batches and their results (committed; `data/` is not) |
 | `sklegal/report.py` | Markdown report |
 | `docs/LEGAL_BACKGROUND.md` | German vs Slovak legal test, gap taxonomy, open questions to verify |
 | `docs/PILOT.md` | results of a first run over 2023–2026 |

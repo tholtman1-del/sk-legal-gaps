@@ -1,0 +1,20 @@
+{
+ "regulation_summary": "Approximation regulation amending NV 200/2019 on aid for supplying fruit, vegetables, milk and related products to pupils (EU school scheme, Reg. 1308/2013). It removes one activity, redistributes unused allocations, adds school bee products and portioning rules, and sets a preclusive deadline for reduction requests.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva",
+   "notes": "Valid basis under Art. 120(2) of the Constitution. § 2(2) of 19/2002 rules out limits on fundamental rights, the state budget and new state bodies; this amendment touches none of them. The wording of 19/2002 still refers to the Europe Agreement. That is outdated, but courts and the government read it as covering EU acts after accession."
+  }
+ ],
+ "findings": [],
+ "limitations": "The aid rules also rely on Act 543/2007 (paying-agency competences), which the opening formula does not cite. The citation is not legally required, so this is not reported. The annexes (PDF) were not reviewed.",
+ "_meta": {
+  "analyst": "in-session Claude Code (not the API pipeline)",
+  "date": "2026-12-13",
+  "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+ }
+}

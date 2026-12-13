@@ -1,0 +1,81 @@
+<regulation>
+id: 492/2022 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Národného bezpečnostného úradu
+issued: 2022-12-19 (z 19. decembra 2022,)
+effective from: 2023-01-01
+still in force: True
+title: ktorou sa ustanovujú znalostné štandardy v oblasti kybernetickej bezpečnosti
+opening formula: Národný bezpečnostný úrad podľa § 32 ods. 1 písm. d) zákona č. 69/2018 Z. z. o kybernetickej bezpečnosti a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 32 ods. 1 písm. d) of act 69/2018 (printed as „§ 32 ods. 1 písm. d) zákona č. 69/2018 Z. z.“)
+[version 20220630] lead-in of enclosing unit: Úrad ustanoví všeobecne záväzným právnym predpisom
+[version 20220630] cited unit:
+  d) bezpečnostné štandardy a znalostné štandardy v oblasti kybernetickej bezpečnosti (§ 5 ods. 1 písm. w), § 20 ods. 1),
+[version 20220630] enclosing section:
+  § 32
+  Splnomocňovacie ustanovenia
+    (1) Úrad ustanoví všeobecne záväzným právnym predpisom
+      a) podrobnosti o technickom, technologickom a personálnom vybavení jednotky CSIRT [§ 14 písm. a)],
+      b) identifikačné kritériá prevádzkovanej služby (§ 18),
+      c) obsah bezpečnostných opatrení, obsah a štruktúru bezpečnostnej dokumentácie a rozsah všeobecných bezpečnostných opatrení (§ 20 ods. 1 a 6),
+      d) bezpečnostné štandardy a znalostné štandardy v oblasti kybernetickej bezpečnosti (§ 5 ods. 1 písm. w), § 20 ods. 1),
+      e) identifikačné kritériá pre jednotlivé kategórie kybernetických bezpečnostných incidentov a podrobnosti hlásenia kybernetických bezpečnostných incidentov (§ 24 ods. 1 a 4),
+      f) pravidlá auditu kybernetickej bezpečnosti, časový rozsah a periodicitu vykonávania auditu kybernetickej bezpečnosti, podrobnosti o akreditácii certifikačných orgánov certifikujúcich audítorov kybernetickej bezpečnosti, certifikačnú schému a postupy pri certifikácii audítora kybernetickej bezpečnosti, podrobnosti o certifikáte audítora kybernetickej bezpečnosti a podrobnosti o formáte a obsahu záverečnej správy o výsledkoch auditu kybernetickej bezpečnosti (§ 29 ods. 1 až 5),
+      g) certifikačné schémy a postupy v systéme certifikácie kybernetickej bezpečnosti,
+      h) bezpečnostné opatrenia, ak si to vyžadujú právne záväzné akty a odporúčania Európskej únie pre oblasť kybernetickej bezpečnosti,
+      i) pravidlá blokovania.
+    (2) Ústredný orgán sa v spolupráci s úradom splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanovia sektorové bezpečnostné opatrenia v rozsahu svojej pôsobnosti podľa prílohy č. 1 a v súlade s bezpečnostnými štandardmi v oblasti kybernetickej bezpečnosti.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 69/2018 o kybernetickej bezpečnosti a o zmene a doplnení niektorých zákonov (version(s): 20220630)
+- [paragraf-14.odsek-1.pismeno-a] Podmienky akreditácie jednotky CSIRT
+  a) má požadované technické, technologické a personálne vybavenie podľa všeobecne záväzného právneho predpisu, ktorý vydá úrad,
+- [paragraf-18.odsek-2] Identifikačné kritériá prevádzkovanej služby
+  (2) Dopadové kritériá sú určené všeobecne záväzným právnym predpisom, ktorý vydá úrad, a zohľadňujú najmä
+    a) počet používateľov využívajúcich základnú službu,
+    b) závislosť ostatných sektorov podľa prílohy č. 1 od základnej služby,
+    c) vplyv, ktorý by mohli mať kybernetické bezpečnostné incidenty z hľadiska rozsahu a trvania na hospodárske a spoločenské činnosti a záujmy štátu alebo na bezpečnosť štátu,
+    d) trhový podiel prevádzkovateľa služby,
+    e) geografické rozšírenie z hľadiska oblasti, ktorú by kybernetický bezpečnostný incident mohol postihnúť,
+    f) význam prevádzkovateľa základnej služby z hľadiska zachovania kontinuity poskytovania služby.
+- [paragraf-18.odsek-3] Identifikačné kritériá prevádzkovanej služby
+  (3) Špecifické sektorové kritériá zohľadňujú kritériá určené všeobecne záväzným právnym predpisom, ktorý vydá úrad.
+- [paragraf-20.odsek-7] Bezpečnostné opatrenia
+  (7) Povinnosť dodržiavať všeobecné bezpečnostné opatrenia a sektorové bezpečnostné opatrenia v rozsahu podľa tohto zákona a všeobecne záväzných právnych predpisov vydaných na jeho vykonanie sa vzťahuje aj na právne vzťahy, o ktorých tak ustanoví osobitný predpis.
+- [paragraf-29.odsek-2] Audit
+  (2) Prevádzkovateľ základnej služby je povinný preveriť účinnosť prijatých bezpečnostných opatrení a plnenie požiadaviek stanovených týmto zákonom vykonaním auditu kybernetickej bezpečnosti v rozsahu stanovenom podľa všeobecne záväzného právneho predpisu, ktorý vydá úrad, a to v závislosti od klasifikácie informácií a kategorizácie sietí a informačných systémov po každej zmene majúcej významný vplyv na realizované bezpečnostné opatrenia a v určenom časovom intervale.
+- [paragraf-31.odsek-6] Správne delikty
+  (6) Úrad uloží pokutu od 300 eur do 100 000 eur výrobcovi alebo poskytovateľovi produktov, služieb alebo procesov, ktorý sa dopustí správneho deliktu tým, že podľa čl. 53 nariadenia (EÚ) 2019/881 vydá EÚ vyhlásenie o zhode, ktoré je v rozpore s požiadavkami ustanovenými v Európskom systéme certifikácie kybernetickej bezpečnosti.
+- [paragraf-32.odsek-1] Splnomocňovacie ustanovenia
+  (1) Úrad ustanoví všeobecne záväzným právnym predpisom
+    a) podrobnosti o technickom, technologickom a personálnom vybavení jednotky CSIRT [§ 14 písm. a)],
+    b) identifikačné kritériá prevádzkovanej služby (§ 18),
+    c) obsah bezpečnostných opatrení, obsah a štruktúru bezpečnostnej dokumentácie a rozsah všeobecných bezpečnostných opatrení (§ 20 ods. 1 a 6),
+    d) bezpečnostné štandardy a znalostné štandardy v oblasti kybernetickej bezpečnosti (§ 5 ods. 1 písm. w), § 20 ods. 1),
+    e) identifikačné kritériá pre jednotlivé kategórie kybernetických bezpečnostných incidentov a podrobnosti hlásenia kybernetických bezpečnostných incidentov (§ 24 ods. 1 a 4),
+    f) pravidlá auditu kybernetickej bezpečnosti, časový rozsah a periodicitu vykonávania auditu kybernetickej bezpečnosti, podrobnosti o akreditácii certifikačných orgánov certifikujúcich audítorov kybernetickej bezpečnosti, certifikačnú schému a postupy pri certifikácii audítora kybernetickej bezpečnosti, podrobnosti o certifikáte audítora kybernetickej bezpečnosti a podrobnosti o formáte a obsahu záverečnej správy o výsledkoch auditu kybernetickej bezpečnosti (§ 29 ods. 1 až 5),
+    g) certifikačné schémy a postupy v systéme certifikácie kybernetickej bezpečnosti,
+    h) bezpečnostné opatrenia, ak si to vyžadujú právne záväzné akty a odporúčania Európskej únie pre oblasť kybernetickej bezpečnosti,
+    i) pravidlá blokovania.
+- [paragraf-32.odsek-2] Splnomocňovacie ustanovenia
+  (2) Ústredný orgán sa v spolupráci s úradom splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanovia sektorové bezpečnostné opatrenia v rozsahu svojej pôsobnosti podľa prílohy č. 1 a v súlade s bezpečnostnými štandardmi v oblasti kybernetickej bezpečnosti.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Táto vyhláška ustanovuje znalostné štandardy v oblasti kybernetickej bezpečnosti (ďalej len „znalostný štandard“) prostredníctvom jednotlivých rolí kybernetickej bezpečnosti (ďalej len „rola“). Znalostné štandardy sú určené na preukazovanie minimálnych požiadaviek na výkon konkrétnej roly a budovanie bezpečnostného povedomia.
+  § 2
+    (1) Konkrétna činnosť, ktorou osoba vykonáva úlohy a činnosti podľa zákona, je určená prostredníctvom konkrétnej roly, v ktorej osoba vystupuje vo vzťahu k sieti alebo k informačnému systému.
+    (2) Charakteristika vzdelávacích potrieb pre jednotlivé kategórie používateľov informačno-komunikačných technológií je uvedená v prílohe č. 1 a úrovne vzdelávacích cieľov sú uvedené v prílohe č. 2.
+    (3) Znalostné štandardy pre konkrétnu rolu sú uvedené v prílohách č. 3 až 14.
+    (4) Znalostné štandardy pre určitú rolu sú splnené aj kolektívne ich vzájomným zdieľaním. Tvorba názvov pracovných pozícií a ich pracovných náplní sa určuje prevádzkovateľom základnej služby.
+  § 3
+    Táto vyhláška nadobúda účinnosť 1. januára 2023 okrem príloh č. 3 až 5 a príloh č. 7 až 14, ktoré nadobúdajú účinnosť 1. januára 2024.
+</regulation_text>

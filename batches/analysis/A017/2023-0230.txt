@@ -1,0 +1,300 @@
+<regulation>
+id: 230/2023 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre reguláciu sieťových odvetví
+issued: 2023-06-19 (z 19. júna 2023,)
+effective from: 2023-07-01
+still in force: True
+title: ktorou sa ustanovujú obsahové náležitosti plánu rozvoja distribučnej sústavy
+opening formula: Úrad pre reguláciu sieťových odvetví podľa § 95 ods. 2 písm. k) zákona č. 251/2012 Z. z. o energetike a o zmene a doplnení niektorých zákonov v znení zákona č. 256/2022 Z. z. ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 95 ods. 2 písm. k) of act 251/2012 (printed as „§ 95 ods. 2 písm. k) zákona č. 251/2012 Z. z.“)
+[version 20230205] lead-in of enclosing unit: Úrad vydá všeobecne záväzný právny predpis, ktorým ustanoví
+[version 20230205] cited unit:
+  k) obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou, prevádzkovateľa siete a prevádzkovateľa zásobníka, rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy alebo prevádzkovateľa siete, a obsahové náležitosti plánu rozvoja distribučnej sústavy,
+[version 20230205] enclosing section:
+  § 95
+  Splnomocňovacie ustanovenia
+    (1) Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+      a) rozsah a podmienky, za ktorých je odberateľ plynu chráneným odberateľom podľa § 3 písm. c) bodu 15.9.,
+      b) rozsah odbornej prípravy a požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti skúšobných komisií a obsah osvedčenia o odbornej spôsobilosti podľa § 5,
+      c) podrobnosti o rozsahu a postupe pri poskytovaní informácií nevyhnutných na výkon štátnej správy podľa § 11,
+      d) druhy, spôsob určenia a realizácie obmedzujúcich opatrení v elektroenergetike a opatrení zameraných na odstránenie stavu núdze v elektroenergetike, podrobnosti o postupe pri vyhlasovaní stavu núdze v elektroenergetike, podrobnosti o vyhlasovaní a oznamovaní obmedzujúcich opatrení v elektroenergetike a o ich odvolaní, a kategórie osôb, ktorým nemožno prerušiť alebo obmedziť dodávku elektriny,
+      e) podrobnosti o postupe pri vyhlasovaní krízovej situácie a jej úrovne podľa osobitného predpisu,44) o vyhlasovaní obmedzujúcich opatrení v plynárenstve pre jednotlivé kategórie odberateľov plynu, o opatreniach zameraných na odstránenie krízovej situácie a o spôsobe určenia obmedzujúcich opatrení v plynárenstve a opatrení zameraných na odstránenie krízovej situácie podľa § 21,
+      f) spôsob a rozsah informácií predkladaných ministerstvu o zabezpečení štandardu bezpečnosti dodávok plynu, spôsob vyhodnocovania zabezpečenia štandardu bezpečnosti dodávok plynu, postup pri ukladaní a vyhodnocovaní opatrení v prípade nedostatočného zabezpečenia štandardu bezpečnosti dodávok plynu a podrobnosti o štandarde bezpečnosti dodávok plynu podľa § 22,
+      g) podrobnosti o rozsahu technických podmienok podľa § 19 ods. 2 a 3,
+      h) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 42
+        1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny,
+        2. lehoty na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny, u ktorých je zavedenie inteligentných meracích systémov účelné do desiatich rokov,
+        3. požiadavky na súčinnosť jednotlivých účastníkov trhu s elektrinou pri inštalácii a prevádzke inteligentných meracích systémov,
+        4. požadované technické parametre inteligentných meracích systémov,
+        5. požiadavky na dátové prenosy, interoperabilitu inteligentných meracích systémov a spoluprácu jednotlivých systémov,
+        6. spôsob a podmienky prístupu k meraným údajom zo strany jednotlivých účastníkov trhu s elektrinou,
+        7. spôsob a podmienky prístupu k meraným údajom treťou stranou podľa požiadavky koncového odberateľa,
+        8. podrobnosti o bezpečnosti inteligentného meracieho systému, dátovej komunikácie, súkromí koncových odberateľov a ochrane ich údajov,
+      i) spôsob výpočtu škody spôsobenej neoprávneným odberom elektriny podľa § 46 ods. 2,
+      j) podrobnosti o zásadách prepočtu objemových jednotiek množstva na energiu podľa § 64 ods. 6 písm. h) a podmienky, za ktorých sa vykonáva určenie objemu plynu a spaľovacieho tepla objemového podľa § 76 ods. 6,
+      k) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 77
+        1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov plynu,
+        2. lehoty na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov plynu, u ktorých je zavedenie inteligentných meracích systémov účelné,
+        3. požiadavky na súčinnosť jednotlivých účastníkov trhu s plynom pri inštalácii a prevádzke inteligentných meracích systémov,
+        4. požadované technické parametre inteligentných meracích systémov,
+        5. požiadavky na dátové prenosy a spoluprácu jednotlivých systémov,
+        6. spôsob prístupu k meraným údajom zo strany jednotlivých účastníkov trhu s plynom,
+        7. spôsob prístupu k meraným údajom treťou stranou podľa požiadavky koncového odberateľa,
+        8. podrobnosti o bezpečnosti inteligentného meracieho systému, dátovej komunikácie a súkromí koncových odberateľov,
+      l) spôsob výpočtu škody spôsobenej neoprávneným odberom plynu podľa § 82 ods. 3,
+      m) obsah a podrobnosti ekonomicko-technického hodnotenia podľa § 12 ods. 4 písm. b) trinásteho bodu,
+      n) podrobnosti o postupe účastníkov trhu s plynom pri poskytovaní a prijímaní solidarity v dodávke plynu,
+      o) opatrenia nariaďované na základe rozhodnutia vlády v stave núdze v elektroenergetike podľa § 20 ods. 14 alebo v plynárenstve podľa § 21 ods. 13,
+      p) rozsah oznamovaných údajov súvisiacich s ropou a ropnými výrobkami, na ktoré sa vzťahujú sankcie podľa osobitného predpisu,84b) a spôsob ich oznamovania, podrobnosti o označovaní ropy a ropných výrobkov a podrobnosti o vedení hmotnostnej bilancie.
+    (2) Úrad vydá všeobecne záväzný právny predpis, ktorým ustanoví
+      a) spôsob vedenia evidencie skutočností, ktoré sú predmetom účtovníctva, spôsob vedenia evidencie nákladov, výnosov, aktív a pasív, formu a termíny predkladania výstupov z evidencie na účely tohto zákona podľa § 16,
+      b) spôsob, rozsah a štruktúru poskytovania údajov o meraní alebo spotrebe elektriny na odbernom mieste koncového odberateľa elektriny v závislosti od typu merania na odbernom mieste a štruktúry merania, údajov potrebných na vykonanie zmeny dodávateľa elektriny alebo agregátora, údajov potrebných na poskytovanie flexibility a údajov potrebných na poskytovanie energetických služieb a uchovávania údajov o meraní alebo spotrebe elektriny prevádzkovateľom prenosovej sústavy podľa § 28 ods. 3 písm. x), prevádzkovateľom distribučnej sústavy podľa § 31 ods. 3 písm. m) a dodávateľom elektriny podľa § 34 ods. 2 písm. z),
+      c) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s vymenovaním alebo ustanovením a odvolaním osoby povinnej zabezpečiť súlad prevádzkovateľa distribučnej sústavy, prevádzkovateľa prepravnej siete, vlastníka prepravnej siete, prevádzkovateľa distribučnej siete a doklady prikladané k žiadosti podľa § 32 ods. 6, § 58 ods. 5, § 62 ods. 7 a 8 a § 65 ods. 6,
+      d) postupy a opatrenia týkajúce sa uchovávania údajov a formu a obsah uchovávaných údajov podľa § 34 ods. 2 písm. v) a § 69 ods. 2 písm. i),
+      e) spôsob, rozsah a štruktúru poskytovania meraných a vyhodnotených údajov o spotrebe na odbernom mieste odberateľa plynu v závislosti od typu merania na odbernom mieste a štruktúry merania a uchovávania údajov o spotrebe prevádzkovateľom prepravnej siete a prevádzkovateľom distribučnej siete podľa § 49 ods. 7 písm. j) a § 64 ods. 7 písm. i),
+      f) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s vymenovaním alebo voľbou a odvolaním štatutárneho orgánu alebo člena štatutárneho orgánu prevádzkovateľa prepravnej siete a doklady prikladané k žiadosti podľa § 52,
+      g) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s voľbou a odvolaním člena dozornej komisie prevádzkovateľa prepravnej siete a doklady prikladané k žiadosti podľa § 54,
+      h) náležitosti žiadosti o udelenie výnimky a doklady prikladané k žiadosti podľa § 75 ods. 5,
+      i) spôsob, rozsah a štruktúru poskytovania údajov výrobcom elektriny, prevádzkovateľom zariadenia na uskladňovanie elektriny, aktívnym odberateľom, energetickým spoločenstvom, prevádzkovateľom prenosovej sústavy, prevádzkovateľom distribučnej sústavy a organizátorom krátkodobého trhu s elektrinou,
+      j) podmienky výberového konania na poskytovanie služieb zariadenia na uskladňovanie elektriny podľa § 32b,
+      k) obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou, prevádzkovateľa siete a prevádzkovateľa zásobníka, rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy alebo prevádzkovateľa siete, a obsahové náležitosti plánu rozvoja distribučnej sústavy,
+      l) v oblasti tokov jalového elektrického výkonu a jeho kompenzácie podľa § 28 a 31
+        1. hraničné hodnoty tokov jalového elektrického výkonu z časti vymedzeného územia do prenosovej sústavy a opačným smerom na základe spoločnej analýzy nákladov a prínosov podľa osobitného predpisu,54b)
+        2. objem kompenzačných prostriedkov alebo nefrekvenčných podporných služieb pre jednotlivých prevádzkovateľov sústav a referenčných hodnôt pretoku jalového elektrického výkonu vzťahujúcich sa na časť vymedzeného územia, na základe spoločnej technickej analýzy prevádzkovateľa prenosovej sústavy a všetkých prevádzkovateľov regionálnych distribučných sústav,
+        3. požiadavky na súčinnosť prevádzkovateľov sústav na celé regulačné obdobie, spôsob a lehoty odovzdávania informácií o tokoch jalovej zložky elektriny a ich vyhodnocovania,
+      m) spôsob určenia primeranej náhrady z dôvodu poskytovania solidarity v dodávke plynu alebo opatrení súvisiacich s jej poskytovaním pri nedobrovoľnom uvoľňovaní plynu,
+      n) podmienky pripojenia a postup prevádzkovateľa sústavy pri pripojení elektroenergetických zariadení a odberných elektrických zariadení do sústavy,
+      o) spôsob výpočtu čistých nákladov povinnosti vo všeobecnom hospodárskom záujme podľa § 24d, vrátane príloh potrebných na výpočet čistých nákladov povinnosti vo všeobecnom hospodárskom záujme,
+      p) vzor žiadosti o vydanie potvrdenia o výške čistých nákladov povinnosti vo všeobecnom hospodárskom záujme podľa § 24d.
+    (3) Ministerstvo financií Slovenskej republiky vydá všeobecne záväzný právny predpis, ktorým ustanoví podrobnosti o osobitných požiadavkách na oddelené vedenie účtovníctva podľa § 24e.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 251/2012 o energetike a o zmene a doplnení niektorých zákonov (version(s): 20230205)
+- [paragraf-19.odsek-7] Technické podmienky sústavy a siete a prevádzkové poriadky sústavy a siete
+  (7) Prevádzkovateľ sústavy a prevádzkovateľ siete je povinný určiť obchodné podmienky na prístup, pripojenie a prevádzkovanie sústavy a siete. Rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy alebo prevádzkovateľa siete, ustanoví všeobecne záväzný právny predpis vydaný podľa § 95 ods. 2 písm. k). Prevádzkovateľ distribučnej sústavy alebo prevádzkovateľ distribučnej siete, ktorý predkladá návrh prevádzkového poriadku úradu na schválenie podľa osobitného predpisu,41a) je povinný vypracovať prevádzkový poriadok v súlade s všeobecne záväzným právnym predpisom vydaným podľa § 95 ods. 2 písm. k). Ak prevádzkovateľ miestnej distribučnej sústavy alebo prevádzkovateľ distribučnej siete, ku ktorej je pripojených najviac 100 000 koncových odberateľov plynu, nepredkladá návrh prevádzkového poriadku úradu na schválenie podľa osobitného predpisu,41a) alebo ak úrad návrh prevádzkového poriadku neschváli, je povinný prevziať vzorový prevádzkový poriadok.
+- [paragraf-20.odsek-17] Stav núdze v elektroenergetike, predchádzanie stavu núdze v elektroenergetike a skúška stavu núdze v elektroenergetike
+  (17) Cenu podľa odseku 14 písm. b), c) a e) určí vláda nariadením vlády; cena môže byť určená rozdielne pre elektrinu vyrábanú rôznymi technológiami a môže byť určená rozdielne pre rôzne skupiny odberateľov elektriny. Pri určení ceny poskytuje úrad súčinnosť.
+- [paragraf-21.odsek-16] Krízová situácia v plynárenstve
+  (16) Cenu podľa odseku 13 písm. c), d) a g) určí vláda nariadením vlády; cena môže byť určená rozdielne pre rôzne skupiny odberateľov plynu. Pri určení ceny poskytuje úrad súčinnosť.
+- [paragraf-25b.odsek-4] Predmet odvodu
+  (4) Spôsob určenia výšky nadmerného príjmu platiteľom odvodu na základe tržieb z predaja vyrobenej elektriny vrátane vplyvu zaisťovacích obchodov týchto príjmov z predaja elektriny a spôsobu preukazovania výšky odvodu ustanoví vláda nariadením.
+- [paragraf-25f.odsek-1] Strop trhového príjmu
+  (1) Strop trhového príjmu okrem zariadení na výrobu elektriny podľa odsekov 2 a 3 pre trhový príjem získaný z predaja 1 MWh elektriny určí nariadením vláda v rozpätí od 50 do 250 eur podľa typu zdroja
+    a) z veternej energie,
+    b) zo slnečnej energie,
+    c) z geotermálnej energie,
+    d) z vodnej energie,
+    e) z plynného paliva z biomasy,
+    f) z pevného paliva z biomasy,
+    g) spaľovaním odpadu,
+    h) z jadrovej energie,
+    i) z hnedého uhlia,
+    j) z minerálnych olejov a biokvapaliny,50e)
+    k) z rašeliny.
+- [paragraf-25f.odsek-2] Strop trhového príjmu
+  (2) Strop trhového príjmu získaného z predaja 1 MWh vyrobenej elektriny pre výrobcov elektriny z obnoviteľných zdrojov energie a vysoko účinnou kombinovanou výrobou zo zdrojov podľa odseku 1, ktorí si uplatňujú podporu doplatkom a zároveň si neuplatňujú podporu vo forme prevzatia zodpovednosti za odchýlku výkupcom elektriny, sa vypočíta ako rozdiel ceny elektriny za jednotku množstva elektriny schválenej alebo určenej úradom podľa osobitného predpisu50f) a doplatku určeného podľa osobitného predpisu50g) s pripočítaním nákladu na odchýlku vo výške, ktorú ustanoví vláda nariadením.
+- [paragraf-25j.odsek-5] Všeobecné ustanovenia
+  (5) Finančné riaditeľstvo poskytuje ministerstvu všetky informácie potrebné na monitorovanie a podávanie správ Európskej komisii podľa osobitného predpisu.50j) Rozsah informácií podľa prvej vety ustanoví vláda nariadením.
+- [paragraf-95.odsek-1] Splnomocňovacie ustanovenia
+  (1) Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) rozsah a podmienky, za ktorých je odberateľ plynu chráneným odberateľom podľa § 3 písm. c) bodu 15.9.,
+    b) rozsah odbornej prípravy a požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti skúšobných komisií a obsah osvedčenia o odbornej spôsobilosti podľa § 5,
+    c) podrobnosti o rozsahu a postupe pri poskytovaní informácií nevyhnutných na výkon štátnej správy podľa § 11,
+    d) druhy, spôsob určenia a realizácie obmedzujúcich opatrení v elektroenergetike a opatrení zameraných na odstránenie stavu núdze v elektroenergetike, podrobnosti o postupe pri vyhlasovaní stavu núdze v elektroenergetike, podrobnosti o vyhlasovaní a oznamovaní obmedzujúcich opatrení v elektroenergetike a o ich odvolaní, a kategórie osôb, ktorým nemožno prerušiť alebo obmedziť dodávku elektriny,
+    e) podrobnosti o postupe pri vyhlasovaní krízovej situácie a jej úrovne podľa osobitného predpisu,44) o vyhlasovaní obmedzujúcich opatrení v plynárenstve pre jednotlivé kategórie odberateľov plynu, o opatreniach zameraných na odstránenie krízovej situácie a o spôsobe určenia obmedzujúcich opatrení v plynárenstve a opatrení zameraných na odstránenie krízovej situácie podľa § 21,
+    f) spôsob a rozsah informácií predkladaných ministerstvu o zabezpečení štandardu bezpečnosti dodávok plynu, spôsob vyhodnocovania zabezpečenia štandardu bezpečnosti dodávok plynu, postup pri ukladaní a vyhodnocovaní opatrení v prípade nedostatočného zabezpečenia štandardu bezpečnosti dodávok plynu a podrobnosti o štandarde bezpečnosti dodávok plynu podľa § 22,
+    g) podrobnosti o rozsahu technických podmienok podľa § 19 ods. 2 a 3,
+    h) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 42
+      1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny,
+      2. lehoty na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny, u ktorých je zavedenie inteligentných meracích systémov účelné do desiatich rokov,
+      3. požiadavky na súčinnosť jednotlivých účastníkov trhu s elektrinou pri inštalácii a prevádzke inteligentných meracích systémov,
+      4. požadované technické parametre inteligentných meracích systémov,
+      5. požiadavky na dátové prenosy, interoperabilitu inteligentných meracích systémov a spoluprácu jednotlivých systémov,
+      6. spôsob a podmienky prístupu k meraným údajom zo strany jednotlivých účastníkov trhu s elektrinou,
+      7. spôsob a podmienky prístupu k meraným údajom treťou stranou podľa požiadavky koncového odberateľa,
+      8. podrobnosti o bezpečnosti inteligentného meracieho systému, dátovej komunikácie, súkromí koncových odberateľov a ochrane ich údajov,
+    i) spôsob výpočtu škody spôsobenej neoprávneným odberom elektriny podľa § 46 ods. 2,
+    j) podrobnosti o zásadách prepočtu objemových jednotiek množstva na energiu podľa § 64 ods. 6 písm. h) a podmienky, za ktorých sa vykonáva určenie objemu plynu a spaľovacieho tepla objemového podľa § 76 ods. 6,
+    k) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 77
+      1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov plynu,
+      2. lehoty na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov plynu, u ktorých je zavedenie inteligentných meracích systémov účelné,
+      3. požiadavky na súčinnosť jednotlivých účastníkov trhu s plynom pri inštalácii a prevádzke inteligentných meracích systémov,
+      4. požadované technické parametre inteligentných meracích systémov,
+      5. požiadavky na dátové prenosy a spoluprácu jednotlivých systémov,
+      6. spôsob prístupu k meraným údajom zo strany jednotlivých účastníkov trhu s plynom,
+      7. spôsob prístupu k meraným údajom treťou stranou podľa požiadavky koncového odberateľa,
+      8. podrobnosti o bezpečnosti inteligentného meracieho systému, dátovej komunikácie a súkromí koncových odberateľov,
+    l) spôsob výpočtu škody spôsobenej neoprávneným odberom plynu podľa § 82 ods. 3,
+    m) obsah a podrobnosti ekonomicko-technického hodnotenia podľa § 12 ods. 4 písm. b) trinásteho bodu,
+    n) podrobnosti o postupe účastníkov trhu s plynom pri poskytovaní a prijímaní solidarity v dodávke plynu,
+    o) opatrenia nariaďované na základe rozhodnutia vlády v stave núdze v elektroenergetike podľa § 20 ods. 14 alebo v plynárenstve podľa § 21 ods. 13,
+    p) rozsah oznamovaných údajov súvisiacich s ropou a ropnými výrobkami, na ktoré sa vzťahujú sankcie podľa osobitného predpisu,84b) a spôsob ich oznamovania, podrobnosti o označovaní ropy a ropných výrobkov a podrobnosti o vedení hmotnostnej bilancie.
+- [paragraf-95.odsek-2] Splnomocňovacie ustanovenia
+  (2) Úrad vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) spôsob vedenia evidencie skutočností, ktoré sú predmetom účtovníctva, spôsob vedenia evidencie nákladov, výnosov, aktív a pasív, formu a termíny predkladania výstupov z evidencie na účely tohto zákona podľa § 16,
+    b) spôsob, rozsah a štruktúru poskytovania údajov o meraní alebo spotrebe elektriny na odbernom mieste koncového odberateľa elektriny v závislosti od typu merania na odbernom mieste a štruktúry merania, údajov potrebných na vykonanie zmeny dodávateľa elektriny alebo agregátora, údajov potrebných na poskytovanie flexibility a údajov potrebných na poskytovanie energetických služieb a uchovávania údajov o meraní alebo spotrebe elektriny prevádzkovateľom prenosovej sústavy podľa § 28 ods. 3 písm. x), prevádzkovateľom distribučnej sústavy podľa § 31 ods. 3 písm. m) a dodávateľom elektriny podľa § 34 ods. 2 písm. z),
+    c) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s vymenovaním alebo ustanovením a odvolaním osoby povinnej zabezpečiť súlad prevádzkovateľa distribučnej sústavy, prevádzkovateľa prepravnej siete, vlastníka prepravnej siete, prevádzkovateľa distribučnej siete a doklady prikladané k žiadosti podľa § 32 ods. 6, § 58 ods. 5, § 62 ods. 7 a 8 a § 65 ods. 6,
+    d) postupy a opatrenia týkajúce sa uchovávania údajov a formu a obsah uchovávaných údajov podľa § 34 ods. 2 písm. v) a § 69 ods. 2 písm. i),
+    e) spôsob, rozsah a štruktúru poskytovania meraných a vyhodnotených údajov o spotrebe na odbernom mieste odberateľa plynu v závislosti od typu merania na odbernom mieste a štruktúry merania a uchovávania údajov o spotrebe prevádzkovateľom prepravnej siete a prevádzkovateľom distribučnej siete podľa § 49 ods. 7 písm. j) a § 64 ods. 7 písm. i),
+    f) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s vymenovaním alebo voľbou a odvolaním štatutárneho orgánu alebo člena štatutárneho orgánu prevádzkovateľa prepravnej siete a doklady prikladané k žiadosti podľa § 52,
+    g) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s voľbou a odvolaním člena dozornej komisie prevádzkovateľa prepravnej siete a doklady prikladané k žiadosti podľa § 54,
+    h) náležitosti žiadosti o udelenie výnimky a doklady prikladané k žiadosti podľa § 75 ods. 5,
+    i) spôsob, rozsah a štruktúru poskytovania údajov výrobcom elektriny, prevádzkovateľom zariadenia na uskladňovanie elektriny, aktívnym odberateľom, energetickým spoločenstvom, prevádzkovateľom prenosovej sústavy, prevádzkovateľom distribučnej sústavy a organizátorom krátkodobého trhu s elektrinou,
+    j) podmienky výberového konania na poskytovanie služieb zariadenia na uskladňovanie elektriny podľa § 32b,
+    k) obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou, prevádzkovateľa siete a prevádzkovateľa zásobníka, rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy alebo prevádzkovateľa siete, a obsahové náležitosti plánu rozvoja distribučnej sústavy,
+    l) v oblasti tokov jalového elektrického výkonu a jeho kompenzácie podľa § 28 a 31
+      1. hraničné hodnoty tokov jalového elektrického výkonu z časti vymedzeného územia do prenosovej sústavy a opačným smerom na základe spoločnej analýzy nákladov a prínosov podľa osobitného predpisu,54b)
+      2. objem kompenzačných prostriedkov alebo nefrekvenčných podporných služieb pre jednotlivých prevádzkovateľov sústav a referenčných hodnôt pretoku jalového elektrického výkonu vzťahujúcich sa na časť vymedzeného územia, na základe spoločnej technickej analýzy prevádzkovateľa prenosovej sústavy a všetkých prevádzkovateľov regionálnych distribučných sústav,
+      3. požiadavky na súčinnosť prevádzkovateľov sústav na celé regulačné obdobie, spôsob a lehoty odovzdávania informácií o tokoch jalovej zložky elektriny a ich vyhodnocovania,
+    m) spôsob určenia primeranej náhrady z dôvodu poskytovania solidarity v dodávke plynu alebo opatrení súvisiacich s jej poskytovaním pri nedobrovoľnom uvoľňovaní plynu,
+    n) podmienky pripojenia a postup prevádzkovateľa sústavy pri pripojení elektroenergetických zariadení a odberných elektrických zariadení do sústavy,
+    o) spôsob výpočtu čistých nákladov povinnosti vo všeobecnom hospodárskom záujme podľa § 24d, vrátane príloh potrebných na výpočet čistých nákladov povinnosti vo všeobecnom hospodárskom záujme,
+    p) vzor žiadosti o vydanie potvrdenia o výške čistých nákladov povinnosti vo všeobecnom hospodárskom záujme podľa § 24d.
+- [paragraf-95.odsek-3] Splnomocňovacie ustanovenia
+  (3) Ministerstvo financií Slovenskej republiky vydá všeobecne záväzný právny predpis, ktorým ustanoví podrobnosti o osobitných požiadavkách na oddelené vedenie účtovníctva podľa § 24e.
+- [paragraf-96.odsek-28.bod-3] Prechodné ustanovenia
+  3. vyhláška Ministerstva hospodárstva Slovenskej republiky č. 459/2008 Z. z., ktorou sa ustanovujú podrobnosti o postupe pri vyhlasovaní stavu núdze, o vyhlasovaní obmedzujúcich opatrení pri stave núdze a o opatreniach zameraných na odstránenie stavu núdze v znení vyhlášky Ministerstva hospodárstva Slovenskej republiky č. 447/2009 Z. z.
+- [paragraf-96.odsek-29] Prechodné ustanovenia
+  (29) Ministerstvo vydá všeobecne záväzné právne predpisy podľa § 95 ods. 1 písm. d) a e) do 31. decembra 2012.
+- [paragraf-96.odsek-30] Prechodné ustanovenia
+  (30) Úrad vydá všeobecne záväzné právne predpisy podľa § 95 ods. 2 písm. a) a h) do 31. decembra 2012.
+- [paragraf-96h.odsek-12] Prechodné ustanovenia k úpravám účinným od 1. októbra 2022
+  (12) Úrad vydá všeobecne záväzný právny predpis podľa
+    a) § 95 ods. 2 písm. j), k) a m) do 31. decembra 2022,
+    b) § 95 ods. 2 písm. l) druhého bodu a tretieho bodu do 1. marca 2023,
+    c) § 95 ods. 2 písm. l) prvého bodu do 1. júla 2024,
+    d) § 95 ods. 2 písm. n) do 1. októbra 2023.
+- [paragraf-98.bod-6] Zrušovacie ustanovenie
+  6. vyhláška Ministerstva hospodárstva Slovenskej republiky č. 559/2007 Z. z., ktorou sa ustanovujú podrobnosti zásad prepočtu objemových jednotiek množstva plynu na energiu a podmienky, za ktorých sa vykonáva stanovenie objemu plynu a spaľovacieho tepla objemového v znení vyhlášky Ministerstva hospodárstva Slovenskej republiky č. 60/2008 Z. z.,
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Základné pojmy
+    Na účely tejto vyhlášky sa rozumie
+      a) uzlovou oblasťou samostatne napájaná oblasť z jednej alebo viacerých transformácií na rozhraní prenosovej sústavy a distribučnej sústavy, galvanicky oddelená od ostatnej časti distribučnej sústavy alebo od iných uzlových oblastí,
+      b) kompenzačným zariadením zariadenie určené výhradne na výrobu alebo na spotrebu jalového elektrického výkonu,
+      c) typom prevedenia elektrického vedenia nadzemné elektrické vedenie alebo podzemné elektrické vedenie,
+      d) napäťovou úrovňou napäťová úroveň
+        1. zvlášť vysokého napätia (ďalej len „ZVN“),
+        2. veľmi vysokého napätia (ďalej len „VVN“),
+        3. vysokého napätia (ďalej len „VN“),
+        4. nízkeho napätia (ďalej len „NN“).
+  § 2
+  Obsahové náležitosti plánu rozvoja distribučnej sústavy
+    Obsahové náležitosti plánu rozvoja distribučnej sústavy obsahujú
+      a) opis súčasného stavu distribučnej sústavy,
+      b) vyhodnotenie plnenia plánu rozvoja distribučnej sústavy z predchádzajúceho obdobia,
+      c) opis predpokladaného stavu distribučnej sústavy,
+      d) požiadavky na plánovanie rozvoja distribučnej sústavy,
+      e) opis investičných požiadaviek na rozvoj distribučnej sústavy,
+      f) spoluprácu s prevádzkovateľom prenosovej sústavy a
+      g) plánované projekty v rámci procesov Európskej únie.
+  § 3
+  Opis súčasného stavu distribučnej sústavy
+    Opis súčasného stavu distribučnej sústavy obsahuje najmä
+      a) hlavné technologické zariadenia distribučnej sústavy vo vlastníctve prevádzkovateľa distribučnej sústavy na napäťovej úrovni VVN podľa jednotlivých uzlových oblastí v členení na
+        1. elektrické stanice vymedzené údajmi o ich lokalite, roku uvedenia do prevádzky a odhadovanej dobe životnosti,
+        2. elektrické vedenia vymedzené údajmi o dispečerskom čísle elektrického vedenia, názve elektrickej stanice, ktorá označuje začiatok a koniec elektrického vedenia, type prevedenia elektrického vedenia, celkovej dĺžke elektrického vedenia, prenosovej schopnosti elektrického vedenia, roku uvedenia elektrického vedenia do prevádzky a odhadovanej dobe životnosti elektrického vedenia,
+        3. transformátory ZVN/VVN vymedzené údajmi o názve elektrickej stanice, príslušnosti transformátora k uzlovej oblasti, inštalovanom výkone transformátora, roku uvedenia transformátora do prevádzky, odhadovanej zostatkovej dobe spoľahlivej prevádzky a projektovanej životnosti transformátora, zaťažení transformátora v období predchádzajúcich piatich rokov a predpokladanom zaťažení transformátora v období nasledujúcich piatich rokov až desiatich rokov,
+        4. transformátory VVN/VVN a transformátory VVN/VN vymedzené údajmi o názve elektrickej stanice, inštalovanom výkone transformátora, roku uvedenia transformátora do prevádzky, odhadovanej zostatkovej dobe spoľahlivej prevádzky a projektovanej životnosti transformátora, zaťažení transformátora v období predchádzajúcich piatich rokov a predpokladanom zaťažení transformátora v období nasledujúcich piatich rokov až desiatich rokov,
+        5. kompenzačné zariadenia, vymedzené údajmi o lokalite kompenzačného zariadenia, roku uvedenia kompenzačného zariadenia do prevádzky, inštalovanom výkone kompenzačného zariadenia a odhadovanej zostatkovej dobe spoľahlivej prevádzky kompenzačného zariadenia,
+        6. počet odberných miest,
+        7. počet odovzdávacích miest,
+        8. schému základného zapojenia distribučnej sústavy,
+      b) hlavné technologické zariadenia distribučnej sústavy vo vlastníctve príslušného prevádzkovateľa distribučnej sústavy na napäťovej úrovni VN a NN v členení na
+        1. elektrické stanice vymedzené počtom,
+        2. elektrické vedenia na napäťovej úrovni VN vymedzené údajmi o dispečerskom čísle elektrického vedenia, názve elektrickej stanice, ktorá označuje začiatok a koniec elektrického vedenia, type prevedenia elektrického vedenia, celkovej dĺžke elektrického vedenia, prenosovej schopnosti elektrického vedenia, roku uvedenia elektrického vedenia do prevádzky a odhadovanej dobe životnosti elektrického vedenia,
+        3. elektrické vedenia na napäťovej úrovni NN vymedzené celkovou dĺžkou elektrického vedenia podľa typu prevedenia elektrického vedenia,
+        4. transformátory VN/VN a transformátory VN/NN v distribučnej sústave vymedzené počtom podľa jednotlivých napäťových úrovní a podľa inštalovaného výkonu transformátora,
+        5. počet odberných miest,
+        6. počet odovzdávacích miest,
+      c) informácie o automatizácii sústavy po jednotlivých napäťových úrovniach rozdelených na
+        1. diaľkovo ovládané prvky v distribučnej sústave,
+        2. systémy diaľkovej lokalizácie porúch distribučnej sústavy,
+      d) ukazovatele plynulosti distribúcie elektriny,
+      e) zoznam všetkých prvkov v distribučnej sústave na napäťovej úrovni VVN systematicky zaťažených nad 80 % ich nominálnej hodnoty za obdobie predchádzajúcich dvoch rokov,
+      f) informácie o spotrebe elektriny za distribučnú sústavu, zaťažení distribučnej sústavy a inštalovanom výkone zdrojov elektriny rozdelených podľa primárneho zdroja energie po jednotlivých uzlových oblastiach,
+      g) informácie o prvkoch a zariadeniach v distribučnej sústave, ktoré prevádzkovateľ distribučnej sústavy spolufinancoval z finančných prostriedkov poskytnutých z projektov Európskej únie,
+      h) informácie o pripájaní elektroenergetických zariadení do distribučnej sústavy vymedzené údajom o ich počte a celkovej hodnote najväčšej rezervovanej kapacity, osobitne pre odber elektriny zo sústavy a osobitne pre dodávku elektriny do sústavy, po jednotlivých uzlových oblastiach a po jednotlivých napäťových úrovniach za posledných päť rokov,
+      i) informácie o prebiehajúcich projektoch na zlepšenie kvalitatívnych parametrov distribučnej sústavy a distribúcie elektriny.
+  § 4
+  Vyhodnotenie plnenia plánu rozvoja distribučnej sústavy z predchádzajúceho obdobia
+    (1) Vyhodnotenie plnenia plánu rozvoja distribučnej sústavy z predchádzajúceho obdobia obsahuje najmä
+      a) plnenie plánovaných investícií na napäťovej úrovni VVN určené predchádzajúcim plánom rozvoja distribučnej sústavy podľa jednotlivých investičných projektov,
+      b) plnenie plánovaných investícií na napäťovej úrovni VN a NN určené predchádzajúcim plánom rozvoja distribučnej sústavy kumulovane podľa napäťových úrovní VN a NN a v rozsahu podľa § 7,
+      c) plnenie plánových investícií do distribučnej sústavy, ktoré súvisia s budovaním nových kapacít alebo modernizáciou distribučnej sústavy na napäťovej úrovni VVN, ktoré sú uskutočnené prevádzkovateľom distribučnej sústavy alebo ktoré začal prevádzkovateľ distribučnej sústavy realizovať, vymedzené výškou finančných prostriedkov vynaložených na ich realizáciu,
+      d) rozsah investícií do distribučnej sústavy rozdelených na finančné prostriedky vynaložené na poskytovanie nefrekvenčných podporných služieb alebo flexibilitu a na finančné prostriedky vynaložené na zabezpečenie prevádzkovej spoľahlivosti distribučnej sústavy, ktoré prevádzkovateľ distribučnej sústavy uskutočnil alebo ktoré prevádzkovateľ distribučnej sústavy začal realizovať,
+      e) opis iných opatrení na podporu rozvoja distribučnej sústavy prijatých prevádzkovateľom distribučnej sústavy.
+    (2) Ak nedôjde k realizácii plánovanej investície podľa odseku 1 písm. a) až d) alebo ak dôjde k časovému posunu jej realizácie, vyhodnotenie plnenia plánu rozvoja distribučnej sústavy z predchádzajúceho obdobia obsahuje aj náležité odôvodnenie týchto zmien.
+  § 5
+  Opis predpokladaného stavu distribučnej sústavy
+    Opis predpokladaného budúceho stavu distribučnej sústavy na obdobie nasledujúcich piatich rokov až desiatich rokov obsahuje najmä
+      a) hlavné technologické zariadenia distribučnej sústavy na napäťovej úrovni VVN v členení na
+        1. nové a rekonštruované elektrické stanice vymedzené údajmi o ich lokalite, predpokladanom roku uvedenia do prevádzky a predpokladaných investičných nákladoch,
+        2. nové a rekonštruované elektrické vedenia vymedzené údajmi o dispečerskom čísle elektrického vedenia, názve elektrickej stanice, ktorá označuje začiatok a koniec elektrického vedenia, type prevedenia elektrického vedenia, celkovej dĺžke elektrického vedenia, prenosovej schopnosti elektrického vedenia, predpokladanom roku uvedenia elektrického vedenia do prevádzky a predpokladaných investičných nákladoch,
+        3. nové transformátory ZVN/VVN alebo vymenené transformátory ZVN/VVN z dôvodu skončenia ich technickej životnosti, vymedzené údajmi o názve elektrickej stanice, príslušnosti transformátora k uzlovej oblasti, inštalovanom výkone transformátora, predpokladanom roku uvedenia transformátora do prevádzky, predpokladaných investičných nákladoch a predpokladanom zaťažení transformátora v roku uvedenia transformátora do prevádzky,
+        4. nové transformátory VVN/VN alebo vymenené transformátory VVN/VN z dôvodu skončenia ich technickej životnosti, vymedzené údajmi o názve elektrickej stanice, inštalovanom výkone transformátora, predpokladanom roku uvedenia transformátora do prevádzky, predpokladaných investičných nákladoch a predpokladanom zaťažení transformátora v roku uvedenia transformátora do prevádzky,
+        5. kompenzačné zariadenia, vymedzené údajmi o lokalite kompenzačného zariadenia, predpokladanom roku uvedenia kompenzačného zariadenia do prevádzky, inštalovanom výkone kompenzačného zariadenia a predpokladaných investičných nákladoch,
+        6. počet nových odberných miest,
+        7. počet nových odovzdávacích miest,
+        8. schému predpokladaného základného zapojenia distribučnej sústavy,
+      b) hlavné technologické zariadenia distribučnej sústavy na napäťovej úrovni VN a NN v členení na
+        1. nové elektrické stanice vymedzené počtom s uvedením predpokladaných investičných nákladov,
+        2. nové elektrické vedenia na napäťovej úrovni VN vymedzené údajmi o názve elektrickej stanice, ktorá označuje začiatok a koniec elektrického vedenia, type prevedenia elektrického vedenia, predpokladanej celkovej dĺžke elektrického vedenia, prenosovej schopnosti elektrického vedenia, predpokladanom roku uvedenia elektrického vedenia do prevádzky a predpokladaných investičných nákladoch,
+        3. nové elektrické vedenia na napäťovej úrovni NN vymedzené celkovou dĺžkou elektrického vedenia podľa typu prevedenia elektrického vedenia a predpokladanými investičnými nákladmi,
+        4. nové transformátory VN/VN a nové transformátory VN/NN v distribučnej sústave vymedzené počtom podľa jednotlivých napäťových úrovní a podľa inštalovaného výkonu transformátora s uvedením predpokladaných investičných nákladov,
+        5. počet nových odberných miest,
+        6. počet nových odovzdávacích miest,
+      c) informácie o automatizácii sústavy po jednotlivých napäťových úrovniach rozdelených na
+        1. diaľkovo ovládané prvky v distribučnej sústave,
+        2. systémy diaľkovej lokalizácie porúch distribučnej sústavy,
+      d) informácie o identifikácii iných technologických rozvojových zámerov, ktorými sú najmä osadenie inteligentných meracích systémov, rozvoj optickej siete, rozvoj siete na prenos dát a dispečerské riadenie distribučnej sústavy, vymedzené údajmi o predpokladaných investičných nákladoch v jednotlivých rokoch,
+      e) informácie o predpokladanom budúcom stave spotreby za distribučnú sústavu, informácie o predpokladanom budúcom stave zaťaženia distribučnej sústavy a predpokladanom inštalovanom výkone zdrojov elektriny rozdelených podľa primárneho zdroja energie po jednotlivých uzlových oblastiach,
+      f) informácie o pripravovaných opatreniach prijatých na podporu pripájania a na podporu integrácie zariadení vyrábajúcich elektrinu z obnoviteľných zdrojov energie, rozvoja zariadení na uskladňovanie elektriny a elektrifikácie dopravy,
+      g) informácie o požiadavkách na objem nefrekvenčných podporných služieb a flexibility v jednotlivých uzlových oblastiach a opis pripravovaných opatrení prijatých na podporu poskytovania nefrekvenčných podporných služieb, strednodobej a dlhodobej flexibility na zabezpečenie prevádzkovej spoľahlivosti distribučnej sústavy,
+      h) informácie o pripravovaných opatreniach prijatých na podporu využitia riadenia odberu elektriny, opatrení prijatých na zvyšovanie energetickej efektívnosti na využívanie zariadení na uskladňovanie elektriny alebo iných zdrojov pre jednotlivé uzlové oblasti,
+      i) informácie o predpokladanom stave ukazovateľov plynulosti distribúcie elektriny,
+      j) informácie o predpokladanom stave pripájania elektroenergetických zariadení do distribučnej sústavy vymedzený počtom a celkovou hodnotou najväčšej rezervovanej kapacity, samostatne pre odber elektriny z distribučnej sústavy a samostatne pre dodávku elektriny do distribučnej sústavy podľa uzlových oblastí a podľa napäťových úrovní na obdobie nasledujúcich piatich rokov až desiatich rokov,
+      k) informácie o plánovaných projektoch na zlepšenie kvalitatívnych parametrov distribučnej sústavy a distribúcie elektriny,
+      l) informácie o plánovaných investíciách na obdobie piatich rokov až desiatich rokov so zohľadnením hlavnej distribučnej infraštruktúry potrebnej na pripojenie novej výrobnej kapacity a nového odberu elektriny vrátane nabíjacích staníc pre elektrické vozidlá a informácie o preukázaní využitia riadenia odberu elektriny, energetickej efektívnosti, zariadení na uskladňovanie elektriny alebo iných zdrojov, ktoré má prevádzkovateľ distribučnej sústavy využívať ako alternatívu k rozširovaniu sústavy.
+  § 6
+  Požiadavky na plánovanie rozvoja distribučnej sústavy
+    Požiadavky na plánovanie rozvoja distribučnej sústavy na napäťovej úrovni VVN sú najmä
+      a) opis kritérií na plánovanie rozvoja distribučnej sústavy,
+      b) oblasti analýzy distribučnej sústavy, ich vyhodnotenie a určenie hlavných požiadaviek na rozvoj distribučnej sústavy.
+  § 7
+  Opis investičných požiadaviek na rozvoj distribučnej sústavy
+    Opis investičných požiadaviek na rozvoj distribučnej sústavy na obdobie nasledujúcich piatich rokov až desiatich rokov obsahuje najmä
+      a) plány investícií do distribučnej sústavy, ktoré súvisia s budovaním nových kapacít alebo modernizáciou distribučnej sústavy na napäťovej úrovni VVN, o ktorých realizácii prevádzkovateľ distribučnej sústavy už rozhodol alebo ktoré sa budú realizovať v nasledujúcich piatich rokoch až desiatich rokoch, v členení na nové
+        1. elektrické stanice vymedzené údajmi o ich lokalite, dôvode realizácie investičného projektu, predpokladanom začiatku a konci projektovej prípravy investičného projektu, predpokladanom začiatku a konci realizácie investičného projektu, stave investičného projektu, predpokladanom roku uvedenia elektrickej stanice do prevádzky a predpokladaných investičných nákladoch,
+        2. elektrické vedenia vymedzené údajmi o dispečerskom čísle elektrického vedenia, názve elektrickej stanice, ktorá označuje začiatok a koniec elektrického vedenia, type prevedenia elektrického vedenia, celkovej dĺžke elektrického vedenia, prenosovej schopnosti elektrického vedenia, dôvode realizácie investičného projektu, predpokladanom začiatku a konci projektovej prípravy investičného projektu, predpokladanom začiatku a konci realizácie investičného projektu, stave investičného projektu, predpokladanom roku uvedenia elektrického vedenia do prevádzky a predpokladaných investičných nákladoch,
+        3. transformátory ZVN/VVN alebo výmena existujúcich transformátorov ZVN/VVN z dôvodu skončenia ich technickej životnosti, vymedzené údajmi o názve elektrickej stanice, príslušnosti transformátora k uzlovej oblasti, inštalovanom výkone transformátora, predpokladanom zaťažení transformátora v roku uvedenia transformátora do prevádzky, dôvode realizácie investičného projektu, predpokladanom začiatku a konci projektovej prípravy investičného projektu, predpokladanom začiatku a konci realizácie investičného projektu, stave investičného projektu, predpokladanom roku uvedenia transformátora do prevádzky a predpokladaných investičných nákladoch,
+        4. transformátory VVN/VN alebo výmena existujúcich transformátorov VVN/VN z dôvodu skončenia ich technickej životnosti, vymedzené údajmi o názve elektrickej stanice, inštalovanom výkone transformátora, predpokladanom zaťažení transformátora v roku uvedenia transformátora do prevádzky, dôvode realizácie investičného projektu, predpokladanom začiatku a konci projektovej prípravy investičného projektu, predpokladanom začiatku a konci realizácie investičného projektu, stave investičného projektu, predpokladanom roku uvedenia transformátora do prevádzky a predpokladaných investičných nákladoch,
+        5. kompenzačné zariadenia, vymedzené údajmi o lokalite kompenzačného zariadenia, inštalovanom výkone kompenzačného zariadenia, predpokladanom začiatku a konci projektovej prípravy investičného projektu, predpokladanom začiatku a konci realizácie investičného projektu, stave investičného projektu, predpokladanom roku uvedenia kompenzačného zariadenia do prevádzky a predpokladaných investičných nákladoch,
+      b) informácie o investičných projektov podľa osobitného predpisu,1)
+      c) informácie o investičných projektoch súvisiacich s rozvojom inteligentnej siete, ktoré podporujú energetickú efektívnosť a integráciu energie z obnoviteľných zdrojov energie na základe súboru ukazovateľov na vypracovanie správy o hodnotení dosiahnutej úrovne zavádzania inteligentných sietí,2)
+      d) informácie o investičných nákladoch potrebných na montáž inteligentného meracieho systému zariadenia, technologický pokrok a modernizáciu inteligentných meracích systémov pre koncových odberateľov elektriny.
+  § 8
+  Spolupráca s prevádzkovateľom prenosovej sústavy
+    Plán rozvoja distribučnej sústavy obsahuje opis projektov uskutočnených v spolupráci s prevádzkovateľom prenosovej sústavy na rozvoji distribučnej sústavy vymedzených údajmi o začatých alebo predpokladaných investičných projektoch a údajmi o uskutočnení iných opatrení na podporu rozvoja distribučnej sústavy prijatých prevádzkovateľom distribučnej sústavy v spolupráci s prevádzkovateľom prenosovej sústavy v členení na
+      a) plán investícií do distribučnej sústavy, ktoré súvisia s budovaním nových kapacít alebo modernizáciou distribučnej sústavy v spolupráci s prevádzkovateľom prenosovej sústavy, o ktorých realizácii prevádzkovateľ distribučnej sústavy už rozhodol, alebo ktoré sa budú realizovať v nasledujúcich piatich rokov až desiatich rokoch, vymedzené údajmi o názve investičného projektu, opise investičného projektu, dôvode realizácie investičného projektu, príslušnosti investičného projektu k uzlovej oblasti, stave investičného projektu, predpokladanom roku uvedenia do prevádzky a predpokladaných investičných nákladoch,
+      b) opis iných opatrení na podporu rozvoja distribučnej sústavy prijatých prevádzkovateľom distribučnej sústavy v spolupráci s prevádzkovateľom prenosovej sústavy.
+  § 9
+  Plánované projekty v rámci procesov Európskej únie
+    Plán rozvoja distribučnej sústavy obsahuje opis plánovaných projektov uskutočnených v spolupráci s Európskou úniou rozdelených podľa názvu projektu, rozpisu jednotlivých investičných projektov v rámci projektu s uvedením príslušnosti k uzlovej oblasti, predpokladanej sume celkových investičných nákladov projektu, spoluúčasti prevádzkovateľa distribučnej sústavy na projekte a stave projektu.
+  § 10
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. júla 2023 okrem § 4, ktorý nadobúda účinnosť 1. januára 2025.
+POZNÁMKY POD ČIAROU
+  1) Príloha II nariadenia Európskeho parlamentu a Rady (EÚ) 2022/869 z 30. mája 2022 o usmerneniach pre transeurópsku energetickú infraštruktúru, ktorým sa menia nariadenia (ES) č. 715/2009, (EÚ) 2019/942 a (EÚ) 2019/943 a smernice 2009/73/ES a (EÚ) 2019/944 a ktorým sa zrušuje nariadenie (EÚ) č. 347/2013 (Ú. v. EÚ L 152, 3. 6. 2022).
+  2) § 10 písm. c) desiaty bod zákona č. 250/2012 Z. z. o regulácii v sieťových odvetviach v znení zákona č. 256/2022 Z. z.
+</regulation_text>

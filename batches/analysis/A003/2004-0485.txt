@@ -1,0 +1,44 @@
+<regulation>
+id: 485/2004 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2004-08-18 (z 18. augusta 2004)
+effective from: 2004-09-01
+still in force: True
+title: o úprave sumy prídavku na dieťa
+opening formula: Vláda Slovenskej republiky podľa § 8 ods. 2 zákona č. 600/2003 Z. z. o prídavku na dieťa a o zmene a doplnení zákona č. 461/2003 Z. z. o sociálnom poistení nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 8 ods. 2 of act 600/2003 (printed as „§ 8 ods. 2 zákona č. 600/2003 Z. z.“)
+[version 20040101] cited unit:
+  (2) Sumu uvedenú v odseku 1 môže k 1. septembru bežného kalendárneho roka upraviť nariadenie vlády Slovenskej republiky.
+[version 20040101] enclosing section:
+  § 8
+  Výška prídavku
+    (1) Výška prídavku je 500 Sk mesačne.
+    (2) Sumu uvedenú v odseku 1 môže k 1. septembru bežného kalendárneho roka upraviť nariadenie vlády Slovenskej republiky.
+[current version of the act] provision still exists: True
+
+- whole-act reference to 461/2003: „č. 461/2003 Z. z.“
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 461/2003 o sociálnom poistení (version(s): 20040801)
+- [paragraf-128.odsek-6] Platitelia poistného na nemocenské poistenie, starobné poistenie, invalidné poistenie, úrazové poistenie, garančné poistenie, poistenie v nezamestnanosti a platitelia poistného do rezervného fondu sociálneho poistenia
+  (6) Štát platí poistné na starobné poistenie a na invalidné poistenie za fyzickú osobu uvedenú v odseku 5 písm. c), ak táto fyzická osoba nie je povinná platiť poistné na starobné poistenie a na invalidné poistenie sama a nepoberá invalidný dôchodok. Zúčtovanie poistného na starobné poistenie a na invalidné poistenie platené štátom ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo po dohode s Ministerstvom financií Slovenskej republiky (ďalej len „ministerstvo financií“).
+
+## Act 600/2003 o prídavku na dieťa a o zmene a doplnení zákona č. 461/2003 Z. z. o sociálnom poistení (version(s): 20040101)
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- CITED_PROVISION_NOT_ENABLING (low): § 8 ods. 2 (600/2003) contains no recognisable enabling language (version 20040101)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Výška prídavku je 540 Sk.
+  § 2
+    Toto nariadenie nadobúda účinnosť 1. septembra 2004.
+</regulation_text>

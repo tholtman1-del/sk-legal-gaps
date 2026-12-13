@@ -1,0 +1,74 @@
+<regulation>
+id: 226/2025 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Národného bezpečnostného úradu
+issued: 2025-08-26 (z 26. augusta 2025,)
+effective from: 2025-09-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o hláseniach
+opening formula: Národný bezpečnostný úrad podľa § 32 ods. 1 písm. i) zákona č. 69/2018 Z. z. o kybernetickej bezpečnosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 32 ods. 1 písm. i) of act 69/2018 (printed as „§ 32 ods. 1 písm. i) zákona č. 69/2018 Z. z.“)
+[version 20250101] lead-in of enclosing unit: Úrad ustanoví všeobecne záväzným právnym predpisom
+[version 20250101] cited unit:
+  i) podrobnosti o hláseniach podľa § 24.
+[version 20250101] enclosing section:
+  § 32
+  Splnomocňovacie ustanovenia
+    (1) Úrad ustanoví všeobecne záväzným právnym predpisom
+      a) podrobnosti o technickom, technologickom a personálnom vybavení jednotky CSIRT [§ 14 písm. a)],
+      b) obsah bezpečnostných opatrení, obsah a štruktúru bezpečnostnej dokumentácie a rozsah všeobecných bezpečnostných opatrení (§ 20),
+      c) bezpečnostné štandardy a znalostné štandardy v oblasti kybernetickej bezpečnosti (§ 5 ods. 1 písm. w), § 20),
+      d) pravidlá auditu kybernetickej bezpečnosti alebo samohodnotenia, časový rozsah a periodicitu vykonávania auditu kybernetickej bezpečnosti alebo samohodnotenia, podrobnosti o akreditácii certifikačných orgánov certifikujúcich audítorov kybernetickej bezpečnosti, certifikačné schémy, postupy pri certifikácii audítora kybernetickej bezpečnosti, podrobnosti o certifikáte audítora kybernetickej bezpečnosti a podrobnosti o formáte a obsahu záverečnej správy o výsledkoch auditu kybernetickej bezpečnosti,
+      e) certifikačné schémy a postupy v systéme certifikácie kybernetickej bezpečnosti,
+      f) bezpečnostné opatrenia, ak si to vyžadujú právne záväzné akty a odporúčania Európskej únie pre oblasť kybernetickej bezpečnosti,
+      g) pravidlá blokovania,
+      h) podrobnosti o vzdelávaní a budovaní bezpečnostného povedomia v kybernetickej bezpečnosti,
+      i) podrobnosti o hláseniach podľa § 24.
+    (2) Ústredný orgán sa v spolupráci s úradom splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanovia sektorové bezpečnostné opatrenia v rozsahu svojej pôsobnosti podľa prílohy č. 1 alebo prílohy č. 2 a v súlade s bezpečnostnými štandardmi v oblasti kybernetickej bezpečnosti.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 69/2018 o kybernetickej bezpečnosti a o zmene a doplnení niektorých zákonov (version(s): 20250101)
+- [paragraf-14.odsek-1.pismeno-a] Podmienky akreditácie jednotky CSIRT
+  a) má požadované technické, technologické a personálne vybavenie podľa všeobecne záväzného právneho predpisu, ktorý vydá úrad,
+- [paragraf-20.odsek-6] Bezpečnostné opatrenia
+  (6) Povinnosť dodržiavať všeobecné bezpečnostné opatrenia a sektorové bezpečnostné opatrenia v rozsahu podľa tohto zákona a všeobecne záväzných právnych predpisov vydaných na jeho vykonanie sa vzťahuje aj na právne vzťahy, o ktorých tak ustanoví osobitný predpis.
+- [paragraf-29.odsek-2] Audit
+  (2) Prevádzkovateľ základnej služby je povinný preveriť účinnosť prijatých bezpečnostných opatrení a plnenie požiadaviek stanovených týmto zákonom vykonaním auditu kybernetickej bezpečnosti v rozsahu stanovenom podľa všeobecne záväzného právneho predpisu, ktorý vydá úrad, a to po každej zmene majúcej významný vplyv na realizované bezpečnostné opatrenia a v určenom časovom intervale.
+- [paragraf-31.odsek-8] Správne delikty
+  (8) Úrad môže uložiť pokutu od 300 eur do 500 000 eur výrobcovi alebo poskytovateľovi produktov, služieb alebo procesov, ktorý sa dopustí správneho deliktu tým, že podľa čl. 53 nariadenia (EÚ) 2019/881 vydá EÚ vyhlásenie o zhode, ktoré je v rozpore s požiadavkami ustanovenými v schéme certifikácie kybernetickej bezpečnosti vydanej na základe čl. 49 ods. 7 nariadenia (EÚ) 2019/881.
+- [paragraf-32.odsek-1] Splnomocňovacie ustanovenia
+  (1) Úrad ustanoví všeobecne záväzným právnym predpisom
+    a) podrobnosti o technickom, technologickom a personálnom vybavení jednotky CSIRT [§ 14 písm. a)],
+    b) obsah bezpečnostných opatrení, obsah a štruktúru bezpečnostnej dokumentácie a rozsah všeobecných bezpečnostných opatrení (§ 20),
+    c) bezpečnostné štandardy a znalostné štandardy v oblasti kybernetickej bezpečnosti (§ 5 ods. 1 písm. w), § 20),
+    d) pravidlá auditu kybernetickej bezpečnosti alebo samohodnotenia, časový rozsah a periodicitu vykonávania auditu kybernetickej bezpečnosti alebo samohodnotenia, podrobnosti o akreditácii certifikačných orgánov certifikujúcich audítorov kybernetickej bezpečnosti, certifikačné schémy, postupy pri certifikácii audítora kybernetickej bezpečnosti, podrobnosti o certifikáte audítora kybernetickej bezpečnosti a podrobnosti o formáte a obsahu záverečnej správy o výsledkoch auditu kybernetickej bezpečnosti,
+    e) certifikačné schémy a postupy v systéme certifikácie kybernetickej bezpečnosti,
+    f) bezpečnostné opatrenia, ak si to vyžadujú právne záväzné akty a odporúčania Európskej únie pre oblasť kybernetickej bezpečnosti,
+    g) pravidlá blokovania,
+    h) podrobnosti o vzdelávaní a budovaní bezpečnostného povedomia v kybernetickej bezpečnosti,
+    i) podrobnosti o hláseniach podľa § 24.
+- [paragraf-32.odsek-2] Splnomocňovacie ustanovenia
+  (2) Ústredný orgán sa v spolupráci s úradom splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanovia sektorové bezpečnostné opatrenia v rozsahu svojej pôsobnosti podľa prílohy č. 1 alebo prílohy č. 2 a v súlade s bezpečnostnými štandardmi v oblasti kybernetickej bezpečnosti.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Vymedzenie identifikačných kritérií závažného narušenia fungovania prevádzkovateľa základnej služby je uvedené v prílohe č. 1.
+    (2) Náležitosti hlásenia závažného kybernetického bezpečnostného incidentu podľa § 24 ods. 3 písm. a) a b) zákona sú uvedené v prílohe č. 2.
+    (3) Náležitosti hlásenia významnej kybernetickej hrozby, udalosti odvrátenej v poslednej chvíli a zraniteľnosti podľa § 24 ods. 5 zákona a hlásenia kybernetického bezpečnostného incidentu, kybernetickej hrozby a udalosti odvrátenej v poslednej chvíli podľa § 24 ods. 6 zákona sú uvedené v prílohe č. 3.
+  § 2
+    Touto vyhláškou sa preberajú právne záväzné akty Európskej únie uvedené v prílohe č. 4.
+  § 3
+    Táto vyhláška nadobúda účinnosť 1. septembra 2025.
+POZNÁMKY POD ČIAROU
+  1) Napríklad § 17 až 20 Obchodného zákonníka, § 39 zákona Slovenskej národnej rady č. 323/1992 Zb. o notároch a notárskej činnosti (Notársky poriadok) v znení neskorších predpisov, § 23 zákona Národnej rady Slovenskej republiky č. 46/1993 Z. z. o Slovenskej informačnej službe, zákon č. 483/2001 Z. z. o bankách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, § 23 zákona č. 586/2003 Z. z. o advokácii a o zmene a doplnení zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov v znení zákona č. 297/2008 Z. z., zákon č. 215/2004 Z. z. o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, § 24 a 25 zákona č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, § 11 zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, § 10 zákona č. 324/2011 Z. z. o poštových službách a o zmene a doplnení niektorých zákonov, § 6 zákona č. 452/2021 Z. z. o elektronických komunikáciách, § 41 zákona č. 500/2022 Z. z. o Vojenskom spravodajstve.
+  2) Čl. 3 vykonávacieho nariadenia Komisie (EÚ) 2024/2690 zo 17. októbra 2024, ktorým sa stanovujú pravidlá uplatňovania smernice (EÚ) 2022/2555, pokiaľ ide o technické a metodické požiadavky na opatrenia na riadenie kybernetických rizík a o bližšie určenie prípadov, v ktorých sa incident považuje za významný, vo vzťahu k poskytovateľom služieb DNS, správcom názvov TLD, poskytovateľom služieb cloud computingu, poskytovateľom služieb dátového centra, poskytovateľom sietí na sprístupňovanie obsahu, poskytovateľom riadených služieb, poskytovateľom riadených bezpečnostných služieb, poskytovateľom online trhov, internetových vyhľadávačov a platforiem služieb sociálnej siete a poskytovateľom dôveryhodných služieb Ú. v. EÚ L, 2024/2690, 18. 10. 2024).
+  3) Zákon č. 367/2024 Z. z. o kritickej infraštruktúre a o zmene a doplnení niektorých zákonov.
+</regulation_text>

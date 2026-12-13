@@ -1,0 +1,51 @@
+<regulation>
+id: 388/2001 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2001-09-05 (z 5. septembra 2001)
+effective from: 2002-01-01
+still in force: True
+title: o zaradení obcí Nové Hony a Pinciná do okresu Lučenec a o zmene nariadenia vlády Slovenskej republiky č. 258/1996 Z. z., ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy v znení neskorších predpisov
+opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 10 of act 221/1996 (printed as „§ 10 zákona Národnej rady Slovenskej republiky č. 221/1996 [z textu, bez odkazu]“)
+[version 19991231] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 19991231] cited unit:
+  § 10
+  Zoznam obcí
+    Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+[version 20020101] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 20020101] cited unit:
+  § 10
+  Zoznam obcí
+    Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 221/1996 o územnom a správnom usporiadaní Slovenskej republiky (version(s): 19991231, 20020101)
+- [paragraf-10.odsek-1] Zoznam obcí
+  Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- CITATION_FROM_TEXT (info): § 10 (221/1996): Slov-Lex has no link in the opening formula; citation read from the text
+</automatic_checks>
+
+<regulation_text>
+Čl. I
+    (1) V Banskobystrickom kraji sa obec Nové Hony zaraďuje do okresu Lučenec.
+    (2) V Banskobystrickom kraji sa obec Pinciná zaraďuje do okresu Lučenec.
+  Čl. II
+    Nariadenie vlády Slovenskej republiky č. 258/1996 Z. z., ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy v znení nariadenia vlády Slovenskej republiky č. 180/1997 Z. z., nariadenia vlády Slovenskej republiky č. 71/1998 Z. z., nariadenia vlády Slovenskej republiky č. 403/1998 Z. z., nariadenia vlády Slovenskej republiky č. 167/1999 Z. z., nariadenia vlády Slovenskej republiky č. 197/2000 Z. z., nariadenia vlády Slovenskej republiky č. 74/2001 Z. z. sa v prílohe mení takto:
+    1. V Banskobystrickom kraji v okrese Poltár sa vypúšťajú slová „14. Nové Hony“; obce pod doterajšími poradovými číslami 15 až 24 sa označujú poradovými číslami 14 až 23.
+    2. V Banskobystrickom kraji v okrese Poltár sa vypúšťajú slová „16. Pinciná“; obce pod poradovými číslami 17 až 23 sa označujú poradovými číslami 16 až 22.
+    3. V Banskobystrickom kraji v okrese Lučenec sa pod poradové číslo 32 zaraďuje obec Nové Hony; obce pod doterajšími poradovými číslami 32 až 55 sa označujú poradovými číslami 33 až 56.
+    4. V Banskobystrickom kraji v okrese Lučenec sa pod poradové číslo 34 zaraďuje obec Pinciná; obce pod poradovými číslami 34 až 56 sa označujú poradovými číslami 35 až 57.
+  Čl. III
+    Toto nariadenie nadobúda účinnosť 1. januára 2002.
+</regulation_text>

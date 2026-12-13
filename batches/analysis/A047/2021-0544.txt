@@ -1,0 +1,82 @@
+<regulation>
+id: 544/2021 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva financií Slovenskej republiky
+issued: 2021-12-21 (z 21. decembra 2021)
+effective from: 2022-01-01
+still in force: True
+title: o kritériách na určenie indexu daňovej spoľahlivosti
+opening formula: Ministerstvo financií Slovenskej republiky podľa § 53d ods. 4 zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení zákona č. 408/2021 Z. z. ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 53d ods. 4 of act 563/2009 (printed as „§ 53d ods. 4 zákona č. 563/2009 Z. z.“)
+[version 20210801: PROVISION NOT FOUND]
+[version 20220101] cited unit:
+  (4) Kritériá na určenie indexu daňovej spoľahlivosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo. Podrobnosti týkajúce sa nárokov, ekonomických ukazovateľov, zásad a spôsobu určenia indexu daňovej spoľahlivosti daňového subjektu uverejňuje finančné riaditeľstvo na svojom webovom sídle.
+[version 20220101] enclosing section:
+  § 53d
+  Index daňovej spoľahlivosti
+    (1) Daňový úrad zašle daňovému subjektu, ktorým je podnikateľ registrovaný na daň z príjmov, najneskôr do konca mesiaca nasledujúceho po uplynutí dvoch rokov od konca roka, v ktorom bol daňový subjekt registrovaný na daň z príjmov, oznámenie o indexe daňovej spoľahlivosti. Oznámenie o indexe daňovej spoľahlivosti obsahuje odôvodnenie, v ktorom sa uvedú dôvody určenia indexu.
+    (2) Ak sa index daňovej spoľahlivosti zmení, daňový úrad zašle daňovému subjektu podľa odseku 1 oznámenie o indexe daňovej spoľahlivosti do konca mesiaca nasledujúceho po uplynutí hodnoteného obdobia, ktorým je kalendárny polrok.
+    (3) Proti oznámeniu o indexe daňovej spoľahlivosti môže daňový subjekt podať námietku do 15 dní odo dňa doručenia oznámenia. Podaná námietka musí byť odôvodnená. Podanie námietky má odkladný účinok. Zmeškanie lehoty na podanie námietky nemožno odpustiť.
+    (4) Kritériá na určenie indexu daňovej spoľahlivosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo. Podrobnosti týkajúce sa nárokov, ekonomických ukazovateľov, zásad a spôsobu určenia indexu daňovej spoľahlivosti daňového subjektu uverejňuje finančné riaditeľstvo na svojom webovom sídle.
+    (5) Daňovému subjektu podľa odseku 1, ktorý je na základe indexu daňovej spoľahlivosti vysoko spoľahlivý daňový subjekt, správca dane
+      a) vyhotoví čiastkový protokol v rámci výkonu daňovej kontroly na zistenie oprávnenosti nároku na vrátenie nadmerného odpočtu alebo jeho časti, ak sú splnené zákonné podmienky podľa § 47a,
+      b) určí lehotu najmenej 15 dní vo výzve v súvislosti s vykonávaním daňovej kontroly alebo výkonom miestneho zisťovania.
+    (6) Daňovému subjektu podľa odseku 1, ktorý je na základe indexu daňovej spoľahlivosti nespoľahlivý daňový subjekt, správca dane určí lehotu osem dní na splnenie si určenej povinnosti v súvislosti s vykonávaním daňovej kontroly, vyrubovacieho konania alebo výkonom miestneho zisťovania; na odôvodnenú žiadosť daňového subjektu možno túto lehotu primerane predĺžiť.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 563/2009 o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov (version(s): 20210801, 20220101)
+- [paragraf-53a.odsek-1] 
+  (1) Daňový subjekt môže písomne požiadať finančné riaditeľstvo o záväzné stanovisko k uplatneniu daňových predpisov. Rozsah daňových predpisov, ku ktorých uplatneniu možno vydať záväzné stanovisko, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-53d.odsek-4] Index daňovej spoľahlivosti
+  (4) Kritériá na určenie indexu daňovej spoľahlivosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo. Podrobnosti týkajúce sa nárokov, ekonomických ukazovateľov, zásad a spôsobu určenia indexu daňovej spoľahlivosti daňového subjektu uverejňuje finančné riaditeľstvo na svojom webovom sídle.
+- [paragraf-55.odsek-4] Spôsob platenia dane a použitie platieb
+  (4) Daňový subjekt je povinný označiť platbu dane spôsobom podľa všeobecne záväzného právneho predpisu, ktorý vydá ministerstvo; to neplatí, ak je správcom dane obec.
+- [paragraf-120.odsek-1] Dražobná vyhláška na predaj hnuteľných vecí
+  (1) Po určení ceny hnuteľných vecí správca dane vydá dražobnú vyhlášku na predaj hnuteľných vecí.
+- [paragraf-132.odsek-1] Dražobná vyhláška
+  (1) Po určení vyvolávacej ceny vydá správca dane dražobnú vyhlášku.
+- [paragraf-133.odsek-2] 
+  (2) Správca dane zašle bezodkladne, najneskôr 30 dní pred uskutočnením dražby, dražobnú vyhlášku Ministerstvu spravodlivosti Slovenskej republiky na zverejnenie v Obchodnom vestníku. Správca dane môže dražobnú vyhlášku zverejniť aj v masovokomunikačných prostriedkoch.
+- [paragraf-160.odsek-3] 
+  (3) Vláda Slovenskej republiky môže nariadením ustanoviť podmienky zániku daňového nedoplatku zodpovedajúceho nezaplatenej sankcii alebo podmienky upustenia od uloženia pokuty alebo vyrubenia úroku z omeškania podľa tohto zákona alebo osobitných predpisov.1)
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Kritériá na určenie indexu daňovej spoľahlivosti sú
+      a) plnenie povinnosti podať daňové priznanie v lehote podľa osobitných predpisov,1)
+      b) plnenie povinnosti podať súhrnný výkaz a kontrolný výkaz podľa osobitného predpisu,2)
+      c) plnenie povinnosti podať hlásenie o vyúčtovaní dane a o úhrne príjmov zo závislej činnosti a prehľad o zrazených a odvedených preddavkoch na daň z príjmov zo závislej činnosti v lehote podľa osobitného predpisu,3)
+      d) plnenie povinnosti uviesť daň v daňovom priznaní alebo v dodatočnom daňovom priznaní v správnej výške,
+      e) plnenie povinnosti uviesť sumu, ktorú mal daňový subjekt vykázať podľa osobitného predpisu4) a sumu, na ktorú si uplatnil nárok podľa osobitného predpisu5) v daňovom priznaní alebo v dodatočnom daňovom priznaní v správnej výške,
+      f) plnenie povinnosti zaplatiť alebo odviesť v ustanovenej lehote daň podľa osobitných predpisov1) a iné peňažné plnenie,6)
+      g) plnenie povinnosti zaplatiť colný dlh, pokuty a iné platby vymerané alebo uložené podľa colných predpisov, daň z pridanej hodnoty pri dovoze a spotrebnú daň pri dovoze v ustanovenej lehote alebo v ustanovenej výške,
+      h) plnenie povinností umožniť vykonanie daňovej kontroly a preukázať skutočnosti potrebné na správne zistenie dane podľa osobitného predpisu,7) za porušenie ktorých sa určuje daň podľa pomôcok,7)
+      i) plnenie povinností vo vzťahu k používaniu elektronickej registračnej pokladnice alebo pokladnice e-kasa klient podľa osobitného predpisu,8) za porušenie ktorých sa ukladajú pokuty podľa osobitného predpisu,8)
+      j) plnenie povinností účtovných jednotiek podľa osobitného predpisu,9) za porušenie ktorých sa ukladajú pokuty podľa osobitného predpisu,9)
+      k) plnenie povinností vo vzťahu k obmedzeniu platieb v hotovosti podľa osobitného predpisu,10) za porušenie ktorých sa ukladajú pokuty podľa osobitného predpisu,10)
+      l) plnenie povinností vo vzťahu k spotrebným daniam podľa osobitných predpisov,11) za porušenie ktorých sa ukladajú pokuty podľa osobitných predpisov,11)
+      m) plnenie povinností, za porušenie ktorých dochádza k zániku nároku na vrátenie nadmerného odpočtu podľa osobitného predpisu.12)
+  § 2
+    Táto vyhláška nadobúda účinnosť 1. januára 2022.
+POZNÁMKY POD ČIAROU
+  1) Napríklad zákon č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov, zákon č. 98/2004 Z. z. o spotrebnej dani z minerálneho oleja v znení neskorších predpisov, zákon č. 222/2004 Z. z. o dani z pridanej hodnoty v znení neskorších predpisov, zákon č. 609/2007 Z. z. o spotrebnej dani z elektriny, uhlia a zemného plynu a o zmene a doplnení zákona č. 98/2004 Z. z. o spotrebnej dani z minerálneho oleja v znení neskorších predpisov v znení neskorších predpisov, zákon č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  2) § 78a a 80 zákona č. 222/2004 Z. z. v znení neskorších predpisov.
+  3) § 49 zákona č. 595/2003 Z. z. v znení neskorších predpisov.
+  4) Zákon č. 595/2003 Z. z. v znení neskorších predpisov.
+  5) Zákon č. 222/2004 Z. z. v znení neskorších predpisov.
+  6) Napríklad § 50 zákona č. 563/2009 Z. z. v znení neskorších predpisov, § 4 zákona č. 235/2012 Z. z. o osobitnom odvode z podnikania v regulovaných odvetviach a o zmene a doplnení niektorých zákonov v znení zákona č. 338/2016 Z. z.
+  7) § 48 ods. 1 zákona č. 563/2009 Z. z. v znení neskorších predpisov.
+  8) Zákon č. 289/2008 Z. z. o používaní elektronickej registračnej pokladnice a o zmene a doplnení zákona Slovenskej národnej rady č. 511/1992 Zb. o správe daní a poplatkov a o zmenách v sústave územných finančných orgánov v znení neskorších predpisov v znení neskorších predpisov.
+  9) Zákon č. 431/2002 Z. z. o účtovníctve v znení neskorších predpisov.
+  10) Zákon č. 394/2012 Z. z. o obmedzení platieb v hotovosti.
+  11) Napríklad zákon č. 98/2004 Z. z. v znení neskorších predpisov, zákon č. 609/2007 Z. z. v znení neskorších predpisov.
+  12) § 79 ods. 6 zákona č. 222/2004 Z. z. v znení neskorších predpisov.
+</regulation_text>

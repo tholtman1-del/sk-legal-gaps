@@ -1,0 +1,100 @@
+<regulation>
+id: 146/2024 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre reguláciu sieťových odvetví
+issued: 2024-06-12 (z 12. júna 2024,)
+effective from: 2024-07-01
+still in force: True
+title: ktorou sa ustanovuje rozsah ekonomicky oprávnených nákladov vyvolaných odpojením sa odberateľa od sústavy tepelných zariadení dodávateľa a spôsob ich výpočtu
+opening formula: Úrad pre reguláciu sieťových odvetví (ďalej len „úrad“) podľa § 20 ods. 5 zákona č. 657/2004 Z. z. o tepelnej energetike v znení neskorších predpisov ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 20 ods. 5 of act 657/2004 (printed as „§ 20 ods. 5 zákona č. 657/2004 Z. z.“)
+[version 20240608] cited unit:
+  (5) Rozsah ekonomicky oprávnených nákladov vyvolaných odpojením sa odberateľa alebo konečného spotrebiteľa od sústavy tepelných zariadení dodávateľa a spôsob ich výpočtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.3) Ekonomicky oprávnené náklady vyvolané odpojením odberateľa od sústavy tepelných zariadení dodávateľa zahŕňajú náklady, ktoré vznikli priamo v dôsledku fyzického odpojenia objektu spotreby tepla od sústavy tepelných zariadení dodávateľa, a náhradu neamortizovanej časti prostriedkov potrebných na výrobu a rozvod tepla odberateľovi, ktorý sa odpája od sústavy tepelných zariadení dodávateľa.
+[version 20240608] enclosing section:
+  § 20
+  Podmienky skončenia odberu tepla
+    (1) Odberateľ môže skončiť odber tepla na základe zákona alebo dohodou.
+    (2) Skončiť odber tepla na základe zákona možno, ak
+      a) dodávateľ tepla bez predchádzajúcej dohody s odberateľom a konečným spotrebiteľom zmení teplonosnú látku,
+      b) dodávateľ tepla ani po predchádzajúcej písomnej výzve odberateľa alebo konečného spotrebiteľa neodstráni nedostatky v kvalite, množstve a v spoľahlivosti dodávok tepla alebo neplní podstatné náležitosti zmluvy o dodávke a odbere tepla, najmä parametre teplonosnej látky a hospodárnosť dodávky tepla,
+      c) objekt spotreby tepla nie je pripojený do sústavy tepelných zariadení dodávateľa z účinného centralizovaného zásobovania teplom a koncový odberateľ splní podmienky podľa odseku 4,
+      d) objekt spotreby tepla je pripojený do sústavy tepelných zariadení dodávateľa z účinného centralizovaného zásobovania teplom okrem účinného centralizovaného zásobovania teplom z obnoviteľných zdrojov a koncový odberateľ si zabezpečí teplo vyrobené výlučne z obnoviteľných zdrojov energie alebo odpadového tepla v decentralizovanom zdroji tepla, ak so skončením odberu tepla nie je spojené odpojenie objektu spotreby tepla od sústavy tepelných zariadení dodávateľa z účinného centralizovaného zásobovania teplom.
+    (3) Ak je so skončením odberu tepla spojené odpojenie objektu spotreby tepla od sústavy tepelných zariadení dodávateľa, odberateľ môže skončiť odber tepla len vtedy, ak uhradí dodávateľovi ekonomicky oprávnené náklady vyvolané odpojením odberateľa od sústavy tepelných zariadení dodávateľa.
+    (4) Ak dodávateľ tepla vo svojej dodávke tepla dodáva menej ako 50 % tepla vyrobeného z obnoviteľných zdrojov energie, odberateľ tepla môže skončiť odber tepla len vtedy, ak zabezpečí dodávku tepla vyrobeného z obnoviteľných zdrojov energie v podiele o 20 % vyššom ako má súčasný dodávateľ tepla.
+    (5) Rozsah ekonomicky oprávnených nákladov vyvolaných odpojením sa odberateľa alebo konečného spotrebiteľa od sústavy tepelných zariadení dodávateľa a spôsob ich výpočtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.3) Ekonomicky oprávnené náklady vyvolané odpojením odberateľa od sústavy tepelných zariadení dodávateľa zahŕňajú náklady, ktoré vznikli priamo v dôsledku fyzického odpojenia objektu spotreby tepla od sústavy tepelných zariadení dodávateľa, a náhradu neamortizovanej časti prostriedkov potrebných na výrobu a rozvod tepla odberateľovi, ktorý sa odpája od sústavy tepelných zariadení dodávateľa.
+    (6) Koncový odberateľ môže skončiť odber tepla len na úrovni celého objektu spotreby tepla.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 657/2004 o tepelnej energetike (version(s): 20240608)
+- [paragraf-4.odsek-7] Odborná spôsobilosť
+  (7) Rozsah odbornej prípravy a požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o aktualizačnej odbornej príprave, podrobnosti o zriaďovaní a činnosti skúšobných komisií a obsah osvedčenia o odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-5.odsek-8] 
+  (8) Vzor žiadosti o vydanie povolenia a návrhu na vymedzené územie ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-15.odsek-3] 
+  (3) Pravidlá na výrobu tepla a elektriny kombinovanou výrobou tepla a elektriny ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-16.odsek-2] 
+  (2) Určený čas a určenú kvalitu tepla pre konečného spotrebiteľa ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-17.odsek-6] 
+  (6) Teplotu teplej vody na odbernom mieste a pravidlá rozpočítavania množstva tepla dodaného v teplej vode vrátane pomeru základnej zložky a spotrebnej zložky nákladov na množstvo tepla dodaného v teplej vode ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-18.odsek-11] 
+  (11) Pravidlá rozpočítavania nákladov na množstvo dodaného tepla alebo množstvo tepla vyrobeného v decentralizovanom zdroji tepla vrátane pomeru základnej zložky a spotrebnej zložky a ekonomicky oprávnených nákladov na teplo vyrobené v decentralizovanom zdroji tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-20.odsek-5] Podmienky skončenia odberu tepla
+  (5) Rozsah ekonomicky oprávnených nákladov vyvolaných odpojením sa odberateľa alebo konečného spotrebiteľa od sústavy tepelných zariadení dodávateľa a spôsob ich výpočtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.3) Ekonomicky oprávnené náklady vyvolané odpojením odberateľa od sústavy tepelných zariadení dodávateľa zahŕňajú náklady, ktoré vznikli priamo v dôsledku fyzického odpojenia objektu spotreby tepla od sústavy tepelných zariadení dodávateľa, a náhradu neamortizovanej časti prostriedkov potrebných na výrobu a rozvod tepla odberateľovi, ktorý sa odpája od sústavy tepelných zariadení dodávateľa.
+- [paragraf-25.odsek-6] Hospodárnosť prevádzky sústavy tepelných zariadení
+  (6) Spôsob overovania hospodárnosti prevádzky sústavy tepelných zariadení, ukazovatele energetickej účinnosti zariadení na výrobu tepla, distribúcie tepla, normatívne ukazovatele spotreby tepla a rozsah ekonomicky oprávnených nákladov na overenie hospodárnosti prevádzky sústavy tepelných zariadení, ako aj spôsob úhrady týchto nákladov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-25.odsek-7] Hospodárnosť prevádzky sústavy tepelných zariadení
+  (7) Postup pri výpočte faktora primárnej energie systému centralizovaného zásobovania teplom ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-25.odsek-9] Hospodárnosť prevádzky sústavy tepelných zariadení
+  (9) Postup pri výpočte preukazujúcom splnenie podmienky účinného centralizovaného zásobovania teplom a účinného centralizovaného zásobovania teplom z obnoviteľných zdrojov energie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-28.odsek-6] 
+  (6) Postup pri predchádzaní vzniku a odstraňovaní následkov stavu núdze ustanovuje všeobecne záväzný právny predpis, ktorý vydá ministerstvo po dohode s Ministerstvom vnútra Slovenskej republiky.
+- [paragraf-29.odsek-1.pismeno-d] Ministerstvo
+  d) vydáva všeobecne záväzné právne predpisy na vykonanie ustanovení § 4 ods. 7, § 15 ods. 3, § 16 ods. 2, § 25 ods. 9 a § 28 ods. 6 tohto zákona,
+- [paragraf-38aa.odsek-2] Prechodné ustanovenie účinné od 1. decembra 2014
+  (2) Do nadobudnutia účinnosti všeobecne záväzného právneho predpisu vydaného na základe zákona účinného od 1. decembra 2014 zostáva v platnosti a účinnosti vyhláška Úradu pre reguláciu sieťových odvetví č. 630/2005 Z. z., ktorou sa ustanovuje teplota teplej vody na odbernom mieste, pravidlá rozpočítavania množstva tepla dodaného na prípravu teplej vody a rozpočítavania množstva dodaného tepla v znení vyhlášky č. 358/2009 Z. z.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Rozsah ekonomicky oprávnených nákladov
+    (1) Ekonomicky oprávnené náklady vyvolané odpojením sa odberateľa od sústavy tepelných zariadení dodávateľa sú
+      a) náklady, ktoré vznikli priamo v dôsledku fyzického odpojenia objektu spotreby tepla od sústavy tepelných zariadení dodávateľa,
+      b) náhrada neamortizovanej časti prostriedkov potrebných na výrobu a rozvod tepla odberateľovi, ktorý sa odpája od sústavy tepelných zariadení dodávateľa.
+    (2) Neamortizovanou časťou prostriedkov podľa odseku 1 písm. b) sa rozumie pomerná časť prostriedkov
+      a) potrebných na výrobu a rozvod tepla odberateľovi, ktorý sa odpája od sústavy tepelných zariadení dodávateľa, a ktoré sa budú používať na účely, na ktoré boli zriadené,
+      b) potrebných na výrobu a rozvod tepla odberateľovi, ktorý sa odpája od sústavy tepelných zariadení dodávateľa, ktoré sa v dôsledku odpojenia objektu spotreby tepla od sústavy tepelných zariadení dodávateľa prestanú používať na účely, na ktoré boli zriadené.
+  § 2
+  Spôsob výpočtu ekonomicky oprávnených nákladov
+    (1) Náklady na práce súvisiace s odpojením sa odberateľa, ktoré vznikli priamo v dôsledku fyzického odpojenia objektu spotreby tepla od sústavy tepelných zariadení dodávateľa, ktorými sú náklady na demontáž určeného meradla, na zaslepenie prípojky alebo časti rozvodu tepla, na opätovné hydraulické vyregulovanie, sa určujú vo výške skutočných, preukázateľne a v nevyhnutnom rozsahu vynaložených nákladov súvisiacich s odpojením.
+    (2) Súčasťou nákladov, ktoré vznikli priamo v dôsledku fyzického odpojenia objektu spotreby tepla od sústavy tepelných zariadení dodávateľa, je aj úplná úhrada fixnej zložky maximálnej ceny tepla s primeraným ziskom za regulačný príkon1) v roku, v ktorom sa odberateľ odpája od sústavy tepelných zariadení dodávateľa.
+    (3) Náhrada pomernej časti neamortizovaných prostriedkov potrebných na výrobu a rozvod tepla odberateľovi, ktorý sa odpája od sústavy tepelných zariadení dodávateľa, sa určuje ako trojnásobok ročných odpisov hmotného majetku a nehmotného majetku, ktoré sa používajú výhradne na regulovanú činnosť a ktoré sú schválené alebo určené dodávateľovi rozhodnutím úradu v cene tepla2) na rok, v ktorom sa odberateľ odpája od sústavy tepelných zariadení dodávateľa, vydelený celkovým regulačným príkonom a vynásobený regulačným príkonom odberného zariadenia odberateľa, ktorý sa odpája od sústavy tepelných zariadení dodávateľa v roku, v ktorom sa odberateľ odpája od sústavy tepelných zariadení dodávateľa podľa vzorca
+      kde
+      a) PNP je pomerná časť neamortizovaných prostriedkov v eurách,
+      b) IZ je výška odpisov hmotného majetku a nehmotného majetku, ktorý sa používa výhradne na regulovanú činnosť, schválených alebo určených rozhodnutím úradu v cene tepla, ktorá je platná v roku t k dátumu odpojenia sa odberateľa v eurách,
+      c) RPCtn je regulačný príkon n-tého odberného zariadenia schválený alebo určený rozhodnutím úradu v cene tepla, ktorá je platná v roku t k dátumu odpojenia sa odberateľa v kW,
+      d) RPOt je regulačný príkon odberného zariadenia odberateľa, ktorý sa odpája v roku t, schválený alebo určený rozhodnutím úradu v cene tepla, ktorá je platná v roku t k dátumu odpojenia sa odberateľa v kW,
+      e) z je počet odberných zariadení zmluvných odberateľov3) tepla v cene tepla, ktorá je platná v roku t k dátumu odpojenia sa odberateľa,
+      f) n je n-té odberné zariadenie v roku t, pričom n = 1 až z,
+      g) t je rok odpojenia sa odberateľa.
+    (4) Po skončení roku t sa v rámci zúčtovania plánovaných a skutočných nákladov4) odpočíta od ekonomicky oprávnených nákladov platba PNP, pričom náhrada pomernej časti neamortizovaných prostriedkov PNP sa zohľadní ostatným odberateľom v zúčtovaní dobropisom.4)
+    (5) Náhrada neamortizovaných prostriedkov potrebných na výrobu a rozvod tepla odberateľovi, ktoré sa v dôsledku odpojenia objektu spotreby tepla od sústavy tepelných zariadení dodávateľa prestanú používať na účely, na ktoré boli zriadené, sa určuje vo výške zostatkovej ceny5) hmotného majetku a nehmotného majetku, ktorý sa používa výhradne na regulovanú činnosť a ktorý bol výhradne zriadený pre odberateľa, ktorý sa odpája od sústavy tepelných zariadení dodávateľa.
+  § 3
+  Zrušovacie ustanovenie
+    Zrušuje sa vyhláška Úradu pre reguláciu sieťových odvetví č. 283/2010 Z. z., ktorou sa ustanovuje rozsah ekonomicky oprávnených nákladov vyvolaných odpojením sa odberateľa od sústavy tepelných zariadení dodávateľa a spôsob ich výpočtu.
+  § 4
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. júla 2024.
+POZNÁMKY POD ČIAROU
+  1) § 6 ods. 2 vyhlášky Úradu pre reguláciu sieťových odvetví č. 312/2022 Z. z., ktorou sa ustanovuje cenová regulácia v tepelnej energetike.
+  2) § 14 ods. 11 zákona č. 250/2012 Z. z. o regulácii v sieťových odvetviach v znení neskorších predpisov.
+  3) § 19 ods. 1 zákona č. 657/2004 Z. z. o tepelnej energetike.
+  4) § 8 vyhlášky č. 312/2022 Z. z.
+  5) § 25 ods.3 zákona č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov.
+</regulation_text>

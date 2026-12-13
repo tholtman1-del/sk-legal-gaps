@@ -1,0 +1,65 @@
+<regulation>
+id: 289/2010 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva financií Slovenskej republiky
+issued: 2010-06-16 (zo 16. júna 2010)
+effective from: 2010-07-01
+still in force: True
+title: o predkladaní údajov veriteľmi poskytujúcimi spotrebiteľské úvery
+opening formula: Ministerstvo financií Slovenskej republiky podľa § 21 ods. 4 zákona č. 129/2010 Z. z. o spotrebiteľských úveroch a o iných úveroch a pôžičkách pre spotrebiteľov a o zmene a doplnení niektorých zákonov ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 21 ods. 4 of act 129/2010 (printed as „§ 21 ods. 4 zákona č. 129/2010 Z. z.“)
+[version 20100611] cited unit:
+  (4) Rozsah údajov o novoposkytnutých spotrebiteľských úveroch a ich štruktúru, lehoty a spôsob predkladania týchto údajov, obsah informácií o týchto údajoch, spôsob a lehoty zverejňovania týchto informácií ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20100611] enclosing section:
+  § 21
+    (1) Veriteľ je povinný predkladať Ministerstvu financií Slovenskej republiky (ďalej len „ministerstvo“) a Národnej banke Slovenska údaje o novoposkytnutých spotrebiteľských úveroch.
+    (2) Ministerstvo, Národná banka Slovenska alebo nimi určená osoba zverejňujú informácie z údajov podľa odseku 1.
+    (3) Za správnosť údajov podľa odseku 1 zodpovedá veriteľ.
+    (4) Rozsah údajov o novoposkytnutých spotrebiteľských úveroch a ich štruktúru, lehoty a spôsob predkladania týchto údajov, obsah informácií o týchto údajoch, spôsob a lehoty zverejňovania týchto informácií ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 129/2010 o spotrebiteľských úveroch a o iných úveroch a pôžičkách pre spotrebiteľov a o zmene a doplnení niektorých zákonov (version(s): 20100611)
+- [paragraf-21.odsek-4] 
+  (4) Rozsah údajov o novoposkytnutých spotrebiteľských úveroch a ich štruktúru, lehoty a spôsob predkladania týchto údajov, obsah informácií o týchto údajoch, spôsob a lehoty zverejňovania týchto informácií ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-53b.odsek-1] 
+  (1) Ak je predmetom spotrebiteľskej zmluvy poskytnutie peňažných prostriedkov spotrebiteľovi za odplatu, sankcie za omeškanie s plnením záväzku spotrebiteľa spolu nesmú byť vyššie, ako ustanoví vykonávací predpis.
+- [paragraf-27c.odsek-5] Poskytovanie základného bankového produktu
+  (5) Banka a pobočka zahraničnej banky sú povinné v rámci základného bankového produktu poskytnúť platobné operácie v mene euro v rozsahu a spôsobom ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_CARRIED_OVER (info): Cited act 129/2010 ended on 2026-11-19 (repealed by 312/2025), but 312/2025 keeps the regulation in force by a transitional clause
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Údaje o novoposkytnutých spotrebiteľských úveroch1) sa predkladajú v rozsahu a štruktúre ustanovenom v hlásení o novoposkytnutých spotrebiteľských úveroch (ďalej len „hlásenie“), ktorého vzor a vysvetlivky na jeho vyplňovanie sú uvedené v prílohe.
+    (2) Hlásenie za príslušný kalendárny štvrťrok sa predkladá do 15 kalendárnych dní po uplynutí príslušného kalendárneho štvrťroka.
+    (3) Hlásenie za novozaloženého veriteľa2) sa prvýkrát predkladá do 15 kalendárnych dní po uplynutí kalendárneho štvrťroka, v ktorom vznikol alebo v ktorom bol zapísaný do registra veriteľov.3)
+    (4) Hlásenie sa predkladá v listinnej forme Ministerstvu financií Slovenskej republiky a elektronicky Ministerstvu financií Slovenskej republiky a Národnej banke Slovenska ako súbor vo formáte XML na adresy rpmn@mfsr.sk a rpmn@nbs.sk.
+  § 2
+  V posledný pracovný deň kalendárneho mesiaca nasledujúceho po uplynutí príslušného kalendárneho štvrťroka sa na webovom sídle Ministerstva financií Slovenskej republiky zverejnia informácie o údajoch v hlásení v rozsahu časti B hlásenia, a to
+    a) objemy novoposkytnutých spotrebiteľských úverov kumulatívne za všetkých veriteľov,
+    b) priemerné hodnoty ročnej percentuálnej miery nákladov na jednotlivé typy novoposkytnutých spotrebiteľských úverov.
+  § 3
+    Hlásenie za druhý štvrťrok 2010 sa predkladá podľa doterajších predpisov.
+  § 4
+    Zrušuje sa vyhláška Ministerstva financií Slovenskej republiky č. 660/2007 Z. z. o predkladaní údajov veriteľmi poskytujúcimi spotrebiteľské úvery v znení vyhlášky č. 580/2008 Z. z.
+  § 5
+    Táto vyhláška nadobúda účinnosť 1. júla 2010.
+POZNÁMKY POD ČIAROU
+  1) § 1 ods. 2 zákona č. 129/2010 Z. z. o spotrebiteľských úveroch a o iných úveroch a pôžičkách pre spotrebiteľov a o zmene a doplnení niektorých zákonov.
+  2) § 2 písm. b) zákona č. 129/2010 Z. z.
+  3) § 20 zákona č. 129/2010 Z. z.
+  4) § 2 zákona č. 483/2001 Z. z. o bankách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  5) § 1 písm. c) opatrenia Národnej banky Slovenska zo 4. novembra 2008 č. 22/2008 o predkladaní výkazov faktoringovými spoločnosťami, spoločnosťami splátkového financovania a lízingovými spoločnosťami na štatistické účely (oznámenie č. 457/2008 Z. z.).
+  6) § 1 písm. b) opatrenia zo 4. novembra 2008 č. 22/2008 (oznámenie č. 457/2008 Z. z.).
+  7) § 19 zákona č. 129/2010 Z. z.
+</regulation_text>

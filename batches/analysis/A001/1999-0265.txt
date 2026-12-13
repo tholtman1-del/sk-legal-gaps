@@ -1,0 +1,153 @@
+<regulation>
+id: 265/1999 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva hospodárstva Slovenskej republiky
+issued: 1999-09-16 (zo 16. septembra 1999,)
+effective from: 1999-11-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o podmienkach pripojenia, dodávok a merania plynu
+opening formula: Ministerstvo hospodárstva Slovenskej republiky podľa § 25 ods. 7 zákona č. 70/1998 Z. z. o energetike a o zmene zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 25 ods. 7 of act 70/1998 (printed as „§ 25 ods. 7 zákona č. 70/1998 Z. z.“)
+[version 19980701] cited unit:
+  (7) Podmienky pripojenia, dodávok a merania plynu podrobnejšie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 19980701] enclosing section:
+  § 25
+  Dodávka a meranie plynu
+    (1) Dodávateľ plynu je povinný dodávať plyn, ak odberateľ plynu
+      a) má zriadené odberné plynové zariadenie v súlade s podmienkami pripojenia určenými dodávateľom plynu a v súlade s predpismi na zaistenie bezpečnosti a ochrany zdravia pri práci a bezpečnosti technických zariadení,13)
+      b) uzavrel zmluvu o dodávke plynu,
+      c) má súhlas vlastníka dotknutej nehnuteľnosti,
+      d) uhradil dohodnutý podiel na účelne vynaložených nákladoch dodávateľa plynu spojených s pripojením odberateľa plynu a zabezpečením ním požadovanej dodávky plynu.
+    (2) Zmluva o dodávke plynu uzavretá medzi dodávateľom plynu a odberateľom plynu pre každé odberné miesto obsahuje najmä
+      a) tlak, množstvo, akosť a časový priebeh odberu plynu, a to aj pre stavy núdze,
+      b) cenu podľa cenových predpisov11) a spôsob platby za odoberaný plyn vrátane preddavkových platieb,
+      c) spôsob merania odoberaného plynu a povinnosť odberateľa plynu zabezpečiť prístup dodávateľa plynu k meradlu.
+    (3) Dodávateľ plynu meria a účtuje odber plynu podľa údajov vlastného určeného meradla, ktoré odberateľovi plynu na svoje náklady osadí, zapojí, udržiava a pravidelne overuje správnosť merania podľa osobitných predpisov.15)
+    (4) Dodávateľ plynu je povinný na základe písomnej žiadosti odberateľa plynu overiť meradlo, do 15 dní od doručenia žiadosti je povinný vymeniť meradlo alebo dohodnúť náhradný spôsob vyhodnocovania dodávok plynu, ako aj predložiť meradlo na preskúšanie správnosti merania podľa osobitného predpisu.15) V prípade zistenia chyby uhrádza náklady spojené s preskúšaním a výmenou meradla dodávateľ plynu. Ak na určenom meradle nebola zistená chyba, uhrádza náklady spojené s jeho preskúšaním odberateľ plynu.
+    (5) Akýkoľvek zásah do meradla inou osobou ako dodávateľom plynu je zakázaný.
+    (6) Odberateľ plynu je povinný prevádzkovať odberné plynové zariadenie tak, aby nezavinil poškodenie meradla.
+    (7) Podmienky pripojenia, dodávok a merania plynu podrobnejšie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[current version of the act] provision still exists: True
+
+- whole-act reference to 455/1991: „č. 455/1991 Zb.“
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 455/1991 o živnostenskom podnikaní (živnostenský zákon) (version(s): 19980701)
+- [paragraf-30.odsek-2] 
+  (2) Kategorizáciu pohostinských prevádzkarní a klasifikačné znaky na ich zaraďovanie do skupín a kategorizáciu ubytovacích zariadení a klasifikačné znaky na ich zaraďovanie do tried upraví Ministerstvo hospodárstva Slovenskej republiky všeobecne záväzným právnym predpisom.
+- [paragraf-30.odsek-6] 
+  (6) V prevádzkarni a na trhovom mieste36a) musí byť inšpekčná kniha autorizovaná živnostenským úradom, do ktorej kontrolné, inšpekčné a dozorné orgány vykonávajú záznamy a zapisujú prípadné zistenia a prijaté opatrenia. Náležitosti inšpekčnej knihy, spôsob jej autorizácie a podrobnosti o údajoch do nej zapisovaných upraví všeobecne záväzným právnym predpisom Ministerstvo vnútra Slovenskej republiky.
+
+## Act 70/1998 o energetike a o zmene zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov (version(s): 19980701)
+- [paragraf-4.odsek-8] Podmienky na udelenie licencie
+  (8) Podrobnosti o kvalifikačných predpokladoch, výučbe a rozsahu skúšky odbornej spôsobilosti, zriaďovaní a činnosti skúšobných komisií a o osvedčeniach o odbornej spôsobilosti na podnikanie v energetických odvetviach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-6.odsek-6] Žiadosť o udelenie licencie
+  (6) Podrobnosti o náležitostiach žiadosti o udelenie licencie na podnikanie v energetických odvetviach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-11.odsek-7] Stav núdze
+  (7) Podrobnosti o opatreniach pri stavoch núdze v elektroenergetike a plynárenstve ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-14.odsek-10] Dodávka elektriny
+  (10) Podrobnosti o niektorých podmienkach dodávok elektriny ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-21.odsek-2] Neoprávnený odber elektriny
+  (2) Spôsob výpočtu škody spôsobenej dodávateľovi elektriny neoprávneným odberom elektriny ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-25.odsek-7] Dodávka a meranie plynu
+  (7) Podmienky pripojenia, dodávok a merania plynu podrobnejšie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-30.odsek-4] Neoprávnený odber plynu
+  (4) Spôsob výpočtu škody spôsobenej dodávateľovi plynu neoprávneným odberom plynu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-34.odsek-4] Meranie
+  (4) Podrobnosti o spôsobe merania dodávok tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-35.odsek-3] Neoprávnený odber tepla
+  (3) Za škodu spôsobenú dodávateľovi tepla neoprávneným odberom tepla zodpovedá priamy odberateľ tepla. Spôsob výpočtu škody vzniknutej dodávateľovi tepla neoprávneným odberom tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-36.odsek-4] Hospodárnosť prevádzky sústavy tepelných zariadení
+  (4) Technické požiadavky na zabezpečenie hospodárnosti prevádzky sústavy tepelných zariadení, dodávok tepla na vykurovanie a na prípravu teplej úžitkovej vody ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-39.odsek-5] Štátna energetická inšpekcia
+  (5) Sídla a územnú pôsobnosť krajských inšpektorátov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_ACT_REPEALED (low): [medium before triage] Regulation is still in force, but the cited act 70/1998 ended on 2004-12-31 (repealed by 656/2004). No transitional clause keeping it in force was found in the repealing act; check other acts of the same reform (the clause can sit in a sibling act)
+- TRIAGED (low): orphan: MH decree on conditions for connection to, supply of and metering of gas under 70/1998. 656/2004 (from 2005) and then 251/2012 regulate the subject themselves, with the operators' technical conditions and ÚRSO rules; no carry-over clause, no repeal. Still listed as in force. Checked 2026-12-13.
+</automatic_checks>
+
+<regulation_text>
+§ 1
+  Predmet úpravy
+  Táto vyhláška ustanovuje podrobnosti o podmienkach
+    a) pripojenia odberného plynového zariadenia na plynárenské zariadenie,
+    b) dodávok plynu odberateľovi plynu, ktorý odoberá plyn pre svoju vlastnú spotrebu (ďalej len „odberateľ“),
+    c) merania odobratého plynu.
+  § 2
+  Pripojenie
+    (1) Žiadosť o pripojenie odberného miesta alebo o zmenu príkonu odberných plynových zariadení predkladá žiadateľ dodávateľovi plynu (ďalej len „dodávateľ“) na tlačivách, ktorých vzory sú uvedené v prílohách č. 1 až 3.
+    (2) Dodávateľ na základe žiadosti podľa odseku 1 oboznámi žiadateľa s podmienkami pripojenia odberného miesta alebo zmeny príkonu odberného plynového zariadenia.
+    (3) Podmienky na pripojenie odberného miesta alebo na zmenu príkonu odberného plynového zariadenia určí dodávateľ so zreteľom na veľkosť požadovaného príkonu a spoľahlivosť dodávky plynu.
+    (4) Podmienky, ktoré určil dodávateľ podľa odsekov 2 a 3, sú podkladom na vypracovanie a posudzovanie technickej dokumentácie odberného miesta na uzavretie zmluvy o dodávke plynu (ďalej len „zmluva“) pre odberné miesto.
+    (5) Predpokladom pripojenia nového odberného miesta do prevádzky alebo zmeny príkonu existujúcich odberných plynových zariadení je uzavretie zmluvy.
+    (6) Odberateľ predloží dodávateľovi najneskôr 30 dní pred požadovaným termínom odberu tieto doklady:
+      a) špecifikáciu odberného plynového zariadenia,
+      b) doklad, že montáž odberného plynového zariadenia vykonala oprávnená osoba,
+      c) doklad o vykonaní skúšky odberného plynového zariadenia,1)
+      d) súhlas vlastníka nehnuteľnosti s pripojením, ak žiadateľ nie je vlastníkom nehnuteľnosti.
+  § 3
+  Dodávky plynu
+    (1) Po splnení podmienok na pripojenie nového odberného miesta alebo na zmenu príkonu odberného plynového zariadenia podľa § 2 uzavrie dodávateľ s odberateľom zmluvu.
+    (2) Dodávka plynu je splnená prechodom plynu meradlom dodávateľa,2) ktoré dodávateľ osadil pre odberateľa.
+    (3) Plyn je dodávaný v akosti zodpovedajúcej technickým normám, ak nie je v zmluve dohodnuté inak.
+    (4) Dodávateľ si overí u odberateľa, či počet a typ plynových spotrebičov zodpovedajú údajom uvedeným v zmluve.
+  § 4
+  Dodávka plynu pre odberateľov kategórie domácnosť
+    (1) Odberateľom kategórie domácnosť je odberateľ odoberajúci plyn pre svoju vlastnú spotrebu, nie však na podnikateľské účely.
+    (2) Za odberné miesto sa považuje odberné plynové zariadenie používané jedným odberateľom, do ktorého sa uskutočňuje dodávka plynu z verejného rozvodu plynu meraná jedným meradlom. V prípade pochybností určí odberné miesto dodávateľ.
+    (3) Pri zmene odberateľa v tom istom odbernom mieste nový odberateľ uzavrie zmluvu a oznámi stav počítadla meradla najneskôr do ôsmich dní od prevzatia objektov, v ktorých je odberné plynové zariadenie; ak túto požiadavku nesplní, zodpovedá za celý odber odo dňa posledného odpočtu plynu vykonaného u predchádzajúceho odberateľa.
+    (4) Odber plynu meria a účtuje dodávateľ na základe údajov meradla. Odpočet a vyúčtovanie odberu plynu vykonáva dodávateľ najmenej jedenkrát ročne.
+    (5) Odberateľ platí v priebehu roka mesačne preddavok určený podľa priemernej mesačnej spotreby plynu.
+  § 5
+  Dodávka plynu pre odberateľov kategórie maloodberateľ
+    (1) Odberateľom kategórie maloodberateľ je odberateľ odoberajúci plyn na podnikateľské účely s ročným odberom do 60 000 m3.
+    (2) Za jedno odberné miesto sa považuje jedno alebo viac odberných plynových zariadení odberateľa sústredených do stavby alebo súboru stavieb odberateľa, do ktorých sa dodávka plynu uskutočňuje prechodom meradlami dodávateľa. V prípade pochybností určí odberné miesto dodávateľ.
+    (3) Odber plynu meria a účtuje dodávateľ na základe údajov meradla.
+    (4) Odpočet a vyúčtovanie odberu plynu vykonáva dodávateľ najmenej jedenkrát ročne. Odberateľ platí v priebehu roka mesačne preddavok určený podľa priemernej mesačnej spotreby plynu.
+  § 6
+  Dodávka plynu pre odberateľov kategórie stredný odberateľ a veľkoodberateľ
+    (1) Odberateľom kategórie
+      a) stredný odberateľ je odberateľ odoberajúci plyn na podnikateľské účely s ročným odberom od 60 000 m3 do 400 000 m3,
+      b) veľkoodberateľ je odberateľ odoberajúci plyn na podnikateľské účely s ročným odberom nad 400 000 m3.
+    (2) Odberatelia kategórie veľkoodberateľ sa členia podľa charakteru spotreby plynu na
+      a) odberateľov technologického charakteru,
+      b) odberateľov vykurovacieho charakteru.
+    (3) Za jedno odberné miesto sa považuje jedno alebo viac odberných plynových zariadení odberateľa sústredených do samostatného alebo do súvisiacich objektov odberateľa, do ktorých sa dodávka plynu uskutočňuje prechodom meradlami dodávateľa. V prípade pochybností určí odberné miesto dodávateľ.
+    (4) Odber plynu meria a účtuje dodávateľ na základe údajov meradla.
+    (5) Ak ide o stredných odberateľov, základným dokladom pre plánovanie a stanovenie preddavkových platieb sú zmluvne dohodnuté štvrťročné množstvá. Vyhodnotenie dodávok sa vykoná porovnaním súčtu mesačných skutočností za kalendárny rok s ročnou hranicou stredného odberu, t. j. 400 000 m3.
+    (6) Ak ide o veľkoodberateľov vykurovacieho charakteru, základným dokladom pre plánovanie, riadenie, vyhodnocovanie, určovanie preddavkových platieb a vyúčtovanie odberov sú dodávateľom odsúhlasené vykurovacie krivky odberateľa, prípadne zmluvne dohodnuté štvrťročné množstvo, ktoré je percentuálne rozpočítané na jednotlivé mesiace charakterizujúce funkčnú závislosť odberu plynu od priemerných denných teplôt ovzdušia. Základný denný odber je odvodený z vykurovacej krivky a z priemernej dennej teploty ovzdušia v mieste odberu.
+    (7) Ak ide o veľkoodberateľov technologického charakteru, základným dokladom pre plánovanie, riadenie, vyhodnocovanie, určovanie preddavkových platieb a vyúčtovanie odberov je denný odberový diagram veľkoodberateľa (ďalej len „diagram“). Tlačivá na spracúvanie diagramu zašle dodávateľ odberateľovi najneskôr 40 dní pred začiatkom každého štvrťroka. Do diagramu odberateľ rozpisuje štvrťročné množstvo plynu dohodnuté v zmluve, a to v mesačnom členení s denným rozpisom odberu. Vyplnený diagram doručí odberateľ dodávateľovi najneskôr 30 dní pred začiatkom štvrťroka. Ak v diagrame odberateľ neuvedie množstvá odberu podľa zmluvy, dodávateľ je oprávnený dať diagram do súladu so zmluvou. Dodávateľ vráti odsúhlasený diagram neodkladne odberateľovi.
+    (8) Odberateľ v diagrame alebo v osobitnej autentizovanej knihe denne zaznamenáva
+      a) stavy počítadla meradla o 6. 00 h,
+      b) hodnoty potrebné na prepočet dodávaných objemov plynu na štandardné podmienky zhodné s podmienkami uvedenými v zmluve,
+      c) oznámenia o obmedzujúcich opatreniach pri riešení stavov núdze a pri činnostiach zamedzujúcich ich vzniku podľa § 11 zákona,
+      d) vonkajšie teploty ovzdušia (len odberateľ vykurovacieho charakteru),
+      e) do 14.00 h odobraté množstvo plynu za predchádzajúci deň prepočítané na štandardné podmienky zhodné s podmienkami zmluvy.
+    (9) Odberateľ odovzdá dodávateľovi po uplynutí kalendárneho mesiaca vyplnený a spracovaný diagram v prvý pracovný deň nasledujúceho mesiaca ako podklad na vykazovanie spotreby plynu za príslušný mesiac. Dodávateľ fakturuje odberateľovi dodávku plynu najmenej jedenkrát mesačne.
+    (10) Dodávateľ v záujme zabezpečenia riadneho vedenia diagramu odberateľa
+      a) zaškolí odberateľa na vypĺňanie, spracovanie diagramu a na prepočty odberov na štandardné podmienky zhodné s podmienkami zmluvy na určenie ceny,
+      b) pravidelne informuje odberateľa prostredníctvom verejnoprávnych hromadných oznamovacích prostriedkov o platných odberových stupňoch a barometrických tlakoch.
+    (11) Odberateľ vykoná kontrolný hodinový odpočet v deň a v rozsahu, ktoré určí dodávateľ.
+  § 7
+  Meranie plynu
+    (1) Základom na vyúčtovanie dodávky plynu je zmeraný objem plynu, ktorý je dodávateľ oprávnený prepočítať na štandardné podmienky zhodné s podmienkami zmluvy na určenie ceny. Prepočet sa môže vykonávať aj meradlom. Dodávateľ je oprávnený aktualizovať údaje v meradle potrebné na prepočet vzhľadom na zmenu chemického zloženia plynu a túto skutočnosť oznámi odberateľovi.
+    (2) O druhu, počte a veľkosti meradla rozhoduje dodávateľ.
+    (3) Obtok meradla otvára dodávateľ. V prípadoch hroziacej škody môže tesný uzáver otvoriť odberateľ, pričom túto skutočnosť neodkladne oznámi dodávateľovi.
+    (4) Ak nemožno zistiť skutočný odber plynu za čas poruchy meradla, alebo v prípade uvedenom v odseku 3, určí sa spotreba dohodou medzi dodávateľom a odberateľom; ak k dohode nedôjde, určí sa odber
+      a) porovnaním spotreby pred preskúšaním a po preskúšaní meradla alebo otvorení obtoku,
+      b) podľa spotreby rovnakého obdobia predchádzajúceho roka s prihliadnutím na prípadné zmeny v počte a príkone spotrebičov.
+    (5) Ak ide o nový odber plynu alebo zmenu v odberových pomeroch, môže dodávateľ určiť spotrebu podľa priemernej spotreby nameranej v ďalších obdobiach.
+  § 8
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. novembra 1999.
+POZNÁMKY POD ČIAROU
+  1) § 11 a 12 vyhlášky Úradu bezpečnosti práce Slovenskej republiky č. 74/1996 Z. z. na zaistenie bezpečnosti a ochrany zdravia pri práci, bezpečnosti tlakových, zdvíhacích, elektrických a plynových technických zariadení a o odbornej spôsobilosti.
+  2) § 3 zákona č. 505/1990 Zb. o metrológii.
+</regulation_text>

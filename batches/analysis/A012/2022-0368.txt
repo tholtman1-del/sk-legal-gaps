@@ -1,0 +1,207 @@
+<regulation>
+id: 368/2022 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre reguláciu elektronických komunikácií a poštových služieb
+issued: 2022-11-08 (z 8. novembra 2022)
+effective from: 2022-11-15
+still in force: True
+title: o zozname telefónnych čísel na vyjadrenie nesúhlasu s volaním na priamy marketing
+opening formula: Úrad pre reguláciu elektronických komunikácií a poštových služieb (ďalej len „úrad“) podľa § 116 ods. 11 písm. a) až f) zákona č. 452/2021 Z. z. o elektronických komunikáciách (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 116 ods. 11 písm. a) of act 452/2021 (printed as „§ 116 ods. 11 písm. a) až f) zákona č. 452/2021 Z. z.“)
+[version 20221101] cited unit:
+  (11) Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o
+    a) prevádzkových a technických parametroch zoznamu,
+    b) rozsahu informácií vedených v zozname,
+    c) spôsobe poskytnutia údajov zo zoznamu osobám podľa odseku 10, vrátane parametrov aplikačného rozhrania zoznamu umožňujúceho automatizované hromadné overovanie skupiny čísel,
+    d) notifikácii uvedenia telefónneho čísla v zozname,
+    e) spôsobe aktualizácie dátumu uvedenia telefónneho čísla v zozname podľa odseku 9,
+    f) výške, spôsobe výpočtu a platobných podmienkach úhrady podľa odseku 10,
+    g) iných skutočnostiach potrebných pre zabezpečenie funkčnosti zoznamu.
+[version 20221101] enclosing section:
+  § 116
+  Nevyžiadaná komunikácia
+    (1) Elektronická pošta je textová, hlasová, zvuková alebo obrazová správa zaslaná prostredníctvom verejnej siete, ktorú možno uložiť v sieti alebo v koncovom zariadení príjemcu, kým ju príjemca nevyzdvihne.
+    (2) Priamym marketingom na účely tohto zákona sa rozumie akákoľvek forma prezentácie tovarov alebo služieb v písomnej forme alebo ústnej forme, zaslaná alebo prezentovaná prostredníctvom verejne dostupnej služby priamo jednému alebo viacerým účastníkom alebo užívateľom.
+    (3) Na účely priameho marketingu je dovolené používanie automatických volacích a komunikačných systémov bez ľudského zásahu, telefaxu, elektronickej pošty a služby krátkych správ voči účastníkovi alebo užívateľovi len s jeho predchádzajúcim preukázateľným súhlasom získaným pred kontaktovaním účastníka alebo užívateľa.
+    (4) Na účely získania predchádzajúceho súhlasu je zakázané používanie automatických volacích a komunikačných systémov bez ľudského zásahu, telefaxu, elektronickej pošty a služby krátkych správ.
+    (5) Za preukázateľný súhlas na účely tohto zákona podľa odseku 3 sa považuje súhlas spĺňajúci náležitosti podľa osobitného predpisu;126) osoba, ktorej bol takýto súhlas udelený, je povinná uchovávať trvanlivý nosič, na ktorom je zaznamenaný preukázateľný súhlas účastníka alebo užívateľa, po dobu najmenej štyroch rokov od odvolania súhlasu účastníkom alebo užívateľom podľa odseku 6. Osoba vykonávajúca priamy marketing je pri získavaní súhlasu účastníka alebo užívateľa povinná uviesť údaj o spôsobe, akým je možné súhlas jednoducho odvolať.
+    (6) Účastník alebo užívateľ môže kedykoľvek predchádzajúci súhlas odvolať alebo namietnuť volanie za účelom priameho marketingu alebo získania súhlasu. Osoba, voči ktorej bol takýto súhlas odvolaný alebo voči ktorej bolo namietané volanie, je povinná účastníkovi alebo užívateľovi preukázateľne potvrdiť odvolanie takéhoto súhlasu alebo prijatie námietky volania a potvrdenie o odvolaní súhlasu alebo prijatie námietky volania uchovávať na trvanlivom nosiči po dobu najmenej štyroch rokov od odvolania súhlasu alebo namietania volania.
+    (7) Úrad zriadi a prevádzkuje na svojom webovom sídle zoznam telefónnych čísel, uvedených účastníkmi alebo užívateľmi na účely vyjadrenia nesúhlasu s volaním na účely priameho marketingu (ďalej len „zoznam“).
+    (8) Na účely priameho marketingu je zakázané akékoľvek volanie, ak účastník alebo užívateľ uviedol telefónne číslo v zozname alebo, ak účastník alebo užívateľ namietal takéto volania osobe, v prospech ktorej sa vykonáva priamy marketing. To neplatí, ak účastník alebo užívateľ odvolal námietku volania na účely priameho marketingu osobe, v prospech ktorej sa vykonáva priamy marketing, alebo jej udelil súhlas v čase po poslednej aktualizácii uvedenia telefónneho čísla v zozname; na poskytnutie súhlasu sa použijú ustanovenia odsekov 3 až 6. Účinky uvedenia telefónneho čísla v zozname nastávajú vždy k prvému alebo šestnástemu kalendárnemu dňu mesiaca, podľa toho ktorý najbližšie nasleduje po dni, v ktorom účastník alebo užívateľ svoje telefónne číslo uviedol.
+    (9) Účastník alebo užívateľ má kedykoľvek právo bezplatne uviesť telefónne číslo v zozname alebo vykonať aktualizáciu uvedenia telefónneho čísla v zozname. Aktualizácia uvedenia telefónneho čísla v zozname má rovnaké účinky ako prvé uvedenie telefónneho čísla v zozname.
+    (10) Osoba vykonávajúca priamy marketing overuje uvedenie telefónneho čísla alebo skupiny telefónnych čísel v zozname na webovom sídle úradu; za overenie telefónneho čísla v zozname je povinná osoba vykonávajúca priamy marketing platiť úhradu, ktorú určí úrad.
+    (11) Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o
+      a) prevádzkových a technických parametroch zoznamu,
+      b) rozsahu informácií vedených v zozname,
+      c) spôsobe poskytnutia údajov zo zoznamu osobám podľa odseku 10, vrátane parametrov aplikačného rozhrania zoznamu umožňujúceho automatizované hromadné overovanie skupiny čísel,
+      d) notifikácii uvedenia telefónneho čísla v zozname,
+      e) spôsobe aktualizácie dátumu uvedenia telefónneho čísla v zozname podľa odseku 9,
+      f) výške, spôsobe výpočtu a platobných podmienkach úhrady podľa odseku 10,
+      g) iných skutočnostiach potrebných pre zabezpečenie funkčnosti zoznamu.
+    (12) Osoba vykonávajúca priamy marketing prostredníctvom volania, automatických volacích a komunikačných systémov bez ľudského zásahu, telefaxu alebo služieb krátkych správ alebo osoba, ktorá získava predchádzajúci súhlas s volaním na účely priameho marketingu je povinná používať na účely priameho marketingu len čísla identifikované národným cieľovým kódom na tento účel v číslovacom pláne. Povinnosť podľa predchádzajúcej vety sa nevzťahuje na volania na účely priameho marketingu, ak sa vykonáva na zverejnené kontaktné údaje účastníka alebo užívateľa, ktorý je fyzickou osobou podnikateľom alebo právnickou osobou.
+    (13) Ak sa telefónne číslo používa na účely priameho marketingu v rozpore s účelom vymedzeným v individuálnom povolení na používanie čísel, za porušenie tejto povinnosti nezodpovedá držiteľ individuálneho povolenia, ktorý toto číslo poskytol inej osobe, ktorá z neho vykonáva priamy marketing, ak ho preukázateľne informoval o tom, že číslo nie je možné používať na účely priameho marketingu.
+    (14) Ustanovenia odsekov 8 a 12 sa nevzťahujú na priamy marketing vlastných podobných tovarov a služieb osoby, ktorá kontaktné údaje účastníka alebo užívateľa získala v súvislosti s predajom podobného tovaru alebo služieb alebo s ktorým je v zmluvnom vzťahu alebo na účely priameho marketingu voči účastníkovi alebo užívateľovi, ktorý si takúto komunikáciu sám vopred preukázateľne vyžiadal. Účastníkovi alebo užívateľovi sa musí poskytnúť možnosť jednoducho a bezplatne kedykoľvek odmietnuť také používanie kontaktných údajov v čase ich získavania a pri každom kontaktovaní za účelom priameho marketingu, ak také použitie predtým neodmietol.
+    (15) Predchádzajúci súhlas príjemcu elektronickej pošty podľa odseku 3 sa nevyžaduje, ak ide o priamy marketing vlastných podobných tovarov a služieb osoby, a ak jeho kontaktné údaje na doručenie elektronickej pošty tá istá osoba získala v súvislosti s predajom tovaru alebo služieb v súlade s týmto zákonom alebo s osobitným predpisom,127) alebo ak ide o priamy marketing adresovaný na zverejnené kontaktné údaje účastníka alebo užívateľa, ktorý je fyzickou osobou podnikateľom alebo právnickou osobou. Príjemcovi elektronickej pošty sa musí poskytnúť možnosť jednoducho a bezplatne kedykoľvek odmietnuť také používanie kontaktných údajov v čase ich získavania a pri každej doručenej správe ak také použitie predtým neodmietol. Je zakázané zasielanie elektronickej pošty, z ktorej nie je známa totožnosť a adresa odosielateľa, na ktorú môže príjemca zaslať žiadosť o skončenie zasielania takých správ, a nabádanie k návšteve webového sídla v rozpore s osobitným predpisom.128)
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 452/2021 o elektronických komunikáciách (version(s): 20221101)
+- [paragraf-4.odsek-3] 
+  (3) Ministerstvo dopravy ustanoví všeobecne záväzným právnym predpisom náležitosti žiadosti podľa odseku 2 písm. e) druhého a tretieho bodu, podrobnosti o podmienkach týkajúcich sa prístupu a používania verejnej regulovanej služby, vývoja a výroby zariadení pre prevádzku a používanie verejnej regulovanej služby a vývozu zariadení a programového vybavenia pre verejnú regulovanú službu mimo územia Európskej únie v súlade s osobitným predpisom.18)
+- [paragraf-7.odsek-1.pismeno-f] Zásady a princípy regulácie
+  f) zverejňuje všetky svoje rozhodnutia, všeobecne záväzné právne predpisy a informácie, ktoré prispejú k otvorenému a funkčne konkurenčnému trhu v zrozumiteľnej, ľahko dostupnej forme na svojom webovom sídle, a ak tak ustanovuje tento zákon, aj vo vestníku, pričom tieto údaje priebežne aktualizuje.
+- [paragraf-25.odsek-7] Prístup k informáciám na účely budovania vysokorýchlostných sietí
+  (7) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.64) Podrobnosti o rozsahu, štruktúre, forme a spôsobe poskytovania informácií podľa odseku 2 jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-31.odsek-4] Geografický prieskum pokrytia územia sieťami
+  (4) Podrobnosti týkajúce sa rozsahu, štruktúry, formy a spôsobu poskytovania informácií podľa odsekov 1 a 2 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-33.odsek-2] 
+  (2) Medzirezortná komisia sa podieľa na príprave návrhu národnej tabuľky frekvenčného spektra, ktorá obsahuje najmä frekvenčné pásma vymedzené pre jednotlivé rádiokomunikačné služby na civilné účely a vojenské účely. Národnú tabuľku frekvenčného spektra ustanoví vláda nariadením a ministerstvo dopravy ju zverejní na svojom webovom sídle.
+- [paragraf-33.odsek-3] 
+  (3) Úrad na základe národnej tabuľky frekvenčného spektra vydáva plán využívania frekvenčného spektra s prihliadnutím na potrebu európskej harmonizácie, stupeň technického rozvoja rádiových zariadení a poskytovania služieb v konkrétnom frekvenčnom pásme, dosiahnutie výhod pre koncových užívateľov a zabezpečenie obrany a bezpečnosti štátu. Plán využívania frekvenčného spektra ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-47.odsek-3] Úhrady za právo používať frekvencie alebo identifikačné znaky
+  (3) Úhradu za právo používať frekvenciu alebo identifikačný znak podľa odseku 2 písm. c) a d) úrad určuje podľa sadzobníka úhrad. Sadzobník úhrad za právo používať frekvenciu alebo identifikačný znak ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-7] Osobitná odborná spôsobilosť
+  (7) Podrobnosti o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o prílohách k žiadosti podľa odseku 3, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-9] Osobitná odborná spôsobilosť
+  (9) Technické a prevádzkové podmienky amatérskej stanice ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-53.odsek-3] Budovanie a prevádzka bezdrôtových prístupových bodov s malým dosahom
+  (3) Podrobnosti týkajúce sa rozsahu infraštruktúry vhodnej pre umiestnenie bezdrôtových prístupových bodov s malým dosahom, technických a obchodných podmienok prístupu a spôsobu poskytnutia podmienok prístupu jednotnému informačnému miestu ustanoví všeobecne záväzný predpis, ktorý vydá úrad.
+- [paragraf-54.odsek-14] 
+  (14) Národný číslovací plán ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad. Národný číslovací plán a jeho zmeny úrad zverejňuje na svojom webovom sídle.
+- [paragraf-55.odsek-15] Individuálne povolenie na používanie čísel
+  (15) Držiteľ individuálneho povolenia na používanie čísel je povinný platiť za každé pridelené číslo opakovanú úhradu podľa sadzobníka úhrad. Výška opakovanej úhrady musí byť určená v súlade s cieľmi, zásadami a princípmi podľa § 1 a 7. Sadzobník úhrad za pridelené čísla ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-69.odsek-1] Povinnosť vedenia oddelenej evidencie v účtovníctve
+  (1) Úrad môže rozhodnutím podľa § 66 uložiť podniku s významným vplyvom povinnosť viesť v účtovníctve oddelene evidenciu každej špecifikovanej činnosti týkajúcej sa prístupu alebo prepojenia. Úrad môže v súlade s povinnosťou nediskriminácie vyžadovať od vertikálne integrovaného podniku, aby úradu prehľadným spôsobom predkladal štruktúru jeho veľkoobchodných cien, ako aj vnútropodnikových cien v záujme overenia a zabezpečenia povinnosti podľa § 68. Ak úrad podniku s významným vplyvom uloží povinnosť nediskriminácie podľa § 68 alebo z dôvodu, aby zabránil zvýhodňovaniu alebo znevýhodňovaniu niektorých služieb prerozdeľovaním nákladov a výnosov z iných služieb alebo medzi službami navzájom, môže určiť v rozhodnutí podľa § 66 štruktúru a metodiku vedenia oddelenej evidencie účtovníctva, pričom sa táto povinnosť môže vzťahovať aj na trhy, na ktorých podnik nebol určený za podnik s významným vplyvom.
+- [paragraf-82.odsek-5] 
+  (5) Podrobnosti o požiadavkách, ktoré má splniť podnik na to, aby sa pre koncových užívateľov so zdravotným postihnutím zabezpečil rovnocenný prístup k službám podľa odseku 4 a možnosť využitia výberu podnikov a služieb, ktoré sú dostupné väčšine koncových užívateľov, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-83.odsek-9] Transparentnosť a uverejňovanie informácií pre užívateľa
+  (9) Podnik poskytuje informácie podľa odseku 8 za úhradu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá úrad. Tieto informácie poskytuje ministerstvo vnútra podniku v štandardizovanom formáte.
+- [paragraf-84.odsek-10] Zmluva o poskytovaní služieb
+  (10) Podrobnosti o požiadavkách týkajúcich sa obsahu, formy a spôsobu zverejňovania a monitorovania informácií podľa osobitného predpisu94) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-84.odsek-13] Zmluva o poskytovaní služieb
+  (13) Podrobnosti o limitoch spotreby podľa odseku 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-85.odsek-5] 
+  (5) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o
+    a) kvalitatívnych ukazovateľoch služieb a požiadavkách na informovanie o rýchlostiach služby prístupu k internetu zverejňovaných podľa osobitného predpisu25) a spôsobe a forme zverejňovania týchto informácií,
+    b) špecifikácii kvalitatívnych ukazovateľov služieb a metóde merania zverejnených údajov,
+    c) opatreniach prijatých na zabezpečenie rovnakého prístupu koncovým používateľom so zdravotným postihnutím,
+    d) vonkajších faktoroch, od ktorých závisí kvalita služieb podľa odseku 3.
+- [paragraf-88.odsek-17] Prenositeľnosť čísla
+  (17) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) prenositeľnosti čísla,
+    b) zmluvy o prenesení čísla,
+    c) administratívneho postupu prenášania čísla,
+    d) informácií, ktoré musí podnik poskytnúť koncovému užívateľovi,
+    e) požiadaviek na prenesenie čísla a na realizáciu prenesenia čísla spôsobom umožňujúcim vzdialený prístup, ak koncový užívateľ nepožaduje inak a ak je to technicky uskutočniteľné,
+    f) informácií poskytovaných podľa odseku 10,
+    g) kompenzácie podľa odseku 14.
+- [paragraf-89.odsek-7] Zmena podniku poskytujúceho službu prístupu k internetu
+  (7) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) zmeny podniku poskytujúceho služby prístupu k internetu,
+    b) zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu,
+    c) administratívneho postupu pri zmene podniku poskytujúceho službu prístupu k internetu ,
+    d) kompenzácie pri oneskorenej zmene podniku poskytujúceho službu prístupu k internetu alebo zmene vykonanej proti vôli účastníka, pri zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu.
+- [paragraf-94.odsek-1] 
+  (1) Podnik, ktorý poskytuje hlasovú komunikačnú službu, je povinný zabezpečiť v nevyhnutnom rozsahu prioritné spojenie pre orgány krízového riadenia110) a pre ostatných účastníkov zaradených do systému prioritného spojenia. Prioritným spojením sa na účely tohto zákona rozumie prioritné využívanie verejných služieb na riešenie mimoriadnej udalosti111) alebo krízovej situácie.107) Podrobnosti o prioritnom spojení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.
+- [paragraf-95.odsek-2] Prevádzkovanie koncových zariadení
+  (2) Podrobnosti o interoperabilite autorádií a koncových zariadení určených na príjem digitálneho televízneho signálu ustanoví vláda nariadením.
+- [paragraf-96.odsek-4] 
+  (4) Úrad ustanoví všeobecne záväzným právnym predpisom minimálnu rýchlosť prenosu dát v oboch smeroch, ktorú zabezpečia podniky poskytujúce službu primeraného širokopásmového prístupu k internetu podľa odseku 3. Pri ustanovení minimálnej rýchlosti prenosu dát úrad zohľadní minimálnu šírku pásma využívanú väčšinou spotrebiteľov na území Slovenskej republiky a správu orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely vymedzenia služby primeraného širokopásmového prístupu k internetu. Minimálnu rýchlosť prenosu úrad prehodnocuje na základe aktualizovanej správy orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely podpory vymedzenia služby primeraného širokopásmového prístupu k internetu.
+- [paragraf-102.odsek-3] Financovanie povinnosti poskytovať univerzálnu službu
+  (3) Ak je osobitný účet zriadený, podnik musí na požiadanie každoročne oznámiť úradu výšku svojich výnosov, ak ide o podnik účtujúci v sústave podvojného účtovníctva, alebo príjmov, ak ide o podnik účtujúci v sústave jednoduchého účtovníctva z poskytovania verejnej hlasovej služby a služby prístupu k internetu dosiahnutých na území Slovenskej republiky v príslušnom kalendárnom roku za každú z týchto služieb samostatne, a to aj za predchádzajúce kalendárne roky špecifikované úradom. Na tento účel môže úrad sám alebo prostredníctvom ním poverenej odborne spôsobilej a nezávislej osoby nahliadnuť do účtovných kníh a účtovných dokladov podniku, a ak podnik výšku výnosov alebo príjmov úradu neoznámi, úrad výšku výnosov alebo príjmov takéhoto podniku určí odhadom.
+- [paragraf-102.odsek-6] Financovanie povinnosti poskytovať univerzálnu službu
+  (6) Podrobnosti o úhrade čistých nákladov, o postupe pri posudzovaní neprimeraného zaťaženia a o zriadení a spravovaní osobitného účtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-107.odsek-1] 
+  (1) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti týkajúce sa primeraných technických a organizačných opatrení podľa § 103 ods. 3, kritérií posudzovania bezpečnostného incidentu podľa § 104 ods. 2, oznamovania bezpečnostných incidentov a zverejňovania informácií o bezpečnostných incidentoch podľa § 104 a výkonu bezpečnostného auditu podľa § 106.
+- [paragraf-111.odsek-10] 
+  (10) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.
+- [paragraf-116.odsek-11] Nevyžiadaná komunikácia
+  (11) Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o
+    a) prevádzkových a technických parametroch zoznamu,
+    b) rozsahu informácií vedených v zozname,
+    c) spôsobe poskytnutia údajov zo zoznamu osobám podľa odseku 10, vrátane parametrov aplikačného rozhrania zoznamu umožňujúceho automatizované hromadné overovanie skupiny čísel,
+    d) notifikácii uvedenia telefónneho čísla v zozname,
+    e) spôsobe aktualizácie dátumu uvedenia telefónneho čísla v zozname podľa odseku 9,
+    f) výške, spôsobe výpočtu a platobných podmienkach úhrady podľa odseku 10,
+    g) iných skutočnostiach potrebných pre zabezpečenie funkčnosti zoznamu.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Táto vyhláška ustanovuje podrobnosti o
+      a) prevádzkových a technických parametroch zoznamu telefónnych čísel na vyjadrenie nesúhlasu s volaním na priamy marketing podľa § 116 ods. 2 zákona (ďalej len „zoznam“),
+      b) rozsahu informácií vedených v zozname,
+      c) notifikácii uvedenia telefónneho čísla v zozname,
+      d) spôsobe aktualizácie dátumu uvedenia telefónneho čísla v zozname podľa § 116 ods. 9 zákona,
+      e) spôsobe poskytnutia údajov zo zoznamu osobe vykonávajúcej priamy marketing,
+      f) sume, spôsobe výpočtu a platobných podmienkach úhrady podľa § 116 ods. 10 zákona.
+    § 2
+      (1) Prístup do zoznamu na účely overovania podľa § 116 ods. 10 zákona sa realizuje prostredníctvom konta osoby vykonávajúcej priamy marketing na prístup do informačného systému (ďalej len „konto“).
+      (2) Na overenie telefónneho čísla alebo množiny čísel v zozname sa osoba vykonávajúca priamy marketing registruje v aplikačnom rozhraní informačného systému (ďalej len „aplikačné rozhranie“).
+      (3) Pri registrácii konta podľa ods. 2 sa uvedie
+        a) meno a priezvisko, identifikačné číslo organizácie alebo daňové identifikačné číslo, ak jej je pridelené, adresa trvalého pobytu a bankové spojenie, ak ide o fyzickú osobu,
+        b) obchodné meno, identifikačné číslo organizácie alebo rovnocenné registračné číslo pridelené v inom členskom štáte Európskej únie alebo štáte, ktorý je zmluvnou stranou Dohody o Európskom hospodárskom priestore, daňové identifikačné číslo, identifikačné číslo pre daň z pridanej hodnoty a právna forma, adresa sídla, fakturačná adresa, ak je iná ako sídlo a bankové spojenie, ak ide o právnickú osobu,
+        c) obchodné meno, identifikačné číslo organizácie, ak bolo pridelené alebo rovnocenné registračné číslo pridelené v inom členskom štáte Európskej únie alebo štáte, ktorý je zmluvnou stranou Dohody o Európskom hospodárskom priestore, daňové identifikačné číslo, identifikačné číslo pre daň z pridanej hodnoty, miesto podnikania, fakturačná adresa, ak je iná ako miesto podnikania a bankové spojenie, ak ide o fyzickú osobu – podnikateľa, a
+        d) kontaktnú adresu elektronickej pošty, kontaktné telefónne číslo a heslo.
+      (4) Na kontaktnú adresu elektronickej pošty sa zašle odkaz na aktiváciu konta na vykonávanie priameho marketingu.
+      (5) Pre vstup do konta sa zadá užívateľské meno, ktorým je kontaktná adresa elektronickej pošty a heslo, ktoré je uvedené pri registrácii.
+      (6) Zaregistrovaná osoba aktualizuje každú zmenu v informáciách podľa odseku 3 do siedmich dní odo dňa, keď k nej dôjde; to neplatí, ak ide o zmenu hesla.
+      (7) Pri používaní zoznamu sú úradom spracúvané osobné údaje fyzickej osoby uvedené pri registrácii do zoznamu v rozsahu meno, priezvisko, kontaktná adresa elektronickej pošty a kontaktné telefónne číslo. Údaje podľa prvej vety sa uchovávajú v zozname najviac štyri roky po tom, čo fyzická osoba požiada o vymazanie údajov zo zoznamu, a to na prevádzku zoznamu a výkon štátneho dohľadu nad plnením povinností, ukladania sankcií, ako aj pre vedenie súdnych sporov týkajúcich sa uchovávania údajov v zozname.
+    § 3
+      (1) Geografické telefónne číslo účastníka alebo užívateľa podľa § 2 ods. 29 zákona alebo negeografické telefónne číslo účastníka alebo užívateľa podľa § 2 ods. 30 zákona z číslovacieho plánu (ďalej len „telefónne číslo“) sa uvedie do zoznamu prostredníctvom aplikačného rozhrania v tvare bez medzinárodnej predvoľby.
+      (2) Prístup do zoznamu a uvedenie do zoznamu sa pre každé telefónne číslo vykonáva osobitne.
+      (3) Telefónne číslo pre prístup do aplikačného rozhrania sa overí tak, že sa zavolá na určené telefónne číslo z overovaného telefónneho čísla, alebo tak, že sa zadá overovací kód v rámci jeho časovej platnosti, ktorý mu je doručený prostredníctvom krátkej textovej správy alebo hovoru s hlasovým oznámením na toto telefónne číslo.
+      (4) Po overení telefónneho čísla vyjadrí účastník alebo užívateľ nesúhlas s volaním na účely priameho marketingu pre všetky kategórie alebo pre vybrané kategórie podľa § 4 ods. 2 v aplikačnom rozhraní (ďalej len „preferencie“).
+      (5) Po vyjadrení nesúhlasu podľa odseku 4 sa telefónne číslo uvedie v zozname podľa § 116 ods. 7 zákona. Ak sa nevyjadrí nesúhlas pre žiadnu kategóriu podľa odseku 4, toto telefónne číslo nebude uvedené v zozname.
+      (6) Uvedenie telefónneho čísla v zozname, zmena preferencií, ako aj vymazanie telefónneho čísla zo zoznamu, sa účastníkovi alebo užívateľovi potvrdí priamo v aplikačnom rozhraní s uvedením dátumu a času uvedenia, zmeny preferencií alebo vymazania telefónneho čísla zo zoznamu a s uvedením časového údaju, keď uvedenie, zmena preferencií alebo vymazanie telefónneho čísla nadobudne účinnosť.
+      (7) Uvedenie telefónneho čísla v zozname, zmena preferencií alebo vymazanie telefónneho čísla zo zoznamu je možné len pre telefónne číslo, pri ktorom dôjde k jeho overeniu podľa odseku 3.
+    § 4
+    Rozsah informácií o účastníkovi alebo užívateľovi vedených v zozname
+      (1) V zozname sa eviduje telefónne číslo a údaje potrebné na evidenciu preferencií vo vzťahu ku kategóriám podľa odseku 2 vrátane časových údajov podľa § 3 ods. 6. Nastavením sa rozumie aj žiadosť o vymazanie údajov zo zoznamu.
+      (2) Pre evidenciu preferencií sa určujú tieto kategórie priameho marketingu:
+        a) energetika,
+        b) telekomunikácie,
+        c) finančné služby a bankovníctvo,
+        d) poisťovníctvo,
+        e) predaj a prenájom nehnuteľností,
+        f) zdravie, výživové doplnky, krása a kozmetika,
+        g) gastronómia,
+        h) domácnosť, stavba a záhrada,
+        i) spotrebný tovar,
+        j) služby informačnej spoločnosti,
+        k) zážitky a zábava,
+        l) tovary s digitálnymi prvkami,
+        m) cestovný ruch,
+        n) ostatné kategórie neuvedené v písmenách a) až m).
+      (3) V zozname sa úradom spracúvajú osobné údaje účastníka alebo užívateľa v elektronickej podobe v rozsahu telefónne číslo, informácie o preferenciách vo vzťahu ku kategóriám podľa odseku 2 a o dátume a čase uvedenia telefónneho čísla v zozname, zmene preferencií alebo vymazaní telefónneho čísla zo zoznamu. Údaje podľa prvej vety sa uchovávajú v zozname najviac štyri roky po tom, čo účastník alebo užívateľ požiada o vymazanie údajov zo zoznamu, na prevádzku zoznamu, výkonu štátneho dohľadu nad plnením povinností a ukladania sankcií, ako aj na vedenie súdnych sporov týkajúcich sa uchovávania údajov v zozname.
+    § 5
+    Spôsob aktualizácie dátumu uvedenia telefónneho čísla v zozname
+      (1) Preferencie možno bezodplatne zmeniť alebo požiadať o vymazanie telefónneho čísla zo zoznamu. Na zmenu preferencií a výmaz telefónneho čísla zo zoznamu sa primerane použije postup podľa § 3.
+      (2) Preferencie a nastavenia sa viažu na telefónne číslo a pri zmene účastníka alebo užívateľa využívajúceho telefónne číslo uvedené v zozname, zostávajú nezmenené až do nasledujúcej zmeny preferencií a nastavení zoznamu novým účastníkom alebo užívateľom. O tejto skutočnosti sa novému účastníkovi poskytne informácia pri uzavretí zmluvy o poskytovaní služieb podľa § 84 zákona.
+    § 6
+    Spôsob poskytnutia údajov zo zoznamu osobám vykonávajúcim priamy marketing
+      (1) V aplikačnom rozhraní možno overiť jednotlivo telefónne číslo jeho manuálnym zadaním alebo hromadne množinu telefónnych čísel prostredníctvom formulára vo formáte podľa štandardov vydaných podľa osobitného predpisu.1)
+      (2) Overenie telefónneho čísla alebo množiny telefónnych čísel sa vykoná porovnaním s údajmi v zozname. Výstupom overenia je údaj o preferenciách vrátane časového údaja o účinnosti preferencií podľa § 3 ods. 6. Výstupom pre manuálne zadané telefónne číslo a pre hromadné overenie množiny telefónnych čísel je súbor vo formáte podľa štandardov vydaných podľa osobitného predpisu.1) Výstup sa poskytne len vtedy a pre také overované telefónne číslo alebo telefónne čísla z množiny overovaných telefónnych čísel, ktoré sa nachádzajú v zozname, a len v rozsahu pre vyžiadané kategórie podľa § 4 ods. 2.
+    § 7
+    Suma, spôsob výpočtu a platobné podmienky úhrady
+      (1) Za overenie telefónneho čísla alebo množiny čísel v zozname sa platí úhrada takto:
+        a) od 1 do 10 000 overovaných telefónnych čísel – 10 eur,
+        b) od 10 001 do 100 000 overovaných telefónnych čísel – 20 eur,
+        c) od 100 001 do 1 000 000 overovaných telefónnych čísel – 100 eur,
+        d) od 1 000 001 do 5 000 000 overovaných telefónnych čísel – 300 eur.
+      (2) Overovať možno telefónne číslo jednotlivo alebo množiny čísel opakovane, kým sa nedosiahne najväčší počet overovaných telefónnych čísel, za ktorú je zaplatená úhrada podľa odseku 1. Ak je skutočný počet overovaných telefónnych čísel menší ako najväčší počet overovaných telefónnych čísel podľa odseku 1, za ktorý je zaplatená úhrada, úhrada ani jej pomerná časť sa nevracia okrem prípadu podľa odseku 4.
+      (3) Ak počet overovaných telefónnych čísel jednotlivo alebo uvedených vo formulári podľa § 6 ods. 1 prekročí najväčší počet overovaných telefónnych čísel podľa odseku 1, za ktorý je zaplatená úhrada, overenie v zozname sa nevykoná.
+      (4) Ak sa písomne požiada o zrušenie konta, úrad vráti na účet uvedený ako bankové spojenie v konte alebo na iný účet uvedený v žiadosti časť úhrady, ktorá zodpovedá rozdielu medzi sumou úhrady podľa odseku 1 za najväčší počet overených telefónnych čísel a sumou, ktorá pomerne zodpovedá počtu už overených telefónnych čísel; výsledná suma sa zaokrúhľuje na celé eurocenty nadol.
+      (5) Aplikačné rozhranie poskytuje aktuálnu informáciu o počte zostávajúcich telefónnych čísel, ktoré je možné overiť v rozsahu úhrady podľa odseku 1.
+      (6) Úhrada podľa tohto paragrafu sa platí na príjmový účet úradu.
+  § 8
+    Táto vyhláška nadobúda účinnosť 15. novembra 2022.
+POZNÁMKY POD ČIAROU
+  1) § 24 vyhlášky Úradu podpredsedu vlády Slovenskej republiky pre investície a informatizáciu č. 78/2020 Z. z. o štandardoch pre informačné technológie verejnej správy v znení vyhlášky Ministerstva investícií, regionálneho rozvoja a informatizácie Slovenskej republiky č. 546/2021 Z. z.
+</regulation_text>

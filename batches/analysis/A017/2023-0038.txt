@@ -1,0 +1,357 @@
+<regulation>
+id: 38/2023 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2023-01-31 (z 31. januára 2023,)
+effective from: 2023-02-03
+still in force: True
+title: ktorým sa ustanovuje spôsob určenia výšky nadmerného príjmu z predaja vyrobenej elektriny, strop trhového príjmu, náklad na odchýlku, rozsah informácií potrebných na monitorovanie a podávanie správ Európskej komisii a pevné ceny elektriny pre stanovenie stropu trhového príjmu elektriny vyrobenej z bioplynu, biomasy alebo vyrobenej vysoko účinnou kombinovanou výrobou
+opening formula: Vláda Slovenskej republiky podľa § 25b ods. 4, § 25f ods. 1 a 2 a § 25j ods. 5 zákona č. 251/2012 Z. z. o energetike a o zmene a doplnení niektorých zákonov v znení zákona č. 433/2022 Z. z. (ďalej len „zákon o energetike“) a podľa § 16a zákona č. 250/2012 Z. z. o regulácii v sieťových odvetviach v znení zákona č. 433/2022 Z. z. (ďalej len „zákon o regulácii“) nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 25b ods. 4 of act 251/2012 (printed as „§ 25b ods. 4“)
+[version 20230101] cited unit:
+  (4) Spôsob určenia výšky nadmerného príjmu platiteľom odvodu na základe tržieb z predaja vyrobenej elektriny vrátane vplyvu zaisťovacích obchodov týchto príjmov z predaja elektriny a spôsobu preukazovania výšky odvodu ustanoví vláda nariadením.
+[version 20230101] enclosing section:
+  § 25b
+  Predmet odvodu
+    (1) Predmetom odvodu z nadmerných príjmov je nadmerný príjem.
+    (2) Nadmerným príjmom sa na účely odvodu z nadmerných príjmov rozumie kladný rozdiel medzi trhovým príjmom a stropom trhového príjmu.
+    (3) Trhovým príjmom sa na účely odvodu z nadmerných príjmov rozumie trhový príjem podľa osobitného predpisu,50d) ak ide o elektrinu vyrobenú na území Slovenskej republiky dodanú do elektrizačnej sústavy okrem dodanej regulačnej elektriny.
+    (4) Spôsob určenia výšky nadmerného príjmu platiteľom odvodu na základe tržieb z predaja vyrobenej elektriny vrátane vplyvu zaisťovacích obchodov týchto príjmov z predaja elektriny a spôsobu preukazovania výšky odvodu ustanoví vláda nariadením.
+    (5) Pri určení odvodového obdobia pre trhový príjem sa zohľadnia všetky trhové príjmy za elektrinu dodanú v tomto období, a to bez ohľadu na to, kedy dôjde k úhrade za takéto dodanie.
+[current version of the act] provision still exists: True
+
+## § 25f ods. 1 of act 251/2012 (printed as „§ 25f ods. 1 a 2“)
+[version 20230101] cited unit:
+  (1) Strop trhového príjmu okrem zariadení na výrobu elektriny podľa odsekov 2 a 3 pre trhový príjem získaný z predaja 1 MWh elektriny určí nariadením vláda v rozpätí od 50 do 250 eur podľa typu zdroja
+    a) z veternej energie,
+    b) zo slnečnej energie,
+    c) z geotermálnej energie,
+    d) z vodnej energie,
+    e) z plynného paliva z biomasy,
+    f) z pevného paliva z biomasy,
+    g) spaľovaním odpadu,
+    h) z jadrovej energie,
+    i) z hnedého uhlia,
+    j) z minerálnych olejov a biokvapaliny,50e)
+    k) z rašeliny.
+[version 20230101] enclosing section:
+  § 25f
+  Strop trhového príjmu
+    (1) Strop trhového príjmu okrem zariadení na výrobu elektriny podľa odsekov 2 a 3 pre trhový príjem získaný z predaja 1 MWh elektriny určí nariadením vláda v rozpätí od 50 do 250 eur podľa typu zdroja
+      a) z veternej energie,
+      b) zo slnečnej energie,
+      c) z geotermálnej energie,
+      d) z vodnej energie,
+      e) z plynného paliva z biomasy,
+      f) z pevného paliva z biomasy,
+      g) spaľovaním odpadu,
+      h) z jadrovej energie,
+      i) z hnedého uhlia,
+      j) z minerálnych olejov a biokvapaliny,50e)
+      k) z rašeliny.
+    (2) Strop trhového príjmu získaného z predaja 1 MWh vyrobenej elektriny pre výrobcov elektriny z obnoviteľných zdrojov energie a vysoko účinnou kombinovanou výrobou zo zdrojov podľa odseku 1, ktorí si uplatňujú podporu doplatkom a zároveň si neuplatňujú podporu vo forme prevzatia zodpovednosti za odchýlku výkupcom elektriny, sa vypočíta ako rozdiel ceny elektriny za jednotku množstva elektriny schválenej alebo určenej úradom podľa osobitného predpisu50f) a doplatku určeného podľa osobitného predpisu50g) s pripočítaním nákladu na odchýlku vo výške, ktorú ustanoví vláda nariadením.
+    (3) Ak sa elektrina vyrába v zariadení na výrobu elektriny využitím viacerých druhov palív podľa odseku 1, použije sa strop trhového príjmu určený pre prevažujúci druh paliva. Ak platiteľ odvodu vyrába elektrinu vo viacerých zariadeniach na výrobu elektriny, použije sa vážený priemer stropov trhového príjmu jednotlivých zariadení na výrobu elektriny, kde váhami sú množstvá elektriny vyrobené v jednotlivých zariadeniach na výrobu elektriny za odvodové obdobie. Ak pre zariadenie na výrobu elektriny nie je určený strop trhového príjmu, použije sa na výpočet váženého priemeru priemerná predajná cena elektriny v odvodovom období a váhou je množstvo vyrobenej elektriny v tomto zariadení na výrobu elektriny.
+    (4) Ak dôjde k zvýšeniu ceny emisných kvót skleníkových plynov nad 90 eur za 1 kvótu, môže vláda pre zdroje podľa odseku 1 písm. i) nariadením určiť vyšší strop trhového príjmu.
+    (5) Vláda môže pre zdroje podľa odseku 1 nariadením určiť vyšší strop trhového príjmu.
+[current version of the act] provision still exists: True
+
+## § 25j ods. 5 of act 251/2012 (printed as „§ 25j ods. 5 zákona č. 251/2012 Z. z.“)
+[version 20230101] cited unit:
+  (5) Finančné riaditeľstvo poskytuje ministerstvu všetky informácie potrebné na monitorovanie a podávanie správ Európskej komisii podľa osobitného predpisu.50j) Rozsah informácií podľa prvej vety ustanoví vláda nariadením.
+[version 20230101] enclosing section:
+  § 25j
+  Všeobecné ustanovenia
+    (1) Správu odvodu z nadmerných príjmov vykonáva daňový úrad, ktorý je príslušný na správu dane z príjmov platiteľa odvodu z nadmerných príjmov podľa Daňového poriadku.
+    (2) Ministerstvo a úrad poskytujú správcovi odvodu všetku potrebnú súčinnosť v súvislosti so správou odvodu a poskytujú správcovi odvodu všetky informácie potrebné na riadny výkon správy odvodu.
+    (3) Na správu odvodu z nadmerných príjmov sa primerane použijú ustanovenia Daňového poriadku.
+    (4) Ministerstvo rozhoduje vo vzťahu k odvodu z nadmerného príjmu ako druhostupňový orgán vo veciach, v ktorých rozhoduje finančné riaditeľstvo podľa Daňového poriadku a osobitných predpisov.50i)
+    (5) Finančné riaditeľstvo poskytuje ministerstvu všetky informácie potrebné na monitorovanie a podávanie správ Európskej komisii podľa osobitného predpisu.50j) Rozsah informácií podľa prvej vety ustanoví vláda nariadením.
+[current version of the act] provision still exists: True
+
+## § 16a of act 250/2012 (printed as „§ 16a zákona č. 250/2012 Z. z.“)
+[version 20221208] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 20221208] cited unit:
+  § 16a
+  Krízová regulácia
+    (1) Ak dôjde k mimoriadnej situácii na trhu s tovarom a s ním súvisiacimi regulovanými činnosťami, ohrozeniu odberateľov vplyvom neúmerného nárastu cien tovarov alebo hrozia štátu značné hospodárske škody, vláda na návrh ministerstva môže vykonať krízovú reguláciu činnosti, tovaru alebo ceny v sieťových odvetviach uvedených v § 11 (ďalej len „krízová regulácia“).
+    (2) Krízová regulácia sa vykoná najdlhšie na jeden rok. Ak dôvody pre ktoré došlo k vykonaniu krízovej regulácie pretrvávajú, vláda môže krízovú reguláciu predĺžiť na nevyhnutne potrebný čas.
+    (3) Pri vykonaní krízovej regulácie vláda určí ceny a podmienky ich uplatnenia nariadením vlády. Vláda môže určiť ceny za regulovanú činnosť podľa § 11 alebo individuálne ceny pre regulovaný subjekt.
+    (4) Rozdiel medzi cenami schválenými alebo určenými úradom pri vykonávaní cenovej regulácie podľa tohto zákona a cenami určenými nariadením vlády podľa odseku 3 úrad zohľadní pri vykonávaní cenovej regulácie podľa tohto zákona pre nasledujúce obdobie v trvaní najviac štyroch rokov po skončení krízovej regulácie, ak nedôjde k vysporiadaniu rozdielu prostredníctvom úhrady zo štátneho rozpočtu.
+    (5) Cenové rozhodnutia vydané úradom regulovaným subjektom podľa tohto zákona sa neuplatňujú, ak sa cena určí podľa odseku 3.
+    (6) Na určenie spôsobu vykonania krízovej regulácie sa § 12 použije primerane.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 250/2012 o regulácii v sieťových odvetviach (version(s): 20221208)
+- [paragraf-9.odsek-1.pismeno-a] 
+  a) vydáva všeobecne záväzné právne predpisy,
+- [paragraf-16a.odsek-3] Krízová regulácia
+  (3) Pri vykonaní krízovej regulácie vláda určí ceny a podmienky ich uplatnenia nariadením vlády. Vláda môže určiť ceny za regulovanú činnosť podľa § 11 alebo individuálne ceny pre regulovaný subjekt.
+- [paragraf-29.odsek-1.pismeno-b] Povinnosti regulovaného subjektu
+  b) vykonávať regulovanú činnosť v súlade s právoplatným rozhodnutím alebo potvrdením úradu a dodržiavať cenovú reguláciu podľa všeobecne záväzného právneho predpisu vydaného úradom, ak osobitný predpis21d) neustanovuje inak,
+- [paragraf-40.odsek-1] Splnomocňovacie ustanovenia
+  (1) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví
+    a) rozsah cenovej regulácie,
+    b) spôsob vykonávania cenovej regulácie,
+    c) postup a podmienky uplatňovania cien,
+    d) podmienky vykonávania regulovaných činností,
+    e) rozsah, štruktúru a výšku ekonomicky oprávnených nákladov a spôsob ich úhrady,
+    f) termín a spôsob zúčtovania plánovaných a skutočných ekonomicky oprávnených nákladov započítaných do ceny poskytnutých regulovaných tovarov a s nimi súvisiacich regulovaných činností,
+    g) rozsah investícií súvisiacich s regulovanou činnosťou,
+    h) spôsob určenia výšky primeraného zisku; úrad môže v záujme predchádzania stavu núdze a odstránenia stavu núdze a vo všeobecnom hospodárskom záujme ustanoviť aj najvyššiu mieru primeraného zisku,
+    i) podklady návrhu ceny a spôsob predkladania návrhu ceny,
+    j) spôsob sledovania ekonomicky oprávnených nákladov za regulovanú činnosť podľa § 11 ods. 4 písm. a) až f),
+    k) spôsob určenia ceny a obsah oznámenia obce o cene, ktorá je vlastníkom verejného vodovodu alebo verejnej kanalizácie III. kategórie,
+    l) rozsah, spôsob a termíny predkladania skutočných údajov o tovaroch a s nimi súvisiacich regulovaných činnostiach,
+    m) spôsob a termín zúčtovania nákladov, ktoré sa nepovažujú za ekonomicky oprávnené náklady,
+    n) podrobnosti o uplatňovaní tarify za prevádzkovanie systému a o individuálnych sadzbách tarify za systémové služby a tarify za prevádzkovanie systému,
+    o) zoznam oprávnených priemyselných odvetví podľa § 12 ods. 7 písm. b), výšku elektroenergetickej náročnosti podniku podľa § 12 ods. 7 písm. c) a rozsah a štruktúru správy podľa § 12 ods. 8.
+- [paragraf-40.odsek-2] Splnomocňovacie ustanovenia
+  (2) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví
+    a) štandardy kvality a ich ukazovatele podľa § 22 a lehoty súvisiace s ich dodržiavaním,
+    b) spôsob sledovania, evidovania a vyhodnocovania štandardov kvality regulovaným subjektom,
+    c) spôsob uverejňovania údajov o štandardoch kvality regulovaným subjektom,
+    d) spôsob archivovania údajov o štandardoch kvality regulovaným subjektom,
+    e) požadovanú úroveň štandardov kvality,
+    f) výšku kompenzačnej platby a spôsob výpočtu kompenzačnej platby za nedodržanie štandardov kvality,
+    g) spôsob a podmienky vyplatenia kompenzačnej platby.
+- [paragraf-40.odsek-3] Splnomocňovacie ustanovenia
+  (3) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví pravidlá pre predaj elektriny formou aukcií pre výrobcu elektriny, ktorý je aj dodávateľom elektriny a pre dodávateľa elektriny, a to
+    a) spôsob vyhlasovania aukcie,
+    b) obsah oznámenia o aukcii,
+    c) podmienky účasti v aukcii,
+    d) pravidlo určenia najnižšieho podania,
+    e) obsah ponuky a podklady k ponuke,
+    f) priebeh aukcie,
+    g) zriaďovanie komisie,
+    h) kritériá na vyhodnotenie ponúk,
+    i) vyhodnocovanie ponúk,
+    j) oznamovanie výsledku aukcie.
+- [paragraf-40.odsek-4] Splnomocňovacie ustanovenia
+  (4) Úrad vydá všeobecne záväzný právny predpis podľa § 24, ktorý ustanoví pravidlá trhu, a to podmienky
+    a) prístupu do sústavy a siete a k akumulácii plynu a na organizovaný krátkodobý trh s elektrinou,
+    b) cezhraničnej výmeny elektriny,
+    c) pripojenia do sústavy a siete,
+    d) prenosu elektriny a prepravy plynu,
+    e) distribúcie elektriny a plynu,
+    f) uskladňovania plynu a poskytnutia nevyužitej uskladňovacej kapacity,
+    g) dodávky elektriny vrátane dodávky regulačnej elektriny a dodávky plynu,
+    h) poskytovania a obstarávania podporných služieb a flexibility v elektroenergetike,
+    i) poskytovania systémových služieb v elektroenergetike,
+    j) výroby elektriny z domáceho uhlia,
+    k) zodpovednosti za odchýlky účastníkov trhu s elektrinou a účastníkov trhu s plynom a postupy prenášania zodpovednosti za odchýlku medzi účastníkmi trhu s elektrinou alebo účastníkmi trhu s plynom,
+    l) vyhodnocovania, zúčtovania a vysporiadania odchýlok a regulačnej elektriny jednotlivých účastníkov trhu a odchýlok sústavy a siete,
+    m) zverejňovania informácií prevádzkovateľom sústavy, prevádzkovateľom siete a organizátorom krátkodobého trhu s elektrinou a poskytovania údajov účastníkmi trhu s elektrinou a účastníkmi trhu s plynom prevádzkovateľovi sústavy, prevádzkovateľovi siete a organizátorovi krátkodobého trhu s elektrinou na účel zverejňovania informácií,
+    n) predchádzania vzniku preťaženia národnej sústavy alebo siete a riešenia preťaženia národnej sústavy alebo siete,
+    o) použitia typových diagramov odberu elektriny alebo plynu,
+    p) činnosti a úlohy plynárenského dispečingu,
+    q) vyúčtovania za dodávku elektriny a informácií o vyúčtovaní za dodávku elektriny odberateľom elektriny, vyúčtovania za dodávku plynu a informácií o vyúčtovaní za dodávku plynu odberateľom plynu a vyúčtovania za poskytnutie flexibility poskytovateľom flexibility, ich náležitosti a členenie, termíny ich poskytovania a zúčtovacie obdobie,
+    r) vyúčtovania za poskytnuté podporné služby a systémové služby,
+    s) vyúčtovania elektriny vyrobenej z domáceho uhlia,
+    t) postupu pri registrácii účastníkov trhu, subjektu zúčtovania alebo bilančnej skupiny a ich zmien,
+    u) postupu pri zmene dodávateľa elektriny, agregátora, dodávateľa plynu a koncového odberateľa elektriny alebo koncového odberateľa plynu v odbernom mieste a podmienky dodávok elektriny alebo dodávok plynu viacerými dodávateľmi elektriny alebo dodávateľmi plynu v jednom odbernom mieste,
+    v) rozsahu poskytovania informácií účastníkmi trhu s elektrinou prevádzkovateľovi prenosovej sústavy na účel vedenia centrálnej evidencie údajov o prevádzke a meraniach elektriny v elektrizačnej sústave,
+    w) organizovania a vyhodnotenia krátkodobého trhu s elektrinou,
+    x) centrálnej fakturácie poplatkov súvisiacich s prevádzkou sústavy a súvisiacich činností pre subjekty zúčtovania,
+    y) správy, zberu a sprístupňovania nameraných dát a údajov po vyhodnotení aktivovanej flexibility, uskladňovania elektriny a zdieľania elektriny alebo po vyhodnotení zdieľania plynu,
+    z) spôsobu určenia finančnej zábezpeky subjektu zúčtovania,
+    aa) začatia a ukončenia dodávky elektriny a dodávky plynu dodávateľom poslednej inštancie, výkonu činnosti dodávateľa poslednej inštancie, dodávky elektriny a dodávky plynu dodávateľom poslednej inštancie a postup účastníkov trhu s elektrinou a účastníkov trhu s plynom pri začatí dodávky poslednej inštancie,
+    ab) náležitostí zmlúv uzatváraných na trhu s elektrinou a na trhu s plynom,
+    ac) poskytovania údajov a informácií organizátorovi krátkodobého trhu s elektrinou všetkými účastníkmi trhu v dostatočnom rozsahu, kvalite a čase,
+    ad) prístupu k údajom koncového odberateľa elektriny poverenými osobami,
+    ae) vyhodnocovania odchýlky subjektu zúčtovania pri aktivovanej flexibilite,
+    af) vyhodnocovania aktivovanej flexibility, uskladňovania elektriny, zdieľania elektriny a zdieľania plynu,
+    ag) prístupu k dátovému a funkčnému rozhraniu elektronického systému prevádzkovaného organizátorom krátkodobého trhu s elektrinou, pravidlá prevádzky a používania elektronického systému prevádzkovaného organizátorom krátkodobého trhu s elektrinou a rozsah činností vykonávaných prostredníctvom elektronického systému prevádzkovaného organizátorom krátkodobého trhu s elektrinou,
+    ah) vedenia evidencie zraniteľných odberateľov elektriny a zraniteľných odberateľov plynu,
+    ai) súčinnosti prevádzkovateľa prenosovej sústavy pri činnosti organizátora krátkodobého trhu s elektrinou,
+    aj) poskytovania údajov a opravných údajov na účely zúčtovania odchýlok, vyúčtovania dodávok elektriny a dodávok plynu a vyúčtovania za poskytnutie flexibility,
+    ak) obmedzovania aktivácie flexibility prevádzkovateľom prenosovej sústavy a prevádzkovateľom distribučnej sústavy,
+    al) obmedzovania výroby elektriny pri riadení výroby elektriny,
+    am) zistenia hodnôt odberu alebo dodávky elektriny náhradnými spôsobmi,
+    an) zabezpečenia množstva elektriny a plynu pre dodávku elektriny koncovým odberateľom elektriny a dodávku plynu koncovým odberateľom plynu a termíny a rozsah predkladania údajov o rozsahu zabezpečeného množstva elektriny a plynu a spôsobe tohto zabezpečenia.
+- [paragraf-40.odsek-5] Splnomocňovacie ustanovenia
+  (5) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví pravidlá pre veľkoobchodný trh s elektrinou a veľkoobchodný trh s plynom, a to
+    a) podmienky evidovania údajov účastníkom trhu s elektrinou a účastníkom trhu s plynom pri obchodovaní na veľkoobchodnom trhu s elektrinou a veľkoobchodnom trhu s plynom,
+    b) spôsob, rozsah a lehoty oznamovania a zverejňovania dôverných informácií,
+    c) podmienky registrácie v registri vedenom úradom na účely sledovania veľkoobchodného trhu s elektrinou a veľkoobchodného trhu s plynom.
+- [paragraf-40.odsek-6] Splnomocňovacie ustanovenia
+  (6) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o návrhu na vydanie rozhodnutia o certifikácii a zoznam dokumentov, ktoré je navrhovateľ povinný k návrhu doložiť.
+- [paragraf-43.odsek-2.bod-2] 
+  2. nariadenie vlády Slovenskej republiky č. 409/2007 Z. z., ktorým sa ustanovujú pravidlá pre fungovanie trhu s plynom v znení nariadenia vlády č. 212/2010 Z. z.
+- [paragraf-43.odsek-3] 
+  (3) Vyhláška Úradu pre reguláciu sieťových odvetví č. 189/2011 Z. z. o rozsahu cenovej regulácie v sieťových odvetviach a spôsobe jej vykonania v znení vyhlášky č. 168/2012 Z. z., vyhláška Úradu pre reguláciu sieťových odvetví č. 216/2011 Z. z., ktorou sa ustanovuje cenová regulácia v plynárenstve v znení vyhlášky č. 169/2012 Z. z., vyhláška Úradu pre reguláciu sieťových odvetví č. 217/2011 Z. z., ktorou sa ustanovuje cenová regulácia výroby, distribúcie a dodávky pitnej vody verejným vodovodom a odvedenia a čistenia odpadovej vody verejnou kanalizáciou, vyhláška Úradu pre reguláciu sieťových odvetví č. 218/2011 Z. z., ktorou sa ustanovuje cenová regulácia poskytovania vodohospodárskych služieb súvisiacich s využitím vodných tokov, vyhláška Úradu pre reguláciu sieťových odvetví č. 219/2011 Z. z., ktorou sa ustanovuje cenová regulácia v tepelnej energetike v znení vyhlášky č. 170/2012 Z. z. a vyhláška Úradu pre reguláciu sieťových odvetví č. 225/2011 Z. z., ktorou sa ustanovuje cenová regulácia v elektroenergetike v znení vyhlášky č. 438/2011 Z. z. a vyhlášky č. 184/2012 Z. z. vydané podľa doterajšieho predpisu zostávajú platné a účinné do 31. decembra 2013.
+- [paragraf-43.odsek-4] 
+  (4) Úrad vydá všeobecne záväzný právny predpis podľa § 40 ods. 4 do 30. júna 2013.
+- [paragraf-45j.odsek-1] Prechodné ustanovenia účinné dňom vyhlásenia
+  (1) Regulovaný subjekt, ktorý vykonáva regulovanú činnosť podľa § 11 ods. 3 písm. a) až c) a ktorému úrad na prvý rok regulačného obdobia začínajúceho 1. januárom 2023 schválil alebo určil cenu cenovým rozhodnutím, môže uplatniť schválenú alebo určenú cenu najviac do výšky limitu nárastu ceny, ktorý určí vláda nariadením.
+- [paragraf-47.bod-2] Zrušovacie ustanovenie
+  2. vyhláška Úradu pre reguláciu sieťových odvetví č. 315/2008 Z. z., ktorou sa ustanovujú štandardy kvality dodávanej elektriny a poskytovaných služieb v znení vyhlášky č. 96/2011 Z. z.,
+- [paragraf-47.bod-3] Zrušovacie ustanovenie
+  3. vyhláška Úradu pre reguláciu sieťových odvetví č. 317/2008 Z. z., ktorou sa ustanovujú štandardy kvality dodávania pitnej vody verejným vodovodom a odvádzania a čistenia odpadovej vody verejnou kanalizáciou a súvisiacich služieb v znení vyhlášky č. 93/2011 Z. z.,
+- [paragraf-47.bod-4] Zrušovacie ustanovenie
+  4. vyhláška Úradu pre reguláciu sieťových odvetví č. 328/2008 Z. z., ktorou sa ustanovujú štandardy kvality dodávaného plynu a poskytovaných služieb v plynárenstve v znení vyhlášky č. 94/2011 Z. z.,
+
+## Act 251/2012 o energetike a o zmene a doplnení niektorých zákonov (version(s): 20230101)
+- [paragraf-19.odsek-7] Technické podmienky sústavy a siete a prevádzkové poriadky sústavy a siete
+  (7) Prevádzkovateľ sústavy a prevádzkovateľ siete je povinný určiť obchodné podmienky na prístup, pripojenie a prevádzkovanie sústavy a siete. Rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy alebo prevádzkovateľa siete, ustanoví všeobecne záväzný právny predpis vydaný podľa § 95 ods. 2 písm. k). Prevádzkovateľ distribučnej sústavy alebo prevádzkovateľ distribučnej siete, ktorý predkladá návrh prevádzkového poriadku úradu na schválenie podľa osobitného predpisu,41a) je povinný vypracovať prevádzkový poriadok v súlade s všeobecne záväzným právnym predpisom vydaným podľa § 95 ods. 2 písm. k). Ak prevádzkovateľ miestnej distribučnej sústavy alebo prevádzkovateľ distribučnej siete, ku ktorej je pripojených najviac 100 000 koncových odberateľov plynu, nepredkladá návrh prevádzkového poriadku úradu na schválenie podľa osobitného predpisu,41a) alebo ak úrad návrh prevádzkového poriadku neschváli, je povinný prevziať vzorový prevádzkový poriadok.
+- [paragraf-20.odsek-17] Stav núdze v elektroenergetike, predchádzanie stavu núdze v elektroenergetike a skúška stavu núdze v elektroenergetike
+  (17) Cenu podľa odseku 14 písm. b), c) a e) určí vláda nariadením vlády; cena môže byť určená rozdielne pre elektrinu vyrábanú rôznymi technológiami a môže byť určená rozdielne pre rôzne skupiny odberateľov elektriny. Pri určení ceny poskytuje úrad súčinnosť.
+- [paragraf-21.odsek-16] Krízová situácia v plynárenstve
+  (16) Cenu podľa odseku 13 písm. c), d) a g) určí vláda nariadením vlády; cena môže byť určená rozdielne pre rôzne skupiny odberateľov plynu. Pri určení ceny poskytuje úrad súčinnosť.
+- [paragraf-25b.odsek-4] Predmet odvodu
+  (4) Spôsob určenia výšky nadmerného príjmu platiteľom odvodu na základe tržieb z predaja vyrobenej elektriny vrátane vplyvu zaisťovacích obchodov týchto príjmov z predaja elektriny a spôsobu preukazovania výšky odvodu ustanoví vláda nariadením.
+- [paragraf-25f.odsek-1] Strop trhového príjmu
+  (1) Strop trhového príjmu okrem zariadení na výrobu elektriny podľa odsekov 2 a 3 pre trhový príjem získaný z predaja 1 MWh elektriny určí nariadením vláda v rozpätí od 50 do 250 eur podľa typu zdroja
+    a) z veternej energie,
+    b) zo slnečnej energie,
+    c) z geotermálnej energie,
+    d) z vodnej energie,
+    e) z plynného paliva z biomasy,
+    f) z pevného paliva z biomasy,
+    g) spaľovaním odpadu,
+    h) z jadrovej energie,
+    i) z hnedého uhlia,
+    j) z minerálnych olejov a biokvapaliny,50e)
+    k) z rašeliny.
+- [paragraf-25f.odsek-2] Strop trhového príjmu
+  (2) Strop trhového príjmu získaného z predaja 1 MWh vyrobenej elektriny pre výrobcov elektriny z obnoviteľných zdrojov energie a vysoko účinnou kombinovanou výrobou zo zdrojov podľa odseku 1, ktorí si uplatňujú podporu doplatkom a zároveň si neuplatňujú podporu vo forme prevzatia zodpovednosti za odchýlku výkupcom elektriny, sa vypočíta ako rozdiel ceny elektriny za jednotku množstva elektriny schválenej alebo určenej úradom podľa osobitného predpisu50f) a doplatku určeného podľa osobitného predpisu50g) s pripočítaním nákladu na odchýlku vo výške, ktorú ustanoví vláda nariadením.
+- [paragraf-25j.odsek-5] Všeobecné ustanovenia
+  (5) Finančné riaditeľstvo poskytuje ministerstvu všetky informácie potrebné na monitorovanie a podávanie správ Európskej komisii podľa osobitného predpisu.50j) Rozsah informácií podľa prvej vety ustanoví vláda nariadením.
+- [paragraf-95.odsek-1] Splnomocňovacie ustanovenia
+  (1) Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) rozsah a podmienky, za ktorých je odberateľ plynu chráneným odberateľom podľa § 3 písm. c) bodu 15.9.,
+    b) rozsah odbornej prípravy a požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti skúšobných komisií a obsah osvedčenia o odbornej spôsobilosti podľa § 5,
+    c) podrobnosti o rozsahu a postupe pri poskytovaní informácií nevyhnutných na výkon štátnej správy podľa § 11,
+    d) druhy, spôsob určenia a realizácie obmedzujúcich opatrení v elektroenergetike a opatrení zameraných na odstránenie stavu núdze v elektroenergetike, podrobnosti o postupe pri vyhlasovaní stavu núdze v elektroenergetike, podrobnosti o vyhlasovaní a oznamovaní obmedzujúcich opatrení v elektroenergetike a o ich odvolaní, a kategórie osôb, ktorým nemožno prerušiť alebo obmedziť dodávku elektriny,
+    e) podrobnosti o postupe pri vyhlasovaní krízovej situácie a jej úrovne podľa osobitného predpisu,44) o vyhlasovaní obmedzujúcich opatrení v plynárenstve pre jednotlivé kategórie odberateľov plynu, o opatreniach zameraných na odstránenie krízovej situácie a o spôsobe určenia obmedzujúcich opatrení v plynárenstve a opatrení zameraných na odstránenie krízovej situácie podľa § 21,
+    f) spôsob a rozsah informácií predkladaných ministerstvu o zabezpečení štandardu bezpečnosti dodávok plynu, spôsob vyhodnocovania zabezpečenia štandardu bezpečnosti dodávok plynu, postup pri ukladaní a vyhodnocovaní opatrení v prípade nedostatočného zabezpečenia štandardu bezpečnosti dodávok plynu a podrobnosti o štandarde bezpečnosti dodávok plynu podľa § 22,
+    g) podrobnosti o rozsahu technických podmienok podľa § 19 ods. 2 a 3,
+    h) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 42
+      1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny,
+      2. lehoty na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny, u ktorých je zavedenie inteligentných meracích systémov účelné do desiatich rokov,
+      3. požiadavky na súčinnosť jednotlivých účastníkov trhu s elektrinou pri inštalácii a prevádzke inteligentných meracích systémov,
+      4. požadované technické parametre inteligentných meracích systémov,
+      5. požiadavky na dátové prenosy, interoperabilitu inteligentných meracích systémov a spoluprácu jednotlivých systémov,
+      6. spôsob a podmienky prístupu k meraným údajom zo strany jednotlivých účastníkov trhu s elektrinou,
+      7. spôsob a podmienky prístupu k meraným údajom treťou stranou podľa požiadavky koncového odberateľa,
+      8. podrobnosti o bezpečnosti inteligentného meracieho systému, dátovej komunikácie, súkromí koncových odberateľov a ochrane ich údajov,
+    i) spôsob výpočtu škody spôsobenej neoprávneným odberom elektriny podľa § 46 ods. 2,
+    j) podrobnosti o zásadách prepočtu objemových jednotiek množstva na energiu podľa § 64 ods. 6 písm. h) a podmienky, za ktorých sa vykonáva určenie objemu plynu a spaľovacieho tepla objemového podľa § 76 ods. 6,
+    k) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 77
+      1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov plynu,
+      2. lehoty na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov plynu, u ktorých je zavedenie inteligentných meracích systémov účelné,
+      3. požiadavky na súčinnosť jednotlivých účastníkov trhu s plynom pri inštalácii a prevádzke inteligentných meracích systémov,
+      4. požadované technické parametre inteligentných meracích systémov,
+      5. požiadavky na dátové prenosy a spoluprácu jednotlivých systémov,
+      6. spôsob prístupu k meraným údajom zo strany jednotlivých účastníkov trhu s plynom,
+      7. spôsob prístupu k meraným údajom treťou stranou podľa požiadavky koncového odberateľa,
+      8. podrobnosti o bezpečnosti inteligentného meracieho systému, dátovej komunikácie a súkromí koncových odberateľov,
+    l) spôsob výpočtu škody spôsobenej neoprávneným odberom plynu podľa § 82 ods. 3,
+    m) obsah a podrobnosti ekonomicko-technického hodnotenia podľa § 12 ods. 4 písm. b) trinásteho bodu,
+    n) podrobnosti o postupe účastníkov trhu s plynom pri poskytovaní a prijímaní solidarity v dodávke plynu,
+    o) opatrenia nariaďované na základe rozhodnutia vlády v stave núdze v elektroenergetike podľa § 20 ods. 14 alebo v plynárenstve podľa § 21 ods. 13.
+- [paragraf-95.odsek-2] Splnomocňovacie ustanovenia
+  (2) Úrad vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) spôsob vedenia evidencie skutočností, ktoré sú predmetom účtovníctva, spôsob vedenia evidencie nákladov, výnosov, aktív a pasív, formu a termíny predkladania výstupov z evidencie na účely tohto zákona podľa § 16,
+    b) spôsob, rozsah a štruktúru poskytovania údajov o meraní alebo spotrebe elektriny na odbernom mieste koncového odberateľa elektriny v závislosti od typu merania na odbernom mieste a štruktúry merania, údajov potrebných na vykonanie zmeny dodávateľa elektriny alebo agregátora, údajov potrebných na poskytovanie flexibility a údajov potrebných na poskytovanie energetických služieb a uchovávania údajov o meraní alebo spotrebe elektriny prevádzkovateľom prenosovej sústavy podľa § 28 ods. 3 písm. x), prevádzkovateľom distribučnej sústavy podľa § 31 ods. 3 písm. m) a dodávateľom elektriny podľa § 34 ods. 2 písm. z),
+    c) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s vymenovaním alebo ustanovením a odvolaním osoby povinnej zabezpečiť súlad prevádzkovateľa distribučnej sústavy, prevádzkovateľa prepravnej siete, vlastníka prepravnej siete, prevádzkovateľa distribučnej siete a doklady prikladané k žiadosti podľa § 32 ods. 6, § 58 ods. 5, § 62 ods. 7 a 8 a § 65 ods. 6,
+    d) postupy a opatrenia týkajúce sa uchovávania údajov a formu a obsah uchovávaných údajov podľa § 34 ods. 2 písm. v) a § 69 ods. 2 písm. i),
+    e) spôsob, rozsah a štruktúru poskytovania meraných a vyhodnotených údajov o spotrebe na odbernom mieste odberateľa plynu v závislosti od typu merania na odbernom mieste a štruktúry merania a uchovávania údajov o spotrebe prevádzkovateľom prepravnej siete a prevádzkovateľom distribučnej siete podľa § 49 ods. 7 písm. j) a § 64 ods. 7 písm. i),
+    f) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s vymenovaním alebo voľbou a odvolaním štatutárneho orgánu alebo člena štatutárneho orgánu prevádzkovateľa prepravnej siete a doklady prikladané k žiadosti podľa § 52,
+    g) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s voľbou a odvolaním člena dozornej komisie prevádzkovateľa prepravnej siete a doklady prikladané k žiadosti podľa § 54,
+    h) náležitosti žiadosti o udelenie výnimky a doklady prikladané k žiadosti podľa § 75 ods. 5,
+    i) spôsob, rozsah a štruktúru poskytovania údajov výrobcom elektriny, prevádzkovateľom zariadenia na uskladňovanie elektriny, aktívnym odberateľom, energetickým spoločenstvom, prevádzkovateľom prenosovej sústavy, prevádzkovateľom distribučnej sústavy a organizátorom krátkodobého trhu s elektrinou,
+    j) podmienky výberového konania na poskytovanie služieb zariadenia na uskladňovanie elektriny podľa § 32b,
+    k) obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou, prevádzkovateľa siete a prevádzkovateľa zásobníka, rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy alebo prevádzkovateľa siete, a obsahové náležitosti plánu rozvoja distribučnej sústavy,
+    l) v oblasti tokov jalového elektrického výkonu a jeho kompenzácie podľa § 28 a 31
+      1. hraničné hodnoty tokov jalového elektrického výkonu z časti vymedzeného územia do prenosovej sústavy a opačným smerom na základe spoločnej analýzy nákladov a prínosov podľa osobitného predpisu,54b)
+      2. objem kompenzačných prostriedkov alebo nefrekvenčných podporných služieb pre jednotlivých prevádzkovateľov sústav a referenčných hodnôt pretoku jalového elektrického výkonu vzťahujúcich sa na časť vymedzeného územia, na základe spoločnej technickej analýzy prevádzkovateľa prenosovej sústavy a všetkých prevádzkovateľov regionálnych distribučných sústav,
+      3. požiadavky na súčinnosť prevádzkovateľov sústav na celé regulačné obdobie, spôsob a lehoty odovzdávania informácií o tokoch jalovej zložky elektriny a ich vyhodnocovania,
+    m) spôsob určenia primeranej náhrady z dôvodu poskytovania solidarity v dodávke plynu alebo opatrení súvisiacich s jej poskytovaním pri nedobrovoľnom uvoľňovaní plynu,
+    n) podmienky pripojenia a postup prevádzkovateľa sústavy pri pripojení elektroenergetických zariadení a odberných elektrických zariadení do sústavy,
+    o) spôsob výpočtu čistých nákladov povinnosti vo všeobecnom hospodárskom záujme podľa § 24d, vrátane príloh potrebných na výpočet čistých nákladov povinnosti vo všeobecnom hospodárskom záujme,
+    p) vzor žiadosti o vydanie potvrdenia o výške čistých nákladov povinnosti vo všeobecnom hospodárskom záujme podľa § 24d.
+- [paragraf-95.odsek-3] Splnomocňovacie ustanovenia
+  (3) Ministerstvo financií Slovenskej republiky vydá všeobecne záväzný právny predpis, ktorým ustanoví podrobnosti o osobitných požiadavkách na oddelené vedenie účtovníctva podľa § 24e.
+- [paragraf-96.odsek-28.bod-3] Prechodné ustanovenia
+  3. vyhláška Ministerstva hospodárstva Slovenskej republiky č. 459/2008 Z. z., ktorou sa ustanovujú podrobnosti o postupe pri vyhlasovaní stavu núdze, o vyhlasovaní obmedzujúcich opatrení pri stave núdze a o opatreniach zameraných na odstránenie stavu núdze v znení vyhlášky Ministerstva hospodárstva Slovenskej republiky č. 447/2009 Z. z.
+- [paragraf-96.odsek-29] Prechodné ustanovenia
+  (29) Ministerstvo vydá všeobecne záväzné právne predpisy podľa § 95 ods. 1 písm. d) a e) do 31. decembra 2012.
+- [paragraf-96.odsek-30] Prechodné ustanovenia
+  (30) Úrad vydá všeobecne záväzné právne predpisy podľa § 95 ods. 2 písm. a) a h) do 31. decembra 2012.
+- [paragraf-96h.odsek-12] Prechodné ustanovenia k úpravám účinným od 1. októbra 2022
+  (12) Úrad vydá všeobecne záväzný právny predpis podľa
+    a) § 95 ods. 2 písm. j), k) a m) do 31. decembra 2022,
+    b) § 95 ods. 2 písm. l) druhého bodu a tretieho bodu do 1. marca 2023,
+    c) § 95 ods. 2 písm. l) prvého bodu do 1. júla 2024,
+    d) § 95 ods. 2 písm. n) do 1. októbra 2023.
+- [paragraf-98.bod-6] Zrušovacie ustanovenie
+  6. vyhláška Ministerstva hospodárstva Slovenskej republiky č. 559/2007 Z. z., ktorou sa ustanovujú podrobnosti zásad prepočtu objemových jednotiek množstva plynu na energiu a podmienky, za ktorých sa vykonáva stanovenie objemu plynu a spaľovacieho tepla objemového v znení vyhlášky Ministerstva hospodárstva Slovenskej republiky č. 60/2008 Z. z.,
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Spôsob určenia výšky nadmerného príjmu
+    (1) Výška nadmerného príjmu sa určí podľa vzorca
+    (2) Trhový príjem z výroby elektriny za odvodové obdobie sa určí z čistých tržieb z predaja vyrobenej elektriny vrátane vplyvu zaisťovacích obchodov.
+    (3) Čisté tržby z predaja vyrobenej elektriny vrátane vplyvu zaisťovacích obchodov sa určia ako rozdiel tržieb a nákladov súvisiacich s vysporiadaním obchodov, ktorými sa v odvodovom období realizuje trhový príjem z predaja vyrobenej elektriny alebo zabezpečenie trhových príjmov z predaja výroby elektriny a ktoré pre každú obchodnú hodinu v technických jednotkách zaisťujú rovnosť množstva predanej elektriny a množstva vyrobenej elektriny zníženého o množstvo elektriny na vlastnú spotrebu elektriny pri výrobe elektriny a ostatnú vlastnú spotrebu elektriny výrobcu elektriny, množstvo elektriny vyrobenej a dodanej do odberného miesta alebo odovzdávacieho miesta platiteľa odvodu prostredníctvom prenosovej sústavy alebo distribučnej sústavy a množstvo vyrobenej a dodanej regulačnej elektriny prevádzkovateľovi prenosovej sústavy.
+    (4) Na účel určenia čistých tržieb z predaja vyrobenej elektriny platiteľ odvodu dokladá všetky údaje o tržbách, nákladoch a technických jednotkách podľa odseku 3 za všetky obchody podľa tohto nariadenia, a to pre každý obchod samostatne. Ak platiteľ odvodu vedie obchodnú evidenciu, v ktorej postupne eviduje v elektronickej podobe údaje podľa prvej vety chránené proti zmenám, použijú sa na určenie čistých tržieb z predaja vyrobenej elektriny údaje z takejto obchodnej evidencie. Ak platiteľ odvodu nevedie takúto obchodnú evidenciu, na určenie čistých tržieb z predaja vyrobenej elektriny sa použijú informácie evidované v účtovníctve platiteľa odvodu. Údaje z obchodnej evidencie alebo údaje z účtovníctva sa použijú ako vstupné údaje pre oznámenie o odvode z nadmerných príjmov.
+    (5) Obchody podľa odseku 3 zahŕňajú predaje a nákupy elektriny s fyzickou dodávkou elektriny aj bez fyzickej dodávky elektriny.
+    (6) Tržby súvisiace s vysporiadaním obchodov podľa odseku 3 zahŕňajú najmä výnosy z
+      a) predaja vyrobenej elektriny na veľkoobchodnom trhu s elektrinou vrátane iného predaja elektriny a zaisťovacích obchodov bez ohľadu na to, či elektrina bola pri vyrovnaní obchodu skutočne vyrobená,
+      b) predaja elektriny dodanej odberateľom elektriny, ktorých miesto odberu nie je priamo pripojené k prenosovej sústave alebo k distribučnej sústave, vrátane dodávok vyrobenej elektriny priamym vedením,
+      c) zúčtovania odchýlok z obchodov v súvislosti s výrobou elektriny,
+      d) nákupu elektriny na trhu, ak je namiesto dodávky elektriny zo zariadenia na výrobu elektriny predanej na obchodnú hodinu na vysporiadanie obchodu s elektrinou zo zariadenia na výrobu elektriny nakúpená elektrina na trhu.
+    (7) Náklady súvisiace s vysporiadaním obchodov podľa odseku 3 zahŕňajú náklady
+      a) priamo súvisiace s vyrovnaním obchodov na zabezpečenie trhových príjmov z predaja výroby elektriny,
+      b) na nákup elektriny na trhu, ak je namiesto dodávky elektriny zo zariadenia na výrobu elektriny predanej na obchodnú hodinu na vysporiadanie obchodu s elektrinou zo zariadenia na výrobu elektriny nakúpená elektrina na trhu,
+      c) zo zúčtovania odchýlok z obchodov v súvislosti s výrobou elektriny.
+    (8) Strop trhového príjmu za odvodové obdobie sa určí podľa vzorca
+  § 2
+  Strop trhového príjmu
+    Strop trhového príjmu je pre trhový príjem získaný z predaja 1 MWh elektriny vyrobenej
+      a) z veternej energie 180 eur,
+      b) zo slnečnej energie 120 eur,
+      c) z geotermálnej energie 180 eur,
+      d) z vodnej energie 180 eur,
+      e) z plynného paliva z biomasy 240 eur,
+      f) z pevného paliva z biomasy 240 eur,
+      g) spaľovaním odpadu 100 eur,
+      h) z jadrovej energie 180 eur,
+      i) z hnedého uhlia 230 eur,
+      j) z minerálnych olejov a biokvapaliny 180 eur,
+      k) z rašeliny 180 eur.
+  § 3
+  Náklad na odchýlku
+    Náklad na odchýlku podľa § 25f ods. 2 zákona o energetike na 1 MWh je
+      a) 25 eur, ak ide o elektrinu vyrobenú zo slnečnej energie,
+      b) 15 eur, ak ide o elektrinu vyrobenú z veternej energie,
+      c) 8 eur, ak ide o elektrinu vyrobenú zo zdrojov neuvedených v písmenách a) a b).
+  § 4
+  Rozsah informácií potrebných na monitorovanie a podávanie správ Európskej komisii
+    (1) Informácie potrebné na monitorovanie a podávanie správ Európskej komisii podľa § 25j ods. 5 zákona o energetike sa poskytujú na vyžiadanie Ministerstva hospodárstva Slovenskej republiky v rozsahu:
+      a) počet platiteľov odvodu, ktorí podali oznámenie o odvode z nadmerných príjmov,
+      b) údaje o výške nadmerného príjmu uvedenej v oznámení o odvode z nadmerných príjmov,
+      c) údaje o výške zaplateného odvodu z nadmerných príjmov a
+      d) ďalšie informácie týkajúce sa odvodu z nadmerných príjmov na účel plnenia povinností podľa osobitného predpisu.1)
+    (2) Informácie podľa odseku 1 sa poskytujú sumárne za jednotlivé typy zdrojov podľa § 2 za každé odvodové obdobie.
+  § 5
+  Pevné ceny elektriny pre stanovenie stropu trhového príjmu
+    (1) Ak je pevná cena elektriny pre výrobcov elektriny z obnoviteľných zdrojov energie s technológiou výroby elektriny zo spaľovania bioplynu a biomasy uvedená vo vykonateľnom rozhodnutí Úradu pre reguláciu sieťových odvetví podľa § 11 ods. 1 zákona o regulácii nižšia ako hodnota uvedená v § 2 znížená o 8 eur na MWh pre plynné palivo z biomasy a pre pevné palivo z biomasy, určuje sa pre rok 2023 výška pevnej ceny elektriny pre stanovenie stropu trhového príjmu získaného z predaja 1 MWh vyrobenej elektriny pre výrobcov elektriny z obnoviteľných zdrojov energie s technológiou výroby elektriny zo spaľovania bioplynu a biomasy podľa § 25f ods. 2 zákona o energetike na hodnoty uvedené v § 2 znížené o 8 eur na MWh.
+    (2) Ak je pevná cena elektriny pre výrobcov elektriny z vysokoúčinnej kombinovanej výroby elektriny a tepla zo spaľovania palív uvedených v § 2 uvedená vo vykonateľnom rozhodnutí Úradu pre reguláciu sieťových odvetví podľa § 11 ods. 1 zákona o regulácii nižšia ako hodnota uvedená v § 2 pre príslušné palivo znížená o 8 eur na MWh, určuje sa pre rok 2023 výška pevnej ceny elektriny pre stanovenie stropu trhového príjmu získaného z predaja 1 MWh vyrobenej elektriny pre výrobcov elektriny z vysokoúčinnej kombinovanej výroby elektriny a tepla zo spaľovania palív uvedených v § 2 podľa § 25f ods. 2 zákona o energetike na hodnoty uvedené v § 2 znížené o 8 eur na MWh.
+  § 6
+  Zohľadnenie pevných cien elektriny pre stanovenie podpory elektriny a stropu trhového príjmu
+    Pevné ceny elektriny pre stanovenie podpory a stropu trhového príjmu určené na rok 2023 podľa § 5 a odvod z nadmerného príjmu za odvodové obdobie v roku 2023 podľa § 1 sa zohľadnia pri stanovení korekcie podľa osobitného predpisu2) pri cenovej regulácii výroby elektriny z obnoviteľných zdrojov energie a výroby elektriny vyrobenej vysoko účinnou kombinovanou výrobou podľa § 11 ods. 1 zákona o regulácii na rok 2024 a nasledujúce roky.
+  § 7
+  Účinnosť
+    Toto nariadenie vlády nadobúda účinnosť dňom vyhlásenia.
+POZNÁMKY POD ČIAROU
+  1) Čl. 19 nariadenia Rady (EÚ) 2022/1854 zo 6. októbra 2022 o núdzovom zásahu s cieľom riešiť vysoké ceny energie (Ú. v. EÚ L 261I, 7. 10. 2022).
+  2) § 6 ods. 5 zákona č. 309/2009 Z. z. o podpore obnoviteľných zdrojov energie a vysoko účinnej kombinovanej výroby a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+</regulation_text>

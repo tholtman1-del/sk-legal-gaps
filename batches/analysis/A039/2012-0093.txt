@@ -1,0 +1,100 @@
+<regulation>
+id: 93/2012 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva spravodlivosti Slovenskej republiky
+issued: 2012-02-20 (z 20. februára 2012,)
+effective from: 2012-04-01
+still in force: True
+title: ktorou sa ustanovuje paušálna suma trov trestného konania a výška a spôsob úhrady zvýšených trov trestného konania
+opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 554 ods. 3, § 555 ods. 3 a § 556 ods. 1 zákona č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 554 ods. 3 of act 301/2005 (printed as „§ 554 ods. 3“)
+[version 20120101] cited unit:
+  (3) Výšku a spôsob úhrady zvýšených trov trestného konania podľa odseku 1 ustanoví všeobecne záväzný predpis, ktorý vydá ministerstvo spravodlivosti.
+[version 20120101] enclosing section:
+  § 554
+    (1) Ak obvinený, svedok alebo iná osoba, ktorá bola o úkone riadne upovedomená alebo na úkon predvolaná, bezdôvodnou neúčasťou spôsobí, že úkon sa v prípravnom konaní nemohol vykonať alebo hlavné pojednávanie alebo verejné zasadanie sa muselo odročiť, je povinný uhradiť náklady spojené s opakovaním úkonu alebo s novým hlavným pojednávaním alebo verejným zasadnutím, ako aj náklady, ktoré vznikli osobe, ktorá sa na úkone zúčastnila, ak nemá nárok na náhradu nákladov štátom. O tom musia byť obvinený, svedok a ostatné osoby poučení.
+    (2) O výške náhrady podľa odseku 1 rozhodne orgán činný v trestnom konaní alebo súd, ktorého úkon bol zmarený alebo ktorý vykonal konanie na základe vedome nepravdivého oznámenia. V prípravnom konaní takým rozhodnutím môže prokurátor poveriť asistenta prokurátora. V konaní pred súdom rozhodne predseda senátu alebo ním poverený vyšší súdny úradník.
+    (3) Výšku a spôsob úhrady zvýšených trov trestného konania podľa odseku 1 ustanoví všeobecne záväzný predpis, ktorý vydá ministerstvo spravodlivosti.
+    (4) Proti rozhodnutiu podľa odseku 2 je prípustná sťažnosť, ktorá má odkladný účinok.
+[current version of the act] provision still exists: True
+
+## § 555 ods. 3 of act 301/2005 (printed as „§ 555 ods. 3“)
+[version 20120101] cited unit:
+  (3) Paušálnu sumu podľa odseku 1 písm. d) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.
+[version 20120101] enclosing section:
+  § 555
+    (1) Ak bol obžalovaný právoplatne uznaný za vinného, je povinný nahradiť štátu
+      a) trovy spojené s výkonom väzby,
+      b) trovy spojené s výkonom trestu odňatia slobody,
+      c) vyplatenú odmenu a náhradu ustanovenému obhajcovi a ustanovenému zástupcovi z radov advokátov podľa § 47 ods. 6, ak nemá nárok na bezplatnú obhajobu alebo na obhajobu za zníženú náhradu,
+      d) paušálnou sumou ostatné trovy, ktoré znáša štát.
+    (2) Úhradu trov spojených s výkonom väzby a s výkonom trestu odňatia slobody upravuje osobitný predpis.
+    (3) Paušálnu sumu podľa odseku 1 písm. d) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.
+    (4) Ak poškodený nepreukázal, že ustanovenie zástupcu podľa § 47 ods. 6 bolo odôvodnené, je povinný nahradiť štátu trovy spojené s uplatňovaním jeho nároku.
+[current version of the act] provision still exists: True
+
+## § 556 ods. 1 of act 301/2005 (printed as „§ 556 ods. 1 zákona č. 301/2005 Z. z.“)
+[version 20120101] cited unit:
+  (1) Kto podal celkom bezvýsledne dovolanie alebo návrh na obnovu konania, je povinný nahradiť štátu trovy konania o tomto dovolaní alebo návrhu na obnovu konania, a to paušálnou sumou, ktorú ustanoví ministerstvo spravodlivosti všeobecne záväzným právnym predpisom. Ďalej je povinný nahradiť štátu odmenu a náhradu obhajcovi, ak bol v súvislosti s týmto konaním ustanovený, ak obvinený nemá nárok na bezplatnú obhajobu alebo na obhajobu za zníženú odmenu.
+[version 20120101] enclosing section:
+  § 556
+    (1) Kto podal celkom bezvýsledne dovolanie alebo návrh na obnovu konania, je povinný nahradiť štátu trovy konania o tomto dovolaní alebo návrhu na obnovu konania, a to paušálnou sumou, ktorú ustanoví ministerstvo spravodlivosti všeobecne záväzným právnym predpisom. Ďalej je povinný nahradiť štátu odmenu a náhradu obhajcovi, ak bol v súvislosti s týmto konaním ustanovený, ak obvinený nemá nárok na bezplatnú obhajobu alebo na obhajobu za zníženú odmenu.
+    (2) Povinnosť na náhradu podľa odseku 1 nepostihuje prokurátora a orgán sociálnoprávnej ochrany detí a sociálnej kurately.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 301/2005 TRESTNÝ PORIADOK (version(s): 20120101)
+- [paragraf-10.odsek-10] Výklad niektorých pojmov
+  (10) Policajtom sa na účely tohto zákona rozumie aj príslušník Policajného zboru, ktorý nie je vyšetrovateľom Policajného zboru alebo povereným príslušníkom Policajného zboru uvedeným v odseku 8 písm. a) a c) v rozsahu určenom všeobecne záväzným právnym predpisom, ktorý vydá Ministerstvo vnútra Slovenskej republiky na vykonávanie rozhodnutí, opatrení a úkonov trestného konania vo vyšetrovaní alebo v skrátenom vyšetrovaní.
+- [paragraf-95.odsek-1] Zaistenie peňažných prostriedkov
+  (1) Ak skutočnosti nasvedčujú tomu, že peňažné prostriedky na účte v banke alebo v pobočke zahraničnej banky alebo iné peňažné prostriedky sú určené na spáchanie trestného činu, na jeho spáchanie boli použité alebo sú výnosom z trestnej činnosti, môže predseda senátu a v prípravnom konaní prokurátor vydať príkaz, aby peňažné prostriedky boli zaistené. Príkaz na zaistenie podľa prvej vety sa môže týkať aj peňažných prostriedkov dodatočne došlých na účet vrátane príslušenstva, ak sa dôvod zaistenia vzťahuje aj na ne.
+- [paragraf-96.odsek-1] Zaistenie zaknihovaných cenných papierov
+  (1) Ak zistené skutočnosti nasvedčujú tomu, že zaknihovaný cenný papier je určený na spáchanie trestného činu, na jeho spáchanie bol použitý alebo je výnosom z trestnej činnosti, môže predseda senátu a v prípravnom konaní prokurátor vydať príkaz na registráciu pozastavenia práva nakladať s cenným papierom.
+- [paragraf-554.odsek-3] 
+  (3) Výšku a spôsob úhrady zvýšených trov trestného konania podľa odseku 1 ustanoví všeobecne záväzný predpis, ktorý vydá ministerstvo spravodlivosti.
+- [paragraf-555.odsek-3] 
+  (3) Paušálnu sumu podľa odseku 1 písm. d) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.
+- [paragraf-556.odsek-1] 
+  (1) Kto podal celkom bezvýsledne dovolanie alebo návrh na obnovu konania, je povinný nahradiť štátu trovy konania o tomto dovolaní alebo návrhu na obnovu konania, a to paušálnou sumou, ktorú ustanoví ministerstvo spravodlivosti všeobecne záväzným právnym predpisom. Ďalej je povinný nahradiť štátu odmenu a náhradu obhajcovi, ak bol v súvislosti s týmto konaním ustanovený, ak obvinený nemá nárok na bezplatnú obhajobu alebo na obhajobu za zníženú odmenu.
+- [paragraf-561.odsek-1] 
+  (1) Podrobnosti o organizácii práce a postupe pri vybavovaní trestných vecí okresnými súdmi a krajskými súdmi ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.
+- [paragraf-561.odsek-2] 
+  (2) Podrobnosti o podmienkach a postupe prokurátora pri konaní o dohode o vine a treste ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.
+- [paragraf-561.odsek-3] 
+  (3) Podrobnosti o tvorbe spisu vrátane číslovania listov a vyhotovovania jeho obsahu orgánmi činnými v trestnom konaní a súdmi ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti po dohode s Ministerstvom vnútra Slovenskej republiky.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Paušálna suma trov trestného konania na účely uvedené v § 555 ods. 1 písm. d) zákona v trestnom konaní, v ktorom
+    a) bol vydaný trestný rozkaz, ktorý sa stal právoplatným, je 60 eur,
+    b) sa rozsudok stal právoplatným po vykonaní konania o dohode o vine a treste, je 80 eur,
+    c) sa rozsudok stal právoplatným po vykonaní hlavného pojednávania, je 120 eur.
+  § 2
+    (1) Ak bol v trestnom konaní podaný znalecký posudok, paušálna suma trov trestného konania podľa § 1 sa zvyšuje o
+      a) 150 eur, ak sa pribral jeden znalec,
+      b) 200 eur, ak sa pribrali dvaja a viacerí znalci.
+    (2) Paušálna suma trov trestného konania podľa odseku 1 písm. b) sa použije aj v trestnom konaní, v ktorom sa rozhodlo o pribratí znaleckého ústavu alebo inej právnickej osoby, ktorá je špecializovaným vedeckým a odborným pracoviskom alebo špecializovaným odborným pracoviskom na podanie posudku podľa § 147 ods. 1 a 2 zákona; to neplatí, ak ide o odborné vyjadrenie mimo znaleckej činnosti alebo o písomné potvrdenie podľa § 141 ods. 1 a 3 zákona.
+  § 3
+    Paušálna suma trov trestného konania na účely uvedené v § 556 ods. 1 zákona, ak odsúdený podal celkom bezvýsledne dovolanie alebo návrh na obnovu konania, je 200 eur.
+  § 4
+  Výšku zvýšených trov trestného konania na účely uvedené v § 554 ods. 3 zákona, ak obvinený, svedok alebo iná osoba, ktorá bola o úkone riadne upovedomená alebo na úkon riadne predvolaná, bezdôvodnou neúčasťou spôsobí, že úkon sa v prípravnom konaní nemohol vykonať alebo hlavné pojednávanie alebo verejné zasadnutie sa muselo odročiť, tvorí
+    a) v prípravnom konaní súčet preukázaných nákladov svedkov, znalcov a tlmočníkov a ostatných účelne vynaložených nákladov,
+    b) v konaní pred súdom súčet preukázaných nákladov svedkov, znalcov, tlmočníkov a prísediacich a ostatných účelne vynaložených nákladov.
+  § 5
+    Zvýšené trovy trestného konania sa uhrádzajú prevodom z účtu povinného na účet orgánu, ktorý o nich rozhodol, poštovou poukážkou alebo v hotovosti.
+  § 6
+    Na trovy trestného konania, ktoré sa právoplatne skončilo pred dňom účinnosti tejto vyhlášky, sa vzťahujú doterajšie predpisy.
+  § 7
+    Zrušujú sa:
+      1. vyhláška Ministerstva spravodlivosti Slovenskej republiky č. 620/2005 Z. z., ktorou sa ustanovuje paušálna suma trov trestného konania,
+      2. vyhláška Ministerstva vnútra Slovenskej republiky a Ministerstva spravodlivosti Slovenskej republiky č. 61/1995 Z. z., ktorou sa ustanovuje výška a spôsob úhrady zvýšených trov trestného konania.
+  § 8
+    Táto vyhláška nadobúda účinnosť 1. apríla 2012.
+</regulation_text>

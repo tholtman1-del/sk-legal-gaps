@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Art. 120(1) and § 879a of the Civil Code allow the government to specify vague statutory concepts. Courts treat NV 87/1995 as a binding definition of 'primerané', and the old version already capped the monument and grave items. The reference may bring in only the list of items in § 101(2), not the amount cap in (3).",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Depends on interpretation. If the cap is applied, it limits tort claims without statutory authority until 30 Jun 2027.",
+   "human_checks": [
+    "Read the dôvodová správa of 11/2025: was a cap intended?",
+    "Check court decisions after 15 Feb 2025 on funeral costs over € 2,324.40."
+   ]
+  }
+ ],
+ "_meta": {
+  "verifier": "in-session Claude Code, same session as the analyst",
+  "independence": "reduced: the analyst and the verifier are the same model in the same context. Each finding was argued against deliberately, but this is not the independent second pass the API pipeline gives.",
+  "date": "2026-12-13"
+ }
+}

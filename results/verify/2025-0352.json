@@ -1,0 +1,27 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 15a allows the government to set the 'spôsob poskytnutia' of the subsidy, and deeming conditions met is a way of granting it. Also, § 8a(1) of 523/2004 lets implementing acts set the conditions 'podrobnejšie'. Both fail: a presumption does not specify a condition, it removes the duty to prove it, and § 8a(1) itself says the budget-rule provisions are 'nedotknuté'.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "",
+   "human_checks": [
+    "Check whether NKÚ or the Ministry of Finance commented on §§ 3f/3j/3s-type subsidies."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 15a lets the government set the 'účel' of the subsidy with deviations from the Act. Nothing in its wording requires a causal link to the emergency, only that it is used during one.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Budget-transparency point only; the emergency was still in force (checked: Ministry of Interior situation report 12/2025).",
+   "human_checks": []
+  }
+ ],
+ "_meta": {
+  "verifier": "in-session Claude Code, same session as the analyst",
+  "independence": "reduced: the analyst and the verifier are the same model in the same context. Each finding was argued against deliberately, but this is not the independent second pass the API pipeline gives.",
+  "date": "2026-12-13"
+ }
+}

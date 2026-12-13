@@ -1,0 +1,54 @@
+<regulation>
+id: 85/1996 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 1996-03-19 (z 19. marca 1996)
+effective from: 1996-03-30
+still in force: True
+title: o podmienkach platenia odvodov za drobenie pozemkov
+opening formula: Vláda Slovenskej republiky podľa § 22 ods. 3 zákona Národnej rady Slovenskej republiky č. 180/1995 Z. z. o niektorých opatreniach na usporiadanie vlastníctva k pozemkom (ďalej len „zákon“) nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 22 ods. 3 of act 180/1995 (printed as „§ 22 ods. 3 zákona Národnej rady Slovenskej republiky č. 180/1995 Z. z.“)
+[version 19950901] cited unit:
+  (3) Vláda nariadením ustanoví podrobnosti o podmienkach platenia odvodov podľa odsekov 1 a 2.
+[version 19950901] enclosing section:
+  § 22
+    (1) Ak má na základe právneho úkonu48) alebo rozhodnutia súdu o vyporiadaní spoluvlastníctva49) alebo rozhodnutia o dedičstve50) vzniknúť rozdelením jestvujúcich pozemkov uvedených v § 21 ods. 1 pozemok vo výmere menšej ako 20 000 m2 a väčšej ako sú výmery uvedené v § 23 ods. 1, je nadobúdateľ povinný zaplatiť odvod vo výške
+      a) 20 % ceny pozemku,51) ak má vzniknúť poľnohospodársky pozemok vo výmere od 2 001 m2 do 5 000 m2 alebo lesný pozemok vo výmere od 5 001 m2 do 10 000 m2,
+      b) 10 % ceny pozemku, ak má vzniknúť poľnohospodársky pozemok vo výmere od 5 001 m2 do 20 000 m2 alebo lesný pozemok vo výmere od 10 001 m2 do 20 000 m2.
+    (2) Odvod podľa odseku 1 je príjmom Štátneho fondu ochrany a zveľadenia poľnohospodárskeho pôdneho fondu,52) ak ide o odvod platený nadobúdateľom poľnohospodárskeho pozemku, alebo Štátneho fondu zveľaďovania lesa Slovenskej republiky,53) ak ide o odvod platený nadobúdateľom lesného pozemku.
+    (3) Vláda nariadením ustanoví podrobnosti o podmienkach platenia odvodov podľa odsekov 1 a 2.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 180/1995 o niektorých opatreniach na usporiadanie vlastníctva k pozemkom (version(s): 19950901)
+- [paragraf-8.odsek-3] 
+  (3) Podrobnejšie vymedzenie náležitostí registra a jeho technického zostavenia, ako aj podmienky na výber určeného operátu upraví všeobecne záväzný právny predpis, ktorý vydá úrad po dohode s ministerstvom.
+- [paragraf-22.odsek-3] 
+  (3) Vláda nariadením ustanoví podrobnosti o podmienkach platenia odvodov podľa odsekov 1 a 2.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 22 ods. 3 (180/1995) now holds other text; the delegation moved to § 22 ods. 4 (100% identical)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Odvod za vznik poľnohospodárskeho pozemku alebo lesného pozemku, ktorý vznikol z jestvujúceho pozemku vo výmere a za podmienok uvedených v zákone1) (ďalej len „odvod“), sa platí jednorazovo pred vkladom2) alebo pred záznamom3) vlastníckeho práva k pozemku do katastra nehnuteľností.
+  § 2
+    (1) Odvod sa platí prostredníctvom daňového úradu, v ktorého obvode príslušnosti sa poľnohospodársky alebo lesný pozemok nachádza, bezhotovostným prevodom z účtu vedeného v banke alebo v hotovosti poštovou poukážkou.
+    (2) Dokladom o zaplatení odvodu je pri platení
+      a) bezhotovostným prevodom z účtu platiteľa vedeného v banke výpis z tohto účtu,
+      b) v hotovosti poštová poukážka.
+  § 3
+    Toto nariadenie nadobúda účinnosť dňom vyhlásenia.
+POZNÁMKY POD ČIAROU
+  1) § 22 ods. 1 zákona Národnej rady Slovenskej republiky č. 180/1995 Z. z. o niektorých opatreniach na usporiadanie vlastníctva k pozemkom.
+  2) § 28 zákona Národnej rady Slovenskej republiky č. 162/1995 Z. z. o katastri nehnuteľností a o zápise vlastníckych a iných práv k nehnuteľnostiam (katastrálny zákon).
+  3) § 34 zákona Národnej rady Slovenskej republiky č. 162/1995 Z. z.
+</regulation_text>

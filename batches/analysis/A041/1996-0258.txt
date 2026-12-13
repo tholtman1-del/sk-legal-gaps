@@ -1,0 +1,37 @@
+<regulation>
+id: 258/1996 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 1996-08-13 (z 13. augusta 1996,)
+effective from: 1996-08-24
+still in force: True
+title: ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy
+opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 10 of act 221/1996 (printed as „§ 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z.“)
+[version 19960724] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 19960724] cited unit:
+  § 10
+  Zoznam obcí
+    Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 221/1996 o územnom a správnom usporiadaní Slovenskej republiky (version(s): 19960724)
+- [paragraf-10.odsek-1] Zoznam obcí
+  Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+- [paragraf-15.odsek-1] Splnomocňovacie ustanovenie
+  Ministerstvo vnútra ustanoví po dohode s Úradom geodézie, kartografie a katastra Slovenskej republiky všeobecne záväzným právnym predpisom podrobnosti o číslovaní stavieb a označovaní ulíc a iných verejných priestranstiev.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy je uvedený v prílohe tohto nariadenia.
+  § 2
+    Toto nariadenie nadobúda účinnosť dňom vyhlásenia.
+</regulation_text>

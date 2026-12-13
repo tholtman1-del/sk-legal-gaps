@@ -253,7 +253,8 @@ interior ministry regulated priority connection in some other form?
 
 ## Next steps
 
-1. Run `analyze` → `verify` on the corpus. The pilot's 743 records came to ~6.3M tokens (`analyze --dry-run`); the
+1. Run the model stages. Without an API key, use the session batches (`batches/README.md`): 51
+   analysis batches, A001–A004 first (the lint-flagged regulations). With a key: run `analyze` → `verify` on the corpus. The pilot's 743 records came to ~6.3M tokens (`analyze --dry-run`); the
    full corpus is about eight times that, so start with the lint-flagged or in-force records. Use `--batch submit` for half price, or start with
    `--area` or `--in-force-only` to cut the volume.
 2. Done (13 Dec): crawl extended to 1993–2022. The "lost basis" category is richer for older

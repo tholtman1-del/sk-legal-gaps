@@ -1,0 +1,20 @@
+{
+ "regulation_summary": "Ministry of Justice decree adding a substitute candidate from the § 16a(3)(d) group to the special examination committee for insolvency administrators.",
+ "basis_assessment": [
+  {
+   "citation": "§ 38 písm. e) zákona č. 8/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o špeciálnej správcovskej skúške a špeciálnej komisii",
+   "notes": "Fits."
+  }
+ ],
+ "findings": [],
+ "limitations": "",
+ "_meta": {
+  "analyst": "in-session Claude Code (not the API pipeline)",
+  "date": "2026-12-13",
+  "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+ }
+}

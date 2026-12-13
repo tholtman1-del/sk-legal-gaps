@@ -1,0 +1,114 @@
+<regulation>
+id: 55/2004 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva životného prostredia Slovenskej republiky
+issued: 2004-01-26 (z 26. januára 2004,)
+effective from: 2004-02-15
+still in force: True
+title: ktorou sa ustanovujú náležitosti prevádzkových poriadkov verejných vodovodov a verejných kanalizácií
+opening formula: Ministerstvo životného prostredia Slovenskej republiky podľa § 33 ods. 4 zákona č. 442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 33 ods. 4 of act 442/2002 (printed as „§ 33 ods. 4 zákona č. 442/2002 Z. z.“)
+[version 20040101] cited unit:
+  (4) Náležitosti prevádzkových poriadkov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20040101] enclosing section:
+  § 33
+  Prevádzkový poriadok verejného vodovodu alebo verejnej kanalizácie
+    (1) Prevádzkový poriadok verejného vodovodu obsahuje zoznam významných odberov vody a rozhodujúcich odberateľov vody z verejného vodovodu, údaje o množstve vody v jednotlivých odberových miestach, prehľad spotreby vody, upravuje podmienky zásobovania vodou z verejného vodovodu a obsahuje vymedzenie činností súvisiacich s verejným vodovodom a vodovodnou prípojkou.
+    (2) Prevádzkový poriadok verejnej kanalizácie upravuje najvyššiu prípustnú mieru znečistenia odpadových vôd z priemyslu a osobitných odpadových vôd vypúšťaných do verejnej kanalizácie, meranie množstva vody odvedenej do verejnej kanalizácie a podrobnejšie podmienky odvádzania a čistenia odpadových vôd a obsahuje vymedzenie činností súvisiacich s verejnou kanalizáciou a kanalizačnými prípojkami.
+    (3) Prevádzkový poriadok verejného vodovodu alebo verejnej kanalizácie schvaľuje vlastník verejného vodovodu alebo vlastník verejnej kanalizácie po prerokovaní so správcom vodného toku11) s výnimkou prevádzkových poriadkov, ktoré schvaľuje ministerstvo [§ 36 ods. 3 písm. g)].
+    (4) Náležitosti prevádzkových poriadkov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[current version of the act] provision still exists: True
+
+- whole-act reference to 276/2001: „č. 276/2001 Z. z.“
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 276/2001 o regulácii v sieťových odvetviach a o zmene a doplnení niektorých zákonov (version(s): 20030101)
+- [paragraf-5.odsek-1.pismeno-j] Pôsobnosť úradu
+  j) vydáva na základe zákona všeobecne záväzné právne predpisy, ktoré sa vyhlasujú uverejnením v Zbierke zákonov Slovenskej republiky,5)
+- [paragraf-12.odsek-4] Regulácia cien v sieťových odvetviach
+  (4) Podrobnosti o postupe pri regulácii cien v sieťových odvetviach a pri určovaní rozsahu ekonomicky oprávnených nákladov a primeraného zisku podľa odseku 2 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+
+## Act 442/2002 o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach (version(s): 20040101)
+- [paragraf-6.odsek-13] Odborná spôsobilosť
+  (13) Podrobnosti o požiadavkách na kvalifikáciu, o rozsahu skúšky odbornej spôsobilosti, o zriaďovaní a činnosti odborných komisií a o osvedčeniach o odbornej spôsobilosti na prevádzkovanie verejných vodovodov alebo verejných kanalizácií ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-10.odsek-3] Verejné vodovody
+  (3) Podrobnosti o technických požiadavkách pre návrh, projektovú dokumentáciu a výstavbu verejných vodovodov vrátane úpravy vody ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-11.odsek-3] Verejné kanalizácie
+  (3) Podrobnosti o technických požiadavkách pre návrh, projektovú dokumentáciu a výstavbu verejných kanalizácií vrátane čistenia odpadových vôd ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-12.odsek-5] Požiadavky na kvalitu vody odoberanej na úpravu na pitnú vodu
+  (5) Ukazovatele kvality surovej vody a ich hraničné hodnoty pre jednotlivé kategórie štandardných metód úpravy surovej vody na pitnú vodu, spôsob a frekvenciu merania hodnôt jednotlivých ukazovateľov, definície jednotlivých štandardných metód úpravy surovej vody na pitnú vodu, sledované parametre, odporúčané metódy, početnosť odberov vzoriek a analýz a spôsob odovzdávania výsledkov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-13.odsek-2] Kvalita pitnej vody a sledovanie kvality vôd
+  (2) Vlastník verejného vodovodu je povinný zabezpečiť sledovanie kvality vody odoberanej z vodného zdroja počas jej odberu, akumulácie, úpravy a dopravy k odberateľovi a zistené hodnoty výsledkov odovzdávať príslušnému orgánu na ochranu zdravia1) a obvodnému úradu životného prostredia. Početnosť odberov vzoriek a požiadavky na rozsah a výkon rozborov pitnej vody ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-13.odsek-3] Kvalita pitnej vody a sledovanie kvality vôd
+  (3) Vlastník verejnej kanalizácie je povinný zabezpečiť vykonávanie odberu vzoriek odpadových vôd, ich rozbory a zistené hodnoty výsledkov odovzdávať obvodnému úradu životného prostredia. Rozsah a početnosť odberov vzoriek a požiadavky na rozsah a vykonávanie rozborov odpadových vôd ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-15.odsek-6] Povinnosti vlastníka verejného vodovodu
+  (6) Vlastník verejného vodovodu je povinný poskytovať ministerstvu a príslušným orgánom verejnej správy údaje potrebné na spracovanie situačných správ za uplynulý rok na úseku verejných vodovodov, údaje na koncepčnú činnosť v oblasti verejných vodovodov a údaje z majetkovej a prevádzkovej evidencie o objektoch a zariadeniach verejného vodovodu. Podrobnosti o poskytovaní potrebných údajov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-16.odsek-6] Povinnosti vlastníka verejnej kanalizácie
+  (6) Vlastník verejnej kanalizácie je povinný poskytovať ministerstvu a príslušným orgánom verejnej správy údaje potrebné na spracovanie situačných správ za uplynulý rok na úseku verejných kanalizácií, údaje na koncepčnú činnosť v oblasti verejných kanalizácií a údaje z majetkovej a prevádzkovej evidencie o objektoch a zariadeniach verejnej kanalizácie. Podrobnosti o poskytovaní potrebných údajov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-29.odsek-4] 
+  (4) Ak nie je množstvo vôd z povrchového odtoku odvádzané do verejnej kanalizácie priamo kanalizačnou prípojkou alebo cez uličnú vpusť merané, vypočíta sa toto množstvo spôsobom, ktorý ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo. Spôsob výpočtu množstva vôd z povrchového odtoku odvádzaných do verejnej kanalizácie musí byť uvedený v zmluve o odvádzaní odpadových vôd.
+- [paragraf-29.odsek-5] 
+  (5) Ak vypúšťa producent do verejnej kanalizácie vodu z iných zdrojov ako z verejného vodovodu a ak nie je možné zistiť množstvo vypúšťanej odpadovej vody meraním alebo iným spôsobom ustanoveným vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo, zistí sa množstvo vypúšťaných odpadových vôd odborným výpočtom overeným prevádzkovateľom verejnej kanalizácie.
+- [paragraf-29.odsek-9] 
+  (9) Podrobnosti o meraní množstva vody dodanej verejným vodovodom a množstva vypúšťaných odpadových vôd, spôsob výpočtu množstva vypúšťaných odpadových vôd a spôsob výpočtu množstva vôd z povrchového odtoku odvádzaných do verejnej kanalizácie a smerné čísla spotreby vody ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-33.odsek-4] Prevádzkový poriadok verejného vodovodu alebo verejnej kanalizácie
+  (4) Náležitosti prevádzkových poriadkov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-40.odsek-4] Priestupky
+  (4) Ak sa v tomto zákone neustanovuje inak, vzťahuje sa na priestupky a ich prejednávanie všeobecne záväzný právny predpis o priestupkoch.30)
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Prevádzkový poriadok verejného vodovodu obsahuje technicko-prevádzkovú dokumentáciu, pokyny výrobcov alebo konečných dodávateľov všetkých zariadení vlastníka verejného vodovodu, pokyny, návody a postupy pri výkone vodohospodárskych činností súvisiacich s prevádzkovaním verejného vodovodu a jeho jednotlivých objektov a zariadení a zoznam významných odberov vody a rozhodujúcich odberateľov vody. Pri použití zariadení na obsluhu a údržbu strojových zariadení a elektrických zariadení a systémov merania a regulácie prevádzkový poriadok verejného vodovodu obsahuje aj technickú dokumentáciu, pokyny, návody a postupy výrobcu alebo dodávateľa týchto zariadení. Uvádzanie verejného vodovodu do prevádzky, vykonávanie jeho správy, riadenie, kontrola, údržba, regulácia a zastavenie jeho prevádzky sa vykonávajú podľa prevádzkového poriadku verejného vodovodu.
+    (2) Rozhodujúcim odberateľom vody je odberateľ, ktorý odoberá aspoň 5 % objemu dodávanej vody verejným vodovodom, a aj iný vlastník prevádzkovo súvisiaceho verejného vodovodu, ktorému sa voda dodáva.
+    (3) Prevádzkový poriadok verejného vodovodu sa vypracúva v primeranom rozsahu k technickému riešeniu verejného vodovodu; skladá sa z textovej časti a z výkresovej dokumentácie.
+    (4) Prevádzkový poriadok verejného vodovodu sa vypracúva na existujúce objekty a zariadenia verejného vodovodu v rozsahu skutočného vyhotovenia stavby a výsledkov skúšobnej prevádzky verejného vodovodu.
+    (5) Náležitosti prevádzkového poriadku verejného vodovodu sú uvedené v prílohe č. 1.
+    (6) Prevádzkový poriadok verejného vodovodu sa priebežne aktualizuje pri rozširovaní, rekonštrukcii a zmene objektov alebo zariadení verejného vodovodu a pri zmene podmienok prevádzky verejného vodovodu. Pri jeho aktualizácii sa zohľadňujú nové skutočnosti a ich vplyv na prevádzku existujúcich objektov a zariadení verejného vodovodu v nadväznosti na existujúci prevádzkový poriadok verejného vodovodu.
+    (7) Ak je súčasťou verejného vodovodu vodárenský zdroj, ktorý súvisí s vodárenským tokom1) alebo s vodárenskou nádržou, prevádzkový poriadok verejného vodovodu musí byť v súlade s manipulačným poriadkom vodnej stavby2) na vodárenskom toku alebo na vodárenskej nádrži a s manipulačným poriadkom verejného vodovodu.
+    (8) Prevádzkový poriadok verejného vodovodu musí byť prístupný na nahliadnutie na jednotlivých stupňoch riadenia prevádzky verejného vodovodu.
+  § 2
+    (1) Prevádzkový poriadok verejného vodovodu na skúšobnú prevádzku obsahuje dokumentáciu na operatívne riadenie skúšobnej prevádzky realizovanej stavby verejného vodovodu, inštrukcie na uvedenie stavby do skúšobnej prevádzky, na skúšobné prevádzkovanie a na zastavenie skúšobného prevádzkovania a na prevádzkovanie ostatných objektov a zariadení verejného vodovodu, spôsob vyhodnotenia skúšobnej prevádzky a rozpracovanie etapy nábehu objektov verejného vodovodu až po dosiahnutie ustáleného prevádzkového stavu.
+    (2) Prevádzkový poriadok verejného vodovodu na skúšobnú prevádzku pre nový verejný vodovod sa vypracuje na základe projektovej dokumentácie novej stavby a platí do skončenia skúšobnej prevádzky.
+  § 3
+    (1) Prevádzkový poriadok verejnej kanalizácie obsahuje technicko-prevádzkovú dokumentáciu, pokyny výrobcov alebo konečných dodávateľov všetkých zariadení vlastníka verejnej kanalizácie, pokyny, návody a postupy pri výkone vodohospodárskych činností súvisiacich s prevádzkovaním verejnej kanalizácie a jej jednotlivých objektov a zariadení a údaje o množstve a kvalite odpadových vôd vypúšťaných do verejnej kanalizácie rozhodujúcimi producentmi.
+    (2) Pri použití zariadení na obsluhu a údržbu strojových zariadení a elektrických zariadení a systémov merania a regulácie prevádzkový poriadok verejnej kanalizácie obsahuje aj technickú dokumentáciu, pokyny, návody a postupy výrobcu alebo dodávateľa týchto zariadení.
+    (3) Rozhodujúcim producentom odpadových vôd je
+      a) producent, ktorý vypúšťa do verejnej kanalizácie obzvlášť škodlivé látky,
+      b) producent, ktorý môže obmedziť alebo narušiť stabilitu procesov čistenia odpadových vôd alebo negatívne ovplyvniť kvalitu produkovaného kalu množstvom, charakterom, kvalitou odpadových vôd alebo nerovnomernosťou ich vypúšťania do verejnej kanalizácie,
+      c) producent, ktorý vypúšťa do verejnej kanalizácie odpadové vody, ktorých množstvo presahuje v celoročnom priemere100 m3. d-1 alebo v mesačnom priemere 100 m3. d-1,
+      d) producent, ktorý vypúšťa odpadové vody, ktorých bilančné znečistenie je vyššie ako 5 % z celkového denného bilančného znečistenia privádzaného verejnou kanalizáciou na čistiareň odpadových vôd v ktoromkoľvek parametri znečistenia určenom prevádzkovým poriadkom verejnej kanalizácie,
+      e) iný vlastník verejnej kanalizácie, ktorý vypúšťa odpadové vody zo svojej verejnej kanalizácie do inej prevádzkovo súvisiacej verejnej kanalizácie.
+    (4) Prevádzkový poriadok verejnej kanalizácie sa vypracúva v primeranom rozsahu k technickému riešeniu verejnej kanalizácie; skladá sa z textovej časti a z výkresovej dokumentácie.
+    (5) Náležitosti prevádzkového poriadku verejnej kanalizácie sú uvedené v prílohe č. 2.
+    (6) Prevádzkový poriadok verejnej kanalizácie sa vypracúva na existujúce objekty a zariadenia verejnej kanalizácie v rozsahu skutočného vyhotovenia stavby a výsledkov skúšobnej prevádzky verejnej kanalizácie.
+    (7) Prevádzkový poriadok verejnej kanalizácie sa priebežne aktualizuje pri rozširovaní, rekonštrukcii a zmene objektov alebo zariadení verejnej kanalizácie a pri zmene podmienok prevádzky verejnej kanalizácie. Pri jeho aktualizácii sa zohľadňujú nové skutočnosti a ich vplyv na prevádzku existujúcich objektov a zariadení verejnej kanalizácie v nadväznosti na existujúci prevádzkový poriadok verejnej kanalizácie.
+    (8) Ak verejná kanalizácia súvisí s inou vodnou stavbou,3) prevádzkový poriadok verejnej kanalizácie musí byť v súlade s manipulačným poriadkom
+      a) danej vodnej stavby,
+      b) vodnej stavby, ak je vybudovaná v recipiente, do ktorého vyúsťuje verejná kanalizácia, a táto vodná stavba je vypúšťaním z verejnej kanalizácie priamo dotknutá,
+      c) inej vodnej stavby, ktorá ovplyvňuje prietok alebo významným spôsobom kvalitu vôd v recipiente, a jej prevádzkovanie priamo ovplyvňuje prevádzkovanie predmetnej verejnej kanalizácie.
+    (9) Prevádzkový poriadok verejnej kanalizácie musí byť prístupný na nahliadnutie na jednotlivých stupňoch riadenia prevádzkovania verejnej kanalizácie.
+    (10) Najvyššia prípustná miera znečistenia priemyselných odpadových vôd a osobitných vôd vypúšťaných do verejnej kanalizácie sa ustanovuje podľa prílohy č. 3.
+  § 4
+    (1) Prevádzkový poriadok verejnej kanalizácie na skúšobnú prevádzku obsahuje dokumentáciu na operatívne riadenie skúšobnej prevádzky realizovanej stavby verejnej kanalizácie, inštrukcie na uvedenie stavby do skúšobnej prevádzky, na skúšobné prevádzkovanie a zastavenie skúšobného prevádzkovania, na ovplyvnenie prevádzkovania ostatných objektov a zariadení verejnej kanalizácie a spôsob vyhodnotenia skúšobnej prevádzky a údaje o množstve a kvalite odpadových vôd vypúšťaných do verejnej kanalizácie rozhodujúcimi producentmi.
+    (2) Prevádzkový poriadok verejnej kanalizácie na skúšobnú prevádzku obsahuje rozpracovanie etapy nábehu objektov verejnej kanalizácie až po dosiahnutie ustáleného prevádzkového stavu.
+    (3) Prevádzkový poriadok verejnej kanalizácie na skúšobnú prevádzku pre novú verejnú kanalizáciu sa vypracuje na základe projektovej dokumentácie novej stavby a platí do skončenia skúšobnej prevádzky.
+  § 5
+  Spoločné ustanovenie
+    Súčasťou prevádzkových poriadkov verejných vodovodov a prevádzkových poriadkov verejných kanalizácií nie sú prevádzkové pokyny podľa osobitného predpisu.4)
+  § 6
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 15. februára 2004.
+POZNÁMKY POD ČIAROU
+  1) § 6 ods. 2 písm. zákona č. 184/2002 Z. z. o vodách a o zmene a doplnení niektorých zákonov (vodný zákon).
+  2) § 53 zákona č. 184/2002 Z. z.
+  3) § 48 ods. 1 písm. e) zákona č. 184/2002 Z. z.
+  4) Napríklad zákon Národnej rady Slovenskej republiky č. 330/1996 Z. z. o bezpečnosti a ochrane zdravia pri práci v znení neskorších predpisov, vyhláška Slovenského úradu bezpečnosti práce č. 25/1984 Zb. na zaistenie bezpečnosti práce v nízkotlakových kotolniach v znení vyhlášky Úradu bezpečnosti práce Slovenskej republiky č. 75/1996 Z. z., vyhláška Úradu bezpečnosti práce Slovenskej republiky č. 74/1996 Z. z. na zaistenie bezpečnosti a ochrany zdravia pri práci, bezpečnosti tlakových, zdvíhacích, elektrických a plynových technických zariadení a o odbornej spôsobilosti, vyhláška Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 718/2002 Z. z. na zaistenie bezpečnosti a ochrany zdravia pri práci a bezpečnosti technických zariadení.
+  1) Vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 29/2002 Z. z. o požiadavkách na pitnú vodu a kontrolu kvality pitnej vody.
+  1) § 17 ods. 1 písm. k) zákona č. 184/2002 Z. z. o vodách a o zmene a doplnení niektorých zákonov (vodný zákon).
+</regulation_text>

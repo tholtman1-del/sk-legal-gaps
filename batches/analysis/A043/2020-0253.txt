@@ -1,0 +1,47 @@
+<regulation>
+id: 253/2020 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2020-09-16 (zo 16. septembra 2020,)
+effective from: 2020-09-19
+still in force: True
+title: ktorým sa predlžuje trvanie dočasnej ochrany
+opening formula: Vláda Slovenskej republiky podľa § 18 ods. 5 zákona č. 62/2020 Z. z. o niektorých mimoriadnych opatreniach v súvislosti so šírením nebezpečnej nákazlivej ľudskej choroby COVID-19 a v justícii a ktorým sa menia a dopĺňajú niektoré zákony v znení zákona č. 92/2020 Z. z. nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 18 ods. 5 of act 62/2020 (printed as „§ 18 ods. 5 zákona č. 62/2020 Z. z.“)
+[version 20200617] cited unit:
+  (5) Trvanie dočasnej ochrany pred jej zánikom podľa odseku 1 písm. a) môže vláda Slovenskej republiky predĺžiť nariadením vlády Slovenskej republiky, najdlhšie však do 31. decembra 2020.
+[version 20200617] enclosing section:
+  § 18
+  Zánik dočasnej ochrany
+    (1) Dočasná ochrana zaniká
+      a) 1. októbra 2020, ak odsek 5 neustanovuje inak,
+      b) ak o jej ukončenie podnikateľ pod dočasnou ochranou požiada, alebo
+      c) rozhodnutím súdu o zrušení dočasnej ochrany podľa § 19.
+    (2) Žiadosť o ukončenie dočasnej ochrany musí byť podaná rovnakým spôsobom ako žiadosť. Formulár žiadosti o ukončenie dočasnej ochrany zverejní Ministerstvo spravodlivosti Slovenskej republiky na svojom webovom sídle. Na iné žiadosti o ukončenie dočasnej ochrany sa neprihliada.
+    (3) V prípadoch podľa odseku 1 písm. b) alebo písm. c) súd bezodkladne zverejní údaje o podnikateľovi pod dočasnou ochranou spolu s informáciou, že dočasná ochrana zanikla, v Obchodnom vestníku. Dočasná ochrana zaniká deň nasledujúci po dni zverejnenia podľa predchádzajúcej vety.
+    (4) Ten, koho ochrana zanikla podľa odseku 1 písm. b) alebo písm. c), nie je oprávnený žiadať o dočasnú ochranu znovu.
+    (5) Trvanie dočasnej ochrany pred jej zánikom podľa odseku 1 písm. a) môže vláda Slovenskej republiky predĺžiť nariadením vlády Slovenskej republiky, najdlhšie však do 31. decembra 2020.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 62/2020 o niektorých mimoriadnych opatreniach v súvislosti so šírením nebezpečnej nákazlivej ľudskej choroby COVID-19 a v justícii a ktorým sa menia a dopĺňajú niektoré zákony (version(s): 20200617)
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- CITED_PROVISION_NOT_ENABLING (info): [low before triage] § 18 ods. 5 (62/2020) contains no recognisable enabling language (version 20200617)
+- BASIS_GONE_WHILE_IN_FORCE (info): [medium before triage] Regulation is still in force, but § 18 ods. 5 (62/2020) no longer exists in the version of the act in force today (20210521); closest surviving text § 33 ods. 1 is only 28% similar
+- TRIAGED (info): spent: Government regulation extending COVID-era temporary protection under 62/2020 § 18(5), which allowed extension only until 31 Dec 2020. The measure has run its course; formally never repealed. Checked 2026-12-13.
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Trvanie dočasnej ochrany sa predlžuje do 31. decembra 2020.
+  § 2
+    Toto nariadenie vlády Slovenskej republiky nadobúda účinnosť dňom vyhlásenia.
+</regulation_text>

@@ -1,0 +1,33 @@
+{
+ "regulation_summary": "Ministry of Finance decree setting a maximum retail price for standard petrol (EN 228) and diesel (EN 590): purchase price + excise duty + emergency-stock fee + a gross margin of at most € 0.10/l, plus VAT. Premium grades are exempt. Replaces decree 43/2026, which had been amended five times.",
+ "basis_assessment": [
+  {
+   "citation": "§ 11 ods. 1 zákona č. 18/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "cenový orgán podľa § 20 ods. 1 písm. a) – ministerstvo financií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "rozsah regulácie cien podľa § 5 až 7 (úradné určenie maximálnej ceny)",
+   "notes": "Valid. A formula-based maximum price is 'určenie záväzného spôsobu vytvorenia ceny' under § 4a(1). Whether one of the conditions in § 4a(2) (e.g. an extraordinary market situation) holds is a factual matter. The decree does not have to state it, but a challenge would focus on it."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 2 and ods. 3 (NC – nákupná cena)",
+   "regulation_quote": "cenová regulácia sa nevzťahuje na tie pohonné látky, ktoré sa predávajú vo vyšších stupňoch kvality, s vyšším pomerom aditívnej zložky, alebo majú špecifické zloženie a predávajú sa ako prémiový produkt. … NC je nákupná cena pohonnej látky",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 11 ods. 1 zákona č. 18/1996 Z. z.",
+   "delegation_quote": "Rozsah regulácie cien podľa § 5 až 7 ustanovuje cenový orgán … všeobecne záväzným právnym predpisom",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "This is a design gap in an otherwise validly based price cap, not a basis gap. (1) 'Nákupná cena' is undefined. For a vertically integrated seller supplied by an affiliated refinery or wholesaler, the intra-group transfer price sets the cap, so the margin limit can be moved upstream. (2) The premium exemption depends partly on how the product is marketed ('predávajú sa ako prémiový produkt'), so the regulated volume can shrink through relabelling. Neither § 2(2) of the Price Act (trade margin) nor § 3(3) closes these gaps.",
+   "practical_consequence": "The cap can be weakened without breaking its text, and enforcement by SOI or the Ministry would face proof problems. These loopholes are generic and well known from earlier fuel caps in the region (HU 2021–22), so describing them adds little. Wording of the kind used in transfer-pricing rules (arm's-length price under § 2(3) of the Price Act) would close the first.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "How the ministry interprets 'nákupná cena' in practice, and any methodological guidance, were not checked. The justification report (dôvodová správa) was not read.",
+ "_meta": {
+  "analyst": "in-session Claude Code (not the API pipeline)",
+  "date": "2026-12-13",
+  "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+ }
+}

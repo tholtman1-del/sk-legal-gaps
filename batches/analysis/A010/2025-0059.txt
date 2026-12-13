@@ -1,0 +1,56 @@
+<regulation>
+id: 59/2025 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre územné plánovanie a výstavbu Slovenskej republiky
+issued: 2025-03-20 (z 20. marca 2025)
+effective from: 2025-04-01
+still in force: True
+title: o členení stavieb
+opening formula: Úrad pre územné plánovanie a výstavbu Slovenskej republiky podľa § 83 písm. a) zákona č. 25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov (Stavebný zákon) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 83 ods. 1 písm. a) of act 25/2025 (printed as „§ 83 písm. a) zákona č. 25/2025 Z. z.“)
+[version 20250315: PROVISION NOT FOUND]
+[version 20250401] lead-in of enclosing unit: Úrad ustanoví všeobecne záväzným právnym predpisom
+[version 20250401] cited unit:
+  a) členenie stavieb,
+[version 20250401] enclosing section:
+  § 83
+  Splnomocňovacie ustanovenie
+    Úrad ustanoví všeobecne záväzným právnym predpisom
+      a) členenie stavieb,
+      b) obsah podaní a obsah a rozsah dokumentácie stavby,
+      c) stavebno-technické požiadavky na stavby,
+      d) stavebno-technické požiadavky na bezbariérové užívanie stavieb,
+      e) obsah a rozsah odborného vzdelávania zamestnancov v stavebnom úrade, v regionálnom úrade a spôsob jeho zabezpečenia a postup pri overovaní osobitného kvalifikačného predpokladu zamestnancov v stavebnom úrade a v regionálnom úrade,
+      f) v spolupráci s Úradom geodézie, kartografie a katastra Slovenskej republiky podrobnosti o postavení a činnosti geodeta pri príprave, zhotovovaní stavby a užívaní stavby a o výkone geodetických a kartografických činností vo výstavbe.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 25/2025 Stavebný zákon a o zmene a doplnení niektorých zákonov (Stavebný zákon) (version(s): 20250315, 20250401)
+- [paragraf-81.odsek-7] Spoločné ustanovenia
+  (7) Obec môže všeobecne záväzným nariadením určiť obmedzenie času uskutočňovania stavebných prác na území obce v čase nočného pokoja a v dňoch pracovného pokoja v rozsahu, ktorý neobmedzí pracovné postupy súvisiace s technológiou výstavby.
+- [paragraf-83.odsek-1] Splnomocňovacie ustanovenie
+  Úrad ustanoví všeobecne záväzným právnym predpisom
+    a) členenie stavieb,
+    b) obsah podaní a obsah a rozsah dokumentácie stavby,
+    c) stavebno-technické požiadavky na stavby,
+    d) stavebno-technické požiadavky na bezbariérové užívanie stavieb,
+    e) obsah a rozsah odborného vzdelávania zamestnancov v stavebnom úrade, v regionálnom úrade a spôsob jeho zabezpečenia a postup pri overovaní osobitného kvalifikačného predpokladu zamestnancov v stavebnom úrade a v regionálnom úrade,
+    f) v spolupráci s Úradom geodézie, kartografie a katastra Slovenskej republiky podrobnosti o postavení a činnosti geodeta pri príprave, zhotovovaní stavby a užívaní stavby a o výkone geodetických a kartografických činností vo výstavbe.
+- [paragraf-84.odsek-23.pismeno-b] Prechodné ustanovenia
+  b) vyhláška Ministerstva životného prostredia Slovenskej republiky č. 532/2002 Z. z., ktorou sa ustanovujú podrobnosti o všeobecných technických požiadavkách na výstavbu a o všeobecných technických požiadavkách na stavby užívané osobami s obmedzenou schopnosťou pohybu a orientácie v znení vyhlášky Ministerstva dopravy a výstavby Slovenskej republiky č. 34/2020 Z. z.,
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Stavby sa členia podľa stavebno-technického vyhotovenia a podľa hlavného účelu ich využitia.
+    (2) Na účely členenia stavieb sa používa štvormiestny číselný identifikačný kód stavby, ktorý označuje zatriedenie stavby do typu, oddielu, skupiny a triedy uvedených v prílohe.
+    (3) Ak nie je možné stavbu zaradiť podľa odseku 2, zaradí sa do typu, oddielu, skupiny a triedy, ktorá je z hľadiska charakteru a účelu stavby najbližšie.
+  § 2
+    Táto vyhláška nadobúda účinnosť 1. apríla 2025.
+</regulation_text>

@@ -1,0 +1,79 @@
+<regulation>
+id: 137/2013 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva hospodárstva Slovenskej republiky
+issued: 2013-05-30 (z 30. mája 2013,)
+effective from: 2013-06-15
+still in force: True
+title: ktorou sa ustanovuje zriadenie a činnosť komisie, rozsah skúšky, priebeh skúšky a vzor osvedčenia o odbornej spôsobilosti
+opening formula: Ministerstvo hospodárstva Slovenskej republiky podľa § 45 ods. 7 zákona č. 94/2013 Z. z. o puncovníctve a skúšaní drahých kovov (puncový zákon) a o zmene niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 45 ods. 7 of act 94/2013 (printed as „§ 45 ods. 7 zákona č. 94/2013 Z. z.“)
+[version 20130601] cited unit:
+  (7) Zriadenie a činnosť komisie, rozsah skúšky, priebeh skúšky a vzor osvedčenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20130601] enclosing section:
+  § 45
+    (1) Zlievanie drahých kovov je živnosťou podľa osobitného predpisu;21) osobitnou podmienkou jej prevádzkovania je osvedčenie. Odborná spôsobilosť je preukázanie požadovaného vzdelania, odbornej praxe, technologickej vybavenosti na zlievanie drahých kovov vrátane laboratórnej vybavenosti na vykonanie chemických skúšok na obsah drahých kovov a úspešné vykonanie skúšky.
+    (2) Osvedčenie vydáva úrad na základe písomnej žiadosti o vydanie osvedčenia (ďalej len „žiadosť“) a dokladov podľa odseku 4 a po posúdení odbornej spôsobilosti podľa odseku 1.
+    (3) Žiadosť obsahuje,
+      a) ak ide o fyzickú osobu - podnikateľa, obchodné meno, adresu trvalého pobytu, miesto podnikania, identifikačné číslo, meno, priezvisko a adresu trvalého pobytu zodpovedného zástupcu, ak je ustanovený,
+      b) ak ide o právnickú osobu, obchodné meno, sídlo alebo miesto podnikania, identifikačné číslo, meno a priezvisko a adresu trvalého pobytu osoby alebo osôb, ktoré sú jej štatutárnym orgánom, meno a priezvisko, adresu trvalého pobytu zodpovedného zástupcu, ak je ustanovený.
+    (4) Prílohou k žiadosti sú:
+      a) kópia dokladu o ukončení vzdelania, a to
+        1. stredného odborného vzdelania technického zamerania,
+        2. úplného stredného odborného vzdelania technického zamerania alebo
+        3. vysokoškolského vzdelania v študijnom odbore zo skupiny študijných odborov informatické vedy, matematika, informačné a komunikačné technológie, alebo konštruovanie, technológie, výroba a komunikácie alebo prírodné vedy so zameraním študijného odboru na chémiu,
+      b) kópia dokladu o dĺžke odbornej praxe v príslušnom odbore alebo príbuznom odbore,
+      c) zoznam technologických zariadení potrebných na výrobu zliatin z drahých kovov a spracovanie zliatin z drahých kovov.
+    (5) Odbornú spôsobilosť podľa odseku 1 posudzuje komisia vymenovaná riaditeľom úradu.
+    (6) Ak úrad zistí porušenie podmienok, za ktorých bolo osvedčenie vydané, určí lehotu na odstránenie nedostatkov. Ak podnikateľ v určenej lehote neodstráni nedostatky, úrad mu osvedčenie odníme.
+    (7) Zriadenie a činnosť komisie, rozsah skúšky, priebeh skúšky a vzor osvedčenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 94/2013 o puncovníctve a skúšaní drahých kovov (puncový zákon) a o zmene niektorých zákonov (version(s): 20130601)
+- [paragraf-45.odsek-7] 
+  (7) Zriadenie a činnosť komisie, rozsah skúšky, priebeh skúšky a vzor osvedčenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-48.odsek-1] 
+  Za úkony, ktoré vykonáva úrad podľa § 7 písm. c) a h), sa vyberajú správne poplatky.23) Ostatné úkony úradu sa vykonávajú za úhradu, ktorej druh a výšku ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+- [paragraf-50] Splnomocňovacie ustanovenie
+  § 50
+  Splnomocňovacie ustanovenie
+  Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) opis a vyobrazenie puncových značiek, označenia „METAL“, značky úradu a úradného znaku na označovanie zliatkov,
+    b) podrobnosti puncovej kontroly a skúšania výrobkov z drahých kovov,
+    c) zloženie klenotníckych zliatin,
+    d) rýdzosť spájok,
+    e) tovar s veľmi nízkou hmotnosťou,
+    f) starý tovar, ktorý nepodlieha puncovej kontrole,
+    g) spôsob výberu predkladaných vzoriek z razby mincí na overenie rýdzosti podľa § 27,
+    h) podrobnosti označovania zliatkov podľa § 29 ods. 2.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Komisiu na posúdenie odbornej spôsobilosti na zlievanie drahých kovov (ďalej len „komisia“) zriaďuje a jej členov vymenúva a odvoláva riaditeľ Puncového úradu Slovenskej republiky (ďalej len „úrad“).
+    (2) Komisia má troch členov, ktorými sú dvaja zamestnanci úradu a jeden zamestnanec Ministerstva hospodárstva Slovenskej republiky.
+    (3) Komisia
+      a) posudzuje odbornú spôsobilosť podľa § 45 ods. 1 zákona,
+      b) pred začatím chemickej skúšky rýdzosti (ďalej len „chemická skúška“) poskytne žiadateľovi o vydanie osvedčenia (ďalej len „žiadateľ“) vzorky zliatin z drahých kovov,
+      c) posudzuje výsledok chemickej skúšky porovnaním s technickou normou,1)
+      d) na základe výsledku chemickej skúšky odporúča vydať alebo nevydať žiadateľovi osvedčenie o odbornej spôsobilosti.
+    (4) Komisia je uznášaniaschopná, ak je prítomná nadpolovičná väčšina všetkých členov komisie.
+  § 2
+    (1) Skúška má praktickú časť a písomnú časť. Praktickou časťou je vykonanie chemickej skúšky. Chemická skúška je zameraná na stanovenie obsahu drahého kovu vo vzorkách zliatin z drahých kovov.
+    (2) Ak výsledok chemickej skúšky presahuje odchýlku určenú technickou normou,1) možno ju raz opakovať.
+    (3) Obsahom písomnej časti chemickej skúšky je vypracovanie protokolu o vykonaní chemickej skúšky.
+    (4) Komisia odporučí úradu vydať žiadateľovi osvedčenie o odbornej spôsobilosti, ak výsledok skúšky nepresahuje odchýlku určenú technickou normou.1)
+  § 3
+    Vzor osvedčenia o odbornej spôsobilosti je uvedený v prílohe.
+  § 4
+    Táto vyhláška nadobúda účinnosť 15. júna 2013.
+POZNÁMKY POD ČIAROU
+  1) STN EN ISO 11426 (42 0651) Stanovenie zlata v klenotníckych zliatinách zlata. Kupelačná metóda (skúška tavením) (ISO 11426:1997). STN EN 31427 + AC (42 0656) Stanovenie striebra v klenotníckych zliatinách striebra. Odmerná (potenciometrická) metóda s bromidom draselným (obsahuje opravu AC:1994). STN EN ISO 11210 (42 0661) Stanovenie platiny v klenotníckych zliatinách platiny. Gravimetrická metóda po vyzrážaní hexachlóroplatičitanu diamónneho (ISO 11210:1995). STN EN ISO 11490 (42 0663) Stanovenie paládia v klenotníckych zliatinách paládia. Gravimetrická metóda s dimetylglyoxínom (ISO 11490:1995).
+</regulation_text>

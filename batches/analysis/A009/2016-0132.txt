@@ -1,0 +1,117 @@
+<regulation>
+id: 132/2016 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre verejné obstarávanie
+issued: None (z 23. 03. 2016,)
+effective from: 2016-04-18
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o postupe certifikácie systémov na uskutočnenie elektronickej aukcie
+opening formula: Úrad pre verejné obstarávanie (ďalej len „úrad“) podľa § 186 ods. 5 zákona č. 343/2015 Z. z. o verejnom obstarávaní a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 186 ods. 5 of act 343/2015 (printed as „§ 186 ods. 5 zákona č. 343/2015 Z. z.“)
+[version 20160418] cited unit:
+  (5) Podrobnosti o postupe certifikácie systémov na uskutočnenie elektronickej aukcie ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[version 20160418] enclosing section:
+  § 186
+  Splnomocňovacie ustanovenia
+    (1) Podrobnosti o oznámeniach používaných vo verejnom obstarávaní a posielaných publikačnému úradu a úradu na uverejnenie v európskom vestníku a vestníku a o ich obsahu, podrobnosti o oznámeniach a informáciách posielaných úradu na uverejnenie vo vestníku a o ich obsahu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (2) Podrobnosti o jednotnom európskom dokumente a jeho obsahu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (3) Podrobnosti o druhoch súťaží návrhov v oblasti architektúry, územného plánovania a stavebného inžinierstva, o obsahu súťažných podmienok a o činnosti poroty ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (4) Podrobnosti o spôsobe výpočtu výslednej hodnotiacej známky na účely vyhotovenia referencie ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (5) Podrobnosti o postupe certifikácie systémov na uskutočnenie elektronickej aukcie ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 343/2015 o verejnom obstarávaní a o zmene a doplnení niektorých zákonov (version(s): 20160418)
+- [paragraf-5.odsek-2] Finančné limity
+  (2) Nadlimitná zákazka je zákazka, ktorej predpokladaná hodnota sa rovná alebo je vyššia ako finančný limit ustanovený všeobecne záväzným právnym predpisom, ktorý vydá Úrad pre verejné obstarávanie (ďalej len „úrad“).
+- [paragraf-5.odsek-7] Finančné limity
+  (7) Nadlimitná koncesia je koncesia, ktorej predpokladaná hodnota sa rovná alebo je vyššia ako finančný limit ustanovený všeobecne záväzným právnym predpisom, ktorý vydá úrad.
+- [paragraf-15.odsek-4] Centralizovaná činnosť vo verejnom obstarávaní
+  (4) Ak ide o nadlimitnú zákazku určenú pre verejného obstarávateľa podľa § 7 ods. 1 písm. a), ktorej predmet určí vykonávací predpis ministerstva vnútra, centralizované činnosti vo verejnom obstarávaní zabezpečuje ministerstvo vnútra v súčinnosti s Ministerstvom financií Slovenskej republiky. Na predmet zákazky podľa prvej vety je tento verejný obstarávateľ povinný využívať centralizované činnosti vo verejnom obstarávaní poskytované ministerstvom vnútra, ak nie je písomne dohodnuté inak.
+- [paragraf-120.odsek-2] 
+  (2) Súťaž návrhov sú verejný obstarávateľ a obstarávateľ povinní použiť, ak predpokladaná hodnota určená podľa odseku 3 je rovná alebo vyššia ako finančný limit ustanovený všeobecne záväzným právnym predpisom, ktorý vydá úrad.
+- [paragraf-186.odsek-1] Splnomocňovacie ustanovenia
+  (1) Podrobnosti o oznámeniach používaných vo verejnom obstarávaní a posielaných publikačnému úradu a úradu na uverejnenie v európskom vestníku a vestníku a o ich obsahu, podrobnosti o oznámeniach a informáciách posielaných úradu na uverejnenie vo vestníku a o ich obsahu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-186.odsek-2] Splnomocňovacie ustanovenia
+  (2) Podrobnosti o jednotnom európskom dokumente a jeho obsahu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-186.odsek-3] Splnomocňovacie ustanovenia
+  (3) Podrobnosti o druhoch súťaží návrhov v oblasti architektúry, územného plánovania a stavebného inžinierstva, o obsahu súťažných podmienok a o činnosti poroty ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-186.odsek-4] Splnomocňovacie ustanovenia
+  (4) Podrobnosti o spôsobe výpočtu výslednej hodnotiacej známky na účely vyhotovenia referencie ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-186.odsek-5] Splnomocňovacie ustanovenia
+  (5) Podrobnosti o postupe certifikácie systémov na uskutočnenie elektronickej aukcie ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Pri certifikácii systému na uskutočnenie elektronickej aukcie (ďalej len „systém“) úrad osvedčuje, že systém spĺňa náležitosti ustanovené zákonom a touto vyhláškou.
+    (2) Systémom je informačný systém, ktorý zabezpečuje opakujúci sa proces, ktorý využíva elektronické zariadenia na predkladanie
+      a) nových cien upravených smerom nadol,
+      b) nových cien upravených smerom nadol a nových hodnôt, ktoré sa týkajú určitých prvkov ponúk, alebo
+      c) nových hodnôt, ktoré sa týkajú určitých prvkov ponúk.
+  § 2
+    (1) Systém je spôsobilý na uskutočnenie elektronickej aukcie, ak zabezpečuje uskutočňovanie funkcionalít ustanovených v § 54 ods. 1, 2, 4, 5, 7 až 11 a 14 zákona výlučne spôsobom podľa týchto ustanovení.
+    (2) Systém je bezpečný z hľadiska ochrany údajov, ktoré budú prostredníctvom neho prijímané, odosielané a spracúvané, ak spĺňa aspoň tieto podmienky:
+      a) dostatočne ochraňuje prenosovú vrstvu,
+      b) zabezpečuje riadenie prístupu k systému a
+      c) chráni údaje.
+    (3) Princípy podľa § 10 ods. 2 zákona sa považujú za splnené, ak systém
+      a) funguje vo vyhovujúcom prostredí,
+      b) je dostupný,
+      c) je zdokumentovaný a
+      d) je zamknuteľný.
+    (4) Požiadavky podľa § 20 ods. 11 zákona sa považujú za splnené, ak systém
+      a) zabezpečuje udržiavanie presného času,
+      b) sprístupňuje údaje a funkcie iba na to oprávneným osobám, a to až po uplynutí príslušnej nastavenej lehoty, a
+      c) umožňuje kontrolným orgánom a iným oprávneným subjektom prehliadanie systému v zákonom ustanovenom rozsahu.
+    (5) Požiadavka úplne, presne a neodstrániteľne zaznamenať celý priebeh elektronickej aukcie sa považuje za splnenú, ak systém
+      a) zabezpečuje vedenie záznamu úkonov súvisiacich s realizáciou elektronickej aukcie vytvorením alebo zmenou práv používateľov úplným, presným a neodstrániteľným spôsobom,
+      b) poskytuje záznam úkonov len s právami na čítanie a umožňuje jeho exportovateľnosť do formátov podľa osobitného predpisu1) a jeho exportovateľnosť na priamu tlač aj v podobe slovného opisu vykonaného úkonu a
+      c) vedie záznam úkonov v štruktúre
+        1. presný čas vykonania úkonu s uvedením dátumu, hodiny, minúty a sekundy,
+        2. jednoznačné určenie konkrétneho úkonu, jednoznačné určenie pôvodnej ceny a výslednej ceny, ak ide o zmenu návrhu na plnenie kritéria, jednoznačné určenie pôvodnej hodnoty a výslednej hodnoty, ak ide o zmenu návrhu na plnenie kritéria,
+        3. identifikácia používateľa informačného systému, ktorý úkon vykonal, alebo identifikácia systému, ktorý úkon vykonal,
+        4. IP (Internet Protocol) adresa, z ktorej pristupuje do systému používateľ informačného systému, ktorý úkon vykonal,
+        5. informácia o výsledku úkonu.
+  § 3
+    Dostatočná ochrana prenosovej vrstvy je zabezpečená, ak systém komunikuje s používateľmi prostredníctvom protokolu Hypertext Transfer Protocol s použitím kryptografického protokolu podľa osobitného predpisu2) minimálne na strane webového servera, na ktorom je prevádzkovaný systém. Certifikáty musia byť platné, vydané nezávislou certifikačnou autoritou, neboli odvolané a zodpovedajú všetkým doménovým menám, ktoré webové sídlo systému používa.
+  § 4
+    (1) Zabezpečenie riadenia prístupu k systému pozostáva
+      a) z identifikácie a autentifikácie pristupujúcej osoby,
+      b) z autorizácie pristupujúcej osoby, ktorá je riadená pomocou rol alebo používateľských skupín, a
+      c) z oddelenia rol.
+    (2) Identifikácia a autentifikácia pristupujúcej osoby je založená minimálne na zadaní používateľovho mena a hesla, pričom distribúcia hesla musí byť vykonávaná hodnoverným spôsobom podľa osobitného predpisu;3) na účely autentifikácie musí systém umožňovať aj použitie nástrojov podľa § 14 ods. 2 písm. a) zákona.
+    (3) Oddelením rol sa najmä zabezpečuje, aby používateľ v inej role ako účastník elektronickej aukcie nesmel vykonávať aktivity účastníka elektronickej aukcie ani vykonávať aktivity v mene alebo v prospech účastníka elektronickej aukcie.
+  § 5
+    Ochrana údajov v systéme musí byť zabezpečená minimálne
+      a) zavedením identifikácie používateľa a následnej autentifikácie pri vstupe do informačného systému,
+      b) vypracovaním interného aktu riadenia prístupu k údajom a funkciám informačného systému založeného na zásade, že používateľ má prístup iba k tým údajom a funkciám, ktoré sú potrebné na vykonávanie jeho úloh,
+      c) určením postupu a zodpovednosti v súvislosti s prideľovaním prístupových práv používateľom,
+      d) určením osoby alebo osôb zodpovedných za informačnú bezpečnosť informačného systému,
+      e) vedením záznamu úkonov podľa § 2 ods. 5 písm. a), vedením záznamu o úkonoch všetkých rol v informačnom systéme a vedením záznamu o fungovaní informačného systému,
+      f) uložením a zálohovaním tak, aby nedošlo k strate ani k manipulácii údajov a
+      g) vytvorením podmienok na ich bezpečné uchovávanie v zákonom ustanovených lehotách.
+  § 6
+    (1) Fungovaním systému vo vyhovujúcom prostredí je prevádzkovanie systému v prostredí a spôsobom, aby používanie systému nebolo podmieňované použitím bežne nedostupných alebo nákladných technológií, čo by spôsobilo neprimeranú prekážku v účasti záujemcu alebo uchádzača vo verejnom obstarávaní.
+    (2) Systém je dostupný,
+      a) ak funguje prostredníctvom siete internet nepretržite okrem nepredvídateľných udalostí a plánovaných technických odstávok a
+      b) ak na jeho použitie postačuje aktuálna bezplatne poskytovaná verzia webového prehliadača bez potreby inštalácie osobitných aplikácií.
+    (3) Systém je zdokumentovaný,
+      a) ak existuje aktuálna administrátorská a prevádzková dokumentácia podľa osobitného predpisu,4)
+      b) ak existuje a je udržiavaná aktuálna používateľská príručka dostupná na webovom sídle systému, ktorá podrobne opisuje všetky funkcionality systému a je k nej zabezpečený priamy a bezplatný prístup, a
+      c) ak existuje digitálny odtlačok pre nasadené aplikačné moduly aktuálnej verzie systému vytvorené pomocou hašovacej funkcie SHA1.
+    (4) Systém je zamknuteľný, ak po odoslaní výzvy na účasť v elektronickej aukcii neumožňuje zmeniť nastavené parametre elektronickej aukcie.
+  § 7
+    Táto vyhláška nadobúda účinnosť 18. apríla 2016.
+POZNÁMKY POD ČIAROU
+  1) § 13 ods. 1 písm. a) zákona č. 275/2006 Z. z. o informačných systémoch verejnej správy a o zmene a doplnení niektorých zákonov v znení zákona č. 570/2009 Z. z.§ 19 výnosu Ministerstva financií Slovenskej republiky č. 55/2014 Z. z. o štandardoch pre informačné systémy verejnej správy.
+  2) § 13 ods. 1 písm. a) zákona č. 275/2006 Z. z.§ 4 ods. 1 písm. b) výnosu Ministerstva financií Slovenskej republiky č. 55/2014 Z. z.
+  3) bod 1.3 prílohy č. 6 výnosu Ministerstva financií Slovenskej republiky č. 55/2014 Z. z.
+  4) § 13 ods. 1 písm. a) zákona č. 275/2006 Z. z.§ 42 písm. e) druhý a tretí bod výnosu Ministerstva financií Slovenskej republiky č. 55/2014 Z. z.
+</regulation_text>

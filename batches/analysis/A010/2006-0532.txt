@@ -1,0 +1,259 @@
+<regulation>
+id: 532/2006 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva vnútra Slovenskej republiky
+issued: 2006-08-14 (zo 14. augusta 2006)
+effective from: 2006-10-01
+still in force: True
+title: o podrobnostiach na zabezpečenie stavebnotechnických požiadaviek a technických podmienok zariadení civilnej ochrany
+opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 písm. b) zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. o civilnej ochrane obyvateľstva v znení zákona č. 117/1998 Z. z. ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 36 ods. 3 písm. b) of act 42/1994 (printed as „§ 36 ods. 3 písm. b) zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z.“)
+[version 20060101] lead-in of enclosing unit: Ministerstvo vnútra ustanoví všeobecne záväzným právnym predpisom podrobnosti na zabezpečenie
+[version 20060101] cited unit:
+  b) stavebnotechnických požiadaviek na stavby a technických podmienok zariadení vzhľadom na požiadavky civilnej ochrany,
+[version 20060101] enclosing section:
+  § 36
+  Prechodné a záverečné ustanovenia
+    (1) Ak sa v zákonoch20) alebo iných všeobecne záväzných právnych predpisoch používajú slová civilná obrana, rozumie sa tým civilná ochrana podľa tohto zákona.
+    (2) Prevádzkovateľ vodohospodárskeho diela, ktoré je už v prevádzke, je povinný splniť úlohy uvedené v § 16 ods. 6 do šiestich rokov od nadobudnutia účinnosti tohto zákona.
+    (3) Ministerstvo vnútra ustanoví všeobecne záväzným právnym predpisom podrobnosti na zabezpečenie
+      a) ochrany obyvateľstva pred účinkami nebezpečných látok,
+      b) stavebnotechnických požiadaviek na stavby a technických podmienok zariadení vzhľadom na požiadavky civilnej ochrany,
+      c) evakuácie,
+      d) záchranných prác,
+      e) organizovania jednotiek civilnej ochrany,
+      f) hospodárenia s materiálom civilnej ochrany,
+      g) technických a prevádzkových podmienok informačného systému,
+      h) prípravy na civilnú ochranu.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 42/1994 o civilnej ochrane obyvateľstva (version(s): 20060101)
+- [paragraf-5.odsek-3] Financovanie civilnej ochrany
+  (3) Podrobnosti o výdavkoch na civilnú ochranu z prostriedkov štátneho rozpočtu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.4a)
+- [paragraf-6.odsek-4] 
+  (4) Rozsah úloh uvedených v odseku 1 vyplýva z kategorizácie územia Slovenskej republiky, ktorú ustanoví vláda Slovenskej republiky (ďalej len „vláda") nariadením.
+- [paragraf-28.odsek-1] Jednorazové mimoriadne odškodnenie
+  (1) Vláda ustanoví nariadením, v ktorých prípadoch a v akom rozsahu
+    a) patrí poškodenému a pozostalým po poškodenom okrem nárokov podľa osobitných predpisov aj jednorazové mimoriadne odškodnenie,
+    b) sa zvyšuje jednorazové odškodnenie patriace podľa osobitných predpisov pozostalým po poškodenom a kedy možno takéto odškodnenie priznať osobám, ktoré boli na poškodeného odkázané výživou, a rodičom poškodeného.
+- [paragraf-36.odsek-3] Prechodné a záverečné ustanovenia
+  (3) Ministerstvo vnútra ustanoví všeobecne záväzným právnym predpisom podrobnosti na zabezpečenie
+    a) ochrany obyvateľstva pred účinkami nebezpečných látok,
+    b) stavebnotechnických požiadaviek na stavby a technických podmienok zariadení vzhľadom na požiadavky civilnej ochrany,
+    c) evakuácie,
+    d) záchranných prác,
+    e) organizovania jednotiek civilnej ochrany,
+    f) hospodárenia s materiálom civilnej ochrany,
+    g) technických a prevádzkových podmienok informačného systému,
+    h) prípravy na civilnú ochranu.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Táto vyhláška upravuje
+      a) druh a rozsah stavebnotechnických požiadaviek zariadení civilnej ochrany zameraných na ochranu života, zdravia a majetku, ktoré nie sú upravené osobitným predpisom,1)
+      b) technické podmienky zariadení civilnej ochrany na utváranie predpokladov na znižovanie rizík a následkov po vyhlásení mimoriadnej situácie a v čase vojny a vojnového stavu.2)
+    § 2
+    Na účely tejto vyhlášky sa rozumie
+      a) prestavbou zmena stavebne dokončenej a užívanej stavby, ak sa zasahuje do jej technických a úžitkových parametrov,
+      b) rekonštrukciou činnosť, ktorej následkom je zmena technických parametrov stavby,
+      c) obmenou technického zariadenia obmena
+        1. zariadenia na zásobovanie vodou, napríklad zásobníka vody, rozvodu vody, domácej vodárne,
+        2. zariadenia na zásobovanie elektrickou energiou, napríklad elektroinštalácie, dieselagregátu vrátane príslušenstva a potrebného náradia,
+        3. zariadenia naftového hospodárstva,
+        4. vzduchotechnického zariadenia, napríklad filtračného a ventilačného zariadenia rôzneho typu,
+        5. kanalizačného zariadenia, prípadne zariadenia na prečerpávanie splaškov,
+        6. zariadenia odmorovacích priepustov, napríklad sprchovej ružice, vodovodnej batérie, podlahového roštu,
+        7. zariadenia sociálnych miestností, napríklad vybavenia WC a umyvárok,
+        8. zariadenia na vykurovanie,
+        9. spojovacieho zariadenia,
+      d) údržbou ochranných stavieb činnosť vykonávaná podľa ročného plánu údržby ochranných stavieb, v ktorom sa vedú údaje o
+        1. finančnom a materiálnom zabezpečení údržby,
+        2. zabezpečení odborných revízií, servisu, obmien a opráv technických zariadení,
+        3. rozpise základných úkonov údržby a kontrole stavu ochranných stavieb, inštalovaného zariadenia,
+        4. rozpise prác, ktoré majú byť v ochrannej stavbe vykonané v stanovených termínoch.
+    § 3
+    Zariadenia civilnej ochrany sú ochranné stavby a stavby alebo ich časti a technologické súčasti,3) ktoré sú predurčené na plnenie úloh civilnej ochrany, pričom
+      a) za ochranné stavby sa považujú ochranné stavby budované na účely civilnej ochrany podľa druhu ochrany
+        1. odolné úkryty,
+        2. plynotesné úkryty,
+        3. jednoduché úkryty budované svojpomocne, pripravované
+          3.1. na ochranu obyvateľstva v čase vojny a vojnového stavu,
+          3.2. na ochranu obyvateľstva pri vzniku mimoriadnej udalosti,
+        4. chránené pracoviská, ktoré slúžia civilnej ochrane.
+      b) za stavby sa na účely tejto vyhlášky považujú najmä
+        1. sklady civilnej ochrany,4)
+        2. kontrolné chemické laboratóriá civilnej ochrany,
+        3. vzdelávací a technický ústav civilnej ochrany,
+        4. strediská vzdelávania a prípravy na civilnú ochranu.
+    § 4
+    Stavebnotechnické požiadavky na zariadenia civilnej ochrany
+      (1) Stavebnotechnické požiadavky na zariadenia civilnej ochrany sú požiadavky na územno-technické, urbanistické, stavebnotechnické a dispozičné riešenie a technické vybavenie stavieb z hľadiska potrieb civilnej ochrany. Uplatňujú sa v rámci obstarávania, navrhovania a schvaľovania územnoplánovacej dokumentácie a pri navrhovaní, umiestňovaní a povoľovaní zariadení civilnej ochrany budovaných samostatne a budovaných v stavbách.5)
+      (2) Stavebnotechnické požiadavky na zariadenia civilnej ochrany vo vzťahu k zriadeniu ochranných stavieb sa uplatňujú prednostne.
+      (3) Stavebnotechnické požiadavky podľa odseku 1 sa uplatňujú tak, že ochranné stavby
+        a) sa budujú v podzemných podlažiach alebo úpravou nadzemných podlaží stavebných objektov alebo ako samostatne stojace stavby,
+        b) tvoria prevádzkovo uzatvorený celok a nesmú ním viesť tranzitné inžinierske siete, ktoré s ním nesúvisia,
+        c) sa navrhujú do miest najväčšieho sústredenia osôb, ktorým treba zabezpečiť ukrytie v dochádzkovej vzdialenosti najviac do 500 m,
+        d) sa umiestňujú najmenej 100 m od zásobníkov prchavých látok a plynov s toxickými účinkami, ktoré by mohli ohroziť bezpečnosť ukrývaných osôb,
+        e) sa umiestňujú tak, aby prístupové komunikácie umožňovali príjazd k objektu pre ukrývané osoby a spĺňali podmienky podľa prílohy č. 1 prvej časti písmena C prvého bodu,
+        f) sa navrhujú s kapacitou 150 a viac ukrývaných osôb podľa prílohy č. 1 prvej časti písmena C piateho bodu,
+        g) majú zabezpečené vo vnútorných priestoroch mikroklimatické podmienky; miestnosti, ktoré majú povahu trvalého pobytu osôb, musia byť vybavené zariadením na nútené vetranie,
+        h) spĺňajú ochranné vlastnosti vyjadrené ochranným súčiniteľom stavby K0 podľa prílohy č. 1 štvrtej časti.
+      (4) Stavebnotechnické požiadavky na ochranné stavby podľa odseku 1 sa vypracúvajú v územnoplánovacej dokumentácii v časti verejné dopravné a technické vybavenie územia v územných obvodoch takto:
+        a) v budovách zabezpečujúcich ukrytie pre najpočetnejšiu zmenu zamestnancov a pre osoby prevzaté do starostlivosti,
+        b) v budovách poskytujúcich služby obyvateľstvu, najmä v nemocniciach, hoteloch, ubytovniach, internátoch, všetkých typoch škôl, bankách, divadlách, kinách, poisťovniach, telovýchovných objektoch, zabezpečujúcich ukrytie podľa prevádzkovej a ubytovacej kapacity pre personál a osoby prevzaté do starostlivosti,
+        c) v hypermarketoch a polyfunkčných domoch podľa projektovanej kapacity návštevnosti pre personál a osoby prevzaté do starostlivosti,
+        d) v budovách štátnych orgánov, orgánov miestnej štátnej správy a samosprávy pre plánovaný počet zamestnancov a pre osoby prevzaté do starostlivosti.
+      (5) Budovanie ochranných stavieb sa vykonáva podľa odseku 4 rozdielne podľa kategorizácie územia Slovenskej republiky6) vyplývajúcej z analýzy jej územia z hľadiska možných mimoriadnych udalostí a pre obdobie vojny a vojnového stavu2) v územných obvodoch takto:
+        a) na území kategórie I a II v odolných a plynotesných úkrytoch v oblasti ohrozenia,
+        b) na území kategórie III v plynotesných úkrytoch v oblasti ohrozenia,
+        c) na území kategórie IV v plynotesných úkrytoch alebo v jednoduchých úkrytoch budovaných svojpomocne,
+        d) na území kategórií I až IV v bytových a rodinných domoch s kapacitou do 50 ukrývaných osôb v plynotesných úkrytoch alebo v jednoduchých úkrytoch budovaných svojpomocne a v bytových domoch s kapacitou nad 50 ukrývaných osôb v plynotesných úkrytoch.
+    § 5
+    Dokumentácia ochranných stavieb
+      Projektová dokumentácia ochranných stavieb sa vypracúva v časti verejné dopravné a technické vybavenie územia ako súčasť projektovej dokumentácie stavieb a obsahuje náležitosti podľa osobitných predpisov.7) Požiadavky na protipožiarnu bezpečnosť stavieb upravuje osobitný predpis.8)
+    § 6
+    Technické podmienky zariadení civilnej ochrany
+      (1) Technické podmienky zariadení civilnej ochrany sú určené zásadami na zabezpečenie ochrany obyvateľstva ukrytím počas mimoriadnej situácie a v čase vojny a vojnového stavu;2) uvádzajú sa v pláne ukrytia, ktorý je súčasťou plánu ochrany.
+      (2) Technické podmienky zariadení civilnej ochrany sa uplatňujú v rozsahu základných technických podmienok a požiadaviek na ochranné stavby podľa prílohy č. 1 pri ich navrhovaní.
+      (3) Textová časť a grafická časť plánu ukrytia sa spracúvajú podľa príloh č. 12 až 16.
+    § 7
+    Preradenie ochranných stavieb
+    Preradenie ochrannej stavby na nižší druh ochrany sa vykoná,
+      a) ak ochranná stavba neplní účel, na ktorý bola budovaná z technického hľadiska,
+      b) ak nezabezpečuje požadované ochranné vlastnosti pre ukrývané osoby,
+      c) ak je nadbytočná podľa kategorizácie územia Slovenskej republiky9) a analýzy územia Slovenskej republiky z hľadiska možných mimoriadnych udalostí, pričom ukrytie musí byť zabezpečené podľa tejto vyhlášky.
+    § 8
+    Zrušenie účelu ochranných stavieb
+      (1) Ak ide o ochrannú stavbu, ktorá nevyhovuje technickým podmienkam alebo stavebným podmienkam účelu, na ktorý bola vybudovaná, je možné požiadať o jej zrušenie.
+      (2) Žiadosť o zrušenie ochrannej stavby sa podáva krajskému úradu, v ktorej sa uvedú údaje podľa prílohy č. 3.
+    § 9
+    Požiadavky na ochranné stavby
+      (1) Ochranné stavby sa budujú
+        a) v stave bezpečnosti ako dvojúčelové odolné a plynotesné úkryty s prioritou mierového využitia pri nutnosti zachovať ich ochrannú funkciu,
+        b) po vyhlásení mimoriadnej situácie a v čase vojny a vojnového stavu2) ako jednoduché úkryty budované svojpomocne, úpravou vhodných priestorov v stavbách podľa plánov ukrytia.
+      (2) Pri vypracúvaní projektovej dokumentácie na ochranné stavby sa postupuje podľa prílohy č. 1.
+    § 10
+    Odolné úkryty
+      (1) Odolné úkryty sú odolné stavby
+        a) na ochranu proti vonkajšiemu statickému a dynamickému zaťaženiu,
+        b) na zabezpečenie plynotesnosti stavby,
+        c) na zabezpečenie dodávky filtrovaného vzduchu pre ukrývané osoby,
+        d) na utvorenie podmienok na dlhodobý pobyt ukrývaných osôb, a to najmenej na päť dní.
+      (2) Na dlhodobý pobyt ukrývaných osôb treba zabezpečiť
+        a) zásobu pitnej vody vrátane jej filtrácie s objemom zodpovedajúcim potrebe 3 l na osobu a deň,
+        b) zásobu vody na dekontamináciu v množstve 2 000 l/1 deň pre jednotku ochrannej stavby,
+        c) zásobu chladiacej vody pre dieselagregát a filtračné a ventilačné zariadenie; množstvo sa určuje s prihliadnutím na druh a typ technologického zariadenia,
+        d) zásobu pohonných hmôt pre dieselagregát prepočítanú na jeho nepretržitý chod po dobu použitia úkrytu s prihliadnutím na druh a typ,
+        e) dodávku filtrovaného vzduchu 2,5 – 5,0 m3 na osobu za hodinu podľa prílohy č. 1 prvej časti.
+      (3) Odolné úkryty sa z hľadiska dispozičného riešenia členia na
+        a) hlavné priestory – miestnosti pre ukrývané osoby a služobné miestnosti,
+        b) pomocné priestory – prevádzkové miestnosti, t. j. technickoprevádzkový blok a vnútorné komunikácie,
+        c) vchody a východy, ktorých odolnosť je 1,4-násobku odolnosti ochrannej stavby.
+      (4) Priestory odolných úkrytov uvedené v odseku 3 sa členia podľa účelu pri prevádzke na čistú a nečistú časť.
+      (5) Konštrukcia odolných úkrytov musí spĺňať podmienky podľa prílohy č. 1 prvej časti tak, aby sa zabezpečila ochrana proti
+        a) tlakovým účinkom,
+        b) radiačnému zamoreniu,
+        c) tepelným účinkom pri požiaroch,
+        d) účinkom pri úniku nebezpečných látok,
+        e) zatopeniu.
+      (6) Do ochrannej stavby vstupujú osoby jednotlivými vstupmi cez
+        a) uzáver UG-8 pri priepustnosti 500 osôb po dobu obsadzovania ochrannej stavby,
+        b) dvere so šírkou 1 200 mm pri priepustnosti 400 osôb po dobu obsadzovania ochrannej stavby,
+        c) dvere so šírkou 800 mm pri priepustnosti 250 osôb po dobu obsadzovania ochrannej stavby.
+      (7) Na stavbe odolných úkrytov je možné použiť len monolitické alebo prefabrikované železobetónové konštrukcie.
+      (8) Plynotesnosť odolných úkrytov zabezpečuje vonkajší a vnútorný plášť, pričom
+        a) vonkajší plášť zabezpečuje plynotesné oddelenie vnútorného priestoru od vonkajšieho prostredia,
+        b) vnútorné plynotesné predely zabezpečujú oddelenie vnútorných čistých častí a nečistých častí odolných úkrytov.
+      (9) Odolné úkryty sa vybavujú
+        a) zariadením na zásobovanie vodou a kanalizačným zariadením,
+        b) zariadením na zásobovanie elektrickou energiou,
+        c) filtračným a ventilačným zariadením,
+        d) telekomunikačnou technikou,
+        e) signalizačným zariadením na signalizáciu ich polohy pri zavalení,
+        f) zariadením na zabezpečenie podmienok potrebných na pobyt ukrývaných osôb,
+        g) hasiacimi prístrojmi,
+        h) náradím na vyslobodenie z poškodeného úkrytu.
+      (10) Systémy a prvky inžiniersko-technických zariadení sa navrhujú tak, aby sa dali využiť na prevádzku aj v stave bezpečnosti.
+      (11) O odolnom úkryte vypracúva vlastník alebo správca evidenčný list ochrannej stavby podľa prílohy č. 5.
+    § 11
+    Plynotesné úkryty
+      (1) Plynotesné úkryty sú ochranné stavby, ktoré
+        a) zabezpečujú plynotesnosť stavby,
+        b) zabezpečujú dodávku filtrovaného vzduchu pre ukrývané osoby,
+        c) utvárajú podmienky na krátkodobý pobyt ukrývaných osôb, a to najmenej na dva dni.
+      (2) Na krátkodobý pobyt ukrývaných osôb treba zabezpečiť
+        a) zásobu pitnej vody vrátane jej filtrácie s objemom zodpovedajúcim potrebe 3 l na osobu a deň,
+        b) zásobu vody na dekontamináciu v množstve 2 000 l/1 deň pre jednotku ochrannej stavby,
+        c) zásobu chladiacej vody pre filtračné a ventilačné zariadenie; množstvo sa určuje s prihliadnutím na druh a typ technologického zariadenia,
+        d) dodávku filtrovaného vzduchu 2,8 – 3,9 m3 na osobu za hodinu podľa prílohy č. 1 druhej časti.
+      (3) Plynotesné úkryty sa z hľadiska dispozičného riešenia členia na
+        a) miestnosti pre ukrývané osoby,
+        b) priestory na technologické zariadenia a na ich prevádzku,
+        c) vchody a východy.
+      (4) Plynotesné úkryty sú vybavené
+        a) filtračným a ventilačným zariadením,
+        b) sanitárnym zariadením,
+        c) telekomunikačnou technikou,
+        d) elektroinštaláciou,
+        e) náradím na vyslobodenie z poškodeného úkrytu,
+        f) hasiacimi prístrojmi.
+      (5) Vonkajšia obvodová konštrukcia musí mať čo najmenej otvorov a prestupov tak, aby spĺňala ochranu proti rádioaktívnemu zamoreniu a prenikaniu nebezpečných látok.
+      (6) Pri navrhovaní konštrukčných riešení možno použiť prefabrikované konštrukcie a murované priečky. Plynotesnosť sa zabezpečuje plynotesným vonkajším plášťom a vnútornými plynotesnými predelmi.
+      (7) O plynotesnom úkryte vypracúva vlastník alebo správca evidenčný list ochrannej stavby podľa prílohy č. 5.
+    § 12
+    Jednoduché úkryty budované svojpomocne
+      (1) Na jednoduché úkryty budované svojpomocne sa vyberajú vhodné podzemné alebo nadzemné priestory stavieb vybudované v stave bezpečnosti, ktoré po vykonaní svojpomocných špecifických úprav musia zabezpečovať čiastočnú ochranu pred účinkami mimoriadnych udalostí a použitých zbraní v čase vojny a vojnového stavu podľa prílohy č. 1 tretej časti.
+      (2) Vhodné podzemné a nadzemné priestory stavieb vybrané pre jednoduché úkryty možno považovať za ochranné stavby až po vykonaní špecifických úprav, ktoré sú potrebné na pripravenosť stavieb plniť účel, na ktorý boli vybudované.
+      (3) Vybrané vhodné podzemné alebo nadzemné priestory stavieb na jednoduché úkryty musia spĺňať požiadavky na
+        a) vzdialenosť miesta pobytu ukrývaných osôb tak, aby sa mohli v prípade ohrozenia včas ukryť,
+        b) zabezpečenie ochrany pred radiačným zamorením a pred preniknutím nebezpečných látok,
+        c) minimalizáciu množstva prác nevyhnutných na úpravu ich priestorov,
+        d) statické a ochranné vlastnosti,
+        e) vetranie prirodzeným alebo núteným vetraním vonkajším vzduchom, filtračným a ventilačným zariadením,
+        f) utesnenie.
+      (4) O vybraných priestoroch stavieb podľa odsekov 1 a 2 právnické osoby a fyzické osoby-podnikatelia vypracúvajú určovací list jednoduchého úkrytu podľa prílohy č. 4 v objektoch, ktoré vlastnia alebo v ktorých podnikajú, o čom informujú obec, na ktorej území sa jednoduché úkryty nachádzajú. Zoznam jednoduchých úkrytov sa vypracúva podľa prílohy č. 2.
+      (5) Ak po vzniku mimoriadnej udalosti z časových dôvodov nie je možné uviesť jednoduché úkryty do stavu technickej pripravenosti a zabezpečenia príjmu ukrývaných osôb, ukrytie obyvateľstva sa zabezpečuje v ochranných priestoroch budov. Zásady ochrany v ochranných priestoroch budov obsahuje príloha č. 2.
+    § 13
+    Chránené pracoviská
+      (1) Chránené pracoviská sú ochranné stavby, ktoré slúžia civilnej ochrane na zabezpečenie úloh súvisiacich
+        a) s ochranou štátnych orgánov,
+        b) s organizovaním a riadením záchranných prác.
+      (2) Chránené pracoviská sa zriaďujú vo vybraných odolných a plynotesných úkrytoch budovaných v stave bezpečnosti.
+    § 14
+    Údržba zariadení civilnej ochrany
+      Ročný plán údržby ochranných stavieb tvorí podklad na údržbu ochrannej stavby, rozsah a obsah dokumentácie na údržbu ochranných stavieb je uvedený v prílohách č. 6 až 11.
+    § 15
+    Odborné prehliadky ochranných stavieb
+      Odborná prehliadka9) ochrannej stavby je odborná prehliadka funkčnosti a prevádzkovej spôsobilosti technologického a technického vybavenia, najmä filtračného a ventilačného zariadenia, dieselagregátu, tlakových nádob, elektroinštalácie a prehliadka stavebnej časti ochrannej stavby; vykonáva sa v lehotách ustanovených osobitným predpisom.10) Nedostatky zistené pri odbornej prehliadke technologického vybavenia ochrannej stavby sa môžu odstrániť v rámci odbornej prehliadky. Oprava nedostatkov uvedených v protokole z odbornej prehliadky sa vykoná bezodkladne.
+  § 16
+  Prechodné ustanovenie
+    Na stavby, na ktoré bolo vydané stavebné povolenie do 30. septembra 2006, platia doterajšie predpisy.
+  § 17
+  Zrušovacie ustanovenie
+    Zrušuje sa vyhláška Ministerstva vnútra Slovenskej republiky č. 297/1994 Z. z. o stavebnotechnických požiadavkách na stavby a o technických podmienkach zariadení vzhľadom na požiadavky civilnej ochrany v znení vyhlášky Ministerstva vnútra Slovenskej republiky č. 349/1998 Z. z. v znení vyhlášky Ministerstva vnútra Slovenskej republiky č. 202/2002 Z. z.
+  § 18
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. októbra 2006.
+POZNÁMKY POD ČIAROU
+  1) § 43d až 43g zákona č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku (stavebný zákon) v znení neskorších predpisov.
+  2) Čl. 1 ods. 2 ústavného zákona č. 227/2002 Z. z. o bezpečnosti štátu v čase vojny, vojnového stavu, výnimočného stavu a núdzového stavu.
+  3) § 139a ods. 10 písm. m) zákona č. 50/1976 Zb. v znení neskorších predpisov.
+  4) § 4 ods. 1 vyhlášky Ministerstva vnútra Slovenskej republiky č. 314/1998 Z. z. o podrobnostiach na zabezpečenie hospodárenia s materiálom civilnej ochrany v znení neskorších predpisov.
+  5) § 43 až 43e zákona č. 50/1976 Zb. v znení neskorších predpisov.
+  6) § 4 a 7 nariadenia vlády Slovenskej republiky č. 166/1994 Z. z. o kategorizácii územia Slovenskej republiky v znení nariadenia vlády Slovenskej republiky č. 25/1997 Z. z. v znení nariadenia vlády Slovenskej republiky č. 565/2004 Z. z.
+  7) Napríklad § 9 ods. 1 písm. e) vyhlášky Ministerstva životného prostredia Slovenskej republiky č. 453/2000 Z. z., ktorou sa vykonávajú niektoré ustanovenia stavebného zákona. § 43 ods. 1, § 47 ods. 2, § 48 ods. 8, § 51 ods. 2 a § 52 ods. 2 vyhlášky Ministerstva životného prostredia Slovenskej republiky č. 532/2002 Z. z., ktorou sa ustanovujú podrobnosti o všeobecných technických požiadavkách na výstavbu a o všeobecných technických požiadavkách na stavby užívané osobami s obmedzenou schopnosťou pohybu a orientácie.
+  8) Vyhláška Ministerstva vnútra Slovenskej republiky č. 94/2004 Z. z., ktorou sa ustanovujú technické požiadavky na protipožiarnu bezpečnosť pri výstavbe a pri užívaní stavieb.
+  9) § 12 ods. 1 a § 14 vyhlášky Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 718/2002 Z. z. na zaistenie bezpečnosti a ochrany zdravia pri práci a bezpečnosti technických zariadení.
+  10) Príloha č. 5 až 10 vyhlášky Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 718/2002 Z. z.
+  1) § 7 vyhlášky Ministerstva vnútra Slovenskej republiky č. 533/2006 Z. z. o podrobnostiach o ochrane obyvateľstva pred účinkami nebezpečných látok.
+  2) § 26 vyhlášky Ministerstva vnútra Slovenskej republiky č. 121/2002 Z. z. o požiarnej prevencii v znení vyhlášky Ministerstva vnútra Slovenskej republiky č. 591/2005 Z. z.
+  3) § 27 vyhlášky Ministerstva vnútra Slovenskej republiky č. 121/2002 Z. z. v znení neskorších predpisov.
+</regulation_text>

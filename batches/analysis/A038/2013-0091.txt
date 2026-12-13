@@ -1,0 +1,103 @@
+<regulation>
+id: 91/2013 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva vnútra Slovenskej republiky
+issued: 2013-04-10 (z 10. apríla 2013,)
+effective from: 2013-07-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov
+opening formula: Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) podľa § 57 ods. 13 zákona č. 351/2011 Z. z. o elektronických komunikáciách po dohode s Ministerstvom dopravy, výstavby a regionálneho rozvoja Slovenskej republiky ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 57 ods. 13 of act 351/2011 (printed as „§ 57 ods. 13 zákona č. 351/2011 Z. z.“)
+[version 20120901] cited unit:
+  (13) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 10 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom.
+[version 20120901] enclosing section:
+  § 57
+  Prevádzkové údaje a lokalizačné údaje
+    (1) Prevádzkové údaje sú údaje vzťahujúce sa na užívateľa a na konkrétny prenos informácií v sieti a vznikajúce pri tomto prenose, ktoré sa spracúvajú na účely prenosu správy v sieti alebo na účely fakturácie.
+    (2) Lokalizačné údaje sú údaje spracúvané v sieti alebo prostredníctvom služby, ktoré označujú geografickú polohu koncového zariadenia užívateľa verejnej služby. Podnik môže spracúvať lokalizačné údaje iné ako prevádzkové údaje, ktoré sa týkajú účastníka alebo užívateľa verejnej siete alebo verejnej služby, len vtedy, ak sa anonymizujú alebo s ich súhlasom, a to v rozsahu a na čas, ktoré sú nevyhnutné na poskytnutie služby s pridanou hodnotou. Podnik je povinný informovať účastníka alebo užívateľa pred získaním ich súhlasu o druhu lokalizačných údajov iných ako prevádzkových údajov, ktoré sa budú spracúvať, o účele a čase ich spracúvania a či sa údaje budú poskytovať tretej strane na účely poskytovania služby s pridanou hodnotou. Účastník alebo užívateľ môže kedykoľvek odvolať svoj súhlas daný na spracúvanie takých lokalizačných údajov.
+    (3) Služba s pridanou hodnotou je služba, ktorá vyžaduje spracovanie prevádzkových alebo lokalizačných údajov iných ako prevádzkových nad rámec toho, čo je potrebné na prenos správy alebo fakturáciu tejto služby.
+    (4) Prevádzkové údaje týkajúce sa účastníkov a užívateľov sa nesmú bez súhlasu dotknutej osoby uchovávať a podnik je povinný ich po skončení prenosu správy bezodkladne zlikvidovať alebo anonymizovať okrem prípadov uvedených v tomto zákone. Uchovávanie údajov podľa § 58 nie je týmto dotknuté.
+    (5) Ak je to potrebné na fakturáciu služieb účastníkom a platieb za prepojenie sietí, podnik uchováva prevádzkové údaje až do uplynutia lehoty, počas ktorej možno faktúru právne napadnúť alebo uplatniť nárok na platbu. Podnik je povinný poskytnúť prevádzkové údaje v prípade sporu medzi podnikmi, alebo medzi podnikom a účastníkom, úradu alebo súdu. V prípade začatia reklamácie, mimosúdneho riešenia sporu podľa § 75 alebo súdneho konania, najmä sporov týkajúcich sa prepojenia sietí alebo fakturácie, musí podnik uchovávať prevádzkové údaje až do uplynutia lehoty, v ktorej je možné využiť všetky zákonné prostriedky, a to až do ich ukončenia. Rozsah uchovaných prevádzkových údajov sa musí obmedziť na nevyhnutnú mieru.
+    (6) Spracovávať prevádzkové údaje podľa odsekov 4, 5 a 7 môžu len osoby konajúce z poverenia alebo na základe plnomocenstva podniku v rozsahu nevyhnutnom na účely zabezpečenia riadenia prevádzky siete, fakturácie, vybavovania otázok užívateľa, odhaľovania protiprávnych konaní, poskytovania súčinnosti iným orgánom štátu podľa § 55 ods. 6, marketingu služieb alebo poskytovania služby s pridanou hodnotou.
+    (7) Podnik môže spracúvať prevádzkové údaje účastníka alebo užívateľa na účely marketingu služieb alebo na účely zabezpečenia služieb s pridanou hodnotou len s jeho predchádzajúcim súhlasom. Podnik je povinný informovať účastníka alebo užívateľa pred získaním jeho súhlasu o druhu prevádzkových údajov, účele spracúvania prevádzkových údajov a o čase spracúvania týchto údajov. Účastník alebo užívateľ môže kedykoľvek odvolať svoj súhlas, ktorý dal na spracúvanie prevádzkových údajov na účely marketingu alebo na zabezpečenie služieb s pridanou hodnotou.
+    (8) Ak účastník alebo užívateľ súhlasil so spracovaním lokalizačných údajov iných ako prevádzkových, podnik je mu povinný umožniť, aby pri každom pripojení k sieti alebo pri každom prenose správy mohol jednoduchým spôsobom a bezplatne dočasne odmietnuť spracúvanie takých lokalizačných údajov.
+    (9) Spracúvanie lokalizačných údajov podľa odsekov 2 a 8 sa obmedzí na osoby konajúce z poverenia podniku, ktorý poskytuje verejné siete alebo verejné služby, alebo na osoby tretej strany poskytujúcej službu s pridanou hodnotou a musí sa obmedziť na nevyhnutné účely poskytovania služby s pridanou hodnotou.
+    (10) Pri tiesňových volaniach podnik môže získavať a spracovávať a je povinný bezplatne poskytovať koordinačnému stredisku integrovaného záchranného systému alebo operačnému stredisku tiesňového volania identifikáciu volajúceho a lokalizačné údaje, a to aj vtedy, ak volajúci využíva službu zamedzenie prezentácie identifikácie volajúceho alebo nedal súhlas na spracovanie lokalizačných údajov; ak dotknutým užívateľom je Slovenská informačná služba, podnik o poskytnutí takýchto údajov bezodkladne informuje Slovenskú informačnú službu. Koordinačné stredisko integrovaného záchranného systému a operačné stredisko tiesňového volania od okamihu, keď mu boli poskytnuté žiadané údaje, zodpovedá za škodu spôsobenú zneužitím poskytnutých informácií o osobných údajoch a lokalizačných údajoch.
+    (11) Podnik je povinný pri tiesňových volaniach poskytnúť identifikáciu volajúceho
+      a) zobrazením telefónneho čísla,
+      b) zobrazením mena, priezviska a adresy trvalého pobytu alebo obchodného mena a sídla, alebo miesta podnikania.
+    (12) Ak ide o volanie z mobilnej telefónnej siete, pri ktorom číslo volajúceho nie je k dispozícii, podnik poskytne zobrazenie medzinárodného označenia mobilného koncového zariadenia (IMEI); IMEI je jedinečné označenie mobilného koncového zariadenia slúžiace ako kontrolné technické opatrenie na označenie tovaru.
+    (13) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 10 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 351/2011 o elektronických komunikáciách (version(s): 20120901)
+- [paragraf-6.odsek-3.pismeno-f] 
+  f) vydáva všeobecne záväzné právne predpisy podľa tohto zákona,
+- [paragraf-11.odsek-1] 
+  (1) Úrad je povinný konať a svoje rozhodnutia vydávať v súlade s princípmi efektívnosti, objektívnosti, transparentnosti, nediskriminácie, primeranosti a odôvodnenosti. Všetky svoje rozhodnutia, všeobecne záväzné právne predpisy a informácie, ktoré prispejú k otvorenému a funkčne konkurenčnému trhu, zverejňuje na svojom webovom sídle, a ak tak ustanovuje tento zákon, aj vo vestníku, pričom tieto údaje priebežne aktualizuje.
+- [paragraf-29.odsek-5] Správa čísel a číslovací plán
+  (5) Číslovací plán ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-30.odsek-3] Správa frekvenčného spektra
+  (3) Národná tabuľka frekvenčného spektra obsahuje najmä frekvenčné pásma vymedzené pre jednotlivé rádiokomunikačné služby na civilné účely a vojenské účely; vojenským účelom podľa tohto zákona je zabezpečenie obrany štátu, bezpečnosti štátu, ochrany verejného poriadku, života, verejného zdravia a majetku. Národnú tabuľku frekvenčného spektra ustanoví vláda nariadením a ministerstvo ju zverejňuje na svojom webovom sídle.
+- [paragraf-31.odsek-12] Individuálne povolenie na používanie čísel
+  (12) Držiteľ individuálneho povolenia na používanie čísel je povinný platiť za každé pridelené číslo ročnú opakovanú úhradu podľa sadzobníka úhrad. Sadzobník úhrad ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-35.odsek-2] Úhrada za právo používať frekvencie
+  (2) Opakovaná úhrada podľa odseku 1 sa platí podľa sadzobníka úhrad. Sadzobník úhrad ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-36.odsek-3] Prevádzkovanie koncových zariadení
+  (3) Podrobnosti o interoperabilite koncových zariadení určených na príjem digitálneho televízneho signálu a interoperabilite analógových a digitálnych televíznych prijímačov ustanoví vláda nariadením.
+- [paragraf-37.odsek-6] Osobitná odborná spôsobilosť
+  (6) Podrobnosti o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-38.odsek-1.pismeno-a] Rozsah a opatrenia dohľadu
+  a) kontrolou plnenia povinností a podmienok určených týmto zákonom, všeobecnými povoleniami, rozhodnutiami úradu, všeobecne záväznými právnymi predpismi vydanými podľa tohto zákona a kontrolou dodržiavania povinností, obmedzení a podmienok, ak to ustanovuje osobitný predpis33) alebo medzinárodná zmluva, ktorou je Slovenská republika viazaná,
+- [paragraf-48.odsek-7] Prenositeľnosť čísla
+  (7) Podrobnosti týkajúce sa prenositeľnosti čísel, administratívneho postupu pri prenášaní čísel a kompenzácie podľa odseku 6 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-54.odsek-7] 
+  (7) Podrobnosti o úhrade čistých nákladov, o postupe pri posudzovaní neprimeraného zaťaženia a o zriadení a spravovaní osobitného účtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-57.odsek-13] Prevádzkové údaje a lokalizačné údaje
+  (13) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 10 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom.
+- [paragraf-64.odsek-7] 
+  (7) Podrobnosti o udržiavaní integrity siete a jej parametroch a o oznamovacej povinnosti podniku podľa odsekov 3 až 5 a odseku 6 písm. a) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- CARRY_OVER_EXPIRED (info): Kept in force only for a limited time by 452/2021 (until 2022-07-31): it has lapsed by statute, although Slov-Lex shows no end date (other checks: BASIS_CARRIED_OVER)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Táto vyhláška ustanovuje podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov pri tiesňovom volaní na koordinačné stredisko integrovaného záchranného systému alebo na operačné stredisko tiesňového volania (ďalej len „stredisko“).
+  § 2
+    Na účely tejto vyhlášky sa tiesňovým volaním rozumie volanie z verejnej elektronickej komunikačnej siete (ďalej len „sieť“) na číslo tiesňového volania podľa osobitného predpisu.1)
+  § 3
+    (1) Telefónne číslo volajúceho a medzinárodné označenie mobilného koncového zariadenia (IMEI) v parametri Calling Party Number signalizačnej správy SETUP protokolu Digital Subscriber Signaling System Nr.1 (DSS - 1) alebo v signalizačnej správe Initial Address Message (IAM) signalizačného protokolu Signaling System 7 - ISDN User Part (SS7 - ISUP) sa poskytujú v tvare podľa prílohy.
+    (2) Na identifikáciu volajúceho sa poskytujú údaje prostredníctvom protokolu Simple Object Access Protocol (SOAP) prostredníctvom webovej služby Web Services Description Language (WSDL) zverejnenej na webovom sídle ministerstva do 15 sekúnd od vyžiadania strediskom pri dostupnosti identifikácie volajúceho 98 %; údaje možno vyžiadať do 48 hodín od tiesňového volania.
+    (3) Na identifikáciu siete, v ktorej tiesňové volanie vzniklo, využíva sa parameter Called Party Number signalizačnej správy SETUP protokolu Digital Subscriber Signaling System Nr.1 (DSS - 1) alebo signalizačnej správy Initial Address Message (IAM) signalizačného protokolu Signaling System 7 - ISDN User Part (SS7 - ISUP).
+  § 4
+    (1) Lokalizačné údaje sa poskytujú do 15 sekúnd od prijatia tiesňového volania a od ich vyžiadania strediskom pri dostupnosti poskytovania lokalizačných údajov 99,5 %.
+    (2) Lokalizačné údaje sa poskytujú aj na základe opätovného vyžiadania strediskom, ak možno lokalizačné údaje v čase opätovného vyžiadania zistiť, najviac však do 48 hodín od uskutočnenia tiesňového volania; lokalizačné údaje sa poskytujú do 30 sekúnd od ich vyžiadania pri dostupnosti poskytovania lokalizačných údajov 99,5 %.
+  § 5
+    (1) Pri tiesňovom volaní z pevnej siete minimálnym rozsahom lokalizačných údajov je adresa koncového bodu siete.
+    (2) Údaje podľa odseku 1 sa poskytujú prostredníctvom protokolu Simple Object Access Protocol (SOAP) prostredníctvom webovej služby Web Services Description Language (WSDL) zverejnenej na webovom sídle ministerstva.
+  § 6
+    (1) Pri tiesňovom volaní z mobilnej siete minimálnym rozsahom lokalizačných údajov sú:
+      a) identifikátor sektora základňovej stanice (označenie bunky),
+      b) geografické znázornenie identifikovaného sektora základňovej stanice (označenie bunky).
+    (2) Údaje podľa odseku 1 písm. a) sa poskytujú v signalizačnom parametri Location Number signalizačnej správy Initial Address Message (IAM) signalizačného protokolu Signaling System 7 - ISDN User Part (SS7 - ISUP). Identifikátor sektora základňovej stanice (označenie bunky), v ktorej tiesňové volanie vzniklo, poskytuje sa v tvare podľa prílohy.
+    (3) Údaje podľa odseku 1 písm. b) sa poskytujú prostredníctvom protokolu Mobile Location Protocol (MLP). Na poskytovanie lokalizačných údajov volajúceho sa používa telefónne číslo volajúceho alebo identifikátor sektora základňovej stanice (označenie bunky).
+  § 7
+    (1) Stredisko vyžaduje údaje podľa tejto vyhlášky od podniku poskytujúceho verejnú elektronickú komunikačnú službu, v ktorého sieti tiesňové volanie vzniklo.
+    (2) Údaje podľa tejto vyhlášky sa poskytujú stredisku prostredníctvom ministerstva.
+  § 8
+    Zrušuje sa vyhláška Ministerstva vnútra Slovenskej republiky č. 612/2008 Z. z. o podrobnostiach poskytovania zobrazovania identifikácie volajúcej stanice a poskytovania lokalizačných údajov koordinačnému stredisku alebo operačnému stredisku integrovaného záchranného systému.
+  § 9
+    Táto vyhláška nadobúda účinnosť 1. júla 2013.
+POZNÁMKY POD ČIAROU
+  1) Opatrenie Telekomunikačného úradu Slovenskej republiky z 8. decembra 2011 č. O-26/2011 o číslovacom pláne (oznámenie č. 466/2011 Z. z.).
+</regulation_text>

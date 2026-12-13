@@ -1,0 +1,64 @@
+<regulation>
+id: 32/1993 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky
+issued: 1993-02-01 (z 1. februára 1993,)
+effective from: 1993-02-04
+still in force: True
+title: ktorou sa vykonáva zákonné opatrenie Predsedníctva Federálneho zhromaždenia Českej a Slovenskej Federatívnej Republiky č. 206/1990 Zb. o štátnom vyrovnávacom príspevku v znení neskorších predpisov
+opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 10 zákonného opatrenia Predsedníctva Federálneho zhromaždenia Českej a Slovenskej Federatívnej Republiky č. 206/1990 Zb. o štátnom vyrovnávacom príspevku v znení zákona Národnej rady Slovenskej republiky č. 14/1993 Z. z. (ďalej len „zákonné opatrenie“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 10 of act 14/1993 (printed as „§ 10 zákonného opatrenia Predsedníctva Federálneho zhromaždenia Českej a Slovenskej Federatívnej Republiky č. 206/1990 Zb. o štátnom vyrovnávacom príspevku v znení zákona Národnej rady Slovenskej repu [z textu, bez odkazu]“)
+[version 19930101] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 19930101] cited unit:
+  § 10
+    Podrobnosti o výplate príspevku a o spôsobe úhrady nákladov na príspevok platiteľom príspevku upraví Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky všeobecne záväzným právnym predpisom.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 14/1993 o štátnom rozpočte Slovenskej republiky na rok 1993 a o zmene zákonov v oblasti sociálneho zabezpečenia a niektorých ďalších zákonov (version(s): 19930101)
+- [paragraf-4.odsek-1] 
+  Výnos pokút a odvodov uložených za porušenie cenových predpisov, nevráteného majetkového prospechu získaného v súvislosti s porušením cenových predpisov od rozpočtových a príspevkových organizácií a od fyzických a právnických osôb so sídlom na území Slovenskej republiky je príjmom štátneho rozpočtu, pokiaľ osobitné predpisy neustanovujú inak.
+- [paragraf-10.odsek-1] 
+  Podrobnosti o výplate príspevku a o spôsobe úhrady nákladov na príspevok platiteľom príspevku upraví Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky všeobecne záväzným právnym predpisom.
+- [paragraf-17.odsek-1] 
+  Prídely do fondu kultúrnych a sociálnych potrieb za rok 1992 sa vykonajú podľa doterajších predpisov. Zostatok fondu kultúrnych a sociálnych potrieb po vykonaní prídelov za rok 1992 vrátane splátok pôžičiek poskytnutých do 31. decembra 1992 vyčerpajú právnické osoby, ktoré tento fond povinne tvorili podľa doterajších predpisov, postupne do konca roku 1993. Podrobnosti upraví Ministerstvo financií Slovenskej republiky všeobecne záväzným právnym predpisom.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- CITATION_FROM_TEXT (info): [info before triage] § 10 (14/1993): Slov-Lex has no link in the opening formula; citation read from the text
+- BASIS_GONE_WHILE_IN_FORCE (info): [medium before triage] Regulation is still in force, but § 10 (14/1993) no longer exists in the version of the act in force today (20040101); closest surviving text None is only 0% similar
+- RELATION_NOT_CITED (info): [info before triage] Slov-Lex lists the regulation as implementing 206/1990, not cited in the preamble
+- TRIAGED (info): spent: MPSVR decree implementing the federal legislative measure 206/1990 on the state compensatory allowance (compensation for the 1990 food-price liberalisation). The tool followed the link to the amending act 14/1993, whose § 10 is gone; the allowance scheme itself has long ended. Checked 2026-12-13.
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Štátny vyrovnávací príspevok (ďalej len „príspevok“) sa vyplatí v plnej výške, aj keď nárok naň trval iba časť mesiaca.
+    (2) Príspevok, na ktorý vznikol nárok, sa za obdobie, za ktoré nebol vyplatený, vyplatí v najbližšom výplatnom termíne.
+    (3) Príspevok sa nevyplatí, ak nebol vyplatený do dňa smrti oprávnenej osoby.
+  § 2
+    (1) Pri vzniku nároku na výchovné na osobu, na ktorú doteraz patrili prídavky na deti, sa za mesiac, na ktorý patrí prvá splátka výchovného, príspevok nevypláca s prídavkami na deti; posledná výplata príspevku sa zaznamená v žiadosti o výchovné.
+    (2) Ak nárok na prídavky na deti nevznikol iba z dôvodu nesplnenia podmienky odpracovanej doby1) a prídavky na deti neboli vyplatené inej oprávnenej osobe, vyplatí príspevok patriaci osobám uvedeným v § 4 ods. 2 zákonného opatrenia ten platiteľ príspevku, ktorý by bol pri splnení tejto podmienky na výplatu prídavkov na deti inak príslušný.
+    (3) Ak príspevok namiesto príslušného platiteľa vyplatil platiteľ nepríslušný, nejde o preplatok, pokiaľ bol na výplatu príspevku v kalendárnom mesiaci nárok a príspevok bol vyplatený iba raz vo výške, v ktorej patril; v takom prípade sa vyplatené sumy príspevku medzi platiteľmi príspevku navzájom neuhrádzajú.
+  § 3
+    (1) Prostriedky na úhradu príspevku čerpajú platitelia, s výnimkou uvedenou v odseku 2, v prospech svojho bežného účtu.
+    (2) Rozpočtové organizácie čerpajú prostriedky na úhradu príspevku v prospech svojho bežného účtu cudzích prostriedkov.
+    (3) Prostriedky na úhradu príspevkov čerpajú platitelia raz mesačne vždy pred nimi určeným výplatným termínom2) jednou úhrnnou sumou pre všetky oprávnené osoby z osobitného výdavkového účtu Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 1943-8325-002/0720, zriadeného k 1. januáru 1993 v Národnej banke Slovenska v Bratislave, príkazom na inkaso predkladaným prostredníctvom svojho peňažného ústavu. Na príkaze na inkaso platiteľ uvedie číslo účtu, konštantný symbol 6418 a vo variabilnom symbole počet oprávnených osôb, na ktorý sa príspevok čerpá. Príkaz na inkaso predloží platiteľ svojmu peňažnému ústavu najneskôr dva dni pred určeným výplatným termínom príspevku.
+  § 4
+    Na účely výplaty príspevku sa za kalendárny mesiac, v ktorom sa zisťuje príjem, považuje kalendárny mesiac, ktorý predchádza kalendárnemu mesiacu, za ktorý sa príspevok poskytuje. Na účely výplaty príspevku na január 1993 je však kalendárnym mesiacom, v ktorom sa zisťuje príjem, január 1993.
+  § 5
+    Zrušuje sa:
+    1. vyhláška Federálneho ministerstva práce a sociálnych vecí č. 235/1990 Zb., ktorou sa vykonáva zákonné opatrenie Predsedníctva Federálneho zhromaždenia o štátnom vyrovnávacom príspevku v znení neskorších predpisov.
+    2. vyhláška Federálneho ministerstva financií č. 250/1990 Zb. o spôsobe úhrady nákladov na vyrovnávací príspevok platiteľom príspevku.
+  § 6
+    Táto vyhláška nadobúda účinnosť dňom vyhlásenia.
+POZNÁMKY POD ČIAROU
+  1) § 17 ods. 1 písm. c) zákona č. 88/1968 Zb. o predĺžení materskej dovolenky, o dávkach v materstve a o prídavkoch na deti z nemocenského poistenia v znení neskorších predpisov.§ 30 ods. 1 písm. c) zákona č. 103/1964 Zb. o zabezpečení družstevných roľníkov v chorobe a o zabezpečení matky a dieťaťa v znení neskorších predpisov.
+  2) § 4 zákonného opatrenia Predsedníctva Federálneho zhromaždenia č. 206/1990 Zb. v znení neskorších predpisov.
+</regulation_text>

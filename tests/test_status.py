@@ -435,3 +435,19 @@ def test_time_limited_by_period_in_body():
     r = _rec(regulation={"preamble": "", "relations": {}, "body": body},
              acts={"40/1964": {"status": {"in_force": False, "ends_on": "2003-12-31", "repealed_by": []}}})
     assert L.past_year_in_title(r) == 1998 and ("TIME_LIMITED_BY_TITLE", "info") in _codes(r)
+
+
+def test_batch_result_validation():
+    from sklegal.batches import check_result, _pack
+    ok = {"regulation_summary": "s", "basis_assessment": [], "findings": [], "limitations": "",
+          "_meta": {"mode": "session", "batch": "A001"}}
+    assert check_result("analysis", ok) == []
+    bad = dict(ok, findings=[{"provision": "§ 1"}], extra=1)
+    errs = check_result("analysis", bad)
+    assert any("missing 'gap_type'" in e for e in errs) and any("unexpected key 'extra'" in e for e in errs)
+    v = {"verdicts": [{"finding_index": 1, "verdict": "CONFIRMED", "strongest_defence": "", "revised_gap_type": "OTHER",
+                       "revised_practical_consequence": "", "human_checks": []}]}
+    assert check_result("verify", v, 1)  # index 1 for a single finding
+    assert check_result("verify", {"verdicts": [dict(v["verdicts"][0], finding_index=0)]}, 1) == []
+    items = [("a", "x" * 5, "flagged"), ("b", "x" * 5, "flagged"), ("c", "x" * 5, "rest"), ("d", "x" * 20, "rest")]
+    assert [[s for s, _, _ in b] for b in _pack(items, max_chars=12, max_items=30)] == [["a", "b"], ["c"], ["d"]]

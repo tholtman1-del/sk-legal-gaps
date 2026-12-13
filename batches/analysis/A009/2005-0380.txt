@@ -1,0 +1,62 @@
+<regulation>
+id: 380/2005 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva hospodárstva Slovenskej republiky
+issued: 2005-08-18 (z 18. augusta 2005,)
+effective from: 2005-09-01
+still in force: True
+title: ktorou sa ustanovuje rozsah, forma a termín podávania hlásení prevádzkovateľov o medzinárodnom obchode s určenými látkami a o uvádzaní určených látok na trh
+opening formula: Ministerstvo hospodárstva Slovenskej republiky podľa § 4 ods. 4 zákona č. 331/2005 Z. z. o orgánoch štátnej správy vo veciach drogových prekurzorov a o zmene a doplnení niektorých zákonov ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 4 ods. 4 of act 331/2005 (printed as „§ 4 ods. 4 zákona č. 331/2005 Z. z.“)
+[version 20050818] cited unit:
+  (4) Rozsah, formu a termín podávania hlásení podľa odseku 1 písm. e) upraví všeobecne záväzný právny predpis, ktorý vydá ministerstvo hospodárstva.
+[version 20050818] enclosing section:
+  § 4
+  Pôsobnosť ministerstva hospodárstva
+    (1) Ministerstvo hospodárstva
+      a) vydáva, dočasne pozastavuje a zrušuje povolenia na vývoz určených látok (ďalej len „vývozné povolenie“) a uskutočňuje predvývozné oznámenia podľa osobitných predpisov,13)
+      b) vydáva, dočasne pozastavuje a zrušuje povolenia na dovoz určených látok (ďalej len „dovozné povolenie“) podľa osobitných predpisov,14)
+      c) kontroluje dodržiavanie tohto zákona a osobitných predpisov1) v rámci svojej pôsobnosti,
+      d) ukladá pokuty podľa § 9 na základe vlastných zistení podľa písmena c) a koná vo veci uloženia pokuty na základe oznámenia podľa § 3 ods.1 písm. f) a § 5 ods. 1 písm. e),
+      e) eviduje a vyhodnocuje hlásenia od prevádzkovateľov15) na vypracovanie súhrnných správ podľa písm. g) a o výsledkoch vyhodnotenia hlásení informuje orgány štátnej správy podľa § 3 a 5 v oblasti určených látok; ak prevádzkovateľ opakovane neposkytne hlásenie, oznámi túto skutočnosť ústavu s návrhom na zrušenie povolenia,
+      f) vedie evidenciu
+        1. vývozov a vývozcov určených látok do tretích krajín a do členských štátov Európskej únie (ďalej len „členský štát“) a dovozov a dovozcov určených látok z tretích krajín a z členských štátov,
+        2. prevádzkovateľov, ktorí zaobchádzajú s určenými látkami kategórie 1 a 2 alebo vyvážajú určené látky kategórie 3 na základe kópií rozhodnutí o povolení alebo registrácii vydaných ústavom v rozsahu údajov uvedených v povolení alebo oznámení o registrácii,
+      g) spracúva súhrnné správy o medzinárodnom obchode s určenými látkami a o uvádzaní určených látok na trh a poskytuje ich Európskej komisii (ďalej len „Komisia“) spolu s ďalšími údajmi požadovanými podľa osobitných predpisov,16)
+      h) zhromažďuje a poskytuje príslušným orgánom štátnej správy odborné informácie o určených látkach,
+      i) poskytuje spoločnému pracovisku požadované informácie súvisiace s plnením úloh podľa tohto zákona,
+      j) informuje Komisiu a členské štáty o pôsobnosti orgánov štátnej správy v súlade s osobitnými predpismi.17)
+    (2) Ak ministerstvo hospodárstva zistí, že vývozca podľa osobitného predpisu18) prekročil určený limit na vývoz určených látok kategórie 3, oznámi túto skutočnosť ústavu a spoločnému pracovisku.
+    (3) Na účel spracovania súhrnných správ podľa odseku 1 písm. g) pre potreby Komisie poskytuje Štatistický úrad Slovenskej republiky ministerstvu hospodárstva na základe jeho žiadosti do 10 dní od doručenia žiadosti údaje19)
+      a) o vývoze, krajine určenia, obchode medzi členskými štátmi, členskom štáte zaslania alebo členskom štáte určenia,20) dovoze a krajine pôvodu každej určenej látky a
+      b) o každom prevádzkovateľovi, ktorý taký dovoz, vývoz alebo obchod medzi členskými štátmi uskutočnil.
+    (4) Rozsah, formu a termín podávania hlásení podľa odseku 1 písm. e) upraví všeobecne záväzný právny predpis, ktorý vydá ministerstvo hospodárstva.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 331/2005 o orgánoch štátnej správy vo veciach drogových prekurzorov a o zmene a doplnení niektorých zákonov (version(s): 20050818)
+- [paragraf-4.odsek-4] Pôsobnosť ministerstva hospodárstva
+  (4) Rozsah, formu a termín podávania hlásení podľa odseku 1 písm. e) upraví všeobecne záväzný právny predpis, ktorý vydá ministerstvo hospodárstva.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 4 ods. 4 (331/2005) now holds other text; the delegation moved to § 4 ods. 5 (94% identical)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Hlásenie o uvádzaní určených látok kategórie 1 alebo kategórie 2 na trh v rozsahu ustanovenom osobitným predpisom1) vrátane hlásenia o vývoze, dovoze a o sprostredkovateľských činnostiach pri vývoze a dovoze určených látok v rozsahu ustanovenom osobitným predpisom2) sa podáva písomne a prevádzkovateľ ho zasiela v termíne ustanovenom osobitným predpisom3) Ministerstvu hospodárstva Slovenskej republiky.
+    (2) Vzor písomného hlásenia o uvádzaní určených látok kategórie 1 alebo kategórie 2 na trh je uvedený v prílohe.
+  § 2
+    Táto vyhláška nadobúda účinnosť 1. septembra 2005.
+POZNÁMKY POD ČIAROU
+  1) Čl. 17 nariadenia Európskej komisie (ES) č. 1277/2005 z 27. 7. 2005, ktorým sa ustanovujú vykonávacie pravidlá pre nariadenie Európskeho parlamentu a Rady (ES) č. 273/2004 o prekurzoroch drog a pre nariadenie Rady (ES) č. 111/2005, ktorým sa ustanovujú pravidlá sledovania obchodu s drogovými prekurzormi medzi Spoločenstvom a tretími krajinami (Ú. v. EÚ L 202, 3. 8. 2005).
+  2) Čl. 18 nariadenia Európskej komisie (ES) č. 1277/2005.
+  3) Čl. 19 nariadenia Európskej komisie (ES) č. 1277/2005.
+</regulation_text>

@@ -1,0 +1,100 @@
+<regulation>
+id: 596/2001 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2001-12-13 (z 13. decembra 2001)
+effective from: 2002-01-01
+still in force: True
+title: o pamiatkových rezerváciách Bardejov, Bratislava, Kežmarok, Levoča, Prešov, Spišská Kapitula a Spišská Sobota
+opening formula: Vláda Slovenskej republiky podľa § 5 ods. 1 zákona Slovenskej národnej rady č. 27/1987 Zb. o štátnej pamiatkovej starostlivosti nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 5 ods. 1 of act 27/1987 (printed as „§ 5 ods. 1 zákona Slovenskej národnej rady č. 27/1987 Zb.“)
+[version 20000701] cited unit:
+  (1) Územie, ktorého charakter a prostredie určuje súbor nehnuteľných kultúrnych pamiatok, prípadne archeologických nálezov, môže vláda Slovenskej socialistickej republiky nariadením vyhlásiť ako celok za pamiatkovú rezerváciu a ustanoviť podmienky na zabezpečenie jej ochrany. Tieto podmienky možno v potrebnom rozsahu vzťahovať aj na nehnuteľnosti na území pamiatkovej rezervácie, ktoré nie sú kultúrnymi pamiatkami.
+[version 20000701] enclosing section:
+  § 5
+  Pamiatkové rezervácie
+    (1) Územie, ktorého charakter a prostredie určuje súbor nehnuteľných kultúrnych pamiatok, prípadne archeologických nálezov, môže vláda Slovenskej socialistickej republiky nariadením vyhlásiť ako celok za pamiatkovú rezerváciu a ustanoviť podmienky na zabezpečenie jej ochrany. Tieto podmienky možno v potrebnom rozsahu vzťahovať aj na nehnuteľnosti na území pamiatkovej rezervácie, ktoré nie sú kultúrnymi pamiatkami.
+    (2) Vláda Slovenskej socialistickej republiky nariadením ustanoví všeobecné podmienky zabezpečovania štátnej pamiatkovej starostlivosti v pamiatkových rezerváciách.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 27/1987 o štátnej pamiatkovej starostlivosti (version(s): 20000701)
+- [paragraf-3.odsek-6] Vyhlasovanie vecí za kultúrne pamiatky
+  (6) Podrobnosti o vyhlasovaní vecí za kultúrne pamiatky a spôsob oznamovacej povinnosti podľa odseku 5 ustanoví všeobecne záväzný právny predpis.
+- [paragraf-4.odsek-1] Národné kultúrne pamiatky
+  (1) Kultúrne pamiatky, ktoré tvoria najvýznamnejšiu súčasť kultúrneho bohatstva národa, vyhlasuje vláda Slovenskej socialistickej republiky nariadením za národné kultúrne pamiatky a ustanovuje podmienky ich ochrany.
+- [paragraf-4.odsek-2] Národné kultúrne pamiatky
+  (2) Vláda Slovenskej socialistickej republiky nariadením ustanoví všeobecné podmienky zabezpečovania štátnej pamiatkovej starostlivosti o národné kultúrne pamiatky.
+- [paragraf-5.odsek-1] Pamiatkové rezervácie
+  (1) Územie, ktorého charakter a prostredie určuje súbor nehnuteľných kultúrnych pamiatok, prípadne archeologických nálezov, môže vláda Slovenskej socialistickej republiky nariadením vyhlásiť ako celok za pamiatkovú rezerváciu a ustanoviť podmienky na zabezpečenie jej ochrany. Tieto podmienky možno v potrebnom rozsahu vzťahovať aj na nehnuteľnosti na území pamiatkovej rezervácie, ktoré nie sú kultúrnymi pamiatkami.
+- [paragraf-5.odsek-2] Pamiatkové rezervácie
+  (2) Vláda Slovenskej socialistickej republiky nariadením ustanoví všeobecné podmienky zabezpečovania štátnej pamiatkovej starostlivosti v pamiatkových rezerváciách.
+- [paragraf-6.odsek-2] Pamiatkové zóny
+  (2) Podrobnosti o vyhlasovaní pamiatkových zón ustanoví všeobecne záväzný právny predpis.
+- [paragraf-7.odsek-6] Evidencia kultúrnych pamiatok
+  (6) Podrobnosti o evidencii kultúrnych pamiatok ustanoví všeobecne záväzný právny predpis.
+- [paragraf-8.odsek-5] Zrušenie vyhlásenia veci za kultúrnu pamiatku
+  (5) Podrobnosti o zrušení vyhlásenia veci za kultúrnu pamiatku ustanoví všeobecne záväzný právny predpis.
+- [paragraf-10.odsek-3] 
+  (3) Podrobnosti o povinnostiach vlastníkov kultúrnych pamiatok pri ich ochrane a užívaní ustanoví všeobecne záväzný právny predpis.
+- [paragraf-14.odsek-10] Obnova kultúrnych pamiatok
+  (10) Podrobnosti o podmienkach pre dokumentáciu obnovy a pre vykonávanie obnovy kultúrnych pamiatok ustanoví všeobecne záväzný právny predpis.
+- [paragraf-16.odsek-3] Príspevok na zachovanie a obnovu kultúrnej pamiatky
+  (3) Podrobnosti o poskytovaní príspevku na zachovanie a obnovu kultúrnej pamiatky ustanoví všeobecne záväzný právny predpis.
+- [paragraf-17.odsek-5] Ochranné pásmo
+  (5) Podrobnosti o vymedzení ochranného pásma ustanoví všeobecne záväzný právny predpis.
+- [paragraf-20.odsek-4] Kultúrne pamiatky vo vzťahu k zahraničiu
+  (4) Podrobnosti o udeľovaní súhlasu na vývoz kultúrnych pamiatok do zahraničia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-23.odsek-4] Archeologické nálezy
+  (4) Ak ide o archeologický nález uvedený v odseku 2, má nálezca právo na odmenu, ktorú mu poskytne okresný národný výbor, a to do výšky ceny materiálu, ak je archeologický nález vyhotovený z drahých kovov alebo z iných cenných materiálov; v ostatných prípadoch až do výšky desať percent kultúrnohistorickej hodnoty archeologického nálezu určenej na základe odborného posudku. Nálezca má právo na náhradu nevyhnutných nákladov, ktoré mu vznikli v súvislosti s archeologickým nálezom. O náhrade rozhodne a náhradu poskytne okresný národný výbor. Podrobnosti o podmienkach pre poskytovanie odmeny a náhrady nálezcovi ustanoví všeobecne záväzný právny predpis.
+- [paragraf-27.odsek-5] Pamiatková inšpekcia
+  (5) Podrobnosti o úlohách a oprávneniach pamiatkovej inšpekcie ustanoví všeobecne záväzný právny predpis.
+- [paragraf-31.odsek-6] Komisie štátnej pamiatkovej starostlivosti, okresný konzervátor štátnej pamiatkovej starostlivosti a spravodajcovia štátnej pamiatkovej starostlivosti
+  (6) Podrobnosti o úlohách okresných konzervátorov a spravodajcov ustanoví všeobecne záväzný právny predpis.
+- [paragraf-45.odsek-1] 
+  (1) Ministerstvo kultúry vydá všeobecne záväzné právne predpisy na vykonanie § 3 ods. 6, § 7 ods. 6, § 8 ods. 5, § 10 ods. 3, § 20 ods. 4 a § 31 ods. 6.
+- [paragraf-45.odsek-2] 
+  (2) Ministerstvo kultúry vydá všeobecne záväzné právne predpisy
+    a) po dohode so Slovenskou komisiou pre vedeckotechnický a investičný rozvoj na vykonanie § 6 ods. 2, § 14 ods. 10 a § 17 ods. 5,
+    b) po dohode s Ministerstvom financií Slovenskej socialistickej republiky na vykonanie § 16 ods. 3 a § 23 ods. 4,
+    c) po dohode so Slovenskou plánovacou komisiou a s Ministerstvom financií Slovenskej socialistickej republiky na vykonanie § 27 ods. 5.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_CARRIED_OVER (info): Cited act 27/1987 ended on 2002-03-31 (repealed by 49/2002), but 49/2002 keeps the regulation in force by a transitional clause (by deeming what was set under the old rules to be set under 49/2002: „(2) Pamiatkové rezervácie, pamiatkové zóny a ochranné pásma chránené podľa predchádzajúcich právnych predpisov sa považujú za pamiatkové rezervácie, pamiatkové zóny a ochranné pásma podľa tohto zákona“)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Územie pamiatkovej rezervácie Bardejov je vymedzené v prílohe č. 1.
+    (2) Mapové podklady so zakresleným územím vymedzenej pamiatkovej rezervácie sú uložené na Mestskom úrade v Bardejove, na Okresnom úrade v Bardejove, na Krajskom úrade v Prešove, v Pamiatkovom ústave v Bratislave a na jeho pracoviskách – v Regionálnom stredisku v Prešove a v Bardejove.
+  § 2
+    (1) Územie pamiatkovej rezervácie Bratislava je vymedzené v prílohe č. 2.
+    (2) Mapové podklady so zakresleným územím vymedzenej pamiatkovej rezervácie sú uložené na Magistráte hlavného mesta Slovenskej republiky Bratislavy, na Okresnom úrade Bratislava I, na Krajskom úrade v Bratislave, v Pamiatkovom ústave v Bratislave a na jeho pracovisku – v Regionálnom stredisku v Bratislave.
+  § 3
+    (1) Územie pamiatkovej rezervácie Kežmarok je vymedzené v prílohe č. 3.
+    (2) Mapové podklady so zakresleným územím vymedzenej pamiatkovej rezervácie sú uložené na Mestskom úrade v Kežmarku, na Okresnom úrade v Kežmarku, na Krajskom úrade v Prešove, v Pamiatkovom ústave v Bratislave a na jeho pracoviskách – v Regionálnom stredisku v Prešove a v Poprade.
+  § 4
+    (1) Územie pamiatkovej rezervácie Levoča je vymedzené v prílohe č. 4.
+    (2) Mapové podklady so zakresleným územím vymedzenej pamiatkovej rezervácie sú uložené na Mestskom úrade v Levoči, na Okresnom úrade v Levoči, na Krajskom úrade v Prešove, v Pamiatkovom ústave v Bratislave a na jeho pracoviskách – v Regionálnom stredisku v Prešove a v Levoči.
+  § 5
+    (1) Územie pamiatkovej rezervácie Prešov je vymedzené v prílohe č. 5.
+    (2) Mapové podklady so zakresleným územím vymedzenej pamiatkovej rezervácie sú uložené na Mestskom úrade v Prešove, na Okresnom úrade v Prešove, na Krajskom úrade v Prešove, v Pamiatkovom ústave v Bratislave a na jeho pracovisku – v Regionálnom stredisku v Prešove.
+  § 6
+    (1) Územie pamiatkovej rezervácie Spišská Kapitula je vymedzené v prílohe č. 6.
+    (2) Mapové podklady so zakresleným územím vymedzenej pamiatkovej rezervácie sú uložené na Mestskom úrade v Spišskom Podhradí, na Okresnom úrade v Levoči, na Krajskom úrade v Prešove, v Pamiatkovom ústave v Bratislave a na jeho pracoviskách – v Regionálnom stredisku v Prešove a v Levoči.
+  § 7
+    (1) Územie pamiatkovej rezervácie Spišská Sobota je vymedzené v prílohe č. 7.
+    (2) Mapové podklady so zakresleným územím vymedzenej pamiatkovej rezervácie sú uložené na Mestskom úrade v Poprade, na Okresnom úrade v Poprade, na Krajskom úrade v Prešove, v Pamiatkovom ústave v Bratislave a na jeho pracoviskách – v Regionálnom stredisku v Prešove a v Poprade.
+  § 8
+    (1) Cieľom vymedzenia hraníc pamiatkových rezervácií je zabezpečiť ochranu a využívanie historických, urbanistických, architektonických, výtvarných, krajinárskych a kultúrno-spoločenských hodnôt týchto pamiatkových rezervácií v súvislosti s ich ohrozením vyvolaným zmenami životného štýlu a transformáciou spoločenských a ekonomických podmienok.
+    (2) Predmetom ochrany je kultúrno-historické a prírodné prostredie pamiatkových rezervácií s ich historickou, urbanisticko-architektonickou skladbou zástavby.
+  § 9
+    Toto nariadenie nadobúda účinnosť 1. januára 2002.
+</regulation_text>

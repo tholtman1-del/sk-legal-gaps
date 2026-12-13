@@ -1,0 +1,225 @@
+<regulation>
+id: 36/2023 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva hospodárstva Slovenskej republiky
+issued: 2023-01-30 (z 30. januára 2023,)
+effective from: 2023-02-05
+still in force: True
+title: ktorou sa ustanovuje rozsah oznamovaných údajov súvisiacich s ropou a ropnými výrobkami, na ktoré sa vzťahujú sankcie podľa osobitného predpisu a spôsob ich oznamovania, podrobnosti o označovaní ropy a ropných výrobkov a podrobnosti o vedení hmotnostnej bilancie
+opening formula: Ministerstvo hospodárstva Slovenskej republiky (ďalej len „ministerstvo“) podľa § 95 ods. 1 písm. p) zákona č. 251/2012 Z. z. o energetike a o zmene a doplnení niektorých zákonov v znení zákona č. 433/2022 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 95 ods. 1 písm. p) of act 251/2012 (printed as „§ 95 ods. 1 písm. p) zákona č. 251/2012 Z. z.“)
+[version 20230101: PROVISION NOT FOUND]
+[version 20230205] lead-in of enclosing unit: Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+[version 20230205] cited unit:
+  p) rozsah oznamovaných údajov súvisiacich s ropou a ropnými výrobkami, na ktoré sa vzťahujú sankcie podľa osobitného predpisu,84b) a spôsob ich oznamovania, podrobnosti o označovaní ropy a ropných výrobkov a podrobnosti o vedení hmotnostnej bilancie.
+[version 20230205] enclosing section:
+  § 95
+  Splnomocňovacie ustanovenia
+    (1) Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+      a) rozsah a podmienky, za ktorých je odberateľ plynu chráneným odberateľom podľa § 3 písm. c) bodu 15.9.,
+      b) rozsah odbornej prípravy a požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti skúšobných komisií a obsah osvedčenia o odbornej spôsobilosti podľa § 5,
+      c) podrobnosti o rozsahu a postupe pri poskytovaní informácií nevyhnutných na výkon štátnej správy podľa § 11,
+      d) druhy, spôsob určenia a realizácie obmedzujúcich opatrení v elektroenergetike a opatrení zameraných na odstránenie stavu núdze v elektroenergetike, podrobnosti o postupe pri vyhlasovaní stavu núdze v elektroenergetike, podrobnosti o vyhlasovaní a oznamovaní obmedzujúcich opatrení v elektroenergetike a o ich odvolaní, a kategórie osôb, ktorým nemožno prerušiť alebo obmedziť dodávku elektriny,
+      e) podrobnosti o postupe pri vyhlasovaní krízovej situácie a jej úrovne podľa osobitného predpisu,44) o vyhlasovaní obmedzujúcich opatrení v plynárenstve pre jednotlivé kategórie odberateľov plynu, o opatreniach zameraných na odstránenie krízovej situácie a o spôsobe určenia obmedzujúcich opatrení v plynárenstve a opatrení zameraných na odstránenie krízovej situácie podľa § 21,
+      f) spôsob a rozsah informácií predkladaných ministerstvu o zabezpečení štandardu bezpečnosti dodávok plynu, spôsob vyhodnocovania zabezpečenia štandardu bezpečnosti dodávok plynu, postup pri ukladaní a vyhodnocovaní opatrení v prípade nedostatočného zabezpečenia štandardu bezpečnosti dodávok plynu a podrobnosti o štandarde bezpečnosti dodávok plynu podľa § 22,
+      g) podrobnosti o rozsahu technických podmienok podľa § 19 ods. 2 a 3,
+      h) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 42
+        1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny,
+        2. lehoty na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny, u ktorých je zavedenie inteligentných meracích systémov účelné do desiatich rokov,
+        3. požiadavky na súčinnosť jednotlivých účastníkov trhu s elektrinou pri inštalácii a prevádzke inteligentných meracích systémov,
+        4. požadované technické parametre inteligentných meracích systémov,
+        5. požiadavky na dátové prenosy, interoperabilitu inteligentných meracích systémov a spoluprácu jednotlivých systémov,
+        6. spôsob a podmienky prístupu k meraným údajom zo strany jednotlivých účastníkov trhu s elektrinou,
+        7. spôsob a podmienky prístupu k meraným údajom treťou stranou podľa požiadavky koncového odberateľa,
+        8. podrobnosti o bezpečnosti inteligentného meracieho systému, dátovej komunikácie, súkromí koncových odberateľov a ochrane ich údajov,
+      i) spôsob výpočtu škody spôsobenej neoprávneným odberom elektriny podľa § 46 ods. 2,
+      j) podrobnosti o zásadách prepočtu objemových jednotiek množstva na energiu podľa § 64 ods. 6 písm. h) a podmienky, za ktorých sa vykonáva určenie objemu plynu a spaľovacieho tepla objemového podľa § 76 ods. 6,
+      k) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 77
+        1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov plynu,
+        2. lehoty na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov plynu, u ktorých je zavedenie inteligentných meracích systémov účelné,
+        3. požiadavky na súčinnosť jednotlivých účastníkov trhu s plynom pri inštalácii a prevádzke inteligentných meracích systémov,
+        4. požadované technické parametre inteligentných meracích systémov,
+        5. požiadavky na dátové prenosy a spoluprácu jednotlivých systémov,
+        6. spôsob prístupu k meraným údajom zo strany jednotlivých účastníkov trhu s plynom,
+        7. spôsob prístupu k meraným údajom treťou stranou podľa požiadavky koncového odberateľa,
+        8. podrobnosti o bezpečnosti inteligentného meracieho systému, dátovej komunikácie a súkromí koncových odberateľov,
+      l) spôsob výpočtu škody spôsobenej neoprávneným odberom plynu podľa § 82 ods. 3,
+      m) obsah a podrobnosti ekonomicko-technického hodnotenia podľa § 12 ods. 4 písm. b) trinásteho bodu,
+      n) podrobnosti o postupe účastníkov trhu s plynom pri poskytovaní a prijímaní solidarity v dodávke plynu,
+      o) opatrenia nariaďované na základe rozhodnutia vlády v stave núdze v elektroenergetike podľa § 20 ods. 14 alebo v plynárenstve podľa § 21 ods. 13,
+      p) rozsah oznamovaných údajov súvisiacich s ropou a ropnými výrobkami, na ktoré sa vzťahujú sankcie podľa osobitného predpisu,84b) a spôsob ich oznamovania, podrobnosti o označovaní ropy a ropných výrobkov a podrobnosti o vedení hmotnostnej bilancie.
+    (2) Úrad vydá všeobecne záväzný právny predpis, ktorým ustanoví
+      a) spôsob vedenia evidencie skutočností, ktoré sú predmetom účtovníctva, spôsob vedenia evidencie nákladov, výnosov, aktív a pasív, formu a termíny predkladania výstupov z evidencie na účely tohto zákona podľa § 16,
+      b) spôsob, rozsah a štruktúru poskytovania údajov o meraní alebo spotrebe elektriny na odbernom mieste koncového odberateľa elektriny v závislosti od typu merania na odbernom mieste a štruktúry merania, údajov potrebných na vykonanie zmeny dodávateľa elektriny alebo agregátora, údajov potrebných na poskytovanie flexibility a údajov potrebných na poskytovanie energetických služieb a uchovávania údajov o meraní alebo spotrebe elektriny prevádzkovateľom prenosovej sústavy podľa § 28 ods. 3 písm. x), prevádzkovateľom distribučnej sústavy podľa § 31 ods. 3 písm. m) a dodávateľom elektriny podľa § 34 ods. 2 písm. z),
+      c) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s vymenovaním alebo ustanovením a odvolaním osoby povinnej zabezpečiť súlad prevádzkovateľa distribučnej sústavy, prevádzkovateľa prepravnej siete, vlastníka prepravnej siete, prevádzkovateľa distribučnej siete a doklady prikladané k žiadosti podľa § 32 ods. 6, § 58 ods. 5, § 62 ods. 7 a 8 a § 65 ods. 6,
+      d) postupy a opatrenia týkajúce sa uchovávania údajov a formu a obsah uchovávaných údajov podľa § 34 ods. 2 písm. v) a § 69 ods. 2 písm. i),
+      e) spôsob, rozsah a štruktúru poskytovania meraných a vyhodnotených údajov o spotrebe na odbernom mieste odberateľa plynu v závislosti od typu merania na odbernom mieste a štruktúry merania a uchovávania údajov o spotrebe prevádzkovateľom prepravnej siete a prevádzkovateľom distribučnej siete podľa § 49 ods. 7 písm. j) a § 64 ods. 7 písm. i),
+      f) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s vymenovaním alebo voľbou a odvolaním štatutárneho orgánu alebo člena štatutárneho orgánu prevádzkovateľa prepravnej siete a doklady prikladané k žiadosti podľa § 52,
+      g) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s voľbou a odvolaním člena dozornej komisie prevádzkovateľa prepravnej siete a doklady prikladané k žiadosti podľa § 54,
+      h) náležitosti žiadosti o udelenie výnimky a doklady prikladané k žiadosti podľa § 75 ods. 5,
+      i) spôsob, rozsah a štruktúru poskytovania údajov výrobcom elektriny, prevádzkovateľom zariadenia na uskladňovanie elektriny, aktívnym odberateľom, energetickým spoločenstvom, prevádzkovateľom prenosovej sústavy, prevádzkovateľom distribučnej sústavy a organizátorom krátkodobého trhu s elektrinou,
+      j) podmienky výberového konania na poskytovanie služieb zariadenia na uskladňovanie elektriny podľa § 32b,
+      k) obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou, prevádzkovateľa siete a prevádzkovateľa zásobníka, rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy alebo prevádzkovateľa siete, a obsahové náležitosti plánu rozvoja distribučnej sústavy,
+      l) v oblasti tokov jalového elektrického výkonu a jeho kompenzácie podľa § 28 a 31
+        1. hraničné hodnoty tokov jalového elektrického výkonu z časti vymedzeného územia do prenosovej sústavy a opačným smerom na základe spoločnej analýzy nákladov a prínosov podľa osobitného predpisu,54b)
+        2. objem kompenzačných prostriedkov alebo nefrekvenčných podporných služieb pre jednotlivých prevádzkovateľov sústav a referenčných hodnôt pretoku jalového elektrického výkonu vzťahujúcich sa na časť vymedzeného územia, na základe spoločnej technickej analýzy prevádzkovateľa prenosovej sústavy a všetkých prevádzkovateľov regionálnych distribučných sústav,
+        3. požiadavky na súčinnosť prevádzkovateľov sústav na celé regulačné obdobie, spôsob a lehoty odovzdávania informácií o tokoch jalovej zložky elektriny a ich vyhodnocovania,
+      m) spôsob určenia primeranej náhrady z dôvodu poskytovania solidarity v dodávke plynu alebo opatrení súvisiacich s jej poskytovaním pri nedobrovoľnom uvoľňovaní plynu,
+      n) podmienky pripojenia a postup prevádzkovateľa sústavy pri pripojení elektroenergetických zariadení a odberných elektrických zariadení do sústavy,
+      o) spôsob výpočtu čistých nákladov povinnosti vo všeobecnom hospodárskom záujme podľa § 24d, vrátane príloh potrebných na výpočet čistých nákladov povinnosti vo všeobecnom hospodárskom záujme,
+      p) vzor žiadosti o vydanie potvrdenia o výške čistých nákladov povinnosti vo všeobecnom hospodárskom záujme podľa § 24d.
+    (3) Ministerstvo financií Slovenskej republiky vydá všeobecne záväzný právny predpis, ktorým ustanoví podrobnosti o osobitných požiadavkách na oddelené vedenie účtovníctva podľa § 24e.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 251/2012 o energetike a o zmene a doplnení niektorých zákonov (version(s): 20230101, 20230205)
+- [paragraf-19.odsek-7] Technické podmienky sústavy a siete a prevádzkové poriadky sústavy a siete
+  (7) Prevádzkovateľ sústavy a prevádzkovateľ siete je povinný určiť obchodné podmienky na prístup, pripojenie a prevádzkovanie sústavy a siete. Rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy alebo prevádzkovateľa siete, ustanoví všeobecne záväzný právny predpis vydaný podľa § 95 ods. 2 písm. k). Prevádzkovateľ distribučnej sústavy alebo prevádzkovateľ distribučnej siete, ktorý predkladá návrh prevádzkového poriadku úradu na schválenie podľa osobitného predpisu,41a) je povinný vypracovať prevádzkový poriadok v súlade s všeobecne záväzným právnym predpisom vydaným podľa § 95 ods. 2 písm. k). Ak prevádzkovateľ miestnej distribučnej sústavy alebo prevádzkovateľ distribučnej siete, ku ktorej je pripojených najviac 100 000 koncových odberateľov plynu, nepredkladá návrh prevádzkového poriadku úradu na schválenie podľa osobitného predpisu,41a) alebo ak úrad návrh prevádzkového poriadku neschváli, je povinný prevziať vzorový prevádzkový poriadok.
+- [paragraf-20.odsek-17] Stav núdze v elektroenergetike, predchádzanie stavu núdze v elektroenergetike a skúška stavu núdze v elektroenergetike
+  (17) Cenu podľa odseku 14 písm. b), c) a e) určí vláda nariadením vlády; cena môže byť určená rozdielne pre elektrinu vyrábanú rôznymi technológiami a môže byť určená rozdielne pre rôzne skupiny odberateľov elektriny. Pri určení ceny poskytuje úrad súčinnosť.
+- [paragraf-21.odsek-16] Krízová situácia v plynárenstve
+  (16) Cenu podľa odseku 13 písm. c), d) a g) určí vláda nariadením vlády; cena môže byť určená rozdielne pre rôzne skupiny odberateľov plynu. Pri určení ceny poskytuje úrad súčinnosť.
+- [paragraf-25b.odsek-4] Predmet odvodu
+  (4) Spôsob určenia výšky nadmerného príjmu platiteľom odvodu na základe tržieb z predaja vyrobenej elektriny vrátane vplyvu zaisťovacích obchodov týchto príjmov z predaja elektriny a spôsobu preukazovania výšky odvodu ustanoví vláda nariadením.
+- [paragraf-25f.odsek-1] Strop trhového príjmu
+  (1) Strop trhového príjmu okrem zariadení na výrobu elektriny podľa odsekov 2 a 3 pre trhový príjem získaný z predaja 1 MWh elektriny určí nariadením vláda v rozpätí od 50 do 250 eur podľa typu zdroja
+    a) z veternej energie,
+    b) zo slnečnej energie,
+    c) z geotermálnej energie,
+    d) z vodnej energie,
+    e) z plynného paliva z biomasy,
+    f) z pevného paliva z biomasy,
+    g) spaľovaním odpadu,
+    h) z jadrovej energie,
+    i) z hnedého uhlia,
+    j) z minerálnych olejov a biokvapaliny,50e)
+    k) z rašeliny.
+- [paragraf-25f.odsek-2] Strop trhového príjmu
+  (2) Strop trhového príjmu získaného z predaja 1 MWh vyrobenej elektriny pre výrobcov elektriny z obnoviteľných zdrojov energie a vysoko účinnou kombinovanou výrobou zo zdrojov podľa odseku 1, ktorí si uplatňujú podporu doplatkom a zároveň si neuplatňujú podporu vo forme prevzatia zodpovednosti za odchýlku výkupcom elektriny, sa vypočíta ako rozdiel ceny elektriny za jednotku množstva elektriny schválenej alebo určenej úradom podľa osobitného predpisu50f) a doplatku určeného podľa osobitného predpisu50g) s pripočítaním nákladu na odchýlku vo výške, ktorú ustanoví vláda nariadením.
+- [paragraf-25j.odsek-5] Všeobecné ustanovenia
+  (5) Finančné riaditeľstvo poskytuje ministerstvu všetky informácie potrebné na monitorovanie a podávanie správ Európskej komisii podľa osobitného predpisu.50j) Rozsah informácií podľa prvej vety ustanoví vláda nariadením.
+- [paragraf-95.odsek-1] Splnomocňovacie ustanovenia
+  (1) Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) rozsah a podmienky, za ktorých je odberateľ plynu chráneným odberateľom podľa § 3 písm. c) bodu 15.9.,
+    b) rozsah odbornej prípravy a požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti skúšobných komisií a obsah osvedčenia o odbornej spôsobilosti podľa § 5,
+    c) podrobnosti o rozsahu a postupe pri poskytovaní informácií nevyhnutných na výkon štátnej správy podľa § 11,
+    d) druhy, spôsob určenia a realizácie obmedzujúcich opatrení v elektroenergetike a opatrení zameraných na odstránenie stavu núdze v elektroenergetike, podrobnosti o postupe pri vyhlasovaní stavu núdze v elektroenergetike, podrobnosti o vyhlasovaní a oznamovaní obmedzujúcich opatrení v elektroenergetike a o ich odvolaní, a kategórie osôb, ktorým nemožno prerušiť alebo obmedziť dodávku elektriny,
+    e) podrobnosti o postupe pri vyhlasovaní krízovej situácie a jej úrovne podľa osobitného predpisu,44) o vyhlasovaní obmedzujúcich opatrení v plynárenstve pre jednotlivé kategórie odberateľov plynu, o opatreniach zameraných na odstránenie krízovej situácie a o spôsobe určenia obmedzujúcich opatrení v plynárenstve a opatrení zameraných na odstránenie krízovej situácie podľa § 21,
+    f) spôsob a rozsah informácií predkladaných ministerstvu o zabezpečení štandardu bezpečnosti dodávok plynu, spôsob vyhodnocovania zabezpečenia štandardu bezpečnosti dodávok plynu, postup pri ukladaní a vyhodnocovaní opatrení v prípade nedostatočného zabezpečenia štandardu bezpečnosti dodávok plynu a podrobnosti o štandarde bezpečnosti dodávok plynu podľa § 22,
+    g) podrobnosti o rozsahu technických podmienok podľa § 19 ods. 2 a 3,
+    h) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 42
+      1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny,
+      2. lehoty na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny, u ktorých je zavedenie inteligentných meracích systémov účelné do desiatich rokov,
+      3. požiadavky na súčinnosť jednotlivých účastníkov trhu s elektrinou pri inštalácii a prevádzke inteligentných meracích systémov,
+      4. požadované technické parametre inteligentných meracích systémov,
+      5. požiadavky na dátové prenosy, interoperabilitu inteligentných meracích systémov a spoluprácu jednotlivých systémov,
+      6. spôsob a podmienky prístupu k meraným údajom zo strany jednotlivých účastníkov trhu s elektrinou,
+      7. spôsob a podmienky prístupu k meraným údajom treťou stranou podľa požiadavky koncového odberateľa,
+      8. podrobnosti o bezpečnosti inteligentného meracieho systému, dátovej komunikácie, súkromí koncových odberateľov a ochrane ich údajov,
+    i) spôsob výpočtu škody spôsobenej neoprávneným odberom elektriny podľa § 46 ods. 2,
+    j) podrobnosti o zásadách prepočtu objemových jednotiek množstva na energiu podľa § 64 ods. 6 písm. h) a podmienky, za ktorých sa vykonáva určenie objemu plynu a spaľovacieho tepla objemového podľa § 76 ods. 6,
+    k) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 77
+      1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov plynu,
+      2. lehoty na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov plynu, u ktorých je zavedenie inteligentných meracích systémov účelné,
+      3. požiadavky na súčinnosť jednotlivých účastníkov trhu s plynom pri inštalácii a prevádzke inteligentných meracích systémov,
+      4. požadované technické parametre inteligentných meracích systémov,
+      5. požiadavky na dátové prenosy a spoluprácu jednotlivých systémov,
+      6. spôsob prístupu k meraným údajom zo strany jednotlivých účastníkov trhu s plynom,
+      7. spôsob prístupu k meraným údajom treťou stranou podľa požiadavky koncového odberateľa,
+      8. podrobnosti o bezpečnosti inteligentného meracieho systému, dátovej komunikácie a súkromí koncových odberateľov,
+    l) spôsob výpočtu škody spôsobenej neoprávneným odberom plynu podľa § 82 ods. 3,
+    m) obsah a podrobnosti ekonomicko-technického hodnotenia podľa § 12 ods. 4 písm. b) trinásteho bodu,
+    n) podrobnosti o postupe účastníkov trhu s plynom pri poskytovaní a prijímaní solidarity v dodávke plynu,
+    o) opatrenia nariaďované na základe rozhodnutia vlády v stave núdze v elektroenergetike podľa § 20 ods. 14 alebo v plynárenstve podľa § 21 ods. 13,
+    p) rozsah oznamovaných údajov súvisiacich s ropou a ropnými výrobkami, na ktoré sa vzťahujú sankcie podľa osobitného predpisu,84b) a spôsob ich oznamovania, podrobnosti o označovaní ropy a ropných výrobkov a podrobnosti o vedení hmotnostnej bilancie.
+- [paragraf-95.odsek-2] Splnomocňovacie ustanovenia
+  (2) Úrad vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) spôsob vedenia evidencie skutočností, ktoré sú predmetom účtovníctva, spôsob vedenia evidencie nákladov, výnosov, aktív a pasív, formu a termíny predkladania výstupov z evidencie na účely tohto zákona podľa § 16,
+    b) spôsob, rozsah a štruktúru poskytovania údajov o meraní alebo spotrebe elektriny na odbernom mieste koncového odberateľa elektriny v závislosti od typu merania na odbernom mieste a štruktúry merania, údajov potrebných na vykonanie zmeny dodávateľa elektriny alebo agregátora, údajov potrebných na poskytovanie flexibility a údajov potrebných na poskytovanie energetických služieb a uchovávania údajov o meraní alebo spotrebe elektriny prevádzkovateľom prenosovej sústavy podľa § 28 ods. 3 písm. x), prevádzkovateľom distribučnej sústavy podľa § 31 ods. 3 písm. m) a dodávateľom elektriny podľa § 34 ods. 2 písm. z),
+    c) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s vymenovaním alebo ustanovením a odvolaním osoby povinnej zabezpečiť súlad prevádzkovateľa distribučnej sústavy, prevádzkovateľa prepravnej siete, vlastníka prepravnej siete, prevádzkovateľa distribučnej siete a doklady prikladané k žiadosti podľa § 32 ods. 6, § 58 ods. 5, § 62 ods. 7 a 8 a § 65 ods. 6,
+    d) postupy a opatrenia týkajúce sa uchovávania údajov a formu a obsah uchovávaných údajov podľa § 34 ods. 2 písm. v) a § 69 ods. 2 písm. i),
+    e) spôsob, rozsah a štruktúru poskytovania meraných a vyhodnotených údajov o spotrebe na odbernom mieste odberateľa plynu v závislosti od typu merania na odbernom mieste a štruktúry merania a uchovávania údajov o spotrebe prevádzkovateľom prepravnej siete a prevádzkovateľom distribučnej siete podľa § 49 ods. 7 písm. j) a § 64 ods. 7 písm. i),
+    f) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s vymenovaním alebo voľbou a odvolaním štatutárneho orgánu alebo člena štatutárneho orgánu prevádzkovateľa prepravnej siete a doklady prikladané k žiadosti podľa § 52,
+    g) náležitosti žiadosti o vydanie predchádzajúceho súhlasu s voľbou a odvolaním člena dozornej komisie prevádzkovateľa prepravnej siete a doklady prikladané k žiadosti podľa § 54,
+    h) náležitosti žiadosti o udelenie výnimky a doklady prikladané k žiadosti podľa § 75 ods. 5,
+    i) spôsob, rozsah a štruktúru poskytovania údajov výrobcom elektriny, prevádzkovateľom zariadenia na uskladňovanie elektriny, aktívnym odberateľom, energetickým spoločenstvom, prevádzkovateľom prenosovej sústavy, prevádzkovateľom distribučnej sústavy a organizátorom krátkodobého trhu s elektrinou,
+    j) podmienky výberového konania na poskytovanie služieb zariadenia na uskladňovanie elektriny podľa § 32b,
+    k) obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou, prevádzkovateľa siete a prevádzkovateľa zásobníka, rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy alebo prevádzkovateľa siete, a obsahové náležitosti plánu rozvoja distribučnej sústavy,
+    l) v oblasti tokov jalového elektrického výkonu a jeho kompenzácie podľa § 28 a 31
+      1. hraničné hodnoty tokov jalového elektrického výkonu z časti vymedzeného územia do prenosovej sústavy a opačným smerom na základe spoločnej analýzy nákladov a prínosov podľa osobitného predpisu,54b)
+      2. objem kompenzačných prostriedkov alebo nefrekvenčných podporných služieb pre jednotlivých prevádzkovateľov sústav a referenčných hodnôt pretoku jalového elektrického výkonu vzťahujúcich sa na časť vymedzeného územia, na základe spoločnej technickej analýzy prevádzkovateľa prenosovej sústavy a všetkých prevádzkovateľov regionálnych distribučných sústav,
+      3. požiadavky na súčinnosť prevádzkovateľov sústav na celé regulačné obdobie, spôsob a lehoty odovzdávania informácií o tokoch jalovej zložky elektriny a ich vyhodnocovania,
+    m) spôsob určenia primeranej náhrady z dôvodu poskytovania solidarity v dodávke plynu alebo opatrení súvisiacich s jej poskytovaním pri nedobrovoľnom uvoľňovaní plynu,
+    n) podmienky pripojenia a postup prevádzkovateľa sústavy pri pripojení elektroenergetických zariadení a odberných elektrických zariadení do sústavy,
+    o) spôsob výpočtu čistých nákladov povinnosti vo všeobecnom hospodárskom záujme podľa § 24d, vrátane príloh potrebných na výpočet čistých nákladov povinnosti vo všeobecnom hospodárskom záujme,
+    p) vzor žiadosti o vydanie potvrdenia o výške čistých nákladov povinnosti vo všeobecnom hospodárskom záujme podľa § 24d.
+- [paragraf-95.odsek-3] Splnomocňovacie ustanovenia
+  (3) Ministerstvo financií Slovenskej republiky vydá všeobecne záväzný právny predpis, ktorým ustanoví podrobnosti o osobitných požiadavkách na oddelené vedenie účtovníctva podľa § 24e.
+- [paragraf-96.odsek-28.bod-3] Prechodné ustanovenia
+  3. vyhláška Ministerstva hospodárstva Slovenskej republiky č. 459/2008 Z. z., ktorou sa ustanovujú podrobnosti o postupe pri vyhlasovaní stavu núdze, o vyhlasovaní obmedzujúcich opatrení pri stave núdze a o opatreniach zameraných na odstránenie stavu núdze v znení vyhlášky Ministerstva hospodárstva Slovenskej republiky č. 447/2009 Z. z.
+- [paragraf-96.odsek-29] Prechodné ustanovenia
+  (29) Ministerstvo vydá všeobecne záväzné právne predpisy podľa § 95 ods. 1 písm. d) a e) do 31. decembra 2012.
+- [paragraf-96.odsek-30] Prechodné ustanovenia
+  (30) Úrad vydá všeobecne záväzné právne predpisy podľa § 95 ods. 2 písm. a) a h) do 31. decembra 2012.
+- [paragraf-96h.odsek-12] Prechodné ustanovenia k úpravám účinným od 1. októbra 2022
+  (12) Úrad vydá všeobecne záväzný právny predpis podľa
+    a) § 95 ods. 2 písm. j), k) a m) do 31. decembra 2022,
+    b) § 95 ods. 2 písm. l) druhého bodu a tretieho bodu do 1. marca 2023,
+    c) § 95 ods. 2 písm. l) prvého bodu do 1. júla 2024,
+    d) § 95 ods. 2 písm. n) do 1. októbra 2023.
+- [paragraf-98.bod-6] Zrušovacie ustanovenie
+  6. vyhláška Ministerstva hospodárstva Slovenskej republiky č. 559/2007 Z. z., ktorou sa ustanovujú podrobnosti zásad prepočtu objemových jednotiek množstva plynu na energiu a podmienky, za ktorých sa vykonáva stanovenie objemu plynu a spaľovacieho tepla objemového v znení vyhlášky Ministerstva hospodárstva Slovenskej republiky č. 60/2008 Z. z.,
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Vymedzenie základných pojmov
+    Na účely tejto vyhlášky sa rozumie
+      a) ropou surový ropný olej patriaci do podpoložky 2709 00 kombinovanej nomenklatúry Spoločného colného sadzobníka,1)
+      b) ropným výrobkom výrobok patriaci do položky 2710 kombinovanej nomenklatúry Spoločného colného sadzobníka,
+      c) prepravou ropy alebo ropného výrobku preprava ropy alebo ropného výrobku medzi členskými štátmi Európskej únie (ďalej len „členský štát“),
+      d) dovozom ropy alebo ropného výrobku na územie Slovenskej republiky dovoz ropy alebo ropného výrobku z územia štátu mimo členských štátov,
+      e) vývozom ropy alebo ropného výrobku z územia Slovenskej republiky vývoz ropy alebo ropného výrobku na územie štátu mimo členských štátov.
+  § 2
+  Rozsah a spôsob oznamovania údajov
+    (1) Osoba podľa § 87a ods. 2 zákona oznamuje ministerstvu najneskôr do ôsmeho dňa kalendárneho mesiaca nasledujúceho po troch po sebe bezprostredne nasledujúcich kalendárnych mesiacoch údaje o množstve ropy s pôvodom v Ruskej federácii dovezenej ropovodom a údaje o množstve ropných výrobkov prepravených na územie Českej republiky v rozsahu podľa prílohy č. 1.
+    (2) Osoba, ktorá chce počas kalendárneho roka predávať alebo vyvážať ropný výrobok na územie Ukrajiny podľa § 87a ods. 4 zákona, oznámi ministerstvu zámer predávať alebo vyvážať na územie Ukrajiny ropný výrobok podľa osobitného predpisu2) najneskôr 15 pracovných dní pred predajom alebo vývozom ropného výrobku. Súčasťou oznámenia je čestné vyhlásenie, že ropný výrobok je určený na výlučné použitie na Ukrajine a cieľom takéhoto predaja alebo vývozu nie je obchádzanie zákazov podľa osobitného predpisu.3)
+    (3) Osoba, predávajúca alebo vyvážajúca ropný výrobok na územie Ukrajiny podľa § 87a ods. 4 zákona údaje o množstvách ropných výrobkov predaných alebo vyvezených na Ukrajinu za kalendárny štvrťrok oznámi ministerstvu najneskôr do 20 dní po skončení tohto kalendárneho štvrťroka v rozsahu podľa prílohy č. 1.
+  § 3
+  Označovanie ropy a ropných výrobkov
+    (1) Ropa s pôvodom v Ruskej federácii, dovezená alebo prepravená na územie Slovenskej republiky, sa na obchodných dokumentoch označuje ako „REBCO: export prohibited“.
+    (2) Ropa s pôvodom iným ako v Ruskej federácii, dovezená alebo prepravená na územie Slovenskej republiky, sa na obchodných dokumentoch môže označovať ako „NonREBCO“.
+    (3) Ropný výrobok, ktorý je vyrobený z ropy s pôvodom v Ruskej federácii, sa na obchodných dokumentoch označuje ako „REBCO product“.
+    (4) Ropný výrobok, ktorý je vyrobený z ropy s pôvodom iným ako v Ruskej federácii, sa na obchodných dokumentoch môže označovať ako „NonREBCO product“.
+    (5) Obchodné dokumenty označené podľa odsekov 1 až 4 môžu obsahovať takéto označenia aj v jazykovom ekvivalente štátneho jazyka krajiny určenia.
+  § 4
+  Vedenie hmotnostnej bilancie
+    (1) Osoba podľa § 87a ods. 1 zákona preukazuje dodržiavanie povinností podľa osobitného predpisu3) za kalendárny rok prostredníctvom systému hmotnostnej bilancie. Hmotnostná bilancia obsahuje najmä údaje o množstve a pôvode spracovanej ropy, surovín, polotovarov vyrobených z ropy, biopalív4) a iných palív5) použitých na výrobu ropných výrobkov a evidenciu nakúpených a prepravených ropných výrobkov v rozsahu podľa prílohy č. 2. V systéme hmotnostnej bilancie sa vypočíta množstvo ropných výrobkov vyrobených alebo nakúpených za kalendárny rok, ktoré je možné prepraviť z územia Slovenskej republiky do iného členského štátu alebo vyviezť z územia Slovenskej republiky pri
+      a) vyrobených ropných výrobkoch ako pomer spracovanej ropy s pôvodom iným ako v Ruskej federácii, biopaliva a iného zmiešaného paliva na celkovom množstve spracovanej ropy, biopaliva a iného paliva,
+      b) nakúpených ropných výrobkoch ako pomer ropných výrobkov vyrobených z ropy s pôvodom iným ako v Ruskej federácii na celkovom množstve nakúpených ropných výrobkov.
+    (2) Systém hmotnostnej bilancie umožňuje, že sa
+      a) zmieša ropa s pôvodom v Ruskej federácii s ropou s pôvodom iným ako v Ruskej federácii, vyrobia z tejto ropy ropné výrobky, a to aj zmiešaním polotovarov a hotových ropných výrobkov vyrobených z ropy s pôvodom v Ruskej federácii a s pôvodom iným ako v Ruskej federácii, biopalív a iných palív,
+      b) miešajú polotovary a hotové ropné výrobky vyrobené z ropy s pôvodom v Ruskej federácii a z ropy s pôvodom iným ako v Ruskej federácii, biopalivá a iné palivá počas spracovania, po spracovaní alebo počas skladovania.
+    (3) Osoba podľa odseku 1 vo vzťahu k množstvu vyrobených a prepravených ropných výrobkov zaznamenáva v hmotnostnej bilancii pomer ropy s pôvodom v Ruskej federácii a ropy s pôvodom iným ako v Ruskej federácii, vrátane biopalív a iných palív a surovín a polotovarov použitých na výrobu ropných výrobkov, na zdokumentovanie pomeru ropných výrobkov s rovnakými vlastnosťami, ak ide o pôvod ropy, surovín a polotovarov, z ktorých sú ropné výrobky vyrobené.
+    (4) Údaje v hmotnostnej bilancii sa vedú v príslušnej jednotke zaokrúhlené na jedno desatinné miesto za kalendárny mesiac a kumulatívne za kalendárny rok. Evidencia hmotnostnej bilancie sa uchováva najmenej päť rokov.
+    (5) Podrobnosti výpočtu podľa odseku 1 sú uvedené v prílohe č. 3.
+    (6) Osoba podľa odseku 1 predkladá ministerstvu priebežné údaje hmotnostnej bilancie za kalendárny polrok najneskôr do 20 dní po skončení tohto kalendárneho polroka. Na preukázanie dodržania povinností podľa osobitného predpisu3) predloží osoba podľa odseku 1 po ukončení príslušného kalendárneho roka na overenie ministerstvu systém hmotnostnej bilancie najneskôr do 31. marca nasledujúceho roka.
+  § 5
+  Prechodné ustanovenie
+    Za prvé vyhodnocovacie obdobie sa považuje obdobie od 5. februára 2023 do 31. decembra 2023.
+  § 6
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 5. februára 2023.
+POZNÁMKY POD ČIAROU
+  1) Príloha I k nariadeniu Rady (EHS) č. 2658/87 z 23. júla 1987 o colnej a štatistickej nomenklatúre a o Spoločnom colnom sadzobníku (mimoriadne vydanie Ú. v. ES L 256, 7. 9. 1987) v platnom znení.
+  2) Príloha XXXI k nariadeniu Rady (EÚ) č. 833/2014 z 31. júla 2014 o reštriktívnych opatreniach s ohľadom na konanie Ruska, ktorým destabilizuje situáciu na Ukrajine (Ú. v. EÚ L 229, 31. 7. 2014) v znení nariadenia Rady (EÚ) 2022/2474 zo 16. decembra 2022.
+  3) Čl. 3m ods. 8 nariadenia Rady (EÚ) č. 833/2014 z 31. júla 2014 o reštriktívnych opatreniach s ohľadom na konanie Ruska, ktorým destabilizuje situáciu na Ukrajine (Ú. v. EÚ L 229, 31. 7. 2014) v platnom znení.
+  4) § 2 ods. 4 písm. c) zákona č. 309/2009 Z. z. o podpore obnoviteľných zdrojoch energie a vysoko účinnej kombinovanej výroby a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  5) Napríklad § 2 ods. 4 písm. b) a d) zákona č. 309/2009 Z. z. v znení neskorších predpisov.
+</regulation_text>

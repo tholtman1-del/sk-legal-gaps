@@ -1,0 +1,28 @@
+{
+ "regulation_summary": "Ministry of Labour decree amending decree 22/2011: cross-references updated to the renumbered § 9 of Act 544/2010, and new application forms (Annexes 8 and 9) for humanitarian-aid subsidies.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 2 zákona č. 544/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "vzory žiadostí",
+   "notes": "Covers the forms."
+  },
+  {
+   "citation": "§ 12 ods. 7 zákona č. 544/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "spôsob hodnotenia, postup posudzovania a schvaľovania žiadosti o dotáciu na podporu humanitárnej pomoci podľa § 9 ods. 4 a 5",
+   "notes": "Covers the § 7a/7b reference updates."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex forms (PDF) were not reviewed.",
+ "_meta": {
+  "analyst": "in-session Claude Code (not the API pipeline)",
+  "date": "2026-12-13",
+  "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+ }
+}

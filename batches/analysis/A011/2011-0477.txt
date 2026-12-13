@@ -1,0 +1,89 @@
+<regulation>
+id: 477/2011 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva obrany Slovenskej republiky
+issued: 2011-12-12 (z 12. decembra 2011,)
+effective from: 2012-01-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o identifikácii rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu a jej vzor, vzor osvedčenia o kvalite a úplnosti produktu a vzor osvedčenia o zhode
+opening formula: Ministerstvo obrany Slovenskej republiky podľa § 21 ods. 2 písm. e) až h) zákona č. 11/2004 Z. z. o obrannej štandardizácii, kodifikácii a štátnom overovaní kvality výrobkov a služieb na účely obrany v znení zákona č. 396/2011 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 21 ods. 2 písm. e) of act 11/2004 (printed as „§ 21 ods. 2 písm. e) až h) zákona č. 11/2004 Z. z.“)
+[version 20090901: PROVISION NOT FOUND]
+[version 20120101] cited unit:
+  (2) Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví
+    a) podrobnosti o metodike spracúvania návrhu kodifikačných údajov,
+    b) podrobnosti o programovom vybavení na spracúvanie návrhov kodifikačných údajov,
+    c) podrobnosti o návrhu kodifikačných údajov,
+    d) podrobnosti o povinnostiach dodávateľa produktu,
+    e) podrobnosti o identifikácii rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+    f) vzor identifikácie rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+    g) vzor osvedčenia o kvalite a úplnosti produktu,
+    h) vzor osvedčenia o zhode.
+[version 20120101] enclosing section:
+  § 21
+  Spoločné ustanovenia
+    (1) Na konanie podľa tohto zákona sa vzťahujú všeobecné predpisy o správnom konaní,5) ak tento zákon neustanovuje inak.
+    (2) Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví
+      a) podrobnosti o metodike spracúvania návrhu kodifikačných údajov,
+      b) podrobnosti o programovom vybavení na spracúvanie návrhov kodifikačných údajov,
+      c) podrobnosti o návrhu kodifikačných údajov,
+      d) podrobnosti o povinnostiach dodávateľa produktu,
+      e) podrobnosti o identifikácii rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+      f) vzor identifikácie rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+      g) vzor osvedčenia o kvalite a úplnosti produktu,
+      h) vzor osvedčenia o zhode.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 11/2004 o obrannej štandardizácii, kodifikácii a štátnom overovaní kvality výrobkov a služieb na účely obrany (version(s): 20090901, 20120101)
+- [paragraf-21.odsek-2] Spoločné ustanovenia
+  (2) Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví
+    a) podrobnosti o metodike spracúvania návrhu kodifikačných údajov,
+    b) podrobnosti o programovom vybavení na spracúvanie návrhov kodifikačných údajov,
+    c) podrobnosti o návrhu kodifikačných údajov,
+    d) podrobnosti o povinnostiach dodávateľa produktu,
+    e) podrobnosti o identifikácii rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+    f) vzor identifikácie rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+    g) vzor osvedčenia o kvalite a úplnosti produktu,
+    h) vzor osvedčenia o zhode.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Identifikácia rizík výrobku alebo služby na účely obrany (ďalej len „produkt“) vyhotovená odberateľom produktu podľa § 15 ods. 2 zákona (ďalej len „odberateľ“) obsahuje
+      a) informácie o produkte, najmä
+        1. názov a označenie produktu,
+        2. číslo alebo označenie dokumentácie produktu,
+        3. údaj, či ide o konečný produkt,
+        4. názov a označenie konečného produktu,
+        5. údaj, či bol rovnaký alebo podobný produkt odberateľovi už dodaný,
+        6. názov, označenie a množstvo dodaného produktu podľa piateho bodu a čas jeho dodania,
+        7. údaj, či na dodaný produkt podľa piateho bodu boli uplatnené reklamácie,
+        8. doplňujúce informácie o reklamáciách podľa siedmeho bodu,
+      b) identifikáciu vlastností produktu, ktoré môžu byť zdrojom nedostatkov alebo ktoré odberateľ považuje za kritické z hľadiska spoľahlivosti, bezporuchovosti a bezpečnosti produktu,
+      c) identifikáciu možných následkov vzniku nežiaducich udalostí počas životného cyklu produktu, a to najmä
+        1. ohrozenie života alebo zdravia osôb,
+        2. ohrozenie majetku,
+        3. ohrozenie životného prostredia,
+        4. vyradenie produktu z prevádzky,
+        5. zničenie produktu,
+        6. nesplnenie úlohy ozbrojených síl.1)
+    (2) Identifikácia rizík výrobcu produktu alebo poskytovateľa produktu (ďalej len „výrobca produktu“) alebo rizík dodávateľa produktu vyhotovená odberateľom obsahuje najmä identifikáciu rizík vyplývajúcich z reklamácií dodávok rovnakých alebo podobných produktov z predchádzajúcich zmluvných vzťahov s výrobcom produktu alebo s dodávateľom produktu.
+    (3) Vzor identifikácie rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu je uvedený v prílohe č. 1.
+  § 2
+    Vzor osvedčenia o kvalite a úplnosti produktu je uvedený v prílohe č. 2.
+  § 3
+    Vzor osvedčenia o zhode je uvedený v prílohe č. 3.
+  § 4
+    Zrušuje sa vyhláška Ministerstva obrany Slovenskej republiky č. 178/2005 Z. z., ktorou sa ustanovujú podrobnosti o žiadosti odberateľa na vykonanie štátneho overovania kvality, o osvedčení o kvalite a úplnosti produktu a o certifikáte o zhode.
+  § 5
+    Táto vyhláška nadobúda účinnosť 1. januára 2012.
+POZNÁMKY POD ČIAROU
+  1) Napríklad zákon č. 321/2002 Z. z. o ozbrojených silách Slovenskej republiky v znení neskorších predpisov, článok 6 Severoatlantickej zmluvy (oznámenie č. 301/2004 Z. z.).
+</regulation_text>

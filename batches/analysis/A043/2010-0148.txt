@@ -1,0 +1,77 @@
+<regulation>
+id: 148/2010 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva zdravotníctva Slovenskej republiky
+issued: 2010-03-26 (z 26. marca 2010)
+effective from: 2010-05-01
+still in force: True
+title: o podrobnostiach o účele, obsahu a rámcových programoch rekondičného pobytu
+opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 30 ods. 3 písm. c) zákona č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov v znení zákona č. 132/2010 Z. z. ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 30 ods. 3 písm. c) of act 124/2006 (printed as „§ 30 ods. 3 písm. c) zákona č. 124/2006 Z. z.“)
+[version 20080501: PROVISION NOT FOUND]
+[version 20100501] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví
+[version 20100501] cited unit:
+  c) podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
+[version 20100501] enclosing section:
+  § 30
+  Splnomocňovacie ustanovenia
+    (1) Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+      a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+      b) podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie, overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti,
+      c) technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia,
+    (2) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky po dohode so Štatistickým úradom Slovenskej republiky, ustanoví vzor záznamu o registrovanom pracovnom úraze, ktorý bude obsahovať klasifikačné prvky podľa osobitného predpisu.31)
+    (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví
+      a) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
+      b) spôsob hlásenia, registrácie a evidencie choroby z povolania a ohrozenia chorobou z povolania,
+      c) podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 124/2006 o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov (version(s): 20080501, 20100501)
+- [paragraf-16.odsek-3.pismeno-c] Osvedčenie na vykonávanie činnosti a preukaz na vykonávanie činnosti
+  c) ustanovenie všeobecne záväzného právneho predpisu, podľa ktorého sa vydáva osvedčenie alebo preukaz,
+- [paragraf-23.odsek-5.pismeno-d] Bezpečnostný technik
+  d) ustanovenie všeobecne záväzného právneho predpisu, podľa ktorého sa osvedčenie bezpečnostného technika vydáva,
+- [paragraf-24.odsek-7.pismeno-b] Autorizovaný bezpečnostný technik
+  b) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa vydáva osvedčenie autorizovaného bezpečnostného technika,
+- [paragraf-27.odsek-12.pismeno-c] Výchova a vzdelávanie
+  c) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa oprávnenie na výchovu a vzdelávanie vydáva,
+- [paragraf-30.odsek-1] Splnomocňovacie ustanovenia
+  (1) Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+    a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+    b) podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie, overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti,
+    c) technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia,
+- [paragraf-30.odsek-2] Splnomocňovacie ustanovenia
+  (2) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky po dohode so Štatistickým úradom Slovenskej republiky, ustanoví vzor záznamu o registrovanom pracovnom úraze, ktorý bude obsahovať klasifikačné prvky podľa osobitného predpisu.31)
+- [paragraf-30.odsek-3] Splnomocňovacie ustanovenia
+  (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví
+    a) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
+    b) spôsob hlásenia, registrácie a evidencie choroby z povolania a ohrozenia chorobou z povolania,
+    c) podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 30 ods. 3 písm. c) (124/2006) is now § 30 ods. 3 (reworded; 100% of key words shared: „Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví podrobnosti o úče“) in the version in force today; the delegation survives
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Rekondičný pobyt zabezpečuje individuálny režim na podporu zdravia zamestnanca a jeho účelom je
+      a) kompenzácia predpokladaných možných poškodení zdravia vykonávanou prácou,
+      b) zvyšovanie celkovej fyzickej a psychickej kondície,
+      c) zvyšovanie celkovej odolnosti,
+      d) zvyšovanie zdravotného uvedomenia,
+      e) osvojenie si správnych postojov k ochrane zdravia pri práci,
+      f) získanie správnych stravovacích návykov,
+      g) obmedzenie fajčenia.
+    (2) Obsahom rekondičného pobytu sú rehabilitačné cvičenia, odborné inštruktáže, vodoliečebné a teploliečebné procedúry, plávanie, vhodný druh športu a pobyt v prírode.
+    (3) Rámcové programy rekondičného pobytu pre zamestnancov exponovaných faktorom práce a pracovného prostredia sú uvedené v prílohe.
+  § 2
+    Táto vyhláška nadobúda účinnosť 1. mája 2010.
+</regulation_text>

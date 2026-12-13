@@ -1,0 +1,238 @@
+<regulation>
+id: 431/2022 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre reguláciu elektronických komunikácií a poštových služieb
+issued: 2022-11-29 (z 29. novembra 2022)
+effective from: 2023-02-01
+still in force: True
+title: o podrobnostiach prenositeľnosti čísla
+opening formula: Úrad pre reguláciu elektronických komunikácií a poštových služieb (ďalej len „úrad“) podľa § 88 ods. 17 zákona č. 452/2021 Z. z. o elektronických komunikáciách (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 88 ods. 17 of act 452/2021 (printed as „§ 88 ods. 17 zákona č. 452/2021 Z. z.“)
+[version 20221101] cited unit:
+  (17) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) prenositeľnosti čísla,
+    b) zmluvy o prenesení čísla,
+    c) administratívneho postupu prenášania čísla,
+    d) informácií, ktoré musí podnik poskytnúť koncovému užívateľovi,
+    e) požiadaviek na prenesenie čísla a na realizáciu prenesenia čísla spôsobom umožňujúcim vzdialený prístup, ak koncový užívateľ nepožaduje inak a ak je to technicky uskutočniteľné,
+    f) informácií poskytovaných podľa odseku 10,
+    g) kompenzácie podľa odseku 14.
+[version 20221101] enclosing section:
+  § 88
+  Prenositeľnosť čísla
+    (1) Podnik je povinný zabezpečiť svojim účastníkom s telefónnymi číslami z národného číslovacieho plánu, ktorí o to požiadajú, aby si mohli bezplatne ponechať svoje telefónne číslo nezávisle od podniku, ktorý službu poskytuje, v prípade
+      a) geografických čísel v rámci geograficky určenej číslovacej oblasti vymedzenej úradom na špecifickom mieste pripojenia účastníka a
+      b) negeografických čísel na ktoromkoľvek mieste.
+    (2) Na prenositeľnosť čísla medzi pevnými a mobilnými verejnými sieťami sa odsek 1 nevzťahuje.
+    (3) Odovzdávajúcim podnikom na účely tohto paragrafu je podnik, ktorého účastník prostredníctvom prijímajúceho podniku požiadal o prenesenie čísla.
+    (4) Prijímajúcim podnikom na účely tohto paragrafu je podnik, s ktorým koncový užívateľ uzatvoril zmluvu o prenesení čísla.
+    (5) Odovzdávajúci podnik je povinný zabezpečiť, aby si účastník, ktorý s ním ukončil zmluvu o poskytovaní služieb, mohol preniesť číslo používané na základe tejto zmluvy k inému podniku najmenej po dobu jedného mesiaca od dátumu ukončenia zmluvy, ak sa účastník tohto práva preukázateľne nevzdá.
+    (6) Odovzdávajúci podnik a prijímajúci podnik sú povinné navzájom si účtovať poplatky pri zabezpečovaní prenositeľnosti čísla tak, aby tieto poplatky boli nákladovo orientované. Poplatky podľa prvej vety môžu byť určené úradom na základe § 72. Na účely zabezpečenia tejto povinnosti úrad môže vydať po verejných konzultáciách rozhodnutie o regulácii cien týchto poplatkov podľa § 72. Rozhodnutie podľa predchádzajúcej vety je záväzné pre všetky odovzdávajúce podniky a prijímajúce podniky. Deň účinnosti rozhodnutia určí úrad v rozhodnutí.
+    (7) Prijímajúci podnik ani odovzdávajúci podnik nesmú v súvislosti s prenesením čísla požadovať od koncového užívateľa akúkoľvek priamu platbu.
+    (8) Prenesenie čísla je možné uskutočniť iba na základe zmluvy o prenesení čísla uzatvorenej medzi koncovým užívateľom a prijímajúcim podnikom.
+    (9) Odovzdávajúci podnik prenesie a prijímajúci podnik aktivuje číslo účastníkovi, ktorý uzavrel zmluvu o prenesení čísla s prijímajúcim podnikom najneskôr do jedného pracovného dňa od dátumu dohodnutého s účastníkom v zmluve o prenesení čísla. V prípade neúspešnej aktivácie čísla prijímajúcim podnikom, prijímajúci podnik prenesie prenášané číslo späť odovzdávajúcemu podniku a odovzdávajúci podnik opätovne aktivuje číslo koncovému užívateľovi, pričom mu poskytne pôvodné služby za rovnakých podmienok až do času úspešnej aktivácie čísla prijímajúcim podnikom okrem nedostupnosti služby pri opätovnom procese prenosu čísla. Nedostupnosť služby poskytovanej účastníkovi pri procese prenosu čísla nesmie trvať dlhšie ako jeden pracovný deň.
+    (10) Prijímajúci podnik je povinný oznámiť odovzdávajúcemu podniku a účastníkovi vopred dohodnutým spôsobom, že prenášané číslo bude vrátené odovzdávajúcemu podniku z dôvodu neúspešnosti aktivácie prenášaného čísla a informuje účastníka o ďalšom postupe.
+    (11) Zmluva o poskytovaní služieb medzi odovzdávajúcim podnikom a účastníkom sa ukončí automaticky uplynutím dňa, v ktorom prijímajúci podnik aktivuje služby na prenesenom čísle, o čom prijímajúci podnik bezprostredne informuje odovzdávajúci podnik.
+    (12) Podniky, ktoré prevádzkujú prístupové siete alebo zariadenia, ktoré používa odovzdávajúci podnik alebo prijímajúci podnik, zabezpečia, aby v dôsledku nedostupnosti služby, nedošlo k oneskoreniu prenesenia čísla.
+    (13) Podniky sú povinné zabezpečiť, aby účastníkovi nebolo jeho číslo prenesené k inému podniku proti jeho vôli.
+    (14) Podnik, ktorý počas procesu prenášania čísla spôsobil, že číslo bolo aktivované oneskorene alebo bolo prenesené k inému podniku proti vôli účastníka alebo podnik, ktorý zneužije proces prenosu čísla a nedodrží podmienky dohodnuté v zmluve o prenesení čísla, je povinný poskytnúť účastníkovi kompenzáciu; právo na náhradu škody nie je týmto dotknuté.
+    (15) Proces prenosu čísla riadi prijímajúci podnik.
+    (16) Odovzdávajúci podnik vráti na požiadanie spotrebiteľovi používajúcemu predplatené služby zostávajúci kredit; kreditom sa na účely tohto zákona rozumie vopred uhradená finančná suma, z ktorej sa poplatok za skutočne spotrebovaný objem poskytnutej služby priebežne odpočítava. Vrátenie kreditu môže podliehať poplatku iba vtedy, ak je to uvedené v zmluve so spotrebiteľom. Každý takýto poplatok musí byť primeraný a rovnajúci sa skutočným nákladom, ktoré odovzdávajúcemu podniku vznikli pri vracaní kreditu.
+    (17) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+      a) prenositeľnosti čísla,
+      b) zmluvy o prenesení čísla,
+      c) administratívneho postupu prenášania čísla,
+      d) informácií, ktoré musí podnik poskytnúť koncovému užívateľovi,
+      e) požiadaviek na prenesenie čísla a na realizáciu prenesenia čísla spôsobom umožňujúcim vzdialený prístup, ak koncový užívateľ nepožaduje inak a ak je to technicky uskutočniteľné,
+      f) informácií poskytovaných podľa odseku 10,
+      g) kompenzácie podľa odseku 14.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 452/2021 o elektronických komunikáciách (version(s): 20221101)
+- [paragraf-4.odsek-3] 
+  (3) Ministerstvo dopravy ustanoví všeobecne záväzným právnym predpisom náležitosti žiadosti podľa odseku 2 písm. e) druhého a tretieho bodu, podrobnosti o podmienkach týkajúcich sa prístupu a používania verejnej regulovanej služby, vývoja a výroby zariadení pre prevádzku a používanie verejnej regulovanej služby a vývozu zariadení a programového vybavenia pre verejnú regulovanú službu mimo územia Európskej únie v súlade s osobitným predpisom.18)
+- [paragraf-7.odsek-1.pismeno-f] Zásady a princípy regulácie
+  f) zverejňuje všetky svoje rozhodnutia, všeobecne záväzné právne predpisy a informácie, ktoré prispejú k otvorenému a funkčne konkurenčnému trhu v zrozumiteľnej, ľahko dostupnej forme na svojom webovom sídle, a ak tak ustanovuje tento zákon, aj vo vestníku, pričom tieto údaje priebežne aktualizuje.
+- [paragraf-25.odsek-7] Prístup k informáciám na účely budovania vysokorýchlostných sietí
+  (7) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.64) Podrobnosti o rozsahu, štruktúre, forme a spôsobe poskytovania informácií podľa odseku 2 jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-31.odsek-4] Geografický prieskum pokrytia územia sieťami
+  (4) Podrobnosti týkajúce sa rozsahu, štruktúry, formy a spôsobu poskytovania informácií podľa odsekov 1 a 2 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-33.odsek-2] 
+  (2) Medzirezortná komisia sa podieľa na príprave návrhu národnej tabuľky frekvenčného spektra, ktorá obsahuje najmä frekvenčné pásma vymedzené pre jednotlivé rádiokomunikačné služby na civilné účely a vojenské účely. Národnú tabuľku frekvenčného spektra ustanoví vláda nariadením a ministerstvo dopravy ju zverejní na svojom webovom sídle.
+- [paragraf-33.odsek-3] 
+  (3) Úrad na základe národnej tabuľky frekvenčného spektra vydáva plán využívania frekvenčného spektra s prihliadnutím na potrebu európskej harmonizácie, stupeň technického rozvoja rádiových zariadení a poskytovania služieb v konkrétnom frekvenčnom pásme, dosiahnutie výhod pre koncových užívateľov a zabezpečenie obrany a bezpečnosti štátu. Plán využívania frekvenčného spektra ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-47.odsek-3] Úhrady za právo používať frekvencie alebo identifikačné znaky
+  (3) Úhradu za právo používať frekvenciu alebo identifikačný znak podľa odseku 2 písm. c) a d) úrad určuje podľa sadzobníka úhrad. Sadzobník úhrad za právo používať frekvenciu alebo identifikačný znak ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-7] Osobitná odborná spôsobilosť
+  (7) Podrobnosti o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o prílohách k žiadosti podľa odseku 3, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-9] Osobitná odborná spôsobilosť
+  (9) Technické a prevádzkové podmienky amatérskej stanice ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-53.odsek-3] Budovanie a prevádzka bezdrôtových prístupových bodov s malým dosahom
+  (3) Podrobnosti týkajúce sa rozsahu infraštruktúry vhodnej pre umiestnenie bezdrôtových prístupových bodov s malým dosahom, technických a obchodných podmienok prístupu a spôsobu poskytnutia podmienok prístupu jednotnému informačnému miestu ustanoví všeobecne záväzný predpis, ktorý vydá úrad.
+- [paragraf-54.odsek-14] 
+  (14) Národný číslovací plán ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad. Národný číslovací plán a jeho zmeny úrad zverejňuje na svojom webovom sídle.
+- [paragraf-55.odsek-15] Individuálne povolenie na používanie čísel
+  (15) Držiteľ individuálneho povolenia na používanie čísel je povinný platiť za každé pridelené číslo opakovanú úhradu podľa sadzobníka úhrad. Výška opakovanej úhrady musí byť určená v súlade s cieľmi, zásadami a princípmi podľa § 1 a 7. Sadzobník úhrad za pridelené čísla ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-69.odsek-1] Povinnosť vedenia oddelenej evidencie v účtovníctve
+  (1) Úrad môže rozhodnutím podľa § 66 uložiť podniku s významným vplyvom povinnosť viesť v účtovníctve oddelene evidenciu každej špecifikovanej činnosti týkajúcej sa prístupu alebo prepojenia. Úrad môže v súlade s povinnosťou nediskriminácie vyžadovať od vertikálne integrovaného podniku, aby úradu prehľadným spôsobom predkladal štruktúru jeho veľkoobchodných cien, ako aj vnútropodnikových cien v záujme overenia a zabezpečenia povinnosti podľa § 68. Ak úrad podniku s významným vplyvom uloží povinnosť nediskriminácie podľa § 68 alebo z dôvodu, aby zabránil zvýhodňovaniu alebo znevýhodňovaniu niektorých služieb prerozdeľovaním nákladov a výnosov z iných služieb alebo medzi službami navzájom, môže určiť v rozhodnutí podľa § 66 štruktúru a metodiku vedenia oddelenej evidencie účtovníctva, pričom sa táto povinnosť môže vzťahovať aj na trhy, na ktorých podnik nebol určený za podnik s významným vplyvom.
+- [paragraf-82.odsek-5] 
+  (5) Podrobnosti o požiadavkách, ktoré má splniť podnik na to, aby sa pre koncových užívateľov so zdravotným postihnutím zabezpečil rovnocenný prístup k službám podľa odseku 4 a možnosť využitia výberu podnikov a služieb, ktoré sú dostupné väčšine koncových užívateľov, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-83.odsek-9] Transparentnosť a uverejňovanie informácií pre užívateľa
+  (9) Podnik poskytuje informácie podľa odseku 8 za úhradu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá úrad. Tieto informácie poskytuje ministerstvo vnútra podniku v štandardizovanom formáte.
+- [paragraf-84.odsek-10] Zmluva o poskytovaní služieb
+  (10) Podrobnosti o požiadavkách týkajúcich sa obsahu, formy a spôsobu zverejňovania a monitorovania informácií podľa osobitného predpisu94) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-84.odsek-13] Zmluva o poskytovaní služieb
+  (13) Podrobnosti o limitoch spotreby podľa odseku 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-85.odsek-5] 
+  (5) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o
+    a) kvalitatívnych ukazovateľoch služieb a požiadavkách na informovanie o rýchlostiach služby prístupu k internetu zverejňovaných podľa osobitného predpisu25) a spôsobe a forme zverejňovania týchto informácií,
+    b) špecifikácii kvalitatívnych ukazovateľov služieb a metóde merania zverejnených údajov,
+    c) opatreniach prijatých na zabezpečenie rovnakého prístupu koncovým používateľom so zdravotným postihnutím,
+    d) vonkajších faktoroch, od ktorých závisí kvalita služieb podľa odseku 3.
+- [paragraf-88.odsek-17] Prenositeľnosť čísla
+  (17) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) prenositeľnosti čísla,
+    b) zmluvy o prenesení čísla,
+    c) administratívneho postupu prenášania čísla,
+    d) informácií, ktoré musí podnik poskytnúť koncovému užívateľovi,
+    e) požiadaviek na prenesenie čísla a na realizáciu prenesenia čísla spôsobom umožňujúcim vzdialený prístup, ak koncový užívateľ nepožaduje inak a ak je to technicky uskutočniteľné,
+    f) informácií poskytovaných podľa odseku 10,
+    g) kompenzácie podľa odseku 14.
+- [paragraf-89.odsek-7] Zmena podniku poskytujúceho službu prístupu k internetu
+  (7) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) zmeny podniku poskytujúceho služby prístupu k internetu,
+    b) zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu,
+    c) administratívneho postupu pri zmene podniku poskytujúceho službu prístupu k internetu ,
+    d) kompenzácie pri oneskorenej zmene podniku poskytujúceho službu prístupu k internetu alebo zmene vykonanej proti vôli účastníka, pri zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu.
+- [paragraf-94.odsek-1] 
+  (1) Podnik, ktorý poskytuje hlasovú komunikačnú službu, je povinný zabezpečiť v nevyhnutnom rozsahu prioritné spojenie pre orgány krízového riadenia110) a pre ostatných účastníkov zaradených do systému prioritného spojenia. Prioritným spojením sa na účely tohto zákona rozumie prioritné využívanie verejných služieb na riešenie mimoriadnej udalosti111) alebo krízovej situácie.107) Podrobnosti o prioritnom spojení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.
+- [paragraf-95.odsek-2] Prevádzkovanie koncových zariadení
+  (2) Podrobnosti o interoperabilite autorádií a koncových zariadení určených na príjem digitálneho televízneho signálu ustanoví vláda nariadením.
+- [paragraf-96.odsek-4] 
+  (4) Úrad ustanoví všeobecne záväzným právnym predpisom minimálnu rýchlosť prenosu dát v oboch smeroch, ktorú zabezpečia podniky poskytujúce službu primeraného širokopásmového prístupu k internetu podľa odseku 3. Pri ustanovení minimálnej rýchlosti prenosu dát úrad zohľadní minimálnu šírku pásma využívanú väčšinou spotrebiteľov na území Slovenskej republiky a správu orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely vymedzenia služby primeraného širokopásmového prístupu k internetu. Minimálnu rýchlosť prenosu úrad prehodnocuje na základe aktualizovanej správy orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely podpory vymedzenia služby primeraného širokopásmového prístupu k internetu.
+- [paragraf-102.odsek-3] Financovanie povinnosti poskytovať univerzálnu službu
+  (3) Ak je osobitný účet zriadený, podnik musí na požiadanie každoročne oznámiť úradu výšku svojich výnosov, ak ide o podnik účtujúci v sústave podvojného účtovníctva, alebo príjmov, ak ide o podnik účtujúci v sústave jednoduchého účtovníctva z poskytovania verejnej hlasovej služby a služby prístupu k internetu dosiahnutých na území Slovenskej republiky v príslušnom kalendárnom roku za každú z týchto služieb samostatne, a to aj za predchádzajúce kalendárne roky špecifikované úradom. Na tento účel môže úrad sám alebo prostredníctvom ním poverenej odborne spôsobilej a nezávislej osoby nahliadnuť do účtovných kníh a účtovných dokladov podniku, a ak podnik výšku výnosov alebo príjmov úradu neoznámi, úrad výšku výnosov alebo príjmov takéhoto podniku určí odhadom.
+- [paragraf-102.odsek-6] Financovanie povinnosti poskytovať univerzálnu službu
+  (6) Podrobnosti o úhrade čistých nákladov, o postupe pri posudzovaní neprimeraného zaťaženia a o zriadení a spravovaní osobitného účtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-107.odsek-1] 
+  (1) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti týkajúce sa primeraných technických a organizačných opatrení podľa § 103 ods. 3, kritérií posudzovania bezpečnostného incidentu podľa § 104 ods. 2, oznamovania bezpečnostných incidentov a zverejňovania informácií o bezpečnostných incidentoch podľa § 104 a výkonu bezpečnostného auditu podľa § 106.
+- [paragraf-111.odsek-10] 
+  (10) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.
+- [paragraf-116.odsek-11] Nevyžiadaná komunikácia
+  (11) Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o
+    a) prevádzkových a technických parametroch zoznamu,
+    b) rozsahu informácií vedených v zozname,
+    c) spôsobe poskytnutia údajov zo zoznamu osobám podľa odseku 10, vrátane parametrov aplikačného rozhrania zoznamu umožňujúceho automatizované hromadné overovanie skupiny čísel,
+    d) notifikácii uvedenia telefónneho čísla v zozname,
+    e) spôsobe aktualizácie dátumu uvedenia telefónneho čísla v zozname podľa odseku 9,
+    f) výške, spôsobe výpočtu a platobných podmienkach úhrady podľa odseku 10,
+    g) iných skutočnostiach potrebných pre zabezpečenie funkčnosti zoznamu.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Predmet úpravy
+    Táto vyhláška upravuje podrobnosti o
+      a) prenositeľnosti čísla,
+      b) zmluve o prenesení čísla,
+      c) administratívnom postupe prenášania čísla,
+      d) informáciách, ktoré musí podnik podľa § 3 písm. a) zákona (ďalej len „podnik“) poskytnúť koncovému užívateľovi podľa § 3 písm. i) zákona (ďalej len „koncový užívateľ“),
+      e) požiadavkách na prenesenie čísla a na realizáciu prenesenia čísla spôsobom umožňujúcim vzdialený prístup, ak koncový užívateľ nepožaduje inak a ak je to technicky uskutočniteľné,
+      f) oznámení odovzdávajúcemu podniku a účastníkovi podľa § 3 písm. j) zákona (ďalej len „účastník“) o neúspešnej aktivácii prenášaného čísla podľa § 88 ods. 10 zákona,
+      g) kompenzácii poskytnutej účastníkovi pri oneskorenej aktivácii počas procesu prenosu čísla, alebo prenesenia čísla k inému podniku poskytujúcemu elektronickú komunikačnú službu podľa § 88 ods. 14 zákona.
+  § 2
+  Základné ustanovenia
+    Na účely tejto vyhlášky sa rozumie
+      a) prenositeľnosťou čísla možnosť účastníka s poskytnutým číslom E.1641) (ďalej len „číslo“) z národného číslovacieho plánu, ktorý o to požiada, ponechať si svoje číslo nezávisle na podniku poskytujúcom elektronickú komunikačnú službu (ďalej len „služba“), ktorá je uskutočnená prenesením čísla,
+      b) procesom prenosu čísla administratívne a technické úkony, okrem procesu overovania a potvrdzovania žiadosti podľa § 6 ods. 6 a 9, potrebné na zmenu podniku,
+      c) žiadateľom fyzická osoba alebo právnická osoba, ktorá podá žiadosť o prenesenie čísla podľa § 88 ods. 4 zákona, ktorá je účastníkom podľa § 88 ods. 3 zákona,
+      d) žiadosťou zámer žiadateľa o prenesenie čísla, ktorá má náležitosti podľa § 6 ods. 2, na základe ktorej prijímajúci podnik identifikuje súbor parametrov a dát vytvorený z údajov v žiadosti, ktorý je potrebný na uskutočnenie prenosu čísla,
+      e) zmluvou o prenesení čísla zmluva medzi žiadateľom a prijímajúcim podnikom, na základe ktorej sa má uskutočniť prenesenie čísla do siete prijímajúceho podniku a jeho aktivácia; na základe zmluvy o prenesení čísla je možné preniesť účastnícke číslo alebo skupinové účastnícke číslo,
+      f) preneseným číslom číslo, pri ktorom je na základe žiadosti úspešne realizovaná zmena podniku, a ktoré si účastník ponechá nezávisle od podniku,
+      g) východiskovou sieťou sieť, v ktorej volanie alebo ostatná prevádzka na prenesené číslo začína alebo vzniká,
+      h) cieľovou sieťou sieť, v ktorej je prenesené číslo aktuálne aktivované,
+      i) skupinovým účastníckym číslom účastnícke čísla patriace do množiny najmenej dvoch účastníckych čísel, ktoré sú navzájom súvisiace logicky, technologicky alebo v rámci služby alebo číselné bloky, obvykle slúžiace na identifikáciu jedného spoločného prístupu ku koncovému zariadeniu účastníka; pre skupinové účastnícke číslo platí, že nie je možné zo skupiny alebo číselného bloku vyčleniť také samostatné číslo, ktoré je možné individuálne preniesť a zároveň zachovať nezmenenú funkčnosť a charakter pôvodného skupinového účastníckeho čísla,
+      j) ostatnou prevádzkou služby iná ako hlasová komunikačná služba, napríklad SMS2), MMS3) a služby komunikácie stroj – stroj (M2M)4),
+      k) tranzitom nepriame prepojenie dvoch elektronických komunikačných sietí prostredníctvom siete iného podniku.
+  § 3
+    (1) Preniesť je možné číslo pridelené účastníkovi z národného číslovacieho plánu, uvedené v § 4.
+    (2) Prenesenie čísla je možné uskutočniť len na základe zmluvy o prenesení čísla. Spracovaná žiadosť sa zašle odovzdávajúcemu podniku na uskutočnenie prenosu účastníckeho čísla alebo skupinového účastníckeho čísla.
+    (3) Ak je v zmluve o poskytovaní služby medzi odovzdávajúcim podnikom a účastníkom dohodnuté, že lehota podľa § 88 ods. 5 zákona je viac ako jeden mesiac od dátumu ukončenia zmluvy o poskytovaní služby, zabezpečí sa prenesenie čísla v tejto lehote. Horná hranica tejto lehoty sa určí tak, že sa len primerane dlho bráni v používaní čísla, ktoré nie je odovzdávajúcemu podniku pridelené, a zverejní sa vo všeobecných podmienkach podľa § 84 ods. 2 zákona.
+    (4) Ak účastník v lehote podľa odseku 3 nepodá žiadosť o prenesenie čísla alebo neuzavrie novú zmluvu o poskytovaní služby, podnik, ktorému číslo nie je pridelené, vráti toto číslo najneskôr do 30 kalendárnych dní podniku, ktorý mal toto číslo pôvodne pridelené.
+    (5) Skupinové účastnícke číslo sa prenáša ako jeden celok, nie je ho možné prenášať ako jednotlivé účastnícke čísla, a to aj pri spätnom prenose pri neúspešnej aktivácii skupinového účastníckeho čísla.
+    (6) Ďalšie prenesenie toho istého čísla je možné začať až po ukončení procesu prenosu tohto čísla podľa § 6 ods.12.
+  § 4
+  Prenositeľné geografické čísla a negeografické čísla
+    (1) Prenesenie geografického čísla medzi pevnými sieťami sa vzťahuje na národné číslo poskytnuté účastníkovi z množín národných čísel pre geograficky určené číslovacie oblasti začínajúce sa číslicami (0)2 až (0)5 podľa osobitného predpisu.5)
+    (2) Prenesenie negeografického čísla medzi pevnými sieťami sa vzťahuje na národné číslo poskytnuté účastníkovi z množín národných čísel pre geograficky neurčené číslovacie oblasti pridelených na elektronickú komunikačnú službu hlas prostredníctvom internetového protokolu (0)650xxxxxx až (0)654xxxxxx, (0)690xxxxxx až (0)696xxxxxx, služby volania na účet volaného (0)800xxxxxx, služby hlasových informácií (0)806xxxxxx až (0)809xxxxxx, služby s rozdelením poplatkov (0)850xxxxxx až (0)887xxxxxx, (0)889xxxxxx, (0)891xxxxxx až (0)899xxxxxx a služby so zvýšenou tarifou (0)900xxxxxx, (0)97xxxxxxx až (0)98xxxxxxx podľa osobitného predpisu.5)
+    (3) Prenesenie negeografického čísla medzi mobilnými sieťami sa vzťahuje na národné číslo poskytnuté účastníkovi z množín národných čísel pre geograficky neurčené číslovacie oblasti pridelených na komunikáciu stroj-stroj (M2M) (0)61xxxxxxxxxx až (0)63xxxxxxxxxx, služby volania na účet volaného (0)800xxxxxx, služby hlasových informácií (0)806xxxxxx až (0)809xxxxxx, služby s rozdelením poplatkov (0)850xxxxxx až (0)887xxxxxx, (0)889xxxxxx, (0)891xxxxxx až (0)899xxxxxx, služby so zvýšenou tarifou (0)900xxxxxx, (0)97xxxxxxx až (0)98xxxxxxx a očíslovanie účastníkov mobilných sietí (0)901xxxxxx až (0)919xxxxxx, (0)940xxxxxx až (0)959xxxxxx podľa osobitného predpisu.5)
+  § 5
+  Zabezpečenie prenosu čísla
+    (1) Na získanie informácií sa navzájom umožňuje autorizovaný prístup z lokálnych databáz prenesených čísel do vlastných lokálnych databáz v sieťach podnikov. Lokálna databáza prenesených čísel obsahuje údaje súvisiace s procesom prenosu čísla a používajú sa na získanie smerovacej informácie6) na zabezpečenie správneho smerovania volaní a ostatnej prevádzky na prenesené čísla a výmenu informácií medzi podnikmi o číslach, ktoré sú prenesené. Zabezpečuje sa priebežná aktualizácia lokálnej databázy podniku o aktuálne aktivovaných prenesených číslach v sieti. Údaje potrebné na smerovanie volaní a ostatnej prevádzky na prenesené číslo sa môže zabezpečiť aj iným, vzájomne dohodnutým spôsobom pri splnení požiadaviek podľa prvej a tretej vety.
+    (2) Prístup podľa odseku 1 umožňuje výmenu informácie o
+      a) prenesenom čísle,
+      b) prijímajúcom podniku, do ktorého je číslo prenesené,
+      c) odovzdávajúcom podniku, z ktorého je číslo prenesené,
+      d) časovom úseku na prenos čísla, ktorým je každý deň od 00.00 do 06.00 hodiny, alebo od 08.00 do 14.00 hodiny a dni prenosu čísla,
+      e) evidencii žiadosti prijímajúcim podnikom,
+      f) identifikačnom kóde žiadosti podľa § 6 ods. 3,
+      g) overení žiadosti odovzdávajúcim podnikom,
+      h) prijatí, zrušení alebo zamietnutí žiadosti,
+      i) aktivácii prenášaného čísla prijímajúcim podnikom,
+      j) uvoľnení prenášaného čísla odovzdávajúcim podnikom,
+      k) aktuálne synchronizovaných údajoch podnikových lokálnych databáz,
+      l) aktuálne aktivovaných prenesených číslach v sieti podniku,
+      m) ďalších informáciách o prenesených číslach, ktoré sú potrebné na prenos čísla.
+  § 6
+  Postup prenosu čísla
+    (1) Proces prenosu čísla sa začína uzavretím zmluvy o prenose čísla medzi žiadateľom a prijímajúcim podnikom na základe žiadosti podanej prijímajúcemu podniku. Prijatie žiadosti sa bezodkladne preukázateľne potvrdí žiadateľovi.
+    (2) Žiadosť obsahuje
+      a) prenášané číslo alebo zoznam prenášaných geografických čísel a negeografických čísel,
+      b) údaje žiadateľa v rozsahu meno, priezvisko a rodné číslo, ak ide o fyzickú osobu, obchodné meno a identifikačné číslo, ak je pridelené, ak ide o fyzickú osobu – podnikateľa, alebo obchodné meno a identifikačné číslo, ak ide o právnickú osobu,
+      c) označenie odovzdávajúceho podniku a prijímajúceho podniku,
+      d) deň a predpokladaný časový úsek aktivácie služieb v sieti prijímajúceho podniku.
+    (3) Žiadosti sa pridelí identifikačný kód. Tento kód slúži na jednoznačnú identifikáciu žiadosti v ďalšom postupe prenosu čísla. Bezodkladne sa aktualizujú údaje súvisiace s procesom prenosu čísla v lokálnych databázach podniku.
+    (4) V deň prijatia žiadosti sa bezodkladne doručí žiadosť odovzdávajúcemu podniku. Ak je žiadosť doručená prijímajúcemu podniku mimo pracovný deň, za deň jej prijatia sa považuje najbližší pracovný deň.
+    (5) Lehota na realizáciu všetkých administratívnych a technických činností potrebných na prenesenie čísla je dva pracovné dni a táto lehota začína plynúť odo dňa prijatia žiadosti odovzdávajúcim podnikom od prijímajúceho podniku. Administratívne a technické činnosti zahŕňajú činnosti uvedené v odsekoch 6 až 9 a ďalšie činnosti, ktoré je potrebné vykonať pred samotnou realizáciou procesu prenosu čísla.
+    (6) Žiadosť môže byť odmietnutá na základe dôvodu podľa § 86 ods. 1 písm. c) zákona.
+    (7) Po prijatí žiadosti od prijímajúceho podniku sa bezodkladne oznámia účastníkovi vopred dohodnutým spôsobom, a to telefonicky, krátkou textovou správou alebo e-mailom, podmienky ukončenia zmluvy o poskytovaní služieb.
+    (8) Po uzavretí zmluvy o prenesení čísla sa bezodkladne informuje odovzdávajúci podnik o dohodnutom dátume podľa § 88 ods. 9 zákona. Ak nie je prenesenie čísla uskutočniteľné v určenom termíne zo závažného procesného dôvodu, informuje sa o tejto skutočnosti aj s uvedením dôvodu prijímajúci podnik do jedného pracovného dňa od prijatia informácie podľa prvej vety a s účastníkom sa dohodne nový dátum podľa § 88 ods. 9 zákona.
+    (9) Žiadosť prijatá od prijímajúceho podniku sa overí a potvrdí sa prijímajúcemu podniku a účastníkovi vopred dohodnutým spôsobom, že neexistujú dôvody na jej odmietnutie alebo sa im oznámi jej odmietnutie s uvedením dôvodu odmietnutia žiadosti. Žiadosť sa môže odmietnuť, ak číslo nie je pridelené na užívanie, ak je prenesenie čísla uvedeného v žiadosti v rozpore so zákonom alebo s touto vyhláškou, alebo ak je žiadosť podľa odseku 2 neúplná.
+    (10) Ak sa potvrdí prijímajúcemu podniku a účastníkovi, že neexistujú dôvody na odmietnutie žiadosti, zmluva o prenesení čísla sa stáva účinnou, ak sa žiadateľ s prijímajúcim podnikom nedohodnú inak.
+    (11) V procese prenosu čísla sa poskytuje súčinnosť prijímajúcemu podniku a informuje sa o rozdelení prenášaných čísel na jednotlivé účastnícke čísla a skupinové účastnícke čísla.
+    (12) Prenesené číslo sa neaktivuje vo svojej sieti skôr ako zmluva o prenesení čísla podľa § 88 ods. 8 zákona nadobudne účinnosť podľa odseku 10 alebo pred dátumom dohodnutým so žiadateľom v zmluve o prenesení čísla podľa § 88 ods. 9 zákona. Ak v zmluve o prenesení čísla nie je dohodnutý dátum aktivácie, aktivuje sa číslo účastníkovi najneskôr do jedného pracovného dňa od dňa, keď zmluva o prenesení čísla nadobudne účinnosť. Žiadateľ sa preukázateľne a bezodkladne informuje vopred dohodnutým spôsobom o dátume úspešnej aktivácie preneseného čísla. Úspešnou aktiváciou preneseného čísla sa končí proces prenosu čísla.
+    (13) Opätovná aktivácia čísla sa pri neúspešnej aktivácii čísla prijímajúcim podnikom nevzťahuje na prípad, ak dochádza k prenosu čísla v lehote upravenej v § 88 ods. 5 zákona potom, ako je ukončená zmluva o poskytovaní služieb medzi účastníkom a odovzdávajúcim podnikom.
+    (14) Pre vzájomnú sa informovanosť o vrátení čísla odovzdávajúcemu podniku z dôvodu neúspešnej aktivácie prenášaného čísla, sa dohodne spôsob komunikácie a oznámia sa kontaktné údaje osôb určených na takúto komunikáciu. Ak sa zastaví poskytovanie služieb účastníkovi pred aktiváciou čísla v sieti prijímajúceho podniku, doručí sa odovzdávajúcemu podniku v deň prenosu do konca časového úseku na prenos čísla informácia o neúspešnej aktivácii na zabezpečenie obnovenia poskytovania služieb odovzdávajúcim podnikom. Ak sa poskytuje služba účastníkovi kontinuálne až do úspešnej aktivácie prenášaného čísla v sieti prijímajúceho podniku, úkon podľa druhej vety nie je potrebný. Po neúspešnej aktivácii prenášaného čísla sa uskutoční bezodkladne nová aktivácia prenášaného čísla.
+    (15) V zmluve o prenesení čísla sa dohodne spôsob vzájomného informovania sa, že prenášané číslo je vrátené odovzdávajúcemu podniku z dôvodu neúspešnej aktivácii prenášaného čísla; zároveň sa informuje žiadateľ o ďalšom postupe po neúspešnej aktivácii.
+    (16) Po úspešnej aktivácii preneseného čísla v sieti prijímajúceho podniku, sa bezodkladne pridá toto číslo do zoznamu aktuálne aktivovaných prenesených čísiel v sieti prijímajúceho podniku a aktualizovaný zoznam sa poskytne ostatným podnikom. Ak prenesené číslo nepatrí do číselnej množiny pridelenej odovzdávajúcemu podniku, bezodkladne sa odoberie toto číslo zo zoznamu aktuálne aktivovaných prenesených čísiel v sieti odovzdávajúceho podniku a aktualizovaný zoznam sa poskytne ostatným podnikom.
+    (17) Ak je to technicky možné a ak žiadateľ nepožaduje inak, umožní sa prenesenie čísla využitím vzdialeného prístupu prostredníctvom preprogramovania identifikátorov komunikačných zariadení bez nutnosti fyzického prístupu k týmto zariadeniam.
+    (18) Ak sa získa informácia o tom, že číslo je prenesené proti vôli účastníka, táto informácia sa bezodkladne overí a ak sa potvrdí prenesené číslo sa bezodkladne vráti odovzdávajúcemu podniku a informuje sa o tom účastník.
+  § 7
+  Kompenzácia účastníkovi
+    (1) Kompenzácia účastníkovi za každý aj začatý kalendárny deň je pri
+      a) oneskorenom ukončení procesu prenosu čísla 10 eur a po uplynutí šiesteho kalendárneho dňa, ak proces prenosu čísla stále nie je ukončený, 20 eur,
+      b) prenesení čísla k inému podniku proti vôli účastníka 30 eur.
+    (2) Ak sa podnik dohodne s účastníkom, môže kompenzáciu poskytnúť aj v nepeňažnej forme, ktorej hodnota zodpovedá sume kompenzácie podľa odseku 1.
+    (3) Ak dôjde k oneskorenému ukončeniu procesu prenosu čísla, účastník môže požiadať o kompenzáciu prijímajúci podnik. Ak je počas procesu prenosu čísla spôsobené, že číslo je prenesené oneskorene alebo nedostupnosť služby poskytovanej účastníkovi pri procese prenosu čísla trvá dlhšie ako jeden pracovný deň, poskytne sa účastníkovi kompenzácia do 60 dní od doručenia žiadosti o kompenzáciu, ktorú vyplatí účastníkovi prijímajúci podnik spôsobom uvedeným v žiadosti.
+    (4) Ak dôjde k preneseniu čísla účastníka k inému podniku proti jeho vôli bez toho, že s podnikom uzatvorí zmluvu o prenesení čísla, účastník môže o kompenzáciu požiadať podnik, ktorý číslo prenesie proti jeho vôli. Podniky sa vzájomne informujú o žiadosti o kompenzáciu na jej vybavenie. Kompenzácia sa poskytne účastníkovi do 60 dní od doručenia žiadosti o kompenzáciu spôsobom v nej uvedeným.
+  § 8
+  Prechodné ustanovenie
+    Táto vyhláška sa vzťahuje na konanie o prenose čísla začaté po nadobudnutí jej účinnosti.
+  § 9
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. februára 2023.
+POZNÁMKY POD ČIAROU
+  1) § 2 písm. d) vyhlášky č. 286/2022 Z. z. Úradu pre reguláciu elektronických komunikácií a poštových služieb z 12. augusta 2022 o národnom číslovacom pláne.
+  2) ETSI TS 123 040 (3GPP TS 23.040): Technical realization of the Short Message Service (SMS).
+  3) ETSI TS 122 140 (3GPP TS 22.140): Multimedia Messaging Service (MMS); Stage 1.
+  4) § 2 písm. t) vyhlášky Úradu pre reguláciu elektronických komunikácií a poštových služieb č. 286/2022 Z. z. o národnom číslovacom pláne.
+  5) Vyhláška č. 286/2022 Z. z.
+  6) § 15 a 24 vyhlášky č. 286/2022 Z. z.
+</regulation_text>

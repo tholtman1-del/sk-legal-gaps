@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree is spent and harmless. Without § 14a nobody can apply under it, so 'no basis' has no practical effect, and the ministry may simply be waiting to repeal it in a batch.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Legal hygiene: the register lists an obsolete decree as in force. Recommend an express repeal.",
+   "human_checks": [
+    "Read § 98k of 363/2011 as amended by 258/2026 (transitional rules).",
+    "Check whether a repealing decree is in the legislative pipeline (Slov-Lex LP)."
+   ]
+  }
+ ],
+ "_meta": {
+  "verifier": "in-session Claude Code, same session as the analyst",
+  "independence": "reduced: the analyst and the verifier are the same model in the same context. Each finding was argued against deliberately, but this is not the independent second pass the API pipeline gives.",
+  "date": "2026-12-13"
+ }
+}

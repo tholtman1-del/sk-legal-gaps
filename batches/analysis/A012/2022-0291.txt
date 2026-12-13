@@ -1,0 +1,258 @@
+<regulation>
+id: 291/2022 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre reguláciu elektronických komunikácií a poštových služieb
+issued: 2022-08-22 (z 22. augusta 2022,)
+effective from: 2022-09-01
+still in force: True
+title: ktorou sa ustanovujú prevádzkové podmienky pre amatérske stanice
+opening formula: Úrad pre reguláciu elektronických komunikácií a poštových služieb (ďalej len „úrad“) podľa § 52 ods. 9 zákona č. 452/2021 Z. z. o elektronických komunikáciách (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 52 ods. 9 of act 452/2021 (printed as „§ 52 ods. 9 zákona č. 452/2021 Z. z.“)
+[version 20220801] cited unit:
+  (9) Technické a prevádzkové podmienky amatérskej stanice ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[version 20220801] enclosing section:
+  § 52
+  Osobitná odborná spôsobilosť
+    (1) Obsluhovať vybrané rádiové zariadenia môže len fyzická osoba, ktorá má osobitnú odbornú spôsobilosť na ich obsluhu. Osobitná odborná spôsobilosť je súhrn teoretických vedomostí a praktických skúseností a znalosť všeobecne záväzných právnych predpisov súvisiacich s obsluhou vybraných rádiových zariadení. Bez osobitnej odbornej spôsobilosti môže fyzická osoba obsluhovať také zariadenia pri výcviku a školení len pod dohľadom osoby, ktorá má osobitnú odbornú spôsobilosť. Osobitná odborná spôsobilosť sa preukazuje osvedčením osobitnej odbornej spôsobilosti. Obsluhu vybraných rádiových zariadení môže vykonávať aj osoba, ktorá má platné osvedčenie odbornej spôsobilosti na obsluhu vybraných rádiových zariadení vydané v členskom štáte Európskej únie. Ak osoba nemá platné osvedčenie, alebo osvedčenie nebolo vydané v členskom štáte Európskej únie, úrad osobitnú odbornú spôsobilosť overí na základe žiadosti tejto osoby podľa odseku 2.
+    (2) Osobitnú odbornú spôsobilosť úrad overuje skúškou a vydaním osvedčenia osobitnej odbornej spôsobilosti. Členov skúšobnej komisie vymenúva a odvoláva predseda úradu.
+    (3) Žiadosť o vydanie osvedčenia osobitnej odbornej spôsobilosti obsahuje
+      a) meno, priezvisko, dátum narodenia a titul žiadateľa,
+      b) adresu trvalého pobytu žiadateľa,
+      c) požadovaný druh osvedčenia o osobitnej odbornej spôsobilosti,
+      d) dosiahnutý stupeň vzdelania žiadateľa a
+      e) ďalšie prílohy žiadosti podľa všeobecne záväzného právneho predpisu podľa odseku 7.
+    (4) Žiadosť o vydanie osvedčenia osobitnej odbornej spôsobilosti podľa odseku 3 môže podať a skúšku odbornej spôsobilosti môže vykonať len osoba, ktorá dovŕšila 15 rokov veku, a ak ide o obsluhu amatérskej stanice, len osoba, ktorá dovŕšila 14 rokov veku.
+    (5) Povinnosť podľa odseku 1 sa nevzťahuje na obsluhu vybraných rádiových zariadení používaných zložkami ministerstva obrany, ministerstva vnútra a Slovenskou informačnou službou na účely zabezpečenia obrany štátu a bezpečnosti štátu, ochrany verejného poriadku, života, zdravia a majetku.
+    (6) Vybrané rádiové zariadenia sú:
+      a) rádiová stanica pracujúca v pásmach krátkych vĺn vyhradených pre telegrafnú a telefónnu prevádzku,
+      b) lietadlová stanica,
+      c) lietadlová zemská stanica,
+      d) letecká stanica,
+      e) letecká zemská stanica,
+      f) lodná stanica,
+      g) lodná zemská stanica,
+      h) pobrežná stanica,
+      i) amatérska stanica.
+    (7) Podrobnosti o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o prílohách k žiadosti podľa odseku 3, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (8) Fyzická osoba, ktorá bude obsluhovať vybrané rádiové zariadenie na lodiach povinne vybavených zariadeniami globálneho námorného tiesňového a bezpečnostného systému (GMDSS), je povinná pred vykonaním skúšky absolvovať praktický výcvik v školiacom stredisku uznanom medzinárodnou námornou organizáciou. Fyzická osoba, ktorá bude obsluhovať vybrané rádiové zariadenie vybavené zariadeniami GMDSS na lodiach, ktoré nie sú povinne týmito zariadeniami vybavené, je povinná pred vykonaním skúšky absolvovať praktický výcvik v školiacom stredisku uznanom ministerstvom dopravy.
+    (9) Technické a prevádzkové podmienky amatérskej stanice ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (10) Žiadateľ o individuálne povolenie na používanie frekvencií pre amatérsku stanicu musí byť držiteľom osvedčenia o osobitnej odbornej spôsobilosti operátora amatérskych staníc.
+    (11) Ak dôjde k strate, odcudzeniu, znehodnoteniu osvedčenia alebo zmene údajov v osvedčení o osobitnej odbornej spôsobilosti, úrad vydá na základe žiadosti držiteľa osvedčenia nové osvedčenie bez overenia osobitnej odbornej spôsobilosti skúškou. Na žiadosť o vydanie nového osvedčenia osobitnej odbornej spôsobilosti a na jeho vydanie sa primerane vzťahujú odseky 3 a 7. Fyzická osoba, ktorá požiada o vydanie nového osvedčenia osobitnej odbornej spôsobilosti z dôvodu zmeny údajov, je povinná predložiť doklad potvrdzujúci nový údaj. Vydaním nového osvedčenia o osobitnej odbornej spôsobilosti sa pôvodné osvedčenie osobitnej odbornej spôsobilosti stáva neplatným.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 452/2021 o elektronických komunikáciách (version(s): 20220801)
+- [paragraf-4.odsek-3] 
+  (3) Ministerstvo dopravy ustanoví všeobecne záväzným právnym predpisom náležitosti žiadosti podľa odseku 2 písm. e) druhého a tretieho bodu, podrobnosti o podmienkach týkajúcich sa prístupu a používania verejnej regulovanej služby, vývoja a výroby zariadení pre prevádzku a používanie verejnej regulovanej služby a vývozu zariadení a programového vybavenia pre verejnú regulovanú službu mimo územia Európskej únie v súlade s osobitným predpisom.18)
+- [paragraf-7.odsek-1.pismeno-f] Zásady a princípy regulácie
+  f) zverejňuje všetky svoje rozhodnutia, všeobecne záväzné právne predpisy a informácie, ktoré prispejú k otvorenému a funkčne konkurenčnému trhu v zrozumiteľnej, ľahko dostupnej forme na svojom webovom sídle, a ak tak ustanovuje tento zákon, aj vo vestníku, pričom tieto údaje priebežne aktualizuje.
+- [paragraf-25.odsek-7] Prístup k informáciám na účely budovania vysokorýchlostných sietí
+  (7) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.64) Podrobnosti o rozsahu, štruktúre, forme a spôsobe poskytovania informácií podľa odseku 2 jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-31.odsek-4] Geografický prieskum pokrytia územia sieťami
+  (4) Podrobnosti týkajúce sa rozsahu, štruktúry, formy a spôsobu poskytovania informácií podľa odsekov 1 a 2 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-33.odsek-2] 
+  (2) Medzirezortná komisia sa podieľa na príprave návrhu národnej tabuľky frekvenčného spektra, ktorá obsahuje najmä frekvenčné pásma vymedzené pre jednotlivé rádiokomunikačné služby na civilné účely a vojenské účely. Národnú tabuľku frekvenčného spektra ustanoví vláda nariadením a ministerstvo dopravy ju zverejní na svojom webovom sídle.
+- [paragraf-33.odsek-3] 
+  (3) Úrad na základe národnej tabuľky frekvenčného spektra vydáva plán využívania frekvenčného spektra s prihliadnutím na potrebu európskej harmonizácie, stupeň technického rozvoja rádiových zariadení a poskytovania služieb v konkrétnom frekvenčnom pásme, dosiahnutie výhod pre koncových užívateľov a zabezpečenie obrany a bezpečnosti štátu. Plán využívania frekvenčného spektra ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-47.odsek-3] Úhrady za právo používať frekvencie alebo identifikačné znaky
+  (3) Úhradu za právo používať frekvenciu alebo identifikačný znak podľa odseku 2 písm. c) a d) úrad určuje podľa sadzobníka úhrad. Sadzobník úhrad za právo používať frekvenciu alebo identifikačný znak ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-7] Osobitná odborná spôsobilosť
+  (7) Podrobnosti o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o prílohách k žiadosti podľa odseku 3, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-9] Osobitná odborná spôsobilosť
+  (9) Technické a prevádzkové podmienky amatérskej stanice ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-53.odsek-3] Budovanie a prevádzka bezdrôtových prístupových bodov s malým dosahom
+  (3) Podrobnosti týkajúce sa rozsahu infraštruktúry vhodnej pre umiestnenie bezdrôtových prístupových bodov s malým dosahom, technických a obchodných podmienok prístupu a spôsobu poskytnutia podmienok prístupu jednotnému informačnému miestu ustanoví všeobecne záväzný predpis, ktorý vydá úrad.
+- [paragraf-54.odsek-14] 
+  (14) Národný číslovací plán ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad. Národný číslovací plán a jeho zmeny úrad zverejňuje na svojom webovom sídle.
+- [paragraf-55.odsek-15] Individuálne povolenie na používanie čísel
+  (15) Držiteľ individuálneho povolenia na používanie čísel je povinný platiť za každé pridelené číslo opakovanú úhradu podľa sadzobníka úhrad. Výška opakovanej úhrady musí byť určená v súlade s cieľmi, zásadami a princípmi podľa § 1 a 7. Sadzobník úhrad za pridelené čísla ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-69.odsek-1] Povinnosť vedenia oddelenej evidencie v účtovníctve
+  (1) Úrad môže rozhodnutím podľa § 66 uložiť podniku s významným vplyvom povinnosť viesť v účtovníctve oddelene evidenciu každej špecifikovanej činnosti týkajúcej sa prístupu alebo prepojenia. Úrad môže v súlade s povinnosťou nediskriminácie vyžadovať od vertikálne integrovaného podniku, aby úradu prehľadným spôsobom predkladal štruktúru jeho veľkoobchodných cien, ako aj vnútropodnikových cien v záujme overenia a zabezpečenia povinnosti podľa § 68. Ak úrad podniku s významným vplyvom uloží povinnosť nediskriminácie podľa § 68 alebo z dôvodu, aby zabránil zvýhodňovaniu alebo znevýhodňovaniu niektorých služieb prerozdeľovaním nákladov a výnosov z iných služieb alebo medzi službami navzájom, môže určiť v rozhodnutí podľa § 66 štruktúru a metodiku vedenia oddelenej evidencie účtovníctva, pričom sa táto povinnosť môže vzťahovať aj na trhy, na ktorých podnik nebol určený za podnik s významným vplyvom.
+- [paragraf-82.odsek-5] 
+  (5) Podrobnosti o požiadavkách, ktoré má splniť podnik na to, aby sa pre koncových užívateľov so zdravotným postihnutím zabezpečil rovnocenný prístup k službám podľa odseku 4 a možnosť využitia výberu podnikov a služieb, ktoré sú dostupné väčšine koncových užívateľov, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-83.odsek-9] Transparentnosť a uverejňovanie informácií pre užívateľa
+  (9) Podnik poskytuje informácie podľa odseku 8 za úhradu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá úrad. Tieto informácie poskytuje ministerstvo vnútra podniku v štandardizovanom formáte.
+- [paragraf-84.odsek-10] Zmluva o poskytovaní služieb
+  (10) Podrobnosti o požiadavkách týkajúcich sa obsahu, formy a spôsobu zverejňovania a monitorovania informácií podľa osobitného predpisu94) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-84.odsek-13] Zmluva o poskytovaní služieb
+  (13) Podrobnosti o limitoch spotreby podľa odseku 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-85.odsek-5] 
+  (5) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o
+    a) kvalitatívnych ukazovateľoch služieb a požiadavkách na informovanie o rýchlostiach služby prístupu k internetu zverejňovaných podľa osobitného predpisu25) a spôsobe a forme zverejňovania týchto informácií,
+    b) špecifikácii kvalitatívnych ukazovateľov služieb a metóde merania zverejnených údajov,
+    c) opatreniach prijatých na zabezpečenie rovnakého prístupu koncovým používateľom so zdravotným postihnutím,
+    d) vonkajších faktoroch, od ktorých závisí kvalita služieb podľa odseku 3.
+- [paragraf-88.odsek-17] Prenositeľnosť čísla
+  (17) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) prenositeľnosti čísla,
+    b) zmluvy o prenesení čísla,
+    c) administratívneho postupu prenášania čísla,
+    d) informácií, ktoré musí podnik poskytnúť koncovému užívateľovi,
+    e) požiadaviek na prenesenie čísla a na realizáciu prenesenia čísla spôsobom umožňujúcim vzdialený prístup, ak koncový užívateľ nepožaduje inak a ak je to technicky uskutočniteľné,
+    f) informácií poskytovaných podľa odseku 10,
+    g) kompenzácie podľa odseku 14.
+- [paragraf-89.odsek-7] Zmena podniku poskytujúceho službu prístupu k internetu
+  (7) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) zmeny podniku poskytujúceho služby prístupu k internetu,
+    b) zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu,
+    c) administratívneho postupu pri zmene podniku poskytujúceho službu prístupu k internetu ,
+    d) kompenzácie pri oneskorenej zmene podniku poskytujúceho službu prístupu k internetu alebo zmene vykonanej proti vôli účastníka, pri zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu.
+- [paragraf-94.odsek-1] 
+  (1) Podnik, ktorý poskytuje hlasovú komunikačnú službu, je povinný zabezpečiť v nevyhnutnom rozsahu prioritné spojenie pre orgány krízového riadenia110) a pre ostatných účastníkov zaradených do systému prioritného spojenia. Prioritným spojením sa na účely tohto zákona rozumie prioritné využívanie verejných služieb na riešenie mimoriadnej udalosti111) alebo krízovej situácie.107) Podrobnosti o prioritnom spojení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.
+- [paragraf-95.odsek-2] Prevádzkovanie koncových zariadení
+  (2) Podrobnosti o interoperabilite autorádií a koncových zariadení určených na príjem digitálneho televízneho signálu ustanoví vláda nariadením.
+- [paragraf-96.odsek-4] 
+  (4) Úrad ustanoví všeobecne záväzným právnym predpisom minimálnu rýchlosť prenosu dát v oboch smeroch, ktorú zabezpečia podniky poskytujúce službu primeraného širokopásmového prístupu k internetu podľa odseku 3. Pri ustanovení minimálnej rýchlosti prenosu dát úrad zohľadní minimálnu šírku pásma využívanú väčšinou spotrebiteľov na území Slovenskej republiky a správu orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely vymedzenia služby primeraného širokopásmového prístupu k internetu. Minimálnu rýchlosť prenosu úrad prehodnocuje na základe aktualizovanej správy orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely podpory vymedzenia služby primeraného širokopásmového prístupu k internetu.
+- [paragraf-102.odsek-3] Financovanie povinnosti poskytovať univerzálnu službu
+  (3) Ak je osobitný účet zriadený, podnik musí na požiadanie každoročne oznámiť úradu výšku svojich výnosov, ak ide o podnik účtujúci v sústave podvojného účtovníctva, alebo príjmov, ak ide o podnik účtujúci v sústave jednoduchého účtovníctva z poskytovania verejnej hlasovej služby a služby prístupu k internetu dosiahnutých na území Slovenskej republiky v príslušnom kalendárnom roku za každú z týchto služieb samostatne, a to aj za predchádzajúce kalendárne roky špecifikované úradom. Na tento účel môže úrad sám alebo prostredníctvom ním poverenej odborne spôsobilej a nezávislej osoby nahliadnuť do účtovných kníh a účtovných dokladov podniku, a ak podnik výšku výnosov alebo príjmov úradu neoznámi, úrad výšku výnosov alebo príjmov takéhoto podniku určí odhadom.
+- [paragraf-102.odsek-6] Financovanie povinnosti poskytovať univerzálnu službu
+  (6) Podrobnosti o úhrade čistých nákladov, o postupe pri posudzovaní neprimeraného zaťaženia a o zriadení a spravovaní osobitného účtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-107.odsek-1] 
+  (1) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti týkajúce sa primeraných technických a organizačných opatrení podľa § 103 ods. 3, kritérií posudzovania bezpečnostného incidentu podľa § 104 ods. 2, oznamovania bezpečnostných incidentov a zverejňovania informácií o bezpečnostných incidentoch podľa § 104 a výkonu bezpečnostného auditu podľa § 106.
+- [paragraf-111.odsek-10] 
+  (10) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.
+- [paragraf-116.odsek-11] Nevyžiadaná komunikácia
+  (11) Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o
+    a) prevádzkových a technických parametroch zoznamu,
+    b) rozsahu informácií vedených v zozname,
+    c) spôsobe poskytnutia údajov zo zoznamu osobám podľa odseku 10, vrátane parametrov aplikačného rozhrania zoznamu umožňujúceho automatizované hromadné overovanie skupiny čísel,
+    d) notifikácii uvedenia telefónneho čísla v zozname,
+    e) spôsobe aktualizácie dátumu uvedenia telefónneho čísla v zozname podľa odseku 9,
+    f) výške, spôsobe výpočtu a platobných podmienkach úhrady podľa odseku 10,
+    g) iných skutočnostiach potrebných pre zabezpečenie funkčnosti zoznamu.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Predmet úpravy
+    Táto vyhláška ustanovuje prevádzkové podmienky amatérskych staníc.
+  § 2
+  Vymedzenie pojmov
+    Na účely tejto vyhlášky sa rozumie
+      a) amatérskou službou rádiokomunikačná služba na sebavzdelávanie, vzájomnú komunikáciu a technické štúdium uskutočnená amatérmi, ktorí sú operátormi alebo operátormi bez individuálneho povolenia na používanie frekvencií (ďalej len „povolenie“) a ktorí sa zaujímajú o rádiokomunikačnú techniku len z osobného záujmu a bez finančného prospechu,
+      b) amatérskou družicovou službou rádiokomunikačná služba využívajúca kozmické stanice umiestnené na umelých družiciach Zeme na amatérske služby,
+      c) amatérskou stanicou vysielacie alebo prijímacie rádiové zariadenie vrátane ovládacieho zariadenia a anténneho systému, ktoré pracuje vo frekvenčných pásmach vyhradených pre amatérsku službu alebo amatérsku družicovú službu,
+      d) amatérskou stanicou právnickej osoby amatérska stanica rádioklubu,
+      e) volacou značkou jedinečné označenie amatérskej stanice, ktoré umožňuje jej identifikáciu,
+      f) vysielačom pre rádiový orientačný beh vysielacie rádiové zariadenie obmedzeného výkonu prevádzkované na pridelenej frekvencii, ktoré je určené na vysielanie majákových signálov pre rádiový orientačný beh,
+      g) retranslačnou stanicou neobsluhovaná amatérska stanica určená na retransláciu signálu amatérskej stanice, pričom môže byť aj súčasťou rádioamatérskej siete,
+      h) rádioamatérskym majákom neobsluhovaná amatérska stanica, ktorá slúži na zisťovanie podmienok šírenia rádiových vĺn,
+      i) digitálnym opakovačom amatérska stanica s obsluhovanou prevádzkou alebo neobsluhovanou prevádzkou, ktorá prijíma digitálne signály amatérskej stanice a posiela ich ďalšej amatérskej stanici priamo alebo cez rádioamatérsku sieť,
+      j) nódom inteligentný neobsluhovaný digitálny opakovač slúžiaci na automatické odovzdávanie správ určeným amatérskym staniciam v rovnakej rádioamatérskej sieti,
+      k) automatickým paketovým reportovacím systémom rádioamatérsky digitálny systém slúžiaci na výmenu správ a informácií,
+      l) dátovou schránkou neobsluhovaná amatérska stanica obvykle spojená s nódom, určená na automatické prijímanie, vysielanie a ukladanie amatérskych správ,
+      m) rádioamatérskou sieťou súbor vzájomne prepojených zariadení slúžiacich na prenos správ medzi amatérskymi stanicami, napr. nódy, sieťové priechody, dátové schránky, retranslačné stanice a automatický paketový reportovací systém,
+      n) obsluhovanou prevádzkou prevádzka amatérskej stanice, pri ktorej operátor fyzicky obsluhuje amatérsku stanicu na jej stanovišti alebo diaľkovo cez ovládací terminál,
+      o) neobsluhovanou prevádzkou prevádzka amatérskej stanice, ktorú operátor fyzicky ani diaľkovo neobsluhuje, pričom ide o prevádzku majákov, retranslačných staníc, opakovačov, nódov, datových schránok a automatický paketový reportovací systém,
+      p) prevádzkovaním amatérskej stanice používanie amatérskej stanice na príjem a vysielanie rádiových vĺn,
+      q) trvalým stanovišťom miesto zapísané v povolení, odkiaľ operátor trvale prevádzkuje amatérsku stanicu,
+      r) operátorom fyzická osoba, ktorá je držiteľom platného povolenia,
+      s) operátorom bez povolenia fyzická osoba, ktorá sa pripravuje na vykonanie skúšky osobitnej odbornej spôsobilosti operátora amatérskej stanice a ktorá môže obsluhovať amatérsku stanicu len pod dohľadom dozorujúceho operátora,
+      t) dozorujúcim operátorom operátor, ktorý dohliada na operátora bez povolenia,
+      u) vedúcim operátorom operátor uvedený ako zodpovedná osoba v povolení právnickej osoby alebo neobsluhovanej amatérskej stanice, ktorá zabezpečuje styk s úradom, a je osobou oprávnenou konať v mene amatérskej stanice právnickej osoby a neobsluhovanej amatérskej stanice,
+      v) reklamným vysielaním verejné oznámenie vysielané za odplatu alebo inú protihodnotu vrátane vlastnej propagácie, ktorého zámerom je podporiť predaj, nákup alebo nájom tovaru alebo služieb vrátane nehnuteľností, práv a záväzkov alebo dosiahnuť iný účinok sledovaný objednávateľom reklamy alebo vysielateľom,
+      w) frekvenčnou stabilitou schopnosť udržať konštantnú frekvenciu v určitom časovom intervale,
+      x) umelou záťažou zariadenie slúžiace na zaťaženie vysielača na meranie a testovanie,
+      y) kľúčovacím zákmitom vysielaný signál na vzostupnej a zostupnej hrane impulzu,
+      z) Q kódom trojpísmenová skratka začínajúca písmenom Q, ktorá sa používa v prevádzke na skrátenie a urýchlenie prenosu sady štandardizovaných otázok a odpovedí,
+      aa) CEPT je Európska konferencia poštových a telekomunikačných administratív, ktorá je európskym orgánom tvorcov stratégie a regulácie v oblasti pôšt a elektronických komunikácií,
+      ab) osvedčením triedy N osvedčenie o osobitnej odbornej spôsobilosti operátora amatérskej stanice vydané podľa osobitného predpisu,1)
+      ac) osvedčením triedy E osvedčenie o osobitnej odbornej spôsobilosti operátora amatérskej stanice vydané podľa osobitného predpisu,1)
+      ad) vzdialenou amatérskou stanicou amatérska stanica vzdialená spravidla viac ako 1 000 km vo frekvenčnom pásme veľmi krátkych vĺn a viac ako 3 000 km vo frekvenčnom pásme krátkych vĺn,
+      ae) reportom ohodnotenie signálu komunikujúcej amatérskej stanice, pričom v závislosti od druhu prevádzky sa hodnotí čitateľnosť, intenzita, tón a aj ďalšie parametre signálu,
+      af) príležitostnou amatérskou stanicou amatérska stanica vysielajúca krátkodobo pri príležitosti významnej rádioamatérskej, historickej, spoločenskej, športovej alebo inej udalosti,
+      ag) osobitnou amatérskou stanicou amatérska stanica právnickej osoby s celoslovenskou pôsobnosťou,
+      ah) súťažnou amatérskou stanicou amatérska stanica vysielajúca v krátkodobých rádioamatérskych súťažiach okrem tých, ktoré sú vyhlásené len pre slovenské amatérske stanice, české amatérske stanice alebo české a slovenské amatérske stanice.
+  § 3
+  Povolenie na prevádzkovanie amatérskych staníc
+    (1) Amatérsku stanicu s obsluhovanou prevádzkou alebo neobsluhovanou prevádzkou možno prevádzkovať len na základe platného povolenia podľa § 35 zákona.
+    (2) Ak je k žiadosti o vydanie povolenia doložené osvedčenie triedy E, súčasťou vydaného povolenia je aj rádioamatérske povolenie CEPT.
+    (3) Ak je k žiadosti o vydanie povolenia doložené osvedčenie triedy N, súčasťou vydaného povolenia je aj rádioamatérske povolenie CEPT Novice.
+    (4) Pri poškodení, strate alebo odcudzení povolenia možno požiadať o vydanie duplikátu povolenia. V žiadosti o vydanie duplikátu povolenia sa uvedie meno a priezvisko, adresa trvalého pobytu, dátum narodenia a volacia značka, ktorá je v povolení.
+    (5) Bez povolenia možno prevádzkovať stanicu určenú na prestavbu na amatérsku stanicu len v rámci frekvenčných pásiem vyhradených pre amatérsku službu.
+    (6) Počas prevádzky amatérskej stanice na trvalom stanovišti a pri prevádzke amatérskej stanice mimo trvalého stanovišťa sa oprávnenosť prevádzky preukazuje platným povolením.
+    (7) Počas prevádzky amatérskej stanice právnickej osoby a neobsluhovanej amatérskej stanice sa vedie zoznam operátorov, v ktorom sa uvádzajú:
+      a) meno a priezvisko, volacia značka a trieda operátora,
+      b) meno a priezvisko operátora bez vlastného povolenia,
+      c) doba vymedzenia súhlasu na obsluhu amatérskej stanice.
+  § 4
+  Prevádzka amatérskych staníc
+    (1) Spojenie sa nadväzuje len s inou amatérskou stanicou alebo so stanicou, ktorá má styk s amatérskou stanicou povolený.
+    (2) Amatérsku stanicu fyzickej osoby môže so súhlasom a pod jej volacou značkou obsluhovať aj
+      a) operátor bez povolenia v rozsahu triedy N pod dohľadom dozorujúceho operátora,
+      b) držiteľ povolenia v rozsahu svojej operátorskej triedy, najviac v rozsahu operátorskej triedy fyzickej osoby, ktorej amatérsku stanicu obsluhuje,
+      c) držiteľ povolenia na prevádzku amatérskej stanice iného ako podľa písmena b) v rozsahu svojej operátorskej triedy, najviac v rozsahu operátorskej triedy fyzickej osoby, ktorej amatérsku stanicu obsluhuje.
+    (3) Amatérsku stanicu právnickej osoby môže pod jej volacou značkou obsluhovať len
+      a) vedúci operátor,
+      b) operátor zapísaný v zozname operátorov amatérskej stanice v rozsahu svojej operátorskej triedy,
+      c) operátor bez povolenia, ktorý je zapísaný v zozname operátorov amatérskej stanice, len v rozsahu triedy N pod dohľadom dozorujúceho operátora.
+    (4) Ak sa rádioamatérska sieť nemôže inak spojiť s operátorom alebo zariadením cudzej dátovej siete alebo cudzia dátová sieť sa nemôže inak spojiť s operátorom alebo zariadením rádioamatérskej siete, môže sa prepojiť cez dátovú sieť iného prevádzkovateľa.
+  § 5
+  Používanie povolenia CEPT a CEPT Novice mimo domovskej krajiny
+    Volacia značka iného štátu pri vysielaní v Slovenskej republike má tvar: OM/vlastná volacia značka držiteľa povolenia.
+  § 6
+  Obsah vysielania
+    (1) Na začiatku a na konci každého spojenia sa používajú úplné volacie značky oboch korešpondujúcich amatérskych staníc, a to tým druhom prevádzky, ktorým sa pri spojení pracuje. Pri dlhšom spojení sa opakuje vlastná volacia značka každých päť minút. Pri účasti v rádioamatérskej súťaži a pri expedičnej prevádzke nie je potrebné uvádzať obe volacie značky.
+    (2) Frekvenčné pásmo určené pre amatérsku službu sa používa len na prevádzkovanie amatérskej služby, ak odseky 4 až 6 neustanovujú inak. Vysielať sa musí len v jasnej a zreteľnej reči alebo s použitím medzinárodných Q – kódov, skratiek, protokolov a kódov.
+    (3) Nesmú sa vysielať
+      a) správy obsahujúce predmet obchodného tajomstva podľa § 17 Obchodného zákonníka alebo utajovanú skutočnosť,2)
+      b) správy a programy majúce povahu reklamného vysielania,
+      c) správy a oznamy pre tretie osoby, ktoré nesúvisia s rádioamatérskou činnosťou,
+      d) správy bez uvedenia volacej značky,
+      e) technikou znemožňujúcou identifikáciu vysielanej správy a volacích značiek,
+      f) vulgárne a neslušné výrazy.
+    (4) Pri ohrození ľudského života, pri živelnej pohrome a z iných naliehavých dôvodov možno použiť amatérsku stanicu a frekvencie určené pre amatérsku službu na odovzdávanie správ na odvrátenie bezprostredne hroziaceho nebezpečenstva. O tejto prevádzke sa musí urobiť preukázateľný záznam.
+    (5) Pri nácviku rádioamatérskej tiesňovej služby možno použiť amatérsku stanicu a frekvencie určené pre amatérsku službu na odovzdávanie cvičných správ, pričom o takejto prevádzke sa musí urobiť preukázateľný záznam. Plánovaný termín konania nácviku rádioamatérskej tiesňovej služby sa musí oznámiť najmenej 14 dní pred jeho konaním.
+    (6) Pri prevádzke vysielača pre rádiový orientačný beh možno vysielať len medzinárodne používané znaky MO, MOE, MOI, MOS, MOH a MO5 bez volacích znakov.
+  § 7
+  Vysielanie mimo trvalého stanovišťa
+    (1) Pri prevádzke amatérskej stanice mimo trvalého stanovišťa z
+      a) prenosného zariadenia možno doplniť vlastnú volaciu značku takto: volacia značka/P, pričom P je skratkou slova portable,
+      b) pozemného pohyblivého zariadenia možno doplniť vlastnú volaciu značku takto: volacia značka/M, pričom M je skratkou slova mobile,
+      c) lode možno doplniť vlastnú volaciu značku takto: volacia značka/MM, pričom MM je skratkou slov maritime mobile,
+      d) lietadla možno doplniť vlastnú volaciu značku takto: volacia značka/AM, pričom AM je skratkou slov aeronautical mobile.
+    (2) Amatérsku stanicu z lode alebo lietadla možno prevádzkovať len so súhlasom prevádzkovateľa lode alebo lietadla.
+  § 8
+  Staničný denník
+    Podmienkou vykonania skúšky osobitnej odbornej spôsobilosti operátora amatérskych staníc triedy E je mať uskutočnených najmenej 500 spojení a takúto skúšku možno vykonať najskôr rok po získaní osvedčenia triedy N. Tieto skutočnosti sa preukazujú staničným denníkom, v ktorom sa uvádzajú údaje o uskutočnených spojeniach najmenej v tomto rozsahu:
+      a) dátum a čas uskutočneného spojenia,
+      b) použité frekvenčné pásmo,
+      c) druh prevádzky,
+      d) volaciu značku protistanice,
+      e) vymenené reporty.
+  § 9
+    (1) Frekvenčná stabilita pri vysielaní musí spĺňať požiadavky uvedené v prílohe č. 1 tabuľke č. 6.
+    (2) Hĺbka modulácie amplitúdovo modulovaného nosného signálu nežiadúcou striedavou zložkou musí byť pri vysielaní menšia ako 5 % a musí sa zabrániť vzniku kľúčovacích zákmitov.
+    (3) Pri všetkých druhoch prevádzky s frekvenčnou moduláciou alebo amplitúdovou moduláciou musí byť v modulačnom reťazci zaradený člen alebo prvok účinne obmedzujúci nízkofrekvenčné signály nad 3 kHz.
+    (4) Šírka pásma zabraná vysielaním nesmie prekročiť najväčšiu šírku pásma uvedenú v prílohe č. 1 tabuľkách č. 1 až 6.
+    (5) Pri prevádzke vysielača pre rádiový orientačný beh sa musia dodržať tieto podmienky:
+      a) vo frekvenčnom pásme 3,5 MHz je najväčší výkon vysielača 5 W a dĺžka antény 20 m,
+      b) vo frekvenčnom pásme 144 MHz je najväčší výkon vysielača 10 W a anténa dipól,
+      c) povolený druh prevádzky je A1A, A2A, F1A a F2A,
+      d) povolené frekvenčné pásma sú uvedené v prílohe č. 1 tabuľke č. 7.
+    (6) Skúšobné vysielanie sa vykoná vždy okrem nastavovania anténových obvodov vysielača do umelej záťaže.
+    (7) Počas zmeny vysielanej frekvencie anténa nesmie vyžarovať žiadnu vysokofrekvenčnú energiu; to sa nevzťahuje na amatérsku družicovú službu.
+    (8) Ak nie sú dodržané parametre podľa odsekov 1 až 7 alebo uvedené v povolení v dôsledku poruchy rádiového zariadenia, vyradí sa rádiové zariadenie z prevádzky až do odstránenia poruchy.
+  § 10
+  Volacie značky
+    (1) Volacia značka sa vydáva podľa adresy trvalého stanovišťa, pri vydaní povolenia alebo pri zmene volacej značky.
+    (2) Pri zmene trvalého pobytu alebo zmene triedy operátora z triedy N na triedu E je ponechaná nezmenená volacia značka, ak sa nepožiada o jej zmenu.
+    (3) Volacia značka pre súťažnú amatérsku stanicu sa vydá len amatérskej stanici fyzickej osoby operátorskej triedy E a amatérskej stanici právnickej osoby, ktoré majú povolenie operátorskej triedy E. Volacia značka pre súťažnú amatérsku stanicu je určená pre použitie v krátkodobých pretekoch na krátkych vlnách a veľmi krátkych vlnách okrem tých, ktoré sú vyhlásené len pre slovenské amatérske stanice, české amatérske stanice alebo slovenské a české amatérske stanice. Povolenie pre súťažnú amatérsku stanicu sa vydá na obdobie jedného kalendárneho roka.
+    (4) Volacia značka pre príležitostnú amatérsku stanicu sa vydá na obdobie najviac jedného kalendárneho roka.
+    (5) Volacia značka sa vydá a prideľuje na základe triedy a podľa účelu použitia volacej značky podľa prílohy č. 2.
+  § 11
+  Prechodné ustanovenie
+    Volacia značka vydaná do 31. augusta 2022 je volacou značkou podľa tejto vyhlášky a zostáva v platnosti do uplynutia doby jej platnosti.
+  § 12
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. septembra 2022.
+POZNÁMKY POD ČIAROU
+  1) § 3 ods. 1 písm. j) vyhlášky Úradu pre reguláciu elektronických komunikácií a poštových služieb č. 283/2022 Z. z. o podrobnostiach o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o prílohách k žiadosti o vydanie osvedčenia, o obsahu, rozsahu a priebehu skúšky osobitnej odbornej spôsobilosti a o osvedčeniach osobitnej odbornej spôsobilosti.
+  2) § 2 písm. a) zákona č. 215/2004 Z. z. o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+</regulation_text>

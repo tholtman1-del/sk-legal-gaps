@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Slovakia (with PL and HU) argued that after the EU safeguard expired on 15 Sep 2023 national measures were justified on public-order and market-stability grounds, and that the Commission never started infringement proceedings. Neither point gives a legal basis: trade policy is an exclusive EU competence, and the absence of infringement proceedings does not make the measure lawful.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "",
+   "human_checks": [
+    "Check whether 364/2023 is still applied by the Financial Administration (customs).",
+    "Check the state of the WTO dispute (Ukraine v. Slovakia, DS? 2023) and any settlement.",
+    "Check whether the EU–Ukraine DCFTA review (2025) changed the analysis."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Same as for 131/2023: federal competence succession is settled practice.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "",
+   "human_checks": [
+    "Find the competence-succession provision."
+   ]
+  }
+ ],
+ "_meta": {
+  "verifier": "in-session Claude Code, same session as the analyst",
+  "independence": "reduced: the analyst and the verifier are the same model in the same context. Each finding was argued against deliberately, but this is not the independent second pass the API pipeline gives.",
+  "date": "2026-12-13"
+ }
+}

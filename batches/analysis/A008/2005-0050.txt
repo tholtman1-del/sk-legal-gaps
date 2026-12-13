@@ -1,0 +1,67 @@
+<regulation>
+id: 50/2005 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva pôdohospodárstva Slovenskej republiky
+issued: 2005-01-31 (z 31. januára 2005)
+effective from: 2005-03-01
+still in force: True
+title: o kvalifikačnej skúške a o osvedčení o autorizácii na výkon kontroly kvality rastlinných produktov a živočíšnych produktov
+opening formula: Ministerstvo pôdohospodárstva Slovenskej republiky (ďalej len „ministerstvo“) podľa § 10 ods. 9 zákona č. 491/2001 Z. z. o organizovaní trhu s vybranými poľnohospodárskymi výrobkami v znení zákona č. 546/2004 Z. z. ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 10 ods. 9 of act 491/2001 (printed as „§ 10 ods. 9 zákona č. 491/2001 Z. z.“)
+[version 20050101] cited unit:
+  (9) Podrobnosti o kvalifikačnej skúške a o osvedčení o autorizácii na výkon kontroly kvality ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20050101] enclosing section:
+  § 10
+    (1) Činnosti uvedené v § 4 ods. 2 písm. a) a b) v druhu ovocie a zelenina, ryby a rybie výrobky, tabak, chmeľ a rezané kvety vykonávajú právnické osoby, ktoré boli na tento účel uznané ministerstvom.
+    (2) Ministerstvo môže vydať potvrdenie o uznaní len právnickej osobe, ktorá združuje15) alebo bola založená16) z výrobcov vyrábajúcich druh výrobku uvedeného v odseku 1.
+    (3) Kontrolu dodržania podmienok uznania vykonáva agentúra. Ak agentúra zistí nedodržanie podmienok uznania, navrhne ministerstvu zrušenie potvrdenia o uznaní.
+    (4) Na vydanie potvrdenia o uznaní a na jeho zrušenie sa nevzťahujú všeobecné predpisy o správnom konaní.
+    (5) Kontrolu kvality rastlinných a živočíšnych produktov podľa odseku 1 podliehajúcich spoločnej organizácii trhu16a) vykonáva Štátna veterinárna a potravinová správa Slovenskej republiky (ďalej len „štátna veterinárna a potravinová správa") podľa predpisov Európskej únie.16a) V prípade zistenia menej závažného porušenia predpisov Európskej únie16a) týkajúceho sa kvality rastlinných a živočíšnych produktov uloží štátna veterinárna a potravinová správa podnikateľovi opatrenie na nápravu, v prípade zistenia závažného porušenia postupuje podľa § 10a.
+    (6) Na základe žiadosti podnikateľa pri dovoze a vývoze16b) vykoná štátna veterinárna a potravinová správa kontrolu kvality rastlinných a živočíšnych produktov. Žiadateľ o vykonanie kontroly kvality rastlinných a živočíšnych produktov je povinný uhradiť štátnej veterinárnej a potravinovej správe ekonomicky oprávnené náklady, ktoré jej vzniknú pri výkone tejto kontroly.
+    (7) Na výkon kontroly kvality rastlinných a živočíšnych produktov16a) vymenúva štátna veterinárna a potravinová správa autorizovaného inšpektora.16b)
+    (8) Za autorizovaného inšpektora možno vymenovať osobu, ktorá
+      a) má ukončené stredoškolské vzdelanie poľnohospodárskeho alebo príbuzného smeru,
+      b) po kvalifikačnej skúške získala osvedčenie o autorizácii na výkon kontroly kvality.
+    (9) Podrobnosti o kvalifikačnej skúške a o osvedčení o autorizácii na výkon kontroly kvality ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 491/2001 o organizovaní trhu s vybranými poľnohospodárskymi výrobkami (version(s): 20050101)
+- [paragraf-8.odsek-1] 
+  (1) Podrobnosti o podmienkach uplatňovania opatrení na organizovanie trhu s výrobkami (ďalej len „trhový poriadok“) pre jednotlivé oblasti trhu s výrobkami ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-10.odsek-9] 
+  (9) Podrobnosti o kvalifikačnej skúške a o osvedčení o autorizácii na výkon kontroly kvality ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-12.odsek-1] 
+  Nariadenie vlády Slovenskej republiky ustanoví podrobnosti upravujúce spoločný trh a obchod s vybranými poľnohospodárskymi výrobkami, ktorými sa rozumejú produkty rastlinnej a živočíšnej výroby, rybolovu, ovocie a zelenina, ako aj výrobky po prvotnom spracovaní priamo súvisiace s týmito produktami na vykonanie čl. 64 ods. 5 Európskej dohody o pridružovaní uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na jednej strane a Slovenskou republikou na strane druhej.17)
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 10 ods. 9 (491/2001) now holds other text; the delegation moved to § 10 ods. 10 (97% identical)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Kvalifikačnú skúšku na získanie osvedčenia o autorizácii na výkon kontroly kvality rastlinných produktov a živočíšnych produktov (ďalej len „kvalifikačná skúška“) tvorí písomná časť a praktická časť.
+    (2) Písomnou časťou kvalifikačnej skúšky sa overujú odborné vedomosti z právnych predpisov a zo záväzných právnych aktov Európskych spoločenstiev upravujúcich spoločnú organizáciu trhu.
+    (3) Praktickou časťou kvalifikačnej skúšky sa overujú odborné vedomosti z praktického hodnotenia kvality a z odberu vzoriek rastlinných produktov a živočíšnych produktov podľa záväzných právnych aktov Európskych spoločenstiev.1)
+    (4) Kvalifikačnú skúšku možno opakovať len raz, a to najneskôr do troch mesiacov odo dňa jej neúspešného vykonania.
+  § 2
+    (1) Skúšobnú komisiu na vykonanie kvalifikačnej skúšky tvorí predseda skúšobnej komisie a dvaja členovia skúšobnej komisie vymenovaní ústredným riaditeľom Štátnej veterinárnej a potravinovej správy Slovenskej republiky.
+    (2) Predsedom skúšobnej komisie môže byť osoba, ktorá má najmenej desaťročnú odbornú prax v oblasti kontroly kvality rastlinných produktov a živočíšnych produktov.
+    (3) Členom skúšobnej komisie môže byť osoba, ktorá má najmenej päťročnú odbornú prax v oblasti kontroly kvality rastlinných produktov a živočíšnych produktov.
+    (4) Skúšobná komisia zohľadňuje pri celkovom hodnotení dosiahnuté výsledky z písomnej časti a praktickej časti kvalifikačnej skúšky.
+  § 3
+    Vzory osvedčení o autorizácii na výkon kontroly kvality rastlinných produktov a živočíšnych produktov sú uvedené v prílohách č. 1 a 2.
+  § 4
+    Zamestnanci Štátnej veterinárnej a potravinovej správy Slovenskej republiky, krajskej veterinárnej a potravinovej správy alebo regionálnej veterinárnej a potravinárskej správy, ktorí pred 1. marcom 2005 vykonávali kontrolu kvality rastlinných produktov a živočíšnych produktov, vykonajú kvalifikačnú skúšku podľa harmonogramu určeného ústredným riaditeľom Štátnej veterinárnej a potravinovej správy Slovenskej republiky.
+  § 5
+    Táto vyhláška nadobúda účinnosť 1. marca 2005.
+POZNÁMKY POD ČIAROU
+  1) Napríklad príloha IV nariadenia Komisie (ES) č. 1148/2001 z 12. júna 2001 týkajúceho sa kontrol zhody obchodných noriem čerstvého ovocia a zeleniny (Ú. v. ES L 156, 13. 6. 2001).
+</regulation_text>

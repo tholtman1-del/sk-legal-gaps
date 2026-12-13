@@ -1,0 +1,208 @@
+<regulation>
+id: 117/2026 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre reguláciu elektronických komunikácií a poštových služieb
+issued: 2026-05-26 (z 26. mája 2026,)
+effective from: 2026-08-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o štruktúre, forme a spôsobe poskytovania informácií jednotnému informačnému miestu
+opening formula: Úrad pre reguláciu elektronických komunikácií a poštových služieb (ďalej len „úrad“) podľa § 25 ods. 8 zákona č. 452/2021 Z. z. o elektronických komunikáciách v znení zákona č. 297/2025 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 25 ods. 8 of act 452/2021 (printed as „§ 25 ods. 8 zákona č. 452/2021 Z. z.“)
+[version 20260301] cited unit:
+  (8) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.66a) Podrobnosti o štruktúre, forme a spôsobe poskytovania informácií týkajúcich sa transparentnosti fyzickej infraštruktúry podľa odseku 1 a plánovaných stavebných prác podľa osobitného predpisu66b) jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[version 20260301] enclosing section:
+  § 25
+  Prístup k informáciám na účely budovania vysokokapacitných sietí
+    (1) Prevádzkovatelia sietí52a) a subjekty verejného sektora,52b) ktorí sú povinní poskytnúť informácie podľa osobitného predpisu,61) sú povinní poskytnúť jednotnému informačnému miestu aj informáciu o úrovni obsadenosti fyzickej infraštruktúry, ktorú majú k dispozícii v elektronickej podobe.
+    (2) Ústredný orgán štátnej správy na úseku kritickej infraštruktúry62) a Úrad jadrového dozoru Slovenskej republiky určia na základe riadne opodstatnených a primeraných dôvodov kritickú infraštruktúru, na ktorú sa nevzťahuje povinnosť podľa odseku 1 a osobitného predpisu.63)
+    (3) Subjekty verejného sektora,52b) ktoré vlastnia, spravujú alebo kontrolujú fyzickú infraštruktúru a prevádzkovatelia sietí52a) nie sú povinní poskytovať jednotnému informačnému miestu informácie podľa osobitného predpisu,63) ak sa informácie týkajú kritickej infraštruktúry podľa odseku 2 alebo fyzickej infraštruktúry, na ktorú sa podľa osobitných predpisov64) nevzťahuje povinnosť poskytovať informácie, najmä ak ide o fyzickú infraštruktúru slúžiacu na zabezpečenie obrany štátu, bezpečnosti štátu alebo ak je to potrebné na zabezpečenie ochrany utajovanej skutočnosti alebo limitovanej informácie.
+    (4) Ústredný orgán štátnej správy na úseku kritickej infraštruktúry a Úrad jadrového dozoru Slovenskej republiky
+      a) určia na základe riadne opodstatnených a primeraných dôvodov druhy stavebných prác považovaných za práce, ktoré súvisia s kritickou infraštruktúrou, na ktoré sa nevzťahuje povinnosť podľa osobitného predpisu,65)
+      b) poskytnú úradu odôvodnenie, kritériá a podmienky uplatňovania výnimiek na tieto druhy stavebných prác, ktoré úrad zverejní prostredníctvom jednotného informačného miesta.
+    (5) Ministerstvo určí na základe analýzy vykonanej úradom podľa § 4 ods. 5 písm. s) druhy stavebných prác s obmedzeným rozsahom najmä z hľadiska hodnoty, veľkosti alebo trvania, na ktoré sa nevzťahuje povinnosť podľa osobitného predpisu,65) a poskytne úradu odôvodnenie, kritériá a podmienky uplatňovania výnimiek na tieto druhy stavebných prác, ktoré úrad zverejní prostredníctvom jednotného informačného miesta.
+    (6) Subjekt verejného sektora, ktorý vlastní, spravuje alebo kontroluje fyzickú infraštruktúru, a prevádzkovateľ sietí nie sú povinní poskytovať jednotnému informačnému miestu informácie podľa osobitného predpisu,65) ak ide o druhy stavebných prác uvedené v odseku 4 alebo odseku 5.
+    (7) Povinnosť podľa osobitného predpisu65) sa z dôvodov zabezpečenia obrany štátu a bezpečnosti štátu, ochrany utajovaných skutočností alebo limitovaných informácií podľa osobitných predpisov66) tiež nevzťahuje na stavebné práce týkajúce sa fyzickej infraštruktúry slúžiacej na zabezpečenie obrany štátu a bezpečnosti štátu.
+    (8) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.66a) Podrobnosti o štruktúre, forme a spôsobe poskytovania informácií týkajúcich sa transparentnosti fyzickej infraštruktúry podľa odseku 1 a plánovaných stavebných prác podľa osobitného predpisu66b) jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (9) Žiadosť o prieskum fyzickej infraštruktúry podľa osobitného predpisu66c) okrem identifikačných údajov a kontaktných údajov žiadateľa a osoby oprávnenej konať v jeho mene obsahuje aj
+      a) identifikáciu prvku a popis prvku vysokokapacitnej siete, ktorý sa má inštalovať,
+      b) geografickú oblasť, v ktorej požaduje prieskum konkrétnych prvkov fyzickej infraštruktúry vymedzenú jednoznačne určeným záujmovým územím, najmä ulicami, adresnými bodmi alebo polygónom zakresleným v mape, ktoré nemôže byť väčšie ako katastrálne územie.
+    (10) Za deň prijatia žiadosti sa považuje deň doručenia úplnej žiadosti, ktorá má náležitosti podľa odseku 9 a osobitného predpisu.66c) Prevádzkovateľ sietí alebo subjekt verejného sektora, ktorému sa doručila neúplná žiadosť, je povinný vyzvať žiadateľa na jej doplnenie do desiatich dní odo dňa doručenia žiadosti.
+    (11) Úrad poskytuje údaje z jednotného informačného miesta do informačného systému územného plánovania a výstavby vrátane osobných údajov bez súhlasu dotknutých osôb v rozsahu, štruktúre, forme a kvalite nevyhnutnej na účely podľa osobitných predpisov.66d)
+[version 20260530] cited unit:
+  (8) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.66a) Podrobnosti o štruktúre, forme a spôsobe poskytovania informácií týkajúcich sa transparentnosti fyzickej infraštruktúry podľa odseku 1 a plánovaných stavebných prác podľa osobitného predpisu66b) jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[version 20260530] enclosing section:
+  § 25
+  Prístup k informáciám na účely budovania vysokokapacitných sietí
+    (1) Prevádzkovatelia sietí52a) a subjekty verejného sektora,52b) ktorí sú povinní poskytnúť informácie podľa osobitného predpisu,61) sú povinní poskytnúť jednotnému informačnému miestu aj informáciu o úrovni obsadenosti fyzickej infraštruktúry, ktorú majú k dispozícii v elektronickej podobe.
+    (2) Ústredný orgán štátnej správy na úseku kritickej infraštruktúry62) a Úrad jadrového dozoru Slovenskej republiky určia na základe riadne opodstatnených a primeraných dôvodov kritickú infraštruktúru, na ktorú sa nevzťahuje povinnosť podľa odseku 1 a osobitného predpisu.63)
+    (3) Subjekty verejného sektora,52b) ktoré vlastnia, spravujú alebo kontrolujú fyzickú infraštruktúru a prevádzkovatelia sietí52a) nie sú povinní poskytovať jednotnému informačnému miestu informácie podľa osobitného predpisu,63) ak sa informácie týkajú kritickej infraštruktúry podľa odseku 2 alebo fyzickej infraštruktúry, na ktorú sa podľa osobitných predpisov64) nevzťahuje povinnosť poskytovať informácie, najmä ak ide o fyzickú infraštruktúru slúžiacu na zabezpečenie obrany štátu, bezpečnosti štátu alebo ak je to potrebné na zabezpečenie ochrany utajovanej skutočnosti alebo limitovanej informácie.
+    (4) Ústredný orgán štátnej správy na úseku kritickej infraštruktúry a Úrad jadrového dozoru Slovenskej republiky
+      a) určia na základe riadne opodstatnených a primeraných dôvodov druhy stavebných prác považovaných za práce, ktoré súvisia s kritickou infraštruktúrou, na ktoré sa nevzťahuje povinnosť podľa osobitného predpisu,65)
+      b) poskytnú úradu odôvodnenie, kritériá a podmienky uplatňovania výnimiek na tieto druhy stavebných prác, ktoré úrad zverejní prostredníctvom jednotného informačného miesta.
+    (5) Ministerstvo určí na základe analýzy vykonanej úradom podľa § 4 ods. 5 písm. s) druhy stavebných prác s obmedzeným rozsahom najmä z hľadiska hodnoty, veľkosti alebo trvania, na ktoré sa nevzťahuje povinnosť podľa osobitného predpisu,65) a poskytne úradu odôvodnenie, kritériá a podmienky uplatňovania výnimiek na tieto druhy stavebných prác, ktoré úrad zverejní prostredníctvom jednotného informačného miesta.
+    (6) Subjekt verejného sektora, ktorý vlastní, spravuje alebo kontroluje fyzickú infraštruktúru, a prevádzkovateľ sietí nie sú povinní poskytovať jednotnému informačnému miestu informácie podľa osobitného predpisu,65) ak ide o druhy stavebných prác uvedené v odseku 4 alebo odseku 5.
+    (7) Povinnosť podľa osobitného predpisu65) sa z dôvodov zabezpečenia obrany štátu a bezpečnosti štátu, ochrany utajovaných skutočností alebo limitovaných informácií podľa osobitných predpisov66) tiež nevzťahuje na stavebné práce týkajúce sa fyzickej infraštruktúry slúžiacej na zabezpečenie obrany štátu a bezpečnosti štátu.
+    (8) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.66a) Podrobnosti o štruktúre, forme a spôsobe poskytovania informácií týkajúcich sa transparentnosti fyzickej infraštruktúry podľa odseku 1 a plánovaných stavebných prác podľa osobitného predpisu66b) jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (9) Žiadosť o prieskum fyzickej infraštruktúry podľa osobitného predpisu66c) okrem identifikačných údajov a kontaktných údajov žiadateľa a osoby oprávnenej konať v jeho mene obsahuje aj
+      a) identifikáciu prvku a popis prvku vysokokapacitnej siete, ktorý sa má inštalovať,
+      b) geografickú oblasť, v ktorej požaduje prieskum konkrétnych prvkov fyzickej infraštruktúry vymedzenú jednoznačne určeným záujmovým územím, najmä ulicami, adresnými bodmi alebo polygónom zakresleným v mape, ktoré nemôže byť väčšie ako katastrálne územie.
+    (10) Za deň prijatia žiadosti sa považuje deň doručenia úplnej žiadosti, ktorá má náležitosti podľa odseku 9 a osobitného predpisu.66c) Prevádzkovateľ sietí alebo subjekt verejného sektora, ktorému sa doručila neúplná žiadosť, je povinný vyzvať žiadateľa na jej doplnenie do desiatich dní odo dňa doručenia žiadosti.
+    (11) Úrad poskytuje údaje z jednotného informačného miesta do informačného systému územného plánovania a výstavby vrátane osobných údajov bez súhlasu dotknutých osôb v rozsahu, štruktúre, forme a kvalite nevyhnutnej na účely podľa osobitných predpisov.66d)
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 452/2021 o elektronických komunikáciách (version(s): 20260301, 20260530)
+- [paragraf-4.odsek-3] 
+  (3) Ministerstvo dopravy ustanoví všeobecne záväzným právnym predpisom náležitosti žiadosti podľa odseku 2 písm. e) druhého a tretieho bodu, podrobnosti o podmienkach týkajúcich sa prístupu a používania verejnej regulovanej služby, vývoja a výroby zariadení pre prevádzku a používanie verejnej regulovanej služby a vývozu zariadení a programového vybavenia pre verejnú regulovanú službu mimo územia Európskej únie v súlade s osobitným predpisom.18)
+- [paragraf-7.odsek-1.pismeno-f] Zásady a princípy regulácie
+  f) zverejňuje všetky svoje rozhodnutia, všeobecne záväzné právne predpisy a informácie, ktoré prispejú k otvorenému a funkčne konkurenčnému trhu v zrozumiteľnej, ľahko dostupnej forme na svojom webovom sídle, a ak tak ustanovuje tento zákon, aj vo vestníku, pričom tieto údaje priebežne aktualizuje.
+- [paragraf-25.odsek-8] Prístup k informáciám na účely budovania vysokokapacitných sietí
+  (8) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.66a) Podrobnosti o štruktúre, forme a spôsobe poskytovania informácií týkajúcich sa transparentnosti fyzickej infraštruktúry podľa odseku 1 a plánovaných stavebných prác podľa osobitného predpisu66b) jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-33.odsek-2] 
+  (2) Medzirezortná komisia sa podieľa na príprave návrhu národnej tabuľky frekvenčného spektra, ktorá obsahuje najmä frekvenčné pásma vymedzené pre jednotlivé rádiokomunikačné služby na civilné účely a vojenské účely. Národnú tabuľku frekvenčného spektra ustanoví vláda nariadením a ministerstvo dopravy ju zverejní na svojom webovom sídle.
+- [paragraf-33.odsek-3] 
+  (3) Úrad na základe národnej tabuľky frekvenčného spektra vydáva plán využívania frekvenčného spektra s prihliadnutím na potrebu európskej harmonizácie, stupeň technického rozvoja rádiových zariadení a poskytovania služieb v konkrétnom frekvenčnom pásme, dosiahnutie výhod pre koncových užívateľov a zabezpečenie obrany a bezpečnosti štátu. Plán využívania frekvenčného spektra ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-47.odsek-3] Úhrady za právo používať frekvencie alebo identifikačné znaky
+  (3) Úhradu za právo používať frekvenciu alebo identifikačný znak podľa odseku 2 písm. c) a d) úrad určuje podľa sadzobníka úhrad. Sadzobník úhrad za právo používať frekvenciu alebo identifikačný znak ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-7] Osobitná odborná spôsobilosť
+  (7) Podrobnosti o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o prílohách k žiadosti podľa odseku 3, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-9] Osobitná odborná spôsobilosť
+  (9) Technické a prevádzkové podmienky amatérskej stanice ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52a.odsek-1] 
+  (1) Fyzická osoba, ktorá bude obsluhovať vybrané rádiové zariadenie vybavené zariadeniami GMDSS na lodiach, ktoré nie sú povinne týmito zariadeniami vybavené, je povinná pred vykonaním skúšky absolvovať praktický výcvik v školiacom stredisku uznanom úradom (ďalej len „školiace stredisko“). Podrobnosti o postupe a spôsobe uznávania školiaceho strediska podľa prvej vety, rozsah povinného technického vybavenia školiaceho strediska a náležitosti popisu priebehu plánu praktického výcviku (ďalej len „plán praktického výcviku“) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-54.odsek-14] 
+  (14) Národný číslovací plán ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad. Národný číslovací plán a jeho zmeny úrad zverejňuje na svojom webovom sídle.
+- [paragraf-55.odsek-15] Individuálne povolenie na používanie čísel
+  (15) Držiteľ individuálneho povolenia na používanie čísel je povinný platiť za každé pridelené číslo opakovanú úhradu podľa sadzobníka úhrad. Výška opakovanej úhrady musí byť určená v súlade s cieľmi, zásadami a princípmi podľa § 1 a 7. Sadzobník úhrad za pridelené čísla ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-69.odsek-1] Povinnosť vedenia oddelenej evidencie v účtovníctve
+  (1) Úrad môže rozhodnutím podľa § 66 uložiť podniku s významným vplyvom povinnosť viesť v účtovníctve oddelene evidenciu každej špecifikovanej činnosti týkajúcej sa prístupu alebo prepojenia. Úrad môže v súlade s povinnosťou nediskriminácie vyžadovať od vertikálne integrovaného podniku, aby úradu prehľadným spôsobom predkladal štruktúru jeho veľkoobchodných cien, ako aj vnútropodnikových cien v záujme overenia a zabezpečenia povinnosti podľa § 68. Ak úrad podniku s významným vplyvom uloží povinnosť nediskriminácie podľa § 68 alebo z dôvodu, aby zabránil zvýhodňovaniu alebo znevýhodňovaniu niektorých služieb prerozdeľovaním nákladov a výnosov z iných služieb alebo medzi službami navzájom, môže určiť v rozhodnutí podľa § 66 štruktúru a metodiku vedenia oddelenej evidencie účtovníctva, pričom sa táto povinnosť môže vzťahovať aj na trhy, na ktorých podnik nebol určený za podnik s významným vplyvom.
+- [paragraf-82.odsek-5] 
+  (5) Podrobnosti o požiadavkách, ktoré má splniť podnik na to, aby sa pre koncových užívateľov so zdravotným postihnutím zabezpečil rovnocenný prístup k službám podľa odseku 4 a možnosť využitia výberu podnikov a služieb, ktoré sú dostupné väčšine koncových užívateľov, ako aj o požiadavkách na prístupnosť služieb pre osoby so zdravotným postihnutím a kritériách neprimeranej záťaže podniku, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-83.odsek-11] Transparentnosť a uverejňovanie informácií pre užívateľa
+  (11) Ak podnik poskytuje informácie podľa odsekov 9 a 10 formou služby SMS, poskytuje ich za úhradu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá úrad. Úhrada podľa predchádzajúcej vety zahŕňa cenu za jednu odoslanú SMS správu, ktorá je určená užívateľovi interpersonálnej komunikačnej služby na základe špecifikácie ministerstva vnútra a úhradu nákladov spojených s bezodkladným odoslaním informácie podľa odseku 10. Informácie podľa prvej vety poskytuje ministerstvo vnútra podniku v štandardizovanom formáte. Ak ministerstvo vnútra žiada o poskytnutie informácie podľa odsekov 9 a 10 na základe žiadosti iného orgánu štátnej správy, cenu za odoslané SMS hradí žiadajúci orgán štátnej správy.
+- [paragraf-83a.odsek-1] Požiadavky na prístupnosť služieb pre osoby so zdravotným postihnutím
+  (1) Poskytovateľ verejne dostupnej služby je povinný poskytovať službu v súlade s požiadavkami na prístupnosť služieb pre osoby so zdravotným postihnutím ustanovenými všeobecne záväzným právnym predpisom, ktorý vydá úrad podľa § 82 ods. 5.
+- [paragraf-83a.odsek-5.pismeno-b] Požiadavky na prístupnosť služieb pre osoby so zdravotným postihnutím
+  b) neprimeranú záťaž pre poskytovateľa verejne dostupnej služby podľa kritérií posúdenia neprimeranej záťaže ustanovených všeobecne záväzným právnym predpisom, ktorý vydá úrad podľa § 82 ods. 5.
+- [paragraf-84.odsek-10] Zmluva o poskytovaní služieb
+  (10) Podrobnosti o požiadavkách týkajúcich sa obsahu, formy a spôsobu zverejňovania a monitorovania informácií podľa osobitného predpisu94) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-84.odsek-13] Zmluva o poskytovaní služieb
+  (13) Podrobnosti o limitoch spotreby podľa odseku 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-85.odsek-5] 
+  (5) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o
+    a) kvalitatívnych ukazovateľoch služieb a požiadavkách na informovanie o rýchlostiach služby prístupu k internetu zverejňovaných podľa osobitného predpisu26) a spôsobe a forme zverejňovania týchto informácií,
+    b) špecifikácii kvalitatívnych ukazovateľov služieb a metóde merania zverejnených údajov,
+    c) opatreniach prijatých na zabezpečenie rovnakého prístupu koncovým používateľom so zdravotným postihnutím,
+    d) vonkajších faktoroch, od ktorých závisí kvalita služieb podľa odseku 3.
+- [paragraf-88.odsek-17] Prenositeľnosť čísla
+  (17) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) prenositeľnosti čísla,
+    b) zmluvy o prenesení čísla,
+    c) administratívneho postupu prenášania čísla,
+    d) informácií, ktoré musí podnik poskytnúť koncovému užívateľovi,
+    e) požiadaviek na prenesenie čísla a na realizáciu prenesenia čísla spôsobom umožňujúcim vzdialený prístup, ak koncový užívateľ nepožaduje inak a ak je to technicky uskutočniteľné,
+    f) informácií poskytovaných podľa odseku 10,
+    g) kompenzácie podľa odseku 14.
+- [paragraf-89.odsek-8] Zmena podniku poskytujúceho službu prístupu k internetu
+  (8) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) zmeny podniku poskytujúceho služby prístupu k internetu,
+    b) požiadaviek na postup prevádzkovateľov, ktorých prístupové siete alebo zariadenia používa odovzdávajúci alebo prijímajúci podnik, pri zmene podniku poskytujúceho službu prístupu k internetu, najmä na účely predídenia nedostupnosti služby, ktorou by sa oneskoril proces zmeny podniku poskytujúceho službu prístupu k internetu,
+    c) zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu,
+    d) administratívneho postupu pri zmene podniku poskytujúceho službu prístupu k internetu ,
+    e) kompenzácie pri oneskorenej zmene podniku poskytujúceho službu prístupu k internetu alebo zmene vykonanej proti vôli účastníka, pri zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu.
+- [paragraf-94.odsek-1] 
+  (1) Podnik, ktorý poskytuje hlasovú komunikačnú službu, je povinný zabezpečiť v nevyhnutnom rozsahu prioritné spojenie pre orgány krízového riadenia110) a pre ostatných účastníkov zaradených do systému prioritného spojenia. Prioritným spojením sa na účely tohto zákona rozumie prioritné využívanie verejných služieb na riešenie mimoriadnej udalosti111) alebo krízovej situácie.108) Podrobnosti o prioritnom spojení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.
+- [paragraf-95.odsek-2] Prevádzkovanie koncových zariadení
+  (2) Podrobnosti o interoperabilite autorádií a koncových zariadení určených na príjem digitálneho televízneho signálu ustanoví vláda nariadením.
+- [paragraf-96.odsek-4] 
+  (4) Úrad ustanoví všeobecne záväzným právnym predpisom minimálnu rýchlosť prenosu dát v oboch smeroch, ktorú zabezpečia podniky poskytujúce službu primeraného širokopásmového prístupu k internetu podľa odseku 3. Pri ustanovení minimálnej rýchlosti prenosu dát úrad zohľadní minimálnu šírku pásma využívanú väčšinou spotrebiteľov na území Slovenskej republiky a správu orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely vymedzenia služby primeraného širokopásmového prístupu k internetu. Minimálnu rýchlosť prenosu úrad prehodnocuje na základe aktualizovanej správy orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely podpory vymedzenia služby primeraného širokopásmového prístupu k internetu.
+- [paragraf-102.odsek-3] Financovanie povinnosti poskytovať univerzálnu službu
+  (3) Ak je osobitný účet zriadený, podnik musí na požiadanie každoročne oznámiť úradu výšku svojich výnosov, ak ide o podnik účtujúci v sústave podvojného účtovníctva, alebo príjmov, ak ide o podnik účtujúci v sústave jednoduchého účtovníctva z poskytovania verejnej hlasovej služby a služby prístupu k internetu dosiahnutých na území Slovenskej republiky v príslušnom kalendárnom roku za každú z týchto služieb samostatne, a to aj za predchádzajúce kalendárne roky špecifikované úradom. Na tento účel môže úrad sám alebo prostredníctvom ním poverenej odborne spôsobilej a nezávislej osoby nahliadnuť do účtovných kníh a účtovných dokladov podniku, a ak podnik výšku výnosov alebo príjmov úradu neoznámi, úrad výšku výnosov alebo príjmov takéhoto podniku určí odhadom.
+- [paragraf-102.odsek-6] Financovanie povinnosti poskytovať univerzálnu službu
+  (6) Podrobnosti o úhrade čistých nákladov, o postupe pri posudzovaní neprimeraného zaťaženia a o zriadení a spravovaní osobitného účtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-111.odsek-10] 
+  (10) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.
+- [paragraf-116.odsek-11] Nevyžiadaná komunikácia
+  (11) Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o
+    a) prevádzkových a technických parametroch zoznamu,
+    b) rozsahu informácií vedených v zozname,
+    c) spôsobe poskytnutia údajov zo zoznamu osobám podľa odseku 10, vrátane parametrov aplikačného rozhrania zoznamu umožňujúceho automatizované hromadné overovanie skupiny čísel,
+    d) notifikácii uvedenia telefónneho čísla v zozname,
+    e) spôsobe aktualizácie dátumu uvedenia telefónneho čísla v zozname podľa odseku 9,
+    f) výške, spôsobe výpočtu a platobných podmienkach úhrady podľa odseku 10,
+    g) iných skutočnostiach potrebných pre zabezpečenie funkčnosti zoznamu.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Informácie o fyzickej infraštruktúre podľa § 25 ods. 1 zákona sa poskytujú jednotnému informačnému miestu prostredníctvom portálu informačného systému Monitorovací systém pre reguláciu a štátny dohľad (ďalej len „portál“).
+    (2) Informácie podľa odseku 1 sa poskytujú prostredníctvom webového rozhrania portálu spôsobom a v štruktúre nasledovne:
+      a) georeferenčná poloha a trasa prvkov fyzickej infraštruktúry prostredníctvom funkcionality zakresľovania v grafickom mapovom prostredí portálu s uvedením typu fyzickej infraštruktúry podľa číselníka v štruktúre
+        1. budova,
+        2. inštalácia antén – nosič antén,
+        3. káblovod,
+        4. kontrolná komora,
+        5. mýtna brána,
+        6. nosné konštrukcie (veža, stĺp, stožiar),
+        7. premostenie,
+        8. rozvodná skriňa,
+        9. rúra,
+        10. tunel,
+        11. vodojem,
+        12. vstupná šachta; alebo
+        13. iné – bod,
+        14. iné – línia,
+      b) aktuálne využitie fyzickej infraštruktúry v špecifikácii uvedením jednej z možností podľa číselníka v štruktúre
+        1. v prevádzke – fyzická infraštruktúra je prevádzkovateľom siete alebo subjektom verejného sektora využívaná na jej určený účel,
+        2. mimo prevádzky – fyzická infraštruktúra nie je prevádzkovateľom siete alebo subjektom verejného sektora využívaná na jej určený účel,
+      c) kontaktné miesto vyplnením kontaktných informácií v rozsahu
+        1. meno a priezvisko osoby, ktorá zastupuje prevádzkovateľa siete alebo subjekt verejného sektora,
+        2. pozícia, ktorú osoba zastáva u prevádzkovateľa siete alebo subjektu verejného sektora,
+        3. adresa elektronickej pošty osoby, ktorá zastupuje prevádzkovateľa siete alebo subjekt verejného sektora,
+        4. telefónne číslo osoby, ktorá zastupuje prevádzkovateľa siete alebo subjekt verejného sektora,
+      d) úroveň obsadenosti fyzickej infraštruktúry v štruktúre
+        1. voľná – fyzická infraštruktúra, v ktorej alebo na ktorej nie je inštalovaný žiadny prvok vysokokapacitnej siete podľa § 2 ods. 2 zákona,
+        2. čiastočne obsadená – fyzická infraštruktúra, v ktorej alebo na ktorej je inštalovaný aspoň jeden prvok vysokokapacitnej siete a zároveň je v nej alebo na nej možné inštalovať aspoň jeden ďalší prvok vysokokapacitnej siete,
+        3. obsadená – fyzická infraštruktúra, v ktorej alebo na ktorej je inštalovaný aspoň jeden prvok vysokokapacitnej siete a zároveň nie je v nej alebo na nej možné inštalovať aspoň jeden ďalší prvok vysokokapacitnej siete.
+    (3) Georeferenčná poloha a trasa, typ a úroveň obsadenosti fyzickej infraštruktúry sa okrem spôsobu podľa odseku 2 môžu importovať do portálu prostredníctvom súboru vo formáte .XML, ktorý obsahuje požadovanú štruktúru dát podľa schémy XSD, ktorá sa zverejní na webovom sídle úradu.
+  § 2
+    (1) Informácie o plánovaných stavebných prácach podľa osobitného predpisu1) sa poskytujú jednotnému informačnému miestu prostredníctvom portálu.
+    (2) Informácie podľa odseku 1 sa poskytujú prostredníctvom webového rozhrania portálu spôsobom a v štruktúre nasledovne:
+      a) georeferenčná poloha a druh prác prostredníctvom funkcionality zakresľovania v grafickom mapovom prostredí portálu s uvedením druhu prác a predpokladaného dátumu predloženia konečného projektu príslušným orgánom v štruktúre
+        1. plánované stavebné práce súvisiace s výstavbou alebo úpravou inžinierskej stavby,
+        2. plánované stavebné práce súvisiace s výstavbou alebo úpravou podperných bodov nadzemného vedenia,
+        3. plánované stavebné práce súvisiace s výstavbou alebo úpravou budovy,
+        4. predpokladaný dátum predloženia konečného projektu príslušným orgánom na účely udelenia povolenia v štruktúre deň, mesiac a rok,
+      b) prvky dotknutej fyzickej infraštruktúry výberom jednej z možností podľa číselníka v štruktúre
+        1. budova,
+        2. inštalácia antén – nosič antén,
+        3. káblovod,
+        4. kontrolná komora,
+        5. mýtna brána,
+        6. nosné konštrukcie (veža, stĺp, stožiar),
+        7. premostenie,
+        8. rozvodná skriňa,
+        9. rúra,
+        10. tunel,
+        11. vodojem,
+        12. vstupná šachta; alebo
+        13. iné – bod,
+        14. iné – línia,
+      c) odhadovaný dátum začatia prác v štruktúre deň, mesiac a rok a odhadované trvanie prác v dňoch alebo mesiacoch,
+      d) kontaktné miesto vyplnením kontaktných informácií v rozsahu
+        1. meno a priezvisko osoby, ktorá zastupuje prevádzkovateľa siete alebo subjekt verejného sektora,
+        2. pozícia, ktorú osoba zastáva u prevádzkovateľa siete alebo subjektu verejného sektora,
+        3. adresa elektronickej pošty osoby, ktorá zastupuje prevádzkovateľa siete alebo subjekt verejného sektora,
+        4. telefónne číslo osoby, ktorá zastupuje prevádzkovateľa siete alebo subjekt verejného sektora.
+    (3) Georeferenčná poloha a prvky dotknutej fyzickej infraštruktúry sa okrem spôsobu podľa odseku 2 môžu importovať do portálu prostredníctvom súboru vo formáte .XML, ktorý obsahuje požadovanú štruktúru dát podľa schémy XSD, ktorá sa zverejní na webovom sídle úradu.
+  § 3
+    Táto vyhláška nadobúda účinnosť 1. augusta 2026.
+POZNÁMKY POD ČIAROU
+  1) Čl. 6 ods. 1 nariadenia Európskeho parlamentu a Rady (EÚ) 2024/1309 z 29. apríla 2024 o opatreniach na zníženie nákladov na zavádzanie gigabitových elektronických komunikačných sietí, ktorým sa mení nariadenie (EÚ) 2015/2120 a zrušuje smernica 2014/61/EÚ (akt o gigabitovej infraštruktúre) (Ú. v. EÚ L, 2024/1309, 8. 5. 2024) v platnom znení.
+</regulation_text>

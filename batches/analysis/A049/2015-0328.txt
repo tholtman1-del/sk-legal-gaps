@@ -1,0 +1,43 @@
+<regulation>
+id: 328/2015 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky
+issued: 2015-11-20 (z 20. novembra 2015)
+effective from: 2016-01-01
+still in force: True
+title: o minimálnom obsahu ďalšieho odborného vzdelávania správcov bytových domov a vzoroch žiadostí o zápis do zoznamu správcov bytových domov
+opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovenskej republiky podľa § 21 zákona č. 246/2015 Z. z. o správcoch bytových domov a o zmene a doplnení zákona Národnej rady Slovenskej republiky č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 21 of act 246/2015 (printed as „§ 21 zákona č. 246/2015 Z. z.“)
+[version 20160101] cited unit:
+  § 21
+  Splnomocňovacie ustanovenia
+    Ministerstvo ustanoví všeobecne záväzným právnym predpisom
+      a) minimálny obsah a podrobnosti ďalšieho odborného vzdelávania,
+      b) vzory žiadostí o zápis do zoznamu.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 246/2015 o správcoch bytových domov a o zmene a doplnení zákona Národnej rady Slovenskej republiky č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov v znení neskorších predpisov (version(s): 20160101)
+- [paragraf-21.odsek-1] Splnomocňovacie ustanovenia
+  Ministerstvo ustanoví všeobecne záväzným právnym predpisom
+    a) minimálny obsah a podrobnosti ďalšieho odborného vzdelávania,
+    b) vzory žiadostí o zápis do zoznamu.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Minimálny obsah ďalšieho odborného vzdelávania ustanovuje príloha č. 1.
+    (2) Vzor žiadosti o zápis do zoznamu správcov
+      a) fyzickej osoby podnikateľa ustanovuje príloha č. 2,
+      b) právnickej osoby ustanovuje príloha č. 3.
+  § 2
+    Táto vyhláška nadobúda účinnosť 1. januára 2016.
+POZNÁMKY POD ČIAROU
+  1) súbor STN EN 15221 Facility management (96 2001).
+</regulation_text>

@@ -1,0 +1,54 @@
+<regulation>
+id: 381/2005 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2005-08-17 (zo 17. augusta 2005)
+effective from: 2005-09-01
+still in force: True
+title: o zvýšení sumy zaopatrovacieho príspevku
+opening formula: Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 236/1998 Z. z. o zaopatrovacom príspevku v znení zákona č. 601/2003 Z. z. (ďalej len „zákon“) nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 4 ods. 4 of act 236/1998 (printed as „§ 4 ods. 4 zákona č. 236/1998 Z. z.“)
+[version 20040901] cited unit:
+  (4) Sumy podľa odseku 1 môže k 1. septembru kalendárneho roka zvýšiť nariadenie vlády Slovenskej republiky.
+[version 20040901] enclosing section:
+  § 4
+  Výška zaopatrovacieho príspevku
+    (1) Zaopatrovací príspevok oprávnenej osoby podľa § 2 ods. 1 písm. a) je 870 Sk. Zaopatrovací príspevok oprávnenej osoby podľa § 2 ods. 1 písm. b) a c) je 1 140 Sk.
+    (2) Ak ide o oprávnenú osobu, voči ktorej má vojak súdom určenú vyživovaciu povinnosť, zaopatrovací príspevok sa rovná súdom určenému výživnému, najviac však sume ustanovenej podľa odseku 1.
+    (3) Ak má vojak nárok na náhradu mzdy, platu alebo na náhradu zárobku počas služby v ozbrojených silách a počas civilnej služby8) len za časť kalendárneho mesiaca po nástupe služby, nárok na zaopatrovací príspevok vzniká až odo dňa nasledujúceho po poslednom dni, za ktorý táto náhrada ešte patrila, a zaopatrovací príspevok za tento kalendárny mesiac sa vyplatí ako polovica sumy ustanovenej podľa odsekov 1 a 2.
+    (4) Sumy podľa odseku 1 môže k 1. septembru kalendárneho roka zvýšiť nariadenie vlády Slovenskej republiky.
+[version 20050901] cited unit:
+  (4) Sumy podľa odseku 1 môže k 1. septembru kalendárneho roka zvýšiť nariadenie vlády Slovenskej republiky.
+[version 20050901] enclosing section:
+  § 4
+  Výška zaopatrovacieho príspevku
+    (1) Zaopatrovací príspevok oprávnenej osoby podľa § 2 ods. 1 písm. a) je 900 Sk. Zaopatrovací príspevok oprávnenej osoby podľa § 2 ods. 1 písm. b) a c) je 1 180 Sk.
+    (2) Ak ide o oprávnenú osobu, voči ktorej má vojak súdom určenú vyživovaciu povinnosť, zaopatrovací príspevok sa rovná súdom určenému výživnému, najviac však sume ustanovenej podľa odseku 1.
+    (3) Ak má vojak nárok na náhradu mzdy, platu alebo na náhradu zárobku počas služby v ozbrojených silách a počas civilnej služby8) len za časť kalendárneho mesiaca po nástupe služby, nárok na zaopatrovací príspevok vzniká až odo dňa nasledujúceho po poslednom dni, za ktorý táto náhrada ešte patrila, a zaopatrovací príspevok za tento kalendárny mesiac sa vyplatí ako polovica sumy ustanovenej podľa odsekov 1 a 2.
+    (4) Sumy podľa odseku 1 môže k 1. septembru kalendárneho roka zvýšiť nariadenie vlády Slovenskej republiky.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 236/1998 o zaopatrovacom príspevku (version(s): 20040901, 20050901)
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- AMOUNT_ADJUSTMENT_SUPERSEDED (info): Adjusts amounts under a power or an act that has since lapsed: a one-off adjustment, spent once applied; later changes follow the new rules (§ 4 ods. 4 (236/1998) contains no recognisable enabling language (version 20050901); Regulation is still in force, but the cited act 236/1998 ended on 2005-12-31 (repealed by 570/2005). No transitional cla)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+  Zaopatrovací príspevok je
+    a) 900 Sk pre oprávnenú osobu podľa § 2 ods. 1 písm. a) zákona a
+    b) 1 180 Sk pre oprávnenú osobu podľa § 2 ods. 1 písm. b) a c) zákona.
+  § 2
+    Zrušuje sa nariadenie vlády Slovenskej republiky č. 481/2004 Z. z. o zvýšení sumy zaopatrovacieho príspevku.
+  § 3
+    Toto nariadenie vlády nadobúda účinnosť 1. septembra 2005.
+</regulation_text>

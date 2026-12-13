@@ -1,0 +1,788 @@
+<regulation>
+id: 132/2018 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva dopravy a výstavby Slovenskej republiky
+issued: 2018-04-27 (z 27. apríla 2018,)
+effective from: 2018-05-20
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o technických požiadavkách na niektoré vozidlá, systémy, komponenty a samostatné technické jednotky na účely schvaľovania
+opening formula: Ministerstvo dopravy a výstavby Slovenskej republiky podľa § 136 ods. 3 písm. b) zákona č. 106/2018 Z. z. o prevádzke vozidiel v cestnej premávke a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 136 ods. 3 písm. b) of act 106/2018 (printed as „§ 136 ods. 3 písm. b) zákona č. 106/2018“)
+[version 20180413: PROVISION NOT FOUND]
+[version 20180520] lead-in of enclosing unit: Ministerstvo dopravy ustanoví všeobecne záväzným právnym predpisom
+[version 20180520] cited unit:
+  b) podrobnosti o technických požiadavkách na niektoré vozidlá [§ 10 ods. 1, § 25 ods. 2, § 26 ods. 2, § 27 ods. 2, § 28 ods. 3, § 29 ods. 2, § 34 ods. 5, § 35 ods. 5], systémy, komponenty a samostatné technické jednotky na účely schvaľovania [§ 17 ods. 1, § 28 ods. 3],
+[version 20180520] enclosing section:
+  § 136
+  Ministerstvo dopravy
+    (1) Ministerstvo dopravy
+      a) v oblasti schvaľovania vozidiel, prevádzky vozidiel v cestnej premávke, technickej kontroly, emisnej kontroly, kontroly originality a montáže plynových zariadení
+        1. tvorí štátnu dopravnú politiku,
+        2. vypracúva koncepcie a rozvojové programy,
+        3. koordinuje celoštátny systém a spolupracuje v týchto oblastiach s ústrednými orgánmi štátnej správy v Slovenskej republike,
+      b) riadi, kontroluje, koordinuje a metodicky usmerňuje výkon štátnej správy vykonávaný okresnými úradmi podľa tohto zákona vrátane výkonu štátneho odborného dozoru a výkonu odborného dozoru technických služieb; na kontrolu sa vzťahujú ustanovenia všeobecných predpisov o kontrole upravujúce vnútornú kontrolu v štátnej správe,84)
+      c) vykonáva hlavný štátny odborný dozor v rámci svojej pôsobnosti podľa tohto zákona na celom území Slovenskej republiky; ukladá pokuty a iné sankcie,
+      d) vydáva a odoberá preukazy kontrolóra a vedie ich evidenciu; odcudzenie alebo stratu preukazov kontrolóra vyhlasuje vo vestníku ministerstva oznámením o neplatnosti preukazov kontrolóra,
+      e) schvaľuje plán kontrolnej činnosti vykonávaného odborného dozoru technickými službami podľa § 141 ods. 1 písm. b).
+    (2) Ministerstvo dopravy plní funkciu štátneho dopravného úradu, v rámci ktorej
+      a) plní funkcie typového schvaľovacieho orgánu [§ 2 ods. 3]:
+        1. rozhoduje o udelení, zmene alebo zrušení osvedčení výrobcov alebo zástupcov výrobcu a vedie ich evidenciu,
+        2. rozhoduje o udelení, zmene alebo zrušení typových schválení celého vozidla a vedie ich evidenciu,
+        3. sprístupňuje udelené a odmietnuté typové schválenia EÚ celého vozidla typovým schvaľovacím orgánom iných členských štátov prostredníctvom európskeho výmenného systému pre typové schválenia,
+        4. rozhoduje o uznaní typových schválení EÚ vozidiel a vedie ich evidenciu,
+        5. uverejňuje spôsob zasielania údajov podľa § 12 ods. 6,
+        6. povoľuje evidenciu, uvedenie na trh alebo do prevádzky nových vozidiel končiacich sérií; identifikačné čísla vozidla VIN nových vozidiel končiacich sérií elektronicky zasiela orgánu Policajného zboru,
+        7. rozhoduje o udelení, zmene alebo zrušení typových schválení vozidla, systému, komponentu alebo samostatnej technickej jednotky a vedie ich evidenciu,
+        8. rozhoduje o udelení, zmene alebo zrušení schválení nebezpečných častí alebo vybavenia a vedie ich evidenciu,
+        9. rozhoduje o udelení, zmene alebo zrušení typových schválení EÚ spaľovacích motorov necestných pojazdných strojov a vedie ich evidenciu,
+        10. sprístupňuje udelené a odmietnuté typové schválenia EÚ spaľovacích motorov necestných pojazdných strojov typovým schvaľovacím orgánom iných členských štátov a Európskej komisii prostredníctvom informačného systému o vnútornom trhu,85)
+        11. vykonáva pôsobnosť súvisiacu so zabezpečením zhody výroby vozidiel, systémov, komponentov alebo samostatných technických jednotiek,
+        12. rozhoduje o vykonaní ďalších testov a kontrol súvisiacich so schválením typu vozidiel, systémov, komponentov alebo samostatných technických jednotiek alebo s hromadnou prestavbou typu vozidla,
+        13. vykonáva štátny odborný dozor nad hromadnou výrobou typu vozidiel a nad hromadnou prestavbou typu vozidiel, nad hromadnou výrobou systémov, komponentov, samostatných technických jednotiek, nebezpečných častí alebo vybavenia a nad hromadnou výrobou spaľovacích motorov necestných pojazdných strojov; ukladá pokuty a iné sankcie,
+        14. prijíma opatrenia, ak zistí nesúlad alebo nezhodu so schváleným typom vozidla, systému, komponentu, samostatnej technickej jednotky, nebezpečnej časti alebo vybavenia alebo spaľovacieho motora necestných pojazdných strojov, pričom postupuje v súlade s ochrannými doložkami podľa osobitných predpisov o typovom schvaľovaní,86)
+        15. schvaľuje a prijíma opatrenia súvisiace so stiahnutím vozidiel, systémov, komponentov, samostatných technických jednotiek alebo spaľovacích motorov necestných pojazdných strojov, pričom postupuje v súlade s ochrannými doložkami podľa osobitných predpisov o typovom schvaľovaní,87)
+        16. spolupracuje s orgánom dohľadu nad trhom podľa tohto zákona a s orgánmi dohľadu nad trhom iných členských štátov,
+        17. spolupracuje s Ministerstvom hospodárstva Slovenskej republiky pri výmene informácií o výskyte nebezpečných výrobkov prostredníctvom systému RAPEX podľa osobitného predpisu,88)
+        18. povoľuje a schvaľuje hromadné prestavby a vedie ich evidenciu,
+        19. prideľuje náhradné identifikačné čísla vozidla VIN a vedie ich evidenciu; rozhodnutia o pridelení náhradného identifikačného čísla vozidla VIN elektronicky zasiela technickej službe kontroly originality,
+        20. vydáva metodiku upravujúcu spôsob umiestňovania a upevňovania náhradného identifikačného čísla vozidla VIN a uverejňuje ju vo vestníku ministerstva dopravy,
+        21. zabezpečuje výrobu, distribúciu a evidenciu vyrobených tlačív osvedčení o evidencii časti II a technických osvedčení vozidla a pred začatím výroby schvaľuje ich vzorové výtlačky; vyhlasuje za neplatné odcudzené alebo stratené tlačivá uvedených dokladov,
+        22. nariaďuje hromadnú výmenu osvedčení o evidencii častí II a technických osvedčení vozidiel,
+        23. dáva súhlas k vystaveniu duplikátu osvedčenia o evidencii časti II alebo technického osvedčenia vozidla,
+        24. je kontaktným miestom v súvislosti s dokladmi vozidla, v rámci ktorého
+          24a. zodpovedá za výmenu informácií medzi schvaľovacím úradom a príslušným orgánom členského štátu alebo zmluvného štátu v súvislosti s postupom pri odňatí osvedčenia o evidencii pri dovoze jednotlivého vozidla,
+          24b. oznamuje Európskej komisii vzory dokladov vozidla vydávané v Slovenskej republike,
+        25. ustanovuje postup vydávania dokladov vozidla pre vozidlá uvedené v § 1 ods. 5 a uverejňuje ho vo vestníku ministerstva dopravy,
+        26. povoľuje skúšobnú prevádzku podľa § 49,
+        27. zasiela Európskej komisii údaje týkajúce sa cestných technických kontrol,
+        28. je kontaktným miestom pre cestné technické kontroly, v rámci ktorého
+          28a. zabezpečuje koordináciu s kontaktnými miestami ostatných štátov,
+          28b. oznamuje kontaktným miestam ostatných štátov pri cestnej technickej kontrole zistené vážne alebo nebezpečné chyby na vozidlách evidovaných v týchto štátoch,
+          28c. oznamuje Európskej komisii zhromaždené informácie o kontrolovaných vozidlách na území Slovenskej republiky z celoštátneho informačného systému cestných technických kontrol,
+          28d. zabezpečuje, ak je to potrebné, akúkoľvek inú výmenu informácií a poskytovanie pomoci kontaktným miestam ostatných štátov,
+        29. vyhlasuje výberové konanie na vykonávanie technickej služby podľa § 70 ods. 1 písm. b) až e), rozhoduje o udelení, zmene, pozastavení alebo zrušení poverení na vykonávanie činnosti technických služieb podľa § 70 ods. 1 písm. a) až e) a vedie ich zoznam,
+        30. spolupracuje so Slovenskou národnou akreditačnou službou alebo s vnútroštátnym akreditačným orgánom iného členského štátu alebo zmluvného štátu pri posudzovaní a monitorovaní technickej služby overovania alebo pri akreditovaní technickej služby ako skúšobného laboratória alebo ako orgánu vykonávajúceho inšpekciu,
+        31. môže dočasne pôsobiť ako technická služba podľa tohto zákona,
+        32. oznamuje technické služby overovania za Slovenskú republiku v orgánoch Európskej hospodárskej komisie a Európskej únie,
+        33. rozhoduje o novom overení plnenia podmienok na vykonávanie technickej kontroly, emisnej kontroly, kontroly originality a montáže plynových zariadení a o doškoľovaní technikov technickej kontroly, technikov emisnej kontroly, technikov kontroly originality a technikov montáže plynových zariadení z dôvodov zásadnej zmeny všeobecne záväzných právnych predpisov vydaných na vykonanie tohto zákona alebo metodík súvisiacich s vykonávaním týchto činností,
+        34. rozhoduje o schválení, zmene alebo zrušení osvedčení o vhodnosti zariadení používaných pri technickej kontrole, emisnej kontrole a kontrole originality podľa § 78,
+        35. rozhoduje o udelení, zmene alebo zrušení osvedčení odborne spôsobilých osôb na kalibráciu zariadení podľa § 79,
+        36. schvaľuje pred začatím výroby vzorové výtlačky tlačív dokladov, kontrolných nálepiek, emisných plakiet a inšpekčných nálepiek používaných pri technickej kontrole, emisnej kontrole, kontrole originality a montáži plynových zariadení,
+        37. ustanovuje podmienky na vedenie celoštátneho informačného systému technických kontrol, celoštátneho informačného systému emisných kontrol, celoštátneho informačného systému kontrol originality, celoštátneho informačného systému montáže plynových zariadení a celoštátneho informačného systému cestných technických kontrol vedených technickými službami a schvaľuje tieto informačné systémy; ministerstvo dopravy je vlastníkom údajov v týchto celoštátnych informačných systémoch,
+        38. schvaľuje metodiky používané pri technickej kontrole, emisnej kontrole, kontrole originality a montáži plynových zariadení a pri činnostiach technických služieb a uverejňuje ich vo vestníku ministerstva dopravy okrem prípadu podľa § 123 ods. 4,
+        39. schvaľuje metodiky na vykonávanie technickej kontroly a na vykonávanie emisnej kontroly pre vozidlá podľa § 1 ods. 5 a 8,
+        40. je kontaktným miestom v súvislosti s vykonávaním kontrol technického stavu vozidiel, v rámci ktorého
+          40a. zodpovedá za výmenu informácií s ostatnými štátmi a Európskou komisiou,
+          40b. oznamuje Európskej komisii vzory dokladov o kontrole technického stavu vydávané v Slovenskej republike,
+        41. sprístupňuje schválenia podľa bodov 2, 4 a 18 technickým službám na účely vykonávania ich činností,
+        42. vydáva osvedčenia o schválení vozidla na prepravu nebezpečných vecí,
+        43. zverejňuje zoznam určených pracovísk kontroly originality pre umiestňovanie a upevňovanie identifikačného čísla vozidla VIN,
+        44. povoľuje výnimky podľa § 161 a vedie ich evidenciu,
+        45. zverejňuje vo vestníku ministerstva dopravy metodiku obsahujúcu zoznam automaticky uznávaných výnimiek na účely § 162 ods. 2, rozhoduje o uznaní výnimiek podľa § 162 ods. 4 až 8 a vedie ich evidenciu,
+        46. plní informačné povinnosti vo vzťahu k orgánom Európskej únie a typovým schvaľovacím orgánom iných štátov,
+        47. zastupuje Slovenskú republiku v orgánoch Európskej hospodárskej komisie a Európskej únie ako národná autorita v oblasti schvaľovania vozidiel, prevádzky vozidiel, dokladov vozidiel, cestných technických kontrol, technických kontrol a emisných kontrol,
+        48. schvaľuje podmienky
+          48a. vydávania preukazu historického vozidla príslušným národným orgánom Medzinárodnej organizácie historických vozidiel FIVA, ktoré určuje Medzinárodná organizácia historických vozidiel FIVA [§ 2 ods. 2 písm. i)],
+          48b. vydávania preukazu športového vozidla príslušným národným orgánom Medzinárodnej organizácie automobilov FIA alebo národným orgánom Medzinárodnej organizácie motocyklov FIM, ktoré určuje Medzinárodná organizácia automobilov FIA alebo Medzinárodná organizácia motocyklov FIM [§ 2 ods. 2 písm. j)],
+          48c. certifikácie certifikovaných miest opravy nezávislým národným profesijným združením, ktoré je členom Európskej asociácie pre predaj a opravy motorových vozidiel CECRA [§ 2 ods. 27],
+        49. rozhoduje o odvolaniach v prípade certifikácie certifikovaného miesta opravy podľa § 2 ods. 27,
+      b) zriaďuje skúšobné komisie
+        1. na preukázanie odbornej spôsobilosti podľa tohto zákona, vymenúva a odvoláva ich členov; vydáva skúšobný poriadok, ktorý uverejňuje vo vestníku ministerstva dopravy,
+        2. pre skúšky z overenia znalostí o vozidlách podľa tohto zákona, vymenúva a odvoláva ich členov; vy
+[TEXT SKRÁTENÝ: vynechaných 24960 znakov]
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 106/2018 o prevádzke vozidiel v cestnej premávke a o zmene a doplnení niektorých zákonov (version(s): 20180413, 20180520)
+- [paragraf-3.odsek-6] Základné druhy vozidiel
+  (6) Podrobnejšie rozdelenie vozidiel na účely vystavovania dokladov vozidla ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. c).
+- [paragraf-12.odsek-3] Vystavovanie dokladov
+  (3) Podrobnosti o vystavovaní dokladov podľa odseku 2 písm. a) ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a).
+- [paragraf-25.odsek-1] Jednotlivo vyrobené vozidlo
+  (1) Prevádzkovateľ jednotlivo vyrobeného vozidla je povinný požiadať schvaľovací orgán o jednotlivé schválenie jednotlivo vyrobeného vozidla. Druhy jednotlivého schválenia jednotlivo vyrobeného vozidla ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a).
+- [paragraf-25.odsek-2] Jednotlivo vyrobené vozidlo
+  (2) Prevádzkovateľ jednotlivo vyrobeného vozidla pred udelením schválenia je povinný na vlastné náklady zabezpečiť vykonanie skúšok a kontrol na vozidle v technickej službe overovania. Technické požiadavky, ktoré musí jednotlivo vyrobené vozidlo spĺňať, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. b).
+- [paragraf-25.odsek-5.pismeno-a] Jednotlivo vyrobené vozidlo
+  a) osvedčenie o jednotlivom schválení vozidla, v ktorom môže určiť ďalšie podmienky; formát osvedčenia ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a) a
+- [paragraf-25.odsek-9] Jednotlivo vyrobené vozidlo
+  (9) Ak schvaľovací orgán požiada o prihlásenie dosiaľ neevidovaného jednotlivo vyrobeného dokončeného vozidla do evidencie vozidiel prostredníctvom elektronickej služby zavedenej na tento účel, je povinný bezodplatne v elektronickej forme zasielať orgánu Policajného zboru údaje potrebné na prihlásenie vozidla do evidencie vozidiel. Rozsah zasielaných údajov ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a).
+- [paragraf-26.odsek-1] Jednotlivo vyrobené vozidlo s obmedzenou prevádzkou
+  (1) Prevádzkovateľ jednotlivo vyrobeného vozidla, ktorý chce vozidlo prevádzkovať v cestnej premávke na obmedzenom území v rámci obhospodarovaného územia, je povinný požiadať schvaľovací orgán o vnútroštátne jednotlivé schválenie vozidla s obmedzenou prevádzkou. Takýmto vozidlom je najmä po domácky vyrobené vozidlo, ktoré nie je komerčne vyrábané. Okruh vozidiel, pre ktoré možno udeliť vnútroštátne jednotlivé schválenie vozidla s obmedzenou prevádzkou, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a).
+- [paragraf-26.odsek-2] Jednotlivo vyrobené vozidlo s obmedzenou prevádzkou
+  (2) Technické požiadavky, ktoré musí jednotlivo vyrobené vozidlo s obmedzenou prevádzkou spĺňať, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. b).
+- [paragraf-27.odsek-2] Jednotlivo dokončované vozidlo
+  (2) Navrhovateľ, ktorý žiada o vnútroštátne schválenie jednotlivo dokončovaného vozidla, je povinný na vlastné náklady zabezpečiť vykonanie skúšok a kontrol na vozidle v technickej službe overovania. Technické požiadavky, ktoré musí jednotlivo dokončované vozidlo spĺňať, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. b).
+- [paragraf-28.odsek-3] Jednotlivo vyrobený alebo jednotlivo dovezený systém, komponent alebo samostatná technická jednotka
+  (3) Jednotlivý výrobca alebo osoba podľa odseku 2 pred udelením schválenia je povinná na vlastné náklady zabezpečiť vykonanie skúšok a kontrol na systéme, komponente alebo samostatnej technickej jednotke v technickej službe overovania. Technické požiadavky, ktoré musí systém, komponent alebo samostatná technická jednotka spĺňať, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. b).
+- [paragraf-29.odsek-1] Jednotlivo dovezené vozidlo
+  (1) Prevádzkovateľ jednotlivo dovezeného vozidla dovezeného z iného štátu ako Slovenská republika je povinný požiadať schvaľovací orgán o jednotlivé uznanie alebo schválenie jednotlivo dovezeného vozidla. Druhy jednotlivého uznania alebo schválenia jednotlivo dovezeného vozidla ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a).
+- [paragraf-29.odsek-2] Jednotlivo dovezené vozidlo
+  (2) Prevádzkovateľ jednotlivo dovezeného vozidla, ktorý žiada o jednotlivé schválenie, je povinný na vlastné náklady zabezpečiť vykonanie skúšok a kontrol na vozidle v technickej službe overovania. Technické požiadavky, ktoré musí jednotlivo dovezené vozidlo spĺňať, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. b).
+- [paragraf-29.odsek-4] Jednotlivo dovezené vozidlo
+  (4) Pri jednotlivo dovezenom vozidle z členského štátu alebo zmluvného štátu schvaľovací orgán vyzve navrhovateľa na doplnenie konkrétnych chýbajúcich technických údajov o vozidle v rozsahu údajov potrebných na vystavenie osvedčenia o evidencii časti II alebo technického osvedčenia vozidla pre vozidlo s konkrétnym identifikačným číslom vozidla VIN, ak doklady vozidla vydané v členskom štáte alebo zmluvnom štáte nie sú harmonizovaným osvedčením o evidencii a neobsahujú všetky technické údaje potrebné na vystavenie osvedčenia o evidencii časti II alebo technického osvedčenia vozidla v Slovenskej republike, pričom schvaľovací orgán nevie tieto údaje získať najmä z evidencie vozidiel. Spôsob doplnenia chýbajúcich údajov ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a). Ak navrhovateľ nepredloží požadované údaje v určenej lehote, schvaľovací orgán konanie zastaví.
+- [paragraf-29.odsek-8.pismeno-c] Jednotlivo dovezené vozidlo
+  c) odníme predložené zahraničné doklady vozidla; postup schvaľovacieho orgánu pri odňatí zahraničných dokladov vozidla pri dovoze jednotlivého vozidla ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. c).
+- [paragraf-33.odsek-1] Spoločné ustanovenia k prestavbe vozidla
+  (1) Prestavbou vozidla je zmena alebo úprava podstatných častí mechanizmov alebo konštrukcie vozidla. Jednotlivé druhy prestavby vozidla ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a).
+- [paragraf-34.odsek-5] Hromadná prestavba
+  (5) Výrobca alebo zástupca výrobcu pred udelením schválenia hromadnej prestavby je povinný na vlastné náklady zabezpečiť vykonanie testov a kontrol na vozidle, na ktorom bola vykonaná prestavba. Technické požiadavky, ktoré musí vozidlo po hromadnej prestavbe spĺňať, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. b).
+- [paragraf-34.odsek-11.pismeno-a] Hromadná prestavba
+  a) bezodkladne opatriť každé konkrétne vozidlo po hromadnej prestavbe doplnkovým štítkom výrobcu hromadnej prestavby; podrobnosti o doplnkovom štítku výrobcu hromadnej prestavby ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a),
+- [paragraf-34.odsek-11.pismeno-b] Hromadná prestavba
+  b) vydať pre každé konkrétne vozidlo po hromadnej prestavbe doklad o vykonaní hromadnej prestavby; podrobnosti o doklade o vykonaní hromadnej prestavby ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a), a
+- [paragraf-35.odsek-5] Prestavba jednotlivého vozidla
+  (5) Prevádzkovateľ vozidla pred udelením schválenia prestavby jednotlivého vozidla je povinný na vlastné náklady zabezpečiť vykonanie testov a kontrol na vozidle, na ktorom bola vykonaná prestavba. Technické požiadavky, ktoré musí jednotlivé vozidlo po prestavbe spĺňať, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. b).
+- [paragraf-37.odsek-1] Iná technická zmena na jednotlivom vozidle
+  (1) Iná technická zmena na jednotlivom vozidle je taká zmena alebo úprava na vozidle, ktorá nie je prestavbou vozidla alebo výmenou karosérie, rámu alebo motora, ale vyžaduje si zmenu technických údajov v dokladoch vozidla. Jednotlivé druhy inej technickej zmeny na vozidle ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a).
+- [paragraf-38.odsek-9] 
+  (9) Postup prideľovania náhradného identifikačného čísla vozidla VIN a jeho štruktúru ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a).
+- [paragraf-39.odsek-14] Spoločné ustanovenia o dokladoch vozidla
+  (14) Vzor osvedčenia o evidencii časti I, podrobnosti o jeho vyhotovení, tvare a rozmeroch, ako aj o údajoch v ňom uvádzaných ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. c).
+- [paragraf-39.odsek-15] Spoločné ustanovenia o dokladoch vozidla
+  (15) Vzory osvedčenia o evidencii časť II a technického osvedčenia vozidla, podrobnosti o ich vyhotovení, tvare, rozmeroch a údajoch v nich uvádzaných ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. c).
+- [paragraf-40.odsek-4.pismeno-c] Vydávanie dokladov vozidla
+  c) vykonať inventarizáciu a skartáciu osvedčení o evidencii časť II a technických osvedčení vozidla; spôsob a lehoty inventarizácie osvedčení o evidencii časť II a technických osvedčení vozidla, postup a lehoty ich odovzdávania na skartáciu a postup pri ich zničení, poškodení, strate alebo odcudzení ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. c).
+- [paragraf-44.odsek-3] Základné podmienky prevádzky vozidla v cestnej premávke
+  (3) Technickú nespôsobilosť vozidla na prevádzku v cestnej premávke ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. d).
+- [paragraf-44.odsek-8] Základné podmienky prevádzky vozidla v cestnej premávke
+  (8) Ak vozidlo alebo jazdná súprava svojimi rozmermi a hmotnosťami prekračuje najväčšie povolené rozmery (ďalej len „nadrozmerná doprava“) alebo najväčšie povolené hmotnosti (ďalej len „nadmerná doprava“) ustanovené vykonávacím právnym predpisom podľa § 136 ods. 3 písm. d), vozidlo podlieha povoleniu na zvláštne užívanie ciest. Podmienky prevádzky nadrozmernej dopravy a nadmernej dopravy, ako aj označovanie vozidiel pri nadrozmernej doprave a nadmernej doprave ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. d).
+- [paragraf-44.odsek-9] Základné podmienky prevádzky vozidla v cestnej premávke
+  (9) Najväčšie povolené rozmery podľa odseku 8 môžu byť presiahnuté pri vozidlách vybavených aerodynamickými zariadeniami alebo pri použití aerodynamických kabín za podmienok ustanovených vykonávacím právnym predpisom podľa § 136 ods. 3 písm. d). Prevádzkové požiadavky na vybavenie vozidla aerodynamickými zariadeniami ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. d).
+- [paragraf-44.odsek-13] Základné podmienky prevádzky vozidla v cestnej premávke
+  (13) Nakladajúca organizácia je povinná vystaviť vyhlásenie s údajmi o hmotnosti vozidla a jazdnej súpravy a zodpovedá za správnosť údajov; vyhlásenie je súčasťou dokladov ustanovených na vedenie vozidla v cestnej premávke. Kópiu vyhlásenia archivuje nakladajúca organizácia po dobu piatich rokov odo dňa vydania vyhlásenia. Okolnosti, za ktorých sa vyhlásenie o hmotnosti vystavuje a aké údaje sa v ňom uvádzajú, ustanovuje vykonávací právny predpis podľa § 136 ods. 3 písm. d).
+- [paragraf-44.odsek-14] Základné podmienky prevádzky vozidla v cestnej premávke
+  (14) Vozidlo v cestnej premávke musí byť vybavené povinnou výbavou, ktorú ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. d).
+- [paragraf-49.odsek-6] Skúšobná prevádzka
+  (6) Typový schvaľovací orgán vydá povolenie skúšobnej prevádzky s platnosťou najviac jeden rok, v ktorom môže určiť podmienky skúšobnej prevádzky. Vzor povolenia skúšobnej prevádzky ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a).
+- [paragraf-50.odsek-1] Dočasné povolenie na prevádzku neschváleného jednotlivého vozidla
+  (1) V cestnej premávke v obmedzenom režime môže byť na obmedzenej trase alebo obmedzenom území prevádzkované neschválené jednotlivé vozidlo na základe povolenia schvaľovacieho orgánu. Okruh vozidiel, ktorým možno udeliť dočasné povolenie na prevádzku, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a).
+- [paragraf-50.odsek-4.pismeno-a] Dočasné povolenie na prevádzku neschváleného jednotlivého vozidla
+  a) dočasné povolenie na obmedzenej trase alebo obmedzenom území s obmedzenou platnosťou najviac na jeden rok, v ktorom môže určiť ďalšie podmienky; vzor dočasného povolenia ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. a),
+- [paragraf-51.odsek-2] Zvláštne výstražné svietidlá a zvláštne zvukové výstražné znamenia
+  (2) Zvláštne výstražné svietidlá oranžovej farby môžu byť umiestnené len na vozidlách, ktoré by mohli svojou jazdou alebo pracovnou činnosťou ohroziť bezpečnosť a plynulosť cestnej premávky.50) Okruh vozidiel, ktoré môžu používať zvláštne výstražné svietidlá oranžovej farby, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. d).
+- [paragraf-51.odsek-3] Zvláštne výstražné svietidlá a zvláštne zvukové výstražné znamenia
+  (3) Požiadavky na zvláštne výstražné svietidlá a zvláštne zvukové výstražné znamenia ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. d).
+- [paragraf-57.odsek-6] Vykonávanie cestnej technickej kontroly
+  (6) Na základe vykonaných cestných technických kontrol sa informácie o počte a závažnosti chýb na vozidlách kategórie M2, M3, N2, N3, O3 a O4, ktoré prevádzkujú jednotlivé dopravné podniky,61) vkladajú do systému hodnotenia rizikovosti ustanoveného osobitným predpisom.62) Podrobnosti o systéme hodnotenia rizikovosti ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e). Informácie zo systému hodnotenia rizikovosti sa používajú na to, aby sa dopravné podniky s vysokým stupňom rizikovosti kontrolovali podrobnejšie a častejšie.
+- [paragraf-59.odsek-2] Počiatočná cestná technická kontrola
+  (2) Výber vozidiel na počiatočnú cestnú technickú kontrolu ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e).
+- [paragraf-59.odsek-3] Počiatočná cestná technická kontrola
+  (3) Podrobnosti o obsahu a metódach počiatočnej cestnej technickej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e).
+- [paragraf-60.odsek-2] Podrobnejšia cestná technická kontrola
+  (2) Podrobnosti o obsahu a metódach podrobnejšej cestnej technickej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e).
+- [paragraf-60.odsek-6] Podrobnejšia cestná technická kontrola
+  (6) Podrobnejšia cestná technická kontrola podľa odsekov 4 a 5 sa vykoná prostredníctvom kontrolného zariadenia. Podrobnosti o kontrolnom zariadení ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e).
+- [paragraf-63.odsek-3] Hodnotenie vozidla pri cestnej technickej kontrole
+  (3) Zoznam chýb a úroveň ich závažnosti ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e).
+- [paragraf-66.odsek-1] Správa o cestnej technickej kontrole a evidencia cestných technických kontrol
+  (1) Po ukončení cestnej technickej kontroly policajt alebo technik cestnej technickej kontroly vypracuje správu o cestnej technickej kontrole, ktorej vzor ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e). Kópia správy o cestnej technickej kontrole sa odovzdá vodičovi vozidla.
+- [paragraf-66.odsek-4] Správa o cestnej technickej kontrole a evidencia cestných technických kontrol
+  (4) Ministerstvo dopravy každé dva roky elektronickými prostriedkami oznamuje Európskej komisii zhromaždené informácie o kontrolovaných vozidlách na území Slovenskej republiky z celoštátneho informačného systému cestných technických kontrol. Podrobnosti o oznamovaní informácií o kontrolovaných vozidlách do doby prijatia právne záväzného vykonávacieho aktu Európskej únie ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e).
+- [paragraf-67.odsek-1] Naloženie a upevnenie nákladu a jeho kontrola
+  (1) Prepravovaný náklad musí byť upevnený tak, že neznemožňuje bezpečné vedenie vozidla ani neohrozuje život, zdravie, majetok alebo životné prostredie. Podrobnosti o upevnení nákladu a jeho kontrole vozidiel kategórie N, O2, O3 a O4 ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e).
+- [paragraf-69.odsek-9] Osobitné povinnosti v súvislosti s naložením a upevnením nákladu
+  (9) Najväčšiu hmotnosť nákladu, ktorú možno naložiť na vozidlo, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e).
+- [paragraf-73.odsek-2] Povinnosti a oprávnenia technickej služby overovania
+  (2) Podrobnosti o postupe zabezpečovania činností podľa odseku 1 písm. a) a b) technickou službou overovania ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. f).
+- [paragraf-74.odsek-2] Povinnosti a oprávnenia technickej služby technickej kontroly
+  (2) Podrobnosti o postupe zabezpečovania činností podľa odseku 1 písm. a) a b), písm. d), písm. h), písm. j) druhého až piateho bodu technickou službou technickej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g).
+- [paragraf-75.odsek-2] Povinnosti a oprávnenia technickej služby emisnej kontroly
+  (2) Podrobnosti o postupe zabezpečovania činností podľa odseku 1 písm. a) a b), písm. d), písm. h), písm. j) druhého až siedmeho bodu technickou službou emisnej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h).
+- [paragraf-76.odsek-2] Povinnosti a oprávnenia technickej služby kontroly originality
+  (2) Podrobnosti o postupe zabezpečovania činností podľa odseku 1 písm. a), b), d), g) až i) a písm. k) druhého až piateho bodu technickou službou kontroly originality ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i).
+- [paragraf-77.odsek-2] Povinnosti technickej služby montáže plynových zariadení
+  (2) Podrobnosti o postupe zabezpečovania činností podľa odseku 1 písm. a) a b), písm. f), písm. h) druhého až piateho bodu technickou službou montáže plynových zariadení ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j).
+- [paragraf-78.odsek-2] Schvaľovanie vhodnosti zariadení
+  (2) Zoznam zariadení podliehajúcich schvaľovaniu podľa odseku 1 ustanovia vykonávacie právne predpisy podľa § 136 ods. 3 písm. g) až i). Zariadenie nesmie umožňovať manipuláciu s parametrami vyhodnocovanými pri technickej kontrole, emisnej kontrole alebo kontrole originality a nesmie umožniť pripojenie iného zariadenia, ktoré by zmanipulovalo parametre vyhodnocované pri technickej kontrole, emisnej kontrole alebo kontrole originality.
+- [paragraf-79.odsek-2] Overenie a kalibrácia zariadení
+  (2) Zoznam zariadení podliehajúcich overeniu, zoznam zariadení podliehajúcich kalibrácii a interval medzi dvoma kalibráciami ustanovia vykonávacie právne predpisy podľa § 136 ods. 3 písm. g) a h).
+- [paragraf-79.odsek-7] Overenie a kalibrácia zariadení
+  (7) Dokladom o vykonaní kalibrácie zariadenia je certifikát o kalibrácii, ktorého náležitosti a vzor ustanovia vykonávacie právne predpisy podľa § 136 ods. 3 písm. g) a h). Údaje o vykonaní kalibrácie sa vedú aj v celoštátnom informačnom systéme technických kontrol alebo celoštátnom informačnom systéme emisných kontrol.
+- [paragraf-83.odsek-1.pismeno-a.bod-2] Udeľovanie povolenia na zriadenie stanice technickej kontroly, povolenia na zriadenie pracoviska emisnej kontroly a povolenia na zriadenie pracoviska kontroly originality
+  2. vlastní alebo má v nájme pozemok, pozemok so stavbou alebo stavbu na požadovaný typ stanice technickej kontroly alebo má na vlastníctvo alebo na nájom uzatvorenú zmluvu o budúcej zmluve; priestorové vybavenie stanice technickej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g),
+- [paragraf-83.odsek-1.pismeno-b.bod-2] Udeľovanie povolenia na zriadenie stanice technickej kontroly, povolenia na zriadenie pracoviska emisnej kontroly a povolenia na zriadenie pracoviska kontroly originality
+  2. vlastní alebo má v nájme pozemok, pozemok so stavbou alebo stavbu na požadované pracovisko emisnej kontroly alebo má na vlastníctvo alebo na nájom uzatvorenú zmluvu o budúcej zmluve; priestorové vybavenie pracoviska emisnej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h),
+- [paragraf-83.odsek-1.pismeno-c.bod-2] Udeľovanie povolenia na zriadenie stanice technickej kontroly, povolenia na zriadenie pracoviska emisnej kontroly a povolenia na zriadenie pracoviska kontroly originality
+  2. vlastní alebo má v nájme pozemok, pozemok so stavbou alebo stavbu na požadovaný typ pracoviska kontroly originality, alebo má na vlastníctvo alebo na nájom uzatvorenú zmluvu o budúcej zmluve; priestorové vybavenie pracoviska kontroly originality ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i),
+- [paragraf-84.odsek-1.pismeno-a.bod-3] Udeľovanie oprávnenia na vykonávanie technickej kontroly, oprávnenia na vykonávanie emisnej kontroly, oprávnenia na vykonávanie kontroly originality a oprávnenia na montáž plynových zariadení
+  3. vlastní alebo má v nájme pozemok so stavbou alebo stavbu na požadovaný typ stanice technickej kontroly; priestorové vybavenie stanice technickej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g),
+- [paragraf-84.odsek-1.pismeno-a.bod-9] Udeľovanie oprávnenia na vykonávanie technickej kontroly, oprávnenia na vykonávanie emisnej kontroly, oprávnenia na vykonávanie kontroly originality a oprávnenia na montáž plynových zariadení
+  9. spĺňa minimálne požiadavky na riadenie kvality; podrobnosti o minimálnych požiadavkách na riadenie kvality ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g),
+- [paragraf-84.odsek-1.pismeno-b.bod-3] Udeľovanie oprávnenia na vykonávanie technickej kontroly, oprávnenia na vykonávanie emisnej kontroly, oprávnenia na vykonávanie kontroly originality a oprávnenia na montáž plynových zariadení
+  3. vlastní alebo má v nájme pozemok so stavbou alebo stavbu na požadované pracovisko emisnej kontroly; priestorové vybavenie pracoviska emisnej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h),
+- [paragraf-84.odsek-1.pismeno-c.bod-3] Udeľovanie oprávnenia na vykonávanie technickej kontroly, oprávnenia na vykonávanie emisnej kontroly, oprávnenia na vykonávanie kontroly originality a oprávnenia na montáž plynových zariadení
+  3. vlastní alebo má v nájme pozemok so stavbou alebo stavbu na požadovaný typ pracoviska kontroly originality; priestorové vybavenie pracoviska kontroly originality ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i),
+- [paragraf-84.odsek-1.pismeno-d.bod-2] Udeľovanie oprávnenia na vykonávanie technickej kontroly, oprávnenia na vykonávanie emisnej kontroly, oprávnenia na vykonávanie kontroly originality a oprávnenia na montáž plynových zariadení
+  2. vlastní alebo má v nájme pozemok so stavbou alebo stavbu na požadovaný typ pracoviska montáže plynových zariadení; priestorové vybavenie pracoviska montáže plynových zariadení ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j),
+- [paragraf-86.odsek-3] Povinnosti a oprávnenia oprávnenej osoby technickej kontroly
+  (3) Podrobnosti o postupe zabezpečovania činností podľa odseku 1 písm. f), h), j), m), q) oprávnenou osobou technickej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g).
+- [paragraf-87.odsek-3] Povinnosti a oprávnenia oprávnenej osoby emisnej kontroly
+  (3) Podrobnosti o postupe zabezpečovania činností podľa odseku 1 písm. f), h), j), m), q) oprávnenou osobou emisnej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h).
+- [paragraf-88.odsek-3] Povinnosti oprávnenej osoby kontroly originality
+  (3) Podrobnosti o postupe zabezpečovania činností podľa odseku 1 písm. e), h), j) a n) oprávnenou osobou kontroly originality ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i).
+- [paragraf-89.odsek-3] Povinnosti oprávnenej osoby montáže plynových zariadení
+  (3) Podrobnosti o postupe zabezpečovania činností podľa odseku 1 písm. h), j), l) a o) oprávnenou osobou montáže plynových zariadení ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j).
+- [paragraf-90.odsek-3.pismeno-a.bod-3] Udeľovanie osvedčenia technika
+  3. disponuje znalosťami o vozidlách a preukázala odbornú prax alebo rovnocennú praktickú skúsenosť v oblasti vozidiel (ďalej len „rovnocenná skúsenosť“); podrobnosti o znalostiach o vozidlách a odbornej praxi alebo rovnocennej skúsenosti ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g),
+- [paragraf-90.odsek-3.pismeno-b.bod-3] Udeľovanie osvedčenia technika
+  3. disponuje znalosťami o vozidlách a preukázala odbornú prax alebo rovnocennú skúsenosť; podrobnosti o znalostiach o vozidlách a odbornej praxi alebo rovnocennej skúsenosti ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h),
+- [paragraf-90.odsek-3.pismeno-d.bod-3] Udeľovanie osvedčenia technika
+  3. má požadované vzdelanie alebo disponuje znalosťami o vozidlách a preukázala odbornú prax alebo rovnocennú skúsenosť; podrobnosti o požadovanom vzdelaní a odbornej praxi alebo rovnocennej skúsenosti ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j),
+- [paragraf-92.odsek-15] Základné školenie, rozširovacie školenie a doškoľovací kurz
+  (15) Spôsob a rozsah vykonávania základného školenia, rozširovacieho školenia a doškoľovacieho kurzu, podrobnosti o vydávaní a náležitostiach potvrdení o absolvovaní školení a kurzu ustanoví vykonávacími právnymi predpismi podľa § 136 ods. 3 písm. g) až j).
+- [paragraf-93.odsek-11] Skúšky z odbornej spôsobilosti
+  (11) Vykonávanie skúšok z odbornej spôsobilosti, ich obsah a rozsah, spôsob hodnotenia a zapisovania, vedenie evidencie skúšok, spôsob vymenovania a odvolania členov skúšobnej komisie a jej počet ustanoví vykonávacími právnymi predpismi podľa § 136 ods. 3 písm. g) až j) a skúšobný poriadok vydaný typovým schvaľovacím orgánom.
+- [paragraf-94.odsek-7] Skúšky overenia znalostí o vozidlách
+  (7) Od skúšky podľa odsekov 1 až 3 je oslobodená fyzická osoba, ktorá preukáže, že úspešne absolvovala vzdelanie, ktorým získala znalosti o vozidlách a preukáže odbornú prax alebo rovnocennú skúsenosť. Zoznam učebných odborov a študijných odborov a dĺžku praxe alebo rovnocennej skúsenosti v oblasti vozidiel ustanovia vykonávacie právne predpisy podľa § 136 ods. 3 písm. g) a h).
+- [paragraf-94.odsek-9] Skúšky overenia znalostí o vozidlách
+  (9) Vykonávanie skúšok, ich obsah a rozsah, spôsob hodnotenia, vedenie evidencie skúšok, spôsob vymenovania a odvolania členov skúšobnej komisie a jej počet ustanovia vykonávacie právne predpisy podľa § 136 ods. 3 písm. g) a h) a skúšobný poriadok vydaný typovým schvaľovacím orgánom.
+- [paragraf-95.odsek-1.pismeno-c] Povinnosti technika technickej kontroly
+  c) každý vydaný doklad o vykonaní technickej kontroly podľa § 111 ods. 1 písm. a) až c), ods. 4 písm. b) a ods. 5 písm. b) opatriť odtlačkom pečiatky používanej pri technickej kontrole, pridelenej technickou službou technickej kontroly, a zabezpečiť, aby nedošlo k zneužitiu pečiatky; vzor a náležitosti pečiatky používanej pri technickej kontrole ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g),
+- [paragraf-96.odsek-1.pismeno-c] Povinnosti technika emisnej kontroly
+  c) každý vydaný doklad o vykonaní emisnej kontroly podľa § 120 ods. 1 písm. a) a b) opatriť odtlačkom pečiatky používanej pri emisnej kontrole, pridelenej technickou službou emisnej kontroly, a zabezpečiť, aby nedošlo k zneužitiu pečiatky; vzor a náležitosti pečiatky používanej pri emisnej kontrole ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h),
+- [paragraf-97.odsek-1.pismeno-c] Povinnosti technika kontroly originality
+  c) každý vydaný doklad o vykonaní kontroly originality podľa § 127 ods. 1 písm. a) a ods. 2 opatriť odtlačkom pečiatky používanej pri kontrole originality, pridelenej technickou službou kontroly originality, a zabezpečiť, aby nedošlo k zneužitiu pečiatky; vzor a náležitosti pečiatky používanej pri kontrolách originality ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i),
+- [paragraf-98.odsek-1.pismeno-c] Povinnosti technika montáže plynových zariadení
+  c) každý vydaný doklad o vykonaní montáže plynového zariadenia podľa § 132 ods. 1 opatriť odtlačkom pečiatky používanej pri montáži plynových zariadení, pridelenej technickou službou montáže plynových zariadení, a zabezpečiť, aby nedošlo k zneužitiu pečiatky; vzor a náležitosti pečiatky používanej pri montáži plynových zariadení ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j),
+- [paragraf-102.odsek-8] Základné školenie a doškoľovací kurz
+  (8) Spôsob a rozsah vykonávania základného školenia a doškoľovacieho kurzu, podrobnosti o vydávaní a náležitostiach potvrdení o absolvovaní základného školenia a doškoľovacieho kurzu ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. e).
+- [paragraf-103.odsek-8] Skúšky z odbornej spôsobilosti
+  (8) Vykonávanie skúšok z odbornej spôsobilosti, ich obsah a rozsah, spôsob hodnotenia a zapisovania, vedenie evidencie skúšok, spôsob vymenovania a odvolania členov skúšobnej komisie a jej počet ustanovia vykonávacie právne predpisy podľa § 136 ods. 3 písm. e) a skúšobný poriadok vydaný typovým schvaľovacím orgánom.
+- [paragraf-104.odsek-5] Stanica technickej kontroly
+  (5) Stanice technickej kontroly sa členia na jednotlivé typy podľa počtu kontrolných liniek a kategórie vozidiel, na ktorých sa vykonávajú jednotlivé druhy technickej kontroly. Podrobnosti o členení staníc technickej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g).
+- [paragraf-107.odsek-3] Druhy technickej kontroly
+  (3) Rozsah technických kontrol podľa odseku 2 ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g).
+- [paragraf-107.odsek-10] Druhy technickej kontroly
+  (10) Okolnosti, za ktorých sa technická kontrola nevykoná, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g).
+- [paragraf-108.odsek-2] Technická kontrola pravidelná
+  (2) Lehoty technickej kontroly pravidelnej pre jednotlivé kategórie vozidiel ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g).
+- [paragraf-110.odsek-7] Hodnotenie vozidla pri technickej kontrole
+  (7) Hodnotenie technického stavu vozidla a závery o spôsobilosti, dočasnej spôsobilosti alebo nespôsobilosti vozidla na prevádzku v cestnej premávke a spôsob evidovania údajov o technickej kontrole ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g).
+- [paragraf-111.odsek-8] Doklad o vykonaní technickej kontroly
+  (8) Vzory a náležitosti dokladov o vykonaní technickej kontroly podľa špecifikácie a charakteristických vlastností ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g).
+- [paragraf-111.odsek-9] Doklad o vykonaní technickej kontroly
+  (9) Spôsob vyznačovania výsledku technickej kontroly do dokladov o vykonaní technickej kontroly, miesta umiestnenia a nalepenia kontrolnej nálepky ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. g).
+- [paragraf-113.odsek-4] Pracovisko emisnej kontroly
+  (4) Pracoviská emisnej kontroly zabezpečujú vykonávanie emisnej kontroly podľa jednotlivých druhov paliva a jednotlivých druhov emisného systému. Podrobnosti o členení jednotlivých druhov paliva a jednotlivých druhov emisného systému, pre ktoré sa vykonáva emisná kontrola, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h).
+- [paragraf-116.odsek-3] Druhy emisnej kontroly
+  (3) Rozsah emisnej kontroly podľa odseku 2 ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h).
+- [paragraf-116.odsek-7] Druhy emisnej kontroly
+  (7) Prípady, kedy sa emisná kontrola nevykoná, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h).
+- [paragraf-117.odsek-3] Emisná kontrola pravidelná
+  (3) Lehoty emisnej kontroly pravidelnej pre jednotlivé kategórie vozidiel ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h).
+- [paragraf-119.odsek-7] Hodnotenie vozidla pri emisnej kontrole
+  (7) Hodnotenie emisného stavu motorového vozidla a závery o spôsobilosti, dočasnej spôsobilosti alebo nespôsobilosti vozidla na prevádzku v cestnej premávke a spôsob evidovania údajov o emisných kontrolách ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h).
+- [paragraf-120.odsek-7] Doklad o vykonaní emisnej kontroly
+  (7) Vzory a náležitosti dokladov o vykonaní emisnej kontroly podľa špecifikácie a charakteristických vlastností ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h).
+- [paragraf-120.odsek-8] Doklad o vykonaní emisnej kontroly
+  (8) Spôsob vyznačovania výsledku emisnej kontroly do dokladov o vykonaní emisnej kontroly, miesta umiestnenia a nalepenia kontrolnej nálepky ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h).
+- [paragraf-122.odsek-2] Pracovisko kontroly originality
+  (2) Pracoviská kontroly originality sa členia na jednotlivé typy podľa počtu kontrolných liniek a kategórie vozidiel, na ktorých sa vykonávajú jednotlivé druhy kontrol originality. Podrobnosti o členení pracovísk kontroly originality ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i).
+- [paragraf-124.odsek-3] Druhy kontroly originality
+  (3) Rozsah kontroly originality podľa odseku 2 ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i).
+- [paragraf-124.odsek-7] Druhy kontroly originality
+  (7) Prípady, kedy sa kontrola originality nevykoná, ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i).
+- [paragraf-126.odsek-4] Hodnotenie vozidla pri kontrole originality
+  (4) Hodnotenie vozidla, vyhodnotenie identifikátorov vozidla, vyhodnotenie požadovaných dokladov, vyhodnotenie údajov v príslušných informačných systémoch a závery o spôsobilosti, dočasnej spôsobilosti alebo nespôsobilosti vozidla na prevádzku v cestnej premávke alebo o splnení podmienok, o splnení podmienok s chybami alebo nesplnení podmienok a spôsob evidovania údajov o kontrolách originality ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i).
+- [paragraf-127.odsek-4] Doklad o vykonaní kontroly originality
+  (4) Vzory a náležitosti dokladov o vykonaní kontroly originality podľa špecifikácie a charakteristických vlastností ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i).
+- [paragraf-127.odsek-5] Doklad o vykonaní kontroly originality
+  (5) Spôsob vyznačovania výsledku kontroly originality do dokladov o vykonaní kontroly originality, miesta umiestnenia a nalepenia kontrolnej nálepky ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i).
+- [paragraf-129.odsek-3] Doklad o umiestnení a upevnení
+  (3) Spôsob vyznačovania umiestnenia a upevnenia identifikačného čísla vozidla VIN do dokladov podľa odseku 1, vzor protokolu o umiestnení a upevnení náhradného identifikačného čísla vozidla VIN a vzor protokolu o umiestnení a upevnení identifikačného čísla vozidla VIN ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. i).
+- [paragraf-130.odsek-2] Pracovisko montáže plynových zariadení
+  (2) Podrobnosti o členení pracovísk montáže plynových zariadení podľa druhu plynného paliva a kategórie vozidiel ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j).
+- [paragraf-132.odsek-3] Doklad o vykonaní montáže plynového zariadenia
+  (3) Spôsob vyznačovania výsledku montáže plynového zariadenia do protokolu o montáži plynového zariadenia ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j).
+- [paragraf-132.odsek-4] Doklad o vykonaní montáže plynového zariadenia
+  (4) Vzory a náležitosti dokladov o montáži plynového zariadenia podľa špecifikácie a charakteristických vlastností ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j).
+- [paragraf-133.odsek-1] Vykonávanie inšpekcie plynových nádrží
+  (1) Inšpekciou plynovej nádrže je periodická prehliadka a posúdenie nádoby alebo nádob použitých na uskladnenie plynného paliva v motorovom vozidle. Druhy plynových nádrží podliehajúcich inšpekcii, druhy inšpekcií a ich rozsah ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j).
+- [paragraf-133.odsek-6] Vykonávanie inšpekcie plynových nádrží
+  (6) Lehoty pravidelných inšpekcií plynových nádrží ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j).
+- [paragraf-133.odsek-7] Vykonávanie inšpekcie plynových nádrží
+  (7) Pri inšpekcii sa plynová nádrž, funkcia a činnosti k nej pripojených komponentov a systém upevnenia hodnotia dvojstupňovou klasifikáciou. Spôsob hodnotenia inšpekcie plynovej nádrže ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j).
+- [paragraf-134.odsek-2] Doklad o vykonaní inšpekcie plynových nádrží
+  (2) Spôsob vyznačovania výsledku inšpekcie plynových nádrží do dokladov o vykonaní inšpekcie podľa odseku 1, miesto umiestnenia a nalepenia inšpekčnej nálepky ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j).
+- [paragraf-134.odsek-3] Doklad o vykonaní inšpekcie plynových nádrží
+  (3) Vzory a náležitosti dokladov o vykonaní inšpekcie plynových nádrží ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. j).
+- [paragraf-136.odsek-3] Ministerstvo dopravy
+  (3) Ministerstvo dopravy ustanoví všeobecne záväzným právnym predpisom
+    a) podrobnosti v oblasti schvaľovania vozidiel v tomto rozsahu:
+      1. návrh na udelenie osvedčenia výrobcu alebo zástupcu výrobcu [§ 7 ods. 4],
+      2. typové schválenie [§ 9 ods. 2, § 10 ods. 2 a 7, § 11 ods. 1, § 12 ods. 3, § 16 ods. 2, § 17 ods. 4 a 8, § 18 ods. 4, § 19 ods. 4],
+      3. jednotlivé schválenie [§ 25 ods. 1 a 3, ods. 5 písm. a) a ods. 9, § 26 ods. 1 a 3, § 27 ods. 3 písm. c), § 28 ods. 4, § 29 ods. 1, 3 a 4, § 30 ods. 5, § 31 ods. 5],
+      4. prestavba vozidla a iné technické zmeny na vozidle [§ 33 ods. 1, § 34 ods. 2, 6 a 10, ods. 11 písm. a) a b), ods. 13 a 17, § 35 ods. 2 a 7, § 36 ods. 4 a 10, § 37 ods. 1 a 3],
+      5. náhradné identifikačné číslo vozidla VIN [§ 38 ods. 3, 4 a 9],
+      6. výmena technického osvedčenia vozidla [§ 43 ods. 3, 5 a 9],
+      7. skúšobná prevádzka a dočasné povolenie neschváleného vozidla [§ 49 ods. 4 a 6, § 50 ods. 1, 2 a ods. 4 písm. a)],
+      8. návrh na dočasné vyradenie vozidla z cestnej premávky, návrh na predĺženie dočasného vyradenia vozidla z cestnej premávky [§ 55 ods. 1 a 8], návrh na opätovné uvedenie vozidla do prevádzky v cestnej premávke [§ 55 ods. 5],
+      9. povoľovanie výnimiek [§ 161 ods. 4],
+    b) podrobnosti o technických požiadavkách na niektoré vozidlá [§ 10 ods. 1, § 25 ods. 2, § 26 ods. 2, § 27 ods. 2, § 28 ods. 3, § 29 ods. 2, § 34 ods. 5, § 35 ods. 5], systémy, komponenty a samostatné technické jednotky na účely schvaľovania [§ 17 ods. 1, § 28 ods. 3],
+    c) podrobnosti o dokladoch vozidla v tomto rozsahu:
+      1. rozdelenie vozidiel na účely vystavovania dokladov k vozidlám [§ 3 ods. 6],
+      2. postup pri odňatí zahraničných dokladov vozidla pri dovoze jednotlivého vozidla [§ 29 ods. 8 písm. c)],
+      3. vzor osvedčenia o evidencii časti I, podrobnosti o jeho vyhotovení, tvare a rozmeroch, ako aj o údajoch v ňom uvádzaných [§ 39 ods. 14],
+      4. vzory osvedčenia o evidencii časť II a technického osvedčenia vozidla, podrobnosti o ich vyhotovení, tvare, rozmeroch a údajoch v nich uvádzaných, podmienkach a rozsahu ich vydávania [§ 39 ods. 15 a § 40 ods. 2 písm. a) a b)],
+      5. požiadavky na harmonizované osvedčenie o evidencii [§ 39 ods. 16],
+      6. spôsob vedenia evidencie osvedčenia o evidencii časti II a technického osvedčenia vozidla [§ 40 ods. 4 písm. a) a b)],
+      7. spôsob a lehoty inventarizácie osvedčení o evidencii časť II a technických osvedčení vozidla, postup a lehoty ich odovzdávania na skartáciu, postup pri ich zničení, poškodení, strate alebo odcudzení [§ 40 ods. 4 písm. c)],
+    d) podrobnosti o prevádzke vozidiel v cestnej premávke v tomto rozsahu:
+      1. technická nespôsobilosť vozidla na prevádzku [§ 44 ods. 3],
+      2. najväčšie povolené rozmery a najväčšie povolené hmotnosti [§ 44 ods. 8],
+      3. aerodynamické zariadenia a aerodynamické kabíny [§ 44 ods. 9],
+      4. podmienky na prevádzku [§ 44 ods. 11 až 13],
+      5. povinná výbava vozidla [§ 44 ods. 14],
+      6. okruh vozidiel používajúcich zvláštne výstražné svietidlá oranžovej farby [§ 51 ods. 2],
+      7. požiadavky na zvláštne výstražné svietidlá a zvláštne zvukové výstražné znamenia [§ 51 ods. 3],
+      8. požiadavky na konštrukciu ostatných cestných vozidiel a ostatných zvláštnych vozidiel [§ 52],
+    e) podrobnosti o cestnej technickej kontrole v tomto rozsahu:
+      1. systém hodnotenia rizikovosti [§ 57 ods. 6],
+      2. výber vozidiel na počiatočnú cestnú technickú kontrolu [§ 59 ods. 2],
+      3. obsah a metódy cestnej technickej kontroly [§ 59 ods. 3 a § 60 ods. 2],
+      4. kontrolné zariadenia [§ 60 ods. 6],
+      5. zoznam chýb a úroveň ich závažnosti [§ 63 ods. 3],
+      6. správa o cestnej technickej kontrole [§ 66 ods. 1],
+      7. oznamovanie informácií o skontrolovaných vozidlách [§ 66 ods. 4],
+      8. upevnenie nákladu a kontrola upevnenia nákladu [§ 67 ods. 1],
+      9. vyhlásenie o hmotnosti [§ 69 ods. 7], najväčšia hmotnosť nákladu [§ 69 ods. 9],
+      10. celoštátny informačný systém cestných technických kontrol [§ 74 ods. 8, § 81 ods. 3],
+      11. náležitosti návrhu na udelenie osvedčenia technika cestnej technickej kontroly [§ 100 ods. 3 písm. c)],
+      12. náležitosti prihlášky na základné školenie a doškoľovací kurz technika cestnej technickej kontroly [§ 102 ods. 3 písm. c)], spôsob a rozsah školenia a kurzu a podrobnosti o vydávaní a náležitostiach potvrdení o absolvovaní školenia a kurzu [§ 102 ods. 8],
+      13. náležitosti prihlášky na skúšku z odbornej spôsobilosti technika cestnej technickej kontroly [§ 103 ods. 3 písm. c)], vykonávanie skúšok, ich obsah a rozsah, spôsob hodnotenia a zapisovania, vedenie evidencie skúšok, spôsob vymenovania a odvolania členov skúšobnej komisie a jej počet [§ 103 ods. 8],
+    f) podrobnosti o technickej službe overovania v tomto rozsahu:
+      1. náležitosti návrhu na udelenie poverenia na vykonávanie technickej služby overovania [§ 71 ods. 2],
+      2. podrobnosti o činnosti technickej služby overovania [§ 73 ods. 1 písm. a) a b) a ods. 2],
+    g) podrobnosti v oblasti technickej kontroly v tomto rozsahu:
+      1. náležitosti návrhu na udelenie poverenia na vykonávanie technickej služby technickej kontroly [§ 71 ods. 2],
+      2. podrobnosti o činnosti technickej služby technickej kontroly [§ 74 ods. 1 písm. a), b), d), h), písm. j) druhý až piaty bod a ods. 2],
+      3. požiadavky na celoštátny informačný systém technických kontrol [§ 74 ods. 4],
+      4. zoznam zariadení používaných pri technickej kontrole podliehajúcich schvaľovaniu ich vhodnosti a náležitosti návrhu na schválnie vhodnosti zariadenia [§ 78 ods. 2 a 3],
+      5. zariadenia používané pri technickej kontrole, zariadenia podliehajúce overeniu, zariadenia podliehajúce kalibrácii a interval medzi dvoma kalibráciami, certifikát o kalibrácii, náležitosti návrhu na udelenie osvedčenia odborne spôsobilej osoby na kalibráciu zariadení [§ 79 ods. 2, 7 a 9],
+      6. tlačivá dokladov a kontrolné nálepky používané pri technickej kontrole podliehajúce schvaľovaniu, náležitosti návrhu na schválenie vzorových výtlačkov tlačív dokladov a kontrolných nálepiek [§ 80 ods. 1 písm. a) a ods. 3],
+      7. náležitosti návrhu na schválenie celoštátneho informačného systému technických kontrol [§ 81 ods. 3],
+      8. náležitosti návrhu na udelenie povolenia na zriadenie stanice technickej kontroly [§ 83 ods. 2],
+      9. priestorové vybavenie stanice technickej kontroly [§ 84 ods. 1 písm. a) tretí bod], technologické vybavenie stanice technickej kontroly [§ 84 ods. 1 písm. a) štvrtý bod] a minimálne požiadavky na riadenie kvality [§ 84 ods. 1 písm. a) deviaty bod],
+      10. náležitosti návrhu na udelenie oprávnenia na vykonávanie technickej kontroly [§ 84 ods. 2],
+      11. poskytovanie údajov o výsledkoch technickej kontroly, vyhodnotení technického stavu vozidiel a záveroch o ich spôsobilosti, dočasnej spôsobilosti alebo nespôsobilosti na prevádzku v cestnej premávke, zariadeniach používaných pri vykonávaní technickej kontroly a o ich overení alebo kalibrácií a údajov z evidencie príjmu a výdaja tlačív dokladov, kontrolných nálepiek a pečiatok [§ 86 ods. 1 písm. f) a ods. 3],
+      12. označenie stanice technickej kontroly [§ 86 ods. 1 písm. h) a ods. 3],
+      13. spôsob a postup vedenia evidencie o prijatých a vydaných tlačivách dokladov a kontrolných nálepkách a o prijatých a pridelených pečiatkach [§ 86 ods. 1 písm. j) a ods. 3],
+      14. spôsob a postup vedenia evidencie tlačív dokladov, kontrolných nálepiek a pečiatok pri ich znehodnotení, zničení, strate alebo odcudzení a pri zániku oprávnenej osoby technickej kontroly a lehoty ich odovzdania [§ 86 ods. 1 písm. j) a q) a ods. 3],
+      15. označenie stanice technickej kontroly o monitorovaní záznamovým zariadením [§ 86 ods. 1 písm. m) a ods. 3],
+      16. znalosti o vozidlách a odborná prax alebo rovnocenná skúsenosť na účely udelenia osvedčenia technika technickej kontroly [§ 90 ods. 3 písm. a) tretí bod, § 94 ods. 7]
+[TEXT SKRÁTENÝ: vynechaných 15926 znakov]
+- [paragraf-143.odsek-1] 
+  (1) Kontrolu vykonávajú poverení zamestnanci ministerstva dopravy, okresného úradu v sídle kraja a okresného úradu (ďalej len „poverený zamestnanec“), ktorým ministerstvo dopravy podľa § 136 ods. 1 písm. d) vydalo preukaz kontrolóra; samostatné písomné poverenie na kontrolu nie je potrebné. Podrobnosti o vydávaní, odoberaní a evidencii preukazov kontrolóra ako aj o postupe pri vrátení preukazu kontrolóra v prípade úmrtia povereného zamestnanca a o oznamovaní odcudzenia, poškodenia alebo straty preukazu kontrolóra ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. k). Náležitosti a vzor preukazu kontrolóra ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. k).
+- [paragraf-143.odsek-2] 
+  (2) Na vykonanie kontroly môže orgán štátneho odborného dozoru prizvať zamestnancov iných orgánov verejnej správy alebo iných právnických osôb alebo fyzické osoby (ďalej len „prizvaná osoba) s ich súhlasom, ak je to odôvodnené osobitnou povahou kontroly. Účasť prizvaných osôb na kontrole sa považuje za iný úkon vo všeobecnom záujme. Prizvaná osoba vykonáva kontrolu len na základe písomného poverenia orgánu štátneho odborného dozoru, ktorý ju výkonom poveril, a len spolu s povereným zamestnancom, ktorý má vydaný preukaz kontrolóra. Náležitosti a vzor poverenia ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. k).
+- [paragraf-143.odsek-9.pismeno-b] 
+  b) vydať kontrolovanej osobe, ktorej boli odobraté doklady a iné písomností, potvrdenie o ich prevzatí a zabezpečiť ich riadnu ochranu pred stratou, zničením, poškodením alebo zneužitím; náležitosti a vzor potvrdenia o prevzatí dokladov ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. k),
+- [paragraf-143.odsek-13] 
+  (13) Ak sa kontrolou zistia nedostatky, poverení zamestnanci vypracujú protokol o kontrole. Vzor a náležitosti protokolu o kontrole ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. k). Poverení zamestnanci sú povinní s protokolom oboznámiť štatutárny orgán kontrolovanej osoby, ktorý má právo podať námietky ku kontrolným zisteniam v určenej lehote; ak v stanovenej lehote námietky nepodá, má sa za to, že nemá ku kontrolným zisteniam námietky. Ak boli ku kontrolným zisteniam uvedeným v protokole o kontrole podané opodstatnené námietky preukazujúce nesprávnosť kontrolných zistení, poverení zamestnanci vypracujú dodatok k protokolu o kontrole. Opodstatnenosť námietok vyhodnocujú poverení zamestnanci. Vzor a náležitosti dodatku k protokolu o kontrole ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. k). Ak podané námietky boli poverenými zamestnancami vyhodnotené ako neopodstatnené, poverení zamestnanci s vyhodnotením neopodstatnených námietok oboznámia štatutárny orgán kontrolovanej osoby najneskôr pred prerokovaním protokolu o kontrole.
+- [paragraf-143.odsek-14] 
+  (14) O prerokovaní protokolu o kontrole vypracujú poverení zamestnanci zápisnicu, ktorá sa prikladá k protokolu o kontrole. Vzor a náležitosti zápisnice o prerokovaní protokolu o kontrole ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. k).
+- [paragraf-143.odsek-15] 
+  (15) Ak sa kontrolou nezistia nedostatky, poverení zamestnanci vypracujú záznam o kontrole. Vzor a náležitosti záznamu o kontrole ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. k).
+- [paragraf-172.bod-7] Zrušovacie ustanovenie
+  7. vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky č. 464/2009 Z. z., ktorou sa ustanovujú podrobnosti o prevádzke vozidiel v premávke na pozemných komunikáciách v znení vyhlášky č. 589/2009 Z. z., vyhlášky č. 71/2010 Z. z., vyhlášky č. 228/2010 Z. z. a vyhlášky č. 9/2015 Z. z.,
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Predmet úpravy
+    (1) Táto vyhláška upravuje technické požiadavky na
+      a) vnútroštátne typové schválenie niektorých vozidiel, systémov, komponentov a samostatných technických jednotiek,
+      b) jednotlivé schválenie vozidla, systému, komponentu a samostatnej technickej jednotky,
+      c) schválenie vozidla po prestavbe.
+    (2) Ustanovenia § 2 až 20 sa nevzťahujú na vozidlá, systémy, komponenty a samostatné technické jednotky, ktoré sú vyrobené a uvedené na trh v niektorom členskom štáte Európskej únie okrem Slovenskej republiky alebo v Turecku, alebo sú uvedené na trh v súlade s právom niektorého zo štátov Európskeho združenia voľného obchodu, ktoré sú súčasne zmluvnou stranou Dohody o Európskom hospodárskom priestore.
+    § 2
+    Technické požiadavky na vozidlá kategórie L, M, N, O, T, C, R a S
+      (1) Ak sa na niektoré vozidlá kategórie L, M, N, O, T, C, R a S nevzťahujú osobitné predpisy,1) na vnútroštátne typové schválenie týchto kategórií vozidiel sa uplatnia technické požiadavky ustanovené na udelenie typového schválenia EÚ týchto kategórií vozidiel.
+      (2) Typ vozidla pre vozidlá kategórie L, M, N, O, T, C, R a S upravujú osobitné predpisy.2)
+      (3) Vozidlo kategórie L, M, N, O, T, C, R a S musí okrem technických požiadaviek ustanovených v odsekoch 1 a 2, spĺňať aj podmienky ustanovené na prevádzku vozidla v cestnej premávke.
+      (4) Ak špeciálna funkcia vozidiel navrhnutých a vyrobených na použitie hasičskými službami alebo útvarmi zodpovednými za udržiavanie verejného poriadku nedovoľuje splnenie niektorých technických požiadaviek podľa odseku 1, môžu tieto vozidlá splniť tieto požiadavky primerane. Ide najmä o emisie znečisťujúcich látok, systém výstrahy pred vybočením z jazdného pruhu, vozidlové poplachové systémy, zdokonalený systém núdzového brzdenia.
+    § 3
+    Všeobecné technické požiadavky
+      (1) Typom vozidla kategórie PS je skupina vozidiel vrátane variantov a verzií tej istej kategórie, ktorá sa nelíši najmenej v týchto základných aspektoch:
+        a) výrobca vozidla,
+        b) označenie typu výrobcom vozidla,
+        c) základné stavebné a konštrukčné charakteristiky vozidla,
+        d) zrejmé a zásadné rozdiely podvozku vozidla, najmä chrbticový podvozok, rebrinový podvozok alebo kĺbový podvozok,
+        e) počet náprav.
+      (2) Vozidlo kategórie PS musí okrem technických požiadaviek ustanovených touto vyhláškou spĺňať aj podmienky ustanovené na prevádzku vozidla v cestnej premávke.
+      (3) Za vozidlo kategórie PS nesmie byť v cestnej premávke zapojené žiadne prípojné vozidlo okrem prepravníka pracovného zariadenia stroja, ktoré je na ňom prepravované, ak pri typovom schválení vozidla nie je ustanovené inak. Ak je vozidlo vybavené spájacím zariadením, musí toto zariadenie zaisťovať prípojné vozidlo proti samovoľnému uvoľneniu dvojitou mechanickou poistkou.
+      (4) Rozmery vozidla sa merajú bez kladných tolerancií podľa technickej normy3) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami.
+      (5) Vonkajší povrch vozidla kategórie PS nesmie mať ostré hrany a výčnelky smerujúce von, ktoré môžu svojím tvarom, rozmermi alebo tvrdosťou spôsobiť nebezpečenstvo poranenia osôb. Časti smerujúce von, ktoré môžu zachytiť ostatných účastníkov cestnej premávky, musia byť vybavené ochranným zariadením alebo podobným zariadením tvoriacim dostatočný nábeh alebo vedenie približne rovnobežné s pozdĺžnou strednou rovinou stroja.
+      (6) Dvere a okná kabíny vodiča musia bezpečne držať vo svojich funkčných polohách, musia sa vykonať opatrenia na zabránenie mimovoľnému otvoreniu. Dvere musia držať vo svojej určenej prevádzkovej polohe pomocou samočinného zaisťovacieho zariadenia.
+      (7) Spaľovací motor vozidla kategórie PS musí byť z hľadiska emisií znečisťujúcich látok schválený podľa osobitného predpisu.4)
+      (8) Ak je vozidlo kategórie PS vybavené prídavným spaľovacím motorom, musí byť schválený podľa osobitného predpisu.4)
+      (9) Vozidlo kategórie PS s prevádzkovou hmotnosťou vyššou ako 400 kg musí byť vpredu alebo vzadu konštrukčne upravené a vyhotovené tak, že je ho možné tyčou alebo lanom odtiahnuť iným vozidlom.
+      (10) Vozidlo kategórie PS musí mať výfukové potrubie vybavené účinným tlmičom. Koncová časť výfukového potrubia musí smerovať nad vozidlo alebo dozadu za vozidlo alebo na ľavú stranu smerujúcu mimo vozidla. Vyústenie výfukového potrubia musí byť vedené tak, že je vylúčené vnikanie výfukových plynov do kabíny vodiča. Ak je výfukové potrubie vyvedené zvislo nahor, musí byť opatrené hore klapkou alebo odvodňovacím zariadením na najnižšom mieste.
+      (11) Elektrické vedenie vo vozidle musí byť izolované a umiestnené tak, že sa zamedzí poškodeniu vodičov elektrického vedenia alebo vzniku skratu.
+      (12) Informatívne štítky umiestnené na vozidle kategórie PS, ktoré sú potrebné pre jeho obsluhu a pre cestujúcich, ak nie sú v piktogramovom vyhotovení, musia byť v slovenskom jazyku.
+      (13) Vozidlo kategórie PS vybavené kabínou vodiča musí byť vybavené zariadením proti zahmlievaniu čelného skla, zariadením na odmrazovanie čelného skla, vetracím systémom alebo vykurovacím systémom a najmenej jednou nastaviteľnou clonou alebo roletou proti slnku okrem strojov, pri ktorých nie je použitie clony alebo rolety zlučiteľné s ich pracovnou činnosťou, zabezpečením výhľadu na pracovné zariadenie smerom hore, najmä pri nakladačoch a teleskopických manipulátoroch.
+      (14) Čelné sklo kabíny vodiča musí byť vybavené motorčekom poháňaným stieračom a ostrekovačom, a ak je nevyhnutný výhľad cez zadné sklo, musí byť aj toto sklo vybavené motorčekom poháňaným stieračom. Stierače musia mať frekvenciu najmenej 20 cyklov za minútu. Nádržka na ostrekovaciu kvapalinu musí byť ľahko dostupná.
+      (15) Usporiadanie nožných ovládačov musí spĺňať technické požiadavky podľa predpisu Európskej hospodárskej komisie Organizácie Spojených národov (ďalej len „predpis Európskej hospodárskej komisie“)5) č. 35.
+      (16) Identifikačné číslo vozidla VIN alebo výrobné číslo vozidla kategórie PS je stálou kombináciou znakov pridelených každému vozidlu výrobcom. Musia sa používať písmená latinskej abecedy a arabské číslice. Písmená latinskej abecedy musia mať podobu veľkých písmen. Používanie písmen „I“, „O“ a „Q“ a pomlčiek, hviezdičiek a iných špeciálnych znakov nie je povolené. Najmenšia výška písmen a číslic je 7 mm pre znaky vyznačené priamo na podvozku, ráme alebo inej podobnej konštrukcii a 4 mm pre znaky vyznačené na štítku.
+      (17) Ak sa z výrobného čísla vozidla kategórie PS nedá určiť rok výroby, výrobný štítok musí obsahovať aj rok výroby.
+      (18) Vozidlá kategórie PS sa z hľadiska technických požiadaviek členia na
+        a) vozidlá kategórie PS používané v poľnohospodárstve a lesnom hospodárstve,
+        b) vozidlá kategórie PS používané v stavebníctve,
+        c) vozidlá kategórie PS – špeciálne nosiče pracovných adaptérov,
+        d) ostatné vozidlá kategórie PS.
+    § 4
+    Technické požiadavky na vozidlá kategórie PS používané v poľnohospodárstve a lesnom hospodárstve
+      (1) Vozidlá kategórie PS používané v poľnohospodárstve a lesnom hospodárstve musia spĺňať technické požiadavky ako vozidlá kategórie T na
+        a) najväčšiu konštrukčnú rýchlosť vozidla a na obmedzovače rýchlosti,
+        b) brzdový systém,
+        c) riadenie,
+        d) výhľad a stierače čelného skla,
+        e) zasklenie,
+        f) zrkadlá, okrem technických požiadaviek pre nastavenie zrkadiel z miesta vodiča,
+        g) informačné systémy,
+        h) zariadenia pre osvetlenie a svetelnú signalizáciu a ich zdroje tepla,
+        i) montáž osvetlenia,
+        j) vnútorné vybavenie,
+        k) vonkajšie vybavenie a príslušenstvo,
+        l) elektromagnetickú kompatibilitu,
+        m) výstražné zvukové zariadenia,
+        n) systémy vykurovania,
+        o) zariadenia zabraňujúce neoprávnenému použitiu,
+        p) umiestnenie tabuľky s evidenčným číslom,
+        q) výrobný štítok a označenie,
+        r) bezpečnosť elektrických systémov,
+        s) palivovú nádrž,
+        t) pneumatiky,
+        u) sedadlo vodiča a sedadlá spolujazdcov,
+        v) priestor pre obsluhu,
+        w) bezpečnostné pásy,
+        x) výfukový systém,
+        y) prevádzkovú príručku,
+        z) ovládače vrátane núdzových zariadení a zastavenie,
+        aa) ochranu pred mechanickým nebezpečenstvom,
+        ab) chrániče a ochranné zariadenia,
+        ac) informácie, upozornenia a označenia,
+        ad) batérie,
+        ae) vonkajšiu hladinu zvuku;okrem pásov, ktoré musia spĺňať technické požiadavky, ako sú na vozidlá kategórie C.
+      (2) Výrobný štítok výrobcu musí byť pevne pripevnený na dobre viditeľnom mieste, ktoré sa spravidla počas používania nevymieňa. Na výrobnom štítku musia byť zreteľne a nezmazateľne uvedené tieto informácie:
+        a) názov výrobcu,
+        b) typ,
+        c) identifikačné číslo vozidla VIN alebo výrobné číslo,
+        d) najväčšia technicky prípustná celková hmotnosť vozidla a
+        e) najväčšia technicky prípustná celková hmotnosť pripadajúca na nápravy.
+    § 5
+    Technické požiadavky na vozidlá kategórie PS používané v stavebníctve
+      (1) Vozidlá kategórie PS používané v stavebníctve musia spĺňať technické požiadavky podľa technickej normy alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami na
+        a) všeobecnú bezpečnosť,6)
+        b) rozmery a hmotnosti,6)
+        c) rýchlosť,6)
+        d) ochranu cesty,6)
+        e) dynamickú stabilitu,6)
+        f) riadiaci systém6) alebo na systémy riadenia,7)
+        g) brzdové systémy,6)
+        h) pripojenia prívesov, ak sú potrebné,6)
+        i) stanovište obsluhy,6)
+        j) ovládače a indikátory,6)
+        k) osvetlenie a svetelnú signalizáciu,6)
+        l) umiestnenie tabuľky s evidenčným číslom,6)
+        m) výrobný štítok,6)
+        n) identifikačné číslo,8)
+        o) výrobné číslo,6)
+        p) zvukové výstražné zariadenia,6)
+        q) meranie zvuku,6)
+        r) ochranu prečnievajúcich zariadení,6)
+        s) nekontrolovaný pohyb,6)
+        t) zariadenia proti rozstreku,6)
+        u) nádrže na palivo,6)
+        v) elektromagnetickú kompatibilitu,9)
+        w) kryty kolies,10)
+        x) optické oznamovače prevádzky stroja.11)
+      (2) Technické požiadavky na brzdové systémy podľa odseku 1 písm. g) môžu byť nahradené podľa technickej normy alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami na
+        a) brzdové systémy strojov na zemné práce12) alebo
+        b) brzdové systémy pásových vozidiel.13)
+      (3) Technické požiadavky na osvetlenie a svetelnú signalizáciu podľa odseku 1 písm. k) môžu byť nahradené technickými požiadavkami na osvetľovacie a svetelné signalizačné zariadenia strojov na zemné práce podľa technickej normy14) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami.
+      (4) Sklá musia byť vyrobené z bezpečnostného skla alebo iného materiálu, ktorý má podobné bezpečnostné vlastnosti, a musia byť schválené.
+    § 6
+    Technické požiadavky na vozidlá kategórie PS – špeciálne nosiče pracovných adaptérov
+      (1) Špeciálne nosiče pracovných adaptérov sú ľahké motorové vozidlá určené do náročného terénu, v medzinárodnej terminológii sú označované ako vozidlá „ATV – All Terrain Vehicles“, konštrukčne a svojím vybavením slúžia najmä na montáž rôznych pracovných adaptérov alebo na prepravu menej objemného nákladu; môžu byť v nevyhnutných prípadoch prevádzkované v cestnej premávke. V niektorých prípadoch môžu byť konštrukčne odvodené od štvorkoliek kategórie L7e.
+      (2) Špeciálny nosič pracovných adaptérov nie je určený na prepravu osôb. Osoba sa môže prepravovať, ak to vyžaduje zabezpečenie pracovnej činnosti vozidla alebo je to nevyhnutné pre naloženie a zloženie nákladu a špeciálny nosič pracovných adaptérov je vybavený zodpovedajúcim sedadlom pre spolujazdca.
+      (3) Pre špeciálny nosič pracovných adaptérov platia technické požiadavky na vozidlá kategórie L7e, a to technické požiadavky na
+        a) kolesá a pneumatiky,
+        b) označenia niektorých údajov na vozidle,
+        c) výrobný štítok,
+        d) identifikačné číslo vozidla VIN,
+        e) rozmery vozidla,
+        f) umiestnenia a osvetlenia tabuľky s evidenčným číslom.
+      (4) Špeciálny nosič pracovných adaptérov nesmie presahovať
+        a) celkovú šírku ............................................................................................ 2 m,
+        b) celkovú dĺžku .............................................................................................4 m,
+        c) celkovú výšku ............................................................................................2,5 m,
+        d) najväčšiu technicky prípustnú celkovú hmotnosť .......................................1 t,
+        e) najväčšiu rýchlosť ......................................................................................40 km · h-1.
+      (5) Najväčšia hladina vonkajšieho zvuku nesmie presiahnuť hodnotu 85 dB (A) za podmienok merania ako pre vozidlá kategórie T. Špeciálny nosič pracovných adaptérov alebo aj s namontovaným pracovným adaptérom musí byť pri meraní v prepravnej polohe.
+      (6) Brzdové zariadenia špeciálneho nosiča pracovných adaptérov musia spĺňať technické požiadavky na vozidlá kategórie T. Skúška účinku parkovacieho brzdenia v súprave s prípojným vozidlom sa vykonáva pri prevádzkovej hmotnosti vozidla a najväčšej technicky prípustnej hmotnosti vozidla. Špeciálny nosič pracovných adaptérov konštrukčne odvodený od vozidiel kategórie L7e musí spĺňať technické požiadavky na vozidlá kategórie L7e.
+      (7) Riadenie špeciálneho nosiča pracovných adaptérov musí umožňovať plynulé udržiavanie zamýšľaného smeru jazdy. Vozidlá vybavené volantom musia spĺňať technické požiadavky na vozidlá kategórie L7e.
+      (8) Najväčšia prípustná sila na ovládacích mechanizmoch špeciálneho nosiča pracovných adaptérov nesmie prevyšovať na
+        a) ovládacích páčkach umiestnených na riadidlách
+          a ovládaných iba prstami .................................................................. 200 N,
+        b) ovládacej páke parkovacej brzdy .......................................................... 400 N,
+        c) ostatných pákach ovládaných jednou rukou ...................................... 250 N,
+        d) pedáloch ............................................................................................ 500 N,
+        e) volante ............................................................................................... 250 N.
+      (9) Špeciálny nosič pracovných adaptérov musí byť vybavený zariadením na spätný chod, ktoré je ovládateľné z miesta vodiča.
+      (10) Zariadenie na vonkajšie osvetlenie a svetelnú signalizáciu špeciálneho nosiča pracovných adaptérov musí spĺňať technické požiadavky na vozidlá kategórie T. Pri svetelných zariadeniach, kde je ustanovená vzájomná vzdialenosť vnútorných okrajov jeho činných plôch, môže byť táto vzdialenosť v odôvodnených prípadoch zmenšená až na 400 mm. Na špeciálnom nosiči pracovných adaptérov môžu byť použité svetelné zariadenia určené pre vozidlá kategórie L.
+      (11) Špeciálny nosič pracovných adaptérov musí z hľadiska odrušenia spĺňať technické požiadavky na vozidlá kategórie T.
+      (12) Z hľadiska najväčšej rýchlosti vozidla musí špeciálny nosič pracovných adaptérov primerane spĺňať technické požiadavky na vozidlá kategórie T.
+      (13) Špeciálny nosič pracovných adaptérov s najväčšou konštrukčnou rýchlosťou prevyšujúcou 6 km · h-1 musí mať aspoň jedno zvukové výstražné zariadenie, ktoré musí spĺňať technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 28.
+      (14) Špeciálny nosič pracovných adaptérov s najväčšou rýchlosťou prevyšujúcou 40 km · h-1 musí byť vybavený krytmi kolies alebo lapačmi nečistôt, ktoré musia
+        a) prekrývať celú šírku behúňa pneumatiky všetkých kolies,
+        b) svojím tvarom a rozmermi zabezpečiť účinnú ochranu vodiča, ovládacích mechanizmov a ukazovateľov pred nečistotami odstrekujúcimi od kolies idúcich vpredu alebo vzadu.
+      (15) Elektrická inštalácia osvetlenia prípojného vozidla musí spĺňať technické požiadavky na zásuvky a zástrčky podľa technickej normy15) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami.
+      (16) Špeciálny nosič pracovných adaptérov musí byť vybavený najmenej dvomi spätnými zrkadlami, ktoré spĺňajú technické požiadavky na vozidlá kategórie M, N, T alebo L. Z hľadiska výhľadu z miesta vodiča musí špeciálny nosič pracovných adaptérov spĺňať technické požiadavky na vozidlá kategórie T. Náklad alebo namontovaný pracovný adaptér zasahujúci do zorného poľa vodiča nesmie výrazne znižovať výhľad.
+      (17) Za špeciálny nosič pracovných adaptérov smie byť pripojené schválené prípojné vozidlo, ktorého okamžitá hmotnosť nesmie prevýšiť prevádzkovú hmotnosť ťažného vozidla, ak pri schválení nie je určené inak. Spojovacie zariadenie musí byť schválené podľa predpisu Európskej hospodárskej komisie č. 55.
+      (18) Sedadlo vodiča musí byť konštruované tak, že zaisťuje pohodlnú polohu pri riadení a ovládaní, musí byť vyrobené z materiálu s tepelne izolačnými vlastnosťami a musí byť čalúnené. Všetky ovládacie prvky musia byť pre sediaceho vodiča pohodlne dosiahnuteľné.
+      (19) Špeciálne nosiče pracovných adaptérov musia byť vybavené vhodnými stupačkami pre nohy vodiča a spolujazdca, ak je vozidlo miestom pre spolujazdca vybavené. Miesto spolujazdca musí byť vybavené zodpovedajúcim držadlom. Ochrana pred pohyblivými a horúcimi časťami musí spĺňať minimálne technické požiadavky na úzkorozchodné traktory. Prístup na miesto vodiča musí primerane spĺňať technické požiadavky na vozidlo kategórie T.
+      (20) Nádrž na palivo špeciálnych nosičov pracovných adaptérov musí spĺňať technické požiadavky na vozidlo kategórie L7e.
+    § 7
+    Technické požiadavky na ostatné vozidlá kategórie PS
+      (1) Ostatné vozidlá kategórie PS, s výnimkami uvedenými v odsekoch 2 a 3, musia spĺňať technické požiadavky na vozidlá kategórie N.
+      (2) Ak z konštrukčného hľadiska nemôžu ostatné vozidlá kategórie PS spĺňať niektoré technické požiadavky podľa odseku 1, môžu byť tieto technické požiadavky nahradené splnením technických požiadaviek ustanovených v § 4 a 5.
+      (3) Pásové vozidlá na dopravu po snehu, najmä snežná rolba, musia spĺňať technické požiadavky na snežné pásové vozidlá podľa technickej normy16) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami.
+    § 8
+    Technické požiadavky na vozidlá kategórie PN
+      (1) Pracovný stroj nesený kategórie PN (ďalej len „pracovný stroj nesený“) z hľadiska rozmerov vozidla, vyznačenia obrysov vozidla, značenia niektorých údajov na vozidle a výrobného štítku výrobcu musí spĺňať technické požiadavky na vozidlo kategórie S.
+      (2) Pracovný stroj nesený musí spĺňať aj podmienky ustanovené na prevádzku vozidla v cestnej premávke.
+      (3) Pracovný stroj nesený musí byť konštruovaný a vyhotovený tak, že neznižuje výhľad z miesta vodiča vozidla, neobmedzuje ovládateľnosť vozidla a neobmedzuje viditeľnosť jeho svetelných a svetelno-signalizačných zariadení, pričom pri prevádzke v cestnej premávke musí byť pracovný stroj nesený v schválenej prepravnej polohe.
+      (4) Pracovný stroj nesený, ktorý je vybavený prídavným spaľovacím motorom, musí spĺňať technické požiadavky podľa osobitného predpisu.4)
+      (5) Svetelné a svetelno-signalizačné zariadenia pracovného stroja neseného musia spĺňať technické požiadavky na vozidlá kategórie S. Pracovný stroj nesený nemusí mať vlastné svetelné a svetelno-signalizačné zariadenie alebo držiaky na prenosnú súpravu týchto zariadení, ak sú splnené tieto technické požiadavky:
+        a) nie je narušená geometrická viditeľnosť svetelných zariadení vozidla,
+        b) nie je prekročená ustanovená vzdialenosť svetelných zariadení vonkajšieho osvetlenia a svetelnej signalizácie vozidla od bočných obrysov pracovného stroja neseného,
+        c) dĺžka pracovného stroja neseného nezväčší rozmer motorového vozidla o viac ako 1,5 m.
+      (6) Pracovný stroj nesený, ktorého šírka nepresahuje 2 m a je namontovaný súmerne s pozdĺžnou osou vozidla, nemusí mať v prednej časti vyznačenie obrysu prednými obrysovými svetlami ani prednými odrazovými sklami.
+      (7) Vyznačenie obrysov môže byť vyhotovené na obojstranných odnímateľných štítoch umiestnených v prostrednej tretine dĺžky stroja, alebo ak to konštrukcia stroja neumožňuje, môžu byť umiestnené v zadnej časti, pričom v oboch prípadoch musia byť splnené tieto technické požiadavky:
+        a) štíty sú viditeľné spredu i zozadu,
+        b) dĺžka stroja nezväčší dĺžku vozidla o viac ako 2,5 m.
+      (8) Pluh a jemu tvarom podobný pracovný stroj nesený musí mať na zadnej strane aspoň jeden výstražný štít, najmenej jedno odrazové sklo triedy III, najmenej jedno svietidlo na ľavej strane s obrysovým svetlom, brzdovým svetlom a smerovým svetlom, ktoré sú typovo schválené podľa príslušných regulačných aktov.
+      (9) Pracovný stroj nesený, ktorý je konštrukčne vyhotovený pre bočné nesenie, možno pripojiť len na pravú stranu vozidla.
+      (10) Vonkajší povrch pracovného stroja neseného s najväčšou rýchlosťou prevyšujúcou 20 km · h-1 nesmie mať špicaté alebo ostré hrany a výčnelky smerujúce von, ktoré by svojím tvarom, rozmermi alebo tvrdosťou spôsobili nebezpečenstvo poranenia osôb. Časti, ktoré smerujú von a mohli by zachytiť ostatných účastníkov cestnej premávky, musia mať ochranné lišty alebo podobné zariadenie, ktoré tvorí dostatočný nájazd, alebo vedenie približne rovnobežné s pozdĺžnou strednou rovinou stroja.
+      (11) Elektrická inštalácia pracovného stroja neseného musí spĺňať tieto technické požiadavky:
+        a) elektrické vedenie vo vozidle musí byť izolované a umiestnené tak, že sa zamedzí poškodeniu vodičov elektrického vedenia alebo vzniku skratu; izoláciu jednotlivých vodičov elektrického vedenia treba zabezpečiť podľa prostredia, druhu a spôsobu uloženia týchto vodičov.
+        b) elektrická inštalácia vozidiel všetkých kategórií musí spĺňať technické požiadavky na elektrické zariadenia vozidiel podľa technickej normy17) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami,
+        c) elektrická inštalácia osvetlenia pracovného stroja neseného sa pripája k ťažnému vozidlu pomocou zásuvky a zástrčky, ktoré podľa vyhotovenia, farby a umiestnenia spĺňajú technické požiadavky na prípojky na elektrické pripojenie ťažných a ťahaných vozidiel podľa technickej normy15) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami.
+      (12) Informatívne štítky umiestnené na pracovnom stroji nesenom, ktoré sú potrebné na jeho obsluhu a pre cestujúcich, ak nie sú v piktogramovom vyhotovení, musia byť v slovenskom jazyku.
+      (13) Pracovný stroj nesený musí byť vybavený výrobným štítkom výrobcu a výrobným číslom.
+      (14) Výrobný štítok výrobcu musí byť pevne pripevnený na dobre viditeľnom mieste, ktoré sa bežne v priebehu používania nevymieňa. Na výrobnom štítku musia byť zreteľne a nezmazateľne uvedené tieto informácie:
+        a) názov výrobcu,
+        b) typ,
+        c) identifikačné číslo vozidla VIN alebo výrobné číslo a
+        d) najväčšia technicky prípustná celková hmotnosť pracovného stroja neseného.
+      (15) Ak sa z výrobného čísla nedá určiť rok výroby, výrobný štítok podľa odseku 14 musí obsahovať aj rok výroby.
+      (16) Výrobné číslo je stálou kombináciou znakov pridelených každému pracovnému stroju nesenému výrobcom. Musia sa používať písmená latinskej abecedy a arabské číslice. Písmená latinskej abecedy musia mať podobu veľkých písmen. Používanie písmen „I“, „O“ a „Q“ a pomlčiek, hviezdičiek a iných špeciálnych znakov nie je povolené. Najmenšia výška písmen a číslic je 7 mm pre znaky vyznačené priamo na podvozku, ráme alebo inej podobnej konštrukcii a 4 mm pre znaky vyznačené na štítku.
+      (17) Umiestnenie a upevnenie výrobného čísla na pracovnom stroji nesenom musí spĺňať technické požiadavky na umiestnenie a upevnenie identifikačného čísla vozidla VIN na vozidlá kategórie S.
+    § 9
+    Technické požiadavky na vozidlá kategórie LS
+      (1) Typom vozidla kategórie LS je skupina vozidiel vrátane variantov a verzií, ktorá sa nelíši najmenej v týchto základných aspektoch:
+        a) výrobca vozidla,
+        b) označenie typu výrobcom vozidla,
+        c) základné stavebné a konštrukčné charakteristiky vozidla,
+        d) zrejmé a zásadné rozdiely podvozku vozidla,
+        e) počet lyží a počet pásov.
+      (2) V prevádzke v cestnej premávke možno používať len snežný skúter vybavený gumovými pásmi alebo kovovými pásmi s gumovými blokmi na styčných plochách.
+      (3) Vozidlo kategórie LS musí spĺňať aj podmienky ustanovené na prevádzku vozidla v cestnej premávke.
+      (4) Snežný skúter nesmie prevyšovať najväčšiu
+        a) prípustnú celkovú šírku ..................................................................................................2,00 m,
+        b) prípustnú celkovú výšku ................................................................................................2,50 m,
+        c) prípustnú celkovú dĺžku .................................................................................................4,00 m,
+        d) technicky prípustnú celkovú hmotnosť ......................................................................... 1,00 t,
+        e) rýchlosť ........................................................................................................................ 40 km · h-1.
+      (5) Snežný skúter musí byť vybavený zariadením na prevádzkové brzdenie a zariadením na parkovacie brzdenie.
+      (6) Brzdný účinok prevádzkovej brzdy musí umožniť také brzdenie, že sa dosiahne stredné brzdné spomalenie najmenej 2 m · s-2 bez prevýšenia najväčšej prípustnej sily na ovládací mechanizmus. Účinok brzdenia sa hodnotí pri prevádzkovej hmotnosti a najväčšej technicky prípustnej celkovej hmotnosti snežného skútra. Najväčšia prípustná sila na ovládacích mechanizmoch prevádzkového brzdenia nesmie prevyšovať na
+        a) ovládacích páčkach ručných riadidiel .......................................................60 N,
+        b) páke ovládanej jednou rukou ..................................................................250 N,
+        c) pedáli .......................................................................................................400 N.
+      (7) Na snežný skúter sa primerane vzťahujú technické požiadavky na vozidlá kategórie L na montáž zariadení na osvetlenie a svetelnú signalizáciu vozidla, zvukové výstražné zariadenia, miesto na umiestnenie zadnej tabuľky s evidenčným číslom, hladinu vonkajšieho zvuku, spätné zrkadlá, vonkajšie hrany a výčnelky, zariadenia pred neoprávneným použitím, držadlá pre spolucestujúcich.
+      (8) Snežný skúter, ktorého najväčšia technicky prípustná celková hmotnosť prevyšuje 300 kg, musí byť vybavený zariadením na spätný chod.
+      (9) Spájacie zariadenie snežného skútra a saní musí byť zabezpečené proti samovoľnému uvoľneniu dvojitou mechanickou poistkou.
+      (10) Snežný skúter musí z hľadiska elektromagnetickej kompatibility spĺňať technické požiadavky podľa osobitného predpisu.18)
+      (11) Spaľovací motor snežného skútra musí z hľadiska emisií plynných a pevných znečisťujúcich látok spĺňať technické požiadavky podľa osobitného predpisu.4)
+      (12) Elektrické vedenie na snežnom skútri musí byť izolované a umiestnené tak, že sa zamedzí poškodeniu vodičov elektrického vedenia alebo vzniku skratu. Izoláciu jednotlivých vodičov elektrického vedenia treba riešiť podľa prostredia, druhu a spôsobu uloženia týchto vodičov. Snežný skúter musí spĺňať technické požiadavky z hľadiska elektrickej inštalácie podľa technickej normy17) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami.
+      (13) Každý snežný skúter musí byť vybavený zásuvkou na prenosné elektrické svietidlo. Ak je snežný skúter vybavený elektrickým zapaľovačom cigariet, ktorého zásuvka je použiteľná aj na zásuvku na pripojenie prenosného elektrického svietidla, nemusí byť vybavený osobitnou zásuvkou na elektrické svietidlo.
+      (14) Elektrická inštalácia osvetlenia prípojného vozidla sa pripája k ťažnému vozidlu pomocou zásuvky a zástrčky, ktoré podľa vyhotovenia, farby a umiestnenia musia spĺňať technické požiadavky na elektrické pripojenie ťažných a ťahaných vozidiel podľa technickej normy15) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami.
+      (15) Informatívne štítky umiestnené na snežnom skútri, ktoré sú potrebné na obsluhu vozidla a cestujúcich, ak nie sú v piktogramovom vyhotovení, musia byť v slovenskom jazyku.
+      (16) Snežný skúter musí byť vybavený výrobným štítkom výrobcu a identifikačným číslom vozidla VIN.
+      (17) Výrobný štítok výrobcu musí byť pevne pripevnený na dobre viditeľnom mieste v prednej pravej časti vozidla, ktorá sa bežne v priebehu používania nevymieňa. Na výrobnom štítku musia byť zreteľne a nezmazateľne uvedené nasledujúce informácie v tomto poradí:
+        a) názov výrobcu,
+        b) identifikačné číslo vozidla VIN a
+        c) najväčšia technicky prípustná celková hmotnosť vozidla.
+      (18) Identifikačné číslo vozidla VIN je stálou kombináciou znakov pridelených každému vozidlu výrobcom. Musia sa používať písmená latinskej abecedy a arabské číslice. Písmená latinskej abecedy musia mať podobu veľkých písmen. Používanie písmen „I“, „O“ a „Q“ a pomlčiek, hviezdičiek a iných špeciálnych znakov nie je povolené. Najmenšia výška písmen a číslic je 7 mm pre znaky vyznačené priamo na podvozku, ráme alebo inej podobnej konštrukcii a 4 mm pre znaky vyznačené na štítku.
+      (19) Sane pripojené za snežný skúter nepodliehajú samostatnému schvaľovaniu, ale musia spĺňať tieto technické požiadavky:
+        a) sane smú byť pripojené za ťažné vozidlo, ktorého konštrukcia pripojenie umožňuje,
+        b) najväčšia technicky prípustná hmotnosť saní nesmie byť väčšia ako 50 % prevádzkovej hmotnosti snežného skútra,
+        c) najväčšia technicky prípustná hmotnosť saní nesmie byť väčšia, ako určí výrobca snežného skútra,
+        d) zariadenia na osvetlenie a svetelnú signalizáciu musia primerane spĺňať technické požiadavky podľa odseku 7, okrem zadných odrazových skiel, ktoré musia mať tvar rovnostranného trojuholníka.
+    § 10
+    Všeobecné technické požiadavky
+      (1) Systémy, komponenty a samostatné technické jednotky namontované vo vozidle musia spĺňať
+        a) všetky technické požiadavky na vozidlo a
+        b) všetky podmienky prevádzky vozidla v cestnej premávke.
+      (2) Ak pre systém, komponent alebo samostatnú technickú jednotku ako celok možno udeliť typové schválenie EÚ alebo správu o homologizácii typu, rovnaké technické požiadavky sa uplatňujú aj na vnútroštátne typové schválenie.
+      (3) Ak je systém, komponent alebo samostatná technická jednotka vybavená prídavným spaľovacím motorom, musí spĺňať technické požiadavky podľa osobitného predpisu.4)
+      (4) Ak systém, komponent alebo samostatná technická jednotka je zapojená do elektroinštalácie vozidla, musí toto zapojenie spĺňať technické požiadavky na elektronické zariadenia vozidiel podľa technickej normy17) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami.
+      (5) Horľavosť materiálov použitých v interiéri vozidla, najmä roliet, poťahov sedadiel, poťahov volantov, kobercov a rohoží, nesmie byť väčšia ako 100 mm · min-1 pomocou použitia metódy stanovenia horľavosti materiálov podľa technickej normy19) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami; rolety, poťahy, koberce, rohože musia z hľadiska chemických vlastností a hygieny spĺňať technické požiadavky podľa technickej normy20) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami.
+      (6) Ak montážou systému, komponentu alebo samostatnej technickej jednotky na vozidlo dochádza k úprave miesta určeného na montáž a upevnenie tabuliek s evidenčným číslom, musia byť dodržané technické požiadavky na umiestnenie tabuliek s evidenčným číslom platné pre danú kategóriu vozidla.
+    § 11
+    Dvojité zariadenie na ovládanie spojky a prevádzkovej brzdy výcvikového vozidla autoškoly
+      (1) Dvojité zariadenie na ovládanie spojky a prevádzkovej brzdy výcvikového vozidla autoškoly, ktorým je motocykel, musí spĺňať tieto technické požiadavky:
+        a) sila pôsobiaca na ovládač prevádzkovej brzdy musí spĺňať technické požiadavky ustanovené regulačným aktom na vozidlo kategórie L,
+        b) hmotnosti a rozmery motocykla musia spĺňať technické požiadavky ustanovené regulačným aktom na vozidlo kategórie L,
+        c) vonkajšie hrany a výčnelky dvojitého riadenia musia spĺňať technické požiadavky ustanovené regulačným aktom na vozidlo kategórie L,
+        d) dvojité riadenie musí spĺňať technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 60.
+      (2) Dvojité zariadenie na ovládanie spojky a prevádzkovej brzdy výcvikového vozidla autoškoly, ktorým je osobné vozidlo alebo nákladné vozidlo, musí spĺňať tieto technické požiadavky:
+        a) sila pôsobiaca na ovládač prevádzkovej brzdy musí spĺňať technické požiadavky ustanovené regulačným aktom pre vozidlo kategórie M a N,
+        b) usporiadanie nožných ovládačov musí spĺňať technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 35,
+        c) nesmie mať nebezpečné ostré hrany a výčnelky a ich zaoblenie nesmie mať polomer menší ako 3,5 mm; metóda merania výčnelkov je ustanovená predpisom Európskej hospodárskej komisie č. 21.
+      (3) Dvojité zariadenie na ovládanie spojky a prevádzkovej brzdy výcvikového vozidla autoškoly, ktorým je traktor, musí spĺňať tieto technické požiadavky:
+        a) sila pôsobiaca na ovládač prevádzkovej brzdy musí spĺňať technické požiadavky ustanovené regulačným aktom na vozidlo kategórie T,
+        b) usporiadanie nožných ovládačov musí spĺňať technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 35,
+        c) nesmie mať nebezpečné ostré hrany a výčnelky a ich zaoblenie nesmie mať polomer menší ako 3,5 mm; metóda merania výčnelkov je ustanovená predpisom Európskej hospodárskej komisie č. 21,
+        d) prídavné sedadlo, ak je použité, musí spĺňať technické požiadavky na sedadlo spolujazdca ustanovené regulačným aktom na vozidlo kategórie T.
+    § 12
+    Ručné ovládanie pre telesne postihnuté osoby
+      Ručné ovládanie pre telesne postihnuté osoby musí zabezpečiť, že telesne postihnutá osoba môže za každých prevádzkových podmienok plne ovládať vozidlo tak, že nedôjde k ohrozeniu bezpečnosti cestnej premávky. Vozidlo s namontovaným ručným ovládaním pre telesne postihnutú osobu musí spĺňať technické požiadavky na vozidlo bez namontovaného ručného ovládania pre telesne postihnutú osobu. Ručné ovládanie pre telesne postihnuté osoby nesmie mať nebezpečné ostré hrany a výčnelky a ich zaoblenie nesmie mať polomer menší ako 3,5 mm; metóda merania výčnelkov je ustanovená predpisom Európskej hospodárskej komisie č. 21.
+    § 13
+    Ťažné tyče a ťažné laná
+      Ťažné tyče alebo ťažné laná na vlečenie vozidiel musia byť vyhotovené tak, že zabezpečia odolnosť pri pôsobení ťahovej osovej sily najmenej 12 kN a musia byť zreteľne označené podľa osobitného predpisu.21)
+    § 14
+    Snehové reťaze
+      (1) Snehové reťaze alebo obdobné zariadenia znamenajú zariadenie na zlepšenie prenosu hnacích síl a smerovej stability, ktoré sú znížené snehom alebo ľadom nachádzajúcim sa medzi kolesom a povrchom jazdnej dráhy. Skúšanie snehových reťazí sa vykonáva na pneumatikách a na vozidle tej kategórie, pre ktorú sú reťaze určené. Hodnota najväčšej skúšobnej rýchlosti je najmenej 50 km · h-1, ak nie je výrobcom reťazí určená väčšia rýchlosť. Pri skúške je vozidlo zaťažené na 50 % užitočnej hmotnosti vozidla. Skúška reťazí pozostáva z tvarovej skúšky, skúšky opotrebovania a skúšky jazdných vlastností.
+      (2) Pri tvarovej skúške sa montáž a demontáž vykonáva podľa priloženého návodu výrobcu. Snehové reťaze musia byť prispôsobené tvaru pneumatík a musia sa dať upevniť na koleso pomocou upínacieho zariadenia. Pri montáži reťazí určených pre vozidlá kategórie M1, N1, O1 a O2 nesmie byť presah na vnútornej strane plášťa a na behúni väčší ako 20 mm a na vonkajšej strane väčší ako 25 mm. Snehové reťaze musia byť po vonkajšom obvode kolesa rozložené tak, že je účinnosť dosiahnutá v každej polohe kolesa. Po použití sa pripúšťa voľná najviac jedna osmina obvodu kolesa. Pri montáži snehových reťazí určených pre vozidlá kategórie M2, M3, N2, N3, O3, O4, T, R, S a PS nesmie byť presah na vnútornej strane plášťa a na behúni väčší ako 35 mm a na vonkajšej strane väčší ako 50 mm. Dvojité reťaze musia byť vybavené stredovou reťazou.
+      (3) Pri skúške opotrebovania sa kvalita materiálu snehových reťazí skúša vždy na nepoháňaných kolesách vozidla jednohodinovou jazdou na suchej betónovej jazdnej dráhe. Snehové reťaze po skúške nesmú byť poškodené tak, že je ovplyvnená ich funkčnosť. Skúška nemusí byť vykonaná, ak materiál použitý na behúňovú sieť spĺňa technické požiadavky, ktoré musia byť dokladované materiálovým listom alebo inou dokumentáciou, napríklad certifikátom o posúdení zhody, a to
+        a) tvrdosť jadra: 400 ± 100 HV 10,
+        b) tvrdosť povrchu: 750 HV 5,
+        c) hĺbková tvrdosť: 550 HV 10 vo vrstve (0,05 a. 0,1).d, kde „d“ je najmenšia hrúbka drôtu použitého na behúňovú sieť.
+      (4) Skúška jazdných vlastností sa vykonáva na suchej betónovej jazdnej dráhe a na jazdnej dráhe pokrytej snehom alebo ľadom v bežných prevádzkových podmienkach zrýchlenia, brzdenia a jazdy v zákrutách. Pri použití snehových reťazí nesmie byť výrazne znížená ovládateľnosť a smerová stabilita vozidla. Snehové reťaze nesmú spôsobiť žiadne poškodenie povrchu vozovky, motorového vozidla a pneumatík.
+      (5) Snehové reťaze podľa odseku 2 sa uvádzajú na trh s uvedením rozmerov pneumatík, na ktoré môžu byť namontované.
+    § 15
+    Laminátové doplnkové príslušenstvo a výbava
+      (1) Laminátové doplnkové príslušenstvo a výbava znamenajú zariadenia slúžiace na ochranu laku vozidla, najmä lemy vozidla, laminátové diely karosérie, ako sú kryty prahov, kryt sania vozidla, maska chladiča, nárazník, predný spojler, strešný spojler, zadný spojler, kryt ložnej plochy vozidla a okenných deflektorov, ochranné protioderové lišty.
+      (2) Laminátové doplnkové príslušenstvo a výbava musia spĺňať technické požiadavky podľa predpisov Európskej hospodárskej komisie č. 21 a 26.
+      (3) Inštaláciou laminátového doplnkového príslušenstva a výbavy na vozidlo musí zostať zabezpečený výhľad z miesta vodiča cez vnútorné spätné zrkadlo podľa predpisu Európskej hospodárskej komisie č. 46.
+      (4) Konštrukčné vyhotovenie laminátového doplnkového príslušenstva a výbavy musí byť také, že ich inštaláciou zostanú dodržané základné rozmery vozidla v súlade s predpismi upravujúcimi najväčšie povolené rozmery vozidiel.
+      (5) Montážou zadného spojlera nesmie byť obmedzená geometrická viditeľnosť tretieho brzdového svetla, ktoré je umiestnené na zadných dverách zo strany interiéru vozidla. Laminátové doplnky, ktoré majú priestor na montáž osvetlenia, najmä predných hmlových svetiel alebo tretieho brzdového svetla, musia byť usporiadané tak, že po ich montáži sú splnené technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 48.
+    § 16
+    Ochranné rámy
+      (1) Ochranné rámy a obdobné zariadenia sú zariadenia, ktorými sú čelná, spodná, bočná alebo zadná vonkajšia štruktúra vozidla vrátane jej prípojných jednotiek, ktoré sú určené na poskytovanie ochrany vozidla proti nárazu s iným vozidlom pri nízkej rýchlosti, najmä ochranný rúrkový rám alebo prídavný nárazník okrem nárazníka základnej výbavy. Patria sem tiež strešné rámy a obdobné zariadenia okrem zariadení s hmotnosťou nižšou ako 0,5 kg určených len na ochranu svetelných zariadení vozidla.
+      (2) Ochranné rámy musia spĺňať požiadavky na typové schválenie motorových vozidiel s ohľadom na ochranu chodcov a iných zraniteľných účastníkov cestnej premávky.
+      (3) Po montáži ochranných rámov na vozidlo nesmú byť prekročené najväčšie povolené rozmery a najväčšie povolené hmotnosti vozidla.
+      (4) Ak môže byť ochranný rám vybavený svetelným zariadením, ochranný rám musí spĺňať technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 48.
+      (5) Po montáži zadných ochranných rámov na vozidlo musí vozidlo spĺňať technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 58.
+      (6) Ochranné rámy musia byť spoľahlivo pripevnené k vozidlu a ich vonkajšie časti vrátane pripevňovacích častí musia mať polomer zakrivenia najmenej 2,50 mm.
+    § 17
+    Diskové koleso
+      (1) Diskové koleso znamená rotujúci nosný článok medzi pneumatikou a nápravou zvyčajne pozostávajúci z ráfika a z disku kolesa. Ráfik a disk kolesa môžu byť zabudované, trvalo pripevné alebo odmontovateľné.
+      (2) Diskové kolesá musia spĺňať technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 124 na odolnosť voči korózii, ohyb počas otáčania, valivosť, pevnosť vzhľadom na lámovosť hrán a iných kritických bodov a axiálny náraz na okraj kolesa.
+      (3) Priestor pre koleso v blatníku vozidla musí byť dostatočný na to, že pri ľubovoľnom vytočení kolesa a pri každej zmene polohy kolesa spôsobenej funkciou pruženia vozidla nedôjde k styku rotujúceho kolesa s inou časťou vozidla.
+    § 18
+    Elektrická a elektronická doplnková výbava
+      (1) Elektrickou a elektronickou doplnkovou výbavou vozidla sú najmä zariadenia určené na monitorovanie prevádzky jazdy vozidla pracujúce na princípe globálnych lokalizačných systémov, elektronické systémy určené na informovanie cestujúcich vo vozidle a obdobné elektrické alebo elektronické zariadenia slúžiace na zabudovanie do vozidla, zvyšujúce komfort prepravovaných osôb alebo zaznamenávajúce prevádzkové hodnoty vozidla.
+      (2) Elektrická alebo elektronická doplnková výbava musí spĺňať technické požiadavky na elektromagnetickú kompatibilitu podľa predpisu Európskej hospodárskej komisie č. 10.
+      (3) Po zabudovaní elektrickej a elektronickej doplnkovej výbavy do vozidla musia byť splnené technické požiadavky na
+        a) vnútorné vybavenie vozidiel podľa predpisu Európskej hospodárskej komisie č. 21 a
+        b) rozmery vnútorného priestoru podľa technickej normy22) alebo inej obdobnej technickej špecifikácie s porovnateľnými alebo prísnejšími požiadavkami.
+    § 19
+    Mechanické a elektromechanické zabezpečovacie zariadenia
+      (1) Zabezpečovacie zariadenia znamenajú systém, ktorého účelom je zabrániť neoprávnenému normálnemu spúšťaniu motora alebo iného zdroja hlavnej hnacej sily vozidla v kombinácii so systémom, ktorý blokuje riadenie, prevodové ústrojenstvo alebo radenie rýchlostí.
+      (2) Mechanické a elektromechanické zabezpečovacie zariadenia musia spĺňať technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 18, pričom dodatočnou montážou takého zariadenia nesmie byť obmedzená funkcia sériového zabezpečovacieho zariadenia.
+      (3) Ak montážou zabezpečovacieho zariadenia dochádza k zásahu do riadenia vozidla, musia byť splnené technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 12.
+      (4) Elektromechanické zabezpečovacie zariadenia musia spĺňať technické požiadavky na elektromagnetickú kompatibilitu a odrušenie podľa predpisu Európskej hospodárskej komisie č. 10.
+      (5) Elektronické zabezpečovacie zariadenia a vozidlové poplachové systémy slúžiace na oznámenie vniknutia do vozidla alebo rušivého zásahu do vozidla a zabezpečujúce dodatočnú ochranu proti neoprávnenému použitiu vozidla musia spĺňať technické požiadavky podľa predpisu Európskej hospodárskej komisie č. 97.
+    § 20
+    Odnímateľné transparenty
+      (1) Odnímateľné transparenty na strechu vozidla musia byť spoľahlivo pripevnené k vozidlu, nesmú presahovať pôdorysný obrys vozidla, okrem zadnej časti vozidla, a nesmú mať žiadne hroty ani ostré hrany a výčnelky; vonkajšie časti vrátane pripevňovacích častí musia mať polomer zakrivenia najmenej 2,50 mm. Z tejto hodnoty polomeru zakrivenia sú možné výnimky podľa predpisu Európskej hospodárskej komisie č. 26.
+      (2) Upevnenie nosiča batožiny musí spoľahlivo odolať preťaženiu v pozdĺžnom smere najmenej o hodnotu 6 G.
+      (3) Označenie vozidiel autoškôl musí spĺňať technické požiadavky podľa osobitného predpisu.23)
+      (4) Označenie vozidiel taxislužby musí spĺňať technické požiadavky podľa osobitného predpisu.24)
+    § 21
+    Technické požiadavky na jednotlivo vyrobené vozidlo [k § 25 ods. 2 zákona]
+      (1) Ak osobitné predpisy typového schválenia EÚ celého vozidla alebo vnútroštátneho typového schválenia celého vozidla (§ 9 ods. 1 zákona) ustanovujú technické požiadavky aj na jednotlivo vyrobené vozidlo, uplatňujú sa tieto technické požiadavky. Inak sa na jednotlivo vyrobené vozidlo uplatňujú technické požiadavky uvedené v odsekoch 2 až 4.
+      (2) Jednotlivo vyrobené vozidlo musí na schválenie spĺňať technické požiadavky na typové schválenie vozidla príslušnej kategórie. Ak typový schvaľovací orgán z opodstatnených dôvodov súvisiacich s bezpečnosťou, ochranou životného prostredia alebo verejného zdravia pre konkrétne vozidlo povolil podľa § 161 zákona výnimku z dodržania technických požiadaviek, vozidlo môže spĺňať alternatívne technické požiadavky.
+      (3) Alternatívnymi technickými požiadavkami sú opatrenia a technické požiadavky s cieľom zabezpečiť úroveň bezpečnosti, ochrany životného prostredia alebo verejného zdravia, ktorá je v čo najväčšej možnej miere rovnocenná s úrovňou technických požiadaviek príslušnej kategórie vozidla.
+      (4) Pri skúškach jednotlivo vyrobeného vozidla sa nevykonávajú deštrukčné skúšky. Používajú sa informácie poskytnuté výrobcom jednotlivého vozidla, ktorými sa preukazuje súlad s alternatívnymi technickými požiadavkami.
+    § 22
+    Technické požiadavky na jednotlivo vyrobené vozidlo s obmedzenou prevádzkou [k § 26 ods. 2 zákona]
+      (1) Jednotlivo vyrobené vozidlo s obmedzenou prevádzkou musí spĺňať základné technické požiadavky na
+        a) osvetlenie vozidla,
+        b) brzdové zariadenia,
+        c) zvuk vozidla,
+        d) spájacie zariadenia,
+        e) zvláštne výstražné svietidlo oranžovej farby.
+      (2) Spaľovací motor jednotlivo vyrobeného vozidla s obmedzenou prevádzkou musí byť použitý taký, ktorý je bežne vyrábaný a môže byť použitý z vyradeného vozidla.
+    § 23
+    Technické požiadavky na jednotlivo dokončované vozidlo [k § 27 ods. 2 zákona]
+      Na technické požiadavky, alternatívne technické požiadavky a na skúšky jednotlivo dokončovaného vozidla sa vzťahuje § 21 primerane.
+    § 24
+    Technické požiadavky na jednotlivo vyrobený a jednotlivo dovezený systém, komponent alebo samostatnú technickú jednotku [k § 28 ods. 3 zákona]
+      (1) Ak regulačné akty ustanovujú technické požiadavky aj na jednotlivý systém, komponent alebo samostatnú technickú jednotku, uplatňujú sa tieto technické požiadavky. Inak sa uplatňujú technické požiadavky uvedené v odsekoch 2 až 4.
+      (2) Jednotlivo vyrobený a jednotlivo dovezený systém, komponent alebo samostatná technická jednotka musia na schválenie spĺňať technické požiadavky na typové schválenie systému, komponentu alebo samostatnej technickej jednotky. Typový schvaľovací orgán môže konkrétnemu systému, komponentu alebo samostatnej technickej jednotke na základe odôvodneného návrhu povoliť výnimku, len ak systém, komponent alebo samostatná technická jednotka spĺňa alternatívne technické požiadavky; oslobodenie od dodržania technických požiadaviek možno pripustiť len z opodstatnených dôvodov súvisiacich s bezpečnosťou, ochranou životného prostredia alebo verejného zdravia.
+      (3) Alternatívnymi technickými požiadavkami sú opatrenia a technické požiadavky s cieľom zabezpečiť úroveň bezpečnosti, ochrany životného prostredia alebo verejného zdravia, ktorá je v čo najväčšej možnej miere rovnocenná s úrovňou technických požiadaviek na príslušný systém, komponent alebo samostatnú technickú jednotku.
+      (4) Pri skúškach jednotlivého systému, komponentu alebo samostatnej technickej jednotky sa nevykonávajú deštrukčné skúšky. Používajú sa informácie poskytnuté výrobcom jednotlivého systému, komponentu alebo samostatnej technickej jednotky, ktorými sa preukazuje súlad s alternatívnymi technickými požiadavkami.
+    § 25
+    Technické požiadavky na jednotlivo dovezené vozidlo [k § 29 ods. 2 zákona]
+      (1) Na technické požiadavky, na alternatívne technické požiadavky a na skúšky jednotlivo dovezeného vozidla z členského štátu Európskej únie (ďalej len „členský štát“) alebo zo zmluvného štátu sa vzťahuje § 21 primerane.
+      (2) Nové jednotlivo dovezené vozidlo musí na schválenie spĺňať
+        a) harmonizované technické požiadavky podľa osobitného predpisu,25) ak ide o vozidlo kategórie M1 alebo N1 vyrobené vo veľkých sériách, alebo
+        b) technické požiadavky na typové schválenie vozidla príslušnej kategórie.
+      (3) Ojazdené jednotlivo dovezené vozidlo z tretieho štátu musí na schválenie spĺňať technické požiadavky, ktoré boli použiteľné na danú kategóriu vozidla v Slovenskej republike v čase výroby vozidla, a musí spĺňať najmenej emisné limity znečisťujúcich látok vo výfukových plynoch EURO 2. Na alternatívne technické požiadavky a na skúšky jednotlivo dovezeného vozidla z členského štátu alebo zmluvného štátu sa vzťahuje § 21 primerane.
+    § 26
+    Technické požiadavky na vozidlo po hromadnej prestavbe [k § 34 ods. 5 zákona]
+      (1) Vozidlo po hromadnej prestavbe musí spĺňať technické požiadavky, aké boli ustanovené na typové schválenie vozidla príslušnej kategórie v čase jeho uvedenia do prevádzky v cestnej premávke. To neplatí pre hromadnú prestavbu, ak ide o zmenu alebo úpravu karosérie vozidla alebo zmenu alebo úpravu nadstavby vozidla, keď vozidlo musí spĺňať technické požiadavky, aké sú v čase schválenia hromadnej prestavby ustanovené na typové schválenie vozidla.
+      (2) Ak typový schvaľovací orgán povolil výnimku podľa § 161 zákona, hromadne prestavaný typ vozidla môže spĺňať alternatívne technické požiadavky, pričom oslobodenie od dodržania technických požiadaviek možno pripustiť len z opodstatnených dôvodov súvisiacich s bezpečnosťou, ochranou životného prostredia a bezpečnosťou cestujúcich.
+      (3) Alternatívnymi požiadavkami sú opatrenia a technické požiadavky s cieľom zabezpečiť úroveň bezpečnosti cestnej premávky, ochrany životného prostredia a bezpečnosti cestujúcich, ktorá je v čo najväčšej možnej miere rovnocenná s úrovňou technických požiadaviek platných pre príslušnú kategóriu vozidla.
+      (4) Pri skúškach hromadne prestavaného typu vozidla sa nevykonávajú deštrukčné skúšky. Používajú sa informácie poskytnuté výrobcom vozidla a výrobcom hromadne prestavaného typu vozidla, ktorými sa preukazuje súlad s alternatívnymi požiadavkami.
+    § 27
+    Technické požiadavky na jednotlivé vozidlo po prestavbe [k § 35 ods. 5 zákona]
+      (1) Na technické požiadavky, alternatívne technické požiadavky a na skúšky prestavaného jednotlivého vozidla sa vzťahuje § 26 primerane.
+      (2) Pre jednotlivo prestavané vozidlo montážou plynového zariadenia je možné dokladovať plnenie technických požiadaviek na emisie vykonaním emisnej kontroly zvláštnej.
+    § 28
+    Prechodné ustanovenie
+      Základné technické opisy vozidiel vydané v rámci vnútroštátneho typového schválenia alebo v rámci hromadnej prestavby typu vozidla vozidlám, ktoré neplnia technické požiadavky podľa tejto vyhlášky, zostávajú v platnosti do termínu podľa základného technického opisu, najdlhšie do 20. mája 2020.
+    § 29
+    Spoločné ustanovenie
+      Táto vyhláška bola prijatá v súlade s právne záväzným aktom Európskej únie v oblasti technických predpisov.26)
+  § 30
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 20. mája 2018.
+POZNÁMKY POD ČIAROU
+  1) Nariadenie vlády Slovenskej republiky č. 140/2009 Z. z., ktorým sa ustanovujú podrobnosti o typovom schvaľovaní motorových vozidiel a ich prípojných vozidiel, systémov, komponentov a samostatných technických jednotiek určených pre tieto vozidlá v znení neskorších predpisov. Nariadenie Európskeho parlamentu a Rady (EÚ) č. 167/2013 z 5. februára 2013 o schvaľovaní poľnohospodárskych a lesných vozidiel a o dohľade nad trhom s týmito vozidlami (Ú. v. EÚ L 60, 2. 3. 2013) v platnom znení. Nariadenie Európskeho parlamentu a Rady (EÚ) č. 168/2013 z 15. januára 2013 o schvaľovaní a dohľade nad trhom dvoj- alebo trojkolesových vozidiel a štvorkoliek (Ú. v. EÚ L 60, 2. 3. 2013) v platnom znení.
+  2) Časť B prílohy č. 1 k nariadeniu vlády Slovenskej republiky č. 140/2009 Z. z. v znení nariadenia vlády Slovenskej republiky č. 278/2013 Z. z. Čl. 3 bod 48 nariadenia (EÚ) č. 167/2013 v platnom znení. Čl. 3 bod 73 nariadenia (EÚ) č. 168/2013 v platnom znení.
+  3) STN 30 0026 Základná terminológia cestných vozidiel. Rozmery vozidiel. Termíny a definície.ISO 612 Cestné vozidlá. Rozmery motorových vozidiel a vlečných vozidiel. Termíny a definície.
+  4) Nariadenie Európskeho parlamentu a Rady (EÚ) 2016/1628 zo 14. septembra 2016 o požiadavkách na emisné limity plynných a pevných znečisťujúcich látok a typové schválenie spaľovacích motorov necestných pojazdných strojov, ktorým sa menia nariadenia (EÚ) č. 1024/2012 a (EÚ) č. 167/2013, a ktorým sa mení a zrušuje smernica 97/68/ES (Ú. v. EÚ L 252, 16. 9. 2016).
+  5) Dohoda o prijatí jednotných podmienok pre homologáciu (overovanie zhodnosti) a o vzájomnom uznávaní homologácie výstroja a súčastí motorových vozidiel (vyhláška ministra zahraničných vecí č. 176/1960 Zb.).
+  6) STN EN 15573 Stroje na zemné práce. Konštrukčné požiadavky na používanie na ceste (27 8003).
+  7) STN EN 12643 Stroje na zemné práce. Stroje na kolesovom podvozku. Požiadavky na systémy riadenia (mod ISO 5010: 1992) (27 7525).
+  8) STN ISO 10261 Stroje na zemné práce. Identifikačné číslo výrobku. Systém označovania (27 7807).
+  9) ISO 13766 Stroje na zemné práce – Elektromagnetická kompatibilita.
+  10) STN EN ISO 3457 Stroje na zemné práce. Kryty. Terminológia a technické požiadavky (ISO 3457) (27 7523).
+  11) ISO 6011 Stroje na zemné práce. Optické oznamovače prevádzky stroja.
+  12) STN EN ISO 3450 Stroje na zemné práce. Stroje na kolesovom podvozku alebo na rýchlobežnom gumenom pásovom podvozku. Požiadavky a skúšobné postupy na brzdové systémy (ISO 3450) (27 8150).
+  13) ISO 10265 Stroje na zemné práce. Pásové stroje. Požiadavky a skúšobné postupy na brzdové systémy.
+  14) ISO 12509 Stroje na zemné práce. Osvetľovacie a svetelné signalizačné zariadenia, označovacie/obrysové svietidlá a odrazové sklá.
+  15) ISO 1724 Cestné vozidlá. Prípojka na elektrické pripojenie ťažných a ťahaných vozidiel. 7 – pólové prípojky pre vozidlá napájané 12 V menovitým napätím.ISO 1185 Cestné vozidlá. Prípojka na elektrické pripojenie ťažných a ťahaných vozidiel. 7 – pólové prípojky pre vozidlá napájané 24 V menovitým napätím.
+  16) STN EN 15059 + A1 Snežné pásové vozidlo. Bezpečnostné požiadavky (27 3611).
+  17) STN 30 4002 Elektrické zariadenia motorových vozidiel.
+  18) Nariadenie vlády Slovenskej republiky č. 127/2016 Z. z. o elektromagnetickej kompatibilite.
+  19) STN ISO 3795 Cestné vozidlá, traktory, poľnohospodárske a lesnícke stroje. Stanovenie horľavosti materiálov použitých v interiéri vozidla (30 0577).
+  20) STN 80 0055 Textílie. Textilné a odevné výrobky. Technické požiadavky a skúšobné metódy.
+  21) § 1 vyhlášky Ministerstva vnútra Slovenskej republiky č. 9/2009 Z. z., ktorou sa vykonáva zákon o cestnej premávke a o zmene a doplnení niektorých zákonov.
+  22) STN 30 0723 Cestné motorové vozidlá. Rozmery vnútorného priestoru karosérie osobných automobilov.
+  23) § 6 vyhlášky Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky č. 45/2016 Z. z., ktorou sa vykonáva zákon č. 93/2005 Z. z. o autoškolách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  24) § 30 ods. 1 písm. f) zákona č. 56/2012 Z. z. o cestnej doprave.
+  25) § 27a nariadenia vlády Slovenskej republiky č. 140/2009 Z. z. v znení nariadenia vlády č. 278/2013 Z. z.
+  26) Smernica Európskeho parlamentu a Rady (EÚ) 2015/1535 z 9. septembra 2015, ktorou sa stanovuje postup pri poskytovaní informácií v oblasti technických predpisov a pravidiel vzťahujúcich sa na služby informačnej spoločnosti (Ú. v. EÚ L 241, 17. 9. 2015).
+</regulation_text>

@@ -1,0 +1,115 @@
+<regulation>
+id: 447/2006 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva spravodlivosti Slovenskej republiky
+issued: 2006-06-26 (z 26. júna 2006)
+effective from: 2006-09-01
+still in force: True
+title: o organizácii poskytovania zdravotnej starostlivosti v Zbore väzenskej a justičnej stráže
+opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 47 ods. 3 zákona č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení zákona č. 350/2005 Z. z. po dohode s Ministerstvom zdravotníctva Slovenskej republiky ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 47 ods. 3 of act 576/2004 (printed as „§ 47 ods. 3 zákona č. 576/2004 Z. z.“)
+[version 20060601] cited unit:
+  (3) Organizáciu poskytovania zdravotnej starostlivosti v pôsobnosti Ministerstva obrany Slovenskej republiky, Ministerstva vnútra Slovenskej republiky, Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky a Ministerstva spravodlivosti Slovenskej republiky upravia jednotlivé ústredné orgány štátnej správy všeobecne záväznými právnymi predpismi, ktoré vydajú po dohode s ministerstvom zdravotníctva.
+[version 20060601] enclosing section:
+  § 47
+    (1) Ministerstvo vnútra Slovenskej republiky, Ministerstvo obrany Slovenskej republiky, Ministerstvo spravodlivosti Slovenskej republiky a Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej republiky vo vzťahu k poskytovateľom, ktorí poskytujú zdravotnú starostlivosť osobám plniacim ich úlohy podľa osobitných predpisov,54) usmerňujú, organizujú, kontrolujú poskytovanie zdravotnej starostlivosti a zaraďujú zdravotníckych pracovníkov týchto poskytovateľov na ďalšie vzdelávanie.
+    (2) Činnosti podľa odseku 1 pre Slovenskú informačnú službu a Národný bezpečnostný úrad zabezpečuje Ministerstvo vnútra Slovenskej republiky.
+    (3) Organizáciu poskytovania zdravotnej starostlivosti v pôsobnosti Ministerstva obrany Slovenskej republiky, Ministerstva vnútra Slovenskej republiky, Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky a Ministerstva spravodlivosti Slovenskej republiky upravia jednotlivé ústredné orgány štátnej správy všeobecne záväznými právnymi predpismi, ktoré vydajú po dohode s ministerstvom zdravotníctva.
+    (4) Organizáciu poskytovania zdravotnej starostlivosti v Slovenskej informačnej službe a Národnom bezpečnostnom úrade ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo vnútra Slovenskej republiky po dohode s ministerstvom zdravotníctva.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 576/2004 o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov (version(s): 20060601)
+- [paragraf-2.odsek-19] Vymedzenie základných pojmov
+  (19) Ošetrovateľský proces je systematická, racionálna a individualizovaná metóda plánovania, poskytovania a dokumentovania ošetrovateľskej starostlivosti a pôrodnej asistencie. Jeho cieľom je určovať skutočné alebo predpokladané problémy osoby v súvislosti so starostlivosťou o zdravie, naplánovať uspokojenie zistených potrieb, vykonať, dokumentovať a vyhodnotiť špecifické ošetrovateľské zásahy na ich uspokojenie. Súčasťou ošetrovateľského procesu je určenie sesterskej diagnózy. Sesterské diagnózy a diagnózy v pôrodnej asistencii ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo zdravotníctva”).
+- [paragraf-3.odsek-10] Katalóg zdravotných výkonov a zoznam zdravotných výkonov
+  (10) Katalóg zdravotných výkonov vydáva vláda Slovenskej republiky nariadením.
+- [paragraf-3.odsek-11] Katalóg zdravotných výkonov a zoznam zdravotných výkonov
+  (11) Zoznam zdravotných výkonov vydáva vláda Slovenskej republiky nariadením.
+- [paragraf-39a.odsek-2] 
+  (2) Poskytovateľ podľa § 35 ods. 1 je povinný používať jedinečný číselný kód pridelený darcovi a všetkým produktom súvisiacim s ním. Jedinečný číselný kód sa prideľuje z jednotného systému kódovania, ktorého podrobnosti ustanoví vláda Slovenskej republiky nariadením.
+- [paragraf-39a.odsek-3] 
+  (3) Všetky tkanivá alebo bunky musia byť označené štítkom, ktorý obsahuje predpísané informácie o odbere tkanív alebo buniek, o spracovaní, skladovaní alebo distribúcii tkanív alebo buniek. Rozsah informácií na štítku ustanoví vláda Slovenskej republiky nariadením.
+- [paragraf-39a.odsek-9] 
+  (9) Tkanivá alebo bunky, ktoré môžu distribuovať poskytovatelia priamo na okamžité použitie príjemcovi, ak majú povolenie na distribúciu podľa osobitného predpisu,4) ustanoví vláda Slovenskej republiky nariadením.
+- [paragraf-39b.odsek-6] 
+  (6) Poskytovateľ podľa § 35 ods. 1 zabezpečuje, aby balenia tkanív alebo buniek spĺňali požiadavky vedeckého a technického pokroku. Technické parametre a ďalšie podrobnosti o balení tkanív a buniek ustanoví vláda Slovenskej republiky nariadením.
+- [paragraf-39b.odsek-8] 
+  (8) Poskytovateľ podľa § 35 ods. 1 je povinný zabezpečiť kvalitu tkanív a buniek počas prepravy podľa podrobností uvedených v nariadení vlády Slovenskej republiky, ktoré vydá vláda Slovenskej republiky.
+- [paragraf-39d.odsek-4] 
+  (4) Vláda Slovenskej republiky ustanoví nariadením
+    a) podrobnosti o odberoch, darcovstve orgánov a kritériách výberu darcov orgánov,
+    b) podrobnosti o odberoch, darcovstve tkanív a buniek a kritériách výberu darcov tkanív a buniek,
+    c) podrobnosti o systéme dodržiavania a zaistenia kvality tkanív a buniek,
+    d) podrobnosti o laboratórnych testoch požadovaných pre darcov orgánov, tkanív a buniek,
+    e) podrobnosti o postupoch pri odberoch buniek alebo tkanív a pri ich prevzatí poskytovateľom podľa § 35 ods. 1,
+    f) podrobnosti o spracovaní, uschovaní, skladovaní alebo distribúcii tkanív a buniek,
+    g) podrobnosti o požiadavkách na priamu distribúciu špecifických tkanív a buniek príjemcovi,
+    h) podrobnosti o balení, štítku a rozsahu informácií uvádzaných na štítku v súvislosti s tkanivami, bunkami a výrobkami z nich,
+    i) podrobnosti o kódovaní darcovstva tkanív a buniek,
+    j) podrobnosti o manipulácii s tkanivami a bunkami, ktoré majú byť znehodnotené,
+    k) podrobnosti o hlásení a vyšetrovaní nežiaducich reakcií a udalostí a prijatých opatreniach.
+- [paragraf-44.odsek-3] 
+  (3) Záväzné štandardy sú nástroje porovnateľnosti, informačno-komunikačné technológie, štruktúry a formáty dátových rozhraní, štruktúra, kvalita, čas a spôsob evidencie údajov a poskytovania údajov a ďalšie štandardizované predpisy a postupy. Údaje evidované v zdravotníckych informačných systémoch musia byť zrozumiteľné, prehľadné a preukazné a musia poskytovať pravdivý obraz o zaznamenaných skutočnostiach. Záväzné štandardy ustanoví ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+- [paragraf-47.odsek-3] 
+  (3) Organizáciu poskytovania zdravotnej starostlivosti v pôsobnosti Ministerstva obrany Slovenskej republiky, Ministerstva vnútra Slovenskej republiky, Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky a Ministerstva spravodlivosti Slovenskej republiky upravia jednotlivé ústredné orgány štátnej správy všeobecne záväznými právnymi predpismi, ktoré vydajú po dohode s ministerstvom zdravotníctva.
+- [paragraf-47.odsek-4] 
+  (4) Organizáciu poskytovania zdravotnej starostlivosti v Slovenskej informačnej službe a Národnom bezpečnostnom úrade ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo vnútra Slovenskej republiky po dohode s ministerstvom zdravotníctva.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Úvodné ustanovenia
+    (1) Zdravotná starostlivosť v Zbore väzenskej a justičnej stráže (ďalej len „zbor“) sa poskytuje v zdravotníckom zariadení ústavu na výkon väzby, ústavu na výkon trestu odňatia slobody, ústavu na výkon trestu odňatia slobody pre mladistvých a v nemocnici pre obvinených a odsúdených (ďalej len „zdravotnícke zariadenie“).
+    (2) Zdravotníckymi zariadeniami podľa odseku 1 sú
+      a) ambulancia všeobecnej ambulantnej zdravotnej starostlivosti,
+      b) ambulancia špecializovanej ambulantnej zdravotnej starostlivosti,
+      c) zariadenia spoločných vyšetrovacích a liečebných zložiek,
+      d) psychiatrické oddelenie na výkon ochranného liečenia.1)
+    § 2
+      (1) Zdravotnú starostlivosť v zbore poskytujú zdravotnícki pracovníci v služobnom pomere2) a zdravotnícki pracovníci v pracovnoprávnom vzťahu.3)
+      (2) Zdravotná starostlivosť v zbore4) sa poskytuje ako
+        a) ambulantná zdravotná starostlivosť
+          1. všeobecná a
+          2. špecializovaná,
+        b) ústavná zdravotná starostlivosť.
+    § 3
+      (1) Zdravotná starostlivosť v zbore4) sa poskytuje
+        a) osobe vo väzbe (ďalej len „obvinený“) v rozsahu podľa § 2 ods. 2,
+        b) osobe vo výkone trestu odňatia slobody (ďalej len „odsúdený“) v rozsahu podľa § 2 ods. 2,
+        c) príslušníkovi zboru v rozsahu podľa § 2 ods. 2 písm. a),
+        d) zamestnancovi zboru v rozsahu podľa § 2 ods. 2 písm. a).
+      (2) Inej osobe možno zdravotnú starostlivosť v zbore poskytovať v rozsahu podľa § 2 ods. 2 písm. a) na základe dohody o poskytovaní zdravotnej starostlivosti; návrh na uzatvorenie dohody osoba predkladá riaditeľovi ústavu na výkon väzby, riaditeľovi ústavu na výkon trestu odňatia slobody, riaditeľovi ústavu na výkon trestu odňatia slobody pre mladistvých alebo riaditeľovi nemocnice pre obvinených a odsúdených, ktorý o návrhu rozhodne na základe stanoviska vedúceho lekára príslušného zdravotníckeho zariadenia. Návrh na uzatvorenie dohody možno odmietnuť v prípadoch ustanovených osobitným predpisom.5)
+    § 4
+    Určenie poskytovateľa zdravotnej starostlivosti
+      (1) Ambulantná zdravotná starostlivosť sa obvineným a odsúdeným poskytuje v zdravotníckych zariadeniach uvedených v § 1 ods. 2, ak osobitné predpisy neustanovujú inak.6)
+      (2) Ústavná zdravotná starostlivosť sa obvineným a odsúdeným poskytuje v nemocnici pre obvinených a odsúdených, ak osobitné predpisy neustanovujú inak.7)
+      (3) Všeobecná ambulantná zdravotná starostlivosť sa osobám uvedeným v § 3 ods. 1 písm. c) a d) a iným osobám podľa § 3 ods. 2 poskytuje v zdravotníckych zariadeniach uvedených v § 1 ods. 2 písm. a).
+      (4) Príslušníkovi zboru sa zdravotná starostlivosť podľa odseku 3 poskytuje v zdravotníckom zariadení ústavu na výkon väzby, ústavu na výkon trestu odňatia slobody, ústavu na výkon trestu odňatia slobody pre mladistvých alebo v nemocnici pre obvinených a odsúdených (ďalej len „ústav“), v ktorom je podľa osobitného predpisu7) do funkcie ustanovený alebo vymenovaný; príslušníkovi zboru z Generálneho riaditeľstva zboru sa zdravotná starostlivosť podľa odseku 3 poskytuje v Ústave na výkon väzby v Bratislave.
+      (5) Ustanovenie odseku 4 sa nepoužije, ak poskytovateľa zdravotnej starostlivosti určil služobný orgán alebo služobný úrad podľa osobitného predpisu.8)
+    § 5
+    Spoločné ustanovenia
+      (1) Ordinačné hodiny zdravotníckych zariadení, v ktorých sa poskytuje ambulantná zdravotná starostlivosť, schvaľuje Generálne riaditeľstvo zboru na návrh poskytovateľa.
+      (2) Pri poskytovaní zdravotnej starostlivosti obvinenému alebo odsúdenému v zdravotníckom zariadení zboru môže byť v miestnosti, kde sa starostlivosť poskytuje, prítomný príslušník zboru rovnakého pohlavia, ak o to požiada ošetrujúci zdravotnícky pracovník v záujme ochrany života alebo zdravia prítomných osôb; ak sa zdravotná starostlivosť poskytuje v inom zdravotníckom zariadení, ako je uvedené v § 1 ods. 2, prítomnosť príslušníka zboru rovnakého pohlavia musí byť zachovaná.
+  § 6
+  Zrušovacie ustanovenie
+    Zrušuje sa vyhláška Ministerstva spravodlivosti Slovenskej republiky č. 359/1996 Z. z. o organizácii a poskytovaní zdravotnej starostlivosti v Zbore väzenskej a justičnej stráže Slovenskej republiky.
+  § 7
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. septembra 2006.
+POZNÁMKY POD ČIAROU
+  1) § 83 ods. 1 vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 664/2005 Z. z., ktorou sa vydáva Poriadok výkonu trestu odňatia slobody.
+  2) § 2 zákona č. 73/1998 Z. z. o štátnej službe príslušníkov Policajného zboru, Slovenskej informačnej služby, Zboru väzenskej a justičnej stráže Slovenskej republiky a Železničnej polície v znení neskorších predpisov.
+  3) § 42 a 226 Zákonníka práce v znení neskorších predpisov.
+  4) § 4 ods. 1 písm. k) zákona č. 4/2001 Z. z. o Zbore väzenskej a justičnej stráže v znení neskorších predpisov.
+  5) § 12 ods. 2 zákona č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  6) § 3 ods. 3 zákona č. 221/2006 Z. z. o výkone väzby. § 5 ods. 3 zákona č. 475/2005 Z. z. o výkone trestu odňatia slobody a o zmene a doplnení niektorých zákonov.
+  7) § 33 zákona č. 73/1998 Z. z. v znení neskorších predpisov.
+  8) § 11 ods. 7 zákona č. 576/2004 Z. z.
+</regulation_text>

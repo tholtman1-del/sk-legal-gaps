@@ -1,0 +1,466 @@
+<regulation>
+id: 309/2006 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2006-05-03 (z 3. mája 2006)
+effective from: 2006-05-31
+still in force: True
+title: o technických požiadavkách na výfukové systémy a o prípustnej hladine hluku motorových vozidiel
+opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. j) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky v znení neskorších predpisov a podľa § 5 ods. 26, § 6 ods. 16, § 7 ods. 19 a § 8 ods. 24 zákona č. 725/2004 Z. z. o podmienkach prevádzky vozidiel v premávke na pozemných komunikáciách a o zmene a doplnení niektorých zákonov nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 2 ods. 1 písm. j) of act 19/2002 (printed as „§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.“)
+[version 20060101] lead-in of enclosing unit: Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+[version 20060101] cited unit:
+  j) dopravy,
+[version 20060101] enclosing section:
+  § 2
+  Vymedzenie oblastí
+    (1) Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+      a) colného práva,
+      b) bankového práva,
+      c) vedenia účtov a daní obchodných spoločností,
+      d) duševného vlastníctva,
+      e) ochrany pracovníkov na pracovisku,
+      f) finančných služieb,
+      g) ochrany spotrebiteľa,
+      h) technických predpisov a noriem,
+      i) využitia jadrovej energie,
+      j) dopravy,
+      k) pôdohospodárstva,
+      l) životného prostredia,
+      m) voľného pohybu pracovníkov.
+    (2) Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony. Aproximačné nariadenie nemožno vydať ani vtedy, ak by sa jeho prijatím mal vytvoriť nový štátny orgán.
+[current version of the act] provision still exists: True
+
+## § 5 ods. 26 of act 725/2004 (printed as „§ 5 ods. 26“)
+[version 20050715] cited unit:
+  (26) Podrobnosti o typovom schválení ES vozidla a o technických požiadavkách, ktoré musí vozidlo spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia ES a o limitoch končiacich sérií vozidiel ustanoví nariadenie vlády Slovenskej republiky (ďalej len „nariadenie vlády“).
+[version 20050715] enclosing section:
+  § 5
+  Typové schválenie a typové schválenie ES vozidla
+    (1) Výrobca alebo zástupca výrobcu typu vozidla je pred jeho uvedením do prevádzky v premávke na pozemných komunikáciách povinný písomne požiadať štátny dopravný úrad [§ 99 písm. o)] o udelenie typového schválenia, udelenie typového schválenia ES alebo o uznanie typového schválenia ES. Žiadosť o udelenie typového schválenia ES vozidla a o jeho rozšírenie sa môže podať len v jednom členskom štáte. Žiadosť o udelenie typového schválenia, udelenie typového schválenia ES alebo o uznanie typového schválenia ES vozidla sa podáva za každý typ vozidla.
+    (2) Štátny dopravný úrad môže pred udelením typového schválenia alebo typového schválenia ES vozidla uložiť výrobcovi alebo zástupcovi výrobcu vykonanie testov, a ak je to potrebné, aj kontrolu hromadnej montáže systému, komponentu alebo samostatnej technickej jednotky v poverenej technickej službe overovania vozidiel, systémov, komponentov alebo samostatných technických jednotiek a overovania ich zhodnosti, overovania typu spaľovacích motorov inštalovaných v necestných strojoch a overovania ich zhodnosti (ďalej len „poverená technická služba overovania vozidiel“). Výrobca alebo zástupca výrobcu je povinný na vlastné náklady zabezpečiť vykonanie určených testov alebo kontrol.
+    (3) Žiadosť výrobcu alebo zástupcu výrobcu o udelenie typového schválenia vozidla musí obsahovať
+      a) identifikačné údaje o žiadateľovi, a to
+        1. ak ide o fyzickú osobu - podnikateľa, meno a priezvisko, dátum a miesto narodenia, adresu trvalého pobytu, obchodné meno, identifikačné číslo, ak bolo pridelené, miesto podnikania a podpis,
+        2. ak ide o právnickú osobu – podnikateľa, obchodné meno a sídlo, identifikačné číslo (IČO), meno a priezvisko osoby alebo osôb, ktoré sú jeho štatutárnym orgánom, podpis štatutárneho orgánu a odtlačok pečiatky,
+      b) značku, obchodný názov, typ, druh a kategóriu vozidla,
+      c) účel, na ktorý má byť typ vozidla použitý,
+      d) údaj o tom, či typ vozidla bude uvedený do prevádzky v premávke na pozemných komunikáciách v Slovenskej republike.
+    (4) Prílohou k žiadosti podľa odseku 3 sú
+      a) informačný zväzok,
+      b) vyhlásenie výrobcu o systéme riadenia kvality a kontroly výroby.6)
+    (5) Štátny dopravný úrad udelí typové schválenie vozidla, ak žiadateľ splnil podmienky uvedené v odsekoch 2 až 4 a ak typ vozidla z hľadiska konštrukcie spĺňa technické požiadavky ustanovené všeobecne záväznými právnymi predpismi vydanými na vykonanie tohto zákona a neohrozuje bezpečnosť premávky na pozemných komunikáciách, životné prostredie alebo bezpečnosť cestujúcich; inak žiadosť zamietne.
+    (6) Ak štátny dopravný úrad udelí typové schválenie podľa odseku 5,
+      a) vydá rozhodnutie o udelení typového schválenia vozidla, v ktorom môže určiť ďalšie podmienky,
+      b) udelí osvedčenie o typovom schválení vozidla a pridelí značku typového schválenia,
+      c) vydá základný technický opis vozidla s obmedzenou platnosťou najviac na dva roky.
+    (7) Ak bude typ vozidla uvedený do prevádzky v premávke na pozemných komunikáciách v Slovenskej republike, štátny dopravný úrad do rozhodnutia a základného technického opisu vozidla podľa odseku 6 uvedie, či typ vozidla vzhľadom na svoju konštrukciu a vyhotovenie podlieha alebo nepodlieha prihláseniu do evidencie vozidiel.5) Na žiadosť držiteľa osvedčenia o typovom schválení vozidla štátny dopravný úrad predĺži platnosť základného technického opisu vozidla, ak vozidlo spĺňa technické požiadavky ustanovené všeobecne záväznými právnymi predpismi vydanými na vykonanie tohto zákona.
+    (8) Výrobca alebo zástupca výrobcu je povinný ku každému vozidlu, ktoré vyrobil alebo doviezol a ktoré má udelené typové schválenie podľa odsekov 6 a 7 a bude uvedené do prevádzky na pozemných komunikáciách v Slovenskej republike, vystaviť a vydať osvedčenie o evidencii, ak vozidlo podlieha prihláseniu do evidencie vozidiel,5) alebo technické osvedčenie vozidla, ak vozidlo nepodlieha prihláseniu do evidencie vozidiel.5)
+    (9) Žiadosť výrobcu alebo zástupcu výrobcu o udelenie typového schválenia ES vozidla musí obsahovať náležitosti podľa odseku 3 písm. a) až d).
+    (10) Prílohou k žiadosti podľa odseku 9 sú
+      a) informačný zväzok,
+      b) vyhlásenie výrobcu o systéme riadenia kvality a kontroly výroby,6)
+      c) vyhlásenie výrobcu alebo zástupcu výrobcu, že žiadosť o udelenie typového schválenia ES nebola podaná v inom členskom štáte.
+    (11) Štátny dopravný úrad udelí typové schválenie ES vozidla, ak žiadateľ splnil podmienky uvedené v odsekoch 2, 9 a 10 a ak typ vozidla z hľadiska konštrukcie spĺňa podmienky ustanovené medzinárodnými zmluvami,4) a technické požiadavky ustanovené všeobecne záväznými právnymi predpismi vydanými na vykonanie tohto zákona a neohrozuje bezpečnosť premávky na pozemných komunikáciách, životné prostredie alebo bezpečnosť cestujúcich; inak žiadosť zamietne.
+    (12) Ak štátny dopravný úrad udelí typové schválenie ES vozidla podľa odseku 11
+      a) a žiadosť podľa odseku 9 podal výrobca so sídlom na území Slovenskej republiky, štátny dopravný úrad
+        1. vydá rozhodnutie o udelení typového schválenia ES vozidla, v ktorom môže určiť ďalšie podmienky,
+        2. udelí osvedčenie o typovom schválení ES vozidla a pridelí značku typového schválenia ES.
+        Ak typ vozidla bude uvedený do prevádzky v premávke na pozemných komunikáciách v Slovenskej republike, v rozhodnutí uvedie, či typ vozidla vzhľadom na svoju konštrukciu a vyhotovenie podlieha alebo nepodlieha prihláseniu do evidencie vozidiel;5)
+      b) a žiadosť podľa odseku 9 podal výrobca so sídlom mimo územia Slovenskej republiky alebo zástupca výrobcu, štátny dopravný úrad udelí osvedčenie o typovom schválení ES vozidla a pridelí značku typového schválenia ES.
+    (13) Výrobca so sídlom na území Slovenskej republiky je povinný ku každému vozidlu, ktoré vyrobil a ktoré má udelené typové schválenie ES podľa odsekov 11 a 12, vystaviť osvedčenie o zhode vozidla COC. Ak bude vozidlo uvedené do prevádzky v premávke na pozemných komunikáciách v Slovenskej republike, výrobca alebo zástupca výrobcu je povinný vystaviť a vydať osvedčenie o evidencii, ak vozidlo podlieha prihláseniu do evidencie vozidiel,5) alebo technické osvedčenie vozidla, ak vozidlo nepodlieha prihláseniu do evidencie vozidiel.5)
+    (14) Osvedčenie o zhode vozidla COC sa vyhotovuje tak, aby sa zabránilo falšovaniu. Na tento účel sa na tlač musí použiť papier chránený buď farebným grafickým vyhotovením, alebo vodotlačou, ktorá obsahuje identifikačnú značku výrobcu.
+    (15) Žiadosť zástupcu výrobcu o uznanie typového schválenia ES vozidla musí obsahovať náležitosti podľa odseku 3 písm. a) až d).
+    (16) Prílohou k žiadosti podľa odseku 15 sú
+      a) kópia osvedčenia o typovom schválení ES udelená iným členským štátom,
+      b) doklad s uvedením mena, priezviska a vzoru podpisu osoby oprávnenej podpisovať osvedčenie o zhode vozidla COC a jej funkcie v organizácii.
+    (17) Štátny dopravný úrad uzná typové schválenie ES vozidla, ak zástupca výrobcu splnil podmienky uvedené v odsekoch 15 a 16; inak žiadosť zamietne.
+    (18) Ak štátny dopravný úrad uzná typové schválenie ES vozidla podľa odseku 17, vydá rozhodnutie o uznaní typového schválenia ES vozidla, v ktorom môže určiť ďalšie podmienky. Ak bude typ vozidla uvedený do prevádzky v premávke na pozemných komunikáciách v Slovenskej republike, štátny dopravný úrad v rozhodnutí uvedie, či typ vozidla vzhľadom na svoju konštrukciu a vyhotovenie podlieha alebo nepodlieha prihláseniu do evidencie vozidiel.5)
+    (19) Zástupca výrobcu je povinný ku každému vozidlu, ktoré doviezol a ktoré má uznané typové schválenie ES podľa odseku 17, dodať osvedčenie o zhode vozidla COC, a ak bude vozidlo uvedené do prevádzky v premávke na pozemných komunikáciách v Slovenskej republike, vystaviť a vydať osvedčenie o evidencii, ak vozidlo podlieha prihláseniu do evidencie vozidiel,5) alebo technické osvedčenie vozidla, ak vozidlo nepodlieha prihláseniu do evidencie vozidiel.5)
+    (20) Na konanie o rozšírenie udeleného typového schválenia alebo typového schválenia ES vozidla sa primerane vzťahujú ustanovenia odsekov 2 až 5, 9 až 11; na vystavenie a vydanie príslušných dokladov vozidla výrobcom alebo zástupcom výrobcu sa primerane vzťahujú ustanovenia odsekov 8, 13 a 14.
+    (21) Ak štátny dopravný úrad rozšíri udelené typové schválenie alebo typové schválenie ES vozidla podľa odseku 20,
+      a) vydá rozhodnutie o rozšírení udeleného typového schválenia alebo typového schválenia ES vozidla, v ktorom môže určiť ďalšie podmienky,
+      b) udelí osvedčenie o rozšírení typového schválenia alebo typového schválenia ES vozidla s číslom rozšírenia pôvodného osvedčenia a pridelí značku typového schválenia alebo značku typového schválenia ES s číslom rozšírenia pôvodného osvedčenia,
+      c) vydá základný technický opis vozidla s obmedzenou platnosťou najviac na dva roky, ak ide o rozšírenie typového schválenia.
+    (22) Na žiadosť držiteľa osvedčenia o typovom schválení podľa odseku 21 písm. b) štátny dopravný úrad predĺži platnosť základného technického opisu vozidla, ak vozidlo spĺňa technické požiadavky ustanovené všeobecne záväznými právnymi predpismi vydanými na vykonanie tohto zákona.
+    (23) Vozidlo, ktoré má udelené osvedčenie o typovom schválení podľa odseku 6 alebo osvedčenie o typovom schválení ES podľa odseku 12, alebo má vydané rozhodnutie o uznaní typového schválenia ES podľa odseku 18, alebo rozhodnutie o rozšírení udeleného typového schválenia alebo typového schválenia ES podľa odseku 21 a ktorého výrobná séria sa končí z dôvodu zmeny ustanovených schvaľovacích podmienok, môže sa uvádzať do prevádzky na pozemných komunikáciách v Slovenskej republike najviac po dobu ustanovenú nariadením vlády pre príslušnú kategóriu vozidla.
+    (24) Štátny dopravný úrad nesmie udeliť typové schválenie alebo typové schválenie ES, alebo uznať typové schválenie ES vozidla s riadením na pravej strane alebo v strede vozidla; to neplatí, ak ide o typ vozidla jednoúčelového využitia, ktoré vyžaduje také umiestnenie riadenia.
+    (25) Zoznam schválených typov vozidiel štátny dopravný úrad uverejňuje vo vestníku ministerstva.
+    (26) Podrobnosti o typovom schválení ES vozidla a o technických požiadavkách, ktoré musí vozidlo spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia ES a o limitoch končiacich sérií vozidiel ustanoví nariadenie vlády Slovenskej republiky (ďalej len „nariadenie vlády“).
+    (27) Podrobnosti o typovom schválení vozidla a o technických požiadavkách, ktoré musí vozidlo spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia, o podmienkach predĺženia doby platnosti základného technického opisu vozidla a o limitoch končiacich sérií vozidiel, ustanoví všeobecne záväzný právny predpis.
+[current version of the act] provision still exists: True
+
+## § 6 ods. 16 of act 725/2004 (printed as „§ 6 ods. 16“)
+[version 20050715] cited unit:
+  (16) Podrobnosti o typovom schválení ES vozidla vyrobeného v malej sérii a o technických požiadavkách, ktoré musí vozidlo vyrobené v malej sérii spĺňať z hľadiska konštrukcie, o limitoch malých sérií vozidiel podľa príslušnej kategórie a o limitoch končiacich malých sérií vozidiel podľa príslušnej kategórie, ustanoví nariadenie vlády.
+[version 20050715] enclosing section:
+  § 6
+  Typové schválenie a typové schválenie ES vozidla vyrobeného v malej sérii
+    (1) Malou sériou hromadnej výroby typu vozidla sa rozumie výroba alebo dovoz vozidiel vyrobených alebo dovezených v priebehu jedného kalendárneho roka, ktorá nesmie presiahnuť počet ustanovený pre príslušnú kategóriu vozidla nariadením vlády (ďalej len „vozidlo vyrobené v malej sérii“).
+    (2) Výrobca alebo zástupca výrobcu typu vozidla vyrobeného v malej sérii je pred jeho uvedením do prevádzky v premávke na pozemných komunikáciách povinný písomne požiadať štátny dopravný úrad [§ 99 písm. o)] o udelenie typového schválenia, udelenie typového schválenia ES alebo o uznanie typového schválenia ES. Žiadosť o udelenie typového schválenia ES vozidla vyrobeného v malej sérii a o jeho rozšírenie sa môže podať len v jednom členskom štáte. Žiadosť o udelenie typového schválenia, udelenie typového schválenia ES alebo o uznanie typového schválenia ES vozidla vyrobeného v malej sérii sa podáva za každý typ vozidla.
+    (3) Štátny dopravný úrad môže pred udelením typového schválenia alebo typového schválenia ES vozidla vyrobeného v malej sérii uložiť výrobcovi alebo zástupcovi výrobcu vykonanie testov, a ak je to potrebné, aj kontrolu hromadnej montáže systému, komponentu alebo samostatnej technickej jednotky v poverenej technickej službe overovania vozidiel. Výrobca alebo zástupca výrobcu je povinný na vlastné náklady zabezpečiť vykonanie určených testov alebo kontrol.
+    (4) Žiadosť výrobcu alebo zástupcu výrobcu o udelenie typového schválenia vozidla vyrobeného v malej sérii musí obsahovať náležitosti podľa § 5 ods. 3 a 4.
+    (5) Na postup štátneho dopravného úradu pri rozhodovaní v konaní o udelenie typového schválenia vozidla vyrobeného v malej sérii sa primerane vzťahujú ustanovenia § 5 ods. 5 až 7. Na vystavenie a vydanie príslušných dokladov vozidla výrobcom alebo zástupcom výrobcu sa primerane vzťahuje ustanovenie § 5 ods. 8.
+    (6) Žiadosť výrobcu alebo zástupcu výrobcu o udelenie typového schválenia ES vozidla vyrobeného v malej sérii musí obsahovať náležitosti podľa § 5 ods. 9 a 10.
+    (7) Na postup štátneho dopravného úradu pri rozhodovaní v konaní o udelenie typového schválenia ES vozidla vyrobeného v malej sérii sa primerane vzťahujú ustanovenia § 5 ods. 11 a 12. Na vystavenie a vydanie príslušných dokladov vozidla výrobcom alebo zástupcom výrobcu sa primerane vzťahuje ustanovenie § 5 ods. 13 a 14.
+    (8) Žiadosť zástupcu výrobcu o uznanie typového schválenia ES vozidla vyrobeného v malej sérii musí obsahovať náležitosti podľa § 5 ods. 15 a 16.
+    (9) Na postup štátneho dopravného úradu pri rozhodovaní v konaní o uznanie typového schválenia ES vozidla vyrobeného v malej sérii sa primerane vzťahujú ustanovenia § 5 ods. 17 a 18. Na vystavenie a vydanie príslušných dokladov vozidla zástupcom výrobcu sa primerane vzťahuje ustanovenie § 5 ods. 19.
+    (10) Na konanie o rozšírenie udeleného typového schválenia alebo typového schválenia ES vozidla vyrobeného v malej sérii sa primerane vzťahujú ustanovenia § 5 ods. 2 až 5, 9 až 11; na vystavenie a vydanie príslušných dokladov vozidla výrobcom alebo zástupcom výrobcu sa primerane vzťahujú ustanovenia § 5 ods. 8, 13 a 14.
+    (11) Ak štátny dopravný úrad rozšíri typové schválenie alebo typové schválenie ES podľa odseku 10,
+      a) vydá rozhodnutie o rozšírení udeleného typového schválenia alebo typového schválenia ES vozidla vyrobeného v malej sérii, v ktorom môže určiť ďalšie podmienky,
+      b) udelí osvedčenie o rozšírení typového schválenia alebo typového schválenia ES vozidla vyrobeného v malej sérii s rozšíreným číslom pôvodného osvedčenia a pridelí značku typového schválenia alebo značku typového schválenia ES s číslom rozšírenia pôvodného osvedčenia,
+      c) vydá základný technický opis vozidla s obmedzenou platnosťou najviac na dva roky, ak ide o rozšírenie typového schválenia vozidla vyrobeného v malej sérii.
+    (12) Na žiadosť držiteľa osvedčenia o typovom schválení podľa odseku 11 písm. b) štátny dopravný úrad predĺži platnosť základného technického opisu vozidla, ak vozidlo spĺňa technické požiadavky ustanovené všeobecne záväznými právnymi predpismi vydanými na vykonanie tohto zákona.
+    (13) Vozidlo vyrobené v malej sérii, ktoré má udelené osvedčenie o typovom schválení podľa odseku 5 alebo osvedčenie o typovom schválení ES podľa odseku 7, alebo má vydané rozhodnutie o uznaní typového schválenia ES podľa odseku 9, alebo rozhodnutie o rozšírení udeleného typového schválenia alebo typového schválenia ES podľa odseku 11 a ktorého výrobná séria sa končí z dôvodu zmeny ustanovených schvaľovacích podmienok, môže sa uvádzať do prevádzky v premávke na pozemných komunikáciách v Slovenskej republike najviac po dobu ustanovenú nariadením vlády pre príslušnú kategóriu vozidla.
+    (14) Štátny dopravný úrad nesmie udeliť typové schválenie alebo typové schválenie ES, alebo uznať typové schválenie ES vozidla vyrobeného v malej sérii s riadením na pravej strane alebo v strede vozidla; to neplatí, ak ide o typ vozidla jednoúčelového využitia, ktoré vyžaduje také umiestnenie riadenia.
+    (15) Zoznam schválených typov vozidiel vyrobených v malej sérii štátny dopravný úrad uverejňuje vo vestníku ministerstva.
+    (16) Podrobnosti o typovom schválení ES vozidla vyrobeného v malej sérii a o technických požiadavkách, ktoré musí vozidlo vyrobené v malej sérii spĺňať z hľadiska konštrukcie, o limitoch malých sérií vozidiel podľa príslušnej kategórie a o limitoch končiacich malých sérií vozidiel podľa príslušnej kategórie, ustanoví nariadenie vlády.
+    (17) Podrobnosti o typovom schválení vozidla vyrobeného v malej sérii a o technických požiadavkách, ktoré musí vozidlo vyrobené v malej sérii spĺňať z hľadiska konštrukcie, podrobnosti o podmienkach predĺženia doby platnosti základného technického opisu vozidla, o limitoch malých sérií vozidiel podľa príslušnej kategórie a o limitoch končiacich malých sérií vozidiel podľa príslušnej kategórie, ustanoví všeobecne záväzný právny predpis.
+[current version of the act] provision still exists: True
+
+## § 7 ods. 19 of act 725/2004 (printed as „§ 7 ods. 19“)
+[version 20050715] cited unit:
+  (19) Podrobnosti o typovom schválení ES vozidla vyrábaného vo viacerých stupňoch a o technických požiadavkách, ktoré musí vozidlo vyrábané vo viacerých stupňoch spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia ES dokončeného vozidla a o limitoch končiacich sérií vozidiel schvaľovaných vo viacerých stupňoch ustanoví nariadenie vlády.
+[version 20050715] enclosing section:
+  § 7
+  Viacstupňové typové schválenie a viacstupňové typové schválenie ES vozidla
+    (1) Výrobca alebo zástupca výrobcu typu vozidla vyrábaného vo viacerých stupňoch dvomi alebo viacerými výrobcami je pred jeho uvedením do prevádzky v premávke na pozemných komunikáciách povinný písomne požiadať štátny dopravný úrad [§ 99 písm. o)] o udelenie typového schválenia, udelenie typového schválenia ES alebo o uznanie typového schválenia ES postupne v samostatných konaniach v závislosti od stupňa rozpracovania vozidla. Žiadosť o udelenie viacstupňového typového schválenia ES vozidla rovnakého stupňa rozpracovania a o jeho rozšírenie sa môže podať len v jednom členskom štáte. Žiadosť o udelenie viacstupňového typového schválenia, udelenie viacstupňového typového schválenia ES alebo o uznanie viacstupňového typového schválenia ES vozidla sa podáva za každý typ vozidla.
+    (2) Štátny dopravný úrad môže uložiť výrobcovi alebo zástupcovi výrobcu vykonanie testov, a ak je to potrebné, aj kontrolu hromadnej montáže vozidla v poverenej technickej službe overovania vozidiel. Výrobca alebo zástupca výrobcu je povinný na vlastné náklady zabezpečiť vykonanie určených testov alebo kontrol.
+    (3) Viacstupňové typové schválenie vozidla sa môže začať
+      a) konaním o udelenie typového schválenia alebo konaním o udelenie typového schválenia ES základného vozidla vo viacerých stupňoch alebo
+      b) konaním o uznanie typového schválenia ES základného vozidla vo viacerých stupňoch
+    (4) Žiadosť výrobcu alebo zástupcu výrobcu o udelenie viacstupňového typového schválenia základného vozidla musí obsahovať náležitosti podľa § 5 ods. 3.
+    (5) Prílohou k žiadosti podľa odseku 4 sú
+      a) osvedčenie o typovom schválení základného vozidla v predchádzajúcich stupňoch,
+      b) informačná zložka, ktorá zodpovedá stavu výroby typu dokončeného vozidla, ktorú výrobca alebo zástupca výrobcu nepredkladal v predchádzajúcom konaní o typovom schválení základného vozidla,
+      c) vyhlásenie výrobcu o systéme riadenia kvality a kontroly výroby,6) ktorú výrobca alebo zástupca výrobcu nepredkladal v predchádzajúcom konaní o typovom schválení základného vozidla.
+    (6) Na postup štátneho dopravného úradu pri rozhodovaní v konaní o udelenie viacstupňového typového schválenia dokončeného vozidla sa primerane vzťahujú ustanovenia § 5 ods. 5 až 7. Na vystavenie a vydanie príslušných dokladov vozidla výrobcom alebo zástupcom výrobcu sa primerane vzťahuje ustanovenie § 5 ods. 8.
+    (7) Žiadosť výrobcu alebo zástupcu výrobcu o udelenie viacstupňového typového schválenia ES základného vozidla musí obsahovať náležitosti podľa § 5 ods. 9.
+    (8) Prílohou k žiadosti podľa odseku 7 sú
+      a) osvedčenie o typovom schválení ES základného vozidla v predchádzajúcich stupňoch,
+      b) informačný zväzok, ktorý zodpovedá stavu výroby typu dokončeného vozidla, ktorý výrobca alebo zástupca výrobcu nepredkladal v predchádzajúcom konaní o typovom schválení ES základného vozidla,
+      c) vyhlásenie výrobcu o systéme riadenia kvality a kontroly výroby,6) ktorú výrobca alebo zástupca výrobcu nepredkladal v predchádzajúcom konaní o typovom schválení základného vozidla,
+      d) vyhlásenie výrobcu alebo zástupcu výrobcu, že žiadosť o udelenie viacstupňového typového schválenia ES nebola podaná v inom členskom štáte.
+    (9) Na postup štátneho dopravného úradu pri rozhodovaní v konaní o udelenie viacstupňového typového schválenia ES dokončeného vozidla sa primerane vzťahujú ustanovenia § 5 ods. 11 a 12. Na vystavenie a vydanie príslušných dokladov vozidla výrobcom a zástupcom výrobcu sa primerane vzťahuje ustanovenie § 5 ods. 13 a 14.
+    (10) Žiadosť zástupcu výrobcu o uznanie viacstupňového typového schválenia ES základného vozidla musí obsahovať náležitosti podľa § 5 ods. 15.
+    (11) Prílohou k žiadosti podľa odseku 10 sú
+      a) osvedčenie o typovom schválení ES základného vozidla v predchádzajúcich stupňoch udelené iným členským štátom,
+      b) informačný zväzok, ktorý zodpovedá stavu výroby typu dokončeného vozidla, ktorý zástupca výrobcu nepredkladal v predchádzajúcom konaní o uznanie viacstupňového typového schválenia ES základného vozidla,
+      c) doklad s uvedením mena, priezviska a vzoru podpisu osoby oprávnenej podpisovať osvedčenie o zhode vozidla COC a jej funkcie v organizácii.
+    (12) Na postup štátneho dopravného úradu pri rozhodovaní v konaní o uznanie viacstupňového typového schválenia ES dokončeného vozidla sa primerane vzťahujú ustanovenia § 5 ods. 17 a 18. Na vystavenie a vydanie príslušných dokladov vozidla zástupcom výrobcu sa primerane vzťahuje ustanovenie § 5 ods. 19.
+    (13) Na konanie o rozšírenie udeleného viacstupňového typového schválenia alebo viacstupňového typového schválenia ES dokončeného vozidla sa primerane vzťahujú ustanovenia § 5 ods. 2 až 5, 9 až 11; na vystavenie a vydanie príslušných dokladov vozidla výrobcom alebo zástupcom výrobcu sa primerane vzťahujú ustanovenia § 5 ods. 8, 13 a 14.
+    (14) Ak štátny dopravný úrad rozšíri udelené viacstupňové typové schválenie alebo viacstupňové typové schválenie ES podľa odseku 13,
+      a) vydá rozhodnutie o rozšírení udeleného typového schválenia alebo typového schválenia ES dokončeného vozidla, v ktorom môže určiť ďalšie podmienky,
+      b) udelí osvedčenie o rozšírení typového schválenia alebo typového schválenia ES dokončeného vozidla s rozšíreným číslom pôvodného osvedčenia a pridelí značku typového schválenia alebo značku typového schválenia ES dokončeného vozidla s číslom rozšírenia pôvodného osvedčenia,
+      c) vydá základný technický opis vozidla s obmedzenou platnosťou najviac na dva roky, ak ide o rozšírenie typového schválenia dokončeného vozidla.
+    (15) Na žiadosť držiteľa osvedčenia o typovom schválení podľa odseku 14 písm. b) štátny dopravný úrad predĺži platnosť základného technického opisu vozidla, ak vozidlo spĺňa technické požiadavky ustanovené všeobecne záväznými právnymi predpismi vydanými na vykonanie tohto zákona.
+    (16) Vozidlo, ktoré má udelené osvedčenie o viacstupňovom typovom schválení podľa odseku 6 alebo osvedčenie o viacstupňovom typovom schválení ES podľa odseku 9, alebo má vydané rozhodnutie o uznaní viacstupňového typového schválenia ES podľa odseku 12, alebo rozhodnutie o rozšírení udeleného typového schválenia alebo typového schválenia ES podľa odseku 14 a ktorého výrobná séria sa končí z dôvodu zmeny ustanovených schvaľovacích podmienok, môže sa uvádzať do prevádzky v premávke na pozemných komunikáciách v Slovenskej republike najviac po dobu ustanovenú nariadením vlády pre dokončené vozidlo alebo nedokončené vozidlo pre príslušnú kategóriu vozidla.
+    (17) Štátny dopravný úrad nesmie udeliť viacstupňové typové schválenie alebo viacstupňové typové schválenie ES, alebo uznať viacstupňové typové schválenie ES vozidla s riadením na pravej strane alebo v strede vozidla; to neplatí, ak ide o typ vozidla jednoúčelového využitia, ktoré vyžaduje také umiestnenie riadenia.
+    (18) Zoznam viacstupňovo schválených typov vozidiel štátny dopravný úrad uverejňuje vo vestníku ministerstva.
+    (19) Podrobnosti o typovom schválení ES vozidla vyrábaného vo viacerých stupňoch a o technických požiadavkách, ktoré musí vozidlo vyrábané vo viacerých stupňoch spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia ES dokončeného vozidla a o limitoch končiacich sérií vozidiel schvaľovaných vo viacerých stupňoch ustanoví nariadenie vlády.
+    (20) Podrobnosti o typovom schválení vozidla vyrábaného vo viacerých stupňoch a o technických požiadavkách, ktoré musí vozidlo vyrábané vo viacerých stupňoch spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia dokončeného vozidla, o podmienkach predĺženia doby platnosti základného technického opisu dokončeného vozidla a o limitoch končiacich sérií vozidiel schvaľovaných vo viacerých stupňoch ustanoví všeobecne záväzný právny predpis.
+[current version of the act] provision still exists: True
+
+## § 8 ods. 24 of act 725/2004 (printed as „§ 8 ods. 24 zákona č. 725/2004 Z. z.“)
+[version 20050715] cited unit:
+  (24) Podrobnosti o typovom schválení ES systému, komponentu alebo samostatnej technickej jednotky a o technických požiadavkách, ktoré musí typ systému, komponentu alebo samostatnej technickej jednotky spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia ES systému, komponentu alebo samostatnej technickej jednotky ustanoví nariadenie vlády.
+[version 20050715] enclosing section:
+  § 8
+  Typové schválenie a typové schválenie ES systému, komponentu a samostatnej technickej jednotky, udelenie homologizácie typu systému, komponentu a samostatnej technickej jednotky
+    (1) Výrobca alebo zástupca výrobcu typu systému, komponentu alebo samostatnej technickej jednotky je pred ich uvedením na trh povinný písomne požiadať štátny dopravný úrad [§ 99 písm. o)] o udelenie typového schválenia, udelenie typového schválenia ES alebo udelenie homologizácie typu. Žiadosť o udelenie typového schválenia ES alebo o udelenie homologizácie typu alebo o ich rozšírenie sa môže podať len v jednom členskom štáte. Žiadosť o udelenie typového schválenia, udelenie typového schválenia ES alebo udelenie homologizácie typu sa podáva za každý typ systému, komponentu alebo samostatnej technickej jednotky.
+    (2) Štátny dopravný úrad môže pred udelením typového schválenia, typového schválenia ES alebo pred udelením homologizácie typu systému, komponentu alebo samostatnej technickej jednotky uložiť výrobcovi alebo zástupcovi výrobcu vykonanie testov, a ak je to potrebné, aj kontrolu systému, komponentu alebo samostatnej technickej jednotky v poverenej technickej službe overovania vozidiel. Výrobca alebo zástupca výrobcu je povinný na vlastné náklady zabezpečiť vykonanie určených testov alebo kontrol.
+    (3) Žiadosť výrobcu alebo zástupcu výrobcu o udelenie typového schválenia systému, komponentu alebo samostatnej technickej jednotky musí obsahovať
+      a) identifikačné údaje o žiadateľovi, a to
+        1. ak ide o fyzickú osobu - podnikateľa, meno a priezvisko, dátum a miesto narodenia, adresu trvalého pobytu, obchodné meno, identifikačné číslo, ak bolo pridelené, miesto podnikania a podpis,
+        2. ak ide o právnickú osobu – podnikateľa, obchodné meno a sídlo, identifikačné číslo (IČO), meno a priezvisko osoby alebo osôb, ktoré sú jeho štatutárnym orgánom, podpis štatutárneho orgánu a odtlačok pečiatky,
+      b) značku, obchodný názov a typ systému, komponentu alebo samostatnej technickej jednotky.
+    (4) Prílohou k žiadosti podľa odseku 3 sú
+      a) výkresy s úplnými údajmi a fotografiami typu systému, komponentu alebo samostatnej technickej jednotky,
+      b) protokoly o testoch typu systému, komponentu alebo samostatnej technickej jednotky vydané poverenou technickou službou overovania vozidiel,
+      c) vyhlásenie výrobcu o systéme riadenia kvality a kontroly výroby.6)
+    (5) Štátny dopravný úrad udelí typové schválenie systému, komponentu alebo samostatnej technickej jednotky, ak žiadateľ splnil podmienky uvedené v odsekoch 2 až 4 a ak typ systému, komponentu alebo samostatnej technickej jednotky z hľadiska konštrukcie spĺňajú technické požiadavky ustanovené všeobecne záväznými právnymi predpismi vydanými na vykonanie tohto zákona a z hľadiska funkcie alebo použitia neohrozujú bezpečnosť premávky na pozemných komunikáciách, životné prostredie alebo bezpečnosť cestujúcich; inak žiadosť zamietne.
+    (6) Ak štátny dopravný úrad udelí typové schválenie podľa odseku 5,
+      a) vydá rozhodnutie o udelení typového schválenia systému, komponentu alebo samostatnej technickej jednotky, v ktorom môže určiť ďalšie podmienky,
+      b) udelí osvedčenie o typovom schválení systému, komponentu alebo samostatnej technickej jednotky s obmedzenou platnosťou najviac na dva roky a pridelí značku typového schválenia.
+    (7) Na žiadosť držiteľa osvedčenia podľa odseku 6 písm. b) štátny dopravný úrad predĺži platnosť osvedčenia, ak systém, komponent alebo samostatná technická jednotka spĺňajú technické požiadavky ustanovené všeobecne záväznými právnymi predpismi vydanými na vykonanie tohto zákona.
+    (8) Žiadosť výrobcu alebo zástupcu výrobcu o udelenie typového schválenia ES systému, komponentu alebo samostatnej technickej jednotky musí obsahovať náležitosti podľa odseku 3 písm. a) a b) a vyhlásenie výrobcu alebo zástupcu výrobcu, že žiadosť nebola podaná v inom členskom štáte.
+    (9) Prílohou k žiadosti podľa odseku 8 sú doklady podľa odseku 4.
+    (10) Štátny dopravný úrad udelí typové schválenie ES systému, komponentu alebo samostatnej technickej jednotky, ak žiadateľ splnil podmienky uvedené v odsekoch 2, 8 a 9 a ak typ systému, komponentu alebo samostatnej technickej jednotky z hľadiska konštrukcie spĺňajú podmienky ustanovené medzinárodnými zmluvami,4) technické požiadavky ustanovené všeobecne záväznými právnymi predpismi vydanými na vykonanie tohto zákona a z hľadiska funkcie alebo použitia neohrozujú bezpečnosť premávky na pozemných komunikáciách, životné prostredie alebo bezpečnosť cestujúcich; inak žiadosť zamietne.
+    (11) Ak štátny dopravný úrad udelí typové schválenie ES podľa odseku 10
+      a) a žiadosť podľa odseku 8 podal výrobca so sídlom na území Slovenskej republiky, štátny dopravný úrad
+        1. vydá rozhodnutie o udelení typového schválenia ES systému, komponentu alebo samostatnej technickej jednotky, v ktorom môže určiť ďalšie podmienky,
+        2. udelí osvedčenie o typovom schválení ES systému, komponentu alebo samostatnej technickej jednotky a pridelí značku typového schválenia ES;
+      b) a žiadosť podľa odseku 8 podal výrobca so sídlom mimo územia Slovenskej republiky alebo zástupca výrobcu, štátny dopravný úrad udelí osvedčenie o typovom schválení ES systému, komponentu alebo samostatnej technickej jednotky a pridelí značku typového schválenia ES.
+    (12) Žiadosť výrobcu alebo zástupcu výrobcu o udelenie homologizácie typu systému, komponentu alebo samostatnej technickej jednotky musí obsahovať náležitosti podľa odseku 3 písm. a) a b) a vyhlásenie výrobcu alebo zástupcu výrobcu, že žiadosť nebola podaná v inom členskom štáte.
+    (13) Prílohou k žiadosti podľa odseku 12 sú doklady podľa odseku 4.
+    (14) Štátny dopravný úrad udelí homologizáciu typu systému, komponentu alebo samostatnej technickej jednotky, ak žiadateľ splnil podmienky uvedené v odsekoch 2, 12 a 13 a ak typ systému, komponentu alebo samostatnej technickej jednotky z hľadiska konštrukcie spĺňajú technické požiadavky ustanovené medzinárodnými zmluvami,4) a z hľadiska funkcie alebo použitia neohrozujú bezpečnosť premávky na pozemných komunikáciách, životné prostredie alebo bezpečnosť cestujúcich; inak žiadosť zamietne.
+    (15) Ak štátny dopravný úrad udelí homologizáciu typu podľa odseku 14
+      a) a žiadosť podľa odseku 12 podal výrobca so sídlom na území Slovenskej republiky, štátny dopravný úrad
+        1. vydá rozhodnutie o udelení homologizácie typu systému, komponentu alebo samostatnej technickej jednotky, v ktorom môže určiť ďalšie podmienky,
+        2. udelí správu o homologizácii typu systému, komponentu alebo samostatnej technickej jednotky a udelí homologizačnú značku;
+      b) a žiadosť podľa odseku 12 podal výrobca so sídlom mimo územia Slovenskej republiky alebo zástupca výrobcu, štátny dopravný úrad udelí správu o homologizácii typu systému, komponentu alebo samostatnej technickej jednotky a udelí homologizačnú značku.
+    (16) Výrobca alebo zástupca výrobcu je povinný ku každému systému, komponentu alebo samostatnej technickej jednotke, ktoré vyrobil alebo doviezol a ktoré majú udelené osvedčenie o typovom schválení alebo typovom schválení ES, alebo majú udelenú správu o homologizácii typu, dodať kópiu tohto osvedčenia alebo správy.
+    (17) Na konanie o rozšírenie udeleného typového schválenia, typového schválenia ES alebo rozšírenie udelenej správy o homologizácii typu systému, komponentu alebo samostatnej technickej jednotky sa primerane vzťahujú ustanovenia odsekov 1 až 5, 8 až 10, 12 až 14; na povinnosť výrobcu alebo zástupcu výrobcu sa primerane vzťahuje ustanovenie odseku 16.
+    (18) Ak štátny dopravný úrad rozšíri udelené typové schválenie, typové schválenie ES alebo rozšíri udelenú správu o homologizácii typu podľa odseku 17,
+      a) vydá rozhodnutie o rozšírení udeleného typového schválenia alebo typového schválenia ES typu systému, komponentu alebo samostatnej technickej jednotky, alebo rozhodnutie o rozšírení udelenej homologizácie typu systému, komponentu alebo samostatnej technickej jednotky, v ktorom môže určiť ďalšie podmienky,
+      b) udelí osvedčenie o rozšírení typového schválenia alebo typového schválenia ES systému, komponentu alebo samostatnej technickej jednotky s rozšíreným číslom pôvodného osvedčenia a pridelí značku typového schválenia alebo značku typového schválenia ES s číslom rozšírenia pôvodného osvedčenia, alebo udelí rozšírenie udelenej správy o homologizácii typu systému, komponentu alebo samostatnej technickej jednotky a pridelí homologizačnú značku s rozšíreným číslom správy o homologizácii typu.
+    (19) Osvedčenie o typovom schválení ES systému, komponentu alebo samostatnej technickej jednotky udelené iným členským štátom sa uznáva na území Slovenskej republiky.
+    (20) Správa o homologizácii typu systému, komponentu alebo samostatnej technickej jednotky udelená iným štátom na základe medzinárodných zmlúv4) sa uznáva na území Slovenskej republiky.
+    (21) Ak systém, komponent alebo samostatná technická jednotka spĺňajú svoje funkcie len v spojení s inými časťami vozidla, alebo sú určené len pre niektorý typ vozidla, štátny dopravný úrad v rozhodnutí a v osvedčení o typovom schválení ES alebo v správe o homologizácii typu podľa odsekov 6, 11, 15 a 18 obmedzí rozsah ich použitia.
+    (22) Zoznam schválených typov systémov, komponentov alebo samostatných technických jednotiek štátny dopravný úrad uverejňuje vo vestníku ministerstva.
+    (23) Podrobnosti o typovom schválení a o udelení homologizácie typu systému, komponentu alebo samostatnej technickej jednotky a o technických požiadavkách, ktoré musí typ systému, komponentu alebo samostatnej technickej jednotky spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia alebo homologizačnej značky a o podmienkach predĺženia platnosti osvedčenia o typovom schválení systému, komponentu alebo samostatnej technickej jednotky, ustanoví všeobecne záväzný právny predpis.
+    (24) Podrobnosti o typovom schválení ES systému, komponentu alebo samostatnej technickej jednotky a o technických požiadavkách, ktoré musí typ systému, komponentu alebo samostatnej technickej jednotky spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia ES systému, komponentu alebo samostatnej technickej jednotky ustanoví nariadenie vlády.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 19/2002 ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky (version(s): 20060101)
+- [paragraf-1.odsek-1] Predmet zákona
+  Tento zákon ustanovuje oblasti, v ktorých je vláda Slovenskej republiky oprávnená vydávať nariadenia vlády Slovenskej republiky na vykonanie Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej1) a na vykonanie niektorých medzinárodných zmlúv2) (ďalej len „aproximačné nariadenie"). Zákon ustanovuje aj niektoré osobitné podmienky vydávania aproximačných nariadení.
+- [paragraf-2.odsek-1] Vymedzenie oblastí
+  (1) Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+    a) colného práva,
+    b) bankového práva,
+    c) vedenia účtov a daní obchodných spoločností,
+    d) duševného vlastníctva,
+    e) ochrany pracovníkov na pracovisku,
+    f) finančných služieb,
+    g) ochrany spotrebiteľa,
+    h) technických predpisov a noriem,
+    i) využitia jadrovej energie,
+    j) dopravy,
+    k) pôdohospodárstva,
+    l) životného prostredia,
+    m) voľného pohybu pracovníkov.
+- [paragraf-3.odsek-2] 
+  (2) Podrobnosti o veciach upravených aproximačným nariadením môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo, iný ústredný orgán štátnej správy5) alebo Národná banka Slovenska.
+
+## Act 725/2004 o podmienkach prevádzky vozidiel v premávke na pozemných komunikáciách a o zmene a doplnení niektorých zákonov (version(s): 20050715)
+- [paragraf-3.odsek-9] Základné druhy a kategórie cestných vozidiel a zvláštnych vozidiel
+  (9) Podrobnosti o technických požiadavkách, ktoré musia spĺňať vozidlá podľa odseku 8, ustanoví všeobecne záväzný právny predpis.
+- [paragraf-5.odsek-26] Typové schválenie a typové schválenie ES vozidla
+  (26) Podrobnosti o typovom schválení ES vozidla a o technických požiadavkách, ktoré musí vozidlo spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia ES a o limitoch končiacich sérií vozidiel ustanoví nariadenie vlády Slovenskej republiky (ďalej len „nariadenie vlády“).
+- [paragraf-5.odsek-27] Typové schválenie a typové schválenie ES vozidla
+  (27) Podrobnosti o typovom schválení vozidla a o technických požiadavkách, ktoré musí vozidlo spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia, o podmienkach predĺženia doby platnosti základného technického opisu vozidla a o limitoch končiacich sérií vozidiel, ustanoví všeobecne záväzný právny predpis.
+- [paragraf-6.odsek-16] Typové schválenie a typové schválenie ES vozidla vyrobeného v malej sérii
+  (16) Podrobnosti o typovom schválení ES vozidla vyrobeného v malej sérii a o technických požiadavkách, ktoré musí vozidlo vyrobené v malej sérii spĺňať z hľadiska konštrukcie, o limitoch malých sérií vozidiel podľa príslušnej kategórie a o limitoch končiacich malých sérií vozidiel podľa príslušnej kategórie, ustanoví nariadenie vlády.
+- [paragraf-6.odsek-17] Typové schválenie a typové schválenie ES vozidla vyrobeného v malej sérii
+  (17) Podrobnosti o typovom schválení vozidla vyrobeného v malej sérii a o technických požiadavkách, ktoré musí vozidlo vyrobené v malej sérii spĺňať z hľadiska konštrukcie, podrobnosti o podmienkach predĺženia doby platnosti základného technického opisu vozidla, o limitoch malých sérií vozidiel podľa príslušnej kategórie a o limitoch končiacich malých sérií vozidiel podľa príslušnej kategórie, ustanoví všeobecne záväzný právny predpis.
+- [paragraf-7.odsek-19] Viacstupňové typové schválenie a viacstupňové typové schválenie ES vozidla
+  (19) Podrobnosti o typovom schválení ES vozidla vyrábaného vo viacerých stupňoch a o technických požiadavkách, ktoré musí vozidlo vyrábané vo viacerých stupňoch spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia ES dokončeného vozidla a o limitoch končiacich sérií vozidiel schvaľovaných vo viacerých stupňoch ustanoví nariadenie vlády.
+- [paragraf-7.odsek-20] Viacstupňové typové schválenie a viacstupňové typové schválenie ES vozidla
+  (20) Podrobnosti o typovom schválení vozidla vyrábaného vo viacerých stupňoch a o technických požiadavkách, ktoré musí vozidlo vyrábané vo viacerých stupňoch spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia dokončeného vozidla, o podmienkach predĺženia doby platnosti základného technického opisu dokončeného vozidla a o limitoch končiacich sérií vozidiel schvaľovaných vo viacerých stupňoch ustanoví všeobecne záväzný právny predpis.
+- [paragraf-8.odsek-23] Typové schválenie a typové schválenie ES systému, komponentu a samostatnej technickej jednotky, udelenie homologizácie typu systému, komponentu a samostatnej technickej jednotky
+  (23) Podrobnosti o typovom schválení a o udelení homologizácie typu systému, komponentu alebo samostatnej technickej jednotky a o technických požiadavkách, ktoré musí typ systému, komponentu alebo samostatnej technickej jednotky spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia alebo homologizačnej značky a o podmienkach predĺženia platnosti osvedčenia o typovom schválení systému, komponentu alebo samostatnej technickej jednotky, ustanoví všeobecne záväzný právny predpis.
+- [paragraf-8.odsek-24] Typové schválenie a typové schválenie ES systému, komponentu a samostatnej technickej jednotky, udelenie homologizácie typu systému, komponentu a samostatnej technickej jednotky
+  (24) Podrobnosti o typovom schválení ES systému, komponentu alebo samostatnej technickej jednotky a o technických požiadavkách, ktoré musí typ systému, komponentu alebo samostatnej technickej jednotky spĺňať z hľadiska konštrukcie, podrobnosti o vzore značiek typového schválenia ES systému, komponentu alebo samostatnej technickej jednotky ustanoví nariadenie vlády.
+- [paragraf-14.odsek-16] 
+  (16) Podrobnosti o technických požiadavkách, ktoré musí jednotlivo vyrobené vozidlo spĺňať z hľadiska konštrukcie, o identifikačnom čísle vozidla VIN, o výrobnom štítku výrobcu a ich umiestňovaní, ustanoví všeobecne záväzný právny predpis.
+- [paragraf-15.odsek-10] 
+  (10) Podrobnosti o technických požiadavkách, ktoré musí jednotlivo vyrobený alebo jednotlivo dovezený systém, komponent alebo samostatná technická jednotka spĺňať z hľadiska konštrukcie, ustanoví všeobecne záväzný právny predpis.
+- [paragraf-16.odsek-15] 
+  (15) Podrobnosti o technických požiadavkách, ktoré musí jednotlivo dovezené vozidlo spĺňať z hľadiska konštrukcie, ustanoví všeobecne záväzný právny predpis.
+- [paragraf-18.odsek-19] Povoľovanie a schvaľovanie hromadnej prestavby typu vozidla
+  (19) Podrobnosti o technických požiadavkách, ktoré musí hromadne prestavaný typ vozidla spĺňať z hľadiska konštrukcie, o predkladaní stanoviska výrobcu alebo zástupcu výrobcu typu vozidla, o identifikačnom čísle vozidla VIN a doplnkovom štítku výrobcu hromadnej prestavby typu vozidla a ich umiestňovaní, o zapisovaní údajov do osvedčenia o evidencii alebo do technického osvedčenia vozidla, alebo o vystavení a vydaní nového osvedčenia o evidencii alebo technického osvedčenia vozidla po prestavbe podľa § 17 ods. 1 a o podmienkach predĺženia doby platnosti základného technického opisu vozidla, ustanoví všeobecne záväzný právny predpis.
+- [paragraf-20.odsek-8] 
+  (8) Podrobnosti o technických požiadavkách, ktoré musí jednotlivo prestavané vozidlo spĺňať z hľadiska konštrukcie, o predkladaní stanoviska výrobcu alebo zástupcu výrobcu vozidla, o doplnkovom štítku výrobcu a jeho umiestňovaní, o zapisovaní údajov do osvedčenia o evidencii alebo do technického osvedčenia vozidla, alebo o vystavení a vydaní nového osvedčenia o evidencii alebo technického osvedčenia vozidla po prestavbe vozidla podľa § 17 ods. 1, ustanoví všeobecne záväzný právny predpis.
+- [paragraf-21.odsek-4] Povinnosti prevádzkovateľov vozidiel
+  (4) Podrobnosti o povinnej výbave vozidla a o prideľovaní náhradného identifikačného čísla vozidla VIN ustanoví všeobecne záväzný právny predpis.
+- [paragraf-22.odsek-2] 
+  (2) Okruh vozidiel používajúcich zvláštne výstražné svetlá oranžovej farby a podrobnosti o schvaľovaní zvláštnych výstražných svetiel a zvláštnych výstražných znamení ustanoví všeobecne záväzný právny predpis.
+- [paragraf-23.odsek-18] Osvedčenie o evidencii a technické osvedčenie vozidla
+  (18) Podrobnosti o vyhotovení, tvare a rozmeroch osvedčenia o evidencii a technického osvedčenia vozidla, o údajoch v nich uvádzaných a o spôsobe vedenia ich evidencie ustanoví všeobecne záväzný právny predpis.
+    a) pred výrobou predložiť ministerstvu na schválenie vzory osvedčenia o evidencii časti II a technického osvedčenia vozidla,
+    b) viesť o výrobe a o manipulácii osobitné výkazy a na požiadanie ich predložiť a poskytnúť potrebné informácie ministerstvu.
+- [paragraf-24.odsek-6] Vyradenie vozidla z premávky na pozemných komunikáciách
+  (6) Podrobnosti o nespôsobilosti vozidla alebo technickej nespôsobilosti vozidla na premávku na pozemných komunikáciách a o postupe pri vyradení vozidla z premávky na pozemných komunikáciách dočasne alebo natrvalo ustanoví všeobecne záväzný právny predpis.
+- [paragraf-29.odsek-2] 
+  (2) Podrobnosti o postupe zabezpečovania činností uvedených v odseku 1 písm. a) prvom a druhom bode a odseku 1 písm. b) prvom a druhom bode poverenou technickou službou overovania vozidiel ustanoví všeobecne záväzný právny predpis.
+- [paragraf-30.odsek-4] 
+  (4) Podrobnosti o postupe zabezpečovania činností uvedených v odseku 1 poverenou technickou službou technickej kontroly vozidiel, druhy údajov podľa odseku 1 písm. e), okruh oprávnených osôb a rozsah, v akom sa im tieto údaje poskytujú, vzor a náležitosti tlačív a kontrolných nálepiek podľa špecifikácie a charakteristických vlastností, vzor a náležitosti pečiatok podľa špecifikácie, spôsob a postup vedenia evidencie o vyrobených a predaných tlačivách, kontrolných nálepkách a pečiatkach, spôsob a lehoty ich inventarizácie a škartácie a postup v prípade ich zničenia, poškodenia, straty alebo odcudzenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-31.odsek-4] 
+  (4) Podrobnosti o postupe zabezpečovania činností uvedených v odseku 1 poverenou technickou službou emisnej kontroly motorových vozidiel, druhy údajov podľa odseku 1 písm. e), okruh oprávnených osôb a rozsah, v akom sa im tieto údaje poskytujú, vzor a náležitosti tlačív a kontrolných nálepiek podľa špecifikácie a charakteristických vlastností, vzor a náležitosti pečiatok podľa špecifikácie, spôsob a postup vedenia evidencie o vyrobených a predaných tlačivách, kontrolných nálepkách a pečiatkach, spôsob a lehoty ich inventarizácie a škartácie a postup v prípade ich zničenia, poškodenia, straty alebo odcudzenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-32.odsek-5] 
+  (5) Podrobnosti o postupe zabezpečovania činností uvedených v odseku 1 poverenou technickou službou kontroly originality vozidiel, druhy údajov podľa odseku 1 písm. e), okruh oprávnených osôb a rozsah, v akom sa im tieto údaje poskytujú, vzor a náležitosti tlačív odborných posudkov a kontrolných nálepiek podľa špecifikácie a charakteristických vlastností, vzor a náležitosti pečiatok podľa špecifikácie, spôsob a postup vedenia evidencie o vyrobených a predaných tlačivách, kontrolných nálepkách a pečiatkach, spôsob a lehoty ich inventarizácie a škartácie a postup v prípade ich zničenia, poškodenia, straty alebo odcudzenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-33.odsek-4] 
+  (4) Podrobnosti o postupe zabezpečovania činností uvedených v odseku 1 poverenou technickou službou montáže plynových zariadení, druhy údajov podľa odseku 1 písm. e), okruh oprávnených osôb a rozsah, v akom sa im tieto údaje poskytujú, vzor a náležitosti tlačív protokolov podľa špecifikácie a charakteristických vlastností, vzor a náležitosti pečiatok podľa špecifikácie, spôsob a postup vedenia evidencie o vyrobených a predaných tlačivách protokolov a pečiatok, spôsob a lehoty ich inventarizácie a škartácie a postup v prípade ich zničenia, poškodenia, straty alebo odcudzenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-37.odsek-3] Stanica technickej kontroly
+  (3) Podrobnosti o určovaní siete staníc technických kontrol podľa odseku 2 ustanoví všeobecne záväzný právny predpis.
+- [paragraf-38.odsek-12] Podmienky na udelenie povolenia na zriadenie stanice technickej kontroly
+  (12) Priestorové a technologické vybavenie stanice technickej kontroly jednotlivých typov a mobilnej stanice technickej kontroly, spôsob metrologického zabezpečenia meradiel a prístrojov, ktorých vhodnosť je schválená ministerstvom, a lehoty kalibrácie meradiel a prístrojov používaných pri technických kontrolách vozidiel a podrobnosti o postupe obvodného úradu dopravy pri vedení evidencie dokladov žiadateľov z iného členského štátu podľa odseku 5 a § 39 ods. 4, o lehotách a spôsobe ich nahlasovania ministerstvu ustanoví všeobecne záväzný právny predpis.
+- [paragraf-40.odsek-3] 
+  (3) Podrobnosti o informačnom systéme technických kontrol a rozsahu evidovaných údajov, vzor označenia stanice technickej kontroly, spôsob a postup vedenia evidencie o prijatých a vydaných tlačivách a kontrolných nálepkách, prijatých a pridelených pečiatkach, spôsob a lehoty ich inventarizácie, postup a lehoty ich odovzdania na škartáciu a postup v prípade ich zničenia, poškodenia, straty alebo odcudzenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-45.odsek-4] Základné školenie a zdokonaľovacie školenie
+  (4) Spôsob a rozsah vykonávania základného školenia a zdokonaľovacieho školenia, vedenia informačného systému o školeniach, vydávaní a náležitostiach potvrdení o absolvovaní základného školenia a zdokonaľovacieho školenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-46.odsek-5] Doškoľovací kurz
+  (5) Spôsob a rozsah vykonávania doškoľovacieho kurzu, vedenia informačného systému o doškoľovacom kurze, vydávaní a náležitostiach potvrdení o absolvovaní doškoľovacieho kurzu ustanoví všeobecne záväzný právny predpis.
+- [paragraf-47.odsek-6] Vykonávanie skúšok z odbornej spôsobilosti
+  (6) Vykonávanie skúšok z odbornej spôsobilosti, ich obsah a rozsah, spôsob hodnotenia a zapisovania, vedenia evidencie skúšok, spôsob vymenovania a odvolania členov skúšobnej komisie a ich počty ustanoví všeobecne záväzný právny predpis.
+- [paragraf-48.odsek-7] Technická kontrola
+  (7) Postup ministerstva pri schvaľovaní vhodnosti meradiel a prístrojov používaných na vykonávanie technických kontrol ustanoví všeobecne záväzný právny predpis.
+- [paragraf-49.odsek-11] Druhy technických kontrol
+  (11) Rozsah technických kontrol podľa odseku 2 a druhy dokladov podľa odseku 8 ustanoví všeobecne záväzný právny predpis.
+- [paragraf-50.odsek-1] Technické kontroly pravidelné
+  (1) V lehote od jedného roka do štyroch rokov podlieha technickej kontrole pravidelnej vozidlo, ktoré je evidované v Slovenskej republike,5) a nie je vyradené z premávky na pozemných komunikáciách dočasne podľa § 24 ods. 2 alebo natrvalo podľa § 24 ods. 3. Lehoty technických kontrol pravidelných pre jednotlivé kategórie vozidiel ustanoví všeobecne záväzný právny predpis vydaný na vykonanie tohto zákona.
+- [paragraf-50.odsek-3] Technické kontroly pravidelné
+  (3) Lehoty technických kontrol pravidelných pre jednotlivé kategórie vozidiel a podrobnosti o podrobení vozidla technickej kontrole podľa odseku 2 na základe rozhodnutia obvodného úradu dopravy ustanoví všeobecne záväzný právny predpis.
+- [paragraf-51.odsek-4] 
+  (4) Hodnotenie technického stavu vozidla a závery o spôsobilosti, dočasnej spôsobilosti alebo nespôsobilosti vozidla na premávku na pozemných komunikáciách a podrobnosti o informačnom systéme a spôsobe evidovania údajov o technických kontrolách ustanoví všeobecne záväzný právny predpis.
+- [paragraf-52.odsek-8] Doklad o vykonaní technickej kontroly
+  (8) Spôsob vyznačovania výsledku technickej kontroly do dokladov o vykonaní technickej kontroly podľa odsekov 1 až 5, miesta umiestnenia a nalepenia kontrolnej nálepky ustanoví všeobecne záväzný právny predpis.
+- [paragraf-54.odsek-10] Cestná technická kontrola
+  (10) Podrobnosti o spôsobe a rozsahu vykonania a vyhodnotenia cestnej technickej kontroly, o postupe prijatia opatrení podľa odseku 6 a spôsobe vedenia ich evidencie, vzor Správy o cestnej technickej kontrole vozidla a jej náležitosti ustanoví všeobecne záväzný právny predpis.
+- [paragraf-55.odsek-3] Pracovisko emisnej kontroly
+  (3) Podrobnosti o určovaní siete staníc emisných kontrol podľa odseku 2 ustanoví všeobecne záväzný právny predpis.
+- [paragraf-56.odsek-12] Podmienky na udelenie povolenia na zriadenie pracoviska emisnej kontroly
+  (12) Priestorové a technologické vybavenie pracoviska emisnej kontroly jednotlivých typov a mobilného pracoviska emisnej kontroly, spôsob metrologického zabezpečenia meradiel a prístrojov, ktorých vhodnosť je schválená ministerstvom, a lehoty kalibrácie meradiel a prístrojov používaných pri technických kontrolách a podrobnosti o postupe obvodného úradu dopravy pri vedení evidencie dokladov žiadateľov z iného členského štátu podľa odseku 5 a § 57 ods. 4, lehotách a spôsobe ich nahlasovania ministerstvu vozidiel ustanoví všeobecne záväzný právny predpis.
+- [paragraf-58.odsek-3] 
+  (3) Podrobnosti o informačnom systéme emisných kontrol a rozsahu evidovaných údajov, vzor označenia pracoviska emisnej kontroly, spôsob a postup vedenia evidencie o prijatých a vydaných tlačivách a kontrolných nálepkách, prijatých a pridelených pečiatkach, spôsob a lehoty ich inventarizácie, postup a lehoty ich odovzdania na škartáciu a postup v prípade ich zničenia, poškodenia, straty alebo odcudzenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-63.odsek-4] Základné školenie a zdokonaľovacie školenie
+  (4) Spôsob a rozsah vykonávania základného školenia a zdokonaľovacieho školenia, vedenia informačného systému o školeniach, vydávaní a náležitostiach potvrdení o absolvovaní základného školenia a zdokonaľovacieho školenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-64.odsek-5] Doškoľovací kurz
+  (5) Spôsob a rozsah vykonávania doškoľovacieho kurzu, vedenia informačného systému o doškoľovacom kurze, vydávaní a náležitostiach potvrdení o absolvovaní doškoľovacieho kurzu ustanoví všeobecne záväzný právny predpis.
+- [paragraf-65.odsek-6] Vykonávanie skúšok z odbornej spôsobilosti
+  (6) Vykonávanie skúšok z odbornej spôsobilosti, ich obsah a rozsah, spôsob hodnotenia a zapisovania, vedenia evidencie skúšok, spôsob vymenovania a odvolania členov skúšobnej komisie a ich počty ustanoví všeobecne záväzný právny predpis.
+- [paragraf-66.odsek-7] Emisná kontrola
+  (7) Postup ministerstva pri schvaľovaní vhodnosti meradiel a prístrojov používaných na vykonávanie emisných kontrol ustanoví všeobecne záväzný právny predpis.
+- [paragraf-67.odsek-9] Druhy emisných kontrol
+  (9) Rozsah emisných kontrol podľa odseku 2 a druhy dokladov podľa odseku 6 ustanoví všeobecne záväzný právny predpis.
+- [paragraf-68.odsek-1] Emisné kontroly pravidelné
+  (1) V lehote od jedného roka do štyroch rokov podlieha emisnej kontrole pravidelnej motorové vozidlo, ktoré je evidované v Slovenskej republike5) a nie je vyradené z premávky na pozemných komunikáciách dočasne podľa § 24 ods. 2 alebo natrvalo podľa § 24 ods. 3. Lehoty emisných kontrol pravidelných pre jednotlivé kategórie vozidiel ustanoví všeobecne záväzný právny predpis vydaný na vykonanie tohto zákona.
+- [paragraf-68.odsek-3] Emisné kontroly pravidelné
+  (3) Lehoty emisných kontrol pravidelných pre jednotlivé kategórie vozidiel a podrobnosti o podrobení vozidla emisnej kontrole podľa odseku 2 na základe rozhodnutia obvodného úradu dopravy ustanoví všeobecne záväzný právny predpis.
+- [paragraf-69.odsek-4] 
+  (4) Hodnotenie stavu vozidla a závery o spôsobilosti alebo nespôsobilosti vozidla na premávku na pozemných komunikáciách a podrobnosti o informačnom systéme a spôsobe evidovania údajov o emisných kontrolách ustanoví všeobecne záväzný právny predpis.
+- [paragraf-70.odsek-4] 
+  (4) Spôsob vyznačovania výsledku technickej kontroly do dokladov o vykonaní emisnej kontroly podľa odsekov 1 a 2, miesta umiestnenia a nalepenia kontrolnej nálepky ustanoví všeobecne záväzný právny predpis.
+- [paragraf-72.odsek-3] Pracovisko kontroly originality
+  (3) Podrobnosti o určovaní siete pracovísk kontrol originality podľa odseku 2 ustanoví všeobecne záväzný právny predpis.
+- [paragraf-73.odsek-12] Podmienky na udelenie povolenia na zriadenie pracoviska kontroly originality
+  (12) Priestorové a technologické vybavenie pracoviska kontroly originality jednotlivých typov a mobilného pracoviska kontroly originality, spôsob metrologického zabezpečenia meradiel a prístrojov, ktorých vhodnosť je schválená ministerstvom, lehoty kalibrácie meradiel a prístrojov používaných pri kontrolách originality a podrobnosti o postupe obvodného úradu dopravy pri vedení evidencie dokladov žiadateľov z iného členského štátu podľa odseku 5 a § 74 ods. 4, o lehotách a spôsobe ich nahlasovania ministerstvu ustanoví všeobecne záväzný právny predpis.
+- [paragraf-75.odsek-4] 
+  (4) Podrobnosti o informačnom systéme kontrol originality a rozsahu evidovaných údajov, vzor označenia pracoviska kontroly originality, spôsob a postup vedenia evidencie o prijatých a vydaných tlačivách odborných posudkov o kontrole originality vozidla, kontrolných nálepkách a prijatých a pridelených pečiatkach, spôsob a lehoty ich inventarizácie, postup a lehoty ich odovzdania na škartáciu a postup v prípade ich zničenia, poškodenia, straty alebo odcudzenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-80.odsek-4] Základné školenie
+  (4) Spôsob a rozsah vykonávania základného školenia, vedenia informačného systému o základnom školení, vydávaní a náležitostiach potvrdení o absolvovaní základného školenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-81.odsek-5] Doškoľovací kurz
+  (5) Spôsob a rozsah vykonávania doškoľovacieho kurzu, vedenia informačného systému o doškoľovacom kurze, vydávaní a náležitostiach potvrdení o absolvovaní doškoľovacieho kurzu ustanoví všeobecne záväzný právny predpis.
+- [paragraf-82.odsek-6] Vykonávanie skúšok z odbornej spôsobilosti
+  (6) Vykonávanie skúšok z odbornej spôsobilosti, ich obsah a rozsah, spôsob hodnotenia a zapisovania, vedenia evidencie skúšok, spôsob vymenovania a odvolania členov skúšobnej komisie a ich počty ustanoví všeobecne záväzný právny predpis.
+- [paragraf-83.odsek-10] Kontrola originality
+  (10) Podrobnosti o prípadoch vykonania kontroly originality na základe rozhodnutia obvodného úradu dopravy podľa odseku 4 písm. b) a postup ministerstva pri schvaľovaní vhodnosti meradiel a prístrojov používaných na vykonávanie kontrol originality ustanoví všeobecne záväzný právny predpis.
+- [paragraf-84.odsek-5] 
+  (5) Hodnotenie stavu identifikátorov vozidla a závery o spôsobilosti, dočasnej spôsobilosti alebo nespôsobilosti vozidla na premávku na pozemných komunikáciách, podrobnosti o informačnom systéme a spôsobe evidovania údajov o kontrolách originality, postup oznamovania a vedenia evidencie podľa odseku 4 ustanoví všeobecne záväzný právny predpis.
+- [paragraf-85.odsek-3] Doklad o vykonaní kontroly originality
+  (3) Spôsob vyznačovania výsledku kontroly originality do dokladov o vykonaní kontroly originality, miesta umiestnenia a nalepenia kontrolnej nálepky ustanoví všeobecne záväzný právny predpis.
+- [paragraf-86.odsek-3] Pracovisko montáže plynových zariadení
+  (3) Podrobnosti o členení pracovísk montáže plynových zariadení podľa druhu plynného paliva a kategórie vozidiel ustanoví všeobecne záväzný právny predpis.
+- [paragraf-87.odsek-12] Podmienky na udelenie povolenia na zriadenie pracoviska montáže plynových zariadení
+  (12) Priestorové a technologické vybavenie pracoviska montáže plynových zariadení a spôsob metrologického zabezpečenia meradiel a prístrojov, ktorých vhodnosť je schválená ministerstvom, lehoty kalibrácie meradiel a prístrojov používaných pri montážach plynových zariadení a podrobnosti o postupe obvodného úradu dopravy pri vedení evidencie dokladov žiadateľov z iného členského štátu podľa odseku 5 a § 88 ods. 4, o lehotách a spôsobe ich nahlasovania ministerstvu ustanoví všeobecne záväzný právny predpis.
+- [paragraf-89.odsek-3] 
+  (3) Podrobnosti o informačnom systéme montáže plynových zariadení a rozsahu evidovaných údajov, vzor označenia pracoviska montáže plynových zariadení, spôsob a postup vedenia evidencie o prijatých a vydaných tlačivách protokolov o montáži plynového zariadenia a prijatých a pridelených pečiatkach, spôsob a lehoty ich inventarizácie, postup a lehoty ich odovzdania na škartáciu a postup v prípade ich zničenia, poškodenia, straty alebo odcudzenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-93.odsek-4] Základné školenie a zdokonaľovacie školenie
+  (4) Spôsob a rozsah vykonávania základného školenia a zdokonaľovacieho školenia, vedenia informačného systému o školeniach, vydávaní a náležitostiach potvrdení o absolvovaní základného školenia a zdokonaľovacieho školenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-94.odsek-5] Doškoľovací kurz
+  (5) Spôsob a rozsah vykonávania doškoľovacieho kurzu, vedenia informačného systému o doškoľovacom kurze, vydávaní a náležitostiach potvrdení o absolvovaní doškoľovacieho kurzu ustanoví všeobecne záväzný právny predpis.
+- [paragraf-95.odsek-6] Vykonávanie skúšok z odbornej spôsobilosti
+  (6) Vykonávanie skúšok z odbornej spôsobilosti, ich obsah a rozsah, spôsob hodnotenia a zapisovania, vedenia evidencie skúšok, spôsob vymenovania a odvolania členov skúšobnej komisie a ich počty ustanoví všeobecne záväzný právny predpis.
+- [paragraf-96.odsek-9] Montáž plynových zariadení
+  (9) Postup ministerstva pri schvaľovaní vhodnosti meradiel a prístrojov používaných na vykonávanie montáže plynových zariadení ustanoví všeobecne záväzný právny predpis.
+- [paragraf-97.odsek-3] Doklad o vykonaní montáže plynového zariadenia
+  (3) Spôsob vyznačovania výsledku montáže plynového zariadenia do Protokolu o montáži plynového zariadenia ustanoví všeobecne záväzný právny predpis.
+- [paragraf-103.odsek-6] 
+  (6) Vzor a náležitosti preukazu ustanoví všeobecne záväzný právny predpis.
+- [paragraf-113.odsek-1] Splnomocňovacie ustanovenie
+  Ministerstvo sa splnomocňuje vydať všeobecne záväzné právne predpisy na vykonanie § 3 ods. 9, § 5 ods. 27, § 6 ods. 17, § 7 ods. 20, § 8 ods. 23, § 14 ods. 16, § 15 ods. 10, § 16 ods. 15, § 18 ods. 19, § 20 ods. 8, § 21 ods. 4, § 22 ods. 2, § 23 ods. 18, § 24 ods. 6, § 29 ods. 2, § 30 ods. 4, § 31 ods. 4, § 32 ods. 5, § 33 ods. 4, § 37 ods. 3, § 38 ods. 12, § 40 ods. 3, § 45 ods. 4, § 46 ods. 5, § 47 ods. 6, § 48 ods. 7, § 49 ods. 11, § 50 ods. 3, § 51 ods. 4, § 52 ods. 8, § 54 ods. 10, § 55 ods. 3, § 56 ods. 12, § 58 ods. 3, § 63 ods. 4, § 64 ods. 5, § 65 ods. 6, § 66 ods. 7, § 67 ods. 9, § 68 ods. 3, § 69 ods. 4, § 70 ods. 4, § 72 ods. 3, § 73 ods. 12, § 75 ods. 4, § 80 ods. 4, § 81 ods. 5, § 82 ods. 6, § 83 ods. 10, § 84 ods. 5, § 85 ods. 3, § 86 ods. 3, § 87 ods. 12, § 89 ods. 3, § 93 ods. 4, § 94 ods. 5, § 95 ods. 6, § 96 ods. 9, § 97 ods. 3 a § 103 ods. 6.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 5 ods. 26 (725/2004) now holds other text; the delegation moved to § 7 ods. 20 (reworded; 93% of key words shared: „Podrobnosti o typovom schválení vozidla vyrábaného vo viacerých stupňoch a o technických požiadavkách, ktoré musí vozidl“)
+- BASIS_RENUMBERED (info): § 6 ods. 16 (725/2004) now holds other text; the delegation moved to § 6 ods. 17 (reworded; 100% of key words shared: „Podrobnosti o typovom schválení vozidla vyrobeného v malej sérii a o technických požiadavkách, ktoré musí vozidlo vyrobe“)
+- BASIS_RENUMBERED (info): § 7 ods. 19 (725/2004) now holds other text; the delegation moved to § 7 ods. 20 (reworded; 100% of key words shared: „Podrobnosti o typovom schválení vozidla vyrábaného vo viacerých stupňoch a o technických požiadavkách, ktoré musí vozidl“)
+- BASIS_ACT_REPEALED (low): Cited act 725/2004 ended on 2018-05-19 (repealed by 106/2018), but other cited acts remain in force (19/2002)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Toto nariadenie vlády sa vzťahuje na motorové vozidlá určené na prevádzku v premávke na pozemných komunikáciách, s karosériou alebo bez nej, najmenej so štyrmi kolesami a s najväčšou konštrukčnou rýchlosťou prevyšujúcou 25 km.h-1 okrem koľajových vozidiel, poľnohospodárskych traktorov a lesných traktorov a mobilných strojov (ďalej len „vozidlo“) a upravuje podrobnosti o ich typovom schválení ES vzťahujúcom sa na prípustnú hladinu hluku a na výfukový systém.
+  § 2
+  Na účely tohto nariadenia vlády sa rozumie
+    a) typom vozidla vozidlá, ktoré sa podstatne nelíšia v týchto častiach:
+      1. tvar alebo materiál karosérie, najmä motorového priestoru a jeho zvukovej izolácie,
+      2. dĺžka a šírka vozidla,
+      3. typ motora, zážihový alebo vznetový, dvojtakt alebo štvortakt, s posuvným alebo rotačným piestom, počet a objem valcov, počet a typ karburátorov alebo vstrekovacích systémov, usporiadanie ventilov, menovitý a najvyšší výkon a zodpovedajúce otáčky motora,
+      4. systém prevodu, prevodový pomer, pri ktorom sa vykonáva test, a relevantný celkový prevodový pomer,
+      5. počet, typ a usporiadanie výfukových systémov,
+      6. počet, typ a usporiadanie sacích systémov,
+    b) výfukovým systémom úplný súbor častí nevyhnutných na zníženie hluku spôsobeného výfukom motora vozidla okrem zberného potrubia motora,
+    c) sacím systémom úplný súbor častí nevyhnutných na zníženie hluku spôsobeného saním motora vozidla okrem zberného potrubia motora,
+    d) komponentom výfukového alebo sacieho systému jeden zo samostatných komponentov, ktoré spolu tvoria výfukový systém, napríklad výfukové potrubie, vlastný tlmič alebo sací systém, napríklad vzduchový filter,
+    e) náhradným výfukovým systémom alebo jeho komponentom ktorákoľvek časť výfukového systému podľa písmená b) určená na nahradenie dielu, ktorému bolo spolu s vozidlom udelené typové schválenie ES podľa tohto nariadenia vlády.
+  § 3
+    (1) Vozidlo vzhľadom na hladinu hluku a výfukový systém musí spĺňať technické požiadavky ustanovené v prílohe I okrem bodov 1.1 až 1.1.6, 1.2, 1.4, 2, 3, 4, 5.2.2.3.4, 5.3.2, 6 a 7 a doplnkov 1 a 2 smernice Rady 70/157/EHS zo 6. februára 1970 o aproximácii právnych predpisov členských štátov o prípustnej hladine hluku a o výfukových systémoch motorových vozidiel v platnom znení (ďalej len „smernica“).
+    (2) Náhradný výfukový systém alebo jeho komponent, ktorý je samostatnou technickou jednotkou,1) určený na montáž na jeden typ vozidla alebo na viac typov vozidiel kategórií M1 a N1 musí spĺňať technické požiadavky ustanovené v bode 5 prílohy II smernice.
+    (3) Testovacia dráha musí spĺňať technické požiadavky ustanovené v prílohe IV okrem bodov 3.2 a 3.3 smernice.
+    (4) Pri meraniach hladiny hluku musí byť vozidlo v prevádzkovom stave,2) bez prívesu alebo návesu, okrem nerozpojiteľných súprav.
+    (5) Pneumatiky použité na test, ktoré vyberie výrobca vozidla, musia zodpovedať požiadavkám obchodnej praxe, byť dostupné na trhu a zodpovedať jednému z troch označení rozmerov pneumatiky3) určených pre vozidlo jeho výrobcom podľa bodu 1.5 dodatku k doplnku 2 prílohy I smernice. Pneumatiky vozidiel kategórie M1 a N1 musia spĺňať technické požiadavky ustanovené v osobitnom predpise.4) Pneumatiky vozidiel iných kategórií musia mať minimálnu hĺbku dezénu ustanovenú v osobitnom predpise.4) Pneumatiky musia byť nahustené na príslušný tlak pre testovaciu hmotnosť vozidla.
+    (6) Pred meraním hluku musí byť motor vozidla uvedený do normálnych prevádzkových podmienok z hľadiska teplôt, nastavenia, paliva, sviečok, karburátora. Ak je vozidlo vybavené ventilátorom s automatickým aktivizujúcim mechanizmom, nesmie sa počas merania do tohto mechanizmu zasahovať. Pri vozidlách viac než s dvoma hnacími kolesami sa použije iba normálny cestný pohon.
+    (7) Spôsob testovania ustanovený v bode 5.3.1.2 prílohy I smernice sa musí použiť v prípadoch nezhody vozidla so schváleným typom ustanovených v osobitnom predpise.5)
+    (8) Koeficient absorpcie zvuku, kolmý dopad sa meria metódou impedančného zvukovodu podľa postupu ustanoveného v bode 3.2. prílohy IV smernice a v STN EN ISO 10534-1 a STN EN ISO 10534-2. Na objemové meranie makroštruktúry sa použije postup ustanovený v bode 3.3 prílohy IV smernice a v prílohe F ISO 10844:1994.
+  § 4
+    (1) Žiadosť o udelenie typového schválenia ES vozidla6) pre typ vozidla vzťahujúceho sa na prípustnú hladinu hluku predkladá výrobca vozidla štátnemu dopravnému úradu.7)
+    (2) Prílohou k žiadosti podľa odseku 1 je informačný dokument, ktorý spĺňa požiadavky ustanovené v doplnku 1 prílohy I smernice.
+    (3) Vozidlo predstavujúce typ vozidla, ktorý má byť schválený, poskytne výrobca poverenej technickej službe overovania vozidiel (ďalej len „technická služba“).
+    (4) Na žiadosť technickej služby poskytne výrobca vzorku výfukového systému a motor najmenej s takým objemom valcov a s takým menovitým maximálnym výkonom, ako je motor montovaný do typu vozidla, ktorý má byť schválený. Ak ide o vozidlá, ktoré spĺňajú požiadavky ustanovené v bode 1.1.7 prílohy smernice, vyberie technická služba po dohode s výrobcom pre schvaľovacie testy vozidlo predstavujúce príslušný typ, ktoré má najnižšiu hmotnosť v prevádzkovom stave, je najkratšie a vyhovuje požiadavkám ustanoveným v bode 5.2.2.4.3.3.1.2 prílohy I smernice.
+    (5) Komponenty výfukového a sacieho systému okrem úchytov a potrubia musia byť označené spôsobom ustanoveným v bode 3 prílohy I smernice.
+    (6) Udelenie typového schválenia ES vozidla pre typ vozidla vzťahujúceho sa na prípustnú hladinu hluku a na výfukový systém sa nesmie zamietnuť, ak sú splnené technické požiadavky podľa tohto nariadenia vlády.
+    (7) Štátny dopravný úrad vydá osvedčenie o typovom schválení ES vozidla pre typ vozidla vzťahujúcom sa na prípustnú hladinu hluku a na výfukový systém podľa vzoru ustanoveného v doplnku 2 prílohy I smernice.
+    (8) Každému schválenému typu vozidla štátny dopravný úrad pridelí číslo typového schválenia ES podľa osobitného predpisu;8) nemožno prideliť rovnaké číslo typového schválenia ES rôznym typom vozidla.
+  § 5
+    (1) Žiadosť o udelenie typového schválenia ES samostatnej technickej jednotky9) pre typ náhradného výfukového systému alebo jeho komponentu predkladá výrobca vozidla alebo výrobca príslušnej samostatnej technickej jednotky štátnemu dopravnému úradu.
+    (2) Prílohou k žiadosti podľa odseku 1 je informačný dokument, ktorý spĺňa požiadavky ustanovené v doplnku 1 prílohy II smernice.
+    (3) Na žiadosť technickej služby výrobca poskytne
+      a) dve vzorky výfukového systému, pre ktorého typové schválenie bola žiadosť podaná,
+      b) výfukový systém typu pôvodne montovaného do vozidla v čase, keď mu bolo udelené typové schválenie ES,
+      c) vozidlo predstavujúce typ vozidla, do ktorého má byť namontovaný systém spĺňajúci požiadavky ustanovené v bode 4.1 časti I prílohy III smernice,
+      d) samostatný motor zodpovedajúci typu vozidla podľa písmena c).
+    (4) Náhradný výfukový systém alebo jeho komponenty okrem upevňovacích dielov a potrubí musia byť označené spôsobom ustanoveným v bode 2.4 prílohy II smernice.
+    (5) Udelenie typového schválenia ES samostatnej technickej jednotky pre typ náhradného výfukového systému alebo jeho komponentu sa nesmie zamietnuť, ak sú splnené technické požiadavky podľa tohto nariadenia vlády.
+    (6) Štátny dopravný úrad vydá osvedčenie o typovom schválení ES samostatnej technickej jednotky pre typ náhradného výfukového systému alebo jeho komponentu podľa vzoru ustanoveného v doplnku 2 prílohy II smernice.
+    (7) Každému schválenému typu náhradného výfukového systému alebo jeho komponentu štátny dopravný úrad pridelí číslo typového schválenia ES podľa osobitného predpisu8) a podľa bodu 3.3 prílohy II smernice; nemožno prideliť rovnaké číslo typového schválenia ES rôznym typom náhradného výfukového systému alebo jeho komponentu.
+    (8) Každý náhradný výfukový systém alebo jeho komponent vrátane montovacieho vybavenia a trubíc zhodný s typom schváleným podľa tohto nariadenia vlády musí byť označený značkou typového schválenia ES spôsobom ustanoveným v bodoch 4.2 a 4.3 prílohy II smernice a podľa vzoru ustanoveného v doplnku 3 prílohy II smernice, pričom základné schvaľovacie číslo je obsiahnuté v časti 4 čísla typového schválenia ES udeleného podľa osobitného predpisu.8)
+  § 6
+    (1) Ak sa zmení typ vozidla alebo typ náhradného výfukového systému alebo jeho komponentu schválených podľa tohto nariadenia vlády, postupuje sa podľa osobitného predpisu.10)
+    (2) Opatrenia na zabezpečenie zhody výroby sa prijímajú podľa osobitného predpisu.11) Kontrola zhody výroby musí spĺňať požiadavky ustanovené v prílohe III smernice. Kontroly ustanovené v osobitnom predpise12) sa za normálnych okolností vykonávajú raz za dva roky. Testy ustanovené v osobitnom predpise13) sú zhodné s testami na overenie zhody výroby ustanovenými v prílohe III smernice.
+    (3) Technické požiadavky podľa tohto nariadenia vlády sa rovnako vzťahujú na typové schválenie vozidla14) pre typ vozidla vzťahujúce sa na hladinu hluku a na výfukový systém a na typové schválenie ES samostatnej technickej jednotky15) pre typ náhradného výfukového systému alebo jeho komponentu.
+  § 7
+  Príslušný štátny orgán16) nesmie
+    a) odmietnuť ani zakázať uvedenie vozidla na trh, jeho evidenciu, uvedenie do prevádzky alebo používanie v premávke na pozemných komunikáciách z dôvodov vzťahujúcich sa na prípustnú hladinu hluku a na výfukový systém, ak sú splnené požiadavky podľa tohto nariadenia vlády,
+    b) zakázať uvedenie výfukového systému alebo jeho komponentu, ktorý je samostatnou technickou jednotkou, na trh z dôvodov týkajúcich sa prípustnej hladiny hluku, a výfukového systému, ak zodpovedá typu, ktorému bolo udelené typové schválenie ES,
+    c) zamietnuť ani zakázať udelenie typového schválenia ES pre typ výfukových systémov, ich uvedenie na trh alebo uvedenie do prevádzky, ak sú určené ako náhradné diely na montáž do vozidiel už uvedených do prevádzky a spĺňajú technické požiadavky, ktoré museli spĺňať výfukové systémy v čase, keď bolo vozidlo prvýkrát evidované.
+  § 8
+    Týmto nariadením vlády sa preberá právny akt Európskych spoločenstiev uvedený v prílohe.
+  § 9
+    Toto nariadenie vlády nadobúda účinnosť 31. mája 2006.
+POZNÁMKY POD ČIAROU
+  1) § 2 písm. z) zákona č. 725/2004 Z. z. o podmienkach prevádzky vozidiel v premávke na pozemných komunikáciách a o zmene a doplnení niektorých zákonov.
+  2) Nariadenie vlády Slovenskej republiky č. 135/2006 Z. z., ktorým sa ustanovujú podrobnosti o typovom schválení ES motorových vozidiel a ich prípojných vozidiel.
+  3) Nariadenie vlády Slovenskej republiky č. 195/2006 Z. z. o technických požiadavkách na pneumatiky motorových vozidiel a ich prípojných vozidiel a na ich montáž.
+  4) Nariadenie vlády Slovenskej republiky č. 406/2005 Z. z. o technických požiadavkách na hĺbku dezénu jazdnej plochy pneumatík určitých kategórií motorových vozidiel a ich prípojných vozidiel.
+  5) § 17 ods. 2 a 3 nariadenia vlády Slovenskej republiky č. 135/2006 Z. z.
+  6) § 5 ods. 11 a 20, § 6 ods. 7 a 10 a § 7 ods. 9 a 13 zákona č. 725/2004 Z. z.
+  7) § 99 písm. o) zákona č. 725/2004 Z. z.
+  8) § 3 ods. 6 nariadenia vlády Slovenskej republiky č. 135/2006 Z. z.
+  9) § 8 ods. 10 a 17 zákona č. 725/2004 Z. z.
+  10) § 6 nariadenia vlády Slovenskej republiky č. 135/2006 Z. z.
+  11) § 13 nariadenia vlády Slovenskej republiky č. 135/2006 Z. z.
+  12) § 16 nariadenia vlády Slovenskej republiky č. 135/2006 Z. z.
+  13) § 16 ods. 6 nariadenia vlády Slovenskej republiky č. 135/2006 Z. z.
+  14) § 5 ods. 5 a 20, § 6 ods. 5 a 10 a § 7 ods. 6 a 13 zákona č. 725/2004 Z. z.
+  15) § 8 ods. 5 a 17 zákona č. 725/2004 Z. z.
+  16) § 3 zákona č. 128/2002 Z. z. o štátnej kontrole vnútorného trhu vo veciach ochrany spotrebiteľa a o zmene a doplnení niektorých zákonov v znení zákona č. 451/2004 Z. z.§ 88 zákona Národnej rady Slovenskej republiky č. 315/1996 Z. z. o premávke na pozemných komunikáciách v znení neskorších predpisov.§ 99 písm. o) zákona č. 725/2004 Z. z.
+</regulation_text>

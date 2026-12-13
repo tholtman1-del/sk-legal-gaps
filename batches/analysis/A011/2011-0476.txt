@@ -1,0 +1,104 @@
+<regulation>
+id: 476/2011 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva obrany Slovenskej republiky
+issued: 2011-12-12 (z 12. decembra 2011,)
+effective from: 2012-01-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o metodike spracúvania návrhu kodifikačných údajov, o programovom vybavení na spracúvanie návrhov kodifikačných údajov, o návrhu kodifikačných údajov a o povinnostiach dodávateľa produktu
+opening formula: Ministerstvo obrany Slovenskej republiky podľa § 21 ods. 2 písm. a) až d) zákona č. 11/2004 Z. z. o obrannej štandardizácii, kodifikácii a štátnom overovaní kvality výrobkov a služieb na účely obrany v znení zákona č. 396/2011 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 21 ods. 2 písm. a) of act 11/2004 (printed as „§ 21 ods. 2 písm. a) až d) zákona č. 11/2004 Z. z.“)
+[version 20090901] cited unit:
+  (2) Podrobnosti
+    a) o označovaní, pozmeňovaní a doplňovaní slovenských obranných štandardov, o procese prijímania štandardizačných dokumentov aliancie Slovenskou republikou a o uplatňovaní pripomienok v ňom,
+    b) o návrhu kodifikačných údajov, o povinnostiach dodávateľa produktu,
+    c) o žiadosti odberateľa na vykonanie štátneho overovania kvality, o osvedčení o kvalite a úplnosti produktu a o certifikáte o zhode
+[version 20090901] enclosing section:
+  § 21
+  Spoločné ustanovenia
+    (1) Na konanie podľa tohto zákona sa vzťahujú všeobecné predpisy o správnom konaní,5) ak tento zákon neustanovuje inak.
+    (2) Podrobnosti
+      a) o označovaní, pozmeňovaní a doplňovaní slovenských obranných štandardov, o procese prijímania štandardizačných dokumentov aliancie Slovenskou republikou a o uplatňovaní pripomienok v ňom,
+      b) o návrhu kodifikačných údajov, o povinnostiach dodávateľa produktu,
+      c) o žiadosti odberateľa na vykonanie štátneho overovania kvality, o osvedčení o kvalite a úplnosti produktu a o certifikáte o zhode
+[version 20120101] cited unit:
+  (2) Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví
+    a) podrobnosti o metodike spracúvania návrhu kodifikačných údajov,
+    b) podrobnosti o programovom vybavení na spracúvanie návrhov kodifikačných údajov,
+    c) podrobnosti o návrhu kodifikačných údajov,
+    d) podrobnosti o povinnostiach dodávateľa produktu,
+    e) podrobnosti o identifikácii rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+    f) vzor identifikácie rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+    g) vzor osvedčenia o kvalite a úplnosti produktu,
+    h) vzor osvedčenia o zhode.
+[version 20120101] enclosing section:
+  § 21
+  Spoločné ustanovenia
+    (1) Na konanie podľa tohto zákona sa vzťahujú všeobecné predpisy o správnom konaní,5) ak tento zákon neustanovuje inak.
+    (2) Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví
+      a) podrobnosti o metodike spracúvania návrhu kodifikačných údajov,
+      b) podrobnosti o programovom vybavení na spracúvanie návrhov kodifikačných údajov,
+      c) podrobnosti o návrhu kodifikačných údajov,
+      d) podrobnosti o povinnostiach dodávateľa produktu,
+      e) podrobnosti o identifikácii rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+      f) vzor identifikácie rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+      g) vzor osvedčenia o kvalite a úplnosti produktu,
+      h) vzor osvedčenia o zhode.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 11/2004 o obrannej štandardizácii, kodifikácii a štátnom overovaní kvality výrobkov a služieb na účely obrany (version(s): 20090901, 20120101)
+- [paragraf-21.odsek-2] Spoločné ustanovenia
+  (2) Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví
+    a) podrobnosti o metodike spracúvania návrhu kodifikačných údajov,
+    b) podrobnosti o programovom vybavení na spracúvanie návrhov kodifikačných údajov,
+    c) podrobnosti o návrhu kodifikačných údajov,
+    d) podrobnosti o povinnostiach dodávateľa produktu,
+    e) podrobnosti o identifikácii rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+    f) vzor identifikácie rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu,
+    g) vzor osvedčenia o kvalite a úplnosti produktu,
+    h) vzor osvedčenia o zhode.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Metodika spracúvania návrhu kodifikačných údajov obsahuje chronologický opis jednotlivých činností vykonávaných pri spracúvaní návrhu kodifikačných údajov. Metodika spracúvania návrhu kodifikačných údajov obsahuje opis aspoň týchto činností:
+    a) postup zisťovania, či výrobok alebo služba na účely obrany (ďalej len „produkt“) je zaradený do kodifikačného systému Slovenskej republiky a do kodifikačného systému Severoatlantickej aliancie (ďalej len „aliancia“),
+    b) postup identifikácie, pomenovania a klasifikácie produktu a postupu spracovania návrhu kodifikačných údajov v rozsahu, ktorý zodpovedá opisnej metóde podľa slovenského obranného štandardu obsahujúceho príručku aliancie o kodifikácii,
+    c) funkcie programového vybavenia na spracúvanie návrhov kodifikačných údajov (ďalej len „programové vybavenie“) a opis postupu spracúvania elektronických výstupov návrhov kodifikačných údajov,
+    d) spôsob udržiavania a aktualizácie programového vybavenia a číselníkov údajov potrebných na spracúvanie návrhov kodifikačných údajov,
+    e) procesy kontroly, ktoré nie sú súčasťou programového vybavenia, na overenie súladu týchto návrhov s kodifikačným systémom aliancie.
+  § 2
+  Programové vybavenie je určené výlučne na účel spracúvania návrhu kodifikačných údajov a umožňuje tieto funkcie:
+    a) overenie, či produkt je zaradený do kodifikačného systému Slovenskej republiky a do kodifikačného systému aliancie využitím oprávnenia na prístup do týchto systémov,
+    b) vkladanie a aktualizáciu číselníkov údajov potrebných na spracúvanie návrhov kodifikačných údajov,
+    c) spracovanie návrhu kodifikačných údajov opisnou metódou identifikácie podľa slovenského obranného štandardu,
+    d) výstup návrhu kodifikačných údajov v elektronickej podobe podľa slovenského obranného štandardu obsahujúceho príručku aliancie o kodifikácii.
+  § 3
+    (1) Návrh kodifikačných údajov obsahuje
+      a) údaje o produkte v rozsahu, ktorý zodpovedá opisnej metóde identifikácie podľa slovenského obranného štandardu obsahujúceho príručku aliancie o kodifikácii,
+      b) identifikačné údaje o výrobcovi alebo poskytovateľovi produktu (ďalej len „výrobca produktu“) a o dodávateľovi produktu uvedené v časti A prílohy,
+      c) ďalšie údaje potrebné na kodifikáciu, najmä identifikáciu podnetu na kodifikáciu, identifikačné údaje o spracovateľovi návrhu kodifikačných údajov (ďalej len „spracovateľ“) uvedené v časti A prílohy a druh žiadosti spracovateľa.
+    (2) Návrh kodifikačných údajov môže obsahovať aj ďalšie údaje, ktoré sú potrebné na prepravu, skladovanie a manipuláciu s produktom, údaje, ktoré sú potrebné na používanie produktu, a logistické údaje o produkte vyžadované používateľom produktu (ďalej len „používateľ“).
+    (3) Štruktúra návrhu kodifikačných údajov v elektronických súboroch a priečinkoch a formát ich zápisu na predkladané médium sú uvedené v prílohe.
+  § 4
+    (1) Dodávateľ produktu dodá používateľovi návrh kodifikačných údajov v elektronickej podobe v rozsahu, štruktúre a vo formáte, ktoré sú ustanovené v § 3 a prílohe, ak produkt nebol zaradený do kodifikačného systému Slovenskej republiky.
+    (2) Dodávateľ produktu pri dodaní návrhu kodifikačných údajov sprístupní používateľovi dokumentáciu o produkte na overenie správnosti návrhu kodifikačných údajov podľa § 3 ods. 1 a 2, ak produkt nebol zaradený do kodifikačného systému Slovenskej republiky.
+    (3) Dodávateľ oznámi používateľovi podľa § 13 ods. 1 písm. c) zákona zmeny v dokumentácii o produkte, ktoré majú vplyv na schválené kodifikačné údaje.
+    (4) Ak produkt nebol zaradený do kodifikačného systému Slovenskej republiky, dodávateľ produktu oznámi používateľovi pri dodaní návrhu kodifikačných údajov
+      a) svoje identifikačné údaje uvedené v časti A prílohy,
+      b) údaje o produkte:
+        1. názov produktu,
+        2. výrobcom produktu pridelené referenčné číslo produktu, ktoré ho jednoznačne identifikuje a odlišuje od iných produktov, najmä výkresové číslo, číslo normy, číslo technických podmienok, identifikačné číslo z katalógu produktov a typové alebo modelové alfanumerické označenie.
+  § 5
+    Zrušuje sa vyhláška Ministerstva obrany Slovenskej republiky č. 570/2004 Z. z., ktorou sa ustanovujú podrobnosti o návrhu kodifikačných údajov a o povinnostiach dodávateľa produktu.
+  § 6
+    Táto vyhláška nadobúda účinnosť 1. januára 2012.
+  Iveta Radičová v. r.
+</regulation_text>

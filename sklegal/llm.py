@@ -11,7 +11,10 @@ import json
 import time
 from pathlib import Path
 
-import anthropic
+try:  # only the live/batch API calls need the SDK; session batches (sklegal.batches) do not
+    import anthropic
+except ImportError:  # pragma: no cover
+    anthropic = None
 
 DEFAULT_MODEL = "claude-opus-5-5"
 MAX_BODY_CHARS = 150_000

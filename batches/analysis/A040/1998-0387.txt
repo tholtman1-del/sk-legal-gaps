@@ -1,0 +1,55 @@
+<regulation>
+id: 387/1998 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 1998-12-02 (z 2. decembra 1998,)
+effective from: 1998-12-19
+still in force: True
+title: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 3/1998 Z. z., ktorým sa v usmerňovaní miezd v roku 1998 upravujú kvalitatívne ukazovatele, primeranosť prírastku miezd ku kvalitatívnym ukazovateľom, výška regulačného odvodu, údaje na jeho výpočet, splatnosť odvodu, spôsob jeho úhrady a hodnotené obdobie
+opening formula: Vláda Slovenskej republiky podľa § 17a ods. 6 zákona č. 1/1992 Zb. o mzde, odmene za pracovnú pohotovosť a o priemernom zárobku v znení zákona č. 248/1997 Z. z. nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 17a ods. 6 of act 1/1992 (printed as „§ 17a ods. 6 zákona č. 1/1992 Zb.“)
+[version 19980701] cited unit:
+  (6) Kvalitatívne ukazovatele, primeranosť prírastku miezd ku kvalitatívnym ukazovateľom, výšku odvodu, údaje podľa osobitného predpisu1a) na jeho výpočet na príslušné hodnotené obdobia, splatnosť odvodu, spôsob jeho úhrady a hodnotené obdobia ustanoví nariadenie vlády Slovenskej republiky.
+[version 19980701] enclosing section:
+  § 17a
+    (1) Zamestnávateľ uvedený v § 1 písm. b) je povinný
+      a) udržiavať prírastok miezd tak, aby v hodnotenom období primerane vyjadroval vzťah ku kvalitatívnym ukazovateľom,
+      b) odviesť za porušenie povinnosti podľa písmena a) do štátneho rozpočtu odvod,
+      c) predložiť výpočet odvodu príslušnému daňovému úradu,9) v ktorého obvode má zamestnávateľ sídlo ku koncu hodnoteného obdobia.
+    (2) Zamestnávateľ uvedený v § 1 písm. b) uhradí odvod z rezervného fondu;10) zamestnávateľ, ktorý nemá dostatok zdrojov v rezervnom fonde alebo ak od neho zákon nevyžaduje utvorenie rezervného fondu, uhradí odvod z nákladov.
+    (3) Na účely výpočtu dane z príjmov sa suma odvodu nezahŕňa medzi výdavky (náklady) vynaložené na dosiahnutie, zabezpečenie a udržanie príjmov.11)
+    (4) Kontrolu dodržiavania prírastku miezd a správnosti odvodu vykoná príslušný daňový úrad.9)
+    (5) Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky po dohode s Ministerstvom financií Slovenskej republiky môže na zamedzenie tvrdosti v prípadoch mimoriadnych udalostí,12) sucha alebo kalamity poskytnúť zamestnávateľovi úľavu z povinnosti vykonať odvod podľa odseku 1 písm. b) pri vyrovnaní odvodu, ak o to zamestnávateľ požiada.
+    (6) Kvalitatívne ukazovatele, primeranosť prírastku miezd ku kvalitatívnym ukazovateľom, výšku odvodu, údaje podľa osobitného predpisu1a) na jeho výpočet na príslušné hodnotené obdobia, splatnosť odvodu, spôsob jeho úhrady a hodnotené obdobia ustanoví nariadenie vlády Slovenskej republiky.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 1/1992 o mzde, odmene za pracovnú pohotovosť a o priemernom zárobku (version(s): 19980701)
+- [paragraf-7.odsek-3] Mzda za prácu v sťaženom a zdraviu škodlivom pracovnom prostredí a za prácu v noci
+  (3) Vláda Českej a Slovenskej Federatívnej Republiky ustanoví nariadením mzdové zvýhodnenie za prácu v sťaženom a zdraviu škodlivom pracovnom prostredí a za prácu v noci pre prípad, keď nie je uzavretá kolektívna zmluva alebo mzda nie je v kolektívnej zmluve dojednaná.
+- [paragraf-8.odsek-3] Mzda pri výkone inej práce
+  (3) Vláda Českej republiky a vláda Slovenskej republiky ustanovia nariadením, za akých podmienok uhradí príslušný orgán štátnej správy náklady na prípadný doplatok mzdy podľa odseku 1 písm. b) zamestnávateľovi, ktorý ho poskytol.
+- [paragraf-12.odsek-2] Zrážky zo mzdy
+  (2) Poradie zrážok zo mzdy ustanovuje nariadením vláda Českej a Slovenskej Federatívnej Republiky.
+- [paragraf-14.odsek-2] Minimálne mzdové tarify
+  (2) Minimálne mzdové tarify odstupňované podľa zložitosti, zodpovednosti a namáhavosti práce a vyjadrené tarifnými triedami ustanoví vláda Českej a Slovenskej Federatívnej Republiky nariadením.
+- [paragraf-17a.odsek-6] 
+  (6) Kvalitatívne ukazovatele, primeranosť prírastku miezd ku kvalitatívnym ukazovateľom, výšku odvodu, údaje podľa osobitného predpisu1a) na jeho výpočet na príslušné hodnotené obdobia, splatnosť odvodu, spôsob jeho úhrady a hodnotené obdobia ustanoví nariadenie vlády Slovenskej republiky.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- TIME_LIMITED_BY_TITLE (info): Regulation for the year 1998 (title); treated as spent (other checks: BASIS_ACT_REPEALED, BASIS_GONE_WHILE_IN_FORCE)
+</automatic_checks>
+
+<regulation_text>
+Čl. I
+    Zrušuje sa nariadenie vlády Slovenskej republiky č. 3/1998 Z. z., ktorým sa v usmerňovaní miezd v roku 1998 upravujú kvalitatívne ukazovatele, primeranosť prírastku miezd ku kvalitatívnym ukazovateľom, výška regulačného odvodu, údaje na jeho výpočet, splatnosť odvodu, spôsob jeho úhrady a hodnotené obdobie.
+  Čl. II
+    Toto nariadenie nadobúda účinnosť dňom vyhlásenia.
+</regulation_text>

@@ -1,0 +1,138 @@
+<regulation>
+id: 46/2010 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky
+issued: 2010-01-29 (z 29. januára 2010,)
+effective from: 2010-03-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri lesnej práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení
+opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 30 ods. 1 písm. a) zákona č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 30 ods. 1 písm. a) of act 124/2006 (printed as „§ 30 ods. 1 písm. a) zákona č. 124/2006 Z. z.“)
+[version 20080501] lead-in of enclosing unit: Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+[version 20080501] cited unit:
+  a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+[version 20080501] enclosing section:
+  § 30
+  Splnomocňovacie ustanovenia
+    (1) Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+      a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+      b) podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie, overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti,
+      c) technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia,
+    (2) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky po dohode so Štatistickým úradom Slovenskej republiky, ustanoví vzor záznamu o registrovanom pracovnom úraze, ktorý bude obsahovať klasifikačné prvky podľa osobitného predpisu.31)
+    (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví
+      a) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
+      b) spôsob hlásenia, registrácie a evidencie choroby z povolania a ohrozenia chorobou z povolania.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 124/2006 o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov (version(s): 20080501)
+- [paragraf-16.odsek-3.pismeno-c] Osvedčenie na vykonávanie činnosti a preukaz na vykonávanie činnosti
+  c) ustanovenie všeobecne záväzného právneho predpisu, podľa ktorého sa vydáva osvedčenie alebo preukaz,
+- [paragraf-23.odsek-5.pismeno-d] Bezpečnostný technik
+  d) ustanovenie všeobecne záväzného právneho predpisu, podľa ktorého sa osvedčenie bezpečnostného technika vydáva,
+- [paragraf-24.odsek-7.pismeno-b] Autorizovaný bezpečnostný technik
+  b) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa vydáva osvedčenie autorizovaného bezpečnostného technika,
+- [paragraf-27.odsek-12.pismeno-c] Výchova a vzdelávanie
+  c) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa oprávnenie na výchovu a vzdelávanie vydáva,
+- [paragraf-30.odsek-1] Splnomocňovacie ustanovenia
+  (1) Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+    a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+    b) podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie, overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti,
+    c) technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia,
+- [paragraf-30.odsek-2] Splnomocňovacie ustanovenia
+  (2) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky po dohode so Štatistickým úradom Slovenskej republiky, ustanoví vzor záznamu o registrovanom pracovnom úraze, ktorý bude obsahovať klasifikačné prvky podľa osobitného predpisu.31)
+- [paragraf-30.odsek-3] Splnomocňovacie ustanovenia
+  (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví
+    a) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
+    b) spôsob hlásenia, registrácie a evidencie choroby z povolania a ohrozenia chorobou z povolania.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Vymedzenie pojmov
+  Na účely tejto vyhlášky
+    a) lesná práca je práca vykonávaná na lesných pozemkoch,1) a to ťažba dreva, sústreďovanie dreva, manipulácia s drevom, uskladňovanie dreva, odvoz dreva, nakladanie a vykladanie dreva, zber semien a semennej suroviny z vysokých stojacich stromov (ďalej len „zber semien“) a práca vykonávaná mimo lesných pozemkov (ďalej len „iný pozemok“), pri ktorej sa používajú pracovné postupy a technické zariadenia používané pri práci vykonávanej na lesnom pozemku,
+    b) pracovisko je lesný pozemok a iný pozemok, na ktorom sa vykonáva lesná práca,
+    c) odlúčené pracovisko je pracovisko, na ktorom je výrazne sťažená možnosť zabezpečenia kontroly a poskytnutia prvej pomoci,
+    d) ohrozený priestor je priestor, v ktorom nemožno vylúčiť poškodenie zdravia osoby,
+    e) osoba vykonávajúca lesnú prácu je zamestnanec a iná osoba podľa § 2 ods. 2 zákona, ktorá vykonáva lesnú prácu,
+    f) technologický postup je určený bezpečný pracovný postup pri lesnej práci,
+    g) technologický protokol sú písomné pravidlá o bezpečnosti a ochrane zdravia pri lesnej práci, ktoré obsahujú určený technologický postup a ktoré zohľadňujú podrobnosti k všeobecným zásadám prevencie podľa § 5 zákona, nebezpečenstvá a možné ohrozenia pri lesnej práci s ohľadom na špecifické podmienky pracoviska,
+    h) ťažba dreva je práca pozostávajúca zo spilovania (výrubu) stromov, spracovania vývratov, zlomov a polomov, uvoľňovania zavesených stromov a podpílených stromov, odvetvovania a odkôrňovania stromov a skracovania dreva,
+    i) polom je porast lesných drevín poškodený najmä vetrom, snehom alebo námrazou s výskytom prekrížených kmeňov stromov alebo ich častí,
+    j) vývraty a zlomy sú vyvrátené a zlomené stromy s prekríženými kmeňmi alebo prekrývajúcimi sa korunami,
+    k) spilovanie (výrub) stromu je oddelenie kmeňa stromu tak, aby sa zvalil na zem,
+    l) sústreďovanie dreva je proces zahrnujúci vyťahovanie dreva z miesta ťažby, zostavenie nákladu, približovanie dreva a uskladnenie dreva na určenom mieste,
+    m) drevo je spílený strom, odvetvený strom, kmeň a sortimenty dreva určené na ďalšie spracovanie alebo použitie,
+    n) technické zariadenia sú
+      1. ručná motorová reťazová píla (ďalej len „motorová píla“),
+      2. vybrané lesnícke stroje a zariadenia, najmä jednoúčelové a viacúčelové zariadenia na ťažbu dreva a výrobu sortimentov dreva, vyťahovače, univerzálne a špeciálne traktory používané pri sústreďovaní dreva, kolesové a pásové vyvážacie súpravy na drevo a sortimenty dreva, lanové dopravné zariadenia v lesníctve,
+      3. iné lesnícke stroje a zariadenia, najmä krovinorezy, sekacie, štiepkovacie a drviace stroje na drevo, štiepacie stroje, ryhové zalesňovacie stroje, jamkovače, sadzače a pôdne frézy na prípravu pôdy a
+      4. zariadenia rozširujúce funkciu a použitie technických zariadení používaných pri lesnej práci,
+    o) motorová píla je prenosné technické zariadenie so spaľovacím motorom alebo elektrickým motorom, ktorého rezacia časť je uzatvorená pílová reťaz vedená vodiacou lištou,
+    p) ručné náradie je náradie na ručné vykonávanie lesnej práce, najmä háky, píly, sekery, štipáky, kliny, sochory, obraciaky, sapiny, pretlačné tyče a pretláčacie lopatky,
+    q) odvozný prostriedok je nemotorové vozidlo, cestné motorové vozidlo alebo zvláštne motorové vozidlo, ktoré je svojím vybavením určené na odvoz dreva.
+  § 2
+  Podrobnosti k všeobecným zásadám prevencie
+    (1) Lesná práca sa vykonáva podľa technologického protokolu, ak táto vyhláška neustanovuje inak. Ak to ustanovuje táto vyhláška alebo ak je to na zaistenie bezpečnosti a ochrany zdravia pri lesnej práci potrebné, technologický protokol obsahuje aj grafickú časť.
+    (2) Podrobnosti k všeobecným zásadám prevencie podľa § 5 zákona sú najmä
+      a) určenie opatrení zohľadňujúcich nebezpečenstvá a riziká vyplývajúce z charakteru pracoviska, pracovných úkonov, klimatických podmienok a možného ohrozenia zvieratami alebo hmyzom,
+      b) určenie spôsobu dorozumievania sa medzi osobami vykonávajúcimi lesné práce na pracovisku vrátane potrebných signálov a osobitne určenie spôsobu dorozumievania sa s osobami vykonávajúcimi lesné práce na odlúčených pracoviskách,
+      c) určenie označenia pracoviska, ak je to potrebné,
+      d) odovzdanie pracoviska alebo jeho časti pred začatím lesnej práce písomnou formou,
+      e) vymedzenie dôvodov na prerušenie lesnej práce, ak jej vykonávanie nie je bezpečné,
+      f) určenie spôsobu kontroly osôb vykonávajúcich lesné práce na odlúčených pracoviskách,
+      g) určenie vybavenia osôb vykonávajúcich lesné práce prostriedkami na poskytovanie prvej pomoci a spôsobu zabezpečenia prvej pomoci vrátane spôsobu privolania záchrannej zdravotnej služby,
+      h) určenie opatrení na sprístupnenie pracoviska, komunikácií a priestorov na prechod a pohyb osôb vykonávajúcich lesné práce a na prejazd a pohyb technických zariadení a odvozných prostriedkov,
+      i) určenie opatrení na zabezpečenie podmienok na manipuláciu s drevom vrátane jeho uskladňovania,
+      j) vymedzenie jednotlivých činností pri lesnej práci tak, aby boli zabezpečené z hľadiska ich nadväznosti,
+      k) určenie vedúceho pracovnej skupiny, ktorý zabezpečuje organizáciu lesnej práce z hľadiska zaistenia bezpečnosti a ochrany zdravia pri práci, ak na jednom pracovisku pracujú dve alebo viac osôb vykonávajúcich lesné práce.
+    (3) Súčasťou organizácie lesnej práce podľa odseku 2 písm. k) je
+      a) uplatňovanie podrobností k všeobecným zásadám prevencie podľa odseku 2 písm. a) až j) pri organizačnom zabezpečení a technickom zabezpečení lesných prác, ktoré sa vykonávajú súčasne alebo časovo na seba nadväzujú, a pri určovaní postupnosti vykonávania jednotlivých pracovných činností,
+      b) oboznámenie osôb vykonávajúcich lesné práce s technologickým postupom pred začiatkom vykonávania lesnej práce na konkrétnom pracovisku,
+      c) kontrola dodržiavania technologického postupu, stavu a spôsobu používania technických zariadení a používania osobných ochranných pracovných prostriedkov,2)
+      d) vydávanie pokynov na zaistenie bezpečnosti a ochrany zdravia pri práci, najmä pokynov na prerušenie lesnej práce, ak jej vykonávanie nie je bezpečné.
+  § 3
+  Podrobnosti o odbornej spôsobilosti
+    (1) Fyzická osoba môže obsluhovať motorovú pílu len na základe platného preukazu na obsluhu motorovej píly pri ťažbe dreva alebo platného preukazu na obsluhu motorovej píly pri inej činnosti; to neplatí pre žiaka strednej odbornej školy pri praktickom vyučovaní,3) ktorý môže po dovŕšení 16 rokov veku obsluhovať motorovú pílu v rozsahu učebných osnov a pod stálym dozorom majstra odbornej výchovy alebo inštruktora, ktorý má platný preukaz na obsluhu motorovej píly príslušného rozsahu.
+    (2) Fyzická osoba môže vykonávať zber semien pomocou špeciálnej horolezeckej techniky podľa § 9 len na základe platného preukazu na prácu vo výške vykonávanú špeciálnou horolezeckou technikou.
+  § 4
+  Lesná práca s motorovou pílou
+    Podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri lesnej práci s motorovou pílou sú uvedené v prílohe č. 1.
+  § 5
+  Ťažba dreva
+    Podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri ťažbe dreva sú uvedené v prílohe č. 2.
+  § 6
+  Sústreďovanie dreva
+    (1) Podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri sústreďovaní dreva sú uvedené v prílohe č. 3.
+    (2) Sústreďovanie dreva sa vykonáva podľa technologického postupu vypracovaného osobitne pre každý spôsob sústreďovania dreva uvedený v technologickom protokole.
+  § 7
+  Manipulácia s drevom a uskladňovanie dreva
+    (1) Podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri manipulácii s drevom a pri uskladňovaní dreva sú uvedené v prílohe č. 4.
+    (2) Manipulácia s drevom a uskladňovanie dreva v manipulačno-expedičnom sklade sa vykonáva podľa prevádzkovo-bezpečnostného poriadku; technologický protokol sa nevyhotovuje. Prevádzkovo-bezpečnostný poriadok obsahuje technologické postupy a opatrenia na zaistenie bezpečnosti a ochrany zdravia pri práci pre všetky druhy prác, ktoré sa pri manipulácii s drevom a uskladňovaní dreva vykonávajú, a pre všetky technické zariadenia, ktoré sa pri týchto činnostiach používajú s ohľadom na technické parametre používaných technických zariadení.
+  § 8
+  Odvoz dreva, nakladanie a vykladanie dreva
+    Podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri odvoze dreva a nakladaní a vykladaní dreva sú uvedené v prílohe č. 5.
+  § 9
+  Zber semien
+    (1) Zber semien sa vykonáva najmä pomocou súpravy určenej na zber semien, špeciálnej horolezeckej techniky a rebríkov.
+    (2) Zber semien sa môže vykonávať len za prítomnosti ďalšej osoby, ktorá je spôsobilá poskytnúť prvú pomoc alebo zabezpečiť prvú pomoc vrátane privolania záchrannej zdravotnej služby.
+  § 10
+  Zrušovacie ustanovenie
+    Zrušuje sa vyhláška Slovenského úradu bezpečnosti práce č. 43/1985 Zb. o zaistení bezpečnosti práce s ručnými motorovými reťazovými pílami.
+  § 11
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. marca 2010.
+POZNÁMKY POD ČIAROU
+  1) § 3 zákona č. 326/2005 Z. z. o lesoch v znení zákona č. 360/2007 Z. z.
+  2) Nariadenie vlády Slovenskej republiky č. 395/2006 Z. z. o minimálnych požiadavkách na poskytovanie a používanie osobných ochranných pracovných prostriedkov.
+  3) § 43 zákona č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení zákona č. 184/2009 Z. z.
+  4) STN 331600 Elektrotechnické predpisy. Revízie a kontroly elektrického ručného náradia počas používania.
+  5) Nariadenie vlády Slovenskej republiky č. 387/2006 Z. z. o požiadavkách na zaistenie bezpečnostného a zdravotného označenia pri práci.
+</regulation_text>

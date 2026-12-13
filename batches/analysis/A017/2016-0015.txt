@@ -1,0 +1,154 @@
+<regulation>
+id: 15/2016 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva hospodárstva Slovenskej republiky
+issued: 2015-12-07 (zo 7. decembra 2015,)
+effective from: 2016-01-01
+still in force: True
+title: ktorou sa ustanovuje spôsob výpočtu ročnej výroby tepla pri výrobe elektriny
+opening formula: Ministerstvo hospodárstva Slovenskej republiky podľa § 3 ods. 11 zákona č. 309/2009 Z. z. o podpore obnoviteľných zdrojov energie a vysoko účinnej kombinovanej výroby a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 3 ods. 11 of act 309/2009 (printed as „§ 3 ods. 11 zákona č. 309/2009 Z. z.“)
+[version 20150801] cited unit:
+  (11) Pri zariadení výrobcu elektriny, ktoré vyrába elektrinu spaľovaním bioplynu získaného anaeróbnou fermentáciou a elektrinu z plynu vyrobeného termochemickým splyňovaním biomasy a ktorý z ročnej výroby tepla nevyužije najmenej 50 % na dodávku využiteľného tepla, ktorá nezahŕňa teplo použité na energetické spracovanie zvyšku biologicky rozložiteľného odpadu, ktorý zostal po výrobe bioplynu, sa cena elektriny podľa § 6 ods. 1 písm. a) znižuje o 30 %. Teplo použité na energetické spracovanie zvyšku biologicky rozložiteľného odpadu sa pre zariadenie spaľujúce bioplyn s inštalovaným výkonom do 250 kW, ktoré hmotnostne využíva menej ako 40 % účelovo pestovanej biomasy na ornej pôde, započítava pre výpočet 50 % dodávky využiteľného tepla. Spôsob výpočtu ročnej výroby tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo hospodárstva Slovenskej republiky.
+[version 20150801] enclosing section:
+  § 3
+  Spôsob podpory a podmienky podpory výroby elektriny
+    (1) Podpora výroby elektriny z obnoviteľných zdrojov energie a podpora výroby elektriny vysoko účinnou kombinovanou výrobou sa zabezpečuje
+      a) prednostným
+        1. pripojením zariadenia na výrobu elektriny1) do regionálnej distribučnej sústavy,4)
+        2. prístupom do sústavy,5)
+        3. prenosom elektriny, distribúciou elektriny a dodávkou elektriny,6)
+      b) odberom elektriny prevádzkovateľom regionálnej distribučnej sústavy, do ktorej je zariadenie výrobcu elektriny pripojené za cenu elektriny na straty,
+      c) doplatkom,
+      d) prevzatím zodpovednosti za odchýlku8) prevádzkovateľom regionálnej distribučnej sústavy.
+    (2) Podpora podľa odseku 1 písm. a) sa vzťahuje na zariadenia výrobcu elektriny bez ohľadu na ich výkon.
+    (3) Podpora podľa odseku 1 písm. b) a c) sa vzťahuje na zariadenia výrobcu elektriny
+      a) s celkovým inštalovaným výkonom do 125 MW,
+      b) s celkovým inštalovaným výkonom do 200 MW, ak je elektrina vyrábaná vysoko účinnou kombinovanou výrobou a energetický podiel obnoviteľných zdrojov energie v palive je vyšší ako 30 % alebo energetický podiel plynov vznikajúcich ako vedľajší produkt v metalurgickom výrobnom procese v palive je vyšší ako 40 %.
+    (4) Podpora podľa odseku 1 písm. c) sa vzťahuje na
+      a) všetku elektrinu vyrobenú z obnoviteľných zdrojov energie v zariadení výrobcu elektriny s celkovým inštalovaným výkonom do 5 MW vrátane,
+      b) všetku elektrinu vyrobenú vysoko účinnou kombinovanou výrobou v zariadení na kombinovanú výrobu s celkovým inštalovaným výkonom do 5 MW vrátane,
+      c) elektrinu zodpovedajúcu pomernému množstvu celkovej vyrobenej elektriny v zariadení výrobcu elektriny s celkovým inštalovaným výkonom nad 5 MW, pričom pomer sa počíta ako podiel 5 MW k celkovému inštalovanému výkonu,
+      d) celú výrobu elektriny v zariadení výrobcu elektriny využívajúcom ako zdroj veternú energiu s celkovým inštalovaným výkonom do 15 MW vrátane,
+      e) elektrinu zodpovedajúcu pomernému množstvu celkovej vyrobenej elektriny v zariadení výrobcu elektriny využívajúcom ako zdroj veternú energiu s celkovým inštalovaným výkonom nad 15 MW, pričom pomer sa počíta ako podiel 15 MW k celkovému inštalovanému výkonu,
+      f) všetku elektrinu vyrobenú vysoko účinnou kombinovanou výrobou s celkovým inštalovaným výkonom nad 5 MW, ak podiel tepla dodaného na technologické účely je najviac 40 % z využiteľného tepla,
+      g) všetku elektrinu z obnoviteľných zdrojov energie vyrobenú kombinovanou výrobou s celkovým inštalovaným výkonom nad 5 MW, ak podiel obnoviteľných zdrojov energie v palive je vyšší ako 20 % a podiel tepla dodaného na technologické účely je najviac 40 % z využiteľného tepla,
+      h) všetku elektrinu z obnoviteľných zdrojov energie vyrobenú v zariadení na kombinovanú výrobu s celkovým inštalovaným výkonom nad 10 MW, ak podiel obnoviteľných zdrojov energie v palive je vyšší ako 30 % a podiel tepla dodaného na technologické účely je najviac 40 % z využiteľného tepla,
+      i) všetku elektrinu z obnoviteľných zdrojov energie vyrobenú v zariadení na kombinovanú výrobu s celkovým inštalovaným výkonom nad 5 MW, ak podiel obnoviteľných zdrojov energie v palive je vyšší ako 30 % a podiel tepla dodaného na technologické účely je najviac 40 % z využiteľného tepla,
+      j) všetku elektrinu vyrobenú vysoko účinnou kombinovanou výrobou s celkovým inštalovaným výkonom nad 5 MW, ak energetický podiel plynov vznikajúcich ako vedľajší produkt v metalurgickom výrobnom procese v palive je vyšší ako 40 %.
+    (5) Podpora podľa odseku 1 písm. d) sa vzťahuje na zariadenia výrobcu elektriny s celkovým inštalovaným výkonom menej ako 1 MW. Pri zariadení výrobcu elektriny využívajúce ako zdroj slnečnú energiu sa podpora podľa odseku 1 písm. d) vzťahuje len na zariadenie s inštalovaným výkonom do 30 kW.
+    (6) Podpora podľa odseku 1 písm. b), c) a d) sa vzťahuje na zariadenia výrobcu elektriny po dobu 15 rokov od času uvedenia zariadenia do prevádzky alebo od roku rekonštrukcie alebo modernizácie9) technologickej časti zariadenia výrobcu elektriny. Podpora podľa odseku 1 písm. b) a d) sa vzťahuje na zariadenia výrobcu elektriny s celkovým inštalovaným výkonom do 500 kW po celú dobu životnosti zariadenia výrobcu elektriny.
+    (7) Rekonštrukcia alebo modernizácia technologickej časti zariadenia výrobcu elektriny musí zabezpečiť technologické zhodnotenie zariadenia spočívajúce najmä v preukázateľnom zvýšení účinnosti, zvýšení inštalovaného výkonu, znížení vlastnej spotreby energie alebo znížení strát a nákladov na výrobu elektriny, ktoré výrobca preukáže znaleckým posudkom. Ukončenie rekonštrukcie alebo modernizácie zariadenia na výrobu elektriny preukazuje výrobca elektriny právoplatným kolaudačným rozhodnutím alebo znaleckým posudkom, v ktorom sa uvedie dátum, kedy bola rekonštrukcia alebo modernizácia ukončená, ak kolaudácia stavby nebola potrebná.
+    (8) Pri zariadení výrobcu elektriny využívajúcom biomasu alebo produkt jej spracovania sa podpora podľa odseku 1 písm. c) vzťahuje v prípade nového zariadenia len na množstvo vyrobenej elektriny z biomasy alebo produktu jej spracovania do 40 GWh vrátane. Na účely výpočtu sa podľa odseku 4 započíta množstvo elektriny vyrobenej vysoko účinnou kombinovanou výrobou určené podľa § 19 ods. 1 písm. a) a do výpočtu sa nezapočíta elektrina, ktorá je vyrobená
+      a) z biomasy, ktorá ako vstupná surovina pri spaľovaní alebo spoluspaľovaní alebo pri spracovaní na jej produkt nespĺňa požiadavky na kvalitu a parametre podľa § 19 ods. 2 písm. h),
+      b) z biokvapaliny, ktorá nespĺňa kritériá trvalej udržateľnosti podľa § 19b ods. 1 písm. a ).
+    (9) Výpočet podľa odseku 8 sa nepoužije na bioplyn vyrobený anaeróbnou fermentáciou, plyn vyrobený termochemickým splyňovaním biomasy, ktorá neobsahuje lesnícku biomasu, v splyňovacom generátore s inštalovaným výkonom do 500 kW, skládkový plyn a plyn z čistiarní odpadových vôd a na spaľovanie komunálnych odpadov s maximálnym podielom biologicky rozložiteľnej zložky odpadov do 55 % vrátane.
+    (10) Pri zariadení výrobcu elektriny využívajúce ako zdroj slnečnú energiu sa podpora podľa odseku 1 písm. c) vzťahuje len na zariadenie s inštalovaným výkonom do 30 kW, ktoré je umiestnené na strešnej konštrukcii alebo obvodovom plášti jednej budovy spojenej so zemou pevným základom evidovanej v katastri nehnuteľnosti.9a)
+    (11) Pri zariadení výrobcu elektriny, ktoré vyrába elektrinu spaľovaním bioplynu získaného anaeróbnou fermentáciou a elektrinu z plynu vyrobeného termochemickým splyňovaním biomasy a ktorý z ročnej výroby tepla nevyužije najmenej 50 % na dodávku využiteľného tepla, ktorá nezahŕňa teplo použité na energetické spracovanie zvyšku biologicky rozložiteľného odpadu, ktorý zostal po výrobe bioplynu, sa cena elektriny podľa § 6 ods. 1 písm. a) znižuje o 30 %. Teplo použité na energetické spracovanie zvyšku biologicky rozložiteľného odpadu sa pre zariadenie spaľujúce bioplyn s inštalovaným výkonom do 250 kW, ktoré hmotnostne využíva menej ako 40 % účelovo pestovanej biomasy na ornej pôde, započítava pre výpočet 50 % dodávky využiteľného tepla. Spôsob výpočtu ročnej výroby tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo hospodárstva Slovenskej republiky.
+    (12) Pri zariadení výrobcu elektriny, ktorý vyrába elektrinu vysoko účinnou kombinovanou výrobou, má výrobca elektriny právo na uplatnenie doplatku na elektrinu vyrobenú z biometánu.
+    (13) Pri výrobe elektriny, ktorá sa nepovažuje za podnikanie v energetike, sa na výrobcu nevzťahujú povinnosti podľa § 4 ods. 2.
+    (14) Podpora podľa odseku 1 písm. b) a c) sa nevzťahuje na zariadenia výrobcu elektriny využívajúce ako zdroj vodnú energiu s celkovým inštalovaným výkonom nad 5 MW.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 309/2009 o podpore obnoviteľných zdrojov energie a vysoko účinnej kombinovanej výroby a o zmene a doplnení niektorých zákonov (version(s): 20150801)
+- [paragraf-3.odsek-11] Spôsob podpory a podmienky podpory výroby elektriny
+  (11) Pri zariadení výrobcu elektriny, ktoré vyrába elektrinu spaľovaním bioplynu získaného anaeróbnou fermentáciou a elektrinu z plynu vyrobeného termochemickým splyňovaním biomasy a ktorý z ročnej výroby tepla nevyužije najmenej 50 % na dodávku využiteľného tepla, ktorá nezahŕňa teplo použité na energetické spracovanie zvyšku biologicky rozložiteľného odpadu, ktorý zostal po výrobe bioplynu, sa cena elektriny podľa § 6 ods. 1 písm. a) znižuje o 30 %. Teplo použité na energetické spracovanie zvyšku biologicky rozložiteľného odpadu sa pre zariadenie spaľujúce bioplyn s inštalovaným výkonom do 250 kW, ktoré hmotnostne využíva menej ako 40 % účelovo pestovanej biomasy na ornej pôde, započítava pre výpočet 50 % dodávky využiteľného tepla. Spôsob výpočtu ročnej výroby tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo hospodárstva Slovenskej republiky.
+- [paragraf-8.odsek-4] Potvrdenie o pôvode elektriny vyrobenej vysoko účinnou kombinovanou výrobou
+  (4) Výrobca elektriny vysoko účinnou kombinovanou výrobou v žiadosti pri výpočte údajov podľa odseku 2 písm. g), i) a j) postupuje podľa všeobecne záväzného právneho predpisu, ktorý vydá ministerstvo podľa § 19.
+- [paragraf-18.odsek-2] Prechodné ustanovenia
+  (2) Pri zariadeniach na výrobu elektriny,1) ktoré boli uvedené do prevádzky pred 1. januárom 2010, je cena elektriny, ktorú si uplatňuje výrobca elektriny s právom na podporu pre stanovenie doplatku podľa § 3 ods. 1 písm. c) pre ďalšie obdobie, ktoré nepresiahne 15 rokov od roku uvedenia zariadenia na výrobu elektriny1) do prevádzky alebo 15 rokov od rekonštrukcie alebo modernizácie technologickej časti zariadenia výrobcu elektriny, stanovená všeobecne záväzným právnym predpisom, ktorý vydá úrad.
+- [paragraf-19.odsek-1] Splnomocňovacie ustanovenie
+  (1) Ministerstvo všeobecne záväzným právnym predpisom ustanoví
+    a) spôsob výpočtu množstva elektriny vyrobenej kombinovanou výrobou,
+    b) spôsob vykonávania mesačnej bilancie výroby a dodávky elektriny, výroby a dodávky tepla a využívania mechanickej energie vyrobenej kombinovanou výrobou,
+    c) kritériá pre vysoko účinnú kombinovanú výrobu,
+    d) hraničné a harmonizované referenčné hodnoty pre výpočet množstva elektriny vyrobenej kombinovanou výrobou,
+    e) harmonizované referenčné hodnoty pre výpočet účinnosti kombinovanej výroby a pre výpočet úspor primárnej energie pri kombinovanej výrobe,
+    f) spôsob určenia pomeru vyrobenej elektriny a tepla pri zariadeniach na vysoko účinnú kombinovanú výrobu,
+    g) spôsob výpočtu úspor primárnej energie,
+    h) rozsah odbornej prípravy, rozsah skúšky, podrobnosti o zriaďovaní a činnosti skúšobných komisií a obsah osvedčenia pre inštalatérov,
+    i) spôsob výpočtu národného cieľa a podielu energie z obnoviteľných zdrojov energie uvedených v Národnom akčnom pláne pre energiu z obnoviteľných zdrojov,
+    j) obsah oznámenia o spoločnom projekte a podmienky pre započítanie elektriny vyrobenej z obnoviteľných zdrojov energie v tretích štátoch,
+    k) obsah správy o pokroku pri presadzovaní a využívaní energie z obnoviteľných zdrojov energie podľa § 18c ods. 2,
+    l) koeficient účinnosti výroby elektriny z biometánu a spôsob jeho uplatnenia pri prevode energetického ekvivalentu biometánu na elektrinu,
+    m) náležitosti, rozsah, obsah a podrobnosti ekonomicko-technického hodnotenia podľa § 14 ods. 1 písm. c),
+- [paragraf-19.odsek-2] Splnomocňovacie ustanovenie
+  (2) Úrad všeobecne záväzným právnym predpisom ustanoví
+    a) spôsob vedenia evidencie údajov podľa § 4 ods. 7 o
+      1. nadobudnutí skutočného množstva biomasy,
+      2. kvalite biomasy a jej skutočného využitia na účely výroby elektriny,
+      3. druhu a množstve neobnoviteľného zdroja energie a jeho kvalite na účely výroby elektriny,
+    b) termíny oznámenia údajov podľa písmena a) úradu,
+    c) spôsob rozdelenia nákladov za pripojenie do distribučnej sústavy podľa § 5 ods. 2 a spôsob rozdelenia nákladov na rozšírenie distribučnej sústavy podľa § 5 ods. 3 medzi výrobcu elektriny a prevádzkovateľa sústavy,
+    d) koeficient podľa § 6 ods. 4 a jeho uplatňovanie,
+    e) spôsob, postup a podmienky pri vydávaní potvrdenia o množstve biometánu,
+    f) spôsob určenia a použitia koeficientu pre výpočet množstva biometánu,
+    g) výpočet množstva elektriny vyrobenej z biometánu,
+    h) požiadavky na kvalitu a parametre biomasy, ktorá sa používa na spaľovanie alebo spoluspaľovanie alebo spracovanie,
+    i) výpočet rozsahu podpory výrobcovi elektriny z obnoviteľných zdrojov energie a vysoko účinnou kombinovanou výrobou podľa § 3 ods. 4,
+    j) spôsob určenia výšky doplatku, ktorý na výrobu elektriny v zariadení kombinovanej výroby využíva čiastočne alebo úplne obnoviteľné zdroje energie.
+- [paragraf-19b.odsek-1] Splnomocňovacie ustanovenie
+  (1) Ministerstvo životného prostredia všeobecne záväzným právnym predpisom ustanoví
+    a) kritériá trvalej udržateľnosti biopalív a biokvapalín a limitné hodnoty pre emisie skleníkových plynov z pestovania poľnohospodárskych surovín pri zachovaní kritérií trvalej udržateľnosti,
+    b) podrobnosti preukazovania plnenia jednotlivých kritérií trvalej udržateľnosti,
+    c) podrobnosti vydávania osvedčenia o odbornej spôsobilosti na účely overovania výpočtu emisií, podrobnosti o kvalifikačných predpokladoch na vydanie osvedčenia o odbornej spôsobilosti na účely overovania výpočtu emisií,
+    d) náležitosti žiadosti o vydanie osvedčenia o odbornej spôsobilosti na účely overovania výpočtu emisií, podrobnosti o skúške odbornej spôsobilosti na účely overovania výpočtu emisií,
+    e) obsah osvedčenia o odbornej spôsobilosti na účely overovania výpočtu emisií a podrobnosti o oznamovaní zmien údajov, podmienok a dokladov, na základe ktorých bolo vydané osvedčenie o odbornej spôsobilosti na účely overovania výpočtu emisií a o preskúšaní odbornej spôsobilosti na účely overovania výpočtu emisií,
+    f) metodiku výpočtu emisií skleníkových plynov počas životného cyklu pohonných látok a biokvapalín a spôsob výpočtu úspory emisií skleníkových plynov, ktorá vyplýva z využívania biopalív a biokvapalín,
+    g) spôsob a podrobnosti zverejnenia zoznamu metodík na účely overovania výpočtu emisií uznaných Slovenskou republikou, ktoré sú považované za rovnocenné podľa § 14b ods. 6,
+    h) systém hmotnostnej bilancie pre biopalivá a biokvapaliny,
+    i) spôsob, akým bude organizácia kontrolovať činnosť odborne spôsobilých osôb na účely overovania výpočtu a interval kontrolnej činnosti,
+    j) podrobnosti o rozhodovaní v sporných prípadoch týkajúcich sa vydávania a odoberania osvedčení o odbornej spôsobilosti na účely overovania výpočtu emisií,
+    k) priebežné ciele a predbežný dodatočný cieľ týkajúci sa záväzku zníženia emisií skleníkových plynov počas životného cyklu na jednotku energie z pohonných látok iných ako biopalív a dodávanej elektriny využívanej v cestných vozidlách a možnosť spoločného plnenia tohto záväzku podľa § 14c ods. 3 a 4,
+    l) podrobnosti pri rozhodovaní v sporných prípadoch týkajúcich sa overovania správy podľa § 14c ods. 2,
+    m) podrobnosti o spôsobe merania množstva elektriny dodávanej na využívanie v cestných vozidlách od dodávateľov elektriny,
+    n) podrobnosti vydávania potvrdenia o pôvode biopaliva alebo biokvapaliny,
+- [paragraf-19b.odsek-2] Splnomocňovacie ustanovenie
+  (2) Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky všeobecne záväzným právnym predpisom ustanoví
+    a) organizáciu, ktorá spravuje a aktualizuje databázu území, na ktorých vypestovaná biomasa pre výrobu biopalív a biokvapalín spĺňa kritériá trvalej udržateľnosti a zároveň v nich možno očakávať, že emisie skleníkových plynov z pestovania poľnohospodárskych surovín nepresahujú limity ustanovené osobitným predpisom,
+    b) náležitosti vyhlásenia pestovateľa biomasy určenej na výrobu biopaliva alebo biokvapaliny,
+    c) spôsob zverejnenia vyhlásenia pestovateľa biomasy určenej na výrobu biopaliva alebo biokvapaliny.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Ročná výroba tepla pre zariadenie výrobcu elektriny, ktoré vyrába elektrinu spaľovaním bioplynu získaného anaeróbnou fermentáciou alebo elektrinu z plynu vyrobeného termochemickým splyňovaním biomasy (ďalej len „zariadenie“) sa na účely posúdenia percentuálneho podielu dodávky využiteľného tepla vypočíta podľa vzorca
+      kde
+      Q - výroba tepla v megawatthodinách za rok,
+      AE - výroba elektriny v megawatthodinách za rok meraná na svorkách generátora inštalovaného v zariadení,
+      PQ - projektovaný inštalovaný tepelný výkon zariadenia v megawattoch; pri spaľovacom motore vypočítaný ako súčet využiteľného tepelného výkonu meraného na výstupe chladiacej kvapaliny motora a tepelného výkonu na výstupe výfukových plynov z motora,
+      PE - projektovaný inštalovaný elektrický výkon zariadenia v megawattoch.
+    (2) Do percentuálneho posúdenia podielu dodávky využiteľného tepla z ročnej výroby tepla sa započítava technologická spotreba tepla, najviac však do výšky 25 % z ročnej výroby tepla.
+    (3) Ak nie je technologická spotreba tepla meraná, vypočíta sa podľa vzorca
+      QTS = 0,1 x Q,
+      kde
+      Q - výroba tepla v megawatthodinách za rok,
+      QTS - technologická spotreba tepla v megawatthodinách za rok.
+    (4) Technologickou spotrebou tepla je teplo vyrobené v zariadení, ktoré sa spotrebuje na
+      a) výrobu alebo uskladnenie bioplynu získaného anaeróbnou fermentáciou,
+      b) výrobu alebo uskladnenie bioplynu vyrobeného termochemickým splyňovaním biomasy alebo
+      c) úpravu fyzikálnych vlastností biomasy, ktorá vstupuje ako palivo do procesu výroby elektriny v tomto zariadení, bez ohľadu na to, kto túto úpravu vykonáva.
+    (5) Do percentuálneho posúdenia podielu dodávky využiteľného tepla z ročnej výroby tepla sa nezapočítava teplo využité pri výrobe elektriny.
+    (6) Percentuálny podiel dodávky využiteľného tepla sa vypočíta podľa vzorca
+      kde
+      PP - percentuálny podiel dodávky využiteľného tepla,
+      QVT - dodané využiteľné teplo v megawatthodinách za rok vrátane technologickej spotreby tepla v megawatthodinách za rok určenej podľa odsekov 2 a 3,
+      Q - výroba tepla v megawatthodinách za rok.
+  § 2
+  Technologická spotreba tepla podľa § 1 ods. 3 za roky 2015 a 2016 sa vypočíta podľa vzorca
+    QTS = 0,15 x Q,
+    kde
+    Q - výroba tepla v megawatthodinách za rok,
+    QTS - technologická spotreba tepla v megawatthodinách za rok.
+  § 3
+    Zrušuje sa vyhláška Ministerstva hospodárstva Slovenskej republiky č. 372/2011 Z. z., ktorou sa ustanovuje spôsob výpočtu ročnej výroby tepla pri výrobe elektriny spaľovaním bioplynu získaného anaeróbnou fermentáciou.
+  § 4
+    Táto vyhláška nadobúda účinnosť 1. januára 2016.
+</regulation_text>

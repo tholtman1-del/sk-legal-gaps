@@ -1,0 +1,33 @@
+{
+ "regulation_summary": "Government regulation replacing § 2 of NV 87/1995 (implementing the Civil Code). Reasonable funeral costs to be compensated under § 449(2) of the Civil Code are now determined under § 101(2)–(5) of the Social Insurance Act 461/2003 (occupational-injury funeral compensation, capped at € 2,324.40 plus mourning clothes and travel).",
+ "basis_assessment": [
+  {
+   "citation": "§ 449 ods. 2 Občianskeho zákonníka (Art. 120(1) Ústavy)",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "vykonanie zákona – primerané náklady spojené s pohrebom",
+   "notes": "Art. 120(1) needs no specific delegation; the regulation must stay within the statute (secundum et intra legem)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 (NV 87/1995 as amended)",
+   "regulation_quote": "Primerané náklady spojené s pohrebom sa určia podľa všeobecného predpisu o sociálnom poistení upravujúceho náhradu nákladov pri pracovných úrazoch a chorobách z povolania.1) [1) § 101 ods. 2 až 5 zákona č. 461/2003 Z. z.]",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 449 ods. 2 zákona č. 40/1964 Zb. (vykonávané podľa čl. 120 ods. 1 Ústavy)",
+   "delegation_quote": "Pri usmrtení sa uhradzujú aj primerané náklady spojené s pohrebom, pokiaľ neboli uhradené pohrebným …",
+   "uncited_basis_that_would_cover_it": "§ 879a Občianskeho zákonníka (general authority: 'vláda Slovenskej republiky môže vydať podrobnejšie predpisy na vykonanie Občianskeho zákonníka'). It gives the government power to implement, not to cap a claim.",
+   "explanation": "The Civil Code gives the person who paid for a funeral a claim for 'reasonable' funeral costs against whoever is liable for a death. The regulation now ties 'reasonable' to § 101 of 461/2003, whose para. 3 caps the main items at € 2,324.40 in total. The old § 2(2) capped only the monument and grave at € 663.88. If the reference is read as importing the cap, a regulation under Art. 120(1) is fixing a maximum on a civil damages claim the statute leaves open. That goes beyond implementing the statute and restricts a property claim (Art. 20, Art. 13(1)(a) and (2) of the Constitution).",
+   "practical_consequence": "Insurers and other liable parties can rely on the cap to pay at most about € 2.3k for funeral costs (plus the § 101(4) items), even when actual reasonable costs are higher. Survivors bear the rest unless a court finds that the regulation only illustrates what 'reasonable' means. Reading it as a binding cap would be open to challenge under Art. 125 or to non-application by a court. The rule is temporary: the new Civil Code 260/2026 (in force 1 Jul 2027) repeals 40/1964 and, in § 1919 item 6, NV 87/1995. Its § 686 again speaks only of 'primerané náklady spojené s pohrebom', with no cap. The exposure covers deaths between 15 Feb 2025 and 30 Jun 2027.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Whether the reference to § 101(2)–(5) brings in the cap in para. 3/5 or only the list of items is a matter of interpretation. Courts' practice under the old § 2 was not checked. The justification report was not read. § 879a of the Civil Code (general implementing authority) was found after the first pass.",
+ "_meta": {
+  "analyst": "in-session Claude Code (not the API pipeline)",
+  "date": "2026-12-13",
+  "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+ }
+}

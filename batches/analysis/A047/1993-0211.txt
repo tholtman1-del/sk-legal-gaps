@@ -1,0 +1,57 @@
+<regulation>
+id: 211/1993 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Národnej banky Slovenska
+issued: 1993-09-10 (z 10. septembra 1993)
+effective from: 1993-09-28
+still in force: True
+title: o stiahnutí mincí po 50 halieroch vzoru 1978, 1991 a mincí po 1 Kčs vzoru 1957, 1961 a 1991 z obehu
+opening formula: Národná banka Slovenska podľa § 17 zákona Národnej rady Slovenskej republiky č. 566/1992 Zb. o Národnej banke Slovenska ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 17 of act 566/1992 (printed as „§ 17 zákona Národnej rady Slovenskej republiky č. 566/1992 Zb.“)
+[version 19930801] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 19930801] cited unit:
+  § 17
+    Podrobnosti súvisiace s emisiou bankoviek a mincí ustanoví Národná banka Slovenska všeobecne záväzným právnym predpisom.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 566/1992 o Národnej banke Slovenska (version(s): 19930801)
+- [paragraf-17.odsek-1] 
+  Podrobnosti súvisiace s emisiou bankoviek a mincí ustanoví Národná banka Slovenska všeobecne záväzným právnym predpisom.
+- [paragraf-31.odsek-1] 
+  (1) Národná banka Slovenska riadi hotovostný peňažný obeh a po dohode s ministerstvom ustanovuje vykonávacím predpisom prípady, kedy nemožno platiť v hotovosti.
+- [paragraf-31.odsek-2] 
+  (2) Národná banka Slovenska na zabezpečenie jednotného platobného styku a zúčtovania v Slovenskej republike ustanoví vykonávacím predpisom
+    a) rámcové zásady platobného styku medzi bankami a zúčtovania na účtoch v bankách,
+    b) spôsob používania platobných prostriedkov používaných bankami v platobnom styku.
+- [paragraf-34.odsek-1] 
+  Národná banka Slovenska koordinuje rozvoj bankového informačného systému v Slovenskej republike. Za tým účelom ustanoví vykonávacím predpisom zásady bankového informačného systému.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 17 (566/1992) now holds other text; the delegation moved to § 17f ods. 10 (reworded; 80% of key words shared: „Národná banka Slovenska vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobné pravidlá, za ktorých banky a spra“)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Dňom 15. októbra 1993 sa na území Slovenskej republiky sťahujú z obehu mince vydané Štátnou bankou česko-slovenskou
+      a) po 50 halieroch vzoru 19781) so štátnym znakom Československej socialistickej republiky a s názvom štátu „ČESKOSLOVENSKÁ SOCIALISTICKÁ REPUBLIKA“ a vzoru 19912) so štátnym znakom Českej a Slovenskej Federatívnej Republiky a so skratkou názvu „ČSFR“ na lícnej strane,
+      b) po 1 Kčs vzoru 19573) so štátnym znakom Československej republiky a s názvom štátu „REPUBLIKA ČESKOSLOVENSKÁ“ vzoru 19614) so štátnym znakom Československej socialistickej republiky a s názvom štátu „ČESKOSLOVENSKÁ SOCIALISTICKÁ REPUBLIKA“ a vzoru 19912) so štátnym znakom Českej a Slovenskej Federatívnej Republiky a so skratkou názvu „ČSFR“ na lícnej strane.
+    (2) Mince uvedené v odseku 1 prestávajú byť zákonnými peniazmi na území Slovenskej republiky 15. októbrom 1993.
+  § 2
+    Národná banka Slovenska a banky5) so sídlom v Slovenskej republike vymieňajú mince uvedené v § 1 ods. 1 za zákonné peniaze od 16. októbra 1993 do 31. januára 1994.
+  § 3
+    Táto vyhláška nadobúda účinnosť 28. septembrom 1993.
+POZNÁMKY POD ČIAROU
+  1) Vyhláška Federálneho ministerstva financií č. 101/1978 Zb. o vydaní mincí po 50 halieroch vzoru 1978.
+  2) Vyhláška Štátnej banky česko-slovenskej č. 60/1991 Zb. o vydávaní mincí po 1 halieri, 5 halieroch, 10 halieroch, 20 halieroch, 50 halieroch, 1 Kčs, 2 Kčs a 5 Kčs so štátnym znakom Českej a Slovenskej Federatívnej Republiky.
+  3) Vyhláška ministra financií č. 48/1957 Zb. o vydaní mincí 1 Kčs.
+  4) Vyhláška ministra financií č. 131/1961 Zb. o vydaní bankoviek po 10 Kčs, štátoviek po 5 Kčs a 3 Kčs a mincí po 1 Kčs a po 10 halieroch nového vzoru.
+  5) § 1 ods. 1 zákona č. 21/1992 Zb. o bankách.
+</regulation_text>

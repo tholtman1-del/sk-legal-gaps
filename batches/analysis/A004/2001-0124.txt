@@ -1,0 +1,102 @@
+<regulation>
+id: 124/2001 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky
+issued: 2001-03-05 (z 5. marca 2001,)
+effective from: 2001-05-01
+still in force: True
+title: ktorou sa vydáva vzor na vyhotovenie prepravného poriadku vo verejnej vodnej doprave na vnútrozemských vodných cestách
+opening formula: Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej republiky podľa § 11 ods. 3 zákona č. 338/2000 Z. z. o vnútrozemskej plavbe a o zmene a doplnení niektorých zákonov ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 11 ods. 3 of act 338/2000 (printed as „§ 11 ods. 3 zákona č. 338/2000 Z. z.“)
+[version 20010101] cited unit:
+  (3) Prepravný poriadok sa vyhotovuje podľa vzorového prepravného poriadku, ktorý pre každý druh verejnej vodnej dopravy ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20010101] enclosing section:
+  § 11
+  Prepravný poriadok
+    (1) Prepravný poriadok upravuje požiadavky, za ktorých sa prepravujú osoby, ich batožina a tovar vo verejnej vodnej doprave. V prepravnom poriadku sa uvedú najmä
+      a) podrobnosti zmluvy o preprave osôb a batožiny a zmluvy o preprave tovaru,7)
+      b) rozsah prepravnej povinnosti,
+      c) požiadavky na odosielateľov tovaru.
+    (2) Dopravca, ktorý vykonáva osobnú a nákladnú verejnú vodnú dopravu, vydá prepravný poriadok osobitne pre každú z nich.
+    (3) Prepravný poriadok sa vyhotovuje podľa vzorového prepravného poriadku, ktorý pre každý druh verejnej vodnej dopravy ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 338/2000 o vnútrozemskej plavbe a o zmene a doplnení niektorých zákonov (version(s): 20010101)
+- [paragraf-3.odsek-3] Vodné cesty a ich správa
+  (3) Vodné cesty sa delia na sledované a nesledované. Podrobnosti o zaradení vodných ciest a ich jednotlivých úsekov do príslušných tried podľa klasifikácie európskych vodných ciest, ako aj určenie, ktoré vodné cesty sa sledujú, ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej republiky (ďalej len „ministerstvo“) po dohode s Ministerstvom pôdohospodárstva Slovenskej republiky.
+- [paragraf-5.odsek-14] Prevádzka a používanie prístavov
+  (14) Používanie verejných prístavov plavidlami podlieha úhrade. Úhradu za používanie verejného prístavu určuje a vyberá Štátna plavebná správa. Podrobnosti o používaní verejných prístavov a o vyberaní úhrady za používanie verejných prístavov plavidlami a určenie jej výšky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-6.odsek-6] Povinnosti prevádzkovateľa verejného prístavu
+  (6) Podrobnosti o používaní verejných prístavov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-11.odsek-3] Prepravný poriadok
+  (3) Prepravný poriadok sa vyhotovuje podľa vzorového prepravného poriadku, ktorý pre každý druh verejnej vodnej dopravy ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-14.odsek-8] Odborná spôsobilosť dopravcu
+  (8) Podrobnosti o obsahu, rozsahu, priebehu skúšky a o forme osvedčenia o odbornej spôsobilosti dopravcu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-22.odsek-7] Spôsobilosť plavidiel
+  (7) Pravidlá bezpečnosti prevádzky plavidla po vnútrozemských vodných cestách Slovenskej republiky a pravidlá prepravy nebezpečných tovarov po vnútrozemských vodných cestách ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-26.odsek-6] Ciachovanie plavidla
+  (6) Podrobnosti o ciachovaní plavidla, ktoré podlieha ciachovaniu, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-30.odsek-7] Odborná spôsobilosť člena posádky plavidla
+  (7) Podrobnosti o kvalifikačných predpokladoch a o overovaní odbornej spôsobilosti člena posádky plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-31.odsek-3] Odborná spôsobilosť na prevádzku malých plavidiel
+  (3) Podrobnosti o kvalifikačných predpokladoch a o overovaní odbornej spôsobilosti vodcu malého plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_NO_LONGER_ENABLING (low): § 11 ods. 3 (338/2000) still exists but no longer reads as an enabling clause, and its former text was not found elsewhere in the act in force today (20261115)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Dopravca vykonáva verejnú vodnú dopravu na vnútrozemských vodných cestách podľa vlastného prepravného poriadku, ktorý sa vydáva pre
+      a) vnútroštátnu a medzinárodnú prepravu osôb v osobnej vodnej doprave,
+      b) vnútroštátnu a medzinárodnú prepravu nákladov, vecí alebo zásielok v nákladnej vodnej doprave (ďalej len „náklad“).
+    (2) Prepravný poriadok obsahuje všetky podmienky dopravcu, ak sú potrebné na uzavretie zmluvy o preprave osôb v osobnej vodnej doprave1) alebo zmluvy o preprave nákladu.2)
+    (3) Prepravný poriadok je súčasťou návrhu na uzavretie zmluvy.3)
+  § 2
+    (1) Prepravný poriadok v osobnej vodnej doprave sa člení na časť pravidelnej vodnej dopravy a na časť nepravidelnej vodnej dopravy.
+    (2) Prepravný poriadok osobnej vodnej dopravy obsahuje
+      a) rozsah vykonávanej prepravy, ktorú dopravca vykonáva (vnútroštátna alebo medzinárodná lodná doprava, po ktorých vodných cestách je doprava vykonávaná vrátane ich jednotlivých úsekov, základné charakteristiky plavidiel, s ktorými sa preprava vykonáva, maximálny prípustný počet cestujúcich, cestovná rýchlosť, rozsah poskytovaných služieb a podobne),
+      b) vymedzenie podmienok potrebných na uzavretie prepravnej zmluvy medzi dopravcom a cestujúcim v pravidelnej i nepravidelnej osobnej vodnej doprave, najmä vznik a rozsah povinností pri odstúpení od prepravnej zmluvy,
+      c) okruh cestujúcich, ktorí sú z prepravy osobnej vodnej dopravy vylúčení a ktorých možno z uskutočňovanej prepravy vylúčiť s určením podmienok a postupov pri vylúčení cestujúceho z prepravy,
+      d) rozsah prepravy príručnej batožiny, cestovnej batožiny, domácich zvierat a podmienky, za ktorých ich možno z prepravy vylúčiť, okruh vecí, ktoré sú z prepravy celkom vylúčené alebo ktoré možno prepravovať v obmedzenom rozsahu alebo za splnenia určitých podmienok, napr. preprava detských kočíkov, bicyklov a invalidných vozíkov,
+      e) postavenie cestujúceho v pravidelnej i nepravidelnej osobnej vodnej doprave, jeho práva a povinnosti pred začatím prepravy, počas prepravy a pri jej neuskutočnení, nedokončení alebo omeškaní a postup uplatňovania zodpovednosti za nedodržanie podmienok prepravy a za stratu alebo poškodenie batožiny,
+      f) úprava vzťahu cestujúceho a členov posádky plavidla počas prepravy, najmä pravidlá správania sa cestujúcich pri vzniku mimoriadnych udalostí, najmä plavebných nehôd,
+      g) cestovný poriadok.
+    (3) Obsah prepravného poriadku sa uverejňuje na verejných a prístupných miestach tak, aby slúžil potrebám cestujúcich.
+  § 3
+    (1) Cestovný poriadok obsahuje
+      a) údaje potrebné na informovanie verejnosti o jednotlivých prepravných linkách a o období, v ktorom sa preprava cestujúcich vykoná,
+      b) údaje o cestovnom, príplatkoch a zľavách, ako aj o iných úhradách a službách súvisiacich s prepravou cestujúcich,
+      c) údaje o čase príchodov a odchodov z miest a do miest na jednotlivých prepravných linkách,
+      d) údaje o čase nástupu cestujúcich na plavidlo, ak je čas odchodu podmienený výkonom úkonov súvisiacich s odplávaním plavidla, napr. pasovými a colnými prehliadkami v medzinárodnej preprave,
+      e) informáciu o tom, že podrobné podmienky prepravy cestujúcich určuje prepravný poriadok.
+    (2) Cestovný poriadok vydáva dopravca spravidla na jeden kalendárny rok a uverejňuje ho vhodným spôsobom, najmä v príslušných priestoroch dopravcu a v cestovných kanceláriách.
+  § 4
+    (1) Prepravný poriadok nákladnej vodnej dopravy obsahuje
+      a) podmienky dopravcu na uzavretie zmluvy o preprave nákladu a jej obsah medzi dopravcom a objednávateľom, najmä vznik a rozsah prepravnej povinnosti dopravcu,
+      b) rozsah nákladnej vodnej dopravy, ktorú dopravca vykonáva (vnútroštátna nákladná vodná doprava, medzinárodná nákladná vodná doprava), na ktorých vodných cestách ju vykonáva vrátane jednotlivých úsekov vodných ciest, druhy prepráv podľa technickej základne plavidiel (kryté, otvorené, tlačné, tankové, RO-RO plavidlá a podobne) a druhu tovarov (sypké, kusové, tekuté tovary, kontajnery a podobne),
+      c) vymedzenie podmienok potrebných na uzavretie zmluvy o preprave nákladu, prípadne inej zmluvy s objednávateľom prepravy, najmä vznik a rozsah prepravnej povinnosti dopravcu; pri vymedzení podmienok pri preprave nebezpečných látok sa postupuje podľa osobitného predpisu,4)
+      d) postavenie prepravcu, najmä jeho práva a povinnosti pred začatím prepravy, ako aj postup uplatňovania zodpovednosti za nedodržanie podmienok prepravy a doručenie nákladu,
+      e) vymedzenie podmienok zodpovednosti dopravcu pri strate nákladu alebo poškodení, najmä stanovenia zodpovednosti dopravcu za škody na náklade spôsobené pri nakládke, preprave a vykládke z plavidla,
+      f) postup pri vzniku prekážky v plavbe a podmienky zmeny v zmluvnom vzťahu medzi dopravcom a prepravcom,
+      g) problematika prepravných dokladov v nákladnej vodnej doprave, najmä ich obsah a manipulácia s nimi,
+      h) postup posádky plavidla alebo iných osôb dopravcu v prípade plavebnej nehody alebo požiaru na plavidle, poškodenia nákladu alebo inej mimoriadnej udalosti počas prepravy.
+    (2) Ak dopravca na základe jednej zmluvy o preprave nákladu vykonáva kombinovanú prepravu alebo na základe zmluvy o sprostredkovaní sprostredkúva prepravu nákladu iným druhom dopravy, upraví v prepravnom poriadku nákladnej vodnej dopravy aj podmienky na uzavretie týchto zmlúv a ich obsah.
+  § 5
+    Ak zákon alebo medzinárodná zmluva neumožňuje odchýliť sa od ich ustanovení alebo možnosti ich vylúčiť, dopravca prevezme ustanovenia zákona alebo medzinárodnej zmluvy do prepravného poriadku bez zmeny.
+  § 6
+    Táto vyhláška nadobúda účinnosť 1. mája 2001.
+POZNÁMKY POD ČIAROU
+  1) § 760 až 764 Občianskeho zákonníka.
+  2) § 765 až 771 Občianskeho zákonníka.§ 610 až 629 Obchodného zákonníka.
+  3) § 43 až 45 Občianskeho zákonníka v znení neskorších predpisov.
+  4) Vyhláška Ministerstva vnútra Slovenskej republiky č. 300/1996 Z. z. o zabezpečovaní ochrany obyvateľstva pri výrobe, preprave, skladovaní a manipulácii s nebezpečnými škodlivinami v znení vyhlášky Ministerstva vnútra Slovenskej republiky č. 347/1998 Z. z.
+</regulation_text>

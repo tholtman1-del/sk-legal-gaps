@@ -1,0 +1,79 @@
+<regulation>
+id: 155/2016 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre verejné obstarávanie
+issued: 2016-03-23 (z 23. marca 2016,)
+effective from: 2016-04-18
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o jednotnom európskom dokumente a jeho obsahu
+opening formula: Úrad pre verejné obstarávanie podľa § 186 ods. 2 zákona č. 343/2015 Z. z. o verejnom obstarávaní a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 186 ods. 2 of act 343/2015 (printed as „§ 186 ods. 2 zákona č. 343/2015 Z. z.“)
+[version 20160101: PROVISION NOT FOUND]
+[version 20160418] cited unit:
+  (2) Podrobnosti o jednotnom európskom dokumente a jeho obsahu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[version 20160418] enclosing section:
+  § 186
+  Splnomocňovacie ustanovenia
+    (1) Podrobnosti o oznámeniach používaných vo verejnom obstarávaní a posielaných publikačnému úradu a úradu na uverejnenie v európskom vestníku a vestníku a o ich obsahu, podrobnosti o oznámeniach a informáciách posielaných úradu na uverejnenie vo vestníku a o ich obsahu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (2) Podrobnosti o jednotnom európskom dokumente a jeho obsahu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (3) Podrobnosti o druhoch súťaží návrhov v oblasti architektúry, územného plánovania a stavebného inžinierstva, o obsahu súťažných podmienok a o činnosti poroty ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (4) Podrobnosti o spôsobe výpočtu výslednej hodnotiacej známky na účely vyhotovenia referencie ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+    (5) Podrobnosti o postupe certifikácie systémov na uskutočnenie elektronickej aukcie ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 343/2015 o verejnom obstarávaní a o zmene a doplnení niektorých zákonov (version(s): 20160101, 20160418)
+- [paragraf-5.odsek-2] Finančné limity
+  (2) Nadlimitná zákazka je zákazka, ktorej predpokladaná hodnota sa rovná alebo je vyššia ako finančný limit ustanovený všeobecne záväzným právnym predpisom, ktorý vydá Úrad pre verejné obstarávanie (ďalej len „úrad“).
+- [paragraf-5.odsek-7] Finančné limity
+  (7) Nadlimitná koncesia je koncesia, ktorej predpokladaná hodnota sa rovná alebo je vyššia ako finančný limit ustanovený všeobecne záväzným právnym predpisom, ktorý vydá úrad.
+- [paragraf-15.odsek-4] Centralizovaná činnosť vo verejnom obstarávaní
+  (4) Ak ide o nadlimitnú zákazku určenú pre verejného obstarávateľa podľa § 7 ods. 1 písm. a), ktorej predmet určí vykonávací predpis ministerstva vnútra, centralizované činnosti vo verejnom obstarávaní zabezpečuje ministerstvo vnútra v súčinnosti s Ministerstvom financií Slovenskej republiky. Na predmet zákazky podľa prvej vety je tento verejný obstarávateľ povinný využívať centralizované činnosti vo verejnom obstarávaní poskytované ministerstvom vnútra, ak nie je písomne dohodnuté inak.
+- [paragraf-120.odsek-2] 
+  (2) Súťaž návrhov sú verejný obstarávateľ a obstarávateľ povinní použiť, ak predpokladaná hodnota určená podľa odseku 3 je rovná alebo vyššia ako finančný limit ustanovený všeobecne záväzným právnym predpisom, ktorý vydá úrad.
+- [paragraf-186.odsek-1] Splnomocňovacie ustanovenia
+  (1) Podrobnosti o oznámeniach používaných vo verejnom obstarávaní a posielaných publikačnému úradu a úradu na uverejnenie v európskom vestníku a vestníku a o ich obsahu, podrobnosti o oznámeniach a informáciách posielaných úradu na uverejnenie vo vestníku a o ich obsahu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-186.odsek-2] Splnomocňovacie ustanovenia
+  (2) Podrobnosti o jednotnom európskom dokumente a jeho obsahu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-186.odsek-3] Splnomocňovacie ustanovenia
+  (3) Podrobnosti o druhoch súťaží návrhov v oblasti architektúry, územného plánovania a stavebného inžinierstva, o obsahu súťažných podmienok a o činnosti poroty ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-186.odsek-4] Splnomocňovacie ustanovenia
+  (4) Podrobnosti o spôsobe výpočtu výslednej hodnotiacej známky na účely vyhotovenia referencie ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-186.odsek-5] Splnomocňovacie ustanovenia
+  (5) Podrobnosti o postupe certifikácie systémov na uskutočnenie elektronickej aukcie ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Jednotný európsky dokument pre verejné obstarávanie (ďalej len „jednotný európsky dokument“) je štandardný formulár podľa osobitného predpisu.1)
+    (2) Jednotný európsky dokument obsahuje
+      a) identifikáciu verejného obstarávateľa alebo obstarávateľa,
+      b) informácie o konkrétnom postupe verejného obstarávania,
+      c) identifikáciu hospodárskeho subjektu,
+      d) informácie o hospodárskom subjekte potrebné na vyhodnotenie splnenia podmienok účasti a potvrdenie neexistencie dôvodov na vylúčenie,
+      e) informácie potrebné na obmedzenie počtu záujemcov, ak sa uplatňuje,
+      f) vyhlásenia uchádzača, záujemcu alebo účastníka.
+    (3) Podrobné obsahové náležitosti jednotného európskeho dokumentu ustanovuje osobitný predpis.2)
+    (4) Verejný obstarávateľ a obstarávateľ uvádzajú v jednotnom európskom dokumente informácie podľa odseku 2 písm. a) a b).
+    (5) Uchádzač, záujemca a účastník uvádzajú v jednotnom európskom dokumente informácie podľa odseku 2 písm. c) až f).
+    (6) Ak uchádzač, záujemca alebo účastník preukazuje splnenie podmienok účasti prostredníctvom inej osoby, jednotný európsky dokument obsahuje informácie o tejto osobe podľa odseku 2 písm. c) až e).
+    (7) Ak verejný obstarávateľ alebo obstarávateľ požaduje informácie o subdodávateľoch podľa § 41 ods. 1 zákona a uchádzač, záujemca alebo účastník navrhuje subdodávateľa, ktorého finančné zdroje alebo technické a odborné kapacity nevyužíva na preukázanie splnenia podmienok účasti, jednotný európsky dokument obsahuje informácie o týchto subdodávateľoch podľa odseku 2 písm. c) a d).
+  § 2
+    (1) Uchádzač, záujemca alebo účastník predkladá jednotný európsky dokument osobitne
+      a) za seba,
+      b) za osobu, ktorej finančné zdroje alebo technické a odborné kapacity využíva na preukázanie splnenia podmienok účasti,
+      c) za subdodávateľa, ktorého finančné zdroje alebo technické a odborné kapacity nevyužíva na preukázanie splnenia podmienok účasti.
+    (2) Ak sa verejného obstarávania zúčastňuje skupina dodávateľov, jednotný európsky dokument predkladá každý člen skupiny osobitne.
+    (3) Ak je zákazka alebo koncesia rozdelená na časti a podmienky účasti a dôvody na vylúčenie sa v jednotlivých častiach líšia, jednotný európsky dokument sa predkladá osobitne na každú časť alebo skupinu častí s rovnakými podmienkami účasti a dôvodmi na vylúčenie.
+  § 3
+    Táto vyhláška nadobúda účinnosť 18. apríla 2016.
+POZNÁMKY POD ČIAROU
+  1) Príloha 1 vykonávacieho nariadenia Komisie (EÚ) 2016/7 z 5. januára 2016, ktorým sa ustanovuje štandardný formulár pre jednotný európsky dokument pre obstarávanie (Ú. v. EÚ L 3, 6. 1. 2016).
+  2) Príloha 2 vykonávacieho nariadenia Komisie (EÚ) 2016/7.
+</regulation_text>

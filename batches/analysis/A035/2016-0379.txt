@@ -1,0 +1,132 @@
+<regulation>
+id: 379/2016 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva zdravotníctva Slovenskej republiky
+issued: 2016-12-14 (zo 14. decembra 2016,)
+effective from: 2016-12-31
+still in force: True
+title: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2017
+opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 28 ods. 10 písm. b) zákona č. 580/2004 Z. z. o zdravotnom poistení a o zmene a doplnení zákona č. 95/2002 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov v znení zákona č. 185/2012 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 28 ods. 10 písm. b) of act 580/2004 (printed as „§ 28 ods. 10 písm. b) zákona č. 580/2004 Z. z.“)
+[version 20161101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+[version 20161101] cited unit:
+  b) zoznam farmaceuticko-nákladových skupín,
+[version 20161101] enclosing section:
+  § 28
+    (1) Počet prepočítaných poistencov zdravotnej poisťovne sa vypočíta ako súčet súčinov
+      a) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2] a príslušného indexu rizika nákladov podľa odseku 10 písm. a),
+      b) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7) a príslušného indexu rizika nákladov podľa odseku 10 písm. a),
+      c) počtu poistencov zaradených v jednotlivých farmaceuticko-nákladových skupinách a príslušného indexu nákladov podľa odseku 10 písm. a).
+    (2) Index rizika nákladov sa vypočítava v každom kalendárnom roku na nasledujúci kalendárny rok z údajov podľa odseku 4.
+    (3) Index rizika nákladov sa vypočíta lineárnou regresnou analýzou
+      a) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2],
+      b) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7),
+      c) pre jednotlivé farmaceuticko-nákladové skupiny,
+    (4) Zdravotná poisťovňa je povinná do 30. júna kalendárneho roka predložiť ministerstvu zdravotníctva v elektronickej podobe
+      a) údaje o spotrebe kategorizovaných liekov za každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. kód kategorizovaného lieku,
+        3. počet balení kategorizovaného lieku,
+        4. kód choroby, ktorý je uvedený na lekárskom predpise,
+        5. dátum výdaja alebo podania kategorizovaného lieku,
+      b) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. pohlavie,
+        3. náklady na zdravotnú starostlivosť na poistenca,
+        4. paušálne náklady na poistenca určené ako podiel celkových paušálnych nákladov zdravotnej poisťovne na zdravotnú starostlivosť a počtu poistencov zdravotnej poisťovne; paušálne náklady sú náklady, ktoré sa nedajú priradiť k jednotlivým poistencom,57c)
+      c) údaje o platiteľovi poistného v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. kalendárny mesiac a informácia o tom, či k prvému dňu kalendárneho mesiaca bol poistencom, za ktorého platí poistné štát (§ 11 ods. 7),
+      d) údaje z registra poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo a dátum narodenia poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. pohlavie,
+        3. dátum začatia poistného vzťahu a dátum ukončenia poistného vzťahu,
+    (5) Na účely výpočtu indexu rizika nákladov poistenec, ktorý bol v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, poistencom, za ktorého platiteľom poistného je štát (§ 11 ods. 7), k prvému dňu kalendárneho mesiaca, sa považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého takéhoto kalendárneho mesiaca.
+    (6) Ak poistenec bol poistencom, za ktorého platiteľom poistného je štát podľa odseku 5, jeden alebo viac kalendárnych mesiacov a ich počet predstavuje aspoň polovicu počtu kalendárnych mesiacov trvania poistného vzťahu v období podľa odseku 5, poistenec sa na účely výpočtu indexu rizika nákladov považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého trvania poistného vzťahu. Do počtu kalendárnych mesiacov trvania poistného vzťahu podľa prvej vety sa započítava aj kalendárny mesiac, v ktorom došlo k ukončeniu poistného vzťahu. Celým trvaním poistného vzťahu podľa prvej vety sa rozumie počet kalendárnych mesiacov trvania poistného vzťahu vrátane kalendárneho mesiaca, v ktorom došlo k ukončeniu poistného vzťahu.
+    (7) Ministerstvo zdravotníctva pri spracúvaní údajov podľa odseku 4 zdokumentuje v chybovom protokole chybné údaje, ktorými sú najmä údaje súvisiace s prihlásením poistencov vo viacerých zdravotných poisťovniach, údaje zaslané v nesprávnom formáte, údaje o spotrebe liekov, ktoré nie sú v zozname kategorizovaných liekov,57aa) a prekročené počty balení liekov, vyradí ich zo spracovania a chybový protokol zašle zdravotnej poisťovni. Ak chybné údaje tvoria viac ako 5 % z celkového objemu údajov predložených zdravotnou poisťovňou, zdravotná poisťovňa je povinná údaje uvedené v chybovom protokole opraviť a opravené údaje zaslať ministerstvu zdravotníctva do 15 dní od doručenia chybového protokolu.
+    (8) Úrad je povinný na účely výpočtu indexu rizika nákladov do 30. júna kalendárneho roka predložiť v elektronickej podobe ministerstvu zdravotníctva z centrálneho registra poistencov za každého poistenca za obdobie od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov,
+      a) rodné číslo a dátum narodenia poistenca; ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+      b) pohlavie,
+      c) dátum vzniku a zániku verejného zdravotného poistenia,
+      d) kód príslušnej zdravotnej poisťovne,
+      e) označenie platiteľa poistného s uvedením dátumu začatia a dátumu skončenia povinnosti platiť poistné.
+    (9) Ministerstvo zdravotníctva každoročne pri výpočte indexu rizika nákladov, na základe údajov potrebných na ich výpočet preverí, či každá farmaceuticko-nákladová skupina, pre ktorú má byť vypočítaný index rizika nákladov, spĺňa kritériá podľa § 27b ods. 4.
+    (10) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+      a) index rizika nákladov na príslušný kalendárny rok,
+      b) zoznam farmaceuticko-nákladových skupín,
+    (11) Index rizika nákladov sa neustanovuje pre farmaceuticko-nákladovú skupinu, ktorá nespĺňa kritériá podľa § 27b ods. 4. Zoznam farmaceuticko-nákladových skupín možno meniť len k 1. januáru kalendárneho roka.
+    (12) Odvolanie proti rozhodnutiu podľa § 27 ods. 8 alebo § 27a ods. 9 nemá odkladný účinok. Na toto konanie sa vzťahuje všeobecný predpis o správnom konaní, ak tento zákon neustanovuje inak.56)
+    (13) Ak je zdravotná poisťovňa v omeškaní s plnením záväzku podľa § 27 alebo § 27a, je povinná zaplatiť zdravotnej poisťovni, voči ktorej má záväzok, poplatok vo výške 0,2 % z dlžnej sumy za každý kalendárny deň omeškania.
+    (14) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky, ustanoví
+      a) podrobnosti o mesačnom prerozdeľovaní a ročnom prerozdeľovaní,
+      b) podrobnosti o výpočte indexu rizika nákladov,
+      c) podrobnosti o kritériách na zaradenie farmaceuticko-nákladovej skupiny do zoznamu farmaceuticko-nákladových skupín a na jej vyradenie z tohto zoznamu,
+      d) podrobnosti o zaraďovaní poistencov do farmaceuticko-nákladových skupín,
+      e) dátové rozhranie na zasielanie údajov uvedených v odsekoch 4, 7 a 8.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 580/2004 o zdravotnom poistení a o zmene a doplnení zákona č. 95/2002 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov (version(s): 20161101)
+- [paragraf-9d.odsek-2] Preplatenie nákladov cezhraničnej zdravotnej starostlivosti poskytnutej poistencovi v inom členskom štáte Európskej únie
+  (2) Poistenec má právo na preplatenie nákladov cezhraničnej zdravotnej starostlivosti poskytnutej v inom členskom štáte Európskej únie u poskytovateľa zdravotnej starostlivosti iného členského štátu Európskej únie bez ohľadu na to, či je financovaný z verejného systému, ak patrí do rozsahu zdravotnej starostlivosti uhrádzanej na základe verejného zdravotného poistenia v Slovenskej republike,1) vo výške úhrady v Slovenskej republike; predchádzajúci súhlas príslušnej zdravotnej poisťovne sa vyžaduje, ak to ustanovuje všeobecne záväzný právny predpis podľa odseku 3.
+- [paragraf-9d.odsek-3] Preplatenie nákladov cezhraničnej zdravotnej starostlivosti poskytnutej poistencovi v inom členskom štáte Európskej únie
+  (3) Cezhraničnú zdravotnú starostlivosť, ktorá podlieha predchádzajúcemu súhlasu príslušnej zdravotnej poisťovne na účely jej preplatenia, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-10.odsek-1] Žiadosť o preplatenie nákladov
+  (1) Poistenec môže požiadať príslušnú zdravotnú poisťovňu o preplatenie nákladov zdravotnej starostlivosti podľa § 9a, 9b a 9d na tlačive „Žiadosť o preplatenie nákladov zdravotnej starostlivosti“ (ďalej len „žiadosť o preplatenie“). Vzor žiadosti o preplatenie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-10.odsek-7] Žiadosť o preplatenie nákladov
+  (7) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+    a) vzory nárokových dokladov,
+    b) zoznam klinických pracovísk,
+    c) vzor žiadosti o preplatenie nákladov,
+    d) okruh poistencov, ktorí majú nárok na úhradu zdravotnej starostlivosti v inom členskom štáte podľa osobitných predpisov,3a)
+    e) okruh poistencov iných členských štátov, ktorí majú nárok na úhradu zdravotnej starostlivosti v Slovenskej republike podľa osobitných predpisov,3a)
+    f) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri
+      1. potrebnej zdravotnej starostlivosti poskytovanej v inom členskom štáte,
+      2. zdravotnej starostlivosti v plnom rozsahu, ak má poistenec bydlisko v inom členskom štáte, poskytovanej v inom členskom štáte,
+      3. zdravotnej starostlivosti so súhlasom príslušnej zdravotnej poisťovne poskytovanej v inom členskom štáte,
+    g) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri
+      1. potrebnej zdravotnej starostlivosti poskytovanej v Slovenskej republike,
+      2. zdravotnej starostlivosti v plnom rozsahu, ak má poistenec iného členského štátu bydlisko v Slovenskej republike, poskytovanej v Slovenskej republike,
+      3. zdravotnej starostlivosti so súhlasom príslušnej inštitúcie iného členského štátu poskytovanej v Slovenskej republike,
+    h) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri poskytovaní zdravotnej starostlivosti na základe medzinárodných zmlúv,
+    i) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri poskytovaní cezhraničnej zdravotnej starostlivosti v inom členskom štáte Európskej únie,
+    j) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri poskytovaní cezhraničnej zdravotnej starostlivosti v Slovenskej republike.
+- [paragraf-19.odsek-23] Ročné zúčtovanie poistného
+  (23) Vzor ročného zúčtovania poistného, podrobnosti o platení preddavkov na poistné, preplatkov a nedoplatkov, ročnom zúčtovaní poistného a povinnostiach pri ročnom zúčtovaní poistného ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky.
+- [paragraf-20.odsek-7] Vykazovanie poistného
+  (7) Podrobnosti o vykazovaní preddavkov na poistné ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky. Formu, vzory a štruktúru listinných výkazov preddavkov na poistné a výkazov platiteľa dividend a dátové rozhranie výkazov preddavkov na poistné a výkazov platiteľa dividend v elektronickej podobe zverejňuje ministerstvo zdravotníctva na svojom webovom sídle. Ministerstvo zdravotníctva každú zmenu v údajoch podľa predchádzajúcej vety vopred prerokuje so zástupcami zdravotných poisťovní a úradu; zmeny nemôžu nadobudnúť účinnosť skôr ako dva mesiace od takého prerokovania alebo skôr, ak sa na tom zúčastnené strany na prerokovaní dohodnú.
+- [paragraf-28.odsek-10] 
+  (10) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+    a) index rizika nákladov na príslušný kalendárny rok,
+    b) zoznam farmaceuticko-nákladových skupín,
+- [paragraf-28.odsek-14] 
+  (14) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky, ustanoví
+    a) podrobnosti o mesačnom prerozdeľovaní a ročnom prerozdeľovaní,
+    b) podrobnosti o výpočte indexu rizika nákladov,
+    c) podrobnosti o kritériách na zaradenie farmaceuticko-nákladovej skupiny do zoznamu farmaceuticko-nákladových skupín a na jej vyradenie z tohto zoznamu,
+    d) podrobnosti o zaraďovaní poistencov do farmaceuticko-nákladových skupín,
+    e) dátové rozhranie na zasielanie údajov uvedených v odsekoch 4, 7 a 8.
+- [paragraf-29b.odsek-2] 
+  (2) Plnenie oznamovacích povinností podľa § 23 ods. 1 za fyzickú osobu vo väzbe alebo fyzickú osobu vo výkone trestu odňatia slobody a ďalšie podrobnosti o povinnostiach, ktoré vyplývajú z § 20 a § 22 až 24, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom spravodlivosti Slovenskej republiky.
+- [paragraf-38a.odsek-5] Prechodné ustanovenia k úpravám účinným od 1. júla 2012
+  (5) Ministerstvo zdravotníctva vydá do 10. septembra 2012 na obdobie od 1. júla 2012 do 31. decembra 2012 všeobecne záväzný právny predpis, ktorý ustanoví index rizika nákladov, a všeobecne záväzný právny predpis, ktorý ustanoví zoznam farmaceuticko-nákladových skupín.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 28 ods. 10 písm. b) (580/2004) now holds other text; the delegation moved to § 28 ods. 12 písm. b) (96% identical)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Zoznam farmaceuticko-nákladových skupín na rok 2017 je uvedený v prílohe.
+  § 2
+    Zoznam farmaceuticko-nákladových skupín ustanovený touto vyhláškou sa prvýkrát použije v marci 2017 pri mesačnom prerozdeľovaní poistného za január 2017.
+  § 3
+    Táto vyhláška nadobúda účinnosť 31. decembra 2016.
+</regulation_text>

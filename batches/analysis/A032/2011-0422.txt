@@ -1,0 +1,110 @@
+<regulation>
+id: 422/2011 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva zdravotníctva Slovenskej republiky
+issued: 2011-11-25 (z 25. novembra 2011)
+effective from: 2011-12-01
+still in force: True
+title: o podrobnostiach farmako-ekonomického rozboru lieku
+opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo“) podľa § 10 ods. 5 zákona č. 363/2011 Z. z. o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 10 ods. 5 of act 363/2011 (printed as „§ 10 ods. 5 zákona č. 363/2011 Z. z.“)
+[version 20111201] cited unit:
+  (5) Podrobnosti o farmako-ekonomickom rozbore lieku ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20111201] enclosing section:
+  § 10
+  Žiadosť o zaradenie lieku do zoznamu kategorizovaných liekov a úradné určenie ceny lieku
+    (1) Žiadosť o zaradenie lieku do zoznamu kategorizovaných liekov a úradné určenie ceny lieku podáva ministerstvu držiteľ registrácie.
+    (2) Žiadosť obsahuje
+      a) meno, priezvisko a adresu trvalého pobytu alebo obchodné meno a sídlo držiteľa registrácie; ak je určený splnomocnený zástupca, aj meno, priezvisko a adresu trvalého pobytu alebo obchodné meno a sídlo splnomocneného zástupcu,
+      b) názov lieku, liekovú formu, cestu podania, veľkosť balenia, kód lieku pridelený Štátnym ústavom pre kontrolu liečiv, identifikáciu lieku uvedením položky alebo podpoložky kombinovanej nomenklatúry colného sadzobníka8) a anatomicko-terapeuticko-chemickú skupinu liečiva obsiahnutého v lieku,
+      c) kvalitatívne a kvantitatívne zloženie lieku s uvedením všetkých v ňom obsiahnutých liečiv,
+      d) úradne určenú cenu lieku v iných členských štátoch; uvádza sa v príslušnej národnej mene,
+      e) informáciu o tom, že liek svojou charakteristikou
+        1. nepatrí do žiadnej referenčnej skupiny zaradenej v zozname kategorizovaných liekov alebo
+        2. patrí do niektorej referenčnej skupiny zaradenej v zozname kategorizovaných liekov; uvedie sa aj táto referenčná skupina,
+      f) návrh úradne určenej ceny lieku a prepočet tejto ceny na maximálnu cenu lieku vo verejnej lekárni,
+      g) registračné číslo lieku,
+      h) informáciu o tom, či ide o originálny liek alebo generický liek,
+      i) počet štandardných dávok liečiva v jednom balení lieku, ak ide o liek podľa písmena e) druhého bodu.
+    (3) Ak ide o liek podľa odseku 2 písm. e) prvého bodu, žiadosť obsahuje aj
+      a) dennú definovanú dávku liečiva obsiahnutého v lieku, ak ju určila Svetová zdravotnícka organizácia,
+      b) návrh štandardnej dávky liečiva a počet navrhovaných štandardných dávok liečiva v jednom balení lieku,
+      c) zdôvodnenie návrhu štandardnej dávky liečiva, ak sa návrh odlišuje od dennej definovanej dávky liečiva určenej Svetovou zdravotníckou organizáciou,
+      d) návrh maximálnej výšky úhrady zdravotnej poisťovne za liek a odôvodnenie tohto návrhu,
+      e) návrh preskripčného obmedzenia na špecializačný odbor lekára alebo zubného lekára,
+      f) návrh indikačného obmedzenia,
+      g) návrh obmedzenia úhrady zdravotnej poisťovne na jej predchádzajúci súhlas,
+      h) zoznam členských štátov, v ktorých má liek úradne určenú cenu, s uvedením overiteľných zdrojov údajov o cene lieku podľa § 94 ods. 8, ak ide o liek podľa § 16 ods. 7,
+    (4) Žiadateľ k žiadosti priloží
+      a) súhrn charakteristických vlastností lieku,
+      b) právoplatné rozhodnutie o registrácii lieku alebo jeho osvedčenú kópiu; ak ide o právoplatné rozhodnutie o registrácii lieku vydané Európskou komisiou, kópia právoplatného rozhodnutia o registrácii lieku nemusí byť osvedčená,
+      c) doklad o pridelení kódu lieku Štátnym ústavom pre kontrolu liečiv,
+      d) ak ide o liek podľa odseku 2 písm. e) prvého bodu, aj
+        1. údaje o účinnosti lieku podložené výsledkami klinických skúšok,
+        2. prehľad významných porovnávacích klinických skúšok,
+        3. významné súhrnné články z odbornej literatúry,
+        4. farmako-ekonomický rozbor lieku.
+    (5) Podrobnosti o farmako-ekonomickom rozbore lieku ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 363/2011 o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov (version(s): 20111201)
+- [paragraf-6.odsek-10] 
+  (10) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví spôsob určenia
+    a) štandardnej dávky liečiva,
+    b) maximálnej výšky úhrady zdravotnej poisťovne za štandardnú dávku liečiva, ak nie je určená týmto zákonom.
+- [paragraf-7.odsek-5] Kritériá kategorizácie liekov
+  (5) V zozname kategorizovaných liekov nemôžu byť zaradené lieky s obsahom liečiv určených na podpornú alebo doplnkovú liečbu. Zoznam liečiv určených na podpornú alebo doplnkovú liečbu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-10.odsek-5] Žiadosť o zaradenie lieku do zoznamu kategorizovaných liekov a úradné určenie ceny lieku
+  (5) Podrobnosti o farmako-ekonomickom rozbore lieku ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-32.odsek-5] Žiadosť o zaradenie zdravotníckej pomôcky do zoznamu kategorizovaných zdravotníckych pomôcok a úradné určenie ceny zdravotníckej pomôcky
+  (5) Podrobnosti o medicínsko-ekonomickom rozbore zdravotníckej pomôcky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-60.odsek-5] Žiadosť o zaradenie dietetickej potraviny do zoznamu kategorizovaných dietetických potravín a úradné určenie ceny dietetickej potraviny
+  (5) Podrobnosti o medicínsko-ekonomickom rozbore dietetickej potraviny ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 10 ods. 5 (363/2011) now holds other text; the delegation moved to § 60 ods. 5 (88% identical)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Farmako-ekonomický rozbor lieku obsahuje
+      a) tieto epidemiologické údaje:
+        1. incidencia a prevalencia choroby v Slovenskej republike, na ktorej liečbu je liek určený,
+        2. opis cieľovej skupiny pacientov, prípadných podskupín pacientov a ich charakteristika,
+        3. predpokladaný počet liečených pacientov v roku, v ktorom sa farmako-ekonomický rozbor predkladá, a v nasledujúcich piatich rokoch,
+      b) klinický prínos liečby liekom preukázaný významným upravením merateľných parametrov, ktoré majú vzťah k patogenéze choroby,
+      c) porovnanie odhadovaných nákladov verejného zdravotného poistenia pri použití lieku s odhadovanými nákladmi na doterajšiu liečbu
+        1. liekmi, ktoré obsahujú rovnaké liečivo a majú rozdielnu liekovú formu, a to za jeden liečebný cyklus, ak ide o lieky určené na liečbu akútnych chorôb, alebo za jeden mesiac alebo rok liečby, ak ide o lieky určené na liečbu chronických chorôb,
+        2. liekmi, ktoré obsahujú iné liečivo, a to za jeden liečebný cyklus, ak ide o lieky určené na liečbu akútnych chorôb, alebo za jeden mesiac alebo rok liečby, ak ide o lieky určené na liečbu chronických chorôb, alebo
+        3. inými medicínskymi intervenciami, a to za jeden liečebný cyklus, ak ide o lieky určené na liečbu akútnych chorôb, alebo za jeden mesiac alebo rok liečby, ak ide o lieky určené na liečbu chronických chorôb,
+      d) typ farmako-ekonomickej analýzy, odôvodnenie výberu analýzy a jej výsledky,
+      e) výsledky analýzy vplyvu na rozpočet verejného zdravotného poistenia v roku, v ktorom sa farmako-ekonomický rozbor predkladá, a v nasledujúcich piatich rokoch,
+      f) predpokladanú spotrebu lieku v roku, v ktorom sa farmako-ekonomický rozbor predkladá, a v nasledujúcich piatich rokoch vyjadrenú počtom a veľkosťou balení lieku,
+      g) diskontáciu; diskontná sadzba pre náklady verejného zdravotného poistenia aj prínosy spojené s použitím lieku je 5 % ročne,
+      h) analýzu citlivosti,
+      i) zdroje použitých údajov podľa písmen a) až h) vrátane metodiky, v prípade extrapolácie aj jej odôvodnenie,
+      j) výsledky klinických skúšok realizovaných na princípoch medicíny založenej na dôkazoch preukazujúce účinnosť a bezpečnosť lieku; vyžadujú sa najmä výsledky klinických skúšok, ktoré porovnávajú dosiahnutie klinicky relevantných cieľových parametrov s iným liekom alebo inou medicínskou intervenciou, ktoré môžu byť posudzovaným liekom v podmienkach bežnej terapeutickej praxe plne alebo čiastočne nahradené a sú podkladom pre farmako-ekonomický rozbor,
+      k) výšku úhrady lieku na základe verejného zdravotného poistenia v iných členských štátoch Európskej únie vyjadrenú v percentách.
+    (2) Pri porovnaní odhadovaných nákladov verejného zdravotného poistenia podľa odseku 1 písm. c) sa zvolí liek, iná medicínska intervencia alebo ich kombinácia, ktorá je štandardne používaná v podmienkach bežnej terapeutickej praxe, môže byť plne alebo čiastočne nahradená použitím posudzovaného lieku a vo vzťahu k verejnému zdravotnému poisteniu je nákladovo najefektívnejšia. Na mechanizmus účinku liečiv sa neprihliada. Rozdiely v dĺžke liečby a dávkovaní liekov sa zohľadnia primerane.
+    (3) Pri výbere typu farmako-ekonomickej analýzy podľa odseku 1 písm. d) sa vyžaduje analýza
+      a) minimalizácie nákladov,
+      b) efektívnosti nákladov alebo
+      c) užitočnosti nákladov.
+    (4) Pri výpočte odhadovaných nákladov a vplyvov na rozpočet verejného zdravotného poistenia sa vychádza z cien liekov, zdravotníckych pomôcok, dietetických potravín alebo zdravotných výkonov a služieb, ktoré sú regulované vecne príslušným orgánom, inak z objektívne overiteľných cien; vychádza sa z cien platných v deň podania farmako-ekonomického rozboru ministerstvu.
+    (5) Analýza citlivosti podľa odseku 1 písm. h) pozostáva z modelov vychádzajúcich z
+      a) najpravdepodobnejších hodnôt neurčitých parametrov,
+      b) najpravdepodobnejších hodnôt neurčitých parametrov znížených najmenej o 30 % a
+      c) najpravdepodobnejších hodnôt neurčitých parametrov zvýšených najmenej o 30 %.
+  § 2
+    Zrušuje sa vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 343/2008 Z. z. o podrobnostiach farmako-ekonomického rozboru lieku.
+  § 3
+    Táto vyhláška nadobúda účinnosť 1. decembra 2011.
+</regulation_text>

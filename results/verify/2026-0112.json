@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "REACH contains almost no labelling requirements for articles such as shoes (CLP labelling applies to substances and mixtures). Read in line with the directive, the carve-out has almost nothing to apply to. It is a drafting oddity, not a usable gap.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "Drafting defect; practical effect negligible.",
+   "human_checks": [
+    "Compare with Art. 1 of Directive 94/11/EC and the old decree 84/2008."
+   ]
+  }
+ ],
+ "_meta": {
+  "verifier": "in-session Claude Code, same session as the analyst",
+  "independence": "reduced: the analyst and the verifier are the same model in the same context. Each finding was argued against deliberately, but this is not the independent second pass the API pipeline gives.",
+  "date": "2026-12-13"
+ }
+}

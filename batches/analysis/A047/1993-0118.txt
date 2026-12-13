@@ -1,0 +1,61 @@
+<regulation>
+id: 118/1993 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Národnej banky Slovenska
+issued: 1993-05-14 (zo 14. mája 1993)
+effective from: 1993-06-15
+still in force: True
+title: o stiahnutí bankoviek po 10 Kčs vzoru 1986 a mincí po 10 Kčs vzoru 1990, 1991 a 1992 z obehu
+opening formula: Národná banka Slovenska podľa § 17 zákona Národnej rady Slovenskej republiky č. 566/1992 Zb. o Národnej banke Slovenska ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 17 of act 566/1992 (printed as „§ 17 zákona Národnej rady Slovenskej republiky č. 566/1992 Zb“)
+[version 19930208] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 19930208] cited unit:
+  § 17
+    Podrobnosti súvisiace s emisiou bankoviek a mincí ustanoví Národná banka Slovenska všeobecne záväzným právnym predpisom.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 566/1992 o Národnej banke Slovenska (version(s): 19930208)
+- [paragraf-17.odsek-1] 
+  Podrobnosti súvisiace s emisiou bankoviek a mincí ustanoví Národná banka Slovenska všeobecne záväzným právnym predpisom.
+- [paragraf-31.odsek-1] 
+  (1) Národná banka Slovenska riadi hotovostný peňažný obeh a po dohode s ministerstvom ustanovuje vykonávacím predpisom prípady, kedy nemožno platiť v hotovosti.
+- [paragraf-31.odsek-2] 
+  (2) Národná banka Slovenska na zabezpečenie jednotného platobného styku a zúčtovania v Slovenskej republike ustanoví vykonávacím predpisom
+    a) rámcové zásady platobného styku medzi bankami a zúčtovania na účtoch v bankách,
+    b) spôsob používania platobných prostriedkov používaných bankami v platobnom styku.
+- [paragraf-34.odsek-1] 
+  Národná banka Slovenska koordinuje rozvoj bankového informačného systému v Slovenskej republike. Za tým účelom ustanoví vykonávacím predpisom zásady bankového informačného systému.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 17 (566/1992) now holds other text; the delegation moved to § 17f ods. 10 (reworded; 80% of key words shared: „Národná banka Slovenska vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobné pravidlá, za ktorých banky a spra“)
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Dňom 15. júna 1993 sa na území Slovenskej republiky sťahujú z obehu
+      a) bankovky vydané Štátnou bankou česko-slovenskou po 10 Kčs vzoru 19861) s portrétom Pavla Országha-Hviezdoslava na lícnej strane,
+      b) mince vydané Štátnou bankou česko-slovenskou prvého a druhého vydania po 10 Kčs2) so štátnym znakom Českej a Slovenskej Federatívnej Republiky a s názvom štátu „ČSFR“ na lícnej strane:
+        1. vzoru 19903) s portrétom Tomáša Garrigua Masaryka na rube,
+        2. vzoru 19914) s portrétom Milana Rastislava Štefánika na rube,
+        3. vzoru 19925) s portrétom Aloisa Rašína na rube.
+    (2) Bankovky a mince uvedené v odseku 1 prestávajú byť zákonnými peniazmi na území Slovenskej republiky dňom 15. júna 1993.
+  § 2
+    Národná banka Slovenska, banky6) so sídlom v Slovenskej republike a organizačné jednotky Slovenskej pošty, š. p., vymieňajú bankovky a mince uvedené v § 1 ods. 1 za zákonné peniaze od 16. júna 1993 do 30. septembra 1993.
+  § 3
+    Táto vyhláška nadobúda účinnosť 15. júnom 1993.
+POZNÁMKY POD ČIAROU
+  1) Vyhláška Federálneho ministerstva financií č. 36/1986 Zb. o vydaní bankoviek po 10 Kčs.
+  2) Vyhláška Štátnej banky česko-slovenskej č. 463/1992 Zb. o ďalšom vydávaní mincí po 10 Kčs.
+  3) Vyhláška Štátnej banky česko-slovenskej č. 410/1990 Zb. o vydaní mincí po 10 Kčs s letopočtom 1990.
+  4) Vyhláška Štátnej banky česko-slovenskej č. 329/1991 Zb. o vydaní mincí po 10 Kčs s letopočtom 1991.
+  5) Vyhláška Štátnej banky česko-slovenskej č. 130/1992 Zb. o vydaní mincí po 10 Kčs s letopočtom 1992.
+  6) § 1 ods. 1 zákona č. 21/1992 Zb. o bankách.
+</regulation_text>

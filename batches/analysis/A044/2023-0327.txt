@@ -1,0 +1,47 @@
+<regulation>
+id: 327/2023 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2023-08-09 (z 9. augusta 2023,)
+effective from: 2023-09-01
+still in force: True
+title: ktorým sa ustanovuje vyššia suma základnej zložky mzdy profesionálneho náhradného rodiča
+opening formula: Vláda Slovenskej republiky podľa § 23 ods. 3 písm. b) zákona č. 376/2022 Z. z. o profesionálnych náhradných rodičoch a o zmene a doplnení niektorých zákonov nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 23 ods. 3 písm. b) of act 376/2022 (printed as „§ 23 ods. 3 písm. b) zákona č. 376/2022 Z. z.“)
+[version 20230701] lead-in of enclosing unit: Vláda Slovenskej republiky nariadením
+[version 20230701] cited unit:
+  b) ustanoví vyššiu sumu základnej zložky mzdy zodpovedajúcu miere zvýšenia základnej stupnice platových taríf zamestnancov pri výkone práce vo verejnom záujme s rovnakým termínom účinnosti, ak osobitný predpis ustanoví zvýšenú základnú stupnicu platových taríf zamestnancov pri výkone práce vo verejnom záujme; vyššia suma základnej zložky mzdy sa zaokrúhľuje na celé eurá nahor.
+[version 20230701] enclosing section:
+  § 23
+  Základná zložka mzdy
+    (1) Suma základnej zložky mzdy profesionálneho náhradného rodiča je
+      a) 940 eur mesačne,
+      b) najmenej 50 % sumy podľa písmena a), ak profesionálny náhradný rodič poskytuje starostlivosť výlučne deťom, ktoré dovŕšili 16 rokov veku a ktoré nie sú deťmi uvedenými v § 26 ods. 1,
+      c) 50 % sumy podľa písmena a), ak profesionálny náhradný rodič vykonáva prácu na delenom pracovnom mieste.
+    (2) Základná zložka mzdy patrí profesionálnemu náhradnému rodičovi v pomernej výške zodpovedajúcej odpracovaným dňom v kalendárnom mesiaci.
+    (3) Vláda Slovenskej republiky nariadením
+      a) môže ustanoviť vyššiu sumu základnej zložky mzdy,
+      b) ustanoví vyššiu sumu základnej zložky mzdy zodpovedajúcu miere zvýšenia základnej stupnice platových taríf zamestnancov pri výkone práce vo verejnom záujme s rovnakým termínom účinnosti, ak osobitný predpis ustanoví zvýšenú základnú stupnicu platových taríf zamestnancov pri výkone práce vo verejnom záujme; vyššia suma základnej zložky mzdy sa zaokrúhľuje na celé eurá nahor.
+    (4) Suma základnej zložky mzdy podľa odseku 1 písm. a) stráca platnosť ustanovením vyššej sumy základnej zložky mzdy podľa odseku 3.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 376/2022 o profesionálnych náhradných rodičoch a o zmene a doplnení niektorých zákonov (version(s): 20230701)
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 23 ods. 3 písm. b) (376/2022) is now § 23 ods. 4 písm. b) (100% identical) in the version in force today; the delegation survives
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Suma základnej zložky mzdy profesionálneho náhradného rodiča je 1 034 eur mesačne.
+  § 2
+    Toto nariadenie vlády nadobúda účinnosť 1. septembra 2023.
+</regulation_text>

@@ -1,0 +1,65 @@
+<regulation>
+id: 528/2002 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2002-08-14 (zo 14. augusta 2002,)
+effective from: 2002-09-15
+still in force: True
+title: ktorým sa vyhlasuje záväzná časť Koncepcie územného rozvoja Slovenska 2001
+opening formula: Vláda Slovenskej republiky podľa § 27 ods. 1 zákona č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku (stavebný zákon) v znení zákona 229/1997 Z. z., zákona č. 237/2000 Z. z. a zákona č. 416/2001 Z. z. nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 27 ods. 1 of act 50/1976 (printed as „§ 27 ods. 1 zákona č. 50/1976 Zb.“)
+[version 20020428] cited unit:
+  (1) Záväzné časti vládou schválenej územnoplánovacej dokumentácie vláda vyhlási nariadením. Záväzné časti územného plánu vojenského obvodu sa nezverejňujú.
+[version 20020428] enclosing section:
+  § 27
+    (1) Záväzné časti vládou schválenej územnoplánovacej dokumentácie vláda vyhlási nariadením. Záväzné časti územného plánu vojenského obvodu sa nezverejňujú.
+    (2) Obec schvaľuje územnoplánovaciu dokumentáciu a jej záväzné časti vyhlasuje všeobecne záväzným nariadením.
+    (3) Obec zverejní záväzné časti územnoplánovacej dokumentácie
+      a) vyvesením na úradnej tabuli najmenej na 30 dní, ako aj iným v mieste obvyklým spôsobom,
+      b) doručením dotknutým orgánom štátnej správy.
+    (4) Obec o schválení územného plánu zóny individuálne upovedomí osoby, s ktorými návrh územného plánu prerokovala jednotlivo.
+    (5) Schválená územnoplánovacia dokumentácia je v určenom rozsahu záväzným alebo smerným podkladom na vypracovanie a schvaľovanie ďalšej územnoplánovacej dokumentácie, na územné rozhodovanie a na vypracovanie dokumentácie stavieb.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 50/1976 o územnom plánovaní a stavebnom poriadku (stavebný zákon) (version(s): 20020428)
+- [paragraf-27.odsek-1] 
+  (1) Záväzné časti vládou schválenej územnoplánovacej dokumentácie vláda vyhlási nariadením. Záväzné časti územného plánu vojenského obvodu sa nezverejňujú.
+- [paragraf-39c.odsek-3] Rozhodnutie o chránenej časti krajiny
+  (3) Ak sa niektorá z chránených častí krajiny, najmä chránené územie alebo ochranné pásmo, vymedzí všeobecne záväzným právnym predpisom alebo rozhodnutím príslušného správneho orgánu podľa neho vydaným, rozhodnutie o chránenej časti krajiny sa nevydáva.
+- [paragraf-55.odsek-1] 
+  (1) Stavebné povolenie sa vyžaduje, pokiaľ tento zákon a vykonávacie predpisy k nemu alebo osobitné predpisy neustanovujú inak, pri stavbách každého druhu bez zreteľa na ich stavebnotechnické vyhotovenie, účel a čas trvania; stavebné povolenie sa vyžaduje aj pri zmene stavieb, najmä pri prístavbe, nadstavbe a pri stavebných úpravách.
+- [paragraf-76.odsek-3] 
+  (3) Všeobecne záväzný právny predpis môže ustanoviť, či a v akom rozsahu sa vykonáva kolaudačné konanie pri stavbách, ktoré podľa predpisov o telekomunikáciách nevyžadujú stavebné povolenie.
+- [paragraf-112.odsek-3] 
+  (3) Návrh na vyvlastnenie obsahuje označenie účastníkov konania, označenie vyvlastňovaného pozemku alebo stavby, navrhovaný rozsah a odôvodnenie požiadavky s uvedením účelu, na ktorý sa vyvlastnenie navrhuje, návrh náhrady a dôkaz o tom, že pokus o získanie práva k pozemku alebo k stavbe dohodou bol bezvýsledný. Podrobnosti o obsahu návrhu ustanoví všeobecne záväzný právny predpis [§ 143 ods. 1 písm. c)].
+- [paragraf-141.odsek-2] 
+  (2) Pri stavbách dokončených predo dňom nadobudnutia účinnosti tohto zákona sa konanie vykoná podľa doterajších predpisov, pokiaľ nejde o stavby, na ktoré sa vzťahovalo ustanovenie bodu 119 vyhlášky Štátneho výboru pre výstavbu č. 243/1957 Ú. l. (Ú. v.), ktorou sa vydávajú vykonávacie predpisy k vládnemu nariadeniu o odovzdaní a prevzatí dokončených stavieb alebo ich častí a o povolení na ich uvedenie do trvalej prevádzky (užívania).
+- [paragraf-143.odsek-1.odsek-1] 
+  ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-143.odsek-2] 
+  (2) Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej republiky vydá podľa potreby všeobecne záväzný právny predpis na vykonanie § 76 ods. 3 tohto zákona.
+- [paragraf-144.bod-6] 
+  6. vyhláška Štátneho výboru pre výstavbu č. 243/1957 Ú. l. (Ú. v.), ktorou sa vydávajú vykonávacie predpisy k vládnemu nariadeniu o odovzdaní a prevzatí dokončených stavieb alebo ich častí a o povolení na ich uvedenie do trvalej prevádzky (užívania), v znení vyhlášky č. 144/1959 Ú. l. (Ú. v.);
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_GONE_WHILE_IN_FORCE (info): [medium before triage] Regulation is still in force, but § 27 ods. 1 (50/1976) no longer exists in the version of the act in force today (20250315); closest surviving text § 125 ods. 4 is only 44% similar
+- BASIS_ACT_REPEALED (info): [medium before triage] Regulation is still in force, but the cited act 50/1976 ended on 2025-03-31 (repealed by 200/2022). No transitional clause keeping it in force was found in the repealing act; check other acts of the same reform (the clause can sit in a sibling act)
+- TRIAGED (info): carried_over: Binding part of the national spatial development concept KURS 2001 under the old building act 50/1976. As for its amendment 461/2011: 200/2022 § 40b(4) applies binding parts approved under the old rules until a new KURS is approved (due by 31 Mar 2027). Checked 2026-12-13.
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Vyhlasuje sa záväzná časť Koncepcie územného rozvoja Slovenska 2001, ktorá je uvedená v prílohe.
+  § 2
+    Dokumentácia schválenej Koncepcie územného rozvoja Slovenska 2001 je uložená a možno do nej nahliadnuť na Ministerstve životného prostredia Slovenskej republiky, na Krajskom úrade v Bratislave, na Krajskom úrade v Trnave, na Krajskom úrade v Trenčíne, na Krajskom úrade v Nitre, na Krajskom úrade v Žiline, na Krajskom úrade v Banskej Bystrici, na Krajskom úrade v Košiciach a na Krajskom úrade v Prešove.
+  § 3
+    Toto nariadenie nadobúda účinnosť 15. septembra 2002.
+</regulation_text>

@@ -1,0 +1,60 @@
+<regulation>
+id: 283/2023 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2023-07-06 (zo 6. júla 2023,)
+effective from: 2025-06-28
+still in force: True
+title: ktorým sa ustanovujú požiadavky na prístupnosť služieb pre osoby so zdravotným postihnutím, kritériá funkčnosti a kritériá na posúdenie neprimeranej záťaže
+opening formula: Vláda Slovenskej republiky podľa § 11 zákona č. 351/2022 Z. z. o prístupnosti výrobkov a služieb pre osoby so zdravotným postihnutím a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 11 of act 351/2022 (printed as „§ 11 zákona č. 351/2022 Z. z.“)
+[version 20250628] cited unit:
+  § 11
+  Splnomocňujúce ustanovenie
+    Vláda Slovenskej republiky nariadením ustanoví
+      a) požiadavky na prístupnosť služby pre osoby so zdravotným postihnutím podľa § 4 ods. 1,
+      b) kritériá funkčnosti podľa § 5 ods. 1,
+      c) kritériá na posúdenie neprimeranej záťaže podľa § 7 ods. 1 písm. b).
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 351/2022 o prístupnosti výrobkov a služieb pre osoby so zdravotným postihnutím a o zmene a doplnení niektorých zákonov (version(s): 20250628)
+- [paragraf-11.odsek-1] Splnomocňujúce ustanovenie
+  Vláda Slovenskej republiky nariadením ustanoví
+    a) požiadavky na prístupnosť služby pre osoby so zdravotným postihnutím podľa § 4 ods. 1,
+    b) kritériá funkčnosti podľa § 5 ods. 1,
+    c) kritériá na posúdenie neprimeranej záťaže podľa § 7 ods. 1 písm. b).
+- [paragraf-83a.odsek-1] Požiadavky na prístupnosť služieb pre osoby so zdravotným postihnutím
+  (1) Poskytovateľ verejne dostupnej služby je povinný poskytovať službu v súlade s požiadavkami na prístupnosť služieb pre osoby so zdravotným postihnutím ustanovenými všeobecne záväzným právnym predpisom, ktorý vydá úrad podľa § 82 ods. 5.
+- [paragraf-83a.odsek-5.pismeno-b] Požiadavky na prístupnosť služieb pre osoby so zdravotným postihnutím
+  b) neprimeranú záťaž pre poskytovateľa verejne dostupnej služby podľa kritérií posúdenia neprimeranej záťaže ustanovených všeobecne záväzným právnym predpisom, ktorý vydá úrad podľa § 82 ods. 5.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Toto nariadenie vlády ustanovuje
+      a) požiadavky na prístupnosť služby pre osoby so zdravotným postihnutím podľa § 4 ods. 1 zákona,
+      b) kritériá funkčnosti podľa § 5 ods. 1 zákona,
+      c) kritériá na posúdenie neprimeranej záťaže podľa § 7 ods. 1 písm. b) zákona.
+  § 2
+    (1) Všeobecné požiadavky na prístupnosť služieb pre osoby so zdravotným postihnutím sú ustanovené v prílohe č. 1.
+    (2) Dodatočné požiadavky na prístupnosť služieb pre osoby so zdravotným postihnutím sú ustanovené v prílohe č. 2.
+  § 3
+    Kritériá funkčnosti sú ustanovené v prílohe č. 3.
+  § 4
+    Kritériá na posúdenie neprimeranej záťaže sú ustanovené v prílohe č. 4.
+  § 5
+    Služba sa môže do 28. júna 2030 poskytovať pomocou výrobku, ktorý nespĺňa požiadavky na prístupnosť výrobkov pre osoby so zdravotným postihnutím, ak sa tento výrobok používal na poskytovanie služby pred 28. júnom 2025 v súlade so všeobecne záväznými právnymi predpismi upravujúcimi používanie tohto výrobku.
+  § 6
+    Týmto nariadením vlády sa preberajú právne záväzné akty Európskej únie uvedené v prílohe č. 5.
+  § 7
+    Toto nariadenie vlády nadobúda účinnosť 28. júna 2025.
+POZNÁMKY POD ČIAROU
+  1) § 24 ods. 1 písm. b) a § 31 písm. l) zákona č. 95/2019 Z. z. o informačných technológiách vo verejnej správe a o zmene a doplnení niektorých zákonov v znení zákona č. 325/2022 Z. z.
+</regulation_text>

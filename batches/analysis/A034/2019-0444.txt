@@ -1,0 +1,388 @@
+<regulation>
+id: 444/2019 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva zdravotníctva Slovenskej republiky
+issued: 2019-12-04 (zo 4. decembra 2019)
+effective from: 2020-01-01
+still in force: True
+title: o minimálnych požiadavkách na interný systém hodnotenia bezpečnosti pacienta
+opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 9b ods. 4 zákona č. 578/2004 Z. z. o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov v znení zákona č. 139/2019 Z. z. ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 9b ods. 4 of act 578/2004 (printed as „§ 9b ods. 4 zákona č. 578/2004 Z. z.“)
+[version 20190901] cited unit:
+  (4) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+[version 20190901] enclosing section:
+  § 9b
+    (1) Súčasťou systému kvality poskytovateľa je aj klinický audit, ktorým je systematické preverovanie a hodnotenie dodržiavania
+      a) štandardných postupov na výkon prevencie, štandardných diagnostických postupov a štandardných terapeutických postupov (ďalej len „štandardné postupy“),
+      b) interného systému hodnotenia bezpečnosti pacienta a minimálnych požiadaviek na interný systém hodnotenia bezpečnosti pacienta.
+    (2) Bezpečnosťou pacienta podľa odseku 1 sa rozumie predchádzanie nežiaducej udalosti pri poskytovaní zdravotnej starostlivosti. Nežiaducou udalosťou podľa prvej vety sa rozumie
+      a) udalosť alebo okolnosť, ktorá mohla spôsobiť alebo spôsobila poškodenie zdravia pri poskytovaní zdravotnej starostlivosti, ktorej bolo možné predísť; za nežiaducu udalosť sa považuje aj prípad, keď poškodeným je poskytovateľ alebo zdravotnícky pracovník,
+      b) neočakávané zhoršenie zdravotného stavu pacienta, v dôsledku ktorého došlo k poškodeniu zdravia s trvalými následkami alebo k úmrtiu pacienta, ktorému bolo možné predchádzať,
+      c) udalosť alebo okolnosť, ktorá mohla spôsobiť alebo spôsobila poškodenie zdravia pacienta, pri ktorej sa preukázalo, že jej bolo možné sa vyhnúť, alebo
+      d) situácia, pri ktorej bol identifikovaný postup, ktorý je nesprávny, nezodpovedá štandardným postupom a mohol by viesť k zhoršeniu zdravotného stavu pacienta.
+    (3) Interným systémom hodnotenia bezpečnosti pacienta podľa odseku 1 sa rozumie systém na identifikáciu, analýzu, riadenie a predchádzanie nežiaducich udalostí.
+    (4) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+    (5) Osobami oprávnenými na výkon klinického auditu sú ministerstvo zdravotníctva a osoby odborne spôsobilé na výkon zdravotníckeho povolania podľa § 33 (ďalej len „prizvané osoby“) na základe písomného poverenia ministerstva zdravotníctva (ďalej len „poverenie na výkon klinického auditu“).
+    (6) Poverenie na výkon klinického auditu obsahuje
+      a) údaje o poskytovateľovi, u ktorého sa má vykonať klinický audit,
+      b) titul, meno a priezvisko osôb oprávnených na výkon klinického auditu,
+      c) predmet klinického auditu podľa odseku 1,
+      d) dátum začatia vykonávania klinického auditu,
+      e) obdobie, za ktoré sa vykonáva klinický audit,
+      f) dátum jeho vyhotovenia,
+      g) odtlačok pečiatky ministerstva zdravotníctva a titul, meno, priezvisko a podpis osoby oprávnenej na vydanie poverenia na výkon klinického auditu.
+    (7) Najmenej dve prizvané osoby musia mať
+      a) odbornú spôsobilosť na výkon zdravotníckeho povolania v pracovných činnostiach, v ktorých sa má vykonať klinický audit,
+      b) najmenej desaťročnú odbornú zdravotnícku prax.
+    (8) Osoba oprávnená na výkon klinického auditu je vylúčená z výkonu klinického auditu, ak so zreteľom na jej vzťah k veci, k poskytovateľovi, u ktorého sa má vykonať alebo u ktorého sa vykonáva klinický audit, alebo k jeho zamestnancom možno mať pochybnosť o jej nezaujatosti.
+    (9) Osoba vylúčená z výkonu klinického auditu nesmie vykonávať ani úkony súvisiace s klinickým auditom; skutočnosti nasvedčujúce vylúčeniu je povinná bezodkladne písomne oznámiť ministerstvu zdravotníctva.
+    (10) Ak má poskytovateľ, u ktorého sa vykonáva klinický audit, pochybnosť o nezaujatosti osoby oprávnenej na výkon klinického auditu, môže podať ministerstvu zdravotníctva písomnú námietku s uvedením dôvodu. Podanie námietky nemá odkladný účinok.
+    (11) Ministerstvo zdravotníctva rozhodne o tom, či je osoba vylúčená z výkonu klinického auditu, najneskôr do troch pracovných dní odo dňa doručenia oznámenia podľa odseku 9 alebo námietky podľa odseku 10.
+    (12) Ministerstvo zdravotníctva vyhotoví o vykonaní klinického auditu záznam o klinickom audite, ktorý obsahuje
+      a) údaje o osobách oprávnených na výkon klinického auditu, ktoré vykonali klinický audit u poskytovateľa, v rozsahu titul, meno a priezvisko,
+      b) údaje o poskytovateľovi, u ktorého sa vykonal klinický audit, v rozsahu
+        1. obchodné meno, sídlo, právna forma, identifikačné číslo a miesto podnikania, ak je poskytovateľom právnická osoba,
+        2. meno a priezvisko, miesto podnikania a identifikačné číslo, ak je poskytovateľom fyzická osoba-podnikateľ,
+      c) obdobie vykonávania klinického auditu,
+      d) názov a miesto prevádzkovania zdravotníckeho zariadenia, v ktorom sa vykonal klinický audit,
+      e) skutočnosti zistené pri výkone klinického auditu,
+      f) výsledok klinického auditu, ktorým je
+        1. zhoda, ak poskytovateľ poskytuje zdravotnú starostlivosť v súlade so štandardnými postupmi, interným systémom hodnotenia bezpečnosti pacienta a minimálnymi požiadavkami na interný systém hodnotenia bezpečnosti pacienta, alebo
+        2. nesúlad, ak poskytovateľ neposkytuje zdravotnú starostlivosť v súlade so štandardnými postupmi, interným systémom hodnotenia bezpečnosti pacienta alebo s minimálnymi požiadavkami na interný systém hodnotenia bezpečnosti pacienta,
+      g) dátum vyhotovenia záznamu o klinickom audite,
+      h) podpis osoby oprávnenej na výkon klinického auditu, ktorá vyhotovila záznam o klinickom audite,
+      i) podpisy osôb oprávnených na výkon klinického auditu, ktoré vykonali klinický audit u poskytovateľa,
+      j) titul, meno, priezvisko a podpis osoby oprávnenej konať v mene poskytovateľa, ktorá sa oboznámila so záznamom o klinickom audite, a dátum oboznámenia sa so záznamom o klinickom audite.
+    (13) Ak je výsledkom klinického auditu zhoda, klinický audit je skončený dňom oboznámenia sa poskytovateľa so záznamom o klinickom audite; túto skutočnosť potvrdí osoba oprávnená konať v mene poskytovateľa v zázname o klinickom audite.
+    (14) Ak je výsledkom klinického auditu nesúlad, klinický audit je skončený dňom prerokovania záznamu o klinickom audite [§ 9c ods. 2 písm. h)] vrátane dodatku k záznamu o klinickom audite (ďalej len „dodatok k záznamu“), ak bol vyhotovený; dodatok k záznamu sa vyhotovuje, ak poskytovateľ podal písomnú námietku [§ 9d ods. 1 písm. a)] a osoba oprávnená na výkon klinického auditu zistila opodstatnenosť predloženej námietky. Záznam o klinickom audite vrátane dodatku k záznamu sa považuje za prerokovaný aj vtedy, ak sa poskytovateľ bezdôvodne nedostaví v termíne určenom na prerokovanie, ak odmietne podpísať zápisnicu o prerokovaní záznamu o klinickom audite alebo odmietne podpísať dodatok k záznamu; tieto skutočnosti uvedie osoba oprávnená na výkon klinického auditu v zápisnici o prerokovaní záznamu o klinickom audite.
+    (15) Zápisnica o prerokovaní záznamu o klinickom audite obsahuje
+      a) dátum jej vyhotovenia,
+      b) dátum oboznámenia sa poskytovateľa so záznamom o klinickom audite,
+      c) dátum prerokovania záznamu o klinickom audite vrátane dodatku k záznamu, ak bol vyhotovený,
+      d) výsledok prerokovania záznamu o klinickom audite vrátane dodatku k záznamu, ak bol vyhotovený,
+      e) titul, meno, priezvisko a podpisy osôb oprávnených na výkon klinického auditu, ktoré vykonali klinický audit u poskytovateľa,
+      f) titul, meno, priezvisko a podpis osoby oprávnenej konať v mene poskytovateľa, prípadne aj titul, meno, priezvisko a podpisy ďalších osôb prítomných na prerokovaní záznamu o klinickom audite vrátane dodatku k záznamu, ak bol vyhotovený.
+    (16) Ministerstvo zdravotníctva po skončení klinického auditu
+      a) uverejní údaje podľa odseku 12 písm. b), c), d) a f) prvého bodu na svojom webovom sídle,
+      b) vydá poskytovateľovi certifikát o dodržiavaní štandardných postupov a certifikát o dodržiavaní interného systému hodnotenia bezpečnosti pacienta a minimálnych požiadaviek na interný systém hodnotenia bezpečnosti pacienta za obdobie, za ktoré sa vykonal klinický audit, ak je výsledkom klinického auditu zhoda.
+    (17) Ministerstvo zdravotníctva vedie dokumentáciu o vykonaných klinických auditoch a uchováva ju po dobu desiatich rokov odo dňa ich skončenia.
+    (18) Dokumentácia podľa odseku 17 obsahuje
+      a) záznam o klinickom audite vrátane dodatku k záznamu, ak bol vyhotovený,
+      b) doklad o doručení záznamu o klinickom audite vrátane dokladu o doručení dodatku k záznamu poskytovateľovi,
+      c) oznámenie podľa odseku 9 a námietku podľa odseku 10, ak boli podané,
+      d) rozhodnutie o vylúčení osoby z výkonu klinického auditu,
+      e) námietky poskytovateľa k údajom uvedeným v zázname o klinickom audite, ak boli podané,
+      f) písomné vyhotovenie odôvodnenia neopodstatnenosti námietok poskytovateľa k záznamu o klinickom audite,
+      g) zápisnicu o prerokovaní záznamu o klinickom audite,
+      h) kópiu certifikátov podľa odseku 16 písm. b).
+    (19) Na výkon klinického auditu a na rozhodovanie o tom, či osoba oprávnená na výkon klinického auditu bude vylúčená z výkonu klinického auditu, sa nevzťahujú všeobecné predpisy o správnom konaní.72)
+[version 20200101] cited unit:
+  (4) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+[version 20200101] enclosing section:
+  § 9b
+    (1) Súčasťou systému kvality poskytovateľa je aj klinický audit, ktorým je systematické preverovanie a hodnotenie dodržiavania
+      a) štandardných postupov na výkon prevencie, štandardných diagnostických postupov a štandardných terapeutických postupov (ďalej len „štandardné postupy“),
+      b) interného systému hodnotenia bezpečnosti pacienta a minimálnych požiadaviek na interný systém hodnotenia bezpečnosti pacienta.
+    (2) Bezpečnosťou pacienta podľa odseku 1 sa rozumie predchádzanie nežiaducej udalosti pri poskytovaní zdravotnej starostlivosti. Nežiaducou udalosťou podľa prvej vety sa rozumie
+      a) udalosť alebo okolnosť, ktorá mohla spôsobiť alebo spôsobila poškodenie zdravia pri poskytovaní zdravotnej starostlivosti, ktorej bolo možné predísť; za nežiaducu udalosť sa považuje aj prípad, keď poškodeným je poskytovateľ alebo zdravotnícky pracovník,
+      b) neočakávané zhoršenie zdravotného stavu pacienta, v dôsledku ktorého došlo k poškodeniu zdravia s trvalými následkami alebo k úmrtiu pacienta, ktorému bolo možné predchádzať,
+      c) udalosť alebo okolnosť, ktorá mohla spôsobiť alebo spôsobila poškodenie zdravia pacienta, pri ktorej sa preukázalo, že jej bolo možné sa vyhnúť, alebo
+      d) situácia, pri ktorej bol identifikovaný postup, ktorý je nesprávny, nezodpovedá štandardným postupom a mohol by viesť k zhoršeniu zdravotného stavu pacienta.
+    (3) Interným systémom hodnotenia bezpečnosti pacienta podľa odseku 1 sa rozumie systém na identifikáciu, analýzu, riadenie a predchádzanie nežiaducich udalostí.
+    (4) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+    (5) Osobami oprávnenými na výkon klinického auditu sú ministerstvo zdravotníctva a osoby odborne spôsobilé na výkon zdravotníckeho povolania podľa § 33 (ďalej len „prizvané osoby“) na základe písomného poverenia ministerstva zdravotníctva (ďalej len „poverenie na výkon klinického auditu“).
+    (6) Poverenie na výkon klinického auditu obsahuje
+      a) údaje o poskytovateľovi, u ktorého sa má vykonať klinický audit,
+      b) titul, meno a priezvisko osôb oprávnených na výkon klinického auditu,
+      c) predmet klinického auditu podľa odseku 1,
+      d) dátum začatia vykonávania klinického auditu,
+      e) obdobie, za ktoré sa vykonáva klinický audit,
+      f) dátum jeho vyhotovenia,
+      g) odtlačok pečiatky ministerstva zdravotníctva a titul, meno, priezvisko a podpis osoby oprávnenej na vydanie poverenia na výkon klinického auditu.
+    (7) Najmenej dve prizvané osoby musia mať
+      a) odbornú spôsobilosť na výkon zdravotníckeho povolania v pracovných činnostiach, v ktorých sa má vykonať klinický audit,
+      b) najmenej desaťročnú odbornú zdravotnícku prax.
+    (8) Osoba oprávnená na výkon klinického auditu je vylúčená z výkonu klinického auditu, ak so zreteľom na jej vzťah k veci, k poskytovateľovi, u ktorého sa má vykonať alebo u ktorého sa vykonáva klinický audit, alebo k jeho zamestnancom možno mať pochybnosť o jej nezaujatosti.
+    (9) Osoba vylúčená z výkonu klinického auditu nesmie vykonávať ani úkony súvisiace s klinickým auditom; skutočnosti nasvedčujúce vylúčeniu je povinná bezodkladne písomne oznámiť ministerstvu zdravotníctva.
+    (10) Ak má poskytovateľ, u ktorého sa vykonáva klinický audit, pochybnosť o nezaujatosti osoby oprávnenej na výkon klinického auditu, môže podať ministerstvu zdravotníctva písomnú námietku s uvedením dôvodu. Podanie námietky nemá odkladný účinok.
+    (11) Ministerstvo zdravotníctva rozhodne o tom, či je osoba vylúčená z výkonu klinického auditu, najneskôr do troch pracovných dní odo dňa doručenia oznámenia podľa odseku 9 alebo námietky podľa odseku 10.
+    (12) Ministerstvo zdravotníctva vyhotoví o vykonaní klinického auditu záznam o klinickom audite, ktorý obsahuje
+      a) údaje o osobách oprávnených na výkon klinického auditu, ktoré vykonali klinický audit u poskytovateľa, v rozsahu titul, meno a priezvisko,
+      b) údaje o poskytovateľovi, u ktorého sa vykonal klinický audit, v rozsahu
+        1. obchodné meno, sídlo, právna forma, identifikačné číslo a miesto podnikania, ak je poskytovateľom právnická osoba,
+        2. meno a priezvisko, miesto podnikania a identifikačné číslo, ak je poskytovateľom fyzická osoba-podnikateľ,
+      c) obdobie vykonávania klinického auditu,
+      d) názov a miesto prevádzkovania zdravotníckeho zariadenia, v ktorom sa vykonal klinický audit,
+      e) skutočnosti zistené pri výkone klinického auditu,
+      f) výsledok klinického auditu, ktorým je
+        1. zhoda, ak poskytovateľ poskytuje zdravotnú starostlivosť v súlade so štandardnými postupmi, interným systémom hodnotenia bezpečnosti pacienta a minimálnymi požiadavkami na interný systém hodnotenia bezpečnosti pacienta, alebo
+        2. nesúlad, ak poskytovateľ neposkytuje zdravotnú starostlivosť v súlade so štandardnými postupmi, interným systémom hodnotenia bezpečnosti pacienta alebo s minimálnymi požiadavkami na interný systém hodnotenia bezpečnosti pacienta,
+      g) dátum vyhotovenia záznamu o klinickom audite,
+      h) podpis osoby oprávnenej na výkon klinického auditu, ktorá vyhotovila záznam o klinickom audite,
+      i) podpisy osôb oprávnených na výkon klinického auditu, ktoré vykonali klinický audit u poskytovateľa,
+      j) titul, meno, priezvisko a podpis osoby oprávnenej konať v mene poskytovateľa, ktorá sa oboznámila so záznamom o klinickom audite, a dátum oboznámenia sa so záznamom o klinickom audite.
+    (13) Ak je výsledkom klinického auditu zhoda, klinický audit je skončený dňom oboznámenia sa poskytovateľa so záznamom o klinickom audite; túto skutočnosť potvrdí osoba oprávnená konať v mene poskytovateľa v zázname o klinickom audite.
+    (14) Ak je výsledkom klinického auditu nesúlad, klinický audit je skončený dňom prerokovania záznamu o klinickom audite [§ 9c ods. 2 písm. h)] vrátane dodatku k záznamu o klinickom audite (ďalej len „dodatok k záznamu“), ak bol vyhotovený; dodatok k záznamu sa vyhotovuje, ak poskytovateľ podal písomnú námietku [§ 9d ods. 1 písm. a)] a osoba oprávnená na výkon klinického auditu zistila opodstatnenosť predloženej námietky. Záznam o klinickom audite vrátane dodatku k záznamu sa považuje za prerokovaný aj vtedy, ak sa poskytovateľ bezdôvodne nedostaví v termíne určenom na prerokovanie, ak odmietne podpísať zápisnicu o prerokovaní záznamu o klinickom audite alebo odmietne podpísať dodatok k záznamu; tieto skutočnosti uvedie osoba oprávnená na výkon klinického auditu v zápisnici o prerokovaní záznamu o klinickom audite.
+    (15) Zápisnica o prerokovaní záznamu o klinickom audite obsahuje
+      a) dátum jej vyhotovenia,
+      b) dátum oboznámenia sa poskytovateľa so záznamom o klinickom audite,
+      c) dátum prerokovania záznamu o klinickom audite vrátane dodatku k záznamu, ak bol vyhotovený,
+      d) výsledok prerokovania záznamu o klinickom audite vrátane dodatku k záznamu, ak bol vyhotovený,
+      e) titul, meno, priezvisko a podpisy osôb oprávnených na výkon klinického auditu, ktoré vykonali klinický audit u poskytovateľa,
+      f) titul, meno, priezvisko a podpis osoby oprávnenej konať v mene poskytovateľa, prípadne aj titul, meno, priezvisko a podpisy ďalších osôb prítomných na prerokovaní záznamu o klinickom audite vrátane dodatku k záznamu, ak bol vyhotovený.
+    (16) Ministerstvo zdravotníctva po skončení klinického auditu
+      a) uverejní údaje podľa odseku 12 písm. b), c), d) a f) prvého bodu na svojom webovom sídle,
+      b) vydá poskytovateľovi certifikát o dodržiavaní štandardných postupov a certifikát o dodržiavaní interného systému hodnotenia bezpečnosti pacienta a minimálnych požiadaviek na interný systém hodnotenia bezpečnosti pacienta za obdobie, za ktoré sa vykonal klinický audit, ak je výsledkom klinického auditu zhoda.
+    (17) Ministerstvo zdravotníctva vedie dokumentáciu o vykonaných klinických auditoch a uchováva ju po dobu desiatich rokov odo dňa ich skončenia.
+    (18) Dokumentácia podľa odseku 17 obsahuje
+      a) záznam o klinickom audite vrátane dodatku k záznamu, ak bol vyhotovený,
+      b) doklad o doručení záznamu o klinickom audite vrátane dokladu o doručení dodatku k záznamu poskytovateľovi,
+      c) oznámenie podľa odseku 9 a námietku podľa odseku 10, ak boli podané,
+      d) rozhodnutie o vylúčení osoby z výkonu klinického auditu,
+      e) námietky poskytovateľa k údajom uvedeným v zázname o klinickom audite, ak boli podané,
+      f) písomné vyhotovenie odôvodnenia neopodstatnenosti námietok poskytovateľa k záznamu o klinickom audite,
+      g) zápisnicu o prerokovaní záznamu o klinickom audite,
+      h) kópiu certifikátov podľa odseku 16 písm. b).
+    (19) Na výkon klinického auditu a na rozhodovanie o tom, či osoba oprávnená na výkon klinického auditu bude vylúčená z výkonu klinického auditu, sa nevzťahujú všeobecné predpisy o správnom konaní.72)
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 578/2004 o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov (version(s): 20190901, 20200101)
+- [paragraf-5.odsek-5] 
+  (5) Minimálnu sieť podľa odsekov 1 a 3 a § 5a ustanoví nariadenie vlády Slovenskej republiky.
+- [paragraf-7.odsek-6] Prevádzkovanie zdravotníckych zariadení
+  (6) Určujúce znaky jednotlivých druhov zdravotníckych zariadení podľa odsekov 3 a 4 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-7.odsek-7] Prevádzkovanie zdravotníckych zariadení
+  (7) Určujúce znaky zdravotníckych zariadení v pôsobnosti Ministerstva obrany Slovenskej republiky ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo obrany Slovenskej republiky po dohode s ministerstvom zdravotníctva. Určujúce znaky zdravotníckych zariadení v pôsobnosti Ministerstva vnútra Slovenskej republiky ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo vnútra Slovenskej republiky po dohode s ministerstvom zdravotníctva.
+- [paragraf-7.odsek-14] Prevádzkovanie zdravotníckych zariadení
+  (14) Transplantačné centrum podľa odseku 13 si určí transplantačného koordinátora. Podrobnosti o koordinátoroch odberového programu a transplantačného programu určí ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+- [paragraf-8.odsek-2] Personálne zabezpečenie a materiálno-technické vybavenie zdravotníckeho zariadenia
+  (2) Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie jednotlivých druhov zdravotníckych zariadení podľa § 7 ods. 3 písm. a) prvého bodu až tretieho bodu a piateho bodu a písm. b) až i) a ods. 4 písm. a) až d) a g) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-8.odsek-4] Personálne zabezpečenie a materiálno-technické vybavenie zdravotníckeho zariadenia
+  (4) Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie zdravotníckych zariadení v pôsobnosti Ministerstva obrany Slovenskej republiky ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo obrany Slovenskej republiky po dohode s ministerstvom zdravotníctva. Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie zdravotníckych zariadení v pôsobnosti Ministerstva vnútra Slovenskej republiky ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo vnútra Slovenskej republiky po dohode s ministerstvom zdravotníctva. Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie zdravotníckych zariadení v pôsobnosti Ministerstva spravodlivosti Slovenskej republiky ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo spravodlivosti Slovenskej republiky po dohode s ministerstvom zdravotníctva.
+- [paragraf-8.odsek-5] Personálne zabezpečenie a materiálno-technické vybavenie zdravotníckeho zariadenia
+  (5) Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie ambulancie dopravnej zdravotnej služby a dispečingu, podrobnosti o označovaní ambulancie dopravnej zdravotnej služby, označovaní ochranných odevov zamestnancov ambulancie dopravnej zdravotnej služby a vzor žiadanky na prepravu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-9.odsek-3] Systém kvality
+  (3) Podrobnosti o zabezpečovaní systému kvality môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-9a.odsek-2] Systém kvality poskytovateľa, ktorý pri poskytovaní zdravotnej starostlivosti vykonáva lekárske ožiarenie
+  (2) Diagnostická referenčná úroveň je hodnota dávky pri diagnostike v rádiológii alebo v intervenčnej rádiológii alebo hodnota aktivity rádioaktívnej látky aplikovanej v nukleárnej medicíne určená na typické vyšetrenie skupiny štandardných pacientov alebo štandardných fantómov pre definovaný typ zariadenia na lekárske ožiarenie. Diagnostické referenčné úrovne lekárskeho ožiarenia a metodiku ich stanovenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-9b.odsek-4] 
+  (4) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-14.odsek-13] Výberové konanie o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby
+  (13) Podrobnosti o náležitostiach a hodnotení žiadostí o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-14a.odsek-14] Výberové konanie o vydanie povolenia na prevádzkovanie ambulancie pevnej ambulantnej pohotovostnej služby
+  (14) Podrobnosti o náležitostiach žiadostí, kritériách hodnotenia žiadostí a hodnotenia žiadostí o vydanie povolenia na prevádzkovanie ambulancie pevnej ambulantnej pohotovostnej služby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-28.odsek-1] 
+  (1) Rozsah ošetrovateľskej praxe poskytovanej sestrou samostatne, samostatne na základe indikácie lekára a v spolupráci s lekárom a rozsah praxe pôrodnej asistencie poskytovanej pôrodnou asistentkou samostatne, samostatne na základe indikácie lekára a v spolupráci s lekárom ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-28.odsek-2] 
+  (2) Ministerstvo zdravotníctva môže vydať všeobecne záväzný právny predpis, ktorým ustanoví rozsah praxe aj v iných zdravotníckych povolaniach, ako je uvedené v odseku 1.
+- [paragraf-33.odsek-8] Odborná spôsobilosť
+  (8) Odbornú spôsobilosť na výkon zdravotníckeho povolania podľa odseku 1 ustanoví nariadenie vlády Slovenskej republiky.
+- [paragraf-37b.odsek-1] Používanie profesijných titulov
+  (1) Zdravotnícky pracovník nesmie používať iný profesijný titul alebo skratku, ako je titul alebo skratka vyplývajúca zo získanej odbornej spôsobilosti (§ 33) alebo odbornej spôsobilosti uznanej podľa § 35 až 37a. Používanie profesijných titulov a ich skratiek viažucich sa na odbornú spôsobilosť na výkon zdravotníckeho povolania ustanoví nariadenie vlády Slovenskej republiky.
+- [paragraf-39.odsek-3] Ďalšie vzdelávanie zdravotníckeho pracovníka
+  (3) Spôsob ďalšieho vzdelávania zdravotníckych pracovníkov, sústavu špecializačných odborov a sústavu certifikovaných činností ustanoví nariadenie vlády Slovenskej republiky.
+- [paragraf-39a.odsek-3] Financovanie ďalšieho vzdelávania zdravotníckych pracovníkov
+  (3) Výšku úhrad podľa odseku 1 písm. d) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-40.odsek-2] Podmienky akreditácie, osvedčenie o akreditácii, povinnosti vzdelávacej ustanovizne
+  (2) Minimálny obsah špecializačného štúdia a ďalšie podrobnosti o špecializačnom štúdiu v jednotlivých špecializačných odboroch určia minimálne štandardy pre špecializačné študijné programy. Minimálny obsah certifikačnej prípravy a ďalšie podrobnosti o certifikačnej príprave v jednotlivých certifikovaných pracovných činnostiach určia minimálne štandardy pre certifikačné študijné programy. Minimálny obsah štúdia v študijných programoch sústavného vzdelávania a ďalšie podrobnosti o štúdiu v študijných programoch sústavného vzdelávania určia minimálne štandardy pre študijné programy sústavného vzdelávania. Minimálne štandardy pre špecializačné študijné programy, minimálne štandardy pre certifikačné študijné programy, minimálne štandardy pre študijné programy sústavného vzdelávania a ich štruktúru ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-40.odsek-24] Podmienky akreditácie, osvedčenie o akreditácii, povinnosti vzdelávacej ustanovizne
+  (24) Minimálne požiadavky na kurz prvej pomoci a kurz inštruktora prvej pomoci ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom vnútra Slovenskej republiky.
+- [paragraf-41.odsek-3] Vydávanie diplomov o špecializácii, certifikátov, potvrdení a osvedčení
+  (3) Vzory diplomov o špecializácii, certifikátov, osvedčení o príprave na výkon práce v zdravotníctve ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-42.odsek-6] Sústavné vzdelávanie zdravotníckych pracovníkov
+  (6) Kritériá a spôsob hodnotenia sústavného vzdelávania zdravotníckeho pracovníka podľa odsekov 3 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-79.odsek-9] 
+  (9) Vzor písomného vyjadrenia, či osoba môže byť umiestnená v cele policajného zaistenia, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-79.odsek-10] 
+  (10) Zoznam zdravotných výkonov pre klasifikačný systém diagnosticko-terapeutických skupín ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-79.odsek-12] 
+  (12) Pravidlá kódovania chorôb a pravidlá kódovania zdravotných výkonov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§1
+  Rozsah hodnotenia bezpečnosti pacienta
+    (1) Pri hodnotení bezpečnosti pacienta sa u poskytovateľa ústavnej zdravotnej starostlivosti posudzuje
+      a) bezpečná identifikácia pacientov,
+      b) bezpečnosť pri používaní liekov a ich uchovávaní,1)
+      c) prevencia zámeny pacienta, zdravotného výkonu a strany alebo časti tela pacienta pri chirurgických výkonoch,
+      d) optimálne postupy hygieny rúk pri poskytovaní zdravotnej starostlivosti,
+      e) bezpečné odovzdanie pacientov,
+      f) prevencia vzniku dekubitov u hospitalizovaných pacientov,
+      g) riešenie neodkladných stavov,
+      h) preventívne a kontrolné opatrenia proti nozokomiálnym infekciám,
+      i) eliminácia a prevencia pádov,
+      j) udržateľnosť mobility pacientov,
+      k) bezpečná komunikácia,
+      l) dodržiavanie práv pacientov a osôb podľa osobitného predpisu,2)
+      m) sledovanie spokojnosti pacientov.
+    (2) Pri hodnotení bezpečnosti pacienta sa u poskytovateľa ambulantnej zdravotnej starostlivosti posudzuje
+      a) bezpečná identifikácia pacientov,
+      b) bezpečnosť pri používaní liekov a ich uchovávaní,
+      c) optimálne postupy hygieny rúk pri poskytovaní zdravotnej starostlivosti,
+      d) riešenie neodkladných stavov,
+      e) bezpečná komunikácia,
+      f) dodržiavanie práv pacientov a osôb podľa osobitného predpisu,
+      g) sledovanie spokojnosti pacientov,
+      h) ordinačné hodiny a zastupiteľnosť.
+    (3) Pri hodnotení bezpečnosti pacienta sa u poskytovateľa záchrannej zdravotnej služby posudzuje
+      a) bezpečná identifikácia pacientov,
+      b) bezpečnosť pri používaní liekov a ich uchovávaní,
+      c) optimálne postupy hygieny rúk pri poskytovaní zdravotnej starostlivosti,
+      d) bezpečná komunikácia,
+      e) dodržiavanie práv pacientov a osôb podľa osobitného predpisu,
+      f) technická kontrola pomôcok na riešenie neodkladných stavov.
+  § 2
+  Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta u poskytovateľa ústavnej zdravotnej starostlivosti
+    (1) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti bezpečnej identifikácie pacientov sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný postup
+      a) prvotného overenia identifikácie pacienta preukazom poistenca alebo elektronickým občianskym preukazom a postup následnej identifikácie pacienta v celom procese poskytovania zdravotnej starostlivosti a overenia identifikácie pacienta, ktorý nie je schopný potvrdiť vlastné identifikačné údaje,
+      b) opatrení na odstránenie zistených nedostatkov.
+    (2) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti bezpečnosti pri používaní liekov a ich uchovávaní sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný
+      a) zoznam uchovávaných liekov,
+      b) postup bezpečného uchovávania liekov,
+      c) postup na určenie podmienok pri používaní a aplikácii liekov,
+      d) postup opatrení na odstránenie zistených nedostatkov.
+    (3) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti prevencie zámeny pacienta, zdravotného výkonu a strany alebo časti tela pacienta pri chirurgických výkonoch sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný
+      a) jednotný postup pri realizácii správneho zdravotného výkonu u správneho pacienta v správnej lokalizácii,
+      b) postup na používanie štandardizovaného spôsobu označenia miesta chirurgického výkonu a zaistenie účasti pacienta, ak je to vzhľadom na jeho zdravotný stav možné,
+      c) zoznam predoperačných bezpečnostných postupov bezprostredne pred chirurgickým výkonom,
+      d) postup opatrení na odstránenie zistených nedostatkov.
+    (4) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti zavedenia optimálnych postupov hygieny rúk sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti
+      a) vypracovaný postup vstupného školenia a periodického školenia všetkých zdravotníckych pracovníkov a iných odborných pracovníkov zdravotníckeho zariadenia v oblasti hygieny rúk a bariérovej starostlivosti,
+      b) zabezpečené každé umývadlo hygienickými potrebami, dezinfekčnými prostriedkami a schémou správneho umývania a dezinfekcie rúk najmä na exponovaných miestach,
+      c) zabezpečené dezinfekčné prostriedky k dispozícii v mieste poskytovania zdravotnej starostlivosti a na ďalších rizikových miestach, kde sa manipuluje so zdravotníckymi prostriedkami a pomôckami kontaminovanými biologickým materiálom,
+      d) vypracovaný postup opatrení na odstránenie zistených nedostatkov.
+    (5) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti bezpečného odovzdania pacientov sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný
+      a) jednotný postup odovzdania pacientov a informácií o ich zdravotnom stave v rámci zdravotníckeho zariadenia a mimo zdravotníckeho zariadenia,3)
+      b) postup opatrení na odstránenie zistených nedostatkov.
+    (6) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti prevencie vzniku dekubitov u hospitalizovaných pacientov sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný postup
+      a) vstupného hodnotenia rizika vzniku dekubitov u hospitalizovaných pacientov a systém periodického hodnotenia u pacientov,
+      b) na zavedenie opatrení k zníženiu rizika vzniku dekubitov u pacientov, ktorí sú vyhodnotení ako rizikoví,
+      c) na určenie jednotného postupu pre prevenciu vzniku dekubitov a postup riešenia, ak k rozvoju dekubitu dôjde,
+      d) evidencie dekubitov, ktorý zahŕňa následné analyzovanie a vyhodnotenie sledovaných výsledkov a v prípade potreby určenie nápravných a preventívnych opatrení,
+      e) vnútorného postupu pre ošetrovanie dekubitov a voľbu vhodných terapeutických postupov,
+      f) celoživotného vzdelávania zdravotníckych pracovníkov v oblasti prevencie a liečby dekubitov,
+      g) opatrení na odstránenie zistených nedostatkov.
+    (7) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti riešenia neodkladných stavov sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný
+      a) postup pravidelných kontrol funkčnosti zdravotníckych pomôcok a prístrojov na riešenie neodkladných stavov, vrátane sledovania doby expirácie liekov a vykonávania a evidencie zápisov o vykonaných kontrolách,
+      b) plán školenia všetkých zdravotníckych pracovníkov poskytovateľa v poskytovaní prvej pomoci a v riešení neodkladných stavov minimálne dvakrát ročne,
+      c) postup privolania odbornej pomoci pri vzniku neodkladného stavu,
+      d) postup opatrení na odstránenie zistených nedostatkov.
+    (8) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti zavedenia preventívnych a kontrolných opatrení proti nozokomiálnym infekciám sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný postup
+      a) pravidelného sledovania prítomnosti nozokomiálnych infekcií v zdravotníckom zariadení,
+      b) opatrení na odstránenie zistených nedostatkov.
+    (9) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti eliminácie a prevencie pádov sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný postup
+      a) na predchádzanie zranení, zdravotných komplikácií spojených najmä s imobilizáciou a ťažkými zdravotnými postihnutiami pacientov,
+      b) opatrení na odstránenie zistených nedostatkov.
+    (10) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti udržateľnosti mobility pacientov sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti
+      a) vypracovaný postup kontroly udržateľnosti mobility pacientov,
+      b) zabezpečené polohovateľné postele a polohovacie zdravotnícke pomôcky na nácvik mobility pacientov v zdravotníckom zariadení,
+      c) vypracovaný postup opatrení na odstránenie zistených nedostatkov.
+    (11) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti bezpečnej komunikácie sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný postup
+      a) jednotnej komunikačnej schémy pre všetkých zdravotníckych pracovníkov,
+      b) na zabezpečenie dostatočného času na konzultáciu s pacientom tak, aby pacient mohol popísať svoj zdravotný stav a jeho súvislosti a mal možnosť klásť ošetrujúcemu zdravotníckemu pracovníkovi otázky,
+      c) použitia alternatívnych komunikačných techník medzi zdravotníckym pracovníkom a pacientom vrátane poskytnutia obrazových a písomných komunikačných a inštruktážnych pomôcok pre pacientov,
+      d) sledovania a analýzy zistených nedostatkov pri komunikácii s pacientom,
+      e) na zabezpečenie autonómie u ľudí s mentálnym postihnutím a seniorov,
+      f) opatrení na odstránenie zistených nedostatkov.
+    (12) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti dodržiavania práv pacientov a osôb podľa osobitného predpisu sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný postup
+      a) transparentného a jednotného spôsobu informovania pacientov o ich právach,
+      b) sledovania a vyhodnotenia dodržiavania práv pacientov,
+      c) bezpečnej úschovy a uloženia cenných predmetov pacientov,
+      d) opatrení na odstránenie zistených nedostatkov.
+    (13) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti sledovania spokojnosti pacientov sú splnené, ak má poskytovateľ ústavnej zdravotnej starostlivosti vypracovaný postup
+      a) pravidelného sledovania spokojnosti pacientov s poskytovanou zdravotnou starostlivosťou,
+      b) opatrení na odstránenie zistených nedostatkov.
+  §3
+  Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta u poskytovateľa ambulantnej zdravotnej starostlivosti
+    (1) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti bezpečnej identifikácie pacientov sú splnené, ak má poskytovateľ ambulantnej zdravotnej starostlivosti vypracovaný postup
+      a) prvotného overenia identifikácie pacienta preukazom poistenca alebo elektronickým občianskym preukazom a postup následnej identifikácie pacienta v celom procese poskytovania zdravotnej starostlivosti a overenia identifikácie pacienta, ktorý nie je schopný potvrdiť vlastné identifikačné údaje,
+      b) opatrení na odstránenie zistených nedostatkov.
+    (2) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti bezpečnosti pri používaní liekov a ich uchovávaní sú splnené, ak má poskytovateľ ambulantnej zdravotnej starostlivosti vypracovaný
+      a) zoznam uchovávaných liekov,
+      b) postup bezpečného uchovávania liekov,
+      c) postup na určenie podmienok pri používaní a aplikácii liekov,
+      d) postup na uchovávanie liekov podľa súhrnu charakteristických vlastností humánneho lieku, ktorý bol schválený pri registrácii lieku,
+      e) postup na zavedenie systému priebežnej kontroly doby expirácie liekov,
+      f) postup evidencie liekov,
+      g) postup opatrení na odstránenie zistených nedostatkov.
+    (3) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti zavedenia optimálnych postupov hygieny rúk sú splnené, ak má poskytovateľ ambulantnej zdravotnej starostlivosti
+      a) vypracovaný postup vstupného školenia a periodického školenia všetkých zdravotníckych pracovníkov a iných odborných pracovníkov zdravotníckeho zariadenia v oblasti hygieny rúk a bariérovej starostlivosti,
+      b) zabezpečené každé umývadlo hygienickými potrebami, dezinfekčnými prostriedkami a schémou správneho umývania a dezinfekcie rúk najmä na exponovaných miestach,
+      c) zabezpečené dezinfekčné prostriedky k dispozícii v mieste poskytovania zdravotnej starostlivosti a na ďalších rizikových miestach, kde sa manipuluje so zdravotníckymi pomôckami a pomôckami kontaminovanými biologickým materiálom,
+      d) vypracovaný postup opatrení na odstránenie zistených nedostatkov.
+    (4) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti riešenia neodkladných stavov sú splnené, ak má poskytovateľ ambulantnej zdravotnej starostlivosti vypracovaný
+      a) postup pravidelných kontrol funkčnosti zdravotníckych pomôcok a prístrojov na riešenie neodkladných stavov vrátane sledovania doby expirácie liekov a vykonávania a evidencie zápisov o vykonaných kontrolách,
+      b) plán školenia všetkých zdravotníckych pracovníkov poskytovateľa v poskytovaní prvej pomoci a v riešení neodkladných stavov minimálne dvakrát ročne,
+      c) systém privolania odbornej pomoci pri vzniku neodkladného stavu a viditeľné označenie liniek tiesňového volania 112, 150, 155 a 158,
+      d) postup opatrení na odstránenie zistených nedostatkov.
+    (5) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti bezpečnej komunikácie sú splnené, ak má poskytovateľ ambulantnej zdravotnej starostlivosti vypracovaný postup
+      a) na zabezpečenie dostatočného času na konzultáciu s pacientom tak, aby pacient mohol popísať svoj zdravotný stav a jeho súvislosti a mal možnosť klásť ošetrujúcemu zdravotníckemu pracovníkovi otázky,
+      b) na zabezpečenie poskytnutia informácií pacientovi v dostatočnom čase a takým spôsobom, aby pacient poskytnutým informáciám porozumel,
+      c) použitia alternatívnych komunikačných techník medzi zdravotníckym pracovníkom a pacientom vrátane poskytnutia obrazových a písomných komunikačných a inštruktážnych pomôcok pre pacientov,
+      d) sledovania a analýzy zistených nedostatkov pri komunikácii s pacientom,
+      e) opatrení na odstránenie zistených nedostatkov.
+    (6) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti dodržiavania práv pacientov a osôb podľa osobitného predpisu sú splnené, ak má poskytovateľ ambulantnej zdravotnej starostlivosti vypracovaný postup
+      a) transparentného a jednotného spôsobu informovania pacientov o ich právach,
+      b) sledovania a vyhodnotenia dodržiavania práv pacientov,
+      c) bezpečnej úschovy a uloženia cenných predmetov pacientov,
+      d) opatrení na odstránenie zistených nedostatkov.
+    (7) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti sledovania spokojnosti pacientov sú splnené, ak má poskytovateľ ambulantnej zdravotnej starostlivosti vypracovaný postup
+      a) pravidelného sledovania spokojnosti pacientov s poskytovanou zdravotnou starostlivosťou,
+      b) opatrení na odstránenie zistených nedostatkov.
+    (8) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti ordinačných hodín a zastupiteľnosti sú splnené, ak má poskytovateľ ambulantnej zdravotnej starostlivosti vypracovaný postup
+      a) na zabezpečenie zrozumiteľného rozpisu ordinačných hodín dostupného pre pacientov na verejne prístupnom mieste alebo pri vstupe do ambulancie, vrátane zabezpečenia pravidelnej aktualizácie tak, aby boli zhodné so skutočným stavom,
+      b) na zabezpečenie vyznačenia zmeny ordinačných hodín v dostatočnom predstihu, najneskôr do 24 hodín pred zmenou ordinačných hodín,
+      c) na zabezpečenie dostupnosti informácií o ordinačných hodinách, ktoré obsahujú najmä
+        1. meno a priezvisko lekára,
+        2. meno a priezvisko zdravotnej sestry,
+        3. mená a priezviská všetkých ostatných ošetrujúcich zdravotníckych pracovníkov na pracovisku,
+        4. špecializačný odbor,
+        5. začiatok a koniec ordinačných hodín,
+        6. určenie hodín, ktoré sú vyhradené pravidelným výkonom,
+        7. úplnú adresu pracoviska, telefonický kontakt a kontakt prostredníctvom elektronickej pošty,
+      d) na zabezpečenie informácií počas neprítomnosti ošetrujúceho lekára alebo iného zdravotníckeho pracovníka alebo počas dočasného prerušenia poskytovania zdravotnej starostlivosti o poskytnutí neodkladnej zdravotnej starostlivosti iným poskytovateľom zdravotnej starostlivosti v rámci jeho ordinačných hodín s uvedením jeho presného a úplného označenia, kontaktných údajov, ordinačných hodín a presnej adresy,
+      e) opatrení na odstránenie zistených nedostatkov.
+  § 4
+  Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta u poskytovateľa záchrannej zdravotnej služby
+    (1) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti bezpečnej identifikácie pacientov sú splnené, ak má poskytovateľ záchrannej zdravotnej služby vypracovaný postup
+      a) prvotného overenia identifikácie pacienta preukazom poistenca alebo elektronickým občianskym preukazom a overenia identifikácie pacienta, ktorý nie je schopný potvrdiť vlastné identifikačné údaje,
+      b) opatrení na odstránenie zistených nedostatkov.
+    (2) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta pri používaní liekov a ich uchovávaní sú splnené, ak má poskytovateľ záchrannej zdravotnej služby vypracovaný
+      a) zoznam liekov pre ambulancie záchrannej zdravotnej služby poskytovateľa záchrannej zdravotnej služby,
+      b) postup hodnotenia a hlásenia nežiaducich účinkov liekov v podmienkach poskytovateľa záchrannej zdravotnej služby,
+      c) postup na zaistenie bezpečného uloženia liekov v dopravných prostriedkoch všetkých výjazdových skupín poskytovateľa záchrannej zdravotnej služby v súlade s odporúčaním výrobcu,
+      d) postup na zavedenie opatrení na odstránenie zistených nedostatkov.
+    (3) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti zavedenia optimálnych postupov hygieny rúk sú splnené, ak má poskytovateľ záchrannej zdravotnej služby
+      a) vypracovaný plán vstupného školenia zdravotníckych pracovníkov a iných odborných pracovníkov poskytovateľa záchrannej zdravotnej služby v oblasti hygieny rúk a bariérovej starostlivosti,
+      b) zaistené dezinfekčné prostriedky pre všetky dopravné prostriedky všetkých výjazdových skupín poskytovateľa záchrannej zdravotnej služby,
+      c) vypracovaný postup na zaistenie vybavenosti a vybavenosť prostriedkami ochrany a prevencie prenosu infekcií,
+      d) vypracovaný postup na zavedenie opatrení na odstránenie zistených nedostatkov.
+    (4) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti bezpečnej komunikácie sú splnené, ak má poskytovateľ záchrannej zdravotnej služby vypracovaný postup
+      a) jednotnej komunikačnej schémy pre všetkých zdravotníckych pracovníkov,
+      b) na zabezpečenie dostatočného času pre konzultáciu s pacientom tak, aby pacient mohol popísať svoj zdravotný stav a jeho súvislosti a mal možnosť klásť zdravotníckemu pracovníkovi otázky,
+      c) použitia alternatívnych komunikačných techník medzi zdravotníckym pracovníkom a pacientom vrátane poskytnutia obrazových a písomných komunikačných a inštruktážnych pomôcok pre pacientov,
+      d) sledovania a analýzy zistených nedostatkov pri komunikácii s pacientom,
+      e) opatrení na odstránenie zistených nedostatkov.
+    (5) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti dodržiavania práv pacientov a osôb podľa osobitného predpisu sú splnené, ak má poskytovateľ záchrannej zdravotnej služby vypracovaný postup
+      a) transparentného a jednotného spôsobu informovania pacientov o ich právach,
+      b) sledovania a vyhodnotenia dodržiavania práv pacientov,
+      c) opatrení na odstránenie zistených nedostatkov.
+    (6) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta v oblasti technickej kontroly pomôcok na riešenie neodkladných stavov sú splnené, ak má poskytovateľ záchrannej zdravotnej služby vypracovaný postup
+      a) na zaistenie vypracovania dokumentácie o uskutočnených pravidelných kontrolách funkčnosti zdravotníckych pomôcok vrátane doby expirácie liekov,
+      b) na zavedenie opatrení na odstránenie zistených nedostatkov.
+  § 5
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. januára 2020.
+POZNÁMKY POD ČIAROU
+  1) § 73 zákona č. 362/2011 Z. z. o liekoch a zdravotníckych pomôckach a o zmene a doplnení niektorých zákonov v znení zákona č. 459/2012 Z. z.
+  2) § 6 až 11 zákona č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov
+  3) §18 až 25 zákona č. 576/2004 Z. z. v znení neskorších predpisov.
+</regulation_text>

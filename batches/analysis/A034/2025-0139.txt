@@ -1,0 +1,121 @@
+<regulation>
+id: 139/2025 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva zdravotníctva Slovenskej republiky
+issued: 2025-06-12 (z 12. júna 2025,)
+effective from: 2025-06-15
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o podmienkach pre tvorbu siete kategorizovaných nemocníc a podrobnosti o postupe pri kategorizácii nemocníc
+opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 44 ods. 1 zákona č. 540/2021 Z. z. o kategorizácii ústavnej zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 44 ods. 1 of act 540/2021 (printed as „§ 44 ods. 1 zákona č. 540/2021 Z. z.“)
+[version 20250102] cited unit:
+  (1) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) metodiku vyhodnotenia siete,
+    b) podrobnosti o podmienkach pre tvorbu siete a podrobnosti o postupe pri kategorizácii nemocníc.
+[version 20250102] enclosing section:
+  § 44
+  Splnomocňovacie ustanovenie
+    (1) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis, ktorým ustanoví
+      a) metodiku vyhodnotenia siete,
+      b) podrobnosti o podmienkach pre tvorbu siete a podrobnosti o postupe pri kategorizácii nemocníc.
+    (2) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis, ktorým
+      a) ustanoví
+        1. programový profil pre každú úroveň nemocnice,
+        2. spôsob určenia medicínskej služby,
+        3. zoznam medicínskych služieb v rozsahu kód, názov medicínskej služby, zaradenie medicínskej služby do programu, úroveň medicínskej služby a označenie či je medicínska služba povinná, nepovinná alebo doplnková,
+        4. indikátory kvality pre ústavnú starostlivosť a ich cieľové hodnoty,
+        5. časovú dostupnosť ústavnej starostlivosti; časová dostupnosť ústavnej starostlivosti sa nesmie stanoviť pre neodkladnú zdravotnú starostlivosť,
+      b) ustanoví pre každý program, ak to kategorizácia ústavnej starostlivosti ustanovila,
+        1. špeciálne personálne zabezpečenie,
+        2. špeciálne materiálno-technické vybavenie,
+        3. iné programy alebo medicínske služby, ktoré sa musia v nemocnici súčasne poskytovať,
+      c) ustanoví pre každú medicínsku službu, ak to kategorizácia ústavnej starostlivosti ustanovila,
+        1. minimálny počet medicínskych služieb, ktoré sa musia v nemocnici alebo u poskytovateľa jednodňovej zdravotnej starostlivosti vykonať alebo ktoré musí lekár vykonať v kalendárnom roku,
+        2. indikačné kritériá pre hospitalizáciu,
+        3. podmienky pre poskytnutie diagnostiky a liečby počas hospitalizácie,
+        4. podmienky pre prepustenie poistenca z hospitalizácie,
+        5. podmienky pre prepravu poistenca medzi nemocnicami,
+        6. indikátory kvality pre ústavnú starostlivosť a ich cieľové hodnoty,
+        7. špeciálne personálne zabezpečenie,
+        8. špeciálne materiálno-technické vybavenie,
+        9. iné programy alebo medicínske služby, ktoré sa musia v nemocnici súčasne poskytovať,
+      d) ustanoví lehotu na splnenie podmienok kategorizácie ústavnej starostlivosti.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 540/2021 o kategorizácii ústavnej zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov (version(s): 20250102)
+- [paragraf-44.odsek-1] Splnomocňovacie ustanovenie
+  (1) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) metodiku vyhodnotenia siete,
+    b) podrobnosti o podmienkach pre tvorbu siete a podrobnosti o postupe pri kategorizácii nemocníc.
+- [paragraf-44.odsek-2] Splnomocňovacie ustanovenie
+  (2) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis, ktorým
+    a) ustanoví
+      1. programový profil pre každú úroveň nemocnice,
+      2. spôsob určenia medicínskej služby,
+      3. zoznam medicínskych služieb v rozsahu kód, názov medicínskej služby, zaradenie medicínskej služby do programu, úroveň medicínskej služby a označenie či je medicínska služba povinná, nepovinná alebo doplnková,
+      4. indikátory kvality pre ústavnú starostlivosť a ich cieľové hodnoty,
+      5. časovú dostupnosť ústavnej starostlivosti; časová dostupnosť ústavnej starostlivosti sa nesmie stanoviť pre neodkladnú zdravotnú starostlivosť,
+    b) ustanoví pre každý program, ak to kategorizácia ústavnej starostlivosti ustanovila,
+      1. špeciálne personálne zabezpečenie,
+      2. špeciálne materiálno-technické vybavenie,
+      3. iné programy alebo medicínske služby, ktoré sa musia v nemocnici súčasne poskytovať,
+    c) ustanoví pre každú medicínsku službu, ak to kategorizácia ústavnej starostlivosti ustanovila,
+      1. minimálny počet medicínskych služieb, ktoré sa musia v nemocnici alebo u poskytovateľa jednodňovej zdravotnej starostlivosti vykonať alebo ktoré musí lekár vykonať v kalendárnom roku,
+      2. indikačné kritériá pre hospitalizáciu,
+      3. podmienky pre poskytnutie diagnostiky a liečby počas hospitalizácie,
+      4. podmienky pre prepustenie poistenca z hospitalizácie,
+      5. podmienky pre prepravu poistenca medzi nemocnicami,
+      6. indikátory kvality pre ústavnú starostlivosť a ich cieľové hodnoty,
+      7. špeciálne personálne zabezpečenie,
+      8. špeciálne materiálno-technické vybavenie,
+      9. iné programy alebo medicínske služby, ktoré sa musia v nemocnici súčasne poskytovať,
+    d) ustanoví lehotu na splnenie podmienok kategorizácie ústavnej starostlivosti.
+- [paragraf-45.odsek-6] Prechodné ustanovenia
+  (6) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis, ktorým ustanoví prvú kategorizáciu ústavnej starostlivosti v rozsahu § 44 ods. 2, do 1. júla 2022.
+- [paragraf-45.odsek-10] Prechodné ustanovenia
+  (10) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis do 31. decembra 2022, ktorým ustanoví
+    a) metodiku vyhodnotenia siete a
+    b) podrobnosti o podmienkach pre tvorbu siete a podrobnosti o postupe pri kategorizácii nemocníc.
+- [paragraf-46.odsek-1] Zrušovacie ustanovenie
+  Zrušuje sa vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 412/2009 Z. z., ktorou sa ustanovujú podrobnosti o zozname poistencov čakajúcich na poskytnutie plánovanej zdravotnej starostlivosti v znení vyhlášky Ministerstva zdravotníctva Slovenskej republiky č. 151/2011 Z. z. a vyhlášky Ministerstva zdravotníctva Slovenskej republiky č. 396/2013 Z. z.
+- [paragraf-5b.odsek-3] Miestna dostupnosť a potrebná kapacita poskytovateľov všeobecnej ambulantnej starostlivosti
+  (3) Nariadenie vlády Slovenskej republiky ustanoví
+    a) spôsob ustanovenia minimálnej siete poskytovateľov všeobecnej ambulantnej starostlivosti,
+    b) maximálny čas dojazdu a spôsob výpočtu miestnej dostupnosti,
+    c) spôsob výpočtu potrebnej kapacity poskytovateľov všeobecnej ambulantnej starostlivosti,
+    d) podrobnosti o postupe, povinných subjektoch a sprístupňovaných údajoch a o výsledkoch vyhodnocovania stavu minimálnej siete poskytovateľov všeobecnej ambulantnej starostlivosti v okrese,
+    e) normatívny počet poistencov, s ktorými má poskytovateľ všeobecnej ambulantnej starostlivosti 1. januára kalendárneho roka, v ktorom sa tieto údaje sprístupňujú podľa § 5c ods. 1, uzatvorenú dohodu o poskytovaní zdravotnej starostlivosti podľa osobitného zákona10d) (ďalej len „kapitovaný poistenec,“) na jedno lekárske miesto u poskytovateľa všeobecnej ambulantnej starostlivosti a spôsob zohľadnenia časovej náročnosti poskytovania zdravotnej starostlivosti,
+    f) parametre klasifikácie okresov,
+    g) spôsob určenia hodnôt vnútroštátnej migrácie pre určenie počtu lekárskych miest minimálnej siete poskytovateľov všeobecnej ambulantnej starostlivosti,
+    h) spôsob úpravy počtu lekárskych miest vo verejnej sieti poskytovateľov všeobecnej ambulantnej starostlivosti.
+- [predpis.clanok-5.bod-13] 
+  13. V § 8 ods. 2 sa na konci pripája táto veta: „Požiadavky na špeciálne personálne zabezpečenie a špeciálne materiálno-technické vybavenie zdravotníckych zariadení podľa § 7 ods. 4 písm. a) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.13aaa)“.
+    Poznámka pod čiarou k odkazu 13aaa znie:
+      „13aaa) § 4 ods. 2 písm. a) a b) zákona č. 540/2021 Z. z.“.
+- [predpis.clanok-8.bod-8] 
+  8. V § 7 ods. 7 úvodná veta znie: „Ak osobitný zákon neustanovuje inak,23) indikátory vydáva vláda nariadením; nariadenie vlády ustanoví“.
+    Poznámka pod čiarou k odkazu 23 znie:
+      „23) § 4 ods. 2 písm. a) štvrtý bod zákona č. 540/2021 Z. z.“.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Geografická dostupnosť ústavnej zdravotnej starostlivosti podľa § 2 ods. 12 zákona sa na účely tejto vyhlášky určuje ako najkratší čas potrebný na prepravu poistenca z obce jeho prechodného pobytu alebo trvalého pobytu podľa § 2 do najbližšej nemocnice príslušnej úrovne siete kategorizovaných nemocníc, vypočítaný na základe modelov dopravy a údajov o cestnej infraštruktúre. Údaje potrebné na určenie geografickej dostupnosti sú poskytované Ministerstvom zdravotníctva Slovenskej republiky Komisii pre tvorbu siete kategorizovaných nemocníc.
+  § 2
+    Počet poistencov v spádovom území nemocnice je súčet počtu poistencov priradených k obciam, z ktorých je čas dojazdu podľa § 2 ods. 12 zákona do obce s nemocnicou najkratší; poistenec sa priraďuje k obci svojho prechodného pobytu, a ak takýto pobyt nemá, k obci svojho trvalého pobytu.
+  § 3
+    (1) Pri kategorizácii nemocníc sa vyhodnocujú
+      a) podmienky pre tvorbu siete kategorizovaných nemocníc,
+      b) predpoklady na poskytovanie povinných programov v rámci programového profilu nemocnice podľa § 10 ods. 2 písm. b) zákona na základe údajov zo žiadostí podľa § 12 až 14 zákona,
+      c) podmienky kategorizácie ústavnej zdravotnej starostlivosti podľa § 4 ods. 3 zákona.
+    (2) Špecializovanej nemocnici sa prideľujú povinné medicínske programy alebo doplnkové medicínske programy uvedené v povolení na prevádzkovanie špecializovanej nemocnice. Úroveň medicínskeho programu sa prideľuje, ak nemocnica poskytovala ústavnú zdravotnú starostlivosť. Úroveň špecializovanej nemocnice sa určuje podľa najpočetnejšej úrovne medicínskeho programu. Pri vyhodnotení splnenia podmienok pre špecializovanú nemocnicu sa prihliada len na vyhodnotenie pridelených medicínskych programov.
+  § 4
+    Táto vyhláška nadobúda účinnosť 15. júna 2025.
+</regulation_text>

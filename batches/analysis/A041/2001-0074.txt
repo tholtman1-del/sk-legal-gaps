@@ -1,0 +1,58 @@
+<regulation>
+id: 74/2001 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2001-01-31 (z 31. januára 2001)
+effective from: 2001-07-01
+still in force: True
+title: o zmene názvu obcí Šutovce a Sliače a o zmene a doplnení nariadenia vlády Slovenskej republiky č. 258/1996 Z. z., ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy v znení neskorších predpisov
+opening formula: Vláda Slovenskej republiky podľa § 4 ods. 2 a § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 4 ods. 2 of act 221/1996 (printed as „§ 4 ods. 2“)
+[version 19991231] cited unit:
+  (2) Názov obce určuje alebo mení vláda nariadením vlády. Rozhodnúť o zmene názvu obce možno iba so súhlasom obce. Názvy častí obcí určuje a mení Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) na návrh obce.
+[version 19991231] enclosing section:
+  § 4
+    (1) Každá obec a jej časť má svoj názov. Názov obce a jej časti sa určuje v štátnom jazyku.7) Označovanie obce v inom jazyku upravuje osobitný zákon.8) Názov obce sa nesmie nahradiť označením obce.
+    (2) Názov obce určuje alebo mení vláda nariadením vlády. Rozhodnúť o zmene názvu obce možno iba so súhlasom obce. Názvy častí obcí určuje a mení Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) na návrh obce.
+[current version of the act] provision still exists: False
+
+## § 10 of act 221/1996 (printed as „§ 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z.“)
+[version 19991231] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 19991231] cited unit:
+  § 10
+  Zoznam obcí
+    Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 221/1996 o územnom a správnom usporiadaní Slovenskej republiky (version(s): 19991231)
+- [paragraf-10.odsek-1] Zoznam obcí
+  Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+- [paragraf-15.odsek-1] Splnomocňovacie ustanovenie
+  Ministerstvo vnútra ustanoví po dohode s Úradom geodézie, kartografie a katastra Slovenskej republiky všeobecne záväzným právnym predpisom podrobnosti o číslovaní stavieb a označovaní ulíc a iných verejných priestranstiev.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- ONE_OFF_TERRITORIAL_CHANGE (info): [info before triage] Renames, divides, merges or transfers municipalities: a change made once on its effective date, whatever happened to the power since (other checks: BASIS_GONE_WHILE_IN_FORCE, CITED_PROVISION_NOT_ENABLING)
+- TRIAGED (info): spent: Renamed the municipalities Šutovce and Sliače on 1 Jul 2001 under 221/1996 § 4(2) and amended the list of municipalities 258/1996 accordingly. A one-off change; 453/2001 rewrote § 4 from 2002. Checked 2026-12-13.
+</automatic_checks>
+
+<regulation_text>
+Čl. I
+    § 1
+      (1) V okrese Prievidza sa mení názov obce Šutovce na Šútovce.
+      (2) V okrese Ružomberok sa mení názov obce Sliače na Liptovské Sliače.
+  Čl. II
+    Nariadenie vlády Slovenskej republiky č. 258/1996 Z. z., ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy v znení nariadenia vlády Slovenskej republiky č. 180/1997 Z. z., nariadenia vlády Slovenskej republiky č. 71/1998 Z. z., nariadenia vlády Slovenskej republiky č. 403/1998 Z. z., nariadenia vlády Slovenskej republiky č. 167/1999 Z. z. a nariadenia vlády Slovenskej republiky č. 197/2000 Z. z. sa v prílohe mení a dopĺňa takto:
+    1. V Trenčianskom kraji v okrese Prievidza sa pod poradovým číslom 47 slovo „Šutovce“ nahrádza slovom „Šútovce“.
+    2. V Žilinskom kraji v okrese Ružomberok sa pod poradovým číslom 20 vypúšťa názov obce Sliače; obce pod doterajšími poradovými číslami 21 až 25 sa označujú poradovými číslami 20 až 24.
+    3. V Žilinskom kraji v okrese Ružomberok sa pod poradové číslo 13 zaraďuje obec Liptovské Sliače; obce pod doterajšími poradovými číslami 13 až 24 sa označujú poradovými číslami 14 až 25.
+  Čl. III
+    Toto nariadenie nadobúda účinnosť 1. júla 2001.
+</regulation_text>

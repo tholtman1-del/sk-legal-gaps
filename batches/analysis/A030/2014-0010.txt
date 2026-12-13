@@ -1,0 +1,70 @@
+<regulation>
+id: 10/2014 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva zdravotníctva Slovenskej republiky
+issued: 2014-01-20 (z 20. januára 2014,)
+effective from: 2014-02-01
+still in force: True
+title: ktorou sa ustanovuje zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky
+opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo zdravotníctva“) podľa § 14 ods. 1 písm. d) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 14 ods. 1 písm. d) of act 153/2013 (printed as „§ 14 ods. 1 písm. d) zákona č. 153/2013 Z. z.“)
+[version 20140101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+[version 20140101] cited unit:
+  d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
+[version 20140101] enclosing section:
+  § 14
+  Splnomocňovacie ustanovenie
+    (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+      a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
+      b) zoznam hlásení do národných zdravotných registrov, ich charakteristiky, podrobnosti o obsahu národných zdravotných registrov, postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení do národných zdravotných registrov,
+      c) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie a ich charakteristiky,
+      d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
+      e) rozsah údajov poskytovaných národnému centru, okruh spravodajských jednotiek a lehoty poskytovania údajov.
+      f) formu a náležitosti elektronického preukazu zdravotníckeho pracovníka,
+      g) podrobnosti o požiadavkách na overenie zhody informačného systému poskytovateľa zdravotnej starostlivosti.
+    (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 153/2013 o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov (version(s): 20140101)
+- [paragraf-14.odsek-1] Splnomocňovacie ustanovenie
+  (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+    a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
+    b) zoznam hlásení do národných zdravotných registrov, ich charakteristiky, podrobnosti o obsahu národných zdravotných registrov, postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení do národných zdravotných registrov,
+    c) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie a ich charakteristiky,
+    d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
+    e) rozsah údajov poskytovaných národnému centru, okruh spravodajských jednotiek a lehoty poskytovania údajov.
+    f) formu a náležitosti elektronického preukazu zdravotníckeho pracovníka,
+    g) podrobnosti o požiadavkách na overenie zhody informačného systému poskytovateľa zdravotnej starostlivosti.
+- [paragraf-14.odsek-2] Splnomocňovacie ustanovenie
+  (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Zoznam štatistických výkazov v zdravotníctve tvorí
+      a) štvrťročný výkaz o
+        1. ekonomike organizácií v zdravotníctve,
+        2. vydaných humánnych liekoch, zdravotníckych pomôckach a dietetických potravinách,
+        3. predpísaných a vydaných humánnych liekoch, zdravotníckych pomôckach a dietetických potravinách uhrádzaných na základe verejného zdravotného poistenia,
+        4. mzdových prostriedkoch a zamestnancoch v zdravotníctve,
+        5. mzdových prostriedkoch a štátnych zamestnancoch v zdravotníctve,
+      b) ročný výkaz o
+        1. ekonomike organizácií v zdravotníctve,
+        2. počte a štruktúre pracovníkov v zdravotníctve,
+        3. počte a štruktúre štátnych zamestnancov v zdravotníctve,
+        4. cezhraničnej zdravotnej starostlivosti,
+        5. zdravotníckej technike,
+    (2) Podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistických výkazov v zdravotníctve a ich charakteristiky sú uvedené v prílohe.
+  § 2
+    (1) Štvrťročné výkazy podľa § 1 ods. 1 písm. a) sa prvýkrát poskytnú za prvý štvrťrok 2014 v lehotách ustanovených v prílohe.
+    (2) Ročné výkazy podľa § 1 ods. 1 písm. b) sa prvýkrát poskytnú za rok 2014 v lehotách ustanovených v prílohe.
+  § 3
+    Táto vyhláška nadobúda účinnosť 1. februára 2014.
+</regulation_text>

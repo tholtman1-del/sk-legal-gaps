@@ -1,0 +1,158 @@
+<regulation>
+id: 48/2006 Z. z.
+type: Vyhláška (vyhlaska)
+issuer: Úradu jadrového dozoru Slovenskej republiky
+issued: 2006-01-12 (z 12. januára 2006,)
+effective from: 2006-03-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o spôsobe ohlasovania prevádzkových udalostí a udalostí pri preprave a podrobnosti o zisťovaní ich príčin
+opening formula: Úrad jadrového dozoru Slovenskej republiky (ďalej len „úrad“) podľa § 27 ods. 7 zákona č. 541/2004 Z. z. o mierovom využívaní jadrovej energie (atómový zákon) a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 27 ods. 7 of act 541/2004 (printed as „§ 27 ods. 7 zákona č. 541/2004 Z. z.“)
+[version 20041201] cited unit:
+  (7) Podrobnosti o spôsobe ohlasovania prevádzkových udalostí a udalostí pri preprave, podrobnosti o zisťovaní ich príčin ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[version 20041201] enclosing section:
+  § 27
+  Prevádzkové udalosti na jadrovom zariadení a udalosti pri preprave rádioaktívnych materiálov
+    (1) Prevádzková udalosť je udalosť, pri ktorej došlo na jadrovom zariadení k ohrozeniu alebo porušeniu jadrovej bezpečnosti počas uvádzania jadrového zariadenia do prevádzky, počas jeho prevádzky, počas etapy vyraďovania alebo počas uzatvorenia úložiska.
+    (2) Udalosť pri preprave je udalosť pri preprave rádioaktívnych materiálov, ktorá spôsobila nesúlad s požiadavkami na jadrovú bezpečnosť pri preprave rádioaktívnych materiálov.
+    (3) Prevádzkové udalosti a udalosti pri preprave sa delia na
+      a) poruchu, ktorá spôsobila
+        1. ohrozenie jadrovej bezpečnosti bez priameho ohrozenia plnenia bezpečnostných funkcií,
+        2. narušenie bezpečnostných bariér alebo iných bezpečnostných opatrení bez priamych následkov,
+        3. vyvolanie plynutia limít a podmienok bezpečnej prevádzky a bezpečného vyraďovania,
+        4. porušenie limít a podmienok bez priamych následkov na plnenie bezpečnostných funkcií,
+        5. aktiváciu bezpečnostných systémov alebo ich aktiváciu zo skutočných príčin, ale bez priamych následkov,
+        6. porušenie technických podmienok alebo prepravných predpisov pri preprave bez priamych následkov,
+        7. iné narušenie spoľahlivosti zariadení vyžadujúce nápravné opatrenia na odstránenie následkov,
+        8. únik rádioaktívnych látok alebo ionizujúceho žiarenia, pri ktorom nie sú prekročené limity ožiarenia,2)
+      b) nehodu, ktorá spôsobila
+        1. ohrozenie alebo narušenie plnenia bezpečnostných funkcií,
+        2. zlyhanie bezpečnostných systémov alebo aktiváciu bezpečnostných systémov zo skutočných príčin, ktorá vyžaduje opatrenia na odstránenie následkov,
+        3. závažné narušenie alebo zlyhanie bezpečnostných bariér,
+        4. únik rádioaktívnych látok alebo ionizujúceho žiarenia s prekročením limít ožiarenia,2)
+      c) haváriu, ktorá spôsobila únik rádioaktívnych látok, ktorý vyžaduje uplatnenie opatrení na ochranu obyvateľstva.
+    (4) Držiteľ povolenia je povinný
+      a) vypracovať záväzné postupy na riešenie udalostí podľa odseku 3,
+      b) včas vykonať preventívne a zabezpečovacie opatrenia a bezodkladne odstraňovať stavy, ktoré by mohli ohroziť jadrovú bezpečnosť, život alebo zdravie osôb,
+      c) ohlasovať úradu nedostatky zistené pri prevádzke, údržbe alebo kontrole, ktoré by mohli viesť k vzniku udalostí podľa odseku 3,
+      d) ohlasovať udalosti podľa odseku 3 úradu, a ak ide o nehody a havárie pri uvádzaní jadrového zariadenia do prevádzky, pri prevádzke jadrového zariadenia a jeho vyraďovaní, aj Ministerstvu vnútra Slovenskej republiky a Ministerstvu zdravotníctva Slovenskej republiky, zisťovať ich príčiny a vykonávať nápravné opatrenia,
+      e) na základe zistených príčin vzniku prevádzkových udalostí a udalostí pri preprave uplatňovať opatrenia na zabránenie ich opakovaniu,
+      f) informovať verejnosť o nehode, havárii, opatreniach na ochranu zdravia a o činnostiach, ktoré je potrebné vykonať v prípade takejto nehody alebo havárie.
+    (5) Nehodu alebo haváriu pri preprave je držiteľ povolenia povinný ohlásiť úradu, Ministerstvu vnútra Slovenskej republiky, Ministerstvu dopravy, pôšt a telekomunikácií Slovenskej republiky a Ministerstvu zdravotníctva Slovenskej republiky.
+    (6) Úrad zisťuje príčiny a okolnosti vzniku nehôd a havárií, ako aj vybraných porúch.
+    (7) Podrobnosti o spôsobe ohlasovania prevádzkových udalostí a udalostí pri preprave, podrobnosti o zisťovaní ich príčin ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 541/2004 o mierovom využívaní jadrovej energie (atómový zákon) a o zmene a doplnení niektorých zákonov (version(s): 20041201)
+- [paragraf-3.odsek-13] Zásady mierového využívania jadrovej energie
+  (13) Podrobnosti o rozsahu, obsahu a spôsobe oznamovania podľa odsekov 11 a 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-11.odsek-4] Jadrové materiály, špeciálne materiály a zariadenia
+  (4) Špeciálne materiály a zariadenia, ktoré spadajú pod dozor úradu, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-12.odsek-8] Nakladanie s jadrovými materiálmi
+  (8) Podrobnosti o požiadavkách pri nakladaní s jadrovými materiálmi ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-13.odsek-2] Evidencia a kontrola jadrových materiálov
+  (2) Podrobnosti o vedení prevádzkových záznamov, podrobnosti o vykonávaní inšpekčnej činnosti úradom, podrobnosti o vypracúvaní a predkladaní správ o zmene inventára a o spôsobe ohlasovania a informovania o udalostiach súvisiacich s činnosťou dozorných zariadení a s jadrovými materiálmi ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-15.odsek-4] Preprava rádioaktívnych materiálov
+  (4) Prepravu rádioaktívnych materiálov možno uskutočňovať len v prepravných zariadeniach, ktorých typy schválil úrad. Úrad rozhodne o žiadosti o schválenie typu prepravného zariadenia v lehote do 12 mesiacov od začatia konania. Držiteľ rozhodnutia o schválenom type prepravného zariadenia je povinný oznámiť úradu výrobné čísla prepravných zariadení. Podrobnosti o náležitostiach žiadosti a o dokladoch, ktoré je nutné k žiadosti doložiť, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-15.odsek-14] Preprava rádioaktívnych materiálov
+  (14) Podrobnosti o požiadavkách pri preprave rádioaktívnych materiálov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-16.odsek-22] Preprava rádioaktívnych odpadov medzi členskými štátmi a do a zo Spoločenstva
+  (22) Ak úrad vydal povolenie na prepravu rádioaktívnych odpadov, umožní ich spätnú prepravu po ich spracovaní alebo úprave, ak nebude možné rádioaktívne odpady prepraviť ich príjemcovi a budú splnené požiadavky ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá úrad, a požiadavky vyplývajúce z medzinárodných zmlúv, ktorými je Slovenská republika viazaná.20)
+- [paragraf-17.odsek-3] Umiestnenie stavieb jadrových zariadení
+  (3) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode A ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-18.odsek-5] Stavebné povolenie na stavby jadrových zariadení
+  (5) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode B ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-19.odsek-9] Uvádzanie jadrových zariadení do prevádzky a prevádzka jadrových zariadení
+  (9) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode C a správy podľa odsekov 4 a 6 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-20.odsek-7] Vyraďovanie
+  (7) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bodoch D a F ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-21.odsek-13] Nakladanie s rádioaktívnymi odpadmi a s vyhoretým jadrovým palivom
+  (13) Podrobnosti o požiadavkách na nakladanie s vyhoretým jadrovým palivom s dôrazom na jeho skladovanie a ukladanie a na nakladanie s rádioaktívnymi odpadmi vrátane ich tvorby, roztriedenia rádioaktívnych odpadov do tried a podrobnosti o požiadavkách pri ich dovoze, o požiadavkách na rozsah a obsah dokumentácie pri nakladaní s rádioaktívnymi odpadmi, o požiadavkách na zariadenia na nakladanie s rádioaktívnymi odpadmi, o požiadavkách na evidenciu nakladania s rádioaktívnymi odpadmi ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-22.odsek-6] Uzatvorenie úložiska a inštitucionálne opatrenia
+  (6) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode E ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-23.odsek-7] Jadrová bezpečnosť
+  (7) Periodické hodnotenie jadrovej bezpečnosti je držiteľ povolenia povinný vykonávať v intervaloch a v rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá úrad.
+- [paragraf-23.odsek-8] Jadrová bezpečnosť
+  (8) Podrobnosti o požiadavkách na jadrovú bezpečnosť jadrových zariadení pri ich umiestňovaní, projektovaní, výstavbe, uvádzaní do prevádzky, prevádzke, vyraďovaní a uzatvorení úložiska, ako aj kritériá pre kategorizáciu vybraných zariadení do bezpečnostných tried ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-24.odsek-9] Odborná spôsobilosť
+  (9) Zamestnanci prevádzkovateľa špecializovaného zariadenia, ktorí vykonávajú odbornú teoretickú prípravu vybraných zamestnancov a ich výcvik na simulátore (ďalej len „lektori“), môžu túto činnosť vykonávať len na základe preukazu o odbornej spôsobilosti v oblasti danej odbornej prípravy. Podrobnosti o overovaní a podmienky overenia odbornej spôsobilosti lektorov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-24.odsek-10] Odborná spôsobilosť
+  (10) Zamestnanci prevádzkovateľa špecializovaného zariadenia, ktorí vykonávajú odbornú prípravu vybraných zamestnancov alebo odborne spôsobilých zamestnancov počas ich stáže a výcviku na pracovnom mieste (ďalej len „inštruktori“), môžu túto činnosť vykonávať po splnení kvalifikačných požiadaviek ustanovených vo všeobecne záväznom právnom predpise, ktorý vydá úrad.
+- [paragraf-24.odsek-18] Odborná spôsobilosť
+  (18) Podrobnosti o odbornej príprave, o činnostiach odborne spôsobilých zamestnancov a vybraných zamestnancov držiteľov povolení podľa § 5 ods. 3 písm. b) až g) a j) a o ich poverovaní na výkon pracovných činností, o podmienkach overovania ich odbornej spôsobilosti a osobitnej odbornej spôsobilosti vrátane vydávaní preukazov o osobitnej odbornej spôsobilosti, o zriaďovaní odbornej komisie a skúšobnej komisie, o dokumentácii potrebnej k žiadosti o vydanie povolenia podľa odseku 8, o požiadavkách na lektorov odbornej prípravy a inštruktorov odbornej prípravy a o podmienkach overovania ich odbornej spôsobilosti vrátane vydávaní preukazov o odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-25.odsek-5] Zabezpečovanie kvality
+  (5) Podrobnosti o požiadavkách na dokumentáciu systému kvality držiteľa povolenia, ako aj podrobnosti o požiadavkách na kvalitu jadrových zariadení, podrobnosti o požiadavkách na kvalitu vybraných zariadení a podrobnosti o rozsahu ich schvaľovania ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-26.odsek-9] Fyzická ochrana
+  (9) Podrobnosti o požiadavkách na zabezpečenie fyzickej ochrany vrátane zaradenia jadrového zariadenia alebo jadrového materiálu do kategórií na zabezpečenie fyzickej ochrany ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-27.odsek-7] Prevádzkové udalosti na jadrovom zariadení a udalosti pri preprave rádioaktívnych materiálov
+  (7) Podrobnosti o spôsobe ohlasovania prevádzkových udalostí a udalostí pri preprave, podrobnosti o zisťovaní ich príčin ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-28.odsek-21] Havarijné plánovanie a havarijná pripravenosť
+  (21) Podrobnosti o obsahu havarijných plánov, podrobnosti o postupe pri ich predkladaní a schvaľovaní, opatreniach, postupoch a činnostiach vrátane stanovenia stupňov závažnosti udalostí podľa medzinárodných kritérií, podrobnosti o informovaní úradu a verejnosti, podrobnosti o náležitostiach podkladov potrebných k žiadosti o schválenie veľkosti oblasti ohrozenia, veľkosti spoločnej oblasti ohrozenia vrátane termínu predloženia žiadosti, podrobnosti o systémoch monitorovania, podrobnosti o školeniach, o precvičovaní a o aktualizácii havarijných plánov, podrobnosti o poskytovaných dátach a časovom priebehu nehody alebo havárie na jadrových zariadeniach a pri preprave rádioaktívnych materiálov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-30.odsek-4] Finančné krytie zodpovednosti za jadrovú škodu
+  (4) Z krytia zodpovednosti za jadrovú škodu sú vyňaté jadrové udalosti spôsobené malými množstvami jadrových materiálov a rádioaktívnych odpadov, pri ktorých sa nepredpokladá spôsobenie vzniku jadrovej škody. Podrobnosti o maximálnych limitách takýchto množstiev ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 27 ods. 7 (541/2004) is now § 27 ods. 6 (100% identical) in the version in force today; the delegation survives
+</automatic_checks>
+
+<regulation_text>
+§ 1
+  Predmet úpravy
+    Táto vyhláška ustanovuje podrobnosti o spôsobe ohlasovania prevádzkových udalostí a udalostí pri preprave podľa § 27 ods. 1 a 2 zákona (ďalej len „udalosť“) a podrobnosti o zisťovaní ich príčin.
+  § 2
+  Ohlasovanie udalostí
+    (1) Držiteľ povolenia ohlasuje úradu všetky poruchy podľa § 27 ods. 3 písm. a) zákona sumárne za príslušný kalendárny mesiac do 20. dňa nasledujúceho kalendárneho mesiaca predložením písomných správ o poruchách.
+    (2) Písomná správa o poruche obsahuje
+      a) jej pomenovanie,
+      b) evidenčné číslo,
+      c) dátum vzniku,
+      d) identifikáciu jadrového zariadenia,
+      e) opis priebehu,
+      f) príčiny vzniku,
+      g) vplyv na jadrovú bezpečnosť,
+      h) stupeň hodnotenia podľa medzinárodnej stupnice jadrových udalostí,
+      i) prijaté opatrenia na odstránenie jej následkov a prevenciu.
+    (3) Držiteľ povolenia ohlasuje výskyt nehody podľa § 27 ods. 3 písm. b) zákona alebo havárie podľa § 27 ods. 3 písm. c) zákona úradu podľa osobitného predpisu.1)
+    (4) Držiteľ povolenia vypracuje o nehode alebo havárii ohlásenej podľa odseku 3 konečnú písomnú správu, ktorú predloží úradu do 30 dní od vzniku nehody alebo havárie.
+    (5) Konečná písomná správa o nehode alebo havárii obsahuje upresnené údaje podľa osobitného predpisu2) a ďalej
+      a) podrobný opis nehody alebo havárie, ktorý obsahuje
+        1. časovú postupnosť jej vývoja, automatickú alebo ručnú aktiváciu ochrán, aktiváciu bezpečnostných systémov, časovú postupnosť zásahov automatík a obsluhy a ich vyhodnotenie, vyhodnotenie dodržania prevádzkových predpisov, informáciu, či došlo k narušeniu limít a podmienok,
+        2. vyhodnotenie systémov a zariadení súvisiacich s nehodou alebo haváriou, ich funkciu, chyby a ich vplyv na nehodu alebo haváriu,
+        3. následky nehody alebo havárie a jej vplyv na okolie, na jadrové zariadenie a na osoby zdržujúce sa v jadrovom zariadení,
+        4. priebehy zaznamenaných parametrov,
+        5. stanoviská odborných útvarov držiteľa povolenia, prípadne iných osôb,
+        6. výpovede a vysvetlenia obslužného personálu,
+      b) bezpečnostné hodnotenie, ktoré obsahuje
+        1. hĺbkovú analýzu nehody alebo havárie,
+        2. vyhodnotenie narušenia ochrany do hĺbky,3)
+        3. závery hodnotenia,
+      c) určenie priamych príčin a koreňových príčin nehody alebo havárie,
+      d) nápravné opatrenia, ktoré obsahujú
+        1. krátkodobé a dlhodobé opatrenia na nápravu,
+        2. opatrenia na zabránenie opakovania nehody alebo havárie.
+  § 3
+  Zisťovanie príčin udalostí
+    (1) Zisťovanie príčin udalostí sa vykonáva
+      a) rozborom technického stavu jadrového zariadenia alebo prepravného zariadenia pred vznikom udalosti vrátane zisťovania stavu pravidelnej údržby zariadenia a výsledkov pravidelných kontrol zariadenia,
+      b) rozborom správnosti a úplnosti prevádzkovej dokumentácie a jej pravidelnej aktualizácie,
+      c) komplexným hodnotením vplyvu ľudského činiteľa na vznik a priebeh udalosti.
+    (2) Výsledkom zisťovania je určenie príčin udalostí a v nadväznosti na to určenie opatrení na zabránenie opakovaniu udalostí.
+  § 4
+    Táto vyhláška bola prijatá v súlade s osobitným predpisom4) pod číslom notifikácie 2005/0458/SK.
+  § 5
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. marca 2006.
+POZNÁMKY POD ČIAROU
+  1) § 6 a 20 vyhlášky Úradu jadrového dozoru Slovenskej republiky č. 55/2006 Z. z. o podrobnostiach v havarijnom plánovaní pre prípad nehody alebo havárie.
+  2) § 6 ods. 6 vyhlášky Úradu jadrového dozoru Slovenskej republiky č. 55/2006 Z. z.
+  3) § 2 písm. n) vyhlášky Úradu jadrového dozoru Slovenskej republiky č. 50/ 2006 Z. z., ktorou sa ustanovujú podrobnosti o požiadavkách na jadrovú bezpečnosť jadrových zariadení pri ich umiestňovaní, projektovaní, výstavbe, uvádzaní do prevádzky, prevádzke, vyraďovaní a pri uzatvorení úložiska, ako aj kritériá pre kategorizáciu vybraných zariadení do bezpečnostných tried.
+  4) Smernica Európskeho parlamentu a Rady 98/34/ES o postupe pri poskytovaní informácií v oblasti technických noriem a predpisov v platnom znení (Ú. v. ES L 204, 21. 7. 1998).
+</regulation_text>

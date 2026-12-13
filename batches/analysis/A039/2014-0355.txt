@@ -1,0 +1,89 @@
+<regulation>
+id: 355/2014 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva spravodlivosti Slovenskej republiky
+issued: 2014-12-10 (z 10. decembra 2014)
+effective from: 2015-01-01
+still in force: True
+title: o centrálnom registri exekúcií
+opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 211a ods. 3 a § 211b ods. 2 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z. o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov v znení zákona č. 335/2014 Z. z. (ďalej len "zákon") ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 211a ods. 3 of act 233/1995 (printed as „§ 211a ods. 3“)
+[version 20140601: PROVISION NOT FOUND]
+[version 20150101] cited unit:
+  (3) Zápis, zmenu a výmaz údajov podľa odsekov 1 a 2 do registra exekúcií vykonáva a za ich správnosť zodpovedá exekútor, ktorý je poverený vykonaním exekúcie, zástupca, náhradník alebo nástupca exekútora. Ak exekútor nesplní povinnosť podľa prechádzajúcej vety, vykoná zápis, zmenu alebo výmaz údajov podľa odsekov 1 a 2 bezodkladne komora, ak má vedomosť o skutočnostiach rozhodujúcich pre zápis, zmenu alebo výmaz údajov. Zápis, zmena a výmaz údajov podľa odsekov 1 a 2 sa vykonáva v lehotách a postupom, ktorý ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20150101] enclosing section:
+  § 211a
+    (1) Komora vedie v elektronickej podobe centrálny register exekúcií (ďalej len "register exekúcií") a zodpovedá za jeho nepretržitú, plynulú a bezpečnú prevádzku. Komora sa zodpovednosti zbaví, len ak preukáže, že sa škode nemohlo zabrániť ani pri vynaložení všetkého úsilia, ktoré možno požadovať. Register exekúcií pozostáva z technického a programového vybavenia slúžiaceho na elektronické zhromažďovanie, spracúvanie, uchovávanie, vyhľadávanie a prenos dát súvisiacich s exekučnou činnosťou. Register exekúcií je verejným zoznamom dostupným na webovom sídle komory, do ktorého sa o každej právoplatne neskončenej exekúcii zapisujú tieto údaje:
+      a) označenie súdu, ktorý udelil poverenie na vykonanie exekúcie,
+      b) spisová značka súdu podľa písmena a),
+      c) označenie exekútora, ktorému súd udelil poverenie na vykonanie exekúcie,
+      d) spisová značka exekučného spisu exekútora,
+      e) deň, mesiac a rok
+        1. udelenia poverenia na vykonanie exekúcie,
+        2. vydania uznesenia o povolení odkladu exekúcie,
+        3. vydania uznesenia o zastavení exekúcie, ak sa exekúcia zastavila v časti,
+      f) označenie vymáhaného nároku, na ktorého vymáhanie poveril exekútora súd,
+      g) ak ide o povinného
+        1. fyzickú osobu, meno, priezvisko, dátum narodenia, rodné číslo, adresa bydliska,
+        2. fyzickú osobu - podnikateľa, meno, priezvisko, dátum narodenia, adresa bydliska alebo miesta podnikania, identifikačné číslo, ak bolo pridelené,
+        3. právnickú osobu, názov alebo obchodné meno, sídlo, identifikačné číslo.
+    (2) Ak bola exekúcia právoplatne zastavená alebo skončená inak ako zastavením, exekútor vymaže z registra všetky údaje týkajúce sa vedenej exekúcie.
+    (3) Zápis, zmenu a výmaz údajov podľa odsekov 1 a 2 do registra exekúcií vykonáva a za ich správnosť zodpovedá exekútor, ktorý je poverený vykonaním exekúcie, zástupca, náhradník alebo nástupca exekútora. Ak exekútor nesplní povinnosť podľa prechádzajúcej vety, vykoná zápis, zmenu alebo výmaz údajov podľa odsekov 1 a 2 bezodkladne komora, ak má vedomosť o skutočnostiach rozhodujúcich pre zápis, zmenu alebo výmaz údajov. Zápis, zmena a výmaz údajov podľa odsekov 1 a 2 sa vykonáva v lehotách a postupom, ktorý ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+    (4) Na účely zápisu, zmeny a výmazu údajov používa exekútor pri svojej činnosti technické a programové vybavenie na elektronické ukladanie, spracúvanie, vyhľadávanie a prenos dát určené vnútorným predpisom komory.
+    (5) Do registra exekúcií majú bezplatný prístup exekútori a orgány verejnej moci.
+    (6) Ak povinný namieta zápis v registri exekúcií, môže podať sťažnosť proti zápisu. Sťažnosť proti zápisu v registri exekúcií komora vybaví do 14 dní od jej doručenia postupom podľa § 218b ods. 1 až 3. Ak komora námietke vyhovie, vymaže údaje z registra exekúcií v lehote na vybavenie sťažnosti.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 233/1995 o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov (version(s): 20140601, 20150101)
+- [paragraf-10d.odsek-5] 
+  (5) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o písomnom teste, prípadovej štúdii, príprave a vypracovaní písomností exekútora, preklade z cudzieho jazyka, psychologickom posúdení a o ústnej časti výberového konania, spôsob vyhodnotenia výsledkov výberového konania, vyhlásenie výsledkov výberového konania a náležitosti zápisnice o priebehu výberového konania.
+- [paragraf-70.odsek-1] 
+  (1) Povinnému sa nesmie zraziť z mesačnej mzdy alebo z iných príjmov základná suma; spôsoby jej výpočtu ustanoví nariadením vláda Slovenskej republiky.
+- [paragraf-71.odsek-3] 
+  (3) Vláda Slovenskej republiky ustanoví nariadením sumu, nad ktorú sa zrazí zvyšok čistej mzdy vypočítanej podľa odseku 1 prvej vety bez obmedzenia.
+- [paragraf-140.odsek-1] 
+  (1) Po určení najnižšieho podania podľa § 142 ods. 2 určí exekútor vyhláškou termín dražby; termín dražby určí najskôr na tridsiaty deň od posledného dňa lehoty určenej osobitným predpisom na uverejňovanie údajov v Obchodnom vestníku.
+- [paragraf-141.odsek-3] 
+  (3) Exekútor vyvesí dražobnú vyhlášku na svojej úradnej tabuli a požiada obec, v ktorej obvode je nehnuteľnosť, aby podstatný obsah vyhlášky uverejnila spôsobom v mieste obvyklým. Exekútor môže uverejniť dražobnú vyhlášku v tlači a môže požiadať okresný úrad, aby uverejnil vyhlášku na svojej úradnej tabuli. Dražobnú vyhlášku o dražbe zašle exekútor bez zbytočného odkladu ministerstvu na zverejnenie v Obchodnom vestníku.
+- [paragraf-142.odsek-3] 
+  (3) Na zaplatenie najvyššieho podania určí exekútor v dražobnej vyhláške lehotu, ktorá sa začína dňom udelenia príklepu a nesmie byť dlhšia ako dva mesiace.
+- [paragraf-199.odsek-1] 
+  Výšku odmeny exekútora, náhrady hotových výdavkov, náhrady za stratu času, spôsob ich určenia a výšku primeraného preddavku na odmenu a na náhradu hotových výdavkov exekútora (§ 196 a § 197 ods. 2) ustanoví ministerstvo po dohode s Ministerstvom práce, sociálnych vecí a rodiny Slovenskej republiky všeobecne záväzným právnym predpisom.
+- [paragraf-209.odsek-3] 
+  (3) Podrobnejšiu úpravu manipulácie so spismi, ich úschovu, vedenie registrov a ďalších evidenčných pomôcok upraví kancelársky poriadok, ktorý vydá ministerstvo všeobecne záväzným právnym predpisom.
+- [paragraf-211a.odsek-3] 
+  (3) Zápis, zmenu a výmaz údajov podľa odsekov 1 a 2 do registra exekúcií vykonáva a za ich správnosť zodpovedá exekútor, ktorý je poverený vykonaním exekúcie, zástupca, náhradník alebo nástupca exekútora. Ak exekútor nesplní povinnosť podľa prechádzajúcej vety, vykoná zápis, zmenu alebo výmaz údajov podľa odsekov 1 a 2 bezodkladne komora, ak má vedomosť o skutočnostiach rozhodujúcich pre zápis, zmenu alebo výmaz údajov. Zápis, zmena a výmaz údajov podľa odsekov 1 a 2 sa vykonáva v lehotách a postupom, ktorý ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Zápis, zmena a výmaz údajov o právoplatne neskončenej exekúcii podľa § 211a ods. 1 zákona do centrálneho registra exekúcií (ďalej len "register exekúcií") sa vykoná do siedmich dní, odkedy sa súdny exekútor (ďalej len "exekútor") dozvedel alebo mohol dozvedieť o skutočnostiach rozhodujúcich pre zápis, zmenu alebo výmaz týchto údajov, a ak ide o údaje z rozhodnutia súdu alebo iného štátneho orgánu, do siedmich dní od právoplatnosti tohto rozhodnutia.
+    (2) Ak bola exekúcia právoplatne zastavená alebo skončená inak ako zastavením, vykoná exekútor výmaz všetkých údajov o vedenej exekúcii z registra exekúcií do 14 dní, odkedy sa exekútor dozvedel alebo mohol dozvedieť o skončení exekúcie.
+  § 2
+    Exekútor vykonáva zápis, zmenu alebo výmaz údajov podľa § 211a ods. 1 a 2 zákona do registra exekúcií v dávke alebo jednotlivo elektronickými prostriedkami prostredníctvom aplikácie určenej Slovenskou komorou exekútorov (ďalej len "komora").
+  § 3
+    (1) Prístupom do registra exekúcií je prístup založený na individuálnom vyhľadávaní exekúcií alebo nepretržitom sledovaní exekúcii.
+    (2) Komore patrí za každý prístup do registra exekúcií odmena, ktorej výška sa určuje v závislosti od počtu prístupov jedného používateľa v období kalendárneho roka takto:
+      a) do 500 prístupov .....................................2 eurá,
+      b) od 501 do 1 000 prístupov .....................1 euro,
+      c) od 1 001 do 10 000 prístupov ............... 0,50 eura,
+      d) od 10 001 do 500 000 prístupov .......... 0,25 eura,
+      e) od 500 001 prístupov ............................ 0,20 eura.
+    (3) Prístupom do registra exekúcií podľa odseku 2 je na účely individuálneho vyhľadávania exekúcií zobrazenie
+      a) výsledkov vyhľadávania bez ohľadu na to, či je výsledok pozitívny alebo negatívny alebo či obsahuje údaje o viacerých subjektoch alebo o viacerých exekúciách spĺňajúcich kritériá vyhľadávania, alebo
+      b) konkrétnych údajov o exekúcii.
+    (4) Prístupom do registra exekúcií podľa odseku 2 je na účely nepretržitého sledovania exekúcií v registri exekúcií
+      a) vloženie subjektu do režimu nepretržitého sledovania exekúcií a súčasné zobrazenie výsledku vyhľadávania podľa odseku 3 písm. a),
+      b) prvé zobrazenie konkrétnych údajov o každej exekúcii alebo
+      c) zobrazenie zmeny vo výsledkoch vyhľadávania podľa písmena a) alebo písmena b).
+    (5) Za vydanie výpisu z registra exekúcií alebo potvrdenia o tom, že určitý zápis v registri exekúcií nie je, patrí komore odmena vo výške 2,50 eura za stranu.
+  § 4
+    Táto vyhláška nadobúda účinnosť 1. januára 2015 okrem § 3, ktorý nadobúda účinnosť 1. júla 2016.
+</regulation_text>

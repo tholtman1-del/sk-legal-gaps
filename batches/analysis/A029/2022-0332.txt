@@ -1,0 +1,45 @@
+<regulation>
+id: 332/2022 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva kultúry Slovenskej republiky
+issued: 2022-10-11 (z 11. októbra 2022)
+effective from: 2022-11-01
+still in force: True
+title: o technických požiadavkách na digitálnu kópiu deponátu publikácie
+opening formula: Ministerstvo kultúry Slovenskej republiky podľa § 17 ods. 5 zákona č. 265/2022 Z. z. o vydavateľoch publikácií a o registri v oblasti médií a audiovízie a o zmene a doplnení niektorých zákonov (zákon o publikáciách) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 17 ods. 5 of act 265/2022 (printed as „§ 17 ods. 5 zákona č. 265/2022 Z. z.“)
+[version 20220801] cited unit:
+  (5) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo kultúry ustanoví podrobnosti o technických požiadavkách na digitálnu kópiu deponátu periodickej tlače a digitálnu kópiu deponátu neperiodickej publikácie v tlačenej podobe, ktoré sú odovzdané depozitárom podľa tohto zákona.
+[version 20220801] enclosing section:
+  § 17
+  Depozitár
+    (1) Depozitár na účely tohto zákona je právnická osoba uvedená v prílohe, ktorej sa odovzdáva deponát publikácie.
+    (2) Depozitár odovzdaný deponát publikácie odborne eviduje a zabezpečuje jeho trvalé uchovanie v konzervačnom fonde.9)
+    (3) Depozitár je oprávnený deponát publikácie používať na knižnično-informačné služby podľa osobitného predpisu.23)
+    (4) Slovenská národná knižnica, ktorej bol odovzdaný deponát publikácie podľa § 18 ods. 3 alebo podľa § 19 ods. 3, je povinná digitálnu kópiu deponátu periodickej tlače a digitálnu kópiu deponátu neperiodickej publikácie vydanej v tlačenej podobe odovzdať ďalším depozitárom určeným v prílohe a zároveň aj jednej knižnici určenej Ministerstvom školstva, vedy, výskumu a športu Slovenskej republiky, ktorá je v jeho zriaďovateľskej pôsobnosti.
+    (5) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo kultúry ustanoví podrobnosti o technických požiadavkách na digitálnu kópiu deponátu periodickej tlače a digitálnu kópiu deponátu neperiodickej publikácie v tlačenej podobe, ktoré sú odovzdané depozitárom podľa tohto zákona.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 265/2022 o vydavateľoch publikácií a o registri v oblasti médií a audiovízie a o zmene a doplnení niektorých zákonov(zákon o publikáciách) (version(s): 20220801)
+- [paragraf-17.odsek-5] Depozitár
+  (5) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo kultúry ustanoví podrobnosti o technických požiadavkách na digitálnu kópiu deponátu periodickej tlače a digitálnu kópiu deponátu neperiodickej publikácie v tlačenej podobe, ktoré sú odovzdané depozitárom podľa tohto zákona.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Táto vyhláška upravuje podrobnosti o technických požiadavkách na digitálnu kópiu deponátu periodickej tlače a digitálnu kópiu deponátu neperiodickej publikácie v tlačenej podobe, ktoré sú odovzdané depozitárom podľa § 17 až 19 zákona o publikáciách.
+  § 2
+    (1) Digitálna kópia deponátu periodickej tlače a digitálna kópia deponátu neperiodickej publikácie v tlačenej podobe sa odovzdávajú vo formáte súboru PDF/A podľa platných štandardov1) v rozlíšení, ktoré je použité na výrobu ich tlačenej podoby, v nekomprimovanej forme, ktorá umožňuje vystrihovanie stránok zo súboru, tlač, kopírovanie a technickú úpravu bez možnosti zasahovania do obsahu.
+    (2) Odovzdávaná digitálna kópia deponátu periodickej tlače a digitálna kópia deponátu neperiodickej publikácie v tlačenej podobe nesmú obsahovať orezové značky ani žiadne iné tlačiarenské značenia a nesmú byť šifrované, chránené heslom alebo inými technologickými prostriedkami ochrany.
+  § 3
+    Táto vyhláška nadobúda účinnosť 1. novembra 2022.
+POZNÁMKY POD ČIAROU
+  1) Vyhláška Úradu podpredsedu vlády Slovenskej republiky pre investície a informatizáciu č. 78/2020 Z. z. o štandardoch pre informačné technológie verejnej správy v znení neskorších predpisov.
+</regulation_text>

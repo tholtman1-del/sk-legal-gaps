@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "'Nákupná cena' is the invoiced purchase price. Intra-group prices are already bound by arm's-length rules (tax law; § 2(3)(b) Price Act), and § 12 forbids unreasonable prices. The premium exemption is cumulative ('majú špecifické zloženie a predávajú sa ako prémiový produkt'), so relabelling alone is not enough.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "The transfer-price point stands as an enforcement weakness. The premium point is weak.",
+   "human_checks": [
+    "Ask whether the Ministry of Finance has published guidance on 'nákupná cena' for integrated sellers.",
+    "Read the dôvodová správa of 237/2026 and 43/2026."
+   ]
+  }
+ ],
+ "_meta": {
+  "verifier": "in-session Claude Code, same session as the analyst",
+  "independence": "reduced: the analyst and the verifier are the same model in the same context. Each finding was argued against deliberately, but this is not the independent second pass the API pipeline gives.",
+  "date": "2026-12-13"
+ }
+}

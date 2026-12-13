@@ -1,0 +1,171 @@
+<regulation>
+id: 335/2023 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva investícií, regionálneho rozvoja a informatizácie Slovenskej republiky
+issued: 2023-08-07 (zo 7. augusta 2023,)
+effective from: 2023-09-01
+still in force: True
+title: ktorou sa vykonávajú niektoré ustanovenia zákona o e-Governmente
+opening formula: Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky podľa § 59 ods. 1 písm. b) a d) zákona č. 305/2013 Z. z. o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente) v znení zákona č. 301/2023 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 59 ods. 1 písm. b) of act 305/2013 (printed as „§ 59 ods. 1 písm. b)“)
+[version 20230801] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+[version 20230801] cited unit:
+  b) podrobnosti o spôsobe plnenia povinností orgánov verejnej moci podľa § 6 ods. 3,
+[version 20230801] enclosing section:
+  § 59
+  Splnomocňovacie ustanovenia
+    (1) Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+      a) jednotný formát elektronických správ podľa § 5 ods. 5 písm. a) a elektronickej doručenky podľa § 30 ods. 1,
+      b) podrobnosti o spôsobe plnenia povinností orgánov verejnej moci podľa § 6 ods. 3,
+      c) sadzobník úhrad za činnosť ústredného portálu a spoločných modulov podľa § 6 ods. 5,
+      d) funkcionality ústredného portálu a spoločných modulov nad rámec funkcionalít ustanovených zákonom,
+      e) podrobnosti o technických podmienkach a bezpečnostných zásadách prístupu do elektronickej schránky,
+      f) podrobnosti o úložnej kapacite elektronickej schránky a o postupe pri odstraňovaní elektronických správ pri naplnení úložnej kapacity elektronickej schránky podľa § 16 ods. 3,
+      g) podrobnosti o spôsobe vyhotovenia a náležitostiach rovnopisu a formáty elektronických dokumentov príloh, z ktorých je možné vyhotoviť rovnopis podľa § 31a ods. 2,
+      h) na účely zaručenej konverzie
+        1. formáty elektronických dokumentov, ktoré je možné použiť na účely zaručenej konverzie,
+        2. podrobnosti o spôsobe posudzovania úrovne záruk poskytnutých bezpečnostnými prvkami,
+        3. rozsah údajov iných ako osobné údaje v zázname o vykonanej zaručenej konverzii, vzor záznamu o vykonanej zaručenej konverzii, vzor osvedčovacej doložky a podrobnosti o spôsobe ich vyhotovenia,
+        4. podrobnosti o spôsobe vyžiadania a o prideľovaní evidenčného čísla záznamu o vykonanej zaručenej konverzii a údajov na vytvorenie osvedčovacej doložky,
+        5. podrobnosti o obsahu, forme a spôsobe vedenia centrálnej evidencie záznamov a o spôsobe zasielania záznamu o vykonanej zaručenej konverzii do centrálnej evidencie záznamov,
+        6. podrobnosti o osvedčení zhody postupov, technických prostriedkov a programových prostriedkov vykonávania zaručenej konverzie s podmienkami vykonania zaručenej konverzie podľa § 36 ods. 1,
+        7. sadzobník úhrad za zaručenú konverziu,
+      i) rozsah údajov podľa § 9a ods. 3 a podrobnosti o integrácii podľa § 9a ods. 3.
+    (2) Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý môže vydať ministerstvo investícií, ustanoví podrobnosti o uznaných spôsoboch autorizácie a o ich použití.
+[current version of the act] provision still exists: True
+
+## § 59 ods. 1 písm. d) of act 305/2013 (printed as „d) zákona č. 305/2013 Z. z.“)
+[version 20230801] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+[version 20230801] cited unit:
+  d) funkcionality ústredného portálu a spoločných modulov nad rámec funkcionalít ustanovených zákonom,
+[version 20230801] enclosing section:
+  § 59
+  Splnomocňovacie ustanovenia
+    (1) Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+      a) jednotný formát elektronických správ podľa § 5 ods. 5 písm. a) a elektronickej doručenky podľa § 30 ods. 1,
+      b) podrobnosti o spôsobe plnenia povinností orgánov verejnej moci podľa § 6 ods. 3,
+      c) sadzobník úhrad za činnosť ústredného portálu a spoločných modulov podľa § 6 ods. 5,
+      d) funkcionality ústredného portálu a spoločných modulov nad rámec funkcionalít ustanovených zákonom,
+      e) podrobnosti o technických podmienkach a bezpečnostných zásadách prístupu do elektronickej schránky,
+      f) podrobnosti o úložnej kapacite elektronickej schránky a o postupe pri odstraňovaní elektronických správ pri naplnení úložnej kapacity elektronickej schránky podľa § 16 ods. 3,
+      g) podrobnosti o spôsobe vyhotovenia a náležitostiach rovnopisu a formáty elektronických dokumentov príloh, z ktorých je možné vyhotoviť rovnopis podľa § 31a ods. 2,
+      h) na účely zaručenej konverzie
+        1. formáty elektronických dokumentov, ktoré je možné použiť na účely zaručenej konverzie,
+        2. podrobnosti o spôsobe posudzovania úrovne záruk poskytnutých bezpečnostnými prvkami,
+        3. rozsah údajov iných ako osobné údaje v zázname o vykonanej zaručenej konverzii, vzor záznamu o vykonanej zaručenej konverzii, vzor osvedčovacej doložky a podrobnosti o spôsobe ich vyhotovenia,
+        4. podrobnosti o spôsobe vyžiadania a o prideľovaní evidenčného čísla záznamu o vykonanej zaručenej konverzii a údajov na vytvorenie osvedčovacej doložky,
+        5. podrobnosti o obsahu, forme a spôsobe vedenia centrálnej evidencie záznamov a o spôsobe zasielania záznamu o vykonanej zaručenej konverzii do centrálnej evidencie záznamov,
+        6. podrobnosti o osvedčení zhody postupov, technických prostriedkov a programových prostriedkov vykonávania zaručenej konverzie s podmienkami vykonania zaručenej konverzie podľa § 36 ods. 1,
+        7. sadzobník úhrad za zaručenú konverziu,
+      i) rozsah údajov podľa § 9a ods. 3 a podrobnosti o integrácii podľa § 9a ods. 3.
+    (2) Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý môže vydať ministerstvo investícií, ustanoví podrobnosti o uznaných spôsoboch autorizácie a o ich použití.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 305/2013 o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente) (version(s): 20230801)
+- [paragraf-34.odsek-2.pismeno-a] Elektronická úradná tabuľa
+  a) elektronický úradný dokument, ktorý je podľa tohto zákona z hľadiska právnych účinkov totožný s takým dokumentom v listinnej podobe, o ktorom osobitné predpisy ustanovujú, že sa doručuje vyvesením na úradnej tabuli orgánu verejnej moci, verejnou vyhláškou alebo iným obdobným spôsobom zverejnenia pre neurčitý okruh osôb; ustanovenia osobitných predpisov o doručovaní tým nie sú dotknuté,
+- [paragraf-34.odsek-2.pismeno-b] Elektronická úradná tabuľa
+  b) iný elektronický dokument než podľa písmena a), o ktorom osobitný predpis21a) ustanovuje, že sa zverejňuje alebo vyvesuje na úradnej tabuli, verejnou vyhláškou alebo iným obdobným spôsobom zverejnenia pre neurčitý okruh osôb.
+- [paragraf-37.odsek-5] Osvedčovacia doložka
+  (5) Vzor osvedčovacej doložky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo investícií.
+- [paragraf-59.odsek-1] Splnomocňovacie ustanovenia
+  (1) Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+    a) jednotný formát elektronických správ podľa § 5 ods. 5 písm. a) a elektronickej doručenky podľa § 30 ods. 1,
+    b) podrobnosti o spôsobe plnenia povinností orgánov verejnej moci podľa § 6 ods. 3,
+    c) sadzobník úhrad za činnosť ústredného portálu a spoločných modulov podľa § 6 ods. 5,
+    d) funkcionality ústredného portálu a spoločných modulov nad rámec funkcionalít ustanovených zákonom,
+    e) podrobnosti o technických podmienkach a bezpečnostných zásadách prístupu do elektronickej schránky,
+    f) podrobnosti o úložnej kapacite elektronickej schránky a o postupe pri odstraňovaní elektronických správ pri naplnení úložnej kapacity elektronickej schránky podľa § 16 ods. 3,
+    g) podrobnosti o spôsobe vyhotovenia a náležitostiach rovnopisu a formáty elektronických dokumentov príloh, z ktorých je možné vyhotoviť rovnopis podľa § 31a ods. 2,
+    h) na účely zaručenej konverzie
+      1. formáty elektronických dokumentov, ktoré je možné použiť na účely zaručenej konverzie,
+      2. podrobnosti o spôsobe posudzovania úrovne záruk poskytnutých bezpečnostnými prvkami,
+      3. rozsah údajov iných ako osobné údaje v zázname o vykonanej zaručenej konverzii, vzor záznamu o vykonanej zaručenej konverzii, vzor osvedčovacej doložky a podrobnosti o spôsobe ich vyhotovenia,
+      4. podrobnosti o spôsobe vyžiadania a o prideľovaní evidenčného čísla záznamu o vykonanej zaručenej konverzii a údajov na vytvorenie osvedčovacej doložky,
+      5. podrobnosti o obsahu, forme a spôsobe vedenia centrálnej evidencie záznamov a o spôsobe zasielania záznamu o vykonanej zaručenej konverzii do centrálnej evidencie záznamov,
+      6. podrobnosti o osvedčení zhody postupov, technických prostriedkov a programových prostriedkov vykonávania zaručenej konverzie s podmienkami vykonania zaručenej konverzie podľa § 36 ods. 1,
+      7. sadzobník úhrad za zaručenú konverziu,
+    i) rozsah údajov podľa § 9a ods. 3 a podrobnosti o integrácii podľa § 9a ods. 3.
+- [paragraf-59.odsek-2] Splnomocňovacie ustanovenia
+  (2) Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý môže vydať ministerstvo investícií, ustanoví podrobnosti o uznaných spôsoboch autorizácie a o ich použití.
+- [paragraf-4a.odsek-4] Zaručená elektronická pečať
+  (4) Formát a spôsob vyhotovenia zaručenej elektronickej pečate ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“.
+- [paragraf-5~1.odsek-9] Používanie elektronického podpisu a elektronickej pečate
+  (9) Podrobnosti o podmienkach platnosti pre zaručený elektronický podpis a zaručenú elektronickú pečať, postup pri overovaní a podmienky overenia zaručeného elektronického podpisu a zaručenej elektronickej pečate ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“.
+- [paragraf-10a~1.odsek-3] Zoznam oprávnení
+  (3) Označenie oprávnenia podľa odseku 2 písm. a) musí byť totožné s názvom, aký pre dané oprávnenie ustanovujú všeobecne záväzné právne predpisy, a ak to nie je možné, musí byť totožné s názvom, ktorý pre dané oprávnenie určuje platný interný predpis orgánu verejnej moci alebo inej osoby, za ktorú alebo v mene ktorej sa oprávnenie vykonáva.
+- [paragraf-24~1.odsek-17] Požiadavky na produkty
+  (17) Požiadavky na produkty pre elektronický podpis, elektronickú pečať a časovú pečiatku ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“.
+- [paragraf-27~1] Splnomocňovacie ustanovenie
+  „§ 27
+  Splnomocňovacie ustanovenie
+  Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti o
+    a) spôsobe a postupe používania elektronického podpisu a elektronickej pečate v obchodnom a administratívnom styku,
+    b) postupe úradu pri zápise kvalifikovaných systémových certifikátov do registra systémových certifikátov a o žiadosti o tento zápis podľa § 10b ods. 3.“.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Informačný obsah o činnosti orgánu verejnej moci pre verejnosť podľa § 6 ods. 3 písm. a) zákona orgán verejnej moci tvorí, zverejňuje a bezodkladne aktualizuje spôsobom, ktorý
+      a) je spracovaný, štruktúrovaný a prezentovaný, a ktorý umožňuje jednoduché vyhľadávanie všetkých informácií, ktoré sú pre používateľa ústredného portálu verejnej správy (ďalej len „používateľ“) významné,
+      b) zabezpečí úplné, správne a dostatočne zrozumiteľné informácie, ktoré zahŕňajú všetko, čo používateľ má vedieť na uplatnenie svojich práv a splnenie si svojich povinností podľa podmienok na ich uplatnenie a splnenie,
+      c) odkazuje na právne predpisy, usmernenia a iné pravidlá, ktoré majú na uplatnenie práv a splnenie povinností priamy vplyv,
+      d) ak ide o konanie o právach, právom chránených záujmoch a povinnostiach, zahŕňa aj informácie o
+        1. jednotlivých úkonoch, ktoré má používateľ na uplatnenie práv a splnenie povinností v danom konaní absolvovať s uvedením spôsobu ich vykonania,
+        2. úkonoch, ktoré nie je možné v konaní vykonať elektronicky,
+        3. označení a kontaktných údajoch orgánu verejnej moci, ktorý konanie vedie,
+        4. spôsobe identifikácie, autentifikácie a autorizácie osoby v konaní,
+        5. druhu dôkazov, ktoré je možné v konaní použiť a spôsobe ich uplatnenia,
+        6. riadnom opravnom prostriedku alebo mimoriadnom opravnom prostriedku proti rozhodnutiu v konaní vrátane prostriedkov, ktoré je možné použiť pri nečinnosti orgánu verejnej moci,
+        7. poplatku alebo inej platbe, ktorá je spojená s konaním a o spôsobe úhrady, s uvedením možnosti elektronickej úhrady,
+        8. lehote na uplatnenie práva alebo splnenie povinnosti, na vydanie rozhodnutia v konaní alebo informáciu o predpokladanej dobe na vydanie rozhodnutia v konaní,
+        9. jazyku, v ktorom sa konanie vedie a jazyku, v ktorom je možné uplatniť právo alebo splniť povinnosť v konaní,
+        10. odkaze na webové sídlo.
+      e) zahŕňa údaje o službách asistovanej komunikácie s orgánom verejnej moci, službách na riešenie problémov a iných obdobných službách, ktoré používateľ môže využiť pri komunikácii s orgánom verejnej moci s uvedením
+        1. typu služby a účelu, na ktorý je možné službu využiť,
+        2. označenia a kontaktných údajov orgánu verejnej moci,
+        3. informácie o poplatku alebo inej platbe, ktorá je spojená s využitím služby vrátane uvedenia spôsobu úhrady, pričom sa uvádza aj možnosť elektronickej úhrady,
+        4. informácie o lehotách na využitie služby, poskytnutie služby a dostupnosti služby alebo informáciu o predpokladanej dobe poskytnutia služby, ak tieto lehoty nie sú ustanovené osobitným predpisom,
+        5. jazyka, v ktorom sa služba poskytuje,
+      f) zahŕňa informácie o neexistencii vnútroštátnych pravidiel v určitej oblasti, životnej situácii a službe podľa osobitného predpisu.1)
+    (2) Informačný obsah o činnosti orgánu verejnej moci, ktorý sa týka oblastí, životných situácií alebo služieb podľa osobitného predpisu,2) je štruktúrovaný a pokrýva oblasti, životné situácie alebo asistenčné služby a služby riešenia problémov podľa prílohy, je vyhotovovaný orgánom verejnej moci označeným ako gestor podľa prílohy a je označený ako takýto informačný obsah.
+    (3) Správca ústredného portálu verejnej správy (ďalej len „ústredný portál“) pri zverejňovaní informačného obsahu orgánu verejnej moci na ústrednom portáli verejnej správy zabezpečí
+      a) dostupnosť informačného obsahu s jednoduchým vyhľadávaním všetkých informácií, ktoré sú pre používateľa významné,
+      b) uvedenie dátumu poslednej aktualizácie každého informačného obsahu,
+      c) automatizovanú dostupnosť informačného obsahu, ktorý sa týka oblastí, životných situácií a služieb podľa osobitného predpisu2) aj pre potreby používania úložiska odkazov podľa osobitného predpisu.3)
+    (4) Ak je informačný obsah pre konkrétnu oblasť činnosti orgánu verejnej moci rozsiahly, komplikovaný alebo obsahuje také množstvo odkazov na súvisiace pravidlá, že jeho tvorba a zverejnenie na ústrednom portáli nespĺňa požiadavku podľa odseku 1, je možné takúto časť informačného obsahu prostredníctvom ústredného portálu sprístupniť aj formou odkazu na webové sídlo alebo iným spôsobom, ktorým je možné informačný obsah prezentovať pri dodržaní náležitostí podľa odseku 1.
+    (5) Ak sa uvádzajú kontaktné údaje podľa odseku 1 písm. b) tretieho bodu, uvádza sa adresa sídla alebo iného umiestnenia orgánu verejnej moci, telefónne číslo a bežne dostupný prostriedok elektronickej komunikácie, najmä adresa elektronickej pošty alebo webové sídlo.
+    (6) Tvorba informačného obsahu sa zabezpečuje prostredníctvom systému na manažovanie informačného obsahu zverejneného na ústrednom portáli, pričom správca ústredného portálu udeľuje orgánu verejnej moci prístup do tohto systému.
+    (7) Informačný obsah sa vytvára aj v jazyku podľa osobitného predpisu,4) ak sú splnené podmienky podľa osobitného predpisu.5)
+  § 2
+    Funkcionalitami ústredného portálu a spoločných modulov okrem funkcionalít ustanovených zákonom sú
+      a) služba centrálnej elektronickej podateľne pre orgán verejnej moci v rozsahu prevádzky centrálnej elektronickej podateľne na
+        1. činnosti spojené s prijímaním elektronického podania a elektronického úradného dokumentu,
+        2. zabezpečenie prostriedkov na vykonanie autorizácie elektronického úradného dokumentu prostredníctvom kvalifikovanej elektronickej pečate,
+      b) služba zasielania elektronických podaní a elektronických správ prostredníctvom komunikačného rozhrania na ich podávanie,
+      c) služba dlhodobého uchovávania, ktorou je
+        1. ukladanie elektronických dokumentov a elektronických správ na dlhodobé uloženie v module dlhodobého uchovávania,
+        2. vydávanie kópií elektronických dokumentov a elektronických správ dlhodobo uložených podľa prvého bodu.
+  § 3
+  Prechodné ustanovenie
+    Pri tvorbe, zverejňovaní a aktualizácii informačného obsahu podľa § 6 ods. 3 písm. a) zákona možno do 31. augusta 2024 postupovať podľa doterajších predpisov.
+  § 4
+  Zrušovacie ustanovenie
+    Zrušuje sa vyhláška Úradu podpredsedu vlády Slovenskej republiky pre investície a informatizáciu č. 438/2019 Z. z., ktorou sa vykonávajú niektoré ustanovenia zákona o e-Governmente.
+  § 5
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. septembra 2023.
+POZNÁMKY POD ČIAROU
+  1) Príloha č. 1 k nariadeniu Európskeho parlamentu a Rady (EÚ) 2018/1724 z 2. októbra 2018 o zriadení jednotnej digitálnej brány na poskytovanie prístupu k informáciám, postupom a asistenčným službám a službám riešenia problémov a o zmene nariadenia (EÚ) č. 1024/2012.
+  2) Čl. 4 ods. 1 nariadenia (EÚ) č. 2018/1724.
+  3) Čl. 19 ods. 3 a 4 nariadenia (EÚ) 2018/1724.
+  4) Nariadenie (EÚ) 2018/1724.
+  5) Čl. 9 ods. 2 nariadenia (EÚ) 2018/1724.
+</regulation_text>

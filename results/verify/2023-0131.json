@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Member States argued the bans were temporary public-order or market-disturbance measures that the EU later took over (Commission Implementing Regulations of May 2023 on five products). 131/2023 was repealed when the EU measure arrived, so any conflict was short and is now historical.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Historical only (repealed by 167/2023). Useful as a precedent, not as a live gap.",
+   "human_checks": [
+    "Confirm the dates of 131/2023, 167/2023 and Commission Implementing Regulation (EU) 2023/903.",
+    "Check whether any customs or penalty proceedings based on 131/2023 are still open."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Succession of federal powers to Slovak ministries is settled practice (Art. 152 of the Constitution, competence acts). Courts have not treated old federal delegations as void for naming a federal body.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "",
+   "human_checks": [
+    "Find the competence-succession provision that moves § 56 of 42/1980 to the Ministry of Economy."
+   ]
+  }
+ ],
+ "_meta": {
+  "verifier": "in-session Claude Code, same session as the analyst",
+  "independence": "reduced: the analyst and the verifier are the same model in the same context. Each finding was argued against deliberately, but this is not the independent second pass the API pipeline gives.",
+  "date": "2026-12-13"
+ }
+}

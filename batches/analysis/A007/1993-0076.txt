@@ -1,0 +1,83 @@
+<regulation>
+id: 76/1993 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 1993-03-09 (z 9. marca 1993,)
+effective from: 1993-04-08
+still in force: True
+title: ktorým sa upravujú podmienky a spôsob poskytovania prostriedkov Štátneho fondu ochrany a zveľadenia poľnohospodárskeho pôdneho fondu
+opening formula: Vláda Slovenskej republiky podľa § 12 ods. 5 zákona Slovenskej národnej rady č. 307/1992 Zb. o ochrane poľnohospodárskeho pôdneho fondu (ďalej len „zákon“) nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 12 ods. 5 of act 307/1992 (printed as „§ 12 ods. 5 zákona Slovenskej národnej rady č. 307/1992 Zb.“)
+[version 19920625] cited unit:
+  (5) Podmienky a spôsob poskytovania prostriedkov fondu v súlade s odsekom 1 upraví vláda Slovenskej republiky nariadením.
+[version 19920625] enclosing section:
+  § 12
+  Štátny fond ochrany a zveľadenia poľnohospodárskeho pôdneho fondu
+    (1) Zriaďuje sa Štátny fond ochrany a zveľadenia poľnohospodárskeho pôdneho fondu (ďalej len „fond“), ktorého účelom je zabezpečovať prostriedky na zachovanie a obnovu prirodzených vlastností poľnohospodárskej pôdy a celkové zveľadenie poľnohospodárskeho pôdneho fondu.
+    (2) Zdrojmi fondu sú odvody a pokuty podľa tohto zákona, vládou Slovenskej republiky určená časť výnosov Slovenského pozemkového fondu,8) dotácie zo štátneho rozpočtu Slovenskej republiky a ďalšie zdroje, ak tak ustanoví zákon.
+    (3) Fond spravuje ministerstvo a za hospodárenie s jeho prostriedkami zodpovedá minister.
+    (4) Podrobnosti o organizácii fondu a jeho činnosti upraví štatút fondu, ktorý schvaľuje vláda Slovenskej republiky.
+    (5) Podmienky a spôsob poskytovania prostriedkov fondu v súlade s odsekom 1 upraví vláda Slovenskej republiky nariadením.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 307/1992 o ochrane poľnohospodárskeho pôdneho fondu (version(s): 19920625)
+- [paragraf-2.odsek-2] 
+  (2) Spôsob využívania poľnohospodárskeho pôdneho fondu musí byť primeraný prírodným podmienkam v danom území a pri bežnom hospodárení na poľnohospodárskej pôde musí zaručovať zachovanie alebo obnovu prirodzených vlastností poľnohospodárskej pôdy a funkčnú spätosť prírodných procesov v určitom krajinnom priestore a nesmie ohrozovať ekologickú stabilitu územia. Charakteristiku jednotlivých druhov pozemkov ustanoví Ministerstvo poľnohospodárstva a výživy Slovenskej republiky (ďalej len „ministerstvo“) po dohode so Slovenskou komisiou pre životné prostredie (ďalej len „komisia“) a Slovenským úradom geodézie, kartografie a katastra všeobecne záväzným právnym predpisom.
+- [paragraf-4.odsek-3] Základné povinnosti
+  (3) Ministerstvo v spolupráci s komisiou môže všeobecne záväzným právnym predpisom určiť výrobky alebo technológie používané na obhospodarovanie poľnohospodárskej pôdy a iné prípady, kedy možno určité výrobky uvádzať do obehu alebo vykonávať určité činnosti, len ak osobitné posúdenie vylúči ich negatívny vplyv na poľnohospodársky pôdny fond. Posúdenie vykoná fyzická alebo právnická osoba oprávnená na to ministerstvom.
+- [paragraf-5.odsek-3] Opatrenia na odstránenie závadného stavu
+  (3) Podmienky určovania a vykonávania opatrení uvedených v odseku 1 a podmienky, výšku a spôsob platenia odvodu uvedeného v odseku 2, ako aj podmienky a rozsah jeho zvýšenia alebo zníženia ustanoví vláda Slovenskej republiky nariadením.
+- [paragraf-6.odsek-5] Osobitná sústava obhospodarovania
+  (5) Podmienky úhrady majetkovej ujmy podľa odseku 4 a spôsob jej výpočtu ustanoví vláda Slovenskej republiky nariadením.
+- [paragraf-11.odsek-2] Odvody za odňatie poľnohospodárskej pôdy z poľnohospodárskeho pôdneho fondu
+  (2) Vláda Slovenskej republiky ustanoví nariadením zákonné sadzby odvodov pre jednotlivé druhy poľnohospodárskych pozemkov, ako aj
+    a) spôsob platenia a splatnosť odvodov pri dočasnom a trvalom odňatí poľnohospodárskej pôdy,
+    b) určenie výmery plochy poľnohospodárskych pozemkov, z ktorej sa vypočítava odvod, pričom prihliadne najmä na to, či tieto plochy budú v novom účelovom určení vyradené z biologického látkového kolobehu s rastlinstvom,
+    c) podmienky a rozsah zvýšenia alebo zníženia základných sadzieb, dodatočného predpísania odvodov alebo zníženia ich výšky a oslobodenia od odvodov.
+- [paragraf-12.odsek-2] Štátny fond ochrany a zveľadenia poľnohospodárskeho pôdneho fondu
+  (2) Zdrojmi fondu sú odvody a pokuty podľa tohto zákona, vládou Slovenskej republiky určená časť výnosov Slovenského pozemkového fondu,8) dotácie zo štátneho rozpočtu Slovenskej republiky a ďalšie zdroje, ak tak ustanoví zákon.
+- [paragraf-12.odsek-5] Štátny fond ochrany a zveľadenia poľnohospodárskeho pôdneho fondu
+  (5) Podmienky a spôsob poskytovania prostriedkov fondu v súlade s odsekom 1 upraví vláda Slovenskej republiky nariadením.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_GONE_WHILE_IN_FORCE (info): [medium before triage] Regulation is still in force, but § 12 ods. 5 (307/1992) no longer exists in the version of the act in force today (20040101); closest surviving text § 5 ods. 5 písm. c) is only 39% similar
+- BASIS_ACT_REPEALED (info): [medium before triage] Regulation is still in force, but the cited act 307/1992 ended on 2004-04-30 (repealed by 220/2004). No transitional clause keeping it in force was found in the repealing act; check other acts of the same reform (the clause can sit in a sibling act)
+- TRIAGED (info): spent: NV on granting money from the State Fund for the Protection and Improvement of Agricultural Land under 307/1992 § 12(5). Act 307/1992 was replaced by 220/2004 and the fund no longer exists. Still listed as in force. Checked 2026-12-13.
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Prostriedky Štátneho fondu ochrany a zveľadenia poľnohospodárskeho pôdneho fondu(ďalej len „fond“) možno poskytnúť len na účely zachovania a obnovy prirodzených vlastností poľnohospodárskej pôdy a na celkové zveľadenie poľnohospodárskeho pôdneho fondu.1)
+  § 2
+    (1) Prostriedky fondu možno poskytnúť na zriadenie, rekonštrukciu, údržbu, opravy, prípadne prevádzku zariadení a opatrení, ak tieto zariadenia a opatrenia slúžia alebo budú slúžiť účelom uvedeným v § 1, a to priamym poskytnutím účelových finančných prostriedkov, poskytnutím priamej dotácie formou určeného percentuálneho podielu z rozpočtových nákladov, alebo poskytnutím nepriamej dotácie na čiastočnú alebo úplnú náhradu úrokov či čiastočnú úhradu splátok účelového úveru, alebo poskytnutím záruky na takýto úver, prípadne poskytnutím účelovej bezúročnej pôžičky.
+    (2) Prostriedky fondu sa poskytuje tomu, kto využíva poľnohospodárske pozemky alebo prevádzkuje zariadenia uvedené v odseku 1 (ďalej len „žiadateľ“).
+  § 3
+    (1) Na základe rozpočtu fondu a zámerov pri ochrane a zveľadení poľnohospodárskeho pôdneho fondu správca fondu2) každoročne vopred vyhlási a vhodným spôsobom uverejní
+      a) jednotlivé druhy zariadení a opatrení, na ktoré sa budú poskytovať prostriedky fondu vrátane požiadaviek, ktoré majú spĺňať,
+      b) výšku a formu poskytovaných prostriedkov,
+      c) termíny na predkladanie žiadostí a spôsob ich dokumentácie.
+    (2) Prostriedky fondu sa poskytujú na základe písomnej žiadosti žiadateľa.
+    (3) Na poskytnutie prostriedkov fondu nie je právny nárok.
+  § 4
+    (1) Správca fondu posúdi všetky predložené žiadosti. Vyhodnotí, či spĺňajú podmienky uvedené v tomto nariadení a ako spĺňajú požiadavky vyhlásené podľa § 3 ods. 1. V závislosti od toho rozhodne do výšky krytej rozpočtom fondu o poskytnutí prostriedkov fondu v jednotlivých prípadoch.
+    (2) Pred rozhodnutím podľa odseku 1 si môže od žiadateľov vyžiadať doplňujúce informácie a podklady. Ak požiadavky vyhlásené podľa § 3 ods. 1 splní viacero žiadateľov, správca fondu na poskytnutie prostriedkov fondu môže pre týchto žiadateľov vyhlásiť doplňujúce požiadavky na zariadenia a opatrenia.
+    (3) Na základe rozhodnutia uvedeného v odseku 1 uzavrie fond so žiadateľom zmluvu o pôžičke alebo inú zmluvu o poskytnutí prostriedkov fondu (§ 2 ods. 1). Zmluva musí mať písomnú formu a musí obsahovať najmä vymedzenie zariadenia alebo opatrenia, na ktoré sa prostriedky poskytujú (účel), ich výšku a formu, lehoty a spôsob čerpania a kontrolu ich použitia.
+    (4) Prostriedky fondu možno použiť len na účel, na ktorý boli poskytnuté. Nepoužité alebo neoprávnene použité alebo zadržané prostriedky musí žiadateľ vrátiť na účet fondu; podrobnosti sa uvedú v zmluve podľa odseku 3.
+    (5) Ak žiadateľ použil prostriedky fondu v rozpore s určenými alebo dohodnutými podmienkami, alebo tieto prostriedky neoprávnene zadržal, je povinný vrátiť ich fondu podľa odseku 3 a zaplatiť penále podľa osobitného predpisu.3)
+  § 5
+    Na poskytnutie prostriedkov fondu na zariadenia a opatrenia, ktorých financovanie sa začalo z prostriedkov fondu pred účinnosťou tohto nariadenia, platia doterajšie predpisy.
+  § 6
+    Toto nariadenie nadobúda účinnosť dňom vyhlásenia.
+POZNÁMKY POD ČIAROU
+  1) § 12 ods. 1 zákona Slovenskej národnej rady č. 307/1992 Zb. o ochrane poľnohospodárskeho pôdneho fondu.
+  2) § 12 ods. 3 zákona Slovenskej národnej rady č. 307/1992 Zb.
+  3) § 12 zákona Národnej rady Slovenskej republiky č. 567/1992 Zb. o rozpočtových pravidlách Slovenskej republiky.
+</regulation_text>

@@ -1,0 +1,44 @@
+<regulation>
+id: 100/2019 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva financií Slovenskej republiky
+issued: 2019-04-15 (z 15. apríla 2019)
+effective from: 2019-04-20
+still in force: True
+title: o spôsobe vyhotovenia jedinečného identifikátora a výške úhrady za jedinečný identifikátor v oblasti tabakových výrobkov
+opening formula: Ministerstvo financií Slovenskej republiky podľa § 12a ods. 15 zákona č. 89/2016 Z. z. o výrobe, označovaní a predaji tabakových výrobkov a súvisiacich výrobkov a o zmene a doplnení niektorých zákonov v znení zákona č. 92/2019 Z. z. ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 12a ods. 15 of act 89/2016 (printed as „§ 12a ods. 15 zákona č. 89/2016 Z. z.“)
+[version 20160520: PROVISION NOT FOUND]
+[version 20190420] cited unit:
+  (15) Spôsob vyhotovenia jedinečného identifikátora a výšku úhrady za jedinečný identifikátor ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo financií Slovenskej republiky.
+[version 20190420] enclosing section:
+  § 12a
+  Jedinečný identifikátor
+    (5) Vydavateľom je rozpočtová organizácia Ministerstva financií Slovenskej republiky DataCentrum. Vydavateľ vydáva kód identifikátora hospodárskeho subjektu, kód identifikátora zariadenia a kód identifikátora stroja podľa osobitného predpisu5d) a môže vydať jedinečný identifikátor na úrovni súhrnného obalu.5e) Ministerstvo financií Slovenskej republiky uzatvorí s DataCentrom zmluvu o vydávaní jedinečného identifikátora.
+    (14) Žiadosť o vydanie kódu identifikátora hospodárskeho subjektu, žiadosť o vydanie kódu identifikátora zariadenia, žiadosť o vydanie kódu stroja a žiadosť o vydanie jedinečného identifikátora obsahujú údaje uvedené v osobitnom predpise.5g) Žiadosť o vydanie kódu identifikátora hospodárskeho subjektu zasiela vydavateľovi výrobca alebo dovozca v elektronickej podobe alebo v listinnej podobe zaslaním formulára zverejneného na webovom sídle vydavateľa s úradne osvedčeným podpisom. Ak je žiadateľom právnická osoba alebo fyzická osoba, ktorá nemá sídlo alebo trvalý pobyt na území Slovenskej republiky, prílohou k žiadosti o vydanie kódu identifikátora hospodárskeho subjektu je doklad preukazujúci oprávnenie na podnikanie nie starší ako 30 dní alebo jeho osvedčená kópia. Ak o vydanie kódu identifikátora hospodárskeho subjektu za maloobchodnú predajňu požiada iný hospodársky subjekt, je povinný na požiadanie predložiť vydavateľovi úradne osvedčené splnomocnenie na zastupovanie alebo iný obdobný doklad. Jednou žiadosťou o vydanie jedinečného identifikátora možno požiadať o vydanie najviac desiatich miliónov jedinečných identifikátorov. Žiadosť o zmenu kódu identifikátora hospodárskeho subjektu, žiadosť o zmenu kódu identifikátora zariadenia, žiadosť o zmenu kódu stroja a žiadosť o zmenu jedinečného identifikátora a žiadosť o zrušenie kódu identifikátora hospodárskeho subjektu, žiadosť o zrušenie kódu identifikátora zariadenia, žiadosť o zrušenie kódu stroja a žiadosť o zrušenie jedinečného identifikátora obsahujú údaje podľa osobitného predpisu.5g) Žiadosť o vydanie kódu identifikátora hospodárskeho subjektu, žiadosť o vydanie kódu identifikátora zariadenia, žiadosť o vydanie kódu stroja a žiadosť o vydanie jedinečného identifikátora zverejňuje vydavateľ na svojom webovom sídle. Výrobca alebo dovozca, ktorý žiada vydavateľa o vydanie jedinečného identifikátora, je povinný vykonať úhradu za vydanie jedinečného identifikátora.
+    (15) Spôsob vyhotovenia jedinečného identifikátora a výšku úhrady za jedinečný identifikátor ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo financií Slovenskej republiky.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 89/2016 o výrobe, označovaní a predaji tabakových výrobkov a súvisiacich výrobkov a o zmene a doplnení niektorých zákonov (version(s): 20160520, 20190420)
+- [paragraf-12a.odsek-15] Jedinečný identifikátor
+  (15) Spôsob vyhotovenia jedinečného identifikátora a výšku úhrady za jedinečný identifikátor ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo financií Slovenskej republiky.
+- [paragraf-14.odsek-3] Oznamovanie nových kategórií tabakových výrobkov
+  (3) Výrobca, dovozca alebo distribútor novej kategórie tabakových výrobkov je povinný zadať do databázy únie akékoľvek nové alebo aktualizované informácie o štúdiách, výskume a ďalšie informácie uvedené v odseku 2. Ministerstvo ustanoví všeobecne záväzným právnym predpisom podrobnosti o štúdiách, výskume a ďalších informáciách, ktoré obsahujú vedecké dôkazy potrebné na informovanie spotrebiteľa o škodlivosti tabakového výrobku.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Jedinečný identifikátor na označenie spotrebiteľského balenia tabakového výrobku sa vyhotovuje takým spôsobom, aby pozostával z 28 alfanumerických znakov.
+    (2) Jedinečný identifikátor na označenie súhrnného obalu sa vyhotovuje takým spôsobom, aby pozostával najviac zo 100 alfanumerických znakov.
+  § 2
+    Výška úhrady za jedinečný identifikátor je 0,00214 eura.
+  § 3
+    Táto vyhláška nadobúda účinnosť 20. apríla 2019.
+</regulation_text>
