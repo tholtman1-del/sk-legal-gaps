@@ -238,11 +238,11 @@ class CorpusBuilder:
             self._repeals = idx
         return self._repeals
 
-    def repealed_in_cache(self, reg_id: str, today: date | None = None) -> list[str]:
-        """Repealers of reg_id (from the repeal index) that have taken effect."""
+    def repealed_in_cache(self, reg_id: str, today: date | None = None, also: list[str] = ()) -> list[str]:
+        """Repealers of reg_id (from the repeal index, plus `also`) that have taken effect."""
         today = today or date.today()
         out = []
-        for act in sorted(self.repeal_index().get(reg_id, ())):
+        for act in sorted(set(self.repeal_index().get(reg_id, ())) | set(also)):
             dated = [v for v in self.history(act) if v.valid_from]
             if dated and dated[0].valid_from <= today:
                 out.append(act)
@@ -252,9 +252,11 @@ class CorpusBuilder:
                       reg_id: str | None = None) -> dict:
         """Record fields on the regulation's own status, including whether it is a spent amendment."""
         own = S.status(own_hist, relations)
-        if reg_id and own["in_force"] and not own["repealed_by"]:
-            reps = self.repealed_in_cache(reg_id)
-            if reps:  # repeal recorded only on the repealer's page; no end date in our own history
+        if reg_id and own["in_force"] and not own.get("ends_on"):
+            # Open-ended history, yet a repealing act that has taken effect: Slov-Lex sometimes records the
+            # repeal only in the relations panel (21/2009) or only on the repealer's page (134/2011).
+            reps = self.repealed_in_cache(reg_id, also=own["repealed_by"])
+            if reps:
                 own = {**own, "in_force": False, "repealed_by": reps, "repeal_from_repealer": True}
         amends = {b: S.status(self.history(b)) for b in relations.get("Predpis mení", [])} if is_amendment else {}
         spent = S.spent_amendment(is_amendment, amends)

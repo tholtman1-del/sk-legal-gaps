@@ -22,7 +22,10 @@ REWORDED_SCORE = 0.75   # share of key words of the old delegation found in an e
 def _moved(c: dict) -> str | None:
     """Label of the unit the delegation moved to, by text similarity or by key words."""
     bm = c.get("current_best_match") or {}
-    if bm.get("ratio", 0) >= RENUMBERED_RATIO and bm.get("anchor") != c.get("anchor"):
+    same_letter = bm.get("anchor") and bm["anchor"].split(".")[-1] == (c.get("anchor") or "").split(".")[-1] \
+        and "." in bm["anchor"]
+    if (bm.get("ratio", 0) >= RENUMBERED_RATIO or (same_letter and bm.get("ratio", 0) >= 0.8)) \
+            and bm.get("anchor") != c.get("anchor"):
         return f"{bm['label']} ({bm['ratio']:.0%} identical)"
     dm = c.get("current_delegation_match") or {}
     if dm.get("score", 0) >= REWORDED_SCORE and dm.get("anchor") != c.get("anchor"):

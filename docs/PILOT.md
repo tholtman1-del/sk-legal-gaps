@@ -161,6 +161,12 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 134/2011, 135/2011 | `BASIS_GONE_WHILE_IN_FORCE` | Repealed by 392/2015 § 15. The repeal is shown only on the repealer's page; the repeal index now catches it. |
 | 536/2011 | `CITED_PROVISION_MISSING` | § 53(6) of 530/2011 is in the published text but missing from every Slov-Lex consolidation. Now `CITED_PROVISION_NOT_CONSOLIDATED` (low). |
 | 461/2011 | `BASIS_ACT_REPEALED` | KURS 2001 changes under the old building act; 200/2022 § 40b(4) applies binding parts approved under the old rules until a new KURS (due 31 Mar 2027). **Carried over** (implicitly). |
+| 409/2010 | `BASIS_ACT_REPEALED` | Christmas allowance „v roku 2010“. Now `TIME_LIMITED_BY_TITLE` (info). |
+| 312/2010, 448/2010 | `NO_PROVISION_CITED` | Irregular markup (formula in the title block / in Čl. I); the parser now finds it. |
+| 21/2009 | `BASIS_ACT_REPEALED` | Repealed by 357/2015; the history has no end date. A repeal by an act in effect now overrides an open-ended history. |
+| 365/2009 | `BASIS_GONE_WHILE_IN_FORCE` | 581/2004 § 6(12)(b) became § 6(6)(b) (85% similar, same letter): renumbered. |
+| 246/2009 | `BASIS_GONE_WHILE_IN_FORCE` | Čl. I repealed by NBS measure 180/2012 § 18 before the basis vanished; only a spent amending article remains. **Resolved**. |
+| 323/2009, 324/2009 | `BASIS_ACT_REPEALED` | One-year amounts (academic year 2010/2011; benefit amounts under the replaced 599/2003). **Spent**. |
 | **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
 
 **323/2008 (decree on special educational facilities), as amended by 542/2021.** The decree was

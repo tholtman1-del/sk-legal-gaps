@@ -50,5 +50,17 @@
  "461/2011": {
   "verdict": "carried_over",
   "note": "Government regulation declaring changes to the binding part of KURS 2001 under 50/1976 § 27(1). The building act was replaced by the spatial planning act 200/2022 from 1 Apr 2024/2025. § 40b(4) of 200/2022 still applies the binding parts of planning documents approved under the rules in force until 31 Mar 2024, and § 40b(7) requires a new KURS by 31 Mar 2027. Implicit carry-over, with no number named. Checked 2026-12-13."
+ },
+ "246/2009": {
+  "verdict": "resolved",
+  "note": "NBS decree on valuing pension-fund assets. Its basis for supplementary funds (650/2004 § 53e(6)) disappeared on 1 Jan 2014 (352/2013), but NBS measure 180/2012 § 18 had already repealed Čl. I (the substantive part) from 1 Jul 2012 and took over the subject. What remains is Čl. II, a spent amendment of 217/2005. Slov-Lex shows the decree as 'amended', not repealed. Checked 2026-12-13."
+ },
+ "323/2009": {
+  "verdict": "spent",
+  "note": "Government regulation setting tuition-fund limits for part-time study for the academic year 2010/2011 under 131/2002 § 89(5). A one-year measure; 131/2002 was replaced by 300/2025 from 1 Sep 2026. Checked 2026-12-13."
+ },
+ "324/2009": {
+  "verdict": "spent",
+  "note": "Government regulation adjusting material-need benefit amounts under 599/2003 § 17(4). The act was replaced by 417/2013 from 1 Jan 2014, which sets its own amounts; these amounts were superseded by later adjustments. Checked 2026-12-13."
  }
 }

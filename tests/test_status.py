@@ -256,3 +256,11 @@ def test_preamble_found_in_irregular_markup():
             '§ 6 ods. 14 zákona č. 205/2004 Z. z.</a> ustanovuje:</div></div></div></body></html>')
     reg = parse_regulation(html, "448/2010")
     assert reg.preamble.endswith("ustanovuje:") and reg.citations[0].anchor == "paragraf-6.odsek-14"
+
+
+def test_same_letter_renumbering_at_80_percent():
+    c = {"anchor": "paragraf-6.odsek-12.pismeno-b",
+         "current_best_match": {"ratio": 0.854, "anchor": "paragraf-6.odsek-6.pismeno-b", "label": "§ 6 ods. 6 písm. b)"}}
+    assert L._moved(c)
+    c["current_best_match"] = {"ratio": 0.854, "anchor": "paragraf-6.odsek-6.pismeno-c", "label": "§ 6 ods. 6 písm. c)"}
+    assert not L._moved(c)
