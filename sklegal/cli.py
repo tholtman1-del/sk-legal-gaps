@@ -52,7 +52,8 @@ def cmd_status(a):
     from .slovlex import SlovLex
     sl = SlovLex(cache_dir=a.data / "cache", delay=a.delay)
     cb = CorpusBuilder(sl, out_dir=a.data / "records")
-    recs = load_records(a.data / "records")
+    want = set(_years(a.years)) if a.years else None
+    recs = [r for r in load_records(a.data / "records") if not want or r["year"] in want]
     changed, rebuild = 0, []
     for i, r in enumerate(recs, 1):
         before = r["in_force"]
@@ -80,7 +81,7 @@ def cmd_status(a):
 
 
 def cmd_lint(a):
-    res = L.lint_all(load_records(a.data / "records"))
+    res = L.lint_all(load_records(a.data / "records"), L.load_triage(Path("reports/triage.json")))
     (a.data / "lint.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     want = parse_area_filter(a.area)
     shown = [r for r in res if not want or want & set(r["areas"])]
@@ -211,6 +212,7 @@ def main(argv=None):
 
     c = sub.add_parser("status", help="recompute in-force status of stored records (spent amendments, "
                                       "scheduled repeals) without a full re-crawl")
+    c.add_argument("--years", help="only records of these years, e.g. 2017-2026 (default: all)")
     c.add_argument("--delay", type=float, default=1.0, help="seconds between requests")
     c.set_defaults(fn=cmd_status)
 

@@ -46,6 +46,13 @@ def _latest_check(c: dict) -> dict | None:
     return c["checks"][-1] if c.get("checks") else None
 
 
+def _live_bases(r: dict) -> list[str]:
+    """Regulations amended by r that are still in force (an amendment's text lives on in them)."""
+    if not r.get("is_amendment"):
+        return []
+    return sorted(b for b, st in (r.get("amends") or {}).items() if st and st.get("in_force"))
+
+
 def lint_record(r: dict) -> list[Flag]:
     flags: list[Flag] = []
     kind = r["kind"]
@@ -82,14 +89,32 @@ def lint_record(r: dict) -> list[Flag]:
             flags.append(Flag("CITATION_FROM_TEXT", "info",
                               f"{label}: Slov-Lex has no link in the opening formula; citation read from the text"))
         # Recomputed from stored text so that improvements to the detector need no re-crawl.
+        keep = c.get("generic_carry_over")
         if last and last["found"] and not (
-                is_delegation(last.get("unit_text", ""))
-                or any(is_delegation(t) for t in last.get("lead_texts", []))
+                _enabling(last.get("unit_text"), last.get("lead_texts"))
                 or is_delegation(last.get("paragraf_text", ""))):
-            flags.append(Flag(
-                "CITED_PROVISION_NOT_ENABLING", "medium" if strict else "low",
-                f"{label} contains no recognisable enabling language (version {last['version']})",
-            ))
+            earlier = next((k for k in checks[:-1] if k.get("found")
+                            and _enabling(k.get("unit_text"), k.get("lead_texts"))), None)
+            if earlier:
+                flags.append(Flag(
+                    "DELEGATION_CHANGED_BEFORE_EFFECT", "info" if keep else ("medium" if strict else "low"),
+                    f"{label} was an enabling clause when the regulation was issued (version {earlier['version']}) "
+                    f"but no longer on its effective date (version {last['version']})"
+                    + (f"; the act keeps rules issued under it: „{keep}“" if keep else ""),
+                ))
+            elif any(o is not c and o["target"] == c["target"] and _latest_check(o)
+                     and _enabling(_latest_check(o).get("unit_text"), _latest_check(o).get("lead_texts"))
+                     for o in anchored):
+                flags.append(Flag(
+                    "CITED_PROVISION_NOT_ENABLING", "low",
+                    f"{label} contains no recognisable enabling language (version {last['version']}); another "
+                    "cited provision of the same act is enabling, so it is probably cited for its subject matter",
+                ))
+            else:
+                flags.append(Flag(
+                    "CITED_PROVISION_NOT_ENABLING", "medium" if strict else "low",
+                    f"{label} contains no recognisable enabling language (version {last['version']})",
+                ))
         if r.get("in_force") and c.get("current_found") is False:
             bm = c.get("current_best_match") or {}
             moved = _moved(c)
@@ -103,6 +128,17 @@ def lint_record(r: dict) -> list[Flag]:
                     "BASIS_CARRIED_OVER", "info",
                     f"{label} no longer exists today, but {', '.join(r['carried_over_by'])} keeps the regulation "
                     "in force by a transitional clause",
+                ))
+            elif keep:
+                flags.append(Flag(
+                    "BASIS_CARRIED_OVER", "info",
+                    f"{label} no longer exists today, but the act keeps rules issued under it: „{keep}“",
+                ))
+            elif _live_bases(r):
+                flags.append(Flag(
+                    "AMENDMENT_BASIS_GONE", "low",
+                    f"Amending regulation: {label} no longer exists today ({c.get('current_version')}). The amended "
+                    f"text now lives in {', '.join(_live_bases(r))}; judge the gap on that regulation's record",
                 ))
             else:
                 flags.append(Flag(
@@ -119,6 +155,11 @@ def lint_record(r: dict) -> list[Flag]:
                 flags.append(Flag(
                     "BASIS_RENUMBERED", "info",
                     f"{label} now holds other text; the delegation moved to {moved}",
+                ))
+            elif keep:
+                flags.append(Flag(
+                    "BASIS_CARRIED_OVER", "info",
+                    f"{label} no longer reads as an enabling clause, but the act keeps rules issued under it: „{keep}“",
                 ))
             else:
                 flags.append(Flag(
@@ -193,10 +234,30 @@ def score(flags: list[Flag]) -> int:
     return sum(SEVERITY[f.severity] for f in flags)
 
 
-def lint_all(records: list[dict]) -> list[dict]:
+TRIAGE_CLEARS = {"false_positive", "resolved", "spent", "carried_over"}
+
+
+def apply_triage(fl: list[Flag], t: dict | None) -> list[Flag]:
+    """Manual triage (reports/triage.json): a cleared record keeps its flags, downgraded to info."""
+    if not t:
+        return fl
+    if t["verdict"] in TRIAGE_CLEARS:
+        fl = [Flag(f.code, "info", f"[{f.severity} before triage] {f.detail}") for f in fl]
+    sev = "info" if t["verdict"] in TRIAGE_CLEARS else ("medium" if t["verdict"] == "candidate" else "low")
+    return fl + [Flag("TRIAGED", sev, f"{t['verdict']}: {t['note']}")]
+
+
+def load_triage(path) -> dict:
+    import json
+    from pathlib import Path
+    p = Path(path)
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+def lint_all(records: list[dict], triage: dict | None = None) -> list[dict]:
     out = []
     for r in records:
-        fl = lint_record(r)
+        fl = apply_triage(lint_record(r), (triage or {}).get(r["id"]))
         ar = classify(r)
         out.append({"id": r["id"], "kind": r["kind"], "title": r["index_title"], "in_force": r["in_force"],
                     "area": ar["primary"], "areas": ar["areas"], "area_basis": ar["basis"],

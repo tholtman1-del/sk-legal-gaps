@@ -1,0 +1,38 @@
+{
+ "253/2020": {
+  "verdict": "spent",
+  "note": "Government regulation extending COVID-era temporary protection under 62/2020 § 18(5), which allowed extension only until 31 Dec 2020. The measure has run its course; formally never repealed. Checked 2026-12-13."
+ },
+ "223/2021": {
+  "verdict": "false_positive",
+  "note": "Cites 199/2004 § 4(2) in order to delete § 1 and Annex 1 of 161/2016 (the cash-declaration form) on the day that delegation was replaced by EU Regulation 2018/1672. Citing the old basis for the repeal is consistent. Checked 2026-12-13."
+ },
+ "36/2017": {
+  "verdict": "resolved",
+  "note": "Cited 199/2004 § 31(1) (list of customs branches for export refunds) is gone, but so is the implementing text: 161/2016 as in force from 1 Jul 2026 no longer contains § 5 / the export-refund list. Checked 2026-12-13."
+ },
+ "197/2017": {
+  "verdict": "resolved",
+  "note": "Same as 36/2017: the § 31(1) export-refund branch list has been removed from 161/2016. Checked 2026-12-13."
+ },
+ "367/2019": {
+  "verdict": "carried_over",
+  "note": "Issued under 563/2009 § 15(5) as worded until 31 Dec 2019 (forms set by decree); from 1 Jan 2020, its effective date, forms are published on the ministry website. 563/2009 § 165i(1) keeps forms set under the old § 15 valid for the relevant tax periods. Repealed 31 Aug 2025. Checked 2026-12-13."
+ },
+ "63/2017": {
+  "verdict": "carried_over",
+  "note": "As 367/2019: carried over by 563/2009 § 165i(1) after § 15(5) stopped delegating tax-return forms to a decree on 1 Jan 2020. Ended 30 Jun 2024. Checked 2026-12-13."
+ },
+ "542/2021": {
+  "verdict": "candidate",
+  "note": "Amends 323/2008 (special educational facilities), see that record. Checked 2026-12-13."
+ },
+ "323/2008": {
+  "verdict": "candidate",
+  "note": "Issued under 245/2008 § 129 (organisation of the educational process in special educational facilities, individual re-education programmes, forms and methods). § 129 was deleted with effect from 1 Jan 2026 by 323/2025. The new § 128 delegates only internal structure, admission and discharge, absconding, staffing, pocket money and holding rooms of 'výchovné zariadenia'. No transitional clause preserves decrees issued under § 129, 323/2008 is not repealed, and no replacement decree appears among the school act's implementing regulations as of Dec 2026. § 161y(9) keeps therapeutic-educational sanatoria under the pre-2026 rules until 31 Aug 2027. Open question: do the parts of 323/2008 outside § 128 (educational process, re-education programmes, methods) still have a basis? Checked 2026-12-13."
+ },
+ "161/2016": {
+  "verdict": "resolved",
+  "note": "Base customs decree. The cited 199/2004 § 31(1) (export-refund branch list) is gone, and so is the implementing § 5 / annex (absent from the version in force from 1 Jul 2026). § 4(2) (cash-declaration form) was replaced by EU Regulation 2018/1672, and 223/2021 deleted the form. The remaining cited provisions (§ 29(2), § 32(2), § 55(3)(b)(2) …) are still enabling. Checked 2026-12-13."
+ }
+}

@@ -67,12 +67,27 @@ Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──
    * `NO_PROVISION_CITED`;
    * `CITED_PROVISION_MISSING` (the anchor exists in no relevant version);
    * `CITED_PROVISION_NOT_ENABLING` (no enabling language in the cited unit, its lead-ins or
-     its §);
-   * `BASIS_GONE_WHILE_IN_FORCE` (or `BASIS_RENUMBERED` when the text moved);
+     its §). It is low when another cited provision of the same act is enabling;
+   * `DELEGATION_CHANGED_BEFORE_EFFECT`: the cited unit was enabling when the regulation was
+     issued but not on its effective date;
+   * `BASIS_GONE_WHILE_IN_FORCE`, or instead:
+     * `BASIS_RENUMBERED` when the text moved (verbatim, or reworded with the same key words;
+       for a range such as „písm. f) až h)“ the first cited item is matched);
+     * `BASIS_CARRIED_OVER` when a transitional clause keeps the regulation alive. The clause
+       may name it by number in any act, or name the cited section in the act itself, e.g.
+       „vzory … ustanovené podľa § 15 v znení účinnom do 31. decembra 2019 zostávajú v
+       platnosti“;
+     * `AMENDMENT_BASIS_GONE` (low) for an amending regulation whose base is still in force.
+       The gap is judged on the base regulation's record;
    * `BASIS_ACT_REPEALED`: the regulation is in force but the whole cited act has lapsed;
    * `BASIS_REPEAL_SCHEDULED`: the cited act has a future end date and the regulation does not;
    * `AMENDMENT_SPENT` (informational; such amendments are not treated as in force);
-   * `RELATION_NOT_CITED`.
+   * `RELATION_NOT_CITED`;
+   * `CITATION_IMPRECISE` / `CITATION_FROM_TEXT` (informational).
+
+   Manual verdicts in `reports/triage.json` (`false_positive`, `resolved`, `spent`,
+   `carried_over`, `candidate`) are applied by `lint`. A cleared record keeps its flags,
+   downgraded to info, plus a `TRIAGED` note.
 3. **`analyze`**: Claude reads the regulation against its delegations, provision by provision,
    and returns schema-validated JSON. Each finding includes the regulation quote, the
    delegation quote, the gap type, the realistic Slovak-law consequence, harm potential and

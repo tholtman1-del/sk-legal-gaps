@@ -85,6 +85,23 @@ def delegation_match(doc, old_text: str) -> dict:
     return best
 
 
+_KEEP = re.compile(r"zostáva\w*\s+(?:v\s+platnosti|v\s+účinnosti|zachovan)|sa\s+považuj\w+\s+za\s+(?:všeobecne|vykonávac)")
+
+
+def generic_carry_over(text: str, anchor: str) -> str | None:
+    """A transitional sentence of the cited act itself that keeps rules issued under the cited section,
+    e.g. „Vzory tlačív daňových priznaní ustanovených podľa § 15 v znení účinnom do 31. decembra 2019
+    zostávajú v platnosti“ (563/2009 § 165i). It names the section, not the regulation's number."""
+    m = re.match(r"paragraf-([0-9]+[a-z]*)", anchor or "")
+    if not m:
+        return None
+    sec = re.compile(rf"§\s*{m.group(1)}(?![0-9a-z])")
+    for s in re.split(r"(?<=[.;])\s+(?=\(\d|[A-ZÁČĎÉÍĽĹŇÓÔŔŠŤÚÝŽ])", text):
+        if sec.search(s) and _KEEP.search(s) and re.search(r"v\s+znení\s+účinnom\s+do|vydan|ustanoven", s):
+            return s.strip()[:400]
+    return None
+
+
 def _files_containing(directory: Path, needle: str) -> list[Path]:
     """Cached version pages containing a fixed string (grep is much faster than reading in Python)."""
     try:
@@ -216,6 +233,30 @@ class CorpusBuilder:
             found |= set(self.carried_over_in_cache(ids, set(record.get("amends", {}))))
         record["carried_over_by"] = sorted(found)
 
+    def add_generic_carry_over(self, record: dict) -> None:
+        """Transitional clauses of the cited act itself, for citations whose delegation changed or vanished."""
+        texts: dict[str, str | None] = {}
+        for c in record["citations"]:
+            c.pop("generic_carry_over", None)
+            checks = [k for k in c.get("checks") or [] if k.get("found")]
+            if not c.get("anchor") or not checks:
+                continue
+            gone = c.get("current_found") is False
+            changed = len({P.is_delegation(k.get("unit_text", "")) or any(
+                P.is_delegation(t) for t in k.get("lead_texts", [])) for k in checks}) > 1
+            not_now = "current_unit_text" in c and not (P.is_delegation(c["current_unit_text"]) or any(
+                P.is_delegation(t) for t in c.get("current_lead_texts", [])))
+            if not (gone or changed or not_now):
+                continue
+            t = c["target"]
+            if t not in texts:
+                cur = (record["acts"].get(t) or {}).get("current_version")
+                h = self._text(t, cur) if cur else None
+                texts[t] = P.norm(P._doc(h).text_content()) if h else None
+            g = generic_carry_over(texts[t], c["anchor"]) if texts[t] else None
+            if g:
+                c["generic_carry_over"] = g
+
     def refresh_status(self, record: dict) -> dict:
         """Recompute status fields of a stored record (cheap: histories and current pages only)."""
         hist = self.history(record["id"])
@@ -226,6 +267,7 @@ class CorpusBuilder:
         if record["in_force"]:
             self.add_carry_over(record)
             self.add_delegation_match(record)
+        self.add_generic_carry_over(record)
         return record
 
     def add_delegation_match(self, record: dict) -> None:
@@ -237,7 +279,7 @@ class CorpusBuilder:
             old = next((k for k in reversed(c["checks"]) if k["found"]), None)
             h = self._text(c["target"], c["current_version"])
             if old and h:
-                c["current_delegation_match"] = delegation_match(P._doc(h), old["unit_text"])
+                c["current_delegation_match"] = delegation_match(P._doc(h), old.get("own_text") or old["unit_text"])
 
     def _text(self, act_id: str, version: str) -> str | None:
         y, n = _split_id(act_id)
@@ -321,6 +363,8 @@ class CorpusBuilder:
                     if el is not None:
                         unit = el.getparent() if c.is_range and el.getparent() is not None else el
                         chk["unit_text"] = P.element_text(unit, 6000)
+                        if unit is not el:  # a range („písm. f) až h)“): keep the first cited item for matching
+                            chk["own_text"] = P.element_text(el, 3000)
                         chk["lead_texts"] = P.lead_texts(unit)
                         chk["unit_is_delegation"] = P.is_delegation(chk["unit_text"]) or any(
                             P.is_delegation(t) for t in chk["lead_texts"])
@@ -345,13 +389,15 @@ class CorpusBuilder:
                         ).ratio() < RENUMBERED_RATIO
                     if h and (not rec["current_found"] or changed):
                         if old:
-                            own = old["unit_text"].split("\n")[0] if not c.is_range else old["unit_text"]
+                            own = old.get("own_text") or (
+                                old["unit_text"].split("\n")[0] if not c.is_range else old["unit_text"])
                             ratio, anchor, text = best_match(cdoc, P.norm(own).lstrip("()0123456789a-z) "))
                             rec["current_best_match"] = {"ratio": round(ratio, 3), "anchor": anchor,
                                                          "label": P.anchor_label(anchor) if anchor else None,
                                                          "text": text[:500]}
                             if ratio < RENUMBERED_RATIO:
-                                rec["current_delegation_match"] = delegation_match(cdoc, old["unit_text"])
+                                rec["current_delegation_match"] = delegation_match(
+                                    cdoc, old.get("own_text") or old["unit_text"])
                     if h and rec["current_found"]:
                         el = P.find_element(cdoc, c.anchor)
                         unit = el.getparent() if c.is_range and el.getparent() is not None else el
@@ -381,6 +427,7 @@ class CorpusBuilder:
         }
         if in_force:
             self.add_carry_over(record)
+        self.add_generic_carry_over(record)
         path.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
         return record
 

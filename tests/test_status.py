@@ -117,3 +117,55 @@ def test_lint_gone_provision_carried_over():
     r = _rec(citations=[c], acts={}, carried_over_by=["172/2005"])
     codes = _codes(r)
     assert ("BASIS_CARRIED_OVER", "info") in codes and ("BASIS_GONE_WHILE_IN_FORCE", "medium") not in codes
+
+
+def test_generic_carry_over_names_the_section():
+    from sklegal.corpus import generic_carry_over
+    text = ("§ 165i Prechodné ustanovenia k úpravám účinným od 1. januára 2020 (1) Vzory tlačív daňových priznaní "
+            "ustanovených podľa § 15 v znení účinnom do 31. decembra 2019 zostávajú v platnosti pre príslušné "
+            "zdaňovacie obdobia. (2) Ustanovenie § 155 ods. 1 písm. e) sa použije na uloženie sankcie.")
+    assert "zostávajú v platnosti" in generic_carry_over(text, "paragraf-15.odsek-5")
+    assert generic_carry_over(text, "paragraf-155.odsek-1") is None
+    assert generic_carry_over(text, "paragraf-1") is None
+
+
+def _vyhl(checks, **kw):
+    c = {"target": "563/2009", "anchor": "paragraf-15.odsek-5", "text": "", "label": "§ 15 ods. 5", "checks": checks}
+    c.update(kw)
+    return _rec(kind="vyhlaska", citations=[c], acts={"563/2009": {"status": {"in_force": True, "ends_on": None}}})
+
+
+OLD = {"version": "20190701", "found": True, "lead_texts": [], "paragraf_text": "",
+       "unit_text": "(5) Vzory tlačív daňových priznaní ustanoví ministerstvo všeobecne záväzným právnym predpisom."}
+NEW = {"version": "20200101", "found": True, "lead_texts": [], "paragraf_text": "",
+       "unit_text": "(5) Vzory tlačív daňových priznaní určí ministerstvo a uverejní ich na svojom webovom sídle."}
+
+
+def test_lint_delegation_changed_before_effect():
+    assert ("DELEGATION_CHANGED_BEFORE_EFFECT", "medium") in _codes(_vyhl([OLD, NEW]))
+    kept = _vyhl([OLD, NEW], generic_carry_over="… podľa § 15 v znení účinnom do 31. decembra 2019 zostávajú v platnosti")
+    assert ("DELEGATION_CHANGED_BEFORE_EFFECT", "info") in _codes(kept)
+    assert not any(c == "CITED_PROVISION_NOT_ENABLING" for c, _ in _codes(kept))
+
+
+def test_lint_not_enabling_but_co_cited_with_enabling_provision():
+    r = _vyhl([NEW])
+    r["citations"].append({"target": "563/2009", "anchor": "paragraf-22", "text": "", "label": "§ 22",
+                           "checks": [OLD | {"version": "20200101"}]})
+    assert ("CITED_PROVISION_NOT_ENABLING", "low") in _codes(r)
+    assert ("CITED_PROVISION_NOT_ENABLING", "medium") in _codes(_vyhl([NEW]))
+
+
+def test_lint_gone_basis_of_amendment_points_to_base():
+    r = _vyhl([OLD], current_found=False, current_version="20260101")
+    assert ("BASIS_GONE_WHILE_IN_FORCE", "medium") in _codes(r)
+    r.update(is_amendment=True, amends={"161/2016": {"in_force": True, "ends_on": None}})
+    assert ("AMENDMENT_BASIS_GONE", "low") in _codes(r)
+
+
+def test_triage_downgrades_cleared_records():
+    fl = L.lint_record(_vyhl([OLD], current_found=False, current_version="20260101"))
+    out = L.apply_triage(fl, {"verdict": "spent", "note": "time-limited"})
+    assert {f.severity for f in out} == {"info"} and out[-1].code == "TRIAGED"
+    out = L.apply_triage(fl, {"verdict": "candidate", "note": "x"})
+    assert ("BASIS_GONE_WHILE_IN_FORCE", "medium") in {(f.code, f.severity) for f in out}

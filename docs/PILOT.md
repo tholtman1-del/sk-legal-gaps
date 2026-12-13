@@ -136,6 +136,36 @@ New lint results:
   declared in December 2025, according to the Ministry of Interior's monthly situation report
   12/2025. The timing condition of § 15a of 544/2010 was therefore met.
 
+### Triage of the 2016–2022 flags (13 Dec 2026, crawl in progress)
+
+Verdicts are in `reports/triage.json`, and `lint` applies them.
+
+| Record | Flag | Verdict |
+|---|---|---|
+| 29/2019 | `CITED_PROVISION_MISSING` | Cites „§ 66 písm. l) a o)“ of 221/2006 where the § has paragraphs; the letters are in ods. 1. Now `CITATION_IMPRECISE` (info). |
+| 197/2018 | `NO_PROVISION_CITED` | Slov-Lex has no link in the opening formula; the citation is now read from the text. |
+| 367/2019, 63/2017 | `CITED_PROVISION_NOT_ENABLING` | 563/2009 § 15(5) stopped delegating tax-return forms to a decree on 1 Jan 2020, which is also the effective date of 367/2019. § 165i(1) keeps forms set under the old § 15 valid. **Carried over** (new generic detector). |
+| 223/2021 | `CITED_PROVISION_NOT_ENABLING` | Cites the outgoing § 4(2) of the customs act in order to delete the cash-declaration form. Consistent: **false positive**. |
+| 161/2016, 36/2017, 197/2017 | `BASIS_GONE_WHILE_IN_FORCE` | The export-refund delegation (§ 31(1) of 199/2004) is gone, and so is the implementing text in 161/2016. **Resolved**. |
+| 253/2020 | `BASIS_GONE_WHILE_IN_FORCE` | COVID-era temporary protection, extendable only until 31 Dec 2020. **Spent**. |
+| 287/2019 | `CITED_PROVISION_NOT_ENABLING` | Co-cites a substantive § 3(3) next to the enabling § 22 of 18/1996. Now low automatically. |
+| 110/2016 | `BASIS_GONE_WHILE_IN_FORCE` | Sports act 440/2015 § 100(1)(f)–(h) are now § 100(1)(a)–(c) (Ministry of Sport). The tool matched the whole paragraph instead of the cited letters; this is fixed, and the record now shows `BASIS_RENUMBERED`. |
+| **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
+
+**323/2008 (decree on special educational facilities), as amended by 542/2021.** The decree was
+issued under school act 245/2008 § 129: organisation of the educational process in special
+educational facilities, individual re-education programmes, forms and methods. The school-act
+reform 323/2025 deleted § 129 with effect from **1 Jan 2026**.
+
+* The new § 128 delegates only part of that ground: internal structure, admission and discharge,
+  absconding, staffing, pocket money and holding rooms of "výchovné zariadenia".
+* No transitional clause preserves decrees issued under § 129, and 323/2008 has not been repealed.
+* No replacement decree appears among the act's implementing regulations (Dec 2026).
+* § 161y(9) keeps therapeutic-educational sanatoria under the pre-2026 rules until 31 Aug 2027.
+
+Open question: what basis do the decree's provisions on the educational process, re-education
+programmes and methods have today?
+
 ## Next steps
 
 1. Run `analyze` → `verify` on the corpus. A rough input size is ~6.3M tokens for all 743
