@@ -300,6 +300,13 @@ def _find_preamble(root):
     for c in candidates:
         if _ENACTING.search(norm(c.text_content())):
             return c
+    # Irregular markup: the formula glued into the title block (312/2010) or placed in Čl. I (448/2010).
+    for i, el in enumerate(root.iter("div")):
+        if i > 60:
+            break
+        t = norm(_own_text(el))
+        if "podľa" in t and _ENACTING.search(t):
+            return el
     return candidates[0] if candidates else None
 
 

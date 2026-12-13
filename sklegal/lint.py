@@ -9,6 +9,7 @@ the LLM queue and are reported next to LLM findings.
 
 from __future__ import annotations
 
+import re
 from dataclasses import asdict, dataclass
 
 from .areas import classify
@@ -67,7 +68,24 @@ def is_extension_order(r: dict) -> bool:
     return "rozšírení záväznosti kolektívnej zmluvy" in (r.get("index_title") or "")
 
 
+_YEAR_IN_TITLE = re.compile(r"\b(?:v|na|za)\s+(?:roku|rok|roky)\s+(\d{4})\b")
+
+
+def past_year_in_title(r: dict) -> int | None:
+    """A regulation for one named year („o sumách vianočného príspevku v roku 2010“): spent once the year
+    is over, although never formally repealed."""
+    from datetime import date
+    m = _YEAR_IN_TITLE.search(r.get("index_title") or "")
+    return int(m.group(1)) if m and int(m.group(1)) < date.today().year else None
+
+
 def lint_record(r: dict) -> list[Flag]:
+    if r.get("in_force") and past_year_in_title(r):
+        inner = [f for f in _lint_record(r) if f.severity != "info"]
+        if inner:
+            return [Flag("TIME_LIMITED_BY_TITLE", "info",
+                         f"Regulation for the year {past_year_in_title(r)} (title); treated as spent "
+                         f"(other checks: {', '.join(sorted({f.code for f in inner}))})")]
     if r.get("in_force") and _expired_keep(r):
         return [Flag("CARRY_OVER_EXPIRED", "info",
                      f"Kept in force only for a limited time by {', '.join(_expired_keep(r))}: it has lapsed by "

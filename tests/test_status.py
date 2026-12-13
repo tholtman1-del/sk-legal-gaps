@@ -240,3 +240,19 @@ def test_repeal_index_reads_repealer_relations(tmp_path):
     cb = CorpusBuilder(SlovLex(cache_dir=tmp_path), out_dir=tmp_path / "records")
     idx = cb.repeal_index()
     assert idx["134/2011"] == {"392/2015"} and "575/2001" not in idx
+
+
+def test_lint_past_year_in_title():
+    r = _vyhl([OLD], current_found=False, current_version="20260101")
+    r["index_title"] = "Nariadenie vlády Slovenskej republiky o sumách vianočného príspevku v roku 2010"
+    assert _codes(r) == {("TIME_LIMITED_BY_TITLE", "info")}
+
+
+def test_preamble_found_in_irregular_markup():
+    from sklegal.parse import parse_regulation
+    html = ('<html><body><div id="predpis"><div id="predpis.oznacenie">448</div>'
+            '<div id="predpis.clanok-1" class="clanok"><div id="predpis.clanok-1.odsek-1" class="odsek">'
+            'Ministerstvo podľa <a class="citacnyOdkaz" href="/static/SK/ZZ/2004/205/#paragraf-6.odsek-14">'
+            '§ 6 ods. 14 zákona č. 205/2004 Z. z.</a> ustanovuje:</div></div></div></body></html>')
+    reg = parse_regulation(html, "448/2010")
+    assert reg.preamble.endswith("ustanovuje:") and reg.citations[0].anchor == "paragraf-6.odsek-14"

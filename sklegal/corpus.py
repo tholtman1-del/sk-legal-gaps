@@ -146,6 +146,13 @@ def generic_carry_over(text: str, anchor: str) -> str | None:
     return None
 
 
+def _crude_text(raw: str) -> str:
+    """Fast plain text of a cached page (tags stripped, entities for spaces resolved); enough for
+    clause searches, ~50x faster than a full parse."""
+    import html as _html
+    return P.norm(_html.unescape(re.sub(r"<[^>]+>", " ", raw)))
+
+
 def _files_containing(directory: Path, needle: str) -> list[Path]:
     """Cached version pages containing a fixed string (grep is much faster than reading in Python)."""
     try:
@@ -298,8 +305,10 @@ class CorpusBuilder:
                 act = f"{int(m.group(2))}/{m.group(1)}" if m else None
                 if not act or act in exclude or act in found or act == rid:
                     continue
-                t = P.norm(P._doc(f.read_text(encoding="utf-8", errors="replace")).text_content())
-                cl = keep_clause(t, num, year)
+                raw = f.read_text(encoding="utf-8", errors="replace")
+                if "zostáva" not in raw:
+                    continue
+                cl = keep_clause(_crude_text(raw), num, year)
                 if cl:
                     found.add(act)
                     if limits is not None and self._keep_limit(act, cl):
