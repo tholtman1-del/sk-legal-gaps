@@ -98,6 +98,14 @@ def _lint_record(r: dict) -> list[Flag]:
     for c in anchored:
         label = f"{c.get('label') or c['anchor']} ({c['target']})"
         checks = c.get("checks") or []
+        if checks and not any(k["found"] for k in checks) and c.get("found_in_published"):
+            flags.append(Flag(
+                "CITED_PROVISION_NOT_CONSOLIDATED", "low",
+                f"{label} is in the act as published but in none of Slov-Lex's consolidated versions "
+                f"({', '.join(k['version'] for k in checks)}): probably a consolidation gap. Published text: "
+                f"„{(c.get('published_text') or '')[:200]}“",
+            ))
+            continue
         if checks and not any(k["found"] for k in checks):
             flags.append(Flag(
                 "CITED_PROVISION_MISSING", "high",

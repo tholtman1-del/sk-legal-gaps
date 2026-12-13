@@ -214,3 +214,29 @@ def test_keep_clause_in_list_with_time_limit():
 def test_lint_expired_carry_over():
     r = _rec(carried_over_by=["452/2021"], carry_over_until={"452/2021": "2022-07-31"})
     assert _codes(r) == {("CARRY_OVER_EXPIRED", "info")}
+
+
+def test_keep_clause_platne_a_ucinne_do_date():
+    from sklegal.corpus import keep_clause
+    text = ("(3) Vyhláška Úradu č. 189/2011 Z. z. o rozsahu cenovej regulácie a vyhláška č. 216/2011 Z. z. vydané podľa "
+            "doterajšieho predpisu zostávajú platné a účinné do 31. decembra 2013. (4) Úrad vydá predpis.")
+    assert keep_clause(text, 216, 2011)["date"] == "2013-12-31"
+
+
+def test_lint_missing_only_from_consolidations():
+    r = _vyhl([NEW | {"found": False}], found_in_published=True, published_text="(6) … ustanoví … predpis")
+    assert ("CITED_PROVISION_NOT_CONSOLIDATED", "low") in _codes(r)
+    assert ("CITED_PROVISION_MISSING", "high") in _codes(_vyhl([NEW | {"found": False}]))
+
+
+def test_repeal_index_reads_repealer_relations(tmp_path):
+    from sklegal.corpus import CorpusBuilder
+    from sklegal.slovlex import SlovLex
+    page = ('<div class="accordion_section_relations"><button class="accordion_relations">Predpis ruší</button>'
+            '<a href="/static/SK/ZZ/2011/134/">134/2011</a><a href="/static/SK/ZZ/2007/617/">617/2007</a></div>'
+            '<div class="accordion_section_relations"><button class="accordion_relations">Predpis mení</button>'
+            '<a href="/static/SK/ZZ/2001/575/">575/2001</a></div>')
+    (tmp_path / "static__SK__ZZ__2015__392__20160101.html.html").write_text(page, encoding="utf-8")
+    cb = CorpusBuilder(SlovLex(cache_dir=tmp_path), out_dir=tmp_path / "records")
+    idx = cb.repeal_index()
+    assert idx["134/2011"] == {"392/2015"} and "575/2001" not in idx

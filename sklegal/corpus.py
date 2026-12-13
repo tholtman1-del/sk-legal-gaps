@@ -97,7 +97,7 @@ _NUMWORDS = {"jedného": 1, "dvoch": 2, "troch": 3, "štyroch": 4, "piatich": 5,
              "ôsmich": 8, "deviatich": 9, "desiatich": 10, "jedenástich": 11, "dvanástich": 12}
 _MONTHS = ["januára", "februára", "marca", "apríla", "mája", "júna", "júla", "augusta", "septembra",
            "októbra", "novembra", "decembra"]
-_KEEP_IN_FORCE = re.compile(r"zostáva\w*\s+v\s+platnosti")
+_KEEP_IN_FORCE = re.compile(r"zostáva\w*\s+(?:v\s+platnosti|platn\w*)")
 
 
 def keep_clause(text: str, num: str | int, year: str | int) -> dict | None:
@@ -118,7 +118,9 @@ def keep_clause(text: str, num: str | int, year: str | int) -> dict | None:
             n = int(mm.group(1)) if mm.group(1).isdigit() else _NUMWORDS.get(mm.group(1))
             if n:
                 out["months"] = n
-        md = re.search(r"najneskôr\s+(?:však\s+)?do\s+(\d{1,2})\.\s*(" + "|".join(_MONTHS) + r")\s+(\d{4})", unit)
+        md = re.search(r"najneskôr\s+(?:však\s+)?do\s+(\d{1,2})\.\s*(" + "|".join(_MONTHS) + r")\s+(\d{4})", unit) \
+            or re.search(r"zostáva\w*\s+(?:v\s+platnosti|platn\w*)[^.;]{0,60}?\s+do\s+(\d{1,2})\.\s*("
+                         + "|".join(_MONTHS) + r")\s+(\d{4})", unit)
         if md:
             out["date"] = str(date(int(md.group(3)), _MONTHS.index(md.group(2)) + 1, int(md.group(1))))
         return out
@@ -207,9 +209,46 @@ class CorpusBuilder:
         h = self._text(act_id, cur.version) if cur else None
         return S.status(hist, P.parse_relations(h) if h else {})
 
-    def status_fields(self, is_amendment: bool, own_hist: list[P.Version], relations: dict) -> dict:
+    def repeal_index(self) -> dict[str, set[str]]:
+        """repealed id -> acts whose relations panel says „Predpis ruší …“, over every cached page.
+        Some regulations show no repeal (and no end date) on their own page: 134/2011 was repealed by
+        § 15 of 392/2015, which only the repealer's page records. Built once per run (a grep plus a
+        regex per page, a few seconds)."""
+        if getattr(self, "_repeals", None) is None:
+            idx: dict[str, set[str]] = {}
+            for f in _files_containing(self.sl.cache_dir, "Predpis ruší"):
+                m = re.match(r"static__SK__ZZ__(\d{4})__(\d+)", f.name)
+                if not m:
+                    continue
+                act = f"{int(m.group(2))}/{m.group(1)}"
+                h = f.read_text(encoding="utf-8", errors="replace")
+                i = h.find("Predpis ruší")
+                j = h.find("accordion_relations", i + 20)
+                for y, n in re.findall(r"ZZ/(\d{4})/(\d+)/", h[i:j if j > 0 else i + 50000]):
+                    rid = f"{int(n)}/{y}"
+                    if rid != act:
+                        idx.setdefault(rid, set()).add(act)
+            self._repeals = idx
+        return self._repeals
+
+    def repealed_in_cache(self, reg_id: str, today: date | None = None) -> list[str]:
+        """Repealers of reg_id (from the repeal index) that have taken effect."""
+        today = today or date.today()
+        out = []
+        for act in sorted(self.repeal_index().get(reg_id, ())):
+            dated = [v for v in self.history(act) if v.valid_from]
+            if dated and dated[0].valid_from <= today:
+                out.append(act)
+        return out
+
+    def status_fields(self, is_amendment: bool, own_hist: list[P.Version], relations: dict,
+                      reg_id: str | None = None) -> dict:
         """Record fields on the regulation's own status, including whether it is a spent amendment."""
         own = S.status(own_hist, relations)
+        if reg_id and own["in_force"] and not own["repealed_by"]:
+            reps = self.repealed_in_cache(reg_id)
+            if reps:  # repeal recorded only on the repealer's page; no end date in our own history
+                own = {**own, "in_force": False, "repealed_by": reps, "repeal_from_repealer": True}
         amends = {b: S.status(self.history(b)) for b in relations.get("Predpis mení", [])} if is_amendment else {}
         spent = S.spent_amendment(is_amendment, amends)
         return {"in_force": own["in_force"] and not spent, "status": own, "amends": amends,
@@ -286,6 +325,20 @@ class CorpusBuilder:
         record["carried_over_by"] = sorted(found)
         record["carry_over_until"] = {k: v for k, v in limits.items() if k in found}
 
+    def add_published_check(self, record: dict) -> None:
+        """A cited unit found in no consolidated version: is it in the act as published? (Slov-Lex
+        consolidations occasionally drop whole sections, e.g. §§ 51-53 of 530/2011.)"""
+        for c in record["citations"]:
+            checks = c.get("checks") or []
+            if not c.get("anchor") or not checks or any(k["found"] for k in checks) or "found_in_published" in c:
+                continue
+            y, n = _split_id(c["target"])
+            h = self.sl.version(y, n)
+            el = P.find_element(P._doc(h), c["anchor"]) if h else None
+            c["found_in_published"] = el is not None
+            if el is not None:
+                c["published_text"] = P.element_text(el, 3000)
+
     def add_generic_carry_over(self, record: dict) -> None:
         """Transitional clauses of the cited act itself, for citations whose delegation changed or vanished."""
         texts: dict[str, str | None] = {}
@@ -314,7 +367,8 @@ class CorpusBuilder:
         """Recompute status fields of a stored record (cheap: histories and current pages only)."""
         hist = self.history(record["id"])
         rel = record["regulation"].get("relations", {})
-        record.update(self.status_fields(record["is_amendment"], hist, rel))
+        record.update(self.status_fields(record["is_amendment"], hist, rel, record["id"]))
+        self.add_published_check(record)
         for t, a in record["acts"].items():
             a["status"] = self.act_status(t)
         if record["in_force"]:
@@ -357,7 +411,7 @@ class CorpusBuilder:
         eff = next((v.valid_from for v in own_hist if v.valid_from), None)
         current = in_force_today(own_hist)
         repealed_by = reg.relations.get("Predpis je zrušený", [])
-        st = self.status_fields(entry.is_amendment, own_hist, reg.relations)
+        st = self.status_fields(entry.is_amendment, own_hist, reg.relations, entry.id)
         in_force = st["in_force"]
 
         dates = [d for d in (date.fromisoformat(reg.issued_on) if reg.issued_on else None, eff) if d]
@@ -481,6 +535,7 @@ class CorpusBuilder:
         if in_force:
             self.add_carry_over(record)
         self.add_generic_carry_over(record)
+        self.add_published_check(record)
         path.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
         return record
 

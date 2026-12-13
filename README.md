@@ -59,13 +59,18 @@ Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──
    * every enabling clause in those acts, to spot a basis that exists but was not cited, or is
      missing altogether;
    * whether the cited provision still exists in the act's current version;
-   * in-force status from the version history, not the relations panel. A published repeal
+   * in-force status from the version history, not the relations panel. A repeal recorded only on
+     the repealing act's page ("Predpis ruší") is also honoured, and so are time limits in
+     transitional clauses ("zostávajú platné a účinné do 31. decembra 2013",
+     `CARRY_OVER_EXPIRED`). A published repeal
      that takes effect later does not count as repealed. An amending regulation counts as
      *spent* once every regulation it amends has lapsed. `sklegal status` recomputes this for
      stored records without a full re-crawl.
 2. **`lint`**: deterministic checks that need no model:
    * `NO_PROVISION_CITED`;
-   * `CITED_PROVISION_MISSING` (the anchor exists in no relevant version);
+   * `CITED_PROVISION_MISSING` (the anchor exists in no relevant version). It becomes
+     `CITED_PROVISION_NOT_CONSOLIDATED` (low) when the unit is in the act as published, so that
+     only Slov-Lex's consolidations lack it;
    * `CITED_PROVISION_NOT_ENABLING` (no enabling language in the cited unit, its lead-ins or
      its §). It is low when another cited provision of the same act is enabling;
    * `DELEGATION_CHANGED_BEFORE_EFFECT`: the cited unit was enabling when the regulation was

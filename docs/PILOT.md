@@ -154,6 +154,13 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 84, 222, 449/2015, 292/2015 | `BASIS_ACT_REPEALED` | The Civil Procedure Code 99/1963 lapsed in 2016, but other cited acts (757/2004, 301/2005, 233/1995) and the amended decrees are still in force. Now low. |
 | 394/2014, 85/2014 | `BASIS_ACT_REPEALED` / `BASIS_GONE_WHILE_IN_FORCE` | Pay tariffs for 2015 and the SO₂ quota for 2015: **spent** one-year measures. |
 | 253/2014, 252/2014, 254/2014, 397/2014 | `CITED_PROVISION_NOT_ENABLING` / `NO_PROVISION_CITED` | Detector gaps, now fixed: „vyhlási … všeobecne záväzným právnym predpisom“ is now read as a delegation; a co-cited provision of any act counts; acts linked without an anchor are read from the text. |
+| 91/2013 | `BASIS_ACT_REPEALED` | 452/2021 kept it for at most six months; it lapsed on 31 Jul 2022 (replaced by 224/2024). Now `CARRY_OVER_EXPIRED`. |
+| 11/2013 | `BASIS_ACT_REPEALED` | Tourism investment-aid form under the replaced 561/2007: **spent**. |
+| 422/2012 | `BASIS_GONE_WHILE_IN_FORCE` | 314/2012 § 6(8) became § 6(7), reworded into a lead-in plus letters; matched now. |
+| 189, 216–219/2011 | `BASIS_ACT_REPEALED` | 250/2012 § 43(3): „zostávajú platné a účinné do 31. decembra 2013“. Lapsed by statute (`CARRY_OVER_EXPIRED`). |
+| 134/2011, 135/2011 | `BASIS_GONE_WHILE_IN_FORCE` | Repealed by 392/2015 § 15. The repeal is shown only on the repealer's page; the repeal index now catches it. |
+| 536/2011 | `CITED_PROVISION_MISSING` | § 53(6) of 530/2011 is in the published text but missing from every Slov-Lex consolidation. Now `CITED_PROVISION_NOT_CONSOLIDATED` (low). |
+| 461/2011 | `BASIS_ACT_REPEALED` | KURS 2001 changes under the old building act; 200/2022 § 40b(4) applies binding parts approved under the old rules until a new KURS (due 31 Mar 2027). **Carried over** (implicitly). |
 | **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
 
 **323/2008 (decree on special educational facilities), as amended by 542/2021.** The decree was
