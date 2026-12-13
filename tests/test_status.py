@@ -169,3 +169,29 @@ def test_triage_downgrades_cleared_records():
     assert {f.severity for f in out} == {"info"} and out[-1].code == "TRIAGED"
     out = L.apply_triage(fl, {"verdict": "candidate", "note": "x"})
     assert ("BASIS_GONE_WHILE_IN_FORCE", "medium") in {(f.code, f.severity) for f in out}
+
+
+def test_lint_repealed_act_among_several_bases_is_low():
+    r = _rec(citations=[
+        {"target": "99/1963", "anchor": "paragraf-374.odsek-1", "text": "", "label": "§ 374 ods. 1", "checks": []},
+        {"target": "757/2004", "anchor": "paragraf-92.odsek-1", "text": "", "label": "§ 92 ods. 1", "checks": []}],
+        acts={"99/1963": {"status": {"in_force": False, "ends_on": "2016-06-30", "repealed_by": ["160/2015"]}},
+              "757/2004": {"status": {"in_force": True, "ends_on": None}}})
+    assert ("BASIS_ACT_REPEALED", "low") in _codes(r)
+    r["acts"]["757/2004"]["status"]["in_force"] = False
+    r["acts"]["757/2004"]["status"]["ends_on"] = "2020-01-01"
+    assert ("BASIS_ACT_REPEALED", "medium") in _codes(r)
+
+
+def test_lint_collective_agreement_extension_is_informational():
+    r = _vyhl([NEW], current_found=False, current_version="20250701")
+    r.update(kind="vynos", index_title="Výnos … o rozšírení záväznosti kolektívnej zmluvy vyššieho stupňa")
+    assert _codes(r) == {("COLLECTIVE_AGREEMENT_EXTENSION", "info")}
+
+
+def test_text_citations_added_for_unlinked_acts():
+    from sklegal.parse import citations_from_text
+    pre = ("podľa § 374 ods. 1 zákona č. 99/1963 Zb. Občiansky súdny poriadok, § 92 ods. 1 zákona č. 757/2004 Z. z. "
+           "o súdoch a § 561 ods. 1 zákona č. 301/2005 Z. z. Trestný poriadok ustanovuje:")
+    got = {(c.target, c.anchor) for c in citations_from_text(pre)}
+    assert ("757/2004", "paragraf-92.odsek-1") in got and ("301/2005", "paragraf-561.odsek-1") in got

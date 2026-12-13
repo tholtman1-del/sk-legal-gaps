@@ -316,8 +316,9 @@ def parse_regulation(html_text: str, reg_id: str) -> Regulation:
     pre_el = _find_preamble(root)
     preamble = norm(pre_el.text_content()) if pre_el is not None else ""
     citations = _parse_citations(pre_el) if pre_el is not None else []
-    if not citations and preamble:
-        citations = citations_from_text(preamble)
+    if preamble:  # acts named in the text but not linked (all of them, or only some, as in 84/2015)
+        linked = {c.target for c in citations}
+        citations += [c for c in citations_from_text(preamble) if c.target not in linked]
 
     body_root = _copy(root)
     drop = {"predpis.oznacenie", "predpis.typ", "predpis.podnadpis", "predpis.datum", "predpis.nadpis"}

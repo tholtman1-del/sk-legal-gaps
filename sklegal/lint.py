@@ -53,7 +53,21 @@ def _live_bases(r: dict) -> list[str]:
     return sorted(b for b, st in (r.get("amends") or {}).items() if st and st.get("in_force"))
 
 
+def is_extension_order(r: dict) -> bool:
+    """Výnos extending a higher-level collective agreement (2/1991): it lasts only as long as the
+    agreement it extends, so it is not a standing rule even though it is never formally repealed."""
+    return "rozšírení záväznosti kolektívnej zmluvy" in (r.get("index_title") or "")
+
+
 def lint_record(r: dict) -> list[Flag]:
+    if is_extension_order(r):
+        return [Flag("COLLECTIVE_AGREEMENT_EXTENSION", "info",
+                     "Extends a higher-level collective agreement for its term; not a standing rule "
+                     f"(other checks: {', '.join(sorted({f.code for f in _lint_record(r)})) or 'none'})")]
+    return _lint_record(r)
+
+
+def _lint_record(r: dict) -> list[Flag]:
     flags: list[Flag] = []
     kind = r["kind"]
     strict = kind in ("vyhlaska", "vynos")  # Art. 123: needs an express statutory delegation
@@ -109,6 +123,12 @@ def lint_record(r: dict) -> list[Flag]:
                     "CITED_PROVISION_NOT_ENABLING", "low",
                     f"{label} contains no recognisable enabling language (version {last['version']}); another "
                     "cited provision of the same act is enabling, so it is probably cited for its subject matter",
+                ))
+            elif "[z textu" in c.get("text", ""):
+                flags.append(Flag(
+                    "CITED_PROVISION_NOT_ENABLING", "low",
+                    f"{label} contains no recognisable enabling language (version {last['version']}); the "
+                    "citation was read from unlinked text, where only the last unit before each act is taken",
                 ))
             else:
                 flags.append(Flag(
@@ -197,6 +217,7 @@ def _status_flags(r: dict, targets: set[str]) -> list[Flag]:
     base_ends = [b.get("ends_on") for b in (r.get("amends") or {}).values()]
     if not own_end and base_ends and all(base_ends):
         own_end = max(base_ends)  # an amendment has effect only as long as the acts it amends
+    live_cited = sorted(t for t in targets if ((r.get("acts", {}).get(t) or {}).get("status") or {}).get("in_force"))
     for t in sorted(targets):
         st = (r.get("acts", {}).get(t) or {}).get("status")
         if not st:
@@ -207,6 +228,13 @@ def _status_flags(r: dict, targets: set[str]) -> list[Flag]:
                 "BASIS_CARRIED_OVER", "info",
                 f"Cited act {t} ended on {st['ends_on']}{by}, but {', '.join(st['carried_over_by'])} keeps the "
                 "regulation in force by a transitional clause",
+            ))
+        elif not st["in_force"] and st.get("ends_on") and (_live_bases(r) or live_cited):
+            why = (f"the amended text lives on in {', '.join(_live_bases(r))}; judge it on that record"
+                   if _live_bases(r) else f"other cited acts remain in force ({', '.join(live_cited)})")
+            flags.append(Flag(
+                "BASIS_ACT_REPEALED", "low",
+                f"Cited act {t} ended on {st['ends_on']}{by}, but {why}",
             ))
         elif not st["in_force"] and st.get("ends_on"):
             flags.append(Flag(
