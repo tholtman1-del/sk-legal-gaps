@@ -10,13 +10,26 @@ check of each remaining flag.
 
 | | |
 |---|---|
-| Regulations screened | 743 (2026: 148 · 2025: 183 · 2024: 156 · 2023: 256) |
-| HTTP requests to static.slov-lex.sk | 2,285 (cached; rebuilding from cache needs none) |
-| Crawl time | ~45 min at 0.6 s between requests |
+| Regulations screened | 6,042 (every vyhláška, nariadenie vlády, výnos and opatrenie of 1993–2026) |
+| Still in force (13 Dec 2026) | 2,779, of which 1,379 are not amending regulations |
+| Pages cached from static.slov-lex.sk | ~16,900 (rebuilding from cache needs no requests) |
+| Crawl time | the first pilot (2023–2026, 743 records) took ~45 min; 1993–2022 took several hours, run year by year |
 
-By primary area: health 107, energy 85, agriculture/food 74, environment 53, transport 52,
-labour/social 49, goods/consumer 46, justice 45, interior 35, education 34, digital 33,
-tax/finance 32, construction 28, family 24, other 21, business 19, culture/sport 6.
+Area counts are in `reports/candidates.md` ("By area").
+
+### Outcome of the full run (1993–2026)
+
+* 2,104 records carry some lint flag; almost all are info or low (spent amendments, renumbered
+  provisions, carry-overs, time-limited measures).
+* 53 records were triaged by hand (`reports/triage.json`): 3 **candidates**, 19 orphans, 18 spent,
+  8 carried over, 4 resolved, 1 false positive.
+* After triage, only the three candidates keep a medium flag: **29/2023**, **323/2008** (as amended
+  by 542/2021) and **164/2003**. No record has a high flag.
+* Most real gaps in older law are *orphans*: still listed as in force, with the basis gone and the
+  subject now governed elsewhere. They are legal-hygiene findings, not live conflicts.
+* The run also found errors in Slov-Lex's status data: repeals recorded on neither page
+  (62/1994 by 252/1997 § 4, 11 records in all), open-ended versions followed by later ones
+  (291/2014), and repealers with no dated history (35/2025). The tool now corrects for all three.
 
 ## Lint results, and what the pilot taught the detector
 
@@ -240,11 +253,11 @@ interior ministry regulated priority connection in some other form?
 
 ## Next steps
 
-1. Run `analyze` → `verify` on the corpus. A rough input size is ~6.3M tokens for all 743
-   records (from `analyze --dry-run`). Use `--batch submit` for half price, or start with
+1. Run `analyze` → `verify` on the corpus. The pilot's 743 records came to ~6.3M tokens (`analyze --dry-run`); the
+   full corpus is about eight times that, so start with the lint-flagged or in-force records. Use `--batch submit` for half price, or start with
    `--area` or `--in-force-only` to cut the volume.
-2. Extend the crawl to 1993–2022 (`sklegal crawl --years 1993-2022`, roughly 7–8 hours at 1 req/s).
-   The "lost basis" category should be much richer for older regulations still in force.
+2. Done (13 Dec): crawl extended to 1993–2022. The "lost basis" category is richer for older
+   regulations, but mostly as orphans and spent measures; it added one candidate (164/2003).
 3. Done (13 Dec): delegations that were moved *and* reworded are matched by shared key words
    (crude stems) against enabling units in today's act (`current_delegation_match`, threshold 75%).
    This resolved 358/2023, 341/2023, 511/2022, 223/2022 and 480/2022; 29/2023 stays flagged (35%).
