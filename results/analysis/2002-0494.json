@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Finance No. 494/2002 setting out the details and the documents by which applicants prove fulfilment of the conditions for authorisation to establish and operate a stock exchange (paid-up capital, origin of funds, suitability of qualifying shareholders, competence and integrity of managers, transparency of close-links groups, shareholders' financial capacity, technical and organisational readiness), and the form of documents (originals or certified copies, certified translations).",
+  "basis_assessment": [
+    {
+      "citation": "§ 4 ods. 7 zákona č. 429/2002 Z. z. o burze cenných papierov",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo financií Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the conditions in § 4 ods. 2 and the manner of proving their fulfilment.",
+      "notes": "Express delegation to the issuer; each paragraph of § 1 corresponds to a letter of § 4 ods. 2, and § 2 sets the form of the supporting documents (manner of proof)."
+    }
+  ],
+  "findings": [],
+  "limitations": "The automatic check reports that § 4 ods. 7 no longer reads as an enabling clause in the act in force today; supervisory and regulatory powers over the capital market were later transferred to Národná banka Slovenska, and the current text of Act 429/2002 was not supplied, so I cannot tell whether the decree has lost its basis or been replaced by an NBS decree. § 2 refers to 'doklady podľa § 2' where § 1 is evidently meant; this is a drafting error, not a gap in authority.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

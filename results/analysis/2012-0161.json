@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of Národná banka Slovenska No. 161/2012 on the manner of proving fulfilment of the conditions for authorisation to establish and operate a supplementary pension management company: for each condition in § 23 ods. 1 of Act 650/2004 it lists the documents to be submitted (bank statements, origin-of-funds evidence by type of founder, information on qualifying holders and close persons, managers' qualifications and integrity, group structure, seat, statutes, technical, organisational and prudential internal rules, depositary, fund statutes, benefit plan and prospectus); it also repeals the earlier Ministry of Labour Decree No. 773/2004.",
+  "basis_assessment": [
+    {
+      "citation": "§ 23 ods. 9 zákona č. 650/2004 Z. z. o doplnkovom dôchodkovom sporení",
+      "is_valid_delegation": true,
+      "addressee": "Národná banka Slovenska",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The manner of proving fulfilment of the conditions in § 23 ods. 1 for authorisation of a supplementary pension company.",
+      "notes": "Express delegation to the issuer. § 87a ods. 2 transferred from 2006 the power to issue regulations under the act's delegations to NBS, which supports NBS repealing the predecessor ministry decree 773/2004 on the same subject."
+    }
+  ],
+  "findings": [],
+  "limitations": "The automatic check reports that § 23 ods. 9 no longer reads as an enabling clause in the act in force today; the current text of Act 650/2004 was not supplied, so I cannot determine whether the delegation was relocated or the decree has lost its basis. All paragraphs of § 1 are tied to a letter of § 23 ods. 1 and specify documents of proof; the requirement to list close persons of qualifying holders working for other financial institutions serves proof of suitability and transparency of relations under § 23 ods. 1 písm. c). No gap found.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

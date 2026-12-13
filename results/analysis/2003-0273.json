@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Government approximation regulation No. 273/2003 laying down special health conditions for placing certain kinds of hen eggs on the market (storage conditions, delivery to the consumer within 21 days of laying, sell-by date, marking of the minimum durability date, restriction on eggs used in catering), transposing a Council decision listed in its annex.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations implementing the Europe Agreement in the area of agriculture (pôdohospodárstvo), subject to § 2 ods. 2 (no limits of fundamental rights, no matters reserved to statute, no new state body).",
+      "notes": "Valid Art. 120(2) basis; veterinary/food-hygiene conditions for eggs fall within agriculture. Still in force."
+    },
+    {
+      "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed regulation of veterinary requirements listed in § 3 ods. 1, including measures in the interest of human health when producing and placing products of animal origin on the market (§ 3 ods. 1 písm. b) bod 2).",
+      "notes": "Covered the regulation when issued; the provision no longer exists in the act in force today, but the approximation basis remains."
+    }
+  ],
+  "findings": [],
+  "limitations": "The Council decision listed in the annex and the later fate of Act No. 488/2002 (replaced by later veterinary legislation) were not supplied. The duties imposed (storage, deadlines for delivery, labelling) are technical food-safety requirements within the agricultural approximation area and within the veterinary requirements of § 3 ods. 1 písm. b) of Act 488/2002; no gap found.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

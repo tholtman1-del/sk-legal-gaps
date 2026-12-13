@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Health No. 127/2014 setting out (in its annex) the list of diseases for which public-health-insurance policyholders receive dispensary care (dispenzarizácia), the frequency of examinations and the providers performing it, and specifying that dispensary care is performed by an outpatient provider licensed in the specialisation corresponding to the professional title listed in the annex.",
+  "basis_assessment": [
+    {
+      "citation": "§ 6 ods. 12 zákona č. 581/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo zdravotníctva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "List of diseases for which dispensary care is provided, frequency of examinations and the providers performing dispensary care.",
+      "notes": "Express delegation to the issuing ministry. § 1 ods. 2 of the decree specifies 'poskytovatelia ... vykonávajúci dispenzarizáciu' by reference to their licence and specialisation, which is within the delegated item 'poskytovateľov zdravotnej starostlivosti vykonávajúcich dispenzarizáciu'."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex was not supplied. The automatic check reports that § 6 ods. 12 of Act 581/2004 no longer reads as an enabling clause in the act in force today; the current text was not supplied, so I cannot determine whether the delegation was relocated (e.g. to Act 577/2004) or whether the decree has lost its basis.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

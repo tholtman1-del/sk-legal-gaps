@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Health No. 538/2021 establishing the list of health procedures for the DRG classification system (list in the annex), repealing the previous Decree No. 304/2020, effective 1 January 2022.",
+  "basis_assessment": [
+    {
+      "citation": "§ 79 ods. 10 zákona č. 578/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo zdravotníctva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The list of health procedures for the DRG classification system, used for providers' reporting under § 79 ods. 1.",
+      "notes": "Express delegation to the issuing ministry, in force at issue and at entry into force; the decree only issues the list and repeals its predecessor."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex was not supplied. The automatic check reports that § 79 ods. 10 no longer reads as an enabling clause in the act in force today (2026); the current text of Act 578/2004 was not supplied, so I cannot determine whether the delegation was moved elsewhere or whether this decree has since lost its basis or been replaced.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Health No. 337/2013 establishing the list of health procedures for the DRG (diagnosis-related groups) classification system; the list itself is in the annex.",
+  "basis_assessment": [
+    {
+      "citation": "§ 79 ods. 10 zákona č. 578/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo zdravotníctva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The list of health procedures for the DRG classification system (used for providers' reporting duty under § 79 ods. 1 písm. zb)).",
+      "notes": "Express delegation to the issuing ministry; the decree does nothing beyond issuing the list."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex (the list of procedures) was not supplied. The automatic check reports that § 79 ods. 10 no longer reads as an enabling clause in the act in force today; the current text of Act 578/2004 was not supplied, so I cannot tell whether the delegation was moved to another act (e.g. the DRG rules may now be in health-insurance legislation) or whether the decree lost its basis or was replaced (a later decree 538/2021 on the same subject exists).",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

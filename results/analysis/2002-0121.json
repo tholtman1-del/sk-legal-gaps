@@ -1,0 +1,92 @@
+{
+  "regulation_summary": "Decree of the Ministry of Interior No. 121/2002 on fire prevention, implementing Act No. 314/2001 on fire protection. It defines activities, places and times with increased fire risk and the measures legal persons and entrepreneurs must take (welding, gluing, open burning, harvest, forest owners in dry periods, out-of-hours protection, events with many people), regulates operation and checks of fire-technical equipment, preventive fire inspections, fire reporting points, fire patrols, fire-protection training, fire-protection documentation, content and scope of professional training and examination of fire technicians/specialists and authorised persons, municipal fire documentation, and details of state fire supervision and municipal preventive inspections.",
+  "basis_assessment": [
+    {
+      "citation": "§ 4 písm. a) až f), i), k), m), n) zákona č. 314/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Interior)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Obligations of legal persons and entrepreneur natural persons: content and intervals of preventive fire inspections (a); measures, places, activities and times of increased fire risk and events with many people (b); marking of high-risk places (c); out-of-hours measures (d); content, scope, intervals of fire-protection training and verification (e); kinds, content, purpose, preparation, storage and review of fire-protection documentation (f); intervals of checks of fire-technical equipment (i); fire safety of buildings (k); chimneys and heating appliances (m); flammable substances (n).",
+      "notes": "Each letter contains an express delegation to the ministry. All are addressed to obligations of 'právnická osoba a podnikajúca fyzická osoba' only."
+    },
+    {
+      "citation": "§ 5 písm. a), e), f) a h) zákona č. 314/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Properties, operating conditions and regular checks of fire-technical equipment (a); principles for assessing buildings for evacuation conditions (e); conditions, equipment and number of fire reporting points (f); kinds, tasks, training content/scope/intervals of fire patrols (h).",
+      "notes": "The supplied material mis-labels 'e), f)' and 'h)' as § 4 letters; in the opening formula they belong to § 5, whose letters e), f), h) are valid delegations (listed among other enabling clauses)."
+    },
+    {
+      "citation": "§ 11 ods. 14 zákona č. 314/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Content and scope of professional training and procedure for verifying and certifying professional competence and special authorisation.",
+      "notes": "Automatic check: delegation now at § 11 ods. 16 in reworded form; survives."
+    },
+    {
+      "citation": "§ 12 ods. 4 zákona č. 314/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the written application for authorisation to provide professional training, lecturers, pedagogical documentation and material-technical equipment.",
+      "notes": "Automatic check reports that today this paragraph no longer reads as an enabling clause and the text was not found elsewhere; current version of the act not supplied."
+    },
+    {
+      "citation": "§ 13 ods. 4 zákona č. 314/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of establishment, tasks and training of fire patrols.",
+      "notes": "Now § 13 ods. 3 with identical text; delegation survives."
+    },
+    {
+      "citation": "§ 15 ods. 3 zákona č. 314/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of municipal fire-protection documentation, its kinds, content and preparation, and marking of access areas.",
+      "notes": ""
+    },
+    {
+      "citation": "§ 25 ods. 5 zákona č. 314/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the performance of state fire supervision (within the forms listed in § 25 ods. 1).",
+      "notes": ""
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 10",
+      "regulation_quote": "Vlastník lesných pozemkov v súvislosti s ochranou lesa pred požiarom vykonáva najmä tieto opatrenia: a) zabezpečuje v čase zvýšeného nebezpečenstva vzniku požiarov v lesoch hliadkovaciu činnosť ... b) zabezpečuje umiestnenie potrebného množstva protipožiarneho náradia ... 1. ak ide o plochu lesa od 5 ha do 100 ha, je najmenší počet 15 ks náradia",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 4 písm. b) zákona č. 314/2001 Z. z.",
+      "delegation_quote": "Právnická osoba a podnikajúca fyzická osoba na účely predchádzania vzniku požiarov je povinná ... b) zabezpečiť plnenie opatrení na ochranu pred požiarmi ... v čase zvýšeného nebezpečenstva vzniku požiaru ...; opatrenia ... ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The only delegation covering measures in periods of increased fire risk (§ 4 písm. b)) concerns duties of legal persons and entrepreneur natural persons. § 10 of the decree imposes concrete, costly duties (patrols on rest days with written timetables, minimum stocks of tools graded by forest area, building fireplaces, mapping and supplying data to the district directorate, maintaining roads and water sources) on every 'vlastník lesných pozemkov', a category that in Slovakia includes large numbers of non-entrepreneur natural persons and co-ownership communities. None of the supplied enabling clauses empowers the ministry to impose duties on natural persons who are not entrepreneurs, so the personal scope of § 10 goes beyond the delegation and, as to such owners, imposes obligations without a statutory basis (Art. 13(1)(a), Art. 123 Constitution). A court could read § 10 restrictively (only forest owners that are legal persons or entrepreneurs), which is why confidence is not high.",
+      "practical_consequence": "Affects private individual forest owners, who could be fined in administrative-offence proceedings for not providing patrols or tools. The defect could be raised by such an owner in judicial review of a sanction, prompting a referral under Art. 144(2), or by a petition under Art. 130 (e.g. a group of MPs, the Ombudsman). Likely outcome: § 10 loses effect as to non-entrepreneur owners or is interpreted as limited to legal persons and entrepreneurs; forest-fire prevention on small private forest holdings would then rest on the general statutory duties only.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 12 ods. 2",
+      "regulation_quote": "Usporiadať verejne prístupné podujatie v iných objektoch možno len na základe spracovaného písomného návrhu opatrení, ktoré posúdi okresné riaditeľstvo.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 4 písm. b) and § 25 ods. 5 zákona č. 314/2001 Z. z.",
+      "delegation_quote": "opatrenia ... a podujatia, na ktorých sa zúčastňuje väčší počet osôb, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo; Podrobnosti o vykonávaní štátneho požiarneho dozoru ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "§ 4 písm. b) lets the ministry specify the fire-safety measures an organiser must ensure at events with many people. § 12 ods. 2 goes further: it makes holding any publicly accessible event in a building not designated for that purpose conditional ('možno len') on a prior assessment by the district fire directorate, which amounts to a prior-control procedure and a new competence of a state body. § 25 ods. 1 of the act lists exhaustively the forms of state fire supervision (inspections, assessment of building documentation, technological equipment, products, etc.), and assessing event proposals is not among them; § 25 ods. 5 covers only details of those forms. The provision also reaches organisers regardless of whether they are legal persons or entrepreneurs, and conditions events that may be assemblies, where limits require a statute. A court could treat the written proposal as a 'measure' within § 4 písm. b) and the assessment as non-binding, hence the low confidence. § 28 ods. 9 ('požiada okresné riaditeľstvo o nový súhlas') raises a similar but smaller question of a consent competence created by decree.",
+      "practical_consequence": "Organisers of cultural, sports or social events in non-designated buildings could be sanctioned for holding an event without the directorate's assessment. They could challenge a sanction in court and ask for an Art. 144(2) referral; a petition under Art. 130 is also possible. If struck down, the prior assessment would disappear, though organisers' statutory duty to ensure fire-safety measures would remain.",
+      "harm_potential": "medium",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only the 2002 version of Act No. 314/2001 was supplied; the current consolidated text of the act and the full list of the decree's later amendments were not. The automatic checks report that § 12 ods. 4 (basis for the training-provider application in § 34) no longer reads as an enabling clause today; without the current act I cannot confirm whether § 34 ods. 1 and 2 have lost their basis or whether the decree was amended accordingly. Other statutes that could give a basis for duties of forest owners (e.g. forestry legislation) or for organisers of events were not supplied. The opening formula's § 5 letters were mis-parsed as § 4 letters in the material; I assessed them as § 5 letters.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}
