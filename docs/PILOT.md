@@ -150,6 +150,10 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 253/2020 | `BASIS_GONE_WHILE_IN_FORCE` | COVID-era temporary protection, extendable only until 31 Dec 2020. **Spent**. |
 | 287/2019 | `CITED_PROVISION_NOT_ENABLING` | Co-cites a substantive § 3(3) next to the enabling § 22 of 18/1996. Now low automatically. |
 | 110/2016 | `BASIS_GONE_WHILE_IN_FORCE` | Sports act 440/2015 § 100(1)(f)–(h) are now § 100(1)(a)–(c) (Ministry of Sport). The tool matched the whole paragraph instead of the cited letters; this is fixed, and the record now shows `BASIS_RENUMBERED`. |
+| 215–218/2015, 280/2015 | `BASIS_GONE_WHILE_IN_FORCE` | Orders extending a collective agreement to a sector; they last as long as the agreement. Now `COLLECTIVE_AGREEMENT_EXTENSION` (info). |
+| 84, 222, 449/2015, 292/2015 | `BASIS_ACT_REPEALED` | The Civil Procedure Code 99/1963 lapsed in 2016, but other cited acts (757/2004, 301/2005, 233/1995) and the amended decrees are still in force. Now low. |
+| 394/2014, 85/2014 | `BASIS_ACT_REPEALED` / `BASIS_GONE_WHILE_IN_FORCE` | Pay tariffs for 2015 and the SO₂ quota for 2015: **spent** one-year measures. |
+| 253/2014, 252/2014, 254/2014, 397/2014 | `CITED_PROVISION_NOT_ENABLING` / `NO_PROVISION_CITED` | Detector gaps, now fixed: „vyhlási … všeobecne záväzným právnym predpisom“ is now read as a delegation; a co-cited provision of any act counts; acts linked without an anchor are read from the text. |
 | **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
 
 **323/2008 (decree on special educational facilities), as amended by 542/2021.** The decree was

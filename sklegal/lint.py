@@ -116,13 +116,13 @@ def _lint_record(r: dict) -> list[Flag]:
                     f"but no longer on its effective date (version {last['version']})"
                     + (f"; the act keeps rules issued under it: „{keep}“" if keep else ""),
                 ))
-            elif any(o is not c and o["target"] == c["target"] and _latest_check(o)
+            elif any(o is not c and _latest_check(o)
                      and _enabling(_latest_check(o).get("unit_text"), _latest_check(o).get("lead_texts"))
                      for o in anchored):
                 flags.append(Flag(
                     "CITED_PROVISION_NOT_ENABLING", "low",
                     f"{label} contains no recognisable enabling language (version {last['version']}); another "
-                    "cited provision of the same act is enabling, so it is probably cited for its subject matter",
+                    "cited provision is enabling, so it is probably cited for its subject matter",
                 ))
             elif "[z textu" in c.get("text", ""):
                 flags.append(Flag(

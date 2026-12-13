@@ -316,8 +316,9 @@ def parse_regulation(html_text: str, reg_id: str) -> Regulation:
     pre_el = _find_preamble(root)
     preamble = norm(pre_el.text_content()) if pre_el is not None else ""
     citations = _parse_citations(pre_el) if pre_el is not None else []
-    if preamble:  # acts named in the text but not linked (all of them, or only some, as in 84/2015)
-        linked = {c.target for c in citations}
+    if preamble:  # acts named in the text but not linked (all of them, or only some, as in 84/2015),
+        # or linked only as a whole act without a section anchor (397/2014)
+        linked = {c.target for c in citations if c.anchor}
         citations += [c for c in citations_from_text(preamble) if c.target not in linked]
 
     body_root = _copy(root)
@@ -359,7 +360,7 @@ def parse_regulation(html_text: str, reg_id: str) -> Regulation:
 _FORM = (r"(?:všeobecne\s+záväzn\w*\s+(?:právn\w*\s+)?predpis\w*|vykonávac\w*\s+(?:právn\w*\s+)?predpis\w*"
          r"|vyhlášk\w*|výnos\w*|nariaden\w*\s+vlády|nariadením|nariadenia)")
 # Finite verb forms only: "ustanovené" (past participle) describes existing law, not a delegation.
-_VERB = (r"(?:ustanov(?:í|ia|uje|ujú)|upraví|upravia|určí|určia|vydá|vydajú|vydáva|vydávajú|prijme|prijmú"
+_VERB = (r"(?:ustanov(?:í|ia|uje|ujú)|upraví|upravia|určí|určia|vydá|vydajú|vydáva|vydávajú|prijme|prijmú|vyhlási|vyhlásia"
          r"|(?:môže|môžu|je\s+oprávnen\w*|sú\s+oprávnen\w*)\s+[^.;]{0,120}?"
          r"(?:vydávať|vydať|ustanoviť|prijať|upraviť|určiť))\b")
 _SAME_SENTENCE = r"[^.;]{0,400}?"
