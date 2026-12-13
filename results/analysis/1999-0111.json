@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Environment declaring the Vihorlat area (17 485.2428 ha, in the districts of Michalovce, Sobrance, Humenné and Snina) a protected landscape area. It lists the cadastral areas, defines the boundaries in an annex, states where the maps are deposited, and repeals the 1974 decree that first declared the area.",
+  "basis_assessment": [
+    {
+      "citation": "§ 13 ods. 1 zákona NR SR č. 287/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring by generally binding regulation a larger area, as a rule over 1 000 ha, to be a protected landscape area.",
+      "notes": "Directly covers § 1 and § 2."
+    },
+    {
+      "citation": "§ 13 ods. 3 zákona NR SR č. 287/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the conditions of protection of a protected landscape area and the delimitation of its boundaries.",
+      "notes": "Covers the boundary delimitation in the annex and the deposit of maps. The automatic check reads the citation partly as § 3 of the act, which is not enabling; the opening formula clearly means § 13 ods. 1 and 3."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex with the boundary description was not supplied. Act 287/1994 was replaced by Act 543/2002, whose transitional clause deems protected areas declared before it to be declared under the new act.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

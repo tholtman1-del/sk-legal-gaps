@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government regulation raising the child allowance from the statutory 500 Sk to 540 Sk with effect from 1 September 2004.",
+  "basis_assessment": [
+    {
+      "citation": "§ 8 ods. 2 zákona č. 600/2003 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Adjusting, as of 1 September of the current calendar year, the amount of the child allowance stated in § 8 ods. 1 (500 Sk per month).",
+      "notes": "The automatic check did not recognise the wording 'môže ... upraviť nariadenie vlády' as enabling, but it is an express authorisation of the Government. The regulation adjusts exactly that amount on the permitted date."
+    }
+  ],
+  "findings": [],
+  "limitations": "The regulation omits the word 'mesačne' that appears in the statute; it is read as replacing the monthly amount in § 8 ods. 1.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

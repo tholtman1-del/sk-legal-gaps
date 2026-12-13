@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Decree setting qualification requirements (education and length of practice) for mine managers, quarry managers, other responsible managers, designers, safety officers and persons directing the handling of serious accidents in mining and in activities carried out by mining methods. It also governs verification of their professional competence: examination before a commission of the district mining office, certificate valid for ten years and renewable for five, lapse after three years of inactivity, derogations, and transitional re-examination.",
+  "basis_assessment": [
+    {
+      "citation": "§ 5 ods. 3 zákona SNR č. 51/1988 Zb. v znení zákona SNR č. 499/1991 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Slovenský banský úrad",
+      "addressee_matches_issuer": false,
+      "delegated_subject_matter": "Requirements for the qualification and for the verification of professional competence of workers who carry out mining activities or activities carried out by mining methods, and of those who design objects, equipment and works forming part of such activities, unless regulated by a special regulation.",
+      "notes": "The subject matter of the decree fits the delegation exactly. However, the delegation as supplied (version 19920101) names the Slovak Mining Office, whereas the decree was issued by the Ministry of Economy of the Slovak Republic."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "celá vyhláška (úvodná veta a § 1 až § 8)",
+      "regulation_quote": "Ministerstvo hospodárstva Slovenskej republiky podľa § 5 ods. 3 zákona Slovenskej národnej rady č. 51/1988 Zb. o banskej činnosti, výbušninách a o štátnej banskej správe v znení zákona Slovenskej národnej rady č. 499/1991 Zb. ustanovuje:",
+      "gap_type": "WRONG_ISSUER",
+      "closest_delegation": "§ 5 ods. 3 zákona SNR č. 51/1988 Zb. v znení zákona SNR č. 499/1991 Zb.",
+      "delegation_quote": "Požiadavky na kvalifikáciu a overenie odbornej spôsobilosti pracovníkov, ktorí vykonávajú banskú činnosť alebo činnosť vykonávanú banským spôsobom, ... ustanoví Slovenský banský úrad všeobecne záväzným právnym predpisom.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "Art. 123 of the Constitution allows a central body to issue a decree only if a statute empowers that body. The cited delegation, in the only version supplied, empowers the Slovak Mining Office, not the Ministry of Economy. The decree is issued by the Ministry and cites the very provision that names the Mining Office, and it repeals an earlier decree of the Slovak Mining Office (104/1989 Zb.). If, by the time of issue (September 1993), the Mining Office's rule-making power had been transferred to the Ministry, for example by the act on the organisation of ministries or by an amendment of Act 51/1988 not reflected in the supplied version, there is no defect. No such transfer appears in the material, so confidence is low.",
+      "practical_consequence": "If the issuer lacked competence, the decree as a whole is unconstitutional under Art. 123. It could be challenged by petition under Art. 125(1)(b) and Art. 130 (e.g. by a group of MPs, the Government or the Prosecutor General), or referred by a court under Art. 144(2) in a dispute over refusal or withdrawal of a competence certificate. Annulment would remove the qualification and examination requirements for mine and quarry managers and safety staff until a new regulation was issued, which matters for mining safety. In practice the risk is reduced if the requirements have since been re-enacted under the current mining legislation; the automatic check notes that § 5 ods. 3 no longer reads as an enabling clause today.",
+      "harm_potential": "medium",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only the 1 January 1992 version of Act 51/1988 was supplied. The legislation on the organisation of central state administration in 1993 (Act 347/1990 Zb. as amended) and any amendment of Act 51/1988 between 1992 and September 1993 that might have transferred powers from the Slovak Mining Office to the Ministry of Economy were not supplied. The automatic check reports that § 5 ods. 3 no longer reads as an enabling clause in the current version of the act; whether a successor delegation exists (e.g. for the Main Mining Office) could not be established.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

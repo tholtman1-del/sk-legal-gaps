@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Environment, issued in agreement with the Ministry of Agriculture, dividing the Pieniny National Park into zones A to D (fifth to second degree of protection). It sets out their areas and cadastral territories, states where the maps are deposited, and repeals the 1979 act of the Ministry of Culture declaring the national natural monument Aksamitka.",
+  "basis_assessment": [
+    {
+      "citation": "§ 30 ods. 2 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky (for zones of a national park, in agreement with the Ministry of Agriculture)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring the zones of protected areas; for a national park, by generally binding regulation of the Ministry in agreement with the Ministry of Agriculture.",
+      "notes": "The opening formula records the required agreement. Covers §§ 1 to 6. It does not by itself cover repealing the declaration of a national natural monument (§ 7). The automatic check notes that the provision no longer reads as enabling today."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 7",
+      "regulation_quote": "Zrušuje sa úprava Ministerstva kultúry Slovenskej socialistickej republiky č. 9167/1979-OP z 30. novembra 1979 o vyhlásení národnej prírodnej pamiatky Aksamitka (registrovaná v čiastke č. 5/1980 Zb.).",
+      "gap_type": "MISCITED_BASIS",
+      "closest_delegation": "§ 30 ods. 2 zákona č. 543/2002 Z. z.",
+      "delegation_quote": "zóny v národnom parku ustanoví všeobecne záväzným právnym predpisom ministerstvo po dohode s ministerstvom pôdohospodárstva.",
+      "uncited_basis_that_would_cover_it": "§ 23 ods. 3 zákona č. 543/2002 Z. z.: „ministerstvo môže všeobecne záväzným právnym predpisom zrušiť ustanovenie prírodnej pamiatky za národnú prírodnú pamiatku; urobí tak vždy, ak sa národná prírodná pamiatka stane súčasťou vyhlásených zón chránenej krajinnej oblasti alebo národného parku (§ 30)“",
+      "explanation": "The only cited delegation authorises the Ministry to declare zones in a national park. Repealing the declaration of a national natural monument is a different act. It is, however, covered, and in fact required, by § 23 ods. 3 of the same act, which obliges the Ministry to revoke national natural monument status once the monument becomes part of declared zones. The defect is only the failure to cite that provision, a formal shortcoming under the Legislative Rules with no constitutional consequence.",
+      "practical_consequence": "None in practice. The Ministry had the power and the duty to revoke the status, and the site is protected within the park's zones. A court or the Constitutional Court would treat this as a citation error at most.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "§ 23 ods. 3 of Act 543/2002 is taken from the list of other enabling clauses supplied (versions 20040101 and 20040501). The annex with boundaries was not supplied, and the nature of the Aksamitka site (whether it is a cave and so a natural monument by law) was not confirmed in the material.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

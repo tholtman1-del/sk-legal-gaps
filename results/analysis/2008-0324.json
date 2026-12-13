@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education on the basic art school (základná umelecká škola). It covers the organisation of teaching (deputy directors, heads of art fields, class teachers, accompanists, preparatory, basic, extended and adult study), advisory bodies, lessons and choice of teacher, admission, progression and transfer, completion of study (including the dates on which study may end where fees are unpaid), classification grades, review of grades, re-sit examinations, school reports, commission examinations, supervision of pupils, and competitions.",
+  "basis_assessment": [
+    {
+      "citation": "§ 52 ods. 6 zákona č. 245/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo školstva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The manner of organising the educational process and study, admission of pupils, the course and completion of study, assessment and classification, commission examinations and competitions in basic art schools.",
+      "notes": "Express delegation to the issuer. The decree's own subject clause (§ 1) reproduces the delegation word for word, and every section falls within one of the listed matters."
+    },
+    {
+      "citation": "§ 14 ods. 5 písm. a) zákona č. 596/2003 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo školstva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on establishing, closing and organising schools and school facilities and on securing their educational work.",
+      "notes": "Supports the organisational provisions (deputy directors, advisory bodies). Act 596/2003 was repealed by Act 321/2025 at the end of 2025, but § 52 ods. 6 of Act 245/2008 remains in force and covers the decree."
+    }
+  ],
+  "findings": [],
+  "limitations": "The fee for basic art schools is set by the founder under § 49 ods. 4 of Act 245/2008. § 7 ods. 2 of the decree only limits the dates on which study may be terminated for non-payment, which is part of 'ukončovanie štúdia'. The provisions of Act 245/2008 on pupils' rights and on remedies against classification were not supplied. The rule that the result of a review is final (§ 9 ods. 4) was treated as part of the delegated rules on classification.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

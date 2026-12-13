@@ -1,0 +1,56 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Environment re-establishing the Protected Landscape Area Horná Orava (58 738 ha) and dividing it into zones A to D with the fifth to second degree of protection. It sets out the zones' areas and cadastral territories, states where the maps are deposited, and repeals the 1979 declaration of the area. It also deletes six items from the list of national nature reserves (17/2003), item 41 of the decree on state nature reserves (83/1993), and the declarations of the protected finds Spálený grúnik (1981) and Jelešňa (1988).",
+  "basis_assessment": [
+    {
+      "citation": "§ 18 ods. 1 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring a larger area to be a protected landscape area.",
+      "notes": "Covers § 1."
+    },
+    {
+      "citation": "§ 18 ods. 3 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the territorial protection of a protected landscape area, including the territorial and temporal scope of validity, and the delimitation of its boundaries.",
+      "notes": "Covers the boundary annex and maps."
+    },
+    {
+      "citation": "§ 22 ods. 3 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Revoking the designation of a nature reserve as a national nature reserve, obligatorily where it becomes part of the declared zones of a protected landscape area or national park.",
+      "notes": "Covers § 7 bod 2 (deleting items from the list of national nature reserves in 17/2003). It revokes only the 'national' status, not the reserve itself."
+    },
+    {
+      "citation": "§ 30 ods. 2 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "The nature protection body authorised to declare the protected area (for a protected landscape area, the Ministry)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring the individual zones of protected areas.",
+      "notes": "Covers §§ 2 to 5 (zones A to D). The automatic check notes that § 30 ods. 2 no longer reads as enabling today; the decree remains in force as a validly issued act."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 7 body 3, 4 a 5",
+      "regulation_quote": "Zrušujú sa: ... 3. bod 41 v prílohe vyhlášky Ministerstva životného prostredia Slovenskej republiky č. 83/1993 Z. z. o štátnych prírodných rezerváciách, 4. úprava Ministerstva kultúry Slovenskej socialistickej republiky č. 3253/1981-32 ... o vyhlásení chráneného náleziska Spálený grúnik ..., 5. ustanovenia výnosu Ministerstva kultúry Slovenskej socialistickej republiky č. 1161/1988-32 ... ktorými bola Jelešňa vyhlásená za chránenú.",
+      "gap_type": "WRONG_ISSUER",
+      "closest_delegation": "§ 22 ods. 3 a ods. 6, § 30 ods. 2 zákona č. 543/2002 Z. z.",
+      "delegation_quote": "ministerstvo môže všeobecne záväzným právnym predpisom zrušiť ustanovenie prírodnej rezervácie za národnú prírodnú rezerváciu ... Stupeň ochrany prírodnej rezervácie ..., vymedzenie jej hraníc ... ustanoví krajský úrad všeobecne záväznou vyhláškou.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "Under § 104 ods. 18 of Act 543/2002, areas declared under earlier law (state nature reserves, protected finds) are deemed nature reserves or other protected areas under the new act. For nature reserves the act gives the regional office (krajský úrad) power over their protection and boundaries (§ 22 ods. 6). The Ministry's own powers are to upgrade a reserve to national status (§ 22 ods. 2) and to revoke that status (§ 22 ods. 3). Points 3 to 5 of § 7 go further and repeal the underlying declarations of a reserve and two protected finds, which abolishes those protected areas. No supplied provision empowers the Ministry to abolish nature reserves or protected areas as such. The Ministry could argue that absorbing the sites into zones A and B under § 30 implies the power to repeal their separate declarations, and that a central body may repeal earlier ministerial acts. Confidence is low because the act's general provision on abolishing protected areas, if any, was not among the supplied clauses.",
+      "practical_consequence": "The sites keep protection through zones A and B (fifth and fourth degree), so the practical loss of protection is small. A landowner or an environmental NGO could raise the issue in proceedings concerning activities in these sites, inviting a court referral under Art. 144(2), or a petition could be filed under Art. 130. If the Court found that the Ministry lacked the power, points 3 to 5 would lose effect and the reserves would revive alongside the zones.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Act 543/2002 was supplied only in its enabling clauses and selected sections. Any general provision on abolishing (zrušenie) protected areas, and the provisions on the competence of regional offices (§ 67), were not supplied in full. The annexes with boundaries were not supplied. Whether the sites in points 3 to 5 were still separate reserves at the time, or had already been absorbed into the national nature reserves deleted under point 2, cannot be determined from the material.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

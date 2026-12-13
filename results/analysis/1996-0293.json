@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Environment publishing, in annexes, the list of protected sites (chránené areály) and the list of natural monuments carried over from the 1955 nature protection act, and declaring the natural monuments in Part A of Annex 2 to be national natural monuments.",
+  "basis_assessment": [
+    {
+      "citation": "§ 19 ods. 4 zákona NR SR č. 287/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky (via § 18 ods. 2)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Caves, abysses and natural waterfalls are natural monuments by law; the most important may be declared national natural monuments under § 18 ods. 2, which empowers the ministry to do so by generally binding regulation.",
+      "notes": "Not a delegation by itself (the automatic check confirms), but read with § 18 ods. 2 it supports declaring caves and waterfalls national natural monuments."
+    },
+    {
+      "citation": "§ 68 ods. 7 a 8 zákona NR SR č. 287/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Within one year of the act's entry into force, to determine by generally binding regulation which carried-over natural monuments become national natural monuments, and to compile and publish in the Collection of Laws the lists of natural monuments (ods. 7) and protected sites (ods. 8).",
+      "notes": "Valid transitional delegation that matches the decree exactly. Together with § 18 ods. 2 (a general power to declare national natural monuments), it covers § 3."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 68 ods. 7 and 8 required the lists and declarations to be made within one year of the act's entry into force. The act's effective date is not stated in the material, so it cannot be confirmed whether the decree of 30 September 1996 met that deadline. Even if it did not, such deadlines are generally treated as directory, and § 18 ods. 2 independently empowers the ministry to declare national natural monuments. The annexes listing the sites were not supplied. Act 287/1994 was replaced by Act 543/2002, whose transitional clause deems existing protected areas to be declared under the new act.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

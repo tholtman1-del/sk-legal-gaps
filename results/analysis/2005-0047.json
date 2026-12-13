@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Government approximation regulation transposing Directive 91/68/EEC on animal health conditions governing trade in ovine and caprine animals. It sets conditions for trade in sheep and goats for slaughter, fattening and breeding (residence periods, brucellosis status, scrapie-related requirements, no contact with animals of lower health status). It also covers national disease control programmes and disease-free status, the approval of assembly centres, dealers and their premises, transporters' duties and records, health certificates and TRACES entries, Commission on-the-spot checks, and reciprocal derogations.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the field of agriculture, within the limits of § 2 ods. 2.",
+      "notes": "Valid approximation basis for animal-health trade rules."
+    },
+    {
+      "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed rules on the veterinary requirements in § 3 ods. 1, including disease control, identification and registration, health requirements for movement of live animals (písm. a) bod 4), veterinary checks in trade with Member States and certification.",
+      "notes": "Squarely covers the regulation's subject. It has been removed from the current act, but the approximation basis remains."
+    }
+  ],
+  "findings": [],
+  "limitations": "The transport-of-animals legislation referred to for transporters (footnote 16) and the sanction provision referred to in § 14 ods. 5 (footnote 17) were not supplied. The duties of dealers, assembly centres and transporters (approval, record-keeping for three years, written declarations) were assessed as detailed health requirements for the movement of animals within § 3 ods. 1 písm. a) bod 4 and písm. d) of Act 488/2002, and as a faithful transposition of the Directive.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

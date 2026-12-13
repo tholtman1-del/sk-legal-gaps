@@ -1,0 +1,40 @@
+{
+  "regulation_summary": "Government approximation regulation transposing Directive 97/78/EC on veterinary checks of products entering the Community from third countries. It defines terms; requires that consignments enter only through border inspection posts with prior notice; sets out documentary, identity and physical checks, the certificate after checks, and the requirements for border inspection posts; and regulates channelled consignments, transit, free zones and customs warehouses, ship suppliers, re-import, the rejection, return or destruction of non-compliant consignments, exemptions for personal consignments, safeguard measures, Commission inspections, intensified checks, officer exchange programmes and training. Costs are placed on the person responsible for the load, and fines are imposed under §§ 43 and 45 of Act 488/2002.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the field of agriculture, within the limits of § 2 ods. 2 (no limits on fundamental rights, no matters reserved to statute, no new state body).",
+      "notes": "Valid approximation basis; veterinary import controls fall within agriculture."
+    },
+    {
+      "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed rules on the veterinary requirements in § 3 ods. 1, including (e) veterinary checks and inspections on import and transit of live animals and products from third countries, and on the information supplied to Member State authorities and the Commission.",
+      "notes": "Directly covers the subject matter (§ 3 ods. 1 písm. e)). The provision has since been removed from Act 488/2002, but the regulation also rests on 19/2002, which is still in force."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 8 ods. 7 druhá veta",
+      "regulation_quote": "Ak prevádzkareň neplní ohlasovacie požiadavky, štátna veterinárna a potravinová správa môže zrušiť rozhodnutie o schválení prevádzkarne a uložiť pokuty v súlade s charakterom vzniknutého rizika.",
+      "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "closest_delegation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.; § 2 ods. 2 zákona č. 19/2002 Z. z.",
+      "delegation_quote": "podrobnejšiu úpravu veterinárnych požiadaviek uvedených v odseku 1 ... Aproximačným nariadením nemožno upravovať ... ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "Elsewhere (§ 12 ods. 14, § 16 ods. 6) the regulation imposes fines only 'podľa osobitného predpisu' and refers to §§ 43 and 45 of Act 488/2002. Here it empowers the State Veterinary and Food Administration to impose fines 'v súlade s charakterom vzniknutého rizika', with no reference to a statutory offence or range. Administrative sanctions are matters for statute: a delegation to give 'podrobnejšiu úpravu veterinárnych požiadaviek' does not authorise the Government to create a sanction, and § 2 ods. 2 of Act 19/2002 bars approximation regulations from matters reserved to statute. If §§ 43 or 45 of Act 488/2002 already cover breaches of notification duties by approved establishments, the sentence merely points to them and there is no gap. Those provisions were not supplied, hence low confidence.",
+      "practical_consequence": "An approved establishment fined on this sentence alone could challenge the decision in an administrative court. The court could refer the provision to the Constitutional Court (Art. 144(2), Art. 125(1)(b)) or simply apply the statute directly and annul a fine that lacks a statutory basis. The practical effect is that such a fine is unenforceable. Withdrawal of approval, the more important measure, is not affected.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "§§ 6, 8, 33, 42, 43 and 45 of Act 488/2002 (organisation of veterinary administration, import checks, fees and sanctions) were referred to in footnotes but not supplied. Without §§ 43 and 45 it cannot be confirmed whether the fine in § 8 ods. 7 has a statutory counterpart. The many sentences stating that the State Veterinary and Food Administration 'určí' or 'prijme' details are read as executive or administrative acts implementing EU law, not as generally binding rules. Their legal form could not be assessed further.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture setting qualification requirements (education, practice, sensory assessment competence) for staff carrying out food inspection. It limits what staff with only secondary education may do, and provides for preparatory training (180 to 200 hours), a qualification examination before a commission set up by the ministry, the certificate, continuing education at least every three years, and transitional training of existing inspectors by the end of 2004. Costs are allocated to the employer, except the cost of a repeated examination, which the employee bears.",
+  "basis_assessment": [
+    {
+      "citation": "§ 25 ods. 3 zákona NR SR č. 152/1995 Z. z. v znení zákona č. 23/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo pôdohospodárstva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the requirements for qualification, professional competence and continuing education of employees carrying out food inspection.",
+      "notes": "Express delegation to the issuing ministry. It covers the qualification requirements, preparatory training, examination and continuing education. It says nothing about who bears the costs."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 4 ods. 7",
+      "regulation_quote": "Náklady na opakovanú kvalifikačnú skúšku znáša zamestnanec.",
+      "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "closest_delegation": "§ 25 ods. 3 zákona NR SR č. 152/1995 Z. z.",
+      "delegation_quote": "Podrobnosti o požiadavkách na kvalifikáciu a odbornú spôsobilosť a ďalšie vzdelávanie zamestnancov vykonávajúcich potravinový dozor ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation lets the Ministry set details of qualification and competence requirements and of continuing education. It does not authorise the Ministry to allocate between employer and employee the cost of an examination that the employer requires as a condition of the job. § 4 ods. 7 imposes a financial obligation on employees (Art. 13 ods. 1 písm. a) Constitution) that no supplied statute provides for. It also departs from the general labour-law principle that the employer bears the cost of deepening qualifications it requires. § 5 ods. 4 of the decree itself places all other training costs on the employer. The Labour Code was not supplied, so the conflict with it is not asserted as contra legem.",
+      "practical_consequence": "Food inspectors of the State Veterinary and Food Administration and the public-health authorities who fail the first examination must pay for the retake. An affected employee could refuse to pay or claim reimbursement in a labour-law action; the court could disregard the provision as lacking a statutory basis or refer it under Art. 144(2). A petition under Art. 130 is also possible. The amounts are small and the effect is limited to a few employees.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "The Labour Code (Act 311/2001) provisions on employers' obligations to pay for deepening qualifications, and the civil-service and public-service legislation that may govern these employees, were not supplied. The automatic check notes that § 25 ods. 3 no longer reads as an enabling clause in the current version of Act 152/1995. Whether the decree has since lost its basis was not assessed further, because the material for the current version was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

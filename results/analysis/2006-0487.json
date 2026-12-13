@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Decree of the Ministry of Health transposing Directive 2005/61/EC and Directive 2005/62/EC. It sets out, by reference to annexes, the standards and specifications of the quality system in blood establishments, the data for blood traceability records, the content and forms for notifying serious adverse reactions and events, the criteria for assessing imputability, and the forms for annual reports.",
+  "basis_assessment": [
+    {
+      "citation": "§ 44 ods. 8 zákona č. 140/1998 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the requirements for traceability of blood, blood components and transfusion medicinal products, the form and manner of notifying serious adverse reactions and events, the evaluation of their causes, and the standards and specifications of the quality system in blood establishments.",
+      "notes": "Express delegation to the issuing ministry. Each provision of the decree reproduces one element of the delegated subject matter. Act 140/1998 was repealed by Act 362/2011 with effect from 1 December 2011."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "celá vyhláška (§ 1 až § 3)",
+      "regulation_quote": "Ministerstvo zdravotníctva Slovenskej republiky podľa § 44 ods. 8 zákona č.140/1998 Z. z. ... ustanovuje",
+      "gap_type": "BASIS_LATER_REPEALED",
+      "closest_delegation": "§ 44 ods. 8 zákona č. 140/1998 Z. z. (zrušený zákonom č. 362/2011 Z. z.); prechodné ustanovenie § 143 ods. 7 zákona č. 362/2011 Z. z.",
+      "delegation_quote": "Podrobnosti o požiadavkách na sledovanie krvi, zložiek z krvi a transfúznych liekov ... ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.",
+      "uncited_basis_that_would_cover_it": "§ 141 ods. 1 písm. f) zákona č. 362/2011 Z. z. (on which the replacement measure of the Ministry was issued)",
+      "explanation": "The decree was validly issued under § 44 ods. 8 of Act 140/1998, and its content stays within that delegation. The enabling act was repealed by Act 362/2011. According to the supplied automatic checks, § 143 ods. 7 of Act 362/2011 kept implementing regulations under the old act in force only until regulations issued under the new act took effect. A replacement Ministry of Health measure on the same subject was issued under § 141 ods. 1 písm. f) of Act 362/2011 (announced as 73/2016). On that information the decree lost its force in 2016. It is nonetheless still recorded as in force. The defect is not in the decree's content but in its continued listing without a valid basis. Confidence rests on the supplied triage note, which could not be verified against the text of Act 362/2011.",
+      "practical_consequence": "Blood establishments and the State Institute for Drug Control could rely on outdated forms and annexes while the replacement measure governs. Because the content largely overlaps, the substantive harm is small; the main issue is legal certainty. No Constitutional Court proceedings are needed. The Ministry or the Slov-Lex editors can correct the record by noting that the decree has lapsed, or the Ministry could formally repeal it.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "The annexes of the decree were not supplied, so their detailed content was not reviewed. Act 362/2011 (§ 141 ods. 1 písm. f) and § 143 ods. 7) and the replacement measure announced as 73/2016 were not supplied. The finding on lapse relies on the automatic check notes in the prompt.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

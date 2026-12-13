@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Short Government approximation regulation transposing Directive 2004/68/EC on animal health rules for imports and transit of live ungulates. It permits imports and transit only from listed third countries, requires each consignment to be accompanied by an original veterinary certificate, and sets formal requirements for certificates (language, pages, unique number, time of issue). It repeals Government Regulation 284/2003 with effect from 1 January 2006.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the field of agriculture, within the limits of § 2 ods. 2.",
+      "notes": "Valid approximation basis."
+    },
+    {
+      "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed rules on the veterinary requirements of § 3 ods. 1, including requirements for imports of live animals from third countries (písm. a) bod 5), veterinary checks on import and transit (písm. e)) and certification (písm. f)).",
+      "notes": "Directly covers import and certification requirements for live ungulates. It has been removed from the current act, but the approximation basis remains."
+    }
+  ],
+  "findings": [],
+  "limitations": "None material. The provisions of Act 488/2002 referred to in footnotes (§ 2, § 6) were not supplied, but they are definitional and organisational.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

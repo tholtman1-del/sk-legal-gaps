@@ -1,0 +1,40 @@
+{
+  "regulation_summary": "Government regulation setting out the procedure of the Slovak Land Fund when providing substitute land to persons entitled to restitution under Acts 229/1991 and 503/2003. It covers the invitation to a hearing on the offer at least 14 days in advance, the binding nature of the offer, a presumption of refusal if the entitled person does not attend, handling of land proposed by the entitled person, the order in which districts are searched for substitute land, and the drafting of the agreement and the transfer contract and their approval inside the Fund.",
+  "basis_assessment": [
+    {
+      "citation": "§ 16 ods. 6 zákona č. 229/1991 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed rules on the procedure of the Land Fund when providing substitute land ('Postup pozemkového fondu pri poskytovaní náhradných pozemkov podrobnejšie upraví vláda').",
+      "notes": "Valid delegation limited to the Fund's procedure. It does not authorise changing the substantive conditions of the claim to compensation."
+    },
+    {
+      "citation": "§ 6 ods. 10 zákona č. 503/2003 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed rules on the procedure of the Slovak Land Fund when providing substitute land; § 6 ods. 7 (version from 1 June 2010) adds that the details of the hearing on the offer are set by this regulation.",
+      "notes": "Valid procedural delegation. Under § 6 ods. 11 písm. a), compensation is paid in money if the entitled person did not propose land and 'nesúhlasí s prevodom ponúknutého náhradného pozemku'. The automatic check reports that § 6 ods. 10 no longer reads as enabling in the 2026 version; the regulation is being repealed by 304/2026, so this has no practical effect."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 1 ods. 1 posledná veta",
+      "regulation_quote": "Ak sa oprávnená osoba na prerokovanie ponuky pozemku nedostaví ani písomne neodôvodní neúčasť na prerokovaní, má sa za to, že s prevodom ponúknutého pozemku nesúhlasí.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 6 ods. 10 a ods. 7 zákona č. 503/2003 Z. z.; § 16 ods. 6 zákona č. 229/1991 Zb.",
+      "delegation_quote": "Postup Slovenského pozemkového fondu pri poskytovaní náhradných pozemkov podrobnejšie upraví vláda Slovenskej republiky nariadením.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegations allow the Government to detail the Fund's procedure. The regulation goes further and creates a legal fiction: an entitled person who does not attend the hearing and gives no written reason is deemed to refuse the offered land. Under § 6 ods. 11 písm. a) of Act 503/2003, refusal ('nesúhlasí s prevodom ponúknutého náhradného pozemku') converts the restitution claim from land into money. The fiction therefore decides when a statutory property claim (Art. 20 Constitution) changes in substance. It is not a procedural detail of the Fund. The statute itself sets the preclusive rules it wants, such as the five-working-day limit for the claimant's own proposals in § 6 ods. 7, and contains no presumption of refusal. A court could read the fiction as merely procedural, since the claimant is invited in writing and may excuse absence in writing. That reading and the 14-day notice keep confidence at medium.",
+      "practical_consequence": "Restitution claimants who miss the hearing, for example through late delivery or illness without a written excuse, could lose land compensation and receive only money, usually valued at historical prices. A claimant could raise the issue in a civil action against the Fund for transfer of substitute land. The general court could refuse to apply the presumption as exceeding the statute or refer it to the Constitutional Court under Art. 144(2) and Art. 125(1)(b). If the Court agreed, the provision would lose effect. Its practical reach is limited by the regulation's announced repeal by 304/2026.",
+      "harm_potential": "medium",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Act 330/1991 on the Land Fund and the other footnoted provisions were not supplied. The version of Act 503/2003 supplied for the issue date (20100601) already contains § 6 ods. 7 on the hearing, which supports the procedural parts of the regulation. Whether case law treats non-attendance as refusal under the statute itself could not be checked.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}
