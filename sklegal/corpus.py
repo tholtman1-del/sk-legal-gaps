@@ -13,6 +13,7 @@ from __future__ import annotations
 import difflib
 import json
 import re
+import subprocess
 from dataclasses import asdict
 from datetime import date
 from pathlib import Path
@@ -48,6 +49,16 @@ def best_match(doc, text: str) -> tuple[float, str | None, str]:
         if r > best[0]:
             best = (r, el.getparent().get("id"), t)
     return best
+
+
+def _files_containing(directory: Path, needle: str) -> list[Path]:
+    """Cached version pages containing a fixed string (grep is much faster than reading in Python)."""
+    try:
+        out = subprocess.run(["grep", "-lFr", "--include=static__SK__ZZ__*__*__*.html*", needle, str(directory)],
+                             capture_output=True, text=True, check=False).stdout
+        return [Path(x) for x in out.splitlines()]
+    except FileNotFoundError:  # no grep: slow path
+        return [f for f in directory.glob("static__SK__ZZ__*__*__*.html*") if needle.encode() in f.read_bytes()]
 
 
 def _split_id(act_id: str) -> tuple[int, int]:
@@ -141,12 +152,12 @@ class CorpusBuilder:
         found: set[str] = set()
         for rid in ids:
             num, year = rid.split("/")
-            needle = f"{num}/{year}".encode()
+            needle = f"{num}/{year}"
             pat = re.compile(rf"č\.\s*{num}/{year}\s*Z\.\s*z\.")
-            for f in self.sl.cache_dir.glob("static__SK__ZZ__*__*__*.html*"):
+            for f in _files_containing(self.sl.cache_dir, needle):
                 m = re.match(r"static__SK__ZZ__(\d{4})__(\d+)__", f.name)
                 act = f"{int(m.group(2))}/{m.group(1)}" if m else None
-                if not act or act in exclude or act in found or act == rid or needle not in f.read_bytes():
+                if not act or act in exclude or act in found or act == rid:
                     continue
                 t = P.norm(P._doc(f.read_text(encoding="utf-8", errors="replace")).text_content())
                 for mm in pat.finditer(t):
