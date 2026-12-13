@@ -363,7 +363,19 @@ def is_delegation(text: str) -> bool:
 
 
 def find_element(doc, anchor: str):
-    return doc.get_element_by_id(anchor, None)
+    """Element for a citation anchor. Links omit the `.text` segment Slov-Lex puts in the ids of units
+    inside a § without numbered paragraphs (`paragraf-62.pismeno-g` -> `paragraf-62.text.pismeno-g`)."""
+    el = doc.get_element_by_id(anchor, None)
+    if el is not None:
+        return el
+    top = anchor.split(".")[0]
+    for cand in doc.xpath(f'//*[starts-with(@id, "{top}.")]'):
+        cid = cand.get("id")
+        if cid.endswith((".text", ".oznacenie", ".nadpis")):
+            continue
+        if re.sub(r"\.text(?=\.|$)", "", cid) == anchor:
+            return cand
+    return None
 
 
 def lead_texts(el) -> list[str]:

@@ -201,14 +201,20 @@ class CorpusBuilder:
         return sorted(found)
 
     def add_carry_over(self, record: dict) -> None:
-        """For cited acts that have lapsed, look for a transitional clause keeping the regulation alive."""
+        """Look for a transitional clause keeping the regulation alive when a cited act has lapsed or a
+        cited provision has disappeared (the clause may sit in the repealing act or in any other act)."""
         ids = [record["id"], *record.get("amends", {})]
+        found: set[str] = set()
         for a in record["acts"].values():
             st = a.get("status") or {}
             if not st.get("in_force") and st.get("ends_on"):
                 reps = st.get("repealed_by") or []
                 st["carried_over_by"] = self.carried_over_by(ids, reps) or \
                     self.carried_over_in_cache(ids, set(reps) | set(record.get("amends", {})))
+                found |= set(st["carried_over_by"])
+        if not found and any(c.get("current_found") is False for c in record["citations"]):
+            found |= set(self.carried_over_in_cache(ids, set(record.get("amends", {}))))
+        record["carried_over_by"] = sorted(found)
 
     def refresh_status(self, record: dict) -> dict:
         """Recompute status fields of a stored record (cheap: histories and current pages only)."""

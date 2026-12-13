@@ -106,3 +106,15 @@ def test_area_from_cited_letter_of_approximation_act():
          "regulation": {"issuer": "Slovenskej republiky"},
          "citations": [{"target": "19/2002", "checks": [{"unit_text": "g) ochrany spotrebiteľa,"}]}]}
     assert classify(r) == {"primary": "goods_consumer", "areas": ["goods_consumer"], "basis": "cited_text"}
+
+
+def test_find_element_without_text_segment():
+    import lxml.html
+    from sklegal.parse import find_element
+    doc = lxml.html.fromstring('<html><body><div id="paragraf-62" class="paragraf">'
+                               '<div id="paragraf-62.text" class="text">Ministerstvo ustanoví</div>'
+                               '<div id="paragraf-62.text.pismeno-g" class="pismeno">'
+                               '<div id="paragraf-62.text.pismeno-g.text" class="text">g) podrobnosti</div></div>'
+                               '</div></body></html>')
+    assert find_element(doc, "paragraf-62.pismeno-g").get("id") == "paragraf-62.text.pismeno-g"
+    assert find_element(doc, "paragraf-62.pismeno-z") is None

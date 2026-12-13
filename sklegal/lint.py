@@ -89,6 +89,12 @@ def lint_record(r: dict) -> list[Flag]:
                     "BASIS_RENUMBERED", "info",
                     f"{label} is now {moved} in the version in force today; the delegation survives",
                 ))
+            elif r.get("carried_over_by"):
+                flags.append(Flag(
+                    "BASIS_CARRIED_OVER", "info",
+                    f"{label} no longer exists today, but {', '.join(r['carried_over_by'])} keeps the regulation "
+                    "in force by a transitional clause",
+                ))
             else:
                 flags.append(Flag(
                     "BASIS_GONE_WHILE_IN_FORCE", "medium",

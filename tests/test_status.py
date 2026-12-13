@@ -108,3 +108,12 @@ def test_delegation_match_finds_moved_and_reworded_clause():
     </div></body></html>"""
     m = delegation_match(lxml.html.fromstring(html), "j) uznané spôsoby autorizácie podľa § 23 ods. 2.")
     assert m["anchor"] == "paragraf-59.odsek-2.pismeno-a" and m["score"] >= 0.75
+
+
+def test_lint_gone_provision_carried_over():
+    c = {"target": "131/2002", "anchor": "paragraf-108a.odsek-9", "text": "", "label": "§ 108a ods. 9",
+         "checks": [{"version": "20200901", "found": True, "unit_text": "x", "lead_texts": [], "paragraf_text": ""}],
+         "current_found": False, "current_version": "20250201", "current_best_match": {"ratio": 0.59}}
+    r = _rec(citations=[c], acts={}, carried_over_by=["172/2005"])
+    codes = _codes(r)
+    assert ("BASIS_CARRIED_OVER", "info") in codes and ("BASIS_GONE_WHILE_IN_FORCE", "medium") not in codes
