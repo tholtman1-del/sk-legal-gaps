@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Pre-accession approximation regulation of the Government (transposing Commission Directive 98/22/EC) setting minimum conditions (in annex 1) for inspection posts other than the place of destination where plant-health checks of plants and plant products from third countries are carried out.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva",
+   "notes": "Valid."
+  },
+  {
+   "citation": "§ 30b zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "nariadenie na vykonanie článku 78 Európskej dohody o pridružení",
+   "notes": "An express authorisation of the Government, which the automatic check missed. Act 285/1995 was repealed by Act 193/2005."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (minimum conditions) and Regulation 75/2004 were not supplied. Continued relevance after accession and the repeal of Act 285/1995 was not assessed; plant-health import controls are now governed by EU regulations.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

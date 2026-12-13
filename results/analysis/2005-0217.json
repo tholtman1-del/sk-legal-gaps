@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance defining the own funds of supplementary pension management companies (core and additional own funds, deductions, subordinated debt), how compliance with capital adequacy is shown (quarterly report to the supervisor, form in annex), and, by reference to the decree for pension funds (48/2005), the valuation of assets in supplementary pension funds.",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 ods. 6 zákona č. 650/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo financií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "vymedzenie vlastných zdrojov, spôsob výpočtu, spôsob preukazovania primeranosti vlastných zdrojov, metodika všeobecných prevádzkových nákladov, určenie hodnoty spravovaného majetku",
+   "notes": "Covers § 1–6. The automatic check says § 33(6) no longer reads as a delegation in the version in force today; its current text was not supplied."
+  },
+  {
+   "citation": "§ 55 ods. 1 zákona č. 650/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo financií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "metódy a postupy stanovenia hodnoty majetku v doplnkových dôchodkových fondoch",
+   "notes": "Covers § 7. Applying the pension-fund valuation decree by reference is a legitimate way to set the methods. The automatic check says this provision too no longer reads as a delegation today."
+  }
+ ],
+ "findings": [],
+ "limitations": "Per the automatic checks, neither § 33(6) nor § 55(1) of Act 650/2004 reads as a delegation in the current version (20260110), and their earlier text was not found elsewhere. The powers may have moved to the National Bank of Slovakia as supervisor, which would leave this decree without a current basis (BASIS_LATER_REPEALED) or overlapping an NBS measure. The current versions of the act and any transitional provisions were not supplied and no triage note confirms it, so this is not flagged as a finding. Decree 48/2005, referred to in § 7, was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

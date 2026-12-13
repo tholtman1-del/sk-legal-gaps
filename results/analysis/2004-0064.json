@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Pre-accession approximation regulation of the Government on plant-health 'protected zones' (transposing EC acts): surveys and action programmes needed for recognition of a protected zone, rules for moving plants and plant products through and within protected zones, and the list of recognised Community protected zones.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva",
+   "notes": "Valid; § 2(2) excludes limits of fundamental rights and new state bodies."
+  },
+  {
+   "citation": "§ 30b zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "nariadenie na vykonanie článku 78 Európskej dohody o pridružení (plant health approximation)",
+   "notes": "The automatic check missed that this is an express authorisation of the Government ('je oprávnená vydať nariadenie'). Act 285/1995 was repealed by Act 193/2005 from 1 Jun 2005; § 2(1)(k) of Act 19/2002 remains."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 2(4) gives survey staff and persons authorised by the control institute the right 'vstupovať na všetky príslušné pozemky a odoberať vzorky'. That is a potential interference with property rights, which an approximation regulation may not set (§ 2(2) of Act 19/2002). It is not flagged because footnote 7 refers to § 22(4) of Act 285/1995, which probably confers inspection and entry powers on phyto-inspectors and authorised persons, and that provision was not supplied. Regulation 75/2004 and the annexes were supplied only in part. The current relevance after EU accession and the repeal of Act 285/1995 was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

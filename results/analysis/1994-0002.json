@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health setting hygiene requirements for foreign substances (additives, contaminants, pesticide and veterinary residues) in foodstuffs: definitions, maximum permitted levels in annexes 1–4, conditions of use, purity, labelling of additives on consumer packaging, ministerial authorisation of unlisted substances, and transitional adaptation of technical standards.",
+ "basis_assessment": [
+  {
+   "citation": "§ 70 ods. 1 písm. b) zákona č. 20/1966 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "všeobecne záväzné predpisy o utváraní a ochrane zdravých životných podmienok",
+   "notes": "A broad general empowerment of the kind common in pre-1989 statutes. Courts accepted it as an express delegation, and it covers hygiene limits for substances in food. Act 20/1966 was repealed by Act 277/1994 from 1 Jan 1995; per the automatic checks there is no carry-over clause."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "whole decree (§ 1–8, annexes)",
+   "regulation_quote": "Touto vyhláškou sa ustanovujú hygienické požiadavky na cudzorodé látky v potravinách ...",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 70 ods. 1 písm. b) zákona č. 20/1966 Zb.",
+   "delegation_quote": "... Ministerstvo zdravotníctva najmä ... b) odborne usmerňuje starostlivosť o zdravie ľudu a vydáva všeobecne záväzné predpisy o utváraní a ochrane zdravých životných podmienok",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Act 20/1966 (including § 70) was repealed by Act 277/1994 from 1 Jan 1995 without a carry-over clause. Per the triage note, limits for foreign substances in food moved to the Food Codex under Act 152/1995 and are now set by directly applicable EU regulations (e.g. 1881/2006, 2023/915). The decree is still listed as in force, with its own maximum levels, labelling duty (§ 5) and ministerial exemptions (§ 7), but without any enabling provision. It is not void automatically, but it conflicts in substance with the EU regime that prevails.",
+   "practical_consequence": "Food business operators and inspectors apply EU law, which takes precedence, so the practical risk is small. A party could still invoke an outdated national limit or the § 7 exemption procedure in a dispute, which would create confusion. The decree should be expressly repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annexes with the limits were not supplied. Acts 277/1994 and 152/1995 and the Food Codex were not supplied; the repeal and replacement are taken from the automatic checks. Whether a later act implicitly repealed the decree was not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

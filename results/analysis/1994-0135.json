@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice (agreed with the Ministry of Interior) on how courts, the Police Force and the Prison and Court Guard Corps carry out the criminal penalty of expulsion: exchange of judgments, travel documents, scheduling, escort and handover, protocols, release if the police fail to take over, and costs (personal and travel costs borne by the convict).",
+ "basis_assessment": [
+  {
+   "citation": "§ 391a ods. 3 Trestného poriadku (zákon č. 141/1961 Zb.)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti po dohode s Ministerstvom vnútra (presumed from the opening formula)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "presumably the procedure for executing the penalty of expulsion",
+   "notes": "The text of § 391a(3) was not supplied (cited by name only), so the existence and scope of the delegation cannot be verified. Per the triage note, Act 141/1961 was repealed by Act 301/2005 from 1 Jan 2006 with no carry-over. The new Code of Criminal Procedure regulates execution of expulsion itself (§§ 441–444) and delegates no decree."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "whole decree (§ 1–8)",
+   "regulation_quote": "Táto vyhláška upravuje postup Ministerstva spravodlivosti ..., súdov, Policajného zboru a Zboru väzenskej a justičnej stráže ... pri výkone trestu vyhostenia ...",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 391a ods. 3 zákona č. 141/1961 Zb. (Trestný poriadok)",
+   "delegation_quote": "",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree implements § 391a(3) of the old Code of Criminal Procedure, which was repealed by Act 301/2005 from 1 Jan 2006 without a carry-over clause. The new Code governs execution of expulsion directly and contains no delegation for a ministerial decree. The decree is still listed as in force, although it refers to the old Code (§ 67, § 327) and old Criminal Code (§ 57) provisions, and it contains rules touching personal liberty and court decisions (§ 5(1) on the timing of release from custody, § 7 on release) and costs borne by the convict (§ 8(2)). It is not void automatically, but it no longer has any statutory basis and partly overlaps or conflicts with the new Code.",
+   "practical_consequence": "Authorities may still use it as guidance alongside §§ 441–444 of the new Code, which risks inconsistent practice in custody and expulsion matters. A convict charged expulsion costs under § 8(2), or affected by a custody decision timed under § 5, could challenge this in court (Art. 144(2) referral). The decree should be repealed.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The text of § 391a(3) of Act 141/1961 was not supplied, so it cannot be checked whether the original decree stayed within its delegation (e.g. § 5(1), which directs courts on the timing of custody release, and § 8(2), which charges costs to the convict). Act 301/2005 was not supplied; the repeal and replacement are taken from the triage note.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

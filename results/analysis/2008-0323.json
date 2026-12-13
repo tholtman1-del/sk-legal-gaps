@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Education on special educational facilities (therapeutic-educational sanatoria, diagnostic centres, re-education centres and their departments): their focus, group sizes, staffing, leave and absconding, protective measures and the equipment of protective and quarantine rooms, personal equipment of children and individual re-education programmes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 129 zákona č. 245/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo školstva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o organizácii výchovno-vzdelávacieho procesu v špeciálnych výchovných zariadeniach, individuálnych reedukačných programoch, formách a metódach reedukácie, výchovných a diagnostických skupinách, opatreniach vo výchove, ochranných opatreniach, finančnom a hmotnom zabezpečení detí, personálnom, finančnom, materiálno-technickom a priestorovom zabezpečení, vybavení karanténnej a ochrannej miestnosti, dokumentácii",
+   "notes": "Broad delegation that covered the whole decree when issued (2008). Per the automatic checks and triage, § 129 was deleted with effect from 1 Jan 2026 by Act 323/2025 and does not exist in the version in force today; the new § 128 delegates a narrower set of matters for 'výchovné zariadenia'. The text of the new § 128 and of Act 323/2025 was not supplied."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "whole decree, in particular § 1–8, § 14 and § 15 (organisation of the educational process, re-education programmes, forms and methods, groups)",
+   "regulation_quote": "Táto vyhláška upravuje podrobnosti o organizácii výchovno-vzdelávacieho procesu v špeciálnych výchovných zariadeniach, o individuálnych reedukačných programoch, formách a metódach výchovy a vzdelávania uplatňovaných v procese reedukácie, o výchovných skupinách, diagnostických skupinách, ochranných opatreniach ...",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 129 zákona č. 245/2008 Z. z. (version 20080901; deleted from 1 Jan 2026)",
+   "delegation_quote": "Ministerstvo školstva ustanoví všeobecne záväzným právnym predpisom podrobnosti o organizácii výchovno-vzdelávacieho procesu v špeciálnych výchovných zariadeniach, o individuálnych reedukačných programoch, formách a metódach výchovy a vzdelávania uplatňovaných v procese reedukácie ...",
+   "uncited_basis_that_would_cover_it": "New § 128 of Act 245/2008 (from 1 Jan 2026) may cover parts (internal structure, admission/discharge, absconding, staffing, pocket money, holding rooms) per the triage note; its text was not supplied.",
+   "explanation": "The decree is still in force, but its only cited basis, § 129 of the School Act, was deleted with effect from 1 Jan 2026 and the automatic check finds no surviving counterpart. According to the triage note, no transitional clause keeps decrees under § 129 alive and the decree has not been repealed or replaced. Parts that match the narrower new § 128 (e.g. absconding in § 10, staffing in § 13, protective rooms in § 11) may still have a basis, at most with a miscitation. Parts outside it, such as organisation of the educational process, re-education programmes and methods (§ 1–8, § 14–15), have lost their enabling provision. In Slovak law such a decree is not void automatically; it remains formally in force until repealed or annulled under Art. 125.",
+   "practical_consequence": "Directors, staff, courts and child-protection bodies keep applying rules on group sizes, leave and protective rooms whose legal footing is now uncertain. These rules partly protect children placed by court order (e.g. room standards, health checks during isolation). A court in a dispute over a child's treatment could refer the question under Art. 144(2), or a petition under Art. 130 could be filed, and the Court could find the parts outside § 128 without a basis. The ministry should issue a replacement decree under § 128 and repeal this one.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The text of Act 323/2025, of the new § 128 of Act 245/2008 and of any transitional provisions (e.g. § 161y) was not supplied; their content is taken from the automatic triage note only, so which provisions of the decree remain covered cannot be verified. Statutory provisions referred to by the decree (§ 121, § 122, § 125) were not supplied. The annex on recommended staffing was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance exempting from import duty goods contributed in kind by foreign persons to Slovak companies, cooperatives and banks engaged in production (minimum foreign share and contribution, new goods not comparable to domestic ones, two-year use obligation), for goods imported from 1 Jan 1998 to 31 Dec 1999.",
+ "basis_assessment": [
+  {
+   "citation": "§ 20 ods. 1 zákona NR SR č. 180/1996 Z. z. (Colný zákon)",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (financií)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "prípady, keď je tovar oslobodený od cla vzhľadom na jeho konečné použitie, a podmienky oslobodenia",
+   "notes": "Covers § 1–3. Act 180/1996 was repealed by Act 238/2001 from 1 Jul 2001; since EU accession customs duties are governed by EU law."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "whole decree",
+   "regulation_quote": "Ustanovenia tejto vyhlášky sa uplatnia len na tovar dovezený od účinnosti tejto vyhlášky do 31. decembra 1999 za podmienok uvedených v tejto vyhláške.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 20 ods. 1 zákona NR SR č. 180/1996 Z. z.",
+   "delegation_quote": "Prípady, keď je tovar oslobodený od cla vzhľadom na jeho konečné použitie, ako aj podmienky, za ktorých je tovar oslobodený od cla, ustanoví ministerstvo všeobecne záväzným právnym predpisom.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree was validly issued, but the Customs Act 180/1996 was replaced by Act 238/2001 from 1 Jul 2001 without a carry-over clause, and since 2004 customs duties are exclusively EU law. The decree covered only imports up to 31 Dec 1999 (§ 3), and its two-year use condition expired by the end of 2001 at the latest. It has had no possible application for over twenty years but was never repealed and is still listed as in force.",
+   "practical_consequence": "None in practice; it is a dead letter in the register that should be formally repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 238/2001 and its transitional provisions were not supplied; the repeal is taken from the automatic checks.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

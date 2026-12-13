@@ -1,0 +1,48 @@
+{
+ "regulation_summary": "Pre-accession approximation regulation of the Government transposing EC rules on identification and registration of cattle (ear tags, database, passports, holding registers) and labelling of beef (compulsory and voluntary labelling, approval of specifications), with enforcement measures. Under § 22, § 1–5 and § 7–21 ceased to have effect on EU accession (1 May 2004); essentially only § 6 (passports) remains effective.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva (Europe Agreement)",
+   "notes": "Valid, but § 2(2) excludes from approximation regulations the limits of fundamental rights and other matters reserved to statute."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (vrátane identifikácie a registrácie zvierat) a poskytovanie informácií orgánom členských štátov a Komisii",
+   "notes": "Valid when issued; Act 488/2002 was later replaced by Act 39/2007."
+  },
+  {
+   "citation": "§ 18 ods. 1 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "druhy zvierat podliehajúce identifikácii a systém ich identifikácie a registrácie",
+   "notes": "Valid; covers ear tags, passports, registers, database. § 18(6) of the act itself sets the beef labelling duty."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 20 ods. 5",
+   "regulation_quote": "Ak držiteľ zvieraťa nemôže do dvoch pracovných dní preukázať jeho identifikáciu, regionálna veterinárna a potravinová správa okamžite nariadi jeho usmrtenie pod dozorom príslušného orgánu a bez možnosti úhrady vzniknutej škody.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 18 ods. 1 zákona č. 488/2002 Z. z.; § 2 ods. 2 zákona č. 19/2002 Z. z.",
+   "delegation_quote": "Druhy zvierat, ktoré podliehajú identifikácii, a systém ich identifikácie a registrácie ustanoví nariadenie vlády Slovenskej republiky ... / Aproximačným nariadením nemožno upravovať medze základných práv a slobôd, ... a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision creates a mandatory administrative sanction: the killing of a privately owned animal, with compensation expressly excluded, for failure to prove identification. That is a serious interference with ownership (Art. 20 Constitution), and its limits may be set only by statute (Art. 13(2)). A delegation to lay down 'the system of identification and registration' covers ear tags, passports, registers and databases, not a sanction that destroys property without compensation. § 2(2) of Act 19/2002 expressly forbids approximation regulations from setting limits on fundamental rights. Nothing in the supplied text of Act 488/2002 provides for killing unidentified animals or excludes compensation. The rule mirrors an EC Commission regulation, but before accession that regulation had no direct effect in Slovakia.",
+   "practical_consequence": "Between 1 Aug 2003 and 1 May 2004 (when § 20 ceased to have effect under § 22), a farmer whose animal was ordered killed could challenge the decision in administrative court, and the court could refer the provision under Art. 144(2). Compensation could then be claimed. After accession the matter is governed by directly applicable EU law, so the defect is now historical, but past decisions may have been unlawful.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 3 and § 18 of Act 488/2002 and the enabling clauses were supplied; § 40 (compensation of costs and damage), § 45 (sanctions) and the provisions on veterinary measures may contain a statutory basis for killing animals or excluding compensation, which would weaken the finding. The annexes were not supplied. The current status of § 6 after the repeal of Act 488/2002 by Act 39/2007 was not assessed in detail; § 2(1)(k) of Act 19/2002 still exists.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

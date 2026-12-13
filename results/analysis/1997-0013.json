@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture on the inspection of imported plants, plant products and other objects that may carry harmful organisms: inspection requirements (annex 1), exempt items (annex 2), the border crossings where inspection takes place (annex 3), and the condition that only pest-free consignments may be released for free circulation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 4 zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (pôdohospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "fytosanitárne podmienky na povolenie dovozu, vývozu a prevozu rastlín, rastlinných produktov a predmetov",
+   "notes": "Covers § 2 and § 3(2)."
+  },
+  {
+   "citation": "§ 5 ods. 6 zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (pôdohospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "miesta na vykonanie kontroly podľa § 5 ods. 1",
+   "notes": "Covers § 3(1) and annex 3. Act 285/1995 was repealed by Act 193/2005 from 1 Jun 2005."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "whole decree (§ 1–3, annexes)",
+   "regulation_quote": "Kontrola zdravotného stavu dovážaných rastlín ... sa vykonáva na miestach (hraničných priechodoch) uvedených v prílohe č. 3.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 4 ods. 4 and § 5 ods. 6 zákona č. 285/1995 Z. z.",
+   "delegation_quote": "Ministerstvo ustanoví všeobecne záväzným právnym predpisom fytosanitárne podmienky na povolenie dovozu, vývozu a prevozu rastlín ... / Ministerstvo všeobecne záväzným právnym predpisom ustanoví miesta na vykonanie kontroly podľa odseku 1.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree was validly issued under Act 285/1995, but that act ended on 31 May 2005 (repealed by Act 193/2005), and the automatic checks found no carry-over clause. Import plant-health controls are now governed by directly applicable EU law (Regulations 2016/2031 and 2017/625), and the 1997 lists of border crossings for plant imports are obsolete after EU accession and Schengen. The decree is still listed as in force without an enabling provision. It is not void automatically.",
+   "practical_consequence": "No practical application. The risk is confusion between an obsolete national list of inspection points and the current EU border control posts. It should be expressly repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 193/2005 and any transitional provisions were not supplied; the repeal and the absence of a carry-over clause are taken from the automatic checks. Annexes were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}
