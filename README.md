@@ -87,9 +87,14 @@ Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──
        only until a replacement, which has to be checked by hand), or deem what was set under
        the old rules to be set under the new act when the clause speaks of what the regulation's
        title is about („ochranné pásma … určené podľa doterajších predpisov sa považujú za
-       ochranné pásma určené podľa tohto zákona“, for decrees declaring spa protection zones);
+       ochranné pásma určené podľa tohto zákona“, for decrees declaring spa protection zones;
+       also „vyhlásené do účinnosti tohto zákona“ and „podľa predchádzajúcich právnych predpisov“,
+       and a general category such as „chránené územia“ for a protected landscape area);
      * `AMENDMENT_BASIS_GONE` (low) for an amending regulation whose base is still in force.
        The gap is judged on the base regulation's record;
+     * `BASIS_REBASED` (info) when a later regulation amending it was issued under an enabling
+       provision in force today (the issuer re-based it: NBS decree 607/2008 under the euro-era
+       § 17e(5) of 566/1992 amended decrees whose § 17h basis was gone);
      * low when the regulation also cites an enabling provision of another act still in force
        (approximation decrees cite 19/2002 § 2(1) next to the act they implement);
    * `BASIS_ACT_REPEALED`: the regulation is in force but the whole cited act has lapsed;

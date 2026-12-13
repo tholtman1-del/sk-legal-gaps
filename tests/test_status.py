@@ -374,3 +374,19 @@ def test_repealer_deeming_clause():
 def test_orphan_verdict_keeps_flag_visible_as_low():
     fl = L.apply_triage([L.Flag("BASIS_GONE_WHILE_IN_FORCE", "medium", "x")], {"verdict": "orphan", "note": "n"})
     assert {(f.code, f.severity) for f in fl} == {("BASIS_GONE_WHILE_IN_FORCE", "low"), ("TRIAGED", "low")}
+
+
+def test_rebased_by_later_amendment():
+    gone = {"target": "566/1992", "anchor": "paragraf-17h.odsek-1.pismeno-c", "text": "", "label": "§ 17h ods. 1 písm. c)",
+            "checks": [{"version": "20011201", "found": True, "unit_text": "ustanoví Národná banka Slovenska vyhláškou",
+                        "lead_texts": [], "paragraf_text": ""}], "current_found": False, "current_version": "20190901"}
+    new = {"target": "566/1992", "anchor": "paragraf-17e.odsek-5", "text": "", "label": "§ 17e ods. 5",
+           "checks": [{"version": "20090101", "found": True, "unit_text": "Podrobnosti ustanoví všeobecne záväzný "
+                       "právny predpis, ktorý vydá Národná banka Slovenska", "lead_texts": [], "paragraf_text": ""}],
+           "current_found": True}
+    acts = {"566/1992": {"status": {"in_force": True}}}
+    base = _rec(id="465/2001", kind="vyhlaska", citations=[gone], acts=acts,
+                regulation={"preamble": "", "relations": {"Predpis je menený": ["607/2008"]}})
+    am = _rec(id="607/2008", kind="vyhlaska", citations=[new], acts=acts, effective_from="2009-01-01")
+    out = {x["id"]: x for x in L.lint_all([base, am])}
+    assert ("BASIS_REBASED", "info") in {(f["code"], f["severity"]) for f in out["465/2001"]["flags"]}

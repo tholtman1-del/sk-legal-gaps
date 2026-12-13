@@ -164,6 +164,13 @@ def _stems(text: str) -> set[str]:
     return {w[:5] for w in re.findall(r"\w{5,}", (text or "").lower())} - _STOP_STEMS
 
 
+# A deeming clause naming a general category, and the specific kinds a regulation's title names.
+_DEEMED_CATEGORIES = [
+    (r"chránen\w+\s+územ", r"chránen\w+\s+krajinn\w+\s+oblas|národn\w+\s+park|prírodn\w+\s+(?:rezerváci|pamiat)"
+                           r"|chránen\w+\s+(?:are[aá]|územ|vtáč)|chránen\w+\s+strom"),
+]
+
+
 def repealer_deeming_clause(text: str, title: str) -> str | None:
     """A sentence of a repealing act deeming what was set under the old rules to be set under the new act,
     when it speaks of what the regulation's title is about: „(12) Ochranné pásma a ochranné podmienky
@@ -172,14 +179,17 @@ def repealer_deeming_clause(text: str, title: str) -> str | None:
     regulation (an individual measure in the form of a regulation) lives on under the new act."""
     want = _stems(title)
     for s in re.split(r"(?<=[.;])\s+(?=\(\d|§|[A-ZÁČĎÉÍĽĹŇÓÔŔŠŤÚÝŽ])", text):
-        m = re.search(r"(?:určen|uznan|vyhlásen|vydan|ustanoven|schválen)\w*\s+(?:\S+\s+){0,2}?podľa\s+doterajš\w+"
-                      r"\s+(?:predpis|zákon|právn)\w*[^.;]{0,40}?\s+sa\s+považuj\w+\s+za", s)
+        m = re.search(r"(?:určen|uznan|vyhlásen|vydan|ustanoven|schválen|chránen|zriaden)\w*\s+(?:\S+\s+){0,2}?"
+                      r"(?:podľa\s+(?:doterajš|predchádzajúc|pôvodn)\w+\s+(?:predpis|zákon|právn)\w*"
+                      r"|do\s+(?:nadobudnutia\s+)?účinnosti\s+tohto\s+zákona)"
+                      r"[^.;]{0,40}?\s+sa\s+považuj\w+\s+za", s)
         if not m:
             continue
         subject = re.sub(r"^\(\d+\)\s*", "", s[:m.start()]).strip()
         if not subject or re.match(r"(?:Povolen|Rozhodnut|Konani|Osvedčen|Licenci|Oprávnen|Zmluv|Žiadost)", subject):
             continue
-        if len(_stems(subject) & want) >= 2:
+        if len(_stems(subject) & want) >= 2 or any(re.search(a, subject, re.I) and re.search(b, title, re.I)
+                                                   for a, b in _DEEMED_CATEGORIES):
             return s.strip()[:500]
     return None
 

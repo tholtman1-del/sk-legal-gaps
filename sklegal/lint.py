@@ -276,6 +276,13 @@ def _lint_record(r: dict) -> list[Flag]:
                     f"Amending regulation: {label} no longer exists today ({c.get('current_version')}). The amended "
                     f"text now lives in {', '.join(_live_bases(r))}; judge the gap on that regulation's record",
                 ))
+            elif [x for x in r.get("_rebased_by") or [] if x[1]["target"] == c["target"]]:
+                a, o, _ = [x for x in r["_rebased_by"] if x[1]["target"] == c["target"]][0]
+                flags.append(Flag(
+                    "BASIS_REBASED", "info",
+                    f"{label} no longer exists today, but the later amending regulation {a} was issued under "
+                    f"{o.get('label')} ({o['target']}), still in force and enabling: the issuer re-based it",
+                ))
             elif _other_live_basis(r, c, anchored):
                 o = _other_live_basis(r, c, anchored)
                 flags.append(Flag(
@@ -364,6 +371,14 @@ def _status_flags(r: dict, targets: set[str]) -> list[Flag]:
                 "BASIS_ACT_REPEALED", "low",
                 f"Cited act {t} ended on {st['ends_on']}{by}, but {why}",
             ))
+        elif not st["in_force"] and st.get("ends_on") and [x for x in r.get("_rebased_by") or []
+                                                           if (x[2] or "") > st["ends_on"]]:
+            a, o, _ = [x for x in r["_rebased_by"] if (x[2] or "") > st["ends_on"]][0]
+            flags.append(Flag(
+                "BASIS_REBASED", "info",
+                f"Cited act {t} ended on {st['ends_on']}{by}, but the later amending regulation {a} was issued "
+                f"under {o.get('label')} ({o['target']}), still in force and enabling: the issuer re-based it",
+            ))
         elif not st["in_force"] and st.get("ends_on"):
             flags.append(Flag(
                 "BASIS_ACT_REPEALED", "medium",
@@ -414,9 +429,50 @@ def load_triage(path) -> dict:
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
+def _live_enabling_citations(r: dict) -> list[dict]:
+    """Citations of `r` to an act in force today whose cited provision exists today and is enabling."""
+    out = []
+    for c in r.get("citations") or []:
+        if not c.get("anchor") or c.get("current_found") is False:
+            continue
+        if not (((r.get("acts", {}).get(c["target"]) or {}).get("status") or {}).get("in_force")):
+            continue
+        lc = _latest_check(c)
+        unit = c.get("current_unit_text") or (lc or {}).get("unit_text")
+        leads = c.get("current_lead_texts") or (lc or {}).get("lead_texts")
+        if lc and lc.get("found") and _enabling(unit, leads):
+            out.append(c)
+    return out
+
+
+def rebasing_index(records: list[dict]) -> dict[str, list[tuple[str, dict, str | None]]]:
+    """For each regulation, the later regulations that amended it while citing a live enabling provision
+    (NBS decree 607/2008, issued under the euro-era § 17e(5) of 566/1992, amended 465/2001, whose own
+    § 17h basis was gone): the issuer re-based the amended regulation on the new delegation."""
+    by_id = {r["id"]: r for r in records}
+    idx: dict[str, list[tuple[str, dict, str | None]]] = {}
+    for r in records:
+        bases = set(r.get("amends") or {})
+        for b in bases:
+            if b in by_id:
+                idx.setdefault(b, [])
+        for c in _live_enabling_citations(r):
+            for b in bases:
+                idx.setdefault(b, []).append((r["id"], c, r.get("effective_from")))
+    for r in records:
+        for a in ((r.get("regulation") or {}).get("relations") or {}).get("Predpis je menený", []):
+            am = by_id.get(a)
+            if am and r["id"] not in (am.get("amends") or {}):
+                for c in _live_enabling_citations(am):
+                    idx.setdefault(r["id"], []).append((a, c, am.get("effective_from")))
+    return {k: v for k, v in idx.items() if v}
+
+
 def lint_all(records: list[dict], triage: dict | None = None) -> list[dict]:
     out = []
+    reb = rebasing_index(records)
     for r in records:
+        r["_rebased_by"] = reb.get(r["id"], [])
         fl = apply_triage(lint_record(r), (triage or {}).get(r["id"]))
         ar = classify(r)
         out.append({"id": r["id"], "kind": r["kind"], "title": r["index_title"], "in_force": r["in_force"],
