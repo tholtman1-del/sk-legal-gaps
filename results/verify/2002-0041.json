@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued under the six cited delegations of Act 285/1995 Z. z. as amended by Act 471/2001 Z. z., by the ministry named there; the supplied data marks every one of them as still existing in the current version of the act, so the claimed repeal by Act 193/2005 Z. z. is not shown by the material. Rapporteur: the replacement of Act 285/1995 Z. z. by Act 193/2005 Z. z. (and later Act 405/2011 Z. z.) and the move of plant health to directly applicable EU regulations are plainly existing changes, so the decree is very likely obsolete. It may, however, have been expressly repealed by an implementing decree under Act 193/2005 Z. z., which would make the 'still in force' status a register error rather than a gap. Arguable; keep for human review.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Low: operators and the control institute apply EU plant-health law and the current national act, which prevail; the risk is legal uncertainty from an obsolete entry in the register. Register clean-up (express repeal) recommended.",
+   "human_checks": [
+    "Confirm that Act 193/2005 Z. z. repealed Act 285/1995 Z. z. and whether it kept earlier implementing decrees in force; reconcile with the data flag 'provision still exists: True'.",
+    "Check whether vyhláška 41/2002 Z. z. was expressly repealed by a decree issued under Act 193/2005 Z. z. or Act 405/2011 Z. z.",
+    "Check Slov-Lex status of 41/2002 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

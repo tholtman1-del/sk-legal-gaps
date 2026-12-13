@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 193 ods. 2 of the Customs Act and, by its own § 4, applies only to goods imported by 31 December 1995, so it is spent and no longer regulates anything. The supplied material marks § 193 ods. 2 as still existing in the 'current version of the act', so the claimed repeal by Act 180/1996 Z. z. is not shown by the material. Rapporteur: the replacement of the federal Customs Act 618/1992 Zb. by Slovak Act 180/1996 Z. z. is a plainly existing statutory change, and the decree is still listed as in force; the finding is formally right but of purely register-keeping interest. Whether repeal of the enabling act ends an implementing decree in Slovak law is itself debated, which is why this stays arguable rather than confirmed.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "None in practice: the exemption expired in 1995 and customs duties are now governed by directly applicable EU law. At most a register clean-up (express repeal or a declaration that the decree is obsolete).",
+   "human_checks": [
+    "Confirm that Act 180/1996 Z. z. repealed Act 618/1992 Zb. in the Slovak Republic, the effective date, and whether it contained a transitional clause on implementing decrees.",
+    "Explain why the data shows § 193 ods. 2 as still existing in the current version (data artefact?).",
+    "Check whether vyhláška 261/1993 Z. z. was expressly repealed or is treated as obsolete in Slov-Lex."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

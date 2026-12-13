@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued by exactly the two ministries named in § 162a ods. 3 and only designates the certifying bodies; it imposes no obligation on individuals. The supplied material marks § 162a ods. 3 as still existing in the current version of the act, which contradicts the claim of repeal. Even after Act 461/2003 Z. z., pre-2004 periods of employment are assessed under the earlier rules, so a certifying body may still be needed. Rapporteur: Act 100/1988 Zb. was in large part replaced by Act 461/2003 Z. z.; whether § 8a and § 162a survive, or are kept alive by its transitional provisions, is not shown. The finding is plausible but cannot be confirmed from the material.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Low: possible confusion over which body certifies § 8a periods; no individual rights are restricted by the decree itself. Register clean-up or replacement if the certificates are still required.",
+   "human_checks": [
+    "Check whether Act 461/2003 Z. z. (§ 293 and transitional provisions) repealed § 8a and § 162a of Act 100/1988 Zb. or kept them applicable for pre-2004 periods; reconcile with the data flag 'provision still exists: True'.",
+    "Check whether the units named in §§ 1–2 still exist and whether the ministries still issue such certificates.",
+    "Check Slov-Lex status of vyhláška 266/1994 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "Most likely an artefact of the data. The only version of Act 51/1988 supplied is dated 1 January 1992, i.e. before the Slovak Mining Office's tasks were reorganised. In 1993 the Ministry of Economy evidently exercised the Slovak Mining Office's rule-making powers under Act 51/1988: footnote 4 of this very decree cites 'výnos Ministerstva hospodárstva Slovenskej republiky z 20. júla 1993 č. 1/1993 o banskomeračskej dokumentácii' — a subject (§ 20 ods. 2, § 14) also assigned in the supplied text to the Slovak Mining Office — and the decree repeals the Mining Office's own predecessor decree 104/1989 Zb., which only the successor rule-maker would do. This pattern indicates a statutory transfer of the Mining Office's competences to the Ministry of Economy (through the competence act or an amendment of Act 51/1988) before September 1993, after which statutory references to the Mining Office are read as references to the Ministry. Rapporteur: on the material, the finding rests on an outdated version of the act and its own author gives it low confidence.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "None expected if the transfer of competences is confirmed; otherwise a petition under Art. 125(1)(b) would be possible, but the decree has in any case been overtaken by later mining legislation.",
+   "human_checks": [
+    "Confirm which statute transferred the Slovak Mining Office's powers under Act SNR 51/1988 Zb. to the Ministry of Economy of the Slovak Republic, and its effective date (before 10 September 1993?).",
+    "Check the version of Act 51/1988 Zb. in force on 1 November 1993 (§ 5 ods. 3 and § 38).",
+    "Check whether vyhláška 208/1993 Z. z. has since been repealed or replaced (e.g. by a decree of Hlavný banský úrad)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

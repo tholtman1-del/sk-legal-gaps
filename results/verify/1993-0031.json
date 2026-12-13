@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: § 95 ods. 1 Notárskeho poriadku itself creates the entitlement to 'náhrada za stratu času'; the decree only fixes when it arises (travel outside the seat) and a flat rate, which is the kind of technical detail the ministry was plainly meant to supply in a decree titled 'o odmenách a náhradách notárov'. Read teleologically, 'výšku odmeny notára a spôsob jej určenia' covers the whole remuneration package of § 95 ods. 1, and a court would hesitate to leave a statutory entitlement without any measure. Rapporteur: the text of § 95 ods. 3 nevertheless distinguishes 'odmena' from the two 'náhrady' listed in ods. 1, and § 374a OSP likewise speaks only of 'odmeny'; Art. 123 requires the decree to stay within the delegated subject matter. The point is arguable, not clear; it also concerns only the original 1993 wording, and the decree and § 95 have been amended repeatedly since (later versions not supplied).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Only a narrow, low-value issue: a client or heir could contest the time-loss tariff in a fee dispute or in inheritance proceedings and ask the court to refer under Art. 144(2); if § 19 lost effect, the statutory entitlement under § 95 ods. 1 would remain and the court would fix a reasonable amount. Likely moot if a later version of § 95 ods. 3 extended the delegation to 'náhrady'.",
+   "human_checks": [
+    "Check the current wording of § 95 ods. 3 Notárskeho poriadku and when (if ever) it was extended to 'náhrady' (náhrada hotových výdavkov, náhrada za stratu času).",
+    "Check the current consolidated text of vyhláška 31/1993 Z. z.: whether § 19 (and § 9, § 18) still exist in this form or were re-enacted after a widened delegation.",
+    "Check Slovak case law or commentary on whether 'odmena' in § 95 ods. 3 is read broadly to include náhrady."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "REBUTTED",
+   "strongest_defence": "Counsel: § 10 does not create an independent competence of the Notarial Chamber; it sets the method of determining notaries' fees for legal advice, property administration and drafting other documents by reference to the advocates' fee decree and adapts that decree's procedural references to the notarial profession. Deciding who applies a fee rule (e.g. approving or reviewing a fee) is part of 'spôsob jej určenia' under § 95 ods. 3. These activities (§ 5 Notárskeho poriadku) are 'činnosť podľa tohto zákona', so they fall within § 95. The finding admits the content of the transferred power is not visible in the material; without knowing what the 240/1990 decree gives the Bar's bodies, there is no basis to say that any external rights are affected. Rapporteur: speculative; the defence prevails.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No realistic consequence on the supplied material; the provision at most adapts a cross-reference within the method of fee determination.",
+   "human_checks": [
+    "If pursued, read vyhláška 240/1990 Zb. to see what power its organs of the Bar exercise (e.g. approving contractual fees, deciding fee disputes) and whether that power binds clients.",
+    "Check whether § 10 still exists in the current version of vyhláška 31/1993 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

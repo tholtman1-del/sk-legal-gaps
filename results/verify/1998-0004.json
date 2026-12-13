@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 20 ods. 1 of Act 180/1996 Z. z. by the ministry named there and stays within it; by its own § 3 it applied only to goods imported up to 31 December 1999 and is therefore spent — it no longer regulates anything that could lack a basis. The supplied data marks § 20 ods. 1 as still existing in the current version of the act, so the claimed replacement by Act 238/2001 Z. z. is not shown by the material. Rapporteur: replacement of the Customs Act by Act 238/2001 Z. z. and the move to EU customs law in 2004 are plainly existing changes; the finding is formally right but concerns only the accuracy of the register, and whether repeal of the enabling act ends an implementing decree is itself debated in Slovak doctrine.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "None: the exemption could only apply to imports up to 1999; customs duties are now EU law. Register clean-up only.",
+   "human_checks": [
+    "Confirm that Act 238/2001 Z. z. repealed Act 180/1996 Z. z. and whether it contained a transitional clause on implementing decrees; reconcile with the data flag 'provision still exists: True'.",
+    "Check whether vyhláška 4/1998 Z. z. was expressly repealed or is treated as obsolete in Slov-Lex."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

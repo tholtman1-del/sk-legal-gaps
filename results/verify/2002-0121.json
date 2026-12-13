@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "Counsel: § 10 sits in the part of the decree headed 'Podrobnosti o úlohách právnických osôb a podnikajúcich fyzických osôb' (§§ 3 to 28), which implements § 4 and § 5 of Act 314/2001 Z. z., both addressed only to 'právnická osoba a podnikajúca fyzická osoba'. § 4 písm. b) expressly lets the ministry lay down the 'opatrenia' to be ensured 'v čase zvýšeného nebezpečenstva vzniku požiaru', and § 2 ods. 1 of the decree defines that time; § 10 (headed 'Opatrenia v čase zvýšeného nebezpečenstva vzniku požiarov') is exactly such a set of measures. Read in its systematic context, 'vlastník lesných pozemkov' in § 10 means a forest owner that is a legal person or an entrepreneur (forest enterprises, land communities with legal personality, managers of forest property), and a Slovak court or the Constitutional Court would adopt that constitution-conforming reading rather than extend the duties to private individuals. Rapporteur: the finding itself concedes that a restrictive reading is available; with it, § 10 is covered by § 4 písm. b) and no gap remains.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "None expected: on the systematic reading, § 10 binds only legal persons and entrepreneurs owning forest land. If an authority ever fined a non-entrepreneur individual owner under § 10, that individual could rely on the restrictive reading in judicial review.",
+   "human_checks": [
+    "Check whether the fire-protection authorities have in practice applied § 10 to non-entrepreneur individual forest owners (sanction decisions, guidance).",
+    "Check whether forestry legislation (Act 61/1977 Zb. on forests, later Act 326/2005 Z. z.) imposed fire-prevention duties on forest owners or managers directly, which would also cover individuals."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: § 4 písm. b) of Act 314/2001 Z. z. delegates to the ministry the 'opatrenia na zabezpečenie ochrany pred požiarmi pri podujatiach, na ktorých sa zúčastňuje väčší počet osôb' and the definition of such events; requiring a written proposal of fire-safety measures when an event of that size is held in a building not designed for it is itself such a measure. § 12 is in the part of the decree addressed to legal persons and entrepreneurs, and ods. 2 is read together with ods. 1 and 4 (events with more than 100–500 persons), so its scope is narrower than the finding suggests. The directorate's 'posúdenie' can be read as part of preventive state fire supervision, whose details § 25 ods. 5 lets the ministry set, and not as a binding permit. Rapporteur: the wording 'možno len na základe ... návrhu opatrení, ktoré posúdi okresné riaditeľstvo' does read as a prior-control condition for holding an event, and § 25 ods. 1 lists the forms of state fire supervision without mentioning assessment of event proposals; a decree cannot create a new permit-like competence or a precondition for events. The point is genuinely arguable and depends on how the provision has been applied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Moderate: organisers (legal persons or entrepreneurs) of large public events in non-designated buildings may be required to obtain the district directorate's assessment; one sanctioned for not doing so could challenge the sanction in court and seek an Art. 144(2) referral. If the provision lost effect, the organiser's statutory duty under § 4 písm. b) to ensure fire-safety measures would remain.",
+   "human_checks": [
+    "Check how district fire directorates apply § 12 ods. 2 in practice: is the 'posúdenie' treated as a binding consent, a decision, or a non-binding opinion?",
+    "Check whether other provisions of Act 314/2001 Z. z. not supplied (e.g. on competences of district directorates) give them power to assess or approve fire-safety measures for events.",
+    "Check the current wording of § 12 ods. 2 (the decree has been amended) and of § 4 písm. b) and § 25 of the act.",
+    "Check whether the provision has been applied to assemblies under the Act on the right of assembly (84/1990 Zb.)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

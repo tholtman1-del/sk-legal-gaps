@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 37 ods. 1 písm. d) of Act 115/1995 Z. z., by the ministry named there, and stays within it; the supplied data marks that provision as still existing in the current version of the act, so the claimed repeal by Act 488/2002 Z. z. is not shown by the material. Rapporteur: the replacement of Act 115/1995 Z. z. by the veterinary-care legislation (Act 488/2002 Z. z., later Act 39/2007 Z. z.) and the abolition of the district offices named in the decree are plainly existing changes, so the decree very probably has nothing left to implement. It may also have been repealed expressly by a later decree, in which case the 'still in force' status is a register error. Arguable; keep for human review.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Practically obsolete: the inspector regime and the district offices it relies on no longer exist in this form. Register clean-up (express repeal) is the realistic remedy.",
+   "human_checks": [
+    "Confirm that Act 488/2002 Z. z. repealed Act 115/1995 Z. z. (from 1 January 2003?) and whether it kept earlier implementing decrees in force; reconcile with the data flag 'provision still exists: True'.",
+    "Check whether vyhláška 53/1998 Z. z. was expressly repealed by a later decree under Act 488/2002 Z. z. or Act 39/2007 Z. z.",
+    "Check Slov-Lex status of 53/1998 Z. z."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: only § 37 of Act 115/1995 Z. z. was supplied; the act's own provisions on animal-protection inspectors (their appointment, conditions and training), which might state who bears training costs, are not in the material. Inspectors are persons who apply voluntarily to take on a public function; making them bear the cost of the qualifying course could be read as a detail of how the training is organised and funded, not a coercive obligation in the sense of Art. 13(1)(a). Rapporteur: on the supplied text, a delegation for 'podrobnosti o odbornej príprave' does not obviously authorise a payment duty, still less one in an amount left to each district office's discretion with no statutory ceiling; if the act is silent, the provision is vulnerable. But the decisive statutory text is missing, the amounts were small and the regime is now obsolete, so the point stays open.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Historical only: a candidate charged course or exam fees, or refused admission for non-payment, could have challenged that in administrative court and sought an Art. 144(2) referral. With the regime obsolete, there is little current relevance.",
+   "human_checks": [
+    "Read the provisions of Act 115/1995 Z. z. on animal-protection inspectors (who appoints them, their conditions, training) to see whether they mention costs or fees.",
+    "Check whether any fee was charged as an administrative fee under the act on administrative fees (Act 145/1995 Z. z.) instead of under this decree.",
+    "Check whether § 2 ods. 4 is still in force or the decree was repealed."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

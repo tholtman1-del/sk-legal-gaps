@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 4 ods. 4 and § 5 ods. 6 of Act 285/1995 Z. z., by the ministry named there, and stays within those delegations; the supplied data marks both provisions as still existing in the current version of the act, so the alleged repeal is not shown by the material. Rapporteur: replacement of Act 285/1995 Z. z. by Act 193/2005 Z. z. is a plainly existing statutory change, and since EU accession import plant-health controls rest on directly applicable EU law; the decree is therefore very likely obsolete. It is also possible that it was expressly repealed earlier by a later decree on plant imports (not supplied), in which case the 'still in force' status is a data error rather than a gap. Arguable; keep for human review.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "None in practice: EU plant-health and official-controls regulations and the current list of border control posts apply directly and prevail. At most a register clean-up (express repeal).",
+   "human_checks": [
+    "Confirm that Act 193/2005 Z. z. repealed Act 285/1995 Z. z. and whether it kept earlier implementing decrees in force; reconcile with the data flag 'provision still exists: True'.",
+    "Check whether vyhláška 13/1997 Z. z. was expressly repealed by a later decree of the Ministry of Agriculture (e.g. before or at EU accession).",
+    "Check Slov-Lex status of 13/1997 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

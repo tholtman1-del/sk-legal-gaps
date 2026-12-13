@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 6 ods. 6 of Act 70/1998 Z. z., by the ministry named there, and only specifies the content of licence applications; the supplied data marks the cited provision as still existing in the current version of the act, so the claimed repeal by Act 656/2004 Z. z. is not shown by the material. Rapporteur: the replacement of Act 70/1998 Z. z. and the transfer of energy licensing to the Regulatory Office for Network Industries (ÚRSO) are plainly existing changes, so the decree very likely has nothing left to implement; it may also have been expressly repealed when ÚRSO took over licensing, which would make the 'still in force' status a register error. Arguable; keep for human review.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "None in practice: applicants follow the current licensing regime. Register clean-up only.",
+   "human_checks": [
+    "Confirm that Act 656/2004 Z. z. repealed Act 70/1998 Z. z. and whether any act (e.g. Act 276/2001 Z. z. on regulation in network industries) repealed or replaced § 6 ods. 6 earlier; reconcile with the data flag 'provision still exists: True'.",
+    "Check whether vyhláška 367/1998 Z. z. was expressly repealed (e.g. by a decree of ÚRSO on licence applications).",
+    "Check Slov-Lex status of 367/1998 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 55 ods. 8 and § 56 ods. 10 of Act 566/2001 Z. z., which expressly empower the Ministry of Finance to set 'spôsob preukazovania splnenia podmienok'; the decree stays within them. The supplied data marks both provisions as still existing in the current version of the act; the finding rests only on an automatic check of their wording, which its author rates as low confidence. A renumbering or rewording of § 55–56 (e.g. after the MiFID reform) could produce such a signal without the delegation having disappeared. Rapporteur: it is plausible, given the transfer of supervision from the Úrad pre finančný trh to Národná banka Slovenska and the rewriting of the licensing regime, that the ministry's delegation was removed or moved to NBS and that the decree was superseded (possibly expressly repealed), but the current text of the act is not supplied, so the finding cannot be confirmed.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Low: NBS applies the current act and its own implementing rules; the decree, if still formally in force, at most creates uncertainty about proof requirements for investment-firm licences. Register clean-up if confirmed.",
+   "human_checks": [
+    "Read the current text of § 55 and § 56 of Act 566/2001 Z. z. and identify when and by which amendment the ministry's delegation was removed or transferred to NBS.",
+    "Check whether vyhláška 42/2002 Z. z. was expressly repealed (e.g. by an amending act or when NBS took over supervision in 2006).",
+    "Check Slov-Lex status of 42/2002 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

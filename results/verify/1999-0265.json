@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: § 25 ods. 7 delegates the 'podmienky ... dodávok a merania plynu', and the handover of a supply point between customers is a core metering and supply condition: § 25 ods. 3 bases billing on the supplier's meter readings, and the decree only requires the new customer to report the meter reading when taking over and, failing that, attributes the metered consumption since the last reading to the person now in control of the supply point. That can be read as a rule on how metered consumption is allocated, not as liability for another person's debt; the new customer can avoid it by a simple notification. Rapporteur: the consequence nevertheless makes a person pay for gas consumed by someone else before the contract, a civil-law liability that § 25 does not provide and that goes beyond 'details' of metering; Art. 13(1)(a) requires such a burden to rest on statute. Credible both ways; low stakes.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Historical and modest: a household billed for a predecessor's consumption could have raised the point before a civil court, which could refer under Art. 144(2); the regime has since been superseded.",
+   "human_checks": [
+    "Check Slovak case law on § 4 ods. 3 of vyhláška 265/1999 Z. z. (bills to new occupants for prior consumption).",
+    "Check whether the Civil Code or Act 70/1998 Z. z. (later versions) contained any rule on liability at change of customer.",
+    "Check whether § 4 ods. 3 was amended or the decree repealed."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 25 ods. 7 of Act 70/1998 Z. z., by the ministry named there; the supplied data marks the provision as still existing in the current version of the act, so the claimed repeal by Act 656/2004 Z. z. is not shown by the material. Rapporteur: the replacement of Act 70/1998 Z. z. and the unbundling of the gas market are plainly existing changes, so the decree is very likely obsolete; but it may have been expressly repealed or replaced by an implementing regulation under the new act, which would make 'still in force' a register error. Arguable; keep for human review.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Low: in a billing dispute a party might cite the decree (e.g. § 7 ods. 4–5 on estimated consumption), but a court would apply the current act and ÚRSO rules. Register clean-up recommended.",
+   "human_checks": [
+    "Confirm that Act 656/2004 Z. z. repealed Act 70/1998 Z. z. and whether it kept implementing decrees in force; reconcile with the data flag 'provision still exists: True'.",
+    "Check whether vyhláška 265/1999 Z. z. was expressly repealed by a later decree on gas connection and supply.",
+    "Check Slov-Lex status of 265/1999 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

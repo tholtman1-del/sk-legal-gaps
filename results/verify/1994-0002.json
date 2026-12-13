@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: § 70 ods. 1 písm. b) of Act 20/1966 is an express (if broad) delegation to the Ministry of Health to issue binding rules on healthy living conditions, so the decree was validly issued; the supplied material states that this provision still exists in the current version of the act, contradicting the finding's premise that § 70 was repealed by Act 277/1994. The finding relies on a 'triage note' and on statutes not supplied. Rapporteur: it is plausible that public-health rule-making moved to Act 272/1994 Z. z. and that food contaminant limits moved to the Food Codex (Act 152/1995 Z. z.) and then to EU regulations, so the decree is very likely obsolete, but whether its enabling provision was actually repealed, and whether the decree was itself repealed by the Food Codex rules, cannot be established on the material.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Small: EU regulations on contaminants, additives and pesticide residues apply directly and prevail, so the decree's limits and labelling duty are displaced in practice. Residual risk of confusion if someone relies on its § 7 exemption procedure; register clean-up recommended.",
+   "human_checks": [
+    "Check whether § 70 of Act 20/1966 Zb. was repealed (by Act 277/1994 Z. z. or later, e.g. Act 576/2004 Z. z.) and from when; reconcile with the data flag 'provision still exists: True'.",
+    "Check whether vyhláška 2/1994 Z. z. was repealed by the Food Codex legislation under Act 152/1995 Z. z. or by later public-health legislation (Act 272/1994 Z. z., 126/2006 Z. z., 355/2007 Z. z.).",
+    "Check Slov-Lex status of 2/1994 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

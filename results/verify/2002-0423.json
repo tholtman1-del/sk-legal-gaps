@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: § 95 ods. 1 of the Notarial Code itself grants notaries 'náhrada za stratu času', so the payment obligation is statutory; the decree only updates the flat rate (from 20 to 100 Sk per started half hour) in a decree whose subject, since 1993, has been 'odmeny a náhrady notárov'. Read purposively, the delegation to fix 'výšku odmeny notára a spôsob jej určenia' can extend to the measure of the accessory entitlements listed in the same section, without which the statutory entitlement could not be applied. Rapporteur: the wording of § 95 ods. 3 (version of 1 January 2002, supplied) still covers only 'odmena', which § 95 ods. 1 distinguishes from the two 'náhrady', and § 374a ods. 1 OSP likewise speaks only of 'odmeny'; Art. 123 requires the decree to stay within the delegated subject matter. Arguable rather than clear, with small stakes; the same question arises for the original § 19 of decree 31/1993.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Low: a client or heir could contest the time-loss rate in a fee dispute or in inheritance proceedings and ask for an Art. 144(2) referral; if the rate lost effect, the statutory entitlement under § 95 ods. 1 would remain and the court would set a reasonable amount. Moot if a later amendment of § 95 ods. 3 extended the delegation to 'náhrady'.",
+   "human_checks": [
+    "Check whether and when § 95 ods. 3 of the Notarial Code was amended to cover 'náhrady' (náhrada hotových výdavkov, náhrada za stratu času).",
+    "Check the current consolidated text of vyhláška 31/1993 Z. z. (§ 19) and whether the rate was later re-enacted under a widened delegation.",
+    "Check Slovak case law or commentary on whether 'odmena' in § 95 ods. 3 is read broadly."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

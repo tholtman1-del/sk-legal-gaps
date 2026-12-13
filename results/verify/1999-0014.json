@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 39 ods. 5 of Act 70/1998 Z. z., by the ministry named there, and is purely organisational (seats and territorial competence of state inspectorates); the supplied data marks § 39 ods. 5 as still existing in the current version of the act, so the claimed repeal is not shown by the material. The finding relies on a 'triage note' about Acts 656/2004 and 251/2012, which were not supplied. Rapporteur: the replacement of Act 70/1998 Z. z. is a plainly existing change and later energy acts may well have organised the State Energy Inspection differently, so the decree is likely obsolete; but whether a later act re-delegated or regulated the inspectorates' seats directly, or whether the decree was expressly repealed, cannot be determined from the material.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Low: a party fined by the inspection could invoke territorial competence, but competence now follows the current statute and the inspection's organisation. Register clean-up is the realistic remedy.",
+   "human_checks": [
+    "Confirm that Act 656/2004 Z. z. repealed Act 70/1998 Z. z. and whether it (or Act 251/2012 Z. z. or the energy-efficiency legislation) contains a delegation or direct rule on seats of State Energy Inspection inspectorates; reconcile with the data flag 'provision still exists: True'.",
+    "Check whether vyhláška 14/1999 Z. z. was expressly repealed.",
+    "Check the current organisation of the State Energy Inspection (Štátna energetická inšpekcia) and whether regional inspectorates still exist."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

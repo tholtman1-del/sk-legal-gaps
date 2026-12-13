@@ -1,0 +1,43 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Counsel: § 4 ods. 8 delegates 'podrobnosti o ... rozsahu skúšky odbornej spôsobilosti' and 'o osvedčeniach', and one may argue that the scope of the examination can be set at zero for candidates whose expertise is already proven (academics, senior energy civil servants), much as other Slovak professional regimes recognise equivalent qualifications. Rapporteur: the argument fails. § 4 ods. 7 states without exception that 'Podmienkou na udelenie osvedčenia o odbornej spôsobilosti je úspešné vykonanie skúšky pred skúšobnou komisiou', together with the education and practice requirements. A delegation to set details of the scope of an examination presupposes that the examination takes place; it cannot authorise dispensing with a condition fixed by the statute itself. § 7 ods. 2 písm. c) ('uznávaný odborník', shown by publications) is moreover open-ended and leaves an unreviewable discretion to an official. Nothing in the supplied version of Act 70/1998 Z. z. provides for recognition without examination. The provision is contrary to § 4 ods. 7.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Largely historical: Act 70/1998 Z. z. was replaced by later energy legislation, so § 7 ods. 2 now governs nothing new. While it applied, certificates (and energy licences resting on them) were issued without the statutory examination. Such a certificate or licence was not void automatically; it could have been challenged by a party with standing in the licensing proceedings or by the prosecutor, with an Art. 144(2) referral, or the decree attacked under Art. 125(1)(b) by a petitioner under Art. 130. A finding of non-conformity would most likely have followed, but it would not by itself have annulled final certificates.",
+   "human_checks": [
+    "Check whether any later amendment of § 4 of Act 70/1998 Z. z. (before 2005) introduced recognition of competence without examination.",
+    "Check whether § 7 ods. 2 was amended or repealed while Act 70/1998 Z. z. was in force, and how many certificates were issued under it.",
+    "Check the current status of vyhláška 366/1998 Z. z. in Slov-Lex."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: § 4 ods. 8 expressly delegates 'podrobnosti ... o osvedčeniach o odbornej spôsobilosti', and the period of validity of a certificate is a classic detail of the certificate, like its content in § 9 ods. 2 písm. e) ('čas platnosti osvedčenia'); periodic re-certification serves safety in the energy sector, which the act protects. Rapporteur: on the other hand, a time limit adds a substantive condition for continuing to do business (Art. 35(2) of the Constitution reserves conditions to statute), and the act provides no renewal procedure. A court could go either way; the finding's own confidence is low.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Historical and limited: holders whose certificates expired had to re-qualify; one affected could have challenged a refusal or withdrawal of a licence and sought an Art. 144(2) referral. The regime has since been replaced.",
+   "human_checks": [
+    "Check whether Act 70/1998 Z. z. (any version) said anything about validity or renewal of competence certificates.",
+    "Check how Slovak courts read 'podrobnosti o osvedčeniach' in comparable delegations (whether it includes validity periods)."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 4 ods. 8 by the ministry named there; the supplied data marks that provision as still existing in the current version of the act, so the alleged repeal by Act 656/2004 Z. z. is not shown by the material. Rapporteur: the replacement of Act 70/1998 Z. z. by Act 656/2004 Z. z. (and later Act 251/2012 Z. z.) is a plainly existing change, so the decree very likely has nothing left to implement; but it may have been expressly repealed by an implementing decree under the new act, making 'still in force' a register error. Arguable; keep for human review.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Low: obsolete decree in the register; register clean-up (express repeal).",
+   "human_checks": [
+    "Confirm that Act 656/2004 Z. z. repealed Act 70/1998 Z. z. (from 1 January 2005?) and whether it kept earlier implementing decrees in force; reconcile with the data flag 'provision still exists: True'.",
+    "Check whether vyhláška 366/1998 Z. z. was expressly repealed by a later decree on professional competence in energy.",
+    "Check Slov-Lex status of 366/1998 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

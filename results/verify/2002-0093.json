@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 102 ods. 5 of Act 566/2001 Z. z. by the ministry named there and stays within it; Slovak law does not void an implementing decree automatically when its enabling provision lapses, so it remains formally valid until repealed. One might also argue that it was implicitly superseded rather than orphaned. Rapporteur: the supplied data itself records that § 102 no longer exists in the current version of the act, so both the delegation and the prior-consent procedure the decree implements are gone; the supervisory authority it addresses (Úrad pre finančný trh) no longer exists, and the regime for holdings in central securities depositories is now governed by directly applicable EU law (CSDR). The finding states the consequence correctly (no automatic nullity). The defence does not remove the gap; only an express repeal not reflected in the data would.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Little practical harm: applicants and Národná banka Slovenska apply CSDR and the current act. The decree is an orphaned entry in the register; the realistic remedy is an express repeal by the Ministry of Finance (a petition under Art. 125(1)(b) would be possible but disproportionate).",
+   "human_checks": [
+    "Identify the amendment that removed § 102 of Act 566/2001 Z. z. and its effective date, and whether it contained a clause on implementing decrees.",
+    "Check whether vyhláška 93/2002 Z. z. was expressly repealed at any point (e.g. when supervision passed to NBS in 2006); if so, drop the finding as a register error.",
+    "Check Slov-Lex status of 93/2002 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: two defences. First, the supplied text of § 10 ods. 9 is cut off after the list of licence holders, so the operative part of the delegation (what those holders must report and what the ministry may specify) is not visible; whether the decree's scope matches it cannot be fully tested. Second, § 10 ods. 8 of the same act already obliges every licence holder, heat distributors included, to 'predložiť účtovné a súvisiace doklady a podať požadované informácie a vysvetlenia' to the ministry's staff performing state regulation, so heat distributors had a statutory duty to provide information; the decree only organises its form and timing. Rapporteur: the second defence is only partial: § 10 ods. 8 is a duty to answer requests during state regulation, not a standing annual reporting obligation, and § 10 ods. 9 písm. e) names only heat producers ('na výrobu tepla'), while for electricity and gas it names producers and distributors separately — a deliberate choice that a decree should not widen. The point is credible but not clear-cut, and it is historical.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Historical: heat distributors of 5 MW and more had an annual reporting duty not clearly provided by § 10 ods. 9. A distributor penalised for not reporting could have challenged this and sought an Art. 144(2) referral, though § 10 ods. 8 would have supported information requests in any event. Moot since state regulation by the ministry ended.",
+   "human_checks": [
+    "Read the full text of § 10 ods. 9 of Act 70/1998 Z. z. (the part after the list of licence holders) in the version of 1 July 1998 and in later versions up to 2001.",
+    "Check whether any amendment before the decree's issue added heat distribution to § 10 ods. 9 písm. e).",
+    "Check whether a sanction applied to failure to report under the decree."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Counsel: the decree was validly issued under § 10 ods. 9 by the ministry named there; Slovak law does not void an implementing decree automatically when its enabling provision lapses, and it may be read as surviving until repealed. Rapporteur: unlike most comparable findings, the supplied data itself records that § 10 ods. 9 no longer exists in the current version of the act, and the whole construct the decree implements — state regulation of business conditions by the Ministry of Economy and reporting to it — has been replaced (state regulation passed to ÚRSO; Act 70/1998 Z. z. was later replaced altogether). The decree is still listed as in force with nothing left to implement. The finding states the consequence correctly (no automatic nullity).",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No enforceable duty in practice, since the ministry no longer performs this state regulation; the risk is a misleading entry in the register. The appropriate remedy is express repeal by the Ministry of Economy; a petition under Art. 125(1)(b) would be possible but disproportionate.",
+   "human_checks": [
+    "Identify the act and date that removed § 10 ods. 9 of Act 70/1998 Z. z. (e.g. Act 276/2001 Z. z. on regulation in network industries) and whether it contained a clause on existing implementing decrees.",
+    "Check whether vyhláška 368/1998 Z. z. was expressly repealed by any later regulation; if so, the 'still in force' status is a register error and the finding should be dropped.",
+    "Check Slov-Lex status of 368/1998 Z. z."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}

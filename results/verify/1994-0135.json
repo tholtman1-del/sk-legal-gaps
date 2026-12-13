@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel: the decree regulates mainly internal cooperation among the Ministry of Justice, courts, Police Force and Prison and Court Guard in executing a sentence; much of it restates duties flowing directly from the Code of Criminal Procedure, so it has little independent normative content. The prompt supplies neither § 391a ods. 3 of Act 141/1961 Zb. nor the new Code, so the claimed lapse of the basis cannot be checked from the material. Rapporteur: it is generally known that Act 141/1961 Zb. was replaced by Act 301/2005 Z. z. from 1 January 2006, and the decree's references (§ 57 old Criminal Code, § 67, § 327 old Code) are obsolete. If the new Code contains no delegation for such a decree, the decree lost its basis. § 8 ods. 2 (convict bears personal and travel costs) is the only provision imposing an obligation on individuals. The finding is plausible but rests entirely on unsupplied statutes, so it is kept for human review rather than confirmed.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Moderate-to-low: authorities may still rely on an outdated procedure; a convict charged expulsion costs under § 8 ods. 2 could contest that in court and ask for an Art. 144(2) referral. Primarily a case for express repeal or replacement by a regulation issued under the current Code.",
+   "human_checks": [
+    "Read § 391a of Act 141/1961 Zb. in the version of 1994 to confirm the delegation and the issuer.",
+    "Check whether Act 301/2005 Z. z. (e.g. §§ 441 ff. on execution of expulsion, § 568 and other transitional and final provisions) contains a delegation or a clause keeping earlier implementing decrees in force.",
+    "Check in Slov-Lex whether vyhláška 135/1994 Z. z. was expressly repealed after 2006."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V001"
+ }
+}
