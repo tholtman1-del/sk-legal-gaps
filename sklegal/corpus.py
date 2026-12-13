@@ -131,13 +131,39 @@ class CorpusBuilder:
                     break
         return found
 
+    def carried_over_in_cache(self, ids: list[str], exclude: set[str]) -> list[str]:
+        """Fallback: cached act versions (any act) with a clause keeping one of `ids` in force.
+
+        The clause can sit in a sibling act of the same reform rather than in the repealing act
+        (decree 453/2000 is kept alive by building act 25/2025, while 50/1976 was repealed by
+        200/2022). Only what is already cached is searched, so coverage grows with the crawl.
+        """
+        found: set[str] = set()
+        for rid in ids:
+            num, year = rid.split("/")
+            needle = f"{num}/{year}".encode()
+            pat = re.compile(rf"č\.\s*{num}/{year}\s*Z\.\s*z\.")
+            for f in self.sl.cache_dir.glob("static__SK__ZZ__*__*__*.html*"):
+                m = re.match(r"static__SK__ZZ__(\d{4})__(\d+)__", f.name)
+                act = f"{int(m.group(2))}/{m.group(1)}" if m else None
+                if not act or act in exclude or act in found or act == rid or needle not in f.read_bytes():
+                    continue
+                t = P.norm(P._doc(f.read_text(encoding="utf-8", errors="replace")).text_content())
+                for mm in pat.finditer(t):
+                    if re.search(r"zostáva\w*\s+v\s+platnosti", t[max(0, mm.start() - 600):mm.end() + 200]):
+                        found.add(act)
+                        break
+        return sorted(found)
+
     def add_carry_over(self, record: dict) -> None:
         """For cited acts that have lapsed, look for a transitional clause keeping the regulation alive."""
         ids = [record["id"], *record.get("amends", {})]
         for a in record["acts"].values():
             st = a.get("status") or {}
-            if not st.get("in_force") and st.get("ends_on") and st.get("repealed_by"):
-                st["carried_over_by"] = self.carried_over_by(ids, st["repealed_by"])
+            if not st.get("in_force") and st.get("ends_on"):
+                reps = st.get("repealed_by") or []
+                st["carried_over_by"] = self.carried_over_by(ids, reps) or \
+                    self.carried_over_in_cache(ids, set(reps) | set(record.get("amends", {})))
 
     def refresh_status(self, record: dict) -> dict:
         """Recompute status fields of a stored record (cheap: histories and current pages only)."""

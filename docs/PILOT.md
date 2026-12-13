@@ -127,8 +127,8 @@ New lint results:
     this (`BASIS_CARRIED_OVER`).
   - 38/2025 amends decree 453/2000 under the old building act 50/1976 (repealed from 1 Apr 2025).
     The building act **25/2025**, not the act that repealed 50/1976 (200/2022), keeps 453/2000 in
-    force "najneskôr do 31. marca 2027". The tool cannot see a carry-over in a sibling act, so
-    this hit stays flagged. Note that Slov-Lex shows no end date for 453/2000, although the
+    force "najneskôr do 31. marca 2027". The tool now also searches every cached act for such a
+    clause and finds 25/2025. Note that Slov-Lex shows no end date for 453/2000, although the
     statute gives one.
 * **BASIS_REPEAL_SCHEDULED**: 11/2025. Informational: the amended regulation 87/1995 is repealed
   together with the 1964 Civil Code on 30 Jun 2027 (§ 1919 item 6 of 260/2026).
@@ -146,7 +146,7 @@ New lint results:
 3. Improve renumbering detection for delegations that were moved *and* reworded (358/2023): for
    example, also match on the delegated subject words when similarity is below 90%.
 4. Done (13 Dec): spent amendments, scheduled repeals, repealed cited acts, carry-over detection
-   in the repealing act. Still open: carry-over clauses in a sibling act (25/2025 for 453/2000),
-   and hard end dates set by statute but missing from the Slov-Lex history.
+   in the repealing act. Carry-over clauses in a sibling act (25/2025 for 453/2000) are now found
+   by searching every cached act. Still open: hard end dates set by statute but missing from the Slov-Lex history.
 5. Have a Slovak public-law specialist settle the **[verify]** points in `LEGAL_BACKGROUND.md`.
    The prompts depend on them.

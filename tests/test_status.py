@@ -78,3 +78,17 @@ def test_lint_carried_over():
     st = {"in_force": False, "ends_on": "2026-06-11", "repealed_by": ["69/2026"], "carried_over_by": ["69/2026"]}
     codes = _codes(_rec(acts={"40/1964": {"status": st}}))
     assert ("BASIS_CARRIED_OVER", "info") in codes and ("BASIS_ACT_REPEALED", "medium") not in codes
+
+
+def test_carry_over_found_in_sibling_act(tmp_path):
+    from sklegal.corpus import CorpusBuilder
+    from sklegal.slovlex import SlovLex
+    page = ("<html><body><div>(23) Do nadobudnutia účinnosti vykonávacích právnych predpisov vydaných na základe "
+            "tohto zákona, najneskôr do 31. marca 2027 zostávajú v platnosti a účinnosti a) vyhláška Ministerstva "
+            "životného prostredia Slovenskej republiky č. 453/2000 Z. z., ktorou sa vykonávajú niektoré "
+            "ustanovenia stavebného zákona</div></body></html>")
+    (tmp_path / "static__SK__ZZ__2025__25__20251101.html.html").write_text(page, encoding="utf-8")
+    (tmp_path / "static__SK__ZZ__2024__9__20240101.html.html").write_text(
+        "<html><body>č. 453/2000 Z. z. sa mení takto</body></html>", encoding="utf-8")
+    cb = CorpusBuilder(SlovLex(cache_dir=tmp_path), out_dir=tmp_path / "records")
+    assert cb.carried_over_in_cache(["38/2025", "453/2000"], exclude={"200/2022"}) == ["25/2025"]
