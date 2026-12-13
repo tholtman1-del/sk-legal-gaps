@@ -141,8 +141,10 @@ def repealer_generic_keep(text: str, repealed: str | None = None) -> dict | None
         num, year = repealed.split("/")
         prev += rf"|(?:zákon\w*\s+)?(?:\w+\s+){{0,4}}č\.\s*{int(num)}/{year}"
     for s in re.split(r"(?<=[.;])\s+(?=\(\d|§|[A-ZÁČĎÉÍĽĹŇÓÔŔŠŤÚÝŽ])", text):
-        if not (_KEEP_IN_FORCE.search(s) and re.search(r"predpis", s)
-                and re.search(rf"(?:vydan\w+|prijat\w+|ustanoven\w+)\s+(?:na\s+základe|podľa|na\s+vykonanie)\s+(?:{prev})", s)):
+        # the subject must be a regulation, not permits or decisions issued under the old act
+        if not (_KEEP_IN_FORCE.search(s) and re.search(
+                rf"(?:predpis\w*|vyhlášk\w*|nariaden\w*\s+vlády|výnos\w*|opatren\w*)\s+(?:\S+\s+){{0,2}}?"
+                rf"(?:vydan\w+|prijat\w+|ustanoven\w+)\s+(?:na\s+základe|podľa|na\s+vykonanie)\s+(?:{prev})", s)):
             continue
         out = {"text": s.strip()[:500]}
         md = re.search(r"\s+do\s+(\d{1,2})\.\s*(" + "|".join(_MONTHS) + r")\s+(\d{4})", s)

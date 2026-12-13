@@ -87,9 +87,13 @@ Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──
        only until a replacement, which has to be checked by hand);
      * `AMENDMENT_BASIS_GONE` (low) for an amending regulation whose base is still in force.
        The gap is judged on the base regulation's record;
+     * low when the regulation also cites an enabling provision of another act still in force
+       (approximation decrees cite 19/2002 § 2(1) next to the act they implement);
    * `BASIS_ACT_REPEALED`: the regulation is in force but the whole cited act has lapsed;
    * `BASIS_REPEAL_SCHEDULED`: the cited act has a future end date and the regulation does not;
    * `AMENDMENT_SPENT` (informational; such amendments are not treated as in force);
+   * `REPEALER_SPENT` (informational): the regulation only repealed other regulations, so
+     nothing is left to apply;
    * `RELATION_NOT_CITED`;
    * `CITATION_IMPRECISE` / `CITATION_FROM_TEXT` (informational).
 

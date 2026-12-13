@@ -42,6 +42,22 @@ class Flag:
     detail: str
 
 
+def _other_live_basis(r: dict, c: dict, anchored: list[dict]) -> dict | None:
+    """Another cited provision, of a different act still in force, that exists today and is enabling
+    (aproximation decrees cite 19/2002 § 2(1) next to the act they implement: 116/2005)."""
+    for o in anchored:
+        if o is c or o["target"] == c["target"] or o.get("current_found") is False:
+            continue
+        if not (((r.get("acts", {}).get(o["target"]) or {}).get("status") or {}).get("in_force")):
+            continue
+        lc = _latest_check(o)
+        unit = o.get("current_unit_text") or (lc or {}).get("unit_text")
+        leads = o.get("current_lead_texts") or (lc or {}).get("lead_texts")
+        if lc and lc.get("found") and _enabling(unit, leads):
+            return o
+    return None
+
+
 def _enabling(unit_text: str | None, lead_texts: list[str] | None) -> bool:
     return is_delegation(unit_text or "") or any(is_delegation(t) for t in lead_texts or [])
 
@@ -112,6 +128,17 @@ def lint_record(r: dict) -> list[Flag]:
 _AMOUNTS = re.compile(r"(?:upravuj\w+|o\s+zvýšení|o\s+úprave|zvyšuj\w+)\s+(?:\w+\s+){0,2}sum", re.I)
 
 
+_PURE_REPEAL = re.compile(
+    r"(?:\s*(?:§\s*\d+\w*|Čl\.\s*[IVX\d]+)\s*)?\s*Zrušuj\w*\s+sa\b[^§]*?"
+    r"(?:§\s*\d+\w*|Čl\.\s*[IVX\d]+)\s*(?:Tát\w+|Toto|Tento)\s+[^.]*?nadobúda\s+účinnos\w+[^§]*")
+
+
+def is_pure_repealer(r: dict) -> bool:
+    """A regulation whose body only repeals other regulations and sets its own effective date (175/2005:
+    „§ 1 Zrušuje sa vyhláška … č. 156/2004 Z. z. … § 2 Táto vyhláška nadobúda účinnosť 1. mája 2005.“)."""
+    return bool(_PURE_REPEAL.fullmatch((r.get("regulation") or {}).get("body") or ""))
+
+
 def _lint_record_inner(r: dict) -> list[Flag]:
     if r.get("in_force") and _AMOUNTS.search(r.get("index_title") or ""):
         inner = [f for f in _lint_record(r) if f.severity != "info"]
@@ -130,6 +157,12 @@ def _lint_record_inner(r: dict) -> list[Flag]:
                      f"Kept in force only for a limited time by {', '.join(_expired_keep(r))}: it has lapsed by "
                      "statute, although Slov-Lex shows no end date "
                      f"(other checks: {', '.join(sorted({f.code for f in _lint_record(r)})) or 'none'})")]
+    if r.get("in_force") and is_pure_repealer(r):
+        inner = [f for f in _lint_record(r) if f.severity != "info"]
+        if inner:
+            return [Flag("REPEALER_SPENT", "info",
+                         "Its only content is the repeal of other regulations, done once it took effect; "
+                         f"nothing is left to apply (other checks: {', '.join(sorted({f.code for f in inner}))})")]
     if is_extension_order(r):
         return [Flag("COLLECTIVE_AGREEMENT_EXTENSION", "info",
                      "Extends a higher-level collective agreement for its term; not a standing rule "
@@ -241,6 +274,13 @@ def _lint_record(r: dict) -> list[Flag]:
                     "AMENDMENT_BASIS_GONE", "low",
                     f"Amending regulation: {label} no longer exists today ({c.get('current_version')}). The amended "
                     f"text now lives in {', '.join(_live_bases(r))}; judge the gap on that regulation's record",
+                ))
+            elif _other_live_basis(r, c, anchored):
+                o = _other_live_basis(r, c, anchored)
+                flags.append(Flag(
+                    "BASIS_GONE_WHILE_IN_FORCE", "low",
+                    f"{label} no longer exists in the version of the act in force today ({c.get('current_version')}), "
+                    f"but the regulation also rests on {o.get('label')} ({o['target']}), still in force and enabling",
                 ))
             else:
                 flags.append(Flag(

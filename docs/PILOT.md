@@ -136,7 +136,7 @@ New lint results:
   declared in December 2025, according to the Ministry of Interior's monthly situation report
   12/2025. The timing condition of § 15a of 544/2010 was therefore met.
 
-### Triage of the 2006–2022 flags (13 Dec 2026, crawl in progress)
+### Triage of the 2005–2026 flags (13 Dec 2026, crawl in progress)
 
 Verdicts are in `reports/triage.json`, and `lint` applies them.
 
@@ -174,6 +174,9 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 418/2006 | `BASIS_ACT_REPEALED` | One-off write-off of tax-penalty arrears on 1 Jan 2007 under 511/1992: **spent**. |
 | 619/2006 | `BASIS_GONE_WHILE_IN_FORCE` | MF form for the monthly report of spirits in consumer packaging. 52/2009 abolished the reporting duty and the form delegation (105/2004 § 44(18)–(19)) from 1 Mar 2009. An orphan, still listed as in force: **spent**. |
 | 487/2006 | `BASIS_ACT_REPEALED` | Blood-traceability decree under 140/1998. 362/2011 § 143(7) keeps regulations under the old act *until regulations under the new act take effect*, and an MZ opatrenie of 2 Jan 2016 (73/2016) replaced it. The tool now detects such unnamed carry-over clauses in the repealing act and notes the condition. **Spent** (lapsed in 2016, still listed as in force). |
+| 450/2005 | `BASIS_ACT_REPEALED` | Another one-off write-off of tax-penalty arrears under 511/1992 § 103(9): **spent**. |
+| 175/2005 | `BASIS_ACT_REPEALED` | Its only content is the repeal of decree 156/2004. Now `REPEALER_SPENT` (info), which also covers 13 other pure repealers. |
+| 41, 47, 116, 505/2005 | `BASIS_GONE_WHILE_IN_FORCE` | Animal-health decrees "na vykonanie § 3" of veterinary act 488/2002, whose Čl. I was repealed by 39/2007 § 56. Their main basis is the approximation-decree authorisation 19/2002 § 2(1)(k), still in force, and 39/2007 cites 41/2005 and 505/2005 as applicable law. Now low. Many of them transpose directives since replaced by the EU Animal Health Law (2016/429); whether they still have content is a question of EU law, not of the domestic basis. |
 | **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
 
 **323/2008 (decree on special educational facilities), as amended by 542/2021.** The decree was

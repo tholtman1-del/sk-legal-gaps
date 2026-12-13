@@ -322,6 +322,8 @@ def test_repealer_generic_keep_clause():
         == "2012-12-31"
     assert repealer_generic_keep("Vyhlášky vydané podľa zákona č. 141/1998 Z. z. zostávajú v platnosti.", "140/1998") is None
     assert repealer_generic_keep("Rozhodnutia vydané podľa doterajšieho zákona zostávajú v platnosti.", "140/1998") is None
+    assert repealer_generic_keep("(5) Povolenia na využívanie prírodných liečivých zdrojov vydané podľa doterajších "
+                                 "predpisov na dobu neurčitú zostávajú v platnosti do 31. decembra 2007.", "277/1994") is None
 
 
 def test_lint_conditional_carry_over_says_so():
@@ -330,3 +332,29 @@ def test_lint_conditional_carry_over_says_so():
                                           "carried_over_by": ["362/2011"]}}})
     fl = [f for f in L.lint_record(r) if f.code == "BASIS_CARRIED_OVER"]
     assert fl and "only until regulations issued under 362/2011" in fl[0].detail
+
+
+def test_pure_repealer_is_spent():
+    body = ("§ 1\n    Zrušuje sa vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 156/2004 Z. z., ktorou sa "
+            "ustanovujú požiadavky na kozmetické výrobky.\n  § 2\n    Táto vyhláška nadobúda účinnosť 1. mája 2005.")
+    r = _rec(kind="vyhlaska", regulation={"preamble": "", "relations": {}, "body": body},
+             acts={"40/1964": {"status": {"in_force": False, "ends_on": "2006-05-31", "repealed_by": []}}})
+    assert L.is_pure_repealer(r) and _codes(r) == {("REPEALER_SPENT", "info")}
+    r["regulation"]["body"] = body.replace("§ 2", "§ 2\n Kozmetický výrobok musí byť bezpečný. § 3")
+    assert not L.is_pure_repealer(r)
+
+
+def test_vanished_basis_with_other_live_enabling_basis_is_low():
+    cites = [{"target": "19/2002", "anchor": "paragraf-2.odsek-1.pismeno-k", "text": "", "label": "§ 2 ods. 1 písm. k)",
+              "checks": [{"version": "20050101", "found": True, "unit_text": "Vláda môže vydať nariadenie vlády",
+                          "lead_texts": ["Vláda môže vydať nariadenia na vykonanie"], "paragraf_text": ""}],
+              "current_found": True},
+             {"target": "488/2002", "anchor": "paragraf-3.odsek-2", "text": "", "label": "§ 3 ods. 2",
+              "checks": [{"version": "20050101", "found": True, "unit_text": "", "lead_texts": [],
+                          "paragraf_text": ""}],
+              "current_found": False, "current_version": "20070201"}]
+    acts = {"19/2002": {"status": {"in_force": True}}, "488/2002": {"status": {"in_force": True}}}
+    r = _rec(citations=cites, acts=acts)
+    assert ("BASIS_GONE_WHILE_IN_FORCE", "low") in _codes(r)
+    acts["19/2002"]["status"]["in_force"] = False
+    assert ("BASIS_GONE_WHILE_IN_FORCE", "medium") in _codes(_rec(citations=cites, acts=acts))
