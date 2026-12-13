@@ -263,6 +263,29 @@ def _parse_citations(el) -> list[Citation]:
     return cites
 
 
+_ENACTING = re.compile(r"(ustanovuj\w*|nariaďuj\w*|vydáva|vydávajú|ustanovujú)\s*:\s*$", re.I)
+
+
+def _find_preamble(root):
+    """The opening formula ("… podľa § X zákona č. … ustanovuje:").
+
+    Usually the direct child `predpis.text`, but some regulations put it in `predpis.odsek-1`;
+    the signature block further down can reuse ids, so only direct children before the first
+    article or section are considered.
+    """
+    candidates = []
+    for c in root:
+        cid = c.get("id", "")
+        if cid.startswith(("predpis.clanok", "paragraf-", "predpis.paragraf", "predpis.cast")):
+            break
+        if cid in ("predpis.text", "predpis.odsek-1"):
+            candidates.append(c)
+    for c in candidates:
+        if _ENACTING.search(norm(c.text_content())):
+            return c
+    return candidates[0] if candidates else None
+
+
 def parse_regulation(html_text: str, reg_id: str) -> Regulation:
     doc = _doc(html_text)
     root = doc.get_element_by_id("predpis", None)
@@ -273,14 +296,16 @@ def parse_regulation(html_text: str, reg_id: str) -> Regulation:
         e = doc.get_element_by_id(i, None)
         return norm(e.text_content()) if e is not None else ""
 
-    pre_el = doc.get_element_by_id("predpis.text", None)
+    pre_el = _find_preamble(root)
     preamble = norm(pre_el.text_content()) if pre_el is not None else ""
     citations = _parse_citations(pre_el) if pre_el is not None else []
 
     body_root = _copy(root)
-    for cid in ("predpis.oznacenie", "predpis.typ", "predpis.podnadpis", "predpis.datum",
-                "predpis.nadpis", "predpis.text"):
-        for e in body_root.xpath(f'./*[@id="{cid}"]'):
+    drop = {"predpis.oznacenie", "predpis.typ", "predpis.podnadpis", "predpis.datum", "predpis.nadpis"}
+    if pre_el is not None:
+        drop.add(pre_el.get("id"))
+    for e in list(body_root):
+        if e.get("id") in drop:
             body_root.remove(e)
     body_lines: list[str] = render(body_root)
     # Footnotes (poznámky pod čiarou) live outside #predpis on some pages.
@@ -311,11 +336,12 @@ def parse_regulation(html_text: str, reg_id: str) -> Regulation:
 # Phrases that, in Slovak drafting practice, mark an enabling (delegating) clause, e.g.
 #   "... ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo."
 #   "Vláda nariadením ustanoví ..."   "Podrobnosti ... ustanoví ministerstvo vyhláškou."
-_FORM = (r"(?:všeobecne\s+záväzn\w*\s+právn\w*\s+predpis\w*|vyhlášk\w*|výnos\w*"
-         r"|nariaden\w*\s+vlády|nariadením|nariadenia)")
+_FORM = (r"(?:všeobecne\s+záväzn\w*\s+(?:právn\w*\s+)?predpis\w*|vykonávac\w*\s+právn\w*\s+predpis\w*"
+         r"|vyhlášk\w*|výnos\w*|nariaden\w*\s+vlády|nariadením|nariadenia)")
 # Finite verb forms only: "ustanovené" (past participle) describes existing law, not a delegation.
 _VERB = (r"(?:ustanov(?:í|ia|uje|ujú)|upraví|upravia|určí|určia|vydá|vydajú|vydáva|vydávajú|prijme|prijmú"
-         r"|(?:môže|môžu|je\s+oprávnen\w*|sú\s+oprávnen\w*)\s+(?:\S+\s+){0,3}?(?:vydávať|vydať|ustanoviť|prijať|upraviť|určiť))\b")
+         r"|(?:môže|môžu|je\s+oprávnen\w*|sú\s+oprávnen\w*)\s+[^.;]{0,120}?"
+         r"(?:vydávať|vydať|ustanoviť|prijať|upraviť|určiť))\b")
 _SAME_SENTENCE = r"[^.;]{0,400}?"
 DELEGATION_RE = re.compile(
     rf"(?:{_VERB}{_SAME_SENTENCE}{_FORM}"

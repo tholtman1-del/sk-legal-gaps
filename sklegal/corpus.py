@@ -10,6 +10,7 @@ A record holds everything the later stages need, so lint and LLM review never to
 
 from __future__ import annotations
 
+import difflib
 import json
 from dataclasses import asdict
 from datetime import date
@@ -19,6 +20,32 @@ from . import parse as P
 from .slovlex import SlovLex
 
 MAX_DELEGATION_CHARS = 40000
+RENUMBERED_RATIO = 0.9
+
+
+def in_force_today(hist: list[P.Version], today: date | None = None) -> P.Version | None:
+    """The version in force today. Slov-Lex also lists versions that take effect in the future."""
+    today = today or date.today()
+    return P.version_on(hist, today) or (hist[-1] if hist else None)
+
+
+def best_match(doc, text: str) -> tuple[float, str | None, str]:
+    """Most similar unit (by own text) in a statute version: used to tell renumbering from repeal."""
+    target = P.norm(text)[:600]
+    best: tuple[float, str | None, str] = (0.0, None, "")
+    if len(target) < 15:
+        return best
+    for el in doc.xpath('//div[contains(concat(" ", @class, " "), " text ")]'):
+        t = P._own_text(el)[:600]
+        if len(t) < 15 or ".citat" in (el.get("id") or ""):
+            continue
+        sm = difflib.SequenceMatcher(None, target, t, autojunk=False)
+        if sm.real_quick_ratio() < best[0] or sm.quick_ratio() < max(best[0], 0.6):
+            continue
+        r = sm.ratio()
+        if r > best[0]:
+            best = (r, el.getparent().get("id"), t)
+    return best
 
 
 def _split_id(act_id: str) -> tuple[int, int]:
@@ -88,7 +115,7 @@ class CorpusBuilder:
 
         own_hist = self.history(entry.id)
         eff = next((v.valid_from for v in own_hist if v.valid_from), None)
-        current = own_hist[-1] if own_hist else None
+        current = in_force_today(own_hist)
         repealed_by = reg.relations.get("Predpis je zrušený", [])
         in_force = bool(current and current.valid_to is None and not repealed_by)
 
@@ -98,7 +125,7 @@ class CorpusBuilder:
         for t in targets:
             vers = self._versions_for(t, dates) if dates else []
             hist = self.history(t)
-            cur = hist[-1] if hist else None
+            cur = in_force_today(hist)
             acts[t] = {
                 "versions_checked": [asdict(v) | {"valid_from": str(v.valid_from), "valid_to": str(v.valid_to)}
                                      for v in vers],
@@ -152,11 +179,22 @@ class CorpusBuilder:
                 cur = acts[c.target]["current_version"]
                 if in_force and cur:
                     h = self._text(c.target, cur)
-                    rec["current_found"] = (P.find_element(P._doc(h), c.anchor) is not None) if h else None
+                    cdoc = P._doc(h) if h else None
+                    rec["current_version"] = cur
+                    rec["current_found"] = (P.find_element(cdoc, c.anchor) is not None) if h else None
+                    if h and not rec["current_found"]:
+                        old = next((k for k in reversed(rec["checks"]) if k["found"]), None)
+                        if old:
+                            own = old["unit_text"].split("\n")[0] if not c.is_range else old["unit_text"]
+                            ratio, anchor, text = best_match(cdoc, P.norm(own).lstrip("()0123456789a-z) "))
+                            rec["current_best_match"] = {"ratio": round(ratio, 3), "anchor": anchor,
+                                                         "label": P.anchor_label(anchor) if anchor else None,
+                                                         "text": text[:500]}
                     if h and rec["current_found"]:
-                        el = P.find_element(P._doc(h), c.anchor)
-                        rec["current_unit_is_delegation"] = P.is_delegation(P.element_text(
-                            el.getparent() if c.is_range else el, 6000))
+                        el = P.find_element(cdoc, c.anchor)
+                        unit = el.getparent() if c.is_range and el.getparent() is not None else el
+                        rec["current_unit_text"] = P.element_text(unit, 6000)
+                        rec["current_lead_texts"] = P.lead_texts(unit)
             citations.append(rec)
 
         for a in acts.values():

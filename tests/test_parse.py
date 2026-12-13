@@ -49,6 +49,9 @@ def test_find_delegations_skips_references():
     ("Vláda môže prijať nariadením jedno alebo viac z týchto opatrení:", True),
     ("Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov vyhlasuje uverejnením úplného znenia "
      "a ktorý vydá ministerstvo, ustanoví", True),
+    ("(1) Úrad vlády ustanoví vykonávacím právnym predpisom podrobnosti o výberových konaniach", True),
+    ("Ministerstvo školstva ustanoví všeobecne záväzným predpisom vzor žiadosti", True),
+    ("Vláda Slovenskej republiky môže v čase mimoriadnej situácie ustanoviť nariadením vlády odchylne", True),
     ("povinnosti ustanovené týmto zákonom alebo všeobecne záväzným právnym predpisom vydaným na jeho vykonanie", False),
     ("Dopravca je povinný dodržiavať prepravný poriadok.", False),
     ("Úrad určí cenu rozhodnutím. Vyhláška sa nevzťahuje na", False),

@@ -14,6 +14,8 @@ from dataclasses import asdict, dataclass
 from .areas import classify
 from .parse import is_delegation
 
+RENUMBERED_RATIO = 0.9  # keep in step with corpus.RENUMBERED_RATIO
+
 SEVERITY = {"high": 3, "medium": 2, "low": 1, "info": 0}
 
 
@@ -22,6 +24,10 @@ class Flag:
     code: str
     severity: str
     detail: str
+
+
+def _enabling(unit_text: str | None, lead_texts: list[str] | None) -> bool:
+    return is_delegation(unit_text or "") or any(is_delegation(t) for t in lead_texts or [])
 
 
 def _latest_check(c: dict) -> dict | None:
@@ -64,12 +70,23 @@ def lint_record(r: dict) -> list[Flag]:
                 f"{label} contains no recognisable enabling language (version {last['version']})",
             ))
         if r.get("in_force") and c.get("current_found") is False:
-            flags.append(Flag(
-                "BASIS_GONE_WHILE_IN_FORCE", "medium",
-                f"Regulation is still in force, but {label} no longer exists in the act's current version",
-            ))
-        elif r.get("in_force") and c.get("current_found") and c.get("current_unit_is_delegation") is False \
-                and last and last.get("unit_is_delegation"):
+            bm = c.get("current_best_match") or {}
+            if bm.get("ratio", 0) >= RENUMBERED_RATIO:
+                flags.append(Flag(
+                    "BASIS_RENUMBERED", "info",
+                    f"{label} is now {bm['label']} in the version in force today "
+                    f"(text {bm['ratio']:.0%} identical); the delegation survives",
+                ))
+            else:
+                flags.append(Flag(
+                    "BASIS_GONE_WHILE_IN_FORCE", "medium",
+                    f"Regulation is still in force, but {label} no longer exists in the version of the act in "
+                    f"force today ({c.get('current_version')})"
+                    + (f"; closest surviving text {bm['label']} is only {bm['ratio']:.0%} similar" if bm else ""),
+                ))
+        elif r.get("in_force") and c.get("current_found") and last and last.get("found") \
+                and _enabling(last.get("unit_text"), last.get("lead_texts")) \
+                and "current_unit_text" in c and not _enabling(c["current_unit_text"], c.get("current_lead_texts")):
             flags.append(Flag(
                 "BASIS_NO_LONGER_ENABLING", "low",
                 f"{label} still exists but no longer reads as an enabling clause",
