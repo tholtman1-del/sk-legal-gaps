@@ -1,0 +1,97 @@
+# Pilot run: Collection of Laws 2023–2026
+
+**Date:** 13 Dec 2026 · **Scope:** every government regulation (*nariadenie vlády*) and ministerial
+decree (*vyhláška*) published with full text in 2023–2026 · **Stages run:** crawl and lint.
+The LLM stages (`analyze`, `verify`) were **not** run, because no API credentials were available
+in the environment used. Everything below comes from the deterministic stages plus a manual
+check of each remaining flag.
+
+## Corpus
+
+| | |
+|---|---|
+| Regulations screened | 743 (2026: 148 · 2025: 183 · 2024: 156 · 2023: 256) |
+| HTTP requests to static.slov-lex.sk | 2,285 (cached; rebuilding from cache needs none) |
+| Crawl time | ~45 min at 0.6 s between requests |
+
+By primary area: health 107, energy 85, agriculture/food 74, environment 53, transport 52,
+labour/social 49, goods/consumer 46, justice 45, interior 35, education 34, digital 33,
+tax/finance 32, construction 28, family 24, other 21, business 19, culture/sport 6.
+
+## Lint results, and what the pilot taught the detector
+
+The first lint pass flagged 329 regulations. Nearly all were **artefacts**, which led to five
+fixes now in the code:
+
+1. **Newer drafting wording.** Recent acts delegate through a *"vykonávací (právny) predpis"*
+   rather than a *"všeobecne záväzný právny predpis"*. They also put long phrases between
+   *"môže"* and *"nariadením vlády ustanoviť"*.
+2. **Future versions.** Slov-Lex lists consolidated versions that take effect in the future
+   (some as late as 2029). "Current" must mean *in force today*.
+3. **Renumbering.** Amendments often renumber paragraphs: 8/2009 § 77(8) became § 77(6), and
+   245/2008 § 155(11) became § 155(9). The builder now searches the act in force today for the
+   cited text, and reports `BASIS_RENUMBERED` (info) when it finds a ≥ 90% match elsewhere.
+4. **Like-for-like comparison.** The "then" enabling check counted lead-in text. The "now" check
+   did not.
+5. **Layout.** Some regulations carry their opening formula in `predpis.odsek-1`, and the
+   signature block reuses ids. The parser now selects the formula by position and wording.
+
+After the fixes:
+
+| Flag | Count | After manual check |
+|---|---|---|
+| `CITED_PROVISION_MISSING` | 0 | Every cited provision exists in a version in force on the issue or effective date. |
+| `BASIS_RENUMBERED` (info) | 19 | Delegation survives under a new number. |
+| `BASIS_GONE_WHILE_IN_FORCE` | 2 | **2 candidates** (below). |
+| `BASIS_NO_LONGER_ENABLING` | 4 | 1 reworded and moved (358/2023 → 576/2004 § 9b(19)); 3 amendments to a since-repealed regulation on prisoners' pay (subject moved to the ministry under 475/2005 § 102(1)). |
+| `CITED_PROVISION_NOT_ENABLING` | 2 | 11/2025 implements Civil Code § 449(2) under Art. 120(1), which is permissible for a government regulation. 127/2026 is a repeal (see the row above). |
+| `NO_PROVISION_CITED` | 1 | 371/2023 uses the Art. 120(1) formula *"na vykonanie zákona č. 5/2004 Z. z."*, which is permissible. |
+
+**Conclusion:** mechanical citation defects are rare in recent Slovak legislation. The opening
+formulas are machine-generated and linked, and none of the 743 cites a provision that did not
+exist. As in the German study, the interesting question is substantive: does the cited
+delegation *cover* each provision? Only the LLM stage can answer it.
+
+## Candidates for expert review
+
+All unverified. See `DISCLOSURE.md` before sharing.
+
+### A. Basis removed while the regulation remains in force
+
+1. **29/2023 Z. z.** (Ministry of Health decree on "circumstances worthy of special
+   consideration" for the special price regulation of medicines). It cites **§ 21(15) of Act
+   No. 363/2011 Z. z.** That provision is absent from the version in force from 1 Nov 2026. The
+   act's transitional provision § 98k refers to proceedings under § 21 "v znení účinnom do
+   31. októbra 2026". To check: whether the amending act repealed the decree expressly or
+   impliedly, or replaced the scheme.
+2. **22/2024 Z. z.** (amending the government regulation on the accommodation allowance). It cites
+   **§ 27k(9) of Act No. 91/2010 Z. z.** (tourism support). No delegation on accommodation
+   allowances remains in the version in force today. To check: whether the scheme was moved to
+   another act (cf. 480/2002 § 36a) and the base regulation was repealed.
+
+Whether a Slovak regulation lapses when its enabling provision is repealed, or stays valid until
+repealed or annulled, is one of the open **[verify]** points in `LEGAL_BACKGROUND.md`.
+
+### B. Delegation addressed to a different (predecessor) body
+
+3. **The Ukrainian food-import decrees of the Ministry of Economy.** 131/2023 (ban; amended
+   by 158/2023 and repealed by 167/2023), and 364/2023 (follow-up ban, still in force; amended
+   by 447/2023 and 17/2025). They rest
+   on **§ 56(1)(a) of Act No. 42/1980 Zb.** That delegation empowers the *Federal Ministry of
+   Foreign Trade of the ČSSR*. This is a `WRONG_ISSUER`-type question: the obvious defence is
+   succession of competences, which must be checked against the competence act. Trade measures
+   also fall within the EU's exclusive competence. This series was widely reported at the time;
+   it is listed as a test that the pipeline surfaces known contested instruments, not as a
+   discovery.
+
+## Next steps
+
+1. Run `analyze` → `verify` on the corpus. A rough input size is ~6.3M tokens for all 743
+   records (from `analyze --dry-run`). Use `--batch submit` for half price, or start with
+   `--area` or `--in-force-only` to cut the volume.
+2. Extend the crawl to 1993–2022 (`sklegal crawl --years 1993-2022`, roughly 7–8 hours at 1 req/s).
+   The "lost basis" category should be much richer for older regulations still in force.
+3. Improve renumbering detection for delegations that were moved *and* reworded (358/2023): for
+   example, also match on the delegated subject words when similarity is below 90%.
+4. Have a Slovak public-law specialist settle the **[verify]** points in `LEGAL_BACKGROUND.md`.
+   The prompts depend on them.

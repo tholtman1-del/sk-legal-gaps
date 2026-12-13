@@ -182,8 +182,15 @@ class CorpusBuilder:
                     cdoc = P._doc(h) if h else None
                     rec["current_version"] = cur
                     rec["current_found"] = (P.find_element(cdoc, c.anchor) is not None) if h else None
-                    if h and not rec["current_found"]:
-                        old = next((k for k in reversed(rec["checks"]) if k["found"]), None)
+                    old = next((k for k in reversed(rec["checks"]) if k["found"]), None)
+                    changed = False
+                    if h and rec["current_found"] and old:
+                        el = P.find_element(cdoc, c.anchor)
+                        u = el.getparent() if c.is_range and el.getparent() is not None else el
+                        changed = difflib.SequenceMatcher(
+                            None, P.norm(old["unit_text"])[:600], P.norm(P.element_text(u, 6000))[:600]
+                        ).ratio() < RENUMBERED_RATIO
+                    if h and (not rec["current_found"] or changed):
                         if old:
                             own = old["unit_text"].split("\n")[0] if not c.is_range else old["unit_text"]
                             ratio, anchor, text = best_match(cdoc, P.norm(own).lstrip("()0123456789a-z) "))

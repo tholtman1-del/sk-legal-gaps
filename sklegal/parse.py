@@ -336,7 +336,7 @@ def parse_regulation(html_text: str, reg_id: str) -> Regulation:
 # Phrases that, in Slovak drafting practice, mark an enabling (delegating) clause, e.g.
 #   "... ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo."
 #   "Vláda nariadením ustanoví ..."   "Podrobnosti ... ustanoví ministerstvo vyhláškou."
-_FORM = (r"(?:všeobecne\s+záväzn\w*\s+(?:právn\w*\s+)?predpis\w*|vykonávac\w*\s+právn\w*\s+predpis\w*"
+_FORM = (r"(?:všeobecne\s+záväzn\w*\s+(?:právn\w*\s+)?predpis\w*|vykonávac\w*\s+(?:právn\w*\s+)?predpis\w*"
          r"|vyhlášk\w*|výnos\w*|nariaden\w*\s+vlády|nariadením|nariadenia)")
 # Finite verb forms only: "ustanovené" (past participle) describes existing law, not a delegation.
 _VERB = (r"(?:ustanov(?:í|ia|uje|ujú)|upraví|upravia|určí|určia|vydá|vydajú|vydáva|vydávajú|prijme|prijmú"
@@ -346,6 +346,8 @@ _SAME_SENTENCE = r"[^.;]{0,400}?"
 DELEGATION_RE = re.compile(
     rf"(?:{_VERB}{_SAME_SENTENCE}{_FORM}"
     rf"|{_FORM}{_SAME_SENTENCE}{_VERB}"
+    # "Vláda môže … nariadením vlády ustanoviť …", "môže ministerstvo … predpisom … obmedziť alebo zakázať"
+    rf"|(?:môže|môžu){_SAME_SENTENCE}{_FORM}{_SAME_SENTENCE}\w+ť\b"
     r"|splnomocňovac\w*)",
     re.I,
 )

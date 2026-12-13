@@ -87,10 +87,19 @@ def lint_record(r: dict) -> list[Flag]:
         elif r.get("in_force") and c.get("current_found") and last and last.get("found") \
                 and _enabling(last.get("unit_text"), last.get("lead_texts")) \
                 and "current_unit_text" in c and not _enabling(c["current_unit_text"], c.get("current_lead_texts")):
-            flags.append(Flag(
-                "BASIS_NO_LONGER_ENABLING", "low",
-                f"{label} still exists but no longer reads as an enabling clause",
-            ))
+            bm = c.get("current_best_match") or {}
+            if bm.get("ratio", 0) >= RENUMBERED_RATIO and bm.get("anchor") != c["anchor"]:
+                flags.append(Flag(
+                    "BASIS_RENUMBERED", "info",
+                    f"{label} now holds other text; the delegation moved to {bm['label']} "
+                    f"({bm['ratio']:.0%} identical)",
+                ))
+            else:
+                flags.append(Flag(
+                    "BASIS_NO_LONGER_ENABLING", "low",
+                    f"{label} still exists but no longer reads as an enabling clause, and its former "
+                    f"text was not found elsewhere in the act in force today ({c.get('current_version')})",
+                ))
 
     implemented = set(r["regulation"].get("relations", {}).get("Predpis vykonáva", []))
     cited_acts = {c["target"] for c in cites}
