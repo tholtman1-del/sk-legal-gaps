@@ -263,6 +263,23 @@ def _parse_citations(el) -> list[Citation]:
     return cites
 
 
+_TEXT_CITE = re.compile(
+    r"§\s*(?P<par>\d+[a-z]*)(?:\s+ods\.\s*(?P<ods>\d+[a-z]*))?(?:\s+písm\.\s*(?P<pism>[a-z]{1,2})\))?"
+    r"[^§]{0,300}?(?:zákona|zákonníka|poriadku)[^§]{0,80}?č\.\s*(?P<num>\d+)/(?P<year>\d{4})")
+
+
+def citations_from_text(preamble: str) -> list[Citation]:
+    """Fallback when Slov-Lex left the opening formula without links: read '§ X ods. Y písm. z) zákona č. N/YYYY'.
+    Only the first unit before each act reference is taken; lists ('písm. l) a o)') are not expanded."""
+    out = []
+    for m in _TEXT_CITE.finditer(preamble):
+        anchor = f"paragraf-{m['par']}" + (f".odsek-{m['ods']}" if m["ods"] else "") + \
+                 (f".pismeno-{m['pism']}" if m["pism"] else "")
+        out.append(Citation(target=f"{int(m['num'])}/{m['year']}", anchor=anchor,
+                            text=norm(m.group(0))[:200] + " [z textu, bez odkazu]"))
+    return out
+
+
 _ENACTING = re.compile(r"(ustanovuj\w*|nariaďuj\w*|vydáva|vydávajú|ustanovujú)\s*:\s*$", re.I)
 
 
@@ -299,6 +316,8 @@ def parse_regulation(html_text: str, reg_id: str) -> Regulation:
     pre_el = _find_preamble(root)
     preamble = norm(pre_el.text_content()) if pre_el is not None else ""
     citations = _parse_citations(pre_el) if pre_el is not None else []
+    if not citations and preamble:
+        citations = citations_from_text(preamble)
 
     body_root = _copy(root)
     drop = {"predpis.oznacenie", "predpis.typ", "predpis.podnadpis", "predpis.datum", "predpis.nadpis"}

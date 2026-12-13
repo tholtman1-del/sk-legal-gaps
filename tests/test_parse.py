@@ -118,3 +118,10 @@ def test_find_element_without_text_segment():
                                '</div></body></html>')
     assert find_element(doc, "paragraf-62.pismeno-g").get("id") == "paragraf-62.text.pismeno-g"
     assert find_element(doc, "paragraf-62.pismeno-z") is None
+
+
+def test_citations_from_text():
+    from sklegal.parse import citations_from_text
+    c = citations_from_text("Ministerstvo životného prostredia Slovenskej republiky podľa § 33 písm. n) zákona "
+                            "č. 137/2010 Z. z. o ovzduší v znení zákona č. 194/2018 Z. z. ustanovuje:")
+    assert [(x.target, x.anchor) for x in c] == [("137/2010", "paragraf-33.pismeno-n")]

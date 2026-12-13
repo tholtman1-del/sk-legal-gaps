@@ -312,6 +312,12 @@ class CorpusBuilder:
                     doc = P._doc(h)
                     el = P.find_element(doc, c.anchor)
                     chk = {"version": ver, "found": el is not None}
+                    if el is None and re.match(r"paragraf-[^.]+\.pismeno-", c.anchor):
+                        # "§ 66 písm. l)" where the § has numbered paragraphs: the letter sits in ods. 1
+                        alt = c.anchor.replace(".pismeno-", ".odsek-1.pismeno-", 1)
+                        el = P.find_element(doc, alt)
+                        if el is not None:
+                            chk = {"version": ver, "found": True, "found_as": alt}
                     if el is not None:
                         unit = el.getparent() if c.is_range and el.getparent() is not None else el
                         chk["unit_text"] = P.element_text(unit, 6000)

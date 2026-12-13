@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass
 
 from .areas import classify
-from .parse import is_delegation
+from .parse import anchor_label, is_delegation
 
 RENUMBERED_RATIO = 0.9  # keep in step with corpus.RENUMBERED_RATIO
 REWORDED_SCORE = 0.75   # share of key words of the old delegation found in an enabling unit today
@@ -72,6 +72,15 @@ def lint_record(r: dict) -> list[Flag]:
             ))
             continue
         last = _latest_check(c)
+        if last and last.get("found_as"):
+            flags.append(Flag(
+                "CITATION_IMPRECISE", "info",
+                f"{label} cited without the paragraph number; the letter exists as "
+                f"{anchor_label(last['found_as'])} (formal imprecision in the opening formula)",
+            ))
+        if "[z textu" in c.get("text", ""):
+            flags.append(Flag("CITATION_FROM_TEXT", "info",
+                              f"{label}: Slov-Lex has no link in the opening formula; citation read from the text"))
         # Recomputed from stored text so that improvements to the detector need no re-crawl.
         if last and last["found"] and not (
                 is_delegation(last.get("unit_text", ""))
