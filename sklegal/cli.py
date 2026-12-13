@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from . import lint as L
+from .areas import AREAS, parse_area_filter
 from .corpus import CorpusBuilder, load_records
 
 
@@ -49,16 +50,27 @@ def cmd_crawl(a):
 def cmd_lint(a):
     res = L.lint_all(load_records(a.data / "records"))
     (a.data / "lint.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
-    flagged = [r for r in res if r["score"] > 0]
-    print(f"{len(res)} records, {len(flagged)} with flags")
+    want = parse_area_filter(a.area)
+    shown = [r for r in res if not want or want & set(r["areas"])]
+    flagged = [r for r in shown if r["score"] > 0]
+    print(f"{len(shown)} records{' in ' + ', '.join(sorted(want)) if want else ''}, {len(flagged)} with flags")
+    print("\nby area (primary; a regulation may carry several tags):")
+    per: dict[str, list[int]] = {}
+    for r in shown:
+        per.setdefault(r["area"], [0, 0])
+        per[r["area"]][0] += 1
+        per[r["area"]][1] += r["score"] > 0
+    for ar, (n, f) in sorted(per.items(), key=lambda x: -x[1][0]):
+        print(f"  {ar:22} {n:5} regulations, {f:4} flagged   {AREAS[ar]}")
+    print()
     codes: dict[str, int] = {}
-    for r in res:
+    for r in shown:
         for f in r["flags"]:
             codes[f["code"]] = codes.get(f["code"], 0) + 1
     for c, n in sorted(codes.items(), key=lambda x: -x[1]):
         print(f"  {c}: {n}")
     for r in flagged[: a.show]:
-        print(f"\n[{r['score']}] {r['id']} {r['title'][:110]}")
+        print(f"\n[{r['score']}] {r['id']} [{','.join(r['areas'])}] {r['title'][:100]}")
         for f in r["flags"]:
             print(f"    {f['severity']:6} {f['code']}: {f['detail'][:220]}")
 
@@ -72,6 +84,9 @@ def _select(a) -> list[dict]:
         order = [x for x in lint if x["id"] in want]
     if a.kinds:
         order = [x for x in order if x["kind"] in a.kinds.split(",")]
+    want = parse_area_filter(a.area)
+    if want:
+        order = [x for x in order if want & set(x.get("areas", []))]
     if a.in_force_only:
         order = [x for x in order if x["in_force"]]
     if not a.redo:
@@ -146,7 +161,7 @@ def cmd_verify(a):
 def cmd_report(a):
     from .report import write_report
     a.out.parent.mkdir(parents=True, exist_ok=True)
-    s = write_report(a.data, a.out, include_rebutted=a.include_rebutted)
+    s = write_report(a.data, a.out, include_rebutted=a.include_rebutted, areas=parse_area_filter(a.area))
     print(f"wrote {a.out}: {s}")
 
 
@@ -162,8 +177,11 @@ def main(argv=None):
     c.add_argument("--force", action="store_true", help="rebuild records from cache")
     c.set_defaults(fn=cmd_crawl)
 
+    area_help = "comma list of areas: " + ", ".join(AREAS)
+
     c = sub.add_parser("lint", help="deterministic checks over all records")
     c.add_argument("--show", type=int, default=30)
+    c.add_argument("--area", help=area_help)
     c.set_defaults(fn=cmd_lint)
 
     for name, fn in (("analyze", cmd_analyze), ("verify", cmd_verify)):
@@ -177,6 +195,7 @@ def main(argv=None):
             c.add_argument("--min-score", type=int, default=0, help="only records with lint score >= N")
             c.add_argument("--ids", help="comma list of ids like 5/2020")
             c.add_argument("--kinds")
+            c.add_argument("--area", help=area_help)
             c.add_argument("--in-force-only", action="store_true")
             c.add_argument("--limit", type=int)
             c.add_argument("--dry-run", action="store_true", help="write prompts, call nothing")
@@ -185,6 +204,7 @@ def main(argv=None):
     c = sub.add_parser("report", help="write the Markdown report")
     c.add_argument("--out", type=Path, default=Path("reports/candidates.md"))
     c.add_argument("--include-rebutted", action="store_true")
+    c.add_argument("--area", help=area_help)
     c.set_defaults(fn=cmd_report)
 
     a = ap.parse_args(argv)

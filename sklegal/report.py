@@ -5,6 +5,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from .areas import AREAS
+
 MATERIAL = {"NO_STATUTORY_BASIS", "EXCEEDS_DELEGATED_SCOPE", "WRONG_ISSUER", "CONTRA_LEGEM",
             "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW", "CITED_BASIS_NONEXISTENT"}
 VERDICT_RANK = {"CONFIRMED": 0, "WEAKENED": 1, None: 2, "REBUTTED": 3}
@@ -35,6 +37,7 @@ def collect(data: Path) -> list[dict]:
             gap = (v or {}).get("revised_gap_type") or f["gap_type"]
             rows.append({
                 "id": rid, "title": lint.get(rid, {}).get("title", ""),
+                "area": lint.get(rid, {}).get("area", "other"), "areas": lint.get(rid, {}).get("areas", ["other"]),
                 "in_force": lint.get(rid, {}).get("in_force"),
                 "lint_score": lint.get(rid, {}).get("score", 0),
                 "finding": f, "verdict": (v or {}).get("verdict"), "verification": v,
@@ -50,10 +53,17 @@ def _url(rid: str) -> str:
     return f"https://static.slov-lex.sk/static/SK/ZZ/{y}/{n}/vyhlasene_znenie.html"
 
 
-def write_report(data: Path, out: Path, include_rebutted: bool = False) -> dict:
-    rows = collect(data)
+def _in(areas: set[str] | None, tags: list[str]) -> bool:
+    return not areas or bool(areas & set(tags))
+
+
+def write_report(data: Path, out: Path, include_rebutted: bool = False, areas: set[str] | None = None) -> dict:
+    rows = [r for r in collect(data) if _in(areas, r["areas"])]
     lint = json.loads((data / "lint.json").read_text(encoding="utf-8")) if (data / "lint.json").exists() else []
-    analysed = len(_load_dir(data / "analysis")) if (data / "analysis").exists() else 0
+    lint = [x for x in lint if _in(areas, x.get("areas", ["other"]))]
+    analysed_ids = set(_load_dir(data / "analysis")) if (data / "analysis").exists() else set()
+    analysed_ids &= {x["id"] for x in lint}
+    analysed = len(analysed_ids)
     shown = [r for r in rows if include_rebutted or r["verdict"] != "REBUTTED"]
     public = [r for r in shown if r["finding"]["harm_potential"] != "high"]
     withheld = [r for r in shown if r["finding"]["harm_potential"] == "high"]
@@ -73,8 +83,21 @@ def write_report(data: Path, out: Path, include_rebutted: bool = False) -> dict:
         f"* Regulations analysed by the model: {analysed}",
         f"* Candidate findings: {len(rows)} ({', '.join(f'{k}: {v}' for k, v in sorted(counts.items()))})",
         f"* Shown below: {len(public)}; withheld for private disclosure (high harm potential): {len(withheld)}",
-        "",
     ]
+    if areas:
+        L.append(f"* Areas: {', '.join(sorted(areas))}")
+    L += ["", "## By area", "",
+          "Primary area per regulation; a regulation may carry several tags "
+          "(see `sklegal/areas.py`).", "",
+          "| Area | Regulations | Lint-flagged | Analysed | Candidates shown |", "|---|---|---|---|---|"]
+    for ar in AREAS:
+        regs = [x for x in lint if x.get("area", "other") == ar]
+        if not regs:
+            continue
+        ids = {x["id"] for x in regs}
+        L.append(f"| {AREAS[ar]} | {len(regs)} | {sum(1 for x in regs if x['score'] > 0)} | "
+                 f"{len(ids & analysed_ids)} | {sum(1 for r in public if r['area'] == ar)} |")
+    L.append("")
     if withheld:
         L += ["## Withheld (high harm potential, details in data/ only)", "",
               "| Regulation | Gap type | Verdict |", "|---|---|---|"]
@@ -82,12 +105,18 @@ def write_report(data: Path, out: Path, include_rebutted: bool = False) -> dict:
         L.append("")
 
     L += ["## Candidates", ""]
+    public.sort(key=lambda r: list(AREAS).index(r["area"]))  # stable: keeps ranking within an area
+    current_area = None
     for k, r in enumerate(public, 1):
         f, v = r["finding"], r["verification"] or {}
+        if r["area"] != current_area:
+            current_area = r["area"]
+            L += [f"### {AREAS[current_area]}", ""]
         L += [
-            f"### {k}. {r['id']} Z. z.: {f['provision']} ({r['gap']}{', material' if r['material'] else ', formal'})",
+            f"#### {k}. {r['id']} Z. z.: {f['provision']} ({r['gap']}{', material' if r['material'] else ', formal'})",
             "",
             f"*{r['title']}*  ",
+            f"Areas: {', '.join(r['areas'])}  ",
             f"Source: {_url(r['id'])}  ",
             f"In force: {r['in_force']} · Lint score: {r['lint_score']} · Analyst confidence: {f['confidence']} · "
             f"Harm potential: {f['harm_potential']} · **Verifier: {r['verdict'] or 'not run'}**",
@@ -108,11 +137,10 @@ def write_report(data: Path, out: Path, include_rebutted: bool = False) -> dict:
                 L += ["**Human checks before publication:**"] + [f"- [ ] {c}" for c in v["human_checks"]] + [""]
 
     L += ["## Lint-only flags (not yet analysed by the model)", "",
-          "| Regulation | Score | Flags |", "|---|---|---|"]
-    analysed_ids = set(_load_dir(data / "analysis")) if (data / "analysis").exists() else set()
+          "| Regulation | Area | Score | Flags |", "|---|---|---|---|"]
     for x in lint:
         if x["score"] >= 2 and x["id"] not in analysed_ids:
-            L.append(f"| [{x['id']}]({_url(x['id'])}) | {x['score']} | "
+            L.append(f"| [{x['id']}]({_url(x['id'])}) | {x.get('area', 'other')} | {x['score']} | "
                      + "; ".join(f"{fl['code']}: {fl['detail'][:160]}" for fl in x["flags"] if fl["severity"] != "info")
                      .replace("|", "/") + " |")
     out.write_text("\n".join(L) + "\n", encoding="utf-8")

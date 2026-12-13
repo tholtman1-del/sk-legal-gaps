@@ -11,6 +11,7 @@ from __future__ import annotations
 
 from dataclasses import asdict, dataclass
 
+from .areas import classify
 from .parse import is_delegation
 
 SEVERITY = {"high": 3, "medium": 2, "low": 1, "info": 0}
@@ -93,7 +94,9 @@ def lint_all(records: list[dict]) -> list[dict]:
     out = []
     for r in records:
         fl = lint_record(r)
+        ar = classify(r)
         out.append({"id": r["id"], "kind": r["kind"], "title": r["index_title"], "in_force": r["in_force"],
+                    "area": ar["primary"], "areas": ar["areas"], "area_basis": ar["basis"],
                     "score": score(fl), "flags": [asdict(f) for f in fl]})
     out.sort(key=lambda x: (-x["score"], x["id"]))
     return out

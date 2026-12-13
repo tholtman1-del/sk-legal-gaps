@@ -98,7 +98,35 @@ sklegal analyze --batch submit   &&   sklegal analyze --batch collect
 sklegal verify  --batch submit   &&   sklegal verify  --batch collect
 ```
 
-Useful filters: `--ids 5/2020,17/2026`, `--kinds vyhlaska`, `--in-force-only`, `--min-score N`.
+Useful filters: `--ids 5/2020,17/2026`, `--kinds vyhlaska`, `--in-force-only`, `--min-score N`,
+`--area family,goods_consumer`.
+
+### Areas of law
+
+Slov-Lex has no subject classification, so `sklegal/areas.py` tags each regulation with one or
+more areas. It uses, in order:
+1. the parent acts the regulation cites, e.g. 36/2005 zákon o rodine → `family`,
+   513/1991 Obchodný zákonník → `business`;
+2. keywords in the title;
+3. keywords in the cited provision, so an approximation regulation citing
+   „§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.“ (*ochrany spotrebiteľa*) → `goods_consumer`;
+4. the issuing ministry, as a fallback.
+
+| Tag | Area |
+|---|---|
+| `family` | family and children |
+| `social_labour` | labour and social security |
+| `goods_consumer` | products, consumer protection, prices |
+| `business` | companies, commercial and trade law, insolvency, accounting, procurement |
+| `tax_finance` | tax, budget, banking, insurance |
+| `health`, `agriculture_food`, `energy`, `transport`, `environment`, `construction_regional`, `education`, `justice`, `interior`, `defence`, `culture_sport`, `digital` | as named |
+| `other` | nothing matched |
+
+`--area` works on `lint`, `analyze` and `report`. `lint` prints counts per area, and the report
+has a per-area summary table, with candidates grouped by area. To refine the tagging, add an act
+number or keyword to the tables in `areas.py` and re-run `sklegal lint` (no re-crawl needed).
+Analysis of conflicts *between* areas, such as the Civil Code against the Family Act, is not
+covered yet.
 Model and effort settings: `--model` (default `claude-opus-5-5`) and `--effort` (default `high`).
 Live calls enable server-side refusal fallbacks; turn them off with `--no-fallbacks`. Batches
 do not support fallbacks.
@@ -118,6 +146,7 @@ spending anything.
 | `sklegal/parse.py` | HTML → structured data: year index, version history, regulation, citations, delegation detection |
 | `sklegal/corpus.py` | assembles per-regulation records with the time-correct statute versions |
 | `sklegal/lint.py` | deterministic checks |
+| `sklegal/areas.py` | area-of-law tagging (family, goods/consumers, business, …) |
 | `sklegal/llm.py` | prompts, JSON schemas, live and batch execution |
 | `sklegal/report.py` | Markdown report |
 | `docs/LEGAL_BACKGROUND.md` | German vs Slovak legal test, gap taxonomy, open questions to verify |

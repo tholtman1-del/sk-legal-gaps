@@ -77,3 +77,26 @@ def test_lint_flags():
             "checks": [{"version": "20200101", "found": True,
                         "unit_text": "Podrobnosti ustanoví ministerstvo vyhláškou."}]}
     assert codes(_record(citations=[gone])) == {"BASIS_GONE_WHILE_IN_FORCE"}
+
+
+def test_area_classification():
+    from sklegal.areas import classify
+    rec = lambda title, targets=(), issuer="Slovenskej republiky": {
+        "index_title": title, "regulation": {"issuer": issuer},
+        "citations": [{"target": t} for t in targets]}
+    assert classify(rec("Vyhláška …", ["36/2005"]))["primary"] == "family"
+    assert classify(rec("Nariadenie vlády o technických požiadavkách na výrobky"))["areas"] == ["goods_consumer"]
+    r = classify(rec("Vyhláška o obchodnom registri", ["530/2003", "595/2003"]))
+    assert r["areas"][:2] == ["business", "tax_finance"] and r["basis"] == "acts"
+    r = classify(rec("Vyhláška, ktorou sa vykonávajú niektoré ustanovenia", [],
+                     "Ministerstva pôdohospodárstva a rozvoja vidieka Slovenskej republiky"))
+    assert r == {"primary": "agriculture_food", "areas": ["agriculture_food"], "basis": "issuer"}
+    assert classify(rec("Vyhláška o niečom"))["primary"] == "other"
+
+
+def test_area_from_cited_letter_of_approximation_act():
+    from sklegal.areas import classify
+    r = {"index_title": "Nariadenie vlády, ktorým sa mení nariadenie vlády č. 1/2016 Z. z.",
+         "regulation": {"issuer": "Slovenskej republiky"},
+         "citations": [{"target": "19/2002", "checks": [{"unit_text": "g) ochrany spotrebiteľa,"}]}]}
+    assert classify(r) == {"primary": "goods_consumer", "areas": ["goods_consumer"], "basis": "cited_text"}
