@@ -99,7 +99,7 @@ _YEAR_IN_TITLE = re.compile(r"\b(?:v|na|za)\s+(?:roku|rok|roky)\s+(\d{4})\b")
 _YEAR_IN_BODY = re.compile(r"\bna\s+(?:akademický\s+|kalendárny\s+|školský\s+|hospodársky\s+)?rok\s+(?:\d{4}/)?(\d{4})\b")
 
 
-_PERIOD_IN_BODY = re.compile(r"\bv\s+období\s+od\s+\d{1,2}\.\s*\w+\s+\d{4}\s+do\s+\d{1,2}\.\s*\w+\s+(\d{4})\b")
+_PERIOD_IN_BODY = re.compile(r"\b(?:v|na)\s+(?:období|čase|obdobie|čas)\s+od\s+\d{1,2}\.\s*\w+\s+\d{4}\s+do\s+\d{1,2}\.\s*\w+\s+(\d{4})\b")
 
 
 def past_year_in_title(r: dict) -> int | None:
