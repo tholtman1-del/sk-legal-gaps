@@ -1,0 +1,45 @@
+{
+  "regulation_summary": "Ministry of Economy decree banning the entry of selected agricultural products and foodstuffs from Ukraine (or of Ukrainian origin) into Slovakia and their release into free circulation, inward processing, end-use and customs warehousing. Transit is exempt. Repealed by vyhláška 167/2023 (so historical only).",
+  "basis_assessment": [
+    {
+      "citation": "§ 56 ods. 1 písm. a) zákona č. 42/1980 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Federálne ministerstvo zahraničného obchodu (ČSSR)",
+      "addressee_matches_issuer": false,
+      "delegated_subject_matter": "obmedziť alebo zakázať vykonávanie zahraničnohospodárskych činností alebo prevoz tovaru územím ČSSR, na ochranu obchodnopolitických alebo iných dôležitých záujmov alebo na plnenie medzinárodných záväzkov",
+      "notes": "The delegation is addressed to a federal ministry that no longer exists. It can only pass to the Slovak Ministry of Economy through the competence-succession rules (constitutional and competence acts after 1993, today kompetenčný zákon 575/2001 § 7 on trade policy) [verify]. The basis is a 1980 federal statute that has not been updated, read together with Art. 152(1) of the Constitution (continuity of earlier law)."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 1 písm. b)",
+      "regulation_quote": "Zakazuje sa … prepustenie vybraných poľnohospodárskych produktov a potravín z Ukrajiny alebo s pôvodom z Ukrajiny do colného režimu prepustenie do voľného obehu, aktívny zušľachťovací styk, konečné použitie, a colné uskladňovanie.",
+      "gap_type": "CONTRA_LEGEM",
+      "closest_delegation": "§ 56 ods. 1 písm. a) zákona č. 42/1980 Zb.",
+      "delegation_quote": "Na ochranu obchodnopolitických alebo iných dôležitých záujmov … môže Federálne ministerstvo zahraničného obchodu všeobecne záväzným právnym predpisom vykonávanie zahraničnohospodárskych činností alebo prevoz tovaru … obmedziť alebo zakázať",
+      "uncited_basis_that_would_cover_it": null,
+      "explanation": "A unilateral national import ban on goods from a third country is a measure of the common commercial policy, which is an exclusive EU competence (Art. 3(1)(e) and Art. 207 TFEU). Customs procedures are governed by the Union Customs Code (Reg. 952/2013), and goods from Ukraine were then covered by the EU Autonomous Trade Measures (Reg. 2022/870, extended by Reg. 2023/1077). National safeguard action needs EU authorisation, for example under Art. 24 of Reg. 2015/478 (public morality, health) [verify]. A 1980 federal delegation cannot give a Slovak ministry powers that the Member State itself no longer holds. The decree therefore conflicts with directly applicable EU law: the basis is formally there, but its use is pre-empted by EU law.",
+      "practical_consequence": "EU law takes precedence (Art. 7(2) of the Constitution), so authorities and courts should not apply the ban where it conflicts. The Commission publicly objected to the unilateral bans of September 2023 (PL, HU, SK), and Ukraine started WTO proceedings against them [verify]. Importers fined or refused clearance have an argument based on the primacy of EU law. Because these facts are public and politically known, disclosure adds little risk.",
+      "harm_potential": "medium",
+      "confidence": "medium"
+    },
+    {
+      "provision": "úvodná veta / § 1",
+      "regulation_quote": "Ministerstvo hospodárstva Slovenskej republiky podľa § 56 ods. 1 písm. a) zákona č. 42/1980 Zb. o hospodárskych stykoch so zahraničím … ustanovuje:",
+      "gap_type": "WRONG_ISSUER",
+      "closest_delegation": "§ 56 ods. 1 zákona č. 42/1980 Zb.",
+      "delegation_quote": "… môže Federálne ministerstvo zahraničného obchodu všeobecne záväzným právnym predpisom …",
+      "uncited_basis_that_would_cover_it": "Competence succession to the Ministry of Economy (kompetenčný zákon 575/2001 Z. z.) [verify]",
+      "explanation": "Art. 123 of the Constitution requires express statutory authorisation of the issuing ministry. The cited clause authorises a federal body of the ČSSR. That power reaches the Slovak Ministry of Economy only by reading the federal clause together with the competence-succession legislation. The decree's opening formula cites neither. This is probably defensible, but it rests on a construction rather than an express delegation, and it uses a 1980 statute that was written for a state trade monopoly.",
+      "practical_consequence": "Mainly a formal defect. A court reviewing the decree under Art. 125(1)(b) would most likely accept the succession argument. The point strengthens an Art. 125 challenge but would not decide it alone.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "EU-law points come from general knowledge and were not checked against the official journal in this session; marked [verify]. Whether 364/2023 is still applied in practice (customs instructions) is unknown.",
+  "_meta": {
+    "analyst": "in-session Claude Code (not the API pipeline)",
+    "date": "2026-12-13",
+    "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+  }
+}

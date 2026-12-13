@@ -84,6 +84,33 @@ repealed or annulled, is one of the open **[verify]** points in `LEGAL_BACKGROUN
    it is listed as a test that the pipeline surfaces known contested instruments, not as a
    discovery.
 
+## In-session analysis of 15 regulations (13 Dec 2026)
+
+There was no API key, so the analyst and verifier steps were done by hand in a Claude Code
+session, not by `sklegal analyze`/`verify`. The inputs were the `analyze --dry-run` prompts plus
+extra statute text fetched from Slov-Lex. The results are in the pipeline's JSON format
+(`data/analysis/`, `data/verify/`, each with a `_meta` note) and the report is in
+`reports/candidates.md`. **Independence is reduced:** the same model, in the same context, both
+wrote and attacked each finding.
+
+Sample: the 4 lint candidates, plus 3 family, 4 goods/consumer and 4 business regulations.
+Result: 10 findings in 7 regulations. 4 were CONFIRMED and 6 WEAKENED. None is high-harm.
+
+| Regulation | Finding | Verdict |
+|---|---|---|
+| 29/2023 (MZ, medicine price regulation) | Basis abolished by Act 258/2026, but the decree is never repealed and still listed as in force | CONFIRMED (legal hygiene, low harm) |
+| 22/2024 | No finding: spent amendment, base regulation repealed. **Tool artefact** | – |
+| 131/2023, 364/2023 (MH, Ukrainian food bans) | Conflict with exclusive EU trade competence; federal-ministry delegation (WRONG_ISSUER, weakened to MISCITED_BASIS) | CONFIRMED / WEAKENED |
+| 352/2025 (NV, emergency social subsidies) | § 3ya(6) presumes that the § 8a budget-rule conditions of *another* statute (523/2004) are met, which § 15a of 544/2010 does not allow; emergency clause used for general regional social-service costs | CONFIRMED / WEAKENED |
+| 11/2025 (NV, Civil Code funeral costs) | Ties "reasonable" funeral costs to the € 2,324.40 social-insurance cap. A possible cap on a tort claim in an Art. 120(1) regulation, only until the new Civil Code 260/2026 takes effect (1 Jul 2027) | WEAKENED |
+| 237/2026 (MF, fuel price cap) | Undefined "nákupná cena" (intra-group transfer price) weakens the margin cap | WEAKENED |
+| 112/2026 (MH, footwear labelling) | REACH carve-out not found in Directive 94/11/EC; practically empty | WEAKENED |
+| 222/2026, 5/2025, 174/2026, 143/2026, 178/2026, 421/2025, 247/2025 | No finding | – |
+
+What this shows: in this sample, the most interesting results came from **reading the
+regulation against other statutes** (523/2004 for 352/2025, the new Civil Code for 11/2025). No
+citation check can catch those, and the lint had flagged neither regulation.
+
 ## Next steps
 
 1. Run `analyze` → `verify` on the corpus. A rough input size is ~6.3M tokens for all 743
@@ -93,5 +120,7 @@ repealed or annulled, is one of the open **[verify]** points in `LEGAL_BACKGROUN
    The "lost basis" category should be much richer for older regulations still in force.
 3. Improve renumbering detection for delegations that were moved *and* reworded (358/2023): for
    example, also match on the delegated subject words when similarity is below 90%.
-4. Have a Slovak public-law specialist settle the **[verify]** points in `LEGAL_BACKGROUND.md`.
+4. Treat an amending regulation as spent once its base regulation is repealed (22/2024 artefact).
+   Also flag regulations whose cited act has a *future* repeal date (40/1964 → 260/2026).
+5. Have a Slovak public-law specialist settle the **[verify]** points in `LEGAL_BACKGROUND.md`.
    The prompts depend on them.

@@ -1,0 +1,20 @@
+{
+  "regulation_summary": "Ministry of Finance decree adding about 50 food items (legumes, pasta, vegetables, dairy, plant drinks, cured meats) to the list of goods whose prices large retailers must report to the ministry, plus a file-format note for product images.",
+  "basis_assessment": [
+    {
+      "citation": "§ 14a ods. 5 zákona č. 18/1996 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "vybrané tovary, dátová štruktúra, periodicita a lehota oznamovania cenových informácií",
+      "notes": "Fits exactly."
+    }
+  ],
+  "findings": [],
+  "limitations": "",
+  "_meta": {
+    "analyst": "in-session Claude Code (not the API pipeline)",
+    "date": "2026-12-13",
+    "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "regulation_summary": "Decree of the Ministry of Health listing 'circumstances worthy of special consideration' (input-cost rises of at least 12 %, supply-security situations, etc.) that justify placing a medicine under special price regulation (osobitná cenová regulácia, § 14a of Act 363/2011).",
+  "basis_assessment": [
+    {
+      "citation": "§ 21 ods. 15 zákona č. 363/2011 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (zdravotníctva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "okolnosti hodné osobitného zreteľa pre určenie/zrušenie osobitnej cenovej regulácie",
+      "notes": "Valid when issued (version 20220801). Act 258/2026 (in force 1 Nov 2026) removed the special price-regulation procedure (§ 14a), and § 21(15) no longer contains this delegation; § 98k(1),(2) ends pending proceedings and § 98k(4) cancels existing decisions on 31 Dec 2026. [verify the exact transitional wording]"
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 1 (whole decree)",
+      "regulation_quote": "Okolnosti hodné osobitného zreteľa na účely posúdenia a rozhodovania o určení alebo zrušení určenia, že liek podlieha osobitnej cenovej regulácii, sú: …",
+      "gap_type": "BASIS_LATER_REPEALED",
+      "closest_delegation": "§ 21 ods. 15 zákona č. 363/2011 Z. z. (version up to 31 Oct 2026)",
+      "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví okolnosti hodné osobitného zreteľa na účely posúdenia a rozhodovania o určení alebo zrušení určenia, že liek podlieha osobitnej cenovej regulácii.",
+      "uncited_basis_that_would_cover_it": null,
+      "explanation": "The statutory institution the decree implements, special price regulation of medicines, was abolished by Act 258/2026 with effect from 1 Nov 2026. The delegating clause is gone. Slov-Lex still lists the decree as in force, with no repealing act and only the relation 'Predpis vykonáva 363/2011'. Slovak law has no rule that voids an implementing decree automatically when its delegation is repealed. The text therefore stays formally valid until it is repealed or annulled under Art. 125 of the Constitution, even though it now has nothing to implement.",
+      "practical_consequence": "No live rights or duties remain because the procedure no longer exists. The risk is that the public register shows an obsolete decree as in force, which could mislead people or confuse references to pending or cancelled decisions during the run-off to 31 Dec 2026. It needs an express repeal.",
+      "harm_potential": "low",
+      "confidence": "high"
+    }
+  ],
+  "limitations": "The text of Act 258/2026 was checked only through the consolidated versions of 363/2011 cached by the pipeline. The transitional provision § 98k was read in summary form.",
+  "_meta": {
+    "analyst": "in-session Claude Code (not the API pipeline)",
+    "date": "2026-12-13",
+    "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "regulation_summary": "Government amending regulation changing NV 474/2023 on the accommodation allowance for persons with temporary refuge (odídenci), issued under § 27k ods. 9 of Act 91/2010.",
+  "basis_assessment": [
+    {
+      "citation": "§ 27k ods. 9 zákona č. 91/2010 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "vláda",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "podrobnosti o príspevku za ubytovanie odídenca",
+      "notes": "Valid at issue. § 27k was later removed from 91/2010 (from 1 Jul 2024, by Act 144/2024), but the amended regulation 474/2023 had already been repealed by NV 60/2024 (its history ends 31 Mar 2024)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Not a gap. The lint flag is a tool artefact: an amending regulation has no content of its own once its changes are incorporated, and its base regulation (474/2023) is repealed. The pipeline lists amending regulations as 'in force' with no end date. Tool fix: treat an amendment as spent when its base regulation is repealed.",
+  "_meta": {
+    "analyst": "in-session Claude Code (not the API pipeline)",
+    "date": "2026-12-13",
+    "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+  }
+}

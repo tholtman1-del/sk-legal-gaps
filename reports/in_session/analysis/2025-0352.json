@@ -1,0 +1,45 @@
+{
+  "regulation_summary": "Government regulation adding § 3ya to NV 131/2022 (emergency subsidies linked to the influx of refugees from Ukraine). It allows a one-off 2025 'humanitarian aid' subsidy to self-governing regions (VÚC) for increased costs of the social services they fund. Applications are due within five days of entry into force. The subsidy is exempt from the € 15,000 cap, and some budget-rule conditions are deemed fulfilled.",
+  "basis_assessment": [
+    {
+      "citation": "§ 15a zákona č. 544/2010 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "vláda",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "v čase mimoriadnej situácie … sumu dotácie uvedenej v § 2, jej účel, spôsob jej poskytnutia, možnosť opakovaného poskytnutia … a postup pri zúčtovaní; ustanovenia zákona sa uplatňujú s odchýlkami",
+      "notes": "Valid delegation, but it is limited in time (only during an emergency situation) and in subject. The deviations it allows concern the provisions of Act 544/2010 itself."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 3ya ods. 6 (NV 131/2022 as amended)",
+      "regulation_quote": "Podmienky ustanovené osobitným predpisom,2) že žiadateľ nemá evidované nedoplatky na poistnom na sociálne poistenie, zdravotná poisťovňa neeviduje voči nemu pohľadávky po splatnosti, má vysporiadané finančné vzťahy so štátnym rozpočtom … sa na účel vyplatenia dotácie podľa odseku 1 považujú za splnené, ak sa nepreukáže opak.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 15a zákona č. 544/2010 Z. z.",
+      "delegation_quote": "Ustanovenia zákona, ktoré upravujú právne skutočnosti uvedené v prvej vete, sa uplatňujú s odchýlkami ustanovenými nariadením vlády",
+      "uncited_basis_that_would_cover_it": null,
+      "explanation": "Footnote 2 points to § 8a of Act 523/2004 (budget rules). § 8a(4)(a),(e) makes these conditions prerequisites for any state-budget subsidy, and § 8a(3),(5) requires them to be proven by documents or a sworn statement. § 8a(1) says subsidy statutes and their implementing acts apply 'tým nie sú dotknuté ustanovenia tohto zákona', and § 8a(9) lists the only exemptions. The § 15a clause allows deviations only from 'ustanovenia zákona', meaning Act 544/2010. Replacing proof with a rebuttable presumption is a deviation from a different statute that the delegation does not cover. Art. 120(1) does not cover it either: a regulation may implement a statute, not override another one.",
+      "practical_consequence": "The money went to regions, which are public bodies with low default risk, so the practical harm is small. The issue is a precedent: emergency subsidy regulations relaxing generic budget-law safeguards for paying out public money. An audit by the Supreme Audit Office (NKÚ) or the Ministry of Finance could treat payments made under the presumption as made without the required proof.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 3ya ods. 1",
+      "regulation_quote": "Dotáciu na podporu humanitárnej pomoci možno v rozpočtovom roku 2025 jednorazovo poskytnúť na čiastočnú úhradu zvýšených nákladov na zabezpečenie poskytovania sociálnych služieb s finančnou podporou z rozpočtu vyššieho územného celku.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 15a and § 9 ods. 4 zákona č. 544/2010 Z. z.",
+      "delegation_quote": "Dotáciu na podporu humanitárnej pomoci možno poskytnúť žiadateľovi, ktorým je právnická osoba, na podporu humanitárnych aktivít a činností, ktoré nie sú aktivitami a činnosťami, na ktoré je možné poskytnúť dotáciu podľa § 2 písm. a) až h).",
+      "uncited_basis_that_would_cover_it": null,
+      "explanation": "§ 15a is an emergency clause: it applies 'v čase mimoriadnej situácie'. The regulation it amends is expressly tied to the influx of refugees from Ukraine. § 3ya funds the general cost increase of regional social services, with no link to the refugee emergency. It does so through the humanitarian-aid subsidy, which § 9(4) closes to activities fundable under § 2(a) (development of social services). § 15a lets the government set the 'purpose' with deviations, so this may be within its letter. But it makes an emergency clause into a general year-end transfer channel. The same pattern appears in §§ 3f, 3j, 3s of the same regulation (inflation compensation in 2022–2023).",
+      "practical_consequence": "Weak as a legality claim, because the text of § 15a is broad. It matters mainly for budget transparency. It also depends on whether the emergency situation declared in 2022 was still in force in December 2025 [verify]; if it was not, the whole of § 3ya would lack a basis.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Whether the emergency situation linked to Ukraine was still in force on 5 Dec 2025 was not checked. That is decisive for § 15a. Footnote 2 was read from the consolidated text of NV 131/2022 (version 20251205).",
+  "_meta": {
+    "analyst": "in-session Claude Code (not the API pipeline)",
+    "date": "2026-12-13",
+    "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+  }
+}

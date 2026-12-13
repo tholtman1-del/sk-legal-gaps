@@ -1,0 +1,20 @@
+{
+  "regulation_summary": "Ministry of Economy decree that, before it took effect, cancels point 2 of Art. I of decree 82/2024 (an amendment to decree 187/2018 on investment-aid application formalities that was due to take effect on 1 Jan 2027).",
+  "basis_assessment": [
+    {
+      "citation": "§ 29 ods. 2 zákona č. 57/2018 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo hospodárstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "náležitosti žiadosti, akceptácie ponuky, správ a informačnej tabule",
+      "notes": "Valid."
+    }
+  ],
+  "findings": [],
+  "limitations": "Amending an amending regulation is a legislative-technique choice that the Legislative Rules allow only for provisions not yet in effect, which is the case here. Not a basis issue.",
+  "_meta": {
+    "analyst": "in-session Claude Code (not the API pipeline)",
+    "date": "2026-12-13",
+    "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+  }
+}

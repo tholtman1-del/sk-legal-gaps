@@ -1,0 +1,33 @@
+{
+  "regulation_summary": "Ministry of Economy decree on labelling the materials of the main parts of footwear (upper, lining and sock, outer sole), transposing Directive 94/11/EC. Replaces decree 84/2008.",
+  "basis_assessment": [
+    {
+      "citation": "§ 12 zákona č. 83/2025 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo hospodárstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "podrobnosti o požiadavkách na bezpečnosť výrobkov, sprístupňovaní výrobkov na trhu a o označovaní výrobkov",
+      "notes": "Broad but sufficient for labelling rules."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 1 ods. 2",
+      "regulation_quote": "Táto vyhláška sa nevzťahuje na označovanie materiálového zloženia … obuvi, na ktorú sa vzťahujú požiadavky na označovanie podľa osobitného predpisu.3) [3) nariadenie (ES) č. 1907/2006 (REACH)]",
+      "gap_type": "OTHER",
+      "closest_delegation": "§ 12 zákona č. 83/2025 Z. z.",
+      "delegation_quote": "Podrobnosti o … označovaní výrobkov ustanoví všeobecne záväzný právny predpis",
+      "uncited_basis_that_would_cover_it": null,
+      "explanation": "Directive 94/11/EC excludes only second-hand footwear, protective footwear (PPE) and toy footwear. It has no REACH exclusion. REACH places restrictions and information duties on articles (Annex XVII; Art. 33 information on substances of very high concern), and these can apply to footwear. Read literally, the carve-out could take out of scope any shoe that is subject to a REACH information duty. That would be incomplete transposition and an argument against fines for missing material labels.",
+      "practical_consequence": "A seller could argue that the decree does not apply to a shoe containing a substance that triggers a REACH Art. 33 duty. Courts would probably read the carve-out narrowly, in conformity with the directive, but the wording creates avoidable uncertainty. It is easy to fix.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "The scope of Directive 94/11/EC Art. 1 is quoted from memory [verify]. Annexes not reviewed.",
+  "_meta": {
+    "analyst": "in-session Claude Code (not the API pipeline)",
+    "date": "2026-12-13",
+    "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+  }
+}

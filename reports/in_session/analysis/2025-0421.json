@@ -1,0 +1,36 @@
+{
+  "regulation_summary": "Public Procurement Office decree setting the EU thresholds for above-threshold contracts, concessions and design contests for 2026–2027 (e.g. € 140,000 / € 216,000 / € 432,000 / € 5,404,000), with transitional rules for procedures started by 31 Dec 2025.",
+  "basis_assessment": [
+    {
+      "citation": "§ 5 ods. 2 zákona č. 343/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "úrad",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "finančný limit pre nadlimitnú zákazku",
+      "notes": "Valid."
+    },
+    {
+      "citation": "§ 5 ods. 6 zákona č. 343/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "úrad",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "finančný limit pre nadlimitnú koncesiu",
+      "notes": "Valid."
+    },
+    {
+      "citation": "§ 120 ods. 2 zákona č. 343/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "úrad",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "finančný limit pri súťaži návrhov",
+      "notes": "Valid."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 4 (transitional rules) has no express delegation, but deciding which threshold applies to ongoing procedures is part of setting the limit, and it matches § 5(8) of the Act. The amounts were not checked against the Commission delegated regulations of 2025 [verify].",
+  "_meta": {
+    "analyst": "in-session Claude Code (not the API pipeline)",
+    "date": "2026-12-13",
+    "note": "Written by hand in a Claude Code session from data/prompts/*.txt plus extra statute text fetched from static.slov-lex.sk. Same schema as `sklegal analyze`, but not produced by it."
+  }
+}
