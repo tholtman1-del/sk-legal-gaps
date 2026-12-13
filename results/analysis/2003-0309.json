@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 92/35/EEC on control rules and measures to combat African horse sickness: notification, measures on suspicion and confirmation (killing, vector control, vaccination), epizootiological inquiry, crisis unit, protection and surveillance zones, laboratories, contingency plans, and Commission inspections.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo) under the Europe Agreement, within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget, no new state body).",
+   "notes": "Art. 120(2) basis, still in force. Under Art. 13(1)(c) of the Constitution an approximation regulation may itself impose obligations within these limits."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (disease control and notification, identification, health requirements for movement and import of animals and germinal products, animal welfare, products of animal origin, veterinary checks and certification) and the scope and manner of providing information to Member State authorities and the European Commission.",
+   "notes": "Act 488/2002 was later replaced and § 3 ods. 2 no longer exists, but the regulation also rests on the surviving approximation basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The successor veterinary act (Act 39/2007) was not supplied. The measures are ordered by the competent veterinary authority and implement the act's veterinary measures. § 4 ods. 5 and § 15 ods. 2 let the competent authority set 'osobitné podmienky' or 'všeobecné pravidlá' in line with Community requirements; read in context this is administrative implementation, but if these were generally binding rules they would need an express delegation under Art. 123, which is not apparent from the supplied material. The annexes were not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

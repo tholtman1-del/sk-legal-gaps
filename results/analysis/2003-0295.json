@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 90/427/EEC on zootechnical and genealogical conditions governing intra-Community trade in equidae: non-discrimination in trade, criteria for recognising breeding organisations and stud books, names of registered equidae, identification documents, and zootechnical certificates for semen, ova and embryos.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo) under the Europe Agreement, within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget, no new state body).",
+   "notes": "Art. 120(2) basis, still in force. Under Art. 13(1)(c) of the Constitution an approximation regulation may itself impose obligations within these limits."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (disease control and notification, identification, health requirements for movement and import of animals and germinal products, animal welfare, products of animal origin, veterinary checks and certification) and the scope and manner of providing information to Member State authorities and the European Commission.",
+   "notes": "Act 488/2002 was later replaced and § 3 ods. 2 no longer exists, but the regulation also rests on the surviving approximation basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The successor veterinary act (Act 39/2007) was not supplied. Its subject matter is zootechnical (animal breeding under Act 194/1998), not one of the veterinary requirements listed in § 3 ods. 1 of Act 488/2002, so the citation of § 3 ods. 2 of Act 488/2002 is a poor fit. The regulation is nonetheless covered by the agricultural approximation basis in § 2 ods. 1 písm. k) of Act 19/2002. Footnote 2 identifies the 'príslušný orgán' by reference to § 6 of Act 488/2002 (veterinary administration), while breeding matters fall under Act 194/1998, which was not supplied; whether this allocation of zootechnical tasks conflicts with the competences set by Act 194/1998 could not be assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

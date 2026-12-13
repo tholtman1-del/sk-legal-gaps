@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 1999/74/EC (and Directive 2002/4/EC on registration) on minimum standards for the protection of laying hens: general and system-specific housing requirements, registration of establishments with a veterinary control number, and transitional deadlines.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture under the Europe Agreement, within the limits of § 2 ods. 2.",
+   "notes": "Art. 120(2) and Art. 13(1)(c) basis for the duties on owners of laying hens, including registration and the ban on marketing eggs before registration."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (ochrana zvierat; identifikácia a registrácia; uvádzanie produktov živočíšneho pôvodu na trh).",
+   "notes": "Act 488/2002 is no longer in force; the approximation basis remains."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 2 to 6 were not reproduced in detail. § 9 ods. 1 (deadline of 31 December 2003 for § 5 and § 6 requirements) sits uneasily with § 9 ods. 6 (unenriched cages permitted until 2012); this is an internal drafting inconsistency, not a statutory-basis gap. The successor act 39/2007 was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

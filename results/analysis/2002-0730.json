@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 91/629/EEC (as amended) on minimum standards for the protection of calves: space and pen requirements, controls and reporting to the Commission, and import certification.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo) under the Europe Agreement, within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget, no new state body).",
+   "notes": "Art. 120(2) basis; animal welfare standards for farmed calves fall within agriculture. Still in force."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (including ochrana zvierat, § 3 ods. 1 písm. a) bod 6) and information to Member State authorities and the Commission.",
+   "notes": "Covers §§ 3 to 5. Act 488/2002 was later replaced (no longer in force), but § 2 ods. 1 písm. k) of Act 19/2002 remains an independent basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The successor veterinary act (Act 39/2007) was not supplied, so it could not be checked whether it contains a matching delegation; the regulation in any case retains its approximation basis under Act 19/2002.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

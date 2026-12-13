@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance setting out the content and annexes of applications to the Financial Market Authority for prior consent under § 102 ods. 1 of the Securities Act 566/2001 (acquiring holdings in the central securities depository, the depository's own holdings, election of board members, dissolution, capital reduction, merger).",
+ "basis_assessment": [
+  {
+   "citation": "§ 102 ods. 5 zákona č. 566/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Náležitosti žiadosti o udelenie predchádzajúceho súhlasu podľa § 102 ods. 1.",
+   "notes": "Valid when issued and covers §§ 1 to 9. According to the supplied material, § 102 no longer exists in the act in force today (removed with effect from 1 December 2016, when Regulation (EU) No 909/2014 took over)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Whole regulation (§§ 1 to 9)",
+   "regulation_quote": "Žiadosť o udelenie predchádzajúceho súhlasu Úradu pre finančný trh ... na nadobudnutie alebo prekročenie akéhokoľvek podielu na základnom imaní centrálneho depozitára cenných papierov ... obsahuje",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 102 ods. 5 zákona č. 566/2001 Z. z. (version 20020101)",
+   "delegation_quote": "Náležitosti žiadosti o udelenie predchádzajúceho súhlasu podľa odseku 1 ustanoví všeobecne záväzný predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree only implements the prior-consent regime of § 102 ods. 1 and the delegation in § 102 ods. 5. The supplied material states that § 102 does not exist in the version of Act 566/2001 in force today; the triage note says it was removed on 1 December 2016, when Regulation (EU) No 909/2014 (CSDR, Art. 27) took over the regime for holdings in central securities depositories. The closest surviving text, § 70 ods. 5, concerns a different subject and now delegates to a Národná banka Slovenska measure, not to the ministry. The decree has never been repealed and is still listed as in force, so it remains formally in force with neither a statutory basis nor a statutory procedure to implement.",
+   "practical_consequence": "An orphaned decree: its application requirements refer to a consent procedure, and to a supervisory authority (Úrad pre finančný trh), that no longer exist. Applicants and NBS apply CSDR directly, so little practical harm is likely. It could be removed by repeal or, in theory, by a Constitutional Court ruling under Art. 125(1)(b) on a petition under Art. 130; the realistic remedy is a clean-up repeal by the Ministry of Finance.",
+   "harm_potential": "low",
+   "confidence": "high"
+  }
+ ],
+ "limitations": "Only the 2002 version of Act 566/2001 was supplied. The removal of § 102 and the CSDR context come from the automatic check and the triage note, not from a supplied consolidated text of today's act.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

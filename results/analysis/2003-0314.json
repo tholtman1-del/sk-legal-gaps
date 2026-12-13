@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 92/66/EEC on Community measures for the control of Newcastle disease: suspicion and confirmation measures, zones, cleaning and disinfection, laboratories, prophylactic and emergency vaccination, measures for racing pigeons and captive birds (including a duty on competition organisers to admit only vaccinated pigeons), a swill-feeding ban, and contingency plans.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo) under the Europe Agreement, within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget, no new state body).",
+   "notes": "Art. 120(2) basis, still in force. Under Art. 13(1)(c) of the Constitution an approximation regulation may itself impose obligations within these limits."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (disease control and notification, identification, health requirements for movement and import of animals and germinal products, animal welfare, products of animal origin, veterinary checks and certification) and the scope and manner of providing information to Member State authorities and the European Commission.",
+   "notes": "Act 488/2002 was later replaced and § 3 ods. 2 no longer exists, but the regulation also rests on the surviving approximation basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The successor veterinary act (Act 39/2007) was not supplied. Measures are ordered by the regional and state veterinary administrations and implement the act's veterinary measures; Art. 13(1)(c) permits obligations, such as those on organisers of pigeon shows, to be imposed by approximation regulations. The act provisions on veterinary measures and compensation were not supplied in full. The annexes were not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

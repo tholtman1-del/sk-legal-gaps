@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 89/662/EEC on veterinary checks in intra-Community trade in products of animal origin: checks at origin and destination, duties of operators receiving products from other Member States (registration, records, notification, keeping certificates), emergency measures, cost allocation, safeguard measures, and reporting to the Commission.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo) under the Europe Agreement, within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget, no new state body).",
+   "notes": "Art. 120(2) basis, still in force. Under Art. 13(1)(c) of the Constitution an approximation regulation may itself impose obligations within these limits."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (disease control and notification, identification, health requirements for movement and import of animals and germinal products, animal welfare, products of animal origin, veterinary checks and certification) and the scope and manner of providing information to Member State authorities and the European Commission.",
+   "notes": "Act 488/2002 was later replaced and § 3 ods. 2 no longer exists, but the regulation also rests on the surviving approximation basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The successor veterinary act (Act 39/2007) was not supplied. Penalties are not set by the regulation itself; § 4 ods. 2 refers to fines under §§ 43 and 44 of Act 488/2002. The cost-bearing rules (§ 7 ods. 1, § 8 ods. 8) and the expert-opinion procedure (§ 8 ods. 7) reproduce the directive; the provisions of Act 488/2002 on emergency measures (§ 32) and operators' duties (§ 31) were cited in footnotes but not supplied, so their exact fit could not be checked. Obligations on operators are permissible under Art. 13(1)(c) in an approximation regulation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

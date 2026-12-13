@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 98/58/EC on the protection of animals kept for farming purposes: a general welfare duty on owners and keepers, housing and care requirements (Annex 2), inspections, internal reporting chains between veterinary bodies, and reporting to the Commission.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo) under the Europe Agreement, within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget, no new state body).",
+   "notes": "Art. 120(2) basis, still in force. Under Art. 13(1)(c) of the Constitution an approximation regulation may itself impose obligations within these limits."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (disease control and notification, identification, health requirements for movement and import of animals and germinal products, animal welfare, products of animal origin, veterinary checks and certification) and the scope and manner of providing information to Member State authorities and the European Commission.",
+   "notes": "Act 488/2002 was later replaced and § 3 ods. 2 no longer exists, but the regulation also rests on the surviving approximation basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The successor veterinary act (Act 39/2007) was not supplied. The record-keeping duty on owners appears only inside § 7 písm. f) (the contents of the internal report), with substance presumably in Annex 2, which was not checked in detail. § 7 lets the chief veterinary officer adjust the content of an internal administrative report, which binds only state bodies.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

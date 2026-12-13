@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance setting out which documents applicants (domestic securities dealers and foreign securities dealers acting through a branch) must submit to the Financial Market Authority to prove the licence conditions of § 55 ods. 2 and § 56 ods. 2 of the Securities Act 566/2001.",
+ "basis_assessment": [
+  {
+   "citation": "§ 55 ods. 8 zákona č. 566/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Spôsob preukazovania splnenia podmienok podľa § 55 ods. 2 (licence conditions for a securities dealer).",
+   "notes": "Covers §§ 1, 2 and 5 of the decree. The automatic check reports that in the act in force today this paragraph no longer reads as an enabling clause."
+  },
+  {
+   "citation": "§ 56 ods. 10 zákona č. 566/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Spôsob preukazovania splnenia podmienok podľa § 56 ods. 2 (licence conditions for a branch of a foreign securities dealer).",
+   "notes": "Covers §§ 3, 4 and 5. Same automatic-check remark about today's text."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Whole regulation (§§ 1 to 5)",
+   "regulation_quote": "Splnenie podmienok na udelenie povolenia na poskytovanie investičných služieb podľa § 55 ods. 2 zákona preukazujú žiadatelia ... predložením dokladov o splnení týchto podmienok Úradu pre finančný trh",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 55 ods. 8 and § 56 ods. 10 zákona č. 566/2001 Z. z.",
+   "delegation_quote": "Spôsob preukazovania splnenia podmienok podľa odseku 2 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree is recorded as still in force, but according to the automatic check § 55 ods. 8 and § 56 ods. 10 of Act 566/2001, in the version in force today, no longer contain an enabling clause, and the former wording does not appear elsewhere in the act. The decree also addresses the Úrad pre finančný trh, a body that no longer exists. If the ministry's delegation was removed (the licensing regime having been rewritten and supervision moved to Národná banka Slovenska), the decree survives only formally, without a current statutory basis.",
+   "practical_consequence": "Mostly a question of legal clarity: applicants for an investment-firm licence could face a formally valid but obsolete list of proof requirements that conflicts with the current act and with NBS practice. A court hearing a challenge to a licensing decision could refer the decree under Art. 144(2), or a body under Art. 130 could petition the Constitutional Court under Art. 125(1)(b); the likely result is a finding of non-conformity or a formal repeal by the ministry. Real harm is low because NBS applies the current act directly.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only the 2002 version of Act 566/2001 was supplied. The current wording of §§ 55 and 56 and any later delegation (for example to Národná banka Slovenska) were not supplied; the finding relies on the automatic check's statement that the provisions no longer read as enabling clauses. Whether the decree was implicitly or expressly repealed by later legislation could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

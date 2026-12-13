@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 89/608/EEC on mutual assistance between the administrative authorities of the Member States, and their cooperation with the Commission, to ensure correct application of veterinary and zootechnical legislation: requests for information and supervision, spontaneous assistance, communications to the Commission, and confidentiality.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo) under the Europe Agreement, within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget, no new state body).",
+   "notes": "Art. 120(2) basis, still in force. Under Art. 13(1)(c) of the Constitution an approximation regulation may itself impose obligations within these limits."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (disease control and notification, identification, health requirements for movement and import of animals and germinal products, animal welfare, products of animal origin, veterinary checks and certification) and the scope and manner of providing information to Member State authorities and the European Commission.",
+   "notes": "Act 488/2002 was later replaced and § 3 ods. 2 no longer exists, but the regulation also rests on the surviving approximation basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The successor veterinary act (Act 39/2007) was not supplied. The regulation also covers zootechnical state administration under Act 194/1998, which § 3 ods. 2 of Act 488/2002 does not reach; it is covered by the broader agricultural approximation basis in § 2 ods. 1 písm. k) of Act 19/2002. §§ 10 and 14 provide for passing information on natural and legal persons to the Commission and other Member States, and in narrow cases to the public. Whether this limits the right to protection of personal data (Art. 19(3)) beyond what the data protection act then in force (Act 428/2002) already allowed could not be assessed without that act; the provisions are confined to what is 'nevyhnutne potrebné' and mirror the directive, so no finding was made.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

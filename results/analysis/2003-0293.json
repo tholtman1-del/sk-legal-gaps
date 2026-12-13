@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 90/425/EEC on veterinary checks in intra-Community trade in live animals and certain products: conditions for trade, checks at origin and destination, duties of consignees and dealers (prior notification, keeping certificates, registration, records), quarantine, emergency and safeguard measures, cost allocation, and dispute resolution.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo) under the Europe Agreement, within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget, no new state body).",
+   "notes": "Art. 120(2) basis, still in force. Under Art. 13(1)(c) of the Constitution an approximation regulation may itself impose obligations within these limits."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (disease control and notification, identification, health requirements for movement and import of animals and germinal products, animal welfare, products of animal origin, veterinary checks and certification) and the scope and manner of providing information to Member State authorities and the European Commission.",
+   "notes": "Act 488/2002 was later replaced and § 3 ods. 2 no longer exists, but the regulation also rests on the surviving approximation basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The successor veterinary act (Act 39/2007) was not supplied. § 9 ods. 10 and 13 exclude an administrative appeal against a binding expert opinion in disputes that both parties agree to refer to an EU-listed expert. This mirrors Art. 8(4) of the directive and applies only by agreement, so it is not treated as a limit on the right to legal protection (Art. 46) set by a regulation. Fines are not set by the regulation (§ 4 ods. 3 refers to the act). The provisions of Act 488/2002 on emergency measures and operators' duties were cited in footnotes but not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

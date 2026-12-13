@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 91/496/EEC on the organisation of veterinary checks on animals entering from third countries: border inspection posts, documentary, identity and physical checks, transit, quarantine, measures for non-compliant consignments (return, slaughter, destruction) at the importer's cost, fees, and Commission inspections.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo) under the Europe Agreement, within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget, no new state body).",
+   "notes": "Art. 120(2) basis, still in force. Under Art. 13(1)(c) of the Constitution an approximation regulation may itself impose obligations within these limits."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (disease control and notification, identification, health requirements for movement and import of animals and germinal products, animal welfare, products of animal origin, veterinary checks and certification) and the scope and manner of providing information to Member State authorities and the European Commission.",
+   "notes": "Act 488/2002 was later replaced and § 3 ods. 2 no longer exists, but the regulation also rests on the surviving approximation basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The successor veterinary act (Act 39/2007) was not supplied. Fees (§ 19) and penalties (§ 16 ods. 2) are not set by the regulation but by reference to Act 488/2002 (§ 42 and the sanction provisions); cost-bearing and the slaughter or destruction of non-compliant consignments mirror the directive. Several provisions let the State Veterinary and Food Administration set detailed rules 'v súlade s požiadavkami Európskych spoločenstiev' (§ 15 ods. 4, § 17 ods. 6, § 18). If these were meant as generally binding rules they would need a statutory delegation under Art. 123, but read in context they describe administrative implementation. The relevant act provisions were cited in footnotes but not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

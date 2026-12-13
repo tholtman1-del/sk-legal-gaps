@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance, issued in agreement with the Ministry of Foreign Affairs, exempting from import duty goods contributed in kind by foreign persons to Slovak production companies and cooperatives (and certain office equipment contributed to banks), subject to conditions. It applies only to goods imported by 31 December 1995.",
+ "basis_assessment": [
+  {
+   "citation": "§ 193 ods. 2 zákona č. 618/1992 Zb. Colný zákon",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (originally the Federal Ministry of Finance) in agreement with the (Federal) Ministry of Foreign Affairs; after 1 January 1993 exercised by the Slovak Ministry of Finance in agreement with the Slovak Ministry of Foreign Affairs",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Prípady, keď je tovar vzhľadom na jeho konečné použitie oslobodený od cla, ako aj podmienky oslobodenia.",
+   "notes": "Covers §§ 1, 2 and 4. § 3 (local competence of customs offices) is better covered by the uncited § 59 ods. 2 of the same act; at most a formal citation defect. Act 618/1992 was repealed with effect from 1 July 1996 by Act 180/1996."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Whole regulation (§§ 1 to 4)",
+   "regulation_quote": "Od dovozného cla (ďalej len „clo“) sa oslobodzuje zahraničný tovar ... dovážaný ako nepeňažný vklad zahraničnej osoby na výrobnú činnosť",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 193 ods. 2 zákona č. 618/1992 Zb.",
+   "delegation_quote": "Ministerstvo po dohode s Federálnym ministerstvom zahraničných vecí ustanoví vyhláškou prípady, keď je tovar vzhľadom na jeho konečné použitie oslobodený od cla, ako aj podmienky, za ktorých je tovar oslobodený od cla.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree is still listed as in force, but the act containing its only delegation, Customs Act 618/1992, was repealed with effect from 30 June 1996 by Act 180/1996; no transitional clause keeping the decree in force was found. Customs duties have been governed by EU law since accession in 2004. By its own § 4 the decree applies only to goods imported by 31 December 1995, so it is spent in substance.",
+   "practical_consequence": "Practically none: the exemption ran out in 1995 and import duties are now set by EU law. It is a clean-up matter (formal repeal by the Ministry of Finance); no one has an interest in raising it under Art. 130 or Art. 144(2).",
+   "harm_potential": "low",
+   "confidence": "high"
+  }
+ ],
+ "limitations": "Only the 1993 version of Act 618/1992 was supplied. The repeal by Act 180/1996 and the absence of a transitional clause come from the automatic check; the repealing act was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

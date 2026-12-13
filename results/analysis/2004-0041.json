@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 90/167/EEC on the conditions governing the preparation, placing on the market and use of medicated feedingstuffs: preparation only from registered premixes, manufacturer approval and duties, packaging and labelling, veterinary prescription, distribution, trade with Member States, and controls. It repeals Ministry of Agriculture výnos No 2861/2001-100.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo) under the Europe Agreement, within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget, no new state body).",
+   "notes": "Art. 120(2) basis, still in force. Under Art. 13(1)(c) of the Constitution an approximation regulation may itself impose obligations within these limits."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (disease control and notification, identification, health requirements for movement and import of animals and germinal products, animal welfare, products of animal origin, veterinary checks and certification) and the scope and manner of providing information to Member State authorities and the European Commission.",
+   "notes": "Act 488/2002 was later replaced and § 3 ods. 2 no longer exists, but the regulation also rests on the surviving approximation basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The successor veterinary act (Act 39/2007) was not supplied. Medicated feed is expressly listed among the veterinary requirements in § 3 ods. 1 písm. c) bod 4 of Act 488/2002. The approval powers given to the Institute for State Control of Veterinary Biologicals and Medicines rely on § 9 ods. 2 and § 29 of Act 488/2002 and on Act 140/1998 on medicines, cited in footnotes but not supplied. Repealing a ministerial výnos by government regulation is unproblematic, since a government regulation ranks higher.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

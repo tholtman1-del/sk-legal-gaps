@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance setting the criteria for assessing whether a market practice can be recognised as an accepted market practice for the purposes of the insider-dealing and market-manipulation rules of the Securities Act 566/2001 (transposing Commission Directive 2004/72/EC).",
+ "basis_assessment": [
+  {
+   "citation": "§ 132 ods. 6 zákona č. 566/2001 Z. z. v znení zákona č. 635/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Kritériá posudzovania trhovej praxe.",
+   "notes": "Inserted by Act 635/2004 with effect from 1 January 2005, the same day the decree took effect. It was absent from the version in force on the date of issue, but had already been enacted, so this is not treated as a defect. It covers § 1. According to the supplied material, § 132 no longer exists in the act in force today."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1",
+   "regulation_quote": "Pri posudzovaní prijatia príslušnej trhovej praxe (ďalej len „prax“) sa zohľadňujú tieto kritériá:",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 132 ods. 6 zákona č. 566/2001 Z. z. (version 20050101)",
+   "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví kritériá posudzovania trhovej praxe.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree's only normative content implements the delegation in § 132 ods. 6. The supplied material states that § 132 does not exist in the version of Act 566/2001 in force today; the triage note says it was removed in full on 1 July 2016, when Regulation (EU) No 596/2014 (MAR) took effect. Accepted market practices are now governed by MAR Art. 13 and Delegated Regulation (EU) 2016/908. The closest surviving text (§ 135a ods. 14) is only 36% similar and is not a ministry delegation. The decree has not been repealed and is listed as in force.",
+   "practical_consequence": "An orphaned decree whose criteria now overlap with, and may diverge from, the directly applicable MAR criteria. NBS and market participants apply MAR, which takes precedence, so practical harm is minimal. The realistic remedy is a clean-up repeal by the Ministry of Finance; a Constitutional Court petition under Art. 130 or a court referral under Art. 144(2) is possible in theory but unlikely.",
+   "harm_potential": "low",
+   "confidence": "high"
+  }
+ ],
+ "limitations": "Only the 2004 and 2005 versions of Act 566/2001 were supplied. The removal of § 132 and the MAR context come from the automatic check and the triage note, not from a supplied consolidated text of today's act.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance setting the physical specifications (paper, inks, security features, dimensions, identification number) and the price of the excise control stamp for consumer packages of spirits.",
+ "basis_assessment": [
+  {
+   "citation": "§ 51 ods. 10 zákona č. 530/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Náležitosti, údaje, grafické prvky a vyhotovenie kontrolnej známky, jej rozmery a cenu.",
+   "notes": "Covers all of § 1 and § 2. Read together with § 53 ods. 2 (price fixed by the ministry's commission, set by the decree issued under § 51 ods. 10). The supplied 20140101 version reports the provision as not found; it exists in the 20141001 version in force on the effective date."
+  },
+  {
+   "citation": "§ 11 ods. 1 zákona č. 18/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "cenový orgán under § 20 ods. 1 písm. a) to c) (incl. the Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of price regulation under §§ 5 to 7.",
+   "notes": "Cited for the price element; supplementary to § 51 ods. 10 of Act 530/2011."
+  },
+  {
+   "citation": "§ 20 ods. 1 písm. a) zákona č. 18/1996 Z. z.",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Designates the ministry as a price authority; not an enabling clause.",
+   "notes": "Cited for competence context."
+  },
+  {
+   "citation": "§ 20 ods. 2 zákona č. 18/1996 Z. z.",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Tasks of the ministry in pricing; not an enabling clause.",
+   "notes": "Cited for competence context."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 51 of Act 530/2011 in the version in force on the date of issue (20140101 version) was reported as 'not found' for ods. 10; the paragraph numbering before the amendment effective 1 October 2014 was not supplied, so it could not be confirmed under which number the delegation then existed. Because the delegation exists in the version in force on the effective date, no finding was made. The commission's price decision under § 53 ods. 2 was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A002"
+ }
+}
