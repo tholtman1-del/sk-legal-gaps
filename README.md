@@ -84,7 +84,10 @@ Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──
        platnosti“, or keep every regulation issued under the repealed act without naming it
        („predpisy vydané na základe doterajšieho zákona zostávajú v platnosti do nadobudnutia
        účinnosti predpisov vydaných na základe tohto zákona“; the flag then says the clause lasts
-       only until a replacement, which has to be checked by hand);
+       only until a replacement, which has to be checked by hand), or deem what was set under
+       the old rules to be set under the new act when the clause speaks of what the regulation's
+       title is about („ochranné pásma … určené podľa doterajších predpisov sa považujú za
+       ochranné pásma určené podľa tohto zákona“, for decrees declaring spa protection zones);
      * `AMENDMENT_BASIS_GONE` (low) for an amending regulation whose base is still in force.
        The gap is judged on the base regulation's record;
      * low when the regulation also cites an enabling provision of another act still in force

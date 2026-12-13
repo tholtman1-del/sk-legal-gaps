@@ -177,6 +177,7 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 450/2005 | `BASIS_ACT_REPEALED` | Another one-off write-off of tax-penalty arrears under 511/1992 § 103(9): **spent**. |
 | 175/2005 | `BASIS_ACT_REPEALED` | Its only content is the repeal of decree 156/2004. Now `REPEALER_SPENT` (info), which also covers 13 other pure repealers. |
 | 41, 47, 116, 505/2005 | `BASIS_GONE_WHILE_IN_FORCE` | Animal-health decrees "na vykonanie § 3" of veterinary act 488/2002, whose Čl. I was repealed by 39/2007 § 56. Their main basis is the approximation-decree authorisation 19/2002 § 2(1)(k), still in force, and 39/2007 cites 41/2005 and 505/2005 as applicable law. Now low. Many of them transpose directives since replaced by the EU Animal Health Law (2016/429); whether they still have content is a question of EU law, not of the domestic basis. |
+| 55–58, 144, 162, 239, 551, 553, 554/2005 | `BASIS_ACT_REPEALED` | MZ decrees recognising mineral springs and declaring spa protection zones under 277/1994. Spa act 538/2005 § 50(1) and (12) deem springs recognised and zones set under the old rules to be recognised and set under the new act. **Carried over**; detected now (deeming clause matched by key words of the title). A first version of the generic carry-over detector wrongly read § 50(5), which concerns *permits*, as keeping the decrees until 2007. |
 | **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
 
 **323/2008 (decree on special educational facilities), as amended by 542/2021.** The decree was

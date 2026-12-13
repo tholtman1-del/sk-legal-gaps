@@ -358,3 +358,14 @@ def test_vanished_basis_with_other_live_enabling_basis_is_low():
     assert ("BASIS_GONE_WHILE_IN_FORCE", "low") in _codes(r)
     acts["19/2002"]["status"]["in_force"] = False
     assert ("BASIS_GONE_WHILE_IN_FORCE", "medium") in _codes(_rec(citations=cites, acts=acts))
+
+
+def test_repealer_deeming_clause():
+    from sklegal.corpus import repealer_deeming_clause
+    text = ("(4) Povolenia na využívanie prírodných liečivých zdrojov vydané podľa doterajších predpisov sa považujú "
+            "za povolenia vydané podľa tohto zákona. (12) Ochranné pásma a ochranné podmienky určené podľa "
+            "doterajších predpisov sa považujú za ochranné pásma určené podľa tohto zákona. (13) Iné.")
+    got = repealer_deeming_clause(text, "ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Sulíne")
+    assert got and got.startswith("(12)")
+    assert repealer_deeming_clause(text, "ktorou sa ustanovujú podrobnosti o kúpeľnej starostlivosti") is None
+    assert repealer_deeming_clause(text.split(" (12)")[0], "o povolení prírodných liečivých zdrojov") is None
