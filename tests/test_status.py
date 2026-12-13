@@ -242,6 +242,14 @@ def test_repeal_index_reads_repealer_relations(tmp_path):
     assert idx["134/2011"] == {"392/2015"} and "575/2001" not in idx
 
 
+def test_version_on_closes_open_ended_version():
+    from datetime import date
+    from sklegal.parse import Version, version_on
+    vs = [Version("20160101", date(2016, 1, 1), None, None), Version("20170101", date(2017, 1, 1), date(2018, 12, 31), None)]
+    assert version_on(vs, date(2016, 6, 1)).version == "20160101"
+    assert version_on(vs, date(2026, 12, 13)) is None
+
+
 def test_text_repeals():
     from sklegal.corpus import text_repeals
     assert text_repeals("§ 4 Zrušuje sa vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 62/1994 Z. z. "

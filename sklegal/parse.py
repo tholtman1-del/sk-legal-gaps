@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import asdict, dataclass, field
-from datetime import date
+from datetime import date, timedelta
 
 from lxml import html as lxml_html
 
@@ -115,9 +115,15 @@ def parse_history(html_text: str) -> list[Version]:
 
 
 def version_on(versions: list[Version], d: date) -> Version | None:
-    """Consolidated version in force on date d (None if d precedes the first effective version)."""
-    for v in versions:
-        if v.valid_from and v.valid_from <= d and (v.valid_to is None or d <= v.valid_to):
+    """Consolidated version in force on date d (None if d precedes the first effective version).
+    A version without an end date ends when a later version starts: Slov-Lex lists 291/2014's
+    version of 1 Jan 2016 as open-ended although versions to 31 Dec 2018 follow it."""
+    dated = sorted((v for v in versions if v.valid_from), key=lambda v: v.valid_from)
+    for i, v in enumerate(dated):
+        end = v.valid_to
+        if end is None and i + 1 < len(dated):
+            end = dated[i + 1].valid_from - timedelta(days=1)
+        if v.valid_from <= d and (end is None or d <= end):
             return v
     return None
 

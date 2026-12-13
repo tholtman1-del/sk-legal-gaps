@@ -345,10 +345,20 @@ class CorpusBuilder:
         today = today or date.today()
         out = []
         for act in sorted(set(self.repeal_index().get(reg_id, ())) | set(also)):
-            dated = [v for v in self.history(act) if v.valid_from]
-            if dated and dated[0].valid_from <= today:
+            start = self.effective_from(act)
+            if start and start <= today:
                 out.append(act)
         return out
+
+    def effective_from(self, act: str) -> date | None:
+        """First effective date of an act: from its history, or, when Slov-Lex lists only the promulgated
+        text (35/2025), from its own words „Táto vyhláška nadobúda účinnosť 1. marca 2025“."""
+        dated = [v for v in self.history(act) if v.valid_from]
+        if dated:
+            return min(v.valid_from for v in dated)
+        t = _crude_text(self._text(act, "vyhlasene_znenie") or "")
+        m = re.search(r"\b(?:Tento|Táto|Toto)\s+(?:\w+\s+){1,3}?nadobúda\s+účinnosť\s+(\d{1,2}\.\s*\w+\s+\d{4})", t)
+        return P.parse_sk_date(m.group(1)) if m else None
 
     def status_fields(self, is_amendment: bool, own_hist: list[P.Version], relations: dict,
                       reg_id: str | None = None) -> dict:
