@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of Národná banka Slovenska No. 179/2012 on the particulars of applications for NBS prior consent under Act 650/2004 on supplementary pension saving: for each consent case in § 26 ods. 1 (acquiring qualifying holdings, capital reduction, election of managers, return of licence, merger, transfer of fund management, changes of statutes, fund statute, benefit plan, outsourcing, change of depositary, new fund, merger and dissolution of funds) it sets the content of the application and its annexes; it also sets the form of documents, a transitional rule and repeals Ministry of Labour Decree No. 600/2005.",
+  "basis_assessment": [
+    {
+      "citation": "§ 26 ods. 5 zákona č. 650/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Národná banka Slovenska",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Particulars (náležitosti) of applications for prior consent under § 26 ods. 1.",
+      "notes": "Express delegation to the issuer. The annex lists in §§ 1 to 14 serve to show the conditions in § 26 ods. 2 and are part of the application's particulars; § 87a ods. 2 supports NBS repealing the predecessor ministry decree."
+    }
+  ],
+  "findings": [],
+  "limitations": "The automatic check reports that § 26 ods. 5 no longer reads as an enabling clause in the act in force today; the current text of Act 650/2004 was not supplied, so I cannot tell whether the delegation was relocated or the decree has lost its basis. Only the structure and selected parts of the long annex lists were examined in detail; they track the statutory consent conditions. No gap found.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

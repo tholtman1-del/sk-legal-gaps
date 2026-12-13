@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government regulation introducing summer time in the years 2007 to 2011: it sets the start (last Sunday of March, clocks moved from 2:00 CET to 3:00) and end (last Sunday of October, clocks moved back from 3:00 to 2:00) dates for each year, transposes the EU summer-time directive listed in the annex, and takes effect on 1 March 2007.",
+  "basis_assessment": [
+    {
+      "citation": "§ 1 zákona č. 54/1946 Zb. o letnom čase",
+      "is_valid_delegation": true,
+      "addressee": "vláda",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Introducing summer time by regulation as a deviation from Central European Time and fixing its start and end.",
+      "notes": "The automatic check flagged no recognisable enabling language because the text is in Czech ('Vláda se zmocňuje, aby nařízením zaváděla ... letní čas a určovala jeho počátek a konec'); it is an express delegation to the Government, still in force."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex naming the transposed EU act was not supplied; the transposition clause is not a normative provision needing separate cover. The regulation only fixes the dates and hours of summer time, exactly within the delegation.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Government approximation regulation No. 297/2003 transposing Council Directive 90/539/EEC on animal-health conditions governing intra-Community trade in, movement of and imports from third countries of poultry and hatching eggs: definitions, approval of establishments, health conditions for hatching eggs, day-old chicks, breeding, productive and slaughter poultry, additional guarantees for Finland and Sweden, Newcastle disease vaccination status, disease-control programmes, transport, certification and imports.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2 ods. 2.",
+      "notes": "Valid Art. 120(2) basis; still in force."
+    },
+    {
+      "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed regulation of veterinary requirements under § 3 ods. 1 (health requirements for movement of live animals and germinal products, imports from third countries, veterinary checks and certification in trade with member states).",
+      "notes": "Covered the subject matter when issued; repealed later, but the approximation basis remains."
+    }
+  ],
+  "findings": [],
+  "limitations": "The transposed directive, the provisions of Act 488/2002 on approval of establishments and on the State Veterinary and Food Administration, and the later veterinary act were not supplied. The regulation's content consists of EU-derived technical health conditions, certification and duties of the veterinary administration towards the Commission, all within the veterinary requirements of § 3 ods. 1 of Act 488/2002 and the agricultural approximation area; no gap found.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

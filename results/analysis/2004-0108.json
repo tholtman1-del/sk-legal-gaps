@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government regulation No. 108/2004 declaring the monument reserves of Banská Bystrica and Kremnica, defining their territories in annexes and stating where the map documents are deposited.",
+  "basis_assessment": [
+    {
+      "citation": "§ 16 ods. 2 zákona č. 49/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "vláda (on the ministry's proposal)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaration of a monument reserve by government regulation defining its territory.",
+      "notes": "The automatic check did not recognise enabling language, but 'Pamiatkovú rezerváciu vyhlasuje ... vláda nariadením, v ktorom vymedzí jej územie' is an express empowerment of the Government to act by regulation."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annexes delimiting the territories were not supplied. § 1 (purpose and object of protection) is descriptive and § 2 ods. 2, § 3 ods. 2 (deposit of maps) are technical; no gap found.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

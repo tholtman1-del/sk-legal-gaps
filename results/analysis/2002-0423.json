@@ -1,0 +1,48 @@
+{
+  "regulation_summary": "Decree of the Ministry of Justice No. 423/2002 setting the maximum fee of the Notarial Chamber for access to the Central Information System (SKK 1,000), repealing a 1991 pay instruction for state notaries, and amending Decree 31/1993 on notaries' fees and compensation (removing the hourly fee, reworking surcharges, adding Chamber CIS charges to reimbursable expenses, a new scale of court-commissioner fees in inheritance proceedings, raising the compensation for loss of time from 20 to 100, transitional rules and a new tariff annex).",
+  "basis_assessment": [
+    {
+      "citation": "§ 29 ods. 4 zákona SNR č. 323/1992 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Maximum amount of the Chamber's fee for access to the Central Information System.",
+      "notes": "Čl. I § 1 is squarely within it."
+    },
+    {
+      "citation": "§ 95 ods. 3 zákona SNR č. 323/1992 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Amount of the notary's fee (odmena) and method of determining it.",
+      "notes": "Does not extend to the separate statutory items 'náhrada hotových výdavkov a náhrada za stratu času' (§ 95 ods. 1). Now § 95 ods. 4."
+    },
+    {
+      "citation": "§ 374a ods. 1 zákona č. 99/1963 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo spravodlivosti",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Amount and method of determining fees of notaries as court commissioners and of estate administrators.",
+      "notes": "Covers the new § 13 scale; the Civil Procedure Code was repealed in 2016."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.)",
+      "regulation_quote": "V § 19 ods. 2 sa číslovka „20\" nahrádza číslovkou „100\".",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 95 ods. 3 zákona SNR č. 323/1992 Zb.; § 374a ods. 1 zákona č. 99/1963 Zb.",
+      "delegation_quote": "(1) Za činnosť podľa tohto zákona patrí notárovi odmena, náhrada hotových výdavkov a náhrada za stratu času. ... (3) Výšku odmeny notára a spôsob jej určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The amendment raises five-fold the rate of compensation for loss of time payable to notaries (100 per started half hour). The Notarial Code treats compensation for loss of time as a separate item from the fee and delegates to the ministry only the amount and method of determining the fee ('výšku odmeny'); § 374a OSP also covers only fees. No supplied delegation lets the ministry fix the rate of compensation for loss of time, so the amended rate is a payment obligation for clients and heirs set without a delegation. The underlying entitlement is statutory, which limits the effect of the defect.",
+      "practical_consequence": "Clients and heirs paying for notaries' travel time could dispute the tariff in a fee dispute or inheritance proceedings and ask the court to refer the provision under Art. 144(2). If it lost effect, courts would assess reasonable compensation under the statute. Small financial impact; possibly cured if the current Notarial Code (not supplied) delegates the compensation rate.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "The new tariff annex (bod 10) was not supplied and could not be checked. The current text of § 95 of the Notarial Code (renumbered ods. 4) and any later broadening of the delegation were not supplied. Bod 5 and 7 (CIS charges as reimbursable expenses) only specify an item of the statutory reimbursement of cash expenses and are not flagged.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

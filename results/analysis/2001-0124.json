@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Transport, Posts and Telecommunications No. 124/2001 issuing the model for drawing up transport rules (prepravný poriadok) in public inland waterway transport: separate transport rules for passenger and freight transport, the required content of passenger transport rules (scope, contract conditions, exclusions, luggage, passengers' rights and duties, conduct in emergencies, timetable), content of the timetable, content of freight transport rules, and a requirement to adopt mandatory statutory or treaty provisions unchanged.",
+  "basis_assessment": [
+    {
+      "citation": "§ 11 ods. 3 zákona č. 338/2000 Z. z. o vnútrozemskej plavbe",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Transport, Posts and Telecommunications)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Model transport rules for each kind of public water transport, according to which carriers draw up their transport rules (§ 11 ods. 1 and 2).",
+      "notes": "Express delegation to the issuer; the decree sets out the structure and minimum content of the model."
+    }
+  ],
+  "findings": [],
+  "limitations": "The automatic check reports that § 11 ods. 3 no longer reads as an enabling clause in the act in force today; the current text of Act 338/2000 was not supplied, so I cannot tell whether the decree has since lost its basis. Ancillary provisions (§ 1 ods. 3 stating that the transport rules form part of the contract proposal, § 2 ods. 3 and § 3 ods. 2 on publishing the transport rules and timetable) go slightly beyond a 'model' in the narrow sense but follow from the function of transport rules under § 11 ods. 1 and the Civil Code provisions on contract proposals; they are not flagged.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

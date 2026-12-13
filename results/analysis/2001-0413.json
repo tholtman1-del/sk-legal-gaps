@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree of the Ministry of Finance No. 413/2001 implementing Act 381/2001 on compulsory motor third-party liability insurance: it sets the particulars, model (annex 1), colour and size of the certificate of compulsory liability insurance, and the particulars and model (annex 2) of the certificate of border insurance for foreign vehicles issued on behalf of the Slovak Insurers' Bureau.",
+  "basis_assessment": [
+    {
+      "citation": "§ 11 ods. 1 zákona č. 381/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo financií Slovenskej republiky (presumed)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Not supplied; presumably the particulars and model of the insurance certificate (§ 1 of the decree).",
+      "notes": "The text of § 11 ods. 1 was not included in the material, so its validity and scope could not be verified; assessed as presumptively valid because § 1 deals only with the certificate's content and form."
+    },
+    {
+      "citation": "§ 16 ods. 4 zákona č. 381/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo financií Slovenskej republiky (presumed)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Certificate of border insurance for drivers of foreign motor vehicles (per the truncated published text), presumably including its particulars and model.",
+      "notes": "Only a truncated fragment of the published text is available ('O uzavretí hraničného poistenia sa vodičovi cudzozemského motorového vozidla vydáva potvrdenie o hraničnom poistení ...'); the provision is missing from the consolidated versions, probably a consolidation gap."
+    }
+  ],
+  "findings": [],
+  "limitations": "The full text of both cited provisions (§ 11 ods. 1 and § 16 ods. 4 of Act 381/2001) was not supplied, and no other enabling clauses of the act were listed. The decree only prescribes the content and model of two insurance certificates, which is the typical subject of such delegations, so no gap is flagged; whether the delegations expressly cover the colour and dimensions of the certificate or the data items (e.g. personal identification number) cannot be confirmed from the material. Act 381/2001 was later replaced by new motor-insurance legislation (not supplied), which may affect whether the decree still has a basis.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

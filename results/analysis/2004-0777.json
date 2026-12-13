@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government regulation No. 777/2004 issuing the List of diseases for which health procedures are only partially reimbursed or not reimbursed from public health insurance (Annex 1) and the extent of reimbursement for those diseases (Annex 2), with reference to the Catalogue of health procedures.",
+  "basis_assessment": [
+    {
+      "citation": "§ 3 ods. 8 zákona č. 577/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Issuing (and at least annually updating) the List of diseases for which health procedures are partially reimbursed or not reimbursed from public health insurance (§ 3 ods. 7).",
+      "notes": "Express delegation to the Government. The defined term 'zoznam chorôb' in § 3 ods. 7 itself covers both partial and non-reimbursement, so the extent of reimbursement per disease is part of the delegated list."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annexes (the list of diseases and the extent of reimbursement) were not included in the supplied text, so their individual entries could not be checked against § 3 ods. 7 and 8. The metadata contain a contradictory note ('still in force: True (repealed by 576/2004)'); the automatic check reports that § 3 ods. 8 no longer reads as an enabling clause in the act in force today, but the current text of Act 577/2004 was not supplied, so I cannot determine whether the regulation has lost its basis or has in fact been superseded.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "regulation_summary": "Government approximation regulation No. 280/2003 transposing EU rules (Directive 64/432/EEC and related acts) on animal-health problems affecting intra-Community trade in bovine animals and swine: definitions, health conditions and certification for animals for slaughter and for breeding/production, disease notification, national control programmes, approval and record-keeping of assembly centres, transporters and dealers, and an optional surveillance-network system for holdings.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2 ods. 2 (no limits of fundamental rights, no matters reserved to statute, no new state body).",
+      "notes": "Valid Art. 120(2) basis; still in force."
+    },
+    {
+      "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed regulation of the veterinary requirements in § 3 ods. 1 (disease control and notification, health requirements for movement of live animals, veterinary checks in trade with member states, certification) and information to member-state authorities and the Commission.",
+      "notes": "Covered the subject matter when issued; no longer exists in the act in force today, but the approximation basis remains."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 14 ods. 7 a 8",
+      "regulation_quote": "Príslušný orgán veterinárnej správy určí povinnosti a práva pre schválených veterinárnych lekárov, vlastníkov alebo osoby zodpovedné za chovy a ďalších účastníkov v systéme siete dohľadu ... každý vlastník chovu alebo osoba za chov zodpovedná musí 1. zabezpečiť na základe zmluvy služby schváleného veterinárneho lekára",
+      "gap_type": "OTHER",
+      "closest_delegation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.; § 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "delegation_quote": "Nariadenie vlády Slovenskej republiky ustanoví ... podrobnejšiu úpravu veterinárnych požiadaviek uvedených v odseku 1",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegations empower the Government itself to regulate veterinary requirements. § 14 ods. 7 instead sub-delegates to an administrative body (the competent veterinary authority) an open power to 'determine the duties and rights' of farmers, approved veterinarians and other participants, and § 14 ods. 5 makes the network compulsory for all holdings once the authority introduces it, including a duty to contract an approved veterinarian. Neither the supplied provisions of Act 488/2002 nor Act 19/2002 authorise such sub-delegation of norm-setting power, and under Art. 13(1)(a) and Art. 120 the Government cannot pass on to a body without its own statutory rule-making power the setting of obligations for private persons. The defect is mitigated because ods. 8 lists the minimum content itself and the network is optional (it may never have been set up), hence low confidence.",
+      "practical_consequence": "If the veterinary authority introduced the network and imposed duties on farmers by its own act, an affected farmer or veterinarian could contest a sanction or decision and ask the court to refer § 14 ods. 7 under Art. 144(2); a successful challenge would remove the sub-delegated power, leaving the EU-derived duties to be set by regulation or statute. Practical impact is small if the network was never introduced.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "The transposed EU acts, the parts of Act 488/2002 on approval and registration of assembly centres, dealers and transporters, and the later veterinary act replacing Act 488/2002 were not supplied, so I could not check whether a statute itself provides the approval regimes and duties to keep records (§§ 11 to 13); these are treated as standard EU-derived health conditions within the delegations. It is not known whether the surveillance network in § 14 was ever introduced.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

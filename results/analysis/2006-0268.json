@@ -1,0 +1,43 @@
+{
+  "regulation_summary": "Government regulation No. 268/2006 on the extent of deductions from wages in enforcement: it sets the basic amount protected from deductions (60 % of the subsistence minimum plus 25 % per maintained person), the reduced 70 % amount for child maintenance, the threshold (150 % of the subsistence minimum) above which the remaining net wage is deducted without limit, rounding, application to pending proceedings, and repeals Regulation 89/1997.",
+  "basis_assessment": [
+    {
+      "citation": "§ 278 ods. 1 zákona č. 99/1963 Zb. (Občiansky súdny poriadok)",
+      "is_valid_delegation": true,
+      "addressee": "vláda",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Methods of calculating the basic amount that may not be deducted from the obligor's monthly wage in court enforcement.",
+      "notes": "Act repealed with effect from 1 July 2016; the regulation continues to rest on the parallel Execution Code delegations."
+    },
+    {
+      "citation": "§ 279 ods. 3 zákona č. 99/1963 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "vláda",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The amount above which the remaining net wage is deducted without limitation.",
+      "notes": ""
+    },
+    {
+      "citation": "§ 70 ods. 1 zákona č. 233/1995 Z. z. (Exekučný poriadok)",
+      "is_valid_delegation": true,
+      "addressee": "vláda",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Methods of calculating the protected basic amount in executions.",
+      "notes": "Still exists."
+    },
+    {
+      "citation": "§ 71 ods. 3 zákona č. 233/1995 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "vláda",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The amount above which the remaining net wage is deducted without limitation in executions.",
+      "notes": "Still exists."
+    }
+  ],
+  "findings": [],
+  "limitations": "The Civil Procedure Code was repealed in 2016; its successor provisions were not supplied, but the Execution Code delegations remain. § 2 merely restates § 278 ods. 2 / § 70 ods. 2; § 5 (application of the new calculation method in pending proceedings) is a transitional rule on the method of calculation and stays within the delegation. No gap found.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}

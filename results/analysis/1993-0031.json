@@ -1,0 +1,52 @@
+{
+  "regulation_summary": "Decree of the Ministry of Justice No. 31/1993 on fees and compensation of notaries: fee for notarial acts (tariff in the annex, hourly fee, base and calculation rules, surcharges, reductions), fees for legal advice and property administration by reference to the advocates' fee decree with powers of the Presidium of the Notarial Chamber, fees of notaries as court commissioners in inheritance proceedings and as estate administrators, reimbursement of cash expenses, compensation for loss of time and its rate, receipts, rounding and a transitional reduction.",
+  "basis_assessment": [
+    {
+      "citation": "§ 95 ods. 3 zákona SNR č. 323/1992 Zb. (Notársky poriadok)",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Justice)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The amount of the notary's fee (odmena) and the method of determining it.",
+      "notes": "§ 95 ods. 1 distinguishes three items: 'odmena, náhrada hotových výdavkov a náhrada za stratu času'; ods. 3 delegates only the amount and method of the fee. Now § 95 ods. 4 with identical text."
+    },
+    {
+      "citation": "§ 374a zákona č. 99/1963 Zb. (Občiansky súdny poriadok)",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo spravodlivosti",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Amount and method of determining the fees of notaries as court commissioners and of estate administrators.",
+      "notes": "Also covers only fees (odmeny). The Civil Procedure Code was repealed with effect from 1 July 2016; successor provisions (Civil Non-contentious Procedure Code) were not supplied."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 19 ods. 2 (with § 9 ods. 1 písm. b) and § 18 ods. 1 písm. b))",
+      "regulation_quote": "Náhrada podľa odseku 1 je 20 Kčs za každú, aj začatú polhodinu.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 95 ods. 3 zákona SNR č. 323/1992 Zb.; § 374a zákona č. 99/1963 Zb.",
+      "delegation_quote": "(1) Za činnosť podľa tohto zákona patrí notárovi odmena, náhrada hotových výdavkov a náhrada za stratu času. ... (3) Výšku odmeny notára a spôsob jej určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The Notarial Code itself separates the fee (odmena) from reimbursement of expenses and from compensation for loss of time, and delegates to the ministry only 'výšku odmeny notára a spôsob jej určenia'; § 374a OSP likewise covers only 'výšku odmeny'. § 19 ods. 1 and 2 of the decree nevertheless define when compensation for loss of time is due and set its tariff, which is a payment obligation of clients and parties to inheritance proceedings regulated without a delegation. The statutory entitlement exists, so the defect concerns only the decree's fixing of its conditions and amount.",
+      "practical_consequence": "A client or heir ordered to pay compensation for loss of time could argue in a fee dispute or in the inheritance proceedings that the tariff lacks a basis; a court could refer the question under Art. 144(2). If § 19 lost effect, the statutory entitlement would remain and the court would set a reasonable amount. Financial stakes are small; the defect may have been cured if the current § 95 (not supplied) widened the delegation.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 10 druhá veta",
+      "regulation_quote": "Právomoc tu vykonáva Prezídium Notárskej komory Slovenskej republiky.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 95 ods. 3 zákona SNR č. 323/1992 Zb.",
+      "delegation_quote": "Výšku odmeny notára a spôsob jej určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "By applying the advocates' fee decree to notaries' legal advice and property administration and then transferring to the Presidium of the Notarial Chamber the powers which that decree gives to bodies of the Bar, the decree confers a competence on an organ of a self-governing professional body. A delegation to set the amount and method of determining fees does not authorise a ministry decree to create competences of the Notarial Chamber's organs; those must come from the Notarial Code. The content of the transferred power is not visible in the supplied material, which keeps confidence low.",
+      "practical_consequence": "A client or notary affected by a decision of the Presidium taken under this provision could contest its validity in court and seek an Art. 144(2) referral. Consequence would be that the Presidium lacks that power; fees would still be determined under the advocates' decree. Practical relevance is limited and the provision may have been amended later.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "The supplied regulation text appears to be the original 1993 wording (amounts in Kčs); later amendments (e.g. by Decree 423/2002) and the current consolidated text of the decree and of § 95 of the Notarial Code were not supplied, so the findings may have been cured by later changes to either. The advocates' fee decree referred to in § 10 and the successor of § 374a OSP after 2016 were not supplied. The annex (tariff) was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A004"
+  }
+}
