@@ -17,6 +17,7 @@ from datetime import date
 from pathlib import Path
 
 from . import parse as P
+from . import status as S
 from .slovlex import SlovLex
 
 MAX_DELEGATION_CHARS = 40000
@@ -94,6 +95,30 @@ class CorpusBuilder:
                 chosen.append(v)
         return chosen
 
+    def act_status(self, act_id: str) -> dict:
+        """In force today, scheduled end and repealing act(s) of a cited act."""
+        hist = self.history(act_id)
+        cur = in_force_today(hist)
+        h = self._text(act_id, cur.version) if cur else None
+        return S.status(hist, P.parse_relations(h) if h else {})
+
+    def status_fields(self, is_amendment: bool, own_hist: list[P.Version], relations: dict) -> dict:
+        """Record fields on the regulation's own status, including whether it is a spent amendment."""
+        own = S.status(own_hist, relations)
+        amends = {b: S.status(self.history(b)) for b in relations.get("Predpis mení", [])} if is_amendment else {}
+        spent = S.spent_amendment(is_amendment, amends)
+        return {"in_force": own["in_force"] and not spent, "status": own, "amends": amends,
+                "spent_amendment": spent}
+
+    def refresh_status(self, record: dict) -> dict:
+        """Recompute status fields of a stored record (cheap: histories and current pages only)."""
+        hist = self.history(record["id"])
+        rel = record["regulation"].get("relations", {})
+        record.update(self.status_fields(record["is_amendment"], hist, rel))
+        for t, a in record["acts"].items():
+            a["status"] = self.act_status(t)
+        return record
+
     def _text(self, act_id: str, version: str) -> str | None:
         y, n = _split_id(act_id)
         return self.sl.version(y, n, version)
@@ -117,7 +142,8 @@ class CorpusBuilder:
         eff = next((v.valid_from for v in own_hist if v.valid_from), None)
         current = in_force_today(own_hist)
         repealed_by = reg.relations.get("Predpis je zrušený", [])
-        in_force = bool(current and current.valid_to is None and not repealed_by)
+        st = self.status_fields(entry.is_amendment, own_hist, reg.relations)
+        in_force = st["in_force"]
 
         dates = [d for d in (date.fromisoformat(reg.issued_on) if reg.issued_on else None, eff) if d]
         targets = sorted({c.target for c in reg.citations})
@@ -133,6 +159,7 @@ class CorpusBuilder:
                 "current_valid_from": str(cur.valid_from) if cur else None,
                 "delegations": [],
                 "title": "",
+                "status": self.act_status(t),
             }
             docs = {}
             for v in vers:
@@ -218,6 +245,7 @@ class CorpusBuilder:
             "effective_from": str(eff) if eff else None,
             "in_force": in_force,
             "repealed_by": repealed_by,
+            **{k: v for k, v in st.items() if k != "in_force"},
             "current_version": current.version if current else None,
             "citations": citations,
             "acts": acts,

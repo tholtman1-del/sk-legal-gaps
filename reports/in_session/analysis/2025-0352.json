@@ -31,12 +31,12 @@
       "delegation_quote": "Dotáciu na podporu humanitárnej pomoci možno poskytnúť žiadateľovi, ktorým je právnická osoba, na podporu humanitárnych aktivít a činností, ktoré nie sú aktivitami a činnosťami, na ktoré je možné poskytnúť dotáciu podľa § 2 písm. a) až h).",
       "uncited_basis_that_would_cover_it": null,
       "explanation": "§ 15a is an emergency clause: it applies 'v čase mimoriadnej situácie'. The regulation it amends is expressly tied to the influx of refugees from Ukraine. § 3ya funds the general cost increase of regional social services, with no link to the refugee emergency. It does so through the humanitarian-aid subsidy, which § 9(4) closes to activities fundable under § 2(a) (development of social services). § 15a lets the government set the 'purpose' with deviations, so this may be within its letter. But it makes an emergency clause into a general year-end transfer channel. The same pattern appears in §§ 3f, 3j, 3s of the same regulation (inflation compensation in 2022–2023).",
-      "practical_consequence": "Weak as a legality claim, because the text of § 15a is broad. It matters mainly for budget transparency. It also depends on whether the emergency situation declared in 2022 was still in force in December 2025 [verify]; if it was not, the whole of § 3ya would lack a basis.",
+      "practical_consequence": "Weak as a legality claim. The emergency was still declared in December 2025 (Ministry of Interior, Mesačná situačná správa 12/2025, part II 'Prehľad všetkých aktuálne vyhlásených MS', item 18: 'Prílev vojnových utečencov z Ukrajiny', whole territory, declared by the government on 26.02.2022, not cancelled.), so the timing condition of § 15a is met. What remains is a budget-transparency point about using the refugee-emergency clause for general regional social-service costs.",
       "harm_potential": "low",
       "confidence": "low"
     }
   ],
-  "limitations": "Whether the emergency situation linked to Ukraine was still in force on 5 Dec 2025 was not checked. That is decisive for § 15a. Footnote 2 was read from the consolidated text of NV 131/2022 (version 20251205).",
+  "limitations": "Checked after the first pass: the emergency situation was still in force in December 2025 (Ministry of Interior, Mesačná situačná správa 12/2025, part II 'Prehľad všetkých aktuálne vyhlásených MS', item 18: 'Prílev vojnových utečencov z Ukrajiny', whole territory, declared by the government on 26.02.2022, not cancelled.). Footnote 2 was read from the consolidated text of NV 131/2022 (version 20251205).",
   "_meta": {
     "analyst": "in-session Claude Code (not the API pipeline)",
     "date": "2026-12-13",

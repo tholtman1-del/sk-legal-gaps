@@ -101,6 +101,8 @@ def lint_record(r: dict) -> list[Flag]:
                     f"text was not found elsewhere in the act in force today ({c.get('current_version')})",
                 ))
 
+    flags += _status_flags(r, {c["target"] for c in anchored})
+
     implemented = set(r["regulation"].get("relations", {}).get("Predpis vykonáva", []))
     cited_acts = {c["target"] for c in cites}
     extra = implemented - cited_acts
@@ -109,6 +111,45 @@ def lint_record(r: dict) -> list[Flag]:
             "RELATION_NOT_CITED", "info",
             f"Slov-Lex lists the regulation as implementing {', '.join(sorted(extra))}, not cited in the preamble",
         ))
+    return flags
+
+
+def _status_flags(r: dict, targets: set[str]) -> list[Flag]:
+    """Flags from the in-force status of the regulation, the acts it amends and the acts it cites."""
+    flags: list[Flag] = []
+    if r.get("spent_amendment"):
+        flags.append(Flag(
+            "AMENDMENT_SPENT", "info",
+            f"Amending regulation whose base act(s) {', '.join(sorted(r.get('amends', {})))} are no longer in force; "
+            "treated as not in force",
+        ))
+        return flags
+    if not r.get("in_force"):
+        return flags
+    own_end = (r.get("status") or {}).get("ends_on")
+    for t in sorted(targets):
+        st = (r.get("acts", {}).get(t) or {}).get("status")
+        if not st:
+            continue
+        by = f" (repealed by {', '.join(st['repealed_by'])})" if st.get("repealed_by") else ""
+        if not st["in_force"] and st.get("ends_on"):
+            flags.append(Flag(
+                "BASIS_ACT_REPEALED", "medium",
+                f"Regulation is still in force, but the cited act {t} ended on {st['ends_on']}{by}. "
+                "Check whether a successor act or a transitional provision keeps the regulation alive",
+            ))
+        elif st["in_force"] and st.get("ends_on"):
+            if own_end and own_end <= st["ends_on"]:
+                flags.append(Flag(
+                    "BASIS_REPEAL_SCHEDULED", "info",
+                    f"Cited act {t} ends on {st['ends_on']}{by}; the regulation itself ends on {own_end}",
+                ))
+            else:
+                flags.append(Flag(
+                    "BASIS_REPEAL_SCHEDULED", "low",
+                    f"Cited act {t} is scheduled to end on {st['ends_on']}{by}, but the regulation has no "
+                    "scheduled end: it will outlive its basis unless repealed or carried over",
+                ))
     return flags
 
 

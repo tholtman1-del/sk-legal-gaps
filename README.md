@@ -58,13 +58,20 @@ Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──
    * the text of each cited provision, its lead-in, and its enclosing §;
    * every enabling clause in those acts, to spot a basis that exists but was not cited, or is
      missing altogether;
-   * whether the cited provision still exists in the act's current version.
+   * whether the cited provision still exists in the act's current version;
+   * in-force status from the version history, not the relations panel. A published repeal
+     that takes effect later does not count as repealed. An amending regulation counts as
+     *spent* once every regulation it amends has lapsed. `sklegal status` recomputes this for
+     stored records without a full re-crawl.
 2. **`lint`**: deterministic checks that need no model:
    * `NO_PROVISION_CITED`;
    * `CITED_PROVISION_MISSING` (the anchor exists in no relevant version);
    * `CITED_PROVISION_NOT_ENABLING` (no enabling language in the cited unit, its lead-ins or
      its §);
-   * `BASIS_GONE_WHILE_IN_FORCE`;
+   * `BASIS_GONE_WHILE_IN_FORCE` (or `BASIS_RENUMBERED` when the text moved);
+   * `BASIS_ACT_REPEALED`: the regulation is in force but the whole cited act has lapsed;
+   * `BASIS_REPEAL_SCHEDULED`: the cited act has a future end date and the regulation does not;
+   * `AMENDMENT_SPENT` (informational; such amendments are not treated as in force);
    * `RELATION_NOT_CITED`.
 3. **`analyze`**: Claude reads the regulation against its delegations, provision by provision,
    and returns schema-validated JSON. Each finding includes the regulation quote, the
@@ -84,6 +91,7 @@ pip install -e '.[test]'
 pytest -q
 
 sklegal crawl --years 2024-2026            # ~4 s per regulation (network-bound), cached
+sklegal status                             # refresh in-force status of stored records
 sklegal lint                               # seconds
 sklegal analyze --limit 5 --dry-run        # write prompts to data/prompts/, no API call
 
@@ -145,6 +153,7 @@ spending anything.
 | `sklegal/slovlex.py` | rate-limited, cached HTTP client for the static Slov-Lex portal |
 | `sklegal/parse.py` | HTML → structured data: year index, version history, regulation, citations, delegation detection |
 | `sklegal/corpus.py` | assembles per-regulation records with the time-correct statute versions |
+| `sklegal/status.py` | in force today, scheduled end, spent amendments |
 | `sklegal/lint.py` | deterministic checks |
 | `sklegal/areas.py` | area-of-law tagging (family, goods/consumers, business, …) |
 | `sklegal/llm.py` | prompts, JSON schemas, live and batch execution |

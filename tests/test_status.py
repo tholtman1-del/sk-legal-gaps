@@ -1,0 +1,72 @@
+from datetime import date
+
+from sklegal import lint as L
+from sklegal.parse import Version
+from sklegal.status import spent_amendment, status
+
+TODAY = date(2026, 12, 13)
+
+
+def V(v, f, t=None):
+    return Version(version=v, valid_from=date.fromisoformat(f) if f else None,
+                   valid_to=date.fromisoformat(t) if t else None, amended_by=None)
+
+
+def test_status_in_force_with_scheduled_end():
+    hist = [V("vyhlasene_znenie", None), V("20241101", "2024-11-01", "2025-12-31"),
+            V("20260101", "2026-01-01", "2027-06-30")]
+    st = status(hist, {"Predpis je zrušený": ["260/2026"]}, TODAY)
+    # The repealing act is published but not yet effective: still in force.
+    assert st["in_force"] and st["ends_on"] == "2027-06-30" and st["repealed_by"] == ["260/2026"]
+
+
+def test_status_repealed_and_not_yet_effective():
+    assert not status([V("20240101", "2024-01-01", "2024-03-31")], None, TODAY)["in_force"]
+    st = status([V("20270701", "2027-07-01")], None, TODAY)
+    assert not st["in_force"] and st["starts_on"] == "2027-07-01"
+
+
+def test_status_without_dated_versions_uses_relations():
+    assert status([V("vyhlasene_znenie", None)], {}, TODAY)["in_force"]
+    assert not status([V("vyhlasene_znenie", None)], {"Predpis je zrušený": ["1/2025"]}, TODAY)["in_force"]
+
+
+def test_spent_amendment():
+    gone = {"in_force": False, "ends_on": "2024-03-31"}
+    live = {"in_force": True, "ends_on": None}
+    future = {"in_force": False, "ends_on": None, "starts_on": "2027-01-01"}
+    assert spent_amendment(True, {"474/2023": gone})
+    assert not spent_amendment(True, {"474/2023": gone, "5/2020": live})
+    assert not spent_amendment(True, {"5/2020": future})
+    assert not spent_amendment(False, {"474/2023": gone})
+    assert not spent_amendment(True, {})
+
+
+def _rec(**kw):
+    r = {"id": "1/2025", "kind": "nariadenie", "in_force": True, "index_title": "",
+         "regulation": {"preamble": "", "relations": {}},
+         "citations": [{"target": "40/1964", "anchor": "paragraf-449.odsek-2", "text": "", "label": "§ 449 ods. 2",
+                        "checks": [{"version": "20241101", "found": True, "unit_text": "",
+                                    "lead_texts": [], "paragraf_text": ""}]}],
+         "acts": {"40/1964": {"status": {"in_force": True, "ends_on": "2027-06-30", "repealed_by": ["260/2026"]}}},
+         "status": {"in_force": True, "ends_on": None}}
+    r.update(kw)
+    return r
+
+
+def _codes(r):
+    return {(f.code, f.severity) for f in L.lint_record(r)}
+
+
+def test_lint_scheduled_repeal():
+    assert ("BASIS_REPEAL_SCHEDULED", "low") in _codes(_rec())
+    # Regulation repealed together with its basis: informational only.
+    assert ("BASIS_REPEAL_SCHEDULED", "info") in _codes(_rec(status={"in_force": True, "ends_on": "2027-06-30"}))
+
+
+def test_lint_act_repealed_and_spent_amendment():
+    r = _rec(acts={"40/1964": {"status": {"in_force": False, "ends_on": "2026-06-30", "repealed_by": []}}})
+    assert ("BASIS_ACT_REPEALED", "medium") in _codes(r)
+    r = _rec(in_force=False, spent_amendment=True, amends={"474/2023": {}})
+    codes = _codes(r)
+    assert ("AMENDMENT_SPENT", "info") in codes and not any(c.startswith("BASIS_") for c, _ in codes)

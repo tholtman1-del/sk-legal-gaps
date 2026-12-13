@@ -47,6 +47,38 @@ def cmd_crawl(a):
             print(f"  {i}/{len(entries)} (network requests so far: {sl.network_requests})", file=sys.stderr)
 
 
+def cmd_status(a):
+    """Recompute in-force status of stored records; rebuild those that newly count as in force."""
+    from .slovlex import SlovLex
+    sl = SlovLex(cache_dir=a.data / "cache", delay=a.delay)
+    cb = CorpusBuilder(sl, out_dir=a.data / "records")
+    recs = load_records(a.data / "records")
+    changed, rebuild = 0, []
+    for i, r in enumerate(recs, 1):
+        before = r["in_force"]
+        try:
+            cb.refresh_status(r)
+        except Exception as ex:
+            print(f"  ! {r['id']}: {ex!r}", file=sys.stderr)
+            continue
+        changed += before != r["in_force"]
+        # Records that newly count as in force lack the check against today's version of the act.
+        if r["in_force"] and any(c.get("anchor") and "current_found" not in c for c in r["citations"]):
+            rebuild.append(r)
+        else:
+            _path(a.data, r["id"], "records").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+        if i % 50 == 0:
+            print(f"  {i}/{len(recs)} (network requests so far: {sl.network_requests})", file=sys.stderr)
+    if rebuild:
+        entries = {e.id: e for e in cb.index(sorted({r["year"] for r in rebuild}))}
+        for r in rebuild:
+            if r["id"] in entries:
+                cb.build(entries[r["id"]], force=True)
+    spent = sum(r.get("spent_amendment", False) for r in recs)
+    print(f"{len(recs)} records: in-force status changed for {changed}, {spent} spent amendments, "
+          f"{len(rebuild)} rebuilt")
+
+
 def cmd_lint(a):
     res = L.lint_all(load_records(a.data / "records"))
     (a.data / "lint.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -176,6 +208,11 @@ def main(argv=None):
     c.add_argument("--delay", type=float, default=1.0, help="seconds between requests")
     c.add_argument("--force", action="store_true", help="rebuild records from cache")
     c.set_defaults(fn=cmd_crawl)
+
+    c = sub.add_parser("status", help="recompute in-force status of stored records (spent amendments, "
+                                      "scheduled repeals) without a full re-crawl")
+    c.add_argument("--delay", type=float, default=1.0, help="seconds between requests")
+    c.set_defaults(fn=cmd_status)
 
     area_help = "comma list of areas: " + ", ".join(AREAS)
 

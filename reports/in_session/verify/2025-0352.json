@@ -7,7 +7,6 @@
       "revised_gap_type": null,
       "revised_practical_consequence": null,
       "human_checks": [
-        "Check whether the emergency situation of 28 Feb 2022 was still in force on 5 Dec 2025.",
         "Check whether NKÚ or the Ministry of Finance commented on §§ 3f/3j/3s-type subsidies."
       ]
     },
@@ -16,10 +15,8 @@
       "verdict": "WEAKENED",
       "strongest_defence": "§ 15a lets the government set the 'účel' of the subsidy with deviations from the Act. Nothing in its wording requires a causal link to the emergency, only that it is used during one.",
       "revised_gap_type": null,
-      "revised_practical_consequence": "Mostly a budget-transparency point. It becomes a basis gap only if the emergency situation had ended.",
-      "human_checks": [
-        "Same emergency-situation check as above."
-      ]
+      "revised_practical_consequence": "Budget-transparency point only; the emergency was still in force (checked: Ministry of Interior situation report 12/2025).",
+      "human_checks": []
     }
   ],
   "_meta": {
