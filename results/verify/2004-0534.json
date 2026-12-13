@@ -1,0 +1,16 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 8 ods. 7 second sentence transposes Article 8(4) of Council Directive 97/78/EC, which requires Member States to withdraw approval of non-compliant establishments and impose penalties appropriate to the risk. Read as a Slovak court would read it, the sentence does not create an offence or a fine range: it is a reminder of the authority's powers and of the proportionality criterion ('v súlade s charakterom vzniknutého rizika') to be applied when exercising the sanctioning power that exists under the veterinary statute. Act 488/2002 contains its own sanction provisions (the finding cites §§ 43 and 45, which the regulation invokes elsewhere); in the typical Slovak drafting of that period, those provisions allow fines for breaches of duties laid down by the act 'alebo všeobecne záväznými právnymi predpismi vydanými na jeho vykonanie', which would cover breaches of the notification duties in § 8 ods. 5 of this Government regulation. Withdrawal of approval is likewise a measure the statute assigns to the approving authority. An administrative authority may only impose a fine on the basis of statute (Art. 2(2) of the Constitution), so in practice any fine would be based on the statute, and the sentence adds nothing that the statute does not already allow. The finding's own reasoning concedes there is no gap if §§ 43 or 45 cover the breach, and the regulation's systematic references to those sections make that likely.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No independent effect: a fine could only be imposed, and would be reviewed by administrative courts, under the statutory sanction provisions (Act 488/2002, now Act 39/2007). If a fine were ever based on this sentence alone, the court would annul it for lack of a statutory basis; no Constitutional Court proceedings would be needed.",
+   "human_checks": [
+    "Read §§ 43 and 45 of Act 488/2002 (as in force from October 2004) to confirm that they allow fines for breaches of duties laid down in regulations issued to implement the act, including notification duties of approved establishments.",
+    "Check whether 534/2004 is still in force after Act 39/2007 and Regulation (EU) 2017/625 on official controls, which now govern border controls directly."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

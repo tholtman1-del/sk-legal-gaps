@@ -1,0 +1,16 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "This is a Government regulation under Art. 120(1) of the Constitution, which needs no specific delegation: it is valid as long as it implements a statute in force and stays within it. The data confirm that § 50 ods. 1 of Act 223/2001 no longer exists, but on the finding's own account the successor statute (Act 79/2015 on waste) regulates the same subject (reuse, recovery and recycling targets for end-of-life vehicles, transposing Directive 2000/53/EC) and sets the same targets. The regulation can therefore still be read as implementing a statute in force, and its content does not go beyond or contradict that statute. What remains is redundancy and outdated footnotes, which are matters of legislative housekeeping, not a gap in statutory authority. Any divergence would be resolved by the hierarchy of norms (the statute prevails), so no person can be burdened by the regulation beyond what the statute itself requires.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No practical consequence for producers, importers or processors of vehicles: their obligations follow from Act 79/2015 and Directive 2000/53/EC. At most the Government should repeal the redundant regulation or update its references.",
+   "human_checks": [
+    "Check whether Act 79/2015 (transitional and repealing provisions, § 135 ff.) or a later regulation expressly repealed 153/2004 or kept it in force; check its status on Slov-Lex.",
+    "Compare the targets and deadlines in annex 1 of 153/2004 with those in Act 79/2015 to make sure they do not diverge (e.g. 85 %/95 % from 2015)."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

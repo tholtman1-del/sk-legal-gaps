@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The issuer is the Government, which under Art. 120(1) may implement any statute within its limits, and here also holds express delegations: § 22 ods. 6 and § 30 ods. 7 of Act 543/2002 entrust it with the 'podrobnosti o územnej ochrane' of the reserve and its zones, defined as 'najmä územný a časový rozsah uplatňovania zákazov a obmedzení podľa uplatňovaného stupňa ochrany'. Zone B is placed in the fourth degree of protection (§ 15), which, as Act 543/2002 is built, carries the statutory prohibitions of the third and fourth degrees, including the placement of structures and many forestry interventions (the statute itself sets these; § 15 was not supplied). Read in that light, § 2 ods. 4 does not create a new prohibition but defines the territorial and material scope of the statutory ones for zone B: it lists the structures that may still be placed (information boards, educational-trail stops, sanitary facilities, rest areas, maintenance of existing buildings) and the only form in which felling may take place (single-tree selection with the consent of the State Nature Conservancy under § 65a ods. 2 písm. i), a task the statute itself assigns to that organisation). That is exactly what § 30 ods. 7 calls 'rozsah uplatňovania zákazov a obmedzení', and the word 'najmä' confirms the delegation is not exhaustive. The finding itself rests on unsupplied provisions (§ 15, § 65a ods. 2 písm. i)) and was rated low confidence. Restrictions on owners in the reserve are, moreover, compensated under the statute (§ 61a ff., financial compensation for restrictions 'ustanovených týmto zákonom alebo na jeho základe'), which is consistent with Art. 20(4). A rapporteur would most likely regard the provision as staying within the statutory fourth-degree regime.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Little practical consequence: owners and managers in zone B are in any case bound by the statutory fourth-degree prohibitions, and § 2 ods. 4 at most specifies or relaxes them. Restrictions are compensable under the statute. A challenge under Art. 125 would be unlikely to succeed.",
+   "human_checks": [
+    "Read § 15 (and § 14) of Act 543/2002 in the version in force on 15 September 2020 to confirm that placing structures and forestry felling are prohibited or subject to consent in the fourth degree of protection.",
+    "Read § 65a ods. 2 písm. i) of Act 543/2002 to confirm that it gives the State Nature Conservancy a role in approving or commenting on felling in protected areas.",
+    "Check whether any private or municipal plots lie in zone B and whether compensation under § 61a ff. has been claimed."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

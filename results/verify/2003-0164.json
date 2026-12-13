@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "On the supplied material the decree is fully covered: § 31 ods. 4 of Act 414/2002 expressly empowers the Ministry of Transport, Posts and Telecommunications to set 'podrobnosti o ... organizácii telekomunikačných služieb', and the data record states that the provision 'still exists' in the current version of the act. The repeal of Act 414/2002 by Act 179/2011, the absence of a saving clause, and the content of Act 452/2021 all come from a 'triage note' that was not supplied and cannot be verified here. Counsel would further argue that (i) Act 179/2011, which replaced Act 414/2002 in the same field, may contain a transitional provision or a delegation on the organisation of telecommunication services in crisis situations that continues the decree, (ii) the successor ministry (now the ministry responsible for transport/ telecommunications) inherited the competence under the Competence Act, and (iii) a regulation whose statutory basis lapsed is treated in Slovak practice as obsolete/inapplicable rather than as an unconstitutional imposition of duties. Against that, it is general knowledge that Act 414/2002 was replaced by Act 179/2011 and the telecommunications acts it refers to (195/2000) have been replaced twice since, so the decree is at least largely obsolete. The finding is plausible but its decisive premises are outside the supplied record.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "If the parent provision was repealed without a saving clause, the decree remains formally in the Collection but is unlikely to be enforced: no sanction for breach of its duties is apparent in the decree itself, and any sanction would have to rest on a current statute. A provider required to comply could challenge it via an Art. 144(2) referral in proceedings, or an Art. 130 petitioner could seek a ruling under Art. 125(1)(b); but the realistic consequence is legal uncertainty about priority connections in a crisis (outdated list of users such as Slovenská televízia and Slovenský rozhlas, references to repealed telecom law) until the competent ministry issues a new regulation and repeals this one.",
+   "human_checks": [
+    "Confirm that Act 414/2002 was repealed by Act 179/2011 and the effective date, and why the data record says § 31 ods. 4 still exists in the 'current version'.",
+    "Read the transitional and final provisions of Act 179/2011 for any clause keeping implementing regulations of Act 414/2002 in force, and for any delegation on organisation of telecommunication services during crisis situations (and to which ministry).",
+    "Check whether the electronic communications acts (610/2003, 351/2011, 452/2021) contain a delegation on priority connections and whether any regulation has been issued under it that implicitly replaces 164/2003.",
+    "Check Slov-Lex for the current status of 164/2003 and whether it was repealed by a later decree."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

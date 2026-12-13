@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 4 ods. 3 and 4 transpose Article 5 of Council Directive 90/428/EEC, which lets Member States allow the body responsible for races to withhold up to 20 % of prize money or winnings for the protection, development and improvement of breeding. In the structure of the regulation the provision is an exception to the non-discrimination rule of § 3 and § 4 ods. 1 písm. c): it makes clear that such a deduction, if applied, is not a prohibited discrimination. It does not by itself create a public levy or a claim enforceable against anyone. Prize money is not existing property of competitors but a benefit offered by organisers under the rules of the competition, which participants accept voluntarily when they enter; the federation can only withhold a share through its competition rules and contractual relations with organisers and members, i.e. in private law. Such a deduction is therefore neither a tax nor a fee within Art. 59 of the Constitution, nor an obligation imposed by the State within Art. 13(1)(a); the permissive wording ('je oprávnená') and the 20 % cap constrain rather than create the federation's private-law autonomy. A Government regulation implementing the veterinary/animal-protection framework of Act 488/2002 and transposing EU law under Art. 120 may lawfully state these limits. The rapporteur would find no limitation of fundamental rights set by the regulation itself.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "None of significance: any deduction rests on the federation's competition rules accepted by participants and could be contested only in private-law proceedings concerning those rules; the regulation itself does not compel payment. A Constitutional Court challenge would most likely fail.",
+   "human_checks": [
+    "Check whether the Slovak Equestrian Federation actually withholds a share of prize money citing § 4 ods. 4, and whether it relies on the regulation rather than on its own rules or contracts.",
+    "Check whether the cited bases were still valid when the regulation was issued (19 May 2004, after accession): § 2 ods. 1 písm. k) of Act 19/2002 and § 3 ods. 2 of Act 488/2002 refer to the Europe Agreement, which ended on accession; consider whether Art. 120(2) of the Constitution with the amended Act 19/2002 covered the regulation instead.",
+    "Compare § 4 ods. 3 and 4 with Article 5 of Directive 90/428/EEC."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

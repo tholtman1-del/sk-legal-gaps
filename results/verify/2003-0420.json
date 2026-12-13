@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "Points 3 to 5 of § 7 repeal acts that were themselves central generally binding regulations: point 41 of the annex to Ministry of the Environment decree 83/1993 Z. z. and two declarations issued by the Ministry of Culture of the Slovak Socialist Republic (whose nature-protection competence passed to the Ministry of the Environment). A regional office (krajský úrad) could not repeal or amend a ministerial decree, since a lower-ranking regulation cannot derogate a higher-ranking one; only the issuing body or its successor could do so. So the Ministry was the only body able to remove these texts from the legal order, and the finding's 'wrong issuer' theory points to a body (the regional office) that lacked that power. In substance the repeal is consequential on the Ministry's own powers under the cited provisions: § 18 ods. 1 and 3 (setting the CHKO and the details of its territorial protection), § 30 ods. 1 and 2 (zones, whose degree of protection prevails over that of earlier declarations) and § 22 ods. 3 (the Ministry must cancel national-nature-reserve status when the reserve becomes part of declared zones; point 2 does exactly that for 17/2003). The sites were absorbed into zones A and B with the fifth or fourth degree of protection, so the repeal removes duplicate, superseded instruments rather than abolishing protection. The transitional provision § 104 ods. 18, which would show how pre-2003 categories (state nature reserves, protected finds) were carried over, is truncated in the data, so the finding rests on an incomplete text. A Constitutional Court rapporteur would see this as a coherent re-zoning by the competent central body, with no effect on anyone's rights.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "None of practical significance: the territories remain protected as zones A and B of the CHKO Horná Orava, and no person's rights or duties depend on whether the old declarations survive. Even a challenge under Art. 125 would be unlikely to succeed, and its only outcome would be duplicate protection.",
+   "human_checks": [
+    "Read the full § 104 ods. 18 of Act 543/2002 (truncated in the data) to see how pre-2003 state nature reserves and protected finds were classified and which body could amend or cancel them.",
+    "Check whether the sites in points 3 to 5 lie entirely within zones A or B of 420/2003, so that protection was not reduced anywhere.",
+    "Confirm that the Ministry of the Environment is the legal successor in competence of the Ministry of Culture of the SSR for nature-protection declarations."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

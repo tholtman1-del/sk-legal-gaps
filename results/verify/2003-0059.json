@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The supplied material does not show the repeal the finding relies on: the data record for § 19 ods. 19 of Act 313/2001 states 'provision still exists: True' for the current version of the act, and the finding rests on an external 'triage note' about Act 553/2003 that was not supplied. Counsel would also argue that the decree was validly issued under an express delegation addressed to the Ministry of Education, that it only classifies types of schools (a referential, essentially non-normative list), and that an implementing decree whose parent statute has been replaced is, under Slovak doctrine, simply inapplicable (obsolete) rather than an unconstitutional exercise of delegated power; there is no provision that 'exceeds' anything, and no person is burdened by it. On the other side, it is general knowledge that Act 313/2001 on public service was replaced in 2003/2004 by Acts 552/2003 and 553/2003, so the substance of the finding (the decree has nothing left to implement and remains listed as in force) is likely correct. The point is a register-hygiene issue rather than a live constitutional defect.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No practical effect on anyone's pay: tariff salaries are determined under the current remuneration statute, and courts and employers would treat the decree as inapplicable because the provisions it implements (§ 19 ods. 9 písm. e), ods. 12 and ods. 14 of Act 313/2001) no longer exist. There is little reason for anyone to bring Art. 125 proceedings; the appropriate remedy is formal repeal by the Ministry (e.g. in a periodic clean-up decree) so that the Collection of Laws no longer lists it as in force.",
+   "human_checks": [
+    "Confirm when and by which act Act 313/2001 was repealed (Acts 552/2003 and 553/2003, effective dates) and why the data record says the provision 'still exists' in the current version (likely the last consolidated version before repeal).",
+    "Check whether Act 553/2003 (original and current wording) contains an equivalent delegation to the Ministry of Education concerning types of schools for health-care staff tariffs, or a transitional clause keeping implementing regulations of Act 313/2001 in force.",
+    "Check Slov-Lex for the current status of 59/2003 (in force, repealed, or marked obsolete) and whether any later decree expressly repealed it.",
+    "Decide whether obsolete-but-unrepealed regulations should be reported as gaps at all, or in a separate register-cleanliness category."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

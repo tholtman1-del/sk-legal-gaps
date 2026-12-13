@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The defence is substantial. First, the statute itself expressly delegates the details of the hearing: § 6 ods. 7 of Act 503/2003 states 'O ponuke náhradného pozemku sa uskutočňuje prerokovanie, ktorého podrobnosti upravuje nariadenie vlády ... vydané podľa odseku 10', and § 6 ods. 10 and § 16 ods. 6 of Act 229/1991 entrust the Government with the Fund's procedure; the Government may in any event implement the statute under Art. 120(1). Rules on what happens when a party fails to attend are a classic procedural detail of a hearing. Second, the statute makes land compensation conditional on the claimant's consent (§ 6 ods. 2: '... ak s tým oprávnená osoba súhlasí, alebo oprávnenej osobe sa poskytne finančná náhrada'; § 6 ods. 11 písm. a): money if the claimant 'nesúhlasí s prevodom ponúknutého náhradného pozemku'), so a claimant who neither attends nor explains has not given the consent the statute requires; the sentence largely restates the statutory consequence of absent consent. Third, the wording 'má sa za to' denotes in Slovak legal language a rebuttable presumption, not an irrebuttable fiction ('považuje sa'): the claimant can show that he or she did consent or was prevented from attending (and the regulation already allows a written excuse and requires 14 days' written notice). On the other side, the presumption is drafted to trigger § 6 ods. 11, converting a land claim into a money claim usually valued at historical prices, which is a material consequence for a property-type claim; the statute sets its own preclusive rule (five working days for the claimant's own proposal) but no presumption of refusal, and the Constitutional Court has insisted that preclusive consequences affecting property claims be set by statute. Whether the Fund treats the presumption as conclusive in practice is decisive and unknown.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A claimant who missed the hearing without a written excuse and was then offered only money could sue the Fund for transfer of substitute land, arguing that the presumption is rebuttable or exceeds the statute; the general court could interpret it narrowly or refer it under Art. 144(2). Because the regulation is being repealed by 304/2026, future Constitutional Court review of the provision itself is unlikely (the Court does not review provisions no longer in force), so the issue matters mainly for pending and past cases and for whether the successor regulation repeats the rule.",
+   "human_checks": [
+    "Check how the Slovak Land Fund applied § 1 ods. 1 last sentence in practice (whether non-attendance was treated as a final refusal leading directly to monetary compensation) and whether courts have ruled on it.",
+    "Check whether regulation 304/2026 (or the statute as amended) repeats the presumption, and the transitional rules for pending claims.",
+    "Check Slovak case law on 'má sa za to' as a rebuttable presumption in administrative or restitution procedures and on preclusive consequences set by government regulations.",
+    "Read the predecessor regulation 142/2009 to see whether it contained the same rule."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

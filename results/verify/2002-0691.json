@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Counsel for the Ministry would argue that § 25 ods. 3 of Act 152/1995 entrusts the Ministry with 'podrobnosti o požiadavkách na kvalifikáciu a odbornú spôsobilosť a ďalšie vzdelávanie', that the qualification examination is an integral part of acquiring odborná spôsobilosť, and that rules on how a retake is organised (including who pays for it) are a mere detail of that procedure; the employee bears only the cost of his or her own failure, and § 5 ods. 4 keeps the general rule that the employer pays. A rapporteur would not accept this: the delegation concerns the content of qualification and competence requirements and of training, not the allocation of financial burdens between employer and employee. A provision placing a pecuniary charge on a natural person is an obligation within Art. 13(1)(a) of the Constitution and must have a basis in a statute; none of the supplied provisions of Act 152/1995 mentions costs, and the decree's own § 5 ods. 4 shows that cost allocation was treated as a separate subject. Labour-law rules on the cost of qualification (Labour Code) were not supplied and, as far as known, place such costs on the employer unless a qualification agreement provides otherwise, which would make the provision at least an extra-statutory deviation. The defence does not cover the provision.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "The provision is not void automatically. An employee charged for a retake (or from whose pay the cost is deducted) could contest it in a labour-law (or civil-service) dispute; the court cannot simply set the decree aside but could stay the proceedings and refer the question to the Constitutional Court under Art. 144(2) and Art. 125(1)(b); a petition under Art. 130 (e.g. by a group of deputies, the Government or the Prosecutor General) is also possible. If the Court found non-conformity, § 4 ods. 7 would lose effect under Art. 125(3). The practical stakes are small (few employees, modest sums), and the provision may be dormant if retakes are in practice funded by the employer.",
+   "human_checks": [
+    "Check whether § 4 ods. 7 is still in force in its original wording and whether 691/2002 is still applied after the later food-law reforms (Act 152/1995 has been heavily amended; check whether § 25 ods. 3 still exists in the current consolidated version and how inspectors are now trained).",
+    "Check the Labour Code (Act 311/2001, §§ 153–155 in the 2003 version) and the civil-service / public-service acts for rules on who bears the cost of qualification examinations required by the employer, and whether any of them permits shifting the cost of a repeated exam to the employee.",
+    "Check whether any other provision of Act 152/1995 (e.g. § 22 ods. 2) or another statute authorises the Ministry to regulate costs of training or examinations.",
+    "Check whether the Constitutional Court or ordinary courts have dealt with cost-shifting provisions in ministerial decrees on professional examinations."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

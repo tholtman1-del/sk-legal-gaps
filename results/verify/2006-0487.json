@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The finding accepts that the decree was validly issued by the Ministry of Health under the express delegation in § 44 ods. 8 of Act 140/1998 and stays within it; the supplied data even record the provision as still existing in the latest version of the act held. On the finding's own (unverified) account of Act 362/2011, the transitional provision (§ 143 ods. 7) expressly kept implementing regulations of the old act in force until new implementing regulations took effect, and a replacement measure under § 141 ods. 1 písm. f) of Act 362/2011 was issued in 2016. That means there was never a period in which the decree applied without a statutory basis: it was carried over by statute and then ceased to apply by operation of the same statute. What remains is at most an inaccurate entry in the register (decree shown as in force), which is a matter of documentation and legal certainty, not a gap in statutory authority that the Constitutional Court could review (Art. 125 proceedings concern provisions that are in force). The finding is therefore an artefact of register data rather than a defect of the regulation.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "None in law: if the transitional clause and the 2016 replacement measure are as described, 487/2006 has ceased to apply and blood establishments must follow the replacement measure. The only remedy needed is correcting its status on Slov-Lex (or a formal repeal for clarity).",
+   "human_checks": [
+    "Read § 143 ods. 7 of Act 362/2011 (original wording) to confirm that implementing regulations of Act 140/1998 remained in force only until new regulations under Act 362/2011 took effect.",
+    "Confirm that a Ministry of Health measure on traceability of blood and reporting of serious adverse reactions and events was issued under § 141 ods. 1 písm. f) of Act 362/2011 (announced as 73/2016 Z. z.?) and that it covers the whole subject of 487/2006.",
+    "Check the current status of 487/2006 on Slov-Lex."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

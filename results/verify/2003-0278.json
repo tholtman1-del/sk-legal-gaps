@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Counsel for the Government would argue that § 20 ods. 5 does not create a new sanction but specifies, for identification failures, the veterinary measures that Act 488/2002 itself allows regional veterinary and food administrations to order: the act's general provisions on the powers of veterinary authorities and on veterinary measures (not supplied; in the original act these include ordering the killing of animals where needed to protect animal and public health) and § 40, whose ods. 7 shows that the act itself regulates compensation of costs and damages caused by veterinary measures and may limit it where the holder breached the law. On that reading the regulation only implements the statute (Art. 120(1)) and the 'system of identification' under § 18 ods. 1, and transposes the EC rule (Commission Regulation (EC) No 494/98) on unidentified bovines, which the approximation mandate under § 2 ods. 1 písm. k) of Act 19/2002 required. The rapporteur would answer that none of the supplied text authorises killing an animal merely because identification cannot be proved, nor excluding compensation; § 18 ods. 1 delegates only 'druhy zvierat' and 'systém ich identifikácie a registrácie', and § 2 ods. 2 of Act 19/2002 bars approximation regulations from setting limits of fundamental rights (here ownership, Art. 20). Pre-accession, EC regulations were not directly applicable in Slovakia. The finding is strong on the supplied text, but it depends on the content of unsupplied provisions of Act 488/2002 (powers to order killing; § 40 ods. 1 on compensation and its exceptions), which could supply the statutory basis.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Historical only: under § 22 the provision lost effect on the date of accession (1 May 2004), after which Regulation (EC) No 1760/2000 and Commission Regulation (EC) No 494/98 applied directly. Between 1 August 2003 and 30 April 2004 a holder whose animal was ordered killed could have challenged the administrative decision before an administrative court, which could have referred § 20 ods. 5 to the Constitutional Court under Art. 144(2); compensation claims (including under the State Liability Act) would now be time-barred in most cases. The Constitutional Court does not review provisions that have already lost effect, so no live Art. 125 review is available.",
+   "human_checks": [
+    "Read the full text of Act 488/2002 as of 1 August 2003, especially the provisions on powers of regional veterinary and food administrations and on veterinary measures (ordering killing of animals), and § 40 ods. 1 on compensation for killed animals and any exception for breaches by the holder.",
+    "Check whether any decisions ordering killing under § 20 ods. 5 were actually issued between August 2003 and April 2004, and whether any were challenged.",
+    "Confirm that § 20 lost effect on 1 May 2004 under § 22 and that the remaining provisions in force do not repeat the rule.",
+    "Compare § 20 ods. 5 with Commission Regulation (EC) No 494/98 to see whether it was a verbatim transposition."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}
