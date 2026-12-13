@@ -251,6 +251,33 @@ municipalities, the armed forces and hospitals) and what operators must provide.
 Open question: on what basis do operators and authorities apply the 2003 list today, and has the
 interior ministry regulated priority connection in some other form?
 
+## Session batches A001–A004 and V001–V002 (13 Dec 2026)
+
+The 101 lint-flagged regulations in force were analysed by four Claude Code sessions (one per
+batch, no API) and the 35 with findings were checked by two further sessions acting as sceptical
+verifiers (`results/`). Together with the 15 earlier in-session analyses: 52 findings, of which
+**10 CONFIRMED, 32 WEAKENED, 10 REBUTTED**.
+
+Confirmed findings:
+
+| Regulation | Provision | Gap | Harm |
+|---|---|---|---|
+| **366/1998** (energy qualifications) | § 7(2) | CONTRA_LEGEM: lets competence be recognised without the exam § 4(7) of Act 70/1998 requires | medium |
+| **691/2002** | § 4(7) | Obligation without statute: the employee pays for a retaken exam | low |
+| 131/2023, 364/2023 | § 1(b) | CONTRA_LEGEM (Ukrainian food bans, see above) | medium |
+| 352/2025 | § 3ya(6) | Exceeds delegated scope (see above) | low |
+| 29/2023, 368/1998, 93/2002, 681/2004, 619/2006 | whole | Basis later repealed; still listed as in force | low |
+
+Notable WEAKENED findings, kept for human review: 237/2010 § 1(1) last sentence (a deemed refusal
+of substitute land that converts a restitution claim into money), 278/2003 § 20(5) (an animal
+ordered killed without compensation), 121/2002 § 12(2) (a prior fire-service assessment for
+events, not among the supervision forms the act lists), 164/2003 and 323/2008 (the two lint
+candidates). The verifiers rebutted, among others, 121/2002 § 10 (duties of forest owners).
+
+Two things to keep in mind: a session analysis is the same model as the API pipeline would use,
+but done by hand and much faster than expected (minutes per batch), so its depth varies; and the
+2023–2026 analyses were verified in the analyst's own session, the batch ones by separate sessions.
+
 ## Next steps
 
 1. Run the model stages. Without an API key, use the session batches (`batches/README.md`): 51
