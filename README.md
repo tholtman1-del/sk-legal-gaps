@@ -100,6 +100,8 @@ Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──
    * `BASIS_ACT_REPEALED`: the regulation is in force but the whole cited act has lapsed;
    * `BASIS_REPEAL_SCHEDULED`: the cited act has a future end date and the regulation does not;
    * `AMENDMENT_SPENT` (informational; such amendments are not treated as in force);
+   * `ONE_OFF_TERRITORIAL_CHANGE` (informational): municipalities renamed, divided or merged on
+     the effective date;
    * `REPEALER_SPENT` (informational): the regulation only repealed other regulations, so
      nothing is left to apply;
    * `RELATION_NOT_CITED`;

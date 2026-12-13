@@ -129,6 +129,9 @@ _AMOUNTS = re.compile(r"(?:upravuj\w+|o\s+zvýšení|o\s+úprave|zvyšuj\w+)\s+(
                       re.I)
 
 
+_TERRITORIAL = re.compile(r"o\s+(?:zmene\s+názvu|rozdelení|zlúčení|zrušení|zriadení)\s+(?:\w+\s+){0,2}obc", re.I)
+
+
 _PURE_REPEAL = re.compile(
     r"(?:\s*(?:§\s*\d+\w*|Čl\.\s*[IVX\d]+)\s*)?\s*Zrušuj\w*\s+sa\b[^§]*?"
     r"(?:§\s*\d+\w*|Čl\.\s*[IVX\d]+)\s*(?:Tát\w+|Toto|Tento)\s+[^.]*?nadobúda\s+účinnos\w+[^§]*")
@@ -158,6 +161,13 @@ def _lint_record_inner(r: dict) -> list[Flag]:
                      f"Kept in force only for a limited time by {', '.join(_expired_keep(r))}: it has lapsed by "
                      "statute, although Slov-Lex shows no end date "
                      f"(other checks: {', '.join(sorted({f.code for f in _lint_record(r)})) or 'none'})")]
+    if r.get("in_force") and _TERRITORIAL.search(r.get("index_title") or ""):
+        inner = [f for f in _lint_record(r) if f.severity != "info"]
+        if inner:
+            return [Flag("ONE_OFF_TERRITORIAL_CHANGE", "info",
+                         "Renames, divides, merges or transfers municipalities: a change made once on its effective "
+                         f"date, whatever happened to the power since (other checks: "
+                         f"{', '.join(sorted({f.code for f in inner}))})")]
     if r.get("in_force") and is_pure_repealer(r):
         inner = [f for f in _lint_record(r) if f.severity != "info"]
         if inner:

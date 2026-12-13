@@ -390,3 +390,9 @@ def test_rebased_by_later_amendment():
     am = _rec(id="607/2008", kind="vyhlaska", citations=[new], acts=acts, effective_from="2009-01-01")
     out = {x["id"]: x for x in L.lint_all([base, am])}
     assert ("BASIS_REBASED", "info") in {(f["code"], f["severity"]) for f in out["465/2001"]["flags"]}
+
+
+def test_one_off_territorial_change():
+    r = _rec(index_title="Nariadenie vlády Slovenskej republiky o zmene názvu obcí Šutovce a Sliače",
+             acts={"40/1964": {"status": {"in_force": False, "ends_on": "2002-01-01", "repealed_by": []}}})
+    assert _codes(r) == {("ONE_OFF_TERRITORIAL_CHANGE", "info")}
