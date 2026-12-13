@@ -369,3 +369,8 @@ def test_repealer_deeming_clause():
     assert got and got.startswith("(12)")
     assert repealer_deeming_clause(text, "ktorou sa ustanovujú podrobnosti o kúpeľnej starostlivosti") is None
     assert repealer_deeming_clause(text.split(" (12)")[0], "o povolení prírodných liečivých zdrojov") is None
+
+
+def test_orphan_verdict_keeps_flag_visible_as_low():
+    fl = L.apply_triage([L.Flag("BASIS_GONE_WHILE_IN_FORCE", "medium", "x")], {"verdict": "orphan", "note": "n"})
+    assert {(f.code, f.severity) for f in fl} == {("BASIS_GONE_WHILE_IN_FORCE", "low"), ("TRIAGED", "low")}

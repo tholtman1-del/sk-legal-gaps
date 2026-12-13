@@ -398,6 +398,10 @@ def apply_triage(fl: list[Flag], t: dict | None) -> list[Flag]:
         return fl
     if t["verdict"] in TRIAGE_CLEARS:
         fl = [Flag(f.code, "info", f"[{f.severity} before triage] {f.detail}") for f in fl]
+    elif t["verdict"] == "orphan":  # a real gap without practical effect: kept visible, not a candidate
+        fl = [Flag(f.code, "low" if f.severity in ("medium", "high") else f.severity,
+                   f"[{f.severity} before triage] {f.detail}" if f.severity in ("medium", "high") else f.detail)
+              for f in fl]
     sev = "info" if t["verdict"] in TRIAGE_CLEARS else ("medium" if t["verdict"] == "candidate" else "low")
     return fl + [Flag("TRIAGED", sev, f"{t['verdict']}: {t['note']}")]
 

@@ -101,8 +101,10 @@ Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──
    * `CITATION_IMPRECISE` / `CITATION_FROM_TEXT` (informational).
 
    Manual verdicts in `reports/triage.json` (`false_positive`, `resolved`, `spent`,
-   `carried_over`, `candidate`) are applied by `lint`. A cleared record keeps its flags,
-   downgraded to info, plus a `TRIAGED` note.
+   `carried_over`, `orphan`, `candidate`) are applied by `lint`. A cleared record keeps its
+   flags, downgraded to info, plus a `TRIAGED` note. `orphan` marks a real gap without practical
+   effect (the regulation is listed as in force, its basis is gone, and its subject is now
+   governed elsewhere); its flags stay visible as low.
 3. **`analyze`**: Claude reads the regulation against its delegations, provision by provision,
    and returns schema-validated JSON. Each finding includes the regulation quote, the
    delegation quote, the gap type, the realistic Slovak-law consequence, harm potential and
