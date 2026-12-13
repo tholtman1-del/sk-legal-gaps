@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Environment re-delimiting the Protected Landscape Area Východné Karpaty (25 307.1072 ha). It lists the cadastral areas, defines the boundaries in an annex, states where the maps are deposited, and repeals the 1977 decree that originally declared the area.",
+  "basis_assessment": [
+    {
+      "citation": "§ 13 ods. 1 zákona NR SR č. 287/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring by generally binding regulation a larger area to be a protected landscape area.",
+      "notes": "Covers the declaration and delimitation of the area."
+    },
+    {
+      "citation": "§ 13 ods. 3 zákona NR SR č. 287/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the conditions of protection of a protected landscape area and the delimitation of its boundaries.",
+      "notes": "Covers the boundary annex and maps. The automatic check parsed part of the citation as § 3 of the act (definitions), which is not enabling; the opening formula clearly means § 13 ods. 1 and 3."
+    }
+  ],
+  "findings": [],
+  "limitations": "The area was carried over as a protected landscape area by § 68 ods. 4 and Annex 1 of Act 287/1994. The decree re-delimits it and repeals the original 1977 ministerial decree, which lies within the ministry's power under § 13. The annex with the boundaries was not supplied. Act 287/1994 was replaced by Act 543/2002, whose transitional clause deems the area to be declared under the new act.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

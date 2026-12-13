@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Environment declaring the natural monuments listed in its annex (caves, abysses and other natural monuments) to be national natural monuments and stating where their documentation is deposited.",
+  "basis_assessment": [
+    {
+      "citation": "§ 18 ods. 2 zákona NR SR č. 287/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring, by generally binding regulation, a unique natural monument forming part of the most important natural heritage to be a national natural monument.",
+      "notes": "Directly covers § 1."
+    },
+    {
+      "citation": "§ 19 ods. 4 zákona NR SR č. 287/1994 Z. z.",
+      "is_valid_delegation": false,
+      "addressee": "",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Not a delegation: it provides that caves, abysses and waterfalls are natural monuments by law, and that the most important may be declared national natural monuments under § 18 ods. 2.",
+      "notes": "Cited for subject matter; it links caves and waterfalls to the § 18 ods. 2 power."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex listing the monuments was not supplied, so it could not be checked that every listed site is a natural monument eligible for upgrading. Act 287/1994 was replaced by Act 543/2002, whose transitional clause keeps declared areas in force.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

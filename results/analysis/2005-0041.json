@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Government approximation regulation transposing Directive 2002/99/EC laying down animal health rules for the production, processing, distribution and introduction of products of animal origin for human consumption. It sets general animal-health requirements for such products, allows derogations for products from restricted areas that have been suitably treated, requires health certification, sets conditions for products from third countries, contains transitional control provisions, and disapplies the overlapping provisions of earlier Government regulations.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the field of agriculture, within the limits of § 2 ods. 2.",
+      "notes": "Valid approximation basis; animal health requirements for products of animal origin fall within agriculture."
+    },
+    {
+      "citation": "§ 3 ods. 3 zákona č. 488/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed rules on special hygiene requirements for food of animal origin, details of official controls of products of animal origin for human consumption, details of animal health requirements for products placed on the market, and details of imports of such products.",
+      "notes": "Directly covers animal health requirements for products placed on the market and their import. It has been removed from the current act, but the approximation basis remains."
+    }
+  ],
+  "findings": [],
+  "limitations": "The Government regulations referred to in footnotes (e.g. 292/2003, 276/2003) and the provisions of Act 488/2002 on certification (§ 34) and on veterinary authorities (§§ 4, 6, 8, 10) were not supplied. The derogation and certification rules were assessed as falling within the cited delegation on their face.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

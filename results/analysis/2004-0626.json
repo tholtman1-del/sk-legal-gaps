@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Government approximation regulation transposing Directive 2003/99/EC on monitoring of zoonoses and zoonotic agents. It defines terms; designates the competent authorities and the contact point; requires monitoring of zoonoses, zoonotic agents and their antimicrobial resistance at suitable stages of the food chain, including coordinated monitoring; obliges food business operators who test for monitored zoonoses to keep results and isolates and to report them on request; and governs the investigation of food-borne outbreaks, annual reporting to the Commission and the designation of reference laboratories.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the field of agriculture (and, from 1 December 2004, also implementing certain international treaties), within the limits of § 2 ods. 2.",
+      "notes": "Valid general approximation basis. Monitoring zoonoses along the food chain falls within agriculture and veterinary matters."
+    },
+    {
+      "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed rules on the veterinary requirements of § 3 ods. 1, including disease control and reporting, measures protecting human health in the production of animal products, monitoring of substances and residues, and information to Member State authorities and the Commission.",
+      "notes": "Covers the veterinary monitoring and reporting duties. It has been repealed in the current act, but the approximation basis in Act 19/2002 remains."
+    }
+  ],
+  "findings": [],
+  "limitations": "Act No. 272/1994 on the protection of human health, which governs the public-health authorities to whom tasks are also assigned, was not supplied. Assigning tasks to the Ministry of Health and to public-health authorities is organisational and implements EU law; it was not treated as a gap. The duties placed on food business operators in § 6 are limited to keeping and supplying test results and isolates and fall within the veterinary and food-safety requirements of § 3 ods. 1 of Act 488/2002.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

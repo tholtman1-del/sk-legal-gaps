@@ -1,0 +1,51 @@
+{
+  "regulation_summary": "Government approximation regulation transposing Directive 70/157/EEC (as amended) on the permissible sound level and exhaust systems of motor vehicles. It defines vehicle type and exhaust and intake systems, and sets technical requirements and test conditions by reference to the Directive's annexes. It also covers EC type-approval of vehicles and of replacement exhaust systems as separate technical units (application, samples, marking, certificate, approval number), conformity of production, and a free-movement clause barring authorities from refusing compliant vehicles and exhaust systems.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the field of transport, within the limits of § 2 ods. 2.",
+      "notes": "Valid approximation basis for vehicle technical requirements."
+    },
+    {
+      "citation": "§ 5 ods. 26 zákona č. 725/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of EC type-approval of vehicles, the technical construction requirements vehicles must meet, the model of EC type-approval marks and end-of-series limits.",
+      "notes": "Covers the vehicle requirements and type-approval procedure."
+    },
+    {
+      "citation": "§ 6 ods. 16 zákona č. 725/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of EC type-approval and technical requirements for vehicles produced in small series.",
+      "notes": "Covers application to small-series vehicles."
+    },
+    {
+      "citation": "§ 7 ods. 19 zákona č. 725/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of EC type-approval and technical requirements for multi-stage vehicles and the model of marks.",
+      "notes": "Covers application to multi-stage vehicles."
+    },
+    {
+      "citation": "§ 8 ods. 24 zákona č. 725/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of EC type-approval of systems, components and separate technical units, their technical requirements and the model of approval marks.",
+      "notes": "Covers § 5 (replacement exhaust systems as separate technical units)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Act 725/2004 was repealed by Act 106/2018 in May 2018. The regulation continues to rest on the approximation basis in Act 19/2002, which is still in force. Whether Act 106/2018 contains a transitional clause or a replacement delegation was not supplied. In any event, type-approval in this field is now largely governed by directly applicable EU regulations. The Directive's annexes, incorporated by reference, were not reviewed.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

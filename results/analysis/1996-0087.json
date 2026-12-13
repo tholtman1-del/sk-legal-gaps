@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree of the Ministry of Finance implementing the Prices Act 18/1996. It covers separate assessment of trade margins, economically justified costs and reasonable profit in price regulation (including a list of costs normally excluded from calculations), the scope of cost and profit calculations to be submitted to price authorities, the conditions under which the Ministry regulates prices, natural monopolies subject to regulation, goods of the same kind, time-based price guidance, price records, alternative price marking, the start and documentation of price inspections, and the calculation of fines for breaches of price discipline.",
+  "basis_assessment": [
+    {
+      "citation": "§ 22 zákona NR SR č. 18/1996 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo financií Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of price agreement, of proceedings on breaches of price discipline, of the procedure for price regulation, of price records and calculation, and of price control.",
+      "notes": "Broad 'podrobnosti' delegation to the issuer. It covers §§ 2 to 4 and 7 to 13 on their face."
+    },
+    {
+      "citation": "§ 3 ods. 3 zákona NR SR č. 18/1996 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo financií Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The scope of the calculation of costs and profit that a seller prepares and submits at the request of price authorities.",
+      "notes": "Covers § 4 and § 9 ods. 2. The automatic check notes that this sentence no longer reads as enabling in the current version of the act."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only §§ 2 ods. 3 písm. b), 3 and 22 of Act 18/1996 were supplied. The provisions the decree implements were not: § 4 (forms and grounds of price regulation), §§ 5 to 7 (natural monopolies, maximum and fixed prices), § 9 (time-based guidance), § 12 (unreasonable prices), §§ 16 to 18 (price control, breaches of price discipline, fines). It therefore could not be checked whether § 5 (conditions for regulation), § 6 ods. 1 (list of natural monopolies), § 7 (extension to goods of the same kind) and § 13 (method of calculating fines) merely detail statutory rules or widen them. On their face they read as details of the procedure for price regulation and price-control proceedings, so no finding was made. The decree is old and much of its subject matter has since moved to sector regulators; its practical relevance today was not assessed.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Government approximation regulation transposing Directive 2003/85/EC on Community measures for the control of foot-and-mouth disease. It provides for notification of the disease and measures on suspicion (official surveillance, movement bans, temporary control zones, preventive eradication). On confirmation it provides for killing and disposal, cleaning and disinfection, epidemiological inquiry, contact holdings, protection and surveillance zones, regionalisation, movement controls and identification, emergency vaccination and vaccination zones, and recovery of disease-free status. It also covers certification, laboratories, contingency plans, national and local disease control centres, antigen and vaccine banks, and a ban on feeding catering waste.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the field of agriculture, within the limits of § 2 ods. 2 (no limits on fundamental rights, no matters reserved to statute).",
+      "notes": "Valid approximation basis for animal disease control."
+    },
+    {
+      "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed rules on the veterinary requirements of § 3 ods. 1, including control of animal diseases (písm. a) bod 1), notification of diseases (bod 2), identification and registration, movement requirements, and information to the Commission and Member States.",
+      "notes": "Directly covers disease control and notification. It has been removed from the current act, but the approximation basis remains."
+    }
+  ],
+  "findings": [],
+  "limitations": "The regulation lets veterinary authorities order the killing of animals, ban movements of animals, products, vehicles and persons to and from holdings, and impose zone restrictions. These measures interfere with property and freedom of movement and must ultimately rest on statutory powers of the veterinary authorities. Those powers are in the provisions of Act 488/2002 cited in footnotes (§§ 4, 6, 8, 17 on veterinary authorities and veterinary measures), which were not supplied. On the material available, the regulation details the disease-control requirements the statute itself refers to in § 3 ods. 1 písm. a) bod 1, and no gap could be established. Compensation for killed animals is not regulated here; it falls under § 40 of Act 488/2002 and a separate Government regulation. Large annexes were not reviewed line by line.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

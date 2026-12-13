@@ -1,0 +1,40 @@
+{
+  "regulation_summary": "Government approximation regulation transposing Directive 90/428/EEC on trade in equidae intended for competitions: defines terms, prohibits discrimination in competition rules between horses registered in Slovakia and in other Member States, lists exceptions, requires the Slovak Equestrian Federation to inform the Commission about sums set aside from prize money and empowers it to withhold up to 20 % of prize money for the protection and development of breeding, and obliges it to give written reasons when refusing entry of a horse registered in another Member State.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the field of agriculture (pôdohospodárstvo), subject to § 2 ods. 2 (no limits on fundamental rights and freedoms, no state budget, no matters reserved to statute, no new state body).",
+      "notes": "Valid general approximation basis for the Government; the subject (trade in competition horses) falls within agriculture. The limit in § 2 ods. 2 is relevant to § 4 ods. 4."
+    },
+    {
+      "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "More detailed rules on the veterinary requirements listed in § 3 ods. 1 (animal health, protection of animals, trade, certification) and on information to Member State authorities and the Commission.",
+      "notes": "Veterinary requirements only marginally cover the non-discrimination rules on competitions and prize money; the regulation rests mainly on the approximation basis. The provision no longer exists in the current version of Act 488/2002, but the regulation also rests on 19/2002, which is still in force."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 4 ods. 4",
+      "regulation_quote": "Na účely uvedené v odseku 3 je federácia oprávnená vyberať určitý percentuálny podiel, ktorý nepresiahne 20 percent z peňažných súm uvedených v odseku 1 písm. c) pri každých pretekoch alebo type pretekov.",
+      "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "closest_delegation": "§ 2 ods. 1 písm. k) a § 2 ods. 2 zákona č. 19/2002 Z. z.",
+      "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd, štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The regulation itself empowers a private association (Slovenská jazdecká federácia) to collect a compulsory share of up to 20 % of the prize money or winnings from every competition. That is a levy on sums due to competitors and organisers, which interferes with property (Art. 20 Constitution) and resembles a public charge that Art. 59 and Art. 13 reserve to statute. No supplied statute provides for such a levy. Act 19/2002 § 2 ods. 2 expressly bars approximation regulations from regulating the limits of fundamental rights and matters reserved to statute, and § 3 ods. 2 of Act 488/2002 concerns veterinary requirements, not the allocation of prize money. The Directive only allows Member States to authorise such a deduction; it does not supply the domestic statutory form. It can be argued that prize money is never owed in full before the deduction, so that no existing property is affected. That argument and the permissive wording ('je oprávnená') keep confidence low.",
+      "practical_consequence": "Competitors or organisers whose prize money is reduced could challenge the deduction in a civil action against the federation, and the court could refer § 4 ods. 4 to the Constitutional Court under Art. 144(2). Alternatively, a group of 30 MPs or another body could petition under Art. 125(1)(b) and Art. 130. If the Court found a breach, the provision would lose effect and the federation's authority to withhold would lapse. The sums involved are modest, and no safety or criminal-enforcement interest is at stake.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only § 2 of Act 19/2002 and §§ 3 and other enabling clauses of Act 488/2002 were supplied. Act No. 194/1998 on breeding, which might contain a statutory basis for breeding-related levies, was not supplied. Whether Slovak law treats the deduction as affecting property already owed to competitors is not settled by the material supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

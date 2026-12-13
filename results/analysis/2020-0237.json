@@ -1,0 +1,64 @@
+{
+  "regulation_summary": "Government regulation declaring the nature reserve Vihorlatský prales (2 160.544 ha) and its buffer zone. It defines boundaries and cadastral recording, sets zone A (fifth degree), zone B (fourth degree) and a buffer zone (third degree), adds in zone B a ban on new structures apart from listed exceptions and limits felling to single-tree selection with the consent of the State Nature Conservancy. It states the purpose of protection and links the site to the UNESCO beech forests World Heritage site. A footnote lists earlier declarations of reserves and protected objects that lose validity on its entry into force.",
+  "basis_assessment": [
+    {
+      "citation": "§ 17 ods. 3 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "The body declaring the protected area (here the Government)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring a buffer zone of a nature reserve in the same manner as the protected area itself.",
+      "notes": "Covers the buffer zone."
+    },
+    {
+      "citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring, by government regulation, a site of (as a rule) up to 1 000 ha with original or little-changed habitats a nature reserve.",
+      "notes": "Covers § 1. The area exceeds 1 000 ha, but the statute says 'spravidla', so this is permissible."
+    },
+    {
+      "citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The degree of protection, the boundaries of the reserve and its buffer zone, and details of territorial protection, which consist mainly of the territorial and temporal scope of the prohibitions and restrictions under the applied degree of protection (§§ 14 to 16).",
+      "notes": "Covers §§ 1 to 3, subject to the question about § 2 ods. 4 below."
+    },
+    {
+      "citation": "§ 28b ods. 3 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": false,
+      "addressee": "",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Not a delegation: it requires that an area of international importance be declared a protected area with an adequate degree of protection.",
+      "notes": "Cited for subject matter (the UNESCO link in § 3 ods. 2)."
+    },
+    {
+      "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "The body authorised to declare the protected area (here the Government)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring zones and sub-zones, details of their territorial protection (mainly the territorial and temporal scope of the prohibitions and restrictions under the applied degree), and their boundaries.",
+      "notes": "Covers the zones A and B."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 2 ods. 4",
+      "regulation_quote": "V zóne B nie je možné umiestňovať stavby a zariadenia okrem tabúľ označujúcich prírodnú rezerváciu a jej ochranné pásmo, ... Výrub je možné realizovať výlučne jednotlivým výberom a so súhlasom organizácie ochrany prírody a krajiny podľa § 65a ods. 2 písm. i) zákona.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 22 ods. 6 a § 30 ods. 7 zákona č. 543/2002 Z. z.",
+      "delegation_quote": "Podrobnosťami o územnej ochrane sa určuje najmä územný a časový rozsah uplatňovania zákazov a obmedzení podľa uplatňovaného stupňa ochrany (§ 14 až 16).",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegations allow the Government to set the degree of protection and to determine the territorial and temporal scope of the prohibitions and restrictions that the statute attaches to that degree (§§ 14 to 16). § 2 ods. 4 goes further. It creates its own prohibition on placing any structure or facility in zone B beyond a closed list of exceptions, and it subjects all felling to a single-tree selection method and to the consent of the State Nature Conservancy, a state organisation rather than a nature protection authority deciding in administrative proceedings. These are new restrictions on owners and forest managers (Art. 20 ods. 2 and Art. 13 ods. 1 písm. a) Constitution), not a definition of the scope of the statutory fourth-degree prohibitions. Two points could save it: the word 'najmä' makes the delegation's description non-exhaustive, and § 15 of the act may itself already prohibit building and regulate felling in the fourth degree. § 15 and § 65a ods. 2 písm. i) were not supplied, so confidence is low.",
+      "practical_consequence": "Forest owners or managers in zone B (largely state land, but possibly also private or municipal plots) who are refused consent for felling, or prevented from building, could challenge the decision in an administrative court and invite a referral under Art. 144(2). Alternatively a petition could be brought under Art. 130. If § 2 ods. 4 lost effect, the statutory fourth-degree regime would still apply in zone B. The loss would be the additional safeguards for a World Heritage primeval forest, which is a moderate environmental risk at most.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "§§ 14 to 16 (contents of the third to fifth degrees of protection) and § 65a ods. 2 písm. i) of Act 543/2002 were not supplied, so it cannot be verified whether the zone B restrictions merely restate or narrow statutory prohibitions. The footnote to § 4 states that numerous earlier declarations, including acts of district and regional offices, lose validity. A footnote is not normative, and the statutory provision that produces this effect was not supplied. The issue was not assessed as a separate finding. The annexes (boundaries, subject of protection) were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}

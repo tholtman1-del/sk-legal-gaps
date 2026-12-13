@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government regulation adjusting compensation for loss of earnings after the end of incapacity for work or in case of invalidity under the Civil Code. The average earnings used to calculate the compensation for 2001 are increased by 8.2 %, increases in invalidity pensions are disregarded, and the adjustment applies from October 2002.",
+  "basis_assessment": [
+    {
+      "citation": "§ 447 ods. 3 zákona č. 40/1964 Zb. (Občiansky zákonník)",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Československej socialistickej republiky (by succession, the Government of the Slovak Republic)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Adjusting by regulation, in view of changes in wage levels, the conditions, amount and manner of compensation for loss of earnings after incapacity for work or in invalidity.",
+      "notes": "Delegation addressed to the federal Government. Under the Slovak constitutional reception of federal law, powers of the former federal Government passed to the Government of the Slovak Republic. A percentage increase of the relevant average earnings is exactly the wage-level adjustment the provision contemplates."
+    }
+  ],
+  "findings": [],
+  "limitations": "The automatic check reports that § 447 of the Civil Code no longer reads as an enabling clause in the version in force in 2026, and that the Civil Code and the regulation both end on 30 June 2027 (Act 260/2026). The amending act was not supplied. In any case the regulation's effect is spent: it adjusts earnings for 2001 and applies from October 2002. The constitutional reception provisions on the succession of federal powers were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A003"
+  }
+}
