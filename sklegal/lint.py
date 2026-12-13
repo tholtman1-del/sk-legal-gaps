@@ -15,6 +15,18 @@ from .areas import classify
 from .parse import is_delegation
 
 RENUMBERED_RATIO = 0.9  # keep in step with corpus.RENUMBERED_RATIO
+REWORDED_SCORE = 0.75   # share of key words of the old delegation found in an enabling unit today
+
+
+def _moved(c: dict) -> str | None:
+    """Label of the unit the delegation moved to, by text similarity or by key words."""
+    bm = c.get("current_best_match") or {}
+    if bm.get("ratio", 0) >= RENUMBERED_RATIO and bm.get("anchor") != c.get("anchor"):
+        return f"{bm['label']} ({bm['ratio']:.0%} identical)"
+    dm = c.get("current_delegation_match") or {}
+    if dm.get("score", 0) >= REWORDED_SCORE and dm.get("anchor") != c.get("anchor"):
+        return f"{dm['label']} (reworded; {dm['score']:.0%} of key words shared: „{dm['text'][:120]}“)"
+    return None
 
 SEVERITY = {"high": 3, "medium": 2, "low": 1, "info": 0}
 
@@ -71,11 +83,11 @@ def lint_record(r: dict) -> list[Flag]:
             ))
         if r.get("in_force") and c.get("current_found") is False:
             bm = c.get("current_best_match") or {}
-            if bm.get("ratio", 0) >= RENUMBERED_RATIO:
+            moved = _moved(c)
+            if moved:
                 flags.append(Flag(
                     "BASIS_RENUMBERED", "info",
-                    f"{label} is now {bm['label']} in the version in force today "
-                    f"(text {bm['ratio']:.0%} identical); the delegation survives",
+                    f"{label} is now {moved} in the version in force today; the delegation survives",
                 ))
             else:
                 flags.append(Flag(
@@ -87,12 +99,11 @@ def lint_record(r: dict) -> list[Flag]:
         elif r.get("in_force") and c.get("current_found") and last and last.get("found") \
                 and _enabling(last.get("unit_text"), last.get("lead_texts")) \
                 and "current_unit_text" in c and not _enabling(c["current_unit_text"], c.get("current_lead_texts")):
-            bm = c.get("current_best_match") or {}
-            if bm.get("ratio", 0) >= RENUMBERED_RATIO and bm.get("anchor") != c["anchor"]:
+            moved = _moved(c)
+            if moved:
                 flags.append(Flag(
                     "BASIS_RENUMBERED", "info",
-                    f"{label} now holds other text; the delegation moved to {bm['label']} "
-                    f"({bm['ratio']:.0%} identical)",
+                    f"{label} now holds other text; the delegation moved to {moved}",
                 ))
             else:
                 flags.append(Flag(

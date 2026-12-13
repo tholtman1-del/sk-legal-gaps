@@ -143,8 +143,9 @@ New lint results:
    `--area` or `--in-force-only` to cut the volume.
 2. Extend the crawl to 1993–2022 (`sklegal crawl --years 1993-2022`, roughly 7–8 hours at 1 req/s).
    The "lost basis" category should be much richer for older regulations still in force.
-3. Improve renumbering detection for delegations that were moved *and* reworded (358/2023): for
-   example, also match on the delegated subject words when similarity is below 90%.
+3. Done (13 Dec): delegations that were moved *and* reworded are matched by shared key words
+   (crude stems) against enabling units in today's act (`current_delegation_match`, threshold 75%).
+   This resolved 358/2023, 341/2023, 511/2022, 223/2022 and 480/2022; 29/2023 stays flagged (35%).
 4. Done (13 Dec): spent amendments, scheduled repeals, repealed cited acts, carry-over detection
    in the repealing act. Carry-over clauses in a sibling act (25/2025 for 453/2000) are now found
    by searching every cached act. Still open: hard end dates set by statute but missing from the Slov-Lex history.

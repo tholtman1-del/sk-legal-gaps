@@ -51,6 +51,40 @@ def best_match(doc, text: str) -> tuple[float, str | None, str]:
     return best
 
 
+_STOP = {"podľa", "alebo", "ktorý", "ktorá", "ktoré", "ktorých", "ktorej", "ktorým", "tohto", "zákona", "ustanovenia",
+         "odseku", "písmena", "spôsob", "podrobnosti", "ostatné", "ďalšie", "príslušn", "vrátane"}
+
+
+def _stems(text: str) -> set[str]:
+    """Crude Slovak stemming: first five letters of content words (uznané/uznaných -> uznan)."""
+    words = re.findall(r"[a-záäčďéíĺľňóôŕšťúýž]{5,}", text.lower())
+    return {w[:5] for w in words if w not in _STOP and w[:5] not in {s[:5] for s in _STOP}}
+
+
+def delegation_match(doc, old_text: str) -> dict:
+    """Best enabling unit in a statute version by shared key words: finds delegations that were moved
+    *and* reworded, which `best_match` (character similarity) misses. Score = share of the old
+    unit's stems found in the candidate."""
+    old = _stems(P.norm(old_text).lstrip("()0123456789a-z) "))
+    best = {"score": 0.0, "anchor": None, "label": None, "text": ""}
+    if len(old) < 2:
+        return best
+    for el in doc.xpath('//div[contains(concat(" ", @class, " "), " text ")]'):
+        own = P._own_text(el)
+        if ".citat" in (el.get("id") or "") or len(old & _stems(own)) < 2:
+            continue
+        score = len(old & _stems(own)) / len(old)
+        if score <= best["score"]:
+            continue
+        unit = el.getparent()
+        if not (P.is_delegation(own) or any(P.is_delegation(t) for t in P.lead_texts(unit))):
+            continue
+        anchor = unit.get("id")
+        best = {"score": round(score, 3), "anchor": anchor, "label": P.anchor_label(anchor) if anchor else None,
+                "text": own[:500]}
+    return best
+
+
 def _files_containing(directory: Path, needle: str) -> list[Path]:
     """Cached version pages containing a fixed string (grep is much faster than reading in Python)."""
     try:
@@ -185,7 +219,19 @@ class CorpusBuilder:
             a["status"] = self.act_status(t)
         if record["in_force"]:
             self.add_carry_over(record)
+            self.add_delegation_match(record)
         return record
+
+    def add_delegation_match(self, record: dict) -> None:
+        """Key-word match against today's act, for citations whose text was not found verbatim."""
+        for c in record["citations"]:
+            bm = c.get("current_best_match")
+            if not bm or bm.get("ratio", 0) >= RENUMBERED_RATIO or not c.get("current_version"):
+                continue
+            old = next((k for k in reversed(c["checks"]) if k["found"]), None)
+            h = self._text(c["target"], c["current_version"])
+            if old and h:
+                c["current_delegation_match"] = delegation_match(P._doc(h), old["unit_text"])
 
     def _text(self, act_id: str, version: str) -> str | None:
         y, n = _split_id(act_id)
@@ -292,6 +338,8 @@ class CorpusBuilder:
                             rec["current_best_match"] = {"ratio": round(ratio, 3), "anchor": anchor,
                                                          "label": P.anchor_label(anchor) if anchor else None,
                                                          "text": text[:500]}
+                            if ratio < RENUMBERED_RATIO:
+                                rec["current_delegation_match"] = delegation_match(cdoc, old["unit_text"])
                     if h and rec["current_found"]:
                         el = P.find_element(cdoc, c.anchor)
                         unit = el.getparent() if c.is_range and el.getparent() is not None else el

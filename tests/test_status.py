@@ -92,3 +92,19 @@ def test_carry_over_found_in_sibling_act(tmp_path):
         "<html><body>č. 453/2000 Z. z. sa mení takto</body></html>", encoding="utf-8")
     cb = CorpusBuilder(SlovLex(cache_dir=tmp_path), out_dir=tmp_path / "records")
     assert cb.carried_over_in_cache(["38/2025", "453/2000"], exclude={"200/2022"}) == ["25/2025"]
+
+
+def test_delegation_match_finds_moved_and_reworded_clause():
+    import lxml.html
+    from sklegal.corpus import delegation_match
+    html = """<html><body>
+    <div id="paragraf-59.odsek-1" class="odsek"><div class="text">(1) Všeobecne záväzný právny predpis, ktorý vydá
+      ministerstvo investícií, ustanoví</div>
+      <div id="paragraf-59.odsek-1.pismeno-a" class="pismeno"><div class="text">a) jednotný formát elektronických správ,</div></div>
+    </div>
+    <div id="paragraf-59.odsek-2" class="odsek"><div class="text">(2) Všeobecne záväzný právny predpis, ktorý môže vydať
+      ministerstvo investícií, ustanoví podrobnosti o</div>
+      <div id="paragraf-59.odsek-2.pismeno-a" class="pismeno"><div class="text">a) uznaných spôsoboch autorizácie a o ich použití,</div></div>
+    </div></body></html>"""
+    m = delegation_match(lxml.html.fromstring(html), "j) uznané spôsoby autorizácie podľa § 23 ods. 2.")
+    assert m["anchor"] == "paragraf-59.odsek-2.pismeno-a" and m["score"] >= 0.75
