@@ -396,3 +396,11 @@ def test_one_off_territorial_change():
     r = _rec(index_title="Nariadenie vlády Slovenskej republiky o zmene názvu obcí Šutovce a Sliače",
              acts={"40/1964": {"status": {"in_force": False, "ends_on": "2002-01-01", "repealed_by": []}}})
     assert _codes(r) == {("ONE_OFF_TERRITORIAL_CHANGE", "info")}
+
+
+def test_time_limited_by_period_in_body():
+    body = ("§ 1 Porovnateľný zárobok na posudzovanie podstatného poklesu zárobku v období od 1. júla 1997 do 30. "
+            "júna 1998 sa zvyšuje o 36 %.")
+    r = _rec(regulation={"preamble": "", "relations": {}, "body": body},
+             acts={"40/1964": {"status": {"in_force": False, "ends_on": "2003-12-31", "repealed_by": []}}})
+    assert L.past_year_in_title(r) == 1998 and ("TIME_LIMITED_BY_TITLE", "info") in _codes(r)

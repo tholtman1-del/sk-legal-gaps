@@ -136,7 +136,7 @@ New lint results:
   declared in December 2025, according to the Ministry of Interior's monthly situation report
   12/2025. The timing condition of § 15a of 544/2010 was therefore met.
 
-### Triage of the 1998–2026 flags (13 Dec 2026, crawl in progress)
+### Triage of the 1997–2026 flags (13 Dec 2026, crawl in progress)
 
 Verdicts are in `reports/triage.json`, and `lint` applies them.
 
@@ -185,6 +185,9 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 138, 292, 431, 433, 530/2001 | `BASIS_ACT_REPEALED` | Protected landscape areas and national nature monuments declared under 287/1994. 543/2002 § 104(18): „Chránené územia vyhlásené do účinnosti tohto zákona sa považujú za chránené územia vyhlásené (ustanovené) podľa tohto zákona“. **Carried over**; the deeming detector now reads this phrasing and maps „chránené územia“ to the specific kinds. |
 | 596/2001 | `BASIS_ACT_REPEALED` | Heritage reserves (Bardejov, Bratislava, Levoča …) under 27/1987; 49/2002 deems reserves „chránené podľa predchádzajúcich právnych predpisov“ to be reserves under the new act. **Carried over** (detected). |
 | 456, 464, 465/2001 | `BASIS_GONE_WHILE_IN_FORCE` | NBS cash-handling decrees under 566/1992 § 17h, rewritten for the euro on 1 Jan 2008. NBS amended them by 607/2008, issued under the new § 17b(5), § 17e(5) and § 17f(10). Now `BASIS_REBASED` (info): a later amendment issued under a live enabling provision re-bases the regulation. |
+| 183/1997 | `BASIS_ACT_REPEALED` | Earnings increase „v období od 1. júla 1997 do 30. júna 1998“. Now `TIME_LIMITED_BY_TITLE`: a past period in the opening text counts like a past year. |
+| 13/1997 | `BASIS_ACT_REPEALED` | Import plant-health inspections under 285/1995 (as 41/2002). **Orphan**. |
+| 224/1997, 257/1997 | `BASIS_GONE_WHILE_IN_FORCE` / `BASIS_ACT_REPEALED` | Revitalisation-project content under the 1997 revitalisation act (scheme closed in 2000); state guarantee for state financial institutions, all converted into joint-stock companies by 483/2001 § 121, which itself preserved existing guarantees. **Spent**. |
 | 149, 223, 263, 281/1998 | `BASIS_ACT_REPEALED` | Binding parts of four regional spatial plans (ÚP VÚC Trenčín, Žilina, Banská Bystrica, Košice) under 50/1976. 200/2022 § 40(3)–(4): planning documentation approved under the old rules stays a basis until replaced, but lapses on 1 Apr 2032 unless replaced by 31 Mar 2032. **Carried over** (with a deadline). |
 | 366, 367, 368/1998 | `BASIS_ACT_REPEALED` | Further energy decrees under 70/1998 (qualifications, licence applications, data). **Orphans**. |
 | 4/1998, 53/1998 | `BASIS_ACT_REPEALED` | Customs-duty exemption for contributions in kind under the 1996 customs act (customs are EU law since 2004); training of animal-protection inspectors under 115/1995. **Orphans**. |

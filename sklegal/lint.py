@@ -99,12 +99,15 @@ _YEAR_IN_TITLE = re.compile(r"\b(?:v|na|za)\s+(?:roku|rok|roky)\s+(\d{4})\b")
 _YEAR_IN_BODY = re.compile(r"\bna\s+(?:akademický\s+|kalendárny\s+|školský\s+|hospodársky\s+)?rok\s+(?:\d{4}/)?(\d{4})\b")
 
 
+_PERIOD_IN_BODY = re.compile(r"\bv\s+období\s+od\s+\d{1,2}\.\s*\w+\s+\d{4}\s+do\s+\d{1,2}\.\s*\w+\s+(\d{4})\b")
+
+
 def past_year_in_title(r: dict) -> int | None:
     """A regulation for one named year („o sumách vianočného príspevku v roku 2010“): spent once the year
     is over, although never formally repealed."""
     from datetime import date
-    m = _YEAR_IN_TITLE.search(r.get("index_title") or "") or _YEAR_IN_BODY.search(
-        (r.get("regulation") or {}).get("body", "")[:600])
+    body = (r.get("regulation") or {}).get("body", "")[:600]
+    m = _YEAR_IN_TITLE.search(r.get("index_title") or "") or _YEAR_IN_BODY.search(body) or _PERIOD_IN_BODY.search(body)
     return int(m.group(1)) if m and int(m.group(1)) < date.today().year else None
 
 
