@@ -15,7 +15,7 @@ import json
 import re
 import subprocess
 from dataclasses import asdict
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from . import parse as P
@@ -86,6 +86,43 @@ def delegation_match(doc, old_text: str) -> dict:
 
 
 _KEEP = re.compile(r"zostáva\w*\s+(?:v\s+platnosti|v\s+účinnosti|zachovan)|sa\s+považuj\w+\s+za\s+(?:všeobecne|vykonávac)")
+
+
+_NUMWORDS = {"jedného": 1, "dvoch": 2, "troch": 3, "štyroch": 4, "piatich": 5, "šiestich": 6, "siedmich": 7,
+             "ôsmich": 8, "deviatich": 9, "desiatich": 10, "jedenástich": 11, "dvanástich": 12}
+_MONTHS = ["januára", "februára", "marca", "apríla", "mája", "júna", "júla", "augusta", "septembra",
+           "októbra", "novembra", "decembra"]
+_KEEP_IN_FORCE = re.compile(r"zostáva\w*\s+v\s+platnosti")
+
+
+def keep_clause(text: str, num: str | int, year: str | int) -> dict | None:
+    """A clause keeping regulation num/year in force, in the same numbered paragraph as its number („(12) … zostávajú v platnosti … h) Vyhláška … č. 91/2013 Z. z.“).
+    Returns the paragraph text and any time limit it sets („najneskôr však do šiestich mesiacov odo dňa
+    účinnosti tohto zákona“ → {"months": 6}; „najneskôr do 31. marca 2027“ → {"date": "2027-03-31"})."""
+    for m in re.finditer(rf"č\.\s*{int(num)}/{year}\s*Z\.\s*z\.", text):
+        heads = [h.start() for h in re.finditer(r"\(\d+\)\s", text[max(0, m.start() - 5000):m.start()])]
+        u0 = max(0, m.start() - 5000) + heads[-1] if heads else max(0, m.start() - 600)
+        nxt = re.search(r"\(\d+\)\s|§\s*\d+\w*\s+[A-ZÁČĎÉÍĽĹŇÓÔŔŠŤÚÝŽ]", text[m.end():m.end() + 5000])
+        u1 = m.end() + (nxt.start() if nxt else 200)
+        unit = text[u0:u1]
+        if not _KEEP_IN_FORCE.search(unit):
+            continue
+        out = {"text": unit[:1500]}
+        mm = re.search(r"najneskôr\s+(?:však\s+)?do\s+(\d+|\w+)\s+mesiac\w*\s+odo\s+dňa\s+(?:jeho\s+)?účinnosti", unit)
+        if mm:
+            n = int(mm.group(1)) if mm.group(1).isdigit() else _NUMWORDS.get(mm.group(1))
+            if n:
+                out["months"] = n
+        md = re.search(r"najneskôr\s+(?:však\s+)?do\s+(\d{1,2})\.\s*(" + "|".join(_MONTHS) + r")\s+(\d{4})", unit)
+        if md:
+            out["date"] = str(date(int(md.group(3)), _MONTHS.index(md.group(2)) + 1, int(md.group(1))))
+        return out
+    return None
+
+
+def _add_months(d: date, n: int) -> date:
+    y, m = divmod(d.month - 1 + n, 12)
+    return date(d.year + y, m + 1, 1) - timedelta(days=1) if d.day == 1 else date(d.year + y, m + 1, min(d.day, 28))
 
 
 def generic_carry_over(text: str, anchor: str) -> str | None:
@@ -173,7 +210,16 @@ class CorpusBuilder:
         return {"in_force": own["in_force"] and not spent, "status": own, "amends": amends,
                 "spent_amendment": spent}
 
-    def carried_over_by(self, ids: list[str], repealers: list[str]) -> list[str]:
+    def _keep_limit(self, act: str, clause: dict) -> str | None:
+        if clause.get("date"):
+            return clause["date"]
+        if clause.get("months"):
+            dated = [v for v in self.history(act) if v.valid_from]
+            if dated:
+                return str(_add_months(dated[0].valid_from, clause["months"]))
+        return None
+
+    def carried_over_by(self, ids: list[str], repealers: list[str], limits: dict | None = None) -> list[str]:
         """Repealing acts whose text keeps one of `ids` in force ("zostáva v platnosti")."""
         found = []
         for rep in repealers:
@@ -185,15 +231,15 @@ class CorpusBuilder:
             t = P.norm(P._doc(h).text_content())
             for rid in ids:
                 num, year = rid.split("/")
-                for m in re.finditer(rf"č\.\s*{num}/{year}\s*Z\.\s*z\.", t):
-                    if re.search(r"zostáva\w*\s+v\s+platnosti", t[max(0, m.start() - 600):m.end() + 200]):
-                        found.append(rep)
-                        break
-                if rep in found:
+                cl = keep_clause(t, num, year)
+                if cl:
+                    found.append(rep)
+                    if limits is not None and self._keep_limit(rep, cl):
+                        limits[rep] = self._keep_limit(rep, cl)
                     break
         return found
 
-    def carried_over_in_cache(self, ids: list[str], exclude: set[str]) -> list[str]:
+    def carried_over_in_cache(self, ids: list[str], exclude: set[str], limits: dict | None = None) -> list[str]:
         """Fallback: cached act versions (any act) with a clause keeping one of `ids` in force.
 
         The clause can sit in a sibling act of the same reform rather than in the repealing act
@@ -203,35 +249,37 @@ class CorpusBuilder:
         found: set[str] = set()
         for rid in ids:
             num, year = rid.split("/")
-            needle = f"{num}/{year}"
-            pat = re.compile(rf"č\.\s*{num}/{year}\s*Z\.\s*z\.")
-            for f in _files_containing(self.sl.cache_dir, needle):
+            for f in _files_containing(self.sl.cache_dir, f"{num}/{year}"):
                 m = re.match(r"static__SK__ZZ__(\d{4})__(\d+)__", f.name)
                 act = f"{int(m.group(2))}/{m.group(1)}" if m else None
                 if not act or act in exclude or act in found or act == rid:
                     continue
                 t = P.norm(P._doc(f.read_text(encoding="utf-8", errors="replace")).text_content())
-                for mm in pat.finditer(t):
-                    if re.search(r"zostáva\w*\s+v\s+platnosti", t[max(0, mm.start() - 600):mm.end() + 200]):
-                        found.add(act)
-                        break
+                cl = keep_clause(t, num, year)
+                if cl:
+                    found.add(act)
+                    if limits is not None and self._keep_limit(act, cl):
+                        limits[act] = self._keep_limit(act, cl)
         return sorted(found)
 
     def add_carry_over(self, record: dict) -> None:
         """Look for a transitional clause keeping the regulation alive when a cited act has lapsed or a
-        cited provision has disappeared (the clause may sit in the repealing act or in any other act)."""
+        cited provision has disappeared (the clause may sit in the repealing act or in any other act).
+        Time limits set by the clause go to record["carry_over_until"] (act -> ISO date)."""
         ids = [record["id"], *record.get("amends", {})]
         found: set[str] = set()
+        limits: dict[str, str] = {}
         for a in record["acts"].values():
             st = a.get("status") or {}
             if not st.get("in_force") and st.get("ends_on"):
                 reps = st.get("repealed_by") or []
-                st["carried_over_by"] = self.carried_over_by(ids, reps) or \
-                    self.carried_over_in_cache(ids, set(reps) | set(record.get("amends", {})))
+                st["carried_over_by"] = self.carried_over_by(ids, reps, limits) or \
+                    self.carried_over_in_cache(ids, set(reps) | set(record.get("amends", {})), limits)
                 found |= set(st["carried_over_by"])
         if not found and any(c.get("current_found") is False for c in record["citations"]):
-            found |= set(self.carried_over_in_cache(ids, set(record.get("amends", {}))))
+            found |= set(self.carried_over_in_cache(ids, set(record.get("amends", {})), limits))
         record["carried_over_by"] = sorted(found)
+        record["carry_over_until"] = {k: v for k, v in limits.items() if k in found}
 
     def add_generic_carry_over(self, record: dict) -> None:
         """Transitional clauses of the cited act itself, for citations whose delegation changed or vanished."""

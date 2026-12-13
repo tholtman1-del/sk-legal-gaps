@@ -195,3 +195,22 @@ def test_text_citations_added_for_unlinked_acts():
            "o súdoch a § 561 ods. 1 zákona č. 301/2005 Z. z. Trestný poriadok ustanovuje:")
     got = {(c.target, c.anchor) for c in citations_from_text(pre)}
     assert ("757/2004", "paragraf-92.odsek-1") in got and ("301/2005", "paragraf-561.odsek-1") in got
+
+
+def test_keep_clause_in_list_with_time_limit():
+    from sklegal.corpus import _add_months, keep_clause
+    text = ("(11) Súhlas zostáva v platnosti. (12) Do nadobudnutia účinnosti vykonávacích právnych predpisov vydaných na "
+            "základe tohto zákona zostávajú v platnosti a účinnosti, najneskôr však do šiestich mesiacov odo dňa "
+            "účinnosti tohto zákona a) Opatrenie " + "x " * 400 + "h) Vyhláška Ministerstva vnútra Slovenskej "
+            "republiky č. 91/2013 Z. z., ktorou sa ustanovujú podrobnosti. (13) Iné.")
+    cl = keep_clause(text, 91, 2013)
+    assert cl and cl["months"] == 6 and "(13)" not in cl["text"]
+    assert keep_clause("(1) Zrušuje sa vyhláška č. 91/2013 Z. z. (2) Iné zostáva v platnosti.", 91, 2013) is None
+    assert keep_clause("zostáva v platnosti najneskôr do 31. marca 2027 vyhláška č. 453/2000 Z. z.", 453, 2000)["date"] \
+        == "2027-03-31"
+    assert str(_add_months(date(2022, 2, 1), 6)) == "2022-07-31"
+
+
+def test_lint_expired_carry_over():
+    r = _rec(carried_over_by=["452/2021"], carry_over_until={"452/2021": "2022-07-31"})
+    assert _codes(r) == {("CARRY_OVER_EXPIRED", "info")}

@@ -46,6 +46,14 @@ def _latest_check(c: dict) -> dict | None:
     return c["checks"][-1] if c.get("checks") else None
 
 
+def _expired_keep(r: dict) -> list[str]:
+    """Transitional keep-alive clauses whose time limit has passed (the regulation lapsed by statute,
+    whatever Slov-Lex says)."""
+    from datetime import date
+    today = str(date.today())
+    return [f"{a} (until {d})" for a, d in sorted((r.get("carry_over_until") or {}).items()) if d < today]
+
+
 def _live_bases(r: dict) -> list[str]:
     """Regulations amended by r that are still in force (an amendment's text lives on in them)."""
     if not r.get("is_amendment"):
@@ -60,6 +68,11 @@ def is_extension_order(r: dict) -> bool:
 
 
 def lint_record(r: dict) -> list[Flag]:
+    if r.get("in_force") and _expired_keep(r):
+        return [Flag("CARRY_OVER_EXPIRED", "info",
+                     f"Kept in force only for a limited time by {', '.join(_expired_keep(r))}: it has lapsed by "
+                     "statute, although Slov-Lex shows no end date "
+                     f"(other checks: {', '.join(sorted({f.code for f in _lint_record(r)})) or 'none'})")]
     if is_extension_order(r):
         return [Flag("COLLECTIVE_AGREEMENT_EXTENSION", "info",
                      "Extends a higher-level collective agreement for its term; not a standing rule "
@@ -227,7 +240,8 @@ def _status_flags(r: dict, targets: set[str]) -> list[Flag]:
             flags.append(Flag(
                 "BASIS_CARRIED_OVER", "info",
                 f"Cited act {t} ended on {st['ends_on']}{by}, but {', '.join(st['carried_over_by'])} keeps the "
-                "regulation in force by a transitional clause",
+                "regulation in force by a transitional clause"
+                + "".join(f" (until {d})" for a, d in sorted((r.get("carry_over_until") or {}).items())),
             ))
         elif not st["in_force"] and st.get("ends_on") and (_live_bases(r) or live_cited):
             why = (f"the amended text lives on in {', '.join(_live_bases(r))}; judge it on that record"
