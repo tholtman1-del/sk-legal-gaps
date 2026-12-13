@@ -98,5 +98,17 @@
  "59/2003": {
   "verdict": "orphan",
   "note": "MŠ decree listing school types for a tariff-pay increase of staff providing health care to children, under public-service act 313/2001 § 19(19). 553/2003 repealed 313/2001 from 1 Jan 2004 and has no equivalent rule or carry-over. Listed as in force; nothing left to apply. Checked 2026-12-13."
+ },
+ "528/2002": {
+  "verdict": "carried_over",
+  "note": "Binding part of the national spatial development concept KURS 2001 under the old building act 50/1976. As for its amendment 461/2011: 200/2022 § 40b(4) applies binding parts approved under the old rules until a new KURS is approved (due by 31 Mar 2027). Checked 2026-12-13."
+ },
+ "41/2002": {
+  "verdict": "orphan",
+  "note": "MP decree with detailed plant-health rules (registration, phytosanitary certificates, plant passports, import controls, protected zones) under 285/1995. 193/2005 repealed 285/1995 from 1 Jun 2005 without a carry-over clause; 405/2011 then replaced 193/2005, and the subject is now governed by EU plant-health Regulation 2016/2031 and official-controls Regulation 2017/625. 41/2002 was never repealed and is still listed as in force. Checked 2026-12-13."
+ },
+ "93/2002": {
+  "verdict": "orphan",
+  "note": "MF decree on applications for prior consent concerning the central securities depository under 566/2001 § 102(5). § 102 was removed on 1 Dec 2016, when the EU CSD Regulation 909/2014 took over (acquisitions of CSD holdings: CSDR Art. 27). The similar § 70(5) concerns another subject and now delegates to an NBS measure. Never repealed; still listed as in force. Checked 2026-12-13."
  }
 }

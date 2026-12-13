@@ -136,7 +136,7 @@ New lint results:
   declared in December 2025, according to the Ministry of Interior's monthly situation report
   12/2025. The timing condition of § 15a of 544/2010 was therefore met.
 
-### Triage of the 2003–2026 flags (13 Dec 2026, crawl in progress)
+### Triage of the 2002–2026 flags (13 Dec 2026, crawl in progress)
 
 Verdicts are in `reports/triage.json`, and `lint` applies them.
 
@@ -182,6 +182,9 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 681/2004 | `BASIS_GONE_WHILE_IN_FORCE` | MF criteria for "accepted market practice" under 566/2001 § 132(6). § 132 was removed on 1 Jul 2016 when the EU Market Abuse Regulation took over (MAR Art. 13). **Orphan**. |
 | 59/2003 | `BASIS_ACT_REPEALED` | MŠ list of school types for a pay increment under the public-service act 313/2001, replaced by 553/2003 in 2004 with no equivalent rule. **Orphan**. |
 | 268/2003 | `BASIS_GONE_WHILE_IN_FORCE` | One of a yearly series raising compensation for lost earnings (Civil Code § 447(3)); since Aug 2004 increases follow social-insurance law. Now `AMOUNT_ADJUSTMENT_SUPERSEDED` (the rule now also covers adjustments of compensations and pensions whose power lapsed). |
+| 528/2002 | `BASIS_ACT_REPEALED` | KURS 2001 binding part; 200/2022 § 40b(4), as for 461/2011. **Carried over**. |
+| 41/2002 | `BASIS_ACT_REPEALED` | Plant-health control decree under 285/1995 (repealed 2005); the subject is now governed by 405/2011 and EU Regulation 2016/2031. **Orphan**. |
+| 93/2002 | `BASIS_GONE_WHILE_IN_FORCE` | Prior-consent applications for the central securities depository; 566/2001 § 102 removed in Dec 2016 (EU CSD Regulation). **Orphan**. |
 | **164/2003** | `BASIS_ACT_REPEALED` | **Candidate.** See below. |
 | **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
 
