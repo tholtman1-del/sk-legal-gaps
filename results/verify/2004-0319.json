@@ -1,0 +1,16 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The finding itself concedes that § 7 is fully covered by a supplied delegation addressed to the same Ministry: § 23 ods. 3 of Act 543/2002 not only allows but obliges the Ministry to revoke national natural monument status 'vždy, ak sa národná prírodná pamiatka stane súčasťou vyhlásených zón ... národného parku (§ 30)'. Moreover, § 7 is a repealing (derogation) clause aimed at an earlier central act issued by the predecessor in competence (Ministry of Culture of the SSR); such a clause is consequential on the new zoning under the cited § 30 ods. 2 (whose zone protection levels prevail under § 30 ods. 1) and is essentially non-normative: it imposes no duty and limits no right. The Slovak Constitution contains no duty to cite the enabling provision, so omitting § 23 ods. 3 from the opening formula is at most a breach of the Government Legislative Rules with no constitutional consequence. A finding with no legal effect should not be reported as a gap.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "None. The site remains protected within the zones of Pieniny National Park, the Ministry had both the power and the duty to revoke the separate declaration, and the Constitutional Court would not find the provision non-conforming on the ground of an incomplete opening formula.",
+   "human_checks": [
+    "Confirm that the Aksamitka site lies within zone A or B of 319/2004, so that protection was not reduced.",
+    "Decide whether purely formal citation omissions in repealing clauses should be excluded from the published list."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

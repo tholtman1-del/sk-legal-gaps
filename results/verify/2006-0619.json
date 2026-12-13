@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree was validly issued by the Ministry of Finance under an express delegation (§ 44 ods. 19 of Act 105/2004, inserted with effect from 1 January 2007, the decree's own effective date), and it is purely technical: it only prescribes a form, so it imposes no independent duty. Counsel could argue that it is merely obsolete and harmless. That does not supply a basis: the supplied data confirm that § 44 ods. 19 does not exist in the current version of Act 105/2004, the form is tied exclusively to the monthly reporting duty under § 44 ods. 18, and no other supplied delegation covers it. On the finding's account (Act 52/2009 abolishing the duty and the delegation from 1 March 2009), the decree has had nothing to implement for years, yet remains listed as in force. Under Art. 123 a ministerial decree needs a subsisting statutory empowerment; this one has none. The gap is real, though of no practical consequence.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No practical effect: the reporting duty the form served no longer exists, so no one can be required to use it or sanctioned for not doing so. Constitutional Court proceedings would be pointless; the Ministry of Finance should repeal the decree (or Slov-Lex should mark it as obsolete) for legal certainty.",
+   "human_checks": [
+    "Confirm that Act 52/2009 deleted § 44 ods. 18 and 19 of Act 105/2004 with effect from 1 March 2009 and check its transitional provisions.",
+    "Check whether Act 105/2004 has since been replaced by Act 530/2011 on excise duty on alcohol and whether that act or its repealing clause expressly repealed 619/2006.",
+    "Check the current status of 619/2006 on Slov-Lex."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

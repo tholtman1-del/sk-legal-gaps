@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The supplied data confirm that § 129 of Act 245/2008 no longer exists in the current version, so the cited basis is gone. But the decisive facts for the finding are not in the record: the text of the new § 128 (which, on the finding's own account, now contains a delegation on at least part of the same subject: internal organisation, admission and discharge, absconding, staffing, pocket money, protective rooms), and the transitional provisions of the 2025/2026 amending act. Counsel for the Ministry would argue that (i) the reform restructured rather than abolished the delegation, so most of the decree is covered by § 128 and at most miscited; (ii) Slovak amending acts often carry a general clause keeping implementing regulations in force to the extent they do not conflict with the new law, or the Ministry intends to replace the decree, and in the meantime its rules (group sizes, health checks during isolation, room standards) protect children placed by court order, which a Constitutional Court rapporteur would weigh in assessing proportionality of any finding of non-conformity; (iii) parts describing the organisation of the educational process and re-education methods are largely internal, directed at the institutions themselves. Still, if no transitional clause exists, the provisions outside the new delegation (§§ 1–8, 14–15) have lost their basis under Art. 123, and the matter is current (only since 1 January 2026) and concerns a sensitive area (children in institutional care). The point is credible but must be verified against the full amended text.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "The decree remains formally in force and will continue to be applied by special educational facilities until repealed or annulled. Its provisions not covered by the new § 128 could be challenged before the Constitutional Court under Art. 125(1)(b) (petition under Art. 130 or referral under Art. 144(2) in a dispute concerning a child's placement or treatment); the likely remedy is a replacement decree under the new delegation. Pending that, there is legal uncertainty, particularly for rules restricting children's liberty (isolation/protective rooms), which in any event need a statutory basis.",
+   "human_checks": [
+    "Obtain the act that amended Act 245/2008 with effect from 1 January 2026: confirm that § 129 was deleted, read the new § 128 in full, and look for transitional provisions on implementing regulations issued under § 129.",
+    "Map each provision of 323/2008 (in particular §§ 1–8, 10, 11, 13, 14, 15) against the new § 128 to identify which provisions have lost any basis.",
+    "Check whether the Ministry has issued or announced a replacement decree, and whether special educational facilities were moved under another statute (e.g. social-legal protection of children) as part of the reform.",
+    "Check whether the provisions on protective/isolation rooms are now regulated directly in the statute."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

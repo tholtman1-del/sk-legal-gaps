@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Counsel for the Ministry could argue that (i) the decree was validly issued under an express delegation to the Ministry of Finance (§ 132 ods. 6 of Act 566/2001 as amended by Act 635/2004, in force from 1 January 2005), (ii) its criteria are addressed to the supervisory authority rather than to private persons, so it imposes no duties, and (iii) after 3 July 2016 the subject is fully governed by Article 13 of Regulation (EU) No 596/2014 and Delegated Regulation (EU) 2016/908, which take precedence, so the decree is merely superseded and harmless. None of these points restores a statutory basis: the supplied data confirm that § 132 no longer exists in the current version of Act 566/2001, no other supplied delegation (e.g. § 131a ods. 5 on market manipulation) covers criteria for accepted market practices, and nothing shows a transitional clause preserving the decree. Under Art. 123 a ministerial decree exists only 'on the basis and within the limits' of a statutory empowerment; once the empowerment and the statutory concept it implemented are removed, the decree is an orphan that remains listed as in force. The defect is real but of minimal practical weight.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No practical effect on market participants: accepted market practices are established by Národná banka Slovenska under Article 13 MAR and Delegated Regulation (EU) 2016/908, which prevail over any divergent national criteria. The decree should be repealed by the Ministry of Finance as part of legislative clean-up; Constitutional Court proceedings (Art. 125(1)(b), Art. 130) are theoretically available but unlikely, since nobody is burdened by the decree.",
+   "human_checks": [
+    "Confirm the date and the amending act by which § 132 (in particular ods. 6) was removed from Act 566/2001 and whether that act contains any transitional provision on decrees issued under it.",
+    "Check whether any current provision of Act 566/2001 or another act (e.g. Act 747/2004 on financial market supervision) contains a ministerial delegation on criteria for market practices.",
+    "Check Slov-Lex for the current status of 681/2004 and whether a clean-up decree has repealed it."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}

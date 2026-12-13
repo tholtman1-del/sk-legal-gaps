@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 14 transposes almost verbatim Article 14 of Council Directive 64/432/EEC (optional surveillance network), which the Government was obliged to approximate under § 2 ods. 1 písm. k) of Act 19/2002 and § 3 ods. 2 of Act 488/2002 (detailed rules on 'kontrola chorôb zvierat', 'certifikácia' and related veterinary requirements). Counsel would argue that § 14 ods. 7 is not a delegation of norm-setting power but a rule of competence for applying the network: the substantive duties of holders and approved veterinarians are set by the regulation itself in ods. 8 (contract with an approved veterinarian, calling the vet, notifying arrivals, isolating animals; independence and knowledge requirements for vets), and the authority only specifies them in individual administrative acts (approval of veterinarians, classification of holdings) within the powers Act 488/2002 gives veterinary authorities to order measures. A rapporteur would partly accept this: the core obligations have a normative source in the Government regulation, which may implement the statute under Art. 120(1). But the open wording 'určí povinnosti a práva' for farmers and others, combined with ods. 5 making the network compulsory for all holdings once introduced, goes beyond the listed minimum and has no supplied statutory basis for a subordinate body to create further general duties (Art. 13(1)(a), Art. 123: a regional or central veterinary body may issue generally binding rules only if a statute empowers it). The defect is real in form but narrow in effect and depends on whether the network was ever introduced and how.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "Probably no practical effect: Act 488/2002 has been replaced by Act 39/2007, and since 21 April 2021 animal-health surveillance is governed by the directly applicable Regulation (EU) 2016/429. If the network was never introduced, § 14 ods. 7 was never used. Had the authority imposed further general duties under it, an affected holder could have contested a resulting sanction or decision in administrative court and sought an Art. 144(2) referral; the Constitutional Court would most likely find the open sub-delegation non-conforming to the extent it allows duties beyond those listed in ods. 8.",
+   "human_checks": [
+    "Check whether the State Veterinary and Food Administration ever introduced a surveillance network under § 14 ods. 1 and whether it set duties of participants by a general act (e.g. an instruction published in the Bulletin) or only by individual decisions.",
+    "Check the powers of veterinary authorities in Act 488/2002 (original text) to order measures to holders and approved veterinarians, which might cover ods. 7.",
+    "Check whether 280/2003 is still formally in force and which provisions remain applicable after Act 39/2007 and Regulation (EU) 2016/429.",
+    "Compare § 14 with Article 14 of Directive 64/432/EEC to confirm it is a verbatim transposition."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V002"}
+}
