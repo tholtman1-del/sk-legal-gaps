@@ -136,7 +136,7 @@ New lint results:
   declared in December 2025, according to the Ministry of Interior's monthly situation report
   12/2025. The timing condition of § 15a of 544/2010 was therefore met.
 
-### Triage of the 2016–2022 flags (13 Dec 2026, crawl in progress)
+### Triage of the 2006–2022 flags (13 Dec 2026, crawl in progress)
 
 Verdicts are in `reports/triage.json`, and `lint` applies them.
 
@@ -171,6 +171,9 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 420/2008, 336/2008 | `BASIS_ACT_REPEALED` | Tuition limits „na akademický rok 2009/2010“ (now recognised from the body) and benefit amounts in Slovak crowns: **spent**. |
 | 319/2008, 48/2008, 57/2015 | `CITED_PROVISION_NOT_ENABLING` / `MISSING` | The Slov-Lex link points to a different § than its own text (§ 89 → #paragraf-90). The text is followed now (`CITATION_LINK_FIXED`). |
 | 342/2008 | `CITED_PROVISION_NOT_ENABLING` | „ustanoví osobitný predpis, ktorý vydá ministerstvo“ is now read as a delegation. |
+| 418/2006 | `BASIS_ACT_REPEALED` | One-off write-off of tax-penalty arrears on 1 Jan 2007 under 511/1992: **spent**. |
+| 619/2006 | `BASIS_GONE_WHILE_IN_FORCE` | MF form for the monthly report of spirits in consumer packaging. 52/2009 abolished the reporting duty and the form delegation (105/2004 § 44(18)–(19)) from 1 Mar 2009. An orphan, still listed as in force: **spent**. |
+| 487/2006 | `BASIS_ACT_REPEALED` | Blood-traceability decree under 140/1998. 362/2011 § 143(7) keeps regulations under the old act *until regulations under the new act take effect*, and an MZ opatrenie of 2 Jan 2016 (73/2016) replaced it. The tool now detects such unnamed carry-over clauses in the repealing act and notes the condition. **Spent** (lapsed in 2016, still listed as in force). |
 | **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
 
 **323/2008 (decree on special educational facilities), as amended by 542/2021.** The decree was

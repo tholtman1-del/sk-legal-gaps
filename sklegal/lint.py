@@ -310,7 +310,9 @@ def _status_flags(r: dict, targets: set[str]) -> list[Flag]:
                 "BASIS_CARRIED_OVER", "info",
                 f"Cited act {t} ended on {st['ends_on']}{by}, but {', '.join(st['carried_over_by'])} keeps the "
                 "regulation in force by a transitional clause"
-                + "".join(f" (until {d})" for a, d in sorted((r.get("carry_over_until") or {}).items())),
+                + "".join(f" (until {d})" for a, d in sorted((r.get("carry_over_until") or {}).items()))
+                + "".join(f" (only until regulations issued under {a} take effect: check for a replacement)"
+                          for a in sorted(r.get("carry_over_conditional") or {})),
             ))
         elif not st["in_force"] and st.get("ends_on") and (_live_bases(r) or live_cited):
             why = (f"the amended text lives on in {', '.join(_live_bases(r))}; judge it on that record"

@@ -127,6 +127,33 @@ def keep_clause(text: str, num: str | int, year: str | int) -> dict | None:
     return None
 
 
+_PREV_ACT = r"doterajš\w+\s+(?:zákon\w*|predpis\w*|právn\w+\s+predpis\w*|úprav\w*)"
+
+
+def repealer_generic_keep(text: str, repealed: str | None = None) -> dict | None:
+    """A sentence of a repealing act keeping in force, without naming them, all regulations issued under
+    the act it replaces: „Všeobecne záväzné právne predpisy vydané na základe doterajšieho zákona zostávajú
+    v platnosti do nadobudnutia účinnosti všeobecne záväzných právnych predpisov vydaných na základe tohto
+    zákona“ (362/2011 § 145 for 140/1998). Returns the sentence, any date limit, and whether the clause
+    lasts only until the new act's own regulations take effect (a condition no date can settle)."""
+    prev = _PREV_ACT
+    if repealed:
+        num, year = repealed.split("/")
+        prev += rf"|(?:zákon\w*\s+)?(?:\w+\s+){{0,4}}č\.\s*{int(num)}/{year}"
+    for s in re.split(r"(?<=[.;])\s+(?=\(\d|§|[A-ZÁČĎÉÍĽĹŇÓÔŔŠŤÚÝŽ])", text):
+        if not (_KEEP_IN_FORCE.search(s) and re.search(r"predpis", s)
+                and re.search(rf"(?:vydan\w+|prijat\w+|ustanoven\w+)\s+(?:na\s+základe|podľa|na\s+vykonanie)\s+(?:{prev})", s)):
+            continue
+        out = {"text": s.strip()[:500]}
+        md = re.search(r"\s+do\s+(\d{1,2})\.\s*(" + "|".join(_MONTHS) + r")\s+(\d{4})", s)
+        if md:
+            out["date"] = str(date(int(md.group(3)), _MONTHS.index(md.group(2)) + 1, int(md.group(1))))
+        if re.search(r"do\s+(?:nadobudnutia\s+účinnosti|vydania)", s):
+            out["until_replaced"] = True
+        return out
+    return None
+
+
 def _add_months(d: date, n: int) -> date:
     y, m = divmod(d.month - 1 + n, 12)
     return date(d.year + y, m + 1, 1) - timedelta(days=1) if d.day == 1 else date(d.year + y, m + 1, min(d.day, 28))
@@ -272,8 +299,10 @@ class CorpusBuilder:
                 return str(_add_months(dated[0].valid_from, clause["months"]))
         return None
 
-    def carried_over_by(self, ids: list[str], repealers: list[str], limits: dict | None = None) -> list[str]:
-        """Repealing acts whose text keeps one of `ids` in force ("zostáva v platnosti")."""
+    def carried_over_by(self, ids: list[str], repealers: list[str], limits: dict | None = None,
+                        repealed: str | None = None, conditions: dict | None = None) -> list[str]:
+        """Repealing acts whose text keeps one of `ids` in force ("zostáva v platnosti"), by number or, for
+        the act `repealed`, by a clause keeping every regulation issued under it."""
         found = []
         for rep in repealers:
             hist = self.history(rep)
@@ -290,6 +319,14 @@ class CorpusBuilder:
                     if limits is not None and self._keep_limit(rep, cl):
                         limits[rep] = self._keep_limit(rep, cl)
                     break
+            else:
+                g = repealer_generic_keep(t, repealed) if repealed else None
+                if g:
+                    found.append(rep)
+                    if limits is not None and g.get("date"):
+                        limits[rep] = g["date"]
+                    if conditions is not None and g.get("until_replaced"):
+                        conditions[rep] = g["text"]
         return found
 
     def carried_over_in_cache(self, ids: list[str], exclude: set[str], limits: dict | None = None) -> list[str]:
@@ -324,17 +361,19 @@ class CorpusBuilder:
         ids = [record["id"], *record.get("amends", {})]
         found: set[str] = set()
         limits: dict[str, str] = {}
-        for a in record["acts"].values():
+        conditions: dict[str, str] = {}
+        for act, a in record["acts"].items():
             st = a.get("status") or {}
             if not st.get("in_force") and st.get("ends_on"):
                 reps = st.get("repealed_by") or []
-                st["carried_over_by"] = self.carried_over_by(ids, reps, limits) or \
+                st["carried_over_by"] = self.carried_over_by(ids, reps, limits, act, conditions) or \
                     self.carried_over_in_cache(ids, set(reps) | set(record.get("amends", {})), limits)
                 found |= set(st["carried_over_by"])
         if not found and any(c.get("current_found") is False for c in record["citations"]):
             found |= set(self.carried_over_in_cache(ids, set(record.get("amends", {})), limits))
         record["carried_over_by"] = sorted(found)
         record["carry_over_until"] = {k: v for k, v in limits.items() if k in found}
+        record["carry_over_conditional"] = {k: v for k, v in conditions.items() if k in found}
 
     def add_published_check(self, record: dict) -> None:
         """A cited unit found in no consolidated version: is it in the act as published? (Slov-Lex

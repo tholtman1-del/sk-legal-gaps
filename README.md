@@ -81,7 +81,10 @@ Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──
      * `BASIS_CARRIED_OVER` when a transitional clause keeps the regulation alive. The clause
        may name it by number in any act, or name the cited section in the act itself, e.g.
        „vzory … ustanovené podľa § 15 v znení účinnom do 31. decembra 2019 zostávajú v
-       platnosti“;
+       platnosti“, or keep every regulation issued under the repealed act without naming it
+       („predpisy vydané na základe doterajšieho zákona zostávajú v platnosti do nadobudnutia
+       účinnosti predpisov vydaných na základe tohto zákona“; the flag then says the clause lasts
+       only until a replacement, which has to be checked by hand);
      * `AMENDMENT_BASIS_GONE` (low) for an amending regulation whose base is still in force.
        The gap is judged on the base regulation's record;
    * `BASIS_ACT_REPEALED`: the regulation is in force but the whole cited act has lapsed;

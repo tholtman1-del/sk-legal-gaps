@@ -308,3 +308,25 @@ def test_not_in_force_flags_capped_and_amount_adjustments():
     r = _rec(index_title="Nariadenie vlády, ktorým sa upravujú sumy dávky v hmotnej núdzi",
              acts={"40/1964": {"status": {"in_force": False, "ends_on": "2013-12-31", "repealed_by": ["417/2013"]}}})
     assert _codes(r) == {("AMOUNT_ADJUSTMENT_SUPERSEDED", "info")}
+
+
+def test_repealer_generic_keep_clause():
+    from sklegal.corpus import repealer_generic_keep
+    g = repealer_generic_keep(
+        "(6) Iné. (7) Všeobecne záväzné právne predpisy vydané na základe doterajšieho zákona zostávajú v platnosti "
+        "do nadobudnutia účinnosti všeobecne záväzných právnych predpisov vydaných na základe tohto zákona. (8) X.",
+        "140/1998")
+    assert g and g["until_replaced"] and g["text"].startswith("(7)")
+    assert repealer_generic_keep("Vykonávacie predpisy vydané podľa zákona Národnej rady Slovenskej republiky "
+                                 "č. 140/1998 Z. z. zostávajú v platnosti do 31. decembra 2012.", "140/1998")["date"] \
+        == "2012-12-31"
+    assert repealer_generic_keep("Vyhlášky vydané podľa zákona č. 141/1998 Z. z. zostávajú v platnosti.", "140/1998") is None
+    assert repealer_generic_keep("Rozhodnutia vydané podľa doterajšieho zákona zostávajú v platnosti.", "140/1998") is None
+
+
+def test_lint_conditional_carry_over_says_so():
+    r = _rec(carried_over_by=["362/2011"], carry_over_conditional={"362/2011": "(7) …"},
+             acts={"40/1964": {"status": {"in_force": False, "ends_on": "2011-11-30", "repealed_by": ["362/2011"],
+                                          "carried_over_by": ["362/2011"]}}})
+    fl = [f for f in L.lint_record(r) if f.code == "BASIS_CARRIED_OVER"]
+    assert fl and "only until regulations issued under 362/2011" in fl[0].detail
