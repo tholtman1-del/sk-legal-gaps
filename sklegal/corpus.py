@@ -71,12 +71,17 @@ def delegation_match(doc, old_text: str) -> dict:
         return best
     for el in doc.xpath('//div[contains(concat(" ", @class, " "), " text ")]'):
         own = P._own_text(el)
-        if ".citat" in (el.get("id") or "") or len(old & _stems(own)) < 2:
-            continue
-        score = len(old & _stems(own)) / len(old)
-        if score <= best["score"]:
+        if ".citat" in (el.get("id") or ""):
             continue
         unit = el.getparent()
+        texts = [own]
+        if P.is_delegation(own) and unit is not None and len(own) < 200:
+            # a lead-in („Ministerstvo vydá … predpis, ktorým ustanoví“) with letters: score the whole unit
+            texts.append(P.element_text(unit, 6000))
+        # the whole unit is discounted slightly so that, on a tie, the more specific letter wins
+        score = max(len(old & _stems(t)) / len(old) * (1 if i == 0 else 0.99) for i, t in enumerate(texts))
+        if score <= best["score"] or score * len(old) < 2:
+            continue
         if not (P.is_delegation(own) or any(P.is_delegation(t) for t in P.lead_texts(unit))):
             continue
         anchor = unit.get("id")
