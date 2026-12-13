@@ -242,6 +242,29 @@ def test_repeal_index_reads_repealer_relations(tmp_path):
     assert idx["134/2011"] == {"392/2015"} and "575/2001" not in idx
 
 
+def test_text_repeals():
+    from sklegal.corpus import text_repeals
+    assert text_repeals("§ 4 Zrušuje sa vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 62/1994 Z. z. "
+                        "o postupe pri posudzovaní. § 5 Táto vyhláška nadobúda účinnosť 1. októbra 1997.") == {"62/1994"}
+    assert text_repeals("Zrušujú sa: 1. zákon č. 20/1966 Zb. v znení zákona č. 196/1990 Zb., 2. vyhláška č. 46/1985 Zb. "
+                        "o pohrebníctve, 3. § 5 vyhlášky č. 77/1990 Zb. § 82 Tento zákon") == {"20/1966", "46/1985"}
+    # amendments named after „v znení“, partial repeals and lower-case amending points are not repeals
+    assert text_repeals("(2) Zrušuje sa vyhláška č. 18/2017 Z. z. v znení vyhlášky č. 207/2018 Z. z. "
+                        "a vyhlášky č. 477/2021 Z. z.") == {"18/2017"}
+    assert not text_repeals("Zrušuje sa § 7 vyhlášky č. 1/2000 Z. z.") | text_repeals("Zrušuje sa čl. I zákona č. 1/2000 Z. z.")
+    assert not text_repeals("Zrušuje sa vyhláška č. 5/1999 Z. z. okrem § 3.") | text_repeals("V § 2 sa zrušuje vyhláška č. 5/1999")
+
+
+def test_repeal_index_reads_repealer_text(tmp_path):
+    from sklegal.corpus import CorpusBuilder
+    from sklegal.slovlex import SlovLex
+    (tmp_path / "static__SK__ZZ__1997__252__vyhlasene_znenie.html.html").write_text(
+        "<p>§ 4</p><p>Zru&#353;uje sa vyhl&aacute;&#353;ka Ministerstva zdravotn&iacute;ctva č. 62/1994 Z. z.</p>",
+        encoding="utf-8")
+    cb = CorpusBuilder(SlovLex(cache_dir=tmp_path), out_dir=tmp_path / "records")
+    assert cb.repeal_index()["62/1994"] == {"252/1997"}
+
+
 def test_lint_past_year_in_title():
     r = _vyhl([OLD], current_found=False, current_version="20260101")
     r["index_title"] = "Nariadenie vlády Slovenskej republiky o sumách vianočného príspevku v roku 2010"

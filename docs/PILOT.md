@@ -136,7 +136,7 @@ New lint results:
   declared in December 2025, according to the Ministry of Interior's monthly situation report
   12/2025. The timing condition of § 15a of 544/2010 was therefore met.
 
-### Triage of the 1996–2026 flags (13 Dec 2026, crawl in progress)
+### Triage of the 1994–2026 flags (13 Dec 2026, crawl in progress)
 
 Verdicts are in `reports/triage.json`, and `lint` applies them.
 
@@ -198,6 +198,10 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 528/2002 | `BASIS_ACT_REPEALED` | KURS 2001 binding part; 200/2022 § 40b(4), as for 461/2011. **Carried over**. |
 | 41/2002 | `BASIS_ACT_REPEALED` | Plant-health control decree under 285/1995 (repealed 2005); the subject is now governed by 405/2011 and EU Regulation 2016/2031. **Orphan**. |
 | 93/2002 | `BASIS_GONE_WHILE_IN_FORCE` | Prior-consent applications for the central securities depository; 566/2001 § 102 removed in Dec 2016 (EU CSD Regulation). **Orphan**. |
+| 1995 | – | No medium or high flags. |
+| 62/1994 | `BASIS_ACT_REPEALED` | Repealed by § 4 of the successor decree 252/1997, a repeal Slov-Lex records on neither page. The repeal index now also reads „Zrušuje sa vyhláška … č. N/Y“ from promulgated texts (whole regulations only, not „§ …“ or the amendments listed after „v znení“). This flips 11 records across the corpus to not in force, e.g. 19/2000 (35/2025), 417/2004 (77/2016), 239/2007 (160/2008), 366/2015 (89/2024). |
+| 135/1994 | `NO_PROVISION_CITED` (high) | Expulsion decree under „§ 391a ods. 3 Trestného poriadku“ (cited by name only; the old Code 141/1961). The new Code 301/2005 regulates execution of expulsion itself (§§ 441–444) and delegates no decree. **Orphan**. |
+| 2/1994, 266/1994 | `BASIS_ACT_REPEALED` | Contaminant limits in food under the public-health act 20/1966 (now the Food Codex and EU law); bodies certifying employment periods under social-security act 100/1988 (replaced by 461/2003). **Orphans**. |
 | **164/2003** | `BASIS_ACT_REPEALED` | **Candidate.** See below. |
 | **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
 

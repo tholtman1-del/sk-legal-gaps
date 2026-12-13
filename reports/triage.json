@@ -178,5 +178,17 @@
  "257/1997": {
   "verdict": "spent",
   "note": "NV setting the scope and conditions of the state guarantee for liabilities of state financial institutions under banking act 21/1992 § 36(5). 483/2001 § 121 converted the state financial institutions into joint-stock companies and itself preserved the state guarantee for liabilities already incurred; no state financial institutions remain. Checked 2026-12-13."
+ },
+ "135/1994": {
+  "verdict": "orphan",
+  "note": "MS decree on executing the penalty of expulsion, issued under § 391a(3) of the old Code of Criminal Procedure 141/1961 (cited by name only, hence the NO_PROVISION_CITED flag). 141/1961 was repealed by 301/2005 § 568 from 1 Jan 2006 with no carry-over; the new Code regulates execution of expulsion itself (§§ 441–444) and delegates no decree. Still listed as in force; superseded in substance. Checked 2026-12-13."
+ },
+ "266/1994": {
+  "verdict": "orphan",
+  "note": "MO/MV decree naming the bodies that issue certificates for counting periods of employment in special cases, under § 162a(3) of social security act 100/1988, repealed by 461/2003 from 1 Jan 2004 with no carry-over. Social insurance act 461/2003 has its own rules on proving pre-2004 periods; the decree is still listed as in force without a basis. Checked 2026-12-13."
+ },
+ "2/1994": {
+  "verdict": "orphan",
+  "note": "MZ decree on hygiene limits for foreign substances in foodstuffs under the public health act 20/1966, repealed by 277/1994 § 81 from 1 Jan 1995 with no carry-over. Contaminant limits moved to the Food Codex under food act 152/1995 and are now set by EU regulations (1881/2006, 2023/915). Still listed as in force. Checked 2026-12-13."
  }
 }

@@ -60,7 +60,8 @@ Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──
      missing altogether;
    * whether the cited provision still exists in the act's current version;
    * in-force status from the version history, not the relations panel. A repeal recorded only on
-     the repealing act's page ("Predpis ruší") is also honoured, and so are time limits in
+     the repealing act's page ("Predpis ruší") is also honoured, as is a repeal stated only in the
+     repealer's promulgated text ("Zrušuje sa vyhláška … č. 62/1994 Z. z.", 252/1997 § 4). So are time limits in
      transitional clauses ("zostávajú platné a účinné do 31. decembra 2013",
      `CARRY_OVER_EXPIRED`). A published repeal
      that takes effect later does not count as repealed. An amending regulation counts as

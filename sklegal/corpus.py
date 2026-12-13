@@ -220,6 +220,32 @@ def _crude_text(raw: str) -> str:
     return P.norm(_html.unescape(re.sub(r"<[^>]+>", " ", raw)))
 
 
+# Nominative only: „… v znení vyhlášky č. 207/2018 Z. z. a vyhlášky č. 477/2021 Z. z.“ names amendments.
+_REG_NOUN = r"(?:vyhláška|nariadenie|výnos|opatrenie|zákon|smernica|úprava|oznámenie|rozhodnutie)(?![a-zžščťľýáíéúäôňď])"
+_REPEAL_ITEM_SPLIT = re.compile(r";|\s\d{1,2}\.\s+(?=[a-zľščťžýáíéúäôň])|\s[a-z]\)\s+|\s(?:a|ako aj)\s+(?=" + _REG_NOUN + ")")
+
+
+def text_repeals(text: str) -> set[str]:
+    """Regulations a promulgated text repeals in full in its own words: „Zrušuje sa vyhláška Ministerstva
+    zdravotníctva … č. 62/1994 Z. z. …“ (252/1997 § 4) or „Zrušujú sa: 1. zákon č. 20/1966 Zb. …, 2. …“.
+    Slov-Lex sometimes records such a repeal on neither page. Partial repeals („Zrušuje sa § 5
+    vyhlášky …“, „… čl. I zákona …“, „… okrem § 3“) and the amending acts named after „v znení“ are not
+    counted: only the first number of a list item that starts with the kind of regulation."""
+    out: set[str] = set()
+    for m in re.finditer(r"\bZrušuj(?:e|ú)\s+sa\s*:?\s*", text):
+        seg = text[m.end():m.end() + 4000]
+        end = re.search(r"\bnadobúda\w*\s+účinnos|\s§\s*\d+[a-z]?\s+(?:Tento|Táto|Toto|Účinnos)|\bČl\.\s*[IVX]+\b", seg)
+        seg = seg[:end.start()] if end else seg[:1500]
+        for item in _REPEAL_ITEM_SPLIT.split(seg):
+            item = re.sub(r"^(?:\d{1,2}\.|[a-z]\))\s*", "", item.strip(" ,:"))
+            if not re.match(_REG_NOUN, item) or re.search(r"\bokrem\b", item):
+                continue
+            first = re.search(r"č\.\s*(\d+)\s*/\s*(\d{4})", item)
+            if first and not re.search(r"§|\bčl\.|\bčasť|\bpríloh|\bbod", item[:first.start()]):
+                out.add(f"{int(first.group(1))}/{first.group(2)}")
+    return out
+
+
 def _files_containing(directory: Path, needle: str) -> list[Path]:
     """Cached version pages containing a fixed string (grep is much faster than reading in Python)."""
     try:
@@ -300,6 +326,15 @@ class CorpusBuilder:
                 j = h.find("accordion_relations", i + 20)
                 for y, n in re.findall(r"ZZ/(\d{4})/(\d+)/", h[i:j if j > 0 else i + 50000]):
                     rid = f"{int(n)}/{y}"
+                    if rid != act:
+                        idx.setdefault(rid, set()).add(act)
+            # Repeals stated only in the repealer's promulgated text (252/1997 § 4 repeals 62/1994).
+            for f in _files_containing(self.sl.cache_dir, "Zru"):  # "Zruš" may be an entity
+                m = re.match(r"static__SK__ZZ__(\d{4})__(\d+)__vyhlasene_znenie", f.name)
+                if not m:
+                    continue
+                act = f"{int(m.group(2))}/{m.group(1)}"
+                for rid in text_repeals(_crude_text(f.read_text(encoding="utf-8", errors="replace"))):
                     if rid != act:
                         idx.setdefault(rid, set()).add(act)
             self._repeals = idx
