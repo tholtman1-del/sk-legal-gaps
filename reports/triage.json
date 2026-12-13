@@ -90,5 +90,13 @@
  "681/2004": {
   "verdict": "orphan",
   "note": "MF decree on criteria for assessing accepted market practice under securities act 566/2001 § 132(6). § 132 was removed in full on 1 Jul 2016, when the EU Market Abuse Regulation 596/2014 took effect: accepted market practices are now set under MAR Art. 13 and Delegated Regulation 2016/908. Never repealed; still listed as in force. Checked 2026-12-13."
+ },
+ "164/2003": {
+  "verdict": "candidate",
+  "note": "Transport-ministry decree on 'prednostné spojenie' (priority telecom connections in a crisis) under 414/2002 § 31(4). 179/2011 repealed 414/2002 from 1 Aug 2011 without a carry-over clause; it lists the organisation of electronic communications as a mobilisation measure but delegates no decree on it. The current electronic communications act 452/2021 § 94(1) delegates 'podrobnosti o prioritnom spojení' to the Ministry of Interior, and no such decree is among its implementing regulations (Dec 2026). So the only text listing the privileged users (still including Slovenská televízia and Slovenský rozhlas, abolished in 2011) and the operators' duties is a 2003 decree of another ministry, with no basis since 2011 (Art. 123 Constitution). Checked 2026-12-13."
+ },
+ "59/2003": {
+  "verdict": "orphan",
+  "note": "MŠ decree listing school types for a tariff-pay increase of staff providing health care to children, under public-service act 313/2001 § 19(19). 553/2003 repealed 313/2001 from 1 Jan 2004 and has no equivalent rule or carry-over. Listed as in force; nothing left to apply. Checked 2026-12-13."
  }
 }

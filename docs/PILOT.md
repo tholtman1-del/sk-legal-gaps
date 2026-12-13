@@ -136,7 +136,7 @@ New lint results:
   declared in December 2025, according to the Ministry of Interior's monthly situation report
   12/2025. The timing condition of § 15a of 544/2010 was therefore met.
 
-### Triage of the 2005–2026 flags (13 Dec 2026, crawl in progress)
+### Triage of the 2003–2026 flags (13 Dec 2026, crawl in progress)
 
 Verdicts are in `reports/triage.json`, and `lint` applies them.
 
@@ -180,6 +180,9 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 55–58, 144, 162, 239, 551, 553, 554/2005 | `BASIS_ACT_REPEALED` | MZ decrees recognising mineral springs and declaring spa protection zones under 277/1994. Spa act 538/2005 § 50(1) and (12) deem springs recognised and zones set under the old rules to be recognised and set under the new act. **Carried over**; detected now (deeming clause matched by key words of the title). A first version of the generic carry-over detector wrongly read § 50(5), which concerns *permits*, as keeping the decrees until 2007. |
 | 153/2004 | `BASIS_GONE_WHILE_IN_FORCE` | End-of-life-vehicle recycling targets under waste act 223/2001, whose Čl. I was repealed by 79/2015. The new act carries the same targets in its annex. **Orphan**. |
 | 681/2004 | `BASIS_GONE_WHILE_IN_FORCE` | MF criteria for "accepted market practice" under 566/2001 § 132(6). § 132 was removed on 1 Jul 2016 when the EU Market Abuse Regulation took over (MAR Art. 13). **Orphan**. |
+| 59/2003 | `BASIS_ACT_REPEALED` | MŠ list of school types for a pay increment under the public-service act 313/2001, replaced by 553/2003 in 2004 with no equivalent rule. **Orphan**. |
+| 268/2003 | `BASIS_GONE_WHILE_IN_FORCE` | One of a yearly series raising compensation for lost earnings (Civil Code § 447(3)); since Aug 2004 increases follow social-insurance law. Now `AMOUNT_ADJUSTMENT_SUPERSEDED` (the rule now also covers adjustments of compensations and pensions whose power lapsed). |
+| **164/2003** | `BASIS_ACT_REPEALED` | **Candidate.** See below. |
 | **542/2021 → 323/2008** | `BASIS_GONE_WHILE_IN_FORCE` | **Candidate.** See below. |
 
 **323/2008 (decree on special educational facilities), as amended by 542/2021.** The decree was
@@ -195,6 +198,23 @@ reform 323/2025 deleted § 129 with effect from **1 Jan 2026**.
 
 Open question: what basis do the decree's provisions on the educational process, re-education
 programmes and methods have today?
+
+**164/2003 (priority telecom connections in a crisis).** A decree of the then Ministry of
+Transport, Posts and Telecommunications under § 31(4) of the economic-mobilisation act 414/2002.
+It defines the "prednostné spojenie" system: who the privileged users are (from the President to
+municipalities, the armed forces and hospitals) and what operators must provide.
+
+* 179/2011 repealed 414/2002 from 1 Aug 2011 with no carry-over clause. It names the
+  organisation of electronic communications as a mobilisation measure but delegates no decree on
+  it (its only delegations go to the economy and environment ministries).
+* The electronic communications act 452/2021 § 94(1) now delegates "podrobnosti o prioritnom
+  spojení" to the **Ministry of Interior**. No such decree appears among the act's implementing
+  regulations (Dec 2026).
+* 164/2003 is still listed as in force. Its list of privileged users still names Slovenská
+  televízia and Slovenský rozhlas, abolished in 2011.
+
+Open question: on what basis do operators and authorities apply the 2003 list today, and has the
+interior ministry regulated priority connection in some other form?
 
 ## Next steps
 

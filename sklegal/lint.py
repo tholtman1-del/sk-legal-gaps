@@ -125,7 +125,8 @@ def lint_record(r: dict) -> list[Flag]:
     return flags
 
 
-_AMOUNTS = re.compile(r"(?:upravuj\w+|o\s+zvýšení|o\s+úprave|zvyšuj\w+)\s+(?:\w+\s+){0,2}sum", re.I)
+_AMOUNTS = re.compile(r"(?:upravuj\w+|o\s+zvýšení|o\s+úprave|zvyšuj\w+)\s+(?:\w+\s+){0,2}(?:sum|náhrad|dôchodk)",
+                      re.I)
 
 
 _PURE_REPEAL = re.compile(
@@ -142,10 +143,10 @@ def is_pure_repealer(r: dict) -> bool:
 def _lint_record_inner(r: dict) -> list[Flag]:
     if r.get("in_force") and _AMOUNTS.search(r.get("index_title") or ""):
         inner = [f for f in _lint_record(r) if f.severity != "info"]
-        if any(f.code == "BASIS_ACT_REPEALED" for f in inner):
+        if any(f.code in ("BASIS_ACT_REPEALED", "BASIS_GONE_WHILE_IN_FORCE") for f in inner):
             return [Flag("AMOUNT_ADJUSTMENT_SUPERSEDED", "info",
-                         "Adjusts amounts set by an act that has since been repealed; an adjustment cannot outlive "
-                         f"the amounts it adjusts ({'; '.join(f.detail[:120] for f in inner)})")]
+                         "Adjusts amounts under a power or an act that has since lapsed: a one-off adjustment, "
+                         f"spent once applied; later changes follow the new rules ({'; '.join(f.detail[:120] for f in inner)})")]
     if r.get("in_force") and past_year_in_title(r):
         inner = [f for f in _lint_record(r) if f.severity != "info"]
         if inner:
