@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture on the training of animal-protection inspectors: entry qualifications, a 36-hour preparatory course, the examination and examining board, certificates issued by the district office, refresher courses, and the inspector's duty to pay the costs of preparation and examination.",
+ "basis_assessment": [
+  {
+   "citation": "§ 37 ods. 1 písm. d) zákona NR SR č. 115/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (pôdohospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o odbornej príprave inšpektorov ochrany zvierat",
+   "notes": "Valid delegation when issued; it covers the organisation of training, examination and refresher courses. Act 115/1995 was repealed by Act 488/2002 from 1 Jan 2003 (later replaced by Act 39/2007), with no carry-over clause found."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "whole decree",
+   "regulation_quote": "Účelom odbornej prípravy inšpektorov ochrany zvierat ... je prehĺbiť ich vedomosti a zručnosti tak, aby boli odborne spôsobilí plniť svoje oprávnenia pri výkone kontroly dodržiavania právnych predpisov na úseku ochrany zvierat.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 37 ods. 1 písm. d) zákona č. 115/1995 Z. z.",
+   "delegation_quote": "Ministerstvo ustanoví všeobecne záväzným právnym predpisom podrobnosti o ... d) odbornej príprave inšpektorov ochrany zvierat",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Act 115/1995 ended on 31 Dec 2002 (repealed by Act 488/2002, itself replaced by Act 39/2007 on veterinary care), and the checks found no clause keeping this decree in force. The institution of animal-protection inspectors appointed by district offices, and the district offices (okresné úrady) with 'okresný veterinárny lekár' acting as chair, belong to the repealed framework. The decree is still listed as in force without any enabling provision. It is not void automatically, but nothing remains for it to implement.",
+   "practical_consequence": "Practically obsolete. The risk is confusion in the register and the theoretical application of exam fees and qualification rules without any statutory basis. Anyone charged the costs could raise the issue in court (Art. 144(2)), but the realistic remedy is an express repeal.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 2 ods. 4",
+   "regulation_quote": "Náklady na prípravu na skúšku a náklady na vykonanie skúšky uhrádza inšpektor; ... Úhradu nákladov na prípravu na skúšku a nákladov na vykonanie skúšky určenú okresným úradom je potrebné uhradiť najneskôr v deň začatia prípravy na skúšku a v deň skúšky",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 37 ods. 1 písm. d) zákona č. 115/1995 Z. z.",
+   "delegation_quote": "podrobnosti o ... d) odbornej príprave inšpektorov ochrany zvierat",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "A delegation to lay down 'details on training' covers the content, organisation and examination of the training, but not a new monetary obligation of the trainee towards the state, in an amount set by the district office at its discretion. Art. 13(1)(a) requires obligations to be imposed by statute or on its basis and within its limits. The supplied text of Act 115/1995 contains no rule that inspectors bear training costs.",
+   "practical_consequence": "Candidates for inspector were charged fees decided by the district office without a statutory basis. A candidate refused admission to the exam for non-payment could challenge the decision in administrative court, which could refer the provision under Art. 144(2). The amounts were probably small and the regime is now obsolete.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 37 of Act 115/1995 was supplied; the provisions establishing animal-protection inspectors, their appointment and any cost rule may be elsewhere in the act and could supply a basis for § 2(4) and § 3. Acts 488/2002 and 39/2007 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

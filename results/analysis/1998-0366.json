@@ -1,0 +1,64 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy on professional competence for licensed business in the energy sectors: education and practice requirements per sector, training, applications for the examination, examining boards and panels, the conduct and marking of the examination, exemption from the examination, the record, and certificates (valid five years).",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 8 zákona č. 70/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (hospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o kvalifikačných predpokladoch, výučbe a rozsahu skúšky odbornej spôsobilosti, zriaďovaní a činnosti skúšobných komisií a o osvedčeniach o odbornej spôsobilosti",
+   "notes": "Valid delegation, but limited to 'podrobnosti' within § 4(6)–(7), which make passing the examination a statutory condition of the certificate. Act 70/1998 was repealed by Act 656/2004 from 1 Jan 2005."
+  },
+  {
+   "citation": "zákon č. 455/1991 Zb. (whole-act reference in the title)",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "",
+   "notes": "Part of the cited act's title only."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 7 ods. 2 (and § 7 ods. 3 second sentence)",
+   "regulation_quote": "Predseda skúšobnej komisie môže uznať odbornú spôsobilosť bez skúšky tomu žiadateľovi o vydanie osvedčenia o odbornej spôsobilosti, ktorý preukáže, že a) dosiahol vedeckú hodnosť ... b) pracuje v štátnej správe v odvetví energetiky a má 12 rokov odbornej praxe ..., alebo c) je uznávaný odborník v odvetví energetiky ...",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 4 ods. 7 and ods. 8 zákona č. 70/1998 Z. z.",
+   "delegation_quote": "(7) Podmienkou na udelenie osvedčenia o odbornej spôsobilosti je úspešné vykonanie skúšky pred skúšobnou komisiou ustanovenou ministerstvom podľa tohto zákona a splnenie požiadavky vzdelania a požiadavky na odbornú prax ... (8) Podrobnosti o ... rozsahu skúšky odbornej spôsobilosti ... ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute makes successful completion of the examination a mandatory condition for the competence certificate, with no exception. The decree lets the board chair waive the examination for academics, civil servants with 12 years' practice, and anyone who is a 'recognised expert' shown by publications. A delegation to set 'details on the scope of the examination' cannot authorise dispensing with the examination itself. The decree therefore contradicts § 4(7). The 'uznávaný odborník' ground in (c) is also open-ended and discretionary.",
+   "practical_consequence": "Certificates, and on their basis energy licences (generation and distribution of electricity, gas and heat), could be granted to responsible representatives who never passed the statutory examination. A competitor or a party to licensing proceedings could challenge such a licence in administrative court and ask for an Art. 144(2) referral; the Constitutional Court would very likely find § 7(2) incompatible with the act. The regime ended with the repeal of Act 70/1998 in 2005, so the defect is largely historical, but certificates issued in 1998–2004 rested on it.",
+   "harm_potential": "medium",
+   "confidence": "high"
+  },
+  {
+   "provision": "§ 9 ods. 2 first sentence",
+   "regulation_quote": "Osvedčenie sa vydáva na obdobie piatich rokov.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 4 ods. 8 zákona č. 70/1998 Z. z.",
+   "delegation_quote": "Podrobnosti ... o osvedčeniach o odbornej spôsobilosti na podnikanie v energetických odvetviach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute grants the certificate once its conditions (examination, education, practice) are met and sets no time limit. Making it expire after five years adds a substantive restriction on the conditions for doing business, which under Art. 35(2) of the Constitution may be set by statute. 'Details on certificates' naturally covers their form and content, but it is doubtful that it covers limiting their validity, especially since the statute provides no procedure for renewal. A court could, however, read 'podrobnosti o osvedčeniach' to include validity, so the finding is uncertain.",
+   "practical_consequence": "Holders whose certificates expired could lose the basis for their licence or their responsible representative. A licence holder affected could challenge this in court (Art. 144(2) referral). The regime is now repealed.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "whole decree",
+   "regulation_quote": "podľa § 4 ods. 8 zákona č. 70/1998 Z. z. o energetike ... ustanovuje",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 4 ods. 8 zákona č. 70/1998 Z. z.",
+   "delegation_quote": "Podrobnosti o kvalifikačných predpokladoch, výučbe a rozsahu skúšky odbornej spôsobilosti ... ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Act 70/1998 ended on 31 Dec 2004 (Act 656/2004) and no carry-over clause was found. Professional competence for energy business is now governed by later energy acts (e.g. Act 251/2012) and their own implementing rules. The decree is still listed as in force without an enabling provision. It is not void automatically.",
+   "practical_consequence": "The decree is obsolete and confusing in the register, and it should be repealed. Low risk.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annexes on the content of training were not supplied. Act 656/2004 and the current energy act were not supplied; the repeal is taken from the automatic checks. Whether certificates issued under this decree were carried over by later legislation was not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

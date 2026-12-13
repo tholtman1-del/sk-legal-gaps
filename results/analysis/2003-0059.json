@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Education listing the types of schools and school facilities (special schools, boarding schools, schools with pupils with special needs, special educational and counselling facilities) whose staff involved in health care for children are paid on the health-care tariff scale and may receive a tariff increase of up to 15 % under the Public Service Act 313/2001.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 19 zákona č. 313/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo školstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "druhy škôl a školských zariadení na účely určenia tarifného platu podľa § 19 ods. 9 písm. e) a zvýšenia tarifného platu",
+   "notes": "Covers the decree. The statute refers to the increase 'podľa odseku 12', apparently a cross-reference error for § 19(14), which the decree uses; harmless. Act 313/2001 was repealed by Act 553/2003 from 1 Jan 2004."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 and § 2",
+   "regulation_quote": "Táto vyhláška určuje druhy škôl a školských zariadení, v ktorých sa ... zamestnancom podieľajúcim sa na zabezpečovaní poskytovania zdravotnej starostlivosti pre deti a mládež určuje tarifný plat podľa osobitného predpisu ...",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 19 ods. 19 zákona č. 313/2001 Z. z.",
+   "delegation_quote": "Druhy škôl a školských zariadení na účely určenia tarifného platu podľa odseku 9 písm. e) ... ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo školstva Slovenskej republiky.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Act 313/2001 ended on 31 Dec 2003 (Act 553/2003). Per the triage note, the new remuneration act has no equivalent rule and no carry-over clause. The decree was in effect for only ten months and has had nothing to implement since 2004, yet it is still listed as in force. Its footnotes also refer to repealed school legislation (Act 29/1984, Act 279/1993).",
+   "practical_consequence": "No live effect on pay, since tariff salaries are now set under Act 553/2003. Only the register is misleading, and the decree should be repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 553/2003 was not supplied; the absence of an equivalent rule is taken from the triage note. Part of § 19 of Act 313/2001 was shortened in the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

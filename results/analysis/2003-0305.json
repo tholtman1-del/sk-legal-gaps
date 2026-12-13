@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Pre-accession approximation regulation of the Government transposing Council Directive 92/102/EEC on identification and registration of pigs, sheep and goats: central register of holdings, holding registers kept by keepers, ear tags or tattoos, movement documentation and identification of imported animals.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva",
+   "notes": "Valid."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnejšia úprava veterinárnych požiadaviek vrátane identifikácie a registrácie zvierat",
+   "notes": "Valid when issued; Act 488/2002 later replaced by Act 39/2007."
+  },
+  {
+   "citation": "§ 18 ods. 1 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "druhy zvierat podliehajúce identifikácii a systém ich identifikácie a registrácie",
+   "notes": "Directly covers the register, keepers' records and marking duties."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex (transposed directive) and the referenced regulations 280/2003 and 304/2003 defining the species were not supplied. § 3(4) exempts small private keepers from the central register, although § 18(1) of the act says animals 'musia byť ... vedené v centrálnom registri zvierat'. The statute leaves the species and the system to the Government, and the exemption follows the directive, so this is not flagged. Status after the repeal of Act 488/2002 was not assessed beyond the automatic checks.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

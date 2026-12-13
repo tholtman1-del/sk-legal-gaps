@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Government regulation declaring the Pieniny National Park (re-delimitation): its area and boundaries, its protective zone, where the maps are deposited, the national nature reserves that remain part of it, and the repeal of the corresponding parts of the 1967 founding regulation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14 ods. 1 zákona NR SR č. 287/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "vyhlásenie národného parku nariadením",
+   "notes": "Covers § 1, § 3, § 4."
+  },
+  {
+   "citation": "§ 14 ods. 6 zákona NR SR č. 287/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o podmienkach ochrany národného parku a jeho ochranného pásma a vymedzenie hraníc",
+   "notes": "Covers boundaries of the park and its protective zone (annex)."
+  },
+  {
+   "citation": "§ 12 ods. 2 zákona NR SR č. 287/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "orgán ochrany prírody, which declares the protective zone 'spôsobom, akým vyhlasuje príslušnú kategóriu chráneného územia' (for a national park: the Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "vyhlásenie ochranného pásma národného parku",
+   "notes": "Covers § 2; the protective zone is declared together with the park, so the Government is the right issuer."
+  },
+  {
+   "citation": "§ 6 zákona NR SR č. 287/1994 Z. z.",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "levels of territorial protection (cited for subject matter)",
+   "notes": "Not a delegation; harmless."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the boundaries was not supplied. Act 543/2002 replaced Act 287/1994; per the automatic check its transitional clause deems protected areas declared earlier to be declared under the new act, so the regulation keeps a basis. Later changes to the park (e.g. re-declaration under Act 543/2002) were not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

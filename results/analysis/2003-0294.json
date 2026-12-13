@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Pre-accession approximation regulation of the Government transposing Council Directive 90/426/EEC on animal-health conditions for movements of equidae, intra-Community trade and imports from third countries: definitions, conditions for movement, disease-related bans, African horse sickness zones, documents and certificates, and import and transit rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva",
+   "notes": "Valid; the regulation stays within agriculture and veterinary matters."
+  },
+  {
+   "citation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnejšia úprava veterinárnych požiadaviek podľa § 3 ods. 1 (vrátane zdravotných požiadaviek pri premiestňovaní, požiadaviek na dovoz, veterinárnych kontrol a certifikácie) a informovanie Komisie",
+   "notes": "Covers the regulation in substance. Act 488/2002 was later replaced by Act 39/2007."
+  },
+  {
+   "citation": "§ 25 zákona č. 488/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "látky s hormonálnym účinkom a výnimky zo zákazu ich používania",
+   "notes": "Unrelated to the subject of the regulation (no provision deals with hormonal substances); apparently a miscitation, harmless because § 3(2) covers everything."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes (document and certificate models, tests) were not supplied. The regulation refers to other 2003 approximation regulations (293/2003, 295/2003, 309/2003) that were not supplied. Its continued relevance after EU accession and after the repeal of Act 488/2002 was not assessed beyond the automatic check, which notes that § 2(1)(k) of Act 19/2002 still exists.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

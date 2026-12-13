@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport, Posts and Telecommunications on 'prednostné spojenie' (priority telephone connections) in a crisis: lists the privileged users, the devices included, the application procedure with public telephone service providers, pricing and the providers' annual reporting to the ministry.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 4 zákona č. 414/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o organizácii telekomunikačných služieb (in economic mobilisation)",
+   "notes": "Valid delegation when issued and covers the decree. Act 414/2002 ended on 31 Jul 2011 (repealed by Act 179/2011) and, per the automatic checks, no carry-over clause exists."
+  },
+  {
+   "citation": "zákon č. 274/1993 Z. z. (whole-act reference in the title of 414/2002)",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "",
+   "notes": "Only part of the amending act's title; not relied on as a basis."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "whole decree (§ 1–3)",
+   "regulation_quote": "Prednostnými užívateľmi verejných telekomunikačných služieb, ktorí v období krízovej situácie využívajú prednostné spojenie ... sú: ... n) Slovenská televízia, o) Slovenský rozhlas",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 31 ods. 4 zákona č. 414/2002 Z. z.",
+   "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej republiky, ustanoví podrobnosti o organizácii dopravného zabezpečenia, organizácii telekomunikačných služieb ...",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree was validly issued under § 31(4) of Act 414/2002, but that act was repealed by Act 179/2011 from 1 Aug 2011, apparently without a clause keeping its implementing decrees in force. Per the triage note, Act 179/2011 contains no equivalent delegation to the transport ministry, and the current delegation on priority connections (§ 94(1) of Act 452/2021) is addressed to a different ministry (Interior) and has not been used. The decree still imposes duties on telecom providers (§ 3(2)–(5): processing applications, reporting to the ministry by 30 September) and still lists abolished bodies (Slovenská televízia, Slovenský rozhlas). It stays formally in force until repealed or annulled, but it no longer has the statutory basis that Art. 123 requires, and it relies on references to the repealed Act 195/2000.",
+   "practical_consequence": "In a real crisis, operators could dispute duties drawn only from this decree, and the list of privileged users is out of date. A provider sanctioned for non-compliance could raise the missing basis in court (Art. 144(2) referral), or a petition under Art. 130 could be filed. The more likely outcome is that the decree is simply not applied, which leaves crisis priority communications without a valid binding framework until the Interior Ministry issues a decree under Act 452/2021.",
+   "harm_potential": "medium",
+   "confidence": "high"
+  }
+ ],
+ "limitations": "Act 179/2011 and Act 452/2021 were not supplied; their content (absence of a carry-over clause, the § 94(1) delegation to the Interior Ministry) is taken from the automatic checks and triage note.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

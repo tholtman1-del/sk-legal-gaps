@@ -1,0 +1,52 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy on the conditions for connecting gas installations, supplying gas to final customers (households, small, medium and large customers, with advance payments and daily consumption diagrams) and metering gas.",
+ "basis_assessment": [
+  {
+   "citation": "§ 25 ods. 7 zákona č. 70/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (hospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnejšia úprava podmienok pripojenia, dodávok a merania plynu",
+   "notes": "Broad delegation covering connection procedure, supply and metering details. Act 70/1998 was repealed by Act 656/2004 from 1 Jan 2005."
+  },
+  {
+   "citation": "zákon č. 455/1991 Zb. (whole-act reference in the title)",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "",
+   "notes": "Part of the cited act's title only."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 3",
+   "regulation_quote": "Pri zmene odberateľa v tom istom odbernom mieste nový odberateľ uzavrie zmluvu a oznámi stav počítadla meradla najneskôr do ôsmich dní od prevzatia objektov ...; ak túto požiadavku nesplní, zodpovedá za celý odber odo dňa posledného odpočtu plynu vykonaného u predchádzajúceho odberateľa.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 25 ods. 7 zákona č. 70/1998 Z. z.",
+   "delegation_quote": "Podmienky pripojenia, dodávok a merania plynu podrobnejšie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree makes a new household customer liable, as a sanction for late notification, for gas consumed by the previous customer since the last reading. That is a civil-law liability for another person's debt, not a detail of connection, supply or metering. The statute bases billing on the contract and the customer's own metered consumption (§ 25(2)–(3)). Shifting liability for consumption before the new customer took over has no statutory anchor and imposes a duty beyond Art. 13(1)(a).",
+   "practical_consequence": "Suppliers could bill new occupants for their predecessors' consumption. A customer sued for payment could raise the defect before a civil court, which could refer under Art. 144(2) or simply refuse to apply the provision as lacking a statutory basis. The amounts per household are modest; the regime has been superseded since 2005.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "whole decree",
+   "regulation_quote": "Táto vyhláška ustanovuje podrobnosti o podmienkach a) pripojenia ..., b) dodávok plynu ..., c) merania odobratého plynu.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 25 ods. 7 zákona č. 70/1998 Z. z.",
+   "delegation_quote": "Podmienky pripojenia, dodávok a merania plynu podrobnejšie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Act 70/1998 ended on 31 Dec 2004 (Act 656/2004) with no carry-over clause. Acts 656/2004 and 251/2012 regulate gas connection and supply themselves, together with operators' technical conditions and ÚRSO rules. The decree is still listed as in force but has no enabling provision, and its 'supplier' model (one company doing both distribution and supply) no longer matches the unbundled market.",
+   "practical_consequence": "Mostly obsolete, but because it is still listed as in force a supplier or customer could cite it in a billing dispute, for example on estimated consumption (§ 7(4)–(5)). A court would most likely apply the current act instead. It should be repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annexes (application forms) were not supplied. Acts 656/2004 and 251/2012 were not supplied; the repeal and replacement are taken from the automatic checks. The Civil Code rules that might independently support § 4(3) (e.g. on unjust enrichment) were not considered.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

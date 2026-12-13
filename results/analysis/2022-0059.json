@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Government regulation ordering economic mobilisation measures for the extraordinary situation caused by the mass influx of refugees from Ukraine (March 2022): organisation of production and services (emergency accommodation, drinking water), health, transport and social provision, labour duty, requisition of goods and accommodation (vecné plnenie), broadcasting time for public information, and financing from the state budget reserve.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 4 zákona č. 179/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (na návrh ministerstva hospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "nariadenie vykonávania opatrení HM podľa § 5 písm. b), c), e), h), k), o), p), r), t), v) aj v čase mimoriadnej situácie",
+   "notes": "The automatic check missed the empowerment ('môže vláda ... nariadiť'). Covers § 2 (§ 5(b)), § 4 (§ 5(h)), § 6 (§ 5(r)), § 7 (§ 5(t)) and § 8 (§ 5(v)) in an extraordinary situation."
+  },
+  {
+   "citation": "§ 7 ods. 6 zákona č. 179/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (na návrh ministerstva hospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "v období mimoriadnej situácie nariadenie opatrení HM podľa § 5 písm. g), h), j), m), aa), ab), ac)",
+   "notes": "Covers § 3 (§ 5(g)) and § 5 (§ 5(m))."
+  },
+  {
+   "citation": "§ 8 písm. b) zákona č. 179/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (na návrh ministerstva hospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "nariadenia vlády na vykonanie opatrení HM podľa § 7 ods. 4 až 7 a o financovaní opatrení HM v období krízovej situácie",
+   "notes": "Covers the form of the act and § 9 (financing)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 7 and § 8 of Act 179/2011 were supplied. The provisions the regulation relies on for duties and sanctions, namely § 5 (catalogue of measures), § 9, § 10, § 16–22 (orders, labour duty, requisition, exemptions) and § 32(2) (fines), were not, so it could not be verified that the duty to accept a written order on pain of a fine (§ 6(2), § 7(5)), the duty of employees to remain in employment (§ 6(3)) and the wage guarantee (§ 6(5)) merely restate the act. Each of them refers expressly to a provision of the act. Whether the declared extraordinary situation was validly declared under Act 42/1994 was not examined.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

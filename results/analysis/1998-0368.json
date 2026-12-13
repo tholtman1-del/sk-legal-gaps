@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy (1998) specifying, by reference to annexes, which data licence-holders in electricity, gas and heat must submit to the ministry for state regulation, the annual deadline (30 April) and how the data are checked.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 9 zákona č. 70/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (hospodárstva) – presumed; the delegating sentence is cut off in the material",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "data that the listed categories of licence-holders (a)–(e) must provide for state regulation; presumably the scope of data, procedure and checks",
+   "notes": "The supplied text of § 10(9) stops after the list (a)–(e); the operative sentence (duty to submit data and the delegation) is not shown, so its exact wording cannot be verified. The list of addressees is, however, complete: (e) covers only 'výrobu tepla pri výkone 5 MW tepelných a viac'. Act 70/1998 was repealed by Act 656/2004 from 1 Jan 2005; the provision no longer exists."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 5",
+   "regulation_quote": "Držiteľ licencie na výrobu alebo rozvod tepla s celkovým výkonom 5 MW tepelných a viac predkladá ministerstvu údaje v rozsahu ustanovenom v prílohách č. 1, 2, 3, 6, 7 a 14.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 10 ods. 9 písm. e) zákona č. 70/1998 Z. z.",
+   "delegation_quote": "(9) Držitelia licencie ... e) na výrobu tepla pri výkone 5 MW tepelných a viac",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute closes the circle of licence-holders subject to the reporting regime: for heat it lists only producers ('výrobu tepla') of 5 MW and more. The decree extends the reporting duty to holders of a licence for heat distribution ('rozvod tepla'), a category the statute does not name, although for electricity and gas it expressly distinguishes production and distribution. A decree under Art. 123 cannot add addressees of a duty; under Art. 13(1)(a) obligations need a statutory basis. No other supplied enabling clause (§ 34(4) metering of heat, § 36(4) technical requirements) covers data reporting to the ministry.",
+   "practical_consequence": "Heat distributors were required to submit annual data to the ministry without a statutory duty to do so. A distributor sanctioned for not reporting could challenge the duty in court and the court could refer under Art. 144(2); a petition under Art. 130 would also be possible. Practically moot since Act 70/1998 was repealed in 2005, and the data reporting has no direct sanction shown in the material.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "whole decree (§ 1, § 2)",
+   "regulation_quote": "podľa § 10 ods. 9 zákona č. 70/1998 Z. z. o energetike ... ustanovuje",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 10 ods. 9 zákona č. 70/1998 Z. z.",
+   "delegation_quote": "(9) Držitelia licencie a) na výrobu elektriny v zariadení s celkovým elektrickým výkonom 5 MW a viac, ...",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Act 70/1998 ended on 31 Dec 2004 (repealed by Act 656/2004) and the automatic checks found no carry-over clause. The reporting system for state regulation by the Ministry of Economy was replaced by regulation by ÚRSO under later energy and regulatory acts. The decree is still listed as in force, although the statutory duty and delegation it implements no longer exist. Slovak law does not void it automatically; it stays formally valid until repealed or annulled.",
+   "practical_consequence": "No live duty can realistically be enforced, since the ministry no longer performs this state regulation. The harm is an obsolete decree shown as in force in the register, which could mislead. It should be expressly repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The text of § 10(9) of Act 70/1998 is truncated after point (e); the operative sentence with the reporting duty and the delegation is not supplied. Annexes are not supplied. The repealing Act 656/2004 and any transitional provisions in sibling acts were not supplied; the repeal is taken from the automatic checks.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

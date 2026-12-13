@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government regulation delimiting the territory of the heritage reserves (pamiatkové rezervácie) Vlkolínec, Špania Dolina and Osturňa (in annexes) and stating where the maps are deposited.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16 ods. 2 zákona č. 49/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (na návrh ministerstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "vyhlásenie pamiatkovej rezervácie nariadením a vymedzenie jej územia",
+   "notes": "The automatic check missed the empowerment ('vyhlasuje ... vláda nariadením, v ktorom vymedzí jej územie'). Covers the regulation."
+  },
+  {
+   "citation": "§ 20 ods. 1 zákona č. 49/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (for heritage reserves)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "zmena alebo zrušenie vyhlásenia pamiatkovej rezervácie",
+   "notes": "Relevant if the regulation re-delimits reserves declared earlier; covers that."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes with the boundaries were not supplied. Whether earlier declarations of these reserves were properly changed or replaced (the regulation contains no repeal clause) could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

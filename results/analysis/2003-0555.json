@@ -1,0 +1,75 @@
+{
+ "regulation_summary": "Decree of the Ministry of Interior implementing the Firearms Act 190/2003: scope and conduct of the competence examination for a firearms licence and crediting of prior qualifications; content and keeping of record books for weapons, ammunition, powder and primers by licence and permit holders; storage of ammunition, powder and primers; first-aid kit at shooting ranges; securing weapons during public exhibitions; and the content of the police receipt for weapons submitted before deactivation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14 zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (vnútra)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "spôsob vedenia a náležitosti záznamovej knihy o predaji zbraní kategórie D",
+   "notes": "Covers § 5(2)(c) and § 5(4)(d). According to the automatic check, § 14 no longer reads as a delegation in the current version; whether the record-book delegation moved elsewhere was not checked."
+  },
+  {
+   "citation": "§ 21 ods. 11 zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (vnútra)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o rozsahu a spôsobe vykonania skúšky odbornej spôsobilosti a spôsobe započítania namiesto skúšky alebo jej časti",
+   "notes": "Covers § 2–4."
+  },
+  {
+   "citation": "§ 28 ods. 1 písm. k) zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (vnútra)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "náležitosti a spôsob vedenia záznamovej knihy streliva držiteľa skupiny F zbrojného preukazu",
+   "notes": "Covers § 5(10) and the related parts of § 6."
+  },
+  {
+   "citation": "§ 35 ods. 6 zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (vnútra)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "spôsob a rozsah vedenia evidencie držiteľa zbrojnej licencie podľa § 35 ods. 1 písm. k)",
+   "notes": "Covers the licence holders' record books in § 5 and § 6. The text of § 35(1)(k) was not supplied."
+  },
+  {
+   "citation": "§ 36 ods. 1 písm. d) zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (vnútra)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podmienky prechovávania alebo skladovania streliva, strelného prachu alebo zápaliek zodpovednou osobou držiteľa zbrojnej licencie",
+   "notes": "Covers § 7."
+  },
+  {
+   "citation": "§ 51 ods. 2 zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (vnútra)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "obsah lekárničky prvej pomoci na strelnici",
+   "notes": "Covers § 8."
+  },
+  {
+   "citation": "§ 57 ods. 4 zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (vnútra)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podmienky zabezpečenia zbrane alebo streliva proti zneužitiu, strate alebo odcudzeniu pri verejnom vystavovaní",
+   "notes": "Covers § 9; the exhibitor's list of exhibited weapons (§ 9(3)–(4)) can be seen as a security condition."
+  },
+  {
+   "citation": "§ 58 ods. 4 zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "duty to submit a weapon for forensic examination before deactivation (cited for subject matter)",
+   "notes": "Not a delegation. § 10 sets only the content of a receipt issued by the police unit, which imposes no duty on private persons."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes (exam scope, exam rules, first-aid kit) were not supplied. § 35(1)(k), § 47 and § 57(2) of Act 190/2003 were not supplied. § 10 (content of the police receipt) has no express delegation, but it binds only the police and is not flagged. § 5(11)–(12) impose powder and primer record books on 'oprávnené osoby' without naming them; if these include permit holders other than group F, coverage by § 28(1)(k) (ammunition only) would be doubtful. That could not be resolved from the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

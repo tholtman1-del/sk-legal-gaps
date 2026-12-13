@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance on tax stamps for consumer packaging of tobacco products: security paper and inks, identification number and 2D code, security printing, size, state emblem and markings by product type, and the price of the stamp (EUR 1.95 per 1 000 pieces excl. VAT).",
+ "basis_assessment": [
+  {
+   "citation": "§ 9 ods. 14 zákona č. 106/2004 Z. z. v znení zákona č. 381/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "náležitosti, údaje, grafické prvky a vyhotovenie kontrolnej známky, jej rozmer a cena",
+   "notes": "In the version in force on the issue date (20140301), § 9(14) still had other content. The delegation was inserted by Act 381/2013, already promulgated and effective from 1 Oct 2014, the same day as the decree. Issuing in advance is not a defect. Together with § 9b(2) (price set by the commission and laid down by decree under § 9(14)), it covers § 1 and § 2 fully."
+  },
+  {
+   "citation": "§ 11 ods. 1 zákona NR SR č. 18/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "cenový orgán podľa § 20 ods. 1 písm. a) až c) (including the ministry)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "rozsah regulácie cien",
+   "notes": "Additional basis for regulating the stamp price; redundant given § 9(14) and § 9b(2)."
+  },
+  {
+   "citation": "§ 20 ods. 1 písm. a) zákona NR SR č. 18/1996 Z. z.",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "designates the ministry as a price authority (competence, not delegation)",
+   "notes": "Cited for competence; harmless."
+  },
+  {
+   "citation": "§ 20 ods. 2 zákona NR SR č. 18/1996 Z. z.",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "tasks of the ministry in price matters",
+   "notes": "Cited for competence; harmless."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the price of EUR 1.95 per 1 000 matches what the commission under § 9b(2) actually decided cannot be checked from the material. Part of § 9 of Act 106/2004 was shortened in the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

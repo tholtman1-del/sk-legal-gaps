@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation (transposing Directive 2000/53/EC) setting binding targets and deadlines for reuse and recovery, and for reuse and recycling, of end-of-life vehicles, by reference to annex 1.",
+ "basis_assessment": [
+  {
+   "citation": "§ 50 ods. 1 zákona č. 223/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o termínoch a limitoch opätovného použitia, zhodnotenia a recyklácie starých vozidiel",
+   "notes": "Covered the regulation fully when issued. Per the automatic checks, Act 79/2015 repealed the operative part of Act 223/2001 from 1 Jan 2016; § 50(1) no longer exists, and the targets are now in the annex of Act 79/2015."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 and annex 1",
+   "regulation_quote": "Záväzné limity a termíny pre rozsah opätovného použitia častí starých vozidiel a zhodnocovania odpadov ... sú ustanovené v prílohe č. 1.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 50 ods. 1 zákona č. 223/2001 Z. z.",
+   "delegation_quote": "... podrobnosti o termínoch a limitoch ustanoví nariadenie vlády Slovenskej republiky.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute this regulation implements (Act 223/2001, § 50(1)) has not been in force since 1 Jan 2016, and Act 79/2015 sets the same targets directly in its own annex, apparently without a carry-over clause or an express repeal of this regulation. A government regulation needs no specific delegation (Art. 120(1)), but it must implement a statute in force. This one now only duplicates statutory content, and its footnotes refer to repealed provisions of Act 223/2001.",
+   "practical_consequence": "No practical harm as long as the targets match those in Act 79/2015; if they ever diverge, the statute prevails. The register lists a redundant regulation as in force, which should be repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annex 1 and Act 79/2015 (its § 136 and annex with targets) were not supplied; the repeal and duplication are taken from the triage note.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

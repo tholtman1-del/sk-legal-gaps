@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Joint decree of the Ministry of Defence and the Ministry of Interior naming the departments of those ministries that issue certificates proving facts needed to count periods of employment under § 8a of the Social Security Act 100/1988 (special cases).",
+ "basis_assessment": [
+  {
+   "citation": "§ 162a ods. 3 zákona č. 100/1988 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo obrany SR a Ministerstvo vnútra SR (jointly)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "určenie orgánu, ktorý vydáva osvedčenie o skutočnostiach potrebných na započítanie doby zamestnania podľa § 8a",
+   "notes": "The automatic check missed the delegation: 'orgánu určeného všeobecne záväzným právnym predpisom Ministerstva obrany ... a Ministerstva vnútra' is an express delegation to the two issuers. It covers § 1 and § 2 fully. Act 100/1988 was repealed by Act 461/2003 from 1 Jan 2004."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 and § 2 (whole decree)",
+   "regulation_quote": "Orgánom oprávneným vydávať osvedčenia o započítavaní doby zamestnania podľa § 8a ods. 1 písm. a) a c) zákona je Ministerstvo obrany Slovenskej republiky, oddelenie pre vydávanie osvedčení.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 162a ods. 3 zákona č. 100/1988 Zb.",
+   "delegation_quote": "Skutočnosti potrebné na započítanie doby zamestnania podľa § 8a sa preukazujú osvedčením orgánu určeného všeobecne záväzným právnym predpisom Ministerstva obrany Slovenskej republiky a Ministerstva vnútra Slovenskej republiky.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree was validly issued, but Act 100/1988 (including § 8a and § 162a) was repealed by Act 461/2003 from 1 Jan 2004, apparently without a clause keeping this decree in force. It is still listed as in force, although the delegation and the § 8a periods it refers to now exist only through the transitional rules of the new social insurance act (not supplied). It also names internal units ('oddelenie pre vydávanie osvedčení', 'útvar personálnej práce a vzdelávania') that probably no longer exist under those names. The decree is not void automatically; it remains formally in force until repealed.",
+   "practical_consequence": "Low practical impact: claims based on pre-1990 periods are handled under Act 461/2003, and the ministries can still issue certificates as evidence. The obsolete decree in the register can mislead applicants about which body certifies such periods. It should be repealed or replaced if the new act still requires such certificates.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 461/2003 and its transitional provisions on proving periods before 2004 were not supplied; the absence of a carry-over clause is taken from the automatic checks. § 8a of Act 100/1988 was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

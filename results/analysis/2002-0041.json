@@ -1,0 +1,72 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture with detailed plant-health rules under Act 285/1995: continuous plant-health control and registration of producers, importers and exporters; measures against the spread of harmful organisms; declaring quarantine; phytosanitary certificates; import, export and transit controls and inspection points; consignments for scientific purposes; plant passports and protected zones; qualifications of phyto-inspectors.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3a ods. 10 zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (pôdohospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "zoznam rastlín pod sústavnou rastlinolekárskou kontrolou, podrobnosti o jej vykonávaní, registrácii, registri a evidencii",
+   "notes": "Inserted by Act 471/2001; in force on the decree's effective date (version 20020101). Covers § 1, § 4, § 15–16."
+  },
+  {
+   "citation": "§ 4 ods. 4 zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "fytosanitárne podmienky na povolenie dovozu, vývozu a prevozu",
+   "notes": "Covers § 5–8, § 11–12, § 14."
+  },
+  {
+   "citation": "§ 4a ods. 3 zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "zoznamy škodlivých organizmov, zásielok a krajín, osobitné karanténne požiadavky a zaobchádzanie so zásielkami",
+   "notes": "Covers annexes and § 9–10, § 17."
+  },
+  {
+   "citation": "§ 5 ods. 9 zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "miesta a podrobnosti rastlinolekárskej kontroly, prieskum, evidencia, predchádzanie, kontrola a likvidácia škodlivých organizmov",
+   "notes": "Covers § 2, § 8, § 13."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "kvalifikácia a kvalifikačná príprava (fytoinšpektorov a odborných činností)",
+   "notes": "Covers § 18."
+  },
+  {
+   "citation": "§ 23 ods. 3 zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o vyhlásení a zrušení karantény",
+   "notes": "Covers § 3. All delegations came from Act 471/2001, which was promulgated before issue and in force on the effective date. Act 285/1995 was repealed by Act 193/2005 from 1 Jun 2005."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "whole decree",
+   "regulation_quote": "podľa § 3a ods. 10, § 4 ods. 4, § 4a ods. 3, § 5 ods. 9, § 22 ods. 6 a § 23 ods. 3 zákona Národnej rady Slovenskej republiky č. 285/1995 Z. z. ... ustanovuje",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 3a ods. 10, § 4 ods. 4, § 4a ods. 3, § 5 ods. 9 zákona č. 285/1995 Z. z.",
+   "delegation_quote": "Ministerstvo všeobecne záväzným právnym predpisom ustanoví miesta na vykonanie kontroly podľa odseku 1, ... ako aj podrobnosti o predchádzaní, kontrole a likvidácii škodlivých organizmov.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Act 285/1995 ended on 31 May 2005 (Act 193/2005), which was itself replaced by Act 405/2011, and the checks found no carry-over clause. Plant health is now governed by directly applicable EU Regulations 2016/2031 and 2017/625. The decree was never repealed and is still listed as in force, with duties on producers and importers (registration, sample transport at their own cost, plant-passport costs) but no enabling provision. It is not void automatically, but EU law takes precedence and nothing in national law supports it.",
+   "practical_consequence": "Operators and the control institute apply EU law and the current national act, so actual harm is unlikely. An operator could still be confronted with obsolete national duties, which would create legal uncertainty. The decree should be expressly repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The regulation text was read in part (section headings and the provisions on costs and duties); annexes were not supplied. Acts 193/2005 and 405/2011 were not supplied; the repeal is taken from the automatic checks.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

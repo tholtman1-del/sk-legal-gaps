@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Government regulation implementing several provisions of the Civil Code: the liability cap for valuables brought into accommodation and similar premises (§ 434), adequate funeral costs (§ 449), the rate of default interest and default fee (§ 517), and the definition of minor repairs and ordinary maintenance costs borne by flat tenants (§ 687).",
+ "basis_assessment": [
+  {
+   "citation": "§ 434 ods. 1 Občianskeho zákonníka",
+   "is_valid_delegation": true,
+   "addressee": "vykonávací predpis (unspecified issuer)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "výška, do ktorej sa zodpovedá za klenoty, peniaze a iné cennosti",
+   "notes": "The words 'do výšky ustanovenej vykonávacím predpisom' are an express reference to an implementing regulation; the automatic check missed it. A government regulation under Art. 120(1) can fill it."
+  },
+  {
+   "citation": "§ 449 ods. 2 Občianskeho zákonníka",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "primerané náklady spojené s pohrebom (cited for subject matter)",
+   "notes": "Not a delegation, but a government regulation needs none under Art. 120(1); it may implement the term 'primerané náklady' as long as it stays within the statute."
+  },
+  {
+   "citation": "§ 517 ods. 2 Občianskeho zákonníka",
+   "is_valid_delegation": true,
+   "addressee": "vykonávací predpis (unspecified issuer)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "výška úrokov z omeškania a poplatku z omeškania",
+   "notes": "Express delegation; covers § 3, § 4 and § 10(2)."
+  },
+  {
+   "citation": "§ 687 ods. 2 Občianskeho zákonníka",
+   "is_valid_delegation": true,
+   "addressee": "osobitný predpis (unspecified issuer)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "pojem drobných opráv a nákladov spojených s bežnou údržbou bytu",
+   "notes": "Express reference to a special regulation; covers § 5–9."
+  }
+ ],
+ "findings": [],
+ "limitations": "The regulation text supplied is the original 1995 wording; later amendments (e.g. to the interest rate) were not reviewed. § 2(2) sets a fixed ceiling (20 000 Sk) on tombstone and grave costs as part of 'primerané náklady spojené s pohrebom'. This concretises an indeterminate statutory term in a government regulation under Art. 120(1) and is not flagged, but a court could see the ceiling as restricting the statutory right to adequate compensation. The regulation and the Civil Code are both due to end on 30 Jun 2027 (Act 260/2026); that act was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

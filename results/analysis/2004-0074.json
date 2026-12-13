@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Pre-accession approximation regulation of the Government (transposing Commission Directive 94/3/EC) on notifications of interceptions of consignments or harmful organisms from third countries: definition, the form of notification, and the duty of the control institute and the ministry to notify the exporting country, other member states, the Commission and EPPO.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva",
+   "notes": "Valid."
+  },
+  {
+   "citation": "§ 30b zákona NR SR č. 285/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "nariadenie na vykonanie článku 78 Európskej dohody o pridružení",
+   "notes": "An express authorisation of the Government, which the automatic check missed. Act 285/1995 was repealed in 2005."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes and Regulation 75/2004 were not supplied. The regulation imposes duties only on state bodies (control institute, ministry), so no Art. 13 issue arises. Its relevance after accession and after the repeal of Act 285/1995 was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}

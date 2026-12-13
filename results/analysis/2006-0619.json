@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance laying down (in an annex) the form for the monthly report by holders of a permit to sell spirits in consumer packaging on spirits received, dispatched and in stock.",
+ "basis_assessment": [
+  {
+   "citation": "§ 44 ods. 19 zákona č. 105/2004 Z. z. (v znení zákona č. 278/2006 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (financií)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "vzor tlačiva na oznamovanie údajov podľa § 44 ods. 18",
+   "notes": "The provision is not in the version in force on the issue date (20060701) but is in the version in force from 1 Jan 2007, the decree's effective date. It was inserted by Act 278/2006, which had already been promulgated, so issuing the decree in advance with the same effective date is not a defect. Per the triage note, Act 52/2009 deleted both the reporting duty and the delegation from 1 Mar 2009."
+  },
+  {
+   "citation": "zákon č. 467/2002 Z. z. (whole-act reference in the title)",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "",
+   "notes": "Part of the cited act's title only."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 and annex",
+   "regulation_quote": "Vzor tlačiva oznámenia o množstve prijatého a vydaného liehu a stave zásob liehu v spotrebiteľskom balení je uvedený v prílohe.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 44 ods. 19 zákona č. 105/2004 Z. z.",
+   "delegation_quote": "Držiteľ povolenia na predaj oznamuje údaje podľa odseku 18 za kalendárny mesiac na tlačive, ktorého vzor ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Per the triage note, Act 52/2009 abolished the monthly reporting duty in § 44(18) and the form delegation in § 44(19) from 1 Mar 2009, and its transitional clause drops pending fines for that duty. Act 105/2004 itself is no longer the spirits excise act in force. The decree, which only prescribes a form for a duty that no longer exists, is still listed as in force.",
+   "practical_consequence": "Nothing remains to apply it to; no one can be sanctioned for not using the form. The obsolete entry should be removed by express repeal.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 52/2009 and the later spirits excise act were not supplied; the abolition of the duty is taken from the triage note. Act 278/2006 was not supplied, so its promulgation date is inferred from the citation in the opening formula. The annex (form) was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A001"
+ }
+}
