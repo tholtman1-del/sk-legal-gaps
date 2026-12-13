@@ -1,0 +1,79 @@
+from datetime import date
+from pathlib import Path
+
+import pytest
+
+from sklegal import parse as P
+from sklegal.lint import lint_record
+
+FX = Path(__file__).parent / "fixtures"
+
+
+def test_regulation_header_and_citations():
+    r = P.parse_regulation((FX / "regulation.html").read_text(encoding="utf-8"), "5/2020")
+    assert r.kind_label == "VYHLÁŠKA"
+    assert r.issued_on == "2019-12-27"
+    assert [(c.target, c.anchor) for c in r.citations] == [
+        ("338/2000", "paragraf-20c.odsek-5"), ("514/2009", "paragraf-36.odsek-2.pismeno-e")]
+    assert r.citations[1].is_range and not r.citations[0].is_range
+    assert r.relations["Predpis vykonáva"] == ["338/2000"]
+    assert "§ 1" in r.body and "(1) Táto vyhláška sa vzťahuje na" in r.body and "a) pravidelnú dopravu," in r.body
+
+
+def test_history_and_version_selection():
+    vs = P.parse_history((FX / "statute.html").read_text(encoding="utf-8"))
+    assert [v.version for v in vs] == ["vyhlasene_znenie", "20010101", "20200101"]
+    assert vs[2].amended_by == "473/2019" and vs[2].valid_to is None
+    assert P.version_on(vs, date(2019, 12, 27)).version == "20010101"
+    assert P.version_on(vs, date(2026, 1, 1)).version == "20200101"
+    assert P.version_on(vs, date(1999, 1, 1)) is None
+
+
+def test_lead_texts_find_delegation_above_cited_letter():
+    doc = P._doc((FX / "statute.html").read_text(encoding="utf-8"))
+    el = P.find_element(doc, "paragraf-15.odsek-8.pismeno-a")
+    assert not P.is_delegation(P.element_text(el))
+    assert any(P.is_delegation(t) for t in P.lead_texts(el))
+
+
+def test_find_delegations_skips_references():
+    ds = P.find_delegations((FX / "statute.html").read_text(encoding="utf-8"))
+    assert [d.anchor for d in ds] == ["paragraf-15.odsek-8"]
+    assert ds[0].heading == "Povinnosti dopravcu"
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("Podrobnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.", True),
+    ("Vláda nariadením ustanoví výšku poplatku.", True),
+    ("Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia v oblasti", True),
+    ("Vláda môže prijať nariadením jedno alebo viac z týchto opatrení:", True),
+    ("Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov vyhlasuje uverejnením úplného znenia "
+     "a ktorý vydá ministerstvo, ustanoví", True),
+    ("povinnosti ustanovené týmto zákonom alebo všeobecne záväzným právnym predpisom vydaným na jeho vykonanie", False),
+    ("Dopravca je povinný dodržiavať prepravný poriadok.", False),
+    ("Úrad určí cenu rozhodnutím. Vyhláška sa nevzťahuje na", False),
+])
+def test_is_delegation(text, expected):
+    assert P.is_delegation(text) is expected
+
+
+def test_anchor_label():
+    assert P.anchor_label("paragraf-36.odsek-2.pismeno-e") == "§ 36 ods. 2 písm. e)"
+
+
+def _record(**over):
+    base = {"id": "1/2026", "kind": "vyhlaska", "in_force": True, "index_title": "",
+            "regulation": {"preamble": "Ministerstvo ustanovuje:", "relations": {}}, "citations": []}
+    return base | over
+
+
+def test_lint_flags():
+    codes = lambda r: {f.code for f in lint_record(r)}
+    assert "NO_PROVISION_CITED" in codes(_record())
+    missing = {"target": "1/2000", "anchor": "paragraf-9", "label": "§ 9", "text": "§ 9",
+               "checks": [{"version": "20200101", "found": False}]}
+    assert "CITED_PROVISION_MISSING" in codes(_record(citations=[missing]))
+    gone = {"target": "1/2000", "anchor": "paragraf-9", "label": "§ 9", "text": "§ 9", "current_found": False,
+            "checks": [{"version": "20200101", "found": True,
+                        "unit_text": "Podrobnosti ustanoví ministerstvo vyhláškou."}]}
+    assert codes(_record(citations=[gone])) == {"BASIS_GONE_WHILE_IN_FORCE"}

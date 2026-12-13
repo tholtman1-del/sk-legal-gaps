@@ -1,0 +1,139 @@
+# sk-legal-gaps
+
+Screen Slovak secondary legislation (government regulations, ministerial decrees) for
+provisions that may lack a valid statutory basis. This is a Slovak replication of Felix Ringe
+and Linus Folkerts' **"Legal Exploits"** (Oct 2026), which used LLMs to find German regulations
+whose provisions are not covered by the enabling act they cite. The study was covered by
+[The Register](https://www.theregister.com/ai-and-ml/2026/11/02/ai-could-break-legal-systems-by-finding-previously-hidden-loopholes/5307066).
+
+> **Output = candidates for expert review, not legal conclusions.** Read
+> [`docs/LEGAL_BACKGROUND.md`](docs/LEGAL_BACKGROUND.md) (how the German test translates to
+> Slovak law, and where it does not) and [`DISCLOSURE.md`](DISCLOSURE.md) before sharing anything.
+
+## What is being looked for
+
+Under **Art. 123** of the Slovak Constitution, a ministry may issue a decree (*vyhláška*) only
+"on the basis and within the limits of statutes, if empowered by statute". Under **Art. 120**,
+a government regulation must implement a statute. Each such instrument opens with a formula
+citing its enabling provision: *"Ministerstvo … podľa § 20c ods. 5 zákona č. 338/2000 Z. z.
+ustanovuje:"*.
+
+The tool asks, for every provision (and, for amending regulations, every amendment point):
+**does a delegation to this issuer, in the version of the act in force at the time, actually
+cover it?**
+
+Gap types range from material (`NO_STATUTORY_BASIS`, `EXCEEDS_DELEGATED_SCOPE`, `WRONG_ISSUER`,
+`OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW`, …) to formal (`MISCITED_BASIS`) and uncertain
+(`BASIS_LATER_REPEALED`).
+
+One important difference from Germany: Slovakia has **no constitutional duty to cite**
+comparable to Art. 80(1) sentence 3 of the Basic Law, and **no automatic nullity**. Only the
+Constitutional Court can strip a provision of effect. So miscitations rank low, and the
+consequences the tool reports are framed as "who could raise this, and how".
+
+## Pipeline
+
+```
+Slov-Lex static portal ──crawl──▶ data/records/*.json ──lint──▶ data/lint.json
+ (year index, version history,     regulation + cited provisions        deterministic flags,
+  consolidated texts by date)      at issue & effective date +          used to order the queue
+                                   all enabling clauses in cited acts
+                                                │
+                                   analyze (LLM, analyst) ──▶ data/analysis/*.json
+                                                │                candidate findings, quoted
+                                   verify  (LLM, sceptic)  ──▶ data/verify/*.json
+                                                │                CONFIRMED / WEAKENED / REBUTTED
+                                   report  ──────────────────▶ reports/candidates.md
+                                                                 high-harm items withheld
+```
+
+1. **`crawl`**: reads `static.slov-lex.sk` (robots.txt allows crawling), one request per
+   second by default, with every response cached in `data/cache/`. For each regulation it
+   records:
+   * the published text and the opening formula's machine-readable links to the enabling
+     provisions (e.g. `#paragraf-20c.odsek-5`);
+   * for each cited act, the consolidated version in force **on the issue date and on the
+     effective date** (they often differ: decree 5/2020 was issued on 27 Dec 2019 and cites
+     provisions that only took effect on 1 Jan 2020);
+   * the text of each cited provision, its lead-in, and its enclosing §;
+   * every enabling clause in those acts, to spot a basis that exists but was not cited, or is
+     missing altogether;
+   * whether the cited provision still exists in the act's current version.
+2. **`lint`**: deterministic checks that need no model:
+   * `NO_PROVISION_CITED`;
+   * `CITED_PROVISION_MISSING` (the anchor exists in no relevant version);
+   * `CITED_PROVISION_NOT_ENABLING` (no enabling language in the cited unit, its lead-ins or
+     its §);
+   * `BASIS_GONE_WHILE_IN_FORCE`;
+   * `RELATION_NOT_CITED`.
+3. **`analyze`**: Claude reads the regulation against its delegations, provision by provision,
+   and returns schema-validated JSON. Each finding includes the regulation quote, the
+   delegation quote, the gap type, the realistic Slovak-law consequence, harm potential and
+   confidence. The prompt favours precision: "most regulations have no gap".
+4. **`verify`**: a second, adversarial pass argues the ministry's side. It considers an
+   uncited basis, Art. 120(1), EU law, non-normative provisions, and data artefacts (wrong
+   version, renumbering, partially shown letter ranges). It assigns a verdict and a list of
+   checks a human must make.
+5. **`report`**: a ranked Markdown report. Candidates rated high harm are listed by id only,
+   for private disclosure.
+
+## Quick start
+
+```bash
+pip install -e '.[test]'
+pytest -q
+
+sklegal crawl --years 2024-2026            # ~4 s per regulation (network-bound), cached
+sklegal lint                               # seconds
+sklegal analyze --limit 5 --dry-run        # write prompts to data/prompts/, no API call
+
+# Model stages need Claude API credentials:
+ant auth login                             # or: export ANTHROPIC_API_KEY=...
+sklegal analyze --min-score 2 --limit 20   # live, streamed; lint-flagged first
+sklegal verify
+sklegal report                             # → reports/candidates.md
+
+# Whole corpus at half price via the Message Batches API:
+sklegal analyze --batch submit   &&   sklegal analyze --batch collect
+sklegal verify  --batch submit   &&   sklegal verify  --batch collect
+```
+
+Useful filters: `--ids 5/2020,17/2026`, `--kinds vyhlaska`, `--in-force-only`, `--min-score N`.
+Model and effort settings: `--model` (default `claude-opus-5-5`) and `--effort` (default `high`).
+Live calls enable server-side refusal fallbacks; turn them off with `--no-fallbacks`. Batches
+do not support fallbacks.
+
+### Rough cost
+
+A typical record renders to 10–30k input tokens; large decrees with annexes are longer (the
+body is capped at 150k characters, with an explicit marker where text is cut). Run
+`sklegal analyze --dry-run` for a character-based token estimate of your selection before
+spending anything.
+
+## Repository layout
+
+| Path | Purpose |
+|---|---|
+| `sklegal/slovlex.py` | rate-limited, cached HTTP client for the static Slov-Lex portal |
+| `sklegal/parse.py` | HTML → structured data: year index, version history, regulation, citations, delegation detection |
+| `sklegal/corpus.py` | assembles per-regulation records with the time-correct statute versions |
+| `sklegal/lint.py` | deterministic checks |
+| `sklegal/llm.py` | prompts, JSON schemas, live and batch execution |
+| `sklegal/report.py` | Markdown report |
+| `docs/LEGAL_BACKGROUND.md` | German vs Slovak legal test, gap taxonomy, open questions to verify |
+| `docs/PILOT.md` | results of a first run over 2023–2026 |
+| `DISCLOSURE.md` | how to handle findings |
+
+## Limitations
+
+* **Scope.** Only instruments published with full text in the Collection of Laws (*vyhlášky*,
+  *nariadenia vlády*). *Výnosy* and *opatrenia* published only by notice, and municipal
+  ordinances (*VZN*, which have their own Art. 68 regime), are not covered.
+* **Delegations outside the cited acts** are not supplied to the model, except through what the
+  model knows. A decree may rest on an act it does not cite. The verifier is told to consider
+  this; a human must check it.
+* **Data quality.** Consolidated versions on Slov-Lex are informative, not authoritative. Only
+  the Collection of Laws as published is binding. Anchor IDs can change when provisions are
+  renumbered.
+* **The legal framing** in `docs/LEGAL_BACKGROUND.md` marks its open points **[verify]**.
+  The prompts depend on it.

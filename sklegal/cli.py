@@ -1,0 +1,195 @@
+"""Command-line entry point: sklegal {crawl,lint,analyze,verify,report}."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+from . import lint as L
+from .corpus import CorpusBuilder, load_records
+
+
+def _years(spec: str) -> list[int]:
+    out = []
+    for part in spec.split(","):
+        if "-" in part:
+            a, b = part.split("-")
+            out += list(range(int(a), int(b) + 1))
+        else:
+            out.append(int(part))
+    return sorted(set(out), reverse=True)
+
+
+def _path(data: Path, rid: str, sub: str) -> Path:
+    n, y = rid.split("/")
+    d = data / sub
+    d.mkdir(parents=True, exist_ok=True)
+    return d / f"{y}-{int(n):04d}.json"
+
+
+def cmd_crawl(a):
+    from .slovlex import SlovLex
+    sl = SlovLex(cache_dir=a.data / "cache", delay=a.delay)
+    cb = CorpusBuilder(sl, out_dir=a.data / "records")
+    entries = cb.index(_years(a.years))
+    if a.kinds:
+        entries = [e for e in entries if e.kind in a.kinds.split(",")]
+    print(f"{len(entries)} regulations to build", file=sys.stderr)
+    for i, e in enumerate(entries, 1):
+        try:
+            cb.build(e, force=a.force)
+        except Exception as ex:  # keep crawling; report at the end of the line
+            print(f"  ! {e.id}: {ex!r}", file=sys.stderr)
+        if i % 25 == 0:
+            print(f"  {i}/{len(entries)} (network requests so far: {sl.network_requests})", file=sys.stderr)
+
+
+def cmd_lint(a):
+    res = L.lint_all(load_records(a.data / "records"))
+    (a.data / "lint.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    flagged = [r for r in res if r["score"] > 0]
+    print(f"{len(res)} records, {len(flagged)} with flags")
+    codes: dict[str, int] = {}
+    for r in res:
+        for f in r["flags"]:
+            codes[f["code"]] = codes.get(f["code"], 0) + 1
+    for c, n in sorted(codes.items(), key=lambda x: -x[1]):
+        print(f"  {c}: {n}")
+    for r in flagged[: a.show]:
+        print(f"\n[{r['score']}] {r['id']} {r['title'][:110]}")
+        for f in r["flags"]:
+            print(f"    {f['severity']:6} {f['code']}: {f['detail'][:220]}")
+
+
+def _select(a) -> list[dict]:
+    recs = {r["id"]: r for r in load_records(a.data / "records")}
+    lint = json.loads((a.data / "lint.json").read_text(encoding="utf-8"))
+    order = [x for x in lint if x["score"] >= a.min_score]
+    if a.ids:
+        want = set(a.ids.split(","))
+        order = [x for x in lint if x["id"] in want]
+    if a.kinds:
+        order = [x for x in order if x["kind"] in a.kinds.split(",")]
+    if a.in_force_only:
+        order = [x for x in order if x["in_force"]]
+    if not a.redo:
+        order = [x for x in order if not _path(a.data, x["id"], "analysis").exists()]
+    if a.limit:
+        order = order[: a.limit]
+    return [(recs[x["id"]], x["flags"]) for x in order if x["id"] in recs]
+
+
+def cmd_analyze(a):
+    from . import llm
+    todo = _select(a)
+    print(f"{len(todo)} regulations selected", file=sys.stderr)
+    params = [(r["id"], llm.analysis_params(r, flags, a.model, a.effort)) for r, flags in todo]
+    if a.dry_run:
+        d = a.data / "prompts"
+        d.mkdir(parents=True, exist_ok=True)
+        total = 0
+        for (rid, p), (r, flags) in zip(params, todo):
+            text = llm.render_record(r, flags)
+            total += len(text)
+            _path(a.data, rid, "prompts").with_suffix(".txt").write_text(text, encoding="utf-8")
+        print(f"wrote {len(params)} prompts to {d}; ~{total // 3:,} input tokens in total (rough, chars/3)")
+        return
+    import anthropic
+    client = anthropic.Anthropic()
+    if a.batch == "submit":
+        bid = llm.submit_batch(client, params, a.data / "analysis_batch.json")
+        print(f"submitted batch {bid}; run `sklegal analyze --batch collect` later")
+        return
+    if a.batch == "collect":
+        for rid, res in llm.collect_batch(client, a.data / "analysis_batch.json").items():
+            _path(a.data, rid, "analysis").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+        return
+    for rid, p in params:
+        res = llm.run_live(client, p, fallbacks=not a.no_fallbacks)
+        _path(a.data, rid, "analysis").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+        n = len(res.get("findings", [])) if "_error" not in res else res["_error"]
+        print(f"{rid}: {n} finding(s)", file=sys.stderr)
+
+
+def cmd_verify(a):
+    from . import llm
+    import anthropic
+    recs = {r["id"]: r for r in load_records(a.data / "records")}
+    todo = []
+    for p in sorted((a.data / "analysis").glob("*.json")):
+        res = json.loads(p.read_text(encoding="utf-8"))
+        y, n = p.stem.split("-")
+        rid = f"{int(n)}/{y}"
+        if "_error" in res or not res.get("findings"):
+            continue
+        if not a.redo and _path(a.data, rid, "verify").exists():
+            continue
+        todo.append((rid, llm.verify_params(recs[rid], res, a.model, a.effort)))
+    print(f"{len(todo)} regulations with findings to verify", file=sys.stderr)
+    client = anthropic.Anthropic()
+    if a.batch == "submit":
+        print("submitted batch", llm.submit_batch(client, todo, a.data / "verify_batch.json"))
+        return
+    if a.batch == "collect":
+        for rid, res in llm.collect_batch(client, a.data / "verify_batch.json").items():
+            _path(a.data, rid, "verify").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+        return
+    for rid, p in todo:
+        res = llm.run_live(client, p, fallbacks=not a.no_fallbacks)
+        _path(a.data, rid, "verify").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"{rid}: " + ", ".join(v["verdict"] for v in res.get("verdicts", [])) if "_error" not in res
+              else f"{rid}: {res['_error']}", file=sys.stderr)
+
+
+def cmd_report(a):
+    from .report import write_report
+    a.out.parent.mkdir(parents=True, exist_ok=True)
+    s = write_report(a.data, a.out, include_rebutted=a.include_rebutted)
+    print(f"wrote {a.out}: {s}")
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="sklegal", description=__doc__)
+    ap.add_argument("--data", type=Path, default=Path("data"))
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    c = sub.add_parser("crawl", help="download and assemble corpus records from Slov-Lex")
+    c.add_argument("--years", default="2024-2026", help="e.g. 1993-2026 or 2020,2024")
+    c.add_argument("--kinds", help="comma list: vyhlaska,nariadenie,vynos")
+    c.add_argument("--delay", type=float, default=1.0, help="seconds between requests")
+    c.add_argument("--force", action="store_true", help="rebuild records from cache")
+    c.set_defaults(fn=cmd_crawl)
+
+    c = sub.add_parser("lint", help="deterministic checks over all records")
+    c.add_argument("--show", type=int, default=30)
+    c.set_defaults(fn=cmd_lint)
+
+    for name, fn in (("analyze", cmd_analyze), ("verify", cmd_verify)):
+        c = sub.add_parser(name)
+        c.add_argument("--model", default="claude-opus-5-5")
+        c.add_argument("--effort", default="high", choices=["low", "medium", "high", "xhigh", "max"])
+        c.add_argument("--batch", choices=["submit", "collect"])
+        c.add_argument("--no-fallbacks", action="store_true", help="disable server-side refusal fallbacks")
+        c.add_argument("--redo", action="store_true")
+        if name == "analyze":
+            c.add_argument("--min-score", type=int, default=0, help="only records with lint score >= N")
+            c.add_argument("--ids", help="comma list of ids like 5/2020")
+            c.add_argument("--kinds")
+            c.add_argument("--in-force-only", action="store_true")
+            c.add_argument("--limit", type=int)
+            c.add_argument("--dry-run", action="store_true", help="write prompts, call nothing")
+        c.set_defaults(fn=fn)
+
+    c = sub.add_parser("report", help="write the Markdown report")
+    c.add_argument("--out", type=Path, default=Path("reports/candidates.md"))
+    c.add_argument("--include-rebutted", action="store_true")
+    c.set_defaults(fn=cmd_report)
+
+    a = ap.parse_args(argv)
+    a.fn(a)
+
+
+if __name__ == "__main__":
+    main()
