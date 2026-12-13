@@ -293,3 +293,18 @@ def test_link_fix_rebuilds_whole_anchor_from_text():
     from sklegal.parse import _parse_citations, _doc
     el = _doc('<div><a class="citacnyOdkaz" href="/static/SK/ZZ/2004/725/#paragraf-32.odsek-5">§ 33 ods. 4</a></div>')
     assert _parse_citations(el)[0].anchor == "paragraf-33.odsek-4"
+
+
+def test_splnomocnuje_vydat_is_delegation():
+    from sklegal.parse import is_delegation
+    assert is_delegation("(2) Ministerstvo zdravotníctva po dohode s ministerstvom vnútra sa splnomocňuje vydať "
+                         "všeobecne záväzný právny predpis na vykonanie § 70 ods. 4.")
+
+
+def test_not_in_force_flags_capped_and_amount_adjustments():
+    r = _vyhl([NEW])
+    r["in_force"] = False
+    assert ("CITED_PROVISION_NOT_ENABLING", "low") in _codes(r)
+    r = _rec(index_title="Nariadenie vlády, ktorým sa upravujú sumy dávky v hmotnej núdzi",
+             acts={"40/1964": {"status": {"in_force": False, "ends_on": "2013-12-31", "repealed_by": ["417/2013"]}}})
+    assert _codes(r) == {("AMOUNT_ADJUSTMENT_SUPERSEDED", "info")}

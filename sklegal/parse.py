@@ -376,6 +376,7 @@ _FORM = (r"(?:všeobecne\s+záväzn\w*\s+(?:právn\w*\s+)?predpis\w*|vykonávac\
          r"|vyhlášk\w*|výnos\w*|nariaden\w*\s+vlády|nariadením|nariadenia)")
 # Finite verb forms only: "ustanovené" (past participle) describes existing law, not a delegation.
 _VERB = (r"(?:ustanov(?:í|ia|uje|ujú)|upraví|upravia|určí|určia|vydá|vydajú|vydáva|vydávajú|prijme|prijmú|vyhlási|vyhlásia"
+         r"|splnomocň\w+\s+[^.;]{0,60}?(?:vydať|vydávať|ustanoviť|upraviť)"
          r"|(?:môže|môžu|je\s+oprávnen\w*|sú\s+oprávnen\w*)\s+[^.;]{0,120}?"
          r"(?:vydávať|vydať|ustanoviť|prijať|upraviť|určiť))\b")
 _SAME_SENTENCE = r"[^.;]{0,400}?"

@@ -98,6 +98,10 @@ _BASIS_CODES = {"BASIS_GONE_WHILE_IN_FORCE", "BASIS_ACT_REPEALED", "BASIS_NO_LON
 
 def lint_record(r: dict) -> list[Flag]:
     flags = _lint_record_inner(r)
+    if not r.get("in_force"):
+        # Historical defects of regulations no longer in force are worth recording, not ranking.
+        flags = [Flag(f.code, "low", f"[not in force] {f.detail}") if f.severity in ("medium", "high") else f
+                 for f in flags]
     if _live_bases(r):
         # An amendment's text now lives in the regulation it amended; a basis problem is judged there.
         flags = [Flag(f.code, "low", f"[amendment; judge on {', '.join(_live_bases(r))}] {f.detail}")
@@ -105,7 +109,16 @@ def lint_record(r: dict) -> list[Flag]:
     return flags
 
 
+_AMOUNTS = re.compile(r"(?:upravuj\w+|o\s+zvýšení|o\s+úprave|zvyšuj\w+)\s+(?:\w+\s+){0,2}sum", re.I)
+
+
 def _lint_record_inner(r: dict) -> list[Flag]:
+    if r.get("in_force") and _AMOUNTS.search(r.get("index_title") or ""):
+        inner = [f for f in _lint_record(r) if f.severity != "info"]
+        if any(f.code == "BASIS_ACT_REPEALED" for f in inner):
+            return [Flag("AMOUNT_ADJUSTMENT_SUPERSEDED", "info",
+                         "Adjusts amounts set by an act that has since been repealed; an adjustment cannot outlive "
+                         f"the amounts it adjusts ({'; '.join(f.detail[:120] for f in inner)})")]
     if r.get("in_force") and past_year_in_title(r):
         inner = [f for f in _lint_record(r) if f.severity != "info"]
         if inner:
