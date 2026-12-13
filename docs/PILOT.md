@@ -136,7 +136,7 @@ New lint results:
   declared in December 2025, according to the Ministry of Interior's monthly situation report
   12/2025. The timing condition of § 15a of 544/2010 was therefore met.
 
-### Triage of the 2000–2026 flags (13 Dec 2026, crawl in progress)
+### Triage of the 1999–2026 flags (13 Dec 2026, crawl in progress)
 
 Verdicts are in `reports/triage.json`, and `lint` applies them.
 
@@ -185,6 +185,7 @@ Verdicts are in `reports/triage.json`, and `lint` applies them.
 | 138, 292, 431, 433, 530/2001 | `BASIS_ACT_REPEALED` | Protected landscape areas and national nature monuments declared under 287/1994. 543/2002 § 104(18): „Chránené územia vyhlásené do účinnosti tohto zákona sa považujú za chránené územia vyhlásené (ustanovené) podľa tohto zákona“. **Carried over**; the deeming detector now reads this phrasing and maps „chránené územia“ to the specific kinds. |
 | 596/2001 | `BASIS_ACT_REPEALED` | Heritage reserves (Bardejov, Bratislava, Levoča …) under 27/1987; 49/2002 deems reserves „chránené podľa predchádzajúcich právnych predpisov“ to be reserves under the new act. **Carried over** (detected). |
 | 456, 464, 465/2001 | `BASIS_GONE_WHILE_IN_FORCE` | NBS cash-handling decrees under 566/1992 § 17h, rewritten for the euro on 1 Jan 2008. NBS amended them by 607/2008, issued under the new § 17b(5), § 17e(5) and § 17f(10). Now `BASIS_REBASED` (info): a later amendment issued under a live enabling provision re-bases the regulation. |
+| 14/1999, 265/1999 | `BASIS_ACT_REPEALED` | Energy decrees under 70/1998 (seats of the State Energy Inspection's regional inspectorates; gas connection and metering), repealed with the act in 2005 by 656/2004 without a carry-over. **Orphans**. |
 | 74/2001, 197/2000 | `BASIS_GONE_WHILE_IN_FORCE` | One-off renaming and division of municipalities (221/1996 § 3–4, rewritten in 2002): **spent**. Now `ONE_OFF_TERRITORIAL_CHANGE` (info) automatically. |
 | 316/2001 | `BASIS_ACT_REPEALED` | Pre-accession (SAPARD-era) agricultural development programmes: **spent**. |
 | 528/2002 | `BASIS_ACT_REPEALED` | KURS 2001 binding part; 200/2022 § 40b(4), as for 461/2011. **Carried over**. |

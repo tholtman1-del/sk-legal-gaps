@@ -118,5 +118,13 @@
  "316/2001": {
   "verdict": "spent",
   "note": "Listed the pre-accession rural development programmes co-financed with the European Commission (SAPARD era) under 240/1998 § 1(4); 473/2003 replaced 240/1998 from 2004 and the programmes ended with EU accession. Checked 2026-12-13."
+ },
+ "14/1999": {
+  "verdict": "orphan",
+  "note": "MH decree setting the seats and territorial scope of the regional inspectorates of the State Energy Inspection under energy act 70/1998. 656/2004 repealed 70/1998 from 1 Jan 2005 without a carry-over clause; neither 656/2004 nor 251/2012 delegates such a decree, and no other act mentions 14/1999. Still listed as in force. Checked 2026-12-13."
+ },
+ "265/1999": {
+  "verdict": "orphan",
+  "note": "MH decree on conditions for connection to, supply of and metering of gas under 70/1998. 656/2004 (from 2005) and then 251/2012 regulate the subject themselves, with the operators' technical conditions and ÚRSO rules; no carry-over clause, no repeal. Still listed as in force. Checked 2026-12-13."
  }
 }
