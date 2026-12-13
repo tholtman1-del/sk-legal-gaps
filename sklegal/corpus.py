@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import difflib
 import json
+import re
 from dataclasses import asdict
 from datetime import date
 from pathlib import Path
@@ -110,6 +111,34 @@ class CorpusBuilder:
         return {"in_force": own["in_force"] and not spent, "status": own, "amends": amends,
                 "spent_amendment": spent}
 
+    def carried_over_by(self, ids: list[str], repealers: list[str]) -> list[str]:
+        """Repealing acts whose text keeps one of `ids` in force ("zostáva v platnosti")."""
+        found = []
+        for rep in repealers:
+            hist = self.history(rep)
+            cur = in_force_today(hist)
+            h = self._text(rep, cur.version) if cur else None
+            if not h:
+                continue
+            t = P.norm(P._doc(h).text_content())
+            for rid in ids:
+                num, year = rid.split("/")
+                for m in re.finditer(rf"č\.\s*{num}/{year}\s*Z\.\s*z\.", t):
+                    if re.search(r"zostáva\w*\s+v\s+platnosti", t[max(0, m.start() - 600):m.end() + 200]):
+                        found.append(rep)
+                        break
+                if rep in found:
+                    break
+        return found
+
+    def add_carry_over(self, record: dict) -> None:
+        """For cited acts that have lapsed, look for a transitional clause keeping the regulation alive."""
+        ids = [record["id"], *record.get("amends", {})]
+        for a in record["acts"].values():
+            st = a.get("status") or {}
+            if not st.get("in_force") and st.get("ends_on") and st.get("repealed_by"):
+                st["carried_over_by"] = self.carried_over_by(ids, st["repealed_by"])
+
     def refresh_status(self, record: dict) -> dict:
         """Recompute status fields of a stored record (cheap: histories and current pages only)."""
         hist = self.history(record["id"])
@@ -117,6 +146,8 @@ class CorpusBuilder:
         record.update(self.status_fields(record["is_amendment"], hist, rel))
         for t, a in record["acts"].items():
             a["status"] = self.act_status(t)
+        if record["in_force"]:
+            self.add_carry_over(record)
         return record
 
     def _text(self, act_id: str, version: str) -> str | None:
@@ -251,6 +282,8 @@ class CorpusBuilder:
             "acts": acts,
             "source_url": f"https://static.slov-lex.sk/static/SK/ZZ/{entry.year}/{entry.num}/vyhlasene_znenie.html",
         }
+        if in_force:
+            self.add_carry_over(record)
         path.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
         return record
 

@@ -62,6 +62,8 @@ def test_lint_scheduled_repeal():
     assert ("BASIS_REPEAL_SCHEDULED", "low") in _codes(_rec())
     # Regulation repealed together with its basis: informational only.
     assert ("BASIS_REPEAL_SCHEDULED", "info") in _codes(_rec(status={"in_force": True, "ends_on": "2027-06-30"}))
+    # An amendment ends with the act it amends (11/2025 amends 87/1995, repealed with the Civil Code).
+    assert ("BASIS_REPEAL_SCHEDULED", "info") in _codes(_rec(amends={"87/1995": {"in_force": True, "ends_on": "2027-06-30"}}))
 
 
 def test_lint_act_repealed_and_spent_amendment():
@@ -70,3 +72,9 @@ def test_lint_act_repealed_and_spent_amendment():
     r = _rec(in_force=False, spent_amendment=True, amends={"474/2023": {}})
     codes = _codes(r)
     assert ("AMENDMENT_SPENT", "info") in codes and not any(c.startswith("BASIS_") for c, _ in codes)
+
+
+def test_lint_carried_over():
+    st = {"in_force": False, "ends_on": "2026-06-11", "repealed_by": ["69/2026"], "carried_over_by": ["69/2026"]}
+    codes = _codes(_rec(acts={"40/1964": {"status": st}}))
+    assert ("BASIS_CARRIED_OVER", "info") in codes and ("BASIS_ACT_REPEALED", "medium") not in codes

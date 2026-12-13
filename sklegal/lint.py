@@ -127,16 +127,26 @@ def _status_flags(r: dict, targets: set[str]) -> list[Flag]:
     if not r.get("in_force"):
         return flags
     own_end = (r.get("status") or {}).get("ends_on")
+    base_ends = [b.get("ends_on") for b in (r.get("amends") or {}).values()]
+    if not own_end and base_ends and all(base_ends):
+        own_end = max(base_ends)  # an amendment has effect only as long as the acts it amends
     for t in sorted(targets):
         st = (r.get("acts", {}).get(t) or {}).get("status")
         if not st:
             continue
         by = f" (repealed by {', '.join(st['repealed_by'])})" if st.get("repealed_by") else ""
-        if not st["in_force"] and st.get("ends_on"):
+        if not st["in_force"] and st.get("ends_on") and st.get("carried_over_by"):
+            flags.append(Flag(
+                "BASIS_CARRIED_OVER", "info",
+                f"Cited act {t} ended on {st['ends_on']}{by}, but {', '.join(st['carried_over_by'])} keeps the "
+                "regulation in force by a transitional clause",
+            ))
+        elif not st["in_force"] and st.get("ends_on"):
             flags.append(Flag(
                 "BASIS_ACT_REPEALED", "medium",
                 f"Regulation is still in force, but the cited act {t} ended on {st['ends_on']}{by}. "
-                "Check whether a successor act or a transitional provision keeps the regulation alive",
+                "No transitional clause keeping it in force was found in the repealing act; check other acts of "
+                "the same reform (the clause can sit in a sibling act)",
             ))
         elif st["in_force"] and st.get("ends_on"):
             if own_end and own_end <= st["ends_on"]:

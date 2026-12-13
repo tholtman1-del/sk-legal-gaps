@@ -2,7 +2,7 @@
 
 **Machine-generated candidates for expert review. None of these is a legal conclusion.** See `docs/LEGAL_BACKGROUND.md` for the legal test and `DISCLOSURE.md` before sharing.
 
-* Regulations screened by lint: 743; with at least one lint flag (score > 0): 8
+* Regulations screened by lint: 743; with at least one lint flag (score > 0): 6
 * Regulations analysed by the model: 15
 * Candidate findings: 10 (CONFIRMED: 4, WEAKENED: 6)
 * Shown below: 10; withheld for private disclosure (high harm potential): 0
@@ -24,8 +24,8 @@ Primary area per regulation; a regulation may carry several tags (see `sklegal/a
 | Doprava (transport) | 52 | 0 | 0 | 0 |
 | Životné prostredie (environment) | 53 | 0 | 0 | 0 |
 | Stavebníctvo a regionálny rozvoj (construction and regional development) | 28 | 1 | 1 | 0 |
-| Školstvo a veda (education and research) | 34 | 0 | 0 | 0 |
-| Justícia a trestné právo (courts and criminal law) | 45 | 4 | 0 | 0 |
+| Školstvo a veda (education and research) | 34 | 1 | 0 | 0 |
+| Justícia a trestné právo (courts and criminal law) | 45 | 1 | 0 | 0 |
 | Vnútro a verejná správa (interior and public administration) | 35 | 0 | 0 | 0 |
 | Kultúra a šport (culture and sport) | 6 | 0 | 0 | 0 |
 | Informatizácia a elektronické komunikácie (digital government, telecoms) | 33 | 0 | 0 | 0 |
@@ -53,7 +53,6 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 **Strongest defence (verifier):** § 15a allows the government to set the 'spôsob poskytnutia' of the subsidy, and deeming conditions met is a way of granting it. Also, § 8a(1) of 523/2004 lets implementing acts set the conditions 'podrobnejšie'. Both fail: a presumption does not specify a condition, it removes the duty to prove it, and § 8a(1) itself says the budget-rule provisions are 'nedotknuté'.
 
 **Human checks before publication:**
-- [ ] Check whether the emergency situation of 28 Feb 2022 was still in force on 5 Dec 2025.
 - [ ] Check whether NKÚ or the Ministry of Finance commented on §§ 3f/3j/3s-type subsidies.
 
 #### 2. 352/2025 Z. z.: § 3ya ods. 1 (EXCEEDS_DELEGATED_SCOPE, material)
@@ -69,12 +68,9 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 **Analysis:** § 15a is an emergency clause: it applies 'v čase mimoriadnej situácie'. The regulation it amends is expressly tied to the influx of refugees from Ukraine. § 3ya funds the general cost increase of regional social services, with no link to the refugee emergency. It does so through the humanitarian-aid subsidy, which § 9(4) closes to activities fundable under § 2(a) (development of social services). § 15a lets the government set the 'purpose' with deviations, so this may be within its letter. But it makes an emergency clause into a general year-end transfer channel. The same pattern appears in §§ 3f, 3j, 3s of the same regulation (inflation compensation in 2022–2023).
 
-**Practical consequence:** Mostly a budget-transparency point. It becomes a basis gap only if the emergency situation had ended.
+**Practical consequence:** Budget-transparency point only; the emergency was still in force (checked: Ministry of Interior situation report 12/2025).
 
 **Strongest defence (verifier):** § 15a lets the government set the 'účel' of the subsidy with deviations from the Act. Nothing in its wording requires a causal link to the emergency, only that it is used during one.
-
-**Human checks before publication:**
-- [ ] Same emergency-situation check as above.
 
 ### Výrobky a ochrana spotrebiteľa (goods, products, consumers)
 
@@ -260,3 +256,4 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 | Regulation | Area | Score | Flags |
 |---|---|---|---|
+| [38/2025](https://static.slov-lex.sk/static/SK/ZZ/2025/38/vyhlasene_znenie.html) | construction_regional | 2 | BASIS_ACT_REPEALED: Regulation is still in force, but the cited act 50/1976 ended on 2025-03-31 (repealed by 200/2022). No transitional clause keeping it in force was found in the  |

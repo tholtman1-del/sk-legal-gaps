@@ -111,6 +111,31 @@ What this shows: in this sample, the most interesting results came from **readin
 regulation against other statutes** (523/2004 for 352/2025, the new Civil Code for 11/2025). No
 citation check can catch those, and the lint had flagged neither regulation.
 
+### Status refresh (same day)
+
+`sklegal status` recomputed in-force status for all 743 records. The status of 76 records
+changed. 32 amendments are now marked as spent (their base regulation has lapsed). 24 records
+that had been wrongly counted as not in force were rebuilt with the check against the version
+of the act in force today.
+
+New lint results:
+
+* **BASIS_ACT_REPEALED** (whole cited act repealed): three hits, all explained by transitional clauses.
+  - 151/2024 and its amendment 36/2025 (accommodation allowance for refugees) rest on asylum
+    act 480/2002. That act was repealed by 69/2026 from 12 Jun 2026, but § 90 of 69/2026 keeps
+    151/2024 in force until the new implementing regulation under § 69(18). The tool now detects
+    this (`BASIS_CARRIED_OVER`).
+  - 38/2025 amends decree 453/2000 under the old building act 50/1976 (repealed from 1 Apr 2025).
+    The building act **25/2025**, not the act that repealed 50/1976 (200/2022), keeps 453/2000 in
+    force "najneskôr do 31. marca 2027". The tool cannot see a carry-over in a sibling act, so
+    this hit stays flagged. Note that Slov-Lex shows no end date for 453/2000, although the
+    statute gives one.
+* **BASIS_REPEAL_SCHEDULED**: 11/2025. Informational: the amended regulation 87/1995 is repealed
+  together with the 1964 Civil Code on 30 Jun 2027 (§ 1919 item 6 of 260/2026).
+* 352/2025: the government's emergency situation of 26 Feb 2022 (influx from Ukraine) was still
+  declared in December 2025, according to the Ministry of Interior's monthly situation report
+  12/2025. The timing condition of § 15a of 544/2010 was therefore met.
+
 ## Next steps
 
 1. Run `analyze` → `verify` on the corpus. A rough input size is ~6.3M tokens for all 743
@@ -120,7 +145,8 @@ citation check can catch those, and the lint had flagged neither regulation.
    The "lost basis" category should be much richer for older regulations still in force.
 3. Improve renumbering detection for delegations that were moved *and* reworded (358/2023): for
    example, also match on the delegated subject words when similarity is below 90%.
-4. Treat an amending regulation as spent once its base regulation is repealed (22/2024 artefact).
-   Also flag regulations whose cited act has a *future* repeal date (40/1964 → 260/2026).
+4. Done (13 Dec): spent amendments, scheduled repeals, repealed cited acts, carry-over detection
+   in the repealing act. Still open: carry-over clauses in a sibling act (25/2025 for 453/2000),
+   and hard end dates set by statute but missing from the Slov-Lex history.
 5. Have a Slovak public-law specialist settle the **[verify]** points in `LEGAL_BACKGROUND.md`.
    The prompts depend on them.
