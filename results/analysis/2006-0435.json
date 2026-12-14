@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government implementing Council Regulation (EC) No 1257/1999 and Commission Regulation (EC) No 817/2004 on agri-environment payments. It sets the conditions a recipient under a five-year contract must meet for each scheme (basic scheme, erosion control on arable land, in vineyards and orchards, grassing of arable land, grassland habitats, non-forest woody vegetation, water and wetland habitats, endangered livestock breeds, organic farming), and the reductions, refusals and recoveries applied by the Agricultural Paying Agency for non-compliance or area discrepancies.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2 (nie medze základných práv, štátny rozpočet, veci vyhradené zákonu, nový štátny orgán)",
+   "notes": "Valid basis under Art. 120(2) of the Constitution; the regulation implements EU rural development law (annex). The conditions bind only those who voluntarily contract for the payment, and the sanctions are reductions or refusals of the payment, as foreseen by Regulation 817/2004. It uses the existing Paying Agency and creates no new body."
+  }
+ ],
+ "findings": [],
+ "limitations": "The EU regulations implemented and the Act 473/2003 on the Agricultural Paying Agency were not supplied, so it could not be checked whether the reduction percentages in § 12 match the EU control rules. It could not be checked either whether payments co-financed from the state budget raise an issue under the 'štátny rozpočet' exclusion in § 2(2) of Act 19/2002; setting the conditions for EU-co-financed payments is common practice in approximation regulations and was not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Directives 2002/53/EC, 2002/55/EC and related acts on the registration of plant varieties: which species are registered and for which value for cultivation and use is required, conditions for registration (distinctness, uniformity, stability, value, denomination, maintenance breeding), who may apply and the applicant's duties (including supplying material free of charge and paying for trials), duration, renewal and cancellation of registration, maintenance breeding, GM varieties, conservation (landrace) varieties, and the tasks of the Central Agricultural Control and Testing Institute.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2",
+   "notes": "Valid basis under Art. 120(2) of the Constitution. Variety registration is part of agriculture and the regulation transposes EU directives (annex 4). The registration procedure is conducted by an existing body under the Administrative Procedure Code; no new body is created."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 597/2006 on the competences of state administration in variety registration and marketing of propagating material, which presumably empowers the Control Institute to register varieties and may set the charges for trials, was not supplied. The regulation requires applicants to 'uhradiť náklady za odrodové skúšky a registráciu odrody' (§ 3(7)(e)) and 'poplatky za odrodové skúšky' (§ 4(5)), and makes non-payment a ground for cancelling registration (§ 5(1)(e)). Whether these charges have a statutory basis, as Art. 59(2) of the Constitution and the exclusion of matters reserved to statute in § 2(2) of Act 19/2002 require for fees, could not be checked, so this was not flagged. The regulation itself sets no amounts.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

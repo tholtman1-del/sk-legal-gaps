@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Council Directive 2005/94/EC on Community measures for the control of avian influenza: definitions, surveillance programmes, notification, measures on suspicion and confirmation of highly and low pathogenic avian influenza in holdings, slaughterhouses, border inspection posts and means of transport (killing, disposal, cleansing, movement restrictions), protection, surveillance and further restricted zones with derogations, measures for pigs and other mammals, vaccination, contingency plans, crisis centres and laboratories.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2",
+   "notes": "Valid basis under Art. 120(2) of the Constitution for transposing Directive 2005/94/EC. The coercive measures (killing of birds, movement bans, zones) are ordered by the State and regional veterinary and food administrations, and the footnotes tie each power to the Veterinary Care Act 39/2007 (e.g. § 6 ods. 2 písm. ad), § 8 ods. 3 písm. e)). The regulation therefore specifies how statutory powers are to be used in line with the Directive rather than creating new interferences on its own. No new state body is created."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Veterinary Care Act 39/2007, on which the measures rely through footnotes, was not supplied, so it could not be checked that each power to order killing, movement bans or zones (Art. 20 property interferences) is in fact conferred by that Act and that compensation is governed there. The regulation was reviewed for its normative structure; the annexes were not examined in detail.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

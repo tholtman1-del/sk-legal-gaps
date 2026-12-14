@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Council Directive 68/193/EEC (as amended) on the marketing of material for the vegetative propagation of the vine: definitions and categories (initial, basic, certified, standard material), production requirements, quality requirements, certification and checking by the Central Agricultural Control and Testing Institute, marketing conditions, imports from third countries, packaging, sealing and labelling, comparative trials, official controls and suppliers' duties, and transitional periods.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2",
+   "notes": "Valid basis under Art. 120(2) of the Constitution for transposing EU marketing rules on vine propagating material. Duties placed on suppliers and buyers are permitted for approximation regulations by Art. 13(1)(b) of the Constitution. The Control Institute and the supplier register already exist under Act 597/2006, so no new body is created."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 597/2006 on the competences of state administration in variety registration and marketing of propagating material (cited in footnotes for the supplier register and evidently the statutory framework for the Institute's control powers) was not supplied. The supplier's duty in § 13(3) to give the Institute 'voľný prístup do všetkých častí areálu prevádzkarní' touches on the protection of premises; whether it merely restates inspection powers granted by Act 597/2006 (as is likely) could not be verified, so it was not flagged as a limit on fundamental rights excluded by § 2(2) of Act 19/2002.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

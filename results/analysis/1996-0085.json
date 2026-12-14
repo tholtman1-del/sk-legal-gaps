@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation on the conditions for paying the levy for fragmentation of agricultural and forest land under § 22 of Act 180/1995: the levy is paid once, before the entry (vklad) or record (záznam) of ownership in the cadastre, through the tax office where the land lies, by bank transfer or postal order; it sets out what counts as proof of payment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 22 ods. 3 zákona č. 180/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o podmienkach platenia odvodov podľa odsekov 1 a 2 (odvod za drobenie pozemkov)",
+   "notes": "Express delegation to the Government. Per the automatic check the delegation has since been renumbered to § 22 ods. 4 with identical wording, so it still exists; the citation in the opening formula is merely outdated, which is not a defect of the regulation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 22 and § 8(3) of Act 180/1995 were supplied, as of 1995. Later amendments to § 22 (beyond the renumbering noted by the automatic check), and any changes in tax administration since 1996 that might make the reference to the 'daňový úrad' obsolete, could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

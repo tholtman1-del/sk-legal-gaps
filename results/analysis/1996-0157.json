@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Office of Geodesy, Cartography and Cadastre, issued in agreement with the Ministry of Agriculture, implementing Act 180/1995 on the register of restored land records (ROEP). It covers the purpose, the land that is the subject of the proceedings, the selected operative file ('určený operát'), the specific conditions agreed between the land office and the cadastral office, source data, commencement of the proceedings, compilation of the draft register and correction of errors, suspension of cadastral entries while the register is prepared, the content and parts of the register, authorisation of its parts, and soil-ecological units.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8 ods. 3 zákona č. 180/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad geodézie, kartografie a katastra SR) po dohode s ministerstvom",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnejšie vymedzenie náležitostí registra a jeho technického zostavenia, ako aj podmienky na výber určeného operátu",
+   "notes": "Valid express delegation to the issuing Office, used in agreement with the Ministry as required. It is narrow: it covers the content (náležitosti) of the register, how the register is technically compiled, and the conditions for choosing the selected operative file. It does not cover the effects of the proceedings on other legal procedures such as cadastral entries."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 7 ods. 8 až 10",
+   "regulation_quote": "(8) Dňom odstránenia chýb podľa odseku 2 sa vykonávanie zápisov v katastri vkladom a záznamom okrem zápisov na listy vlastníctva v časti C - Ťarchy pozastaví; uvedené neplatí pre zmeny týkajúce sa pozemkov, ktoré nie sú predmetom konania. (9) Po zverejnení návrhu registra bude katastrálny úrad zapisovať listiny do katastra až po ich identifikácii na nový stav podľa schváleného a prevzatého registra.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 8 ods. 3 zákona č. 180/1995 Z. z.",
+   "delegation_quote": "Podrobnejšie vymedzenie náležitostí registra a jeho technického zostavenia, ako aj podmienky na výber určeného operátu upraví všeobecne záväzný právny predpis, ktorý vydá úrad po dohode s ministerstvom.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 8(3) lets the Office define the content of the register, its technical compilation and the conditions for choosing the selected operative file. § 7(8)–(10) of the decree goes further and regulates the effect of the ROEP proceedings on a different procedure governed by the Cadastral Act: from the day errors are corrected it suspends all entries by vklad and záznam (except encumbrances) for the land concerned, and afterwards it postpones the entry of documents until they have been identified against the approved register. Suspending entries in the cadastre delays the creation and transfer of real rights (a vklad is constitutive) and suspends the cadastral authority's statutory duty to decide on applications for entry. This is neither a 'náležitosť registra' nor its 'technické zostavenie'. Unless Act 180/1995 or the Cadastral Act contains such a suspension (neither was supplied in that respect), the rule has no statutory basis in the delegation cited. A cadastral-procedure delegation of the same Office (e.g. on the procedure for entering rights) would at most cover procedural details, not a general suspension of entries.",
+   "practical_consequence": "Landowners and purchasers in cadastral areas under ROEP proceedings could find their vklad applications not processed for long periods. They could challenge the delay or a refusal in administrative-court proceedings; the court could refer § 7(8)–(10) to the Constitutional Court under Art. 144(2), or a qualified petitioner could file under Art. 130. If found non-conforming, the provisions would lose effect under Art. 125(3) and cadastral offices would have to process entries during ROEP proceedings. Most ROEP proceedings have now been completed, so the current practical effect is limited, but the provision is still in force.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 8 and § 22 of Act 180/1995 were supplied (version of May 1996); the Act's provisions on the course of the ROEP proceedings (§ 3–7, § 11–12) and the Cadastral Act 162/1995 were not. If Act 180/1995 itself orders a suspension of cadastral entries during the proceedings, the finding on § 7(8)–(10) falls away. For the same reason it could not be verified whether § 2(2)–(5) (land that is the subject of the proceedings, including land already on an ownership sheet in the cases in § 2(3)(b)–(d), and exclusion of military districts), § 6(1) (the proceedings begin on the day the notice is posted) and the duties and deadlines placed on the cadastral and land offices in § 7(1)–(7) restate the Act or add to it. These were not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

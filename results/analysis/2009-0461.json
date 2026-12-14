@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Office of Geodesy, Cartography and Cadastre implementing the Cadastral Act: cadastral maps and vectorisation, geometric plans and survey records, content of the set of descriptive information (data on cadastral units, plots, buildings, flats, rights, owners), how cadastral units, plots, buildings, flats and protected real estate are recorded, notification of intended applications for entry, seals, decisions on entry, documents suitable for record entries, notes, land-book and railway-book data, renewal of the cadastral file by new mapping, changes of cadastral data, boundary marking, geometric plans, setting out boundaries, survey works and accuracy, and issue of extracts and copies.",
+ "basis_assessment": [
+  {
+   "citation": "§ 80 ods. 1 zákona č. 162/1995 Z. z. v znení neskorších predpisov",
+   "is_valid_delegation": true,
+   "addressee": "Úrad (Úrad geodézie, kartografie a katastra SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o spôsobe evidencie katastrálnych území a nehnuteľností, obsahu katastra, postupe pri zápise práv, správe katastra a aktualizácii operátu, súčinnosti vlastníkov, katastrálnom konaní, geodetických a kartografických prácach pre kataster vrátane geometrických plánov a presnosti meračských prác, vyhotovovaní výpisov a kópií a poskytovaní iných údajov, katastrálnej inšpekcii a elektronickej forme katastra",
+   "notes": "Broad express delegation to the issuing Office, covering in letters a) to i) all parts of the decree: maps and geodetic documentation (b, f), descriptive data (a, b), entry of rights, notes and records (c, e), renewal and changes of the cadastral file and cooperation of owners (d), boundary marking, geometric plans and accuracy (f), extracts and copies (g) and electronic submissions (i)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the enabling clauses of Act 162/1995 were supplied, not its substantive provisions (§ 8, § 19, § 20, § 30, § 34, § 39, § 41 etc.). It could not therefore be verified whether the owners' duties in § 46(1)–(2) of the decree to mark boundary points permanently (within 30 days of the notice of entry) restate a duty set in § 19 of the Act, or whether the rule in § 26(2) that a petition for entry may have 'len jedna zmluvná listina' as an annex, and the rule in § 24(1) that the notification of an intended petition is filed electronically, are consistent with the Act's provisions on the entry procedure. On their face these fall within § 80(1)(c), (d), (f) and (i) (procedure of entry, cooperation of owners, geodetic works, electronic cadastre), so nothing was flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

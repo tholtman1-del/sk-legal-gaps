@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government setting rules for official controls of feed under Regulation (EC) No 882/2004 and the Feed Act: definitions, scope of controls by the Central Agricultural Control and Testing Institute, control frequency and triggers, measures on non-compliance and who bears their costs, controls of imported feed, sampling, analytical methods, staff training, fees for approval and additional controls (hourly rate formula), and derogations for experimental feed. It repeals Government Regulations 167/2004 and 285/2004 and a 1997 ministerial výnos.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2",
+   "notes": "Valid basis under Art. 120(2) of the Constitution. The regulation implements Regulation (EC) No 882/2004, which is directly applicable and itself requires Member States to collect fees for certain controls (Art. 26–28) and to take measures on non-compliance (Art. 54). The Institute's powers to take measures are tied by footnotes to § 11 of the Feed Act 271/2005. No new body is created."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Feed Act 271/2005 and Regulation 882/2004 were not supplied. § 14 imposes fees on feed business operators, calculated from an hourly rate that the Institute publishes in a price list on the internet. Under Art. 59(2) of the Constitution fees need a statutory basis, and § 2(2) of Act 19/2002 excludes matters reserved to statute. The fees are mandated by Art. 27 of directly applicable Regulation 882/2004, which arguably supplies the basis; whether the Feed Act also provides for them could not be verified, so this was not flagged. § 11(3) leaves the list of approved national analytical methods to publication in the Ministry's Bulletin, which was also not flagged because the methods are technical and the approval is by the Institute under the EU regulation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

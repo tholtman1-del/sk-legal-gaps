@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government that only repeals Government Regulation 86/2005 on the classification of raw wood (following repeal of the underlying EU directive), with a clause on the EU acts implemented and entry into force on 31 December 2008.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2",
+   "notes": "Valid basis: the Government may repeal an approximation regulation it issued in the same field. The regulation contains no normative provision other than the repeal."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex listing the EU acts implemented was not supplied in the text; it presumably refers to the repeal of Directive 68/89/EEC on the classification of wood in the rough. A pure repealing regulation raises no delegation issue.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

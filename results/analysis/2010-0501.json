@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development implementing the Forest Reproductive Material Act: phenotypic classification of stands and seed sources, recognition of sources, recognised stands, plus trees, seed orchards and clones, protection of forest genetic resources (gene bases, seed stands, seed bank), marking of sources, the national register and list, testing, collection and labelling of material, seed zones and transfer rules, quality requirements, growing of planting stock, records and reporting, the professional examination and the issue of certificates of competence.",
+ "basis_assessment": [
+  {
+   "citation": "§ 30 zákona č. 138/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o písm. a) až s): fenotypová klasifikácia, uznávanie zdrojov, uznané porasty, výberové stromy, semenné sady, klony, ochrana genetických zdrojov, génové základne, semenné porasty, banka semien, označovanie, národný register a zoznam, testovanie, odber a označovanie materiálu, semenárske oblasti a prenos, požiadavky na kvalitu a klasifikáciu, pestovanie sadbového materiálu, evidencie, odborná skúška a skúšobná komisia, vydávanie osvedčenia",
+   "notes": "Express and broad delegation to the issuing ministry; § 1 of the decree mirrors letters a) to s) one by one, and each section of the decree falls under one of them."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 30 of Act 138/2010 was supplied; the substantive provisions of the Act (on recognition, consent for use of material from trade or import, the professional examination, records) were not. Two points could therefore not be assessed: (1) § 16(8) makes use of material from trade or import subject to 'podmienok uvedených v Metodike ... vydanej centrom', which would be an impermissible sub-delegation of normative content to the National Forest Centre unless the Act itself provides for such a methodology or the consent procedure; (2) § 17(5) and § 18(3) refer to a technical standard (STN 48 2211) for quality requirements, whose binding force depends on the Act. Neither was flagged because the Act's text may cover them. Footnoted forest-law provisions (Act 326/2005, Decree 453/2006) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}
