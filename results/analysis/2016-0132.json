@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Public Procurement Office No. 132/2016 on details of certifying systems for conducting electronic auctions: what certification attests, the definition of the system, and the technical criteria under which a system is deemed to perform the statutory e-auction functions and to meet the statutory principles (security of the transmission layer, access control, data protection, suitable environment, availability, documentation, lockability, exact time, complete and indelible audit log).",
+  "basis_assessment": [
+    {
+      "citation": "§ 186 ods. 5 zákona č. 343/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "úrad (Úrad pre verejné obstarávanie)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the procedure for certifying systems used to conduct electronic auctions.",
+      "notes": "The wording refers to 'postup certifikácie'. The decree contains mainly the criteria applied in certification, framed as conditions under which statutory requirements (§ 10 ods. 2, § 20 ods. 11, § 54 of the act) 'sa považujú za splnené'."
+    }
+  ],
+  "findings": [],
+  "limitations": "The decree sets assessment criteria rather than procedural steps; read as a Slovak court would, 'podrobnosti o postupe certifikácie' covers the standards against which the Office certifies compliance with statutory requirements, and the criteria operationalise requirements set in the act (§ 10 ods. 2, § 20 ods. 11, § 54), which were not supplied. The provision on certification itself in the act (presumably § 151 or similar) was not supplied, so whether the act also requires certification as a condition of use, and on what statutory criteria, could not be checked.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

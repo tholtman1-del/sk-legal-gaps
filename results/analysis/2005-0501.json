@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Health No. 501/2005 on the patient's medicines booklet (lieková knižka): security and technical conditions for persons who may produce the booklet, health insurers as the ordering party, issuance to the insured on request of the treating doctor, the insurer's reviewing doctor or pharmacist, or the insured, replacement booklets, recording by the insurer and the 'LK' mark on the insurance card, the data on the cover of the booklet and a model in the annex.",
+  "basis_assessment": [
+    {
+      "citation": "§ 39 ods. 8 zákona č. 140/1998 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo zdravotníctva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the production (vyhotovenie) of the patient's medicines booklet, its graphic elements and data, and the extent of its introduction by health insurers.",
+      "notes": "Act 140/1998 was repealed by Act 362/2011 with effect from 1 December 2011; the automatic check reports that 362/2011 keeps the regulation in force by a transitional clause until regulations under the new act take effect, and that the delegation moved to § 39 ods. 11 before the repeal."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 1(1), which lays down security, production-regime and protection requirements for persons who may produce the booklet, was considered: it goes beyond the document's own features, but 'podrobnosti o vyhotovení dokumentu' in the context of a security document can reasonably be read to cover the conditions under which it is printed, so it was not flagged. § 2 (issuance on request, insurer records, 'LK' mark) was read as within 'rozsah zavedenia zdravotnými poisťovňami'. The text of Act 362/2011 and its transitional clause were not supplied, so whether a replacement regulation has since been issued, and thus whether the decree still has a valid basis, could not be checked.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

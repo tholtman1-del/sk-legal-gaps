@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government Regulation No. 220/1999 adjusting compensation for loss of earnings after the end of incapacity for work or in invalidity under the Civil Code: the average earnings for calculating the compensation are increased by 13.1 % for 1997 and 9.6 % for 1998; the statutory cap continues to apply, pension increases are disregarded, and the adjusted compensation is due from 1 October 1999.",
+  "basis_assessment": [
+    {
+      "citation": "§ 447 ods. 3 Občianskeho zákonníka (zákon č. 40/1964 Zb.)",
+      "is_valid_delegation": true,
+      "addressee": "Vláda (originally the Government of the ČSSR; exercised by the Government of the Slovak Republic after reception of the law)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Adjusting, in view of changes in wage levels, the conditions, amount and method of compensation for loss of earnings after the end of incapacity for work or in invalidity.",
+      "notes": "Present in the version(s) supplied (19970730). The adjustment of average earnings by wage-growth percentages is exactly the delegated subject matter. The automatic check notes that § 447 ods. 3 no longer exists in the current version of the Civil Code; the regulation is a one-off, already applied adjustment and is recorded as repealed by 260/2026."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 447 of the Civil Code was supplied; the provision repealing § 447 ods. 3 and the repealing act 260/2026 were not supplied, so the date from which the basis ceased to exist was not checked. Because the regulation is a spent one-off adjustment, the later disappearance of the delegation was not treated as a gap.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

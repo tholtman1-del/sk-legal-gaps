@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government Regulation No. 175/1993 on the financial management of state enterprises: own financial resources (base capital, reserve fund, profit and funds, depreciation), the base capital and its increase or reduction, the reserve fund (minimum annual allocation 5 % of profit up to a minimum balance of 20 % of base capital), the order of use of profit, a limit on drawing funds, the order of covering a loss, and repeal of the federal Regulation No. 577/1990 Coll.",
+  "basis_assessment": [
+    {
+      "citation": "§ 36 ods. 1 zákona č. 111/1990 Zb. o štátnom podniku",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Česko-slovenskej federatívnej republiky (after 1 January 1993 exercised by the Government of the Slovak Republic under the reception of federal law)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Financial management of state enterprises (finančné hospodárenie podnikov), including different rules for public-interest enterprises and small enterprises.",
+      "notes": "Federal delegation received into Slovak law; in any event a Government regulation needs only to implement a statute under Art. 120(1) of the Constitution, which this one does. The amendment effective on the day the regulation took effect removed the power to limit the number of mandatory funds, which the regulation does not use."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 36 and § 36a of Act 111/1990 were supplied; § 9 of the act (reserve fund and other funds), to which the regulation refers, was not supplied, so consistency of § 3 and § 4 with § 9 could not be checked in detail.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

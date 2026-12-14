@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Public Procurement Office No. 73/2022 setting the content of the questionnaire that operators of electronic procurement tools submit with an application for entry in the list of electronic means: information on the procurement process supported, availability and operation, outages, documentation, identification and authentication, integration, qualified electronic signatures, audit logging, backups, access control and confidentiality, each broken down into specific data items.",
+  "basis_assessment": [
+    {
+      "citation": "§ 158b ods. 2 písm. f) zákona č. 343/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "úrad (Úrad pre verejné obstarávanie)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The content (obsahové náležitosti) of the questionnaire forming part of the application for entry in the list of electronic means.",
+      "notes": "The provision took effect on 31 March 2022 (amendment by Act 395/2021), the same day as the decree; the decree was issued on 14 March 2022 after promulgation of the amendment, which is unobjectionable."
+    }
+  ],
+  "findings": [],
+  "limitations": "The decree only specifies information to be given in the questionnaire and imposes no substantive requirements on the tools; the requirements themselves are in § 20 of the act and Decree 41/2019, not supplied here in full.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

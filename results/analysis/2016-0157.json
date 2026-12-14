@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Public Procurement Office No. 157/2016 on design contests in architecture, spatial planning and civil engineering: types of contests and multi-round public contests, the content of the contest conditions (identification, subject, type, jury, time limits, criteria, binding effect of the jury's decision, prizes, communication, verification by the professional chambers, contest materials), appointment, composition and functioning of the jury and its auxiliary bodies (secretary, verifier), the opening meeting, declarations of impartiality and confidentiality, quorum and voting, evaluation and minutes.",
+  "basis_assessment": [
+    {
+      "citation": "§ 186 ods. 3 zákona č. 343/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "úrad (Úrad pre verejné obstarávanie)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the types of design contests in architecture, spatial planning and civil engineering, of the content of contest conditions and of the activity of the jury.",
+      "notes": "The decree was issued on 23 March 2016, after the act was promulgated but before it took effect (18 April 2016); it took effect on the same day as the act, so the delegation existed when the decree became effective. The 'not found' result for the 1 January 2016 version reflects only that the act was not yet in force."
+    }
+  ],
+  "findings": [],
+  "limitations": "§§ 119 to 126 of Act 343/2015 on design contests were not supplied, so consistency with § 120 ods. 2, § 123 ods. 2 and § 124 ods. 2 could only be assumed from the references. The confidentiality duty in § 3 ods. 5, which extends to 'iné osoby, ktorým boli sprístupnené súťažné podmienky', and the rule in § 2 ods. 9 that prizes are awarded irrespective of whether a contract is later awarded, were read as details of the jury's activity and of the content of contest conditions, and were not flagged.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

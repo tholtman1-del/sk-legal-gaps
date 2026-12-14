@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree of the Ministry of Transport, Construction and Regional Development No. 11/2013 establishing the model application form for regional investment aid in tourism and the content, attachments and form of submission of the annual report on implementation of the investment plan, the final evaluation report and the annual report on use of the investment.",
+  "basis_assessment": [
+    {
+      "citation": "§ 18 ods. 2 zákona č. 561/2007 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo alebo ministerstvo dopravy, ak ide o investičnú pomoc pre oblasť cestovného ruchu",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Model application form for investment aid (for tourism, issued by the Ministry of Transport).",
+      "notes": "Act 561/2007 was repealed by Act 57/2018 with effect from 1 April 2018."
+    },
+    {
+      "citation": "§ 18 ods. 3 zákona č. 561/2007 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo alebo ministerstvo dopravy, ak ide o investičnú pomoc pre oblasť cestovného ruchu",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details and particulars of submitting the reports under § 15 ods. 10.",
+      "notes": "Same repeal applies."
+    }
+  ],
+  "findings": [],
+  "limitations": "The enabling act was repealed by Act 57/2018 from 1 April 2018 while the decree remains formally in force. The automatic triage notes that § 30(1) of Act 57/2018 keeps only aid already approved under the old act, and that new applications follow the new act, so the decree is a dead letter for new aid and may continue to govern reporting on aid approved before 2018. Act 57/2018 and its transitional provisions were not supplied, so whether they carry the reporting regime (and with it this decree) over could not be verified; for that reason no BASIS_LATER_REPEALED finding was made. § 15 ods. 10 of Act 561/2007 was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

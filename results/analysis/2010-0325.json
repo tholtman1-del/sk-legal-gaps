@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree No. 325/2010 (Ministry of Economy and Construction) on details of the proceedings of the commission evaluating proposals in tenders for the determination or transfer of a mining area: election of chair and recorder, opening of envelopes and verification of documents, numbering of proposals, individual ranking on evaluation sheets, the summary evaluation sheet and its signature, and safekeeping of the individual sheets.",
+  "basis_assessment": [
+    {
+      "citation": "§ 24 ods. 19 zákona č. 44/1988 Zb. (banský zákon)",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the commission's proceedings and of its procedure for evaluating proposals submitted in tenders under § 24 and § 27a.",
+      "notes": "In 2010 the ministry operated as the Ministry of Economy and Construction following a reorganisation of competences; the issuer is the successor of the addressee. The ranking method in § 2 follows § 24 ods. 13 of the act."
+    }
+  ],
+  "findings": [],
+  "limitations": "The competence act effecting the renaming of the ministry and § 27a of the mining act were not supplied. § 1(2), under which commission members on the recorder's opinion 'overia platnosť dokladov a pravdivosť informácií', was read as part of the commission's evaluation procedure consistent with § 24 ods. 10 of the act.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

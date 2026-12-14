@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 37/2020 setting the list of selected foods for the purposes of Act No. 91/2019 on unfair conditions in food trade: bakery products with a minimum durability or use-by date of at most ten days (excluding products finished by baking pre-baked chilled or frozen semi-products), with a transitional rule that such foods placed on the market by 31 March 2020 are not regarded as selected foods.",
+  "basis_assessment": [
+    {
+      "citation": "§ 17 zákona č. 91/2019 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo pôdohospodárstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The list of selected foods (zoznam vybraných potravín).",
+      "notes": "Express delegation to the issuing ministry; in force throughout."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 17 of Act 91/2019 was supplied; § 2 písm. h) of the act (definition of selected food) was not, so the link between the list and the statutory definition was assumed from the regulation's wording. The transitional § 2 was read as a delimitation of the list in time, which falls within the delegation to set the list.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

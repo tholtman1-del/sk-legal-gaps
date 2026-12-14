@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy No. 31/2019 on the structure and scope of eligible costs, the rules for setting and updating prices of own performances of recipients of National Nuclear Fund money, and the structure and scope of their price calculations: lists of eligible costs for decommissioning, spent-fuel storage, disposal and institutional control, and for handling nuclear and radioactive materials of unknown origin; conditions for external and own performances; a list of ineligible costs; pricing rules and provisional invoicing pending approval of the calculation; cost categories, exclusions, justification and a sworn declaration accompanying the calculation.",
+  "basis_assessment": [
+    {
+      "citation": "§ 14 ods. 9 zákona č. 308/2018 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo hospodárstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the structure and scope of eligible costs, rules for setting and updating prices of the recipient's own performances, and the structure and scope of the price calculation of own performances.",
+      "notes": "In force when the decree was issued and took effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 12 ods. 3 of Act 308/2018, to which § 1(5)(a) refers, and the act's provisions defining the activities eligible for funding (§ 13) were not supplied, so the lists of eligible costs could not be compared with the statutory purposes in detail. The invoicing rules in § 2(2) and the declaration in § 3(4) were read as part of the delegated 'pravidlá tvorby a aktualizácie cien' and 'štruktúra a rozsah cenovej kalkulácie'.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

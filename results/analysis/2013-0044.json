@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy No. 44/2013 on the exam for professional competence to carry out regular inspections of heating and air-conditioning systems: composition and functioning of the exam commission (at least five members from the Slovak Innovation and Energy Agency, the ministry and professional associations, chaired by an agency employee), the scope of the exam, publication of exam dates, the written test, oral and practical parts and their assessment, issue of the certificate and of duplicates.",
+  "basis_assessment": [
+    {
+      "citation": "§ 8 ods. 8 zákona č. 314/2012 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Economy)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the scope and course of the exam and of the activity and composition of the exam commission.",
+      "notes": "§ 8 ods. 7 of the act fixes that the exam has a practical and a theoretical part and is taken before a commission set up by the ministry."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 3(8) provides that the commission issues the certificate, while § 8 ods. 6 of the act says 'Ministerstvo vydá doklad o vykonaní skúšky'; since the commission is set up by and acts for the ministry, this was treated as a drafting inconsistency rather than a gap in authority. The sequential structure (oral part only after passing the written test, practical part only after passing the oral part) was read as a detail of the course of the exam.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}
