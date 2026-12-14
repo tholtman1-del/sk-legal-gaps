@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture on the forest guard: content of the proposal to appoint a forest guard member (identity data, criminal record extract, affidavit on forestry offences, medical report, photographs, proposed district), the exam before a three-member commission of the district forest office, the content and model of the forest guard card and badge, and the expiry of cards issued under the previous rules.",
+  "basis_assessment": [
+    {
+      "citation": "§ 66 písm. i) zákona č. 326/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on appointment of forest guard members, determination of their districts, model service card and badge (§ 52), and the performance of the duties and powers of a forest guard member (§ 53).",
+      "notes": "The decree uses only part of the delegation (appointment, card and badge)."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 52 and § 53 of Act No. 326/2005 Coll. (conditions for appointment, integrity, health and professional competence, exam) were not supplied. I could not verify that the documents required in § 2(1) - in particular the affidavit that the person 'nespáchala priestupok na úseku lesného hospodárstva' and the medical report - correspond to statutory appointment conditions, or that § 52 provides for an exam whose details § 2(3)-(4) fill in. These are typical evidentiary details of 'ustanovení členov lesnej stráže' and nothing in the supplied text suggests they add new conditions, so no finding is made.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

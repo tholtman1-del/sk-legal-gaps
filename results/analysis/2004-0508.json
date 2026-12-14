@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture implementing § 27 of Act No. 220/2004 Coll. on the protection and use of agricultural land: details on the balance and removal of the humus horizon (topsoil stripping), on the reclamation project for temporarily withdrawn agricultural land, and on the assessment of the effects of construction and other proposals on agricultural land, with model forms in annexes.",
+  "basis_assessment": [
+    {
+      "citation": "§ 27 zákona č. 220/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on (a) preparing the balance and carrying out the stripping of the humus horizon of agricultural land, (b) preparing the reclamation project for temporarily withdrawn agricultural land, (c) assessing the effects of construction plans and other proposals on agricultural land.",
+      "notes": "The decree follows § 27(a)-(c) one to one (§ 2-3, § 4, § 5)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 27 and § 21(b) of Act No. 220/2004 Coll. were supplied; the substantive provisions on withdrawal of land, the duty to strip topsoil and the reclamation duty were not. § 4(4) (timing of reclamation) and § 4(5) (the investor submits a completion protocol to the land protection authority) go somewhat beyond the 'preparation of the project'; they are most likely implementing details of reclamation duties set in the act itself, but I could not verify that from the material. The storage limits for topsoil heaps in § 3(3) are technical details of 'vykonaní skrývky' within § 27(a). The annexes and the STN references in footnotes were not reviewed in substance (annex text was not supplied).",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

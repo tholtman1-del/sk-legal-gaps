@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture on determining the value of land and the growth on it for land consolidation: agricultural land valued by soil-ecological units (BPEJ) and rates, forest land by base value plus location factor, increases for permanent crops and forest stands, valuation of common facilities, and expert opinions where settlement in money applies.",
+  "basis_assessment": [
+    {
+      "citation": "§ 43 ods. 2 zákona SNR č. 330/1991 Zb. v znení neskorších predpisov",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on determining the value of land and of the growth on it for the purposes of land consolidation under § 9, 11 and 12 of the act.",
+      "notes": "Version of 1 January 2005 supplied, in force when the decree was issued and took effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 9, 11 and 12 of Act No. 330/1991 Coll. were not supplied, so I could not check that the distinction drawn in § 1(3) and § 1(6) between valuation for the register of the original state and for settlement in money, or the requirement of an expert opinion in § 4, matches the statute. The annexes with rates and calculation methods were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

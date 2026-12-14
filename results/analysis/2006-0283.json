@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture implementing Act No. 215/2001 Coll. on the protection of plant genetic resources for food and agriculture: details on monitoring and identification of plant genetic resources, their collection and conservation, the types of collections kept in the gene bank, the documentation of protection and its keeping, and the content of a repository's operating rules.",
+  "basis_assessment": [
+    {
+      "citation": "§ 32 zákona č. 215/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on (a) monitoring and identification of plant genetic resources, (b) their collection and conservation, (c) individual types of collections, (d) procurement, content and keeping of protection documentation, (e) a model operating rules of a repository.",
+      "notes": "The decree's structure (§ 1(a)-(e)) mirrors the five letters of § 32. Letter (e) speaks of a 'vzorový prevádzkový poriadok repozitória'; § 9 of the decree sets the required content of a repository's operating rules, which is a reasonable way of setting a model and stays within the subject matter."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 32 and the offence clause of Act No. 215/2001 Coll. were supplied; the substantive provisions of the act (on the gene bank, curators, repositories, the national programme and the research institute's role) were not, so I could not check whether assignments of tasks to the research institute (§ 2(3), § 8(2)) and the storage conditions in § 6 merely restate or are consistent with the act. Nothing in the supplied material suggests a conflict, and these provisions are technical details of conservation and documentation within § 32(b)-(d).",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Government regulation of 1993 on the conditions and method of granting resources of the State Fund for the Protection and Improvement of Agricultural Land: purposes, forms of support (grants, interest subsidies, guarantees, interest-free loans), annual call by the fund administrator, written applications, no legal entitlement, decision, written contract, earmarking and repayment with penalties.",
+  "basis_assessment": [
+    {
+      "citation": "§ 12 ods. 5 zákona SNR č. 307/1992 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "'Podmienky a spôsob poskytovania prostriedkov fondu v súlade s odsekom 1' - conditions and method of granting the fund's resources for the purposes in § 12(1).",
+      "notes": "Valid when the regulation was issued (version of 25 June 1992). According to the automatic checks, Act No. 307/1992 Coll. was repealed by Act No. 220/2004 Coll. with effect from 1 May 2004, and § 12(5) has no counterpart in the current law; no transitional clause preserving the regulation was found."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "whole regulation (§ 1-5)",
+      "regulation_quote": "Vláda Slovenskej republiky podľa § 12 ods. 5 zákona Slovenskej národnej rady č. 307/1992 Zb. o ochrane poľnohospodárskeho pôdneho fondu ... nariaďuje",
+      "gap_type": "BASIS_LATER_REPEALED",
+      "closest_delegation": "§ 12 ods. 5 zákona SNR č. 307/1992 Zb.",
+      "delegation_quote": "Podmienky a spôsob poskytovania prostriedkov fondu v súlade s odsekom 1 upraví vláda Slovenskej republiky nariadením.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "When adopted, the regulation stayed within § 12(5) of Act No. 307/1992 Coll.: it sets the conditions and method for granting the fund's resources for the purposes defined in § 12(1). It is still recorded as in force, but the act that established the fund and contained the delegation was repealed on 30 April 2004 by Act No. 220/2004 Coll., and the supplied material shows no successor delegation or transitional rule; the fund itself no longer exists. The regulation therefore remains formally in force without any enabling provision and without an object.",
+      "practical_consequence": "No practical effect today: the fund and its budget no longer exist, so no grants can be made or claimed under the regulation. The issue is one of legal clean-up (formal repeal by the Government). A constitutional challenge is improbable because there is no live dispute; any surviving repayment claims under old contracts would rest on the contracts themselves.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Act No. 220/2004 Coll. and its transitional provisions were not supplied; I relied on the automatic checks for the repeal of Act No. 307/1992 Coll. and the disappearance of § 12(5). If a transitional clause preserved the fund's implementing rules, the finding would fall away. § 4(5) refers to penalties under the budgetary rules act (No. 567/1992 Coll.), which was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

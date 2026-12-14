@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture on the professional forest manager (odborný lesný hospodár): application for the competence exam, exam subjects, five-member commission, written and oral/field parts, issuing of the certificate by the regional forest office, notification of withdrawal, and the content of the register of professional forest managers.",
+  "basis_assessment": [
+    {
+      "citation": "§ 66 písm. g) zákona č. 326/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the competence exam, issuing and withdrawing certificates of competence and the register of professional forest managers (§ 47).",
+      "notes": "The decree's provisions (§ 1-7) correspond to the elements of letter (g)."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 47 of Act No. 326/2005 Coll. was not supplied. Two points could not be checked against it: § 5(2), under which the certificate is issued to a civil servant 'na základe dokladu o získaní osobitného kvalifikačného predpokladu' without the exam, and the required practice in § 1(2)(b). If § 47 does not provide for such an exemption or practice requirement, the decree would go beyond 'podrobnosti o skúške ... a vydávaní ... osvedčení'; but both are plausibly statutory (the act links civil servants' special qualification to § 57(9)), so no finding is made. Annexes were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

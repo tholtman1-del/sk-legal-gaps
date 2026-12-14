@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture on the scope of professional training (at least 120 hours, 40 hours for the repeat exam after five years), the content and conduct of the exam, the seven-member exam commission and the certificate of authorisation to design land consolidation projects.",
+  "basis_assessment": [
+    {
+      "citation": "§ 43 ods. 1 písm. e) zákona SNR č. 330/1991 Zb. v znení zákona č. 571/2007 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the scope of professional training, content of the exam, composition of the exam commission and the certificate (§ 25a).",
+      "notes": "Identical in the versions of 1 January and 31 July 2008. According to the automatic check, the letter has since been renumbered to § 43(1)(d) with 99 % identical text, so the delegation survives and the regulation does not lose its basis."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 25a and § 44a of Act No. 330/1991 Coll. were not supplied. § 1(3) presupposes a repeat exam after five years and § 4(2) a register of certificates kept by the ministry; I assume these rest on § 25a/§ 44a of the act. The scoring thresholds and the rule treating an unexcused absence as failure (§ 3(6)) are details of the exam within the delegation.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

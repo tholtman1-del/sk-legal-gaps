@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture implementing Act No. 313/2009 Coll. on viticulture and wine: application form for planting rights from the reserve, subdivision of wine-growing regions, keeping of winery records and reports, notifications of enrichment and acidity/sugar adjustment, disposal of by-products, permissible technological losses, certification sampling and analysis, the State control number, a code that may replace the term 'bottler', notification and authorisation of movements into and out of the Tokaj region, and classification of qualified vineyard plots.",
+  "basis_assessment": [
+    {
+      "citation": "§ 28 ods. 4 písm. c) zákona č. 313/2009 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "List and conditions of use of terms that may be used instead of 'fľašovateľ' for PDO and PGI wine.",
+      "notes": "Implemented by § 10 (code 'SK' + business identification number)."
+    },
+    {
+      "citation": "§ 42 ods. 1 zákona č. 313/2009 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on (a) granting planting rights from the reserve, (b) subdivision of wine-growing regions, (c) keeping, retention and submission of winery records, (d) method and models of notifications under § 9(1)(g), (e) disposal and records of by-products, (f) permissible technological losses, (g) certification under § 26, (h) State control number, (i) notification and authorisation of import into/export from the Tokaj region and classification of qualified plots.",
+      "notes": "§ 1-9, 11 and 12 of the decree follow letters (a)-(i)."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 9(1)(g), § 26, § 27 and the reporting provisions of Act No. 313/2009 Coll. were not supplied. The reports in § 4 (harvest, stocks, production, cibéby) are treated as the 'predkladanie vinárskej evidencie' under § 42(1)(c), and the 48-hour advance notifications in § 5 as the notifications under § 42(1)(d); I assume that § 9(1)(g) concerns enrichment and acidity adjustment, which I could not verify. The annexes (forms, region subdivision, quality criteria) were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

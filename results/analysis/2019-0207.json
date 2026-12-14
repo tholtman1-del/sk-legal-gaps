@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development setting, in an annex, the method of determining the rent for forest land in the statutory lease relationship that arose under § 22(2) of Act No. 229/1991 Coll. between the former user and the owner.",
+  "basis_assessment": [
+    {
+      "citation": "§ 22 ods. 9 zákona č. 229/1991 Zb. v znení zákona č. 158/2019 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (ministry responsible for agriculture under the act)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The amount of rent for forest land in the lease relationship that arose under § 22(2), to be determined according to a generally binding regulation issued by the ministry.",
+      "notes": "The wording 'sa určí podľa všeobecne záväzného právneho predpisu, ktorý vydá ministerstvo' is an express delegation; setting a method of calculation is within it. The supplied version (in force 1 July 2019) was in force when the decree was issued and took effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex containing the method of calculation was not supplied, so its content could not be checked (e.g. whether it introduces conditions beyond the amount of rent). The definition of 'ministerstvo' in Act No. 229/1991 Coll. was not supplied; I assume it designates the ministry of agriculture, which is the issuer.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on forest management records: what is recorded (felling, clearings, regeneration, silvicultural work, forest protection, fires, forest technical amelioration), record forms (stand card, annual statements), graphic records, rules for correcting entries, handover on change of manager and on dissolution of co-ownership, retention for ten years, monthly and annual recording and submission deadlines to the district forest office, and transitional rules.",
+  "basis_assessment": [
+    {
+      "citation": "§ 66 písm. f) zákona č. 326/2005 Z. z. v znení neskorších predpisov",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva a rozvoja vidieka)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Principles of keeping forest management records, in particular recording of felling, silvicultural and other activities, source documents and record statements, graphic records, principles of keeping and securing records on change of owner and when kept by computer, time sequence of recording and deadlines for submitting results (§ 44).",
+      "notes": "Version of 1 May 2010 supplied. The decree's sections map closely onto the elements listed in letter (f)."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 44 of Act No. 326/2005 Coll. was not supplied. § 11(4) specifies items that must form part of the co-owners' written agreement on dissolving co-ownership of a forest unit; I read this as a detail of 'zásadách vedenia a zabezpečenia evidencie pri zmene vlastníka' concerning records rather than a rule on the civil-law validity of the agreement, which the decree could not set. The ten-year retention period (§ 11(6)) and the submission deadlines (§ 12) are within 'časovej postupnosti vedenia evidencie a termínoch predkladania jej výsledkov', assuming § 44 places the recording duty on the forest manager. Annexes were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

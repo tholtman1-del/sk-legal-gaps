@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture on the exam of professional competence to prepare forest management plans (application to the ministry by 31 March with proof of education, five years' practice and fee; exam subjects; written and oral/field parts; five-member commission) and on issuing the certificates of professional and technical competence to prepare plans.",
+  "basis_assessment": [
+    {
+      "citation": "§ 66 písm. e) zákona č. 326/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Among other things, details on the 'skúške, vydávaní a odňatí osvedčenia o odbornej spôsobilosti a technickej spôsobilosti na vyhotovovanie plánov (§ 42)'.",
+      "notes": "The decree uses only this part of letter (e); it does not regulate withdrawal of certificates."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 42 of Act No. 326/2005 Coll., which sets the conditions of professional and technical competence, was not supplied. Whether the admission requirement in § 1(2)(b) ('doklad o absolvovaní praxe v hospodárskej úprave lesov v trvaní najmenej piatich rokov') restates a statutory condition or adds a new one cannot be decided from the material; if § 42 did not require such practice, a decree limited to 'podrobnosti o skúške' could not add it, since conditions of access to an occupation must be set by statute (Art. 35(2) Constitution). The same applies to the annual 31 March application deadline (§ 1(1), § 6(1)) and the list of technical equipment in Annex 4 (not supplied).",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

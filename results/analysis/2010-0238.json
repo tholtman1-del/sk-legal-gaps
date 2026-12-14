@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Government regulation setting details of the conditions under which the Slovak Land Fund leases, sells, exchanges and acquires real estate: eligible lessees and priority rules, exclusion of debtors and persons with tax or insurance arrears, duty of proper use, the Fund's withdrawal from leases in certain situations, permitted grounds for sale and exchange, minimum and maximum prices, and acquisition by gift or purchase.",
+  "basis_assessment": [
+    {
+      "citation": "§ 34 ods. 3 zákona SNR č. 330/1991 Zb. v znení zákona č. 139/2010 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "'Podrobnosti o podmienkach prenajímania, predaja, zámeny a nadobúdania nehnuteľností pozemkovým fondom upraví nariadenie vlády Slovenskej republiky.'",
+      "notes": "The delegating sentence was added by Act No. 139/2010 Coll. and is absent in the version of 1 January 2010 but present from 1 June 2010, the day the regulation took effect; the amending act had been promulgated before the regulation was adopted, so the basis existed when the regulation took effect. As a government regulation it may also rely on Art. 120(1)."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 2 ods. 7 and § 2 ods. 18",
+      "regulation_quote": "(7) Ak prenájom prestane spĺňať požiadavky odsekov 5 a 6, fond odstúpi od zmluvy po zbere úrody, ak bola založená, alebo dňom doručenia odstúpenia. ... (18) ... fond môže do šiestich mesiacov od tejto skutočnosti odstúpiť od zmluvy, ak si nadobúdateľ neplní zmluvné záväzky vo vzťahu k fondu alebo nehospodári so starostlivosťou riadneho hospodára. Zmluva zaniká po zbere úrody, ak bola založená, alebo dňom doručenia odstúpenia.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 34 ods. 3 tretia veta zákona SNR č. 330/1991 Zb.",
+      "delegation_quote": "Podrobnosti o podmienkach prenajímania, predaja, zámeny a nadobúdania nehnuteľností pozemkovým fondom upraví nariadenie vlády Slovenskej republiky.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation covers the conditions under which the Fund leases land, i.e. whom it may lease to and on what terms it contracts. § 2(7) and (18), read literally, go further: they give the Fund a right to withdraw from existing lease contracts on grounds defined by the regulation (change of use, sale of the lessee's business or majority stake) and set when the contract ends ('Zmluva zaniká po zbere úrody ... alebo dňom doručenia odstúpenia'). Withdrawal from a contract is possible only where a statute or the agreement provides for it (§ 48(1) Civil Code), and termination of agricultural leases is governed by Act No. 504/2003 Coll. A government regulation implementing the Land Fund's property management can require the Fund to stipulate such terms in its contracts, but it cannot itself create statutory withdrawal rights and termination effects in private-law contracts, which would also burden lessees without a statutory basis (Art. 13(1)(a)). A conforming reading (the Fund must agree such clauses) is possible, which limits the defect, but the wording is that of a direct legal rule.",
+      "practical_consequence": "Affected are lessees of state land managed by the Fund, whose lease could be ended by unilateral withdrawal on grounds not stated in the statute or their contract. In a civil dispute over the validity of the Fund's withdrawal, the court could decline to apply the provision or refer it to the Constitutional Court under Art. 144(2); a successful challenge would leave the Fund relying only on contractual withdrawal clauses. In practice, the Fund's standard contracts likely include such clauses, so the risk is moderate.",
+      "harm_potential": "medium",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Act No. 504/2003 Coll. on leases of agricultural land, the Civil Code and the Fund's model contracts were not supplied, so I could not check whether the statute itself already provides these withdrawal grounds or whether the Fund's contracts reproduce them (which would make the defect immaterial); hence the low confidence. Other provisions - exclusion of debtors and persons with tax, customs or insurance arrears (§ 2(10)-(11), § 3(5), § 4(3)), priority rules, and price limits - are conditions on the Fund's own decisions as owner-manager and fall within 'podmienkach prenajímania, predaja, zámeny a nadobúdania'.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

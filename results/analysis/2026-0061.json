@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development setting the ways in which a submission may be made in matters of support under the common organisation of agricultural markets and support for sectoral measures of the CAP Strategic Plan 2023-2027 (paper, authorised electronic form, authenticated access point, other electronic form completed within three working days), and excluding paper submissions for support under exceptional EU market measures.",
+  "basis_assessment": [
+    {
+      "citation": "§ 39 ods. 3 zákona č. 280/2017 Z. z. v znení zákona č. 316/2025 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo pôdohospodárstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "'spôsoby, ktorými možno urobiť podanie vo veci podpory poskytovanej v rámci spoločnej organizácie poľnohospodárskych trhov a podanie vo veci podpory poskytovanej na sektorové opatrenie'",
+      "notes": "In force (version of 1 January 2026) when the decree was issued and took effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "The definition of 'sektorové opatrenie' in Act No. 280/2017 Coll. and the act's general rules on submissions were not supplied; I assume the decree's 'opatrenie Strategického plánu ... v sektore poľnohospodárskych výrobkov' corresponds to it. § 1(2), which excludes paper submissions for exceptional measures, is a determination of the permitted ways of submission and falls within the delegation's wording 'spôsoby, ktorými možno urobiť podanie'; whether this is consistent with Act No. 305/2013 Coll. (e-Government) in every case was not checked, as that act was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

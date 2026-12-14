@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on the forestry uniform for civil servants performing state administration of forestry and of hunting: its appearance, components and insignia, allocation of basic components after the probation period, an annual replacement allowance of 40 % of the value of basic components and exclusions from it, records, maintenance at the employee's cost, transitional rules and repeal of Decree No. 481/2006 Coll.",
+  "basis_assessment": [
+    {
+      "citation": "§ 66 písm. k) zákona č. 326/2005 Z. z. v znení neskorších predpisov",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva a rozvoja vidieka)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Appearance of the forestry uniform and its components for employees of forestry state administration bodies, procedure for allocation and records, issue and replacement of components, duties in using and maintaining them, insignia and the circle of employees to whom it may be allocated (§ 62(5) and § 67(9)).",
+      "notes": "Version of 1 July 2014 supplied. Each part of the decree corresponds to an element of letter (k)."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 62(5) and § 67(9) of Act No. 326/2005 Coll. were not supplied. § 5 allocates the uniform also to civil servants performing state administration of hunting; since the delegation concerns 'zamestnancov orgánov štátnej správy lesného hospodárstva' and lets the ministry set 'okruhu zamestnancov', and hunting administration is performed by the same bodies, I treat this as within the delegation. The annexes (components, values, insignia) were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

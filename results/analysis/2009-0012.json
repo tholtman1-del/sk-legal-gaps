@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture on the protection of forest land in spatial planning and in its removal or restriction from forest functions: required content of requests for consent to spatial planning documents (national concept, regional and municipal plans), to protected deposit areas, mining areas and mining permits affecting forest land, the form of submission, and the content of requests for removal or restriction of use of forest land including the reclamation project.",
+  "basis_assessment": [
+    {
+      "citation": "§ 66 písm. a) zákona č. 326/2005 Z. z. v znení zákona č. 360/2007 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Method of submission and content of requests for removal and restriction of use, content of requests for consent to spatial planning documents, to protected deposit areas and to determining and extending mining areas (§ 5-7).",
+      "notes": "Version in force on 13 December 2008 supplied; applicable when the decree was issued and took effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 5-7 and § 58 of Act No. 326/2005 Coll. were not supplied. Two small points could not be verified: § 1(1)(c) and § 5 also cover requests for consent to a 'povolenie dobývania ložiska', which the delegation does not name expressly (it names protected deposit areas and mining areas), and § 7(4) applies the content requirements to the binding opinion under § 6(3) of the act. Both are plausibly within § 6 of the act as procedural detail and nothing in the material suggests a conflict. The items required in § 7(2) (e.g. the expert opinion on compensation for loss of non-production functions, owner's consent) are read as content requirements of the request under § 66(a), presumably reflecting § 7 of the act, which was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

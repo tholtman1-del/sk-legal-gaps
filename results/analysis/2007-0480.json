@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture on postgraduate education of official veterinarians and further education of staff of veterinary administration bodies and official veterinary laboratories: organisation by the Institute for Education of Veterinary Surgeons, minimum annual hours, certificates, first- and second-degree attestation (preparation, exams, commissions, diplomas), and specialised training and certification in sensory assessment of food of animal origin.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 písm. a) zákona č. 39/2007 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the organisation, method and forms of postgraduate education of veterinarians performing State veterinary activities, and on qualification requirements and further education of qualified persons and other staff of veterinary administration bodies and State veterinary laboratories.",
+      "notes": "Version of 1 February 2007 supplied, in force when the decree was issued and took effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "The substantive provisions of Act No. 39/2007 Coll. on official veterinarians, attestation and the Institute were not supplied. The duties on staff (minimum hours, attestation timing) and the exemption from the second-degree exam for holders of a PhD/CSc. (§ 6(4)) are treated as details of 'požiadavkách na kvalifikáciu a ďalšie vzdelávanie' of public-sector staff within § 53(a); the assignment of organisational tasks to the Institute (§ 2) is assumed to be consistent with the act. Annexes were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

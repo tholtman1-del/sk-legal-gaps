@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on the training and exam of hunters as 'trained persons' for the initial examination of wild game after killing (Regulation (EC) No 853/2004), organised by the State Veterinary and Food Administration: admission (valid hunting licence, at least secondary education), content of training, exam procedure and commission, certificate valid five years and a central register, the trained person's records and annual reporting, and removal from the register for non-compliance.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 písm. e) zákona č. 39/2007 Z. z. v znení zákona č. 342/2011 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva a rozvoja vidieka)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on exams of hunters on hygiene and health protection, on keeping records and on required reports.",
+      "notes": "Version of 1 November 2011 supplied, in force when the decree was issued and took effect."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 7 ods. 4",
+      "regulation_quote": "Nepredloženie evidencie podľa odseku 1 a nedodržanie ustanovení osobitných predpisov5) vyškolenou osobou znamená vyčiarknutie z evidencie vydaných certifikátov.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 53 písm. e) zákona č. 39/2007 Z. z.",
+      "delegation_quote": "e) skúškach poľovníkov o hygiene a ochrane zdravia osôb, o vedení evidencie a o požadovaných hláseniach,",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation lets the ministry set details of the exam, of record-keeping and of required reports. § 7(4) goes beyond details: it attaches an automatic consequence - removal from the register of certificates, i.e. loss of the status of trained person that § 3(6) makes a precondition for performing the initial examination of game - to failure to submit the annual record and to any breach of 'ustanovení osobitných predpisov' (the Food Act and two government regulations on hygiene, cited only by way of example). This is in substance a sanction or a withdrawal of an authorisation, imposed without procedure and on grounds defined by reference to other legislation. Neither withdrawal of the certificate nor its grounds are among the matters delegated in § 53(e), and limits on the exercise of an activity and sanctions for breaches require a statutory basis (Art. 13(1)(a), and the act's own catalogue of administrative offences). Nothing in the supplied text of the act provides for such removal.",
+      "practical_consequence": "A hunter removed from the register can no longer perform the initial examination of game, which in practice is needed to supply game to approved game-handling establishments. The person could challenge the removal (or a refusal to accept their examination) before an administrative court and ask for a referral under Art. 144(2); the likely outcome, if the act contains no corresponding rule, is that § 7(4) would lose effect, leaving breaches to be pursued through the act's offence provisions. The food-safety risk of the gap is small because the underlying hygiene duties remain enforceable.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Only § 53 of Act No. 39/2007 Coll. (and a few other enabling clauses) was supplied; § 37 and the provisions on trained persons were not. If the act itself provides for removal of trained persons from the register or withdrawal of their certificate, the finding falls away. Two further points could not be checked: § 2, which admits to training only persons with 'najmenej stredoškolské vzdelanie' (a condition not found in Regulation (EC) No 853/2004 and not visible in the supplied delegation), and the five-year validity of certificates in § 6(6); both are access conditions that would also need a statutory basis if not contained in the act. Annexes were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}
