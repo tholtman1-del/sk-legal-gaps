@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Interior laying down details of the construction-technical requirements and technical conditions for civil-protection facilities. It covers the definitions and categories of protective structures (blast-resistant shelters, gas-tight shelters, self-built simple shelters, protected workplaces), the requirements applied in spatial planning and building permitting (where and for whom shelters are built, by territorial category), documentation and shelter plans, downgrading and decommissioning of shelters, design requirements (air supply, entrances, construction, equipment), registration sheets and designation sheets, maintenance plans and professional inspections.",
+  "basis_assessment": [
+    {
+      "citation": "§ 36 ods. 3 písm. b) zákona NR SR č. 42/1994 Z. z. v znení zákona č. 117/1998 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo vnútra Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details for ensuring construction-technical requirements for buildings and technical conditions of facilities with regard to civil-protection requirements.",
+      "notes": "Valid delegation to the issuer in the version in force in 2006 (renumbered from § 36(2)(b) of the original act)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Act 42/1994's substantive provisions on the duties of building owners, legal persons and entrepreneurs regarding shelters (e.g. on building and maintaining protective structures and preparing shelter plans) were not supplied. The decree imposes concrete duties. Owners and administrators must prepare registration sheets (§ 10(11), § 11(7)). Legal persons and entrepreneurs must prepare designation sheets for simple shelters and notify the municipality (§ 12(4)). It also requires annual maintenance plans (§ 14) and governs applications to the regional office to decommission a shelter (§ 8). These are treated as details of statutory duties and of technical conditions of facilities within § 36(3)(b). If the act does not itself impose these duties, they could raise Art. 13(1)(a) concerns. § 4(4)-(5) determine in which buildings (including residential buildings) shelters are to be built by territorial category. This is read as a construction-technical requirement 'with regard to civil-protection requirements', but it depends on the statutory duty to provide shelter capacity, which was not supplied. The annexes were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

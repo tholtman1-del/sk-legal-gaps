@@ -1,0 +1,54 @@
+{
+  "regulation_summary": "Government regulation implementing the State Support for Rental Housing Act (222/2022). It sets additional income criteria for prospective tenants: minimum income above the maximum rent, and a maximum of eight times the household's subsistence minimum, with the incomes taken into account. It sets the allocation rules: quotas for disadvantaged persons (at least 10 %), public-sector employees and employees of listed employers (up to 40 %, with a 20 % priority for public-sector employees), and others. It provides for first-come ranking in the landlords' register, loss of ranking for owners of a dwelling in the same district, and an Agency power to apply loss of ranking temporarily to higher-income applicants for three- and four-room flats. It also covers reallocation of unused quotas and, by annex, the method of calculating maximum rent.",
+  "basis_assessment": [
+    {
+      "citation": "§ 7 ods. 4 zákona č. 222/2022 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Additional criteria applicants must meet, reflecting Government priorities for selected groups, professions, age and income groups and groups in a special social position.",
+      "notes": "Express delegation; covers § 2."
+    },
+    {
+      "citation": "§ 7 ods. 5 zákona č. 222/2022 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Rules for allocating flats to applicants who meet the criteria, with regard to the priorities in § 7(4).",
+      "notes": "Express delegation; covers §§ 3-4, including the landlord's duty to observe the tenant structure."
+    },
+    {
+      "citation": "§ 9 ods. 1 zákona č. 222/2022 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Maximum rent and rules for calculating and applying it.",
+      "notes": "Covers § 5 and the annex."
+    },
+    {
+      "citation": "§ 9 ods. 2 zákona č. 222/2022 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Annual indexation of rent by inflation as of 1 March.",
+      "notes": "The regulation's text does not itself carry out an indexation. It is relevant only in that the annex's calculation method may incorporate it."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 3 ods. 4",
+      "regulation_quote": "Agentúra môže na základe vysokého záujmu o trojizbové byty alebo štvorizbové byty v agentúrou schválenom projekte nájomného bývania dočasne uplatňovať po dobu jedného roku a to aj opakovane znevýhodnenie stratou poradia u tých záujemcov, ktorých priemerný čistý mesačný príjem domácnosti záujemcu ... je rovný alebo vyšší ako šesťnásobok životného minima domácnosti záujemcu ... najviac.",
+      "gap_type": "OTHER",
+      "closest_delegation": "§ 7 ods. 5 zákona č. 222/2022 Z. z.",
+      "delegation_quote": "Vláda ustanoví v nariadení vlády pravidlá prideľovania bytov záujemcom, ktorí splnili kritériá ustanovené v súlade s týmto zákonom pre postavenie nájomcu, a to najmä s ohľadom na priority vlády uvedené v odseku 4.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The statute requires the Government to lay down the allocation rules in a regulation. § 3(4) does not lay down a rule. It authorises the Agency to decide, on the vague ground of 'high interest', whether, when, for which projects and for how long (one year, renewable) applicants with household income of at least six times the subsistence minimum lose their ranking. The Agency only has to publish this on its website. In effect it is a further allocation criterion whose application depends on the Agency's discretion, created by an instrument not published in the Collection of Laws. That is a sub-delegation of normative power the statute addressed to the Government, which the Constitution does not permit (Art. 120(1); the Agency has no power under Art. 123). It also weakens the predictability of the access criteria.",
+      "practical_consequence": "Affects middle-income applicants for larger rental flats, who can lose their place in the queue on an Agency announcement. An applicant who lost a flat could sue the landlord or contest the Agency's step in court and seek a referral under Art. 144(2). The likely result, if upheld, is loss of effect of § 3(4), so that only rules set in the regulation itself would apply. Harm is limited to access to subsidised housing.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "The full text of Act 222/2022 (in particular any provisions on the Agency's powers in the allocation process and on the register of landlords) was not supplied. If the act empowers the Agency to adjust allocation in this way, the finding falls away. The annex with the rent calculation was not supplied. The quota for 'employees of other employers' published on the Agency's website by prior agreement with the investment partner (§ 3(1)(b)(2)) also depends on non-normative lists. It is treated as an allocation rule with publicity rather than a sub-delegation, but it raises a similar concern."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

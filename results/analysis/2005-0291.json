@@ -1,0 +1,30 @@
+{
+  "regulation_summary": "Decree of the Ministry of Justice laying down the training rules for insolvency administrators. It covers preparatory training for the administrator examination (provided by an organiser mandated by the ministry), the structure, scoring and conduct of the examination (written test, two case studies, oral part; 350 of 499 points to pass), re-examination of administrators, and continuing education through a credit-point system (events, publications, practice) with 60 credits required every two years and how they are evidenced.",
+  "basis_assessment": [
+    {
+      "citation": "§ 38 písm. b) zákona č. 8/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the scope, content, form, dates, manner of conduct and manner of evidencing proper completion of the preparatory training for the administrator examination, of the examination, of re-examination and of continuing education of administrators.",
+      "notes": "Valid delegation to the issuer; the material supplies the delegation only in the list of enabling clauses (cited_provisions section is empty), but the text matches the opening formula."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 2 ods. 1 a 2",
+      "regulation_quote": "Obsah, rozsah, forma, termíny konania a miesta konania odbornej prípravy sa určia v poverení o zabezpečení odbornej prípravy.",
+      "gap_type": "OTHER",
+      "closest_delegation": "§ 38 písm. b) zákona č. 8/2005 Z. z.",
+      "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví ... b) podrobnosti o rozsahu, obsahu, forme, termínoch, spôsobe vykonania a spôsobe preukazovania riadneho vykonania odbornej prípravy na správcovskú skúšku",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The statute requires the generally binding regulation itself to lay down the details of the scope, content and form of the preparatory training. The decree sets none of these. It provides that the content, scope and form of the training are fixed in an individual mandate (poverenie) the ministry gives to an organiser, under a training plan drawn up by the organiser and approved by the ministry. This is an unauthorised sub-delegation: matters the legislature entrusted to a published, generally binding regulation (Art. 123 of the Constitution) are moved into a non-published individual instrument. Training completion is a condition for admission to the administrator examination (§ 16(3) of the act, as referenced in § 7(2) of the decree), so it affects access to the profession. The decree's other parts (examination, continuing education) do lay down the details, which highlights the omission for the training.",
+      "practical_consequence": "Affects candidates for the administrator profession, whose required training is defined by a ministerial mandate rather than by law, without publication in the Collection of Laws. A candidate refused admission to the examination for not completing training as set in the mandate could challenge the refusal in administrative court and ask for a referral under Art. 144(2). A Constitutional Court finding would most likely target § 2(1)-(2) for failing to implement the delegation in the required form. The practical outcome would be an obligation to set the training parameters in the decree. Immediate harm is limited.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "The substantive provisions of Act 8/2005 on training, examination and continuing education (§§ 16-17 and related) were not supplied. If the act itself allows the ministry to entrust organisers with defining the training by mandate, the finding falls away. § 7(7) refers to 'spôsob tvorby ceny za vykonanie skúšky' set in the organiser's mandate. Whether candidates must pay for the examination, and on what statutory basis, could not be checked. If the act does not provide for such a charge, § 7(7) may also raise an Art. 13(1)(a) issue, but no finding is made on the material supplied. The six-month waiting period in § 7(2) is expressly linked to § 16(3) of the act and is treated as a restatement."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

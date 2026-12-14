@@ -1,0 +1,41 @@
+{
+  "regulation_summary": "Decree of the Ministry of Construction and Regional Development implementing the Public Works Act (254/1998). By reference to annexes it sets the form for submitting sectoral and regional development programmes of public works, the documentation of the building intention, the handover protocol, and the cost overview forming part of the final technical and economic evaluation of completed public works. It also preserves building intentions prepared under the previous Decree 392/1998, which it repeals.",
+  "basis_assessment": [
+    {
+      "citation": "§ 3 ods. 2 zákona č. 254/1998 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo výstavby a regionálneho rozvoja Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the scope, form and compilation of the sectoral development programme and the regional development programme.",
+      "notes": "Covers § 1."
+    },
+    {
+      "citation": "§ 9 ods. 5 zákona č. 254/1998 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo výstavby a regionálneho rozvoja Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the content and scope of the documentation of the building intention.",
+      "notes": "Covers § 2 and the transitional § 5."
+    },
+    {
+      "citation": "§ 12 ods. 2 zákona č. 254/1998 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo výstavby a regionálneho rozvoja Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the content of the handover protocol.",
+      "notes": "Covers § 3."
+    },
+    {
+      "citation": "§ 15 ods. 2 zákona č. 254/1998 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo výstavby a regionálneho rozvoja Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the final technical and economic evaluation of completed public works.",
+      "notes": "Covers § 4."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annexes were not supplied. The issuing ministry was later abolished, and its competence for public works passed to another central body. That affects which body may amend the decree, but not the validity of the delegations, which remain in force."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

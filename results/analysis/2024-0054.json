@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Office for Spatial Planning and Construction setting out, in twelve annexes, the model forms used by the spatial planning and construction information system. These include the report on the state of planning documentation, comments and opinions in the procurement process, the planning brief, the report on consultation, notice and decision on a building moratorium and appeal against it, the application for a subsidy for preparing planning documentation, entries of planning documentation, amendments and planning inputs, and extracts from the binding part.",
+  "basis_assessment": [
+    {
+      "citation": "§ 39 ods. 1 písm. e) zákona č. 200/2022 Z. z. v znení zákona č. 205/2023 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Model forms used by the information system.",
+      "notes": "Express delegation to the issuer, in force from 1 April 2024 together with the decree."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annexes containing the forms were not supplied, so it could not be checked whether any form requires data beyond what the act provides. A model form for an appeal (príloha č. 7) and for a decision on a building moratorium are prescribed. If their use were made mandatory for appellants, this could limit procedural rights. The decree only sets the models, and the act's provisions on their use were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Office for Spatial Planning and Construction, issued in cooperation with the Geodesy, Cartography and Cadastre Authority, detailing the role and activities of the surveyor in preparing, building and using structures. It covers survey inputs for design, the setting-out network, setting out the building and quality control, handover of survey documentation, the survey part of as-built documentation and post-construction surveys, control measurements, monitoring of displacements and deformations (including load tests and nearby structures), the list of survey outputs requiring authorised verification, and coordination by the chief surveyor.",
+  "basis_assessment": [
+    {
+      "citation": "§ 83 písm. f) zákona č. 25/2025 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky (v spolupráci s Úradom geodézie, kartografie a katastra Slovenskej republiky)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the position and activities of the surveyor in preparing, building and using structures and on geodetic and cartographic activities in construction.",
+      "notes": "Express delegation; the decree states the required cooperation. Section headings cross-refer to § 40 of the Building Act, which the decree details."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 40 of Act 25/2025 (the statutory duties of the surveyor and chief surveyor) and § 35 (duties of the designer) were not supplied, so the decree could only be checked against the delegation's wording. § 10(5) requires displacement measurements also on nearby structures whose stability may be affected. This may in practice require access to third parties' property. The decree does not itself grant an entry right, and any such right would need a statutory basis (e.g. in the Building Act or Act 215/1995), which was not supplied. Several provisions refer to Slovak technical standards as best practice, which does not raise a delegation issue."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

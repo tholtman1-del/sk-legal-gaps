@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy naming Rudné bane, štátny podnik, Banská Bystrica, as the body with which claims to the special miners' allowance under Act 98/1987 are lodged.",
+  "basis_assessment": [
+    {
+      "citation": "§ 6 ods. 1 zákona č. 98/1987 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Designation, by generally binding regulation, of the entity with which the claim to the special miners' allowance is lodged.",
+      "notes": "Express delegation to the issuer; the decree does exactly and only that."
+    }
+  ],
+  "findings": [],
+  "limitations": "None material."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

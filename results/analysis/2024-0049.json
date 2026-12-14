@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Office for Spatial Planning and Construction on the application for entry in the register of persons professionally competent to procure spatial planning documentation (electronic form, model in annex, attachments) and on how competence is verified. It covers the examination commission's composition and functioning, the requirement of prior training, the written and oral examination and pass thresholds, retakes after six months, failure for unexcused absence, and repetition of training if the examination is not taken within one year.",
+  "basis_assessment": [
+    {
+      "citation": "§ 39 ods. 1 písm. d) zákona č. 200/2022 Z. z. v znení zákona č. 205/2023 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Content and form of the application for entry in the register of competent persons, and the method of verifying professional competence.",
+      "notes": "Express delegation to the issuer, in force from 1 April 2024 together with the decree. 'Spôsob overenia odbornej spôsobilosti' covers the examination commission, the examination format and scoring, and procedural rules on retakes and absence."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 13 of Act 200/2022 (conditions of professional competence, including whether training is a statutory prerequisite and any waiting periods) was not supplied. § 2 and § 5(2) make completion of training a condition for the examination. § 7(1) sets a six-month wait before a retake, and § 7(3) requires repeating the training if the examination is not taken within one year. If § 13 of the act does not itself require training, these provisions would add conditions of access beyond the 'method of verification' and could be questioned. On the material supplied they are treated as part of the verification procedure, and no finding is made. The annex (model application) was not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

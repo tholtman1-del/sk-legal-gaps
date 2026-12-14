@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy setting out, by reference to Annexes 1-7, the required content (náležitosti) of the application for regional investment aid, the acceptance of the aid offer, the annual implementation report, the completion report, the annual report on use of the investment, the final evaluation report and the information board, and repealing Decree 67/2017.",
+  "basis_assessment": [
+    {
+      "citation": "§ 29 ods. 2 zákona č. 57/2018 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Required content of (a) the application under § 14(1) and its annexes, (b) the acceptance of the offer under § 18(1) and its annexes, (c) the reports under § 22(17) and their annexes, (d) the information board under § 22(18).",
+      "notes": "Express delegation to the issuing ministry; its four heads correspond to § 1(1)-(7) of the decree (the five reports in § 1(3)-(6) fall under the reports of § 22(17))."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annexes (Prílohy 1-7) containing the actual content requirements were not supplied, so it could not be checked whether any annex imposes requirements going beyond 'náležitosti' (e.g. substantive conditions). The text of § 14(1), § 18(1) and § 22(17)-(18) of Act 57/2018 was not supplied, so it could not be confirmed that § 22(17) lists exactly the five reports named in § 1(3)-(6)."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

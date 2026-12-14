@@ -1,0 +1,33 @@
+{
+  "regulation_summary": "Comprehensive decree of the Ministry of Economy (in agreement with the Ministries of Defence and Interior) on blasting work. It covers the content of instructions for use of explosives and aids underground, records of explosives used in blasting, the content of the blasting technological procedure and the technical blasting project, and safety perimeters, signals, drilling, charging, tamping and initiation (fuse, detonating cord, electric, non-electric). It also covers protection against stray energy, misfires, large-scale blasting, underwater and near-structure blasting, blasting in coal mines of various gas hazard classes, geophysical and oil/gas well work (perforation, torpedoing), hot operations and explosive working of materials.",
+  "basis_assessment": [
+    {
+      "citation": "§ 87 ods. 1 písm. b) zákona č. 58/2014 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky (po dohode s ministerstvom obrany a ministerstvom vnútra)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on permitting, and on instructions for use, of explosives, explosive articles and aids for use of explosives underground.",
+      "notes": "Covers § 3 (content of instructions for use) and, arguably, § 50(2) (tamping covers and materials approved by the Main Mining Office for underground use)."
+    },
+    {
+      "citation": "§ 87 ods. 1 písm. c) zákona č. 58/2014 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky (po dohode s ministerstvom obrany a ministerstvom vnútra)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on records of explosives, explosive articles and ammunition.",
+      "notes": "Covers § 4."
+    },
+    {
+      "citation": "§ 87 ods. 1 písm. f) zákona č. 58/2014 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky (po dohode s ministerstvom obrany a ministerstvom vnútra)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Conditions for using explosives in blasting work and for carrying out blasting work.",
+      "notes": "A broad 'podmienky' delegation covering the bulk of the decree (§§ 5-124): blasting documentation, technical and organisational safety rules, duties of shot-firers and technical blasting managers, and communication with the permitting authority for large-scale blasting."
+    }
+  ],
+  "findings": [],
+  "limitations": "The substantive provisions of Act 58/2014 on permitting large-scale blasting (the competent mining office, permit conditions) and on the duties of shot-firers and technical blasting managers were not supplied. So it could not be verified that § 33(2) (sending the blasting record to the permitting authority) and § 35 (application to change the permit, notifying changes) are consistent with the statutory permit procedure. They are read as conditions for carrying out blasting under § 87(1)(f). § 32(2) (warm coffee or milk for workers handling nitroester or TNT explosives) is an occupational-health measure more naturally within § 87(1)(a), which is not cited. Since that clause is addressed to the same ministry, this would be at most a formal citation point, and it is also defensible as a 'condition of carrying out blasting'. The decree is long, and its many technical rules were reviewed for subject matter rather than technical correctness."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

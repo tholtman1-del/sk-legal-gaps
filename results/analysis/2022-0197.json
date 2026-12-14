@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Justice laying down details for determining insolvency (platobná neschopnosť): what counts as monetary assets, the exclusion of assets in non-OECD currencies, and set-off and conversion of foreign-currency items. It also sets which due liabilities are disregarded when determining the coverage gap (medzera krytia), and how threatened insolvency is assessed on a 12-month monthly projection of the coverage gap. It repeals Decree 643/2005.",
+  "basis_assessment": [
+    {
+      "citation": "§ 204 písm. r) zákona č. 7/2005 Z. z. v znení zákona č. 111/2022 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the coverage gap and on the method of determining insolvency, over-indebtedness, threatened bankruptcy and threatened insolvency.",
+      "notes": "Inserted by Act 111/2022 and in force from 17 July 2022, the decree's effective date. Absent in the 2021 version supplied, but the decree took effect together with it."
+    }
+  ],
+  "findings": [],
+  "limitations": "The statutory definitions of insolvency, coverage gap and threatened insolvency in § 3 of Act 7/2005 (as amended by Act 111/2022) were not supplied. § 3 of the decree disregards certain due liabilities when computing the coverage gap: subordinated liabilities where the creditor agreed in writing to temporary non-performance, and liabilities under negotiation the creditor has confirmed in writing. This narrows a statutory quantity on which the duty to file for bankruptcy, and related liability, depends. It is consistent with 'podrobnosti o medzere krytia' only if the statutory definition leaves room for such adjustments. Without the statutory text this could not be confirmed, so no finding is made. The same applies to the exclusion of non-OECD-currency assets in § 2(2)."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

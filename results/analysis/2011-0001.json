@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Government regulation fixing the period of the 2011 census of population, houses and dwellings (13 May to 6 June 2011), with paper data collection from 21 May to 6 June and electronic collection from 21 to 29 May 2011.",
+  "basis_assessment": [
+    {
+      "citation": "§ 4 ods. 3 zákona č. 263/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The period of the census, to be made known at least 120 days before it is carried out.",
+      "notes": "Express delegation. The regulation, issued 15 December 2010 and in force from 10 January 2011, set a period starting 13 May 2011, which is more than 120 days after its entry into force (13 January 2011 would be the latest date). The 21 May 2011 reference moment in § 4(1) of the act lies within the period."
+    }
+  ],
+  "findings": [],
+  "limitations": "The exact date of promulgation in the Collection of Laws was not supplied. Since the regulation is No. 1/2011 and took effect on 10 January 2011, it was promulgated before 13 January 2011, so the 120-day requirement appears met. The regulation is spent."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

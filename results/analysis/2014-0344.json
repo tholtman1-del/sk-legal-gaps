@@ -1,0 +1,33 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy (in agreement with the Ministries of Defence and Interior) on professional competence for work with explosives, explosive articles and ammunition. It sets the content and minimum hours of training for each category (seller of pyrotechnics, shot-firer, fireworks operator, technical blasting manager, pyrotechnicians of groups A-E, etc.), training records, the required content of and attachments to applications for courses and examinations, the composition and appointment of examination commissions, the conduct and assessment of examinations, examination requirements on renewal of authorisations, and models of cards and certificates (annexes 13-19).",
+  "basis_assessment": [
+    {
+      "citation": "§ 87 ods. 1 písm. m) zákona č. 58/2014 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky (po dohode s ministerstvom obrany a ministerstvom vnútra)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Content and scope of professional training.",
+      "notes": "Covers § 2 and, as ancillary, the training record in § 3."
+    },
+    {
+      "citation": "§ 87 ods. 1 písm. n) zákona č. 58/2014 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky (po dohode s ministerstvom obrany a ministerstvom vnútra)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Required content of the course application and of the application for the competence examination, required content of the examination rules, and details on verifying professional competence.",
+      "notes": "Covers §§ 4-8 (applications, commission, examination procedure, re-examination on renewal)."
+    },
+    {
+      "citation": "§ 87 ods. 1 písm. o) zákona č. 58/2014 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky (po dohode s ministerstvom obrany a ministerstvom vnútra)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Models of the cards of shot-firer, fireworks operator and pyrotechnician, and of the various certificates of competence.",
+      "notes": "Covers § 9 and annexes 13-19. The models for humanitarian demining certificates listed in the delegation are not issued by this decree. That is an omission, not a gap."
+    }
+  ],
+  "findings": [],
+  "limitations": "The substantive provisions of Act 58/2014 on professional competence (§§ 25-27: conditions for criminal record, medical fitness, practice, examination, appointment of commissions, validity and renewal of authorisations) were not supplied. So it could not be checked whether § 6 (who appoints the examination commissions and their composition) and § 8 (renewal: one examination for several specialisms; duty to attach the documents under § 4 and a copy of the authorisation) merely detail or depart from the statutory scheme. § 8(2) imposes documentary duties on applicants for renewal, which is not literally a 'prihláška do kurzu' or 'prihláška na skúšku'. It is read as covered by 'podrobnosti o overovaní odbornej spôsobilosti', since renewal involves re-examination, but this depends on the statutory renewal rules not supplied. Annexes 1-19 were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

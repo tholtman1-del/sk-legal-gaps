@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Interior on civil-protection preparedness. It covers the training of civil-protection staffs and specialised units and the preparation of citizens for self-protection and mutual aid, including first aid. It sets the planning cascade (ministry, regional office, district office, municipality, owner or tenant of a facility), two levels of training with annual hours and exercises, the training centres and the roles of humanitarian organisations and chemical laboratories, the forms of public preparation, the professional competence of instructors (course, examination, three-year certificate), and the documentation to be kept for three years.",
+  "basis_assessment": [
+    {
+      "citation": "§ 36 ods. 2 písm. h) zákona NR SR č. 42/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo vnútra Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details for ensuring preparation for civil protection.",
+      "notes": "Valid delegation to the issuer, located in the act's transitional and final provisions. It is broad ('podrobnosti na zabezpečenie prípravy'), but it presupposes the duties of authorities, municipalities, legal persons and citizens set in the act itself (e.g. §§ 13-17, referenced in footnotes)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 36 and a few other delegations of Act 42/1994 were supplied, and the act's provisions on the duties of municipalities, legal persons and natural persons in civil-protection preparation were not. The decree imposes concrete duties on facility owners and tenants: annual planning (§ 4(4)(c)), organising training of 8-16 hours a year plus exercises (§§ 5-6), and keeping documentation for three years (§ 11). It also makes professional competence, obtained through a course and examination at state centres, a precondition for carrying out training (§ 10), which affects humanitarian organisations (§ 7). These are treated as details of statutory duties within § 36(2)(h). If the act does not impose training duties on facilities or require instructor competence, they would raise Art. 13(1)(a) concerns. The text supplied appears to be the original 1996 version, referring to bodies (krajský úrad, okresný úrad of 1996) that have since been reorganised. Later amendments and the successor framework under Act 42/1994 as amended were not reviewed."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

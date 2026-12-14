@@ -1,0 +1,25 @@
+{
+  "regulation_summary": "Government regulation setting the protected (non-seizable) value of a debtor's dwelling in personal bankruptcy at EUR 10 000, and the maximum monthly payments a debtor may ask the bank to make from the blocked account holding that amount at EUR 250.",
+  "basis_assessment": [
+    {
+      "citation": "§ 166d ods. 4 zákona č. 7/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The amount of the protected value of the debtor's dwelling.",
+      "notes": "Inserted by Act 377/2016 with effect from 1 March 2017, the same day the regulation took effect. It is absent from the 1 February 2017 version, but the regulation was issued after promulgation of the amending act and took effect together with it."
+    },
+    {
+      "citation": "§ 167o ods. 5 zákona č. 7/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The maximum monthly amount of payments the debtor may request from the blocked bank account.",
+      "notes": "Same timing as § 166d(4); valid when the regulation took effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "None material. The regulation only fixes the two amounts the statute leaves to the Government. The adequacy of the amounts is a policy question, not a question of statutory basis."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}
