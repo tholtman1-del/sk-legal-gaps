@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 172/2018 laying down details on keeping and providing the records kept by tenants of agricultural land and on determining the usual rent: structure and content of the register of leased and owned land (written part, map part, collection of documents, annual update), the register of farmed land, the register of agreed and paid rent, reporting of summary data to the district office, the formula for usual rent per cadastral area and a fallback of 2 % of the arable land value, transitional and repeal provisions.",
+  "basis_assessment": [
+    {
+      "citation": "§ 14 ods. 4 zákona č. 504/2003 Z. z. o nájme poľnohospodárskych pozemkov, poľnohospodárskeho podniku a lesných pozemkov",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the manner and scope of keeping and providing the records under § 14 ods. 2 and 3 of the Act and on determining the usual rent.",
+      "notes": "Covers the whole decree; the statutory duties to keep the records and report rent data are in § 14 ods. 2 and 3."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 14 of Act 504/2003 was supplied; the provisions on use of usual rent (e.g. in compulsory lease relationships) were not, so the effects of the fallback rule in § 5 ods. 4 could not be assessed. The formula in § 5 ods. 3 is not reproduced in the text supplied. Annexes were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

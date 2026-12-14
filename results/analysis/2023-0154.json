@@ -1,0 +1,30 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 154/2023 laying down details on the conditions of killing farmed game and outdoor-kept bovine animals by free-projectile firearm at the place of holding and at a farm slaughterhouse: content of and attachments to the application for authorisation under § 41(21) of the Act, conditions of authorisation and killing (spare firearm, ante-mortem inspection, daylight only, marking), the killing site, bleeding and evisceration (mobile unit), handling of specified risk material, transport of carcasses to the slaughterhouse with food chain information and certificates, and derogations from structural requirements for farm slaughterhouses (for farmed game and domestic ungulates).",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 ods. 1 písm. h) zákona č. 39/2007 Z. z. o veterinárnej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the conditions of killing farmed game and bovine animals kept outdoors by free-projectile firearm at the place of holding and at a farm slaughterhouse.",
+      "notes": "Covers §§ 2 to 7 fully (application, conditions of authorisation, killing site, bleeding, SRM, transport). The delegation is framed around two categories of animal (farmed game and outdoor-kept bovines)."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 1 písm. b) and § 8 (as regards domestic ungulates other than outdoor-kept bovines)",
+      "regulation_quote": "Táto vyhláška ustanovuje ... b) podrobnosti o podmienkach zabíjania zveri z farmového chovu a domácich kopytníkov na farmárskom bitúnku. ... Z požiadaviek na konštrukciu, usporiadanie a vybavenie bitúnku podľa osobitného predpisu19) nemusí farmársky bitúnok mať ...",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 53 ods. 1 písm. h) zákona č. 39/2007 Z. z.",
+      "delegation_quote": "h) podmienkach zabíjania zveri z farmového chovu a hovädzieho dobytka chovaného pod šírym nebom strelnou zbraňou s voľným projektilom v mieste držby zvieraťa a na farmárskom bitúnku,",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation names two animal categories, farmed game and bovine animals kept outdoors, and the farm slaughterhouse appears as a place where those animals are killed. § 1 písm. b) and § 8, however, apply to the killing of all 'domácich kopytníkov' (thus also pigs, sheep, goats and equidae) at farm slaughterhouses and exempt such slaughterhouses from several structural hygiene requirements of Regulations (EC) No 852/2004 and 853/2004 (lairage, isolation pens for sick animals, separate rooms, changing rooms). Extending national hygiene derogations to species the delegation does not name goes beyond its subject matter on the most natural reading. A broader reading ('a na farmárskom bitúnku' as an independent second limb) is possible, which keeps confidence low.",
+      "practical_consequence": "The defect would mostly surface in official controls: a veterinary authority or a competitor could argue that a farm slaughterhouse killing pigs or sheep must meet the full EU structural requirements, and a court reviewing an approval or sanction could refer the question under Art. 144(2). If § 8 lost effect for those species, the full requirements of the EU hygiene regulations would apply. The derogations concern food hygiene, so the risk is moderate.",
+      "harm_potential": "medium",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "§ 41 (ods. 5, 21, 22) and § 41a of Act 39/2007, which govern authorisation of on-farm killing and farm slaughterhouses, were not supplied; if they define the farm slaughterhouse or delegate its conditions more broadly, the finding would fall away. The EU acts and Government Regulation 432/2012 referred to were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}

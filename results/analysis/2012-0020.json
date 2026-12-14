@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 20/2012 laying down details on identification and registration of bovine animals: initial and permanent marking with two ear tags, ear tag sequence, replacement and destruction of ear tags, marking of imported animals, registration of holdings and holding codes, data in the central register, reports of changes and movement documents, the animal passport and its duplicates, accompanying document for calves under 28 days, the on-farm individual register, transitional and repeal clauses.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 písm. g) zákona č. 39/2007 Z. z. o veterinárnej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the identification and registration of farm animals and companion animals under § 19 of the Act.",
+      "notes": "All provisions concern marking, registration, register data, movement reporting and passports of bovine animals, i.e. identification and registration details implementing § 19 and Regulation (EC) No 1760/2000."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 19 of Act 39/2007 was not supplied. The metadata gives the issue date as 13 December 2012, after the stated entry into force (1 February 2012); this is almost certainly a typo for 13 January 2012 (the sister decrees 18/2012 and 19/2012 bear that date) and was not treated as a defect. Annexes were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}

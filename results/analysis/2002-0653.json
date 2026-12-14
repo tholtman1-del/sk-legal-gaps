@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 653/2002 on operating a fruit-growers' distillery and on the use of spirit samples: permitted raw materials and equipment, the production period and notification of its start, the grower's written application for distillation (form in the annex) and declaration of distillation elsewhere, refusal of mash in unsuitable containers, the grower's right to check quality and quantity, evaluation of the production period reported to the ministry, the distillery's operating rules, and use and disposal of samples in the presence of the tax administrator; repeal of Decree 78/1997.",
+  "basis_assessment": [
+    {
+      "citation": "§ 8 ods. 9 zákona č. 467/2002 Z. z. o výrobe a uvádzaní liehu na trh",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on operating a fruit-growers' distillery and on the manner of using spirit samples.",
+      "notes": "A 'podrobnosti' delegation that covers the operational rules, applications, records, reporting and sample handling in the decree. The raw material restriction in § 2 ods. 1 details the statutory concept of growers' distillation (§ 8 ods. 3 and 4 of the Act: own consumption, fruit grown by the grower)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 8 and a few other delegations of Act 467/2002 were supplied; § 2 of the Act (definitions referred to in the footnotes) and the Excise Duty on Spirits Act 229/1995 (deadlines and tax administrator's role) were not. The role given to the tax administrator in § 8 ods. 1 (determining the manner of disposal of samples) was treated as part of the delegated 'spôsob použitia vzoriek liehu'. The annex was not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

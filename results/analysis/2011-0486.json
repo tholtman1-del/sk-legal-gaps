@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 486/2011 laying down details on conditions, procedures and time limits for biological efficacy trials of plant protection products, applications, good experimental practice, audits, certification, extension of certificates and recertification: definitions, requirements on efficacy trial results for authorisation, application deadlines and samples for trials by the control institute or the forestry centre, qualification of responsible persons, application documents for certification, procedure and time limits of the control institute, audits, verification trials and the content of the certificate.",
+  "basis_assessment": [
+    {
+      "citation": "§ 40 písm. c) zákona č. 405/2011 Z. z. o rastlinolekárskej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on conditions, procedures and time limits for applying the provisions on biological efficacy trials, on applications, principles of good experimental practice, audits and certification, extension of certificates or recertification.",
+      "notes": "Covers the whole decree. § 3 ods. 1 specifies the qualification of the responsible person referred to in § 28 ods. 2 of the Act."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 28 and § 32 of Act 405/2011 were not supplied; the qualification requirement in § 3 ods. 1 was treated as specifying a statutory qualification condition ('kvalifikačné predpoklady') within the certification delegation. Annexes were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}

@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 492/2011 on professional training in the field of plant protection products: scope (eight hours, modular) and content of training under § 32 of the Act, tasks of the organiser authorised by the ministry (information, applications, records, materials, evaluation, list of graduates, certificates), written test with a 75 % pass mark, repeat and substitute tests; transposition of EU law.",
+  "basis_assessment": [
+    {
+      "citation": "§ 40 písm. i) zákona č. 405/2011 Z. z. o rastlinolekárskej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on professional training (odbornom vzdelávaní).",
+      "notes": "Covers the organisation, content and testing of the training under § 32 of the Act."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 32 of Act 405/2011 (the statutory training and certificate requirement and the organiser's authorisation) was not supplied. Annexes were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 342/2013 laying down details on registration of poultry and ratites: thresholds above which keepers keep an on-farm register, registration of holdings and hatcheries in the central register, monthly reports of changes in numbers, hatchery registers and monthly reports on egg setting and hatching, movement documents, and the content of the central register of poultry and ratites.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 písm. g) zákona č. 39/2007 Z. z. o veterinárnej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the identification and registration of farm animals and companion animals under § 19 of the Act.",
+      "notes": "All provisions concern registration of poultry holdings and hatcheries, registers, reports and the central register, i.e. registration details."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 19 and § 5 písm. j) of Act 39/2007 were not supplied, so the statutory scope of the registration duty (e.g. whether the Act sets or allows the numerical thresholds in § 1 ods. 1) could not be compared with the decree. Annexes were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}
