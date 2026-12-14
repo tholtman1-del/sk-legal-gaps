@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Investment, Regional Development and Informatisation setting the number of priority districts (19), the specific indicators and method of calculating the socio-economic, demographic and infrastructure sub-indicators and the regional development indicator (annex), a three-year update cycle with publication by 30 April, the data published on the Ministry's website, and the first publication date (1 November 2025).",
+  "basis_assessment": [
+    {
+      "citation": "§ 9 zákona č. 271/2025 Z. z. o podpore prioritných okresov",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Počet prioritných okresov, spôsob výpočtu čiastkových ukazovateľov a ukazovateľa regionálneho rozvoja, frekvencia aktualizácie ukazovateľa a rozsah údajov zverejňovaných ministerstvom investícií.",
+      "notes": "Express delegation to the issuer; §§ 2-7 correspond item by item to the delegated subjects (§ 7 is a transitional publication date for the first update cycle, within 'frekvencia aktualizácie')."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex with the calculation formulas and the provisions of Act 271/2025 defining the sub-indicators and the list of selected districts (§ 2 and following) were not supplied, so it could not be checked whether the specific indicators chosen in § 3 match any indicator areas fixed by the Act.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

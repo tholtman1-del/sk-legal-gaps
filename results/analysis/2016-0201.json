@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Culture decree on the details of keeping the professional records of library documents (accession register, register of withdrawals, auxiliary records of loans, periodicals and exchanges), on revision of library collections (revision committee, minutes) and on withdrawal of documents (withdrawal committee, decision of the statutory body).",
+  "basis_assessment": [
+    {
+      "citation": "§ 30 zákona č. 126/2015 Z. z. o knižniciach",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (kultúry SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o spôsobe vedenia odbornej evidencie knižničných dokumentov, revízii a vyraďovaní knižničného fondu v knižniciach podľa § 13 a 14 (and, separately, remuneration of rightholders for lending under § 6 ods. 2 písm. w) a x), not used here).",
+      "notes": "Express delegation to the issuer; every provision of the decree concerns the manner of keeping records, revising and withdrawing library collections."
+    }
+  ],
+  "findings": [],
+  "limitations": "§§ 13 and 14 of Act 126/2015, which the decree details, were not supplied; it is assumed they establish the duties to keep professional records (including auxiliary records) and to revise and withdraw collections, including the revision cycle referred to in § 4(1) of the decree. The loan records in § 3(2) contain users' personal data; the statutory basis for processing such data lies in the Act (not supplied) and in data-protection law, and the decree only specifies record content.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

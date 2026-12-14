@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Defence decree listing the diseases that exclude residence in the guesthouse (penzión) for war veterans: contagious infectious and parasitic diseases, active tuberculosis, acute venereal disease, serious mental disorders endangering others or preventing group living, untreated addiction, metastatic cancer, decompensated chronic diseases, and conditions requiring another person's help with self-care.",
+  "basis_assessment": [
+    {
+      "citation": "§ 6 zákona č. 463/2003 Z. z. o vojnových veteránoch v znení zákona č. 171/2018 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (obrany SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Choroby vylučujúce pobyt v penzióne.",
+      "notes": "In the version in force on the date of issue (8 November 2018) § 6 contained different text (ministry's care duties), but the decree cites the Act as amended by Act 171/2018 and took effect on 1 January 2021, when the new § 6 with this delegation was in force. The decree's single provision is a list of excluding diseases, exactly the delegated subject."
+    }
+  ],
+  "findings": [],
+  "limitations": "The provisions of Act 463/2003 establishing the war veterans' guesthouse and the admission procedure were not supplied. Some listed conditions (e.g. dependence on another person's help with self-care) are functional states rather than diseases in a narrow sense, but they are framed as disease stages and are a plausible reading of 'choroby vylučujúce pobyt'.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

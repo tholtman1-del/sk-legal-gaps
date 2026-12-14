@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Defence decree on marking the territory of a military district and its parts: models of signs for territory with and without a permanent entry ban, parts with a permanent entry ban and information boards (annex), pictograms and stripe markings, their dimensions, colours and placement.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 4 zákona č. 281/1997 Z. z. o vojenských obvodoch v znení zákona č. 96/2012 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (obrany SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o spôsobe označenia územia vojenského obvodu a jeho častí, nápisoch na tabuliach, vzore tabúľ a o spôsobe ich umiestnenia na území vojenského obvodu.",
+      "notes": "The provision did not exist in the version in force when the decree was issued (19 March 2012); it was inserted by Act 96/2012, which the opening formula cites, with effect from 1 July 2012, the decree's own effective date. The decree corresponds exactly to the delegation."
+    }
+  ],
+  "findings": [],
+  "limitations": "The promulgation date of Act 96/2012 was not supplied; the decree was issued on 19 March 2012 and Act 96/2012 must have been promulgated around that time, so the decree may have been signed before the amending act was promulgated. Because it was published after and took effect together with the amendment, this is at most a formal irregularity and is not flagged. The annex (sign models) was not supplied. The decree does not itself impose entry bans; it only marks areas where bans exist under other law.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

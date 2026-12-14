@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Ministry of Finance decree winding down state support for cooperative and individual housing construction: it repeals federal Decree 136/1985 on financial, credit and other assistance for cooperative and individual housing construction, lets the district offices decide on remaining basic and special state contributions under the old rules by 30 June 1994, provides that cost increases from changes of construction are borne by the housing cooperative (§ 2(3)), obliges cooperatives to return contributions if construction does not proceed or the building's use or ownership changes (§ 3), regulates the payment of an acceleration contribution to individual builders (§ 4), monitoring and recovery of contributions under existing contracts (§ 5), settlement of stabilisation loans (§ 6) and empowers the Ministry to grant exemptions (§ 7).",
+  "basis_assessment": [
+    {
+      "citation": "§ 9 ods. 3 zákona NR SR č. 567/1992 Zb. o rozpočtových pravidlách Slovenskej republiky",
+      "is_valid_delegation": true,
+      "addressee": "unspecified ('Všeobecne záväzný právny predpis upraví'); in the context of the budget-rules act read as addressed to the Ministry of Finance",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o hospodárení s prostriedkami štátneho rozpočtu and the conditions for deviations from the time and purpose limits on the use of budget funds (§ 9 ods. 1), 'na zabezpečenie plynulého hospodárenia a riadneho plnenia záväzkov'.",
+      "notes": "The delegation does not name an issuer, which under Art. 123 of the Constitution is a weakness but conventionally read as addressed to the ministry responsible for the act. Its subject matter is the management of state budget funds by budget holders, not the substantive conditions of subsidy programmes or duties of recipients. Act 567/1992 was repealed by Act 303/1995 from 1 January 1996; according to the triage note the decree is spent (all its deadlines lapsed in 1994)."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 2 ods. 3 and § 3",
+      "regulation_quote": "Zvýšené náklady uhradí stavebné bytové družstvo (ďalej len „družstvo“) z vlastných zdrojov. ... Ak sa neuskutoční výstavba, na ktorú sa poskytli štátne príspevky, alebo ak dôjde k zmene účelu užívania postaveného obytného domu alebo k zmene jeho vlastníctva, ... družstvo vráti štátne príspevky na základe rozhodnutia príslušného úradu.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 9 ods. 3 zákona č. 567/1992 Zb.",
+      "delegation_quote": "Všeobecne záväzný právny predpis upraví podrobnosti o hospodárení s prostriedkami štátneho rozpočtu a ustanoví podmienky odchýlok od časového a účelového použitia rozpočtových prostriedkov na zabezpečenie plynulého hospodárenia a riadneho plnenia záväzkov.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation authorises details on how budget funds are managed and when budget holders may deviate from the rule that funds are used only within the budget year and for their budgeted purpose. §§ 2(3) and 3 instead impose financial obligations on housing cooperatives, which are private legal persons outside the budget: they must bear cost increases themselves and repay state contributions, enforced by an administrative decision, when construction does not take place or the building's use or ownership changes. Obligations on private persons require a statute or a delegation that covers them (Art. 13(1)(a) Constitution); 'hospodárenie s prostriedkami štátneho rozpočtu' concerns the state's handling of its funds and cannot reasonably be read as authorising a ministry to create repayment duties and decision-making powers against subsidy recipients. None of the other supplied enabling clauses of Act 567/1992 (§ 5 ods. 6, § 29-31, § 34) covers this. The repayment conditions may have existed as contractual terms or in the repealed Decree 136/1985, but this decree re-establishes them as generally binding duties on its own authority.",
+      "practical_consequence": "A cooperative ordered by a district office to repay contributions under § 3 could challenge the decision in administrative-court proceedings and ask the court to refer § 3 to the Constitutional Court under Art. 144(2). In practice the decree is spent: the support scheme was wound down in 1993-1994 and the enabling Act 567/1992 was repealed at the end of 1995, so any remaining effect is limited to old claims, which would now be time-barred or settled. Formal repeal of the decree would be the appropriate clean-up.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "The repealed federal Decree 136/1985 (the 'doterajšie predpisy') and the contracts concluded under it were not supplied, so it could not be checked whether the repayment duties in § 3 merely restate earlier contractual or regulatory conditions. The enabling Act 567/1992 was repealed by Act 303/1995; whether the decree survived that repeal was not examined beyond the triage note that it is spent, and no separate BASIS_LATER_REPEALED finding is made for a spent transitional decree. § 7 (ministerial exemptions from §§ 2-5) and § 1 (repeal of a federal decree by a Slovak ministry after 1 January 1993) were not flagged: the first concerns budget support decisions, the second is a repeal clause.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

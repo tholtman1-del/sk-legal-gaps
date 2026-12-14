@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Culture decree on the details of the basic professional activities of museums and galleries (acquisition of collection items through the collections commission, registration book and find diary, chronological records and catalogisation, electronic records and data protection, central records administered by the Slovak National Museum and Slovak National Gallery, withdrawal of items, professional revision, security of premises, storage and depository regime, conservation and restoration, moving and lending of items) and on the registration of objects of cultural value not held in museums or galleries.",
+  "basis_assessment": [
+    {
+      "citation": "§ 22 zákona č. 206/2009 Z. z. o múzeách a o galériách a o ochrane predmetov kultúrnej hodnoty",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (kultúry SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o základných odborných činnostiach v múzeu alebo galérii a o evidencii predmetov kultúrnej hodnoty.",
+      "notes": "Express delegation to the issuer, broad in subject matter. Each section of the decree is tied to a specific provision of the Act (§§ 9-13, 15, 16) describing the basic professional activities listed in § 8 ods. 2 of the Act, and regulates the details of those activities or of the registration of cultural objects."
+    }
+  ],
+  "findings": [],
+  "limitations": "The implemented provisions of Act 206/2009 (§ 8 ods. 2, §§ 9-16) were not supplied. In particular, it could not be checked whether § 10 ods. 5-6 of the Act already designates the Slovak National Museum and Slovak National Gallery as administrators of the central records (§ 8 ods. 2-3 of the decree), or whether § 15 of the Act limits loans of collection items to legal persons as § 15 ods. 1 of the decree implies. Both provisions plausibly restate or detail the Act and concern state-funded institutions rather than private persons, so no finding is made.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Defence decree on geodetic and cartographic activities for the needs of state defence: activities that authorised persons may perform, the geodetic systems used (WGS-84, Bpv, S-Gr 1971) and their definitions, the military state map series (scales, sheet layout and numbering), the geographic information system for defence, the content of an application for consent to aerial survey photography, the notification of acquisition of primary aerial imagery, and the handover of primary materials to the Ministry after use; it repeals Decree 177/1996.",
+  "basis_assessment": [
+    {
+      "citation": "§ 28 ods. 2 zákona NR SR č. 215/1995 Z. z. o geodézii a kartografii",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo obrany SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnejšia úprava vykonávania geodetických a kartografických činností pre potreby obrany štátu.",
+      "notes": "Express delegation to the issuer, broad in subject matter; it covers geodetic systems, map series, GIS and the manner of carrying out aerial survey photography for defence purposes."
+    }
+  ],
+  "findings": [],
+  "limitations": "Sections 5, 6 and 12 of Act 215/1995 (persons authorised to perform activities; aerial survey photography, consent of the Ministry of Defence and the duty under § 12 ods. 1 písm. c) to notify acquisition of primary materials) were not supplied. § 8 ods. 3 of the decree requires primary aerial imagery to be handed over to the Ministry of Defence after use; if § 12 of the Act does not itself impose that handover duty, § 8 ods. 3 would impose a property-related obligation on private persons that a delegation to regulate 'vykonávanie ... činností' in more detail would hardly cover. Because the Act's § 12 was not supplied and very likely regulates the regime of primary aerial imagery, no finding is made.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

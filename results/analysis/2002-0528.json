@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government regulation declaring the binding part of the Slovak Spatial Development Perspective 2001 (Koncepcia územného rozvoja Slovenska 2001, KURS 2001), set out in the annex, and stating where the approved documentation may be inspected.",
+  "basis_assessment": [
+    {
+      "citation": "§ 27 ods. 1 zákona č. 50/1976 Zb. v znení zákonov č. 229/1997, 237/2000 a 416/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaration by government regulation of the binding parts of spatial planning documentation approved by the Government ('Záväzné časti vládou schválenej územnoplánovacej dokumentácie vláda vyhlási nariadením').",
+      "notes": "Express delegation to the issuer, matching the regulation's single normative act. Act 50/1976 was repealed by Act 200/2022 from 1 April 2025; according to the triage note, § 40b(4) of Act 200/2022 continues to apply binding parts approved under the old rules until a new KURS is approved, so the basis is carried over transitionally."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex containing the binding part itself was not supplied, so its content (e.g. whether every item is a binding principle or limit rather than guidance) could not be checked. The transitional provision of Act 200/2022 (§ 40b(4)) was not supplied; reliance is placed on the triage note.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

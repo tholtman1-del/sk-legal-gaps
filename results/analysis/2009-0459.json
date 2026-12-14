@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Culture decree stating that the images of the state decorations of the Slovak Republic are set out in Annexes 1 to 6.",
+  "basis_assessment": [
+    {
+      "citation": "§ 12 zákona č. 522/2008 Z. z. o vyznamenaniach Slovenskej republiky",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo kultúry SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Vyobrazenia štátnych vyznamenaní (the description and manner of wearing are in the Act's own annexes).",
+      "notes": "Express delegation to the issuer; the decree does nothing else."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annexes containing the images were not supplied; whether they match the statutory descriptions in Annexes 1-6 of Act 522/2008 could not be checked.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

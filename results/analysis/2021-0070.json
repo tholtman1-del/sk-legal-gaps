@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Investment, Regional Development and Informatisation on guaranteed conversion of documents between paper and electronic form: definition of information content, permitted electronic formats, assessment of the level of assurance of security features, the certification clause and its attachment or authorisation for each conversion type (annexes 1-6), keeping records of conversions, the central register (access, retention, submission within 24 hours, grounds for rejection), allocation of record numbers, the fee schedule (annex 7), publication of technical rules, transitional provisions and repeal of Decree 331/2018.",
+  "basis_assessment": [
+    {
+      "citation": "§ 59 ods. 1 písm. k) zákona č. 305/2013 Z. z. o e-Governmente",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "For guaranteed conversion: 1. permitted electronic document formats; 2. details of assessing the level of assurance given by security features; 3. model certification clause and details of its preparation; 4. details of requesting and allocating record numbers; 5. details of the content, form and keeping of conversion records, their data structure, the central register and the manner and time limits for sending records to the Ministry; 6. details of certifying conformity of conversion procedures and tools; 7. fee schedule.",
+      "notes": "Express and detailed delegation to the issuer. §§ 1-3 fall under points 1-2 (§ 1 defines information content as a basis for assessing equivalence), §§ 4-6 under point 3, §§ 7-9 under point 5, § 10 under point 4, § 11 under point 7, § 12 under points 3 and 5. The delegation survives as § 59 ods. 1 písm. h)."
+    }
+  ],
+  "findings": [],
+  "limitations": "§§ 35-40 of Act 305/2013 (conditions of guaranteed conversion, persons authorised, the certification clause, records) were not supplied, so the decree's operational rules (e.g. the 24-hour deadline for sending records and the 24-hour validity of record numbers, grounds for refusing entry in the central register) were checked only against the delegation in § 59 ods. 1 písm. k) point 5 ('spôsobe a lehotách zasielania záznamov') and point 4, which cover them. The annexes (clause and record contents, fee schedule) were not supplied. § 37 ods. 4 of the Act separately delegates the model clause to the same ministry; it is consistent with point 3.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

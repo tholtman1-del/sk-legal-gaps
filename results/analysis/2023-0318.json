@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Culture decree setting the requirements for subtitles for persons with hearing impairment accompanying audiovisual works, television programmes and on-demand programmes: technical display (position, line length, colours), synchronisation, distinguishing speakers, foreign-language speech, verbatim transcription and permissible shortening, announcement of sounds, special rules for live and near-live programmes (including automatic or respeaker transcription), common rules, a 2024 transitional notice for live transcription, and repeal of Decree 12/2016.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 ods. 2 zákona č. 264/2022 Z. z. o mediálnych službách",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo kultúry SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Požiadavky, ktoré musia spĺňať titulky pre osoby so sluchovým postihnutím sprevádzajúce audiovizuálne diela, programy televíznej programovej služby a programy audiovizuálnej mediálnej služby na požiadanie.",
+      "notes": "Express delegation to the issuer; § 53 ods. 1 písm. d) of the Act makes compliance with these requirements part of the statutory definition of subtitles. All provisions of the decree are requirements for subtitles or exceptions from them."
+    }
+  ],
+  "findings": [],
+  "limitations": "The provisions of Act 264/2022 imposing the duty to provide subtitles (share of programmes, obligated broadcasters) were not supplied; the decree does not regulate who must subtitle or how much, only the quality of subtitles, so this does not affect the assessment. The transitional notice in § 9 (live transcription 'in test operation') is a lapsed, minor information requirement tied to subtitles and is treated as within the delegation.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

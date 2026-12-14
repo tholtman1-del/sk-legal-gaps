@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government regulation declaring amendments to the binding part of the Slovak Spatial Development Perspective 2001 (KURS 2001, declared by Government Regulation 528/2002): it re-ranks settlement centres, adds and redefines development axes and settlement centres of gravity, amends principles on cultural heritage, nature and landscape, natural resources, regional development, agriculture and forestry, tourism, health and social services, transport and technical infrastructure, and replaces three maps.",
+  "basis_assessment": [
+    {
+      "citation": "§ 27 ods. 1 zákona č. 50/1976 Zb. v znení neskorších predpisov",
+      "is_valid_delegation": true,
+      "addressee": "Vláda SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaration by government regulation of the binding parts of spatial planning documentation approved by the Government ('Záväzné časti vládou schválenej územnoplánovacej dokumentácie vláda vyhlási nariadením').",
+      "notes": "Express delegation to the issuer; it covers declaring amendments to an already declared binding part of KURS once the Government has approved them. Act 50/1976 was repealed by Act 200/2022; per the triage note § 40b(4) of Act 200/2022 continues to apply binding parts approved under the old rules until a new KURS is approved (due by 31 March 2027)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Several amended points were truncated in the material supplied and the replacement maps were not reproduced, so their full wording could not be checked. Whether the Government in fact approved the amendments (a precondition of § 27 ods. 1) is not visible from the text. Some amended points (e.g. on social services and health facilities) read as policy objectives rather than spatial principles, but they are part of a Government-approved planning document whose binding part the Government is expressly authorised to declare; this does not amount to a gap. The transitional provisions of Act 200/2022 were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}
