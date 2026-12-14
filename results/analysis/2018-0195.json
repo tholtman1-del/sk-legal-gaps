@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Government regulation implementing Act 57/2018 on regional investment aid: it defines the eligible regions and the zones of districts by unemployment rate, sets via annexes the minimum conditions for aid in industrial production, technology centres and shared-service centres (including priority areas), defines the priority areas, caps the share of machinery at supplementary locations at 20 %, sets the maximum aid intensity and maximum amounts of each form of aid by region, applies the new rules to proceedings started from 1 April 2018, and repeals Regulation 219/2015.",
+  "basis_assessment": [
+    {
+      "citation": "§ 29 ods. 1 zákona č. 57/2018 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Minimum values of assets, share of new machinery, number of new jobs and wage multiple; maximum share of machinery at supplementary locations; priority areas in industry, technology centres and shared-service centres; the values for priority areas, SMEs and high-unemployment or least-developed districts; maximum aid intensity and maximum aid amount by form of aid and district unemployment rate by region.",
+      "notes": "Express delegation to the Government. It also falls within Art. 120(1) of the Constitution, which needs no specific delegation for implementing government regulations."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annexes (Prílohy 1-11) with the numerical values and SK NACE lists were not supplied. The transitional provisions of Act 57/2018 were not supplied, so it could not be checked whether § 11 (applying the regulation to proceedings started from 1 April 2018 and not finally concluded by 30 June 2018) is consistent with the act's own transitional rules. As it concerns pending proceedings begun after the act entered into force, it does not appear to be genuine retroactivity. § 10(4) and (5) (discounts on transfer or lease of real estate) are read as covered by 'maximálnu výšku investičnej pomoci podľa formy investičnej pomoci' in § 29(1)(h); the list of forms of aid in § 6 of the act was not supplied to confirm this."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

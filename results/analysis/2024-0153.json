@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Office for Spatial Planning and Construction on standards and methodology for preparing spatial planning documentation and territorial studies. It sets electronic, machine-readable form, the JTSK03 coordinate system, mandatory base data, unified standards of structure, graphics, data structure, exchange formats and metadata (annexes 1-5), and the standardised phenomena for micro-regional and municipal plans. Annex 6 holds the methodology, including assessment of building projects' compliance with the binding part, and Annex 7 holds the specification of land-use types and permissible building groups.",
+  "basis_assessment": [
+    {
+      "citation": "§ 39 ods. 1 písm. a) zákona č. 200/2022 Z. z. v znení zákona č. 46/2024 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Standards and methodology for preparing spatial planning documentation and planning inputs.",
+      "notes": "Express delegation to the issuer, in force in both versions supplied (1 April 2024 and 27 June 2024)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Annexes 1-7, which contain the substance of the standards and methodology, were not supplied. § 4 places in Annex 6 a methodology for 'posudzovanie súladu stavebného zámeru so záväznou časťou územnoplánovacej dokumentácie', which is the assessment of individual building projects rather than the preparation of planning documentation. Depending on its content and on whether the building legislation (Act 25/2025) provides a basis, this part may go beyond 'štandardy a metodiku spracovania územnoplánovacej dokumentácie'. Without the annex no finding can be made. § 5 and Annex 7 (permissible building groups per land-use type) are stated to be 'pre potreby spracovania územnoplánovacej dokumentácie' and are treated as within the delegation."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

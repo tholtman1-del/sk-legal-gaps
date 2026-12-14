@@ -1,0 +1,25 @@
+{
+  "regulation_summary": "Decree of the Ministry of Finance laying down detailed rules for recording, reporting, converting and rounding monetary amounts in connection with the changeover to the euro for accounting, income tax, VAT, excise duties, local taxes, tax administration and customs. It covers conversion of balance-sheet items, comparative figures in financial statements, the currency in which tax returns, decisions, audit protocols and customs documents are expressed, conversion of advance payments, child tax bonus, VAT refunds and excess deductions, local tax rates in continuing obligations, and general and fiscal rounding rules.",
+  "basis_assessment": [
+    {
+      "citation": "§ 16 ods. 3 zákona č. 659/2007 Z. z.",
+      "is_valid_delegation": false,
+      "addressee": "",
+      "addressee_matches_issuer": false,
+      "delegated_subject_matter": "Directs that, for accounting, taxes, fees and customs, conversions of pre-euro monetary data used after the changeover follow the special accounting, tax and customs regulations.",
+      "notes": "The supplied text (truncated) is a substantive referral rule, not an express delegation to the Ministry of Finance. It identifies the subject area that § 18(10)(b) then delegates. Citing it alongside § 18(10)(b) is harmless."
+    },
+    {
+      "citation": "§ 18 ods. 10 písm. b) zákona č. 659/2007 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo financií Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Methods and detailed rules for dual display and for converting and rounding prices, payments and other values on the changeover to the euro, numbers of decimal places and other details of conversion and rounding, for accounting, taxes, administrative, court and local fees and customs, respecting the principles of § 2.",
+      "notes": "Express (optional, 'môže vydať') delegation to the issuer for exactly the fields the decree covers. 'Daní' covers local taxes (§§ 14-17). Rounding rules favouring the taxpayer (§ 20(2)) fall within 'zaokrúhľovanie'."
+    }
+  ],
+  "findings": [],
+  "limitations": "The text of § 16(3) and § 18(10) is truncated in the material. The principles of § 2 of Act 659/2007 (price neutrality, rounding rules) were not supplied, so the rounding directions in §§ 7-9, 11, 14-17 and 20 (sometimes up, sometimes down, generally in the taxpayer's favour) could not be checked against them. Several provisions (§§ 6, 19) prescribe how tax and customs decisions must state amounts. These are read as rules on reporting and converting monetary data within the delegation. The decree's provisions are largely spent, since they concern the 2009 changeover."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

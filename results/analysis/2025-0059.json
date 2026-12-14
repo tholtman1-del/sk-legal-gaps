@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Office for Spatial Planning and Construction classifying buildings by construction type and main purpose, using a four-digit identification code (type, division, group, class) set out in an annex, with a closest-fit rule for buildings that cannot be classified directly.",
+  "basis_assessment": [
+    {
+      "citation": "§ 83 písm. a) zákona č. 25/2025 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Classification of buildings (členenie stavieb).",
+      "notes": "Express delegation to the issuer, in force from 1 April 2025 together with the decree."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex with the classification was not supplied, and neither was the Building Act's own definition of building categories. So it could not be checked whether the classification is consistent with statutory categories (e.g. simple buildings, minor buildings) that determine which permitting regime applies."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

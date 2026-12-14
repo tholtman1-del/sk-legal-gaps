@@ -1,0 +1,38 @@
+{
+  "regulation_summary": "Decree of the Office for Spatial Planning and Construction implementing the new Building Act (25/2025) and the Spatial Planning Act. It covers the construction portal and its registers (documentation store, construction register, register of buildings), user access and functions, and the definition, size limits and conversion of electronic and paper submissions. It also sets forms and models for each type of submission (annexes 1-13), attachments and file naming, and the content and scope of construction documentation (annexes 14-24). Finally, it prescribes the content of binding opinions of affected bodies, binding statements of affected legal persons, compliance clauses, verification clauses, decisions on the building intention and its change, trial-operation and early-use decisions, and occupancy certificates.",
+  "basis_assessment": [
+    {
+      "citation": "§ 39 ods. 1 písm. c) zákona č. 200/2022 Z. z. v znení zákona č. 26/2025 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on records and publication of data from the information system and on the structure and operation of the information system (wording in force from 1 April 2025).",
+      "notes": "In the version current at issue (14 December 2024) letter c) concerned spatial-technical requirements. The decree expressly cites the act as amended by Act 26/2025, and the new wording was in force when the decree took effect. Covers § 1 and the technical parts of §§ 2-3."
+    },
+    {
+      "citation": "§ 83 písm. b) zákona č. 25/2025 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Content of submissions and content and scope of construction documentation.",
+      "notes": "In force from 1 April 2025 together with the decree. Covers §§ 2-7 (submissions, forms, attachments, identification data) and § 6 with annexes 14-24 (documentation). It does not on its face cover the content of acts issued by authorities."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 8 až § 22 (obsah záväzných stanovísk, záväzných vyjadrení, doložiek súladu, overovacích doložiek, rozhodnutí a kolaudačných osvedčení)",
+      "regulation_quote": "Rozhodnutie o stavebnom zámere obsahuje okrem všeobecných náležitostí podľa § 47 správneho poriadku aj ... e) podrobné údaje o stavbe v rozsahu zastavovacie údaje, výškové osadenie stavby, odstupové vzdialenosti stavby ...; Overovacia doložka projektu stavby obsahuje okrem všeobecných náležitostí aj ... j) určenie povinnosti oznámiť do 15 dní od uzatvorenia zmluvy obchodné meno zhotoviteľa stavby a meno a priezvisko stavbyvedúceho",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 83 písm. b) zákona č. 25/2025 Z. z.",
+      "delegation_quote": "Úrad ustanoví všeobecne záväzným právnym predpisom ... b) obsah podaní a obsah a rozsah dokumentácie stavby,",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The cited delegations concern (i) the content of submissions (podania), defined in § 2(1) of the decree itself as applications, notices, appeals or complaints filed by persons with the authorities, and the content and scope of construction documentation, and (ii) the structure and operation of the information system. §§ 8-22 instead lay down the mandatory content of acts issued by public bodies: binding opinions of affected state bodies, binding statements of network operators, compliance clauses, verification clauses, and decisions of building offices such as the decision on the building intention, early-use and trial-operation decisions and occupancy certificates. These are not 'podania' and not 'dokumentácia stavby'. Some items do more than structure the document: § 10(b)-(d) requires network operators to state whether connection is possible and to justify refusal, and § 16(j) and § 17(e) require the verification clause to impose a 15-day notification duty on the builder. None of the delegations supplied (§ 83(a)-(f) of Act 25/2025, § 39(1)(a)-(e) of Act 200/2022) authorises the Office to prescribe the content of other bodies' administrative acts.",
+      "practical_consequence": "Affects building offices, affected state bodies and network operators, whose acts must follow the decree's templates, and builders who receive notification duties through verification clauses. A participant could argue in an appeal or administrative action that a decision is defective for not meeting, or for following, the decree's content requirements. A court could refer §§ 8-22 under Art. 144(2), or the Government, MPs or the Ombudsman could petition under Art. 130. The likely outcome, absent a statutory basis elsewhere in Act 25/2025, is loss of effect of these sections. Decisions would then be governed by the Administrative Procedure Code (§ 47) and the Building Act alone. Practical harm is modest because the required elements mostly mirror the statute, but legal certainty of the new permitting system is affected.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Only the delegation clauses of Acts 25/2025 and 200/2022 were supplied, not their substantive provisions. If the Building Act itself specifies the content of these acts and the notification duty, or contains another delegation on the content of decisions, the finding is reduced to a citation issue or falls away. The annexes (forms and documentation content) were not supplied. § 4(15) prescribes a model form for appeals and objections. If the Building Act made use of forms mandatory for appeals, that could restrict access to remedies, but the decree does not itself say that non-use makes an appeal inadmissible. § 1(5) declares the register of buildings non-public, which is within 'evidencia a zverejňovanie údajov'."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

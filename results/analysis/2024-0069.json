@@ -1,0 +1,42 @@
+{
+  "regulation_summary": "Decree of the Office for Spatial Planning and Construction on spatial-technical requirements for construction. It covers general requirements, urban structure, building plots, complexes and corridors, road and utility connections, parking (including a tree per four spaces), separation distances, maximum walking distances to facilities, permeability of the territory, and rules for siting buildings. These include a rule restricting siting to the built-up area where no zoning plan is approved, underground placement of utility lines with exceptions (including municipal consent), and conditions for photovoltaic plants, wind turbines and buildings in nuclear protection zones.",
+  "basis_assessment": [
+    {
+      "citation": "§ 39 ods. 1 písm. c) zákona č. 200/2022 Z. z. v znení zákona č. 205/2023 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Spatial-technical requirements for construction (územnotechnické požiadavky na výstavbu).",
+      "notes": "Express delegation to the issuer, in force from 1 April 2024 together with the decree. Its subject is technical and spatial requirements. § 39(2) shows the legislature regarded such requirements as standards applied in planning and siting, which Bratislava and Košice may adapt. It does not on its face authorise new prohibitions on building or new competences of other bodies."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 15 ods. 2",
+      "regulation_quote": "Ak nie je schválený územný plán ako regulačný nástroj pre rozvoj územia, je možné v čase do schválenia územnoplánovacej dokumentácie umiestňovať stavby len na pozemku, ktorý tvorí parcela alebo viaceré parcely nachádzajúce sa v zastavanom území obce podľa údajov katastra nehnuteľností pri zohľadnení charakteru existujúcej zástavby; to neplatí pre umiestňovanie stavby na účely poľnohospodárstva, lesného hospodárstva alebo vodného hospodárstva.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 39 ods. 1 písm. c) zákona č. 200/2022 Z. z.",
+      "delegation_quote": "Úrad ustanoví všeobecne záväzným právnym predpisom ... c) územnotechnické požiadavky na výstavbu,",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The provision is not a technical requirement on how a building is sited. It is a general prohibition: in any municipality without an approved zoning plan, no building (other than agricultural, forestry or water-management buildings) may be sited outside the cadastral built-up area. This determines whether land can be built on at all. It restricts owners' use of their property (Art. 20(1) and (4) of the Constitution) and the content of siting decisions under the building legislation. Under Art. 20(4) and Art. 13(2), limits on property rights require a statute. A delegation to set 'spatial-technical requirements for construction' covers parameters such as distances, connections, parking and plot characteristics. It does not cover a moratorium-like rule tying buildability to the existence of a plan, which is a policy choice of the kind the legislature reserves to itself (compare the statutory building moratorium (stavebná uzávera), which requires a decision in a procedure). No supplied provision of Act 200/2022 contains such a rule.",
+      "practical_consequence": "Affects landowners and developers in the many smaller municipalities without an approved zoning plan: building permission outside the built-up area can be refused on the basis of the decree alone. An affected applicant could challenge a refusal in administrative court and ask for referral under Art. 144(2). Alternatively, a group of 30 MPs, the President, the Government or the Ombudsman could petition the Constitutional Court under Art. 130. If upheld, § 15(2) would lose effect, and siting outside built-up areas would again be assessed only under the statute and other applicable requirements. Because it blocks development rights across a large part of the country, the harm potential is material.",
+      "harm_potential": "medium",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 16 ods. 1 písm. f)",
+      "regulation_quote": "s umiestnením rozvodov nad povrchom terénu súhlasí obec o ktorej zastavané územie ide, ak 1. umiestnenie inžinierskych rozvodov pod povrch terénu je technicky nemožné, je spojené s neprimeranými ťažkosťami alebo vyžaduje vynaloženie neprimeraných nákladov, najmä pri stiesnených priestorových podmienkach alebo 2. ide o predĺženie existujúcich nadzemných inžinierskych rozvodov.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 39 ods. 1 písm. c) zákona č. 200/2022 Z. z.",
+      "delegation_quote": "Úrad ustanoví všeobecne záväzným právnym predpisom ... c) územnotechnické požiadavky na výstavbu,",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "§ 16(1) requires utility lines in built-up areas to be placed underground and makes municipal consent the condition for an exception. This gives municipalities a new power to approve or refuse the siting of energy, water and telecommunications networks, which are often built by network operators with statutory rights under sector legislation. Creating a consent competence of a municipality, an effective veto over other persons' projects, goes beyond setting technical requirements. Powers of public bodies over third parties must rest on statute. No supplied provision of Act 200/2022 provides for such municipal consent.",
+      "practical_consequence": "Network operators and builders of utility extensions in built-up areas need municipal consent for overhead lines and can be blocked if it is refused. An operator could contest a refusal or the resulting denial of a permit in administrative court and seek a referral under Art. 144(2). The likely remedy would be loss of effect of letter f), leaving overhead placement to be assessed under the general requirements. Harm is limited, but could delay infrastructure.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only § 39 of Act 200/2022 was supplied. The substantive provisions of that act and of the building legislation in force when the decree took effect (Act 50/1976, then Act 25/2025) were not supplied. If either statute itself restricts siting outside built-up areas absent a zoning plan, or gives municipalities a consent role for overhead lines, the corresponding finding falls away. Other siting rules (§ 16(8)-(11) on photovoltaics and wind turbines, § 16(13) on nuclear protection zones, § 9(5) on trees in car parks) are restrictive. They are treated as spatial-technical requirements within the delegation, though § 16(10)-(11) (where wind turbines may be located) comes close to land-use prohibitions. § 18 applies Decree 532/2002 of another ministry and is a cross-reference only."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

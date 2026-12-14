@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy (in agreement with the Ministries of Defence and Interior) laying down the conditions for transporting explosives, explosive articles and ammunition by vehicles, and carrying them by hand, within the premises of an authorised person: vehicle equipment, loading, quantity limits, the internal transport order (prepravný poriadok), written emergency instructions, particularly dangerous explosives, and manual carrying limits. It also sets a six-month transitional period.",
+  "basis_assessment": [
+    {
+      "citation": "§ 87 ods. 1 písm. h) zákona č. 58/2014 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky (po dohode s ministerstvom obrany a ministerstvom vnútra)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Conditions for transporting and carrying explosives, explosive articles and ammunition within the premises of an authorised person.",
+      "notes": "Express delegation; the decree states it was issued in agreement with the required ministries. 'Podmienky' is wider than 'podrobnosti' and covers technical and organisational duties of the authorised person and its staff in connection with internal transport and carrying."
+    }
+  ],
+  "findings": [],
+  "limitations": "The definition of 'oprávnená osoba' and the general duties under Act 58/2014 (e.g. § 3) were supplied only in part. § 2(1) defines 'priestor oprávnenej osoby' for the purposes of the decree. It appears to describe, not alter, the statutory term, but the act's own definitions were not supplied to confirm this. The obligations imposed (transport order content, written instructions, equipment) are read as 'podmienky prepravy a prenášania' within § 87(1)(h). The transitional § 7 is ancillary to that subject matter."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

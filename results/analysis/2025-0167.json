@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Regulatory Office for Network Industries setting out, in two annexes, the model application forms for a heat-energy business licence for a natural person–entrepreneur and for a legal person, and repealing Decree 212/2005.",
+  "basis_assessment": [
+    {
+      "citation": "§ 5 ods. 8 zákona č. 657/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad pre reguláciu sieťových odvetví",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Model application for a licence and model proposal of the defined territory (vymedzené územie).",
+      "notes": "Express delegation to the issuing Office. The required content of the application is fixed by § 5(3)-(7) of the act; the decree only supplies the forms."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annexes containing the model forms were not supplied, so it could not be checked whether the forms ask for information or documents beyond those required by § 5(3)-(7) of the act. The decree does not separately issue a model 'návrh na vymedzené územie'. It may be part of the application forms (the statute requires the proposal to be included in the application), and an incomplete use of a delegation is not a gap."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

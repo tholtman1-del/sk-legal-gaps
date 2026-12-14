@@ -1,0 +1,50 @@
+{
+  "regulation_summary": "Decree of the Ministry of Justice implementing the Bankruptcy and Restructuring Act (7/2005) and, in part, the Insolvency Administrators Act (8/2005). It covers: the content and order of the debtor's lists of assets and liabilities and the contract overview; the amounts of advances for the interim administrator and for bankruptcy costs; the asset-value thresholds for discontinuing bankruptcy proceedings for lack of assets; the remuneration of interim administrators and administrators (flat fees, percentages of proceeds, caps, reductions for breaches and delays, discharge proceedings); claim-filing forms and the keeping, comparison and amendment of the list of claims; the inventory and its publication in the Commercial Bulletin; records of claims against the estate and of claims from running the business; and the content of the distribution schedule.",
+  "basis_assessment": [
+    {
+      "citation": "§ 204 zákona č. 7/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "(a) content of the lists of assets and liabilities; (b) amount of the advance for the interim administrator's remuneration; (c) amount of the advance for bankruptcy costs and the amount of costs decisive for discontinuing proceedings for lack of assets; (d)-(f) amount, type and method of determining remuneration of interim administrator, administrator in bankruptcy and in discharge; (g) forms for filing claims and summary overviews; (h)-(l) further details on the list of claims, inventory, records of claims against the estate and from business operation, distribution schedule; (m) creditors' meetings; (n) restructuring plan; (o) auctions.",
+      "notes": "Valid delegation to the issuer. The material reports the provision as not found in the 1 July 2005 version but present from 1 January 2006, when the act and the decree took effect. Issuing a decree during the vacatio legis of a promulgated act, effective together with it, is accepted practice and is not treated as CITED_BASIS_NONEXISTENT."
+    },
+    {
+      "citation": "§ 38 písm. a) zákona č. 8/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the content and keeping of the administrator's file, registers and other records, and on the running of the administrator's office.",
+      "notes": "Supports the provisions on the administrator's internal records (§ 36(2), § 47, § 48), but only as to their content and keeping."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 36 ods. 2 štvrtá veta, § 47 ods. 4 a § 48 ods. 3 (úhrada vecných nákladov za výpis)",
+      "regulation_quote": "Za každú stranu výpisu možno požadovať od účastníka alebo jeho zástupcu úhradu vecných nákladov v sume 20 Sk.",
+      "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "closest_delegation": "§ 38 písm. a) zákona č. 8/2005 Z. z.",
+      "delegation_quote": "podrobnosti o náležitostiach a vedení správcovského spisu, registrov a ďalších evidenčných pomôcok a o vedení kancelárie správcu",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "These provisions let the administrator demand a fixed payment (20 Sk per page) from participants, their representatives and creditors of claims against the estate for extracts from the records of voting rights, claims against the estate and claims from running the business. That is a pecuniary obligation on private persons in connection with exercising their right to inspect the file. Neither the cited delegation in § 38(a) of Act 8/2005 (details on the content and keeping of the file and records and on running the office) nor any head of § 204 of Act 7/2005 (amounts of advances and of administrator remuneration, forms, content of records) mentions charges payable by participants for extracts. Under Art. 13(1)(a) of the Constitution, obligations may be imposed only by or on the basis of a statute. A delegation on how records are kept does not by itself authorise a decree to set a price that third parties must pay for access.",
+      "practical_consequence": "Participants in bankruptcy proceedings who ask for extracts may be charged by the administrator. The sums are trivial (now about EUR 0.66 per page if the amount was converted), so the practical harm is small. A participant could refuse payment and raise the issue before the bankruptcy court supervising the administrator. A court could refer the provision under Art. 144(2), or a qualified petitioner could challenge it under Art. 130. The likely outcome, if upheld, is loss of effect of the charging sentence, unless a statutory basis for charging cost of copies is found in Act 8/2005 or 7/2005.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 9 ods. 3 druhá veta",
+      "regulation_quote": "Pri posúdení hodnoty majetku sa prihliada aj na hodnotu majetku, o ktorý bol majetok dlžníka ukrátený v dôsledku právnych úkonov, pri ktorých možno odôvodnene predpokladať ich odporovateľnosť, podľa vyjadrenia predbežného správcu, dlžníka, prípadne dôkazov predložených účastníkmi konania.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 204 písm. c) zákona č. 7/2005 Z. z.",
+      "delegation_quote": "výšku preddavku na úhradu nákladov konkurzu a výšku nákladov rozhodujúcu na posúdenie, či možno konkurzné konanie zastaviť pre nedostatok majetku",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation lets the ministry fix an amount: the level of costs decisive for whether proceedings may be discontinued for lack of assets. § 9(1) and (2) do this by setting value thresholds. § 9(3) goes further and tells the court how to assess the debtor's assets in a judicial decision, including a substantive rule that the value of property removed by presumably voidable transactions counts towards the debtor's assets. Whether such property counts is a question of the statutory conditions for discontinuance (§ 20(1) of the act), not of 'výška nákladov'. Directing courts on what to take into account when deciding goes beyond fixing an amount. Courts are bound by statute (Art. 144(1)), and a ministerial decree can bind them only within a delegation.",
+      "practical_consequence": "Affects debtors and creditors in proceedings on a bankruptcy petition where the debtor's remaining assets are below the threshold but voidable transfers are alleged: the court is told to count those transfers and may declare bankruptcy instead of discontinuing. A party could argue the provision is not binding, and the court could disregard it or refer it under Art. 144(2). In practice courts may reach the same result by interpreting § 20(1) of the act directly, so the effect is mainly on the source of the rule rather than outcomes.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "The substantive provisions of Act 7/2005 (in particular § 20 on discontinuance and §§ 28-32 and 76-101 on claims, inventory and distribution) and the provisions of Act 8/2005 on inspection of the administrator's file were not supplied. If either act provides for charging the costs of copies or extracts, or itself makes voidable transfers relevant to the asset assessment under § 20(1), the corresponding finding falls away. The supplied regulation text appears to be the original 2005 version (amounts in Sk). Later amendments (e.g. euro conversion, changes to remuneration) were not reviewed. Many provisions on the list of claims (§§ 26-34) restate statutory grounds with cross-references and are treated as within § 204(h). The provisions on reductions of remuneration are treated as within 'spôsob určenia odmeny'."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

@@ -1,0 +1,30 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy implementing § 4 of the Heat Energy Act (657/2004). It sets the minimum length (32 hours) and subject areas of the training, the form of the competence examination (written test and oral part, 70 % pass mark), retake rules including waiting periods, the setting up, composition and operation of two five-member examination commissions, the evaluation and minutes of the examination, and the content of the certificate of professional competence, with records and duplicates.",
+  "basis_assessment": [
+    {
+      "citation": "§ 4 ods. 6 zákona č. 657/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Scope of professional training and of the knowledge required for the competence examination, details on setting up and operating examination commissions, and the content of the certificate of professional competence.",
+      "notes": "Valid delegation to the issuing ministry (confirmed by § 29(1)(d)). The automatic check reports that it has since been renumbered to § 4(7) with almost identical text, so the decree's basis survives."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 2 ods. 4",
+      "regulation_quote": "Ak účastník skúšky na skúške nevyhovel, môže skúšku opakovať najskôr po uplynutí jedného mesiaca odo dňa neúspešného vykonania skúšky. Žiadateľ, ktorý nevyhovel ani na opakovanej skúške, môže predložiť novú žiadosť po uplynutí jedného roka odo dňa neúspešného vykonania skúšky.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 4 ods. 6 zákona č. 657/2004 Z. z.",
+      "delegation_quote": "Rozsah odbornej prípravy a požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti skúšobných komisií a obsah osvedčenia o odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The statute (§ 4(1)-(4)) defines professional competence as the required education, practice and a successful examination, without any limit on how often or how soon a candidate may sit it. The delegation covers the scope of training and required knowledge, the setting up and operation of the commissions, and the certificate's content. The second sentence of § 2(4) does more than organise the commission's work. It bars a candidate who failed twice from even applying again for one year. Because the competence certificate is a condition of the heat-energy business licence, this is a temporal restriction on access to a regulated business activity (Art. 35(2) of the Constitution: conditions and limits may be set by statute). A bar on re-applying is a substantive eligibility rule, not a 'podrobnosť o činnosti skúšobných komisií'. The one-month interval in the first sentence is closer to exam organisation and is more defensible.",
+      "practical_consequence": "Affects persons seeking a heat-energy business licence who fail the examination twice; they must wait a year before reapplying. A refused applicant could challenge the ministry's refusal to admit them in administrative court, and the court could refer § 2(4) to the Constitutional Court under Art. 144(2) / Art. 125(1)(b). The likely outcome, if upheld, is loss of effect of the second sentence, allowing earlier re-application. The provision has been in force since 2005, and a one-year wait is a modest burden, so litigation is unlikely.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Only the 2005 version of Act 657/2004 was supplied. Later amendments to § 4 (now § 4(7)) may have added statutory rules on retakes that would cure or confirm the finding. The rules on the licence procedure (§ 5) were not supplied in full. The finding depends on reading 'podrobnosti o zriaďovaní a činnosti skúšobných komisií' as not covering conditions on candidates' eligibility to reapply. A court might read the delegation more broadly as covering the examination procedure as a whole."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Office for Spatial Planning and Construction implementing the Spatial Planning Act (200/2022). It covers the content and method of preparing spatial planning documentation at all levels (Spatial Development Concept of Slovakia, regional concepts, micro-regional, municipal and zonal plans), their brief (zadanie), and planning inputs and territorial studies. It also sets the catalogue of basic and optional spatial and functional regulatives (built-up ratio, floor-area ratio, height, green and permeable surfaces, building lines, etc.), the report on the state of the documentation, and the processing of amendments.",
+  "basis_assessment": [
+    {
+      "citation": "§ 39 ods. 1 písm. b) zákona č. 200/2022 Z. z. v znení zákona č. 205/2023 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Content and method of preparing spatial planning documentation and planning inputs, and general requirements for spatial arrangement and functional use of territory.",
+      "notes": "Express delegation to the issuer. The provision is not in the version supplied as of 1 October 2023 but is in the version in force from 1 April 2024, when the decree took effect. Issuing it during the act's vacatio legis is unproblematic. The delegation's breadth ('obsah', 'spôsob spracovania', 'všeobecné požiadavky') covers the definitions of regulatives and the documentation structure."
+    }
+  ],
+  "findings": [],
+  "limitations": "The substantive provisions of Act 200/2022 (types of documentation, their binding and informative parts, the procedure for adopting amendments) were not supplied. The definitions in § 2 (e.g. 'stavebný pozemok', 'podlažie', 'zastavaná plocha') are stated to apply 'na účely tejto vyhlášky'. They could not be checked against any statutory definitions of the same terms in Acts 200/2022 or 25/2025. Many enumerations in §§ 5-16 were reviewed only at heading level because of their length. They concern content of planning documents and fall within the delegation."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

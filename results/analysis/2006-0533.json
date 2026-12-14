@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Interior on details of protecting the population against hazardous (chemical, radioactive, biological) substances in emergencies involving their release from facilities, during transport and from abroad. It covers definitions (danger area, threatened territory), the catalogue of anti-radiation, anti-chemical and anti-biological measures (monitoring, warning, evacuation and sheltering, movement control, first aid, individual protection, decontamination, prophylaxis including iodine, food and water restrictions, veterinary measures), the duties of carriers and district offices, the determination of danger areas, and the content, preparation, review (every five years) and annual updating of population protection plans.",
+  "basis_assessment": [
+    {
+      "citation": "§ 36 ods. 3 písm. a) zákona NR SR č. 42/1994 Z. z. v znení zákona č. 568/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo vnútra Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details for ensuring protection of the population against the effects of hazardous substances.",
+      "notes": "Valid delegation to the issuer in the version in force when the decree was issued."
+    }
+  ],
+  "findings": [],
+  "limitations": "The substantive provisions of Act 42/1994 on population protection plans, the duties of operators, carriers and legal persons, and the competences of district and regional offices were not supplied. § 5 (duties of carriers of hazardous substances), § 6 (tasks of district offices, including reassessing measures at an operator's request) and §§ 8-9 (plan preparation, five-yearly review, annual update by 31 December) are treated as details of statutory duties within § 36(3)(a). Several measures (food restrictions, prophylaxis, veterinary measures) are expressly linked by footnotes to the public health and veterinary acts, so the decree does not itself create those powers. The annexes were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

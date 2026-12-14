@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy implementing § 45 of the Hallmarking Act (94/2013). It provides for the three-member commission of the Hallmarking Office that assesses professional competence for casting precious metals, the commission's tasks and quorum, the examination (a practical chemical fineness assay, which may be repeated once, plus a written assay protocol), the criterion for recommending a certificate, and the model certificate.",
+  "basis_assessment": [
+    {
+      "citation": "§ 45 ods. 7 zákona č. 94/2013 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Establishment and activity of the commission, scope of the examination, conduct of the examination and model certificate.",
+      "notes": "Express delegation to the issuer covering all of §§ 1-3. Appointment of the commission by the Office's director restates § 45(5) of the act."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex with the model certificate was not supplied. The pass criterion refers to deviations set by technical standards (STN EN ISO) named only in a footnote. Whether this effectively makes those standards binding is a general drafting question, not a gap in statutory basis, and the criterion falls within 'priebeh skúšky'."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}

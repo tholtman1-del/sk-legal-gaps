@@ -1,0 +1,33 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Interior on state fire supervision in construction, aligned with the new Building Act. It covers the content and scope of the fire-safety solution in each stage of building documentation and in as-built documentation and the building passport (annexes 1-2), and formal quality requirements. It sets what the fire supervision authority examines at each stage of the permitting process (building intention, building project, notification, temporary and early use, occupancy; annexes 3-4) and lists the simple and minor buildings subject to supervision. It also sets the checks in siting proceedings for nuclear installations, including minimum fire-water supply and access-road requirements, plus transitional rules.",
+  "basis_assessment": [
+    {
+      "citation": "§ 9 ods. 3 písm. a) zákona č. 314/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo vnútra Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the content and scope of the text and graphic parts of the fire-safety solution for buildings and technological equipment in each documentation stage, and on documenting implemented measures in as-built documentation, to the extent not set under the Building Act.",
+      "notes": "Delegation contained in the second clause of the letter, addressed to the ministry. Covers §§ 1-2 and annexes 1-2."
+    },
+    {
+      "citation": "§ 25 ods. 4 zákona č. 314/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo vnútra Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "List of simple and minor buildings on which state fire supervision under § 25(1)(b) and (c) is nevertheless carried out.",
+      "notes": "Covers § 4."
+    },
+    {
+      "citation": "§ 25 ods. 5 zákona č. 314/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo vnútra Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on carrying out state fire supervision.",
+      "notes": "Covers § 3, § 5 (checks in siting proceedings for nuclear installations) and § 7."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 5(6)-(10) does more than describe what the authority checks. It sets substantive minimum requirements for siting nuclear installations: a fire-water supply of 40 l/s for 30 minutes to which the public water supply may not contribute, minimum tank volumes, at least two fire-service entrances and clearance profiles. These are fire-safety requirements for buildings rather than 'details of supervision'. However, § 4(k) of Act 314/2001 (supplied among the other enabling clauses) empowers the same ministry to set fire-safety requirements for designing buildings, so at most this is an uncited basis (a formal point), and no finding is made. § 5 refers to 'územné konanie', a procedure of the repealed Building Act 50/1976. Whether such proceedings still occur for nuclear installations under transitional rules or the Atomic Act was not supplied. Annexes 1-4 were not supplied. The list in § 4 is truncated in the material."
+,
+  "_meta": {"mode": "session", "batch": "A010"}
+}
