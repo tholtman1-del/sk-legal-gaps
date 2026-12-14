@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Culture decree listing the selected information that state, regional and municipal theatres and music institutions, and founders of theatres and music institutions under § 7(1) of Act 103/2014, must provide on request to the Ministry or to the Theatre Institute / Music Centre it designates (identification data, statutory body, founder, history of name, data on premieres, reprises, artists, festivals, awards and other activities).",
+  "basis_assessment": [
+    {
+      "citation": "§ 6 ods. 3 zákona č. 103/2014 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo kultúry SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Rozsah vybraných informácií, ktoré môže ministerstvo požadovať podľa § 6 ods. 2 (theatres and music institutions of territorial self-government) a podľa § 5 ods. 5 (state institutions) a § 7 ods. 4 (institutions founded by other persons).",
+      "notes": "Express delegation to the issuer covering exactly the subject of the decree for all three categories of institutions. The duty to provide information itself is laid down in the Act (§ 6 ods. 2 and, per the cross-reference, § 5 ods. 5 and § 7 ods. 4)."
+    }
+  ],
+  "findings": [],
+  "limitations": "The texts of § 5 ods. 5 and § 7 ods. 4 of Act 103/2014 were not supplied; it is assumed, from the cross-reference in § 6 ods. 3, that they impose the duty to provide information on state institutions and on founders of institutions under § 7 ods. 1 and allow the Ministry to designate a legal person (here the Theatre Institute and the Music Centre) as recipient.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

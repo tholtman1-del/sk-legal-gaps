@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government Regulation 263/1998 Z. z. declares the binding part of the regional spatial plan (územný plán veľkého územného celku) Banskobystrický kraj: the territorial delimitation (Annex 1) and the binding regulatives of functional and spatial arrangement, i.e. basic principles of territorial arrangement and limits of land use, including public-benefit constructions (Annex 2), and states where the approved documentation may be inspected.",
+  "basis_assessment": [
+    {
+      "citation": "§ 29 ods. 2 zákona č. 50/1976 Zb. v znení zákona č. 229/1997 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaration by government regulation of the binding part of a regional spatial plan (územný plán veľkého územného celku) approved by the Government: 'V prípade schválenia územného plánu veľkého územného celku ... vládou, vyhlási záväznú časť územného plánu ... vláda svojím nariadením.' The binding part consists of the basic principles of territorial arrangement and limits of land use (§ 29 ods. 1) and must always delimit public-benefit constructions (§ 29 ods. 2 second sentence).",
+      "notes": "Express and specific delegation to the issuer; the regulation does exactly what it authorises. Act 50/1976 was repealed by Act 200/2022 with effect from 1 April 2025; per the triage note, § 40(3)-(4) of Act 200/2022 keeps planning documentation approved under the old rules in effect as a basis until replaced, at the latest until 31 March 2032, so the regulation's continued existence is carried over by transitional law rather than an orphaned basis."
+    }
+  ],
+  "findings": [],
+  "limitations": "Annexes 1 and 2 (the territorial delimitation and the binding regulatives themselves) were not supplied, so their content could not be checked against § 29 ods. 1-2 (e.g. whether every regulative is a principle of territorial arrangement or a limit of land use). The transitional provisions of Act 200/2022 were not supplied; reliance is placed on the triage note summarising § 40(3)-(4).",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Ministry of Culture decree designating Pan European Game Information (PEGI) as an accepted labelling system and allowing age suitability and the type of potentially harmful content of multimedia works to be determined under the PEGI rating system in accordance with the PEGI Code of Conduct.",
+  "basis_assessment": [
+    {
+      "citation": "§ 12a ods. 2 písm. a) zákona č. 40/2015 Z. z. v znení zákona č. 264/2022 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo kultúry SR (on the proposal of the Commission for the Protection of Minors)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Zoznam akceptovaných systémov označovania v členení podľa jednotlivých skupín osôb uvádzajúcich označovaný komunikát na trh.",
+      "notes": "Express delegation to the issuer; covers § 1 (and, read with § 2, the attribution of PEGI to the group of persons placing multimedia works on the market)."
+    },
+    {
+      "citation": "§ 12a ods. 2 písm. b) zákona č. 40/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo kultúry SR (on the proposal of the Commission)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o uplatňovaní povinností osôb uvádzajúcich označovaný komunikát na trh.",
+      "notes": "Covers § 2, which permits use of the PEGI system for multimedia works."
+    }
+  ],
+  "findings": [],
+  "limitations": "It is not visible from the material whether the decree was issued on a proposal of the Commission for the Protection of Minors, as § 12a ods. 2 requires; this is a procedural condition that cannot be checked from the text. § 2 refers to the PEGI Code of Conduct, a private document not published in the Collection of Laws; that is a question of legal certainty of incorporation by reference rather than of statutory basis, and it is permissive ('môže určiť'), so it is not flagged. The definitions of 'označovaný komunikát' and 'multimediálne dielo' in Act 40/2015 were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

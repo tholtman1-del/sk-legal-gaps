@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Defence decree on the methodology for processing proposals of codification data for defence products, the software used for that purpose, the content and electronic structure of the codification data proposal (annex), and the duties of the product supplier to deliver the proposal, make product documentation available, notify changes and identify itself and the product; it repeals Decree 570/2004.",
+  "basis_assessment": [
+    {
+      "citation": "§ 21 ods. 2 písm. a) až d) zákona č. 11/2004 Z. z. v znení zákona č. 396/2011 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (obrany SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti a) o metodike spracúvania návrhu kodifikačných údajov, b) o programovom vybavení na spracúvanie návrhov kodifikačných údajov, c) o návrhu kodifikačných údajov, d) o povinnostiach dodávateľa produktu.",
+      "notes": "In the version in force on the date of issue (1 September 2009 version) § 21 ods. 2 was structured differently (písm. b) covered the codification data proposal and supplier duties), but the decree cites the Act as amended by Act 396/2011 and took effect together with that amendment on 1 January 2012, whose § 21 ods. 2 písm. a)-d) correspond exactly to §§ 1-4 of the decree."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 13 of Act 11/2004 (supplier duties, referred to in § 4 ods. 3 of the decree) and the promulgation date of Act 396/2011 were not supplied; it is assumed the amending act was promulgated before the decree was issued. The annex (structure of the electronic proposal) was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

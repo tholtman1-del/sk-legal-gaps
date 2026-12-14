@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Ministry of Culture decree implementing Act 138/2017 on the Fund for the Support of the Culture of National Minorities: convening the assembly of minority organisations (frequency, invitations, delegates), the procedure for electing candidates for the Fund's expert councils (electoral lists, secret ballot, repeat vote, minutes), submission of nominations, and the procedure for electing and recalling members of the Fund's board (správna rada) by the coordinating council or single expert council (convening, quorum, two-round secret ballot, majority for recall, minutes).",
+  "basis_assessment": [
+    {
+      "citation": "§ 7 ods. 12 zákona č. 138/2017 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo kultúry SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Postup a organizácia zvolania zhromaždenia organizácií, možné postupy pri organizácii volieb kandidátov na členov odborných rád a podrobnosti o predkladaní návrhov organizácií na voľbu a menovanie kandidátov za členov odborných rád.",
+      "notes": "Express delegation to the issuer; covers §§ 2-4 of the decree."
+    },
+    {
+      "citation": "§ 13 ods. 10 zákona č. 138/2017 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo kultúry SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o voľbe a odvolaní člena správnej rady.",
+      "notes": "Express delegation to the issuer; covers § 5. The delegation has since been renumbered as § 13 ods. 11 with identical text, so it survives."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only the 1 July 2017 version of Act 138/2017 was supplied; later amendments to §§ 7 and 13 were not checked against the decree. The decree's majority and quorum rules in § 5 were compared with § 13 ods. 2 and § 7 ods. 11 of the Act and found consistent (absolute majority of all members for election and recall).",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

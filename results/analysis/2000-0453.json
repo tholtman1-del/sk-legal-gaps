@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Ministry of Environment decree implementing parts of the Building Act 50/1976: it sets the content of applications and proposals (zoning decision, building permit, change of construction, terrain works, advertising devices, occupancy approval, change of use, removal, state building contribution, expropriation), the documentation to be attached, the content of the corresponding decisions, the content of notifications of minor constructions, building alterations and maintenance works, the entries in the building log (§ 28) and the content of as-built documentation ordered by the building office (§ 29).",
+  "basis_assessment": [
+    {
+      "citation": "§ 143 ods. 1 písm. c) zákona č. 50/1976 Zb. v znení zákona č. 237/2000 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (životného prostredia SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o obsahu rozhodnutí, návrhov na jeho vydanie a rozsahu a obsahu prikladanej dokumentácie, ohlásení drobných stavieb, stavebných úprav a udržiavacích prác.",
+      "notes": "Express delegation to the issuing ministry. It covers §§ 1-27, 29-31 (content of decisions, of proposals/applications listed in § 2 including the expropriation proposal, which § 112 ods. 3 expressly routes to § 143 ods. 1 písm. c), of attached documentation and of notifications). It does not mention the building log or the documentation kept on site during construction."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 28 (Dokumentácia vedenia stavby – stavebný denník)",
+      "regulation_quote": "Stavebný denník je súčasťou dokumentácie vedenia stavby uloženej na stavenisku. ... Do stavebného denníka sa zapisujú a) všetky dôležité okolnosti týkajúce sa uskutočňovania stavby ... b) ďalšie skutočnosti ovplyvňujúce stavebné práce a priebeh výstavby, najmä časový postup prác, teplota ..., počasie ...",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 143 ods. 1 písm. c) zákona č. 50/1976 Zb.",
+      "delegation_quote": "Podrobnosti o ... c) obsahu rozhodnutí, návrhov na jeho vydanie a rozsahu a obsahu prikladanej dokumentácie, ohlásení drobných stavieb, stavebných úprav a udržiavacích prác, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "§ 28, headed 'k § 46d zákona', regulates what must be recorded in the building log kept on the construction site during construction. The only delegation cited, and the only one in § 143 ods. 1 that could be relevant, concerns the content of decisions, of proposals for their issue, of documentation attached to those proposals and of notifications. A building log is neither a decision, a proposal, a document attached to a proposal nor a notification; it is a running record of construction. A ministerial decree needs an express delegation under Art. 123 of the Constitution covering each provision, and none of the supplied enabling clauses (§ 143 ods. 1 písm. a)-d), § 143 ods. 2, § 76 ods. 3, § 112 ods. 3, § 27 ods. 1) covers the content of the building log. The text of § 46d of the Act was not supplied; if § 46d itself contains a delegation on the building log, or already lists the entries in substance, the finding falls away or reduces to a miscitation. The fact that § 18 ods. 1 písm. g) requires the log to be presented at the occupancy hearing does not turn the content of the log into 'prikladaná dokumentácia'.",
+      "practical_consequence": "Builders, site managers and supervisors are bound by § 28 to record specific facts (weather, temperature, deviations, visits). A builder sanctioned or refused occupancy approval for an incomplete log could argue in administrative-court review that the decree has no basis on this point and ask the court to refer it to the Constitutional Court under Art. 144(2); a petition under Art. 130 is unlikely. The practical effect would be limited because the duty to keep the log derives from the Act, and Act 50/1976 has since been replaced (the decree survives only transitionally until 31 March 2027).",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "The text of § 46d of Act 50/1976 (building log) was not supplied; it may itself regulate or delegate the content of the building log, which would remove or downgrade the finding on § 28. The texts of §§ 35-39d, 66, 68, 71-72, 82, 88, 90, 94, 95, 104 and 112-116 of the Act, which the decree implements, were not supplied; the decree's content rules were checked only against the delegation in § 143 ods. 1 písm. c). The transitional clause in Act 25/2025 keeping the decree in force until 31 March 2027 was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

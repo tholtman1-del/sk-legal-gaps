@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Culture decree on the uniform labelling system for audiovisual works, multimedia works, television programmes and on-demand programmes: criteria of unsuitability for age groups under 7, 12, 15 and 18 for the content descriptors violence, discrimination, fear, addiction, sex, vulgarity and nudity; criteria of suitability; the method of classification; the marking by descriptors and age pictograms (annex); publication of labels in broadcasts, programme guides, on-demand catalogues and video-sharing platforms; a verbal warning in news programmes; time slots for scheduling programmes unsuitable for under-15s and under-18s; and repeal of Decree 589/2007.",
+  "basis_assessment": [
+    {
+      "citation": "§ 12 ods. 2 zákona č. 40/2015 Z. z. v znení zákona č. 264/2022 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo kultúry SR (on the proposal of the Commission for the Protection of Minors)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o jednotnom systéme označovania a spôsobe jeho uplatňovania, specifically: criteria of unsuitability and suitability (a, b, d), the manner of marking age suitability and potentially harmful content (c, e), details of applying the duties of persons obliged to use the system in evaluating, categorising, marking 'a uvádzaní na verejnosti' (f), and details of applying duties laid down by a special regulation (g, footnote 17).",
+      "notes": "Express, detailed delegation to the issuer. §§ 1-8 fall under písm. a), b), d); § 9 under písm. a)-f); §§ 10-11 under písm. c), e); §§ 12-13 under písm. f) ('označovaní a uvádzaní na verejnosti'); § 14 (scheduling time windows) under písm. f) and g) read with the duties of broadcasters to protect minors in the media services act (footnote 17)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Footnote 17 of Act 40/2015 and § 62 of Act 264/2022 on media services (protection of minors, which per the other material contains its own delegation in § 62 ods. 13) were not supplied. The scheduling restrictions in § 14 (programmes unsuitable for under-18s only between 22.00 and 06.00, under-15s between 20.00 and 06.00) are the most intrusive provisions; they are treated as covered by § 12 ods. 2 písm. f) and g) on the assumption that the media services act imposes the underlying duty to schedule unsuitable programmes at times when minors normally do not watch. If that act did not contain such a duty, § 14 would need re-examination. Whether the decree was issued on the Commission's proposal cannot be checked from the text.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

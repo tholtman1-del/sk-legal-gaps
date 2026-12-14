@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Environment decree setting the general technical requirements for construction (territorial-technical requirements: siting, building plot, distances between buildings, road and utility connections, parking, wells, small treatment plants and cesspools, fencing; structural-technical requirements: mechanical resistance, fire safety, hygiene, noise, safety in use, energy, stairs, railings, chimneys, installations, removal of buildings; purpose-specific requirements for dwellings, accommodation, schools, health, agricultural, commercial and advertising structures) and the general technical requirements for structures used by persons with reduced mobility and orientation (with an annex of dimensional requirements), and repealing Decree 192/1994.",
+  "basis_assessment": [
+    {
+      "citation": "§ 143 ods. 1 písm. d) zákona č. 50/1976 Zb. v znení zákona č. 237/2000 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (životného prostredia SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o všeobecných technických požiadavkách na výstavbu a všeobecných technických požiadavkách na stavby užívané osobami s obmedzenou schopnosťou pohybu a orientácie.",
+      "notes": "Express delegation to the issuing ministry, broad in subject matter (all general technical requirements for construction). The decree's provisions are technical requirements on siting, design, construction, use and removal of structures, which is the core of that delegation. Per the automatic checks the delegation survived (renumbered as písm. b)) and the decree is kept in force transitionally by Act 25/2025 until 31 March 2027."
+    }
+  ],
+  "findings": [],
+  "limitations": "The decree is long and was reviewed by structure and by scanning for provisions that go beyond technical requirements (procedural rules, duties unrelated to construction, sanctions); none were found. Sections 43-55 (purpose-specific requirements) and the annex were scanned rather than checked line by line. The provisions of the Building Act on general technical requirements (§§ 43a-43f, 47-48) and the transitional clause of Act 25/2025 were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Culture decree on the film project eligible for audiovisual-industry support (the 20 % production incentive) from the Audiovisual Fund: minimum running time (cinematographic works of at least 70 minutes, up to three works; television works of at least 40 minutes, series of up to 13 parts of at least 40 minutes each), cultural-test criteria and pass marks with the test form in the annex, and the minimum eligible expenditure of EUR 2,000,000, not exceeding 50 % of the total production budget.",
+  "basis_assessment": [
+    {
+      "citation": "§ 22a ods. 2 zákona č. 516/2008 Z. z. v znení zákona č. 374/2013 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (kultúry SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "a) minimálny časový rozsah filmového projektu podľa odseku 1 písm. a); b) kritériá kultúrneho testu spolu so vzorom tlačiva kultúrneho testu; c) minimálna suma oprávnených výdavkov.",
+      "notes": "Express delegation to the issuer; § 1, § 2 and § 3 of the decree correspond to písm. a), b) and c). § 22a ods. 1 písm. a) also refers to works 'v rozsahu ustanovenom vo všeobecne záväznom právnom predpise', which supports reading the delegation as covering the extent of the project (number of works or parts), not only a minimum length."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex (cultural test form) was not supplied, so the individual criteria could not be checked. § 1 limits eligible projects to at most three cinematographic works and television series to at most 13 parts, which goes beyond a 'minimum' running time; read together with § 22a ods. 1 písm. a) ('v rozsahu ustanovenom'), and given that there is no legal entitlement to the support (§ 22a ods. 7), this is treated as within the delegation. The second clause of § 3 ('táto minimálna suma nemôže presiahnuť 50 % celkového rozpočtu') is ambiguously drafted but does not raise a question of statutory basis.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

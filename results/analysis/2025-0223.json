@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Tourism and Sport setting, for the year 2026, the methodology for determining the values and parameters entered into the formula in Annex 3 of the Sport Act (Annex 1), the weights of sporting success (40 %), domestic interest (70 %) and foreign interest (30 %) in the formula, and the methodology for calculating the contribution to recognised sports including caps on year-on-year change, a maximum share and a minimum amount (Annex 2).",
+  "basis_assessment": [
+    {
+      "citation": "§ 68 ods. 4 zákona č. 440/2015 Z. z. o športe",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo športu (the ministry responsible for sport, now the Ministry of Tourism and Sport)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "For the contribution to recognised sports for the relevant year: a) methodology for determining values and parameters for the formula in Annex 3; b) the values of the weights of sporting success, domestic interest and foreign interest; c) the methodology of calculating the contribution including maximum year-on-year decrease and increase, maximum percentage share and minimum value.",
+      "notes": "Express delegation to the issuer (version of 1 July 2025); § 1 ods. 1, 2 and 3 of the decree mirror písm. a), b) and c) word for word."
+    }
+  ],
+  "findings": [],
+  "limitations": "Annexes 1 and 2 of the decree (the methodologies themselves) and Annex 3 of Act 440/2015 (the formula) were not supplied, so it could not be checked whether the methodologies stay within the formula, or how the weights are combined (the three weights sum to 140 %, which suggests that weight A is applied separately from B and C, but this cannot be verified without Annex 3). The definition of 'ministerstvo športu' in the Act and the transfer of sport competence to the Ministry of Tourism and Sport were not supplied; the issuer is assumed to be the ministry the Act refers to.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

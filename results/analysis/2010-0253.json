@@ -1,0 +1,56 @@
+{
+  "regulation_summary": "Ministry of Culture decree implementing the Monuments Act 49/2002: rules of procedure of the commission verifying special professional competence for heritage research (§ 2), details of the conditions for obtaining special professional competence, including the qualifying university fields, practice and the professional examination (§ 3), extension of certificates (§ 4), content and form of the restoration proposal and of the documentation of restoration works (§§ 5-6), and content of research documentation for art-historical, architectural-historical, urban-historical and archaeological research (§§ 7-10).",
+  "basis_assessment": [
+    {
+      "citation": "§ 8 ods. 4 zákona č. 49/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (kultúry SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o činnosti komisie na overovanie osobitnej odbornej spôsobilosti na vykonávanie pamiatkového výskumu.",
+      "notes": "Covers § 2 (sessions, chair, quorum, resolutions)."
+    },
+    {
+      "citation": "§ 33 ods. 11 zákona č. 49/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (kultúry SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o vykonávaní reštaurátorských prác a o reštaurátorskej dokumentácii.",
+      "notes": "Covers §§ 5-6."
+    },
+    {
+      "citation": "§ 35 ods. 10 zákona č. 49/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (kultúry SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o podmienkach získavania osobitnej odbornej spôsobilosti. The conditions themselves are set in § 35 ods. 5: 'vysokoškolské vzdelanie v príslušnom odbore', a professional examination, 'najmenej tri roky odbornej praxe v oblasti pamiatkového výskumu' and integrity; § 35 ods. 6 lists the documents.",
+      "notes": "Covers § 3 and, loosely, § 4 (extension of certificates; the 2010 delegation speaks only of obtaining, the current § 35a ods. 7 also of extension). The delegation is for details of statutory conditions, not for adding new conditions."
+    },
+    {
+      "citation": "§ 39 ods. 8 zákona č. 49/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (kultúry SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Podrobnosti o výskumnej a prípravnej dokumentácii.",
+      "notes": "Covers §§ 7-10 and the definitions in § 1 ods. 2-3. Now § 39 ods. 9 in reworded form."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 3 ods. 3 and ods. 5",
+      "regulation_quote": "Za vzdelanie v príslušnom odbore sa považuje vysokoškolské vzdelanie druhého stupňa v odbore a) dejín výtvarného umenia, b) architektúry, c) urbanizmu, d) archeológie alebo klasickej archeológie. ... Požiadavka najmenej troch rokov odbornej praxe v oblasti pamiatkového výskumu sa považuje za splnenú, ak žiadateľ preukázal, že mal podstatný podiel na odborných prácach v konkrétnom odbore pamiatkového výskumu počas troch rokov po ukončení druhého stupňa vysokoškolského štúdia.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 35 ods. 10 v spojení s § 35 ods. 5 zákona č. 49/2002 Z. z.",
+      "delegation_quote": "Podrobnosti o podmienkach získavania osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo. ... Osobitnú odbornú spôsobilosť na účely tohto zákona môže získať fyzická osoba, ktorá má vysokoškolské vzdelanie v príslušnom odbore ... a ktorá má najmenej tri roky odbornej praxe v oblasti pamiatkového výskumu a je bezúhonná.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The Act requires 'vysokoškolské vzdelanie v príslušnom odbore' without limiting the degree level; under Slovak higher-education law a first-degree (bachelor) qualification is also 'vysokoškolské vzdelanie'. The decree requires the second degree, which excludes holders of a first-degree qualification in the relevant field. It also requires the three years of practice to be completed after the second degree, whereas the Act counts any three years of professional practice in heritage research. Specifying which study fields are 'príslušné' is a detail of a statutory condition; raising the level of education and imposing a timing requirement on practice are additional conditions of access to a regulated professional activity (heritage research may be carried out only by certified persons, § 35 ods. 3). Under Art. 35(2) of the Constitution conditions for pursuing a profession may be laid down by statute, and a delegation for 'podrobnosti o podmienkach' does not authorise a ministry to tighten the statutory conditions themselves. § 3 ods. 4 (the commission may recognise other fields) softens the field restriction but not the degree-level and timing restrictions.",
+      "practical_consequence": "A holder of a bachelor's degree in archaeology or art history with three or more years of practice, or a master's graduate whose practice partly predates the master's degree, would be refused a certificate. The applicant could challenge the Ministry's refusal in an administrative court and ask the court to refer § 3 ods. 3 and 5 to the Constitutional Court under Art. 144(2); the Constitutional Court could declare the words 'druhého stupňa' and 'po ukončení druhého stupňa vysokoškolského štúdia' non-conforming with Art. 35(2) and Art. 123. Practical stakes are limited: the commission's discretion under § 3 ods. 4 and later amendments to the Act (§ 35a) may have overtaken the issue.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Only the 1 June 2009 version of Act 49/2002 was supplied; the Act was later amended (§ 35 ods. 10 moved to § 35a ods. 7, now covering 'získania a predĺženia platnosti osvedčenia'), and a later version may itself require second-degree education, which would cure the finding for the period after that amendment. The Higher Education Act was not supplied; the statement that first-degree study is 'vysokoškolské vzdelanie' reflects general Slovak law. § 4 ods. 1 (criminal-record extract required for extension) was not flagged: integrity is a statutory condition and the extract is a means of proving it. § 7 ods. 5 (the Monuments Board issues an opinion on each research documentation) concerns a state body's internal role and was not flagged.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

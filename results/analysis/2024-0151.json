@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Government regulation fixing the amount of the contribution for accommodating a displaced person (odídenec) under § 36a of Act 480/2002 on asylum as amended with effect from 1 July 2024: EUR 5 per night in residential property with monthly caps by number of habitable rooms (§ 1(1)-(2)), EUR 6 per night in short-term accommodation buildings and municipal/regional accommodation (§ 1(3)); the required contents and annexes of the accommodation contract (§ 2); and payment to a bank account or in cash (§ 3).",
+  "basis_assessment": [
+    {
+      "citation": "§ 36a ods. 6 zákona č. 480/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "In the version effective 1 July 2024: the contribution is paid per night of accommodation 'najviac v sume ustanovenej nariadením vlády' – an implicit authorisation to set the maximum amount.",
+      "notes": "In the version in force on the date of issue (20230527) ods. 6 was a cross-reference clause without delegation content, but the regulation was issued together with, and took effect on the same day as, the amendment of § 36a; in the effective version ods. 6 refers to the amount set by government regulation. A government regulation needs no specific delegation under Art. 120(1)."
+    },
+    {
+      "citation": "§ 36a ods. 18 zákona č. 480/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda SR",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "a) výška jednotlivých príspevkov; b) náležitosti zmluvy podľa odseku 8.",
+      "notes": "Did not exist in the version of 27 May 2023 but exists in the version effective 1 July 2024, the regulation's effective date; regulation was issued in anticipation of the amending act. Not a defect in substance."
+    }
+  ],
+  "findings": [],
+  "limitations": "The amending act that inserted the new § 36a (effective 1 July 2024) and its promulgation date were not supplied; it is assumed it was promulgated before or together with the regulation. The automatic check notes that Act 480/2002 was repealed by Act 69/2026 with a transitional clause keeping this regulation in force; the text of that transitional clause was not supplied. The cash-payment rule in § 3 has no express delegation but falls within the Government's general implementing power under Art. 120(1) and § 36a ods. 18 (amount and payment of the contribution) and imposes no new obligation on private persons.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

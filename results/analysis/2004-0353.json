@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Defence decree setting the general and specific criteria for classifying defence-infrastructure objects as objects of special importance (strategic for state defence in time of war or state of war) or as other important objects (significant for the armed forces, the economy, mobilisation, transport, energy, water, alliance commitments).",
+  "basis_assessment": [
+    {
+      "citation": "§ 27 ods. 6 zákona č. 319/2002 Z. z. o obrane Slovenskej republiky v znení zákona č. 330/2003 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (obrany SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Kritériá na zaradenie objektov obrannej infraštruktúry do kategórie objektov osobitnej dôležitosti a do kategórie ďalších dôležitých objektov.",
+      "notes": "Express delegation to the issuer; the decree contains only classification criteria, consistent with the statutory definitions in § 27 ods. 1-2. Classification itself is decided by the Government (§ 27 ods. 3). The delegation survives as § 27 ods. 7."
+    }
+  ],
+  "findings": [],
+  "limitations": "The decree refers to wartime significance ('v čase vojny alebo vojnového stavu') while § 27 ods. 1-2 of the Act define the categories by the effect of damage on state defence, the armed forces or the economy without a time limitation; this is a specification of the criteria rather than a contradiction. The consequences of classification for owners (protection duties under § 27 ods. 4 and other acts) are set by statute and Government decision, not by the decree.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Defence decree on the content of the identification of product risks and of manufacturer/supplier risks prepared by the customer of a defence product (§ 1, with a model in Annex 1), the model certificate of quality and completeness of the product (Annex 2) and the model certificate of conformity (Annex 3); it repeals Decree 178/2005.",
+  "basis_assessment": [
+    {
+      "citation": "§ 21 ods. 2 písm. e) až h) zákona č. 11/2004 Z. z. v znení zákona č. 396/2011 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (obrany SR)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "e) podrobnosti o identifikácii rizík produktu a rizík výrobcu produktu alebo dodávateľa produktu; f) vzor tejto identifikácie; g) vzor osvedčenia o kvalite a úplnosti produktu; h) vzor osvedčenia o zhode.",
+      "notes": "The cited letters did not exist in the version in force on the date of issue (12 December 2011) but were inserted by Act 396/2011, which the opening formula cites, with effect from 1 January 2012, the decree's own effective date. The decree corresponds exactly to písm. e)-h)."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 15 ods. 2 of Act 11/2004 (the customer's duty to identify risks) and the promulgation date of Act 396/2011 were not supplied; it is assumed the amending act was promulgated before 12 December 2011 (its number places it in autumn 2011), so issuing the decree in anticipation of the amendment's effective date is not a defect. The annexes (models) were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A011"
+  }
+}
