@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Public Procurement Office No. 41/2019 on technical and functional requirements for tools and devices used for electronic communication in public procurement: definition of the system, suitable environment, availability, documentation, access control, an indelible audit log, role-based authorisation and separation of roles, integrity and confidentiality of tenders (SHA-256 fingerprint, HTTPS with valid certificates).",
+  "basis_assessment": [
+    {
+      "citation": "§ 186 ods. 6 zákona č. 343/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "úrad (Úrad pre verejné obstarávanie)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the technical and functional requirements for tools and devices used for electronic communication under § 20 of the act.",
+      "notes": "The automatic check reports that the delegation is now § 186 ods. 5 with identical wording, so the basis survives despite renumbering."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 20 of Act 343/2015, whose requirements (ods. 1 and 11) the decree operationalises, was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

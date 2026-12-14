@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree No. 219/1993, issued by the Ministry of Economy, repealing Decree of the Slovak Mining Office No. 388/1990 Coll. on mine-surveying documentation for certain activities carried out by mining methods, with effect from 1 October 1993.",
+  "basis_assessment": [
+    {
+      "citation": "§ 39 ods. 3 zákona č. 44/1988 Zb. (banský zákon)",
+      "is_valid_delegation": true,
+      "addressee": "Slovenský banský úrad",
+      "addressee_matches_issuer": false,
+      "delegated_subject_matter": "Details of mine-surveying documentation (and, for the Slovak Geological Office, geological documentation).",
+      "notes": "In the version supplied (1 January 1992) the delegation is addressed to the Slovak Mining Office, not the Ministry of Economy."
+    },
+    {
+      "citation": "§ 20 ods. 2 zákona SNR č. 51/1988 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Slovenský banský úrad",
+      "addressee_matches_issuer": false,
+      "delegated_subject_matter": "For which activities carried out by mining methods, and to what extent, an organisation must keep mine-surveying and geological documentation.",
+      "notes": "This is the delegation under which the repealed Decree 388/1990 was issued; it too is addressed to the Slovak Mining Office."
+    }
+  ],
+  "findings": [],
+  "limitations": "Both cited delegations, in the only version supplied (1 January 1992), are addressed to the Slovak Mining Office, while the repealing decree was issued by the Ministry of Economy. The competence legislation of 1992 and 1993 (reorganisation of central state administration bodies and of the state mining administration) was not supplied; if the Mining Office's powers to issue regulations under these acts had passed to the Ministry of Economy by 1 October 1993, there is no defect. Because of that, and because the decree is a spent repeal whose only effect was to remove an earlier decree, no finding was made; the issuer question could be examined against the competence act.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

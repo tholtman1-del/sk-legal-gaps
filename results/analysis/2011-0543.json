@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy No. 543/2011 on the particulars of the written order designating an economic mobilisation entity during a crisis situation: the order contains an operative part, reasoning and an instruction that no remedy lies; the operative part identifies the issuing body, date and number, the designated entity, its rights and duties under the act and the period of the measure; the reasoning states the facts on which the order is based.",
+  "basis_assessment": [
+    {
+      "citation": "§ 4 ods. 2 zákona č. 179/2011 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the manner of issuing and the particulars of the written order (príkaz) under § 4 ods. 1 písm. d) bod 2.",
+      "notes": "The term 'príkaz' is defined in § 4 ods. 1 písm. d) bod 2; the decree also applies to written orders under §§ 9, 16 and 17 of the act, which presumably use the same defined term."
+    }
+  ],
+  "findings": [],
+  "limitations": "Sections 9, 16 and 17 of Act 179/2011, to which § 1(1) also refers, were not supplied; it was assumed that the written orders there are the same 'príkaz' as defined in § 4. The instruction 'o nemožnosti podať opravný prostriedok' reflects the statutory exclusion of appeal; the statute adds that the order is reviewable by a court, which the decree does not require to be stated, but that omission does not create a gap in authority.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

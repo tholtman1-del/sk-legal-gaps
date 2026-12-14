@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy No. 380/2005 on the scope, form and deadline of operators' reports on international trade in and placing on the market of drug precursors (scheduled substances): reports of category 1 and 2 substances placed on the market and of exports, imports and intermediary activities are submitted in writing to the ministry, in the scope and by the deadline set by Commission Regulation (EC) No 1277/2005, on the model form in the annex.",
+  "basis_assessment": [
+    {
+      "citation": "§ 4 ods. 4 zákona č. 331/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo hospodárstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Scope, form and deadline for submitting operators' reports referred to in § 4 ods. 1 písm. e).",
+      "notes": "The automatic check reports that the delegation later moved to § 4 ods. 5 with nearly identical text, so the basis continues to exist."
+    }
+  ],
+  "findings": [],
+  "limitations": "The decree sets the scope and deadline by reference to Arts. 17 to 19 of Commission Regulation (EC) No 1277/2005, which was not supplied (and has since been replaced by later EU acts); whether the cross-references remain current could not be checked.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

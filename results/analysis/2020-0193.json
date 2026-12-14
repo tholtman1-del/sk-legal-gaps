@@ -1,0 +1,43 @@
+{
+  "regulation_summary": "Decree of the Ministry of Justice No. 193/2020 implementing Commercial Code provisions on liquidation: definitions of the liquidation estate, assets and proceeds; the liquidation advance of EUR 1,500; the liquidator's remuneration (flat fees for listed acts capped at EUR 5,000, sliding-scale remuneration for realising assets with a 19-point increase for proceeds from avoidance and similar claims, 10 % for satisfying creditors, overall cap EUR 330,000); flat and actual expense reimbursement; required content of the list of company assets; rounding, VAT, temporal scope and repeal of Decree 526/2004.",
+  "basis_assessment": [
+    {
+      "citation": "§ 75 ods. 4 Obchodného zákonníka (v znení účinnom od 1. 10. 2020)",
+      "is_valid_delegation": true,
+      "addressee": "všeobecne záväzný právny predpis (Ministry of Justice under § 771a)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Amount of the liquidation advance for the liquidator's function.",
+      "notes": "In the version of 1 July 2019 (when the decree was issued) § 75 ods. 4 had different content; the new wording took effect on 1 October 2020, the same day as the decree, which was issued after the amending act was promulgated."
+    },
+    {
+      "citation": "§ 75a ods. 3 Obchodného zákonníka",
+      "is_valid_delegation": true,
+      "addressee": "všeobecne záväzný právny predpis (Ministry of Justice under § 771a)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of determining the amount of expenses and remuneration of the liquidator.",
+      "notes": "Took effect on 1 October 2020 with the decree. Under § 75a ods. 1 the decree's tariff applies to court-appointed liquidators; company-appointed liquidators are paid by contract."
+    },
+    {
+      "citation": "§ 75g Obchodného zákonníka",
+      "is_valid_delegation": true,
+      "addressee": "všeobecne záväzný právny predpis (Ministry of Justice under § 771a)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Particulars of the list of company assets.",
+      "notes": "Took effect on 1 October 2020."
+    },
+    {
+      "citation": "§ 771a Obchodného zákonníka",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Designates the Ministry of Justice as issuer of the implementing regulation under § 75 ods. 4, § 75a ods. 3 and § 75g.",
+      "notes": "Version effective 1 October 2020 names exactly these provisions."
+    }
+  ],
+  "findings": [],
+  "limitations": "The decree's remuneration rules are framed generally ('Likvidátorovi ... patrí'); read with § 75a ods. 1 of the Code they apply as the 'osobitný predpis' for court-appointed liquidators, while company-appointed liquidators are remunerated by contract. This was not treated as a conflict. The amending act that introduced §§ 75 to 75g in the new wording and its transitional provisions were not supplied; § 18 (temporal scope) was assumed consistent with them.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

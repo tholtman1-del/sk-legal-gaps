@@ -1,0 +1,44 @@
+{
+  "regulation_summary": "Decree of the Ministry of Health No. 507/2005 on details of authorising the therapeutic use of unregistered mass-produced medicines and of their reimbursement from public health insurance: who files and what an application for an individual (single-patient) or group permit contains, the opinions to be attached, conditions for group permits and their maximum duration, the application for reimbursement to the health insurer, the review by the insurer's reviewing doctor and pharmacist and their decision, supply through hospital or public pharmacies, pricing by the importer and invoicing.",
+  "basis_assessment": [
+    {
+      "citation": "§ 20 ods. 3 zákona č. 140/1998 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo zdravotníctva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of authorising the therapeutic use of mass-produced medicines not subject to registration (the medicines in § 20 ods. 2 písm. a) and b)) and details of their reimbursement from public health insurance.",
+      "notes": "The first sentence of the same paragraph fixes who may apply: 'fyzickej osoby alebo právnickej osoby, ktorá bude lieky používať alebo ktorá liečbu indikuje'. Act 140/1998 was repealed by Act 362/2011 from 1 December 2011; the automatic check reports that the regulation is kept in force by a transitional clause until replaced."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 2 ods. 1 and § 3 ods. 2",
+      "regulation_quote": "Žiadosť o povolenie terapeutického použitia neregistrovaného lieku pre jedného pacienta ... predkladá ministerstvu poskytovateľ zdravotnej starostlivosti, ktorý liek indikuje",
+      "gap_type": "CONTRA_LEGEM",
+      "closest_delegation": "§ 20 ods. 3 zákona č. 140/1998 Z. z.",
+      "delegation_quote": "Použitie liekov uvedených v odseku 2 písm. a) a b) povoľuje ministerstvo zdravotníctva na základe žiadosti fyzickej osoby alebo právnickej osoby, ktorá bude lieky používať alebo ktorá liečbu indikuje.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The statute itself defines two categories of applicants: a person who will use the medicine and a person who indicates the treatment. The decree assigns the application exclusively to the healthcare provider indicating the medicine, both for individual and group permits, so a patient (or e.g. a research body) that 'bude lieky používať' has no route to apply under the decree. A 'podrobnosti' delegation allows procedural detail but not the narrowing of a circle of applicants fixed by the statute; read as exclusive, the provision contradicts § 20 ods. 3 first sentence. A court could alternatively read the decree as regulating only applications by providers, leaving others to apply directly under the statute, which lowers confidence.",
+      "practical_consequence": "A patient whose application is refused or not processed because he or she is not a provider could rely directly on § 20 ods. 3 of the act in administrative proceedings and judicial review; a court could disapply or refer the decree under Art. 144(2). The likely outcome is that the act prevails. Harm is limited because in practice the indicating physician applies; the risk is delayed access to life-saving unregistered medicines for patients whose provider does not apply.",
+      "harm_potential": "medium",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 3 ods. 1 písm. b)",
+      "regulation_quote": "Pre skupinu pacientov možno povoliť terapeutické použitie neregistrovaného lieku, ak je ... b) liek registrovaný v Slovenskej republike na inú indikáciu, ako je požadovaná indikácia",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 20 ods. 3 in conjunction with § 20 ods. 2 písm. a) and b) zákona č. 140/1998 Z. z.",
+      "delegation_quote": "Podrobnosti o povoľovaní terapeutického použitia hromadne vyrábaných liekov, ktoré nepodliehajú registrácii, ... ustanoví všeobecne záväzný právny predpis ... (2) Registrácii lieku nepodliehajú a) lieky určené na vedecké, výskumné a kontrolné účely, ak sú registrované v inom štáte, b) lieky registrované v inom štáte, ak v Slovenskej republike nie sú dostupné porovnateľné registrované lieky",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation covers only the authorisation of medicines exempt from registration under § 20 ods. 2 písm. a) and b), i.e. medicines registered in another state. The decree extends the group-permit regime to a medicine registered in Slovakia but used for a different indication (off-label use). Such use is not within the statutory category and § 39 ods. 6 of the act requires doctors to prescribe 'len na indikácie schválené pri registrácii'. The decree thus creates a permit route, and reimbursement from public health insurance, for a category of use the statute does not provide for, going beyond 'podrobnosti'.",
+      "practical_consequence": "Group permits for off-label use and the consequent reimbursement from public health insurance funds rest on a provision without statutory basis. Health insurers or the Health Care Surveillance Authority could question payments; a court reviewing a reimbursement dispute could refer the provision under Art. 144(2), or a qualified group of MPs or the Government could petition under Art. 130. If annulled, group permits for off-label use would lack a basis, affecting patients relying on them; public finance exposure is moderate.",
+      "harm_potential": "medium",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only § 20 and the other enabling clauses of Act 140/1998 were supplied; provisions of the act on reimbursement and on off-label use beyond § 39 ods. 6 (not supplied in full context) and the health insurance acts were not supplied, so a statutory basis for off-label group permits elsewhere cannot be excluded. Act 362/2011 and its transitional clause were not supplied. The remaining provisions (application contents, opinions, reimbursement procedure, invoicing) were read as procedural details within the delegation.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

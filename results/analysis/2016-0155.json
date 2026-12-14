@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Public Procurement Office No. 155/2016 on the European Single Procurement Document (ESPD): it is the standard form under Commission Implementing Regulation (EU) 2016/7; the categories of information it contains and who fills them in; information on entities whose capacities are relied on and on certain subcontractors; separate ESPDs for the bidder, relied-on entities, such subcontractors, each member of a group and each lot with different conditions.",
+  "basis_assessment": [
+    {
+      "citation": "§ 186 ods. 2 zákona č. 343/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "úrad (Úrad pre verejné obstarávanie)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the European Single Procurement Document and its content.",
+      "notes": "In force when the decree was issued and took effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "The provisions of Act 343/2015 on the ESPD (§ 39) and on subcontractors (§ 41) were not supplied. The requirement to submit separate ESPDs for subcontractors whose capacities are not relied on (§ 2 ods. 1 písm. c)) was read as a detail of the document's content and use that mirrors Implementing Regulation (EU) 2016/7 and Art. 71(5) of Directive 2014/24/EU; it was not flagged.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

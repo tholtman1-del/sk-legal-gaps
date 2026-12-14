@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy No. 352/2000 repealing Decree No. 162/1999 on the restriction of trade with the Federal Republic of Yugoslavia, with effect from the day of promulgation.",
+  "basis_assessment": [
+    {
+      "citation": "§ 56 ods. 1 zákona č. 42/1980 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Federálne ministerstvo zahraničného obchodu (competence passed to the Ministry of Economy of the Slovak Republic)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Restricting, prohibiting or conditioning foreign economic activities to protect trade-policy interests or fulfil international obligations.",
+      "notes": "The body empowered to impose the restriction may repeal it."
+    }
+  ],
+  "findings": [],
+  "limitations": "A pure repeal; the competence legislation transferring the federal ministry's powers was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

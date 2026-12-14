@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy No. 524/2011 on details of the procedure for authorising the opening of mine workings and old mine workings for museum and other purposes and works to keep them safe: definition of 'other purposes' for the decree, form and content of the application, attachments (plan, competence certificate of the plan's author, resolution of conflicts of interest, operating rules, proof of legal relationship), factors considered by the district mining office, and the content of the plan (annex).",
+  "basis_assessment": [
+    {
+      "citation": "§ 12 ods. 2 zákona SNR č. 51/1988 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the procedure for authorising the opening of mine workings and old mine workings for museum and other purposes and works to keep them safe, including the particulars of the application and documentation.",
+      "notes": "In force when the decree was issued and took effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 1(2) defines 'iné účely' (a statutory term) as public cultural, educational, study and therapeutic access; it is expressly limited to the purposes of the decree and serves to describe the applications it governs, so it was not treated as narrowing the statutory term. The act's provisions on the 'organizácia' (§ 3a) and on competence certificates were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

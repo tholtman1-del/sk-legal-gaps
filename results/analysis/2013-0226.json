@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy No. 226/2013 setting the scope of refresher training for persons competent to inspect heating and air-conditioning systems: lectures of at least five hours on changes in legislation and technical rules and on professional knowledge in listed fields.",
+  "basis_assessment": [
+    {
+      "citation": "§ 9 ods. 3 zákona č. 314/2012 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Economy)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the scope of refresher professional training.",
+      "notes": "The duty to attend training once every five years is in § 9 ods. 2 of the act itself."
+    }
+  ],
+  "findings": [],
+  "limitations": "",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "regulation_summary": "Decree of the Ministry of Environment No. 381/2018 implementing the Fisheries Act No. 216/2018: classification of waters (carp, trout, grayling waters), tasks a fishing-district user may delegate to its organisational unit, the fishing-district register, marking of districts, stocking plans, the fishing warden (rybársky hospodár) and his exam, ordinary and special fishing permits and their contents and reporting duties, closed seasons, daily fishing hours, minimum and maximum sizes, the list of native, invasive and harmful fish species, daily catch limits and the catch record, rules of conduct for anglers (children, distances, keeping and killing fish, cleanliness, equipment, return of records), fishing competitions, rescue of fish in emergencies, the fishing guard (exam, card, badge, register), fishing methods, lighting, notification of maintenance works and of stocking, and transitional provisions.",
+  "basis_assessment": [
+    {
+      "citation": "§ 42 ods. 1 zákona č. 216/2018 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo životného prostredia",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on: division of waters; tasks transferred to a user's organisational unit; data in the district register; marking of districts; stocking plans; the warden's activity and exam; issuing of fishing permits and special permits; closed seasons, daily fishing time, size limits, number and weight of fish that may be appropriated in one day and entering data in the record; competitions; fish rescue in emergencies; fishing guard exam, badge, card and register; fishing methods; lighting of the fishing place; notification of maintenance and construction works; notification of planned stocking dates and information on stocking.",
+      "notes": "A broad, itemised delegation addressed to the issuer, in force from the same date as the decree."
+    },
+    {
+      "citation": "§ 42 ods. 2 zákona č. 216/2018 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo životného prostredia",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "List of native fish and lamprey species, invasive non-native fish species and fish with demonstrably negative impact on natural ecosystems treated as invasive.",
+      "notes": "Implemented in § 13 and used in § 10(3)-(4)."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 14 ods. 21 (and § 9 ods. 5 and 6)",
+      "regulation_quote": "Ak držiteľ povolenia do určeného termínu záznam neodovzdá, užívateľ mu nevydá povolenie na nasledujúci rok.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 42 ods. 1 písm. g) and h) zákona č. 216/2018 Z. z.",
+      "delegation_quote": "ustanoví podrobnosti o ... g) vydávaní povolení na rybolov a vydávaní osobitných povolení na rybolov, h) ... o zapisovaní údajov do záznamu",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The decree attaches to a failure to return the catch record by 15 January a mandatory consequence: the user must refuse a permit for the following year (likewise, for special permits issued by the ministry, timely return of the record or report is made 'podmienkou na opätovné vydanie'). This operates as a sanction and a substantive condition of access to fishing, not as a detail of the procedure for issuing permits or of how data are entered into the record. Under Art. 123 and Art. 13(1)(a) such a disqualification would need a basis in the act; the supplied delegations (letters g and h) cover only details of issuing permits and of entering data. If the act itself does not provide for refusal of a permit on this ground, the provision exceeds the delegation.",
+      "practical_consequence": "Anglers refused a permit for failing to return the record could dispute the refusal; since permits are issued by the user (typically the Slovak Anglers' Union), the dispute would be civil or administrative depending on the act's characterisation, and a court could refer the decree under Art. 144(2). If annulled, users would lose a compliance tool for catch statistics; harm is limited to data quality and fishery management.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only § 42 of Act 216/2018 was supplied. The act's substantive provisions (e.g. on the rybársky lístok and minors, prohibited conduct under § 15, the record 'záznam', the duties of users and of the water-course administrator, and any statutory sanction for not returning the record) were not supplied. Several rules of conduct in the decree therefore could not be checked against the act and were not flagged: the restrictions on children aged 3 to 15 (§ 14 ods. 12 and 13), the minimum distance between anglers (§ 14 ods. 15), the prohibition of littering (§ 14 ods. 18), the mandatory equipment (§ 14 ods. 20), the duty of guard members to attend training (§ 17 ods. 9), the user's power to ban fishing after stocking (§ 18 ods. 9) and the prohibition of stocking 30 days before works (§ 21 ods. 2). They may restate the act or fall under 'spôsoboch lovu rýb' and the other letters; if the act has no corresponding provisions, some of them would also raise scope questions. The finding on § 14 ods. 21 is rated low confidence for the same reason.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

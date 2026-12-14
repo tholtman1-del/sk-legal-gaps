@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy No. 196/1997 repealing Decree No. 122/1997 on the introduction of an import deposit, and providing for the unwinding of the scheme: Konsolidačná banka as administrator is to agree with the receiving banks, within three working days, an amendment to the contract on interest-free deposit providing for return of the deposits within seven working days, and the banks are to return the deposits to the declarants within three working days.",
+  "basis_assessment": [
+    {
+      "citation": "§ 56 ods. 1 písm. b) zákona č. 42/1980 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Federálne ministerstvo zahraničného obchodu (competence passed to the Ministry of Economy of the Slovak Republic after 1993 under the competence legislation)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Restricting or prohibiting foreign economic activities, or making them subject to conditions, including official permits or documents, to protect trade-policy or other important interests or to fulfil international obligations.",
+      "notes": "The power to impose a condition (the import deposit) includes the power to lift it. Transfer of the federal ministry's powers to the Slovak Ministry of Economy was assumed; the competence act was not supplied."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 2 imposes short time limits on Konsolidačná banka and on the deposit-holding banks for returning the deposits; these were read as transitional provisions unwinding the scheme set up under the same delegation (Decree 122/1997, which already governed the deposits and the administrator), not as new obligations without basis. The competence legislation transferring the federal ministry's powers was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Government Regulation No. 21/2013 implementing the Commercial Code: the statutory rate of default interest (ECB main refinancing rate on the first day of default plus 9 percentage points for the whole period, or at the creditor's choice the rate on the first day of each half-year plus 8 points), a flat compensation of EUR 40 for recovery costs, a transitional rule for obligations arising before 1 February 2013 and transposition of Directive 2011/7/EU.",
+  "basis_assessment": [
+    {
+      "citation": "§ 369 ods. 2 Obchodného zákonníka (v znení zákona č. 9/2013 Z. z.)",
+      "is_valid_delegation": true,
+      "addressee": "vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The rate of default interest where the parties have not agreed it.",
+      "notes": "In the version in force on 1 February 2013 (when the regulation took effect) the provision contains the delegation; the version of 1 January 2013 had different content, but the regulation was issued after Act 9/2013 was promulgated and took effect together with it."
+    },
+    {
+      "citation": "§ 369c ods. 1 Obchodného zákonníka (v znení zákona č. 9/2013 Z. z.)",
+      "is_valid_delegation": true,
+      "addressee": "vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The amount of flat compensation for costs of recovering a claim.",
+      "notes": "Introduced by Act 9/2013 with effect from 1 February 2013, the same day as the regulation."
+    }
+  ],
+  "findings": [],
+  "limitations": "The transitional provisions of Act 9/2013 (in the Commercial Code's final provisions) were not supplied; § 3 of the regulation, which keeps pre-1 February 2013 obligations under the former civil-law rate, was assumed to correspond to them and in any event concerns only the rate the Government was empowered to set. The creditor's option in § 1(2) was read as part of setting the 'sadzba'.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A009"
+  }
+}
