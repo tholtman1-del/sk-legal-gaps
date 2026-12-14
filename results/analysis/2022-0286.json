@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services establishing the national numbering plan: definitions, E.164 international and national number structure, subscriber numbers, short codes for special services (including emergency numbers), URI/URN use, X.121 data numbering, SS7 signalling point codes, IMSI, telecommunication card numbering, network routing numbers, and the general conditions for allocating each category of numbers and codes (block sizes, maximum per application, 70 % utilisation threshold); repeals Measure O-26/2011.",
+ "basis_assessment": [
+  {
+   "citation": "§ 54 ods. 14 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "národný číslovací plán; read with § 54(4): pravidlá zostavovania a používania čísel, pravidlá pre tvorbu adries a mien s výnimkou internetových adries a všeobecné podmienky na ich prideľovanie",
+   "notes": "Express delegation to the issuer; § 54(4) defines the content of the plan. The decree's rules on number structure, dialling sequences, reserved ranges, use of short SMS/MMS codes, the freephone character of (0)800 numbers, and allocation conditions (block sizes, maximum quantities, utilisation threshold) are rules on composition and use of numbers or general allocation conditions within § 54(4)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes (Nos. 1-9) were not included in the supplied text. § 55 of Act 452/2021 (individual numbering authorisations) was not supplied, so the allocation conditions in §§ 16-24 were checked only against § 54(4). The ITU-T recommendations and other 'osobitné predpisy' referred to were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services on consumption limits for time- or volume-billed internet access and interpersonal communications services: the warning under § 84(12) must be free, durable and accessible (SMS, push notification or e-mail), and the limits are set at 80 % and 100 % of the tariff volume.",
+ "basis_assessment": [
+  {
+   "citation": "§ 84 ods. 13 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o limitoch spotreby podľa odseku 12",
+   "notes": "Express delegation to the issuer. § 84(12) itself imposes the warning duty ('Podnik je najmä povinný upozorniť účastníka ... pred dosiahnutím limitov spotreby, ak sú ustanovené podľa odseku 13') and covers consumers as well as micro and small enterprises and NGOs; the decree sets the thresholds and the form of the statutory warning, which are details of the consumption limits."
+  }
+ ],
+ "findings": [],
+ "limitations": "No material gaps; the Civil Code definition of consumer referred to was not supplied, but it is only a cross-reference.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services on the structure, form and manner of providing information to the single information point: information on physical infrastructure (georeferenced position and route, type, current use, contact point, occupancy level) and on planned civil works under Art. 6(1) of the Gigabit Infrastructure Act (location, type, expected date of final project, affected infrastructure, start and duration, contact point) are submitted through the Authority's portal web interface or XML import.",
+ "basis_assessment": [
+  {
+   "citation": "§ 25 ods. 8 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o štruktúre, forme a spôsobe poskytovania informácií týkajúcich sa transparentnosti fyzickej infraštruktúry podľa odseku 1 a plánovaných stavebných prác podľa osobitného predpisu (Regulation (EU) 2024/1309) jednotnému informačnému miestu",
+   "notes": "Express delegation to the issuer, in the versions in force at issue (20260530) and at entry into force. §§ 1-2 define the data structure, code lists, channel (portal, XML) and form; the substantive duty to provide the information arises from § 25(1) of the Act and the Gigabit Infrastructure Act."
+  }
+ ],
+ "findings": [],
+ "limitations": "Regulation (EU) 2024/1309 (Arts. 4 and 6), which defines the minimum information to be provided, was not supplied; whether the 'current use' item and the contact-person data exceed the information required by EU law could not be verified, though they appear to be structural details of the information required.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

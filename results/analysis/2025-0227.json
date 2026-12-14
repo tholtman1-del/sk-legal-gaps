@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the National Security Authority on security measures under § 20 of Act 69/2018: definitions (assets, security policy, security standard), composition of security measures and scope of general measures (Annex 1), content of security documentation, risk management including business impact analysis, asset inventory, design of measures, minimum content of the supplier contract under § 19(2), a transitional rule for existing supplier contracts, repeal of Decree 362/2018 and a transposition clause.",
+ "basis_assessment": [
+  {
+   "citation": "§ 32 ods. 1 písm. b) zákona č. 69/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad (Národný bezpečnostný úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "obsah bezpečnostných opatrení, obsah a štruktúra bezpečnostnej dokumentácie a rozsah všeobecných bezpečnostných opatrení (§ 20)",
+   "notes": "Express delegation to the issuer. §§ 3-7(1) set the content of measures, documentation, risk management and asset inventory. § 7(2) on the minimum content of supplier contracts is a supply-chain security measure (an area of measures under § 20 of the Act) implementing the statutory contract requirement in § 19(2)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 19, 20 and 34b of Act 69/2018 were not supplied, and only the 1 January 2025 version of the Act was given although the decree dates from August 2025. § 8 (existing supplier contracts may not be extended after 31 August 2025 if non-compliant) interferes with existing contractual relations; it could not be verified whether § 19(2) or the statutory transitional provision § 34b(5) supports it, so it was not flagged. Annexes 1-3 were not included.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

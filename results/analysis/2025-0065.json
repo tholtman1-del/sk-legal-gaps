@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services on quality-of-service indicators: indicators for network access, interpersonal communications services and services for end-users with disabilities (with measurement methods in annexes), explanations of internet speeds to be published for fixed and mobile networks, annual publication by 31 March via one link from the homepage, accessibility of the information, and a list of external factors affecting quality.",
+ "basis_assessment": [
+  {
+   "citation": "§ 85 ods. 5 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o (a) kvalitatívnych ukazovateľoch služieb, požiadavkách na informovanie o rýchlostiach a spôsobe a forme zverejňovania, (b) špecifikácii ukazovateľov a metóde merania, (c) opatreniach na rovnaký prístup osôb so zdravotným postihnutím, (d) vonkajších faktoroch podľa ods. 3",
+   "notes": "Express delegation to the issuer, in force at issue (20250117) and entry into force (20250628). §§ 1-6 track letters (a)-(d); the publication duties themselves stem from § 85(1)-(3) of the Act."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1-5 (measurement methods, publication templates) were not included. The 'osobitný predpis' on speed information (Regulation (EU) 2015/2120) was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

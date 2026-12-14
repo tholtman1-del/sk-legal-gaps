@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Investments, Regional Development and Informatisation laying down the model application for a project grant for territorial cooperation entities supporting regional development (annex), the list and form of attachments to the application, and the required elements of the project; transitional and repeal clauses (repealing Decree 226/2018).",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 ods. 5 zákona č. 539/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo investícií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "vzor žiadosti, prílohy k žiadosti a náležitosti projektu",
+   "notes": "Express delegation to the issuer. § 1 (model application), § 2 (attachments and their form, including originals or certified copies not older than three months) and § 3 (project elements) correspond exactly to the three delegated items."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex (model application) was not included in the supplied text. § 8a(5) of Act 523/2004 on budgetary rules, referred to for additional documents, was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

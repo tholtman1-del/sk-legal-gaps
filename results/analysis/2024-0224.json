@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Interior (issued in agreement with the Ministry of Transport) on providing caller identification and location data for emergency communications to 112 and national emergency numbers: definitions of emergency communication, formats and signalling fields for caller number, IMEI and network routing number, delivery of subscriber identity via a SOAP web service within 15 seconds, minimum location data for fixed and mobile networks, timing of delivery and re-requests (up to 48 hours), handset-derived location, and routing and transit of emergency calls with the data unchanged.",
+ "basis_assessment": [
+  {
+   "citation": "§ 111 ods. 10 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo vnútra po dohode s ministerstvom dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7",
+   "notes": "Express delegation to the issuing ministry; the opening formula records the required agreement with the Ministry of Transport. The statutory duty itself is in § 111(7)-(9); the decree sets formats, interfaces, timing and minimum content. The routing rules in § 6 serve to ensure that the caller data and location data reach the competent centre and are transmitted unchanged, and are closely tied to the delegated subject."
+  }
+ ],
+ "findings": [],
+ "limitations": "Other statutory provisions on emergency communications and routing of emergency calls (e.g. in Act 452/2021 outside § 111, or Act 129/2002 on the integrated rescue system) were not supplied; § 6(2)-(3), which regulates routing of emergency calls rather than the content of the data, was assessed as ancillary to the delegated subject but could be argued to go beyond 'podrobnosti o poskytovaní identifikácie volajúceho a ... lokalizačných údajov' if no other routing provision exists. The annex (formats) was not included.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

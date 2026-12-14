@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the National Security Authority laying down knowledge standards in cybersecurity by reference to cybersecurity roles: educational needs of ICT user categories and levels of educational objectives (Annexes 1-2) and knowledge standards for individual roles (Annexes 3-14), which may be met collectively; job titles and descriptions are left to the operator of an essential service.",
+ "basis_assessment": [
+  {
+   "citation": "§ 32 ods. 1 písm. d) zákona č. 69/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad (Národný bezpečnostný úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "bezpečnostné štandardy a znalostné štandardy v oblasti kybernetickej bezpečnosti (§ 5 ods. 1 písm. w), § 20 ods. 1)",
+   "notes": "Express delegation to the issuer covering knowledge standards; the body of the decree only frames the annexes, which contain the standards."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1-14, which contain the actual knowledge standards, were not included in the supplied text. §§ 5(1)(w) and 20(1) of Act 69/2018 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

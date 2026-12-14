@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the National Security Authority setting out the technical (organisational and process), personnel and technological conditions that a CSIRT unit must meet and document for accreditation (mandate, constituency, services, maximum 2-working-day reaction time, processes, at least three staff, qualification framework, redundant connectivity, incident tracking, etc.), excluding substitute conditions, and the content of the application for conformity assessment; transposes the EU act listed in the annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 32 ods. 1 písm. a) zákona č. 69/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad (Národný bezpečnostný úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o technickom, technologickom a personálnom vybavení jednotky CSIRT [§ 14 písm. a)]",
+   "notes": "Express delegation to the issuer, read with § 14(a) ('má požadované technické, technologické a personálne vybavenie podľa všeobecne záväzného právneho predpisu, ktorý vydá úrad'). §§ 2-7(1) specify the equipment conditions and how they are evidenced. The addressees are public-authority CSIRT units, not private persons."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 13 of Act 69/2018 (accreditation procedure) was not supplied; § 7(2), which sets the content of the application for conformity assessment, is procedural and not obviously 'vybavenie', but it concerns public authorities only and may be covered by § 13. The annex listing the transposed EU act was not included.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

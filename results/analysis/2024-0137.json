@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services on switching internet access service providers: publication of contact addresses and encryption keys, wholesale infrastructure arrangements, single-provider rule on shared access networks, service identifier, structured inter-operator communication, the switching procedure (application, identification code, deadlines, refusal grounds, migration on shared networks, terminal equipment exchange, remote activation, reversal of switches against the subscriber's will), and compensation amounts and procedure.",
+ "basis_assessment": [
+  {
+   "citation": "§ 89 ods. 8 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti týkajúce sa (a) zmeny podniku poskytujúceho služby prístupu k internetu, (b) požiadaviek na postup prevádzkovateľov prístupových sietí, (c) zmluvy o uskutočnení zmeny, (d) administratívneho postupu, (e) kompenzácie pri oneskorenej zmene, zmene proti vôli účastníka, zneužití procesu a nedodržaní podmienok",
+   "notes": "Broad express delegation to the issuer, in force at issue (version 20240401) and at entry into force (20250101). It expressly covers requirements on network operators (letter b), so the duties of wholesale network operators in § 2(4) and § 4(15)-(17) are covered. Compensation in § 5 follows the statutory causation principle (§ 89(6) with § 88(14)): the undertaking or operator that caused the delay pays, with the receiving undertaking acting as paying point."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 25, 86 and 87 of Act 452/2021 referred to in the decree were not supplied; the interaction of § 4(22) (application of this decree's deadlines when a number is ported simultaneously) with the one-working-day rule in § 88(9) of the Act and Decree 431/2022 could not be fully assessed. The annex on the communication format was not included.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services on the 'do not call' list of telephone numbers for objecting to direct-marketing calls: registration of direct marketers' accounts, entry of numbers by subscribers with verification, preferences by 14 marketing categories, data kept and retention, change of preferences and transfer of settings with the number, the verification interface and output for marketers, and the fee scale for verification.",
+ "basis_assessment": [
+  {
+   "citation": "§ 116 ods. 11 písm. a) až f) zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o (a) prevádzkových a technických parametroch zoznamu, (b) rozsahu informácií vedených v zozname, (c) spôsobe poskytnutia údajov zo zoznamu osobám podľa ods. 10, (d) notifikácii uvedenia čísla v zozname, (e) spôsobe aktualizácie dátumu uvedenia čísla, (f) výške, výpočte a platobných podmienkach úhrady podľa ods. 10",
+   "notes": "Express delegation to the issuer. Being 'podrobnosti', it covers technical and procedural details of the list; it does not authorise changing the legal effect of listing, which § 116(8) defines: any direct-marketing call to a listed number is prohibited. Letter (g) ('iných skutočnostiach potrebných pre zabezpečenie funkčnosti zoznamu') exists but is not cited; it too is limited to the functioning of the list."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 4 and 5, § 4 ods. 2, § 6 ods. 2 (category-based preferences)",
+   "regulation_quote": "„Po overení telefónneho čísla vyjadrí účastník alebo užívateľ nesúhlas s volaním na účely priameho marketingu pre všetky kategórie alebo pre vybrané kategórie podľa § 4 ods. 2“; „Pre evidenciu preferencií sa určujú tieto kategórie priameho marketingu: a) energetika, b) telekomunikácie, ...“; „Výstup sa poskytne len vtedy a pre také overované telefónne číslo ..., ktoré sa nachádzajú v zozname, a len v rozsahu pre vyžiadané kategórie podľa § 4 ods. 2.“",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 116 ods. 11 písm. a) až c) zákona č. 452/2021 Z. z.",
+   "delegation_quote": "„Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o a) prevádzkových a technických parametroch zoznamu, b) rozsahu informácií vedených v zozname, c) spôsobe poskytnutia údajov zo zoznamu ...“; statute: „Na účely priameho marketingu je zakázané akékoľvek volanie, ak účastník alebo užívateľ uviedol telefónne číslo v zozname ...“ (§ 116 ods. 8)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Under § 116(8) the listing of a number triggers a prohibition of 'akékoľvek volanie' for direct marketing; the statute knows only one, total effect of listing. The decree builds a category-specific regime: a subscriber may object only for selected sectors, and marketers checking the list receive a hit only 'v rozsahu pre vyžiadané kategórie', so a number listed for one category is reported as clear for the others. In substance this narrows the statutory prohibition to the chosen categories and tells marketers they may call listed numbers outside them, which contradicts § 116(8). The delegation to set 'podrobnosti' on the parameters of the list, the scope of information kept and the manner of providing data does not authorise redefining the legal effect of listing. (A total opt-out remains available, so subscribers choosing 'all categories' are fully protected.)",
+   "practical_consequence": "Direct marketers who call a partially listed number in a non-selected category act in reliance on the decree's output but literally infringe § 116(8); in sanction proceedings before the Authority and then the administrative court, the court must apply the statute and may refer the category provisions to the Constitutional Court under Art. 144(2); a petition under Art. 130 is also possible. Conversely, subscribers who selected only some categories may believe they are protected only partly while the statute protects them fully. Result: legal uncertainty in enforcement of fines and possible annulment of fine decisions or loss of effect of the category rules (Art. 125(3)); the list itself would continue to function with total effect.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 5 ods. 2 second sentence",
+   "regulation_quote": "„O tejto skutočnosti sa novému účastníkovi poskytne informácia pri uzavretí zmluvy o poskytovaní služieb podľa § 84 zákona.“",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 116 ods. 11 písm. a) až f) zákona č. 452/2021 Z. z.",
+   "delegation_quote": "„Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o a) prevádzkových a technických parametroch zoznamu, ... d) notifikácii uvedenia telefónneho čísla v zozname, ...“",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence requires information about the persisting list settings to be given to a new subscriber when the service contract under § 84 is concluded. The only party concluding that contract is the electronic communications undertaking, so the provision in effect imposes an information duty on undertakings. § 116 imposes no duties on undertakings in relation to the list, and the cited letters (a)-(f) concern the list's parameters, data, notification of listing, updating and fees; none extends to pre-contractual information duties of operators. Even uncited letter (g) covers matters necessary for the functioning of the list, not duties in third-party contracts. The passive wording leaves the addressee unclear, which further weakens enforceability.",
+   "practical_consequence": "Undertakings could be asked by the Authority to include such information in contracts; if sanctioned, they could contest the duty as lacking a statutory basis (Art. 13(1)(a)) and seek a referral under Art. 144(2). Practical harm is minor: at worst new subscribers are not informed that a former holder's opt-out still applies to the number.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 84 of Act 452/2021 (content of service contracts) was not supplied; it might itself contain an information duty that would cover § 5(2). The retention rules for personal data (§ 2(7), § 4(3)) were not assessed against the GDPR or the Personal Data Protection Act, which were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

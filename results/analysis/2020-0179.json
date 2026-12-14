@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Office of the Deputy Prime Minister for Investments and Informatisation on categorisation and security measures for public administration IT: identification of assets, three categories of minimum security measures (Annex 2) assigned to listed types of public authorities and operators of essential services, the security project (Annex 3), responsibility of the administrator and documented deviations, equivalence of technical standards, transitional deadlines and repeal of Ministry of Finance Decree 55/2014. Metadata indicate it has since been repealed by 184/2026.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 písm. a) zákona č. 95/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad podpredsedu vlády (Office of the Deputy Prime Minister for Investments and Informatisation)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "kategórie informačných technológií verejnej správy a podrobnosti o spôsobe zaraďovania do týchto kategórií s použitím klasifikácie informácií a kategorizácie sietí a informačných systémov na účely podľa § 11 ods. 4",
+   "notes": "Express delegation to the issuer; covers § 1(1)(a) and the categorisation in § 3."
+  },
+  {
+   "citation": "§ 31 písm. i) zákona č. 95/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad podpredsedu vlády",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o bezpečnosti informačných technológií verejnej správy podľa § 18 až 23, obsah bezpečnostných opatrení, obsah a štruktúra bezpečnostného projektu a rozsah bezpečnostných opatrení v závislosti od klasifikácie informácií a kategorizácie sietí a informačných systémov",
+   "notes": "Covers §§ 1(2)-(3), 2, 3 (scope of measures by category), 4 and the implementation deadlines in § 5. The addressees are public administration bodies and other administrators of public-administration IT under § 5 of the Act."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1-3 (assets, minimum security measures, security project) were not included. §§ 5, 11 and 18-23 of Act 95/2019 were not supplied, so the assignment of particular bodies (e.g. Rozhlas a televízia Slovenska, health insurers, operators of essential services) to categories in § 3 could not be checked against the statutory definition of administrators; § 3(5) does not say who may assign a category to another state body. The metadata state the decree was repealed by 184/2026, which was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the National Security Authority on cybersecurity audits of operators of essential services: purpose of the audit, performance by a certified auditor meeting the knowledge standard, duration and sampling, the steps of the audit (application, schedule, scope per annex, methods, working papers, control record, findings, final report), the content of the final report and the deficiency report; transitional provisions and repeal of Decree 436/2019.",
+ "basis_assessment": [
+  {
+   "citation": "§ 32 ods. 1 písm. f) zákona č. 69/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad (Národný bezpečnostný úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "pravidlá auditu kybernetickej bezpečnosti, časový rozsah a periodicita auditu, podrobnosti o akreditácii certifikačných orgánov, certifikačná schéma a postupy pri certifikácii audítora, podrobnosti o certifikáte audítora a podrobnosti o formáte a obsahu záverečnej správy (§ 29 ods. 1 až 5)",
+   "notes": "Express delegation to the issuer, in force at issue and entry into force. § 1 sets audit rules and time scope; § 2 the content of the final report; the transitional rules in § 3 are ancillary. The decree does not use all of the delegation (e.g. periodicity), which is not a statutory-basis issue."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 29 of Act 69/2018 and Annexes 1-3 were not supplied. The audit standard published on the Authority's website, to which § 1(7)(i) refers for the model final report, is not part of the decree and was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the National Security Authority on cybersecurity reports under § 24 of Act 69/2018: identification criteria for a serious disruption of an essential service operator (Annex 1), content of reports of serious cybersecurity incidents (Annex 2), and of reports of significant threats, near misses and vulnerabilities and voluntary reports (Annex 3); transposition clause (Annex 4).",
+ "basis_assessment": [
+  {
+   "citation": "§ 32 ods. 1 písm. i) zákona č. 69/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad (Národný bezpečnostný úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o hláseniach podľa § 24",
+   "notes": "Express delegation to the issuer in the version supplied (20250101). The body of the decree only refers to the annexes, which set the criteria and the content of reports under § 24(3), (5) and (6); identification criteria for a serious disruption are a detail of when a report under § 24 is due."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1-4 (criteria, report content, transposed EU acts) were not included in the supplied text and could not be checked; § 24 of Act 69/2018 itself was not supplied. Only the version of the Act of 1 January 2025 was supplied, although the decree was issued and took effect in August/September 2025.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

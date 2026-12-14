@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services laying down the frequency spectrum utilisation plan: frequencies may be used only according to the parameters and conditions in Annexes 1-155, with exceptions for special networks, alternative and experimental use; the annexes state band use, general authorisation conditions, international documents and technical parameters.",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 ods. 3 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "plán využívania frekvenčného spektra, read with § 33(4), (5) and (10) (content incl. authorisation regime, transfer/lease bands, conditions of use)",
+   "notes": "Express delegation to the issuer; the body text (§§ 1-2) only frames the annexes, which form the plan itself. § 1(2) ('je možné používať len podľa parametrov, podmienok...') follows from the binding nature of the plan and § 33(5) and (10)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The 155 annexes, which contain all substantive content of the plan, were not included in the supplied text and could not be checked. The national frequency table (Government regulation under § 33(2)) on which the plan must be based was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}
