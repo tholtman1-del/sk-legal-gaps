@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Directive 2002/56/EC on the marketing of seed potatoes: definitions and categories, production requirements including a closed seed-potato area (annex 3) in which certain cultivation and handling of potatoes is banned, quality requirements, certification, marketing conditions, imports, packaging, sealing and labelling, and official controls.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2 (nemožno upravovať medze základných práv a slobôd, štátny rozpočet a veci vyhradené zákonu, ani zriadiť nový štátny orgán)",
+   "notes": "Valid basis under Art. 120(2) of the Constitution for transposing the EU marketing directive(s) listed in the regulation's annex. Product requirements, certification, packaging and labelling rules and suppliers' duties linked to them are permitted content (Art. 13(1)(b) Constitution). The Control Institute and the supplier register exist under Act 597/2006; no new body is created."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 3 a 4 a príloha č. 3",
+   "regulation_quote": "(3) Predzákladné sadivo zemiakov a základné sadivo zemiakov možno vyrábať len z množiteľských porastov, ktoré boli založené v katastrálnom území obcí, ktoré sú uvedené v prílohe č. 3. (4) Zoznam obcí uvedený v prílohe č. 3 tvorí uzavretú sadivovú oblasť na výrobu predzákladného sadiva zemiakov a základného sadiva zemiakov, v ktorej je zakázané a) pestovať zemiaky zo sadiva, ktoré nie je predzákladným sadivom zemiakov, základným sadivom zemiakov ani certifikovaným sadivom zemiakov, ... c) pestovať konzumné zemiaky v blízkosti množiteľských porastov ..., d) skladovať, dopravovať alebo inak nakladať so sadivom zemiakov spolu s konzumnými zemiakmi.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 2 ods. 1 písm. k) a ods. 2 zákona č. 19/2002 Z. z.",
+   "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd, štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "Possibly a provision of Act 597/2006 or of plant-health legislation empowering the designation of closed seed-potato areas; none was supplied.",
+   "explanation": "Most of the regulation lays down marketing requirements for seed potatoes and binds suppliers. § 3(4) goes further. It declares the cadastral areas of the municipalities listed in annex 3 a closed seed-potato area and bans everyone there from growing potatoes from uncertified seed, growing ware potatoes near multiplication crops, and handling seed and ware potatoes together. The ban binds every owner or user of land in those municipalities, including farmers and gardeners who do not market propagating material. It therefore limits how property may be used (Art. 20) and imposes general duties on third parties. Such a territorial ban is not required by the EU marketing directive for seed potatoes, which regulates the marketing of seed, not the cultivation of ware potatoes by others. Under § 2(2) of Act 19/2002 an approximation regulation may not set limits on fundamental rights or regulate matters reserved to statute (Art. 13(2) Constitution). Unless a statute (not supplied) provides for closed seed-potato areas and such bans, § 3(4) lacks the required statutory basis.",
+   "practical_consequence": "Landowners and growers in the listed municipalities are bound by a cultivation ban that the supervisory authorities can enforce. A person sanctioned or ordered to destroy a crop could challenge the measure before an administrative court, which could refer § 3(4) to the Constitutional Court under Art. 144(2), or a qualified petitioner could file under Art. 130. If found non-conforming, the ban would lose effect under Art. 125(3) and would have to be enacted by statute. Loss of the closed area could increase the risk of virus spread into pre-basic and basic seed-potato production, an economic rather than health risk.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 597/2006 on the competences of state administration in variety registration and marketing of propagating material (cited for the supplier register, § 4 písm. h)) and the EU directives transposed were not supplied. Duties such as allowing the Control Institute to take samples and to inspect premises are presumably backed by that Act; this could not be verified. Annex 3 (the list of municipalities) was not examined in detail. Plant-health legislation (Act 193/2005, Government Regulations 66/2004 and 67/2004) may contain related area-based measures against specific potato pests, but nothing supplied provides for a closed seed-potato area as such.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

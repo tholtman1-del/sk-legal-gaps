@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Commission Directive 2008/62/EC on derogations for the acceptance and marketing of conservation varieties of agricultural species: conditions for registering conservation varieties, entry in the State Variety Book, region of origin, certification and testing of seed, regions of seed production and marketing, quantitative restrictions and their application, sealing and labelling.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2",
+   "notes": "Valid basis under Art. 120(2) of the Constitution. The regulation transposes Directive 2008/62/EC closely; the quantitative and territorial marketing restrictions are those of the Directive, and the Control Institute's tasks are tied by footnotes to Act 597/2006 as amended by Act 467/2008. No new body is created."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 597/2006 (as amended by Act 467/2008) and Act 215/2001 on plant genetic resources were not supplied. As in Government Regulation 50/2007, the applicant must 'uhradiť náklady za odrodové skúšky a registráciu odrody' (§ 3(3)(e)); whether this charge has a statutory basis could not be checked, so it was not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture setting out details of fertiliser certification under § 5 of the Fertilisers Act: what is subject to certification, the application and its addressee (the Central Agricultural Control and Testing Institute), the timetable for certification conditions, recognition of laboratory and vegetation test results, quality indicators and the final protocol and certificate. It repeals Decree 20/2001.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 písm. a) zákona č. 136/2000 Z. z. v znení zákona č. 555/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Agriculture)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o certifikácii hnojív a uznávaní výsledkov laboratórnych a vegetačných skúšok hnojív podľa § 5",
+   "notes": "Express delegation to the issuing ministry; its wording matches the title and content of the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 5 of Act 136/2000 (the certification provision itself) was not supplied, so it could not be checked whether details such as the 14-day period, the one-year limit on test results or the 'osvedčenie, že výrobok nepodlieha certifikácii' merely implement or depart from § 5. On their face they are procedural details of certification within § 17(a).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

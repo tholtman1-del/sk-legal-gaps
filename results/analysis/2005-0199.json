@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Council Directive 2000/29/EC on protective measures against the introduction and spread of harmful organisms of plants: lists of harmful organisms and of plants, plant products and other objects whose import or movement is banned or subject to special requirements; protected zones; plant-health checks, registration of producers and importers and plant passports; checks on imports from third countries at the point of entry or approved place of destination, together with the costs to be paid for them; measures on non-compliance; information duties to the Commission; Commission experts; and EU financial contribution.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva (s obmedzeniami podľa § 2 ods. 2: nie medze základných práv a slobôd, štátny rozpočet, veci vyhradené zákonu, ani zriadenie nového štátneho orgánu)",
+   "notes": "Valid basis under Art. 120(2) of the Constitution. Phytosanitary protection falls within agriculture, and the regulation transposes Directive 2000/29/EC (annex 14). It uses existing bodies (the Central Agricultural Control and Testing Institute as plant-health authority under Act 285/1995) and creates no new state body. Duties imposed on importers, producers and registered persons are permitted for approximation regulations by Art. 13(1)(b) of the Constitution."
+  }
+ ],
+ "findings": [],
+ "limitations": "The plant-health Act 285/1995 (referred to in many footnotes for the competent authority, register, inspection powers and measures) was not supplied. One point deserves attention but could not be decided on the material supplied: § 14 and Annex 13 require importers to pay the Control Institute a standard and an extraordinary 'úhrada' for documentary, identity and plant-health checks. Under Art. 59(2) of the Constitution fees may be imposed 'zákonom alebo na základe zákona', and § 2(2) of Act 19/2002 excludes from approximation regulations matters reserved to statute and the state budget. Whether the charge is a fee in the constitutional sense and whether Act 285/1995 provides a statutory basis for it (as Directive 2000/29/EC, Art. 13d, requires Member States to collect fees) could not be checked, so it was not flagged. The annexes were reviewed only in outline.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

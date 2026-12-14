@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Directive 2002/32/EC on undesirable substances in animal feed: definitions, conditions for placing feed on the market (maximum levels of undesirable substances, annex 1), bans on import, dilution and mixing of non-compliant feed, investigation of sources using action thresholds (annex 2), information to the Commission, a power of the Central Agricultural Control and Testing Institute to provisionally lower or set maximum levels, and limits for microorganisms, dietetic quality and radioactive contamination (annex 3). It repeals a 1997 ministerial výnos on feed materials.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2",
+   "notes": "Valid basis under Art. 120(2) of the Constitution. Feed safety is part of agriculture and the regulation transposes EU acts listed in annex 4. No new state body is created."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Feed Act 271/2005 was not supplied. § 3(10)–(11) lets the Central Agricultural Control and Testing Institute, 'až do odvolania', lower the maximum levels set in annex 1, exclude substances or set new maximum levels, with publication in the Ministry's Bulletin rather than the Collection of Laws. This amounts to a general normative measure by a body not covered by Art. 123 of the Constitution. It is defensible only if the Act itself gives the Institute that power (footnote 4 refers to '§ 11 zákona č. 271/2005 Z. z.', which suggests it does; Directive 2002/32/EC, Art. 8, also foresees provisional national measures). Because the text of § 11 of Act 271/2005 was not available, this was not flagged. Annex 3 also goes beyond undesirable substances (microbiological, dietetic and radioactivity limits), but it remains within feed safety in agriculture.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

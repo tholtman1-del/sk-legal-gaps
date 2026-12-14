@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government implementing Council Regulation (EC) No 479/2008 and Commission Regulation (EC) No 555/2008 on the grubbing-up premium for vineyards: eligible applicants, application deadline and attachments, applicants' duties (grubbing-up, notification, cross-compliance for three years, controls), reimbursement of administrative costs on unjustified withdrawal, national and regional ceilings, excluded vineyards (altitude, slope, terraces, environmental reasons) and premium rates (annex 2).",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2",
+   "notes": "Valid basis under Art. 120(2) of the Constitution. The premium is an EU scheme; the national choices (ceilings, excluded areas, rates within the EU scale) are options Regulation 479/2008 leaves to Member States, and the conditions bind only voluntary applicants."
+  }
+ ],
+ "findings": [],
+ "limitations": "Regulations (EC) No 479/2008 and 555/2008 and the Wine Act 182/2005 were not supplied, so the national ceilings, exclusions and premium rates could not be checked against EU law. § 4(7) requires an applicant who withdraws without good reason to reimburse the Agency's administrative and control costs; whether EU law allows this and whether it is a charge requiring statutory basis could not be assessed, and it was not flagged because it binds only voluntary applicants for EU aid.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Council Directive 96/22/EC (as amended by Directive 2003/74/EC) on the prohibition of certain substances having a hormonal or thyrostatic action and of beta-agonists in stockfarming: definitions, bans on marketing and administering listed substances and on marketing animals and meat containing them, derogations for therapeutic and zootechnical treatment, requirements on the medicinal products, trade in treated animals, controls, registers of substances, procedure on non-compliance and imports from third countries. It repeals Government Regulation 319/2003.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2",
+   "notes": "Valid basis under Art. 120(2) of the Constitution. The bans and duties transpose the Directive almost word for word, concern food safety in livestock farming, and rely on the Medicines Act 140/1998 and the Veterinary Care Act 39/2007 for authorisation of medicines, prescribing and official controls. Duties may be imposed by approximation regulations (Art. 13(1)(b) Constitution). No new body is created."
+  }
+ ],
+ "findings": [],
+ "limitations": "Acts 140/1998 and 39/2007 and Government Regulation 320/2003, to which the regulation refers for controls and sanctions, were not supplied, so it could not be checked that the unannounced controls in § 8(2) rely on powers conferred by statute. The annexes listing the substances were not examined in detail.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

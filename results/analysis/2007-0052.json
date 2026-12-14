@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Directive 66/401/EEC on the marketing of fodder plant seed: species covered, definitions and seed categories, conditions for registering suppliers (certificate of professional competence), production and quality requirements, certification, marketing conditions including mixtures, imports, packaging and labelling, and official controls.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2 (nemožno upravovať medze základných práv a slobôd, štátny rozpočet a veci vyhradené zákonu, ani zriadiť nový štátny orgán)",
+   "notes": "Valid basis under Art. 120(2) of the Constitution for transposing the EU marketing directive(s) listed in the regulation's annex. Product requirements, certification, packaging and labelling rules and suppliers' duties linked to them are permitted content (Art. 13(1)(b) Constitution). The Control Institute and the supplier register exist under Act 597/2006; no new body is created."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 1 až 4",
+   "regulation_quote": "(1) Podmienkou uvádzania množiteľského materiálu na trh je evidovanie dodávateľa v evidencii dodávateľov po preverení jeho spôsobilosti na túto činnosť. ... (3) Kontrolný ústav vydá osvedčenie o odbornej spôsobilosti dodávateľa fyzickej osobe – podnikateľovi, ak a) má spôsobilosť na právne úkony v plnom rozsahu, b) má odborné vzdelanie alebo odbornú prax v trvaní najmenej troch rokov, c) je zapísaná v obchodnom registri alebo v inom obdobnom registri, d) má vo vlastníctve alebo v nájme materiálno-technické vybavenie ...",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 2 ods. 1 písm. k) a ods. 2 zákona č. 19/2002 Z. z.",
+   "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd, štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "Possibly § 4 písm. h) zákona č. 597/2006 Z. z. (cited in footnotes for the supplier register), if it sets the conditions for the certificate of professional competence; its text was not supplied.",
+   "explanation": "The provision makes entry into the business of marketing propagating material depend on a certificate of professional competence. The certificate is issued only if the applicant has full legal capacity, at least three years of professional education or practice, entry in the commercial register and its own or leased equipment. These are conditions for carrying on a business activity. Under Art. 35(2) of the Constitution such conditions and limits may be set by statute, and § 2(2) of Act 19/2002 bars approximation regulations from setting limits on fundamental rights or regulating matters reserved to statute. The EU marketing directives require only official registration of suppliers, not qualification requirements, so the conditions are a national addition, not transposition. Unless Act 597/2006 itself sets these conditions (it is cited only for the supplier register and was not supplied), the qualification requirements lack the statutory basis required for a restriction of the freedom to conduct a business.",
+   "practical_consequence": "An applicant refused a supplier certificate for lack of three years' practice or education could challenge the refusal before an administrative court, which could refer the provision to the Constitutional Court under Art. 144(2); a qualified petitioner could also file under Art. 130. If found non-conforming, the qualification conditions would lose effect under Art. 125(3), and suppliers could register without them. Product-quality controls on the material itself would be unaffected, so the harm would be limited.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 597/2006 on the competences of state administration in variety registration and marketing of propagating material (cited for the supplier register, § 4 písm. h)) and the EU directives transposed were not supplied. Duties such as allowing the Control Institute to take samples and to inspect premises are presumably backed by that Act; this could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

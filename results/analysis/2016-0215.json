@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on farming agricultural land in nitrate-vulnerable zones: the harmonised registration and information system, weather information, contents of an application for exceptional permission to apply nitrogen fertilisers in the closed period, notification of additional manure storage, the nitrogen-use plan (with nitrogen dose calculation and mapping of no-spread areas), rules on irrigation of agricultural land, and registration of inspections.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 písm. d) zákona č. 136/2000 Z. z. v znení zákona č. 394/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o vedení registračného a informačného systému a databázy, získaní informácií o stave počasia, náležitostiach žiadosti o mimoriadne povolenie použitia dusíkatých hnojivých látok, postupe ohlasovania dodatočných skladovacích priestorov, pláne použitia dusíkatých hnojivých látok a registrácii vykonaných kontrol",
+   "notes": "Express delegation to the issuing ministry, closed list of six subjects which § 1 of the decree reproduces. Irrigation of agricultural land is not among them. § 17(c) (storage and use of fertilisers) is the only other enabling clause in the Act and does not cover irrigation either."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 7 ods. 2 a 3 a príloha č. 5",
+   "regulation_quote": "(2) Poľnohospodárska pôda sa zavlažuje tak, aby nebola poškodzovaná zamokrením, zasolením alebo iným spôsobom, ktorý by mohol spôsobiť znečistenie vôd. (3) Závlahová dávka neprekračuje retenčnú kapacitu pôdy, nie je prirodzene ani drenážou infiltrovaná do podzemných a povrchových vôd a nie je aplikovaná na pôdy so sklonom k povrchovým vodám. Množstvo a spôsob použitia závlahovej dávky sú uvedené v prílohe č. 5.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 17 písm. d) zákona č. 136/2000 Z. z. (plán použitia dusíkatých hnojivých látok)",
+   "delegation_quote": "podrobnosti o vedení registračného a informačného systému a databázy, získaní informácií o stave počasia, náležitostiach žiadosti o mimoriadne povolenie použitia dusíkatých hnojivých látok, postupe ohlasovania dodatočných skladovacích priestorov, pláne použitia dusíkatých hnojivých látok a registrácii vykonaných kontrol",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 17(d) delegates a closed list of six matters, all tied to the administration of vulnerable-zone rules (information system, weather information, application for exceptional permission, notification of storage, nitrogen-use plan, registration of controls). § 7(2)–(3) instead lays down substantive rules of conduct for irrigating agricultural land (no waterlogging or salinisation, irrigation dose not to exceed soil retention capacity, no application on soils sloping towards surface waters) and Annex 5 sets irrigation quantities and methods. Irrigation is neither a detail of the nitrogen-use plan nor of any other listed subject, and § 17(c) (storage and use of fertilisers, manure, secondary nutrient sources and composts) does not extend to water. Unless the Act itself contains irrigation rules for vulnerable zones that the decree merely restates (not supplied), these are new duties for farmers that the ministry was not empowered to set by decree (Art. 123 and Art. 13(1)(a) Constitution).",
+   "practical_consequence": "Farmers in vulnerable zones could contest any sanction or adverse control finding based on breach of § 7(2)–(3); a general court hearing such a case could refer the provision to the Constitutional Court under Art. 144(2), or a qualified petitioner could file under Art. 130. A likely outcome would be loss of effect of § 7(2)–(3) and Annex 5 under Art. 125(3), with the rules having to be moved into the Act. The rules mirror good agricultural practice under the Nitrates Directive, so loss of effect would weaken water protection somewhat but would not affect health or safety directly.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 17 of Act 136/2000 was supplied. The substantive vulnerable-zone provisions of the Act (§ 2 písm. r) and u), § 10a–10c, § 13a, annexes 1, 4, 5 and 7) were not, so it could not be verified whether the Act itself contains irrigation rules (which would turn § 7(2)–(3) into a mere restatement) or the no-spread buffer zones listed in § 6(4)(a) (10 m from surface water sources, 50 m from groundwater sources, slopes over 12°). Those buffer zones, presented as content of the graphic part of the nitrogen-use plan, could also be new substantive prohibitions if the Act does not set them; this was not flagged for lack of the statutory text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

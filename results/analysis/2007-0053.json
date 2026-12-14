@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Directive 2002/54/EC on the marketing of beet seed: species covered, definitions and seed categories, production and quality requirements, certification (including under official supervision), marketing conditions, packaging, labelling and small EC packages, imports from third countries, certification of seed harvested elsewhere, controls and comparative trials.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. v znení zákona č. 207/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti pôdohospodárstva, s obmedzeniami podľa § 2 ods. 2 (nemožno upravovať medze základných práv a slobôd, štátny rozpočet a veci vyhradené zákonu, ani zriadiť nový štátny orgán)",
+   "notes": "Valid basis under Art. 120(2) of the Constitution for transposing the EU marketing directive(s) listed in the regulation's annex. Product requirements, certification, packaging and labelling rules and suppliers' duties linked to them are permitted content (Art. 13(1)(b) Constitution). The Control Institute and the supplier register exist under Act 597/2006; no new body is created."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 597/2006 on the competences of state administration in variety registration and marketing of propagating material (cited for the supplier register, § 4 písm. h)) and the EU directives transposed were not supplied. Duties such as allowing the Control Institute to take samples and to inspect premises are presumably backed by that Act; this could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

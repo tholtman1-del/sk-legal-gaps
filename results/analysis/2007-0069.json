@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture implementing Act 184/2006 on growing genetically modified plants: technical measures for GM maize and rapeseed growers (crop barriers, cleaning of machinery, weed and volunteer control, a two-year restriction on growing non-GM crops of the same species, marking of storage), contents of the professional cultivation plan, minimum isolation distances (annex) and topics of the mandatory training.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 zákona č. 184/2006 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Agriculture)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o technických opatreniach súvisiacich s pestovaním a nakladaním s modifikovanými rastlinami, odbornom pláne pestovania, minimálnych izolačných vzdialenostiach podľa § 5 ods. 1 a školení podľa § 3",
+   "notes": "Express delegation to the issuing ministry. The growers' duties in § 2 (including the two-year restriction in § 2(8)(b)) are technical coexistence measures related to cultivation and handling of GM plants, which is exactly the delegated subject; § 3, § 4 and § 5 match the other three subjects."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 184/2006 (§ 3 on training, § 5 on growers' duties and isolation distances, the duty to inform neighbours) were not supplied, so it could not be checked whether the Act frames the 'technické opatrenia' as statutory duties that the decree only details. The decree was issued on 14 August 2006 but took effect on 14 February 2007, after technical notification; this timing does not affect its basis.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}

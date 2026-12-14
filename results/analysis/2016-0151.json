@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development setting details of soil sampling and agrochemical soil testing on agricultural and forest land, the content of land-plot records, storage of solid, liquid and ammonium-nitrate fertilisers and of livestock manure, use of fertilisers and composts, records of fertiliser use, the annual nutrient balance and the way data are supplied to the Central Agricultural Control and Testing Institute, with a transitional period to 30 May 2016.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 písm. c) zákona č. 136/2000 Z. z. v znení zákona č. 394/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti postupu odberu pôdnych vzoriek, spôsob a rozsah agrochemického skúšania pôd a zisťovania pôdnych vlastností lesných pozemkov, podrobnosti o pozemku, o skladovaní a používaní hnojív, hospodárskych hnojív, sekundárnych zdrojov živín a kompostov, o vedení evidencie ich spotreby a použitia, o spôsobe spracúvania bilančného porovnania živín a o spôsobe poskytovania údajov kontrolnému ústavu",
+   "notes": "Express delegation to the issuing ministry. Its list of subjects matches § 1 of the decree item by item."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 17 of Act 136/2000 was supplied. The substantive provisions the decree refers to (§ 9(1)(f), § 10(4)–(6), § 11(3), § 3a(5), annexes 3 and 5 of the Act) were not, so it could not be checked in detail whether, for example, the duties to supply data electronically (§ 14) or the storage limits (§ 7–10) go beyond duties already set in the Act. On their face they are details of storage, use, records and data provision expressly delegated by § 17(c).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A005"
+ }
+}
