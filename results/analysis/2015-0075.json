@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government laying down rules for area- and animal-based support under the 2014-2020 Rural Development Programme (Reg. (EU) 1305/2013): areas with natural constraints, Natura 2000 payments, agri-environment-climate operations, organic farming, animal welfare, forest-environment commitments and first afforestation; eligibility, commitments, selection criteria, reductions, repayment, transfer of commitments.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002.",
+   "notes": "Implementation of EAFRD measures under Reg. 1305/2013, 1306/2013 and 640/2014 is within agriculture. The 'obligations' are conditions voluntarily accepted by applicants for support; reductions and repayment correspond to the administrative-penalty framework of Reg. 640/2014 and Reg. 809/2014. Amounts are announced, not appropriated, so the state budget is not regulated."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 543/2007 Coll. on the competences of state administration bodies in agricultural support, and Act No. 292/2014 Coll. on contributions from the European Structural and Investment Funds, were not supplied; they may contain specific rules (e.g. on repayment or selection) with which the regulation must be consistent. Annexes were not reviewed in detail. Eligibility restrictions such as § 2(13) (only persons under § 2(2)(a) and (d) of the Commercial Code) raise equal-treatment rather than delegation questions and were not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government on exceptional adjustment aid under Delegated Reg. (EU) 2022/467 for dairy, pig and sheep producers: eligibility (registered animals, manure reporting, no liquidation, no ban on subsidies), per-head amounts, national top-up of up to 200 % from the state budget, ceilings per measure, application to the Agricultural Paying Agency.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002 (no regulation of the state budget).",
+   "notes": "Delegated Reg. 2022/467 allocates the EU envelope and allows Member States to grant additional national support of up to 200 %; setting eligibility and per-head rates implements that option. Fixing ceilings for a support scheme does not amount to regulating the state budget itself, which is set by the State Budget Act. The paying agency acts under § 10(1)(a) of Act 280/2017 (footnote 11)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 280/2017 Coll. on support and subsidies in agriculture and rural development, which may contain a specific enabling clause for government regulations on support (and rules on state-budget-funded aid), was not supplied. Whether the national top-up from the state budget in § 1(1)(b) and (7) required a statutory rather than approximation-regulation basis could therefore not be fully assessed; on the material supplied it is treated as implementation of an EU-law option.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

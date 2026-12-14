@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Approximation regulation of the Government implementing Council Regulation (EC) 1099/2009 on the protection of animals at the time of killing: national rules on ritual slaughter by churches and religious societies (permit, post-cut stunning, application content), training and certificates of competence, killing for disease eradication, fish, additional stunning/killing and bleeding requirements, transitional provisions; it also repeals two unrelated support regulations.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, but under § 2(2) an approximation regulation may not regulate limits of fundamental rights and freedoms or matters which under the Constitution must be regulated by statute.",
+   "notes": "Animal welfare at killing falls within agriculture. Reg. 1099/2009 Art. 26(2)(c) lets Member States adopt stricter national rules on religious slaughter; where such a national option restricts a fundamental right, § 2(2) of Act 19/2002 excludes the approximation-regulation route."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 2 (with § 2 ods. 3 and 4)",
+   "regulation_quote": "Zvieratá usmrcované osobitnými metódami rituálnym spôsobom musia byť najneskôr bezprostredne po začatí samotného rituálneho usmrcovania zbavené vedomia podľa osobitného predpisu.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 2 ods. 1 písm. k) and ods. 2 zákona č. 19/2002 Z. z.",
+   "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Reg. 1099/2009 Art. 4(4) exempts slaughter prescribed by religious rites from the stunning requirement; Art. 26(2)(c) only permits Member States to adopt stricter national rules. The post-cut stunning duty in § 2(2), together with the one-year permit limit and the requirement to submit the part of the church's governing document 'ktorý preukazuje potrebu usmrcovania zvierat rituálnym spôsobom' (§ 2(3), (4)(i)(3)), is therefore a national choice that restricts the manifestation of religion through rites (Art. 24(1) and (4) Constitution: conditions of exercise may be limited only by statute). § 2(2) of Act 19/2002 expressly bars approximation regulations from regulating limits of fundamental rights. Unless Act 39/2007 (not supplied) itself lays down the stunning condition, the restriction rests only on the regulation.",
+   "practical_consequence": "Affects churches and religious societies (and their slaughterers) wishing to perform ritual slaughter without stunning. A religious community refused a permit or sanctioned for unstunned slaughter could challenge the decision in an administrative court, which could refer the question under Art. 144(2); a group of 30 MPs or the Ombudsman/Prosecutor General could petition under Art. 130. If the Constitutional Court found § 2(2) non-conforming, it would lose effect and the EU default (no stunning requirement for ritual slaughter in slaughterhouses) would apply until a statute is passed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act No. 39/2007 Coll. on veterinary care (in particular § 6(5)(k), the permit for ritual slaughter) was not supplied; if that act itself requires stunning or sets the permit conditions, the finding would be reduced to a formal issue. Act No. 568/2009 Coll. on lifelong learning (training, certificates) was also not supplied. The repeal in § 11 points 2 and 3 of two unrelated direct-payment regulations is unusual but not a delegation gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

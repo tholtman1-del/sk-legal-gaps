@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture laying down details on performance recording, genetic evaluation and testing of production traits, health control and testing, conformation assessment, establishment and keeping of herd books and breeding registers, prescribed records and parentage verification, species by species (cattle, horses, pigs, sheep and goats, poultry, ostriches, fur animals and rabbits, freshwater fish, honey bees).",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 ods. 1 písm. a) zákona č. 194/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (pôdohospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of performance recording, genetic evaluation and testing of production traits, health control and testing, conformation assessment, establishment and keeping of herd books and breeding registers and prescribed records.",
+   "notes": "Mandatory delegation ('ustanoví') to the Ministry; the decree's Parts 2-10 deal with exactly these matters."
+  },
+  {
+   "citation": "§ 33 ods. 1 písm. b) zákona č. 194/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (pôdohospodárstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of parentage verification of farm animals.",
+   "notes": "Covers the 'Overovanie pôvodu' sections for each species."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the original 1998 version of Act 194/1998 was supplied, not the version in force when the decree was issued (December 2000) or effective (February 2001), nor the current version; whether later amendments (including adaptation to Reg. (EU) 2016/1012 on zootechnical rules) changed the subject matter of § 33(1) or left parts of the decree without basis could not be verified beyond the automatic check that the provision still exists. The roles of 'poverená plemenárska organizácia' and 'uznaná chovateľská organizácia' rest on provisions of Act 194/1998 that were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

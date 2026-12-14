@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government laying down rules for decoupled and coupled direct payments under the CAP Strategic Plan 2023-2027 (Reg. (EU) 2021/2115): definitions, minimum requirements, eligible area, capping and degressivity, basic income support, redistributive payment, young farmer support, whole-farm eco-scheme and its practices, grazing animal welfare support, coupled support for protein crops, milk, sheep and goats, hops, sugar beet, fruit and vegetables, financial and transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002.",
+   "notes": "Reg. 2021/2115 requires Member States to set out interventions and eligibility conditions in their CAP Strategic Plan and national rules; the conditions here are of that kind. Duties (record of grazing, eco-scheme practices) are conditions of voluntary support. Unit amounts are published in the Ministry's Journal and reduced pro rata to the EU allocation, so the state budget is not regulated."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 280/2017 Coll. on support in agriculture and rural development was not supplied; it may contain a specific enabling clause or procedural rules for direct payments. Annexes and §§ 20-22 were reviewed only in part.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

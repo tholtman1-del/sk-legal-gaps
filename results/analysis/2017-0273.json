@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government implementing the fruit and vegetables CMO measures of Reg. (EU) 1308/2013, Delegated Reg. 2017/891 and Implementing Reg. 2017/892: recognition of producer organisations and their associations (including transnational), operational programmes and operational funds, advance and partial payments of EU aid, crisis prevention and management, transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002.",
+   "notes": "The national choices made (minimum members and value of marketed production, 40 % voting/capital cap, 3-6 month notice period, 20 % outside sales, exclusion of green harvesting) are options that Reg. 1308/2013 and Delegated Reg. 2017/891 leave to Member States. Recognition itself is decided by the Ministry under § 10(1) of Act 491/2001 (footnote 9)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 491/2001 Coll. on the organisation of the market in selected agricultural products (§ 10 on recognition) was not supplied; consistency of the recognition procedure with that act could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government on the re-evaluation of authorised plant protection products under Regulation (EC) 1107/2009: extended-use labelling, duties of authorisation holders to supply samples and analytical standards, re-evaluation after (re)approval of an active substance, and post-authorisation environmental and bee-exposure monitoring; repeals earlier regulations and a ministerial decree.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002.",
+   "notes": "Plant protection products fall within agriculture. The duties on authorisation holders (samples, analytical standards, physical-chemical data) correspond to duties permitted under Reg. 1107/2009 and the re-evaluation scheme referred to in § 17(11)-(13) of Act 405/2011 (footnote 1)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 405/2011 Coll. on phytosanitary care, to which the regulation refers (footnote 1, § 17(11)-(13)), was not supplied; it may contain a specific delegation or rules with which the regulation must be consistent, which could not be checked. The repeal of a ministerial výnos by a Government regulation (§ 5 point 3) was noted but, as a higher-ranking act, is not treated as a gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Directive 2000/75/EC on control and eradication of bluetongue: definitions, duty to notify suspicion, official surveillance measures, vaccination, measures on confirmation (killing, zones of 20/100/150 km), epizootiological inquiry, national laboratory, assistance to Commission experts, contingency plan.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002.",
+   "notes": "Animal disease control is within agriculture. The coercive measures (movement bans, killing, insecticide treatment) are ordered by the competent authority under § 8(3) of Act 39/2007 (footnotes 4 and 7), so the regulation itself does not create the interference with property without a statutory basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 39/2007 Coll. on veterinary care, which supplies the powers of the competent authority referred to in the footnotes (§ 4, § 8(3), § 12), was not supplied; whether those powers fully cover the measures (in particular killing of animals in § 6(1)(a) and access of Commission experts to premises in § 13) could not be verified. The crisis centre in § 7(2) appears to be an ad hoc coordination unit rather than a new state body, but this was not verifiable against Act 39/2007.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

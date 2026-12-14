@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government laying down rules for support of apiculture-sector interventions of the CAP Strategic Plan (Art. 54-56 of Reg. (EU) 2021/2115): advisory services and training, investments, varroa and disease control, pasture conditions, restocking and breeding, analyses, applied research, promotion; approval of beekeepers' associations as applicants, allocation by number of colonies, payment claims, eligibility conditions, pass-through to final recipients.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002.",
+   "notes": "The apiculture interventions are defined in the CAP Strategic Plan; Reg. 2021/2115 leaves eligibility, beneficiaries and allocation rules to Member States. The co-financing from the state budget is a share of an EU-required national contribution and the regulation only allocates the available amount; it does not regulate the state budget. Selection criteria for applied research published by the Ministry (§ 11(2)) correspond to the EU requirement that selection criteria be set by the managing authority."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 280/2017 Coll. on support in agriculture was not supplied. §§ 5-16 were reviewed only in part because of length.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

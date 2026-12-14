@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government laying down minimum rules for the protection of chickens kept for meat production (transposing Directive 2007/43/EC): scope, definitions, stocking density limits (33/39/42 kg/m2) with conditions, record-keeping, training of keepers, written instructions, reporting of data.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture (pôdohospodárstvo), subject to the limits of § 2(2) (no limits of fundamental rights, state budget, matters reserved to statute, no new state body).",
+   "notes": "Animal welfare on farms falls within agriculture. Art. 120(2) Constitution allows approximation regulations to impose obligations needed to transpose EU law; the regulation does not create a state body or touch the budget."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 39/2007 Coll. on veterinary care and Act No. 568/2009 Coll., referenced in footnotes, were not supplied; the analysis of whether the regulation duplicates or conflicts with those acts could not be done in detail. Only the 2006 consolidated version of Act 19/2002 was supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

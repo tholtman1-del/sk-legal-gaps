@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Approximation regulation of the Government laying down rules for applications for, and reductions of, direct support under the CAP Strategic Plan 2023-2027: application, amendment, withdrawal and supplementing, late submission, non-declaration of areas, over-declaration of area and animals, eco-scheme reductions, grazing support reductions, artificially created conditions, conditionality reductions, order of reductions, force majeure, transfer of holding, transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002. Under § 3(2), details may be set by a ministry only in a generally binding legal regulation.",
+   "notes": "Reg. 2021/2116 (Art. 59, 62, 83-86) and Delegated Reg. 2022/1172 require Member States to lay down administrative penalties and conditionality reductions; doing so by approximation regulation is within agriculture. One element of the conditionality penalty is however left to a Ministry Journal notice."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 25 ods. 2",
+   "regulation_quote": "Vo Vestníku Ministerstva pôdohospodárstva a rozvoja vidieka Slovenskej republiky sa oznámia číselné vyjadrenia hodnôt pre jednotlivé kritériá a určenie percentuálneho zníženia.",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 3 ods. 2 zákona č. 19/2002 Z. z. (not cited)",
+   "delegation_quote": "Podrobnosti o veciach upravených aproximačným nariadením môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo, iný ústredný orgán štátnej správy alebo Národná banka Slovenska.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "For negligent non-compliance with conditionality, § 25(1) refers to Art. 85 of Reg. 2021/2116 and its criteria, which leave the Member State to fix the reduction percentage (as a rule 3 %, possibly 1 % or 5 % or more). § 25(2) does not fix those values in the regulation but provides that the numerical values for each criterion and the determination of the percentage reduction are announced in the Ministry's Journal. The Ministry's Journal is not a generally binding legal regulation; the only route for a ministry to supplement an approximation regulation is a generally binding regulation under § 3(2) of Act 19/2002 (and Art. 123 Constitution). The Government therefore leaves the decisive parameters of a penalty-type reduction to a non-normative instrument of another body without a statutory basis for such sub-delegation.",
+   "practical_consequence": "Affects every recipient of direct and area-based CAP payments found in breach of conditionality. A farmer contesting a reduction decision of the Agricultural Paying Agency could argue before the administrative court that the percentage applied rests on a Journal notice rather than on a generally binding rule; the court may refer the provision under Art. 144(2). Annulment of § 25(2) would leave the reduction scale undetermined and require the Government to place it in the regulation or a ministerial decree; risk to EU financial correction rather than to safety.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act No. 280/2017 Coll. on support in agriculture and rural development (§ 17 referenced for IACS) was not supplied; if it authorises the Ministry to publish such values, the finding would fall away. The Journal notice itself and Annex 1 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

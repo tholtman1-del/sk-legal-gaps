@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government on emergency support under Implementing Reg. (EU) 2023/1343 to compensate farmers for economic loss caused by increased cereal imports from Ukraine: EU envelope plus national top-up of up to 200 % from the state budget, eligibility (2023 area aid application, wheat area recorded in IACS for 2022), per-hectare amount of EUR 38.42 adjustable by coefficient up to EUR 61.90.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002 (no regulation of the state budget).",
+   "notes": "Implementing Reg. 2023/1343 allocates the EU amount and permits additional national support up to 200 %; setting eligibility and the per-hectare amount implements it. The regulation does not appropriate budget funds; total available funds are those 'určené' elsewhere."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 280/2017 Coll. on support in agriculture and rural development was not supplied; whether national state-budget top-ups require a basis in that act could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

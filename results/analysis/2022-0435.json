@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government laying down, for the CAP Strategic Plan 2023-2027 under Reg. (EU) 2021/2115, the definitions of agricultural activity and area types, minimum maintenance requirements for agricultural area, criteria of 'active farmer', and the conditionality (SMR/GAEC) and social conditionality requirements.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002.",
+   "notes": "Art. 4 and Art. 12-14 of Reg. 2021/2115 require Member States to define agricultural activity, agricultural area, active farmer and to set GAEC standards; the regulation does exactly that. Conditionality requirements bind farmers as conditions for CAP payments; the coercive maintenance duty applies to beneficiaries of support."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex No. 2 (GAEC standards and SMRs) was not reviewed in detail. Act No. 280/2017 Coll. on support in agriculture, which may contain a specific enabling clause for these definitions, was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

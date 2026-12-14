@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government that only repeals Government Regulation No. 29/2011 Coll. establishing a list of intended uses of feedingstuffs for particular nutritional purposes (superseded by directly applicable Commission Regulation (EU) 2020/354), with a transposition annex and entry-into-force clause.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture.",
+   "notes": "The Government may repeal its own earlier approximation regulation in the same area; the regulation contains no normative provision beyond the repeal."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex listing the EU acts was not supplied; it is not relevant to the delegation analysis.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

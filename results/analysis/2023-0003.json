@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Approximation regulation of the Government laying down rules for support of non-project (area- and animal-based) interventions of the CAP Strategic Plan 2023-2027: areas with natural constraints, Natura 2000 grassland and forest payments, endangered breeds, animal welfare, precision fertilisation, environmentally friendly farming, biodiversity, grassing of waterlogged arable land, organic farming, forest-environment services, agroforestry, linear vegetation elements and afforestation; eligibility, commitments and their transfer, selection, conditions, reductions and repayment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002. Under § 3(2) of the same act, details of matters regulated by an approximation regulation may be set by a ministry only in a generally binding legal regulation.",
+   "notes": "Implementation of EAFRD interventions under Reg. 2021/2115 and 2021/2116 (including the system of administrative penalties, Art. 59 of Reg. 2021/2116) is within agriculture. However, the regulation leaves several elements to publications of the Ministry in its Journal (vestník), which is not a generally binding legal regulation."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 52 ods. 3 a 4",
+   "regulation_quote": "Váhové koeficienty podľa odseku 3 zverejňuje ministerstvo pôdohospodárstva vo vestníku. Váhový koeficient môže nadobúdať hodnoty postupne sa navyšujúce o 0,1 bodu v rozsahu 0,1 až 1.",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 3 ods. 2 zákona č. 19/2002 Z. z. (not cited)",
+   "delegation_quote": "Podrobnosti o veciach upravených aproximačným nariadením môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo, iný ústredný orgán štátnej správy alebo Národná banka Slovenska.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Under § 52(3) the percentage by which support is reduced for breach of a commitment is the product of values in Annex 14, a repetition coefficient and a 'váhový koeficient'. The regulation does not fix the weighting coefficients; it lets the Ministry set them anywhere between 0.1 and 1 and publish them in its Journal. The Government thereby hands part of the content of a penalty-type rule to a ministry in a form that is not a generally binding legal regulation. The only statutory route for a ministry to supplement an approximation regulation is § 3(2) of Act 19/2002, which requires a generally binding legal regulation (a decree promulgated in the Collection); Art. 123 Constitution likewise requires a statutory empowerment of the ministry. A Government regulation cannot itself sub-delegate normative power. The same technique is used for lists of prohibited and permitted plant protection products that define commitments (e.g. § 25-27), but the weighting coefficient is the clearest case because it determines the size of a reduction of support.",
+   "practical_consequence": "Affects all beneficiaries of multi-year agri-environment, organic, animal welfare and forestry commitments whose support is reduced for breaches. A beneficiary challenging a reduction decision of the Agricultural Paying Agency before an administrative court could argue that the coefficient applied has no basis in a generally binding rule; the court could refer under Art. 144(2) or decide the case on legality of the decision. A successful challenge would mainly create legal uncertainty and could require recalculation of reductions; EU-law obligations to apply proportionate penalties would push the Government to move the coefficients into the regulation or a ministerial decree.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act No. 280/2017 Coll. on support in agriculture and rural development (cited in footnote 1 for the concept of non-project measures) was not supplied; if that act empowers the Ministry to publish such parameters in its Journal, the finding would fall away. Annex 14 and the Ministry's Journal publications were not supplied. Large parts of the operational conditions (§§ 10-51) were reviewed only by search for unusual features because of their length.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government implementing the national-measure options of Regulations (EC) 852/2004 and 853/2004: structural derogations for low-capacity slaughterhouses and cutting plants, marginal/local/restricted supply between retail establishments, direct supply of small quantities of poultry, rabbit and wild game meat, and marking/accompanying document for emergency slaughter outside the slaughterhouse.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) (no limits of fundamental rights, no budget, no matters reserved to statute, no new state body).",
+   "notes": "Food hygiene of products of animal origin and national adaptations under Art. 13 of Reg. 852/2004 and Art. 1 and 10 of Reg. 853/2004 fall within agriculture/veterinary matters. The duties imposed (records, labelling, declarations) are the ordinary content of measures implementing the EU hygiene package."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 39/2007 Coll. on veterinary care and Act No. 152/1995 Coll. on foodstuffs, which also govern these matters, were not supplied; possible overlap or conflict with them could not be checked. Annexes (model declaration, accompanying document, list of EU acts) were not reviewed in detail.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

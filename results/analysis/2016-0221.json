@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government transposing Directive 2008/90/EC and Implementing Directives 2014/96-98/EU on the marketing of fruit plant propagating material and fruit plants: categories (pre-basic, basic, certified, CAC material), recognition and certification requirements, plant health, soil and damage requirements, supplier registration and duties, labelling and accompanying documents, official control, measures of the control institute, free movement and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002.",
+   "notes": "Marketing of fruit propagating material is within agriculture. The control institute (ÚKSÚP) is an existing body with competences under Act 597/2006 (footnotes 1, 4, 7, 14); no new state body is created. Measures against non-compliant suppliers are taken under § 7 of Act 597/2006."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 597/2006 Coll. on the competences of state administration bodies in variety registration and marketing of propagating material, which provides the control institute's powers (recognition, measures, access), was not supplied; whether § 38(2) (free access to all supplier premises) and § 39 (prohibition of marketing) are fully covered by that act could not be verified. Annexes were not reviewed in detail.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}

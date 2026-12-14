@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation of the Government laying down conditions for transitional national aid payments under Art. 133a of Reg. (EC) 73/2009: complementary area payment, hop payment and livestock-unit payment; application rules, general conditions (IACS controls, GAEC, proof of land use, notification of farm transfer) and reductions for over-declaration.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, within the limits of § 2(2) of Act 19/2002 (no regulation of the state budget or matters reserved to statute).",
+   "notes": "Conditions for granting direct-payment-type aid authorised by EU law are within agriculture. The regulation does not itself appropriate budget funds (amounts are announced under § 3(2)(b) of Act 543/2007 and EU law), so it does not 'regulate the state budget' within § 2(2). Reductions in § 7 are conditions of the aid, not sanctions."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 543/2007 Coll. on the competences of state administration bodies in granting agricultural support (which may contain a specific delegation for such payments) and Government Regulation No. 488/2010 were not supplied. Whether the national reduction scale in § 7 matches Reg. 1122/2009 could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A006"
+ }
+}
