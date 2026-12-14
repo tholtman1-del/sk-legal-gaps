@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 365/2007 laying down details on variety testing of cultivated plants: applications for registration and extension of registration, components and duration of value for cultivation and use, DUS and technological quality tests, place of DUS tests, tests of registered varieties on contract, applications for and content, register and cancellation of certificates of breeding of new varieties and of maintenance breeding, and the content of the State Variety Book and the List of Registered Varieties.",
+  "basis_assessment": [
+    {
+      "citation": "§ 10 písm. a) zákona č. 597/2006 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on carrying out variety tests.",
+      "notes": "Covers §§ 2 and 3."
+    },
+    {
+      "citation": "§ 10 písm. b) zákona č. 597/2006 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on issuing certificates of breeding of new varieties and of maintenance breeding.",
+      "notes": "Covers § 4."
+    },
+    {
+      "citation": "§ 10 písm. c) zákona č. 597/2006 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the content of the State Variety Book and the List of Registered Varieties.",
+      "notes": "Covers § 5."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 10 of Act 597/2006 was supplied; the statutory provisions on breeding certificates (conditions, effects, cancellation) and Government Regulation 50/2007 on variety registration were not. § 4 ods. 1 písm. e) (education requirement) and § 4 ods. 7 (grounds for cancellation of certificates) could go beyond 'podrobnosti o vydávaní osvedčení' if the Act sets no such conditions, but this could not be verified and was not flagged. Annexes were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

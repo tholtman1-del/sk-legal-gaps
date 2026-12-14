@@ -1,0 +1,30 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 283/2020 on details of the protection of companion animals, requirements for capturing stray animals and requirements for quarantine stations and animal shelters: definitions, general welfare requirements, general requirements for keeping facilities and records, special requirements for dogs (including chaining), cats and ferrets, rodents and rabbits, birds, reptiles and amphibians, ornamental fish, assembly centres, the certificate of professional competence for capturing stray animals (conditions, validity, loss of validity), approval of persons capturing stray animals and their records and lists, placement of captured animals, the register of captured stray animals, requirements on quarantine stations and shelters, and transitional provisions.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 ods. 1 písm. b) zákona č. 39/2007 Z. z. o veterinárnej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the protection of companion animals, requirements for capturing stray animals and requirements for quarantine stations and animal shelters.",
+      "notes": "Covers the welfare and facility requirements, the requirements on capture, records and shelters. The statutory provisions it details (§ 22 ods. 5, 13 and 15, § 15a, § 6 ods. 2 písm. av), § 8 ods. 3 písm. an) and § 37 of the Act) were not supplied."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 11 ods. 2 písm. b) and c), ods. 6 and 7 (with § 17 ods. 2 and 3)",
+      "regulation_quote": "Inštitút vzdelávania veterinárnych lekárov vydá osvedčenie na odchyt túlavých zvierat fyzickej osobe, ktorá ... b) je bezúhonná; za bezúhonného sa nepovažuje ten, kto bol právoplatne odsúdený za trestný čin na úseku ochrany zvierat4) alebo mu bola uložená pokuta za porušenie zákazu podľa § 22 ods. 2 alebo ods. 4 písm. d) alebo písm. f) zákona, c) získala najmenej stredné odborné vzdelanie ... Osvedčenie na odchyt túlavých zvierat sa vydáva s platnosťou na päť rokov",
+      "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "closest_delegation": "§ 53 ods. 1 písm. b) zákona č. 39/2007 Z. z.",
+      "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví podrobnosti o ... b) ochrane spoločenských zvierat, požiadavkách na odchyt túlavých zvierat a požiadavkách na karanténne stanice a útulky pre zvieratá,",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "§ 11 sets personal conditions for the certificate that is required to carry out stray-animal capture as an activity: integrity defined to exclude not only persons convicted of animal-protection crimes but also persons merely fined for administrative offences, a minimum secondary vocational education, health fitness, a five-year validity and loss of validity; § 17 ods. 2 and 3 shorten the validity of certificates already issued. Under Art. 35(2) of the Constitution conditions and limits on the exercise of an occupation may be set only by statute. The delegation speaks of 'podrobnosti o ... požiadavkách na odchyt túlavých zvierat', i.e. requirements on how capture is carried out; it does not clearly authorise the ministry to set qualification and integrity conditions of the persons, nor to deprive holders of existing certificates. Whether § 22 ods. 13 or § 15a of the Act themselves set these conditions could not be checked; if they do, the decree only details them and there is no gap.",
+      "practical_consequence": "A person refused a certificate (e.g. because of an earlier administrative fine or lack of secondary education), or whose earlier certificate lapsed under § 17, could challenge the Institute's decision in administrative court and request an Art. 144(2) referral. If the conditions lost effect, the Institute could not refuse certificates on those grounds; the training and examination requirement in the Act would remain. Harm is limited to animal welfare in capture operations.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only § 53 and § 19 ods. 8 of Act 39/2007 were supplied. The provisions on stray animal capture (§ 22 ods. 13 and 15), training by the Institute (§ 15a), approvals (§ 6 ods. 2 písm. av)), registrations (§ 8 ods. 3 písm. an)) and the statutory definition of companion animal were not; the finding on § 11 depends on whether the Act itself sets the conditions of the certificate. Annexes (forms, space tables) were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}

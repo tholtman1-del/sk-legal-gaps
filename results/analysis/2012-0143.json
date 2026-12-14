@@ -1,0 +1,30 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 143/2012 on keeping dangerous animals: scope (breeding facilities other than approved zoos), definitions, list of dangerous species, general welfare and safety requirements for keeping (including a minimum keeper age of 18, instruction of carers, records and proof of acquisition), requirements on breeding facilities, application for approval of facilities for dangerous mammals, three-year validity, extension and revocation of approval, and a transitional period.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 písm. f) zákona č. 39/2007 Z. z. o veterinárnej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the keeping (chov) of dangerous animals.",
+      "notes": "A 'podrobnosti' delegation. The substantive provisions of Act 39/2007 on dangerous animals (duties of keepers, approval of keeping) were not supplied, so the statutory frame to which the details attach could not be checked."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 4 ods. 5",
+      "regulation_quote": "Nebezpečné živočíchy môže chovať len osoba staršia ako 18 rokov.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 53 písm. f) zákona č. 39/2007 Z. z.",
+      "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví podrobnosti o ... f) chove nebezpečných živočíchov,",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The provision sets a personal eligibility condition that excludes everyone under 18 from keeping a whole category of animals. This is not a detail of how dangerous animals are to be kept (housing, care, records, facility requirements), but a substantive restriction of who may own and keep them, i.e. a limit on the use of property which Art. 13(1)(a) and (2) reserve to statute. A 'podrobnosti o chove' delegation can support technical and welfare conditions of keeping; whether it supports an age bar depends on whether Act 39/2007 itself provides for personal conditions of keepers, which the material supplied does not show.",
+      "practical_consequence": "A minor (through a legal representative) refused approval or sanctioned for keeping e.g. a venomous reptile could contest the measure in administrative proceedings and ask the court to refer the question under Art. 144(2). If the provision lost effect, minors could keep dangerous animals subject to the other requirements of the decree. Practical relevance is small and the restriction has a strong safety rationale, so the Court might read the delegation broadly.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only § 53 of Act 39/2007 and a few other enabling clauses were supplied; the Act's substantive provisions on dangerous animals and on approval of breeding facilities were not. It could therefore not be checked whether the Act provides for the approval requirement, its three-year validity (§ 6 ods. 4), the revocation grounds (§ 6 ods. 6) or an age requirement; those procedural rules were not flagged. Annexes were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}

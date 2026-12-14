@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Economy No. 167/2023 repealing Decree No. 131/2023 (as amended by Decree 158/2023), which had prohibited the entry of selected agricultural products and foodstuffs from or originating in Ukraine into Slovakia; entry into force on the day of promulgation.",
+  "basis_assessment": [
+    {
+      "citation": "§ 56 ods. 1 písm. a) zákona č. 42/1980 Zb. o hospodárskych stykoch so zahraničím",
+      "is_valid_delegation": true,
+      "addressee": "Federálne ministerstvo zahraničného obchodu (functions now exercised by the Ministry of Economy under the competence legislation)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Restriction or prohibition, by generally binding regulation, of foreign economic activities or transit of goods for the protection of trade-policy or other important interests or fulfilment of international obligations.",
+      "notes": "The statutory text still names the Federal Ministry of Foreign Trade; the transfer of this power to the Slovak Ministry of Economy follows from the competence acts, which were not supplied. A power to prohibit implies a power to lift the prohibition."
+    }
+  ],
+  "findings": [],
+  "limitations": "The decree only repeals an earlier decree and contains no normative content of its own beyond the entry-into-force clause, so it was not assessed for gaps. The competence act transferring the federal ministry's powers to the Ministry of Economy was not supplied. Questions about the validity of the repealed Decree 131/2023 (including its compatibility with the EU's exclusive competence in common commercial policy) are outside the scope of this analysis.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

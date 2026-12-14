@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 285/2017 on identification and registration of bee colonies: definitions, additional data in the central register, notification of start and end of keeping and of apiary sites, annual site report, reporting of changes, of intra-EU movements and of imported queens, notification of migratory beekeeping plans and moves, marking of apiaries with information boards, and repeal of Decree 206/2012.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 písm. g) zákona č. 39/2007 Z. z. o veterinárnej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the identification and registration of farm animals and companion animals under § 19 of the Act.",
+      "notes": "Bee colonies are registered in the central register under § 19; all provisions concern registration data, notifications and identification of apiary sites. The opening formula cites the Act only as amended by Act 342/2011, although later amendments existed in 2017; this is a drafting imprecision, not a gap."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 19 of Act 39/2007 was not supplied, so the statutory registration duties to which the reporting deadlines attach could not be compared in detail. Annexes (forms, signs) were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}

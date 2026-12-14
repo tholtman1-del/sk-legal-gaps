@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 50/2005 on the qualifying examination and the certificate of authorisation to carry out quality control of plant and animal products: written and practical parts of the examination, a single repetition within three months, composition of the examination commission and qualifications of its members, models of certificates, and a transitional rule requiring existing staff of the veterinary and food administration to take the examination.",
+  "basis_assessment": [
+    {
+      "citation": "§ 10 ods. 9 zákona č. 491/2001 Z. z. o organizovaní trhu s vybranými poľnohospodárskymi výrobkami",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the qualifying examination and on the certificate of authorisation to carry out quality control.",
+      "notes": "The statutory conditions for appointment as authorised inspector (secondary agricultural education and certificate after the qualifying examination) are in § 10 ods. 8. According to the automatic check the delegation now sits in § 10 ods. 10 with nearly identical text."
+    }
+  ],
+  "findings": [],
+  "limitations": "The restriction to a single repetition within three months (§ 1 ods. 4) and the commission composition were treated as details of the qualifying examination within § 10 ods. 9. Annexes (certificate models) were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 490/2011 laying down details on conditions, requirements and procedures for aerial application of plant protection products and on the application for its authorisation: situations in which aerial application is appropriate, duties of the professional user applying (application with plan and maps, airstrip, informing beekeepers and the population 48 hours in advance, safety arrangements, damage commission), duties of the operator carrying out the application, content of the application plan, protection of populated areas, waters, bees and protected areas, airstrip requirements and weather conditions; transposition of EU law.",
+  "basis_assessment": [
+    {
+      "citation": "§ 40 písm. g) zákona č. 405/2011 Z. z. o rastlinolekárskej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on conditions, requirements and procedures for applying the provisions on aerial application of plant protection products and on the application for authorisation of aerial application.",
+      "notes": "Covers the duties of applicants and operators in § 1, which detail § 31 of the Act."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 40 of Act 405/2011 was supplied; § 31 of the Act on aerial application was not, so the statutory duties detailed by the decree could not be compared. Annexes (application form, weather conditions) were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

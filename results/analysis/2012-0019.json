@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 19/2012 on identification and registration of companion animals: deadlines for identifying dogs, cats and ferrets, the pet passport, data entered into the central register of companion animals, authorisation of private veterinarians to issue passports and their passport accounts, applications of passport manufacturers for serial numbers, veterinarians' records of passports, notifications by the register operator, the content of the notification under § 37(1)(a) of the Act and of the daily register kept under § 37(2)(b)(1) of the Act, and a repeal clause.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 písm. g) zákona č. 39/2007 Z. z. o veterinárnej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the identification and registration of farm animals and companion animals under § 19 of the Act.",
+      "notes": "Covers identification deadlines, passports, the central register and the related records. § 19 and § 37 of the Act were not supplied."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 19 and § 37 of Act 39/2007 were not supplied. §§ 7 and 8 specify the content of the notification under § 37(1)(a) and of the daily register under § 37(2)(b)(1) of the Act; whether these concern 'registration' of companion animals under § 19 (covered by § 53 písm. g)) or another subject such as trade in companion animals cannot be fully verified. They specify the content of statutory duties, record the identification of each animal and could in any event fall under § 53 písm. b) ('ochrane spoločenských zvierat'), so they were not flagged. Annexes (application forms) were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}

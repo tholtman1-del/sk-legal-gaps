@@ -1,0 +1,37 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 205/2007 on classification of pig carcasses, professional training and the certificate of professional competence: definition of the pig carcass, classification into quality classes by weight, sex and lean meat content, reference weights, marking of carcasses (ink stamp or label), classification records and their distribution, application to the training course at the authorised organisation, training and final examination before an examination commission, issue of the five-year certificate by the examination commission, renewal, annual continuing training, transitional and repeal clauses.",
+  "basis_assessment": [
+    {
+      "citation": "§ 7 ods. 5 zákona č. 491/2001 Z. z. o organizovaní trhu s vybranými poľnohospodárskymi výrobkami",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the classification of carcasses; the same sentence provides that classifiers act on the basis of a certificate of professional competence issued by the ministry.",
+      "notes": "Covers §§ 1 to 4 (classification, marking, protocols)."
+    },
+    {
+      "citation": "§ 7 ods. 7 zákona č. 491/2001 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the professional training (carried out by a legal person authorised by the ministry) and on the certificate of professional competence.",
+      "notes": "Covers §§ 5 to 8, but must respect the statutory allocation of competence in § 7 ods. 5 (certificate issued by the ministry) and § 7 ods. 6 (conditions and five-year validity)."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 6 ods. 1",
+      "regulation_quote": "Po úspešnom absolvovaní skúšky vydá skúšobná komisia absolventovi osvedčenie o odbornej spôsobilosti na klasifikáciu jatočne opracovaných tiel ošípaných s prideleným identifikačným číslom (ďalej len „osvedčenie“) na dobu piatich rokov.",
+      "gap_type": "CONTRA_LEGEM",
+      "closest_delegation": "§ 7 ods. 5 and 7 zákona č. 491/2001 Z. z.",
+      "delegation_quote": "Klasifikáciu jatočne opracovaných tiel môžu vykonávať fyzické osoby alebo právnické osoby na základe osvedčenia o odbornej spôsobilosti (ďalej len „klasifikátor\") vydaného ministerstvom. ... Odbornú prípravu vykonáva právnická osoba poverená ministerstvom. Podrobnosti o odbornej príprave a o osvedčení o odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The Act expressly assigns the issuing of the certificate of professional competence to the ministry ('vydaného ministerstvom'), while the authorised legal person only carries out the training. The decree instead empowers the examination commission (set up within the authorised organisation, whose examination rules are made by that organisation) to issue the certificate. A delegation to lay down 'podrobnosti ... o osvedčení' does not allow the ministry to transfer a statutory decision-making competence to another body; the provision contradicts § 7 ods. 5. The statutory conditions for the certificate (§ 7 ods. 6) and the ministry's power to withdraw it (§ 7 ods. 11) presuppose that the ministry is the issuing authority.",
+      "practical_consequence": "Certificates issued by the commission could be challenged as issued by a body without competence, e.g. by a supplier disputing a classification result that determines the price paid for pigs, or in supervision by the regional veterinary and food administration, which must refuse slaughter where classification is not ensured (§ 7 ods. 9). A court could refer the question under Art. 144(2); if § 6 ods. 1 lost effect, certificates would have to be issued by the ministry. Disruption of classification and price determination is possible but limited.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Only § 7 and a few other delegations of Act 491/2001 were supplied. It is possible that in practice the ministry signs the certificate (the model in annex 6, not supplied, may show the ministry as issuer); if so, the defect is in the wording only. Annexes were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 15/2009 laying down details on keeping the register of orchards and hop gardens and the scope of its data: record sheets A–D for orchard and hop garden users and their plantations, the fruit genera and species monitored, deadlines for reporting yield estimates, harvest data and storage of apples and pears for orchards under § 4a(5) of the Act, and forms sent by the control institute.",
+  "basis_assessment": [
+    {
+      "citation": "§ 10 písm. g) zákona č. 597/2006 Z. z. v znení zákona č. 467/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the manner of keeping the register and the scope of data kept in it.",
+      "notes": "Covers the record sheets and the reporting of yield, harvest and storage data, which are register data under § 4a of the Act."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 4 písm. l) and § 4a of Act 597/2006 (the register and the users' reporting duty, including yield estimates under § 4a ods. 5) were not supplied; the reporting of storage data for apples and pears (§ 4 ods. 1 písm. d)) was assumed to fall within the statutory register data. Annexes were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

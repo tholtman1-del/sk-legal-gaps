@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 18/2012 on identification and registration of sheep and goats: initial and permanent marking (ear tags, electronic identifiers), replacement and destruction of ear tags, marking of animals imported from third countries, registration of holdings and holding codes, data kept in the central register of farm animals, movement documents, reports of moves to temporary farms, reports of changes, the on-farm individual register, transitional and repeal clauses.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 písm. g) zákona č. 39/2007 Z. z. o veterinárnej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the identification and registration of farm animals and companion animals under § 19 of the Act.",
+      "notes": "The text of § 19 of Act 39/2007 (which sets the statutory duties of identification and registration and the central register) was not supplied; the delegation is read as covering details of marking, registration of holdings, registers, movement and change reporting, which are the standard content of identification and registration systems under Council Regulation (EC) No 21/2004."
+    }
+  ],
+  "findings": [],
+  "limitations": "The text of § 19 of Act 39/2007, to which § 53 písm. g) refers, was not supplied, so it could not be checked whether the reporting deadlines and the duties of keepers (e.g. § 5(7) consent of the previous owner, § 8(3) age limit for temporary farms) go beyond what § 19 provides. These provisions are treated as details of registration and identification closely tied to Regulation (EC) No 21/2004 and were not flagged. The annexes (forms, code lists) were not supplied in full."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}

@@ -1,0 +1,25 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 485/2011 laying down details on plant protection products: applications and procedures for approval of active substances, safeners and synergists (Slovakia as rapporteur or co-rapporteur Member State), applications for authorisation, mutual recognition, renewal, amendment, transfer, extension and re-evaluation of authorisations, content of authorisation decisions and of data-owner consent, procedure when another Member State evaluates, equivalence assessment, review of authorisations, extension for minor uses (definitions of minor crops and public interest), research and development permits, parallel trade, products for non-professional users, comparative assessment, administrative changes, and emergency authorisations.",
+  "basis_assessment": [
+    {
+      "citation": "§ 40 písm. a) zákona č. 405/2011 Z. z. o rastlinolekárskej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on conditions, procedures and time limits for applying the provisions on evaluation of active substances, safeners, synergists or adjuvants and on authorisation, permitting and repackaging of plant protection products, on applications and on the content of the data owner's consent.",
+      "notes": "Broad procedural delegation implementing Regulation (EC) No 1107/2009; covers §§ 2–10 and 12–19."
+    },
+    {
+      "citation": "§ 40 písm. b) zákona č. 405/2011 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on conditions, procedures and time limits for extension of authorisation for minor uses and on the content of the application.",
+      "notes": "Covers § 11, including the definitions of minor crop and public interest which specify the open terms of Art. 51 of Regulation 1107/2009."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 40 of Act 405/2011 was supplied; the substantive provisions of the Act (e.g. § 4, § 16, § 21, § 26) to which the decree refers were not, and Regulation (EC) No 1107/2009 was not supplied. The authorisation criteria for non-professional products (§ 14 ods. 1) and the marketing restrictions for parallel products (§ 13 ods. 3 and 4) were treated as conditions of authorisation/permitting within § 40 písm. a); their consistency with Regulation 1107/2009 could not be verified. Annexes (application forms) were not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}

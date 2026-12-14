@@ -1,0 +1,17 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 350/2019 laying down details on using animals for public performances or training for public performances and the list of animals whose use for such purposes is prohibited: definitions of public performance and training, requirements on the arena, conditions under which training may not be carried out, permitted communication means, prohibited methods and aids, conditions for ending training, and the annexed list of prohibited species.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 ods. 1 písm. i) zákona č. 39/2007 Z. z. o veterinárnej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the use of animals for public performance or training for public performance, and the list of animals for the purposes of public performance (prohibited animals under § 22 ods. 4 písm. c) of the Act).",
+      "notes": "In force in the versions of 1 September and 31 October 2019. Covers both the welfare conditions of training/performance and the prohibited-species list."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 22 of Act 39/2007 (the statutory prohibition and any statutory definition of 'verejné vystúpenie') was not supplied. § 2 písm. a) of the decree excludes commented feeding in zoos, service animals and falconry displays from 'public performance'; if the Act defines the term more broadly, this exclusion could narrow the statutory prohibition, but this cannot be verified from the material supplied. The annex (list of species) was not supplied."
+,
+  "_meta": {"mode": "session", "batch": "A008"}
+}

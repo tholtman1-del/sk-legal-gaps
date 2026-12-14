@@ -1,0 +1,29 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 124/2003 laying down details on professional competence to operate public water supply and sewerage systems: content of and attachments to the application for a certificate (including proof of payment for the examination), definition of relevant practice, education and practice requirements per category (annex), the examination before an expert commission (date, written and oral parts, scope, evaluation, repetition after six months), composition of expert commissions, content and models of certificates, and the scope of activities covered by certificates of higher categories.",
+  "basis_assessment": [
+    {
+      "citation": "§ 6 ods. 13 zákona č. 442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on qualification requirements, the scope of the professional competence examination, the establishment and activity of expert commissions and certificates of professional competence to operate public water supply or sewerage systems.",
+      "notes": "§ 6 ods. 1 to 12 of the Act set the substantive conditions (age, integrity, residence, education and practice, examination, five-year validity). According to the automatic check the delegation survives as § 6 ods. 12 in the current version."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 2 ods. 2 písm. d)",
+      "regulation_quote": "K žiadosti sa prikladá ... d) doklad o zaplatení úhrady za vykonanie skúšky.",
+      "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "closest_delegation": "§ 6 ods. 13 zákona č. 442/2002 Z. z.",
+      "delegation_quote": "Podrobnosti o požiadavkách na kvalifikáciu, o rozsahu skúšky odbornej spôsobilosti, o zriaďovaní a činnosti odborných komisií a o osvedčeniach o odbornej spôsobilosti na prevádzkovanie verejných vodovodov alebo verejných kanalizácií ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The decree makes proof of payment of a charge ('úhrada') for the examination a mandatory attachment of the application, and under § 2 ods. 5 an incomplete application leads to the applicant not being invited to the examination. § 6 of the Act, which exhaustively lists the conditions for the certificate in ods. 6, contains no charge for the examination, and the delegation in ods. 13 covers qualification requirements, scope of the examination, commissions and certificates, not the imposition of payments. A payment obligation (Art. 13(1)(a), and for fees Art. 59(2) of the Constitution) must have a statutory basis. The decree does not fix the amount, so the charge may rest on another statute (e.g. the Administrative Fees Act or a contractual arrangement with the authorised legal person), which was not supplied; hence low confidence.",
+      "practical_consequence": "An applicant not admitted to the examination for failing to prove payment could challenge the refusal in administrative court and request an Art. 144(2) referral. If the provision lost effect, the certifying body could not condition admission on payment unless another statute provides for it. Amounts are small; harm is low.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only Act 442/2002 (§ 6 and other delegations) and two provisions of Act 276/2001 were supplied; the Administrative Fees Act and any provision on charges of the authorised legal person under § 6 ods. 8 were not, so it could not be checked whether the examination charge has a statutory basis elsewhere. Annexes were not supplied. The decree was reviewed against the version of the Act in force when it was issued; later amendments were not assessed beyond the automatic renumbering check.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

@@ -1,0 +1,29 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 652/2002 on the professional training required for a licence to operate a fruit-growers' distillery: training at an accredited educational establishment on application, at least 80 hours of theoretical and practical training (content in the annex), a final written and oral examination before a seven-member commission (members appointed by the head of the establishment, chair by the ministry), evaluation, a single permitted repetition, substitute dates, the certificate of successful training, and repeal of Decree 273/1997.",
+  "basis_assessment": [
+    {
+      "citation": "§ 8 ods. 8 zákona č. 467/2002 Z. z. o výrobe a uvádzaní liehu na trh",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The content and scope (obsah a rozsah) of the professional training under § 8 ods. 2 písm. b) of the Act.",
+      "notes": "A narrowly worded delegation: it does not speak of 'podrobnosti', the organisation of training, providers, examinations or certificates. § 8 ods. 2 písm. b) of the Act requires that the applicant or responsible representative 'úspešne vykonal odbornú prípravu', which implies some form of assessment."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 1 ods. 1, § 3 ods. 2 and § 4 ods. 4",
+      "regulation_quote": "Odbornú prípravu absolvuje žiadateľ ... vo vzdelávacom zariadení s akreditáciou. ... Komisia má sedem členov, ktorých vymenúva a odvoláva vedúci vzdelávacieho zariadenia. Predsedu komisie vymenúva a odvoláva ministerstvo. ... Žiadateľ, ktorý na záverečnej skúške neprospel, môže záverečnú skúšku jedenkrát opakovať v termíne, ktorý určí komisia.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 8 ods. 8 zákona č. 467/2002 Z. z.",
+      "delegation_quote": "Obsah a rozsah odbornej prípravy podľa odseku 2 písm. b) ustanoví všeobecne záväzným právnym predpisom ministerstvo.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation is limited to the 'obsah a rozsah' (content and scope) of the training, which § 2 and the annex cover. The decree goes further: it restricts who may provide the training (only accredited establishments), creates an examination commission and gives the ministry the power to appoint its chair, and limits applicants to a single repetition of the final examination. These are organisational and procedural rules and a limitation on applicants that the narrow delegation does not mention; § 8 ods. 9 (details on operating the distillery and on samples) does not cover them either. The requirement of successful completion in § 8 ods. 2 písm. b) supports an examination, which keeps the defect limited.",
+      "practical_consequence": "An applicant refused a further examination attempt, or a non-accredited training provider, could challenge the restriction (in proceedings on the distillery licence or on admission to training) and seek an Art. 144(2) referral. If the provisions lost effect, training by other providers and further examination attempts would have to be accepted, with negligible risk to public interests.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only § 8 and a few other delegations of Act 467/2002 were supplied. Whether § 3 or § 4 of the Act (licensing conditions referred to in § 8 ods. 2) say more about training providers or examinations could not be checked. The annex with the training content was not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

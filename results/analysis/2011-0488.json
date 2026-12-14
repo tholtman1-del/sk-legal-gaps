@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 488/2011 laying down details on principles and measures for protecting human health, drinking water sources, bees, game, aquatic and other non-target organisms, the environment and specific areas when using plant protection products: preference for low-risk products in specific areas (parks, school grounds, playgrounds), risk labelling categories for animals, birds, aquatic organisms, bees, beneficial arthropods and water sources, restrictions of use to protect bees (including the beekeeper's consent within 100 m of an apiary and conditions for aerial application), game and other animals, fish, and water protection zones, assessment of applications for use in Natura 2000 sites, and transposition of EU law.",
+  "basis_assessment": [
+    {
+      "citation": "§ 40 písm. e) zákona č. 405/2011 Z. z. o rastlinolekárskej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on principles and measures for the protection of human health, drinking water sources, bees, game, aquatic and other non-target organisms, the environment and specific areas when plant protection products are used.",
+      "notes": "Expressly covers protective measures, including restrictions on use, for each of the protected interests regulated in the decree."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 40 of Act 405/2011 was supplied; § 7 písm. g) of the Act (assessments by expert bodies) and the water and nature protection acts referred to were not. The restrictions in water protection zones (§ 6) were assessed as protective measures within § 40 písm. e); their consistency with the Water Act could not be checked. Annexes were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

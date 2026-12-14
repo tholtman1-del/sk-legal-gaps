@@ -1,0 +1,29 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture, Environment and Regional Development No. 419/2010 laying down details on preparing flood hazard and flood risk maps, paying the costs of their preparation, review and update, and proposing and depicting the extent of inundation areas: areas shown on maps, estimation of peak flows, modelling of maximum water levels, spatial data and geodetic systems, content and form of the maps, cross-border coordination, review and update of maps, and the proposal for an inundation area (occasions, criteria for the outer boundary, content, submission, publication, eligible costs and who bears them); transposition of Directive 2007/60/EC.",
+  "basis_assessment": [
+    {
+      "citation": "§ 50 ods. 2 písm. b) zákona č. 7/2010 Z. z. o ochrane pred povodňami",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture, Environment and Regional Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on preparing flood hazard and flood risk maps, on paying the costs of their preparation, review and update, and on proposing and depicting the extent of inundation areas on maps under §§ 6, 7 and 20 of the Act.",
+      "notes": "Covers §§ 1 to 8 ods. 6. The cost limb of the delegation ('o uhrádzaní výdavkov na ich vypracovanie, prehodnocovanie a aktualizáciu') refers grammatically to the maps; the inundation-area limb speaks only of 'navrhovaní a zobrazovaní'."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 8 ods. 8 and 9",
+      "regulation_quote": "Výdavky na vypracovanie a predloženie návrhu inundačného územia a) podľa odseku 1 písm. b) a c) hradí ten, kto podal podnet, b) podľa odseku 1 písm. d) hradí obstarávateľ územnoplánovacej dokumentácie. (9) Ak obvodný úrad životného prostredia alebo obec upraví vonkajšiu hranicu inundačného územia inak, ako navrhol správca vodohospodársky významných vodných tokov, uhradí správcovi vodohospodársky významných vodných tokov výdavky spojené s prepracovaním návrhu na určenie rozsahu inundačného územia.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 50 ods. 2 písm. b) zákona č. 7/2010 Z. z.",
+      "delegation_quote": "b) o vyhotovovaní máp povodňového ohrozenia a máp povodňového rizika, o uhrádzaní výdavkov na ich vypracovanie, prehodnocovanie a aktualizáciu a o navrhovaní a zobrazovaní rozsahu inundačného územia na mapách podľa § 6, 7 a 20,",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "§ 8 ods. 8 obliges whoever initiated an inundation-area proposal (under § 8 ods. 1 písm. c) a municipality, building authority, builder or any natural or legal person) and the procurer of planning documentation to pay the costs of preparing the proposal, and ods. 9 obliges district offices and municipalities to reimburse the river basin administrator if they depart from its proposal. The delegation authorises rules on payment of costs only for the flood hazard and flood risk maps ('ich vypracovanie, prehodnocovanie a aktualizáciu'); for inundation areas it covers only proposing and depicting them. Imposing payment obligations on private persons and municipalities requires a statutory basis (Art. 13(1)(a), and for municipalities Art. 71(1) principles). Unless § 20 of the Act (not supplied) itself allocates these costs, the provisions exceed the delegation.",
+      "practical_consequence": "A builder or municipality invoiced by the river basin administrator (Slovak Water Management Enterprise) for an inundation proposal could refuse payment and, in the ensuing civil or administrative dispute, the court could refer the question under Art. 144(2). If § 8 ods. 8 and 9 lost effect, the costs would remain with the administrator unless the Act provides otherwise. Financial stakes are moderate; flood protection itself is not impaired.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Only § 50 of Act 7/2010 was supplied; §§ 6, 7 and 20 of the Act, to which the delegation refers, were not. If § 20 allocates the costs of inundation-area proposals to the initiator or procurer, the finding falls away. The Water Act and geodesy legislation referred to were not supplied. The annex (transposed EU acts) was not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

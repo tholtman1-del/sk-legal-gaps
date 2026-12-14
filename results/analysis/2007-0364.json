@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 364/2007 on certification and testing of propagating material of cultivated plants: stages of certification (entry of seed crops, field inspection, sampling and quality testing), crops eligible for entry and their marking, criteria assessed at field inspection, sampling and testing according to Slovak technical standards and the ISTA rules, the certificate of recognition, applications for supplier certificates and the register of suppliers, and training and examination of persons to be authorised for field inspection, sampling and laboratory testing.",
+  "basis_assessment": [
+    {
+      "citation": "§ 10 písm. d) zákona č. 597/2006 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on carrying out certification and testing of propagating material of cultivated plants.",
+      "notes": "Covers §§ 2 to 5."
+    },
+    {
+      "citation": "§ 10 písm. e) zákona č. 597/2006 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the register of suppliers and the issue of certificates of professional competence of suppliers.",
+      "notes": "Covers § 6."
+    },
+    {
+      "citation": "§ 10 písm. f) zákona č. 597/2006 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on professional training and examination under § 4 písm. i) of the Act.",
+      "notes": "Covers § 7."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 10 and repeal clauses of Act 597/2006 were supplied; § 4 písm. i) and the Government Regulations on marketing of seed were not. § 5 ods. 1 to 3 make Slovak technical standards (STN) and the ISTA methodology binding by reference; § 5 ods. 3 (treatment, storage and transport of propagating material according to STN) arguably extends beyond 'uznávanie a skúšanie' but was treated as part of the certification regime and not flagged. Annexes were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

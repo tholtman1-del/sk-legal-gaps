@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 487/2011 on integrated pest management and its application: preventive and suppressive measures, monitoring of harmful organisms and information of users (§ 1), the principles of using plant protection products within integrated pest management (preference for non-chemical methods, selective products, resistance management) (§ 2), and transposition of EU law (Directive 2009/128/EC, Annex III).",
+  "basis_assessment": [
+    {
+      "citation": "§ 40 písm. d) zákona č. 405/2011 Z. z. o rastlinolekárskej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on integrated pest management and its application.",
+      "notes": "The decree's content corresponds exactly to the delegated subject matter."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 40 of Act 405/2011 was supplied; § 2 písm. f) of the Act, to which § 1 refers, and the transposition annex were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}

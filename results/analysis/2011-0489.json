@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture No. 489/2011 on conditions and procedures for registering and inspecting application equipment for plant protection products: application for entry of an equipment type in the list of registered types and its attachments, confirmation of entry, categories and content of the list, and the items checked during inspection of equipment in use; transposition of EU law (Directive 2009/128/EC, Annex II).",
+  "basis_assessment": [
+    {
+      "citation": "§ 40 písm. f) zákona č. 405/2011 Z. z. o rastlinolekárskej starostlivosti",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Agriculture and Rural Development)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on conditions and procedures for registration (evidencia) and inspections of application equipment.",
+      "notes": "Covers the whole decree."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 40 of Act 405/2011 was supplied; the statutory provisions on the list of equipment and on inspections (and § 6 on the authorised organisation) were not. Annexes were not supplied.",
+  "_meta": {"mode": "session", "batch": "A008"}
+}
