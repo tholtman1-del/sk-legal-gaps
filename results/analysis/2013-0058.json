@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government regulation under § 27a of Act No. 220/2004 Coll. setting the basic rates of the levy for permanent and temporary withdrawal and for unauthorised use of agricultural land (Annex 1), the list of the highest-quality agricultural land per cadastral area (Annex 2), surcharges and reductions of the rate, the method and due date of payment, and exemptions from the levy; it repeals Government Regulation No. 376/2008 Coll.",
+  "basis_assessment": [
+    {
+      "citation": "§ 27a zákona č. 220/2004 Z. z. v znení zákona č. 57/2013 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Basic rate of the levy for withdrawal and for unauthorised use of agricultural land, the list of the highest-quality agricultural land by BPEJ code per cadastral area, the amount of the levy, method of payment, due date and exemptions.",
+      "notes": "The version of § 27a cited (as amended by Act No. 57/2013 Coll.) took effect on 1 April 2013, the same day as the regulation; it had been promulgated before the regulation was adopted, so the cited basis existed when the regulation took effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only the enabling clauses of Act No. 220/2004 Coll. were supplied, not the substantive provisions on withdrawal, unauthorised use and the levy itself (e.g. who pays, decision of the land protection authority). I could not check whether the exemptions in § 4 or the payment rules in § 3 are consistent with any limits the act places on them; within the supplied text, § 1-4 fall squarely within the matters listed in § 27a (rate, list, amount, method of payment, due date, exemption). Annexes 1 and 2 were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

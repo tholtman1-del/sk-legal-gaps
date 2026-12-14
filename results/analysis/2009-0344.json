@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Comprehensive implementing decree of the Ministry of Agriculture to the Hunting Act No. 274/2009 Coll.: enclosure and pheasantry projects, hunting areas and localities, statutes of advisory boards and breeding councils, classification of hunting grounds and standard game stocks, trophy evaluation and breeding shows, hunting planning and records, age/sex structure and culling plans per species, feeding and baiting, the hunting exam, supplementary firearms exam, gamekeeper and higher hunting exams, hunting guard exam, hunting licence applications, hunting seasons, hunting dog exams, carcass tags and origin slips, transitional provisions and repeals.",
+  "basis_assessment": [
+    {
+      "citation": "§ 82 zákona č. 274/2009 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on (a) enclosure and pheasantry projects, (b) classification of hunting grounds, standard stocks, age/sex structure and breeding of game, (c) records of contracts, (d) breeding criteria and age culmination, (e) hunting areas and localities, breeding units, statutes of advisory boards and breeding councils, large-scale management, breeding shows, evaluation commissions, trophy documentation and point values, (f) hunting facilities, feed and feeding, baiting, (g) hunting guard training and exam, (h) hunting planning and qualified persons, (i) records, statistics and information system, (j) organisation, content, conduct and evaluation of hunting exams and qualification of lecturers and examiners, (k) content of the hunting licence and applications, hunting permits, (l) time, manner and conditions of hunting (§ 54-58), (m) special hunting methods, (n) dog exams and usable dogs, (o) carcass tags and origin slips.",
+      "notes": "A broad, letter-by-letter delegation; § 1 of the decree mirrors it. The decree's parts map onto letters (a)-(o)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 82 and § 24(4) of Act No. 274/2009 Coll. were supplied; the substantive sections the delegation refers to (§ 6-8, 18, 23, 26-27, 30-31, 50-58, 60-65) were not. Several provisions would need checking against them before any conclusion: (1) § 51 regulates the 'doplnková skúška' for firearms competence (groups D, E, F), including a member appointed by the police directorate and a clause that the commission's decision 'je konečné a nepripúšťa sa proti nemu žiadny opravný prostriedok'; whether this rests on Act No. 274/2009 Coll. or on Act No. 190/2003 Coll. on firearms (and the Interior Ministry's Decree No. 555/2003 Coll.) cannot be decided without those texts. (2) § 46(5) lets the Chamber's presidium strike an examiner off the list and states 'Proti takému rozhodnutiu prezídia komory sa nemožno odvolať'; the exclusion of an internal appeal by decree goes beyond 'kvalifikácii ... členov skúšobnej komisie' unless the act or the Chamber's statute provides for it; judicial review is not excluded by this wording. (3) § 73(3) and (6) leave the exam rules for hunting dogs to rules issued by the Chamber; this is unproblematic if the act gives the Chamber that competence, which I could not verify. (4) § 29(6) allows hunting young wild boar all year 'bez schváleného plánu chovu a lovu' in small-game areas; whether the act allows such an exception to planning cannot be checked. (5) Exam-cost provisions (§ 40(5), § 44(4), § 52(4), § 61(3)) are treated as details of organising exams under § 82(j). Given that most of these are plausibly covered by the act's own provisions, I make no finding. Annexes and formulas (§ 25(6), (8)) were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development implementing Act No. 387/2013 Coll. on auxiliary plant protection products: application forms and content for authorisation, mutual recognition, changes, transfer, parallel trade, research permits and emergency placing on the market; content of decisions and labels; efficacy trials and deadlines; hazard labelling for animals, birds, aquatic organisms, bees, beneficial arthropods and water resources; use restrictions protecting bees, animals, aquatic life and water sources; Natura 2000 assessment; aerial application; records and reporting; storage, dilution, mixing, packaging waste and cleaning of equipment.",
+  "basis_assessment": [
+    {
+      "citation": "§ 30 zákona č. 387/2013 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva a rozvoja vidieka)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "(a) conditions, procedures and deadlines for authorisation, changes, mutual recognition, transfer, parallel trade, research permits, § 18 permits, repackaging, applications, dossiers, data owner's consent and content of decisions; (b) label content and format; (c) efficacy trials; (d) risk labelling for animals, birds, aquatic organisms, bees, beneficial arthropods and water resources; (e) principles and measures to protect health, animals, environment, non-target organisms and specific areas during use; (f) aerial application and its map material and plan; (g) records and reporting, storage, handling, dilution and mixing, packaging and residues, tank mixtures and cleaning of equipment.",
+      "notes": "In force from 1 January 2014, the same day as the decree. Each section of the decree corresponds to one of letters (a)-(g)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 30 of Act No. 387/2013 Coll. was supplied; the provisions it refers to (§ 6, 10-15, 18, 22-23) and Decree No. 29/2005 Coll. on water protection zones were not. The use restrictions in § 9-12 (e.g. bans on use near bees, on pastures, in water protection zones) and the storage requirements in § 16 impose duties on users, but they fall squarely within the express delegations in § 30(e) ('zásady a opatrenia na ochranu zdravia ľudí, zvierat, životného prostredia, necieľových organizmov a osobitných oblastí') and § 30(g). § 16(2) refers to technical standard STN 46 5891; whether that makes the standard binding was not assessed. Annexes were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

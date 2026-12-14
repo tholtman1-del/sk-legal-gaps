@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development setting the social value (spoločenská hodnota) of game species (annex) and percentage increases for pregnant females, killing out of season or by prohibited methods, trophy animals suitable for breeding and animals killed in protected areas; no social value is determined for game lawfully hunted.",
+  "basis_assessment": [
+    {
+      "citation": "§ 82 ods. 2 zákona č. 274/2009 Z. z. v znení zákona č. 115/2013 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo (pôdohospodárstva a rozvoja vidieka)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "'Ministerstvo všeobecne záväzným právnym predpisom určí spoločenskú hodnotu poľovnej zveri.'",
+      "notes": "§ 82(2) was inserted by Act No. 115/2013 Coll. and is absent in the version of 1 October 2013 but present from 1 January 2014. The decree was signed on 2 December 2013, after the amending act was promulgated, and took effect on 1 January 2014, the same day as the delegation. Adopting an implementing decree under a promulgated delegation that becomes effective simultaneously is accepted practice and is not a gap."
+    }
+  ],
+  "findings": [],
+  "limitations": "The annex with the values was not supplied. The provisions of Act No. 274/2009 Coll. that use the social value (e.g. compensation for unlawfully killed game) were not supplied, so I could not check whether the surcharges in § 2 are consistent with how the act applies the value; setting differentiated values by circumstances is a reasonable reading of 'určí spoločenskú hodnotu'.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

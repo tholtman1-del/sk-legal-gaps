@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development specifying the related data (price, fat and protein content, supplier identification, country of production) that the first purchaser of raw milk must report to the paying agency together with the data under § 10(1)(x) of Act No. 280/2017 Coll., and the structure, form and deadline (electronically, by the 15th of the following month, per annex form) for reporting data under § 19(2) of the act.",
+  "basis_assessment": [
+    {
+      "citation": "§ 39 ods. 2 zákona č. 280/2017 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo pôdohospodárstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "(a) data related to the data under § 10(1)(x) that the first purchaser must report to the paying agency together with them; (b) the structure, form and time of reporting the data under § 19(2).",
+      "notes": "§ 1 of the decree implements letter (a), § 2 implements letter (b). The delegation itself states the reporting duty ('ktoré je prvonákupca povinný ... nahlasovať'), so the decree only specifies its content."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 10(1)(x) and § 19(2) of Act No. 280/2017 Coll. were not supplied, so I could not compare the listed data with the statutory core data; the items listed in § 1 (price, fat, protein, supplier, country of origin) are naturally 'related' data for raw milk deliveries. The annex form was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

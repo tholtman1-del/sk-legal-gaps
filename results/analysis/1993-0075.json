@@ -1,0 +1,35 @@
+{
+  "regulation_summary": "Government regulation of 1993 on the procedure for claiming and settling restitution claims to agricultural property: compensation for land not returned is provided by the state through the Slovak Land Fund by transfer of property or securities; the Fund takes over obligations from compensation agreements of state enterprises privatised to it, becomes the obliged person where restitution of real estate had not been decided before the privatisation project was approved, and assesses demands for cash compensation.",
+  "basis_assessment": [
+    {
+      "citation": "zákon č. 229/1991 Zb. (whole act)",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky (Art. 120(1) Constitution; § 16(1) and § 19(4) contain specific delegations to the Government)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Implementation of the act generally under Art. 120(1); specifically § 16(1): amount of cash compensation for land not returned; § 19(4): financial settlement for temporary lease in land consolidation.",
+      "notes": "A government regulation may implement a statute without a specific delegation, provided it stays within the statute."
+    },
+    {
+      "citation": "zákon SNR č. 330/1991 Zb. (whole act)",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky (§ 41(2))",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "§ 41(2): 'Podrobnejšiu úpravu postupu pri uplatňovaní nárokov podľa odseku 1 môže vydať vláda Slovenskej republiky nariadením; môže určiť úlohy pozemkového fondu v týchto veciach.'",
+      "notes": "This is the closest specific basis for the regulation as a whole (procedure for claims and tasks of the Land Fund); footnote 4 of the regulation refers to it. § 41(1) itself was not supplied."
+    },
+    {
+      "citation": "zákon č. 92/1991 Zb. (whole act)",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky (Art. 120(1))",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "General implementation; the only specific delegation supplied (§ 46(2)) concerns vouchers and is not relevant.",
+      "notes": "Relevant for the interplay of restitution with privatisation projects (§ 2 of the regulation)."
+    }
+  ],
+  "findings": [],
+  "limitations": "The substantive provisions on which the regulation turns were not supplied: § 41(1) of Act No. 330/1991 Coll. (the claims whose procedure § 41(2) lets the Government regulate), § 16(4)-(5) and § 20 of Act No. 229/1991 Coll., and § 3(2)-(3) and § 15(1) of Act No. 92/1991 Coll. Two provisions would deserve a check against those texts: § 2(3), which makes the Land Fund 'prípadne ďalší nadobúdateľ podľa privatizačného projektu' an obliged person, and § 2(4), which disapplies the statutory rule on compensation by the National Property Fund ('sa nepoužijú ustanovenia osobitného predpisu14) o náhrade poskytovanej Fondom národného majetku'). If § 3(2)-(3) of Act No. 92/1991 Coll. did not itself provide for these consequences, a government regulation could not set them; but footnote 13 suggests § 2(3) restates § 3(2) of that act, and without the statutory text I cannot decide, so no finding is made.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

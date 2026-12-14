@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government regulation setting the remuneration of private veterinarians for performing State veterinary activities: a flat fee per act by animal species and activity (annex 1), an hourly rate of SKK 200 payable in specified cases (annex 2), billing per quarter hour, and reimbursement of travel costs, biologicals and material; it repeals Government Regulation No. 252/2004 Coll.",
+  "basis_assessment": [
+    {
+      "citation": "§ 13 ods. 3 zákona č. 39/2007 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "'Výšku úhrady za vykonanie štátnych veterinárnych činností súkromnými veterinárnymi lekármi'",
+      "notes": "Identical in the versions of 1 February 2007 and 1 April 2008. Setting the components (flat fee, hourly rate, expenses) is a way of setting the amount of remuneration."
+    }
+  ],
+  "findings": [],
+  "limitations": "The contractual framework under § 13(2)(a) and § 10 of Act No. 39/2007 Coll. was not fully supplied; I assume that reimbursement of expenses (§ 4) is part of the 'úhrada' the Government may set. The annexes with the amounts were not supplied. The SKK amount was later converted to euro by general changeover rules, which is not a basis issue.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

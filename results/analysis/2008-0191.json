@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture setting details of the special qualification requirement (training of at least 40 hours by an accredited institution within six months of appointment, written and oral exam before a five-member commission appointed by the minister, one resit) for civil servants of the ministry, the Ministry of Defence and regional and district forest offices who perform state administration of forestry and, according to § 1, also of hunting, forest reproductive material, plant health care, land communities, plant variety registration and marketing of propagating material.",
+  "basis_assessment": [
+    {
+      "citation": "§ 66 písm. l) zákona č. 326/2005 Z. z. v znení zákona č. 360/2007 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on the special qualification requirement, the procedure for obtaining it and the exam (§ 57(9) of the Forest Act).",
+      "notes": "The delegation is tied to § 57(9) of Act No. 326/2005 Coll., i.e. to the qualification of persons performing state administration of forestry under that act. § 57(9) itself was not supplied."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 1 (with § 2 and § 3(3))",
+      "regulation_quote": "štátnych zamestnancov ministerstva, Ministerstva obrany Slovenskej republiky, krajského lesného úradu a obvodného lesného úradu, ktorí vykonávajú štátnu správu lesného hospodárstva1) a štátnu správu na úseku poľovníctva, lesného reprodukčného materiálu, rastlinolekárskej starostlivosti, pozemkových spoločenstiev, registrácie odrôd pestovaných rastlín a uvádzania množiteľského materiálu pestovaných rastlín na trh",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 66 písm. l) zákona č. 326/2005 Z. z.",
+      "delegation_quote": "l) osobitnom kvalifikačnom predpoklade, postupe na jeho získanie a skúške (§ 57 ods. 9).",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation lets the ministry set details of the special qualification requirement referred to in § 57(9) of the Forest Act, which by its placement and the decree's own title concerns the performance of 'štátnej správy lesného hospodárstva'. § 1 of the decree, however, extends the requirement (training within six months, exam, one resit) to civil servants performing state administration under other statutes - hunting, plant health care, land communities, plant variety registration and marketing of propagating material - which are governed by separate acts not cited in the opening formula and not mentioned in § 66(l). A decree may only give 'podrobnosti' of the statutory qualification requirement; it cannot widen the circle of persons to whom the statutory requirement applies. Unless § 57(9) itself (or another act) extends the requirement to these other agendas, the extension lacks statutory basis. The footnote to § 1 refers only to the forest reproductive material act and to the forestry administration sections of the Forest Act, which supports the reading that the other agendas are not covered.",
+      "practical_consequence": "Affected are civil servants in the ministry and forest offices who handle non-forestry agendas and are required to undergo training and pass the exam; failure to meet a qualification requirement can affect their civil-service status. An affected civil servant could contest a measure based on the requirement in proceedings before the service authority and then in court, and the court could refer the question under Art. 144(2); the Constitutional Court would likely limit the provision to forestry administration if no statutory basis for the other agendas exists. In practice the risk is low, since the exam is a professional training requirement rather than a burden on the public.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "§ 57(9) of Act No. 326/2005 Coll. (as amended by Act No. 360/2007 Coll.) was not supplied, nor the acts on hunting, plant health care, land communities, plant varieties and propagating material in force in 2008. If § 57(9) itself defines the special qualification requirement for all employees of forest offices and the ministry regardless of agenda, or if those other acts refer to it, the finding falls away; hence the low confidence. The annex (scope of training and exam) was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

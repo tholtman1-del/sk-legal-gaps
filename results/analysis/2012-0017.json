@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on identification and registration of pigs: marking by tattoo or plastic ear tag, holding registration numbers and codes, ear-tag specifications, marking of imported pigs, removal of tags, registration and closure of holdings, central register content, monthly reporting of changes, movement documents within seven days, and the on-farm register; it repeals Decree No. 407/2007 Coll.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 písm. g) zákona č. 39/2007 Z. z. v znení zákona č. 342/2011 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva a rozvoja vidieka)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on identification and registration of farm animals and pets under § 19.",
+      "notes": "Version of 1 November 2011 supplied. § 19(10) of the act contains a parallel delegation on the same subject."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 19 of Act No. 39/2007 Coll. and Directive 2008/71/EC on pig identification were not supplied. The keeper's deadlines (monthly reports, seven-day movement documents, 48-hour register entries) and the requirement of the previous owner's consent on a change of holding owner (§ 7(4)) are treated as details of identification and registration duties set in § 19; the consent requirement is unusual but concerns only the documentation for registration. Annexes were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

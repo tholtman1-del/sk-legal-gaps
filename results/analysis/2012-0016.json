@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on identification and registration of equine animals: passport application, marking at the time of issue, duplicates, return of passports, branding as an alternative identification for certain breeds, registration of holdings and animals in the central register, content of the holding register, and notification of changes within 14 days; it repeals Decree No. 42/2010 Coll.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 písm. g) zákona č. 39/2007 Z. z. v znení zákona č. 342/2011 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva a rozvoja vidieka)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on identification and registration of farm animals and pets under § 19.",
+      "notes": "Version of 1 November 2011 supplied. The same subject is also delegated by § 19(10) of the act ('Podrobnosti o identifikácii a registrácii zvierat ... ustanoví ... ministerstvo')."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 19 of Act No. 39/2007 Coll., which sets the keeper's identification and registration duties, was not supplied; the 14-day deadlines and the content of the holding register are treated as details of those duties. Commission Regulation (EC) No 504/2008, to which the decree refers, was not supplied. Annexes were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

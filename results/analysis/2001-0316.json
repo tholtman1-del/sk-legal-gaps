@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Government regulation of 2001 listing the pre-accession rural development programmes prepared with the European Commission and co-financed by the State (investment in farms, processing and marketing, producer organisations, diversification, forestry, agri-environment pilots, land consolidation, human resources, technical assistance), the eligible investments and project size limits in each, and the State's share of financing.",
+  "basis_assessment": [
+    {
+      "citation": "§ 1 ods. 4 zákona č. 240/1998 Z. z. v znení zákona č. 361/2000 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "'Rozvojové programy a rozsah ich financovania ustanoví nariadenie vlády Slovenskej republiky' - the development programmes (defined in § 1(3) as those prepared with the competent EU body and co-financed by the State) and the extent of their financing.",
+      "notes": "Valid when the regulation was issued and took effect (version of 1 May 2001). According to the automatic check, Act No. 240/1998 Coll. was repealed by Act No. 473/2003 Coll. with effect from 1 January 2004, and no transitional clause preserving it was found."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "whole regulation (§ 1-11)",
+      "regulation_quote": "Vláda Slovenskej republiky podľa § 1 ods. 4 zákona č. 240/1998 Z. z. o poľnohospodárstve ... nariaďuje",
+      "gap_type": "BASIS_LATER_REPEALED",
+      "closest_delegation": "§ 1 ods. 4 zákona č. 240/1998 Z. z.",
+      "delegation_quote": "Rozvojové programy a rozsah ich financovania ustanoví nariadenie vlády Slovenskej republiky.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "In substance every provision of the regulation (the list of programmes in § 1, the supported investments and per-project limits in § 2-10, the State's financing share in § 11) is within § 1(4) of Act No. 240/1998 Coll., so there was no gap when it was adopted. However, the regulation is recorded as still in force, while the act containing its only basis ended on 31 December 2003 (repealed by Act No. 473/2003 Coll.), and the supplied material shows no transitional provision or successor delegation for these programmes. The regulation therefore survives only formally, without an enabling provision. It concerns SAPARD-era pre-accession programmes that ended with EU accession, so it is spent rather than operative.",
+      "practical_consequence": "Practically nil: the programmes are closed and no one is likely to claim support on the basis of this regulation today. The defect is a matter of legal hygiene: the Government could formally repeal the regulation (or it could be declared obsolete in a clean-up of the legal order). A petition under Art. 130 or a referral under Art. 144(2) is very unlikely because there is no live dispute.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "The text of Act No. 473/2003 Coll. and any transitional or successor provisions were not supplied, so I relied on the automatic check for the repeal of Act No. 240/1998 Coll.; if a later act preserved or replaced the delegation for these programmes, the finding would fall away. The substantive content of the regulation was not checked against EU programming documents (SAPARD), which were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture on marking trees for felling, written consent to felling, timber marks (ciacha) and other permitted marks and their registration with district forest offices, marking of felled timber at the latest at the haulage point, documents of timber origin and records of those documents.",
+  "basis_assessment": [
+    {
+      "citation": "§ 66 písm. d) zákona č. 326/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on marking of felling and written consent for it (§ 23(1)), the timber mark and other permitted marks and their registration, marking of felled timber (§ 23(4)), marking procedure with harvester technology, documents of origin of timber and their proof, keeping records and retaining documents of origin by persons transporting, storing and processing timber (§ 24(1) and (4)).",
+      "notes": "Identical in the versions of 1 September 2005 and 1 June 2006. Each part of the decree (§ 2-7) maps onto an element of letter (d)."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 23 and § 24 of Act No. 326/2005 Coll. were not supplied, so I could not verify that the decree's rules on who registers marks (§ 4(6)-(7)) and on the retention of the consent until the end of the plan (§ 3(1)) are consistent with them; they are procedural details expressly within 'ciache, iných povolených označeniach a ich registrácii' and 'písomnom súhlase na jej realizáciu'. Annexes (forms) were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}

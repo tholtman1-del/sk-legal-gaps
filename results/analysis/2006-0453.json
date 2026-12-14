@@ -1,0 +1,43 @@
+{
+  "regulation_summary": "Decree of the Ministry of Agriculture on forest management planning and forest protection: subcategories of protection forests and special-purpose forests and criteria and procedure for their declaration, emission-threat zones, forest form, silvicultural systems and their forms (including maximum clear-cut sizes), forest reconstruction, criteria for a secured stand, spatial division, temporal and felling regulation, stages of forest management planning, content, preparation, approval, early renewal, change and adjustment of forest management plans, control of plan fulfilment, national forest inventory and monitoring, and protection measures against abiotic factors, insects, game, emissions and fire.",
+  "basis_assessment": [
+    {
+      "citation": "§ 66 písm. b) zákona č. 326/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Categorisation of forests and subcategories, criteria and conditions for declaring protection and special-purpose forests, principles, records and submission of proposals (§ 13, 14, 16), emission-threat zones (§ 28).",
+      "notes": "Implemented by § 2-18."
+    },
+    {
+      "citation": "§ 66 písm. c) zákona č. 326/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Determination of forest form (§ 17), division and use of silvicultural systems and their forms (§ 18), reconstruction (§ 19), criteria for a secured stand (§ 20(7)).",
+      "notes": "Implemented by § 19-26. Cited in the opening formula; its text was supplied within the enclosing § 66."
+    },
+    {
+      "citation": "§ 66 písm. e) zákona č. 326/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Forest regions, spatial division, temporal and felling regulation (§ 39), carrying out forest management planning, preparation and approval of plans (§ 41), early renewal, change and adjustment of plans (§ 43), plan control (§ 62(1)), national forest inventory and monitoring (§ 46), information system.",
+      "notes": "Implemented by § 27-40."
+    },
+    {
+      "citation": "§ 66 písm. h) zákona č. 326/2005 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (pôdohospodárstva)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Principles of forest protection against emissions, abiotic and biotic harmful agents, and forest protection measures including fire protection (§ 28).",
+      "notes": "Implemented by § 41-46."
+    }
+  ],
+  "findings": [],
+  "limitations": "Only § 66 of Act No. 326/2005 Coll. was supplied; the substantive sections it refers to (§ 13-20, 28, 39-46) were not. Provisions that set concrete duties or deadlines - e.g. the processing deadline for windthrow by 31 May/30 June in § 43(3), the clear-cut size limits in § 20(1), the deadlines in § 17(4), § 27(3) and § 35, and the stopping of declaration proceedings in § 17(6) - are read as details of the delegated subjects (silvicultural systems, plan procedure, protection measures); I could not check them against the corresponding statutory provisions. § 43(4) refers to technical standards (STN) for measures against specific pests; whether those standards are thereby made binding is a separate question not assessed here. Annexes were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A007"
+  }
+}
