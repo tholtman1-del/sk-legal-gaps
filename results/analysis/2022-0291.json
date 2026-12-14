@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services laying down operating conditions for amateur radio stations: definitions, licence-related rules (CEPT licences, duplicates, list of operators), who may operate a station, call-sign use, prohibited transmission content, emergency traffic and drills, portable/mobile operation, a station log and a 500-contact/one-year precondition for the class E examination, technical transmission parameters (frequency stability, bandwidth, radio-orienteering transmitters), and call-sign issuance.",
+ "basis_assessment": [
+  {
+   "citation": "§ 52 ods. 9 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "technické a prevádzkové podmienky amatérskej stanice",
+   "notes": "Express delegation to the issuer. It covers rules on how amateur stations are operated (who operates under which call sign, content and identification of transmissions, technical parameters, call signs, log-keeping). It does not cover the conditions of access to the examination of special professional competence, which § 52(3), (4) and (7) govern separately."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 8 (first sentence)",
+   "regulation_quote": "Podmienkou vykonania skúšky osobitnej odbornej spôsobilosti operátora amatérskych staníc triedy E je mať uskutočnených najmenej 500 spojení a takúto skúšku možno vykonať najskôr rok po získaní osvedčenia triedy N.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 52 ods. 9 zákona č. 452/2021 Z. z. (cited); § 52 ods. 7 (uncited)",
+   "delegation_quote": "„Technické a prevádzkové podmienky amatérskej stanice ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“ (§ 52 ods. 9); „Podrobnosti ... o prílohách k žiadosti podľa odseku 3, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“ (§ 52 ods. 7); „Žiadosť ... môže podať a skúšku odbornej spôsobilosti môže vykonať len osoba, ktorá dovŕšila 15 rokov veku, a ak ide o obsluhu amatérskej stanice, len osoba, ktorá dovŕšila 14 rokov veku.“ (§ 52 ods. 4)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 8 sets two admission conditions for the class E examination: at least 500 completed contacts and a waiting period of at least one year after obtaining the class N certificate. These are not operating conditions of a station but conditions of access to the special professional competence examination, which the statute regulates itself in § 52(4) (only an age limit) and § 52(1)-(3). The cited § 52(9) covers 'technické a prevádzkové podmienky amatérskej stanice' and does not reach admission to the examination. The uncited § 52(7) is addressed to the same issuer but covers details of attachments to the application, the content, scope and course of the examination and the certificates; a minimum-experience requirement and a waiting period restrict who may sit the examination beyond the statutory age condition, which goes beyond 'podrobnosti' of the content or course of the exam. A log-book could at most be an attachment under § 52(7), but the substantive 500-contact and one-year conditions are new restrictions without a clear statutory basis. Since the condition also limits access to the class E certificate (and thus to wider operating rights), Art. 13(1)(a) Constitution is engaged.",
+   "practical_consequence": "Holders of class N certificates who apply for the class E examination before one year has passed or with fewer than 500 logged contacts may be refused admission by the Authority. An affected applicant could challenge the refusal in administrative court proceedings, where the court could refer § 8 to the Constitutional Court under Art. 144(2); a petition under Art. 130 (e.g. by 30 MPs or the Ombudsman) is also possible. The likely outcome, if the Court agreed, would be loss of effect of the admission conditions in § 8 under Art. 125(3); the Authority could then reinstate them only by a statutory amendment. Practical harm is limited to delayed access to a hobby licence class.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 52 of Act 452/2021 and the list of enabling clauses were supplied; § 35 (individual frequency authorisations) and any statutory provisions on licence classes were not supplied, so it cannot be excluded that some other statutory provision anchors operator classes and experience requirements. The annexes (technical tables, call-sign allocation) were not included.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

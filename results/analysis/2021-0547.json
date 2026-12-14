@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Investments, Regional Development and Informatisation on the electronisation of public administration agendas: principles for creating and changing e-services and user interfaces, the required procedures (user research, user-journey mapping, information architecture, prototype testing, usability testing with minimum scores, API creation and testing, user feedback collection), organisational and process requirements for administrators with IT running costs of at least EUR 2 million a year (user-experience roles, annual report), and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 písm. c) zákona č. 95/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo investícií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o zabezpečení organizačných podmienok a procesných podmienok podľa § 14 ods. 5",
+   "notes": "Express delegation to the issuer (version 20211105); covers § 12 and the deadline in § 13(1)."
+  },
+  {
+   "citation": "§ 31 písm. j) zákona č. 95/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo investícií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "spôsob a postupy pri elektronizácii agendy verejnej správy orgánu riadenia na účely zabezpečenia riadneho výkonu poskytovania služieb verejnej správy, služieb vo verejnom záujme a verejných služieb a riadnej prevádzky informačných technológií verejnej správy",
+   "notes": "Covers §§ 3-11 and § 13(2). All duties fall on public-administration bodies (orgány riadenia, správcovia) and the central portal administrator; no duties are imposed on private persons."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 9, 13 and 14 of Act 95/2019 and the referenced decrees 78/2020 and 85/2020 were not supplied. Annexes 1-3 (API design, usability scale, feedback form) were not included.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

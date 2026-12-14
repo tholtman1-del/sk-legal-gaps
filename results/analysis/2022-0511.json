@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Investments, Regional Development and Informatisation laying down recognised methods of authorising an electronic submission (advanced electronic signature based on a qualified certificate on an official authenticator issued before 20 June 2021, or on another device), excluding their use where an officially certified handwritten signature is required and limiting their use to e-services designated by the public authority under § 23(10) of the e-Government Act.",
+ "basis_assessment": [
+  {
+   "citation": "§ 59 písm. j) zákona č. 305/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo investícií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "uznané spôsoby autorizácie podľa § 23 ods. 2",
+   "notes": "Valid express delegation to the issuer at issue and entry into force. The automatic check shows it was later renumbered as § 59 ods. 2 písm. a) and reworded ('uznaných spôsoboch autorizácie a o ich použití'), so the delegation survives; no BASIS_LATER_REPEALED issue."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 23 of Act 305/2013 (in particular § 23(2) and (10)) was not supplied, so the conditions of use in § 1(2)-(3) (exclusion of submissions requiring an officially certified signature; use only within e-services designated by the authority) could only be checked against the delegation wording; they appear to define the scope of the recognised methods rather than add new obligations.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

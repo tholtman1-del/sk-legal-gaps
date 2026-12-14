@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Postal Regulatory Office on the determination of an unfair financial burden, the formula for calculating the net cost of the universal postal service, the assessment of cost efficiency, revenues and market advantage, the form and supporting documents for the net-cost statement, and the calculation of postal undertakings' contributions to the compensation fund (details in Annexes 1-5).",
+ "basis_assessment": [
+  {
+   "citation": "§ 68 ods. 1 zákona č. 324/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Poštový regulačný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "(a) formula for net costs and determination of unfair financial burden under § 57; (b) model form for the statement under § 57(2) and supporting documents; (c) assessment of cost efficiency, revenues and market advantage under § 56(2); (d) details of calculating postal undertakings' contributions to the compensation fund.",
+   "notes": "Each part of the decree (§§ 2-5) maps directly onto letters (a)-(d). § 4(1) deadline of 31 August restates § 57(2) of the Act; § 3(1) refers to the accounts kept under § 54 of the Act."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes (Nos. 1-5), which contain the substantive criteria, formula, form, list of supporting documents and contribution calculation, were not included in the supplied text, so their content could not be checked against the delegation. §§ 56-58 of Act 324/2011 were supplied only in part (§ 57(2)).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

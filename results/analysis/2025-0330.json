@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation establishing the national frequency spectrum table (set out in the annex), repealing Government Regulation 287/2024 with effect from 1 January 2026. Metadata indicate it has since been repealed by 274/2026.",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 ods. 2 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "národná tabuľka frekvenčného spektra, ktorá obsahuje najmä frekvenčné pásma vymedzené pre jednotlivé rádiokomunikačné služby na civilné účely a vojenské účely",
+   "notes": "Express delegation to the Government, present in the versions in force at issue (20251112) and at entry into force (20260101). The body of the regulation only adopts the annex and repeals the predecessor regulation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex containing the table itself was not included in the supplied text, so its content could not be checked. The metadata state the regulation was repealed by 274/2026; the repealing act was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

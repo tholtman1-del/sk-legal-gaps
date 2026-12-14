@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services on number portability: definitions, portable geographic and non-geographic number ranges, post-termination porting period, exchange of data between local ported-number databases, the porting procedure (application content, deadlines, verification and refusal, activation, failed activation and return, remote porting, return of numbers ported against the subscriber's will) and compensation amounts and procedure for delayed porting or porting against the subscriber's will.",
+ "basis_assessment": [
+  {
+   "citation": "§ 88 ods. 17 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti týkajúce sa (a) prenositeľnosti čísla, (b) zmluvy o prenesení čísla, (c) administratívneho postupu prenášania čísla, (d) informácií pre koncového užívateľa, (e) požiadaviek na prenesenie a vzdialený prístup, (f) informácií podľa ods. 10, (g) kompenzácie podľa ods. 14",
+   "notes": "Broad express delegation to the issuer covering §§ 1-7. 'Podrobnosti' must, however, respect the statutory allocation of duties in § 88, in particular § 88(14), which makes the undertaking that caused the delay or wrongful port liable for compensation."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 7 ods. 3",
+   "regulation_quote": "„Ak dôjde k oneskorenému ukončeniu procesu prenosu čísla, účastník môže požiadať o kompenzáciu prijímajúci podnik. Ak je počas procesu prenosu čísla spôsobené, že číslo je prenesené oneskorene alebo nedostupnosť služby ... trvá dlhšie ako jeden pracovný deň, poskytne sa účastníkovi kompenzácia do 60 dní od doručenia žiadosti o kompenzáciu, ktorú vyplatí účastníkovi prijímajúci podnik spôsobom uvedeným v žiadosti.“",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 88 ods. 17 písm. g) zákona č. 452/2021 Z. z.",
+   "delegation_quote": "„Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa ... g) kompenzácie podľa odseku 14.“; § 88 ods. 14: „Podnik, ktorý počas procesu prenášania čísla spôsobil, že číslo bolo aktivované oneskorene alebo bolo prenesené k inému podniku proti vôli účastníka ... je povinný poskytnúť účastníkovi kompenzáciu“",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute places the compensation duty on the undertaking that caused the delay ('Podnik, ktorý ... spôsobil'). § 7(3) of the decree directs every claim for delayed porting to the receiving undertaking and obliges it to pay ('vyplatí účastníkovi prijímajúci podnik'), regardless of whether the delay was caused by the donor undertaking or by a network operator under § 88(12), and provides no recourse mechanism between undertakings (unlike § 7(4) for porting against the subscriber's will, which follows the statutory causation rule). A delegation to lay down 'podrobnosti' of compensation under § 88(14) covers amounts, procedure and deadlines, but not a reallocation of the statutory liability to an undertaking that did not cause the delay. The provision therefore departs from § 88(14).",
+   "practical_consequence": "Receiving undertakings may be required by subscribers, and by the Authority in supervision, to pay compensation (10-20 EUR per day) for delays caused by donor undertakings. A receiving undertaking refusing payment or sanctioned for non-payment could invoke the statute in civil or administrative proceedings and ask the court to refer § 7(3) under Art. 144(2); the likely outcome is that liability follows § 88(14). Subscribers are not harmed (they can claim against the causing undertaking directly under the statute), but the allocation of costs between operators is distorted.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "§ 86 of Act 452/2021 (referred to as a refusal ground in § 6(6)) and § 84 were not supplied. It is possible that the receiving undertaking was intended as a paying agent, with recourse under inter-operator agreements, which the decree does not mention.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

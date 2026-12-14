@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services setting accessibility requirements for publicly available electronic communications services for persons with disabilities (terminal equipment, accessible information, websites and apps, support services; real-time text and total conversation) and the criteria for assessing a disproportionate burden on the service provider (transposing the European Accessibility Act requirements).",
+ "basis_assessment": [
+  {
+   "citation": "§ 82 ods. 5 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o požiadavkách na rovnocenný prístup koncových užívateľov so zdravotným postihnutím k službám, o požiadavkách na prístupnosť služieb pre osoby so zdravotným postihnutím a kritériách neprimeranej záťaže podniku",
+   "notes": "Express delegation to the issuer in force at issue and entry into force. §§ 2-3 are accessibility requirements and § 4 the disproportionate-burden criteria, both expressly named in the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 83a of Act 452/2021, to which § 1 refers as the source of the accessibility duty, was not supplied; nor was Directive (EU) 2019/882. Act 95/2019 is referred to only for web accessibility standards.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation transposing Art. 113 and Annex XI of Directive (EU) 2018/1972: car radios integrated in new M-category vehicles must receive analogue and digital terrestrial radio; consumer digital TV equipment must support the common European scrambling algorithm and display free-to-air signals; digital TV sets over 30 cm must have an open interface socket. Repeals Government Regulation 26/2005.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 2 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o interoperabilite autorádií a koncových zariadení určených na príjem digitálneho televízneho signálu",
+   "notes": "Express delegation to the Government. Each of §§ 1-3 sets interoperability requirements for exactly the two equipment categories named. Although framed as 'podrobnosti', a Government regulation under Art. 120(1) needs no specific delegation and the requirements are the directive's interoperability requirements that § 95(2) plainly envisages; the regulation also transposes EU law (Art. 120(2))."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 452/2021 was supplied only in the enabling clauses; any substantive statutory provision on interoperability (and on market-surveillance sanctions) was not supplied. Directive (EU) 2018/1972 Annex XI was not supplied, but the regulation's wording tracks it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

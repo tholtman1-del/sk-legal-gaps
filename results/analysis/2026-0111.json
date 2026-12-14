@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport, issued in cooperation with the National Security Authority, laying down sectoral cybersecurity measures for rail transport (Annex 1) and road transport (Annex 2).",
+ "basis_assessment": [
+  {
+   "citation": "§ 32 ods. 2 zákona č. 69/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ústredný orgán (central state administration body competent for the sector) in cooperation with the National Security Authority",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "sektorové bezpečnostné opatrenia v rozsahu pôsobnosti ústredného orgánu podľa prílohy č. 1 alebo prílohy č. 2 zákona, v súlade s bezpečnostnými štandardmi",
+   "notes": "Express delegation; the Ministry of Transport is the central body for transport sectors and the opening formula records cooperation with the National Security Authority. Rail and road transport fall within its competence."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes containing the measures, and Annexes 1-2 of Act 69/2018 listing the sectors and the competent central bodies, were not supplied; whether rail and road transport are listed with the Ministry of Transport as central body was assumed from its general competence.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

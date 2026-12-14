@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services setting the minimum technical equipment of training centres recognised for GMDSS practical training on non-compulsorily equipped vessels (VHF DSC radios, interconnection box, GPS, power supply, portable GMDSS radio, EPIRB and SART training dummies) and the required content of the description of the practical training plan (identification, skills, at least 10 hours, maximum number of participants, materials).",
+ "basis_assessment": [
+  {
+   "citation": "§ 52a ods. 1 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o postupe a spôsobe uznávania školiaceho strediska, rozsah povinného technického vybavenia školiaceho strediska a náležitosti popisu priebehu plánu praktického výcviku",
+   "notes": "Express delegation to the issuer. § 1 sets the scope of compulsory technical equipment and § 2 the elements of the training plan; the 10-hour minimum repeats § 52a(10)(a) of the Act, and the cap on participants relative to the number of radio stations is a plan element tied to the equipment requirement."
+  }
+ ],
+ "findings": [],
+ "limitations": "No material gaps; CEPT ERC/REC 31-04 and the special regulation on recreational craft competence referred to in § 52a were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services (RÚ) on selected radio equipment, the examination board, the types and content of certificates of special professional competence, conditions for taking the examination, its content, scope, course and evaluation (including resit and repeat examinations), and the examination record; repeals Measure O-27/2011.",
+ "basis_assessment": [
+  {
+   "citation": "§ 52 ods. 7 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o prílohách k žiadosti podľa odseku 3, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti",
+   "notes": "Express delegation to the issuer. § 1 (selected radio equipment), § 2 (board), § 3 (certificates), § 4 (application attachments, scheduling), §§ 5-8 (content, scope, course and evaluation of the exam, record) map onto the delegated items. Rules on exclusion for using unauthorised aids, treatment of unexcused absence as a fail, limits on resits, the photograph requirement and the certificate becoming valid on signature are procedural details of the course of the examination and of the certificates rather than new substantive duties."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex setting out the required knowledge and practice was not included in the supplied text. The Administrative Fees Act (fees referenced in § 4) was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

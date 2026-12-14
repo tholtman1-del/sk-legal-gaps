@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Investments, Regional Development and Informatisation establishing (in its annex) the schedule of fees to which the postal undertaking is entitled for acting as a certifying person when issuing electronic extracts and outputs from public administration information systems under § 26(9) of Act 95/2019.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 písm. n) zákona č. 95/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo investícií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "sadzobník úhrad podľa § 26 ods. 9 (fees of the postal undertaking for the activity of a certifying person)",
+   "notes": "The letter was inserted by Act 325/2022, which the opening formula cites; it is absent from the version of 1 August 2022 but present in the version of 1 November 2022, the decree's date of entry into force. Issuing an implementing decree after the amending act was promulgated but before it took effect, with simultaneous entry into force, is accepted Slovak practice, so this is not treated as a nonexistent basis. The automatic check shows the delegation was later renumbered as letter m) and survives."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex containing the fee schedule was not included in the supplied text. The promulgation date of Act 325/2022 was not supplied; the conclusion that the basis existed (as promulgated law) when the decree was signed on 28 September 2022 assumes the amending act had been published by then.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}

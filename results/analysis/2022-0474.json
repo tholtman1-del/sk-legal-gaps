@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Regulatory Authority for Electronic Communications and Postal Services setting the parameters of the universal-service adequate broadband internet access service: at least 10 Mbit/s download and 1 Mbit/s upload at the network termination point, and a maximum one-way delay of 150 ms across the undertaking's network; speeds measured as transport-layer throughput.",
+ "basis_assessment": [
+  {
+   "citation": "§ 96 ods. 4 zákona č. 452/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad pre reguláciu elektronických komunikácií a poštových služieb)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "minimálna rýchlosť prenosu dát v oboch smeroch, ktorú zabezpečia podniky poskytujúce službu primeraného širokopásmového prístupu k internetu podľa odseku 3",
+   "notes": "Express delegation to the issuer, but narrowly drawn: it covers only the minimum data transfer speed in both directions. It covers § 2(1)(a), (b) and the measurement definition in § 2(2); it does not cover other quality parameters such as latency."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 1 písm. c) (with § 1 písm. c))",
+   "regulation_quote": "„Pri poskytovaní služby primeraného širokopásmového prístupu k internetu sa zabezpečia tieto parametre služby: ... c) jednosmerné oneskorenie pri prenose sieťou podniku najviac 150 ms.“",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 96 ods. 4 zákona č. 452/2021 Z. z.",
+   "delegation_quote": "„Úrad ustanoví všeobecne záväzným právnym predpisom minimálnu rýchlosť prenosu dát v oboch smeroch, ktorú zabezpečia podniky poskytujúce službu primeraného širokopásmového prístupu k internetu podľa odseku 3.“",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation authorises the Authority to set only one parameter: the minimum data transfer speed in both directions. One-way delay (latency) is a distinct quality-of-service parameter, not a speed of data transfer; § 1(c) of the decree itself defines it as a time interval. Imposing a maximum latency of 150 ms adds a further binding obligation on universal-service providers that § 96(4) does not delegate. The other enabling clause on quality (§ 85(5)) concerns publication and measurement of quality indicators, not binding universal-service performance requirements, and is addressed to a different subject (transparency). Article 13(1)(a) requires obligations to be imposed by or on the basis and within the limits of statute.",
+   "practical_consequence": "The universal-service provider(s) designated for adequate broadband could be found in breach and fined if latency exceeds 150 ms. Such a provider could challenge the sanction in administrative court and seek a referral under Art. 144(2); the Court would likely find the latency requirement outside § 96(4), causing § 2(1)(c) to lose effect. The practical harm is limited: it concerns the quality of a universal service, and the same requirement could be imposed in the designation decision or by amending the statute.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Provisions of Act 452/2021 on the designation of universal-service providers and the conditions that may be attached to the designation decision were not supplied; such conditions might allow latency requirements to be set individually. The BEREC best-practice report referred to in § 96(4) was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A012"
+ }
+}
