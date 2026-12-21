@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The commercial document is not created by the decree: Regulation (EC) No 1069/2009 and Annex VIII of Regulation (EU) No 142/2011 require it for collection and transport, and § 39b of Act 39/2007 (footnote 10) governs collection. The decree only supplies a national model and copy count, a technical implementation of those duties. Annex VIII also lets the competent authority derogate from document requirements, notably for manure, so § 12 as a whole (documents together with the manure exemptions in ods. 5 and 6) can be read as regulating the conditions around the derogations named in § 53 písm. d). § 12 ods. 2 and 3 concern feeding derogations and disposal and are within the delegation. Against this: § 53 písm. d) is worded as 'výnimkách pri zbere, preprave a odstraňovaní', so it does not cover general document forms for ordinary collection, transport or manure.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Limited to the national format and number of copies in § 12 ods. 1 and 4. The EU duty to accompany consignments with a commercial document would be unaffected. An operator sanctioned only for departing from the national model could challenge it in administrative judicial proceedings and ask for an Art. 144(2) referral; the model stays applicable until then.",
+   "human_checks": [
+    "Read § 39b of Act 39/2007 in the version of 2012 to see whether it itself requires a document in a form laid down by the ministry or delegates this.",
+    "Check whether another provision of Act 39/2007 (e.g. § 6 or § 39a to 39b) or Act 349/2011 gives the ministry power over commercial documents.",
+    "Check Annex VIII Chapter III of Regulation (EU) No 142/2011 for the Member State margin on model documents and manure derogations."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V006"}
+}

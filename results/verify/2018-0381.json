@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 42 ods. 1 písm. g) delegates details of issuing fishing permits and special permits and písm. h) details of entering data in the catch record. Saying that a permit for the next year presupposes return of last year's record is a rule of the issuing procedure that makes the record duty effective. Fishing is not a fundamental right: it is exercised on the user's fishing ground under a permit, and catch data are needed for the stocking plans and records the Act requires. The Act itself, not supplied in full, may already require the record to be returned and allow refusal. Against this: a mandatory one-year refusal works as a sanction and a substantive condition of eligibility, which a 'podrobnosti' delegation does not ordinarily carry.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An angler refused a permit could contest the refusal before the competent court (the forum depends on how the Act characterises permit issuance by the user), or a refusal of a special permit by the ministry in administrative judicial proceedings, and seek an Art. 144(2) referral. The rule stays applicable unless the Constitutional Court finds non-conformity.",
+   "human_checks": [
+    "Read the provisions of Act 216/2018 on permits and on the catch record to see whether return of the record is already a statutory condition or ground for refusing a permit.",
+    "Check whether refusal of a permit for failing to return the record was a rule under Act 139/2002 and whether courts or the Prosecutor General have questioned it.",
+    "Determine the legal nature of permit issuance by the user and the available remedy."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V006"}
+}

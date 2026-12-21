@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Irrigation drives nitrogen leaching, and the Nitrates Directive expects action programmes to deal with it, so § 7 ods. 2 and 3 could be read as conditions that feed into the nitrogen-use plan (§ 17 písm. d)) or into the details 'o pozemku' and the use of fertilisers (§ 17 písm. c), not cited). The sentences could also merely restate good agricultural practice already set by the Act or by water protection law. The defence fails on the material supplied: neither letter mentions water or irrigation, the decree's own § 1 list of subjects does not include irrigation, and § 7 ods. 2 and 3 are free-standing rules of conduct with their own annex, not contents of a plan.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Farmers in vulnerable zones sanctioned for breaching § 7 ods. 2 or 3 or annex 5 could raise the point in administrative judicial proceedings and seek an Art. 144(2) referral, or an entitled petitioner could use Art. 130. The provisions remain applicable unless the Constitutional Court finds non-conformity.",
+   "human_checks": [
+    "Read Act 136/2000 (especially §§ 10 to 10c on vulnerable zones) as in force in 2016 for irrigation rules or a further delegation that the decree may restate.",
+    "Check whether Act 364/2004 on water or the irrigation legislation imposes the same duties.",
+    "Read annex 5 (not supplied) to see whether it is binding or merely guidance."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V006"}
+}

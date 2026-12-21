@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 53 ods. 1 písm. b) was extended to 'požiadavkách na odchyt túlavých zvierat', and who may carry out a capture is one of the main requirements of capture. Act 39/2007 itself requires a professionally competent person (§ 22 ods. 13) and provides for training at the Institute (§ 15a písm. d)), so the decree only says how competence is established; integrity linked to animal-protection offences and a five-year renewal are proportionate details of competence, and § 17 ods. 2 and 3 are ordinary transitional rules with a period to re-qualify. Those statutory provisions were not supplied and may set the conditions expressly. Against this: Art. 35(2) of the Constitution reserves conditions for an occupation to statute, and the same Act uses an explicit formula ('požiadavky na kvalifikovanú osobu', § 19 ods. 8) when it wants the ministry to set personal requirements.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A person refused a certificate, or whose earlier certificate lapsed under § 17, could challenge this in administrative judicial proceedings (subject to how the Institute's refusal is characterised) and seek an Art. 144(2) referral. The conditions stay applicable unless the Constitutional Court finds non-conformity; the statutory requirement of professional competence would remain in any event.",
+   "human_checks": [
+    "Read § 22 ods. 13, § 15a písm. d) and § 6 ods. 2 písm. av) of Act 39/2007 for statutory conditions of integrity, education, validity of certificates.",
+    "Check the explanatory report to Act 184/2018 on the intended reach of 'požiadavkách na odchyt túlavých zvierat'.",
+    "Check whether certificates issued before 2020 had unlimited or longer validity, to assess the effect of § 17 ods. 2 and 3."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V006"}
+}

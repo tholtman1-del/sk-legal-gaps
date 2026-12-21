@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The 500 logged contacts and one year in class N are practical experience that shows an operator can handle the wider operating rights of class E, and § 52 ods. 1 defines the special competence as including practical experience. The station log is an operating condition (§ 52 ods. 9), and § 52 ods. 7 lets the same office regulate attachments to the application (the log could be one) and the content, scope and course of the examination. At most the basis is miscited. The defence fails on the text: § 52 ods. 9 covers technical and operating conditions of a station, § 52 ods. 7 covers details of attachments and of the examination itself, and neither covers who may sit it. The statute sets the admission condition itself in § 52 ods. 4 (age only).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An applicant refused admission to the class E examination for lacking 500 contacts or one year in class N could challenge the refusal in administrative judicial proceedings and seek an Art. 144(2) referral; an entitled petitioner could use Art. 130. The first sentence of § 8 remains applicable unless the Constitutional Court finds non-conformity. Practical harm is limited to delayed access to a higher amateur licence class.",
+   "human_checks": [
+    "Check whether any other provision of Act 452/2021 (for example § 35 or transitional provisions) lets the office set experience requirements for operator classes.",
+    "Check whether Decree 283/2022 under § 52 ods. 7 repeats the conditions, and on what basis.",
+    "Check whether an international instrument binding Slovakia (ITU Radio Regulations Art. 25, CEPT recommendations) requires prior experience; CEPT recommendations alone would not be a statutory basis."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V006"}
+}

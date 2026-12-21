@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 53 písm. f) delegates 'podrobnosti o chove nebezpečných živočíchov'. 'Chov' includes the question who is capable of keeping safely: the duties in § 4 (daily checks, fixation, escape prevention, records, approval procedure before a state veterinary authority) presuppose an adult with full legal capacity (§ 8 of the Civil Code). The 18-year threshold only makes explicit who can bear those duties and the related liability, so it is a technical safety condition of keeping rather than an independent limit on ownership. A minor may still own the animal through a representative or work with it as a non-owner under § 4 ods. 6. The rule serves protection of life and health and a Court would read the delegation in that light.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Arguable only. A minor affected could raise it against a refusal or sanction in administrative judicial proceedings and ask the court to refer under Art. 144(2). The provision stays applicable unless the Constitutional Court rules otherwise, and a finding of non-conformity is unlikely given the safety purpose and the small interference.",
+   "human_checks": [
+    "Check whether Act 39/2007 (in the version of 2012, e.g. the provisions on keepers' duties and on approval of holdings) lays down personal or capacity conditions for keepers of dangerous animals.",
+    "Check whether another statute (e.g. on offences or veterinary care) already requires keepers of dangerous animals to be adults.",
+    "Check Constitutional Court case law on age conditions introduced by decree under a 'podrobnosti' delegation."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V006"}
+}

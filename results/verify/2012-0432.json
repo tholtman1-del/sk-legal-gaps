@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The regulation implements Regulation (EC) No 1099/2009, whose Art. 26(2)(c) lets Member States adopt more protective rules precisely for ritual slaughter under Art. 4(4), and the government is the usual issuer of such implementing rules (Act 19/2002; also Art. 120(1) Constitution to implement Act 39/2007). Immediate post-cut stunning leaves the rite itself untouched and governs only the animal's suffering afterwards, so it is a welfare condition rather than a limit on the core of religious freedom; the CJEU (C-336/19) has accepted a comparable requirement as proportionate. The permit system rests on Act 39/2007 (§ 6 ods. 5 písm. k), which may itself set conditions, and ods. 3 and 4 are procedural details of it. Against this: C-336/19 concerned a rule with legislative rank, Art. 24(4) of the Constitution allows limits only by statute, and § 2 ods. 2 of Act 19/2002 excludes approximation regulations from setting limits of fundamental rights.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A religious community refused a permit or sanctioned for slaughter without stunning could challenge the decision in administrative judicial proceedings and seek an Art. 144(2) referral, or an entitled petitioner could use Art. 130. Until the Constitutional Court finds non-conformity, § 2 stays applicable. The outcome depends on whether Act 39/2007 already contains the stunning condition.",
+   "human_checks": [
+    "Read Act 39/2007 (especially § 6 ods. 5 písm. k) and any provisions on slaughter) for a statutory stunning condition or permit conditions, including the validity period of one year.",
+    "Check whether Slovakia notified § 2 ods. 2 under Art. 26 of Regulation (EC) No 1099/2009 and whether it continues a rule of Government Regulation 315/2003.",
+    "Assess under Art. 24(4) of the Constitution and C-336/19 whether post-cut stunning is a limit that requires a statute."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V006"}
+}

@@ -1,0 +1,29 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "'Zver' kept on a farm remains a wild species, and § 53 písm. c) of Act 39/2007 lets the ministry lay down details on 'ochrane voľne žijúcich zvierat a požiadavky na ustajnenie voľne žijúcich zvierat'. That covers welfare, housing, enclosure and handling in §§ 5 to 8 and annexes 2 to 4, so the omission of písm. c) from the opening formula would be a formal defect only. Registration under § 19 also presupposes a description of what a registrable game farm is, and several duties (no suffering, water, daily checks) repeat the animal protection rules for farmed animals. Against this: 'voľne žijúce' naturally means animals living in freedom, § 3 ods. 5 of the decree itself calls some farmed game farm animals, and písm. g) plainly cannot carry housing standards.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Not covered by the cited písm. g). Whether any delegation covers §§ 5 to 8 depends on reading § 53 písm. c) to include farmed game. A sanctioned operator could raise the point in administrative judicial proceedings with an Art. 144(2) referral; the provisions remain applicable unless the Constitutional Court rules otherwise.",
+   "human_checks": [
+    "Check how Act 39/2007 defines or uses 'voľne žijúce zvieratá' and 'farmové zvieratá', and whether farmed game falls under either.",
+    "Check whether Act 39/2007, Act 274/2009 or the breeding act contains a delegation on farm-kept game.",
+    "Check how far the duties in §§ 5 to 8 already follow from Government Regulation 322/2003 and the Act."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Much of § 9 restates directly applicable EU law. Annex III, Section III of Regulation (EC) No 853/2004 allows farmed game to be slaughtered at the place of origin only with the competent authority's authorisation, on the owner's request, where transport is not possible, and with advance notice of date and time; § 9 ods. 1 and 3 follow this closely. Regulation (EC) No 1099/2009 governs killing methods, personal competence and stunning, and leaves room for stricter national rules on farmed game. The residual rules (list of persons, ballistic expertise of the shooting site, approval of the method) are technical safety conditions of that authorisation. Against this: neither § 53 písm. g) nor § 23 ods. 2 covers slaughter of farmed game, so the national additions, especially the ballistic expertise and the method approval, have no delegation among those supplied.",
+   "revised_gap_type": "NO_STATUTORY_BASIS",
+   "revised_practical_consequence": "The authorisation and prior-notice requirements would survive through Regulation (EC) No 853/2004. The exposed parts are the national additions in § 9 ods. 4 to 7, mainly the ballistic expertise and method approval. A sanctioned or refused operator could challenge these in administrative judicial proceedings with an Art. 144(2) referral.",
+   "human_checks": [
+    "Check the wording of Annex III, Section III of Regulation (EC) No 853/2004 and of Art. 26 of Regulation (EC) No 1099/2009 against § 9.",
+    "Check whether Act 39/2007 (powers of veterinary authorities, slaughter provisions) or Act 274/2009 or 190/2003 itself requires the authorisation, ballistic expertise or notification.",
+    "Compare § 9 ods. 7 with the methods permitted in Annex I of Regulation (EC) No 1099/2009."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V006"}
+}
