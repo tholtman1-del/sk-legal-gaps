@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation 465/2022 carrying out crisis price regulation for 2023: maximum prices for part of the regulated electricity and gas supply to selected vulnerable customers, the 2023 levels of the distribution-loss, system-services and system-operation tariffs for households and vulnerable customers, and monthly compensation of the resulting differences.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16a zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky (na návrh ministerstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "crisis regulation: prices for regulated activities under § 11 (or individual prices) and the conditions of their application, by government regulation (§ 16a ods. 3)",
+   "notes": "Covers the maximum prices in §§ 1 and 2 and the tariff levels in §§ 3 to 5. The compensation rules (§ 1 ods. 4, § 2 ods. 4, § 3 ods. 2, § 4 ods. 2, § 5 ods. 2) are read as conditions of applying the prices; § 16a ods. 4 itself presupposes that the difference may be settled by payment from the state budget. § 5 ods. 2 second sentence refers to § 12 ods. 12 of the Act."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the ministry's proposal required by § 16a ods. 1 was made and whether the substantive conditions for crisis regulation were met cannot be checked from the material. § 2 písm. k), § 11 and § 12 ods. 12 of Act 250/2012 and any act on the energy compensations or state-budget rules were not supplied. The compensation rules create state payments without always naming the payer; a stricter reading could hold that § 16a ods. 3 does not extend to them, but in view of § 16a ods. 4 this was not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A020"
+ }
+}

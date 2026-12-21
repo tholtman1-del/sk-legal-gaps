@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Government regulation 464/2022 limiting the increase of the approved heat price from 2023 for residential end consumers (+15 % over the 2022 one-component price, at most EUR 199/MWh incl. VAT), with rules on how suppliers apply it, payment of funds to suppliers to cover the related costs, data reporting and settlement.",
+ "basis_assessment": [
+  {
+   "citation": "§ 45j ods. 2 zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "limit of the increase of the approved or determined heat price relative to the last price for 2022, possibly differentiated by price component and by character of heat consumption",
+   "notes": "Covers § 1 ods. 1 to 3: the 15 % limit, its restriction to residential buildings (differentiation by character of consumption), the conversion formula and the lowering of the variable component."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 5 až 7",
+   "regulation_quote": "Finančné prostriedky na pokrytie nákladov súvisiacich s ustanovením limitu nárastu ceny tepla pre koncových odberateľov v bytových objektoch1) sa regulovanému subjektu poukazujú do 25. dňa mesiaca predchádzajúceho príslušnému štvrťroku dodávky tepla. ... Údaje o vykonanom zúčtovaní ... sa predkladajú do 30. júna 2024. ... Rozdiely medzi sumou poukázanou regulovanému subjektu podľa odseku 5 v roku 2023 a skutočnými nákladmi ... sa vysporiadajú do 31. augusta 2024.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 45j ods. 2 zákona č. 250/2012 Z. z.",
+   "delegation_quote": "Limit nárastu schválenej alebo určenej ceny ustanoví vláda voči naposledy úradom schválenej alebo určenej cene cenovým rozhodnutím pre príslušnú lokalitu na posledný rok regulačného obdobia končiaceho 31. decembrom 2022, pričom limit nárastu môže byť diferencovaný na jednotlivé zložky maximálnej ceny tepla a na charakter odberu tepla.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns only the level of the price-increase limit and its differentiation by price component and type of consumption. Paragraphs 5 to 7 instead set up a public payment scheme: advance quarterly transfers to suppliers, a duty to submit settlement and consumption data, and settlement of over- or under-payments by fixed dates. § 45j ods. 5, as supplied, leaves compensation of the price difference to a subsidy under a separate act ('je možné uplatniť dotáciu podľa osobitného predpisu') and gives the Government no power to regulate it by this regulation. None of the other enabling clauses supplied covers these rules. The reporting and settlement duties bind suppliers (Art. 13 ods. 1 and Art. 2 ods. 3 of the Constitution).",
+   "practical_consequence": "A heat supplier asked to return overpaid funds, or refused payment after missing a deadline, could argue that the deadlines and duties have no statutory footing; a general court could refer the question under Art. 144 ods. 2, or an entitled petitioner could seek review under Art. 125 ods. 1 písm. b). Unless a subsidy act supplies an independent basis, the clawback would then rest only on that act and the individual subsidy terms.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 1 ods. 4",
+   "regulation_quote": "Cena tepla určená podľa odseku 1, dodaná regulovaným subjektom pre koncových odberateľov v bytových objektoch1) v roku 2023, nemôže presiahnuť 199 eur na MWh vrátane dane z pridanej hodnoty.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 45j ods. 2 zákona č. 250/2012 Z. z.",
+   "delegation_quote": "Limit nárastu schválenej alebo určenej ceny ustanoví vláda voči naposledy úradom schválenej alebo určenej cene cenovým rozhodnutím pre príslušnú lokalitu na posledný rok regulačného obdobia končiaceho 31. decembrom 2022, pričom limit nárastu môže byť diferencovaný na jednotlivé zložky maximálnej ceny tepla a na charakter odberu tepla.",
+   "uncited_basis_that_would_cover_it": "§ 16a ods. 3 zákona č. 250/2012 Z. z. (price setting by government regulation, only where crisis regulation is carried out); not cited and its conditions are not shown to be met.",
+   "explanation": "The Government may set a limit on the increase measured against the last approved price for the locality. An absolute ceiling of EUR 199/MWh is independent of that earlier price: where 115 % of the 2022 price exceeds EUR 199, it cuts the permitted price below the increase limit and can even forbid any increase or require a decrease. That is a maximum price, not a limit of increase. A counter-argument is that the ceiling only further restricts the increase and stays within the purpose of § 45j.",
+   "practical_consequence": "Affects suppliers in localities with high 2022 prices. A supplier could challenge the ceiling in a dispute over the price or compensation, with a referral under Art. 144 ods. 2. If it fell, only the 15 % limit would apply, raising prices for those households or changing the amount of state compensation.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 250/2012 was supplied only for § 45j and the enabling clauses; the text of § 16a (conditions of crisis regulation), the price and subsidy acts (including the act referred to in § 45j ods. 5, footnote 59) and ÚRSO decree 312/2022 were not supplied. If a subsidy act authorises the Government to set the payment and settlement rules of § 1 ods. 5 to 7, the first finding would reduce to a formal defect.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A020"
+ }
+}
