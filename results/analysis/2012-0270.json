@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy on professional competence for business in energy: content of training and required knowledge, establishment and functioning of examination commissions, the examination procedure and the content of the certificate of competence.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 1 písm. b) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of training and required knowledge for competence examinations, details on establishing and operating examination commissions and content of the certificate of competence under § 5.",
+   "notes": "The examination rules in § 4 (test, oral part, pass threshold, retake) are read as details of the commissions' activity and of the required knowledge."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 5 of Act 251/2012 was not supplied, so it could not be checked whether the statute itself regulates the application, the examination, retakes and issue of the certificate. The procedural requirements on candidates (written application at least seven days before the date, form in annex 1) sit at the edge of 'činnosť skúšobných komisií' and were treated as minor organisational detail. The annexes (forms) were not supplied.",
+ "_meta": {"mode": "session", "batch": "A025"}
+}

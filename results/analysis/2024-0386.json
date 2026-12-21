@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Government Regulation 386/2024 keeps, for 2025, the gas distribution network access, distribution and loss-coverage tariffs of households and selected vulnerable customers at the level set by the method used for 2024 (Reg. 472/2023), and provides for ongoing compensation of the difference to distribution system operators by the Ministry of Economy.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16a zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Crisis regulation: determination of prices and the conditions of their application by government regulation (§ 16a ods. 1 and 3).",
+   "notes": "§ 16a ods. 4 expressly contemplates settlement of the difference between the office's prices and the government's prices by payment from the state budget, which supports the compensation mechanism in § 1 ods. 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the material preconditions of § 16a ods. 1 (extraordinary market situation, proposal of the ministry) were met cannot be assessed from the material. Reg. 472/2023, to which § 1 ods. 1 refers, the definition of vulnerable customers in § 2 písm. k) of Act 250/2012 and the Ministry guideline mentioned in § 1 ods. 2 were not supplied.",
+ "_meta": {"mode": "session", "batch": "A025"}
+}

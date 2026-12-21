@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office setting the particulars and attachments of applications for prior consent to the appointment and removal of compliance officers of distribution system, transmission network and distribution network operators and the transmission network owner, and of statutory body and supervisory board members of the independent transmission network operator.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 2 písm. c) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars of and documents attached to applications for prior consent to appoint and remove compliance officers under § 32 ods. 6, § 58 ods. 5, § 62 ods. 7 and 8 and § 65 ods. 6.",
+   "notes": "Covers §§ 2 to 5."
+  },
+  {
+   "citation": "§ 95 ods. 2 písm. f) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars of and documents attached to applications for prior consent to appoint and remove the statutory body or its members of the transmission network operator under § 52.",
+   "notes": "Covers § 6."
+  },
+  {
+   "citation": "§ 95 ods. 2 písm. g) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars of and documents attached to applications for prior consent to elect and remove members of the supervisory board of the transmission network operator under § 54.",
+   "notes": "Covers § 7."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 32, 52, 53, 54, 58, 62 and 65 of Act 251/2012 were not supplied, so it could not be checked whether the declarations and documents required (and the cross-references to particular subsections, e.g. § 52 ods. 7 and § 53) match the statutory conditions.",
+ "_meta": {"mode": "session", "batch": "A025"}
+}

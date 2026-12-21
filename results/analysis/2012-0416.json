@@ -1,0 +1,24 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy on restriction measures in emergencies in electricity (consumption restriction, emergency and frequency load-shedding plans) and in gas (offtake levels, heating curves, emergency level, safety minimum), measures to remove the emergency, and related data and reporting duties.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 1 písm. d) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the procedure for declaring a state of emergency and restriction measures in electricity, of measures to remove the emergency and of the method of determining those measures under § 20.",
+   "notes": "Covers §§ 1 and 2 and annexes 1 to 3."
+  },
+  {
+   "citation": "§ 95 ods. 1 písm. e) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the procedure for declaring a crisis situation and its level, of declaring restriction measures in gas for customer categories, of measures to remove the crisis and of the method of determining them under § 21.",
+   "notes": "Covers §§ 3 to 11 and annexes 4 and 5."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 20 and 21 of Act 251/2012 (and §§ 11 and 22) were not supplied; these likely impose the underlying duties of customers and operators. Without them it could not be decided whether the statute supports the duty to install, set and operate frequency load-shedding devices (§ 1 ods. 10), the regular and emergency data duties (§§ 7 and 8; the daily reporting to the ministry might also rest on the uncited § 95 ods. 1 písm. c)) or the duty of gas suppliers to settle with the distribution network operator gas used under the household supply security standard (§ 9 ods. 2; possibly linked to the uncited § 95 ods. 1 písm. f) and § 22). These are the provisions a further check against the statute should examine.",
+ "_meta": {"mode": "session", "batch": "A025"}
+}

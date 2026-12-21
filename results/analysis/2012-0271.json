@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy specifying the scope (required content) of the technical conditions that transmission, distribution, direct line, gas network, direct pipeline and storage operators must set for access, connection and operation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 1 písm. g) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the scope of the technical conditions under § 19 ods. 2 and 3.",
+   "notes": "Each provision lists items that the operators' technical conditions are to contain; this is detailing of their scope."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 19 ods. 2 and 3 of Act 251/2012 were not supplied, so it could not be verified that every operator category and every heading (in particular the technical conditions for direct lines and direct pipelines, for providing universal service in § 2 ods. 4, and the reasons for disconnection and interruption) falls within the statutory technical conditions.",
+ "_meta": {"mode": "session", "batch": "A025"}
+}

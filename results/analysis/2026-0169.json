@@ -1,0 +1,29 @@
+{
+ "regulation_summary": "Government Regulation 169/2026 lays down the criteria that final electricity consumers must meet to obtain the individual tariff for system services (transmission-connected consumers) and the individual tariff for system operation (selected industrial activities), with a rule for consumers whose activity was interrupted.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 6 zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Criteria for final electricity consumers for the purposes of § 12 ods. 6 and 7, based mainly on electricity consumption, the share of electricity costs in production costs and the type of activity.",
+   "notes": "The provision is not in the version of 2026-01-01 and exists in the version of 2026-07-01 (inserted by Act 116/2026). The regulation was issued on 2026-06-24, before the delegation took effect, but takes effect on 2026-07-01 together with it, which is the ordinary practice for implementing regulations adopted after the amending act was promulgated."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 písm. c)",
+   "regulation_quote": "elektroenergetická náročnosť podniku je najmenej vo výške podľa § 40 ods. 1 písm. n) zákona",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 40 ods. 6 zákona č. 250/2012 Z. z.",
+   "delegation_quote": "Nariadenie vlády ustanoví kritériá pre koncových odberateľov elektriny na účely § 12 ods. 6 a 7, založené najmä na spotrebe elektriny, podiele nákladov na elektrinu na výrobných nákladoch a na druhu činnosti.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The regulation does not set the required level of electro-energy intensity itself but refers to § 40 ods. 1 písm. n) of the Act. In the version in force from 2026-07-01 that point contains no level at all; it only empowers the regulatory office to lay down 'podrobnosti o uplatňovaní tarify za systémové služby a tarify za prevádzkovanie systému a podmienky ich uplatňovania a podrobnosti o individuálnych sadzbách'. The reference is therefore either empty (apparently a wrong or outdated cross-reference) or, read as pointing to the office's decree under that point, passes to the office the setting of a qualifying criterion which § 40 ods. 6 reserves to a government regulation. A power to lay down details and conditions of applying the tariff does not clearly include defining who qualifies, which § 12 ods. 7 ties to 'kritériá ustanovené nariadením vlády'.",
+   "practical_consequence": "Industrial consumers in the listed SK NACE codes and the regulatory office cannot determine from the regulation which intensity threshold applies. An applicant refused (or a competitor or grid user bearing the shifted system operation costs) could challenge the office's decision in administrative court, which could refer the provision to the Constitutional Court under Art. 144(2); the likely outcome is disapplication or a corrective amendment of the cross-reference. Until fixed, the threshold may be disputed or treated as absent, affecting how much of the system operation tariff is relieved and who pays it.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "§ 12 ods. 6 and most of § 12 ods. 7 of Act 250/2012 in the version of 2026-07-01, the text of Act 116/2026 and the office's implementing decree were not supplied. If § 12 itself or a transitional provision defines the intensity level or explains the reference to § 40 ods. 1 písm. n), the finding would not stand.",
+ "_meta": {"mode": "session", "batch": "A025"}
+}

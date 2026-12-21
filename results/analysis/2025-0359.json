@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Crisis price regulation for 2026: caps part of the regulated electricity and gas supply price for selected vulnerable customers and the heat price for social service facilities, child protection facilities and student dormitories, and sets the conditions for compensating suppliers from the Ministry of Economy (interim payments, later settlement, return of overpayments).",
+ "basis_assessment": [
+  {
+   "citation": "§ 16a zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Crisis regulation: prices and conditions of their application (version 20251101); from 2026-01-01 also the customer groups and the method and procedure for settling the difference between economically justified costs plus reasonable profit and the set price (ods. 3).",
+   "notes": "§ 16a ods. 4 and 7 contemplate settlement from the Ministry's budget chapter and set-off of differences in interim payments, so the compensation and settlement rules are anchored in the statute already in the version in force at issue, and expressly in the version in force from the date of effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "The material preconditions of § 16a ods. 1 cannot be assessed. The referenced ÚRSO decrees (154/2024, 147/2024, 312/2022), Regulation 464/2022, the definition of vulnerable customers in § 2 písm. k) of Act 250/2012 and the Ministry guidelines were not supplied. The duties of suppliers to return excess compensation (§ 2 ods. 3 and 6, § 4 ods. 3 and 6) were treated as conditions of applying the price; the exclusion of fully state-owned heat suppliers from payment (§ 5 ods. 7) was treated as leaving the statutory fallback of § 16a ods. 4 (consideration by the regulator) in place.",
+ "_meta": {"mode": "session", "batch": "A025"}
+}

@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy on converting gas volume units into energy for billing: reference conditions, determination of volume and gross calorific value at transmission, storage, production and distribution points, homogeneous areas, rounding, and municipal volume conversion factors (annex).",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 1 písm. j) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the principles of converting volume units of quantity into energy and the conditions under which gas volume and volumetric gross calorific value are determined under § 76 ods. 6.",
+   "notes": "All provisions concern the conversion principles or the conditions of measuring and determining volume and calorific value, including the related tasks of network and storage operators and suppliers."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 76 ods. 6 of Act 251/2012 (and the rest of § 76) was not supplied, so consistency of the operators' measuring and area-splitting duties with the statutory duties could not be checked. The annex table was supplied only in shortened form.",
+ "_meta": {"mode": "session", "batch": "A025"}
+}

@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy laying down how damage caused by unauthorised electricity offtake is calculated: price components, total and daily consumption (with assumptions on duration, utilisation and capacity), a capacity component for offtakers without a contract, and the system operator's necessary costs of detection and removal.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 1 písm. i) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of calculating damage caused by unauthorised electricity offtake under § 46 ods. 2.",
+   "notes": "The price components, consumption assumptions, capacity component and addition of detection and removal costs are all elements of a method of calculating the damage."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 46 ods. 1 and 2 of Act 251/2012 were not supplied. It could therefore not be checked whether the statute limits the method to cases where the damage cannot be established exactly, or whether it covers the operator's detection and removal costs (§ 1 ods. 7). The factor of one and a half applied to the loss-coverage price (§ 1 ods. 2 písm. a)) and the presumption of up to 183 days (§ 1 ods. 4) could be argued to go beyond compensation of actual damage, but they are read here as a standardised estimate within a 'spôsob výpočtu škody' delegation, since the statutory wording needed to test that reading was not available.",
+ "_meta": {"mode": "session", "batch": "A025"}
+}

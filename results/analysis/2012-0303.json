@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries setting the particulars of an application for an exemption from third-party access for new or reconstructed major gas facilities and the documents to be attached.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 2 písm. h) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars of the application for an exemption and the documents attached to it under § 75 ods. 7.",
+   "notes": "§§ 1 to 3 concern only the particulars of the application and its attachments."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 75 of Act 251/2012 was not supplied, so it could not be checked whether the required contents and documents (e.g. the analyses in § 3 and the summary of the capacity allocation procedure) correspond to the statutory conditions for granting the exemption.",
+ "_meta": {"mode": "session", "batch": "A025"}
+}
