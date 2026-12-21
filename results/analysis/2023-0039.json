@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation 39/2023 setting, as crisis price regulation for 2023, minimum replacement levels of the fixed electricity price used to determine support for electricity from biogas and biomass and from high-efficiency cogeneration (where the ÚRSO-decided price is lower), and providing that these prices are reflected in the correction applied in price regulation for 2024 onwards.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16a zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky (na návrh ministerstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "crisis regulation: prices for regulated activities under § 11 (or individual prices) and the conditions of their application, by government regulation",
+   "notes": "Covers § 1 (price levels for regulated electricity production under § 11 ods. 1). § 2 is read as a condition of applying those prices, consistent with § 16a ods. 4, under which the difference from ÚRSO prices is taken into account in later regulation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 309/2009 (§ 3 ods. 1 and § 6 ods. 5) and § 11 of Act 250/2012 were not supplied, so the interaction of § 2 with the statutory correction mechanism could not be checked. § 2 refers to 2024 'a nasledujúce roky' without a stated end, whereas § 16a ods. 4 limits the taking into account of price differences to at most four years; it was not flagged because it can be applied consistently with that limit. Whether the ministry's proposal and the substantive conditions of § 16a ods. 1 were met cannot be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A020"
+ }
+}

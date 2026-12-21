@@ -1,0 +1,59 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries (ÚRSO) 445/2022 setting price regulation, for the 6th regulatory period from 2023, for abstraction of surface and energy water and for use of the hydro-energy potential of watercourses: scope, method, eligible costs, rate of return, price formulas and tariffs, price-proposal documents, reporting of actual data and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 1 písm. a) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "rozsah cenovej regulácie",
+   "notes": "Covers § 2 (scope)."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. b) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "spôsob vykonávania cenovej regulácie",
+   "notes": "Covers § 3, the price formulas and tariff coefficients in §§ 8–10 and rounding in § 7 ods. 4."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. e) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "rozsah, štruktúru a výšku ekonomicky oprávnených nákladov a spôsob ich úhrady",
+   "notes": "Covers § 4 including the cost allocation table, exclusions and the cap on research and development costs."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. h) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "spôsob určenia výšky primeraného zisku; najvyššia miera primeraného zisku",
+   "notes": "Covers § 5 and the reasonable-profit formulas in §§ 8–10. The mechanism in § 5 ods. 5 for re-determining R is part of the method of determining profit."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. i) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podklady návrhu ceny a spôsob predkladania návrhu ceny",
+   "notes": "Covers §§ 6 and 7."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. l) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "rozsah, spôsob a termíny predkladania skutočných údajov",
+   "notes": "Covers § 11."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 40 ods. 1 písm. c) is supplied but is not cited; the transitional rule in § 12 ods. 2 on which price applies until the new price decision is delivered fits it most precisely, and was treated as also falling within the cited method of price regulation (písm. b), so it was not flagged. Sections of Act 250/2012 on price proceedings (notably §§ 14 and 17) and the Water Act were not supplied, so consistency with them could not be checked. Formulas in § 8 ods. 1, § 9 ods. 1 and § 5 ods. 2 are partly garbled or missing in the supplied text and were not verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A020"
+ }
+}
