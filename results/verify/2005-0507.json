@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree deals only with therapeutic use. Therapeutic use of an unregistered medicine is always indicated by a physician and requires clinical data (diagnosis, previous treatment, expert and ethics opinions) that only the treating provider can supply. The statute's „ktorá bude lieky používať“ can be read as aimed at bodies that use medicines, notably for research and control purposes under § 20 ods. 2 písm. a), which the decree does not regulate, so channelling therapeutic applications through the indicating provider is a procedural detail covering the statutory alternative „ktorá liečbu indikuje“. The defence is credible but not complete: the statute names two kinds of applicant, a patient is naturally a natural person who will use the medicine, and § 2 ods. 1 and § 3 ods. 2 give only the provider a route.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Arguable narrowing of the statutory circle of applicants. A patient or other user could apply directly under § 20 ods. 3 of the act, which prevails over the decree; a court need not apply the narrower wording (Art. 144). Practical effect is probably small because the application cannot succeed without an indicating provider.",
+   "human_checks": [
+    "Check the ministry's practice on applications lodged by patients.",
+    "Check the explanatory materials to § 20 ods. 3 for the meaning of „ktorá bude lieky používať“.",
+    "Check whether another instrument regulates applications for research and control use under § 20 ods. 2 písm. a)."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Registration is indication-specific, so a medicine used outside its registered indication could be called unregistered for that use, and the ministry, which controls such exceptions, only added a safeguard (a time-limited permit of at most six months, expert opinions) to a practice that would otherwise be uncontrolled. Point (b) might also be read as cumulative with point (a), narrowing it to urgent cases. The defence fails on the text: § 20 ods. 3 delegates details only for medicines „ktoré nepodliehajú registrácii“, and § 20 ods. 2 defines these exhaustively; a medicine registered in Slovakia is subject to registration and is none of them. A cumulative reading does not bring it within the delegation, and no other supplied delegation covers off-label permits or their reimbursement.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The off-label branch of the group-permit and reimbursement regime has no basis in the delegation. It is not void automatically and it favours patients, so a challenge is unlikely; it could surface in a reimbursement dispute, where a court need not apply the decree (Art. 144) or could refer the question to the Constitutional Court. Loss of the provision would leave such use without this permit route.",
+   "human_checks": [
+    "Check act 140/1998 as in force at 1 December 2005, especially § 39 and the definitions, for any statutory provision on use outside registered indications or on ministerial consent to it (§ 39 was only partly supplied).",
+    "Check the health insurance and reimbursement statutes of 2004 and 2005 for a separate basis for reimbursing off-label use.",
+    "Check whether § 3 ods. 1 has since been amended and whether later law on medicines (act 362/2011) displaced the decree in practice.",
+    "Confirm how points (a) and (b) of § 3 ods. 1 are meant to combine."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V004"}
+}

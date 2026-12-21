@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Closed areas for producing pre-basic and basic seed potatoes are a phytosanitary and production-quality tool, and a government regulation may implement a statute under Art. 120(1) without citing it. Act 597/2006 on the marketing of propagating material and act 193/2005 on plant health (both referred to in the footnotes, neither supplied) are plausible carriers of a power or duty relating to closed production areas. If one of them provides for such areas and the bans, § 3 ods. 4 merely implements it. The defence is unproven: nothing supplied shows such a provision, the bans bind every grower and handler in the listed municipalities, including people who market no seed, the EU marketing rules do not require them, and § 2 ods. 2 of act 19/2002 forbids approximation regulations to limit fundamental rights.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Strong candidate for human review, depending on two unsupplied statutes. If neither authorises closed areas, the cultivation and handling bans in § 3 ods. 4 restrict property and business without a statutory basis; a person subjected to a measure or sanction could challenge it before an administrative court, which could refer the question to the Constitutional Court. The provision is not void automatically.",
+   "human_checks": [
+    "Read acts 597/2006 and 193/2005 (not supplied) for any provision on closed seed-production areas, cultivation bans in them or an authorisation to the government.",
+    "Check whether an earlier statute on varieties and seed provided for closed areas and whether that provision survived.",
+    "Check which sanction or enforcement provision applies to breaching § 3 ods. 4, and whether annex 3 has been amended."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V004"}
+}

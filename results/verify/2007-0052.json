@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A government regulation need not rest only on act 19/2002: under Art. 120(1) it may implement any statute, and act 597/2006 on state administration for variety registration and the marketing of propagating material, in force before this regulation, governs this very field and the control institute's supplier register. If it requires registration or professional competence of suppliers, § 4 merely implements it, and the statutory basis for the restriction exists even though it is not cited. Registering suppliers after checking their capability is also a recognised feature of EU rules on marketing seed and propagating material. Against this, the concrete conditions (three years of education or practice, commercial register entry, equipment) are set in the regulation itself, and no supplied statute or delegation contains them; § 2 ods. 2 of act 19/2002 bars approximation regulations from limiting fundamental rights. The text of this regulation as supplied does not itself cite act 597/2006.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Open until act 597/2006 is checked. If it does not contain or authorise the qualification conditions, they restrict the freedom to conduct a business without a statutory basis; a refused applicant could challenge the refusal before an administrative court, which could refer the question to the Constitutional Court. The provision is not void automatically and the practical harm is limited.",
+   "human_checks": [
+    "Read act 597/2006 (not supplied), especially § 4 and any provision on suppliers' registration and professional competence; if it sets or authorises these conditions, reject the finding or treat it as at most a citation defect.",
+    "Check whether any EU directive or Commission decision on fodder plant seed requires or allows conditions for supplier accreditation.",
+    "Check later amendments of § 4 of regulation 52/2007."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V004"}
+}

@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A government regulation may implement any statute under Art. 120(1), and act 597/2006 on state administration for variety registration and the marketing of propagating material, in force before this regulation, governs supplier registration in this field; if it requires or authorises a capability check, § 3 implements it. Official registration of suppliers of ornamental propagating material is required by EU rules, § 3 ods. 1 ties registration to verification of capability, and § 3 ods. 6 exempts suppliers who sell only to non-professionals, which keeps the burden proportionate. The weak point is that the concrete conditions (three years of education or practice, commercial register entry, equipment) appear in no supplied statute, and § 2 ods. 2 of act 19/2002 bars approximation regulations from limiting fundamental rights. The regulation as supplied does not itself cite act 597/2006.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Open until act 597/2006 is checked. If it does not carry the qualification conditions, a supplier refused a certificate could challenge the refusal before an administrative court, which could refer the question to the Constitutional Court. The provision is not void automatically and the practical harm is limited.",
+   "human_checks": [
+    "Read act 597/2006 (not supplied) for conditions or an authorisation concerning suppliers' registration and professional competence.",
+    "Check Council Directive 98/56/EC and its implementing directives to see whether verification of supplier capability is transposition.",
+    "Check later amendments of § 3 of regulation 56/2007."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V004"}
+}
