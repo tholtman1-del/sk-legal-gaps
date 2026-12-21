@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education setting the criteria for determining the maximum number of first-year pupils at secondary schools: input criteria (forecast and labour market needs), weighted basic and further determining criteria by school type, redistribution rules and publication of results.",
+  "basis_assessment": [
+    {
+      "citation": "§ 47 písm. c) zákona č. 61/2015 Z. z. (§ 47 ods. 1 písm. c))",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo školstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Criteria for determining the maximum number of first-year pupils at secondary schools for the relevant school year.",
+      "notes": "The provision exists in the current version of the act."
+    }
+  ],
+  "findings": [],
+  "limitations": "The provisions of Act No. 61/2015 and of the School Act on how the self-governing region determines the numbers and publishes them were not supplied. It was therefore not checked whether the publication duties (§ 2 ods. 5, § 9 ods. 3), the minimum of 17 or 9 pupils in § 4 ods. 6 and the cap by the founder's proposal in § 3 ods. 3 match the statute.",
+  "_meta": {"mode": "session", "batch": "A017"}
+}

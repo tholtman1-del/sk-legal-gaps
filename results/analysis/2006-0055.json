@@ -1,0 +1,24 @@
+{
+  "regulation_summary": "Decree of the Nuclear Regulatory Authority on emergency planning for nuclear incidents and accidents: content and approval procedure of emergency plans, severity levels, notification and warning, monitoring, training and exercises, informing the public, data provision, protective measures and endangered areas.",
+  "basis_assessment": [
+    {
+      "citation": "§ 27 ods. 7 zákona č. 541/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad jadrového dozoru Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the manner of reporting operational events and transport events and of investigating their causes.",
+      "notes": "Now § 27 ods. 6 according to the automatic check."
+    },
+    {
+      "citation": "§ 28 ods. 21 zákona č. 541/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Úrad jadrového dozoru Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the content of emergency plans, their submission and approval, measures, procedures and activities including severity levels, informing the authority and the public, documents for approval of the endangered area including the deadline, monitoring systems, training, exercises and updating, and data and time course of accidents.",
+      "notes": "Delegation moved to § 28 ods. 26 according to the automatic check."
+    }
+  ],
+  "findings": [],
+  "limitations": "Annexes 1 to 6 are not included in the supplied text and were not reviewed. Act No. 42/1994 on civil protection and the Ministry of Interior and Ministry of Health decrees referred to were not supplied, so overlaps with their subject matter in §§ 13 to 17 were not checked."
+  ,"_meta": {"mode": "session", "batch": "A017"}
+}

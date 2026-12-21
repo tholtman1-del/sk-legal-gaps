@@ -1,0 +1,45 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education on professional training for qualification as a sports coach or sports instructor: required knowledge and scope of education (annexes), qualification of persons providing the training, a definition of a related sport and transitional equivalence of older qualifications.",
+  "basis_assessment": [
+    {
+      "citation": "§ 100 ods. 1 písm. f) zákona č. 440/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo školstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Scope of education, knowledge, abilities and skills required to acquire professional competence as a coach, by qualification level.",
+      "notes": "Now § 100 ods. 1 písm. a) according to the automatic check; the delegation survives."
+    },
+    {
+      "citation": "§ 100 ods. 1 písm. g) zákona č. 440/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo školstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Scope of education, knowledge, abilities and skills required to acquire professional competence as a sports instructor, by qualification level.",
+      "notes": "Covers § 2 and annexes 3 and 4."
+    },
+    {
+      "citation": "§ 100 ods. 1 písm. h) zákona č. 440/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo školstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the professional competence of natural persons who provide professional training under § 83 and 84.",
+      "notes": "Covers § 3 and the related transitional rules in § 5 ods. 1 to 3."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 5 ods. 4",
+      "regulation_quote": "Ak ide o odbornú spôsobilosť na výkon špecializovanej činnosti v oblasti telesnej kultúry v kategórii tréner nadobudnutú podľa predpisov účinných do 31. augusta 2008, považuje sa a) diplomovaný tréner za trénera V. kvalifikačného stupňa,",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 100 ods. 1 písm. f) zákona č. 440/2015 Z. z.",
+      "delegation_quote": "rozsah vzdelávania, vedomosti, schopnosti a zručnosti, ktoré sa vyžadujú na nadobudnutie odbornej spôsobilosti na výkon odbornej činnosti tréner podľa jednotlivých kvalifikačných stupňov",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The provision does not say what education or skills are needed to acquire competence. It converts qualifications already acquired under earlier rules into the new coach qualification levels, for all purposes. This decides which persons hold a statutory qualification level and is a transitional rule that would ordinarily belong in the act. Letters f) to h) do not cover recognition or conversion of earlier qualifications. It would be harmless only if the act's transitional provisions, which were not supplied, contain the same equivalence or authorise it.",
+      "practical_consequence": "A coach whose older qualification is mapped to a lower level (for example a 'tréner I. triedy' without the university degree, treated as level III) could challenge a refusal to recognise a higher level; a court could disapply the provision or refer it under Art. 144(2). Holders of older qualifications could then lose the certainty of the conversion.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "The transitional provisions of Act No. 440/2015 and §§ 83 and 84 were not supplied, so it cannot be checked whether the equivalence in § 5 ods. 4 repeats or is authorised by the act. Annexes 1 to 4 are not included in the supplied text and were not reviewed.",
+  "_meta": {"mode": "session", "batch": "A017"}
+}

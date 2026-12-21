@@ -1,0 +1,41 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Interior setting the kinds of rescue and expert activities of the Mountain Rescue Service and the content and scope of the entrance test, specialised training, examination, refresher training and re-examination, including prerequisites between qualifications.",
+  "basis_assessment": [
+    {
+      "citation": "§ 12 ods. 16 zákona č. 544/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo vnútra Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Kinds of rescue and expert activities; content and scope of the entrance test, specialised training, examination, refresher training and re-examination.",
+      "notes": "The provision exists in the current version. It does not delegate conditions of admission or the rules on the course and grading of examinations."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 3 ods. 1 až 5",
+      "regulation_quote": "Vstupný test a špecializovanú prípravu na získanie odbornej spôsobilosti na záchrannú činnosť na zaistených trasách je možné vykonať až po získaní odbornej spôsobilosti podľa § 1 ods. 1 písm. e) alebo písm. g).",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 12 ods. 16 zákona č. 544/2002 Z. z.",
+      "delegation_quote": "Druhy záchranných činností a odborných činností, obsah a rozsah vstupného testu, špecializovanej prípravy, skúšky, školenia a preskúšania ustanoví všeobecne záväzný právny predpis",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "These paragraphs make admission to the entrance test and specialised training for five kinds of rescue activity conditional on already holding another qualification. The act itself lists how competence is acquired (§ 12 ods. 2) and what an application must contain and attach (§ 12 ods. 4: health fitness and a first aid course). The delegation covers the kinds of activities and the content and scope of tests, training and examinations, not additional entry conditions. The counter-argument is that the ministry may grade the kinds of activity and that the order of training is part of its scope.",
+      "practical_consequence": "An applicant, including one trained through the rescuers' association under § 12 ods. 14, who is refused the entrance test for lack of the prior qualification could challenge the refusal and argue that the decree adds a condition the act does not contain; a court could disapply the rule or refer it under Art. 144(2). The applicant would then be admitted without the prior qualification but would still have to pass the training and examination.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 4 ods. 2",
+      "regulation_quote": "Podrobnosti o priebehu skúšky, preskúšania a hodnotení žiadateľa o získanie odbornej spôsobilosti ustanovuje skúšobný poriadok Horskej záchrannej služby.",
+      "gap_type": "NO_STATUTORY_BASIS",
+      "closest_delegation": "§ 12 ods. 16 zákona č. 544/2002 Z. z.",
+      "delegation_quote": "obsah a rozsah vstupného testu, špecializovanej prípravy, skúšky, školenia a preskúšania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The decree passes rule-making on the course of the examination and the assessment of applicants to an internal examination order of the Mountain Rescue Service. The act gives the Service no such power and gives the ministry no power to sub-delegate. The order would apply to persons outside the Service whose competence, and so their access to the activity, depends on the outcome.",
+      "practical_consequence": "A failed applicant could argue that the procedural and grading rules in the examination order are not legally binding on them and contest the result or a refusal to issue the certificate before an administrative court, which could disregard the order and refer the decree provision under Art. 144(2).",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Annexes 1 to 13 are not included in the supplied text. § 2a of Act No. 544/2002 was not supplied, so the allocation of activities in § 1 ods. 2 and 3 was not checked against it. The content of the Service's examination order is unknown.",
+  "_meta": {"mode": "session", "batch": "A017"}
+}

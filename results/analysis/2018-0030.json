@@ -1,0 +1,29 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education on the supplementary examination used in recognition of professional qualifications (health professions): written and oral parts, duration, grading, examination board, records, fee refund on excused absence and repetition.",
+  "basis_assessment": [
+    {
+      "citation": "§ 62 písm. c) zákona č. 422/2015 Z. z. (§ 62 ods. 1 písm. c))",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo školstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the content, course and grading of the supplementary examination, composition of the examination board and repetition of the examination.",
+      "notes": "The provision still exists in the current version of the act."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 6 ods. 1",
+      "regulation_quote": "Ak sa žiadateľ na doplňujúcej skúške nezúčastnil, uznaná vzdelávacia inštitúcia mu na základe riadneho písomného ospravedlnenia vráti poplatok podľa § 18a ods. 10 zákona a všetky zaslané prílohy k žiadosti o vykonanie doplňujúcej skúšky.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 62 písm. c) zákona č. 422/2015 Z. z.",
+      "delegation_quote": "podrobnosti o obsahu, priebehu a hodnotení doplňujúcej skúšky, zložení skúšobnej komisie a opakovaní doplňujúcej skúšky",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The refund of the statutory examination fee is a financial claim between the applicant and the institution. It does not concern the content, course or grading of the examination, the board or repetition. The decree also conditions the refund on a 'riadne písomné ospravedlnenie', which links the applicant's property claim to a condition set by a decree. § 18a ods. 10, which the decree refers to, was not supplied; if the act itself provides for the same refund, this is only a restatement and there is no defect.",
+      "practical_consequence": "An applicant refused a refund, or an institution disputing the duty, could argue in a civil or administrative dispute that the rule goes beyond the delegation; a court could disapply it or refer it under Art. 144(2). The amounts are small and the rule mainly favours applicants, so a challenge is unlikely.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "§ 18a of Act No. 422/2015 (including ods. 5 and 10 on the examination and the fee) was not supplied, so it cannot be checked whether the fee refund in § 6 ods. 1 or the identity check in § 3 ods. 1 merely follows the statute.",
+  "_meta": {"mode": "session", "batch": "A017"}
+}

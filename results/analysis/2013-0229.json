@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Government regulation repealing Government Regulation No. 62/2009 Coll. on energy labelling of household light sources, with a reference to the implemented EU acts and an entry-into-force clause.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards.",
+      "notes": "The same authority used to regulate energy labelling of household light sources supports repealing that regulation."
+    }
+  ],
+  "findings": [],
+  "limitations": "Regulation No. 62/2009 Coll. and the EU acts listed in the annex were not supplied; the regulation contains no normative rules beyond the repeal.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A017"
+  }
+}

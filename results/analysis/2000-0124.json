@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Interior on fire safety in activities with flammable and combustion-supporting gases: filling plants, filling and decanting areas, pressure vessels, storage, supply points, ventilation, emptying and handling, with retrofit deadlines for existing structures.",
+  "basis_assessment": [
+    {
+      "citation": "§ 24 ods. 2 zákona SNR č. 126/1985 Zb.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo vnútra",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Generally binding rules to ensure fire protection in the production, transport, storage and handling of fire-hazardous substances and in the construction or use of buildings and technical equipment, technical conditions of their fire safety and fire safety conditions of products and activities.",
+      "notes": "Broad delegation in force when the decree was issued. The act was repealed by Act No. 314/2001 (last day 2002-03-31); the automatic check reports that the decree is kept in force by a transitional clause."
+    }
+  ],
+  "findings": [],
+  "limitations": "Annexes 1 to 8 are not included in the supplied text. The transitional clause that keeps the decree in force after the repeal of Act No. 126/1985 (the automatic check points to 121/2002) and Act No. 314/2001 were not supplied, so the current statutory footing of the decree was not independently verified.",
+  "_meta": {"mode": "session", "batch": "A017"}
+}
