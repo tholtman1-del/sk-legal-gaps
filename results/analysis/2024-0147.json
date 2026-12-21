@@ -1,0 +1,48 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A023"
+ },
+ "regulation_summary": "Decree 147/2024 Z. z. of the Regulatory Office for Network Industries (6th regulatory period) on price regulation in the gas sector: scope and method of regulation, eligible costs, WACC, tariffs for transmission and distribution, connection and buy-out of gas equipment, supply to vulnerable customers, supply by the supplier of last resort, renewable gas register services, price proposal documents, transitional and repeal provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 1 písm. a) až e) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of price regulation; method of carrying it out; procedure and conditions of applying prices; conditions of performing regulated activities; scope, structure and amount of eligible costs and method of their reimbursement.",
+   "notes": "Covers the core of the decree: §§ 1 to 5, the scope and tariff rules in §§ 7 to 21 and the separate record keeping in § 14 ods. 5."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. g) až i) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of investments related to regulated activity; method of determining reasonable profit (including a maximum rate); documents for and manner of submitting the price proposal.",
+   "notes": "Covers the WACC rules in § 6, the investment parameters in § 12 ods. 2, the profit caps in §§ 11, 18, 19 and 20 and the proposal requirements in §§ 7, 8, 10, 13, 14, 17, 19, 20 and 21."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. l) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope, manner and deadlines for submitting actual data on goods and related regulated activities.",
+   "notes": "Supports the data tables and 31 July submission deadlines in § 7 ods. 7 and § 10 ods. 2 písm. g)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 20 ods. 7 tretia veta",
+   "regulation_quote": "Ak odberateľ plynu v domácnosti uzatvorí zmluvu o združenej dodávke plynu s dodávateľom poslednej inštancie, odberateľovi plynu v domácnosti sa dodávateľom poslednej inštancie po skončení dodávky poslednej inštancie vráti 50 % z rozdielu medzi skutočne uplatnenou cenou za dodávku poslednej inštancie a cenou zmluvne dohodnutou v zmluve o združenej dodávke plynu platnou po skončení dodávky poslednej inštancie.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 40 ods. 1 písm. c) a d) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "c) postup a podmienky uplatňovania cien, d) podmienky vykonávania regulovaných činností,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence obliges the supplier of last resort to pay money back to a household customer only if that customer then signs a bundled supply contract with the same supplier, in an amount measured against that later contract price. This goes beyond fixing the last-resort price or the conditions of applying it: it attaches a payment duty to the customer's later commercial choice and works as an incentive to stay with that supplier. No cited or other supplied letter of § 40 ods. 1 delegates loyalty rebates or the terms of follow-on contracts. The counter-argument is that it is a conditional reduction of the regulated last-resort price and therefore a condition of applying it under písm. c); that reading is tenable, hence low confidence.",
+   "practical_consequence": "A supplier of last resort could refuse the refund or challenge it in a price proceeding or civil dispute, and a court could refer the question to the Constitutional Court under Art. 144(2); competing gas suppliers could complain that it favours the last-resort supplier. If the sentence lost effect, household customers who stayed would lose the 50 % refund; the effect on public finances is negligible.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 11 and § 12 of Act 250/2012, Act 251/2012 (including § 18 and § 64 ods. 13), § 11a of Act 309/2009 and the EU network codes (Regulations 2017/460, 2017/459, 312/2014) were not supplied. It was therefore assumed that every activity in § 2 (including buy-out of gas equipment and renewable gas register services) is subject to price regulation under the Act, and the statement in § 7 ods. 2 that certain provisions of Regulation 2017/460 do not apply to non-interconnection points could not be checked against that Regulation. The formulas and annexes are not reproduced in the supplied text."
+}

@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A023"
+ },
+ "regulation_summary": "Government regulation 475/2023 Z. z., issued as crisis regulation under § 16a of Act 250/2012. It sets for 2024 a maximum price for regulated heat supply to selected end users (residential buildings, registered social service facilities, child social protection facilities, student dormitories) at the price-increase limit under regulation 464/2022, capped at 199 EUR/MWh incl. VAT. It provides for the Ministry of Economy to pay the difference to the regulator's 2024 price, with later settlement.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16a zákona č. 250/2012 Z. z. v znení zákona č. 433/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (na návrh ministerstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Crisis regulation of activities, goods or prices in the network industries under § 11; by government regulation, setting prices and the conditions of their application, for at most one year, extendable.",
+   "notes": "§ 16a ods. 3: „vláda určí ceny a podmienky ich uplatnenia nariadením vlády“. The price cap (§ 1 ods. 1 and 2) and the split between fixed and variable components (ods. 3) are price setting and conditions of application. The state payment in ods. 4 matches § 16a ods. 4, which contemplates settlement „prostredníctvom úhrady zo štátneho rozpočtu“. The settlement and data deadlines in ods. 5 are ancillary conditions of that payment."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the factual preconditions of § 16a ods. 1 were met and whether the government acted on the Ministry's proposal cannot be assessed from the supplied material. § 11 and § 12 of Act 250/2012, regulation 464/2022 Z. z. and § 8 of decree 312/2022 Z. z. were not supplied. The data submission duty in § 1 ods. 5 does not name who submits the data or to whom; it was read as a condition of settling the state payment to heat suppliers, not as a free-standing new obligation."
+}
