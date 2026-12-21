@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Education Ministry decree on the central registers of publication activity and artistic activity: subject of registration, categories of outputs and responses, rules of registration, the role of the academic library, transitional and repeal provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 108a ods. 9 zákona č. 131/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo školstva (vydá všeobecne záväzný právny predpis)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of categories of publication activity and responses, documentation, mandatory data, their structure, form, manner and deadline of entry, updating, verification and evaluation.",
+   "notes": "Covers §§ 1–3 and §§ 7–8 as far as they concern publications."
+  },
+  {
+   "citation": "§ 108b ods. 9 zákona č. 131/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo školstva (vydá všeobecne záväzný právny predpis)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The same for the register of artistic activity.",
+   "notes": "Covers §§ 4–6 and §§ 7–8 as far as they concern artistic activity."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1–11 (categories, documentation, recorded data, terms) were not included in the supplied text, so it could not be checked whether the recorded data in Annexes 4 and 9 stay within the personal data listed in § 108a ods. 3 and § 108b ods. 3. Act 131/2002 is reported as repealed by Act 300/2025; according to the automatic check a transitional clause keeps the decree in force, but that clause was not supplied and could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A013"
+ }
+}

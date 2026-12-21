@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation setting, for academic year 2010/2011, the limits of funds for each public university to provide external-form study programmes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 89 ods. 5 zákona č. 131/2002 Z. z. v znení zákona č. 363/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (limits determined by the ministry, set by government regulation)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Limits of funds for individual public universities for study in external-form programmes.",
+   "notes": "Valid and covers the whole of § 1. The regulation is spent; Act 131/2002 was later replaced by Act 300/2025."
+  }
+ ],
+ "findings": [],
+ "limitations": "The later repeal of Act 131/2002 is not reported as a finding because the one-year content of the regulation is exhausted and has no continuing normative effect.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A013"
+ }
+}

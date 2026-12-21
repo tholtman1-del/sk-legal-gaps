@@ -1,0 +1,51 @@
+{
+ "regulation_summary": "MIRRI decree on management of public-administration IT projects and change requests in operation: programme and project management standards, project phases (waterfall and agile), roles, outputs, price and delivery limits, transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 písm. b) zákona č. 95/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo investícií (MIRRI SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Highest total price and longest delivery time for large projects/change requests (§ 11 ods. 6).",
+   "notes": "Basis for § 4 ods. 3."
+  },
+  {
+   "citation": "§ 31 písm. c)",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo investícií (MIRRI SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the contract in operation, highest total price for § 11 ods. 7 and method of determining it.",
+   "notes": "Covers the contract-in-operation rules."
+  },
+  {
+   "citation": "§ 31 písm. e)",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo investícií (MIRRI SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of project management under § 15 ods. 4; highest price and longest delivery time of a partial performance.",
+   "notes": "Main basis for §§ 4–8, 10–15 and § 4 ods. 4."
+  },
+  {
+   "citation": "§ 31 písm. g) druhého bodu",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo investícií (MIRRI SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of operation management including change requests in operation.",
+   "notes": "Covers § 9. Renumbered later to písm. f) bod 2; the delegation survives."
+  },
+  {
+   "citation": "§ 31 písm. l)",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo investícií (MIRRI SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Standards under § 24 (including project management standards).",
+   "notes": "Covers § 3 and the project management standards."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 15 and 24 of Act 95/2019 were not supplied in full. It could not be checked whether the 200 000 EUR floor in the definitions of 'projekt' and change requests (§ 2 ods. 1 písm. x), ae), af)) narrows statutory duties that the Act attaches to all projects, nor whether § 24 covers the programme-management standards of § 3, including thresholds left to be set by the orgán vedenia outside the decree (§ 3 ods. 1 písm. b), ods. 2 písm. d)). Annexes 1 and 2 were not included in the supplied text. § 1 announces a longest delivery time for large projects and a highest price of the contract in operation, but no express provision setting either was found; this is an omission in carrying out the delegation, not an excess of it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A013"
+ }
+}

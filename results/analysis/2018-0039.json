@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Finance Ministry decree on special financial education of persons carrying out financial intermediation and financial advice: topics by sector and qualification level, minimum hours, completion in parts and certificates of completion; repeals Decree 600/2009.",
+ "basis_assessment": [
+  {
+   "citation": "§ 22a ods. 16 zákona č. 186/2009 Z. z. v znení zákona č. 282/2017 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content and scope of special financial education, the manner of carrying it out and further details about it.",
+   "notes": "The provision was introduced by Act 282/2017 with effect from 23 February 2018, the same day as the decree; the decree was issued on 14 February 2018 after promulgation of the act, which is permissible. Covers §§ 1–2, including the certificates of completion."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1–3 were not included in the supplied text. § 2 ods. 4 and 5 put the birth number and addresses of participants on certificates; the statute's general provision on processing personal data was not supplied, so its coverage could not be verified (§ 22a ods. 13 písm. e) already requires providers to report the birth number and permanent residence to the list kept by Národná banka Slovenska).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A013"
+ }
+}

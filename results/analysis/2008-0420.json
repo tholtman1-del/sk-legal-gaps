@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation setting, for academic year 2009/2010, the limits of funds for each public university to provide external-form study programmes, and repealing Regulation 475/2007.",
+ "basis_assessment": [
+  {
+   "citation": "§ 89 ods. 5 zákona č. 131/2002 Z. z. v znení zákona č. 363/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (limits determined by the ministry, set by government regulation)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Limits of funds for individual public universities for study in external-form programmes from the first year of study.",
+   "notes": "Valid and covers § 1. Act 131/2002 is reported as repealed by Act 300/2025 (last day in force 31 August 2026); the regulation is spent, having applied to one academic year."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the calculation method was not included in the supplied text. The later repeal of Act 131/2002 is not reported as a finding because the regulation's content (limits for one past academic year) is exhausted and has no continuing normative effect; transitional provisions of Act 300/2025 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A013"
+ }
+}

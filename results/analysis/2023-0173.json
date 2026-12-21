@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Education Ministry decree on qualification requirements of pedagogical and specialist staff by category, documents proving them, and the rules for assessing them; repeals Decree 1/2020.",
+ "basis_assessment": [
+  {
+   "citation": "§ 85 písm. a) zákona č. 138/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo školstva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of qualification requirements for categories and subcategories of pedagogical staff, for staff in schools for pupils with special educational needs, for categories of specialist staff, and of the procedure for assessing them.",
+   "notes": "Covers §§ 1–5."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1–18, which contain the substantive qualification requirements, were not included in the supplied text. The provisions of Act 138/2019 defining the staff categories and subcategories (e.g. school digital coordinator, professional-development teacher, school trainer) were not supplied, so the match of § 1 with the statutory categories could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A013"
+ }
+}

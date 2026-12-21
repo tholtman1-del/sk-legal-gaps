@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree on minimum psychological-fitness requirements, assessment procedure and content of the psychological report for displaced persons from Ukraine taking up work as teachers or specialist staff who prove integrity by sworn declaration.",
+ "basis_assessment": [
+  {
+   "citation": "§ 90e ods. 3 zákona č. 138/2019 Z. z. v znení zákona č. 92/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR po dohode s ministerstvom školstva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum requirements for psychological fitness, the assessment procedure and the content of the psychological report under § 90e ods. 2.",
+   "notes": "Issued by the empowered ministry in agreement with the education ministry; the scope is limited by § 1 to displaced persons, matching § 90e ods. 1–2."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex listing contraindications of psychological fitness was not included in the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A013"
+ }
+}

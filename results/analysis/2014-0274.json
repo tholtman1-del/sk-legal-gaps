@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Interior Ministry decree on the camera security system at sports facilities: identification and monitoring subsystems, their components and functions, installation, continuous operation and adaptation of existing systems.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 5 zákona č. 1/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR po dohode s Ministerstvom školstva, vedy, výskumu a športu SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the camera system.",
+   "notes": "Issued by the empowered ministry in agreement with the education ministry, as the opening formula states."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 22 of Act 1/2014 (information system on safety at sports events) was not supplied. Whether automated matching of persons' images against that system's records (§ 2 ods. 4 písm. b) and c)) has a statutory basis beyond 'identifikáciu fyzickej osoby' in § 21 ods. 1 could not be verified; if § 22 does not provide for it, the biometric-style processing deserves separate review under Art. 13 ods. 2 and Art. 19 of the Constitution. Annexes 1 and 2 with technical requirements were not included in the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A013"
+ }
+}
