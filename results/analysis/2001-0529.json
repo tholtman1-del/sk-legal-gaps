@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Interior setting the territorial districts of the registry offices (matričné úrady); the districts are listed in the annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 1 zákona č. 154/1994 Z. z. v znení zákona č. 416/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Territorial districts of the registry offices.",
+   "notes": "The delegation appears in the version effective 1 January 2002, the same day the decree took effect. When the decree was issued (10 December 2001) the older wording of § 4 had no such delegation; the amending act 416/2001 was already cited as the source, and issuing an implementing decree in advance with effect from the same day as the enabling amendment is treated as unobjectionable."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the districts was not reproduced, nor was the annex to act 154/1994 listing the municipalities and city districts that are registry offices, so it could not be checked that the decree's districts match that list or that it does not designate offices itself. The promulgation date of act 416/2001 was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A037"
+ }
+}

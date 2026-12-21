@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment implementing act 151/2002 on genetic technologies and GMOs: environmental risk assessment (contained use and deliberate release), containment requirements and risk classes, documentation, operating log and rules, emergency plan, release report, safety criteria for exempt genetically modified micro-organisms, ministry registers, requisites of notifications and consent applications, assessment report and monitoring plan.",
+ "basis_assessment": [
+  {
+   "citation": "§ 39 zákona č. 151/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of: emergency plan content; contained-use requirements; qualification and training of project leaders; risk assessment, risk classes and protection levels; evaluation of effects; content, keeping and storage of documentation; content of the release report; requisites and assessment of notifications; further requisites of consent applications; content of the assessment report; safety criteria and list of exempt genetically modified micro-organisms.",
+   "notes": "Valid delegation in the version supplied (20130101). No letter covers the content of the registers the state authority keeps."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 14 a § 15 ods. 2 a 3",
+   "regulation_quote": "Do evidencie geneticky modifikovaných organizmov podľa § 24 ods. 1 písm. c) zákona sa zapisujú geneticky modifikované organizmy, ktoré sú výsledkom použitia genetických technológií. ... Do evidencie vedúcich projektov sa zapisuje a) meno a priezvisko vedúceho projektu a jeho telefónne číslo a emailová adresa",
+   "gap_type": "NO_STATUTORY_BASIS",
+   "closest_delegation": "§ 39 písm. f) zákona č. 151/2002 Z. z.",
+   "delegation_quote": "obsahu dokumentácie a o spôsobe jej vedenia a ukladania (§ 5, 9 a 19)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 14 and § 15 ods. 2 and 3 fix what is entered in the registers of GMOs, project leaders and safety committees, including personal data (name, telephone, e-mail). No letter of § 39 delegates the content of these registers. Letter f) concerns documentation under §§ 5, 9 and 19 of the act, and letter h) concerns the requisites of notifications (it covers § 15 ods. 4, not the registers). The decree's own statement of subject matter in § 1 ods. 1 does not mention registers either. No other enabling clause supplied covers them. If § 24 of the act already lists these data, the provisions only restate the statute and the point falls away.",
+   "practical_consequence": "Mainly project leaders, safety-committee members and users whose data are recorded. A data subject could object to processing that rests only on the decree (complaint to the data protection authority or an administrative action, with a possible referral under Art. 144(2)). The likely result is that the legal basis would have to be moved into the act.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 23 ods. 4",
+   "regulation_quote": "Každá zmena obchodného názvu podľa odseku 2 písm. a) po uvedení výrobku z geneticky modifikovaných organizmov na trh sa oznamuje orgánu, ktorý vydal súhlas na uvedenie výrobku na trh.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 39 písm. h) a i) zákona č. 151/2002 Z. z.",
+   "delegation_quote": "náležitostiach jednotlivých ohlásení a o posudzovaní ich obsahu (§ 32)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "This is a free-standing, continuing duty to report after a consent has been granted. Letter i) covers only further requisites of consent applications, and letter h) covers the requisites and assessment of notifications the act provides for, not the creation of a new notification duty (Art. 13 ods. 1 písm. a) and Art. 123 of the Constitution). The duty appears to mirror the EU directive listed in annex 6, but transposition by decree still needs a statutory basis. It would be covered if § 32 or the market-placing provisions of the act, which were not supplied, already require such a notification.",
+   "practical_consequence": "A consent holder sanctioned for not reporting a new trade name could argue that the duty has no statutory basis. The court could disapply the provision through a referral under Art. 144(2). The practical effect is minor.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Sections 5, 6, 8–10, 12–13, 17, 19, 20, 24 and 32–37 of act 151/2002 and Directives 2001/18/EC and 2009/41/EC were not supplied, and annexes 1–4 (protection levels) were not reproduced. Not decidable on this material: whether the act allows the emergency plan to be replaced by operating rules (§ 10 ods. 3, although letter a) delegates only its content); and whether the yearly submission of reports for higher plants and the form and number of copies (§ 11 ods. 2 and 3) follow § 20 of the act (letter g) delegates only content). The decree sets safety criteria but contains no list of exempt genetically modified micro-organisms, although § 8 ods. 3 and § 39 písm. k) of the act call for one; this is an unused delegation rather than a lack of authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A037"
+ }
+}

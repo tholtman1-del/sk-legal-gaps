@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree implementing act 15/2005 on trade in protected species: content and attachments of import, export, re-export, exemption and movement applications; the registration of scientists; customs offices; prohibited species; records, species cards, breeding books, unmistakable marking, registration and origin certificates; list of species exempt from records and registration.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 5 zákona č. 15/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "(a) content and filing of import/export/re-export applications and the annex form; (b) content and filing of exemption and movement applications; (c) details of entering scientists and scientific institutions in a special list; (d) list of customs offices; (e) list of species whose possession is prohibited; (f) details of records, unmistakable marking, registration certificate and origin certificate; (g) list of species exempt from records and registration; (h) content of the veterinary confirmation on breeding facilities.",
+   "notes": "Valid delegation to the issuer, mirrored limb by limb in § 1 of the decree."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 11 ods. 3",
+   "regulation_quote": "Za nezameniteľné označenie exemplárov druhov uvedených v prílohe A osobitného predpisu,2) sa považuje označenie podľa odseku 1 a profil DNA, ktorý preukazuje identitu exemplára, rodičovstvo a dosiahnutú generáciu",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 15 ods. 5 písm. f) zákona č. 15/2005 Z. z.",
+   "delegation_quote": "podrobnosti o vedení evidencie exemplárov, o ich nezameniteľnom označení, o potvrdení o registrácii, ako aj o preukaze o pôvode",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "For annex A birds and mammals of native protected species, and for other annex A birds and mammals used for reproduction including their offspring, the decree makes a DNA profile a mandatory part of the marking, so holders must have DNA analysis done as a general rule. The delegation covers only 'podrobnosti' on marking. The act treats DNA testing as something the ministry may order (§ 15 ods. 2 písm. l): 'môže nariadiť vykonanie analýzy krvi alebo iného tkaniva (test DNA) na preukázanie identity exemplára, rodičovstva a dosiahnutej generácie'), for the same purposes. Turning that individual discretionary power into a blanket duty by decree adds a new, costly obligation (Art. 13 ods. 1 písm. a) and Art. 123 of the Constitution). The point fails if § 13 of the act, which was not supplied, itself requires or allows a DNA profile as part of the marking.",
+   "practical_consequence": "Breeders and holders of annex A birds and mammals bear the cost of DNA profiling and risk sanctions for improperly marked specimens. A sanctioned holder could raise the defect in an administrative action, and the court could refer the provision to the Constitutional Court under Art. 144(2); a successful challenge would remove the DNA requirement while other marking duties remain.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Sections 3, 4, 10–13 of act 15/2005 and Regulations (EC) 338/97 and 1808/2001 were not supplied. Three points could not be decided: (1) whether § 13 of the act itself provides for DNA profiles (decisive for the finding on § 11 ods. 3); (2) whether the exceptions from the possession ban in § 7 ods. 2 (zoos, rescue centres, participants in rescue programmes) restate § 4 of the act, since letter (e) delegates only a list of species; (3) whether the act permits the species in annex 6 to be exempt also from marking (§ 11 ods. 1) and from the origin certificate (§ 13 ods. 1 písm. b)), since letter (g) speaks only of records and registration. The form annexes ('Prevziať prílohu') were not reproduced and part of annex 6 was truncated.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A037"
+ }
+}
