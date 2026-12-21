@@ -1,0 +1,28 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Nobody is obliged to ask for an extract: the decree creates an optional service from records kept in the administrator's office, the charge is permissive („možno požadovať“), limited to material costs at a small fixed rate and not owed by the court, and can be seen as a detail of running the office (§ 38 písm. a) of act 8/2005). The defence does not remove the problem: the delegation concerns the content and keeping of the file and records and the running of the office, and says nothing about payments by participants, creditors or their representatives. A price set by decree for access to information from the file is a pecuniary duty, and Art. 13(1) requires a statutory basis. No supplied provision of § 204 of act 7/2005 or § 38 of act 8/2005 provides one.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "The charging sentences in § 36 ods. 2, § 47 ods. 4 and § 48 ods. 3 lack a basis in the supplied delegations. They are not void automatically. A payer could refuse or dispute the charge before the bankruptcy court, which need not apply the decree (Art. 144) or could refer it to the Constitutional Court. The sums are trivial, so a challenge is unlikely.",
+   "human_checks": [
+    "Search acts 7/2005 and 8/2005 (only the enabling provisions were supplied) for a rule on inspecting the administrator's file, issuing copies or extracts and reimbursing material costs; such a rule would rebut the finding.",
+    "Check decree 666/2005, § 28, and its enabling provision for the same charge.",
+    "Check the current wording after the euro changeover and later amendments."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 204 písm. c) lets the ministry fix the amount decisive for discontinuance, and such an amount is meaningless without saying what it is measured against. § 9 ods. 3 only tells how to apply the threshold, using sources open to the court („najmä“, not exhaustive). Counting property removed by presumably voidable acts follows the logic of the act, under which such property can be recovered for the estate (the decree's § 4 ods. 1 lists it too), so the sentence probably restates what § 20 of the act already implies. Still, the delegation speaks of an amount, not of rules of assessment binding a court, so the point is arguable.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "At most the rule on assessing the debtor's assets is not binding on courts beyond what the act itself requires. A court would apply § 20 of the act and could reach the same result; outcomes are unlikely to change.",
+   "human_checks": [
+    "Read §§ 19 to 21 of act 7/2005 (not supplied): if the act itself tells the court to take voidable transactions into account or how to assess the assets, § 9 ods. 3 is a restatement and the finding should be rejected.",
+    "Check case law of the bankruptcy courts applying § 9 ods. 3."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V004"}
+}

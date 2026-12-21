@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 4 ods. 6 covers „podrobnosti o zriaďovaní a činnosti skúšobných komisií“, and conducting examinations, including when a failed candidate may be examined again, is the core activity of those commissions. The statute requires successful completion of a „skúška“ (§ 4 ods. 1 and 3) but is silent on retakes, so some rule on repetition is a natural part of an examination regime, and a waiting period protects the commissions and the quality of the examination. This carries the one-month interval in the first sentence reasonably well. It does not carry the second sentence: a one-year bar on lodging a new application is not a detail of a commission's activity, the scope of training or knowledge, or the content of the certificate. It is a temporary condition on access to the examination, and therefore to a regulated business, which the statute does not provide for.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The defect is realistically confined to the second sentence of § 2 ods. 4; the one-month retake interval is defensible as examination procedure. The provision is not void automatically. A candidate refused re-admission within the year could challenge the refusal in the administrative courts, which could bring the matter before the Constitutional Court (Art. 144(2), Art. 125(1)(b)). Litigation is unlikely given the modest burden.",
+   "human_checks": [
+    "Check later amendments of § 4 of act 657/2004 for any statutory rule on retaking the examination or any widened delegation (only the 20050101 version and the continued existence of § 4 ods. 6 were supplied).",
+    "Check whether decree 159/2005 has been amended and whether § 2 ods. 4 is still worded as quoted.",
+    "Check Constitutional Court case law on retake waiting periods set by implementing decrees under delegations on examination commissions.",
+    "Check whether the Administrative Procedure Code or another statute applies to applications for the examination."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V004"}
+}

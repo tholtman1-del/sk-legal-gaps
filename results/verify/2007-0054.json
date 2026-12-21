@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Footnote 3 points to § 4 písm. h) of act 597/2006, which shows that a statute plainly exists on the control institute's supplier register; a government regulation may implement it under Art. 120(1) without citing it. The regulation transposes EU rules on vegetable propagating and planting material, and accreditation of suppliers after verifying that they are able to meet the quality requirements is part of that scheme, so a capability check is not a purely national invention. The weak point is that the concrete conditions (three years of education or practice, commercial register entry, equipment) appear in no supplied statute, and § 2 ods. 2 of act 19/2002 bars approximation regulations from limiting fundamental rights.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Open until act 597/2006 and the underlying directive are checked. If neither carries the conditions, a supplier refused a certificate could challenge the refusal before an administrative court, which could refer the question to the Constitutional Court. The provision is not void automatically and the practical harm is limited.",
+   "human_checks": [
+    "Read act 597/2006 (not supplied) for conditions or an authorisation concerning suppliers' professional competence.",
+    "Check Council Directive 92/33/EEC (and its successor) and the Commission implementing directives on supplier accreditation to see which conditions are transposition.",
+    "Check whether the certificate conditions were later moved into statute or amended."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V004"}
+}

@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 38 písm. b) asks only for „podrobnosti“, and the decree does regulate the training: who provides and teaches it, the training plan approved by the ministry, publication on the ministry's website (§ 2 ods. 3) and proof of completion by a certificate at more than 90 % attendance (§ 2 ods. 4). That covers the manner of performance and proof. Dates and places cannot sensibly be fixed in a decree, so leaving them to the mandate and the website is ordinary administration. This defence succeeds for dates and places but not for content, scope and form: the delegation names exactly these matters for the generally binding regulation, and § 2 ods. 2 sets no minimum hours, subjects or form and passes them wholesale to an individual mandate. The tests in § 4 to § 6 show what is examined (law and economics), but they regulate the examination, not the training.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "An incomplete implementation combined with an unauthorised sub-delegation of the content, scope and form of the preparatory training (Art. 123). Nothing is void automatically. A candidate refused admission to the examination over training requirements fixed only in the mandate could challenge the refusal in the administrative courts and seek a referral (Art. 144(2)). The likely result is that the parameters would have to be set in a decree. Immediate harm is limited.",
+   "human_checks": [
+    "Read § 16 of act 8/2005 (not supplied) to see whether the statute itself fixes the content or scope of the preparatory training.",
+    "Check whether later amendments of decree 291/2005 added training content, scope or hours.",
+    "Check Constitutional Court case law on sub-delegation from a decree to an individual act or internal instrument.",
+    "Check whether the current wording of § 38 písm. b) still lists content, scope and form of the training."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V004"}
+}
