@@ -1,0 +1,24 @@
+{
+ "_meta": {"mode": "session", "batch": "A030"},
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries on support of renewable energy, high-efficiency cogeneration and biomethane: biomass records and reporting (§ 2), biomethane quantity certificate (§ 3), biomethane coefficient (§ 4), electricity from biomethane (§ 5), biomass quality (§ 6) and calculation of the extent of support by surcharge (§ 7).",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 2 písm. a), b) zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Regulatory Office for Network Industries (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Manner of keeping records of data under § 4 ods. 7 (acquired biomass, its quality and actual use, type, quantity and quality of non-renewable source) and deadlines for notifying them.",
+   "notes": "Covers § 2. The records table in § 2 ods. 2 also asks for the supplier and the acquisition cost per tonne; these were treated as data on the acquisition of biomass, subject to the limitation below."
+  },
+  {
+   "citation": "§ 19 ods. 2 písm. e) až i) zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Regulatory Office for Network Industries (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "(e) manner, procedure and conditions of issuing the biomethane quantity certificate; (f) determination and use of the biomethane coefficient; (g) electricity produced from biomethane; (h) quality and parameters of biomass for combustion or co-combustion under § 3 ods. 7; (i) calculation of the extent of support under § 3 ods. 4.",
+   "notes": "§ 3 falls under (e), § 4 under (f), § 5 under (g), § 6 under (h), § 7 under (i). § 7 ods. 2 (documents proving reconstruction or modernisation, listed only by example) is at the edge of (i) but serves the application of the support calculation and was not treated as a defensible gap."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 309/2009 that the decree implements (§ 3 ods. 4 and 7, § 4 ods. 7, § 6) were not supplied. It could therefore not be checked whether the data in § 2 ods. 2 (supplier, cost per tonne), the restriction for biomass to electricity from cogeneration in § 7 ods. 5, the per-generator assessment in § 7 ods. 1 or the quantity caps in § 7 ods. 3 and 4 match the Act. The formulas in § 5 and § 7 were partly not reproduced; § 7 ods. 5 písm. b) bod 2 shows an apparent typographical inconsistency (WVKV vs QVKV)."
+}

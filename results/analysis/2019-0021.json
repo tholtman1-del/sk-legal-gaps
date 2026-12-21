@@ -1,0 +1,49 @@
+{
+ "_meta": {"mode": "session", "batch": "A030"},
+ "regulation_summary": "Government Regulation setting the annual levy on electricity supplied to end consumers for covering the historic nuclear debt (National Nuclear Fund): computation base, who pays whom and when, use of the levy (§ 1), the effective rate of 3,27 EUR/MWh with reduced rates of 70 % and 25 % for certain energy-intensive industries (§ 2), 2019 transitional rules (§ 3) and repeal of the previous regulation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 6 zákona č. 308/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government (vláda nariadením)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The amount of the annual levy that may be included in the price of supplied electricity, based on the quantification under the approved national programme.",
+   "notes": "Covers the rate in § 2 ods. 1 and the computation base in § 1. The text does not mention reductions or exemptions for categories of consumers."
+  },
+  {
+   "citation": "§ 10 ods. 7 zákona č. 308/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government, on the proposal of the Nuclear Fund",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on the manner of collection and use of the levy, the keeping of its records by the system operator, and the manner and deadlines of its payment by the system operator to the Ministry of Economy.",
+   "notes": "Covers the collection chain, data reporting and payment deadlines in § 1 and the use of the levy in § 1 ods. 15."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 2 až 7 (with § 3 and the annex)",
+   "regulation_quote": "Efektívna sadzba odvodu koncového odberateľa elektriny, ktorý je podnikom vykonávajúcim činnosť výrobcu v niektorom z odvetví uvedených v prílohe a ktorého elektroenergetická náročnosť dosahuje najmenej 60 %, je 25 % efektívnej sadzby odvodu podľa odseku 1.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 10 ods. 6 zákona č. 308/2018 Z. z.",
+   "delegation_quote": "Výšku ročného odvodu, ktorú možno do ceny dodanej elektriny započítať, ustanoví vláda nariadením na základe kvantifikácie podľa schváleného vnútroštátneho programu.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation is to set the amount of the annual levy from the quantification in the national programme; neither it nor the rest of the supplied § 10 provides for relief to selected consumers. The regulation creates a selective regime: reduced rates of 70 % and 25 % for undertakings in three NACE branches (refined petroleum, iron and steel, aluminium), with its own eligibility thresholds (electricity intensity, share of gross value added), a proof procedure before the Ministry and a list published by the Ministry. Who is relieved of a compulsory payment, and on what conditions, is a primary policy choice touching equality and competition rather than the setting of an amount or a detail of collection. Counter-argument: § 10 ods. 14 speaks of the \"efektívna sadzba odvodu podľa odseku 6\", which may be read as allowing the Government to set differentiated or effective rates; that wording does not, however, say that categories of consumers may be favoured or by what criteria.",
+   "practical_consequence": "The relief lowers the revenue of the Nuclear Fund or prolongs collection from all other consumers, and may raise State aid questions. Challenge is realistic mainly through a petition under Art. 130 (e.g. by a group of MPs or the Prosecutor General) or a referral under Art. 144(2) in a dispute between a non-favoured consumer or a competitor and a supplier or system operator over the levy. If the Constitutional Court upheld it, § 2 ods. 2 to 7 would lose effect and the full rate would apply.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 1 ods. 10 (self-consumption at the place of production)",
+   "regulation_quote": "Výrobca elektriny, ktorý elektrinu vyrobenú vo vlastnom zariadení na výrobu elektriny dodáva priamym vedením koncovým odberateľom elektriny alebo spotrebúva v mieste výroby elektriny, [...] uhrádza odvod za príslušný rok prevádzkovateľovi sústavy, do ktorej je pripojený.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 10 ods. 7 zákona č. 308/2018 Z. z. (with § 10 ods. 1 písm. c))",
+   "delegation_quote": "odvod je súčasťou ceny elektriny dodanej koncovým odberateľom elektriny",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute defines the levy as part of the price of electricity supplied to end consumers and delegates only its amount and the details of collection, use, records and payment. A producer consuming its own electricity at the place of production is not supplied electricity for a price; charging that consumption (beyond technological own consumption, which is excluded) extends the levy base and the circle of obliged persons. A \"spôsob výberu\" delegation does not authorise that (Art. 13(1)(a) Constitution). The supply by direct line to end consumers, mentioned in the same paragraph, is within the statute and is not challenged. The finding would fall if another statute treated such a self-consuming producer as an end consumer for this levy.",
+   "practical_consequence": "Industrial autoproducers and other self-consumers are billed the levy on their own generation. They could refuse or reclaim payment in a civil dispute with the system operator, in which the court may refer the question under Art. 144(2); if upheld, the self-consumption part would lose effect and the Fund would lose that revenue.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 10 of Act 308/2018 and its other enabling clauses were supplied. The statutory definition of the historic debt (relevant to § 1 ods. 15), the approved national programme (relevant to the rate), and the definitions in Acts 250/2012, 251/2012 and 309/2009 of \"koncový odberateľ elektriny\", own consumption and \"elektroenergetická náročnosť\" (not defined in the regulation) were not available. No assessment of EU State aid law was made."
+}

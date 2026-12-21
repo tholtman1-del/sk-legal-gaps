@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A030"},
+ "regulation_summary": "Government Regulation setting the annual mandatory contributions (electricity-generating nuclear installations) and mandatory payments (other nuclear installations) to the National Nuclear Fund, the manner and due date of payment (§ 3) and transitional pro-rata rules for the MO34 units (§ 4).",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 4 zákona č. 308/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government, on the proposal of the Ministry of Economy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The amount of the mandatory contribution and mandatory payment for individual nuclear installations per calendar year, and details of the manner of their collection and payment to the Fund's account.",
+   "notes": "§§ 1 and 2 set the amounts and § 3 the manner and due date. § 4 determines the amount for MO34 while only part of it operates: the Act expressly requires a pro-rata amount by length and extent of operation only for the year in which the operating permit becomes final, and § 4 ods. 1 applies the same method until the end of the year in which the second unit is permitted. This is treated as part of setting the yearly amount for that installation, not as a departure from the Act. The notification and payment mechanics in § 4 ods. 2 to 4 are details of collection and payment."
+  }
+ ],
+ "findings": [],
+ "limitations": "The national programme and the calculation underlying the amounts were not supplied, so their correspondence with the statutory calculation criteria was not checked. Whether MO34 is permitted as one installation with two successive unit permits could not be verified from the material; if the Act's pro-rata rule were read as exhaustive (only the first permit year), § 4 ods. 1 would merit a second look. § 5 ods. 2 písm. m) of the Act (proposal procedure) was not supplied."
+}

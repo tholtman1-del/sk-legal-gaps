@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A030"},
+ "regulation_summary": "Decree of the Ministry of Environment implementing Act 286/2009 on fluorinated greenhouse gases: leak limits for stationary refrigeration, air-conditioning and heat-pump equipment (§ 1), reporting forms and the content of the leak-check label (§ 2), the examination procedure and issuing of attestations of expert knowledge (§ 3), and required technical equipment (§ 4, annex 4).",
+ "basis_assessment": [
+  {
+   "citation": "§ 14 písm. a) až d) zákona č. 286/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry competent under Act 286/2009 (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on (a) limits of F-gas leaks in normal operation, (b) form of data reporting, content of reporting forms and of leak-check labels, (c) procedure for assessing and verifying expert knowledge and procedure and manner of issuing certificates of professional competence, (d) technical means and equipment needed for the activities.",
+   "notes": "Valid and in force at issue and effect. § 1 falls under letter a), § 2 under letter b), § 3 under letter c), § 4 and annex 4 under letter d). The examination board, grading, repeat examination and issuing of attestations in § 3 are elements of the procedure for verifying expert knowledge."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 14 of Act 286/2009 was supplied. It could not be checked whether the Act itself provides for the evaluating body and certification body \"určený Ministerstvom životného prostredia\" (§ 3(1) and (6) of the decree) and for the reporting duties of operators, producers, importers, distributors and competent persons on which § 2 builds. The content of the downloadable form annexes 1 and 2 was not supplied."
+}
