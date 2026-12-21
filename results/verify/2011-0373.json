@@ -1,0 +1,17 @@
+{
+ "_meta": {"mode": "session", "batch": "V011"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 19 ods. 1 písm. i) covers the method of calculating the national target and the renewable share shown in the National Action Plan, which includes the transport share; double counting is an element of that method. § 8 ods. 6 reproduces Art. 21(2) of Directive 2009/28/EC, which states the two purposes (operators' obligations and the transport target) in one sentence, and the decree declares the transposition (§ 12, Annex 4). The first limb imposes no duty by itself: any operator obligation must come from a statute or another instrument, and the rule only says how a contribution is counted, in the operators' favour. Read in conformity with the delegation and the directive, it is a restatement of EU law with no independent burden.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "At most the words extending double counting to operators' compliance with national obligations are exposed. An authority or court applying a statutory blending obligation could decline to rely on the decree for that limb (referral under Art. 144(2) is possible), with the directive-conform reading as a likely answer. The statistical calculation of the target and share is unaffected.",
+   "human_checks": [
+    "Check whether Act 309/2009 (in particular § 14a in the version in force on 2011-11-15 and later) itself provides for double counting or regulates how operators demonstrate compliance with the biofuel obligation.",
+    "Check whether any Slovak instrument actually applies § 8 ods. 6 to operators' blending obligations.",
+    "Check whether the double-counting wording was later amended (Directive (EU) 2015/1513) and whether the decree was amended or the delegation changed."
+   ]
+  }
+ ]
+}

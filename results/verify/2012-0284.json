@@ -1,0 +1,17 @@
+{
+ "_meta": {"mode": "session", "batch": "V011"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 40 ods. 3 lets the Office set 'podmienky účasti v aukcii' and, under other letters, the whole course of the auction. An organiser writes the concrete conditions, and the Office may make their use conditional on its approval as part of the rule on conditions of participation, so that a vertically integrated producer-supplier cannot draft conditions that exclude competitors. The auctions belong to a regulated market over which the Office has supervisory powers under Act 250/2012; § 9 and the Office's other competence provisions were not supplied in full and may include approval or supervision over auction terms. The defence is weak on the text of § 40 ods. 3 alone, which speaks of rules, not of individual approvals.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Only the last sentence of § 2 ods. 2 is exposed. An organiser refused approval, or penalised for auctioning without it, could contest the measure in administrative court, which could decline to apply the sentence or refer the decree under Art. 144 ods. 2. The sentence is not void automatically and the other auction rules would stand.",
+   "human_checks": [
+    "Read the full competence catalogue of the Office in Act 250/2012 (§ 9 and related provisions, version of 2012-09-25 and current) and Act 251/2012 for any power to approve auction conditions.",
+    "Check whether the decree has been amended on this point and whether the Office in practice issues approval decisions.",
+    "Check which procedure (Act 250/2012 or the Administrative Procedure Act) applies to such an approval and whether any remedy exists."
+   ]
+  }
+ ]
+}

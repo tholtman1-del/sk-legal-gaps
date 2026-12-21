@@ -1,0 +1,17 @@
+{
+ "_meta": {"mode": "session", "batch": "V011"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree refers to the fee 'podľa § 18a ods. 10 zákona', a provision that was not supplied and that may itself regulate refunds, in which case § 6 ods. 1 only restates it. Failing that, the consequences of non-attendance and the excuse required belong to the course ('priebeh') of the examination and to its repetition under § 62 písm. c). The rule favours the applicant: without it a fee for an examination not held would be recoverable at most on general grounds. Against this, a refund duty of the institution and a condition on the applicant's money claim are not on the face of the delegation.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "In a dispute over a refund, a court could decline to apply the condition of a written excuse, or the whole sentence, and decide under the Act and general rules; a referral under Art. 144(2) is possible but unlikely given the small amounts.",
+   "human_checks": [
+    "Read § 18a ods. 10 of Act 422/2015 (version of 2018-02-15) for any rule on refunding the fee and on excusing absence.",
+    "If the Act is silent, check the explanatory memorandum of the decree for the basis of the refund rule.",
+    "Check whether the Act or the decree has since been amended."
+   ]
+  }
+ ]
+}

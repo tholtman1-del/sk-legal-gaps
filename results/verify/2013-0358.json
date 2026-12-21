@@ -1,0 +1,17 @@
+{
+ "_meta": {"mode": "session", "batch": "V011"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 95 ods. 1 písm. h) bod 1 covers 'kritériá a podmienky' for introducing smart meters by customer category, and bod 4 the required technical parameters. A technical need to monitor power and quality parameters, assessed by the distribution system operator from its operational information, is a workable criterion: the operator is responsible for quality and safe operation of the grid, and such needs cannot be listed by thresholds in advance. The preceding alternative (adverse feedback effects found by the operator) shows the same technique, and the decision must rest on an evaluation of known information, so it is not arbitrary. The duty to permit installation of a meter also has a footing in the operator's statutory metering rights under Act 251/2012, which were not supplied. Against this, the wording states no substantive test for when the operator may decide.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A customer selected only under the open-ended alternative could dispute the duty to cooperate and ask a court to refer it (Art. 144(2)); the likely response would first be a narrowing reading that requires an objective grid-operation reason. Under § 8 ods. 3 a refusal leads to non-installation and a suspended deadline, so the decree itself attaches little direct sanction. The other category 4 criteria are unaffected.",
+   "human_checks": [
+    "Read § 42 of Act 251/2012 and the provisions on the distribution system operator's metering and monitoring rights and the customer's duty to allow meter installation (version of 2013-11-15 and current).",
+    "Check whether the decree was amended (§ 3 ods. 5) and how operators apply the last alternative in practice.",
+    "Check whether remote disconnection or power limitation of such a meter may be used only on statutory grounds."
+   ]
+  }
+ ]
+}

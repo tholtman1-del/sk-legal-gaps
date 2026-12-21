@@ -1,0 +1,17 @@
+{
+ "_meta": {"mode": "session", "batch": "V011"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 5 ods. 4 can be read within the decree's own subject: the decree makes a given coach level a condition for further training (Annex 1: level II and III require the previous level) and for providing training (§ 3 ods. 3 and 4), so it must say which older qualifications count as those levels. That is an element of the requirements under § 100 ods. 1 písm. f) and of the competence of training providers under písm. h). The transitional provisions of Act 440/2015 were not supplied; they may preserve earlier qualifications and leave only the matching of names to levels. Against this, the wording 'považuje sa' is not expressly limited to the purposes of the decree.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Only if the equivalence is applied outside the decree's training context (for example to decide who may work as a coach at a given level) could a coach mapped to a lower level ask a court to disapply it or refer it (Art. 144(2)). The likely first response would be to read it as limited to the decree or to rely on the Act's own transitional rule.",
+   "human_checks": [
+    "Read the transitional provisions of Act 440/2015 on qualifications acquired before 2016 (version of 2016-03-01) and compare them with § 5 ods. 4.",
+    "Check later amendments of § 100 ods. 1: the supplied data says the cited provision no longer exists in the current version, so check whether the letters were renumbered and whether the decree still has a basis.",
+    "Check whether sports federations or the register of persons in sport apply § 5 ods. 4 outside training admission."
+   ]
+  }
+ ]
+}

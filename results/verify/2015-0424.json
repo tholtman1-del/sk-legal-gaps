@@ -1,0 +1,17 @@
+{
+ "_meta": {"mode": "session", "batch": "V011"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 10a ods. 4 itself obliges the mediator to sit an ordered re-examination, which follows from the mediator's own failure to attend a seminar, and 'podrobnosti o preskúšaní' (§ 10a ods. 5) can be said to include who bears its costs. The sentence could also be read as covering only the participant's own expenses (travel, lost time), which everyone bears anyway, especially as the decree sets no amount, payee or method of payment. This does not carry the natural meaning of 'náklady preskúšania', which are the costs of the examination itself; § 10a, supplied in full, says nothing about costs or a fee, and a power to regulate details does not include creating a pecuniary duty.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A mediator asked to pay the Ministry's examination costs could refuse or reclaim them, and a court could decline to apply the sentence or refer it under Art. 144(2). With no amount or mechanism in the decree, enforcement is unlikely and the practical effect is small; the sentence is not void automatically.",
+   "human_checks": [
+    "Check Act 145/1995 on administrative fees and the whole of Act 420/2004 (version of 2016-01-01 and current) for any fee or cost rule covering re-examination.",
+    "Check whether the Ministry actually charges mediators anything for re-examination and on what basis.",
+    "Check the explanatory memorandum for whether only the mediator's own expenses were meant."
+   ]
+  }
+ ]
+}
