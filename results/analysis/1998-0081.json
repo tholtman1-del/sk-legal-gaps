@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment declaring the Dunajské luhy Protected Landscape Area: declaration (§ 1), cadastral territories, area and boundary description (§ 2 and annex), deposit of boundary maps (§ 3), effect from 1 May 1998.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 ods. 1 zákona č. 287/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a larger territory with specified natural values as a protected landscape area by generally binding regulation.",
+   "notes": "Covers § 1 and the designation of the territory."
+  },
+  {
+   "citation": "§ 13 ods. 3 zákona č. 287/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of protection conditions and delimitation of the boundaries of a protected landscape area.",
+   "notes": "Covers § 2, § 3 and the annex. Act 287/1994 was repealed by 543/2002, whose transitional clause keeps previously declared protected areas in existence."
+  }
+ ],
+ "findings": [],
+ "limitations": "No material on the factual criteria of § 13 ods. 1 or on the procedural steps preceding the declaration (notification, consultation); these were not reviewed. The maps were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A039"
+ }
+}

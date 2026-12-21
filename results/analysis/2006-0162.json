@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Interior on the properties of firefighting vehicles and equipment and of material fire-protection means (§ 3–8, annexes 1–5), their conditions of operation (§ 9), their inspection (§ 10), transitional rules including the operating manual to be supplied by the founder of a fire unit (§ 11, annex 6).",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Interior)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Properties, specific conditions of operation and securing of regular inspection of fire-technical equipment, firefighting vehicles and equipment and material fire-protection means.",
+   "notes": "Covers the definitions, technical requirements, operating conditions, inspection and transitional rules. For the equipment of fire units, § 17 ods. 1 písm. j), § 33 ods. 8 and § 35 ods. 2 of the act also point to implementing regulation (uncited)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Product-conformity legislation (Act 264/1999, Government Regulation 310/2004), decree 169/2002 and the referenced STN EN standards were not supplied. Considered but not flagged: § 8 ods. 1 and § 3 ods. 4 require documentation in Slovak to accompany delivered equipment, which touches manufacturers or suppliers, but it can be read as a required property of the equipment; § 3 ods. 1 písm. a) makes conformity with a technical standard a requirement; § 10 ods. 1 písm. b) leaves inspection intervals to operating rules or other regulations, which is incomplete implementation rather than excess of authority. § 11 ods. 3 (non-application to equipment already in use) sits uneasily with § 3 ods. 2 and § 11 ods. 1 and 2; this is a drafting inconsistency, not a question of statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A039"
+ }
+}
