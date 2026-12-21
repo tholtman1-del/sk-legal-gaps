@@ -1,0 +1,67 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The Office may lay down conditions of distribution, connection, handling of metered data and substitute determination of values (§ 40 ods. 4 písm. c), e), y), am) Act 250/2012), and metering at the connection point is a normal condition of distribution. 'Meranie typu A' (§ 2 písm. q): interval metering with remote reading) is a market-rules category not necessarily identical to the 'inteligentný merací systém' of § 95 ods. 1 písm. h) Act 251/2012; the reference in § 10 to that provision can be read as deferring to, or restating, the Ministry's roll-out rules. The on-request installation at the applicant's cost follows Art. 21 of Directive 2019/944, and the data-transmission sentences are clearly covered. The weak point: the free-of-charge installation at every new or replaced LV meter and at all HV/VHV points reads as a roll-out criterion, which the statute expressly gives to the Ministry, and no delegation to the Office mentions meter installation.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "The point is confined to the installation duties in § 10 ods. 1 to 3, not the data-transmission rules. A distribution operator could raise it against a sanction or price decision relying on § 10; a court could refer under Art. 144(2). Nothing is automatically void, and if the Ministry's decree already imposes the same duties the practical effect would be nil.",
+   "human_checks": [
+    "Compare § 10 with the Ministry's decree on intelligent metering systems (under § 95 ods. 1 písm. h)) in force on 1 July 2023: does it already impose the same installation duties?",
+    "Check whether 'meranie typu A' meters are treated as intelligent metering systems under § 42 Act 251/2012.",
+    "Check the metering provisions of Act 251/2012 (e.g. § 40), not supplied, for a statutory installation duty or a basis for the Office."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "'Podmienky pripojenia' (§ 40 ods. 4 písm. c)) can be read to cover when a connection ends, and the decree itself treats 'zrušenie pripojenia' as a clause of the connection contract (§ 57 ods. 3 písm. k), § 59 ods. 3). Requiring the Office's decision, 36 months' notice and the user's statement protects users against a unilateral operator act, and the Office may have a statutory dispute-settlement role (Art. 60 of Directive 2019/944). This can carry the substantive condition, but not a new individual decision-making power of a state body over an existing connection, with authority to remove equipment: a state body acts only to the extent laid down by statute (Art. 2(2)), and no supplied provision, nor one identifiable with confidence, gives the Office that power.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A user facing cancellation could challenge the Office's decision before an administrative court, which could disapply or refer the decree provision (Art. 144(2)); entitled petitioners could go to the Constitutional Court under Art. 125. Loss of the decision route would not by itself allow the operator to disconnect unilaterally; that would depend on the contract and statute.",
+   "human_checks": [
+    "Check the full Act 250/2012 (competences of the Office, § 9, and dispute-settlement provisions) for a power to decide on cancellation of a connection.",
+    "Check Act 251/2012 (rights and duties of system operators, §§ 28 and 31) for a statutory ground to cancel a connection.",
+    "Establish whether the Office has ever issued a decision under § 5 ods. 4, and on what statutory basis."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The Office may set conditions of distribution and of providing data (§ 40 ods. 4 písm. e), m), y)). The decree itself fixes the subject, the principles and the change procedure (§ 7 ods. 7-12, Annex 2); a data-exchange format is a technical interoperability standard of a kind usually left to system operators, like technical conditions and operating orders. It applies only once an access or framework distribution contract exists (§ 7 ods. 10), so it can bind through contract and the Office-approved operating order (Annex 2 refers processes and time limits to it). The remaining doubt is that § 7 ods. 8-9 declares a document written and amended by private operators, without the Office's approval, binding by force of the decree on all connected market participants; § 41 ods. 9-12 does the same for the market operator.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A market participant could dispute the binding force of a unilaterally changed specification before the Office or a civil court where no contract or approved operating order incorporates it. Low practical exposure.",
+   "human_checks": [
+    "Check whether the operating orders approved by the Office incorporate the technical specification and its amendments.",
+    "Check Act 251/2012 (technical conditions, § 19) and EU implementing rules on data interoperability for a basis for operator-made specifications."
+   ]
+  },
+  {
+   "finding_index": 3,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The lead-in of § 40 ods. 4 gives the Office the 'podmienky' of the 'postup pri zmene dodávateľa' (písm. u)) and of supply (písm. g)); conditions of a switching procedure can naturally include when the old supplier may refuse to verify it. The refusal is narrowly limited (overdue more than five working days and above EUR 100), an unjustified refusal gives rise to damages (§ 26 ods. 8), and it protects payment discipline in the market. Against this, it makes a disputed private debt a bar to the choice of supplier, which is a substantive limit more than a procedural condition, and it sits uneasily with the right to switch under Art. 12 of Directive 2019/944. No supplied statute provides for it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A customer refused a switch (or a change of customer under § 32 ods. 1) could complain to the Office or sue; a court could refer the provision. The outcome is open.",
+   "human_checks": [
+    "Check Act 251/2012 (supplier-switching and customer-rights provisions), not supplied, for a debt-based precondition to switching.",
+    "Have an EU-law specialist assess compatibility with Art. 12 of Directive 2019/944.",
+    "Check whether the Office or courts have dealt with refusals on this ground."
+   ]
+  },
+  {
+   "finding_index": 4,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Payment security is a classic commercial condition of access to and distribution in the system (§ 40 ods. 4 písm. a) and e)), and the scope of operators' commercial conditions is for the Office to set (§ 95 ods. 2 písm. k) Act 251/2012; cf. § 59 ods. 5 písm. d)). Uniform graded rules restrain the operator's discretion and secure non-discrimination; the separate písm. z) concerns the balance responsible party's relation to the market operator and need not exclude security in other relations. The Office's review of objections (§ 52 ods. 6-7) may rest on its statutory dispute or supervisory powers, not supplied. Doubts remain: the express letter for balance parties only, the reach to any user with an own access contract, possibly including households, the mandatory termination (§ 54 ods. 1), and an unanchored Office decision on objections.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A user required to deposit security, or whose contract is terminated, could dispute it before the Office or a civil court, which could refer the decree provisions. The objection route in § 52 ods. 6-7 is the most exposed part.",
+   "human_checks": [
+    "Check Act 251/2012 (§§ 26, 31) for a statutory basis for security or for termination of access for non-payment.",
+    "Check Act 250/2012 for an Office competence that covers objections against credit rating.",
+    "Establish whether household end customers with own access contracts are in practice subject to §§ 52-54."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V014"
+ }
+}
