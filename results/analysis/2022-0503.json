@@ -1,0 +1,10 @@
+{
+ "_meta": {"mode": "session", "batch": "A034"},
+ "regulation_summary": "Decree of the Ministry of Economy No. 503/2022 Z. z. sets the hot-water temperature at the offtake point and the rules for allocating heat and hot-water costs among final consumers, including the basic/consumption component ratios, substitute consumption values, the economically justified costs of heat from a decentralised source, the content of the allocation statement, the delivery deadline and transitional rules.",
+ "basis_assessment": [
+  {"citation": "§ 17 ods. 6 zákona č. 657/2004 Z. z.", "is_valid_delegation": true, "addressee": "ministry (Ministry of Economy)", "addressee_matches_issuer": true, "delegated_subject_matter": "Hot-water temperature at the offtake point; rules for allocating heat supplied in hot water, including the ratio of the basic and consumption components.", "notes": "Covers § 3 ods. 1, § 9, § 10 and the hot-water parts of §§ 4, 11 and 12. The annual reporting duty in § 9 ods. 4 and the meter-reading rule in § 10 ods. 4 are ancillary procedural steps of the allocation."},
+  {"citation": "§ 18 ods. 11 zákona č. 657/2004 Z. z.", "is_valid_delegation": true, "addressee": "ministry (Ministry of Economy)", "addressee_matches_issuer": true, "delegated_subject_matter": "Rules for allocating the cost of supplied heat or heat produced in a decentralised source, including the component ratio and the economically justified costs of heat produced in a decentralised source.", "notes": "Covers § 3 ods. 2, §§ 4 to 8, the heating parts of §§ 11 and 12, the annexes and, as ancillary transitional rules, § 13."}
+ ],
+ "findings": [],
+ "limitations": "Only Act 657/2004 (version 20221201) was supplied. Acts 182/1993, 321/2014 and 555/2005 and Directive 2012/27/EU, which may bear on the statement content (§ 11), owners' decisions (§ 8, § 13 ods. 2) and the 31 May deadline (§ 12), were not checked. Annex No. 2 (monthly shares table) is not reproduced in the supplied text. Whether § 13 ods. 1 together with the repeal of decree 240/2016 leaves the 2022 settlement without clear rules is a transitional-drafting question, not one of statutory authority."
+}
