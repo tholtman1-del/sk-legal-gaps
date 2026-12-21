@@ -1,0 +1,68 @@
+{
+ "regulation_summary": "ÚRSO decree 208/2023 Z. z. setting the rules for the internal gas market (network and storage access, connection, transmission, distribution, storage, supply, balancing, congestion, dispatching, supplier switching, supply of last resort, contract contents, records of dependent household customers) and the required contents of the operating rules of the transmission, distribution and storage operators. Effective 1 July 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 4 písm. a), c), d) až g) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Market rules: conditions of access, connection, transmission, distribution, storage and supply (points b, h-j relate to electricity).",
+   "notes": "The lead-in refers to 'pravidlá trhu' under § 24; § 24 itself was not supplied."
+  },
+  {
+   "citation": "§ 40 ods. 4 písm. k) až q), u) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Market rules: imbalance responsibility and settlement, publication and data provision, congestion, load profiles, gas dispatching, billing, supplier switching.",
+   "notes": "§ 40(4)(t) (registration of market participants) is not cited; § 1(n) announces it but no operative provision on it was found."
+  },
+  {
+   "citation": "§ 40 ods. 4 písm. y), z), aa), ab), ah), aj), an) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Metered data; financial security of the settlement entity; supply of last resort; contract requisites; records of vulnerable customers; settlement data; securing supply volumes.",
+   "notes": "Point aa) covers the start, end and performance of last-resort supply; point ab) covers the requisites of contracts, not their formation."
+  },
+  {
+   "citation": "§ 95 ods. 2 písm. k) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Contents of operating rules of system, network and storage operators and the scope of business terms forming part of them.",
+   "notes": "Covers §§ 42 to 44."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 39 ods. 10",
+   "regulation_quote": "považuje sa jeho odber plynu za odber plynu na základe konkludentne uzatvorenej zmluvy o združenej dodávke plynu na dobu neurčitú v sadzbe produkte a cene určenej dodávateľom poslednej inštancie",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 40 ods. 4 písm. aa) a ab) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "začatia a ukončenia dodávky elektriny a dodávky plynu dodávateľom poslednej inštancie, výkonu činnosti dodávateľa poslednej inštancie, dodávky elektriny a dodávky plynu dodávateľom poslednej inštancie",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree creates by legal fiction an indefinite-term private-law contract between a household and the last-resort supplier, at a tariff, product and price the supplier determines, once three months have passed and the household keeps consuming and paying. The delegations cover the start, end and performance of last-resort supply and the requisites of contracts ('náležitostí zmlúv'). Neither extends to how a contract is formed or to deeming consent, which is a matter of private and consumer law reserved to statute. The household is bound to a supplier and price it did not expressly choose.",
+   "practical_consequence": "A household disputing that it is bound by the deemed contract (price, supplier, termination conditions) could argue in civil proceedings that no contract was formed; the court could refer the provision to the Constitutional Court under Art. 144(2). If it fell, the continued offtake would need another legal title, with disputes over price and possible unauthorised-offtake claims.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 5 ods. 12",
+   "regulation_quote": "Oprávnenosť námietky podanej podľa tohto odseku sa úradom preverí a vysporiada do 5 pracovných dní od doručenia námietky.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 40 ods. 4 písm. a) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "prístupu do sústavy a siete a k akumulácii plynu a na organizovaný krátkodobý trh s elektrinou",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Besides letting the large distribution operator credit-rate network users (§ 5(10)-(11)), the decree gives the Office itself a new review procedure: it decides on an objection to the operator's rating, changes the rating and the amount of financial security between two private parties, subject to a three-day filing limit. A delegation on the conditions of network access does not extend to creating a competence of the issuing authority; under Art. 2(2) of the Constitution a state body acts only within powers laid down by law. The general dispute and complaint procedures of Act 250/2012 were not supplied and are not referred to.",
+   "practical_consequence": "A distribution network user or the operator dissatisfied with the Office's handling of an objection could contest the Office's power to decide (there is no stated procedural framework or remedy), in administrative court or in a commercial dispute with a referral under Art. 144(2). The likely outcome would be loss of the objection route, leaving statutory dispute resolution.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 40 of Act 250/2012 and § 95 of Act 251/2012, plus other enabling clauses, were supplied. Not supplied: §§ 3, 17 to 18, 17b, 17d, 17e, 47, 49, 64 and 67 of Act 251/2012 and §§ 24, 37 and 38 of Act 250/2012. It therefore could not be checked whether the statute itself provides the deemed contract in § 39(10) (this is why its confidence is low), whether it allows a supplier switch to be blocked for overdue debts above 100 EUR (§ 36(1) and (5)), whether § 19(12) (a non-household customer is not treated as vulnerable until consumption is proven) is consistent with the statutory definition and § 17b, whether the last-resort refusal and termination grounds (§ 39(1), (2), (11)) are consistent with the statutory supply and access duties, or whether the dependent-customer rules in § 41 match the statutory definition. Annexes 1 to 5 are not part of the supplied text and were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A022"
+ }
+}
