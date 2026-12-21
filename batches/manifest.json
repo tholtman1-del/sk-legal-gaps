@@ -3364,5 +3364,114 @@
   "areas": [
    "transport"
   ]
+ },
+ "V009": {
+  "stage": "verify",
+  "items": [
+   "2005-0236",
+   "2008-0321",
+   "2009-0231",
+   "2011-0216"
+  ],
+  "chars": 178696,
+  "approx_tokens": 59565,
+  "group": "all"
+ },
+ "V010": {
+  "stage": "verify",
+  "items": [
+   "2011-0225"
+  ],
+  "chars": 329467,
+  "approx_tokens": 109822,
+  "group": "all"
+ },
+ "V011": {
+  "stage": "verify",
+  "items": [
+   "2011-0373",
+   "2012-0284",
+   "2013-0358",
+   "2015-0424",
+   "2016-0015",
+   "2016-0110",
+   "2018-0030",
+   "2018-0228"
+  ],
+  "chars": 236525,
+  "approx_tokens": 78841,
+  "group": "all"
+ },
+ "V012": {
+  "stage": "verify",
+  "items": [
+   "2019-0021",
+   "2022-0223",
+   "2022-0224",
+   "2022-0464",
+   "2023-0019"
+  ],
+  "chars": 257274,
+  "approx_tokens": 85758,
+  "group": "all"
+ },
+ "V013": {
+  "stage": "verify",
+  "items": [
+   "2023-0038"
+  ],
+  "chars": 46743,
+  "approx_tokens": 15581,
+  "group": "all"
+ },
+ "V014": {
+  "stage": "verify",
+  "items": [
+   "2023-0207"
+  ],
+  "chars": 530819,
+  "approx_tokens": 176939,
+  "group": "all"
+ },
+ "V015": {
+  "stage": "verify",
+  "items": [
+   "2023-0208"
+  ],
+  "chars": 270272,
+  "approx_tokens": 90090,
+  "group": "all"
+ },
+ "V016": {
+  "stage": "verify",
+  "items": [
+   "2024-0147"
+  ],
+  "chars": 179614,
+  "approx_tokens": 59871,
+  "group": "all"
+ },
+ "V017": {
+  "stage": "verify",
+  "items": [
+   "2024-0154"
+  ],
+  "chars": 474413,
+  "approx_tokens": 158137,
+  "group": "all"
+ },
+ "V018": {
+  "stage": "verify",
+  "items": [
+   "2024-0382",
+   "2024-0384",
+   "2025-0353",
+   "2026-0169",
+   "2026-0201",
+   "2026-0205"
+  ],
+  "chars": 218437,
+  "approx_tokens": 72812,
+  "group": "all"
  }
 }
