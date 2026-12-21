@@ -1,0 +1,72 @@
+{
+ "regulation_summary": "ÚRSO decree 154/2024 on price regulation in electricity (from regulatory year 2025): system operation tariff and individual industrial rates, market operator, transmission and system services, regional and local distribution, connection to the grid, supply to vulnerable customers and last-resort supply, and support of renewable and high-efficiency CHP electricity.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 1 písm. a) až i) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope, method, procedure and conditions of price regulation and price application; conditions of performing regulated activities; eligible costs; true-up; investments; reasonable profit; price proposal documents.",
+   "notes": "Valid and addressed to the issuer; carries most of the decree."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. l) až n) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Submission of actual data; treatment of non-eligible costs; details on the system operation tariff and on individual rates of the system services and system operation tariffs.",
+   "notes": "Valid. Letter o) (eligible industries, electricity intensity, report under § 12 ods. 7 and 8) is not cited."
+  },
+  {
+   "citation": "§ 19 ods. 2 písm. c), d), i), j), l) a m) zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Split of connection and grid-extension costs; calculation of purchase price; scope of support; surcharge and premium; price reduction for extended support; change of the electricity price under § 6 ods. 5.",
+   "notes": "All letters are in odsek 2, addressed to the úrad. The automatic reading of d), i), j), l), m) as § 19 ods. 1 (ministry) is a parsing artefact."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 31 ods. 5",
+   "regulation_quote": "Ak sa pridelená maximálna rezervovaná kapacita po uplynutí 12 mesiacov od zmluvne dohodnutého termínu nevyužíva aspoň na 50 %, zníži sa na 50 % pôvodne dohodnutej maximálnej rezervovanej kapacity ... jednostranne sa zníži na skutočne využívanú hodnotu za posledných 12 mesiacov",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 40 ods. 1 písm. c) a d) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "postup a podmienky uplatňovania cien ... podmienky vykonávania regulovaných činností",
+   "uncited_basis_that_would_cover_it": "§ 40 ods. 4 písm. c) zákona č. 250/2012 Z. z. (pravidlá trhu: podmienky pripojenia do sústavy a siete), at most partly; it is exercised through the market-rules decree under § 24.",
+   "explanation": "The provision does not set or apply a price. It cuts a contractually agreed connection capacity automatically or unilaterally (down to 0 kW if nothing is drawn within 12 months), after which restoring it can require paying the connection price again. This is a substantive change of the user's contractual and property position. The statute assigns conditions of connection to the market rules (§ 40 ods. 4 písm. c)), a separate delegation that this price decree does not invoke. A general clause on conditions of performing regulated activities is a weak basis for removing acquired capacity without the holder's consent (Art. 13 ods. 1 and 2 of the Constitution). The counter-argument is that connection is a regulated activity and capacity hoarding is a legitimate subject of its conditions.",
+   "practical_consequence": "Electricity consumers, typically industrial users and developers, whose capacity is reduced could dispute it with the distribution operator or before the úrad and civil courts; the court could refer the question under Art. 144 ods. 2 or disregard the decree provision. A successful challenge would restore capacity and could ground claims for repaid connection prices.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 8 ods. 2, 7 a 9 (with príloha č. 3 a č. 4)",
+   "regulation_quote": "zodpovedá niektorému z kódov činnosti podniku ... uvedených v zozname podľa prílohy č. 3 a zároveň jeho elektroenergetická náročnosť podľa odseku 3 sa rovná alebo je väčšia ako elektroenergetická náročnosť podľa odseku 7",
+   "gap_type": "MISCITED_BASIS",
+   "closest_delegation": "§ 40 ods. 1 písm. n) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "podrobnosti o uplatňovaní tarify za prevádzkovanie systému a o individuálnych sadzbách tarify za systémové služby a tarify za prevádzkovanie systému",
+   "uncited_basis_that_would_cover_it": "§ 40 ods. 1 písm. o) zákona č. 250/2012 Z. z.",
+   "explanation": "The list of eligible industries, the required electricity intensity and the scope and structure of the report are delegated specifically by letter o) ('zoznam oprávnených priemyselných odvetví podľa § 12 ods. 7 písm. b), výšku elektroenergetickej náročnosti podniku ... a rozsah a štruktúru správy podľa § 12 ods. 8'). The opening formula cites letters a) to i) and l) to n) and omits o).",
+   "practical_consequence": "Formal defect only: a valid delegation to the same authority exists. A customer refused the individual rate would be unlikely to succeed on the missing citation alone.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 47 ods. 9",
+   "regulation_quote": "sa spolu so žiadosťou výrobcu elektriny o vydanie potvrdenia o pôvode elektriny vyrobenej vysoko účinnou kombinovanou výrobou predkladá aj potvrdenie o pôvode paliva, v ktorom sa uvedie názov výrobcu paliva, chemické zloženie paliva a jeho výhrevnosť, ktoré je preskúšané v akreditovanom laboratóriu",
+   "gap_type": "NO_STATUTORY_BASIS",
+   "closest_delegation": "§ 40 ods. 1 písm. d) a i) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "podmienky vykonávania regulovaných činností ... podklady návrhu ceny a spôsob predkladania návrhu ceny",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The duty attaches to the application for a certificate of origin, not to a price proposal. None of the cited letters of § 19 ods. 2 of Act 309/2009, nor any other supplied clause, lets the úrad add attachments or accredited-laboratory testing to that application; the contents of the application appear to be set by § 8 of Act 309/2009 (not supplied). A court might nevertheless treat it as a condition for assigning the price category by fuel type.",
+   "practical_consequence": "CHP producers using the listed fuels bear extra testing costs; one whose certificate is refused for lacking the fuel document could challenge the refusal in administrative court and argue the decree cannot add to the statutory application.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The annexes to the decree (including príloha č. 3, 4 and 7) and the price tables announced in § 47 ods. 1 to 6 are not in the supplied text. § 2, § 11, § 12 and § 24 of Act 250/2012, § 3d, § 7 and § 8 of Act 309/2009 and Act 251/2012 (connection and reserved capacity) were not supplied, so it could not be checked whether § 31 ods. 5 or § 47 ods. 9 restate a statute, or whether § 36 (treating common areas of residential buildings as household supply) matches the statutory definition of a vulnerable customer.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A024"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation 384/2024 sets for 2025 maximum prices for part of the regulated gas supply and gas transmission for households and selected vulnerable customers, and for part of the regulated electricity supply for selected vulnerable customers, with compensation of suppliers by the Ministry of Economy, its true-up and repayment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16a zákona č. 250/2012 Z. z. (v znení zákona č. 433/2022 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (na návrh ministerstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Crisis regulation: setting prices and the conditions of their application by government regulation, for at most one year, extendable.",
+   "notes": "Ods. 4 contemplates settlement of the price difference from the state budget, which supports the compensation scheme; its true-up and repayment rules (§ 2 ods. 3, § 4 ods. 1, § 6 ods. 1, § 7) are read as conditions of that scheme."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 2, § 4 ods. 2 a § 6 ods. 2 (časť za bodkočiarkou)",
+   "regulation_quote": "podrobnosti mechanizmu pre priebežné vyplácanie kompenzácie dodávateľom plynu v súvislosti s uplatňovaním tohto nariadenia vlády sú uvedené v usmernení Ministerstva hospodárstva Slovenskej republiky",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 16a ods. 3 zákona č. 250/2012 Z. z.",
+   "delegation_quote": "Pri vykonaní krízovej regulácie vláda určí ceny a podmienky ich uplatnenia nariadením vlády.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Details of the interim compensation payments to gas and electricity suppliers are left to a ministry 'usmernenie', which is not a generally binding legal regulation. The statute requires conditions to be set by government regulation and gives no ministry power to supplement them by guidance, so as a source of rules binding suppliers this is an unauthorised sub-delegation (Art. 120 ods. 1 and Art. 123 of the Constitution). The same suppliers are subject to repayment and set-off duties under this regulation, so the payment mechanics matter to them.",
+   "practical_consequence": "A supplier whose interim payment is reduced, delayed or offset because of a rule found only in the guidance could argue it is not bound by it and claim the amount due under the regulation; the price caps for customers are unaffected.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Regulation 463/2023, decrees 147/2024 and 154/2024, the ministry guidance and the budgetary rules on state payments were not supplied. The factual preconditions of § 16a ods. 1 cannot be checked. Footnote references in § 6 ods. 3 písm. c) appear to point to the wrong acts (3 to Regulation 463/2023, 4 to the Experts Act); this is a drafting error, not a question of authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A024"
+ }
+}

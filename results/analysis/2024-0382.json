@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation 382/2024 caps the 2025 price of regulated heat supply for residential buildings, social service facilities, child protection facilities and student dormitories (price-increase limit, at most 199 EUR/MWh incl. VAT), and provides for compensation of heat suppliers by the Ministry of Economy.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16a zákona č. 250/2012 Z. z. (v znení zákona č. 433/2022 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (na návrh ministerstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Crisis regulation: setting prices and the conditions of their application by government regulation (ods. 3), for at most one year, extendable.",
+   "notes": "Ods. 4 expressly contemplates settlement of the price difference by payment from the state budget; otherwise the úrad reflects it in later price regulation."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 5 druhá veta",
+   "regulation_quote": "Podrobnosti mechanizmu pre priebežné vyplácanie úhrady dodávateľom tepla v súvislosti s uplatňovaním tohto nariadenia vlády sú uvedené v usmernení ministerstva.",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 16a ods. 3 zákona č. 250/2012 Z. z.",
+   "delegation_quote": "Pri vykonaní krízovej regulácie vláda určí ceny a podmienky ich uplatnenia nariadením vlády.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The regulation leaves the details of how suppliers are paid compensation to a ministry 'usmernenie', which is not a generally binding legal regulation. The statute requires the conditions to be set by government regulation and empowers no ministry to add to them by guidance. The guidance can bind the ministry internally or be agreed with recipients, but as a source of rules for suppliers it is an unauthorised sub-delegation (Art. 120 ods. 1 and Art. 123 of the Constitution).",
+   "practical_consequence": "A heat supplier whose interim payment is reduced or delayed on the strength of the guidance could argue the guidance does not bind it and claim the statutory and regulatory amount; the price cap itself is unaffected.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Regulation 464/2022 (price-increase limit), decree 312/2022, the ministry guidance and the budgetary rules on payments from the state budget were not supplied. Whether the factual conditions of § 16a ods. 1 and the ministry's proposal were met cannot be checked from the text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A024"
+ }
+}
