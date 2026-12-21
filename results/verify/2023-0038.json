@@ -1,0 +1,35 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The opening formula cites § 16a of Act 250/2012. Under § 16a ods. 3, in crisis regulation 'vláda určí ceny a podmienky ich uplatnenia nariadením vlády' and may set prices for regulated activities under § 11. § 5 itself ties the replaced price to an Office decision under § 11 ods. 1, so it is a price for a regulated activity (RES and CHP generation). It is limited to 2023, within the one-year limit of § 16a ods. 2. Limiting its use to the levy cap is a 'podmienka uplatnenia', and § 16a ods. 5 displaces the Office's decision where the government sets the price. § 6 also speaks of the § 5 prices as set 'pre stanovenie podpory a stropu trhového príjmu', i.e. as real regulatory prices. Separately, § 25f ods. 5 (uncited) lets the government set a higher cap for 'zdroje podľa odseku 1', and ods. 2 itself describes these producers' sources as 'zdrojov podľa odseku 1'; raising the price input raises their cap. The provision only benefits producers and imposes no duty.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Arguable only. The doubt is that § 25f ods. 2 builds the cap on the price 'schválenej alebo určenej úradom', and § 5 sets a price used only as a levy input, not one at which electricity is sold. Producers gain from the provision and would not challenge it. Review would need a petition to the Constitutional Court by an entitled applicant (Art. 130) or a referral in a levy dispute (Art. 144(2)). The provision is not void automatically, and any effect of a finding on 2023 levies already settled is doubtful.",
+   "human_checks": [
+    "Whether the government formally resolved to carry out crisis regulation under § 16a ods. 1 (proposal of the ministry, situation on the market) covering RES and CHP generation prices for 2023.",
+    "Whether § 25f ods. 5 reaches producers under ods. 2, given that ods. 1 excludes installations under ods. 2 and 3; check the explanatory memorandum to Act 433/2022.",
+    "The content of footnotes 50f and 50g to § 25f ods. 2 (not supplied), in particular whether 50f can include a government price under § 16a.",
+    "Whether the § 5 price also feeds into the support (doplatok) under Act 309/2009, as the wording of § 6 suggests, and whether an Office decree or decision implements it.",
+    "Later amendments to §§ 5 and 6 of regulation 38/2023 and any amendment of § 25f."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 16a ods. 4 of Act 250/2012 already requires the Office to reflect the difference between its prices and government crisis prices in later price regulation, for at most four years unless settled from the state budget. For the § 5 prices, § 6 largely restates that duty. 'Na rok 2024 a nasledujúce roky' can be read in conformity with the statute as limited to those four years. The levy is a consequence of applying the crisis price and the cap, so including it in the existing correction under § 6 ods. 5 of Act 309/2009 can be presented as a 'podmienka uplatnenia' under § 16a ods. 3, or as merely confirming what that correction already takes into account. § 6 imposes no duty on private persons.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The restatement for § 5 prices is defensible. The doubtful part is the direction that the Office reflect the 2023 excess revenue levy in the Act 309/2009 correction, which none of the supplied delegations expressly covers and § 16a ods. 4 (price differences only) does not mention. An affected producer could raise it against the Office's price decision in the administrative courts, which could refer § 6 to the Constitutional Court (Art. 144(2)). The outcome is uncertain and nothing is void automatically.",
+   "human_checks": [
+    "The text of § 6 ods. 5 of Act 309/2009 in the version effective on 3 February 2023 (not supplied): whether the correction already covers levies or actual revenue, or delegates its content to the Office.",
+    "Whether the Office's price regulation decree for electricity takes the levy and the § 5 prices into account on its own basis.",
+    "Whether inclusion of the levy in the correction helps or harms producers, and who bears the cost, to assess standing and interest in a challenge.",
+    "Whether the four-year limit of § 16a ods. 4 has been applied in practice to § 6, and any later amendment of § 6."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V013"
+ }
+}
