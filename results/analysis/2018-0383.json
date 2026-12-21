@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Decree 383/2018 of the Ministry of Environment on technical conditions for fish pass design and monitoring of migratory passability: purpose and types of fish passes, choice of type, construction requirements, ichthyological survey and the qualified ichthyologist, fish zones, functionality thresholds and monitoring, construction supervision, maintenance, corrective measures and permanent flow through the fish pass.",
+ "basis_assessment": [
+  {
+   "citation": "§ 42 ods. 3 zákona č. 216/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo životného prostredia",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Technické podmienky návrhu rybovodov a monitoringu migračnej priechodnosti rybovodov",
+   "notes": "A narrow technical delegation: design conditions and monitoring. It does not mention professional qualifications, registers, construction supervision, operating duties or powers of authorities."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 3 a 4 (odborne spôsobilá osoba – ichtyológ a zoznam vedený ministerstvom)",
+   "regulation_quote": "Za odborne spôsobilú osobu – ichtyológa možno považovať osobu s vysokoškolským vzdelaním druhého stupňa, ktorá absolvovala skúšku z rybárstva, ichtyológie alebo ekológie rýb; zoznam vedie ministerstvo životného prostredia.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 42 ods. 3 zákona č. 216/2018 Z. z.",
+   "delegation_quote": "Technické podmienky návrhu rybovodov a monitoringu migračnej priechodnosti rybovodov ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree sets the educational and examination requirements for who may carry out the ichthyological survey, states that this person is authorised to take fish samples from all types of water bodies ('oprávnená odoberať zo všetkých typov vodných útvarov vzorky rýb') and has the Ministry keep a list of such persons. The delegation covers technical design and monitoring conditions, not access to a professional activity, an authorisation to sample fish or an official register. Conditions for performing an activity belong to statute (Art. 35 ods. 2 and Art. 13 Constitution). None of the other clauses of § 42 supplied covers this.",
+   "practical_consequence": "A specialist excluded from the list, or an investor whose survey is rejected because its author does not meet the decree's criteria, could object in the permitting procedure and before an administrative court, which could refer the question under Art. 144(2). The likely result is that the list and qualification rule could not be enforced as a binding condition.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 8 ods. 1 písm. b), ods. 2 a 4, § 9 ods. 1 (dozor stavby, nápravné opatrenia, povinnosti prevádzkovateľa)",
+   "regulation_quote": "Prevádzkovateľ rybovodu celoročne zabezpečuje trvalý stanovený prietok rybovodom počas celej doby trvania migračnej bariéry. / vykonajú sa nápravné opatrenia uložené orgánom ochrany prírody",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 42 ods. 3 zákona č. 216/2018 Z. z.",
+   "delegation_quote": "Technické podmienky návrhu rybovodov a monitoringu migračnej priechodnosti rybovodov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "These provisions go past design and monitoring into construction and operation. They require ecological supervision of construction by a qualified ecologist, presuppose a power of the nature protection authority to impose corrective measures, require downstream-migration and anti-turbine-mortality measures (mechanical and electric barriers), and impose a year-round duty on the operator to keep a set flow. The delegation gives no power to create operating duties or to found powers of a state authority (Art. 2 ods. 2 and Art. 13 ods. 1 Constitution). Footnote 1 to § 55 of Act 543/2002 was not supplied and is not a delegation to this decree.",
+   "practical_consequence": "Operators of hydropower plants and weirs, or investors, could contest corrective measures, supervision costs or flow requirements that rest only on the decree, in administrative proceedings and before administrative courts, with a referral under Art. 144(2) or a petition under Art. 130. Where the duty is also contained in a water-law or nature-protection decision or statute it would still apply.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annexes 1 and 2 appear only as placeholders in the supplied text, so their content was not checked. Acts 364/2004 (water act) and 543/2002 (nature protection) and the body of Act 216/2018 outside § 42 were not supplied. They may independently require fish passes, a minimum flow, ecological supervision or corrective measures, which would reduce the second finding. They may also ground the general requirement in § 1 ods. 4 that every barrier-creating water structure include a fish pass or similar device; that requirement was not flagged for this reason and should be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A038"
+ }
+}

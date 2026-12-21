@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree 217/2011 of the Regulatory Office for Network Industries on price regulation of drinking water production, distribution and supply through public water mains and of waste water collection and treatment through public sewers for the regulatory period 2012 to 2016: eligible costs, reasonable profit, contents and submission of price proposals, maximum price formulas, application of prices and fallback to the previous year's price.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 ods. 10 zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Priame určenie alebo spôsob výpočtu cien, postup a podmienky uplatňovania cien, oprávnené náklady, termín a spôsob zúčtovania, investície, spôsob určenia primeraného zisku vrátane jeho najvyššej miery, podrobnosti o návrhu ceny a jeho predkladaní, predmet regulácie podľa § 3",
+   "notes": "Valid at issue and effect. The act was later repealed by 250/2012 (last day in force 31 August 2012)."
+  },
+  {
+   "citation": "§ 14 ods. 3 písm. c) zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Ostatné podklady, ktoré obsahuje návrh ceny",
+   "notes": "Covers the supporting documents required with a price proposal (§ 4 and annexes)."
+  }
+ ],
+ "findings": [],
+ "limitations": "According to the automatic check, the decree was kept in force by Act 250/2012 only until 31 December 2013 and has lapsed by statute, although it is shown as in force without an end date. No BASIS_LATER_REPEALED finding was made for that reason, but the register status should be corrected or verified against the transitional provisions of Act 250/2012, which were not supplied. In § 3 ods. 1 the decree leaves WACC parameters for later years to the Office, within intervals whose bounds are missing from the supplied text, and to website publication; this was not flagged. The annual data reporting duties in § 4 ods. 3 and 4 were treated as covered by the powers on settlement of costs and price proposals. Annexes (forms) and some formulas are not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A038"
+ }
+}

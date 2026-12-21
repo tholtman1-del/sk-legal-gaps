@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation 342/2018 transposing Directive (EU) 2016/1629: technical requirements and inspections for inland waterway vessels, waterway zones, issuing and registering Union inland navigation certificates, the European vessel identification number and the European Hull Database, with duties on vessel operators.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti dopravy",
+   "notes": "With Art. 120(2) and Art. 13(1)(c) of the Constitution this covers transposition of the inland navigation vessel directive, including operators' notification, marking and cooperation duties. Tasks of the Transport Authority are tied by footnotes to existing competences in Act 338/2000."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 338/2000 on inland navigation (in particular §§ 22a, 28, 39 and 39a to 39c) was not supplied, so it could not be verified that each task of the Transport Authority, the standing expert commission and the authorised legal person has the statutory footing the footnotes indicate, or whether the regulation conflicts with that act. The directive was not supplied, so the fidelity of the transposition was not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A038"
+ }
+}
