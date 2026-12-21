@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries (ÚRSO) No. 219/2011 sets price regulation for heat for the 2012-2016 regulatory period: eligible and ineligible costs with ceilings, allocation of combined heat and power costs, a fixed-cost formula with investment factor, maximum reasonable profit, structure and application of the two-component maximum heat price, content and form of price proposals, a fallback price rule, annual settlement of planned against actual costs by credit note, transitional rules (including settlement for 2009-2011), repeal and effect.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 ods. 10 zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Direct setting of prices or method of calculating them; procedure and conditions of applying prices; scope, structure and level of eligible costs and their reimbursement; time and manner of settling planned and actual costs; investments; method of determining reasonable profit (including a maximum rate); details and submission of price proposals.",
+   "notes": "Covers §§ 1-4 and 6-8: costs and ceilings, profit, price structure and billing, fallback price and annual settlement."
+  },
+  {
+   "citation": "§ 14 ods. 3 písm. c) zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Other supporting documents that a price proposal must contain.",
+   "notes": "Together with § 12 ods. 10 písm. g) covers § 5 and the data-form annexes."
+  }
+ ],
+ "findings": [],
+ "limitations": "The heat act No. 657/2004, the repealed decree (výnos) No. 6/2008 and annex forms were not supplied, and several formulas are missing from the text. Without výnos 6/2008 it cannot be checked whether the settlement for 2009-2011 in § 8 ods. 2 merely carries forward an existing duty or imposes a new one retroactively. Act 276/2001 was repealed by Act 250/2012 from 1 September 2012 and, according to the automatic check, the decree was kept in force only until 31 December 2013 and has lapsed, despite being marked as in force.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A028"
+ }
+}

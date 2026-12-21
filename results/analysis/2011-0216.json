@@ -1,0 +1,52 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries (ÚRSO) No. 216/2011 sets price regulation in the gas sector for the 2012-2016 regulatory period: eligible and ineligible costs, reasonable profit (WACC, profit caps), content of price proposals, and price-setting methods for transmission, distribution, connection, household supply, supply for household heat, storage and supplier-of-last-resort supply, plus a fallback price rule, transitional, repeal and effect clauses and data-form annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 ods. 10 zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Direct setting of prices or method of calculating them; procedure and conditions of applying prices; scope, structure and level of eligible costs; settlement of planned and actual costs; investments; method of determining reasonable profit (including a maximum rate); details and submission of price proposals; manner, procedure and conditions for the subject of regulation under § 3.",
+   "notes": "Broad delegation; covers the cost, profit and pricing rules of §§ 2-3 and §§ 5-24."
+  },
+  {
+   "citation": "§ 14 ods. 3 písm. c) zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Other supporting documents that a price proposal must contain.",
+   "notes": "Requires the documents to be determined by a generally binding legal regulation; covers § 4 and the data forms in the annexes."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 17 ods. 2 druhá veta",
+   "regulation_quote": "Na účely tejto vyhlášky sa pod pojmom odberateľ plynu v domácnosti rozumie odberateľ plynu v domácnosti so spotrebou plynu za 12 po sebe nasledujúcich mesiacov najviac 68 575 kWh.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 12 ods. 10 písm. a), b) and h) zákona č. 276/2001 Z. z.",
+   "delegation_quote": "priame určenie maximálnej ceny ... alebo určí spôsob výpočtu maximálnej ceny ...; postup a podmienky uplatňovania cien",
+   "uncited_basis_that_would_cover_it": "§ 12 ods. 4 zákona č. 276/2001 Z. z. (decree declaring the scope of price regulation approved by the Regulatory Council), if the approved scope contained this limit; that material was not supplied.",
+   "explanation": "§ 12 ods. 1 písm. l) subjects 'dodávka plynu pre domácnosti' to price regulation without a consumption ceiling. The definition narrows the statutory category, so the household price cap of §§ 17-19 does not reach households consuming more than 68 575 kWh a year. The scope of regulation is for the Regulatory Council to approve (§ 12 ods. 3) and is declared under § 12 ods. 4; the cited § 12 ods. 10 delegates how prices are set and applied, not which customers are regulated.",
+   "practical_consequence": "A high-consumption household could find itself without the regulated price cap. It could argue in a dispute with its supplier that the limit is ultra vires, and a court could disapply it or refer it under Art. 144(2). The number of affected households is small, the outcome depends on what the Council's approved scope said, and the decree has since lapsed.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 4 ods. 1 písm. d), ods. 2 písm. c), ods. 3 písm. f), ods. 4 písm. d), ods. 5 písm. d) a ods. 6 písm. c) (the open 'other documents as required by the Office' clauses)",
+   "regulation_quote": "prípadne iné potrebné podklady podľa požiadaviek úradu",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 14 ods. 3 písm. c) zákona č. 276/2001 Z. z.",
+   "delegation_quote": "ostatné podklady určené všeobecne záväzným právnym predpisom, ktorý vydá úrad",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the additional contents of a price proposal to be determined by a generally binding regulation. These clauses instead leave part of them to unspecified ad hoc requirements of the Office, although an incomplete proposal can be rejected and a price then set on the Office's own initiative (§ 14 ods. 4). This passes the delegated norm-setting on to individual requests.",
+   "practical_consequence": "A regulated gas undertaking whose proposal was rejected for not supplying a document demanded only ad hoc could challenge the rejection on appeal and in administrative court, which could refuse to apply the open clause. Specific listed documents are unaffected.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The energy act No. 656/2004 (statutory definition of household gas customer), the decree declaring the approved scope of price regulation under § 12 ods. 4, § 3 of Act 276/2001 and the Act's general information-request powers were not supplied. Annex forms are only referenced, not reproduced; some formulas are missing from the text. Act 276/2001 was repealed by Act 250/2012 from 1 September 2012 and, according to the automatic check, the decree was kept in force only until 31 December 2013 and has lapsed, despite being marked as in force, so practical consequences are essentially historical.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A028"
+ }
+}
