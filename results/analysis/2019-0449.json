@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation issuing the national list of invasive alien species of concern to the Slovak Republic (seven plant taxa in annex 1, ten animal species in annex 2); listing triggers the statutory bans of § 2 ods. 1 and the removal duties of § 3 of act 150/2019.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 zákona č. 150/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Issue by government regulation the national list of invasive alien species of concern; inclusion applies the criteria of the referenced EU rule mutatis mutandis.",
+   "notes": "Express delegation to the Government. The bans and duties attached to listing are laid down by the act itself, not by the regulation."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha č. 1, položka „Fallopia sp. (syn. Reynoutria)“",
+   "regulation_quote": "Fallopia sp. (syn. Reynoutria) | pohánkovec (krídlatka)",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 2 ods. 1 zákona č. 150/2019 Z. z.",
+   "delegation_quote": "Invázne nepôvodné druhy uvedené v zozname inváznych nepôvodných druhov vzbudzujúcich obavy Slovenskej republiky",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation allows the Government to list invasive alien species. The entry lists a whole genus ('Fallopia sp.'). On general botanical knowledge, not on the material supplied, the genus Fallopia in Slovakia also contains native or long-established species that are not invasive aliens, such as Fallopia dumetorum (and the common field weed F. convolvulus). Read literally, the entry subjects them to the statutory bans and removal duty, which goes beyond 'invázne nepôvodné druhy'. The reference to the synonym Reynoutria and the Slovak name 'krídlatka' show that knotweeds were meant, so an interpretation in conformity with the act is likely to limit the entry to them.",
+   "practical_consequence": "A landowner or user could in theory be required to remove, or be sanctioned for keeping, a native Fallopia species. The point could be raised in a sanction proceeding and administrative action; a court would most likely interpret the entry narrowly rather than refer it to the Constitutional Court under Art. 144(2).",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Regulation (EU) No 1143/2014, whose listing criteria apply mutatis mutandis, was not supplied, so the risk assessment and criteria behind each entry could not be checked. The native status of species in the genus Fallopia rests on general botanical knowledge.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A037"
+ }
+}

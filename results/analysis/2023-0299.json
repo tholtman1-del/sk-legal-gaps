@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment setting fields and objects of authorised technical activities in air protection (discontinuous emission/air-quality measurement, calibration, testing and conformity inspection of automated measuring systems), the notification requirements (quality system, impartiality, personnel, equipment, methodologies), report content, the information system on authorised persons, certification, examination and re-training of the responsible person, and single-activity permits.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 ods. 1 písm. j) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of fields and objects of authorised technical activities; notification requirements per field; assessment and certificate of compliance; quality system; personnel and technical requirements; methodologies; report content and preparation; scope and form of information for the information system; qualification prerequisites, application, examination, certificate and scope of the responsible person, repeated proof of competence; single-activity permit and proof of its requirements.",
+   "notes": "Very broad and itemised delegation; in force when the decree was issued in the version supplied (20230701) and still existing. §§ 1–10 and annexes 1–3 map onto the individual limbs; §§ 11–12 and 14 onto the responsible-person limbs; § 15 onto the single-permit limb. § 13 (application for extension of validity of the responsible person's certificate and notification of changes) is not named expressly, unlike in letter i) for the professional competence certificate; it is treated as covered by 'podrobnosti ... o osvedčení' together with the statutory notification duty referred to in § 58 ods. 4 písm. l) of the act."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 2, 56, 58, 59 and annexes 9 and 10 of act 146/2023, to which the decree repeatedly refers, were not supplied. It therefore could not be checked whether the registration step before starting activity (§ 10 ods. 2), the examination repetition rules (§ 12 ods. 6), the designation of report elements essential under § 58 ods. 8 písm. g) (§ 9 ods. 5), the extension and change-notification rules (§ 13) and the permit attachments (§ 15) match the statutory text. The footnoted technical standards and related decrees were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A037"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment on conditions and methods of removing invasive alien species of EU and national concern: methods for animals (annex 1), conditions and methods for plants (annex 2) and handling of the biomass of removed plants (annex 3).",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 2 zákona č. 150/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Conditions and method under which the owner, manager or user of land must remove listed invasive alien species (other than game and fish) from the land and look after it so that their spread is prevented.",
+   "notes": "Express delegation to the issuer; the duty itself is statutory."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 and 2 (the actual methods for animals and plants) were not reproduced ('Prevziať prílohu'), so it could not be checked whether they stay within 'podmienky a spôsob' of removal by landowners, for example whether annex 1 prescribes methods of killing that concern game, fish or permit holders, or imposes further duties. Annex 3 on biomass handling was treated as part of the method of removal and of preventing spread, although the act mentions handling of removed material separately in § 3 ods. 6 and 8. Its statement that biomass may be fed to farm animals was not checked against feed legislation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A037"
+ }
+}
