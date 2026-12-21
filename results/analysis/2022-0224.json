@@ -1,0 +1,50 @@
+{
+ "_meta": {"mode": "session", "batch": "A015"},
+ "regulation_summary": "Ministry of Education decree on the secondary school: class division and timetable, exemption from subjects, courses and excursions, external form of study, conservatory rules, list of study fields requiring aptitude tests, maturita, final and absolutorium examinations and their commissions, and pupils' scholarships and non-cash benefits.",
+ "basis_assessment": [
+  {"citation": "§ 48 ods. 1 zákona č. 245/2008 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of Education", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of the organisation of education in secondary schools, daily and external study, and evaluation and classification of pupils.", "notes": "Covers §§ 1 to 8."},
+  {"citation": "§ 62 ods. 14 zákona č. 245/2008 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of Education", "addressee_matches_issuer": true, "delegated_subject_matter": "List of study and apprenticeship fields requiring verification of special abilities, skills or talent.", "notes": "Covers § 9 and annex 1."},
+  {"citation": "§ 82 zákona č. 245/2008 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of Education", "addressee_matches_issuer": true, "delegated_subject_matter": "Composition, membership, appointment, competence and qualification requirements of examination commissions.", "notes": "Covers §§ 22 to 28."},
+  {"citation": "§ 93 zákona č. 245/2008 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of Education", "addressee_matches_issuer": true, "delegated_subject_matter": "Maturita subjects, their composition, form and organisation of maturita, final and absolutorium examinations, conditions for disabled pupils, instructions and evaluation.", "notes": "Covers §§ 10 to 21."},
+  {"citation": "§ 149 ods. 10 zákona č. 245/2008 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of Education", "addressee_matches_issuer": true, "delegated_subject_matter": "Requisites of the application, criteria for granting a scholarship, types and amounts of scholarships and criteria for non-cash benefits.", "notes": "Covers most of §§ 29 to 33. It does not cover the source of funding or a transfer of the power to set criteria to schools."}
+ ],
+ "findings": [
+  {
+   "provision": "§ 32 ods. 1 (social scholarship during school holidays)",
+   "regulation_quote": "Sociálne štipendium sa poskytuje v období školského vyučovania a v období školských prázdnin mesačne vo výške",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 149 ods. 10 zákona č. 245/2008 Z. z.",
+   "delegation_quote": "Podrobnosti o náležitostiach žiadosti, kritériách na priznanie štipendia, druhoch štipendií, výške štipendia a kritériách na poskytnutie nepeňažného plnenia",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 149 ods. 2 of the act, supplied with the delegation, states: 'Štipendium sa poskytuje od začiatku školského roka na príslušný školský rok v období školského vyučovania.' The decree extends the monthly social scholarship also to the period of school holidays. The delegation covers the amount and criteria, not the period for which the scholarship is paid. The contrast with § 32 ods. 3, where the extraordinary scholarship is limited to the teaching period, shows that the extension is deliberate. A possible counter-reading is that the words refer only to holidays falling within the teaching period, but the text of the decree distinguishes the two periods without that limitation.",
+   "practical_consequence": "Social scholarships may be paid from the state budget for July and August without statutory title. Recipients benefit, so a challenge is unlikely; the point could arise in financial control of the school or founder, or in a dispute over non-payment or recovery, where a court could refer the provision under Art. 144(2) or disapply the decree in favour of the act.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 30 ods. 2 písm. c) (further criteria set by the school)",
+   "regulation_quote": "ďalšie kritériá určené strednou školou",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 149 ods. 10 zákona č. 245/2008 Z. z.",
+   "delegation_quote": "Podrobnosti o náležitostiach žiadosti, kritériách na priznanie štipendia, druhoch štipendií, výške štipendia a kritériách na poskytnutie nepeňažného plnenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo školstva.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The act entrusts the setting of scholarship criteria to the ministry's generally binding regulation. The decree passes part of that power on to each secondary school, without any limit on the content of the additional criteria and without authorisation to sub-delegate.",
+   "practical_consequence": "Schools may add their own conditions for the extraordinary scholarship, which can lead to unequal or arbitrary treatment. A refused pupil could contest the decision and ask a court to refer or disapply the clause. The effect is limited because this scholarship is discretionary and financed from donations.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 31 ods. 8 and § 33 ods. 2 (sources of funding)",
+   "regulation_quote": "Sociálne štipendium sa poskytuje z finančných prostriedkov zo štátneho rozpočtu. Mimoriadne štipendium sa poskytuje z finančných prostriedkov z darov poskytnutých strednej škole.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 149 ods. 10 zákona č. 245/2008 Z. z.",
+   "delegation_quote": "Podrobnosti o náležitostiach žiadosti, kritériách na priznanie štipendia, druhoch štipendií, výške štipendia a kritériách na poskytnutie nepeňažného plnenia",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation does not include the financing of scholarships or benefits. The decree decides that social scholarships are a charge on the state budget and that extraordinary scholarships and non-cash benefits may be paid only from donations. A statute on school financing, not supplied, may provide for part of this, at least for the state-budget funding.",
+   "practical_consequence": "A school or founder wishing to use other own resources for extraordinary scholarships or non-cash benefits is blocked by the decree. A dispute is unlikely and would arise mainly in financial control; the clause could be disapplied or challenged by an entitled applicant under Art. 130.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 597/2003 on financing of schools and the provisions of act 245/2008 on the school year, exemption from subjects, individual progression in conservatories and final examinations were not supplied. The cap and frequency of non-cash benefits in § 33 ods. 4 and the role of professional organisations in § 19 ods. 3 were not flagged. The annexes (study fields, maturita organisation and adjustments) were not reproduced in the material and were not reviewed."
+}

@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A015"},
+ "regulation_summary": "Ministry of Education decree on counselling and prevention facilities: clients and territorial duty to serve (§ 1), grounds for professional activity, content of requests, informed consent and its exceptions, time limits and forms of work (§ 2), internal organisation, minimum staffing and specialisation (§ 3), repeal and entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 133 ods. 1 zákona č. 245/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the activity and internal organisation of counselling and prevention facilities.",
+   "notes": "Exists in both the version at issue and the version at effect. The wording is broad (activity and internal organisation) and reaches the client groups, the procedure for providing services, staffing and departments of the centres."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of act 245/2008 on the system of counselling and prevention (around §§ 130 to 132 as amended by act 415/2021) and any statutory rules on informed consent and processing of personal data were not supplied. It therefore could not be checked whether the informed-consent requirement and its exceptions in § 2 ods. 5 and 6 (notably prevention and crisis intervention in schools without consent), the data items in § 2 ods. 3, the medical recommendation in § 2 ods. 4 and the duty to accept clients in § 1 ods. 2 restate, supplement or depart from the statute. The minimum staffing in § 3 ods. 2 and 3 was treated as part of the internal organisation and activity of the facilities."
+}

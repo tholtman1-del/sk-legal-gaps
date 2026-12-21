@@ -1,0 +1,37 @@
+{
+ "_meta": {"mode": "session", "batch": "A015"},
+ "regulation_summary": "Ministry of Education decree on the basic school: internal bodies and organisation of teaching, class division, compulsory attendance, supervision, excursions and sports training, pupils with special needs, premises, evaluation and educational measures, and the conditions of external testing of pupils and of external testing to obtain lower secondary education.",
+ "basis_assessment": [
+  {
+   "citation": "§ 30 ods. 7 zákona č. 245/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Organisation of the basic school, compulsory school attendance including abroad, organisation and provision of education including integration of pupils with special needs, rules of evaluation and classification, and rules on pupils' safety and health.",
+   "notes": "Broad delegation covering §§ 1 to 10. The automatic check reports that the delegation is now in § 30 ods. 8 with reworded text; it was in § 30 ods. 7 when the decree was issued and took effect."
+  },
+  {
+   "citation": "§ 155 ods. 11 zákona č. 245/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the conditions of external testing.",
+   "notes": "Covers §§ 11 to 13. Now renumbered to § 155 ods. 9 with identical wording."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 6 ods. 6 (the accident insurance requirement)",
+   "regulation_quote": "Na účasť žiaka na športovom výcviku sa vyžaduje poistenie úrazu a potvrdenie všeobecného lekára pre deti a dorast o zdravotnej spôsobilosti absolvovať športový výcvik.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 30 ods. 7 zákona č. 245/2008 Z. z.",
+   "delegation_quote": "organizáciu a zabezpečovanie výchovno-vzdelávacej činnosti v základnej škole vrátane integrácie žiakov so špeciálnymi výchovno-vzdelávacími potrebami a mimo nej, pravidlá hodnotenia a klasifikáciu a pravidlá o bezpečnosti a ochrane zdravia žiakov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The medical fitness certificate is a health and safety rule. Accident insurance is different: it protects nobody's safety or health but requires a private contract, and in practice a payment, as a condition for a pupil to take part in a sports course that is part of the educational process. § 30 ods. 6 of the act, as supplied, makes such activities depend only on the informed consent of the legal representative. A court could still read the requirement as part of the 'zabezpečovanie' of educational activity, so the point is arguable.",
+   "practical_consequence": "Parents who do not take out or pay for insurance can have the child excluded from the course, with substitute lessons under § 6 ods. 5. A challenge is unlikely; it could reach the Constitutional Court only through a petition by an entitled applicant under Art. 130 or a court referral in a related dispute. If successful, the insurance condition would lose effect and schools would have to treat insurance as voluntary.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Other parts of act 245/2008 (for example the rules on educational measures, on processing of personal data and on obtaining lower secondary education) were not supplied. It could not be checked whether the data required with the testing application in § 13 ods. 3 (including the birth number) and the single corrective sitting in § 13 ods. 6 and 8 have a statutory counterpart. The wording of § 13 ods. 8 is ambiguous on whether it bars any later attempt, so it was not flagged."
+}
