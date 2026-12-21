@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A030"},
+ "regulation_summary": "Decree of the Ministry of Economy on cogeneration: calculation of electricity produced by cogeneration and the power-to-heat ratio, reference values, calculation of primary energy savings, criteria for high-efficiency cogeneration and the monthly production and supply balance, with repeal and transposition provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 1 zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "(a) calculation of electricity from cogeneration, (b) monthly balance of electricity, heat and mechanical energy, (c) criteria for high-efficiency cogeneration, (d) limit and harmonised reference values for the cogeneration electricity calculation, (e) harmonised reference values for efficiency and primary energy savings, (f) determination of the power-to-heat ratio, (g) calculation of primary energy savings.",
+   "notes": "§ 2 falls under (a), (d) and (f), § 3 under (e) and (g), § 4 under (c), § 5 and annex 3 under (b). References to Commission decisions 2007/74/EC and 2008/952/EC are technical methodology within these subjects."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 2 and annex 3 table contents were partly shortened or not reproduced in the material, including the formulas for primary energy savings. The substantive rules of Act 309/2009 on high-efficiency cogeneration and the referenced Commission decisions were not supplied."
+}

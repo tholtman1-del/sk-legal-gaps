@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A030"},
+ "regulation_summary": "Decree of the Ministry of Economy on installers of renewable-energy systems: scope of professional training (biomass boilers, solar and photovoltaic systems, shallow geothermal systems and heat pumps), scope of the examination, establishment and work of examination commissions, and content of the installer certificate.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 1 písm. h) zákona č. 309/2009 Z. z. v znení zákona č. 136/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of professional training, scope of the examination, details on establishment and work of examination commissions and content of the certificate for installers.",
+   "notes": "§ 2 and annexes 1 to 3 fall under scope of training, § 3 under scope of the examination, § 4 under establishment and work of commissions (including application, order of exam parts, 70 % pass mark and dispatch of the certificate as parts of the commission's procedure), § 5 under certificate content."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provisions of Act 309/2009 on installers (who may apply, educational prerequisites, who establishes the commission, issue and validity of the certificate) were not supplied, so consistency of the annexes' education-related wording and § 5 písm. e) with the Act could not be checked."
+}

@@ -1,0 +1,29 @@
+{
+ "_meta": {"mode": "session", "batch": "A030"},
+ "regulation_summary": "Decree of the Ministry of Economy on calculating annual heat production of biogas and biomass-gasification electricity plants for the 50 % useful-heat condition of § 3 ods. 11: formula for annual heat production, counting of technological heat consumption towards useful heat supply (with a 25 % cap and flat-rate values), formula for the percentage share, and a transitional flat rate for 2015 and 2016.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 11 zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Manner of calculating annual heat production.",
+   "notes": "Covers § 1 ods. 1 (formula for Q). It does not on its wording extend to what counts as supply of useful heat, which the Act itself regulates in § 3 ods. 11."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 2 až 6 and § 2",
+   "regulation_quote": "Do percentuálneho posúdenia podielu dodávky využiteľného tepla z ročnej výroby tepla sa započítava technologická spotreba tepla, najviac však do výšky 25 % z ročnej výroby tepla.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 3 ods. 11 zákona č. 309/2009 Z. z.",
+   "delegation_quote": "Spôsob výpočtu ročnej výroby tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo hospodárstva Slovenskej republiky.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns only the denominator of the statutory test, the annual production of heat. The decree also determines the numerator: it counts the plant's own technological consumption (biogas production and storage, fuel treatment, even by third parties) as supply of useful heat, caps it at 25 %, deems it to be 10 % where unmeasured (15 % for 2015 and 2016) and excludes heat used in electricity production. These rules decide whether the statutory 30 % price reduction applies and so are substantive conditions, not a method of calculating heat production. Counter-argument: the Act's express exclusion of heat used to process digestate suggests that other internal uses may count as useful heat, so part of these rules could be seen as restating the Act; the cap and flat rates would still go beyond the delegated subject.",
+   "practical_consequence": "Counting technological consumption helps plants reach the 50 % threshold and avoid the price reduction, at the expense of the support costs borne by electricity consumers; the 25 % cap can conversely disadvantage a plant with higher actual consumption. A producer whose price is reduced could challenge the cap or flat rate in a dispute with the distribution system operator or the regulator, with a referral under Art. 144(2); if the rules lost effect, the Act's test would be applied directly.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The statutory definitions of \"využiteľné teplo\" and of technological consumption (§ 2 of Act 309/2009) were not supplied; if they expressly include the plant's technological heat consumption, much of the finding would fall away. The formulas in § 1 ods. 1 and 6 were not reproduced."
+}

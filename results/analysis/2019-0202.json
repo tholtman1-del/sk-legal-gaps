@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A030"},
+ "regulation_summary": "Decree of the Ministry of Economy setting the conditions for participating in the auction to select the electricity offtaker (licence held for at least 36 months, settlement-entity listing, financial standing, credit risk, reliability, and how each is proved) and the calculation of the offtaker's remuneration.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 1 písm. n) zákona č. 309/2009 Z. z. v znení zákona č. 309/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on announcing, running and evaluating offtaker auctions, conditions of participation, determination of the remuneration, duration of the offtaker's activity and requirements on financial and economic standing, credit risk and reliability.",
+   "notes": "§ 1 falls under conditions of participation and the named requirements; § 2 under determination of the remuneration, including the reduction in ods. 2 where the market value of purchased electricity exceeds payments to producers."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 5a of Act 309/2009 (selection of the offtaker, the statutory concept of the payment for the offtaker's activity) was not supplied, so it could not be checked whether § 2 ods. 2 or the participation conditions conflict with it. The adequacy and proportionality of the thresholds in § 1 were not assessed."
+}

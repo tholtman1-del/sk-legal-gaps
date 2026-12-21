@@ -1,0 +1,45 @@
+{
+ "_meta": {"mode": "session", "batch": "A030"},
+ "regulation_summary": "Decree of the Ministry of Economy implementing the RES Directive: calculation of the share of renewable energy and of the national target (including statistical transfers, joint projects and transport), content of joint-project notifications, conditions for counting electricity from third states, and content of the progress report.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 1 písm. i) zákona č. 309/2009 Z. z. v znení zákona č. 136/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Manner of calculating the national target and the share of energy from renewable sources stated in the National Renewable Energy Action Plan.",
+   "notes": "Covers §§ 2 to 8 and annexes 1 to 3 as calculation method. § 6 also states the minimum shares (14 % overall, 10 % in transport in 2020), which follow the Directive and bind the state rather than persons; not treated as a separate finding. The reference in § 8 ods. 6 to obligations of operators goes further (see finding)."
+  },
+  {
+   "citation": "§ 19 ods. 1 písm. j) zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content of the joint-project notification and conditions for counting renewable electricity produced in third states.",
+   "notes": "Covers §§ 9 and 10."
+  },
+  {
+   "citation": "§ 19 ods. 1 písm. k) zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content of the progress report under § 18c ods. 2.",
+   "notes": "Covers § 11."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 8 ods. 6",
+   "regulation_quote": "Na účely preukazovania plnenia národných povinností využitia energie z obnoviteľných zdrojov vzťahujúcich sa na prevádzkovateľov a na účely výpočtu podľa odseku 2 sa prínos biopalív vyrobených z odpadov vrátane odpadového kuchynského oleja, zvyškov, nepotravinárskych celulózových materiálov a lignocelulózových materiálov považuje v porovnaní s inými biopalivami za dvojnásobný.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 19 ods. 1 písm. i) zákona č. 309/2009 Z. z.",
+   "delegation_quote": "spôsob výpočtu národného cieľa a podielu energie z obnoviteľných zdrojov energie uvedených v Národnom akčnom pláne pre energiu z obnoviteľných zdrojov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The double-counting rule is within the delegation as far as it serves the calculation under odsek 2. The first limb extends it to how operators demonstrate compliance with their own renewable-energy obligations, which changes the extent of what private undertakings must supply. The delegation concerns only the calculation of the national target and share, and no other supplied clause lets the Ministry of Economy regulate fulfilment of operators' obligations. The provision mirrors Art. 21(2) of Directive 2009/28/EC, but EU origin does not widen a ministry's delegation under Art. 123 Constitution.",
+   "practical_consequence": "Fuel suppliers relying on double counting, or competitors supplying conventional first-generation biofuels, could be affected. An authority applying the statutory obligation could disregard the decree, and a court could refer it under Art. 144(2) in a sanction dispute; only the extension to operators' obligations would be at risk, not the statistical calculation.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The provisions of Act 309/2009 imposing biofuel obligations on operators (and any delegation or statutory double-counting rule outside § 19 and § 19b) and §§ 9a and 18c were not supplied; if the Act itself provides for double counting, the finding falls away. The formulas in annex 1 were not reproduced."
+}

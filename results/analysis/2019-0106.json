@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A030"},
+ "regulation_summary": "Decree of the Ministry of Economy listing eligible industrial sectors for compensation of electricity-intensive undertakings (annex 1), the scope and structure of the report (annex 2) and the manner of paying the compensation (§ 3).",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 1 písm. o) zákona č. 309/2009 Z. z. v znení zákona č. 309/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of eligible industrial sectors under § 6a ods. 1 písm. b), scope and structure of the report under § 6a ods. 2 písm. a) and manner of providing compensation under § 6a.",
+   "notes": "§ 1 and annex 1, § 2 and annex 2, and § 3 correspond one to one to the three delegated subjects."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 and 2 are downloadable attachments that were not supplied, so their content (in particular whether the report annex asks for matters beyond scope and structure, or the sector list adds eligibility conditions) was not reviewed. § 6a of Act 309/2009 was not supplied."
+}
