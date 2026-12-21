@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Ministry of Environment decree transposing Directives 94/63/EC and 2009/126/EC: technical requirements and operating conditions for petrol storage and loading installations at terminals, mobile containers and service stations (Stage II vapour recovery), and how and how often compliance must be demonstrated (annexes 1 to 4). In force from 1 July 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. f) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Among other things, technical requirements and operating conditions (including of stationary sources), periods and conditions of their validity and exceptions, and requirements and conditions for selected special activities.",
+   "notes": "Valid and correctly addressed. It covers §§ 3 to 5 and annexes 1 to 4 for terminals and service stations. Coverage of requirements for mobile containers depends on how the Act treats petrol transport (see limitations)."
+  },
+  {
+   "citation": "§ 62 písm. g) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Methods, time limits and requirements for determining and demonstrating compliance with emission limits, technical requirements and operating conditions.",
+   "notes": "Valid and correctly addressed. It covers § 6 (inspection intervals, competent persons, authorised measurements)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 146/2023 (definitions of stationary source and of selected special activities, obligations of operators of petrol terminals, mobile containers and service stations, and § 22 ods. 6 on authorised measurement) were not supplied. § 4 and annex 3 regulate road tankers, rail wagons and vessels, which are not stationary sources. They were treated as covered by the general wording of § 62 písm. f) (technical requirements and operating conditions; selected special activities) on the assumption that the Act includes petrol transport. The same assumption applies to the categories of persons who may carry out inspections under § 6 ods. 2. Both should be checked against the Act.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A036"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Ministry of Environment decree on professional competence in air protection (expert assessors, operators of waste incineration and co-incineration plants, inspectors of small solid and liquid fuel combustion devices): qualification prerequisites, applications, training, examination, certificates, one-off permits, content of expert reports (annexes 1 and 2) and inspection of small combustion devices. In force from 1 July 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. i) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements for obtaining professional competence; qualification and technical prerequisites and their proof and assessment; content of applications; examination; certificate and its extension; notification of changes; one-off permit; content of and requirements for expert reports.",
+   "notes": "Valid, correctly addressed, exists in the version of 1 July 2023. It covers §§ 2 to 16 and annexes 1 and 2."
+  },
+  {
+   "citation": "§ 62 písm. o) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of how inspections of small solid and liquid fuel combustion devices are performed.",
+   "notes": "Valid and correctly addressed. It covers § 17 in principle, but § 17 ods. 3 passes the regulation of inspections on to a methodological instruction."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 17 ods. 3",
+   "regulation_quote": "Kontroly malých spaľovacích zariadení spaľujúcich tuhé palivo a kvapalné palivo upraví metodický pokyn, ktorý vydá ministerstvo.",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 62 písm. o) zákona č. 146/2023 Z. z.",
+   "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví … o) podrobnosti o výkone kontroly malých spaľovacích zariadení na tuhé palivo a kvapalné palivo",
+   "explanation": "The statute requires the details of the inspections to be laid down in a generally binding legal regulation. Instead of doing so, the decree says the inspections will be governed by a methodological instruction of the Ministry. Apart from a cross-reference to § 51 ods. 4 of the Act (§ 17 ods. 1) and an optional sampling rule (§ 17 ods. 2), the delegated subject is left to an act that is not a legal regulation under Art. 123 of the Constitution, is not published in the Collection of Laws and can be changed at will. This is an impermissible onward transfer of the delegated rule-making power. It is not a lack of power to issue the decree, and the instruction cannot itself bind owners of the devices.",
+   "practical_consequence": "Owners of small combustion devices and inspectors could not be bound by duties or procedures found only in the instruction (Art. 13 of the Constitution). A person facing adverse consequences from an inspection carried out under the instruction could object in administrative proceedings or before an administrative court, which could disregard the instruction or refer § 17 ods. 3 under Art. 144(2). The likely result is that the instruction is treated as internal guidance only.",
+   "harm_potential": "low",
+   "confidence": "medium",
+   "uncited_basis_that_would_cover_it": ""
+  }
+ ],
+ "limitations": "§§ 51, 56 and 57 of Act 146/2023 were not supplied. It could therefore not be checked whether the Act itself provides for the professional training that § 5 and § 6 ods. 1 písm. c) make a condition of the examination when the Ministry calls for it (training is not mentioned in § 62 písm. i)), for repeated proof of competence (§ 8), or for ash and soot sampling during inspections (§ 17 ods. 2). These were not flagged. Annex 2 point B.7.6 also makes a calculation procedure published in the 1996 Ministry Bulletin mandatory for expert reports; the status of that document could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A036"
+ }
+}

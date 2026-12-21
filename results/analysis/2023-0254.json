@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Ministry of Environment decree implementing parts of the Air Protection Act: operating records of stationary sources (including dangerous states and accidents), data retention, the National Emission Information System, sets of technical-operating parameters and measures, reports on waste incineration and co-incineration plants, and the content and publication of emission reduction programmes (annexes 1 to 7). In force from 1 July 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. h) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements for operating records; further data on sources and emissions; particulars of parameter and measure sets; NEIS requirements, data and purpose; particulars of incineration reports.",
+   "notes": "Valid and correctly addressed. It covers §§ 2 to 7 and annexes 1 to 5."
+  },
+  {
+   "citation": "§ 62 písm. k) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content of the programme to reduce emissions from stationary sources, and the content of data and manner of informing the public.",
+   "notes": "Valid and correctly addressed. It covers § 8 ods. 1 and 2 and annex 6. It does not clearly extend to exempting information from publication (§ 8 ods. 3)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 8 ods. 3",
+   "regulation_quote": "Ak je niektorá časť programu znižovania emisií utajovanou skutočnosťou prevádzkovateľa veľkého zdroja znečisťovania ovzdušia alebo prevádzkovateľa stredného zdroja znečisťovania ovzdušia, oznámi túto skutočnosť príslušnému povoľujúcemu orgánu podľa § 2 ods. 3 zákona; predmetná časť programu sa nezverejní.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 62 písm. k) zákona č. 146/2023 Z. z.",
+   "delegation_quote": "k) obsah programu znižovania emisií zo stacionárnych zdrojov a obsah údajov a spôsob informovania verejnosti",
+   "explanation": "The delegation lets the Ministry determine what the public is told and how. § 8 ods. 3 goes further: it creates a ground for withholding part of an environmental document from the public, triggered by the operator's own notification, with no stated criteria, review or decision by an authority. The term 'utajovaná skutočnosť prevádzkovateľa' is not defined in the decree and does not say whether it means classified information or trade secret. A limit on access to environmental information affects Art. 45 and Art. 26 of the Constitution, and under Art. 26 ods. 4 and Art. 13 it may be set only by statute. Grounds for refusing information are laid down in statute (e.g. Act 211/2000, which also limits trade-secret protection for pollution data). The finding would fall away if Act 146/2023 itself contains this exception to the publication duty, which could not be checked.",
+   "practical_consequence": "Members of the public, environmental associations or municipalities could find parts of an operator's emission reduction programme withheld. They could request the information under Act 211/2000 or environmental-information rules and challenge a refusal before an administrative court, which would have to apply the statutory grounds and could disregard § 8 ods. 3 or refer it under Art. 144(2). Until then operators could keep emission-relevant content off their websites on their own assertion.",
+   "harm_potential": "medium",
+   "confidence": "low",
+   "uncited_basis_that_would_cover_it": ""
+  }
+ ],
+ "limitations": "The substantive provisions of Act 146/2023, in particular § 34 ods. 2 písm. i) (the publication duty referred to in § 8 ods. 2), § 34 ods. 7, § 24 and the data-protection or confidentiality rules of the Act, were not supplied. It could not be checked whether the Act already provides the exception in § 8 ods. 3 or the retention periods in § 4. The content of annex 4 (model tables) is not in the supplied text; only a placeholder appears.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A036"
+ }
+}
