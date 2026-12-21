@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation 274/2004 on protecting the environment from aircraft noise: noise-certificate conditions for registration, wet-lease approvals and foreign carriers' permits, exceptions, and operating restrictions and additional airport charges that the Ministry of Transport may introduce at public airports, with a noise assessment annex (transposing Directives 89/629/EEC, 92/14/EEC and 2002/30/EC).",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti dopravy",
+   "notes": "Read with Art. 120(2) and Art. 13(1)(c) of the Constitution, an approximation regulation may impose duties. § 2 ods. 2 excludes limits of fundamental rights, the state budget, statute-reserved matters and creation of new state bodies. No new state body is created; aviation noise measures fall within transport."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 143/1998 (aviation act), in particular § 33 on airport charges and §§ 39 and 41 on permits, was not supplied. It could not be verified whether the Ministry's power under § 4 ods. 1 to introduce operating restrictions and additional airport charges by decision has a statutory footing. That power is the most exposed part (Art. 2(2) Constitution, § 2 ods. 2 of Act 19/2002), but was not flagged because approximation regulations may impose duties under Art. 13(1)(c). Outside the supplied material: Directive 2002/30/EC was later replaced by Regulation (EU) No 598/2014, so parts of § 4 may now be superseded by directly applicable EU law; this should be checked separately.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A038"
+ }
+}

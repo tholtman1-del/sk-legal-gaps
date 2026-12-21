@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation 167/2015 transposing Directive 2008/105/EC as amended by 2013/39/EU: environmental quality standards for priority substances in surface water bodies, application deadlines, monitoring and trend analysis, mixing zones, inventory of emissions, transboundary pollution, special rules for certain substances and the watch list.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. l) zákona č. 19/2002 Z. z. v znení zákona č. 607/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti životného prostredia",
+   "notes": "With Art. 120(2) and Art. 13(1)(c) of the Constitution this covers environmental quality standards and the related duties from the directive. § 2 ods. 2 excludes limits of fundamental rights and statute-reserved matters."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 364/2004 (water act), including § 4 ods. 4 on entrusted legal persons and §§ 16, 21 and 36, was not supplied. Three points could not be checked against it: the duty on waste water dischargers in § 2 ods. 18 to reduce priority substance pollution, the determination of mixing zones by a legal person entrusted by the Ministry in § 3 ods. 2, and the tasks placed on the watercourse administrator. These were not flagged because an approximation regulation may impose duties. Annex 1 (the quality standards) appears in the supplied text only as a placeholder, and the directives were not supplied, so their content was not checked. § 2 ods. 11 refers to 'odsek 6' where odsek 10 appears to be meant (drafting error, not an authority gap).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A038"
+ }
+}

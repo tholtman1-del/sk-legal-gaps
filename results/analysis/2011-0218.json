@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree 218/2011 of the Regulatory Office for Network Industries on price regulation of water management services related to the use of watercourses (hydropower potential, surface water abstraction, energy water abstraction) for 2012 to 2016: eligible costs, reasonable profit, price proposals and supporting documents, maximum price formulas and fallback to the previous year's price.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 ods. 10 zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Priame určenie alebo spôsob výpočtu cien, postup a podmienky uplatňovania cien, oprávnené náklady, termín a spôsob zúčtovania, investície, spôsob určenia primeraného zisku, podrobnosti o návrhu ceny a jeho predkladaní, predmet regulácie podľa § 3",
+   "notes": "Valid at issue and effect. Price regulation of these water services is listed in § 12 ods. 1 písm. p). The act was later repealed by 250/2012."
+  },
+  {
+   "citation": "§ 14 ods. 3 písm. c) zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Ostatné podklady, ktoré obsahuje návrh ceny",
+   "notes": "Covers the supporting documents required in § 4 ods. 1."
+  }
+ ],
+ "findings": [],
+ "limitations": "According to the automatic check, the decree was kept in force by Act 250/2012 only until 31 December 2013 and has lapsed by statute, although it is shown as in force. No BASIS_LATER_REPEALED finding was made for that reason; the register status should be verified. The annual data reporting duty in § 4 ods. 2 was treated as covered by the powers on settlement of costs and price proposals. Outside the question of authority there are apparent drafting errors: § 6 ods. 2 gives the formula Mt = PRHPt x k instead of defining the profit PZt used in § 6 ods. 1, and § 8 ods. 2 computes the energy water profit from surface water costs (ONPVt instead of ONEVt). Several formulas and the annex forms are not reproduced, and Acts 364/2004 and 250/2012 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A038"
+ }
+}

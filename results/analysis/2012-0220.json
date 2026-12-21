@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree 220/2012 of the Ministry of Environment on emergency water supply during crisis situations: definition, the analysis and security-risk evaluation prepared by the designated water supplier, modes of substitute supply, choice of water sources, restriction levels for public water mains, minimum drinking water quantities (including for livestock), repeal and effect.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 4 zákona č. 179/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o zásobovaní vodou na obdobie krízovej situácie",
+   "notes": "In the version in force at issue and effect. Later renumbered to § 40 ods. 2 with identical wording (automatic check), so the delegation survives."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 18 (notably § 18 ods. 3 písm. d)) and § 4 of Act 179/2011, which set the duties of economic mobilisation entities, were not supplied, nor was § 32 ods. 1 písm. f) of Act 442/2002 on restricting supply. The assessment assumes they ground the duty of the designated supplier to prepare the analysis and risk evaluation (§ 1 ods. 2) and the restriction of public supply reflected in § 3; this could not be verified. The exemption in § 3 ods. 4 is unclearly drafted but was not treated as a gap. Part of the annex table was truncated.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A038"
+ }
+}

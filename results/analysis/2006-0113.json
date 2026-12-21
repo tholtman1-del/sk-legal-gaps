@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree 113/2006 of the Ministry of Environment on professional competence for environmental impact assessment: fields and areas of activity of the list of competent persons, education and practice requirements, application contents, preparatory training, examination commission and examination, certificate and keeping of the list.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 ods. 7 zákona č. 24/2006 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo životného prostredia",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o odboroch a oblastiach činností, požiadavkách na vzdelanie a odbornú prax odborne spôsobilých osôb, podmienkach zapisovania do zoznamu, vedení zoznamu a vyčiarknutí z neho a o skúške",
+   "notes": "Valid at issue and effect. The delegation later moved to § 62 ods. 8 with identical wording (automatic check)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 61 of Act 24/2006, which sets the statutory requirements for competent persons, was not supplied. It therefore could not be checked whether the compulsory preparatory training as a condition of registration (§ 4) goes beyond the statutory conditions, or whether the education and practice levels in § 2 (including secondary vocational education with nine years' practice) and the application documents in § 3 are consistent with the act. The delegation expressly covers conditions of registration, education, practice and the examination, so no gap was flagged. The certificate template in annex 2 is only a placeholder in the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A038"
+ }
+}

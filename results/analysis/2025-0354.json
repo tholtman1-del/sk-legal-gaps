@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree 354/2025 of the Ministry of Environment on criteria for wind energy development: acceleration zones for wind power are identified and assessed according to a methodology published on the Ministry's website; the annex sets suitability and exclusion criteria, spatial layers and parameters for delimiting and selecting zones.",
+ "basis_assessment": [
+  {
+   "citation": "§ 64b zákona č. 24/2006 Z. z. v znení zákona č. 269/2025 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (životného prostredia)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Osobitné podrobnosti a kritériá vo vzťahu k osobitným oblastiam akceleračných zón pre veternú energiu, ktorým sa určí metodika pre rozvoj veternej energetiky",
+   "notes": "The delegation requires the generally binding regulation itself to determine the methodology. The criteria in §§ 2 to 4 and the annex fall within it."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1",
+   "regulation_quote": "sa postupuje podľa metodiky pre rozvoj veternej energetiky v Slovenskej republike – príprava akceleračných zón vhodných na rozvoj veternej energie, ktorá sa uverejňuje na webovom sídle Ministerstva životného prostredia Slovenskej republiky.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 64b zákona č. 24/2006 Z. z.",
+   "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví osobitné podrobnosti a kritériá ... ktorým sa určí metodika pre rozvoj veternej energetiky v Slovenskej republike",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the methodology to be set by a generally binding legal regulation. § 1 does not set it out. Instead it makes a document published only on the Ministry's website mandatory for identifying, delimiting and assessing acceleration zones. That document is not promulgated in the Collection of Laws and the Ministry can change it at any time without legislative procedure. This is an unauthorised sub-delegation of the rule-making power in Art. 123 of the Constitution. The annex sets some criteria but not the methodology that § 1 makes binding.",
+   "practical_consequence": "Developers, municipalities and members of the public affected by the designation or refusal of an acceleration zone could argue that the website methodology cannot bind them, or that the zone was assessed by rules never validly adopted. This could be raised in comments, in actions before administrative courts against decisions or the zoning outcome, or by a prosecutor, with a referral under Art. 144(2). It creates legal uncertainty for zone designation and later permitting, including the simplified environmental regime in those zones.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Footnote 25ab to § 64b, the rest of Act 24/2006 on acceleration zones (as amended by Act 269/2025), § 14 ods. 17 of Act 309/2009 and the website methodology were not supplied. If the methodology only repeats the annex or is purely explanatory, the finding weakens. Outside the question of authority, the annex has apparent internal inconsistencies worth checking: point 2.3.2 lists a grid distance of less than 20 000 m as an exclusion although point 1.1(e) requires a distance of at most 20 km, and point 1.2(a) allows Natura 2000 areas after appropriate assessment while points 2.2(d) and (e) exclude them outright.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A038"
+ }
+}

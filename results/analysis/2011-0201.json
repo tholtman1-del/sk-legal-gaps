@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation 201/2011 transposing Directive 2009/90/EC: technical specifications for chemical analysis and monitoring of water status, minimum performance criteria for analytical methods, calculation of mean values, and quality assurance by accredited laboratories.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. l) zákona č. 19/2002 Z. z. v znení zákona č. 607/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti životného prostredia",
+   "notes": "Together with Art. 120(2) and Art. 13(1)(c) of the Constitution this covers transposition of an EU environmental directive, including duties on laboratories in § 5."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 364/2004 (water act), including the accreditation provisions cited in footnote 4, was not supplied. The text of Directive 2009/90/EC was not supplied, so the completeness and fidelity of the transposition were not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A038"
+ }
+}
