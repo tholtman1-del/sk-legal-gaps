@@ -451,3 +451,21 @@ def test_batch_result_validation():
     assert check_result("verify", {"verdicts": [dict(v["verdicts"][0], finding_index=0)]}, 1) == []
     items = [("a", "x" * 5, "flagged"), ("b", "x" * 5, "flagged"), ("c", "x" * 5, "rest"), ("d", "x" * 20, "rest")]
     assert [[s for s, _, _ in b] for b in _pack(items, max_chars=12, max_items=30)] == [["a", "b"], ["c"], ["d"]]
+
+
+def test_prompt_says_when_the_cited_act_is_repealed():
+    from sklegal.llm import render_record
+
+    record = {
+        "id": "119/1993", "index_title": "t", "kind": "vyhláška", "in_force": True, "repealed_by": [],
+        "effective_from": "1993-05-27", "source_url": "u", "is_amendment": False, "kind": "vyhlaska", "kind_label": "k", "year": 1993, "num": 119,
+        "regulation": {"kind_label": "Vyhláška", "title": "t", "preamble": "p", "issued_on": "1993-05-01", "date_text": "d", "kind": "k",
+                       "issuer": "i", "designation": "č", "body": "b", "footnotes": []},
+        "citations": [{"anchor": "paragraf-9", "label": "§ 9", "target": "567/1992", "text": "§ 9",
+                       "checks": [], "current_found": True}],
+        "acts": {"567/1992": {"title": "a", "versions_checked": [], "delegations": [],
+                              "status": {"in_force": False, "ends_on": "1995-12-31", "repealed_by": ["303/1995"]}}},
+    }
+    text = render_record(record, [])
+    assert "NO LONGER IN FORCE (repealed by 303/1995, last day in force 1995-12-31)" in text
+    assert "provision still exists" not in text

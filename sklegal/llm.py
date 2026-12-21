@@ -211,7 +211,12 @@ def render_record(r: dict, lint_flags: list[dict] | None = None) -> str:
             out.append(f"[version {k['version']}] cited unit:\n{k['unit_text']}")
             if k.get("paragraf_text"):
                 out.append(f"[version {k['version']}] enclosing section:\n{k['paragraf_text']}")
-        if "current_found" in c:
+        st = (r["acts"].get(c["target"]) or {}).get("status") or {}
+        if st.get("in_force") is False:
+            by = f" by {', '.join(st['repealed_by'])}" if st.get("repealed_by") else ""
+            on = f", last day in force {st['ends_on']}" if st.get("ends_on") else ""
+            out.append(f"[status of the act] NO LONGER IN FORCE (repealed{by}{on}), so the provision is not in force")
+        elif "current_found" in c:
             out.append(f"[current version of the act] provision still exists: {c['current_found']}")
         out.append("")
     out.append("</cited_provisions>\n")

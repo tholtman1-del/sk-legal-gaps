@@ -544,6 +544,54 @@
   "approx_tokens": 168156,
   "group": "all"
  },
+ "V003": {
+  "stage": "verify",
+  "items": [
+   "1993-0076",
+   "1993-0119",
+   "1996-0157",
+   "1999-0044",
+   "2000-0453",
+   "2001-0316",
+   "2002-0652",
+   "2003-0124"
+  ],
+  "chars": 157610,
+  "approx_tokens": 52536,
+  "group": "all"
+ },
+ "V004": {
+  "stage": "verify",
+  "items": [
+   "2005-0159",
+   "2005-0291",
+   "2005-0507",
+   "2005-0665",
+   "2007-0052",
+   "2007-0054",
+   "2007-0055",
+   "2007-0056"
+  ],
+  "chars": 234572,
+  "approx_tokens": 78190,
+  "group": "all"
+ },
+ "V005": {
+  "stage": "verify",
+  "items": [
+   "2007-0205",
+   "2007-0206",
+   "2008-0191",
+   "2009-0347",
+   "2010-0238",
+   "2010-0253",
+   "2010-0419",
+   "2012-0013"
+  ],
+  "chars": 168207,
+  "approx_tokens": 56069,
+  "group": "all"
+ },
  "A013": {
   "stage": "analysis",
   "items": [
@@ -558,8 +606,8 @@
    "2024-0404",
    "2018-0039"
   ],
-  "chars": 261704,
-  "approx_tokens": 87234,
+  "chars": 261974,
+  "approx_tokens": 87324,
   "group": "rest",
   "areas": [
    "digital",
@@ -640,8 +688,8 @@
    "2012-0176",
    "2013-0229"
   ],
-  "chars": 193701,
-  "approx_tokens": 64567,
+  "chars": 193769,
+  "approx_tokens": 64589,
   "group": "rest",
   "areas": [
    "education",
@@ -801,8 +849,8 @@
    "2011-0189",
    "2011-0216"
   ],
-  "chars": 289839,
-  "approx_tokens": 96613,
+  "chars": 290111,
+  "approx_tokens": 96703,
   "group": "rest",
   "areas": [
    "energy"
@@ -816,8 +864,8 @@
    "2009-0314",
    "2019-0021"
   ],
-  "chars": 294949,
-  "approx_tokens": 98316,
+  "chars": 295289,
+  "approx_tokens": 98429,
   "group": "rest",
   "areas": [
    "energy"
@@ -974,8 +1022,8 @@
    "2002-0726",
    "2006-0162"
   ],
-  "chars": 280028,
-  "approx_tokens": 93342,
+  "chars": 280844,
+  "approx_tokens": 93614,
   "group": "rest",
   "areas": [
    "environment"
@@ -1360,8 +1408,8 @@
    "2019-0107",
    "2008-0251"
   ],
-  "chars": 251503,
-  "approx_tokens": 83834,
+  "chars": 251639,
+  "approx_tokens": 83879,
   "group": "rest",
   "areas": [
    "family"
@@ -1381,8 +1429,8 @@
    "2012-0039",
    "2012-0040"
   ],
-  "chars": 113674,
-  "approx_tokens": 37891,
+  "chars": 113810,
+  "approx_tokens": 37936,
   "group": "rest",
   "areas": [
    "goods_consumer"
@@ -1546,8 +1594,8 @@
    "2011-0300",
    "2011-0301"
   ],
-  "chars": 160273,
-  "approx_tokens": 53424,
+  "chars": 161347,
+  "approx_tokens": 53782,
   "group": "rest",
   "areas": [
    "goods_consumer"
@@ -1567,8 +1615,8 @@
    "2012-0212",
    "2014-0380"
   ],
-  "chars": 287555,
-  "approx_tokens": 95851,
+  "chars": 287824,
+  "approx_tokens": 95941,
   "group": "rest",
   "areas": [
    "goods_consumer"
@@ -1669,8 +1717,8 @@
    "2000-0179",
    "2000-0287"
   ],
-  "chars": 182707,
-  "approx_tokens": 60902,
+  "chars": 183251,
+  "approx_tokens": 61083,
   "group": "rest",
   "areas": [
    "health"
@@ -1690,8 +1738,8 @@
    "2005-0055",
    "2005-0056"
   ],
-  "chars": 141651,
-  "approx_tokens": 47217,
+  "chars": 142331,
+  "approx_tokens": 47443,
   "group": "rest",
   "areas": [
    "health"
@@ -1711,8 +1759,8 @@
    "2022-0446",
    "2019-0184"
   ],
-  "chars": 112109,
-  "approx_tokens": 37369,
+  "chars": 112653,
+  "approx_tokens": 37551,
   "group": "rest",
   "areas": [
    "health"
@@ -2154,8 +2202,8 @@
    "2025-0067",
    "2025-0106"
   ],
-  "chars": 124700,
-  "approx_tokens": 41566,
+  "chars": 124768,
+  "approx_tokens": 41589,
   "group": "rest",
   "areas": [
    "interior"
@@ -2302,8 +2350,8 @@
    "2020-0189",
    "2021-0182"
   ],
-  "chars": 120242,
-  "approx_tokens": 40080,
+  "chars": 120309,
+  "approx_tokens": 40103,
   "group": "rest",
   "areas": [
    "justice",
@@ -2345,8 +2393,8 @@
    "1998-0071",
    "1998-0403"
   ],
-  "chars": 129815,
-  "approx_tokens": 43271,
+  "chars": 129883,
+  "approx_tokens": 43294,
   "group": "rest",
   "areas": [
    "other"
@@ -2366,8 +2414,8 @@
    "2000-0280",
    "2001-0596"
   ],
-  "chars": 58436,
-  "approx_tokens": 19478,
+  "chars": 58909,
+  "approx_tokens": 19636,
   "group": "rest",
   "areas": [
    "other"
@@ -2408,8 +2456,8 @@
    "2024-0232",
    "2023-0061"
   ],
-  "chars": 79048,
-  "approx_tokens": 26349,
+  "chars": 79116,
+  "approx_tokens": 26372,
   "group": "rest",
   "areas": [
    "other"
@@ -2471,8 +2519,8 @@
    "2013-0147",
    "2002-0117"
   ],
-  "chars": 125930,
-  "approx_tokens": 41976,
+  "chars": 126066,
+  "approx_tokens": 42022,
   "group": "rest",
   "areas": [
    "other",
@@ -2577,8 +2625,8 @@
    "2022-0296",
    "2007-0489"
   ],
-  "chars": 196777,
-  "approx_tokens": 65592,
+  "chars": 196845,
+  "approx_tokens": 65615,
   "group": "rest",
   "areas": [
    "social_labour"
@@ -2598,8 +2646,8 @@
    "2009-0324",
    "2024-0015"
   ],
-  "chars": 61249,
-  "approx_tokens": 20416,
+  "chars": 61861,
+  "approx_tokens": 20620,
   "group": "rest",
   "areas": [
    "social_labour",
@@ -2620,8 +2668,8 @@
    "2019-0142",
    "2019-0437"
   ],
-  "chars": 230317,
-  "approx_tokens": 76772,
+  "chars": 230385,
+  "approx_tokens": 76795,
   "group": "rest",
   "areas": [
    "tax_finance"
@@ -2662,8 +2710,8 @@
    "2014-0419",
    "2015-0155"
   ],
-  "chars": 122778,
-  "approx_tokens": 40926,
+  "chars": 122982,
+  "approx_tokens": 40994,
   "group": "rest",
   "areas": [
    "tax_finance"
@@ -2958,54 +3006,6 @@
   "areas": [
    "transport"
   ]
- },
- "V003": {
-  "stage": "verify",
-  "items": [
-   "1993-0076",
-   "1993-0119",
-   "1996-0157",
-   "1999-0044",
-   "2000-0453",
-   "2001-0316",
-   "2002-0652",
-   "2003-0124"
-  ],
-  "chars": 157610,
-  "approx_tokens": 52536,
-  "group": "all"
- },
- "V004": {
-  "stage": "verify",
-  "items": [
-   "2005-0159",
-   "2005-0291",
-   "2005-0507",
-   "2005-0665",
-   "2007-0052",
-   "2007-0054",
-   "2007-0055",
-   "2007-0056"
-  ],
-  "chars": 234572,
-  "approx_tokens": 78190,
-  "group": "all"
- },
- "V005": {
-  "stage": "verify",
-  "items": [
-   "2007-0205",
-   "2007-0206",
-   "2008-0191",
-   "2009-0347",
-   "2010-0238",
-   "2010-0253",
-   "2010-0419",
-   "2012-0013"
-  ],
-  "chars": 168207,
-  "approx_tokens": 56069,
-  "group": "all"
  },
  "V006": {
   "stage": "verify",
