@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Education laying down the required contents of the annual report of a school or school facility, with additional items by type of school or facility and transitional rules on first reporting.",
+ "basis_assessment": [
+  {
+   "citation": "§ 77 písm. c) zákona č. 321/2025 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Required contents of the annual report of a school or school facility.",
+   "notes": "§§ 1-8 list contents of the report; §§ 9 and 10 set the reference date and transitional application of those contents and are within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provisions of Act 321/2025 on the annual report and on the public service agreement (beyond § 50 ods. 3 and 7) were not supplied, so consistency with any contents the act itself prescribes or excludes could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A016"
+ }
+}

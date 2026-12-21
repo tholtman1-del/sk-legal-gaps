@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice on further education and re-examination of mediators: annual professional seminar, organisation with training institutions, ordering of re-examination, examination board, parts of the examination, scoring, minutes and certificates.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10a ods. 5 zákona č. 420/2004 Z. z. v znení zákona č. 390/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of further education of mediators and of the re-examination of a mediator by the ministry.",
+   "notes": "The provision did not exist in the 2012 version but is in force from 1 January 2016, the day the decree takes effect."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 3, second sentence",
+   "regulation_quote": "Náklady preskúšania znáša mediátor.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 10a ods. 5 zákona č. 420/2004 Z. z.",
+   "delegation_quote": "Podrobnosti o ďalšom vzdelávaní a o preskúšaní mediátora ministerstvom upraví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree puts the costs of the re-examination on the mediator. § 10a of the act obliges the mediator to attend an ordered re-examination and provides for removal from the register on failure to sit or pass it, but says nothing about costs. 'Podrobnosti o preskúšaní' covers how the examination is conducted, not a new pecuniary duty, which needs a statutory basis (Art. 13 ods. 1 písm. a) of the Constitution; Art. 59 ods. 2 for levies). The decree also sets neither an amount nor a method of determining it.",
+   "practical_consequence": "A mediator ordered to be re-examined could refuse to pay or claim repayment, and would have a defence in an administrative action against removal from the register if it were tied to non-payment; the court could refer the provision to the Constitutional Court under Art. 144(2). Amounts involved are small and the group affected is narrow.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Apart from § 10a, § 14 ods. 6 and § 15a of Act 420/2004, the act's text was not supplied; if another provision of the act places the costs of re-examination on the mediator, the finding falls.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A016"
+ }
+}
