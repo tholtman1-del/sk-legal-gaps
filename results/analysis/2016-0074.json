@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Economy decree 74/2016 setting how the 2016 state contribution to household gas customers is paid (postal payment order) and its amount by consumption band, with rules for determining the consumption quantity.",
+ "basis_assessment": [
+  {
+   "citation": "§ 9 ods. 1 zákona č. 411/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The manner of providing and the amount of the state contribution to qualifying household gas customers in 2016.",
+   "notes": "Valid delegation in the State Budget Act for 2016; eligibility conditions are in § 9(2)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 9 of Act 411/2015 was supplied; footnoted legislation on price regulation, supply contracts and metering was not. The per-delivery-point rule (§ 1(1)) and the consumption rules (§ 2) were treated as part of determining the amount and manner of payment.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A032"
+ }
+}

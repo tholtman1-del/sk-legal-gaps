@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Economy decree 192/2016 on monitoring the energy performance of public buildings: data to be provided (§ 1), content of the monitoring report (§ 2), method of calculating savings from renovation (§ 3, annex) and a one-off addition to the 2017 report (§ 4).",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 1 písm. d) zákona č. 321/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (Ministry of Economy)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "In the area of renovation of central-government buildings under § 10: structure of monitoring data (§ 10(8)), scope of the monitoring report (§ 10(10)), method of calculating savings achieved by renovating public buildings.",
+   "notes": "§ 1 matches point 1, §§ 2 and 4 point 2, § 3 and annex 2 point 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 10 of Act 321/2014 (in particular ods. 3, 8 and 10) was not supplied, so it could not be checked which persons must supply the data, or whether the data items (e.g. investment costs, or buildings used by municipalities and other bodies listed in § 1(b)) fit the statutory reporting duty. The annexes appear only as a download placeholder.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A032"
+ }
+}

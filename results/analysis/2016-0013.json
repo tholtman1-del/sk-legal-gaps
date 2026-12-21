@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Economy decree 13/2016 on the data sets supplied to the energy-efficiency monitoring system: electronic submission via the operator's website and an access account (§ 1(1)), system outputs (§ 1(2)), and data sets defined by reference to annexes 1-5 (§ 2).",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 1 písm. j) zákona č. 321/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (Ministry of Economy)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the data set supplied to the monitoring system, principles and rules of the system, manner of monitoring data and processing information under § 24.",
+   "notes": "Broad enough to cover submission channel, format, access account, outputs and data-set content."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 24 of Act 321/2014 (who must supply which data and within what limits) was not supplied, so it could not be checked whether the data sets or addressees go beyond the statutory reporting duty. Annexes 1-5 appear only as download placeholders (apart from a list of energy forms), so their data fields, including any personal or commercially sensitive items about final customers, were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A032"
+ }
+}

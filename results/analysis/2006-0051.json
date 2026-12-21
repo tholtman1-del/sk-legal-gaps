@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Nuclear Regulatory Authority decree 51/2006 on physical protection of nuclear installations, nuclear material and radioactive waste: timing, guarding arrangements, categorisation, barriers and control centre, entry and record-keeping, and content of physical protection plans.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 9 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Nuclear Regulatory Authority)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the requirements for ensuring physical protection, including categorisation of nuclear installations and material.",
+   "notes": "Valid when issued. According to the automatic check the identical delegation is now in § 26 ods. 19."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 7 ods. 4, second sentence",
+   "regulation_quote": "právnické osoby zamestnávajúce osoby, ktoré zabezpečujú alebo vykonávajú záchranné akcie, predložia dodatočne bez zbytočného odkladu, najneskôr však do 24 hodín od bezprostredného skončenia záchranných akcií, držiteľovi povolenia zoznamy osôb",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 26 ods. 9 zákona č. 541/2004 Z. z.",
+   "delegation_quote": "Podrobnosti o požiadavkách na zabezpečenie fyzickej ochrany vrátane zaradenia jadrového zariadenia alebo jadrového materiálu do kategórií na zabezpečenie fyzickej ochrany ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree imposes a duty with a 24-hour deadline on third parties: any legal person whose employees take part in a rescue operation must hand the licence holder a list of those persons. These employers (rescue, fire, medical or contractor organisations) are not licence holders. § 26 places responsibility for physical protection on the licence holder (ods. 3) and requires the holder to ensure that persons present with its consent comply (ods. 4); none of the supplied text imposes a reporting duty on outside employers. A 'podrobnosti o požiadavkách na zabezpečenie fyzickej ochrany' delegation covers how protection is to be ensured, not new duties for persons outside the regulated relationship (Art. 13 ods. 1 písm. a) and Art. 123 of the Constitution). The lists also contain personal data.",
+   "practical_consequence": "An employer of rescuers could decline to supply the list or contest any sanction for not doing so; a court hearing such a case could disregard the decree or refer the matter under Art. 144 ods. 2. The licence holder's own entry records would be the fallback. A dispute is unlikely because rescue organisations would normally cooperate and other civil-protection law may require similar records.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 3 ods. 2",
+   "regulation_quote": "vlastnou ochranou, pokiaľ je súčasne držiteľom licencie podľa osobitného predpisu1), a zásahovou jednotkou vytvorenou na základe zmluvy podľa § 26 ods. 8 zákona (ďalej len „zásahová jednotka“) alebo b) súkromnou bezpečnostnou službou2) a zásahovou jednotkou.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 9 zákona č. 541/2004 Z. z., read with § 26 ods. 8",
+   "delegation_quote": "Ak držiteľ povolenia nie je schopný zabezpečiť fyzickú ochranu jadrového zariadenia, jadrových materiálov, rádioaktívnych odpadov alebo vyhoretého jadrového paliva v súlade so všeobecne záväznými právnymi predpismi, so schválenou dokumentáciou a s podmienkami povolenia, je povinný ju na základe preukázateľnej žiadosti zabezpečiť v súčinnosti s Policajným zborom.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Under § 26 ods. 8 contractual cooperation with the Police Force is a duty only where the licence holder is not able to ensure physical protection itself. The decree requires, under both permitted arrangements, an intervention unit formed by the contract under § 26 ods. 8, so every licence holder concerned must enter into that contract whatever its own capability. This turns a conditional statutory duty (with its costs) into an unconditional one. The counter-argument is that requiring an armed response unit is itself a protection requirement and that no private body could provide it.",
+   "practical_consequence": "A licence holder able to meet all requirements without a police unit (for example one holding only low-category material) could challenge a licence condition or sanction based on § 3 ods. 2 before an administrative court, which could refer the question under Art. 144 ods. 2. The effect would be on cost allocation; security practice would be unlikely to change.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only the 2004 version of § 26 was supplied; later amendments (the delegation is now § 26 ods. 19) and whether they give a statutory footing for the intervention unit or rescuers' lists were not checked. Civil-protection and private-security legislation was not supplied. § 5 ods. 3 (licence holder must prevent disruptive activities within 200 m outside the guarded-area barrier and mark that zone) was not flagged because it binds only the licence holder, but it would be worth a look if it were enforced against third-party landowners.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A032"
+ }
+}

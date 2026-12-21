@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Nuclear Regulatory Authority decree 48/2006 on how operational events and transport events are reported (monthly summary of failures, final written report on accidents within 30 days) and how their causes are investigated.",
+ "basis_assessment": [
+  {
+   "citation": "§ 27 ods. 7 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Nuclear Regulatory Authority)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the manner of reporting operational and transport events and of investigating their causes.",
+   "notes": "Now § 27 ods. 6 with identical wording according to the automatic check. The licence holder's underlying duties to report events, investigate causes and take corrective measures are in § 27(4) and (5)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Decree 55/2006, to which § 2(3) and (5) refer for immediate notification and report data, was not supplied. Only the 2004 version of § 27 was compared.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A032"
+ }
+}
