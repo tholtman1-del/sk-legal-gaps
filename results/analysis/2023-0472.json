@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A023"
+ },
+ "regulation_summary": "Government regulation 472/2023 Z. z., issued as crisis regulation under § 16a of Act 250/2012. It fixes for 2024 the distribution, transmission, losses, system services and system operation tariffs for electricity end users and the gas distribution tariffs, mostly at 2022 (electricity) or 2023 (gas) levels. It provides for running compensation from the Ministry of Economy to the affected operators for the difference against the regulator's 2024 tariffs, and disapplies a government tariff where it would exceed the regulator's tariff.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16a zákona č. 250/2012 Z. z. v znení zákona č. 433/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (na návrh ministerstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Crisis regulation of activities, goods or prices in the network industries under § 11; by government regulation, setting prices and the conditions of their application (§ 16a ods. 3), for at most one year, extendable.",
+   "notes": "§ 16a ods. 3: „vláda určí ceny a podmienky ich uplatnenia nariadením vlády“. § 16a ods. 4 expressly contemplates settlement of the price difference „prostredníctvom úhrady zo štátneho rozpočtu“, which supports the compensation provisions in § 1 ods. 3, § 2 ods. 5, § 3 ods. 4, § 4 ods. 3 and § 5 ods. 2. § 16a ods. 5 disapplies the regulator's price decisions where the price is set by the government."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the factual preconditions of crisis regulation in § 16a ods. 1 were met and whether the government acted on the Ministry's proposal cannot be assessed from the supplied material. § 11 and § 12 of Act 250/2012 (including § 12 ods. 12, referred to in § 3 ods. 4) were not supplied, so the match of each tariff with the regulated activities in § 11 was assumed. The compensation clauses (amounts, deadlines, later true-up) were treated as conditions of applying the prices read together with § 16a ods. 4; the budgetary legislation governing payments from the state budget was not supplied."
+}
