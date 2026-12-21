@@ -1,0 +1,58 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The tariff is a regulated price whose calculation method and conditions of application the Office must lay down (§ 12 ods. 10 písm. a), b) and h) of Act 276/2001). Fixing the quantity base is part of the method. It is levied on end consumption (§ 1 písm. g)) to share the cost of general-interest support among all consumers, so counting self-generated and direct-line electricity prevents avoidance. The duty itself may also rest on the energy act and the government market rules (nariadenie vlády č. 317/2007 Z. z.), neither supplied. The counter-argument remains serious: a pricing power does not evidently allow a charge on electricity that never enters a regulated system, and no supplied provision names those consumers as payers.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Customers charged on self-generated or direct-line electricity could contest the invoiced amounts in civil proceedings, where the court could decline to apply the decree or refer the question (Art. 144 ods. 2). The outcome is uncertain and depends on the unsupplied energy legislation. The delegating act was repealed with effect from 2012-09-01, so the issue mainly concerns payments for the period up to the decree's replacement, although the supplied data still mark the decree as in force.",
+   "human_checks": [
+    "Whether nariadenie vlády č. 317/2007 Z. z. (as amended by č. 211/2010 Z. z.) or Act 656/2004 imposed the system operation tariff on self-consumed and direct-line electricity.",
+    "The wording of § 3 of Act 276/2001, to which § 12 ods. 10 písm. h) refers.",
+    "Whether Act 309/2009 as then in force provided how support costs are recovered and from whom.",
+    "Any court or Constitutional Court decisions on the tariff for own consumption.",
+    "Whether and from when the decree was in fact repealed or superseded."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The rule is a default only: it applies 'ak sa žiadateľ s prevádzkovateľom sústavy nedohodne inak'. It is tied to the connection price (restoration free of charge and, in ods. 6 and 7, no new charge), so it can be read as a condition of applying that regulated price (§ 12 ods. 10 písm. b)). Connection is itself price-regulated (§ 12 ods. 1 písm. c) and d)), and písm. h) covers 'spôsob, postupy a podmienky pre predmet regulácie podľa § 3', which may include conditions of connection. Against this, cutting an agreed reserved capacity is a substantive change to a contractual entitlement, not a price or a price condition.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A connected party whose capacity was reduced could sue the distribution system operator, and the court could decline to apply the sentence or refer it. Success is uncertain, and parties who agreed otherwise are unaffected.",
+   "human_checks": [
+    "The wording of § 3 of Act 276/2001 and whether it makes conditions of connection a subject of regulation.",
+    "Whether Act 656/2004 or the market rules (nariadenie vlády č. 317/2007 Z. z.) provided for reducing unused reserved capacity.",
+    "Whether distribution operators applied the reduction through contracts or approved operating rules, which would give it a contractual basis."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Supply to common parts used only by households is in substance household consumption, and the fiction applies only on proof of that exclusive use. The Office also sets the scope of price regulation by decree (§ 12 ods. 3 and 4 of Act 276/2001, not cited) and may regulate further supplies for consumer protection (§ 12 ods. 12), so defining which delivery points get the household price may be covered. The statutory definition of a household customer was not supplied and may itself be wide enough. Against this, ods. 12 has its own conditions, and a price-conditions clause cannot enlarge a statutory category.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A supplier could contest application of the regulated household price to such delivery points in price or sanction proceedings. A court would probably weigh the consumer-protection purpose, so success is doubtful.",
+   "human_checks": [
+    "The definition of 'odberateľ elektriny v domácnosti' in Act 656/2004 as in force in 2011.",
+    "Whether the scope of price regulation announced under § 12 ods. 4 of Act 276/2001 already included common parts of apartment buildings.",
+    "Whether the conditions of § 12 ods. 12 of Act 276/2001 were relied on."
+   ]
+  },
+  {
+   "finding_index": 3,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree itself fixes the method: the reduction bands in § 6 ods. 8 and 9, the Pznit formula in § 7 ods. 3 and the 2012 values and ranges for WACC in § 3 ods. 2. The website publishes only factual or technical inputs that change yearly, and the binding effect comes from the individual price decision, which is reasoned and subject to appeal and judicial review. Act 309/2009 § 6 (not supplied) may itself provide for publication of reference values. Against this, the reference investment costs can remove the price entirely (ods. 8 písm. a), ods. 9 písm. a)), and the decree gives no criteria for determining them, although the delegation requires a generally binding regulation.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A producer whose price was reduced could attack the price decision by appeal and in the administrative court, arguing that the reference value has no basis in a legal regulation and is not reasoned. A court could annul the decision if the Office cannot justify the value. The WACC point is weaker because § 3 ods. 2 fixes ranges for several parameters.",
+   "human_checks": [
+    "§ 6 of Act 309/2009 as amended by č. 136/2011 Z. z.: whether it provides for reference investment costs and their publication by the Office.",
+    "What the Office actually published for 2012 onwards and whether price decisions stated reasons for the values used.",
+    "Whether RM, RD and RF for 2013 to 2016 were constrained anywhere, since § 3 ods. 2 gives ranges only for some parameters."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V010"
+ }
+}
