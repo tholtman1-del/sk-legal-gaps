@@ -1,0 +1,75 @@
+{
+ "regulation_summary": "Finance Ministry decree implementing the Customs Act 199/2004: forms (cash declaration, EORI, clearance outside customs premises or hours, FORM 302, NATO travel order, bank guarantee), subject-matter competence of customs branches, export-refund branch list, completion of customs declarations and codes, and contents of a free-zone application.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 2 zákona č. 199/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model form for declaring cash carried across the external border.",
+   "notes": "Covers § 1."
+  },
+  {
+   "citation": "§ 18a ods. 2 zákona č. 199/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model form for a paper application for an EORI number.",
+   "notes": "Covers § 2. Not in the 1 January 2016 version; present in the 1 May 2016 version, the day the decree took effect."
+  },
+  {
+   "citation": "§ 26 ods. 2 zákona č. 199/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model form for a paper application for clearance outside customs premises or office hours (version of 1 May 2016).",
+   "notes": "Covers § 3."
+  },
+  {
+   "citation": "§ 29 ods. 2 zákona č. 199/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Subject-matter competence for presenting goods and lodging declarations for certain kinds of goods (version of 1 May 2016).",
+   "notes": "Covers § 4, including the exclusions in § 4(2) and (3), which delimit that competence. The 1 January 2016 wording referred to territorial competence."
+  },
+  {
+   "citation": "§ 31 ods. 1 zákona č. 199/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of customs branches competent to receive export-refund applications.",
+   "notes": "Covers § 5."
+  },
+  {
+   "citation": "§ 32 ods. 2 zákona č. 199/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Completion of customs declarations, codes, rounding, FORM 302 and NATO travel order forms.",
+   "notes": "Covers §§ 6 to 8."
+  },
+  {
+   "citation": "§ 41 ods. 4 zákona č. 199/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars of and documents attached to an application to establish a free zone.",
+   "notes": "Covers § 9."
+  },
+  {
+   "citation": "§ 55 ods. 3 písm. b) druhý bod zákona č. 199/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model of the bank or insurer guarantee used for approval as guarantor.",
+   "notes": "Covers § 10. Present in the 1 May 2016 version only."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes were not supplied, so their content could not be checked against the delegations. § 18a(2) and § 55(3)(b)(2) do not appear in the version in force at issue (13 April 2016) but do at effect (1 May 2016); it is assumed the amending act had been promulgated before the decree was issued. The automatic triage reports that § 31(1) and § 4(2) later ceased to enable the decree and that the corresponding provisions (§ 5 with its annex, and the cash form) have since been deleted; the later amending texts were not supplied, so this rests on that report.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A018"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation repealing GR 229/2003 on energy labelling of household electric ovens, with an EU-acts annex reference and entry into force on 1 January 2015.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards.",
+   "notes": "Repealing an earlier approximation regulation in the same field is within the power to regulate it (actus contrarius)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of GR 229/2003 and the annex listing the EU acts were not supplied. The supplied version of Act 19/2002 (2006) still refers to the Europe Agreement; whether later amendments changed that wording could not be checked and does not affect a pure repeal on the material supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A018"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries setting quality standards for gas storage, transmission, distribution and supply: standards and deadlines, excusing circumstances, required level, compensation payments and amounts, monitoring, publication, archiving and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 2 zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Quality standards and indicators under § 22 and related deadlines; monitoring, recording, evaluation, publication and archiving; required level; amount and calculation of compensation; manner and conditions of its payment (letters a to g).",
+   "notes": "§§ 2 to 5 fall under letter a), § 7 under e), §§ 8 to 12 under f) and g), § 13 under b) to d). The rule that a network operator pays compensation through the gas supplier (§ 8 ods. 4) is a manner of payment. Contracting deadlines in § 5 písm. a) and h) are framed as time limits attached to standards."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 22 of Act 250/2012 and Act 251/2012 on energy were not supplied, so it could not be checked whether the underlying performance duties (for example concluding a supply contract with a household within ten days under § 5 písm. h)) rest on statutory duties, or whether the three-day written supplement required in the definition in § 1 písm. c) has a counterpart in the act. Formulas and annexes are missing from the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A018"
+ }
+}

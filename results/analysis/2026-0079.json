@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation repealing GR 42/2026 (as amended by 53/2026 and 58/2026), which restricted diesel consumption during a state of oil emergency.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14 ods. 2 písm. d) a e) zákona č. 218/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Measures by regulation during a state of oil emergency: restriction or ban of sales of oil and oil products; regulatory measures for suppliers.",
+   "notes": "The power to adopt the measures includes the power to lift them; the repeal contains no new duties."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of GR 42/2026 and its amendments, and information on whether the state of oil emergency still lasted on the date of issue, were not supplied. Neither affects the authority to repeal the measures.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A018"
+ }
+}
