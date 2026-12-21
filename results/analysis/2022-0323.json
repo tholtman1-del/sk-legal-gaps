@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries (ÚRSO) No. 323/2022 Z. z. on price regulation of drinking water production, distribution and supply and of waste water collection and treatment for the 6th regulatory period from 2023: scope and method of regulation, eligible costs, allowed return (WACC), price proposal documents, maximum price formulas, sewer connection price, meter reading and refund rules, municipal price notifications, actual data reporting and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 1 písm. a) až e) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of price regulation; method of carrying it out; procedure and conditions of applying prices; conditions of performing regulated activities; scope, structure and amount of economically eligible costs and the manner of their reimbursement.",
+   "notes": "Covers §§ 2 to 4, the price formulas in §§ 8 to 12 and the meter reading and refund rules in § 13. Same wording of § 40 ods. 1 in both supplied versions."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. h) až l) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of determining the reasonable profit (and, in stated public interests, its maximum); documents for and manner of submitting the price proposal; monitoring of eligible costs; method of price determination and content of the municipal price notification; scope, manner and deadlines for submitting actual data.",
+   "notes": "Covers §§ 5 to 7 and 14 to 16. Písm. f) (settlement of planned and actual eligible costs) is not cited; the corrections in the price formulas (e.g. ROVt-1) can be treated as part of the method of price regulation under písm. b)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Provisions of Act No. 250/2012 Z. z. other than § 40 and the enabling clauses (notably § 11 on the subject of price regulation, § 14 and § 17) were not supplied, nor was Act No. 442/2002 Z. z. It could not be verified: (1) whether connection to a public sewer (§ 2 písm. g) and § 12) falls within the activities the statute subjects to price regulation, which § 40 ods. 1 písm. a) alone cannot extend; (2) whether the continued application of prices from the 2017 to 2022 decisions under § 17 ods. 2 matches the statute (on the supplied wording it falls within the conditions of applying prices, § 40 ods. 1 písm. c)). § 5 ods. 5, under which the Office sets a new WACC during the period and publishes it on its website, was treated as application of the method laid down in the decree (§ 40 ods. 1 písm. h)), since trigger and limits are fixed in the decree. Some formulas and the annexes were not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A019"
+ }
+}

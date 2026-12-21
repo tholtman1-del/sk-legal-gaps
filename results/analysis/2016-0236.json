@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries (ÚRSO) No. 236/2016 Z. z. setting quality standards for electricity transmission, distribution and supply, exemptions, required levels, compensation payments (amount, calculation, manner of payment), and monitoring, evaluation, reporting, publication and archiving by regulated entities.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 2 zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Quality standards and their indicators under § 22 and related time limits; how the regulated entity monitors, records, evaluates, publishes and archives data on them; required level of standards; amount and calculation of compensation; manner and conditions of its payment.",
+   "notes": "Broad and specific delegation in seven points; it covers §§ 2 to 4 (standards), § 6 (required level), §§ 8 to 10 (amounts and formulas), § 7 (payment) and § 11 (monitoring, publication, archiving)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 22 of Act No. 250/2012 Z. z., to which the delegation expressly refers, was not supplied, nor was Act No. 251/2012 Z. z. It could therefore not be verified: (1) whether the statute allows the exemptions in § 5 (cases not counted as non-compliance, including a different time limit agreed with the customer under § 5 písm. g)), which limit the entitlement to compensation; (2) whether the duty to submit evaluations and notifications to the Office in § 11 ods. 3, 5 and 6 has a statutory basis, as § 40 ods. 2 itself speaks of monitoring, recording, evaluating, publishing and archiving but not of submission; (3) the reimbursement between the superior and the connected system operator in § 7 ods. 3 and 4, which was treated as part of the manner and conditions of paying compensation (§ 40 ods. 2 písm. g)) but creates a payment claim between regulated entities that is arguably at the edge of that wording. The formulas in § 8 ods. 1 and § 9 ods. 1 and the annexes were not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A019"
+ }
+}

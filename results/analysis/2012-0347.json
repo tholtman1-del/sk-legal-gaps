@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries (ÚRSO) No. 347/2012 Z. z. setting the content of an application for a certification decision (transmission system / transmission network operator under ownership unbundling, independent transmission operator, independent system operator) and the list of documents to be attached.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 6 zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the application for a certification decision and the list of documents the applicant is obliged to attach to it.",
+   "notes": "Express delegation covering both the content of the application and the duty to attach documents; present in the version of 1 September 2012 and, according to the material, still existing."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 251/2012 Z. z. (energy), in particular §§ 30, 50 to 63, to which the listed documents refer, was not supplied. It could therefore not be verified whether every attachment matches a statutory certification condition, e.g. the internal rules in § 2 ods. 2 písm. c) bod 10 and § 3 ods. 2 písm. e), or the five-year network development plan in § 3 ods. 2 písm. d) bod 5 (§ 3 ods. 2 písm. e) bod 4c speaks of a ten-year plan). On their face these are documents evidencing statutory conditions and fall within the delegation to set the list of documents.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A019"
+ }
+}
