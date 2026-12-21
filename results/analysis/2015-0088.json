@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A031"
+ },
+ "regulation_summary": "Decree of the Ministry of Economy laying down the method of calculation and minimum values of energy-conversion efficiency of electricity and heat sources, and the scope of assessment and calculation of efficiency or energy intensity of electricity, gas, fuel, oil, heat, water and sewerage networks.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 1 písm. c) of Act 321/2014",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of calculation and values of conversion efficiency under § 7 ods. 1; scope of assessment and method of calculation for transmission, distribution and public water and sewerage operation.",
+   "notes": "Both limbs are matched: §§ 2 and 3 with annexes 1 to 3 (point 1), §§ 4 to 7 with annexes 4 to 12 (point 2)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 7 of Act 321/2014 and annexes 1 to 12 were not supplied, so it could not be checked whether the annexes add duties (for example data reporting or minimum values for networks) beyond scope of assessment and calculation. The reductions in § 3 ods. 2 and 3, including confirmation by energy audit, are conditions attached to the efficiency values and fall within the delegation."
+}

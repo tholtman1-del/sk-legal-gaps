@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A031"
+ },
+ "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development setting out the particulars of the declaration by which a biomass grower or supplier demonstrates fulfilment of sustainability criteria; repeals Decree 295/2011.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14h ods. 5 of Act 309/2009",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Agriculture and Rural Development of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars (náležitosti) of the grower's or supplier's biomass declaration.",
+   "notes": "Covers the whole of § 1."
+  },
+  {
+   "citation": "§ 14h ods. 16 of Act 309/2009",
+   "is_valid_delegation": false,
+   "addressee": "Ministry of Agriculture and Rural Development of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Designation of a subsidised organisation to administer the database of areas.",
+   "notes": "Not an authorisation to issue a decree. The regulation contains no rule on the database, so the surplus citation is only a drafting defect."
+  },
+  {
+   "citation": "§ 19b ods. 2 of Act 309/2009",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Agriculture and Rural Development of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars of the biomass grower's declaration.",
+   "notes": "Overlaps with § 14h ods. 5, which also covers suppliers."
+  }
+ ],
+ "findings": [],
+ "limitations": "Definitions in § 2 of Act 309/2009 and the decree of the Ministry of Environment under § 19b ods. 1 písm. a), referred to in § 1 ods. 1 písm. c), were not supplied. The carve-out for waste and processing residues in § 1 ods. 1 písm. c) therefore could not be checked against the substantive sustainability criteria; nothing in the supplied text of § 14h contradicts it. Publication of a non-binding model form on the ministry website (§ 1 ods. 2) imposes no duty."
+}

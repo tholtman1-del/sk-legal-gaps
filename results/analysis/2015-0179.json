@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A031"
+ },
+ "regulation_summary": "Decree of the Ministry of Economy on the energy audit: the auditor's procedure, content of the written report, summary information sheet and data set for the energy-efficiency monitoring system; transposes Directive 2012/27/EU.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 1 písm. g) of Act 321/2014",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "In the field of the energy audit under § 14: procedure, content of the written report, form of the summary information sheet and data set for the monitoring system.",
+   "notes": "§ 2 and annexes 1 to 3 give the procedure, § 3 the report content, annex 4 the summary sheet, annex 5 the data set."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 14 (and §§ 7 and 11) of Act 321/2014, § 12 ods. 5 of Act 657/2004 and annexes 4 and 5 were not supplied. Not raised as findings: the minimum 90 % consumption coverage in § 2 ods. 2 písm. a) is treated as part of the audit procedure; § 2 ods. 8 applies the same procedure 'primerane' to audits for other statutory or technical purposes, assumed to be energy audits within the meaning of § 14; § 3 requires dates of birth and permanent residence of the auditor and of an entrepreneur client in the report, which is within 'obsah písomnej správy' but could be reviewed for data minimisation."
+}

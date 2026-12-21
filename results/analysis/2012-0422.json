@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A031"
+ },
+ "regulation_summary": "Decree of the Ministry of Economy laying down the procedure the qualified person follows in periodic and extended inspections of heating systems and periodic inspections of air-conditioning systems, with annexes on identification data and boiler efficiency assessment; transposes Directive 2010/31/EU.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 8 of Act 314/2012 (now § 6 ods. 7)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure for the qualified person in periodic and extended heating inspections, including assessment of boiler efficiency and output and proposals for measures, and in air-conditioning inspections.",
+   "notes": "Valid delegation; it survives in renumbered and reworded form. §§ 2 to 4 and annexes 1 to 4 are procedural content within it."
+  }
+ ],
+ "findings": [],
+ "limitations": "The reworded current § 6 ods. 7 was not supplied in full (only the automatic check's indication that it survives). The minimum efficiency values in annex 2 are used only as a benchmark for recommendations in the inspection report (point 3.2) and impose no duty on owners. Annex 3 point 3.1 refers to ÚRSO Decree 328/2005, which may since have been replaced; this is a reference-currency matter, not a lack of authority."
+}
