@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 25 does not leave the sanction open: ods. 1 applies the reduction 'podľa osobitného predpisu' on the basis of the criteria in Art. 85 of Regulation (EU) 2021/2116 and Art. 9 of delegated Regulation (EU) 2022/1172, which are directly applicable and fix the standard percentage and the permitted departures from it; ods. 3 confirms a scale of 1, 3 and 5 % and ods. 5 to 6 deal with intent. Ods. 2 only has the Journal announce ('oznámia') how the national assessment grid translates the EU criteria into those bands, which is comparable to administrative guidance ensuring equal treatment by the paying agency. The weakness: the wording includes 'určenie percentuálneho zníženia', the regulation itself gives no numerical values for the criteria, the Journal is not a generally binding legal regulation, and § 3 ods. 2 of Act 19/2002 lets a ministry add detail only by such a regulation.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic nullity. A farmer could contest a reduction decision in the administrative court, which is not bound by the Journal notice and can review the percentage directly against the EU criteria, or refer § 25 ods. 2 under Art. 144(2). Loss of effect of ods. 2 would leave the EU rules applicable, so the reduction would not disappear; the likely result is that the national grid would have to be moved into the regulation or a ministerial decree.",
+   "human_checks": [
+    "Check Art. 85 of Regulation (EU) 2021/2116 and Art. 9 and 10 of Regulation (EU) 2022/1172 for how much discretion remains for the Member State.",
+    "Check the notice in the Ministry's Journal: whether it only restates EU bands or sets independent values.",
+    "Check Act 280/2017 (not supplied) for any provision empowering the Ministry to publish such values in its Journal.",
+    "Check later amendments of § 25 ods. 2 and administrative case law on reductions based on Journal notices."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V007"
+ }
+}

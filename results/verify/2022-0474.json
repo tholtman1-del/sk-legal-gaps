@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Speed cannot be separated from latency: § 2 ods. 2 of the decree measures speed as transport-layer (TCP) throughput, which falls as delay grows; § 96 ods. 3 requires the speed to be one that lets consumers make 'volania a videohovory v štandardnej kvalite', which depends on low delay; § 96 ods. 4 obliges the Authority to take account of the BEREC best-practices report, which belongs to the EU definition of adequate broadband; and § 96 ods. 1 speaks of universal service 'v určenej kvalite'. These arguments explain why latency matters but do not widen the delegation, which is confined to 'minimálnu rýchlosť prenosu dát v oboch smeroch'. A 150 ms ceiling is a separately stated, independently breachable quality obligation, not a way of measuring speed. § 85 ods. 5 concerns quality indicators, their publication and measurement, was not cited and does not plainly authorise binding universal-service performance limits.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; § 2 ods. 1 písm. c) applies until found non-conforming. A designated universal-service provider sanctioned for exceeding 150 ms could challenge the decision in administrative court and seek a referral under Art. 144(2); an entitled applicant could petition under Art. 130. Only the latency ceiling (and its definition in § 1 písm. c)) would be affected. Practical harm is small, since the limit is generous for fixed networks.",
+   "human_checks": [
+    "Check the provisions of Act 452/2021 on universal-service quality, designation and supervision (§ 96 to § 102, § 85) for another power to set binding quality parameters by decree.",
+    "Check the explanatory memorandum and the BEREC report on adequate broadband for the role of latency.",
+    "Check whether § 96 ods. 4 or decree 474/2022 has since been amended.",
+    "Check Directive (EU) 2018/1972 Art. 84 and its transposition for quality parameters beyond bandwidth."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V007"
+ }
+}
