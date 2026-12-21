@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 116 ods. 7 describes the list as a means for subscribers to express disagreement with direct-marketing calls, and ods. 11 písm. b), c) and g) let the Authority determine what information the list holds, how data are provided and what else is needed for it to function. A subscriber who may object totally may, a maiore ad minus, object only to some sectors; a total opt-out remains available through 'všetky kategórie', so no one loses protection against their will. The defence does not overcome § 116 ods. 8: once the subscriber has listed the number, 'akékoľvek volanie' for direct marketing is banned, and the only exceptions are withdrawal of an objection or consent given to a particular person under ods. 3 to 6 after the last update (and ods. 14). The statute knows no sectoral listing. Under § 3 ods. 5 a number listed for one category is 'uvedené v zozname', yet § 6 ods. 2 returns no hit to a marketer querying other categories, which presents calls the statute forbids as permitted. Delegated 'podrobnosti' cannot change the legal effect of listing, and a reading in conformity with the statute would make the categories pointless.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "No automatic nullity. Marketers relying on a category-limited output risk breaching § 116 ods. 8; in sanction proceedings and judicial review the statute prevails, their reliance on the decree would bear on culpability and penalty, and a court may refer the category provisions under Art. 144(2). Entitled applicants may petition under Art. 130. A finding of non-conformity would remove the category mechanism (Art. 125(3)); the list would keep working with total effect.",
+   "human_checks": [
+    "Verify § 116 ods. 7 to 10 in every version since 1 November 2022 for any later amendment introducing category-based objection.",
+    "Check whether decree 368/2022 has been amended.",
+    "Check the explanatory memorandum and the Authority's published guidance on whether a partially listed number may be called in non-selected categories.",
+    "Check the Authority's sanction practice and any court decision on calls to partially listed numbers."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence is in passive form, names no addressee and provides no sanction, so it can be read as a description of how subscribers learn of persisting settings. It is also a kind of 'notifikácia uvedenia telefónneho čísla v zozname' (§ 116 ods. 11 písm. d), cited) and serves the functioning of the list when numbers are reassigned (písm. g), supplied though not cited); the Authority also holds powers on contract information under § 84. Against this, the information is to be given when the § 84 service contract is concluded, which only an undertaking can do, and none of the letters expressly allows duties to be placed on undertakings' contracting.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Minor. If the Authority tried to sanction an undertaking for not giving the information, the undertaking could argue that no statute imposes the duty (Art. 13(1)(a)) and ask the administrative court to seek a referral under Art. 144(2). Otherwise the sentence has little enforceable effect.",
+   "human_checks": [
+    "Check § 84 of Act 452/2021 (not supplied), including ods. 10 and 13 and the list of mandatory pre-contractual information, for a duty or delegation covering this.",
+    "Check whether the Authority treats the sentence as an enforceable duty of undertakings."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V007"
+ }
+}

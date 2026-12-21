@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 88 ods. 15 makes the receiving undertaking manage the porting process, and ods. 17 písm. c) and g) delegate both the administrative procedure and the details of compensation. § 7 ods. 3 can be read as a one-stop procedural rule: the subscriber 'môže požiadať' the receiving undertaking, which 'vyplatí' the compensation as paying agent within 60 days. It does not say who bears the cost in the end and does not exclude a claim against the undertaking that caused the delay or recourse between undertakings; § 88 ods. 14 keeps causal liability, and undertakings must charge each other cost-oriented porting fees (ods. 6). Read in conformity with the statute, the provision only designates the point of claim for the user's protection. The weakness is that 'vyplatí' is mandatory also where the receiving undertaking caused nothing, the decree gives no recourse rule, and § 7 ods. 4 does follow causation.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "No automatic nullity. The dispute is essentially one of cost allocation between operators. A receiving undertaking pressed or sanctioned for a donor's delay could rely on § 88 ods. 14 and ask the court to refer § 7 ods. 3 under Art. 144(2); a court could also resolve it by interpreting the provision as advance payment with recourse. Subscribers are not disadvantaged.",
+   "human_checks": [
+    "Check Art. 106 of Directive (EU) 2018/1972 and the explanatory memorandum for a rule that the receiving provider handles compensation.",
+    "Check the general law and interconnection agreements for recourse between the receiving and donor undertakings.",
+    "Check the Authority's practice on who must pay where the donor caused the delay.",
+    "Check whether decree 431/2022 has been amended."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V007"
+ }
+}

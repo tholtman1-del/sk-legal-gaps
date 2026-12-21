@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 52 itself fixes the structure of the reduction: the breaches covered (ods. 1), the grading by extent, duration and severity in Annex 14, the repetition factor 1,2, the cap, and a closed scale for the weighting coefficient (0,1 to 1 in steps of 0,1). Since the coefficient never exceeds 1 it cannot raise the reduction above what the regulation's other factors produce; it only mitigates, to reflect how serious a particular commitment is. It can be seen as a technical calibration within a voluntary, EU-regulated support scheme, comparable to the unit rates the Ministry publishes under § 53 ods. 1, with EU law requiring graduated and proportionate penalties in any event. The weakness: no criteria say which condition gets which value, the range is tenfold, the value directly determines how much support a beneficiary loses, and it is set outside a generally binding legal regulation although § 3 ods. 2 of Act 19/2002 provides only for that form.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic nullity. A beneficiary could contest a reduction by the paying agency in the administrative court, which is not bound by a Journal publication as a source of law and could refer § 52 ods. 4 under Art. 144(2). Because the coefficient only lowers the reduction, striking the publication rule would not necessarily help the claimant; the realistic result is uncertainty over how reductions are calculated and a need to move the coefficients into the regulation or a ministerial decree.",
+   "human_checks": [
+    "Check Annex 14 (not reproduced in the prompt) and whether it or another part of the regulation constrains the choice of weighting coefficient.",
+    "Check the Ministry's Journal for the published coefficients and whether they can change during a multi-year commitment.",
+    "Check Regulation (EU) 2021/2116 (Art. 59 and 85) and delegated Regulation (EU) 2022/1172 on whether penalty factors may be set in administrative guidance.",
+    "Check later amendments of § 52 ods. 3 and 4.",
+    "Check Slovak Constitutional Court and administrative case law on rules set by publication in a ministry journal."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V007"
+ }
+}

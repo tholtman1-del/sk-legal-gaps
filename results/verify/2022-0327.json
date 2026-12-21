@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 7 ods. 5 of Act 222/2022 orders the Government to lay down allocation rules ('a to najmä s ohľadom na priority vlády'), and § 3(4) is such a rule written into the regulation itself: it fixes the flats concerned (three- and four-room), the group affected (household income of at least six times the subsistence minimum), the duration (one year, repeatable), the effect (loss of ranking under § 3(3)), an exception (an already concluded future-lease contract) and prior publication. The Agency creates no norm; it applies an indeterminate legal concept ('vysoký záujem') in a particular project, much as it already administers the register and the registration procedure and assesses the statutory criteria (§ 7 ods. 2). An optional, targeted demand-management tool does not turn application into law-making. The residual weakness is that nothing defines 'high interest', limits repetition or provides a review of the Agency's choice.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic nullity. At most a concern about legal certainty and an open-ended discretion left to the Agency; a sub-delegation challenge is unlikely to succeed. An affected applicant could raise it in a civil dispute with the landlord, where a court could refer the question under Art. 144(2). Only § 3(4) would be at stake.",
+   "human_checks": [
+    "Check the provisions of Act 222/2022 on the legal status and powers of the Agency (not supplied) and whether any of them allows it to take such decisions.",
+    "Check whether § 3(4) has been amended and whether the Agency has ever applied it.",
+    "Check the explanatory memorandum for the intended meaning of 'vysoký záujem' and the reason for leaving activation to the Agency.",
+    "Check Slovak Constitutional Court case law on leaving the activation of a rule in a government regulation to the discretion of a non-ministerial body."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V007"
+ }
+}
