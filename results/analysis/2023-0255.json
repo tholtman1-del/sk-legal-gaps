@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Ministry of Environment decree on national emission reduction commitments under Directive (EU) 2016/2284: principles for counting emissions, flexibility rules, methodology for national emission inventories, projections, adjusted inventories and informative inventory reports, and the content, scope and deadlines of information the notifying body sends to the European Commission (annexes 1 to 5). In force from 1 July 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. e) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Basic principles for counting emissions, possible flexibility in meeting national reduction commitments, requirements for inventories, projections, informative reports and adjusted inventories, and the methodology for preparing and updating them.",
+   "notes": "Valid and correctly addressed. It covers §§ 1 to 3 and annexes 1 to 3."
+  },
+  {
+   "citation": "§ 62 písm. n) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content and scope of information and reports sent to the Commission by the notifying body, and the deadlines.",
+   "notes": "Valid and correctly addressed. It covers § 4 and annex 4."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of annex 4 is not in the supplied material (only a placeholder), so it could not be checked whether it stays within § 62 písm. n). §§ 16, 17, 19 and 41 of Act 146/2023 were not supplied, so consistency of annexes 1 and 2 with the Act could not be verified. Outside the question of statutory authority: annex 3 refers to Regulation (EU) No 525/2013, which Regulation (EU) 2018/1999 has repealed, and annex 5 lists directives (e.g. 94/63/EC) that this decree does not appear to transpose.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A036"
+ }
+}
