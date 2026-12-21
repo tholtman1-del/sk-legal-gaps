@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 53 ods. 1 písm. h) can be read with „na farmárskom bitúnku“ as a second, independent limb: conditions of slaughter at a farm slaughterhouse, an institution whose statutory concept (§ 41 and related provisions of act 39/2007, not supplied) may itself extend to domestic ungulates. § 8 only relaxes structural requirements, imposes no new duty, uses the national flexibility of Art. 13 of Regulation 852/2004 and Art. 10 of Regulation 853/2004, and appears to have been notified under Directive 2015/1535. The defence is weak on the wording: the genitive „zabíjania zveri z farmového chovu a hovädzieho dobytka chovaného pod šírym nebom strelnou zbraňou“ governs both places, so pigs, sheep, goats and equidae are not named; EU flexibility does not itself confer domestic rule-making power under Art. 123. No other supplied delegation covers the point.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. The point could arise if a veterinary authority's approval or control of a farm slaughterhouse handling species other than farmed game and outdoor bovines were litigated (a court may refer under Art. 144(2)), or on a motion by an Art. 130 applicant. Loss of effect of § 1 písm. b) and § 8 as to those species would restore the general EU structural requirements. Because the provisions are relaxations, a challenge is unlikely.",
+   "human_checks": [
+    "Check the consolidated text of § 53 ods. 1 and § 41 / § 41a of act 39/2007 as in force on 25 April 2023 and 15 May 2023, including the statutory definition of „farmársky bitúnok“ and the species it covers.",
+    "Check whether another statute (e.g. act 152/1995 on food or act 39/2007 § 6) empowers the ministry to set national hygiene flexibility for small slaughterhouses.",
+    "Check the explanatory memorandum and the TRIS notification for the intended species scope of § 8."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V008"
+ }
+}

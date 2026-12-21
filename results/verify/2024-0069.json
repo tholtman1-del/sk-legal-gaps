@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Where a building may be sited is the core of „územnotechnické požiadavky na výstavbu“ (§ 39 ods. 1 písm. c)); the decree's §§ 15 to 17 are siting rules. § 15 ods. 2 applies only until a zoning plan is approved, exempts agriculture, forestry and water management, and reflects the statutory protection of undeveloped land and the premise of the planning system that new development outside the built-up area needs planning documentation. Act 200/2022 itself or related building and land-protection statutes, not supplied beyond the delegations, may contain the underlying rule. Against this, the sentence is not a technical parameter but a conditional ban on building on private land, and Art. 20(4) and Art. 13(2) point to a statute. No supplied provision contains such a ban.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity: the rule applies until set aside. A landowner refused siting outside the built-up area could challenge the refusal in the administrative courts, which may refer under Art. 144(2), or an Art. 130 applicant could petition the Constitutional Court. Success is uncertain and depends on whether a statute already contains or presupposes the restriction.",
+   "human_checks": [
+    "Read the whole of act 200/2022 as in force on 1 April 2024 (including definitions and transitional provisions) and act 50/1976 for a rule on siting in municipalities without a zoning plan.",
+    "Check act 220/2004 on agricultural land and whether the restriction follows from it.",
+    "Check the explanatory report to the decree and whether an earlier decree or statute contained the same rule.",
+    "Check how act 25/2025 (Stavebný zákon) affects the application of § 15 ods. 2."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "REBUTTED",
+   "strongest_defence": "Underground placement of utility lines in built-up areas is a classic territorial-technical requirement within § 39 ods. 1 písm. c). Letter f) is one of several exceptions from it, limited to objective cases (technical impossibility, disproportionate cost, extension of existing lines), with the consent of the municipality, which is the territorial self-government and planning authority for that area. The consent imposes no new duty and only opens an additional route to an overhead line. The finding's consequence is inverted: without letter f) overhead placement would not be assessed freely but would be barred by the general underground rule, apart from letters a) to e).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Negligible. Annulling letter f) would only narrow the exceptions available to network operators; a dispute over refused consent would be decided within the permit proceedings and their judicial review.",
+   "human_checks": [
+    "Check whether sector statutes (energy, electronic communications) give operators a right to build overhead lines that the underground rule or the consent condition would contradict."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V008"
+ }
+}
