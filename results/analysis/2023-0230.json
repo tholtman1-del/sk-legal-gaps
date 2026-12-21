@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Regulatory Office Decree 230/2023 setting the content requirements of the distribution system development plan: current state, evaluation of the previous plan, expected state, planning requirements, investment requirements, cooperation with the transmission system operator and projects within EU processes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 2 písm. k) zákona č. 251/2012 Z. z. v znení zákona č. 256/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content requirements of operating rules, the scope of business terms forming part of them, and content requirements of the distribution system development plan.",
+   "notes": "The decree uses only the last part (development plan). All its provisions describe what the plan must contain."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provision of Act 251/2012 imposing the duty to draw up the development plan (and any content the act itself prescribes, e.g. the planning horizon) was not supplied, so consistency with it could not be checked. Regulation (EU) 2022/869 and § 10 of Act 250/2012 referred to in the footnotes were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A026"
+ }
+}

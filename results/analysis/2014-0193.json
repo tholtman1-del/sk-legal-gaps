@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Economy Decree 193/2014 listing the information that electricity and gas producers, transmission, transport and distribution operators, suppliers and the storage operator provide for the performance of state administration, the deadlines (annual, quarterly, immediately on unplanned outages) and the electronic form.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 1 písm. c) zákona č. 251/2012 Z. z. v znení neskorších predpisov",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on the scope and procedure of providing information necessary for the performance of state administration under § 11.",
+   "notes": "Present in the supplied version 20140613. The whole decree (who reports what, when, in what form) falls within 'rozsah a postup'."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 11 of Act 251/2012 was not supplied, so it could not be checked whether each category of reporting person and each thresholds or item (e.g. quality and level of maintenance, consumption of fuels and biomethane, unplanned outage notices under § 10) falls within the duty to inform laid down there. No finding was made on the assumption that § 11 imposes the duty on electricity and gas market participants generally.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A026"
+ }
+}

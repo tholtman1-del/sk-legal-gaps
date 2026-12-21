@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Economy Decree 358/2013 on the roll-out and operation of smart metering in electricity: customer categories and criteria, minimum technical functions, data transmission, access to metered data, roll-out deadlines, cooperation of market participants, and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 1 písm. h) zákona č. 251/2012 Z. z. v znení zákona č. 391/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "In the area of introduction and operation of smart metering under § 42: criteria and conditions for introduction per category of final electricity customers, deadlines, cooperation requirements, technical parameters, data transmission and interoperability requirements, and market participants' access to metered data.",
+   "notes": "The six items match the structure of §§ 3 to 8 of the decree."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 5 (last alternative of category 4), with § 8 ods. 1",
+   "regulation_quote": "koncový odberateľ, u ktorého prevádzkovateľ distribučnej sústavy na základe vyhodnotenia informácií, ktoré sú prevádzkovateľovi distribučnej sústavy známe z jeho činnosti, rozhodne o sledovaní výkonových a kvalitatívnych parametrov elektriny",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 95 ods. 1 písm. h) bod 1 zákona č. 251/2012 Z. z.",
+   "delegation_quote": "kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The Ministry is empowered to lay down the criteria and conditions for installing smart meters. This alternative lays down no criterion: any final customer falls into category 4 if the distribution system operator, a private undertaking, decides to monitor power and quality parameters on the basis of information it holds. The selection that the act entrusted to the Ministry is thereby passed to the operator without limits. The consequence for the customer is a duty to permit installation and operation (§ 8 ods. 1) of a meter with the most extensive functions, which include remote disconnection and current or power limitation where technically possible (§ 4 ods. 3 and 4). The counter-argument is that the operator needs some discretion to monitor grid quality and that this is a technical condition of introduction.",
+   "practical_consequence": "A customer outside the consumption thresholds who is selected for a category 4 meter could dispute the duty to cooperate and, in civil or regulatory proceedings, ask the court to refer the provision under Art. 144(2). The likely effect would be limited to loss of the open-ended alternative; the other category 4 criteria would remain.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 42 of Act 251/2012 was not supplied, so it could not be checked whether the act itself allows the operator to choose installation points, or regulates the duty of customers to cooperate. §§ 40 and following (metering) were not supplied: § 5 ods. 4 (which data are deemed correct in case of doubt or meter failure, the latter being those determined by the operator) and § 9 ods. 4 (treating smart-metered points as type C with load profiles for imbalance settlement and invoicing until 30 June 2015, now spent) go towards metering and market rules rather than the six delegated items; they were not flagged because they can be read as technical or transitional conditions of the roll-out. The decrees cited in the footnotes were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A026"
+ }
+}

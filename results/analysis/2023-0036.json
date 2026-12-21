@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Economy Decree 36/2023 implementing the EU sanctions regime for Russian oil: data to be notified on oil and oil products (including quarterly reports and prior notice of sales or exports to Ukraine), marking of oil and products on commercial documents, and the mass balance system for demonstrating compliance.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 1 písm. p) zákona č. 251/2012 Z. z. v znení zákona č. 433/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of notified data on oil and oil products subject to sanctions and the method of notification; details on marking oil and oil products; details on keeping a mass balance.",
+   "notes": "Not found in the supplied version 20230101 (in force on the day of signature, 30 January 2023) but present in version 20230205, the day the decree took effect. The delegation therefore existed when the decree took effect; signature before the enabling provision became effective is not treated as a defect."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 87a of Act 251/2012, which defines the obliged persons and their duties (ods. 1, 2 and 4), was not supplied. It could not be checked whether the act itself provides for the prior notice 15 working days before sale or export to Ukraine and the sworn declaration (§ 2 ods. 2), the marking duty (§ 3), the five-year retention and the half-yearly and annual submissions of the mass balance (§ 4 ods. 4 and 6). No finding was made, since these can be read as method of notification and details of the mass balance. Council Regulation (EU) No 833/2014 and the annex forms were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A026"
+ }
+}

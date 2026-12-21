@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree 446/2012 of the Regulatory Office for Network Industries (ÚRSO) on how regulated electricity and gas undertakings keep separate records of accounting facts, costs, revenues, assets and liabilities, and in what form and by what deadlines they submit the outputs to the Office.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 2 písm. a) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of keeping records of facts subject to accounting, method of keeping records of costs, revenues, assets and liabilities, form and deadlines for submitting outputs from the records for the purposes of the act under § 16.",
+   "notes": "Present in both supplied versions (20120901, 20130101). § 96 ods. 30 required the Office to issue the decree by 31 December 2012, which it did."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 16 of Act 251/2012, which the delegation refers to (separation of records, allocation rules, the § 16 ods. 6 písm. c) exception), was not supplied, so the activity breakdown in § 1, the simplified regime in § 2 ods. 6 and the scope of persons obliged could not be compared with it. The annex tables are not reproduced (only 'Prevziať prílohu'), so their content could not be checked for data going beyond records under § 16. § 5 ods. 4 (notice by an entity that carried out no regulated activity in the year) was treated as a nil return within the 'form and deadlines of outputs'.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A026"
+ }
+}
