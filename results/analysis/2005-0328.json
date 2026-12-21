@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Regulatory Office for Network Industries (ÚRSO) decree on verifying the efficiency of operation of heat-equipment systems: verification method, energy-efficiency and normative heat-consumption indicators, eligible verification costs and their payment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 25 ods. 5 zákona č. 657/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of verifying efficiency of operation, energy-efficiency indicators for heat production and distribution, normative heat-consumption indicators, extent of eligible verification costs and method of their payment.",
+   "notes": "Valid delegation matching the decree's provisions point for point. Later moved to § 25 ods. 6 per automatic check."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 2 is partly truncated and the formulas in § 3 ods. 4-6 are not reproduced. The definition in § 2 písm. a) refers only to energy-efficiency indicators, while § 25 ods. 1 of the Act also names normative heat-consumption indicators; it was not flagged because it is made for the purposes of the decree and verification under § 25 ods. 2 písm. c) runs only up to delivery points.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A033"
+ }
+}

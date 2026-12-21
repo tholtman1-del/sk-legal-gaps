@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "ÚJD decree on the intervals and scope of periodic, comprehensive and systematic nuclear safety assessment of nuclear installations during operation and decommissioning, including the assessment areas, methodology and report contents.",
+ "basis_assessment": [
+  {
+   "citation": "§ 23 ods. 2 písm. f) zákona č. 541/2004 Z. z. (v znení zákona č. 350/2011 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Intervals and scope of the periodic safety assessment that licence holders must carry out under § 23 ods. 2 písm. e).",
+   "notes": "Valid delegation. Later moved to § 23 ods. 2 písm. g) per automatic check. Read with písm. e), which also requires measures to remove shortcomings found, so § 2 ods. 3 is covered."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 10 of Act 541/2004 and Annex 1 were not supplied. The report-submission deadline in § 2 ods. 8, the pre-submission deadline in § 18 ods. 6 and the documentation update in § 20 go slightly beyond 'intervals and scope' in wording; whether § 10 (cited by § 3 ods. 4 for submission) already imposes a submission duty could not be checked, so they were not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A033"
+ }
+}

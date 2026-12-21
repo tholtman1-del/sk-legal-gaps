@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "ÚJD decree listing the special materials and equipment that fall under the authority's supervision: dual-use categories by reference to Annexes I and IV of Regulation (EC) No 428/2009, plus spent-fuel casks and hot cells.",
+ "basis_assessment": [
+  {
+   "citation": "§ 11 ods. 4 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Determination of which special materials and equipment fall under the authority's supervision.",
+   "notes": "§ 11 ods. 2 defines special materials and equipment by reference to a special regulation (footnote 9)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Footnote 9 to § 11 ods. 2 of Act 541/2004 was not supplied, so it could not be verified that the further items in annex points 3 and 4 (spent-fuel casks, hot cells), which the decree itself calls 'ďalšie špeciálne materiály a zariadenia', fall within the statutory definition; they were not flagged for that reason. Separately, Regulation (EC) No 428/2009 referred to in footnotes 2 and 3 was, to the analyst's knowledge, repealed by Regulation (EU) 2021/821 after the decree was issued; the list's reference may be outdated, which is not a defect of statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A033"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "regulation_summary": "ÚJD decree laying down the scope, content and manner of preparation of the nuclear-installation documentation listed in Annex 1 of the Atomic Act (siting, construction, commissioning/operation, decommissioning, repository closure, release from regulatory control).",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 3 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bod A",
+   "notes": ""
+  },
+  {
+   "citation": "§ 18 ods. 5 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bod B",
+   "notes": "Later renumbered (now § 17 ods. 3 per automatic check); the delegation survives."
+  },
+  {
+   "citation": "§ 19 ods. 9 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bod C and the reports under § 19 ods. 4 and 6",
+   "notes": ""
+  },
+  {
+   "citation": "§ 20 ods. 7 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 body D and F",
+   "notes": "Later moved to § 20 ods. 10; the delegation survives."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bod E",
+   "notes": ""
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 22 ods. 3 and § 26 ods. 2",
+   "regulation_quote": "Koncepčný plán vyraďovania sa aktualizuje každých desať rokov. [...] Upresnenie plánu etapy vyraďovania sa vykonáva raz za päť rokov.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 20 ods. 7 zákona č. 541/2004 Z. z.",
+   "delegation_quote": "Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bodoch D a F",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegations cover the scope, content and manner of preparation of documentation filed with particular decisions. A fixed cycle for updating the conceptual decommissioning plan (10 years) and refining the decommissioning stage plan (5 years) is a recurring obligation of the licence holder, not a matter of content or manner of preparation. None of the statutory text supplied sets these intervals, and no supplied enabling clause lets the authority set them for these documents (§ 23 ods. 7 concerns only periodic nuclear safety assessment).",
+   "practical_consequence": "Affects licence holders in operation and decommissioning. A holder sanctioned for failing to update on time could argue there is no statutory basis for the interval (Art. 13(1)(a), Art. 123); an administrative court could refer the question under Art. 144(2). The likely result is that only the two intervals would be unenforceable, unless the statute or a licence condition imposes them independently.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Annex 1 of Act 541/2004 was not supplied, so it could not be checked that every document regulated is listed there, whether it already contains update intervals, operating-regulation selection (§ 18 ods. 2) or independent-verification requirements, or whether it allows the conditions in § 5 ods. 3, § 9 ods. 3 and § 21 ods. 4 under which certain waste-management documents need not be filed. Those conditions were not flagged for this reason. Other sections of the Act that might impose plan-update duties were not supplied either.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A033"
+ }
+}
