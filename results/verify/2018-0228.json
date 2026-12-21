@@ -1,0 +1,29 @@
+{
+ "_meta": {"mode": "session", "batch": "V011"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The clauses do not exclude judicial protection. They only state that there is no administrative appeal against an examination or verification result, which is an assessment of knowledge rather than an individual administrative decision; no statute supplied grants such an appeal, so the sentences describe the legal position. They can also be seen as part of the 'forma' of the examination and verification under § 33 písm. b). Act 382/2004 itself was not supplied beyond § 7 ods. 3 and § 33 and may exclude the general administrative procedure or remedies. Against this, a negative verification result can carry consequences for registration, and a decree may not rule on legal protection.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "An affected applicant or registered expert can still seek judicial review where the result affects their rights or leads to a decision (refusal of registration or removal); the court would examine the assessment within that review and need not give effect to the decree's clause. The practical loss caused by the clause is mainly an internal administrative remedy that no supplied statute confers.",
+   "human_checks": [
+    "Read the sections of Act 382/2004 (version of 2018-08-01) on the professional exam, competence verification and the application of the Administrative Procedure Act, for any exclusion of remedies.",
+    "Check what consequence the Act attaches to a failed verification (for example removal from the list) and what remedy lies against that decision.",
+    "Check administrative case law on reviewability of examination results of experts, interpreters and translators."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The charges are reimbursements of actual costs of an examination or verification, limited in § 12 ods. 8 to expected purposefully spent costs and approved by the Ministry. Act 382/2004 regulates both the exam and verification of competence and, in sections not supplied, very likely provides that the applicant or the verified person bears these costs, in which case the decree only sets out the procedure and the consequence of non-payment as part of the 'forma' of the exam and verification under § 33 písm. b). Without such a statutory rule the decree could not support the payment duty or the automatic 'nevyhovel' result, because § 33 písm. b) says nothing about costs.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "If the Act contains no cost rule, a person rated 'nevyhovel' solely for non-payment (§ 14 ods. 3 písm. b)) or barred from the exam could contest this in administrative court, which could decline to apply the provision or refer it under Art. 144(2). If the Act imposes the costs, only the determination of the amount and the deemed failure remain to be checked.",
+   "human_checks": [
+    "Read Act 382/2004 (version of 2018-08-01) for any provision on who bears the costs of the professional exam and of competence verification and how the amount is set.",
+    "Check whether the Act treats non-payment as failure of verification or attaches sanctions to it.",
+    "Check Act 145/1995 on administrative fees for overlapping fees."
+   ]
+  }
+ ]
+}

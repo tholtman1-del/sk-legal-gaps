@@ -1,0 +1,18 @@
+{
+ "_meta": {"mode": "session", "batch": "V011"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The last sentence of § 3 ods. 11 serves one purpose, applying the 50 % test, and annual heat production cannot be applied to that test without saying which uses of the heat count against it; a court may read 'spôsob výpočtu' purposively. The Act excludes only heat used to process digestate from useful heat and counts it at 50 % for some small plants, which implies that other technological uses can count. Excluding heat used in electricity production and a flat rate for unmeasured consumption are ordinary elements of a calculation method. The definition of useful heat elsewhere in Act 309/2009 or in the CHP rules was not supplied and may already dictate part of these rules. The 25 % ceiling remains the hardest element to defend, because it can push out of the numerator heat actually consumed.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A producer whose price is cut by 30 % because of the 25 % ceiling or a flat rate could ask a court to disapply those rules or to refer them (Art. 144(2)). The formula for annual heat production in § 1 ods. 1 is unaffected. Because the counting rules mostly help producers, a successful challenge to all of them is unlikely to be pursued by those who have standing.",
+   "human_checks": [
+    "Read the definitions of 'využiteľné teplo' and 'technologická spotreba' in § 2 of Act 309/2009 (version of 2016-01-01) and in the related CHP decree.",
+    "Check the later versions of § 3 ods. 11 and of the delegation, and whether decree 15/2016 was amended.",
+    "Compare with the repealed decree 372/2011 and its enabling clause to see how long the counting rules have existed.",
+    "Check case law or regulator decisions applying the 25 % ceiling."
+   ]
+  }
+ ]
+}
