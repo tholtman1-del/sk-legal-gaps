@@ -1,0 +1,23 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence is part of the price formula for last-resort supply, which § 20 ods. 1 to 8 regulate as a whole. § 40 ods. 1 písm. a) to c) of Act 250/2012 delegate the scope of price regulation, the manner of carrying it out and the 'postup a podmienky uplatňovania cien'. A refund of half the difference between the applied last-resort price and the later contract price is a conditional, ex post reduction of the regulated price, hence a condition of applying it. It follows the two preceding sentences, which limit the sadzba applied to household customers to 130 % of a reference maximum rate and let the supplier claim the unapplied costs in the price proceeding. § 29 ods. 1 písm. b) of the Act binds the regulated subject to follow price regulation laid down in the Office's decree, so the duty on the supplier rests on a statutory basis (Art. 13(1)(a)). The provision protects household customers, who did not choose the last-resort supplier. The defence is weakened because the refund depends on the customer's later choice to contract with that same supplier and is measured against an unregulated or later contract price. This looks more like a retention rebate, or a term of a follow-on contract, than a condition of applying the last-resort price. Market rules on last-resort supply and contract contents sit in § 40 ods. 4 písm. aa) and ab), which are not cited and belong to a different decree under § 24; neither clearly covers a price refund.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The sentence stays binding unless the Constitutional Court finds it non-conforming (Art. 125(1)(b), 125(3)); it is not void automatically. A supplier of last resort could raise the point in a civil refund dispute, where the court could suspend the proceedings and petition the Constitutional Court (Art. 144(2)), or through those entitled to petition under Art. 130. Competing suppliers have no direct petition of their own. The likely outcome is open, with a real chance the provision is upheld as a price condition. If it lost effect, household customers would lose the conditional 50 % refund.",
+   "human_checks": [
+    "Check whether the Office's later amendments of vyhláška 147/2024 changed or removed § 20 ods. 7, and whether the electricity price decree has a parallel rule.",
+    "Read § 18 of Act 251/2012 (supply of last resort, not supplied) and the Office's market rules decree for any statutory or regulatory basis for a refund or follow-on contract terms.",
+    "Read § 11 of Act 250/2012 and the price-regulation definitions (not supplied) to see whether conditional or ex post price reductions fall within price regulation.",
+    "Read the Office's explanatory report (dôvodová správa) for the stated purpose of the refund.",
+    "Assess compatibility with the EU gas market rules on free choice and switching of supplier, since the refund rewards staying with the last-resort supplier.",
+    "Search Slovak case law and prosecutor or supplier objections concerning this refund."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V016"
+ }
+}
