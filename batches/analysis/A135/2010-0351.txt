@@ -1165,6 +1165,231 @@ opening formula: Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej rep
       § 91
       Podrobnosti o prevádzke dráhových vozidiel, rozsahu, spôsobe a podmienkach overovania technickej spôsobilosti dráhového vozidla a povolenia na uvedenie do prevádzky
         (1) Technická spôsobilosť hnacieho dráhového vozidla, riadiaceho vozňa, traťového stroja s vlastným pohonom, ťahaného dráhového vozidla s rýchlosťou nad 160 km.h-1 na železničných a špeciálnych dráhach a každého dráhového vozidla električkovej a trolejbusovej dráhy sa overuje na základe preukázania zhody so schváleným typom – vyhlásením o zhode, vykonanej technickej kontroly podľa prílohy č. 3 a vykonanej technicko-bezpečnostnej skúšky. Technická spôsobilosť ostatných dráhových vozidiel sa overuje preukázaním zhody so schváleným typom a vykonaním technickej kontroly podľa prílohy č. 3. Ak vozidlá vyhovejú týmto požiadavkám, vydá sa povolenie na uvedenie vozidla do prevádzky. Pre železničné vozidlá sa vydá povolenie na uvedenie vozidla do prevádzky, pridelí sa vozidlu evidenčné číslo, zapíše do národného registra vozidiel a vydá potvrdenie o registrácii. Pre dráhové vozidlá električkovej, trolejbusovej a špeciálnej dráhy sa vystaví technický preukaz dráhového vozidla podľa vzoru, ktorý je uvedený v prílohe č. 4, pre danú kategóriu dráhy. Na špeciálnej dráhe sa vystaví technický preukaz pre ťahané dráhové vozidlo s rýchlosťou nad 40 km.h-1, hnacie dráhové vozidlo, riadiaci vozeň a traťový stroj s vlastným pohonom.
-        (2) Dráhové vozidlá železničných dráh sa nesmú používať, ak nemajú platné povolenie na uvedenie vozidla do prevádzky, nemajú pridelené evidenčné číslo a nie sú registrované v národnom registri vozidiel. Dráhové vozidlá električkových, trolejbusových a špeciálnych dráh sa nesmú používať bez platn
-[TEXT SHORTENED: 35381 characters omitted]
+        (2) Dráhové vozidlá železničných dráh sa nesmú používať, ak nemajú platné povolenie na uvedenie vozidla do prevádzky, nemajú pridelené evidenčné číslo a nie sú registrované v národnom registri vozidiel. Dráhové vozidlá električkových, trolejbusových a špeciálnych dráh sa nesmú používať bez platného technického preukazu. Na skúšobné chody a skúšobnú prevádzku pre potrebu schvaľovania typu dráhového vozidla a jeho podstatnej zmeny sa toto ustanovenie nevzťahuje.
+        (3) Overovanie technickej spôsobilosti dráhových vozidiel na prevádzku podľa odseku 1 a technicko-bezpečnostnú skúšku vykonávajú poverené osoby.
+        (4) Technický preukaz dráhového vozidla obsahuje
+          a) evidenčné číslo vozidla,
+          b) dráhu, na ktorú je dráhové vozidlo určené,
+          c) vlastníka a držiteľa vozidla,
+          d) osobu zodpovednú za údržbu dráhového vozidla,
+          e) názov výrobcu,
+          f) výrobné číslo,
+          g) rok výroby,
+          h) typ a druh dráhového vozidla,
+          i) podstatné zmeny, rekonštrukcie a úpravy,
+          j) dátum vydania,
+          k) základné technické údaje,
+          l) záznam o schválení určených technických zariadení,
+          m) potvrdenie o vykonaní technicko-bezpečnostnej skúšky,
+          n) zápisy o vykonaných technických kontrolách,
+          o) najvyššiu dovolenú rýchlosť vozidla,
+          p) obsaditeľnosť vozidla.
+        (5) Súbor dokumentov každého prevádzkovaného dráhového vozidla obsahuje
+          a) doklady o schválení, skúškach a revíziách určených technických zariadení,
+          b) vyhlásenie výrobcu, dovozcu o zhode dráhového vozidla so schváleným typom,
+          c) doklad o prvej technickej kontrole a technicko-bezpečnostnej skúške,
+          d) doklad o schválení podstatnej zmeny dráhového vozidla, ak bola takáto zmena vykonaná,
+          e) doklad o poslednej pravidelnej technickej kontrole,
+          f) pre vozidlá električkovej, trolejbusovej a špeciálnej dráhy technický preukaz,
+          g) pre železničné vozidlá povolenie na uvedenie vozidla do prevádzky, doklad o pridelení evidenčného čísla a potvrdenie o registrácii.
+        (6) Pri zistených technických nedostatkoch, ktoré ohrozujú bezpečnosť prevádzky na dráhe, sa odoberie technický preukaz vozidla, pri vozidlách železničných dráh sa pozastaví platnosť povolenia na prevádzku. Dráhový podnik, ktorý má odôvodnenú pochybnosť o tom, či technický stav dráhového vozidla neohrozuje bezpečnosť prevádzky na dráhe, alebo o nedostatkoch na tomto vozidle ohrozujúcich bezpečnosť prevádzky na dráhe vie, nepripustí toto vozidlo do prevádzky a technický preukaz dráhového vozidla odovzdá orgánu, ktorý ho vydal. Pri vozidlách železničných dráh požiada bezpečnostný orgán o pozastavenie povolenia na prevádzku. Takéto dráhové vozidlo sa nepoužije na prevádzku na dráhach, a to až do času, kým nebude overené, že technický stav dráhového vozidla zodpovedá požiadavkám na bezpečnosť prevádzky.
+        (7) Dráhovému podniku možno vrátiť odobraný technický preukaz dráhového vozidla a pri vozidlách železničných dráh obnoviť povolenie na prevádzku až po odstránení a overení spôsobu odstránenia zistených nedostatkov na základe jeho žiadosti.
+      § 92
+      Podrobnosti o technicko-bezpečnostnej skúške dráhových vozidiel
+        (1) Technicko-bezpečnostná skúška sa vykoná pri vydávaní súhlasu na skúšobné chody alebo skúšobnú prevádzku pri schvaľovaní nového typu alebo jeho podstatnej zmeny, dovoze, novo dodaných dráhových vozidlách a po každej úprave a rekonštrukcii dráhového vozidla, ktorá má vplyv na bezpečnú prevádzku dráhového vozidla alebo na jeho výkon.
+        (2) Technicko-bezpečnostná skúška podľa odseku 4 písm. b) sa vykonáva za denného svetla a dobrej viditeľnosti na traťovom úseku, kde možno dosiahnuť skúšobnú rýchlosť, so sklonom trate najviac 5 ‰, s oblúkmi s polomerom väčším ako 100 m. Pri ucelených súpravách sa technicko-bezpečnostná skúška vykonáva s celou súpravou, pri riadiacich vozňoch a ťahaných dráhových vozidlách v spojení s príslušným hnacím dráhovým vozidlom. Pri dráhovom vozidle, ktorého riadenie je možné pomocou zariadení pre diaľkové ovládanie – rádiom, sa overuje schopnosť jazdy, brzdenie a pomocné funkcie aj v tomto režime prevádzky. Dráhové vozidlá sa na vykonanie technicko-bezpečnostnej skúšky vybavia plnými zásobami prevádzkových hmôt.
+        (3) Skúšobná rýchlosť pri technicko-bezpečnostnej skúške dráhového vozidla je nižšia alebo rovná konštrukčnej rýchlosti dráhového vozidla a skúšané dráhové vozidlo ju dosiahne v oboch smeroch na dráhe dlhej spravidla aspoň 5 km.
+        (4) Technicko-bezpečnostné skúšky sa vykonávajú na
+          a) stojacom dráhovom vozidle,
+          b) pohybujúcom sa dráhovom vozidle.
+        (5) Pri technicko-bezpečnostnej skúške dráhového vozidla sa na stojacom dráhovom vozidle overuje
+          a) úplnosť a správnosť dokladov dráhového vozidla vrátane dokladu o preukázaní zhody so schváleným typom vydaným výrobcom,
+          b) súlad technickej dokumentácie s vyhotovením dráhového vozidla a so schváleným typom,
+          c) funkčné overenie jednotlivých častí dráhového vozidla.
+        (6) Pri technicko-bezpečnostnej skúške dráhového vozidla v pohybe sa overujú
+          a) údaje rýchlomerov alebo tachografov a otáčkomerov,
+          b) brzdiace vlastnosti dráhového vozidla, zábrzdné dráhy, pri električkách a trolejbusoch stredné spomalenie a súčinnosť všetkých brzdových systémov zabudovaných do dráhového vozidla,
+          c) jazdné a prevádzkové vlastnosti dráhového vozidla pri konštrukčnej rýchlosti a skúšobnej rýchlosti,
+          d) funkcia naklápania vozidlových skríň,
+          e) funkcia vlakového zabezpečovacieho zariadenia, automatizovaného riadenia dráhového vozidla a základných elektrických a ochranných obvodov dráhového vozidla.
+        (7) Na dráhové vozidlá určené pre špeciálnu dráhu, električkovú dráhu a trolejbusovú dráhu sa ustanovenia podľa odseku 6 písm. c) a d) a určenie dĺžky podľa odseku 3 nevzťahujú. Technicko-bezpečnostná skúška podľa odseku 4 písm. a) sa vykonáva na električkovej dráhe a na trolejbusovej dráhe tak, aby bol umožnený prípadný pohyb dráhového vozidla, a na ostatných dráhach tak, aby bol umožnený pohyb dráhového vozidla najmenej 100 m.
+        (8) O vykonanej technicko-bezpečnostnej skúške sa vyhotovuje protokol. Poverená osoba zašle kópiu protokolu držiteľovi dráhového vozidla a príslušnému orgánu pre potreby vydania súhlasu na skúšky alebo skúšobnú prevádzku, povoľovania železničných vozidiel do prevádzky a vyplnenia technického preukazu dráhového vozidla.
+        (9) Ďalšie podmienky a spôsob vykonávania technicko-bezpečnostných skúšok určia jednotné technologické postupy prevádzkovateľa dráhy a dráhového podniku s ohľadom na podmienky dané výrobcom.
+      § 93
+      Podrobnosti o technických prehliadkach a kontrolách dráhových vozidiel
+        (1) Technická prehliadka je údržbový úkon predpísaný udržiavacím poriadkom a predpismi vlastníka dráhového vozidla na udržiavanie prevádzkového stavu dráhového vozidla, vykonávaný zamestnancami údržby.
+        (2) Technická kontrola dráhového vozidla je úkon vykonávaný podľa § 24 zákona o dráhach zamestnancami poverenej právnickej osoby. Najmenší rozsah pravidelnej technickej kontroly je určený v prílohe č. 3. Konkrétny rozsah technickej kontroly, medzné hodnoty kontrolovaných parametrov, záväzné technologické postupy pre vykonanie kontroly pre dráhové vozidlá určuje výrobca alebo dovozca vozidla ako súčasť návodu na obsluhu a údržbu dráhového vozidla. Pre riadiaci vozeň na železničných dráhach platí rozsah technickej kontroly ako pre osobné vozne a hnacie dráhové vozidlá primerane.
+        (3) Za vykonanie technickej prehliadky a technickej kontroly dráhových vozidiel v predpísanom rozsahu zodpovedá právnická osoba so sídlom v Slovenskej republike zodpovedná za údržbu dráhového vozidla.
+        (4) Časové intervaly na vykonanie pravidelnej technickej kontroly sú uvedené v prílohe č. 5, ak návod na obsluhu a údržbu dráhového vozidla neurčuje kratší interval.
+        (5) Technickej kontrole okrem časového intervalu určeného v prílohe č. 5 podliehajú dráhové vozidlá aj pre vydanie súhlasu na skúšky alebo skúšobnú prevádzku, po nehode alebo po mimoriadnej udalosti s vplyvom na ich technickú spôsobilosť.
+        (6) Hnacie dráhové vozidlá podliehajú technickej kontrole okrem časového intervalu určeného v prílohe č. 5, aj ak sa viac ako šesť mesiacov neprevádzkovali na dráhe.
+        (7) Pravidelná technická kontrola dráhového vozidla pre električkovú dráhu a trolejbusovú dráhu sa vykonáva v rozsahu určenom pre technicko-bezpečnostné skúšky (§ 92).
+        (8) Medzné hodnoty rozmerov dvojkolesia dráhového vozidla električkovej dráhy sa posudzujú podľa prílohy č. 6. Pri dráhovom vozidle železničných dráh s prechodnosťou na trate zahraničných železničných správ dovolené hodnoty rozmerov dvojkolesí zodpovedajú podmienkam medzinárodnej železničnej dopravy.
+        (9) Na vykonanie pravidelnej technickej kontroly sa zabezpečí, aby osoba, ktorá ju vykonáva, poznala predpísaný rozsah pravidelnej technickej kontroly príslušného dráhového vozidla a mala k dispozícii všetky pomôcky na vykonanie predpísaného rozsahu pravidelnej technickej kontroly.
+        (10) O vykonanej pravidelnej technickej kontrole dráhového vozidla sa vyhotovuje protokol obsahujúci údaje o mieste a dátume vykonania kontroly, všetkých vykonaných kontrolných činnostiach a výsledku porovnania s predpísanými medznými alebo stavovými parametrami. Vykonanie technickej kontroly sa zaznamená aj do technického preukazu alebo do technickej dokumentácie dráhových vozidiel. Na dráhovom vozidle železničných dráh sa vykonanie technickej kontroly vyznačuje priamo na určené miesto dráhového vozidla lehotou pre vykonanie nasledujúcej kontroly, medzinárodnou značkou technickej kontroly REV, značkou miesta kontroly a dátumom poslednej kontroly. Na dráhovom vozidle električkovej dráhy a dráhovom vozidle trolejbusovej dráhy sa vykonanie technickej kontroly nevyznačuje.
+        (11) Ustanovenia § 89 až 93 sa uplatňujú pre dráhové vozidlá celého existujúceho železničného systému s výnimkou ustanovení, v ktorých je to uvedené inak. Subsystémy v oblasti pôsobnosti technických špecifikácií interoperability spĺňajú aj tie. Ak ustanovenia tejto vyhlášky a technických špecifikácií interoperability týkajúce sa subsystémov v oblasti pôsobnosti technických špecifikácií interoperability nie sú zhodné, uplatňujú sa ustanovenia technických špecifikácií interoperability.
+    § 94
+      (1) Ak sa má v rámci opráv, rekonštrukcií alebo pri stavbe na dráhe hoci len jednorazovo prekročiť dovolená hodnota užitočnej hmotnosti vozňov, môže sa tak stať len so súhlasom príslušného bezpečnostného orgánu a ním stanovených podmienok.
+      (2) Výpočtom určené hmotnosti vozňov sa preukazujú dokladom o vážení, ktorý predložil výrobca lanovej dráhy.
+      (3) Zavreté vozne majú zabezpečené otvory na umožnenie záchrany cestujúcich.
+      (4) Vo vozňoch sa uvedú údaje o užitočnej hmotnosti a o povolenom počte osôb.
+      (5) Časti vozňov, s ktorými prichádzajú cestujúci do styku, sa vybavia tak, aby nedochádzalo k poškodeniu a znečisteniu odevov, k poraneniu a podobne.
+    § 95
+    Riadenie podľa jednotného času
+      (1) Vlaková doprava sa riadi jednotným časom s časovým rozdelením od 00.00 do 24.00 hodín. Základný čas je stredoeurópsky.
+      (2) Hodiny na dráhe ukazujú jednotný čas. Ak dôjde k ich poruche, určuje jednotný čas prevádzkovateľ dráhy.
+    § 96
+    Vlakové rádiové zariadenie
+      (1) Vlakové rádiové zariadenie sa zriaďuje pre rádiotelefónne spojenie osoby, ktorá vedie dráhové vozidlo alebo osôb tvoriacich vlakový personál s osobou, ktorá riadi dopravu na dráhe. Ďalej ho možno použiť na prenos signálov z vedúceho dráhového vozidla na pevné zariadenie dráhy a naopak.
+      (2) Mobilná časť vlakového rádiového zariadenia je súčasťou dráhového vozidla, traťová časť – základňová rádiostanica je súčasťou pevného zariadenia dráhy.
+      (3) Ak vlakové rádiové zariadenie prenáša signály na riadenie chodu vedúceho dráhového vozidla alebo ak možno jeho prostredníctvom riadiť zariadenia na dráhe, je takáto prevádzka registrovaná záznamovým zariadením umožňujúcim spätnú kontrolu činnosti riadenia chodu najmenej počas 24 hodín. Na tratiach novovybavovaných rádiovou komunikáciou je jedným zo signálov prenášaných na vedúce dráhové vozidlo povel na okamžité zastavenie chodu vlaku.
+    § 97
+    Diaľkové ovládanie dráhových vozidiel
+      (1) Zariadenie diaľkového ovládania sa upraví tak, aby spoľahlivo prenášalo povely z riadiaceho pracoviska do ovládaného zariadenia. Zadanie povelu pozostáva najmenej z dvoch úkonov. Zariadenie nedáva povely samočinne, ak je povelové alebo ovládacie zariadenie v poruche. Zariadenie sa vybaví signalizáciou stavu a funkciou zariadenia.
+      (2) Zariadenie diaľkového ovládania má zaistené núdzové napájanie po dobu najmenej 30 minút. Výpočtová technika používaná na riadenie diaľkového ovládania sa napája zo zdroja nepretržitého napájania.
+      (3) Zariadenie diaľkového ovládania sa upraví tak, aby umožňovalo prepnutie z diaľkového ovládania na miestne ovládanie a naopak.
+      (4) Zariadenie diaľkového ovládania svojou činnosťou neovplyvňuje činnosť dráhového oznamovacieho a zabezpečovacieho zariadenia.
+      (5) Zariadenie diaľkového ovládania sa usporiada tak, aby neboli ovplyvňované signály hromadného diaľkového ovládania energetických zariadení vyššími harmonickými vplyvmi energetickej siete a induktívnymi, kapacitnými alebo elektromagnetickými vplyvmi z prevádzky elektrickej silovej sústavy dráhy.
+      (6) Ovládacie prvky riadiaceho prístroja nemajú mať aretovanú pracovnú polohu a samočinne sa vracajú do polohy zabezpečujúcej vyradenie prenosu výkonu a zabrzdenie dráhového vozidla samočinnou brzdou. Pri vychýlení prenosného riadiaceho prístroja z určenej polohy nad stanovenú mieru sa vyradí prenos výkonu a zabrzdí dráhové vozidlo samočinnou brzdou.
+      (7) Jedným z prenášaných signálov na diaľkovo ovládané dráhové vozidlo je povel na okamžité zastavenie chodu vlaku vypnutím napájania z trakčného vedenia alebo zastavením činnosti spaľovacieho motora a zabrzdením dráhového vozidla samočinnou brzdou.
+    § 98
+    Zaistenie bezpečnosti prepravy
+      (1) Pravidelný nástup a výstup cestujúcich do dráhových vozidiel a z dráhových vozidiel sa uskutočňuje len na miestach, ktoré sú na to určené.
+      (2) V staniciach bez mimoúrovňového prístupu k vlaku sa zabezpečí bezpečný prístup cestujúcich k vlaku s ohľadom na pohyb dráhových vozidiel.
+      (3) Prevádzkovateľ dráhy a dráhový podnik vytvárajú zodpovedajúce podmienky na prepravu cestujúcich s obmedzenou schopnosťou pohybu tak, aby táto preprava bola bezpečná.
+      (4) Prevádzkovateľ dráhy a dráhový podnik určia na zisťovanie príčin a okolností vzniku nehôd a mimoriadnych udalostí odborne spôsobilé osoby. Zisťovanie príčin a okolností vzniku vykonávajú spravidla spoločne. Ich práva, zodpovednosť a úlohy určia v prevádzkovom predpise.
+      (5) Dráhový podnik začne s odstraňovaním nehodou alebo mimoriadnou udalosťou poškodených dráhových vozidiel a nákladu na hlavných tratiach a staniciach nachádzajúcich sa na nich bezodkladne, najneskôr však do dvoch hodín, na vedľajších tratiach a staniciach nachádzajúcich sa na nich do štyroch hodín od vydania súhlasu príslušného vyšetrovacieho orgánu na začatie odpratávacích prác.
+    § 99
+    Informačné systémy pre verejnosť na železničných tratiach
+      (1) Na verejne prístupných miestach v staniciach a na zastávkach sa umiestnia informácie o plánovaných zmenách v doprave na dráhe a v staniciach zabezpečujúcich predaj cestovných lístkov aj prepravné podmienky a tarify. Na hlavnej a vedľajšej trati v staniciach a zastávkach, kde zastavujú vlaky s vyššou úsekovou rýchlosťou, okrem zrýchlených a osobných vlakov, sa umiestňuje prehľad radenia dráhových vozidiel týchto vlakov.
+      (2) Na staniciach, kde sa riadi doprava vlakov, sa pre verejnosť zabezpečí informácia o jednotnom čase používanom pri organizovaní dopravy na dráhe.
+      (3) Cestujúci sú na staniciach informovaní o zmenách v osobnej doprave, ktoré nie sú uvedené v cestovnom poriadku. Rovnako sú na staniciach informovaní o meškaní vlaku, ak je meškanie päť minút a väčšie, a to najneskôr v čase pravidelného príchodu alebo odchodu vlaku. Predvídané obmedzenie dopravy sa oznamuje na staniciach alebo zastávkach pomocou oznamov.
+      (4) Podávanie informácií o chode vlakov na staniciach sa pre cestujúcu verejnosť zabezpečuje prostredníctvom zvukových a vizuálnych informačných zariadení. Základné informácie v grafickom vyhotovení sa podávajú vo forme zreteľne viditeľnej zo vzdialenosti, z ktorej sa majú čítať. Tieto informácie sa podľa možnosti v stanici dopĺňajú akustickými, taktilnými a viditeľnými prvkami, ktoré slúžia osobám so zmyslovým postihnutím.
+      (5) V staniciach, v ktorých možno nastupovať súčasne do dvoch a viacerých vlakov rôznych smerov, sú cestujúci na prístupovej ceste na nástupište a na nástupišti informovaní o smere chodu konkrétneho vlaku a o čase odchodu vlaku, ak ide o železničné trate.
+      (6) Každé novo budované dráhové vozidlo na prepravu cestujúcich sa vybavia vizuálnym alebo aj zvukovým informačným systémom pre cestujúcich. Podaná informácia obsahuje jednotlivé zástavky v príslušnom poradí. Takéto vozidlo sa vybaví aj zariadením na zvukové alebo aj svetelné upozornenie cestujúcich na ukončenie výstupu a nástupu a uzatvorenie dverí.
+    § 100
+    Informácie pre verejnosť na špeciálnej dráhe, električkovej dráhe, trolejbusovej dráhe a lanovej dráhe
+      (1) Na zastávkach električkovej dráhy a trolejbusovej dráhy sa umiestnia cestovné poriadky liniek, ktoré v zastávke zastavujú, informácie o plánovaných zmenách v doprave, základné informácie -výňatky o prepravných a tarifných podmienkach. Vo vlakoch môžu byť umiestnené informácie o plánovaných zmenách v doprave a základné informácie o prepravných a tarifných podmienkach.
+      (2) Cestujúci sú na zastávkach informovaní o plánovaných zmenách v doprave, ktoré nie sú uvedené v cestovnom poriadku. Plánované zmeny v doprave sa oznamujú v zastávkach pomocou oznamov.
+      (3) Ak v zastávke električkovej dráhy alebo trolejbusovej dráhy zastavujú v rovnakom smere spoje tej istej linky premávajúce rôznymi smermi, v prípade priestorových možností sa v nej na tento účel zriadia dve osobitné stanovištia a každé z nich sa označí označením príslušného smeru.
+      (4) Interiér nového typu vlaku na prepravu cestujúcich na električkovej dráhy a trolejbusovej dráhe sa vybaví elektronickým vizuálnym alebo a zvukovým informačným systémom pre cestujúcich a podáva najmenej tieto informácie:
+        a) označenie linky alebo jej vetvy a názov konečnej alebo cieľovej zastávky,
+        b) názov aktuálnej zastávky,
+        c) názov nasledujúcej zastávky,
+        d) pri zastávkach na znamenie informáciu, že nasledujúca zastávka je len na znamenie,
+        e) platné tarifné pásmo alebo zóna, ak je sieť takto rozdelená,
+        f) aktuálny čas.
+      (5) Vlak určený na prepravu cestujúcich sa vybaví zariadením vydávajúcim zvukový a svetelný signál upozorňujúci cestujúcich na ukončenie výstupu a nástupu a uzatvorenie dverí.
+      (6) Ustanovenia odsekov 1 až 5 sa primerane použijú aj pre poskytovanie informácií pre cestujúcich na špeciálnej dráhe a lanovej dráhe.
+    § 101
+    Podrobnosti o náležitostiach licencie
+      (1) Licencia na poskytovanie dopravných služieb sa udelí podnikateľovi, ktorý je právnickou osobou alebo fyzickou osobou a ktorý spĺňa podmienky podľa § 11 zákona o doprave na dráhach.
+      (2) Licencia obsahuje
+        a) obchodné meno,
+        b) právnu formu a sídlo, ak ide o právnickú osobu a meno, priezvisko a bydlisko, ak ide o fyzickú osobu a meno a priezvisko zodpovedného zástupcu, ak je ustanovený,
+        c) identifikačné číslo, ak bolo pridelené,
+        d) druh a rozsah poskytovaných dopravných služieb,
+        e) dátum začatia poskytovania dopravných služieb,
+        f) dobu platnosti licencie,
+        g) iné údaje.
+      (3) Na električkovej dráhe a trolejbusovej dráhe sa licencia vydáva na každú linku osobitne alebo na skupinu liniek spoločne. Za danú linku alebo skupinu liniek sú pritom náležitosťami licencie podľa odseku 2 písm. d)
+        a) trasa linky a jej prípadných vetiev podľa zastávok alebo ulíc,
+        b) základný rozsah prevádzky – druhy dní, napríklad dni v kalendárnom týždni, dni školského vyučovania – ostatné pracovné – voľné a podobne, a obdobia dňa, počas ktorých linka premáva.
+      (4) Zmena týchto náležitostí si vyžaduje zmenu licencie. Zmena ostatných parametrov linky alebo liniek, napríklad zriadenie alebo zrušenie zastávok v trase, zmena charakteru niektorých zastávok, menšia zmena časového rozsahu prevádzky, zmena ponúkanej frekvencie, kapacity a časovej polohy spojov, sa nepovažuje za zmenu vyžadujúcu zmenu licencie, ale len za zmenu cestovného poriadku podľa § 87.
+      (5) Pri neverejnej doprave na električkovej dráhe a trolejbusovej dráhe pri vydávaní licencie na základe žiadosti dráhového podniku je možné upustiť od náležitostí licencie podľa odseku 2 písm. d) a e) a vydať na takúto dopravu všeobecnú licenciu bez uvedenia liniek, len s uvedením podmienok, za akých môže byť takáto doprava vykonávaná.
+    § 102
+    Podrobnosti o náležitostiach žiadosti na začatie konania o povolenie na prevádzkovanie dráhy a o náležitostiach povolenia na prevádzkovanie dráhy
+      (1) Žiadosť o vydanie povolenia na prevádzkovanie dráhy, ak ide o právnickú osobu obsahuje:
+        a) obchodné meno, sídlo, právnu formu, meno, priezvisko osoby alebo osôb, ktoré sú jej štatutárnym orgánom,
+        b) identifikačné číslo, ak bolo pridelené,
+        c) meno, priezvisko zodpovedného zástupcu, ak je ustanovený,
+        d) označenie dráhy a jej opis,
+        e) označenie vlastníka dráhy,
+        f) údaje o časovom rozsahu prevádzkovania dráhy,
+        g) údaj o predpokladanom termíne začatia prevádzkovania dráhy,
+        h) doklad o zaplatení správneho poplatku.
+      (2) Právnická osoba k žiadosti o vydanie povolenia na prevádzkovanie dráhy doloží:
+        a) výpis z registra trestov všetkých členov štatutárneho orgánu nie starší ako tri mesiace,
+        b) aktuálny výpis z obchodného registra,
+        c) doklad preukazujúci odbornú kvalifikáciu aspoň jedného z členov štatutárneho orgánu alebo doklad o zmluvnom pracovnoprávnom vzťahu medzi žiadateľom a zodpovedným zástupcom, ak je ustanovený, o jeho zaradení v organizačnej štruktúre žiadateľa o vymedzenom rozsahu činností a zodpovednosti,
+        d) doklad preukazujúci odbornú kvalifikáciu zodpovedného zástupcu, ak je ustanovený,
+        e) doklad osvedčujúci vlastnícky vzťah žiadateľa k dráhe alebo zmluvu s vlastníkom dráhy o prevádzkovaní dráhy, ak prevádzkovateľ dráhy nie je jej vlastníkom,
+        f) doklad preukazujúci prevádzkyschopnosť dráhy na jej prevádzkovanie, tento môže byť v nevyhnutnom prípade nahradený vyhlásením o prevádzkyschopnosti dráhy,
+        g) doklady preukazujúce finančnú spôsobilosť, ak ide o žiadateľa o prevádzkovanie hlavných a vedľajších tratí.
+      (3) Žiadosť o vydanie povolenia na prevádzkovanie dráhy, ak ide o fyzickú osobu obsahuje:
+        a) meno, priezvisko, adresu, bydlisko, obchodné meno a dátum narodenia žiadateľa,
+        b) meno, priezvisko, adresu bydlisko a dátum narodenia zodpovedného zástupcu, ak je ustanovený,
+        c) identifikačné číslo, ak bolo pridelené,
+        d) označenie dráhy a jej opis,
+        e) označenie vlastníka dráhy,
+        f) údaje o časovom rozsahu prevádzkovania dráhy,
+        g) údaj o predpokladanom termíne začatia prevádzkovania dráhy,
+        h) doklad o zaplatení správneho poplatku.
+      (4) Fyzická osoba k žiadosti o vydanie povolenia na prevádzkovanie dráhy ďalej doloží
+        a) výpis z registra trestov žiadateľa a ustanoveného zodpovedného zástupcu nie starší ako tri mesiace,
+        b) doklad preukazujúci odbornú kvalifikáciu žiadateľa alebo zodpovedného zástupcu, ak je ustanovený.
+        c) doklad o zmluvnom pracovnoprávnom vzťahu medzi žiadateľom a zodpovedným zástupcom, ak je ustanovený, o jeho zaradení v organizačnej štruktúre žiadateľa, o vymedzenom rozsahu činností a zodpovednosti,
+        d) doklad preukazujúci prevádzkyschopnosť dráhy na jej prevádzkovanie,
+        e) doklad osvedčujúci vlastnícky vzťah žiadateľa k dráhe alebo zmluvu s vlastníkom dráhy o prevádzkovaní dráhy,
+        f) doklady preukazujúce finančnú spôsobilosť, ak ide o žiadateľa o prevádzkovanie hlavných a vedľajších tratí.
+      (5) Ak je člen štatutárneho orgánu štátnym príslušníkom iného členského štátu Európskej únie, bezúhonnosť môže preukázať iným rovnocenným dokumentom vydaným príslušným orgánom členského štátu, ktorého je štátnym príslušníkom.
+      (6) Opis a označenie dráhy obsahuje základné identifikačné údaje, ktoré definujú technické, prevádzkové a situačné parametre dráhy. Pri žiadosti o prevádzkovanie železničných tratí sa opis a označenie dráhy doloží zoznamom tratí, na ktoré sa žiada povolenie, popisom a základnou charakteristikou dráhy, najmä údajmi o celkovej dĺžke tratí podľa jednotlivých kategórií, o celkovej stavebnej dĺžke koľají, počte výhybiek, mostov, tunelov, priecestí a zabezpečovacích zariadení. Pri vlečke opis obsahuje najmä určenie začiatku a konca vlečky, celkovú stavebnú dĺžku, dĺžky a označenia jednotlivých koľají, kilometrickú polohu a označenie výhybiek, rozchod koľají, najvyšší sklon, najmenší polomer oblúka, najväčší nápravový tlak, elektrifikáciu, zabezpečovacie zariadenie, križovanie s cestnými komunikáciami.
+      (7) Pri žiadosti o vydanie povolenia na prevádzkovanie vlečky, špeciálnej a lanovej dráhy sa k opisu dráhy doloží aktuálny situačný plán dráhy.
+      (8) Prevádzkyschopnosť dráhy žiadateľ preukáže dokladmi podľa § 3 ods. 3, alebo vyhlásením o prevádzkyschopnosti dráhy. Pri lanových dráhach to žiadateľ preukáže dokladom o overení a schválení spôsobilosti zariadenia dráhy na prevádzku alebo dokladom o periodickom overení spôsobilosti zariadenia lanovej dráhy na prevádzku.
+      (9) Žiadosť a všetky náležitosti žiadosti, doklady a zmluvy sa predkladajú v štátnom jazyku. Pri zmluvách alebo iných dokumentoch, ktorých originály sú v inom ako štátnom jazyku, sa predkladá ich overený preklad do štátneho jazyka.
+      (10) Ak sa v priebehu platnosti povolenia zmenili niektoré skutočností, na základe ktorých bolo vydané povolenie na prevádzkovanie dráhy, držiteľ povolenia bezodkladne v lehote do 15 dní predloží regulačnému orgánu príslušné doklady preukazujúce zmenu podmienok.
+    § 103
+      (1) Povolenie na prevádzkovanie dráhy sa vydáva na základe žiadosti.
+      (2) Povolenie na prevádzkovanie dráhy vydané právnickej osobe obsahuje
+        a) obchodné meno, sídlo, právnu formu a meno, priezvisko osoby alebo osôb, ktoré sú jej štatutárnym orgánom a meno a priezvisko zodpovedného zástupcu, ak je ustanovený,
+        b) identifikačné číslo, ak bolo pridelené.
+      (3) Povolenie na prevádzkovanie dráhy vydané fyzickej osobe obsahuje
+        a) meno, priezvisko, bydlisko a rodné číslo prevádzkovateľa dráhy, ako aj zodpovedného zástupcu, ak je ustanovený,
+        b) obchodné meno.
+      (4) Povolenie na prevádzkovanie dráhy vydané právnickej osobe alebo fyzickej osobe, okrem údajov uvedených v odsekoch 2 a 3, ďalej obsahuje
+        a) údaj o vlastníkovi dráhy,
+        b) označenie dráhy a jej opis,
+        c) časový rozsah prevádzkovania dráhy,
+        d) dátum začatia prevádzkovania dráhy,
+        e) dobu, na akú sa povolenie vydáva.
+      (5) V povolení na prevádzkovanie dráhy je možné určiť ďalšie podmienky na riadne a bezpečné prevádzkovanie dráhy, najmä podmienky pre prevádzkovateľa dráhy, aby najneskôr ku dňu začatia prevádzkovania dráhy upravil podrobnosti o prevádzkovaní dráhy a dopravy na dráhe a určil zoznam činností vyžadujúcich odbornú spôsobilosť zamestnancov zabezpečujúcich prevádzkovanie dráhy.
+      (6) Pre rušňové depá a opravovne vozňov, ktorých zaústenie do železničnej stanice je kryté odvratnou výhybkou, alebo výkoľajkou ovládanou železničnou stanicou, sa povolenie na prevádzkovanie dráhy nevyžaduje.
+    § 104
+    Prvá pomoc
+      (1) Na zabezpečenie prvej predlekárskej pomoci prevádzkovatelia dráhy a dráhové podniky vytvárajú zodpovedajúce podmienky, najmä aby boli k dispozícii zdravotnícke záchranné pomôcky a prostriedky a zabezpečí sa spojenie s orgánmi lekárskej záchrannej služby. Osoby určené prevádzkovateľom dráhy a dráhovým podnikom sú školené na poskytovanie prvej predlekárskej pomoci v nadväznosti na charakter ich pracovnej činnosti. Toto školenie môže vykonať len oprávnená, alebo akreditovaná právnická alebo fyzická osoba, ktorá vydá doklad o absolvovaní školenia pre poskytovanie prvej pomoci. Opakované preškolenie určených zamestnancov sa vykonáva každé tri roky.
+      (2) Všetky stanice sú na železničnej trati vybavené lekárničkou a najmenej tromi nosidlami s dvomi prikrývkami na každé nosidlo, na špeciálnej dráhe lekárničkou a najmenej jednými nosidlami s dvomi prikrývkami. Na lanovej dráhe je aspoň jedna zo staníc vybavená jednými nosidlami s dvomi prikrývkami. Zdravotnícke záchranné pomôcky a prostriedky sú uložené na prístupnom a zreteľne označenom mieste.
+      (3) Vlak na prepravu cestujúcich a pomocný vlak sú vybavené lekárničkou, na železničných dráhach aj dýchacím prístrojom alebo tvárovou maskou. Táto je uložená tak, aby bola dostupná vlakovému personálu. V dráhovom vozidle na prepravu cestujúcich na električkovej dráhe a na trolejbusovej dráhe je lekárnička umiestnená na prístupnom a zreteľne označenom mieste.
+      (4) Zamestnávateľ zabezpečí na železničných dráhach poučenie vlakového personálu aj pomocného personálu, ktorý zabezpečuje občerstvenie a upratovanie, o bezpečnostných postupoch v tuneloch dlhších ako jeden kilometer. Pomocný personál, ktorý netvorí súčasť vlakového personálu, je okrem základnej prípravy vyškolený aj pre prípadné poskytnutie podpory vlakovému personálu. Obsluhované dráhové vozidlá sú vybavené zariadením na záchranu vlastnými prostriedkami pre rušňovodiča a iné osoby vo vlaku podľa technických noriem13).
+    § 105
+    Mimoriadne zastavenie vlaku na trati
+      Pri nevyhnutnosti opustenia vlaku cestujúcimi sa zabezpečí ich bezpečné vystúpenie z dráhového vozidla a odchod na určené miesto.
+    § 106
+      Ustanovenia tejto vyhlášky platné pre železničné trate sa primerane uplatňujú aj na špeciálnych dráhach železničných.
+  § 107
+  Prechodné ustanovenia
+    (1) Technické preukazy vydané do 15. septembra 2010 zostávajú v platnosti po dobu v nich vyznačenú.
+    (2) Technická spôsobilosť dráhového vozidla schválená pred 15. septembrom 2010 sa posudzuje podľa doterajších predpisov.
+    (3) Ustanovenie § 10 ods. 7 sa pre motorové vozne nevybavené vlakovým zabezpečovacím zariadením uplatňuje od 1.1.2013.
+  § 108
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 15. septembra 2010.
+POZNÁMKY POD ČIAROU
+  1) Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky č. 245/2010 Z. z. o odbornej spôsobilosti, zdravotnej spôsobilosti a psychickej spôsobilosti osôb pri prevádzkovaní dráhy a dopravy na dráhe.
+  2) Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky č. 350/2010 Z. z. o stavebnom a technickom poriadku dráh.
+  3) Poriadok pre medzinárodnú železničnú prepravu nebezpečného tovaru (RID) – Dodatok C k Dohovoru o medzinárodnej železničnej preprave (COTIF) (oznámenie Ministerstva zahraničných vecí Slovenskej republiky č. 166/2010 Z. z.).
+  4) Zákon č. 8/2009 Z. z. o cestnej premávke a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Vyhláška Ministerstva vnútra Slovenskej republiky č. 9/2009 Z. z., ktorou sa vykonáva zákon o cestnej premávke a o zmene a doplnení niektorých zákonov v znení vyhlášky č. 130/2010 Z. z.
+  5) Zákon č. 725/2004 Z. z. o podmienkach prevádzky vozidiel v premávke na pozemných komunikáciách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky č. 578/2006 Z. z., ktorou sa ustanovujú podrobnosti o niektorých ustanoveniach zákona č. 725/2004 Z. z. o podmienkach prevádzky vozidiel v premávke na pozemných komunikáciách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov v znení neskorších predpisov.
+  6) Napríklad STN EN 12929-1 Bezpečnostné požiadavky na zariadenia určené na osobnú lanovú dopravu. Všeobecné požiadavky, Časť 1: Požiadavky platné pre všetky zariadenia, STN EN 12397 Bezpečnostné požiadavky na zariadenia určené na osobnú lanovú dopravu. Prevádzka.
+  7) Napríklad vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky č. 205/2010 Z. z. o určených technických zariadeniach a určených činnostiach a činnostiach na určených technických zariadeniach, STN EN 12397 Bezpečnostné požiadavky na zariadenia určené na osobnú lanovú dopravu. Prevádzka, STN EN 1709 Bezpečnostné požiadavky na zariadenia určené na osobnú lanovú dopravu. Kontroly pred uvedením do prevádzky, údržba, prevádzkové kontroly a skúšky, STN EN 12927-7 Bezpečnostné požiadavky na zariadenia určené na osobnú lanovú dopravu. Laná. Časť 7: Kontrola, oprava a údržba.
+  8) § 8 zákona č. 264/1999 Z. z. o technických požiadavkách na výrobky a o posudzovaní zhody a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Nariadenie Európskeho parlamentu a Rady (ES) č. 765/2008 z 9. júla 2008, ktorým sa stanovujú požiadavky akreditácie a dohľadu nad trhom v súvislosti s uvádzaním výrobkov na trh a ktorým sa zrušuje nariadenie (EHS) č. 339/93 (Ú. v. EÚ L 218/30, 13. 8. 2008).
+  9) STN EN 12927-7 Bezpečnostné požiadavky na zariadenia určené na osobnú lanovú dopravu. Laná. Časť 7: Kontrola, oprava a údržba.
+  10) Nariadenie vlády Slovenskej republiky č. 183/2002 Z. z., ktorým sa ustanovujú podrobnosti o technických požiadavkách a postupoch posudzovania zhody na zariadenia určené na osobnú lanovú dopravu.
+  11) Príloha č. 5 k vyhláške Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky č. 311/1996 Z. z., ktorou sa vykonáva zákon Národnej rady Slovenskej republiky č. 168/1996 Z. z. o cestnej doprave v znení neskorších predpisov.
+  12) Napríklad zákon č. 17/1992 Zb. o životnom prostredí v znení neskorších predpisov, zákon č. 314/2001 Z. z. o ochrane pred požiarmi v znení neskorších predpisov, zákon č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov, zákon č. 355/2007 Z. z. o ochrane, podpore a rozvoji verejného zdravia a o zmene a doplnení niektorých zákonov.
+  13) Napríklad STN EN 402: 2004 Ochranné prostriedky dýchacích orgánov. Autonómne únikové dýchacie prístroje na stlačený vzduch s otvoreným okruhom s tvárovou maskou alebo náustkovým spojením. Požiadavky, skúšanie a označovanie, STN EN 403:2005 (83 2227) Ochranné prostriedky dýchacích orgánov na sebazáchranu. Filtračné dýchacie prístroje s kuklou na únik pred ohňom. Požiadavky, skúšanie, označovanie.
+  14) STN 01 2728 Farby svetelných návestí v železničnej doprave.
+  15) Vykonáva sa po oprave, úprave vozidla majúcej vplyv na rozloženie hmotnosti, alebo ak je pri pravidelnej technickej kontrole zistené nerovnomerné rozloženie hmotnosti; ustanovenia prílohy č. 2 štvrtej časti platia pre železničné dráhy.
+  16) Po vykonaní periodickej opravy a pri novovyrobených vozidlách.
+  17) Pri vozidlách pohybujúcich sa v korozívnom prostredí, určených na prepravu nebezpečného tovaru, s vysokým koeficientom naloženia, s nebezpečenstvom pádu záťaže na vozeň.
+  18) Platí primerane aj na vozne pre osobitné účely.
 </regulation_text>

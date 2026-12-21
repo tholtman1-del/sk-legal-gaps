@@ -17,7 +17,7 @@ except ImportError:  # pragma: no cover
     anthropic = None
 
 DEFAULT_MODEL = "claude-opus-5-5"
-MAX_BODY_CHARS = 150_000
+MAX_BODY_CHARS = 600_000
 FALLBACK_BETA = "server-side-fallback-2026-07-01"
 
 GAP_TYPES = [
