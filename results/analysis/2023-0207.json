@@ -1,0 +1,76 @@
+{
+ "regulation_summary": "Decree 207/2023 of the Regulatory Office for Network Industries (ÚRSO) laying down the rules of the internal electricity market (access, connection, transmission, distribution, supply, ancillary services, imbalance settlement, supplier and balance-group switching, aggregation, electricity sharing) and the content of operating rules and commercial terms of system operators and the short-term market operator.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 4 písm. a) až e), g) až i), k) až o), q), r), t) až z), aa) až an) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Market rules: conditions of access, cross-border exchange, connection, transmission, distribution, supply, ancillary and system services, imbalance responsibility and settlement, publication of data, billing, registration, switching, organised short-term market, metered data, supplier of last resort, contracts, vulnerable customers' register, flexibility and related matters.",
+   "notes": "Broad but enumerated delegation phrased as 'podmienky'. The letters concerning gas storage, domestic coal and gas dispatching are correctly left out. It does not extend to introducing metering systems or to creating new decision-making powers for the Office."
+  },
+  {
+   "citation": "§ 95 ods. 2 písm. k) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content requirements of the operating rules of system, network, storage and short-term market operators, scope of commercial terms forming part of operating rules, and content of the distribution system development plan.",
+   "notes": "Covers the operating-rules part of the decree (§ 1 ods. 3)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 10 ods. 1 až 3",
+   "regulation_quote": "Na napäťovej úrovni nn sa pri každej výmene určeného meradla alebo pri montáži nového určeného meradla v odbernom mieste bezodplatne namontuje určené meradlo s meraním typu A podľa § 95 ods. 1 písm. h) zákona o energetike.",
+   "gap_type": "WRONG_ISSUER",
+   "closest_delegation": "§ 95 ods. 1 písm. h) body 1 až 4 zákona č. 251/2012 Z. z. (addressed to the Ministry; not cited)",
+   "delegation_quote": "Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví ... h) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 42 1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny, 2. lehoty na zavedenie inteligentných meracích systémov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 10 sets when and at whose cost interval meters with remote reading (type A) must be installed: at every HV/VHV offtake point, at every new or replaced LV meter free of charge, on request, and at points with generation. Criteria, conditions and time limits for introducing such metering are delegated to the Ministry, and the provision itself refers to § 95 ods. 1 písm. h). None of the Office's cited delegations (market conditions, handling of metered data) covers the roll-out of meters. The argument depends on type A metering under § 10 being the intelligent metering system of § 95 ods. 1 písm. h), which the decree's own reference suggests.",
+   "practical_consequence": "Distribution system operators bear installation duties and costs (ultimately passed into tariffs). An operator could contest a sanction or price decision relying on § 10 and a court could refer the matter under Art. 144(2); entitled petitioners could go to the Constitutional Court under Art. 130. The likely outcome would be loss of effect of the roll-out rules, leaving the Ministry's criteria.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 5 ods. 4 a 5",
+   "regulation_quote": "môže prevádzkovateľ sústavy na základe rozhodnutia úradu vydaného na návrh prevádzkovateľa sústavy toto pripojenie zrušiť ... Odpojenie a odstránenie elektroenergetických zariadení prevádzkovateľa sústavy sa oprávňuje vykonať na základe rozhodnutia úradu.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 40 ods. 4 písm. c) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "pravidlá trhu, a to podmienky ... c) pripojenia do sústavy a siete",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree creates a ground for permanently cancelling an existing grid connection ('toto pripojenie sa pre prevádzkovateľa sústavy stane technicky a ekonomicky neopodstatneným') and a corresponding individual decision-making power of the Office. 'Conditions of connection' concerns how one gets and stays connected under contract, not an administrative removal of a connection. A new competence of a state body to decide on users' rights needs a statute (Art. 2(2), Art. 13 of the Constitution). No supplied clause gives it; § 95 ods. 2 písm. n) of Act 251/2012 (uncited) also covers only connection.",
+   "practical_consequence": "A household, business, generator or local distributor facing cancellation could challenge the Office's decision in administrative court, which could refer the question to the Constitutional Court. The likely result is annulment of the decision for lack of statutory competence.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 7 ods. 7 až 11",
+   "regulation_quote": "Technická špecifikácia prevádzkovateľa regionálnej distribučnej sústavy je záväzná pre prevádzkovateľa regionálnej distribučnej sústavy a účastníka trhu s elektrinou do nej pripojeného. ... Zmena technickej špecifikácie ... je možná len na základe súhlasu všetkých prevádzkovateľov regionálnych distribučných sústav",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 40 ods. 4 písm. e) a m) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "Úrad vydá všeobecne záväzný právny predpis podľa § 24, ktorý ustanoví pravidlá trhu, a to podmienky ... e) distribúcie elektriny a plynu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the Office itself to lay down the conditions. The decree instead lets regional distribution operators jointly draw up and amend a specification binding on all connected market participants, as the exclusive form of communication, without any approval by the Office; participants only have a right to comment, and the operators evaluate the comments themselves. Annex 2 sets principles, but the binding content is left to private undertakings. This is sub-delegation of norm-making without statutory authority.",
+   "practical_consequence": "Suppliers and other market participants bound by a unilaterally changed specification could dispute its binding force in proceedings before the Office or in civil court, with a possible referral. A court might treat it as non-binding where no contract incorporates it.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 26 ods. 1 a 5",
+   "regulation_quote": "Dokončeniu procesov predchádzajúcich technickej zmene dodávateľa elektriny predchádza ukončenie zmluvy ... a neexistencia pohľadávok pôvodného dodávateľa elektriny voči odberateľovi elektriny po lehote splatnosti viac ako päť pracovných dní a súčasne v sume presahujúcej 100 eur.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 40 ods. 4 písm. u) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "u) postupu pri zmene dodávateľa elektriny, agregátora, dodávateľa plynu a koncového odberateľa elektriny alebo koncového odberateľa plynu v odbernom mieste",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns the conditions of the switching procedure. The decree turns unpaid debts to the old supplier into a bar on switching and gives that supplier a veto by refusing verification, a substantive limit on the customer's choice of supplier and a private debt-enforcement tool. A court could nonetheless read 'podmienky postupu' as permitting preconditions, and the statute may contain a related rule that was not supplied.",
+   "practical_consequence": "A customer (including a household) refused a switch over a disputed debt above EUR 100 could complain to the Office or sue, and a court could refer the provision. If it fell, switching could not be blocked and suppliers would recover debts by ordinary means.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The regulation text was shortened in the prompt: 191506 characters after the middle of § 33 ods. 3 (rest of the decree, including the operating-rules content, commercial terms and annexes) were not supplied and were not reviewed. Substantive provisions of Acts 250/2012 and 251/2012 were not supplied (e.g. §§ 3, 17, 26, 31, 35a, 40 ods. 8 and 42 of Act 251/2012; §§ 9 and 13 of Act 250/2012), nor EU acts, so consistency with them could not be checked. Points to verify, not raised as findings: § 8 ods. 7 (a non-household customer is not treated as vulnerable until the market operator discloses the data); § 12 ods. 7 (certain sales and purchases 'nepovažuje za obchodovanie s elektrinou'); § 7 ods. 13 (electronic delivery deemed to satisfy § 40 ods. 8 of Act 251/2012); § 3 definitions of active customer and energy community.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A021"
+ }
+}
