@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "ÚJD decree on the quality management system of licence applicants and holders under the Atomic Act: system and documentation requirements, quality-assurance programmes and quality plans, quality requirements for nuclear installations and selected equipment, change management, with eight annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 25 ods. 6 zákona č. 541/2004 Z. z. (v znení zákona č. 350/2011 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on (a) scope, content, hierarchy, structure and review of the quality management system; (b) its documentation; (c) quality assurance of nuclear installations; (d) quality assurance of selected equipment and the scope of its approval.",
+   "notes": "Broad delegation. § 3-6 and annexes 1-5 fall within it. The content of the quality-requirement documents (§ 7, § 8, annexes 6-8) can be read as part of documentation and quality assurance. Qualification methods (§ 8) and submissions on equipment changes (§ 9) are also supported by the uncited § 23 ods. 5 písm. a) and c) of the same Act, addressed to the same authority."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 2, § 10 ods. 1 and Annex 1 of Act 541/2004 were not supplied, so the ten-day advance notice in § 8 ods. 19 (stated to follow § 10 ods. 1 písm. f)), the scope of authority approval of documentation under § 4 ods. 13 and Annex 3, and the definitions of changes under § 2 písm. v) and w) could not be checked against the statute. The new § 25 ods. 6 speaks of quality assurance rather than quality requirements; § 7-8 were treated as covered for the reasons given in the basis assessment.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A033"
+ }
+}

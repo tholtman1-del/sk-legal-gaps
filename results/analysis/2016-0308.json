@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Economy decree laying down the procedure for calculating the primary energy factor of a district heating system, including a formula, fuel factor table and balance-circuit template.",
+ "basis_assessment": [
+  {
+   "citation": "§ 25 ods. 7 zákona č. 657/2004 Z. z. (v znení zákona č. 321/2014 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure for calculating the primary energy factor of a district heating system.",
+   "notes": "Valid delegation to the ministry. It names only the primary energy factor."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha č. 1, bod 4 (and the reference to the CO2 emission factor in § 1 ods. 2 písm. a))",
+   "regulation_quote": "Faktor emisií oxidu uhličitého systému centralizovaného zásobovania teplom vyjadrený v kilogramoch na kilowatthodinu sa vypočíta podľa prvého bodu nahradením združeného faktora primárnej energie paliva a združeného faktora primárnej energie elektriny faktorom emisií fCO2 podľa tabuľky.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 25 ods. 7 zákona č. 657/2004 Z. z.",
+   "delegation_quote": "Postup pri výpočte faktora primárnej energie systému centralizovaného zásobovania teplom ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers only the procedure for the primary energy factor. The decree also lays down how to calculate a separate quantity, the CO2 emission factor of the district heating system, with its own fuel values. A CO2 emission factor is not a detail or an input of the primary energy factor. § 25 ods. 5 likewise obliges producers and suppliers to determine only the primary energy factor, and no other enabling clause supplied for Act 657/2004 covers emission factors.",
+   "practical_consequence": "The figure can feed into CO2 data in building energy certificates, affecting heat suppliers, building owners and certifiers. A party disputing a certificate or classification could argue the calculation rule for CO2 is not binding; a court could disapply it through a referral under Art. 144(2). Energy classes based on primary energy would be unaffected.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "§ 1 ods. 5 and the footnoted provisions of Decree 599/2009 and Act 309/2009 on combined production were not supplied. It was not checked whether another act (such as Act 555/2005 on building energy performance, whose delegation is addressed to a different ministry) provides for district-heating CO2 factors; that would not give this ministry a basis under the cited clause. Formulas in Annex 1 are not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A033"
+ }
+}

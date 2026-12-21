@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Transport and construction ministry decree implementing the Energy Performance of Buildings Act: calculation methodology, global primary-energy indicator, energy classes and minimum requirements, certificate content and templates, label, and grant applications.",
+ "basis_assessment": [
+  {
+   "citation": "§ 9 ods. 2 zákona č. 555/2005 Z. z. (v znení zákona č. 300/2012 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy, výstavby a regionálneho rozvoja SR (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "(a) details of the calculation methodology; (b) details of certificate content including energy-class ranges and CO2; (c) certificate templates; (d) label template; (e) timetable of changes to minimum requirements and reaching nearly zero energy; (f) details of grant-application requisites.",
+   "notes": "Valid delegation. The wording in force until 31.12.2012 also covered 'podrobnosti o evidovaní a vyhodnocovaní energetických certifikátov'; the wording in force when the decree took effect no longer does."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 6 ods. 2",
+   "regulation_quote": "druhé je súčasťou registratúry oprávnenej osoby podľa § 7 ods. 1 písm. a) zákona s lehotou uloženia 10 rokov. Ostatným oprávneným osobám, ktoré sa podieľali na energetickej certifikácii, sa vydá kópia energetického certifikátu, ktorú uchovávajú na čas platnosti energetického certifikátu.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 9 ods. 2 písm. b) a c) zákona č. 555/2005 Z. z.",
+   "delegation_quote": "podrobnosti o náležitostiach obsahu energetického certifikátu [...] vzor energetického certifikátu pre jednotlivé kategórie budov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision imposes on certifiers a ten-year retention duty and on other participating qualified persons a duty to keep copies. Neither the content of the certificate nor its template covers record retention. The previous wording of § 9 ods. 2 mentioned details of registering certificates, but the wording in force from 1.1.2013, which the decree cites, does not, and even the old wording concerned central registration rather than private retention duties.",
+   "practical_consequence": "Affects authorised persons issuing energy certificates. A certifier sanctioned or challenged for not keeping a certificate could argue the duty lacks a statutory basis (Art. 13(1)(a), Art. 123); an administrative court could set the duty aside via a referral under Art. 144(2). Other registry or contractual duties would be unaffected.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The annex tables and templates were not supplied. §§ 3 to 4b, 6, 7, 9a and 9b of Act 555/2005 were not supplied, so it could not be checked whether the Act itself contains a certificate-retention duty (which would remove the finding), how it sets minimum requirements (relevant to the binding reference to technical standards in § 4 ods. 11 and 13) or what it says on grant applications (relevant to § 7 ods. 5, which lets the provider require further data and annexes in the call notice).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A033"
+ }
+}
