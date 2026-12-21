@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 40 ods. 4 of Act 250/2012 delegates the conditions of gas supply (písm. g)), of the start and end of last-resort supply and the procedure of market participants (písm. aa)) and the requisites of gas-market contracts (písm. ab)). § 39 ods. 10 governs what happens to a household when last-resort supply (at most three months, § 39 ods. 9) runs out: it applies only if the household keeps taking gas and duly pays the prescribed amounts, which is conduct that general civil law can already treat as acceptance, so the rule largely restates how an implied contract arises and protects the household against disconnection and unauthorised offtake. Act 251/2012 may itself regulate the transition from last-resort supply; its substantive provisions on last-resort supply were not supplied. Against this: conditions of supply do not plainly include deeming a contract of indefinite duration at a product and price chosen by the supplier; contract formation is private law normally reserved to statute, and the delegation on contracts speaks of their requisites (náležitosti), not their conclusion.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "The provision is not automatically void. A household disputing the deemed contract (price, product, termination) could raise it in civil proceedings or a consumer dispute; a court doubting conformity could refer the question to the Constitutional Court under Art. 144(2). A court might equally find an implied contract under general civil law from continued offtake and payment, so the practical effect of the provision losing effect may be limited.",
+   "human_checks": [
+    "Check the provisions of Act 251/2012 on last-resort supply (in particular § 18) and household supply contracts, in the version in force on 1 July 2023, for a statutory rule on a deemed or implied contract after last-resort supply ends.",
+    "Check whether Civil Code rules on acceptance by conduct and on consumer contracts support or contradict the deemed contract.",
+    "Check whether the price for such a household is fixed by the Office's price regulation, which reduces the supplier's unilateral discretion, and what termination right the household has.",
+    "Check whether an earlier market-rules decree contained the same rule and whether it has been challenged."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The objection is part of the conditions of network access (§ 40 ods. 4 písm. a) and e)): it is a safeguard for the network user against the dominant distributor's credit rating, which determines the financial security required for access. The Office is the sector regulator and Act 250/2012 gives it dispute and complaint competence (the decree itself refers to §§ 37 and 38 of that Act in another context); those provisions were not supplied. Art. 41(11) of Directive 2009/73/EC also gives any party a right to complain to the regulatory authority against a distribution system operator, so a complaint route has a basis outside the decree. Against this: the decree sets up its own procedure with a three-working-day filing limit, a five-working-day review and a change of the rating and security between two private parties, and a delegation on access conditions does not plainly allow the issuer to define a new competence for itself (Art. 2(2) Constitution).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The provision is not automatically void. The operator, if the Office changed its rating, or a user whose objection was refused could challenge the Office's competence or procedure before the administrative courts, with a possible referral under Art. 144(2). Even if the objection route fell, any statutory dispute procedure before the Office and the courts would remain.",
+   "human_checks": [
+    "Check §§ 9, 37 and 38 of Act 250/2012 (version in force on 1 July 2023) for a competence of the Office covering objections or disputes about a distribution operator's credit rating, and whether their time limits and procedure conflict with § 5 ods. 12.",
+    "Check § 24 of Act 250/2012 on the content of market rules.",
+    "Check how Art. 41(11) of Directive 2009/73/EC was transposed.",
+    "Ascertain whether the Office treats its handling of an objection as a binding decision and what remedy it offers."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V015"}
+}
