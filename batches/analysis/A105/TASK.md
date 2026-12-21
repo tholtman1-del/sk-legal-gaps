@@ -1,4 +1,4 @@
-# Batch A105 (analysis, 10 regulations)
+# Batch A105 (analysis, 6 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,9 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `1999-0167.txt` | 167/1999: o rozdelení niektorých obcí a o zmene a doplnení nariadenia vlády Slovenskej republiky č.  | `results/analysis/1999-0167.json` |
-| 2 | `2000-0197.txt` | 197/2000: o rozdelení niektorých obcí, o zmene názvu niektorých obcí a o zmene a doplnení nariadenia | `results/analysis/2000-0197.json` |
-| 3 | `2001-0074.txt` | 74/2001: o zmene názvu obcí Šutovce a Sliače a o zmene a doplnení nariadenia vlády Slovenskej repub | `results/analysis/2001-0074.json` |
-| 4 | `2001-0388.txt` | 388/2001: o zaradení obcí Nové Hony a Pinciná do okresu Lučenec a o zmene nariadenia vlády Slovenske | `results/analysis/2001-0388.json` |
-| 5 | `2001-0583.txt` | 583/2001: o rozdelení niektorých obcí a o zmene a doplnení nariadenia vlády Slovenskej republiky č.  | `results/analysis/2001-0583.json` |
-| 6 | `2005-0381.txt` | 381/2005: o zvýšení sumy zaopatrovacieho príspevku | `results/analysis/2005-0381.json` |
-| 7 | `2004-0482.txt` | 482/2004: o zvýšení sumy príspevkov pestúnskej starostlivosti | `results/analysis/2004-0482.json` |
-| 8 | `1995-0201.txt` | 201/1995: o vyhlásení pamiatkovej rezervácie Štiavnické Bane | `results/analysis/1995-0201.json` |
-| 9 | `2000-0280.txt` | 280/2000: o pamiatkovej rezervácii Banská Štiavnica | `results/analysis/2000-0280.json` |
-| 10 | `2001-0596.txt` | 596/2001: o pamiatkových rezerváciách Bardejov, Bratislava, Kežmarok, Levoča, Prešov, Spišská Kapitu | `results/analysis/2001-0596.json` |
+| 1 | `2021-0096.txt` | 96/2021: ktorou sa ustanovujú kritériá určovania poradia očkovania osôb proti ochoreniu COVID-19 | `results/analysis/2021-0096.json` |
+| 2 | `2022-0132.txt` | 132/2022: ktorou sa ustanovujú podrobnosti o priebehu overenia ovládania štátneho jazyka a hodnotení | `results/analysis/2022-0132.json` |
+| 3 | `2022-0133.txt` | 133/2022: ktorou sa ustanovujú vzory diplomov o špecializácii a certifikátov | `results/analysis/2022-0133.json` |
+| 4 | `2022-0417.txt` | 417/2022: o minimálnych požiadavkách na personálne zabezpečenie a materiálno-technické vybavenie det | `results/analysis/2022-0417.json` |
+| 5 | `2024-0208.txt` | 208/2024: ktorou sa určuje rozsah ošetrovateľskej praxe poskytovanej sestrou samostatne, samostatne  | `results/analysis/2024-0208.json` |
+| 6 | `2025-0042.txt` | 42/2025: o verejnej optimálnej sieti poskytovateľov všeobecnej ambulantnej starostlivosti, poskytov | `results/analysis/2025-0042.json` |

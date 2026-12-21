@@ -1,4 +1,4 @@
-# Batch A117 (analysis, 10 regulations)
+# Batch A117 (analysis, 8 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,11 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `1993-0070.txt` | 70/1993: o hospodárení so zostatkom prostriedkov fondu kultúrnych a sociálnych potrieb | `results/analysis/1993-0070.json` |
-| 2 | `2011-0552.txt` | 552/2011: o podrobnostiach výdavkov na hospodársku mobilizáciu z prostriedkov štátneho rozpočtu | `results/analysis/2011-0552.json` |
-| 3 | `2015-0308.txt` | 308/2015: o výdavkoch spojených s voľbami | `results/analysis/2015-0308.json` |
-| 4 | `2000-0481.txt` | 481/2000: o podrobnostiach úhrady nákladov za sprístupnenie informácií | `results/analysis/2000-0481.json` |
-| 5 | `1993-0024.txt` | 24/1993: o postupe pri uplatnení nároku na odpočet zaplatenej dane z obratu a dovoznej dane pri zás | `results/analysis/1993-0024.json` |
-| 6 | `1993-0055.txt` | 55/1993: ktorým sa oslobodzujú od dane z príjmov dotácie poskytované zo štátneho rozpočtu pre podni | `results/analysis/1993-0055.json` |
-| 7 | `2019-0060.txt` | 60/2019: ktorou sa ustanovuje obsah a rozsah údajov zapisovaných do zoznamu zahraničných zastúpení  | `results/analysis/2019-0060.json` |
-| 8 | `2019-0134.txt` | 134/2019: ktorou sa vykonávajú niektoré ustanovenia zákona č. 30/2019 Z. z. o hazardných hrách a o z | `results/analysis/2019-0134.json` |
-| 9 | `2019-0142.txt` | 142/2019: ktorou sa ustanovujú požiadavky na technické zariadenia a systémy využívané pri prevádzkov | `results/analysis/2019-0142.json` |
-| 10 | `2019-0437.txt` | 437/2019: ktorou sa ustanovujú náležitosti žiadosti o odborné posudzovanie technických zariadení a s | `results/analysis/2019-0437.json` |
+| 1 | `2026-0038.txt` | 38/2026: o protipožiarnej bezpečnosti pri používaní horľavých kvapalín | `results/analysis/2026-0038.json` |
+| 2 | `2002-0123.txt` | 123/2002: ktorou sa ustanovuje katalóg činností v Hasičskom a záchrannom zbore | `results/analysis/2002-0123.json` |
+| 3 | `2010-0299.txt` | 299/2010: ktorou sa ustanovuje katalóg činností v Horskej záchrannej službe | `results/analysis/2010-0299.json` |
+| 4 | `2026-0064.txt` | 64/2026: o hodnote rovnošaty a jej súčastí pre príslušníkov Hasičského a záchranného zboru v roku 2 | `results/analysis/2026-0064.json` |
+| 5 | `2013-0091.txt` | 91/2013: ktorou sa ustanovujú podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lo | `results/analysis/2013-0091.json` |
+| 6 | `2003-0031.txt` | 31/2003: ktorou sa ustanovujú podrobnosti o označovaní ulíc a iných verejných priestranstiev a o čí | `results/analysis/2003-0031.json` |
+| 7 | `2006-0411.txt` | 411/2006: ktorou sa ustanovuje paušálna suma trov konania o priestupku | `results/analysis/2006-0411.json` |
+| 8 | `2002-0628.txt` | 628/2002: ktorou sa vykonávajú niektoré ustanovenia zákona o archívoch a registratúrach a o doplnení | `results/analysis/2002-0628.json` |

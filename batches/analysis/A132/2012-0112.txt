@@ -1,0 +1,76 @@
+<regulation>
+id: 112/2012 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Štatistického úradu Slovenskej republiky
+issued: 2012-03-06 (zo 6. marca 2012,)
+effective from: 2012-04-01
+still in force: True
+title: ktorou sa vydáva Štatistický číselník krajín
+opening formula: Štatistický úrad Slovenskej republiky podľa § 19 ods. 2 zákona č. 540/2001 Z. z. o štátnej štatistike ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 19 ods. 2 of act 540/2001 (printed as „§ 19 ods. 2 zákona č. 540/2001 Z. z.“)
+[version 20120201] cited unit:
+  (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+[version 20120201] enclosing section:
+  § 19
+  Štatistické klasifikácie a štatistické číselníky
+    (1) Úrad v spolupráci s ministerstvami a štátnymi organizáciami vytvára štatistické klasifikácie (ďalej len „klasifikácie“) a štatistické číselníky (ďalej len „číselníky“) a poskytuje o nich informácie.
+    (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+    (3) Klasifikácie a číselníky sú záväzné pre orgány vykonávajúce štátnu štatistiku a pre spravodajské jednotky pri poskytovaní údajov na štatistické zisťovanie, pri ich spracúvaní a v tých prípadoch, keď to ustanovuje osobitný predpis.6)
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 540/2001 o štátnej štatistike (version(s): 20120201)
+- [paragraf-12.odsek-1] Program štátnych štatistických zisťovaní
+  (1) Štatistické zisťovanie sa riadi programom štátnych štatistických zisťovaní, ktorý zostavuje úrad v súčinnosti s ministerstvami a štátnymi organizáciami na trojročné obdobie. Úrad vydáva program štátnych štatistických zisťovaní vyhláškou najneskôr 60 dní pred jeho účinnosťou.
+- [paragraf-12.odsek-4] Program štátnych štatistických zisťovaní
+  (4) V rokoch, keď sa nový program štátnych štatistických zisťovaní nezostavuje, môže úrad na základe vlastného rozhodnutia alebo na základe požiadaviek ministerstiev alebo štátnych organizácií vydať vyhláškou zmeny a doplnenia programu štátnych štatistických zisťovaní.
+- [paragraf-19.odsek-2] Štatistické klasifikácie a štatistické číselníky
+  (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Vydáva sa Štatistický číselník krajín uvedený v prílohe.
+  § 2
+    Zrušuje sa vyhláška Štatistického úradu Slovenskej republiky č. 377/2010 Z. z., ktorou sa vydáva Štatistický číselník krajín.
+  § 3
+    Táto vyhláška nadobúda účinnosť 1. apríla 2012.
+  Príloha k vyhláške č. 112/2012 Z. z.
+    ŠTATISTICKÝ ČÍSELNÍK KRAJÍN 
+      | KódOSN | Akronym | Slovenský skrátený názovSlovenský úplný názov | Anglický skrátený názovAnglický úplný názov |
+      | 2 | 3 |
+      | 004 | AF | AFG | Afganistan Afganská islamská republika | Afghanistan Islamic Republic of Afghanistan |
+      | 008 | AL | ALB | Albánsko Albánska republika | Albania Republic of Albania |
+      | 010 | AQ | ATA | Antarktída Antarktída | Antarctica Antarctica |
+      | 012 | DZ | DZA | Alžírsko Alžírska demokratická ľudová republika | Algeria People’s Democratic Republic of Algeria |
+      | 016 | AS | ASM | Americká Samoa Teritórium Americkej Samoy | American Samoa Territory of American Samoa |
+      | 020 | AD | AND | Andorra Andorrské kniežatstvo | Andorra Principality of Andorra |
+      | 024 | AO | AGO | Angola Angolská republika | Angola Republic of Angola |
+      | 028 | AG | ATG | Antigua a Barbuda Antigua a Barbuda | Antigua and Barbuda Antigua and Barbuda |
+      | 031 | AZ | AZE | Azerbajdžan Azerbajdžanská republika | Azerbaijan Republic of Azerbaijan |
+      | 032 | AR | ARG | Argentína Argentínska republika | Argentina Argentine Republic |
+      | 036 | AU | AUS | Austrália Austrálsky zväz | Australia Australia |
+      | 040 | AT | AUT | Rakúsko Rakúska republika | Austria Republic of Austria |
+      | 044 | BS | BHS | Bahamy Bahamské spoločenstvo | Bahamas Commonwealth of the Bahamas |
+      | 048 | BH | BHR | Bahrajn Bahrajnské kráľovstvo | Bahrain Kingdom of Bahrain |
+      | 050 | BD | BGD | Bangladéš Bangladéšska ľudová republika | Bangladesh People’s Republic of Bangladesh |
+      | 051 | AM | ARM | Arménsko Arménska republika | Armenia Republic of Armenia |
+      | 052 | BB | BRB | Barbados Barbados | Barbados Barbados |
+      | 056 | BE | BEL | Belgicko Belgické kráľovstvo | Belgium Kingdom of Belgium |
+      | 060 | BM | BMU | Bermudy Bermudy | Bermuda Bermuda |
+      | 064 | BT | BTN | Bhután Bhutánske kráľovstvo | Bhutan Kingdom of Bhutan |
+      | 068 | BO | BOL | Bolívia Bolívijský mnohonárodný štát | Bolivia (Plurinational State of) Plurinational State of Bolivia |
+      | 070 | BA | BIH | Bosna a Hercegovina Bosna a Hercegovina | Bosnia and Herzegovina Bosnia and Herzegovina |
+      | 072 | BW | BWA | Botswana Botswanská republika | Botswana Republic of Botswana |
+      [TABUĽKA SKRÁTENÁ: vynechaných 228 riadkov]
+POZNÁMKY POD ČIAROU
+  1) Na výslovnú žiadosť nemeckej strany sa v medzinárodných dohodách, zmluvách a podobných dokumentoch medzi Nemeckou republikou a Slovenskou republikou používa podoba „Spolková republika Nemecko“, v ostatných prípadoch „Nemecká spolková republika“.
+  2) Na výslovnú žiadosť gréckej strany sa v medzinárodných dohodách, zmluvách a podobných dokumentoch medzi Gréckou republikou a Slovenskou republikou používa podoba „Helénska republika“, v ostatných prípadoch „Grécka republika“.
+  3) Do OSN bolo Macedónsko prijaté pod názvom „The former Yugoslav republic of Macedonia“, slovensky „Bývalá republika Macedónsko“.
+</regulation_text>

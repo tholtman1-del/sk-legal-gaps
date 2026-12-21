@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2006-0159.txt` | 159/2006: o zmene a doplnení vyhlášky Ministerstva vnútra Slovenskej republiky č. 302/1994 Z. z., kt | `results/analysis/2006-0159.json` |
-| 2 | `1993-0283.txt` | 283/1993: ktorou sa upravujú podrobnosti výkonu služby vojakov pri plnení úloh Policajného zboru | `results/analysis/1993-0283.json` |
-| 3 | `2004-0208.txt` | 208/2004: ktorou sa ustanovuje vzor a náležitosti európskeho zbrojného pasu | `results/analysis/2004-0208.json` |
-| 4 | `2026-0118.txt` | 118/2026: ktorou sa ustanovuje zoznam okresných úradov podľa § 23 ods. 3 písm. b) zákona č. 192/2023 | `results/analysis/2026-0118.json` |
-| 5 | `2004-0336.txt` | 336/2004: o fyzickej bezpečnosti a objektovej bezpečnosti | `results/analysis/2004-0336.json` |
-| 6 | `2004-0337.txt` | 337/2004: ktorou sa upravujú podrobnosti o certifikácii mechanických zábranných prostriedkov a techn | `results/analysis/2004-0337.json` |
-| 7 | `2004-0339.txt` | 339/2004: o bezpečnosti technických prostriedkov | `results/analysis/2004-0339.json` |
-| 8 | `2013-0301.txt` | 301/2013: o priemyselnej bezpečnosti a o bezpečnostnom projekte podnikateľa | `results/analysis/2013-0301.json` |
-| 9 | `2016-0134.txt` | 134/2016: o personálnej bezpečnosti | `results/analysis/2016-0134.json` |
-| 10 | `2019-0048.txt` | 48/2019: ktorou sa ustanovujú podrobnosti o administratívnej bezpečnosti utajovaných skutočností | `results/analysis/2019-0048.json` |
+| 1 | `2005-0056.txt` | 56/2005: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Lúčkach | `results/analysis/2005-0056.json` |
+| 2 | `2005-0057.txt` | 57/2005: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Sklených Tepliciach | `results/analysis/2005-0057.json` |
+| 3 | `2005-0058.txt` | 58/2005: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Trenčianskych Tepliciach | `results/analysis/2005-0058.json` |
+| 4 | `2005-0144.txt` | 144/2005: ktorou sa uznáva prírodný zdroj podzemnej vody v obci Legnava za zdroj prírodnej minerálne | `results/analysis/2005-0144.json` |
+| 5 | `2005-0162.txt` | 162/2005: ktorou sa uznáva prírodný zdroj podzemnej vody s označením vrt ŠB-12 v meste Tornaľa za zd | `results/analysis/2005-0162.json` |
+| 6 | `2005-0239.txt` | 239/2005: ktorou sa uznáva prírodný zdroj podzemnej vody s označením vrt CC-1 s názvom Matúšov prame | `results/analysis/2005-0239.json` |
+| 7 | `2005-0551.txt` | 551/2005: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Sliači a v Kováčovej | `results/analysis/2005-0551.json` |
+| 8 | `2005-0553.txt` | 553/2005: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Korytnici | `results/analysis/2005-0553.json` |
+| 9 | `2005-0554.txt` | 554/2005: ktorou sa vyhlasujú ochranné pásma zdrojov prírodných minerálnych vôd v Čeríne, časti Čačí | `results/analysis/2005-0554.json` |
+| 10 | `2022-0446.txt` | 446/2022: o posudzovaní zdravotnej spôsobilosti občana na prijatie do štátnej služby profesionálneho | `results/analysis/2022-0446.json` |

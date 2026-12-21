@@ -1,4 +1,4 @@
-# Batch A111 (analysis, 10 regulations)
+# Batch A111 (analysis, 5 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,8 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2005-0416.txt` | 416/2005: o minimálnych zdravotných a bezpečnostných požiadavkách na ochranu zamestnancov pred rizik | `results/analysis/2005-0416.json` |
-| 2 | `2006-0115.txt` | 115/2006: o minimálnych zdravotných a bezpečnostných požiadavkách na ochranu zamestnancov pred rizik | `results/analysis/2006-0115.json` |
-| 3 | `2006-0355.txt` | 355/2006: o ochrane zamestnancov pred rizikami súvisiacimi s expozíciou chemickým faktorom pri práci | `results/analysis/2006-0355.json` |
-| 4 | `2007-0410.txt` | 410/2007: o minimálnych zdravotných a bezpečnostných požiadavkách na ochranu zamestnancov pred rizik | `results/analysis/2007-0410.json` |
-| 5 | `2013-0083.txt` | 83/2013: o ochrane zdravia zamestnancov pred rizikami súvisiacimi s expozíciou biologickým faktorom | `results/analysis/2013-0083.json` |
-| 6 | `2016-0209.txt` | 209/2016: o minimálnych zdravotných a bezpečnostných požiadavkách na ochranu zamestnancov pred rizik | `results/analysis/2016-0209.json` |
-| 7 | `2024-0121.txt` | 121/2024: o ochrane zdravia zamestnancov pred rizikami súvisiacimi s expozíciou karcinogénnym faktor | `results/analysis/2024-0121.json` |
-| 8 | `2026-0185.txt` | 185/2026: o ochrane zamestnancov pred rizikami súvisiacimi s expozíciou azbestu pri práci | `results/analysis/2026-0185.json` |
-| 9 | `2004-0340.txt` | 340/2004: ktorou sa ustanovujú podrobnosti o šifrovej ochrane informácií | `results/analysis/2004-0340.json` |
-| 10 | `2016-0135.txt` | 135/2016: o skúške bezpečnostného zamestnanca | `results/analysis/2016-0135.json` |
+| 1 | `2024-0425.txt` | 425/2024: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín, diagnostických skupín, diagn | `results/analysis/2024-0425.json` |
+| 2 | `2024-0426.txt` | 426/2024: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2025 | `results/analysis/2024-0426.json` |
+| 3 | `2025-0417.txt` | 417/2025: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2026 | `results/analysis/2025-0417.json` |
+| 4 | `2025-0418.txt` | 418/2025: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín, diagnostických skupín, diagn | `results/analysis/2025-0418.json` |
+| 5 | `2004-0752.txt` | 752/2004: ktorým sa vydávajú indikátory kvality na hodnotenie poskytovania zdravotnej starostlivosti | `results/analysis/2004-0752.json` |

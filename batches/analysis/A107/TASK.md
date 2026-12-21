@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2017-0245.txt` | 245/2017: o metodike na výpočet podielu uznaného športu na rok 2018 | `results/analysis/2017-0245.json` |
-| 2 | `2018-0245.txt` | 245/2018: o metodike na výpočet podielu uznaného športu na rok 2019 | `results/analysis/2018-0245.json` |
-| 3 | `2019-0283.txt` | 283/2019: o metodike na výpočet podielu uznaného športu na rok 2020 | `results/analysis/2019-0283.json` |
-| 4 | `2022-0303.txt` | 303/2022: o metodike na výpočet podielu uznaného športu na rok 2023 | `results/analysis/2022-0303.json` |
-| 5 | `2023-0357.txt` | 357/2023: o metodike na výpočet podielu uznaného športu na rok 2024 | `results/analysis/2023-0357.json` |
-| 6 | `2024-0150.txt` | 150/2024: o metodike na výpočet podielu uznaného športu na rok 2025 | `results/analysis/2024-0150.json` |
-| 7 | `2002-0629.txt` | 629/2002: ktorou sa vykonáva zákon č. 444/2002 Z. z. o dizajnoch | `results/analysis/2002-0629.json` |
-| 8 | `2005-0397.txt` | 397/2005: ktorým sa vyhlasujú medzinárodné sankcie zabezpečujúce medzinárodný mier a bezpečnosť | `results/analysis/2005-0397.json` |
-| 9 | `2024-0232.txt` | 232/2024: ktorým sa ustanovuje výška úhrady diaľničnej známky za užívanie vymedzených úsekov diaľnic | `results/analysis/2024-0232.json` |
-| 10 | `2023-0061.txt` | 61/2023: ktorým sa ustanovujú kritické zahraničné investície | `results/analysis/2023-0061.json` |
+| 1 | `2026-0113.txt` | 113/2026: ktorou sa ustanovujú minimálne požiadavky na personálne zabezpečenie a materiálno-technick | `results/analysis/2026-0113.json` |
+| 2 | `2025-0116.txt` | 116/2025: ktorou sa ustanovujú sídla staníc záchrannej zdravotnej služby, typy ambulancií záchrannej | `results/analysis/2025-0116.json` |
+| 3 | `2012-0262.txt` | 262/2012: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na obdobie od 1. júla 2012 do | `results/analysis/2012-0262.json` |
+| 4 | `2012-0264.txt` | 264/2012: ktorou sa ustanovujú podrobnosti o zaraďovaní poistencov do farmaceuticko-nákladových skup | `results/analysis/2012-0264.json` |
+| 5 | `2012-0265.txt` | 265/2012: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na obdobie od 1. júl | `results/analysis/2012-0265.json` |
+| 6 | `2012-0417.txt` | 417/2012: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2013 | `results/analysis/2012-0417.json` |
+| 7 | `2012-0418.txt` | 418/2012: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2013 | `results/analysis/2012-0418.json` |
+| 8 | `2013-0341.txt` | 341/2013: ktorou sa ustanovuje cezhraničná zdravotná starostlivosť, ktorá podlieha predchádzajúcemu  | `results/analysis/2013-0341.json` |
+| 9 | `2013-0447.txt` | 447/2013: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2014 | `results/analysis/2013-0447.json` |
+| 10 | `2013-0448.txt` | 448/2013: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2014 | `results/analysis/2013-0448.json` |

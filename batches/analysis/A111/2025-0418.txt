@@ -1,0 +1,630 @@
+<regulation>
+id: 418/2025 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva zdravotníctva Slovenskej republiky
+issued: 2025-12-12 (z 12. decembra 2025,)
+effective from: 2026-01-01
+still in force: True
+title: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín, diagnostických skupín, diagnosticko-nákladových skupín a nákladových skupín zdravotníckych pomôcok na rok 2026
+opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 28 ods. 12 písm. b), d) a e) zákona č. 580/2004 Z. z. o zdravotnom poistení a o zmene a doplnení zákona č. 95/2002 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov v znení zákona č. 392/2022 Z. z. (ďalej len „zákona“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 28 ods. 12 písm. b) of act 580/2004 (printed as „§ 28 ods. 12 písm. b)“)
+[version 20251201] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+[version 20251201] cited unit:
+  b) zoznam farmaceuticko-nákladových skupín,
+[version 20251201] enclosing section:
+  § 28
+    (1) Počet prepočítaných poistencov zdravotnej poisťovne sa vypočíta ako súčet súčinov
+      a) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2] a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      b) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7) a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      c) počtu poistencov zaradených v jednotlivých farmaceuticko-nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      d) počtu poistencov zaradených v jednotlivých viacročných nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      e) počtu poistencov zaradených do jednotlivých diagnosticko-nákladových skupín a príslušného indexu nákladov podľa odseku 12 písm. a),
+      f) počtu poistencov zaradených do jednotlivých nákladových skupín zdravotníckych pomôcok a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      g) počtu poistencov zaradených do skupiny nadmerného prepoistenia a príslušného indexu rizika nákladov podľa odseku 12 písm. a).
+    (2) Index rizika nákladov sa vypočítava v každom kalendárnom roku na nasledujúci kalendárny rok z údajov podľa odseku 4.
+    (3) Index rizika nákladov sa vypočíta lineárnou regresnou analýzou
+      a) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2],
+      b) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7),
+      c) pre jednotlivé farmaceuticko-nákladové skupiny,
+      d) pre jednotlivé viacročné nákladové skupiny,
+      e) pre jednotlivé diagnosticko-nákladové skupiny,
+      f) pre jednotlivé nákladové skupiny zdravotníckych pomôcok,
+      g) pre skupinu nadmerného prepoistenia.
+    (4) Zdravotná poisťovňa je povinná na účely prerozdeľovania poistného, na účely zostavenia rozpočtu verejnej správy, hodnotenia plnenia rozpočtu verejnej správy vrátane hodnotenia efektívnosti a účinnosti verejných výdavkov, na účely výpočtu, aktualizácie a hodnotenia plnenia limitu verejných výdavkov podľa osobitných predpisov,53ag) na tvorbu a na uskutočňovanie politík, analýz, prognóz, opatrení a koncepcií rozvoja v oblastiach, pre ktoré je Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky ústredným orgánom štátnej správy, vykonávajú dozor alebo dohľad a na analytické účely do 30. júna kalendárneho roka predložiť ministerstvu zdravotníctva v elektronickej podobe
+      a) údaje o spotrebe kategorizovaných liekov za každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód kategorizovaného lieku,
+        4. počet balení kategorizovaného lieku,
+        5. kód choroby, ktorý je uvedený na lekárskom predpise,
+        6. dátum výdaja alebo podania kategorizovaného lieku,
+      b) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. náklady na zdravotnú starostlivosť na poistenca,
+        5. paušálne náklady na poistenca určené ako podiel celkových paušálnych nákladov zdravotnej poisťovne na zdravotnú starostlivosť a počtu poistencov zdravotnej poisťovne; paušálne náklady sú náklady, ktoré sa nedajú priradiť k jednotlivým poistencom,57c)
+      c) údaje o platiteľovi poistného v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kalendárny mesiac a informácia o tom, či k prvému dňu kalendárneho mesiaca bol poistencom, za ktorého platí poistné štát (§ 11 ods. 7),
+      d) údaje z registra poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo a dátum narodenia poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. dátum začatia poistného vzťahu a dátum ukončenia poistného vzťahu,
+      e) údaje o hospitalizáciách poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód diagnózy podľa Medzinárodnej klasifikácie chorôb pri prepustení z hospitalizácie,
+        4. dátum začatia hospitalizácie,
+        5. dátum prepustenia z hospitalizácie,
+      f) údaje o poistencoch evidovaných zdravotnou poisťovňou, ako osoby so zdravotným postihnutím v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. dátum začatia evidencie poistenca ako osoby so zdravotným postihnutím,
+        4. dátum ukončenia evidencie poistenca ako osoby so zdravotným postihnutím,
+        5. dátum vzniku poistného vzťahu v zdravotnej poisťovni,
+      g) údaje o poistencoch, ktorým bola poskytnutá uhrádzaná zdravotnícka pomôcka v období od 1. januára kalendárneho roka, ktorý štyri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. označenie podskupiny uhrádzaných zdravotníckych pomôcok57ac) s kódom a názvom poskytnutej uhrádzanej zdravotníckej pomôcky,
+        4. počet poskytnutých uhrádzaných zdravotníckych pomôcok podľa druhého bodu,
+        5. dátum výdaja uhrádzanej zdravotníckej pomôcky podľa druhého bodu,
+        6. kód diagnózy, ktorý je uvedený na lekárskom poukaze,
+      h) údaje o poistencoch zaradených v skupine nadmerného prepoistenia oznámených úradom podľa § 28a ods. 8 podľa stavu k 1. januáru kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca zaradeného v skupine nadmerného prepoistenia; ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+      i) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, pohlavie, údaje o bydlisku a ďalšie údaje o poskytnutej zdravotnej starostlivosti, zdravotnom stave poistenca, platiteľovi poistného a vymeriavacích základoch; formu, definíciu a štruktúru údajov zverejňuje ministerstvo zdravotníctva na svojom webovom sídle, každú zmenu vo forme, definícii a štruktúre predkladaných údajov ministerstvo zdravotníctva vopred prerokuje so zástupcami zdravotných poisťovní a úradu a zmeny nemôžu nadobudnúť účinnosť skôr ako dva mesiace od takého prerokovania alebo skôr, ak sa na tom zúčastnené strany na prerokovaní dohodnú.
+    (5) Ministerstvo zdravotníctva doručí údaje predložené zdravotnou poisťovňou podľa odseku 4 okrem rodného čísla poistenca, bezvýznamového identifikačného čísla, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačného čísla poistenca v centrálnom registri poistencov, a dátumu narodenia, v elektronicky spracovateľnej podobe, ostatným zdravotným poisťovniam do 15. júla kalendárneho roka. Ak bol zdravotnej poisťovni zaslaný chybový protokol podľa odseku 8 a zdravotná poisťovňa je povinná zaslať opravené údaje, lehota na doručenie údajov podľa prvej vety je 15 dní odo dňa, kedy zdravotná poisťovňa doručí opravené údaje. Ministerstvo zdravotníctva nahradí rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, a dátum narodenia, osobitným identifikačným údajom poistenca, ktorým zabezpečí jednoznačnosť identifikácie poistenca vo všetkých údajoch doručených ministerstvom zdravotníctva podľa predchádzajúcej vety. Ak z osobitného identifikačného údaja poistenca nie je možné zistiť mesiac a rok narodenia poistenca a pohlavie poistenca, ministerstvo zdravotníctva je povinné doručiť údaje o mesiaci, roku narodenia a pohlaví poistenca samostatne s uvedením, ku ktorému osobitnému identifikačnému údaju poistenca sa príslušný mesiac, rok a pohlavie poistenca viaže.
+    (6) Na účely výpočtu indexu rizika nákladov poistenec, ktorý bol v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, poistencom, za ktorého platiteľom poistného je štát (§ 11 ods. 7), k prvému dňu kalendárneho mesiaca, sa považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého takéhoto kalendárneho mesiaca.
+    (7) Ak poistenec bol poistencom, za ktorého platiteľom poistného je štát podľa odseku 6, jeden alebo viac kalendárnych mesiacov a ich počet predstavuje aspoň polovicu počtu kalendárnych mesiacov trvania poistného vzťahu v období podľa odseku 6, poistenec sa na účely výpočtu indexu rizika nákladov považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého trvania poistného vzťahu. Do počtu kalendárnych mesiacov trvania poistného vzťahu podľa prvej vety sa započítava aj kalendárny mesiac, v ktorom došlo k ukončeniu poistného vzťahu. Celým trvaním poistného vzťahu podľa prvej vety sa rozumie počet kalendárnych mesiacov trvania poistného vzťahu vrátane kalendárneho mesiaca, v ktorom došlo k ukončeniu poistného vzťahu.
+    (8) Ministerstvo zdravotníctva pri spracúvaní údajov podľa odseku 4 zdokumentuje v chybovom protokole chybné údaje, ktorými sú najmä údaje súvisiace s prihlásením poistencov vo viacerých zdravotných poisťovniach, údaje zaslané v nesprávnom formáte, údaje o spotrebe liekov, ktoré nie sú v zozname kategorizovaných liekov,57aa) prekročené počty balení liekov, vyradí ich zo spracovania a chybový protokol zašle zdravotnej poisťovni. Ak chybné údaje tvoria viac ako 5 % z celkového objemu údajov predlože
+[TEXT SKRÁTENÝ: vynechaných 4212 znakov]
+[version 20260101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+[version 20260101] cited unit:
+  b) zoznam farmaceuticko-nákladových skupín,
+[version 20260101] enclosing section:
+  § 28
+    (1) Počet prepočítaných poistencov zdravotnej poisťovne sa vypočíta ako súčet súčinov
+      a) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2] a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      b) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7) a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      c) počtu poistencov zaradených v jednotlivých farmaceuticko-nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      d) počtu poistencov zaradených v jednotlivých viacročných nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      e) počtu poistencov zaradených do jednotlivých diagnosticko-nákladových skupín a príslušného indexu nákladov podľa odseku 12 písm. a),
+      f) počtu poistencov zaradených do jednotlivých nákladových skupín zdravotníckych pomôcok a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      g) počtu poistencov zaradených do skupiny nadmerného prepoistenia a príslušného indexu rizika nákladov podľa odseku 12 písm. a).
+    (2) Index rizika nákladov sa vypočítava v každom kalendárnom roku na nasledujúci kalendárny rok z údajov podľa odseku 4.
+    (3) Index rizika nákladov sa vypočíta lineárnou regresnou analýzou
+      a) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2],
+      b) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7),
+      c) pre jednotlivé farmaceuticko-nákladové skupiny,
+      d) pre jednotlivé viacročné nákladové skupiny,
+      e) pre jednotlivé diagnosticko-nákladové skupiny,
+      f) pre jednotlivé nákladové skupiny zdravotníckych pomôcok,
+      g) pre skupinu nadmerného prepoistenia.
+    (4) Zdravotná poisťovňa je povinná na účely prerozdeľovania poistného, na účely zostavenia rozpočtu verejnej správy, hodnotenia plnenia rozpočtu verejnej správy vrátane hodnotenia efektívnosti a účinnosti verejných výdavkov, na účely výpočtu, aktualizácie a hodnotenia plnenia limitu verejných výdavkov podľa osobitných predpisov,53ag) na tvorbu a na uskutočňovanie politík, analýz, prognóz, opatrení a koncepcií rozvoja v oblastiach, pre ktoré je Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky ústredným orgánom štátnej správy, vykonávajú dozor alebo dohľad a na analytické účely do 30. júna kalendárneho roka predložiť ministerstvu zdravotníctva v elektronickej podobe
+      a) údaje o spotrebe kategorizovaných liekov za každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód kategorizovaného lieku,
+        4. počet balení kategorizovaného lieku,
+        5. kód choroby, ktorý je uvedený na lekárskom predpise,
+        6. dátum výdaja alebo podania kategorizovaného lieku,
+      b) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. náklady na zdravotnú starostlivosť na poistenca,
+        5. paušálne náklady na poistenca určené ako podiel celkových paušálnych nákladov zdravotnej poisťovne na zdravotnú starostlivosť a počtu poistencov zdravotnej poisťovne; paušálne náklady sú náklady, ktoré sa nedajú priradiť k jednotlivým poistencom,57c)
+      c) údaje o platiteľovi poistného v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kalendárny mesiac a informácia o tom, či k prvému dňu kalendárneho mesiaca bol poistencom, za ktorého platí poistné štát (§ 11 ods. 7),
+      d) údaje z registra poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo a dátum narodenia poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. dátum začatia poistného vzťahu a dátum ukončenia poistného vzťahu,
+      e) údaje o hospitalizáciách poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód diagnózy podľa Medzinárodnej klasifikácie chorôb pri prepustení z hospitalizácie,
+        4. dátum začatia hospitalizácie,
+        5. dátum prepustenia z hospitalizácie,
+      f) údaje o poistencoch evidovaných zdravotnou poisťovňou, ako osoby so zdravotným postihnutím v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. dátum začatia evidencie poistenca ako osoby so zdravotným postihnutím,
+        4. dátum ukončenia evidencie poistenca ako osoby so zdravotným postihnutím,
+        5. dátum vzniku poistného vzťahu v zdravotnej poisťovni,
+      g) údaje o poistencoch, ktorým bola poskytnutá uhrádzaná zdravotnícka pomôcka v období od 1. januára kalendárneho roka, ktorý štyri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. označenie podskupiny uhrádzaných zdravotníckych pomôcok57ac) s kódom a názvom poskytnutej uhrádzanej zdravotníckej pomôcky,
+        4. počet poskytnutých uhrádzaných zdravotníckych pomôcok podľa druhého bodu,
+        5. dátum výdaja uhrádzanej zdravotníckej pomôcky podľa druhého bodu,
+        6. kód diagnózy, ktorý je uvedený na lekárskom poukaze,
+      h) údaje o poistencoch zaradených v skupine nadmerného prepoistenia oznámených úradom podľa § 28a ods. 8 podľa stavu k 1. januáru kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca zaradeného v skupine nadmerného prepoistenia; ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+      i) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, pohlavie, údaje o bydlisku a ďalšie údaje o poskytnutej zdravotnej starostlivosti, zdravotnom stave poistenca, platiteľovi poistného a vymeriavacích základoch; formu, definíciu a štruktúru údajov zverejňuje ministerstvo zdravotníctva na svojom webovom sídle, každú zmenu vo forme, definícii a štruktúre predkladaných údajov ministerstvo zdravotníctva vopred prerokuje so zástupcami zdravotných poisťovní a úradu a zmeny nemôžu nadobudnúť účinnosť skôr ako dva mesiace od takého prerokovania alebo skôr, ak sa na tom zúčastnené strany na prerokovaní dohodnú.
+    (5) Ministerstvo zdravotníctva doručí údaje predložené zdravotnou poisťovňou podľa odseku 4 okrem rodného čísla poistenca, bezvýznamového identifikačného čísla, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačného čísla poistenca v centrálnom registri poistencov, a dátumu narodenia, v elektronicky spracovateľnej podobe, ostatným zdravotným poisťovniam do 15. júla kalendárneho roka. Ak bol zdravotnej poisťovni zaslaný chybový protokol podľa odseku 8 a zdravotná poisťovňa je povinná zaslať opravené údaje, lehota na doručenie údajov podľa prvej vety je 15 dní odo dňa, kedy zdravotná poisťovňa doručí opravené údaje. Ministerstvo zdravotníctva nahradí rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, a dátum narodenia, osobitným identifikačným údajom poistenca, ktorým zabezpečí jednoznačnosť identifikácie poistenca vo všetkých údajoch doručených ministerstvom zdravotníctva podľa predchádzajúcej vety. Ak z osobitného identifikačného údaja poistenca nie je možné zistiť mesiac a rok narodenia poistenca a pohlavie poistenca, ministerstvo zdravotníctva je povinné doručiť údaje o mesiaci, roku narodenia a pohlaví poistenca samostatne s uvedením, ku ktorému osobitnému identifikačnému údaju poistenca sa príslušný mesiac, rok a pohlavie poistenca viaže.
+    (6) Na účely výpočtu indexu rizika nákladov poistenec, ktorý bol v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, poistencom, za ktorého platiteľom poistného je štát (§ 11 ods. 7), k prvému dňu kalendárneho mesiaca, sa považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého takéhoto kalendárneho mesiaca.
+    (7) Ak poistenec bol poistencom, za ktorého platiteľom poistného je štát podľa odseku 6, jeden alebo viac kalendárnych mesiacov a ich počet predstavuje aspoň polovicu počtu kalendárnych mesiacov trvania poistného vzťahu v období podľa odseku 6, poistenec sa na účely výpočtu indexu rizika nákladov považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého trvania poistného vzťahu. Do počtu kalendárnych mesiacov trvania poistného vzťahu podľa prvej vety sa započítava aj kalendárny mesiac, v ktorom došlo k ukončeniu poistného vzťahu. Celým trvaním poistného vzťahu podľa prvej vety sa rozumie počet kalendárnych mesiacov trvania poistného vzťahu vrátane kalendárneho mesiaca, v ktorom došlo k ukončeniu poistného vzťahu.
+    (8) Ministerstvo zdravotníctva pri spracúvaní údajov podľa odseku 4 zdokumentuje v chybovom protokole chybné údaje, ktorými sú najmä údaje súvisiace s prihlásením poistencov vo viacerých zdravotných poisťovniach, údaje zaslané v nesprávnom formáte, údaje o spotrebe liekov, ktoré nie sú v zozname kategorizovaných liekov,57aa) prekročené počty balení liekov, vyradí ich zo spracovania a chybový protokol zašle zdravotnej poisťovni. Ak chybné údaje tvoria viac ako 5 % z celkového objemu údajov predlože
+[TEXT SKRÁTENÝ: vynechaných 4212 znakov]
+[current version of the act] provision still exists: True
+
+## § 28 ods. 12 písm. d) of act 580/2004 (printed as „d)“)
+[version 20251201] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+[version 20251201] cited unit:
+  d) zoznam diagnostických skupín a zoznam diagnosticko-nákladových skupín,
+[version 20251201] enclosing section:
+  § 28
+    (1) Počet prepočítaných poistencov zdravotnej poisťovne sa vypočíta ako súčet súčinov
+      a) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2] a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      b) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7) a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      c) počtu poistencov zaradených v jednotlivých farmaceuticko-nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      d) počtu poistencov zaradených v jednotlivých viacročných nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      e) počtu poistencov zaradených do jednotlivých diagnosticko-nákladových skupín a príslušného indexu nákladov podľa odseku 12 písm. a),
+      f) počtu poistencov zaradených do jednotlivých nákladových skupín zdravotníckych pomôcok a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      g) počtu poistencov zaradených do skupiny nadmerného prepoistenia a príslušného indexu rizika nákladov podľa odseku 12 písm. a).
+    (2) Index rizika nákladov sa vypočítava v každom kalendárnom roku na nasledujúci kalendárny rok z údajov podľa odseku 4.
+    (3) Index rizika nákladov sa vypočíta lineárnou regresnou analýzou
+      a) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2],
+      b) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7),
+      c) pre jednotlivé farmaceuticko-nákladové skupiny,
+      d) pre jednotlivé viacročné nákladové skupiny,
+      e) pre jednotlivé diagnosticko-nákladové skupiny,
+      f) pre jednotlivé nákladové skupiny zdravotníckych pomôcok,
+      g) pre skupinu nadmerného prepoistenia.
+    (4) Zdravotná poisťovňa je povinná na účely prerozdeľovania poistného, na účely zostavenia rozpočtu verejnej správy, hodnotenia plnenia rozpočtu verejnej správy vrátane hodnotenia efektívnosti a účinnosti verejných výdavkov, na účely výpočtu, aktualizácie a hodnotenia plnenia limitu verejných výdavkov podľa osobitných predpisov,53ag) na tvorbu a na uskutočňovanie politík, analýz, prognóz, opatrení a koncepcií rozvoja v oblastiach, pre ktoré je Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky ústredným orgánom štátnej správy, vykonávajú dozor alebo dohľad a na analytické účely do 30. júna kalendárneho roka predložiť ministerstvu zdravotníctva v elektronickej podobe
+      a) údaje o spotrebe kategorizovaných liekov za každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód kategorizovaného lieku,
+        4. počet balení kategorizovaného lieku,
+        5. kód choroby, ktorý je uvedený na lekárskom predpise,
+        6. dátum výdaja alebo podania kategorizovaného lieku,
+      b) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. náklady na zdravotnú starostlivosť na poistenca,
+        5. paušálne náklady na poistenca určené ako podiel celkových paušálnych nákladov zdravotnej poisťovne na zdravotnú starostlivosť a počtu poistencov zdravotnej poisťovne; paušálne náklady sú náklady, ktoré sa nedajú priradiť k jednotlivým poistencom,57c)
+      c) údaje o platiteľovi poistného v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kalendárny mesiac a informácia o tom, či k prvému dňu kalendárneho mesiaca bol poistencom, za ktorého platí poistné štát (§ 11 ods. 7),
+      d) údaje z registra poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo a dátum narodenia poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. dátum začatia poistného vzťahu a dátum ukončenia poistného vzťahu,
+      e) údaje o hospitalizáciách poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód diagnózy podľa Medzinárodnej klasifikácie chorôb pri prepustení z hospitalizácie,
+        4. dátum začatia hospitalizácie,
+        5. dátum prepustenia z hospitalizácie,
+      f) údaje o poistencoch evidovaných zdravotnou poisťovňou, ako osoby so zdravotným postihnutím v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. dátum začatia evidencie poistenca ako osoby so zdravotným postihnutím,
+        4. dátum ukončenia evidencie poistenca ako osoby so zdravotným postihnutím,
+        5. dátum vzniku poistného vzťahu v zdravotnej poisťovni,
+      g) údaje o poistencoch, ktorým bola poskytnutá uhrádzaná zdravotnícka pomôcka v období od 1. januára kalendárneho roka, ktorý štyri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. označenie podskupiny uhrádzaných zdravotníckych pomôcok57ac) s kódom a názvom poskytnutej uhrádzanej zdravotníckej pomôcky,
+        4. počet poskytnutých uhrádzaných zdravotníckych pomôcok podľa druhého bodu,
+        5. dátum výdaja uhrádzanej zdravotníckej pomôcky podľa druhého bodu,
+        6. kód diagnózy, ktorý je uvedený na lekárskom poukaze,
+      h) údaje o poistencoch zaradených v skupine nadmerného prepoistenia oznámených úradom podľa § 28a ods. 8 podľa stavu k 1. januáru kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca zaradeného v skupine nadmerného prepoistenia; ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+      i) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, pohlavie, údaje o bydlisku a ďalšie údaje o poskytnutej zdravotnej starostlivosti, zdravotnom stave poistenca, platiteľovi poistného a vymeriavacích základoch; formu, definíciu a štruktúru údajov zverejňuje ministerstvo zdravotníctva na svojom webovom sídle, každú zmenu vo forme, definícii a štruktúre predkladaných údajov ministerstvo zdravotníctva vopred prerokuje so zástupcami zdravotných poisťovní a úradu a zmeny nemôžu nadobudnúť účinnosť skôr ako dva mesiace od takého prerokovania alebo skôr, ak sa na tom zúčastnené strany na prerokovaní dohodnú.
+    (5) Ministerstvo zdravotníctva doručí údaje predložené zdravotnou poisťovňou podľa odseku 4 okrem rodného čísla poistenca, bezvýznamového identifikačného čísla, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačného čísla poistenca v centrálnom registri poistencov, a dátumu narodenia, v elektronicky spracovateľnej podobe, ostatným zdravotným poisťovniam do 15. júla kalendárneho roka. Ak bol zdravotnej poisťovni zaslaný chybový protokol podľa odseku 8 a zdravotná poisťovňa je povinná zaslať opravené údaje, lehota na doručenie údajov podľa prvej vety je 15 dní odo dňa, kedy zdravotná poisťovňa doručí opravené údaje. Ministerstvo zdravotníctva nahradí rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, a dátum narodenia, osobitným identifikačným údajom poistenca, ktorým zabezpečí jednoznačnosť identifikácie poistenca vo všetkých údajoch doručených ministerstvom zdravotníctva podľa predchádzajúcej vety. Ak z osobitného identifikačného údaja poistenca nie je možné zistiť mesiac a rok narodenia poistenca a pohlavie poistenca, ministerstvo zdravotníctva je povinné doručiť údaje o mesiaci, roku narodenia a pohlaví poistenca samostatne s uvedením, ku ktorému osobitnému identifikačnému údaju poistenca sa príslušný mesiac, rok a pohlavie poistenca viaže.
+    (6) Na účely výpočtu indexu rizika nákladov poistenec, ktorý bol v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, poistencom, za ktorého platiteľom poistného je štát (§ 11 ods. 7), k prvému dňu kalendárneho mesiaca, sa považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého takéhoto kalendárneho mesiaca.
+    (7) Ak poistenec bol poistencom, za ktorého platiteľom poistného je štát podľa odseku 6, jeden alebo viac kalendárnych mesiacov a ich počet predstavuje aspoň polovicu počtu kalendárnych mesiacov trvania poistného vzťahu v období podľa odseku 6, poistenec sa na účely výpočtu indexu rizika nákladov považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého trvania poistného vzťahu. Do počtu kalendárnych mesiacov trvania poistného vzťahu podľa prvej vety sa započítava aj kalendárny mesiac, v ktorom došlo k ukončeniu poistného vzťahu. Celým trvaním poistného vzťahu podľa prvej vety sa rozumie počet kalendárnych mesiacov trvania poistného vzťahu vrátane kalendárneho mesiaca, v ktorom došlo k ukončeniu poistného vzťahu.
+    (8) Ministerstvo zdravotníctva pri spracúvaní údajov podľa odseku 4 zdokumentuje v chybovom protokole chybné údaje, ktorými sú najmä údaje súvisiace s prihlásením poistencov vo viacerých zdravotných poisťovniach, údaje zaslané v nesprávnom formáte, údaje o spotrebe liekov, ktoré nie sú v zozname kategorizovaných liekov,57aa) prekročené počty balení liekov, vyradí ich zo spracovania a chybový protokol zašle zdravotnej poisťovni. Ak chybné údaje tvoria viac ako 5 % z celkového objemu údajov predlože
+[TEXT SKRÁTENÝ: vynechaných 4212 znakov]
+[version 20260101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+[version 20260101] cited unit:
+  d) zoznam diagnostických skupín a zoznam diagnosticko-nákladových skupín,
+[version 20260101] enclosing section:
+  § 28
+    (1) Počet prepočítaných poistencov zdravotnej poisťovne sa vypočíta ako súčet súčinov
+      a) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2] a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      b) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7) a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      c) počtu poistencov zaradených v jednotlivých farmaceuticko-nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      d) počtu poistencov zaradených v jednotlivých viacročných nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      e) počtu poistencov zaradených do jednotlivých diagnosticko-nákladových skupín a príslušného indexu nákladov podľa odseku 12 písm. a),
+      f) počtu poistencov zaradených do jednotlivých nákladových skupín zdravotníckych pomôcok a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      g) počtu poistencov zaradených do skupiny nadmerného prepoistenia a príslušného indexu rizika nákladov podľa odseku 12 písm. a).
+    (2) Index rizika nákladov sa vypočítava v každom kalendárnom roku na nasledujúci kalendárny rok z údajov podľa odseku 4.
+    (3) Index rizika nákladov sa vypočíta lineárnou regresnou analýzou
+      a) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2],
+      b) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7),
+      c) pre jednotlivé farmaceuticko-nákladové skupiny,
+      d) pre jednotlivé viacročné nákladové skupiny,
+      e) pre jednotlivé diagnosticko-nákladové skupiny,
+      f) pre jednotlivé nákladové skupiny zdravotníckych pomôcok,
+      g) pre skupinu nadmerného prepoistenia.
+    (4) Zdravotná poisťovňa je povinná na účely prerozdeľovania poistného, na účely zostavenia rozpočtu verejnej správy, hodnotenia plnenia rozpočtu verejnej správy vrátane hodnotenia efektívnosti a účinnosti verejných výdavkov, na účely výpočtu, aktualizácie a hodnotenia plnenia limitu verejných výdavkov podľa osobitných predpisov,53ag) na tvorbu a na uskutočňovanie politík, analýz, prognóz, opatrení a koncepcií rozvoja v oblastiach, pre ktoré je Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky ústredným orgánom štátnej správy, vykonávajú dozor alebo dohľad a na analytické účely do 30. júna kalendárneho roka predložiť ministerstvu zdravotníctva v elektronickej podobe
+      a) údaje o spotrebe kategorizovaných liekov za každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód kategorizovaného lieku,
+        4. počet balení kategorizovaného lieku,
+        5. kód choroby, ktorý je uvedený na lekárskom predpise,
+        6. dátum výdaja alebo podania kategorizovaného lieku,
+      b) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. náklady na zdravotnú starostlivosť na poistenca,
+        5. paušálne náklady na poistenca určené ako podiel celkových paušálnych nákladov zdravotnej poisťovne na zdravotnú starostlivosť a počtu poistencov zdravotnej poisťovne; paušálne náklady sú náklady, ktoré sa nedajú priradiť k jednotlivým poistencom,57c)
+      c) údaje o platiteľovi poistného v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kalendárny mesiac a informácia o tom, či k prvému dňu kalendárneho mesiaca bol poistencom, za ktorého platí poistné štát (§ 11 ods. 7),
+      d) údaje z registra poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo a dátum narodenia poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. dátum začatia poistného vzťahu a dátum ukončenia poistného vzťahu,
+      e) údaje o hospitalizáciách poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód diagnózy podľa Medzinárodnej klasifikácie chorôb pri prepustení z hospitalizácie,
+        4. dátum začatia hospitalizácie,
+        5. dátum prepustenia z hospitalizácie,
+      f) údaje o poistencoch evidovaných zdravotnou poisťovňou, ako osoby so zdravotným postihnutím v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. dátum začatia evidencie poistenca ako osoby so zdravotným postihnutím,
+        4. dátum ukončenia evidencie poistenca ako osoby so zdravotným postihnutím,
+        5. dátum vzniku poistného vzťahu v zdravotnej poisťovni,
+      g) údaje o poistencoch, ktorým bola poskytnutá uhrádzaná zdravotnícka pomôcka v období od 1. januára kalendárneho roka, ktorý štyri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. označenie podskupiny uhrádzaných zdravotníckych pomôcok57ac) s kódom a názvom poskytnutej uhrádzanej zdravotníckej pomôcky,
+        4. počet poskytnutých uhrádzaných zdravotníckych pomôcok podľa druhého bodu,
+        5. dátum výdaja uhrádzanej zdravotníckej pomôcky podľa druhého bodu,
+        6. kód diagnózy, ktorý je uvedený na lekárskom poukaze,
+      h) údaje o poistencoch zaradených v skupine nadmerného prepoistenia oznámených úradom podľa § 28a ods. 8 podľa stavu k 1. januáru kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca zaradeného v skupine nadmerného prepoistenia; ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+      i) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, pohlavie, údaje o bydlisku a ďalšie údaje o poskytnutej zdravotnej starostlivosti, zdravotnom stave poistenca, platiteľovi poistného a vymeriavacích základoch; formu, definíciu a štruktúru údajov zverejňuje ministerstvo zdravotníctva na svojom webovom sídle, každú zmenu vo forme, definícii a štruktúre predkladaných údajov ministerstvo zdravotníctva vopred prerokuje so zástupcami zdravotných poisťovní a úradu a zmeny nemôžu nadobudnúť účinnosť skôr ako dva mesiace od takého prerokovania alebo skôr, ak sa na tom zúčastnené strany na prerokovaní dohodnú.
+    (5) Ministerstvo zdravotníctva doručí údaje predložené zdravotnou poisťovňou podľa odseku 4 okrem rodného čísla poistenca, bezvýznamového identifikačného čísla, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačného čísla poistenca v centrálnom registri poistencov, a dátumu narodenia, v elektronicky spracovateľnej podobe, ostatným zdravotným poisťovniam do 15. júla kalendárneho roka. Ak bol zdravotnej poisťovni zaslaný chybový protokol podľa odseku 8 a zdravotná poisťovňa je povinná zaslať opravené údaje, lehota na doručenie údajov podľa prvej vety je 15 dní odo dňa, kedy zdravotná poisťovňa doručí opravené údaje. Ministerstvo zdravotníctva nahradí rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, a dátum narodenia, osobitným identifikačným údajom poistenca, ktorým zabezpečí jednoznačnosť identifikácie poistenca vo všetkých údajoch doručených ministerstvom zdravotníctva podľa predchádzajúcej vety. Ak z osobitného identifikačného údaja poistenca nie je možné zistiť mesiac a rok narodenia poistenca a pohlavie poistenca, ministerstvo zdravotníctva je povinné doručiť údaje o mesiaci, roku narodenia a pohlaví poistenca samostatne s uvedením, ku ktorému osobitnému identifikačnému údaju poistenca sa príslušný mesiac, rok a pohlavie poistenca viaže.
+    (6) Na účely výpočtu indexu rizika nákladov poistenec, ktorý bol v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, poistencom, za ktorého platiteľom poistného je štát (§ 11 ods. 7), k prvému dňu kalendárneho mesiaca, sa považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého takéhoto kalendárneho mesiaca.
+    (7) Ak poistenec bol poistencom, za ktorého platiteľom poistného je štát podľa odseku 6, jeden alebo viac kalendárnych mesiacov a ich počet predstavuje aspoň polovicu počtu kalendárnych mesiacov trvania poistného vzťahu v období podľa odseku 6, poistenec sa na účely výpočtu indexu rizika nákladov považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého trvania poistného vzťahu. Do počtu kalendárnych mesiacov trvania poistného vzťahu podľa prvej vety sa započítava aj kalendárny mesiac, v ktorom došlo k ukončeniu poistného vzťahu. Celým trvaním poistného vzťahu podľa prvej vety sa rozumie počet kalendárnych mesiacov trvania poistného vzťahu vrátane kalendárneho mesiaca, v ktorom došlo k ukončeniu poistného vzťahu.
+    (8) Ministerstvo zdravotníctva pri spracúvaní údajov podľa odseku 4 zdokumentuje v chybovom protokole chybné údaje, ktorými sú najmä údaje súvisiace s prihlásením poistencov vo viacerých zdravotných poisťovniach, údaje zaslané v nesprávnom formáte, údaje o spotrebe liekov, ktoré nie sú v zozname kategorizovaných liekov,57aa) prekročené počty balení liekov, vyradí ich zo spracovania a chybový protokol zašle zdravotnej poisťovni. Ak chybné údaje tvoria viac ako 5 % z celkového objemu údajov predlože
+[TEXT SKRÁTENÝ: vynechaných 4212 znakov]
+[current version of the act] provision still exists: True
+
+## § 28 ods. 12 písm. e) of act 580/2004 (printed as „e) zákona č. 580/2004 Z. z.“)
+[version 20251201] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+[version 20251201] cited unit:
+  e) zoznam nákladových skupín zdravotníckych pomôcok.
+[version 20251201] enclosing section:
+  § 28
+    (1) Počet prepočítaných poistencov zdravotnej poisťovne sa vypočíta ako súčet súčinov
+      a) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2] a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      b) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7) a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      c) počtu poistencov zaradených v jednotlivých farmaceuticko-nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      d) počtu poistencov zaradených v jednotlivých viacročných nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      e) počtu poistencov zaradených do jednotlivých diagnosticko-nákladových skupín a príslušného indexu nákladov podľa odseku 12 písm. a),
+      f) počtu poistencov zaradených do jednotlivých nákladových skupín zdravotníckych pomôcok a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      g) počtu poistencov zaradených do skupiny nadmerného prepoistenia a príslušného indexu rizika nákladov podľa odseku 12 písm. a).
+    (2) Index rizika nákladov sa vypočítava v každom kalendárnom roku na nasledujúci kalendárny rok z údajov podľa odseku 4.
+    (3) Index rizika nákladov sa vypočíta lineárnou regresnou analýzou
+      a) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2],
+      b) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7),
+      c) pre jednotlivé farmaceuticko-nákladové skupiny,
+      d) pre jednotlivé viacročné nákladové skupiny,
+      e) pre jednotlivé diagnosticko-nákladové skupiny,
+      f) pre jednotlivé nákladové skupiny zdravotníckych pomôcok,
+      g) pre skupinu nadmerného prepoistenia.
+    (4) Zdravotná poisťovňa je povinná na účely prerozdeľovania poistného, na účely zostavenia rozpočtu verejnej správy, hodnotenia plnenia rozpočtu verejnej správy vrátane hodnotenia efektívnosti a účinnosti verejných výdavkov, na účely výpočtu, aktualizácie a hodnotenia plnenia limitu verejných výdavkov podľa osobitných predpisov,53ag) na tvorbu a na uskutočňovanie politík, analýz, prognóz, opatrení a koncepcií rozvoja v oblastiach, pre ktoré je Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky ústredným orgánom štátnej správy, vykonávajú dozor alebo dohľad a na analytické účely do 30. júna kalendárneho roka predložiť ministerstvu zdravotníctva v elektronickej podobe
+      a) údaje o spotrebe kategorizovaných liekov za každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód kategorizovaného lieku,
+        4. počet balení kategorizovaného lieku,
+        5. kód choroby, ktorý je uvedený na lekárskom predpise,
+        6. dátum výdaja alebo podania kategorizovaného lieku,
+      b) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. náklady na zdravotnú starostlivosť na poistenca,
+        5. paušálne náklady na poistenca určené ako podiel celkových paušálnych nákladov zdravotnej poisťovne na zdravotnú starostlivosť a počtu poistencov zdravotnej poisťovne; paušálne náklady sú náklady, ktoré sa nedajú priradiť k jednotlivým poistencom,57c)
+      c) údaje o platiteľovi poistného v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kalendárny mesiac a informácia o tom, či k prvému dňu kalendárneho mesiaca bol poistencom, za ktorého platí poistné štát (§ 11 ods. 7),
+      d) údaje z registra poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo a dátum narodenia poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. dátum začatia poistného vzťahu a dátum ukončenia poistného vzťahu,
+      e) údaje o hospitalizáciách poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód diagnózy podľa Medzinárodnej klasifikácie chorôb pri prepustení z hospitalizácie,
+        4. dátum začatia hospitalizácie,
+        5. dátum prepustenia z hospitalizácie,
+      f) údaje o poistencoch evidovaných zdravotnou poisťovňou, ako osoby so zdravotným postihnutím v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. dátum začatia evidencie poistenca ako osoby so zdravotným postihnutím,
+        4. dátum ukončenia evidencie poistenca ako osoby so zdravotným postihnutím,
+        5. dátum vzniku poistného vzťahu v zdravotnej poisťovni,
+      g) údaje o poistencoch, ktorým bola poskytnutá uhrádzaná zdravotnícka pomôcka v období od 1. januára kalendárneho roka, ktorý štyri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. označenie podskupiny uhrádzaných zdravotníckych pomôcok57ac) s kódom a názvom poskytnutej uhrádzanej zdravotníckej pomôcky,
+        4. počet poskytnutých uhrádzaných zdravotníckych pomôcok podľa druhého bodu,
+        5. dátum výdaja uhrádzanej zdravotníckej pomôcky podľa druhého bodu,
+        6. kód diagnózy, ktorý je uvedený na lekárskom poukaze,
+      h) údaje o poistencoch zaradených v skupine nadmerného prepoistenia oznámených úradom podľa § 28a ods. 8 podľa stavu k 1. januáru kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca zaradeného v skupine nadmerného prepoistenia; ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+      i) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, pohlavie, údaje o bydlisku a ďalšie údaje o poskytnutej zdravotnej starostlivosti, zdravotnom stave poistenca, platiteľovi poistného a vymeriavacích základoch; formu, definíciu a štruktúru údajov zverejňuje ministerstvo zdravotníctva na svojom webovom sídle, každú zmenu vo forme, definícii a štruktúre predkladaných údajov ministerstvo zdravotníctva vopred prerokuje so zástupcami zdravotných poisťovní a úradu a zmeny nemôžu nadobudnúť účinnosť skôr ako dva mesiace od takého prerokovania alebo skôr, ak sa na tom zúčastnené strany na prerokovaní dohodnú.
+    (5) Ministerstvo zdravotníctva doručí údaje predložené zdravotnou poisťovňou podľa odseku 4 okrem rodného čísla poistenca, bezvýznamového identifikačného čísla, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačného čísla poistenca v centrálnom registri poistencov, a dátumu narodenia, v elektronicky spracovateľnej podobe, ostatným zdravotným poisťovniam do 15. júla kalendárneho roka. Ak bol zdravotnej poisťovni zaslaný chybový protokol podľa odseku 8 a zdravotná poisťovňa je povinná zaslať opravené údaje, lehota na doručenie údajov podľa prvej vety je 15 dní odo dňa, kedy zdravotná poisťovňa doručí opravené údaje. Ministerstvo zdravotníctva nahradí rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, a dátum narodenia, osobitným identifikačným údajom poistenca, ktorým zabezpečí jednoznačnosť identifikácie poistenca vo všetkých údajoch doručených ministerstvom zdravotníctva podľa predchádzajúcej vety. Ak z osobitného identifikačného údaja poistenca nie je možné zistiť mesiac a rok narodenia poistenca a pohlavie poistenca, ministerstvo zdravotníctva je povinné doručiť údaje o mesiaci, roku narodenia a pohlaví poistenca samostatne s uvedením, ku ktorému osobitnému identifikačnému údaju poistenca sa príslušný mesiac, rok a pohlavie poistenca viaže.
+    (6) Na účely výpočtu indexu rizika nákladov poistenec, ktorý bol v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, poistencom, za ktorého platiteľom poistného je štát (§ 11 ods. 7), k prvému dňu kalendárneho mesiaca, sa považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého takéhoto kalendárneho mesiaca.
+    (7) Ak poistenec bol poistencom, za ktorého platiteľom poistného je štát podľa odseku 6, jeden alebo viac kalendárnych mesiacov a ich počet predstavuje aspoň polovicu počtu kalendárnych mesiacov trvania poistného vzťahu v období podľa odseku 6, poistenec sa na účely výpočtu indexu rizika nákladov považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého trvania poistného vzťahu. Do počtu kalendárnych mesiacov trvania poistného vzťahu podľa prvej vety sa započítava aj kalendárny mesiac, v ktorom došlo k ukončeniu poistného vzťahu. Celým trvaním poistného vzťahu podľa prvej vety sa rozumie počet kalendárnych mesiacov trvania poistného vzťahu vrátane kalendárneho mesiaca, v ktorom došlo k ukončeniu poistného vzťahu.
+    (8) Ministerstvo zdravotníctva pri spracúvaní údajov podľa odseku 4 zdokumentuje v chybovom protokole chybné údaje, ktorými sú najmä údaje súvisiace s prihlásením poistencov vo viacerých zdravotných poisťovniach, údaje zaslané v nesprávnom formáte, údaje o spotrebe liekov, ktoré nie sú v zozname kategorizovaných liekov,57aa) prekročené počty balení liekov, vyradí ich zo spracovania a chybový protokol zašle zdravotnej poisťovni. Ak chybné údaje tvoria viac ako 5 % z celkového objemu údajov predlože
+[TEXT SKRÁTENÝ: vynechaných 4212 znakov]
+[version 20260101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+[version 20260101] cited unit:
+  e) zoznam nákladových skupín zdravotníckych pomôcok.
+[version 20260101] enclosing section:
+  § 28
+    (1) Počet prepočítaných poistencov zdravotnej poisťovne sa vypočíta ako súčet súčinov
+      a) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2] a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      b) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7) a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      c) počtu poistencov zaradených v jednotlivých farmaceuticko-nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      d) počtu poistencov zaradených v jednotlivých viacročných nákladových skupinách a príslušného indexu nákladov podľa odseku 12 písm. a),
+      e) počtu poistencov zaradených do jednotlivých diagnosticko-nákladových skupín a príslušného indexu nákladov podľa odseku 12 písm. a),
+      f) počtu poistencov zaradených do jednotlivých nákladových skupín zdravotníckych pomôcok a príslušného indexu rizika nákladov podľa odseku 12 písm. a),
+      g) počtu poistencov zaradených do skupiny nadmerného prepoistenia a príslušného indexu rizika nákladov podľa odseku 12 písm. a).
+    (2) Index rizika nákladov sa vypočítava v každom kalendárnom roku na nasledujúci kalendárny rok z údajov podľa odseku 4.
+    (3) Index rizika nákladov sa vypočíta lineárnou regresnou analýzou
+      a) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2],
+      b) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7),
+      c) pre jednotlivé farmaceuticko-nákladové skupiny,
+      d) pre jednotlivé viacročné nákladové skupiny,
+      e) pre jednotlivé diagnosticko-nákladové skupiny,
+      f) pre jednotlivé nákladové skupiny zdravotníckych pomôcok,
+      g) pre skupinu nadmerného prepoistenia.
+    (4) Zdravotná poisťovňa je povinná na účely prerozdeľovania poistného, na účely zostavenia rozpočtu verejnej správy, hodnotenia plnenia rozpočtu verejnej správy vrátane hodnotenia efektívnosti a účinnosti verejných výdavkov, na účely výpočtu, aktualizácie a hodnotenia plnenia limitu verejných výdavkov podľa osobitných predpisov,53ag) na tvorbu a na uskutočňovanie politík, analýz, prognóz, opatrení a koncepcií rozvoja v oblastiach, pre ktoré je Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky ústredným orgánom štátnej správy, vykonávajú dozor alebo dohľad a na analytické účely do 30. júna kalendárneho roka predložiť ministerstvu zdravotníctva v elektronickej podobe
+      a) údaje o spotrebe kategorizovaných liekov za každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód kategorizovaného lieku,
+        4. počet balení kategorizovaného lieku,
+        5. kód choroby, ktorý je uvedený na lekárskom predpise,
+        6. dátum výdaja alebo podania kategorizovaného lieku,
+      b) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. náklady na zdravotnú starostlivosť na poistenca,
+        5. paušálne náklady na poistenca určené ako podiel celkových paušálnych nákladov zdravotnej poisťovne na zdravotnú starostlivosť a počtu poistencov zdravotnej poisťovne; paušálne náklady sú náklady, ktoré sa nedajú priradiť k jednotlivým poistencom,57c)
+      c) údaje o platiteľovi poistného v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kalendárny mesiac a informácia o tom, či k prvému dňu kalendárneho mesiaca bol poistencom, za ktorého platí poistné štát (§ 11 ods. 7),
+      d) údaje z registra poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo a dátum narodenia poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie,
+        4. dátum začatia poistného vzťahu a dátum ukončenia poistného vzťahu,
+      e) údaje o hospitalizáciách poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód diagnózy podľa Medzinárodnej klasifikácie chorôb pri prepustení z hospitalizácie,
+        4. dátum začatia hospitalizácie,
+        5. dátum prepustenia z hospitalizácie,
+      f) údaje o poistencoch evidovaných zdravotnou poisťovňou, ako osoby so zdravotným postihnutím v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. dátum začatia evidencie poistenca ako osoby so zdravotným postihnutím,
+        4. dátum ukončenia evidencie poistenca ako osoby so zdravotným postihnutím,
+        5. dátum vzniku poistného vzťahu v zdravotnej poisťovni,
+      g) údaje o poistencoch, ktorým bola poskytnutá uhrádzaná zdravotnícka pomôcka v období od 1. januára kalendárneho roka, ktorý štyri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. označenie podskupiny uhrádzaných zdravotníckych pomôcok57ac) s kódom a názvom poskytnutej uhrádzanej zdravotníckej pomôcky,
+        4. počet poskytnutých uhrádzaných zdravotníckych pomôcok podľa druhého bodu,
+        5. dátum výdaja uhrádzanej zdravotníckej pomôcky podľa druhého bodu,
+        6. kód diagnózy, ktorý je uvedený na lekárskom poukaze,
+      h) údaje o poistencoch zaradených v skupine nadmerného prepoistenia oznámených úradom podľa § 28a ods. 8 podľa stavu k 1. januáru kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, v rozsahu
+        1. rodné číslo poistenca zaradeného v skupine nadmerného prepoistenia; ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+      i) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, pohlavie, údaje o bydlisku a ďalšie údaje o poskytnutej zdravotnej starostlivosti, zdravotnom stave poistenca, platiteľovi poistného a vymeriavacích základoch; formu, definíciu a štruktúru údajov zverejňuje ministerstvo zdravotníctva na svojom webovom sídle, každú zmenu vo forme, definícii a štruktúre predkladaných údajov ministerstvo zdravotníctva vopred prerokuje so zástupcami zdravotných poisťovní a úradu a zmeny nemôžu nadobudnúť účinnosť skôr ako dva mesiace od takého prerokovania alebo skôr, ak sa na tom zúčastnené strany na prerokovaní dohodnú.
+    (5) Ministerstvo zdravotníctva doručí údaje predložené zdravotnou poisťovňou podľa odseku 4 okrem rodného čísla poistenca, bezvýznamového identifikačného čísla, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačného čísla poistenca v centrálnom registri poistencov, a dátumu narodenia, v elektronicky spracovateľnej podobe, ostatným zdravotným poisťovniam do 15. júla kalendárneho roka. Ak bol zdravotnej poisťovni zaslaný chybový protokol podľa odseku 8 a zdravotná poisťovňa je povinná zaslať opravené údaje, lehota na doručenie údajov podľa prvej vety je 15 dní odo dňa, kedy zdravotná poisťovňa doručí opravené údaje. Ministerstvo zdravotníctva nahradí rodné číslo poistenca, bezvýznamové identifikačné číslo, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, identifikačné číslo poistenca v centrálnom registri poistencov, a dátum narodenia, osobitným identifikačným údajom poistenca, ktorým zabezpečí jednoznačnosť identifikácie poistenca vo všetkých údajoch doručených ministerstvom zdravotníctva podľa predchádzajúcej vety. Ak z osobitného identifikačného údaja poistenca nie je možné zistiť mesiac a rok narodenia poistenca a pohlavie poistenca, ministerstvo zdravotníctva je povinné doručiť údaje o mesiaci, roku narodenia a pohlaví poistenca samostatne s uvedením, ku ktorému osobitnému identifikačnému údaju poistenca sa príslušný mesiac, rok a pohlavie poistenca viaže.
+    (6) Na účely výpočtu indexu rizika nákladov poistenec, ktorý bol v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, poistencom, za ktorého platiteľom poistného je štát (§ 11 ods. 7), k prvému dňu kalendárneho mesiaca, sa považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého takéhoto kalendárneho mesiaca.
+    (7) Ak poistenec bol poistencom, za ktorého platiteľom poistného je štát podľa odseku 6, jeden alebo viac kalendárnych mesiacov a ich počet predstavuje aspoň polovicu počtu kalendárnych mesiacov trvania poistného vzťahu v období podľa odseku 6, poistenec sa na účely výpočtu indexu rizika nákladov považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého trvania poistného vzťahu. Do počtu kalendárnych mesiacov trvania poistného vzťahu podľa prvej vety sa započítava aj kalendárny mesiac, v ktorom došlo k ukončeniu poistného vzťahu. Celým trvaním poistného vzťahu podľa prvej vety sa rozumie počet kalendárnych mesiacov trvania poistného vzťahu vrátane kalendárneho mesiaca, v ktorom došlo k ukončeniu poistného vzťahu.
+    (8) Ministerstvo zdravotníctva pri spracúvaní údajov podľa odseku 4 zdokumentuje v chybovom protokole chybné údaje, ktorými sú najmä údaje súvisiace s prihlásením poistencov vo viacerých zdravotných poisťovniach, údaje zaslané v nesprávnom formáte, údaje o spotrebe liekov, ktoré nie sú v zozname kategorizovaných liekov,57aa) prekročené počty balení liekov, vyradí ich zo spracovania a chybový protokol zašle zdravotnej poisťovni. Ak chybné údaje tvoria viac ako 5 % z celkového objemu údajov predlože
+[TEXT SKRÁTENÝ: vynechaných 4212 znakov]
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 580/2004 o zdravotnom poistení a o zmene a doplnení zákona č. 95/2002 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov (version(s): 20251201, 20260101)
+- [paragraf-9d.odsek-2] Preplatenie nákladov cezhraničnej zdravotnej starostlivosti poskytnutej poistencovi v inom členskom štáte Európskej únie
+  (2) Poistenec má právo na preplatenie nákladov cezhraničnej zdravotnej starostlivosti poskytnutej v inom členskom štáte Európskej únie u poskytovateľa zdravotnej starostlivosti iného členského štátu Európskej únie bez ohľadu na to, či je financovaný z verejného systému, ak patrí do rozsahu zdravotnej starostlivosti uhrádzanej na základe verejného zdravotného poistenia v Slovenskej republike,1) vo výške úhrady v Slovenskej republike; predchádzajúci súhlas príslušnej zdravotnej poisťovne sa vyžaduje, ak to ustanovuje všeobecne záväzný právny predpis podľa odseku 3.
+- [paragraf-9d.odsek-3] Preplatenie nákladov cezhraničnej zdravotnej starostlivosti poskytnutej poistencovi v inom členskom štáte Európskej únie
+  (3) Cezhraničnú zdravotnú starostlivosť, ktorá podlieha predchádzajúcemu súhlasu príslušnej zdravotnej poisťovne na účely jej preplatenia, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-10.odsek-1] Žiadosť o preplatenie nákladov
+  (1) Poistenec môže požiadať príslušnú zdravotnú poisťovňu o preplatenie nákladov zdravotnej starostlivosti podľa § 9a, 9b a 9d na tlačive „Žiadosť o preplatenie nákladov zdravotnej starostlivosti“ (ďalej len „žiadosť o preplatenie“). Vzor žiadosti o preplatenie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-10.odsek-7] Žiadosť o preplatenie nákladov
+  (7) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+    a) vzory nárokových dokladov,
+    b) zoznam klinických pracovísk,
+    c) vzor žiadosti o preplatenie nákladov,
+    d) okruh poistencov, ktorí majú nárok na úhradu zdravotnej starostlivosti v inom členskom štáte podľa osobitných predpisov,3a)
+    e) okruh poistencov iných členských štátov, ktorí majú nárok na úhradu zdravotnej starostlivosti v Slovenskej republike podľa osobitných predpisov,3a)
+    f) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri
+      1. potrebnej zdravotnej starostlivosti poskytovanej v inom členskom štáte,
+      2. zdravotnej starostlivosti v plnom rozsahu, ak má poistenec bydlisko v inom členskom štáte, poskytovanej v inom členskom štáte,
+      3. zdravotnej starostlivosti so súhlasom príslušnej zdravotnej poisťovne poskytovanej v inom členskom štáte,
+    g) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri
+      1. potrebnej zdravotnej starostlivosti poskytovanej v Slovenskej republike,
+      2. zdravotnej starostlivosti v plnom rozsahu, ak má poistenec iného členského štátu bydlisko v Slovenskej republike, poskytovanej v Slovenskej republike,
+      3. zdravotnej starostlivosti so súhlasom príslušnej inštitúcie iného členského štátu poskytovanej v Slovenskej republike,
+    h) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri poskytovaní zdravotnej starostlivosti na základe medzinárodných zmlúv,
+    i) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri poskytovaní cezhraničnej zdravotnej starostlivosti v inom členskom štáte Európskej únie,
+    j) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri poskytovaní cezhraničnej zdravotnej starostlivosti v Slovenskej republike.
+- [paragraf-12a.odsek-3] Celková platba štátu
+  (3) Ak sa v priebehu kalendárneho roka príjmy verejného zdravotného poistenia od ekonomicky aktívneho obyvateľstva podľa prognózy Výboru pre daňové prognózy zverejnenej v septembri kalendárneho roka zmenia oproti prognózovaným príjmom o viac ako 1,5 %, celková platba štátu podľa odseku 1 sa upraví priamoúmerne tejto zmene nariadením vlády Slovenskej republiky.
+- [paragraf-19.odsek-31] Ročné zúčtovanie poistného
+  (31) Postup výpočtu ročného zúčtovania poistného, vzor ročného zúčtovania poistného, podrobnosti o platení preddavkov na poistné, preplatkov a nedoplatkov, ročnom zúčtovaní poistného a povinnostiach pri ročnom zúčtovaní poistného ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky.
+- [paragraf-20.odsek-6] Vykazovanie poistného
+  (6) Podrobnosti o vykazovaní preddavkov na poistné ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky. Formu, vzory a štruktúru listinných výkazov preddavkov na poistné a výkazov platiteľa dividend a dátové rozhranie výkazov preddavkov na poistné a výkazov platiteľa dividend v elektronickej podobe zverejňuje ministerstvo zdravotníctva na svojom webovom sídle. Ministerstvo zdravotníctva každú zmenu v údajoch podľa predchádzajúcej vety vopred prerokuje so zástupcami zdravotných poisťovní a úradu; zmeny nemôžu nadobudnúť účinnosť skôr ako dva mesiace od takého prerokovania alebo skôr, ak sa na tom zúčastnené strany na prerokovaní dohodnú.
+- [paragraf-27b.odsek-11] Farmaceuticko-nákladové skupiny
+  (11) Popis použitia metódy F-test nulovej hypotézy ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-28.odsek-12] 
+  (12) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+    a) index rizika nákladov na príslušný kalendárny rok,
+    b) zoznam farmaceuticko-nákladových skupín,
+    c) zoznam viacročných nákladových skupín,
+    d) zoznam diagnostických skupín a zoznam diagnosticko-nákladových skupín,
+    e) zoznam nákladových skupín zdravotníckych pomôcok.
+- [paragraf-28.odsek-16] 
+  (16) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky, ustanoví
+    a) podrobnosti o mesačnom prerozdeľovaní a ročnom prerozdeľovaní,
+    b) podrobnosti o výpočte indexu rizika nákladov,
+    c) podrobnosti o kritériách na zaradenie farmaceuticko-nákladovej skupiny do zoznamu farmaceuticko-nákladových skupín a na jej vyradenie z tohto zoznamu,
+    d) podrobnosti o zaraďovaní poistencov do farmaceuticko-nákladových skupín, diagnostických skupín a nákladových skupín zdravotníckych pomôcok,
+    e) podrobnosti o kritériách na zaradenie diagnózy podľa Medzinárodnej klasifikácie chorôb do zoznamu diagnostických skupín, zmenu diagnostickej skupiny a na jej vyradenie z tohto zoznamu, zmenu diagnosticko-nákladovej skupiny a jej zaradenie a vyradenie zo zoznamu diagnosticko-nákladových skupín,
+    f) podrobnosti o kritériách na zaradenie uhrádzanej zdravotníckej pomôcky do zoznamu nákladových skupín zdravotníckych pomôcok, zmenu nákladovej skupiny zdravotníckych pomôcok a na jej vyradenie z tohto zoznamu,
+    g) dátové rozhranie na zasielanie údajov uvedených v odseku 4 písm. a) až g) a odsekoch 9 a 10.
+- [paragraf-29b.odsek-2] 
+  (2) Plnenie oznamovacích povinností podľa § 23 ods. 1 za fyzickú osobu vo väzbe, fyzickú osobu v detencii alebo fyzickú osobu vo výkone trestu odňatia slobody a ďalšie podrobnosti o povinnostiach, ktoré vyplývajú z § 20 a § 22 až 24, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom spravodlivosti Slovenskej republiky.
+- [paragraf-38a.odsek-5] Prechodné ustanovenia k úpravám účinným od 1. júla 2012
+  (5) Ministerstvo zdravotníctva vydá do 10. septembra 2012 na obdobie od 1. júla 2012 do 31. decembra 2012 všeobecne záväzný právny predpis, ktorý ustanoví index rizika nákladov, a všeobecne záväzný právny predpis, ktorý ustanoví zoznam farmaceuticko-nákladových skupín.
+- [paragraf-38ev.odsek-4] Prechodné ustanovenia počas trvania mimoriadnej situácie, núdzového stavu alebo výnimočného stavu vyhláseného v súvislosti s ochorením COVID-19
+  (4) Vláda Slovenskej republiky nariadením vlády Slovenskej republiky môže ustanoviť
+    a) obdobie, za ktoré sa má platiť preddavok na poistné v inom termíne splatnosti, ako je ustanovený v § 17 a
+    b) termín splatnosti preddavku na poistného za obdobie podľa písmena a).
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Zoznam farmaceuticko-nákladových skupín na rok 2026 je uvedený v prílohe č. 1.
+  § 2
+    Zoznam diagnostických skupín na rok 2026 je uvedený v prílohe č. 2.
+  § 3
+    Zoznam diagnosticko-nákladových skupín na rok 2026 je uvedený v prílohe č. 3.
+  § 4
+    Zoznam nákladových skupín zdravotníckych pomôcok na rok 2026 je uvedený v prílohe č. 4.
+  § 5
+    Zoznam farmaceuticko-nákladových skupín, zoznam diagnostických skupín, zoznam diagnosticko-nákladových skupín a zoznam nákladových skupín zdravotníckych pomôcok ustanovený touto vyhláškou sa prvýkrát použije v marci 2026 pri mesačnom prerozdeľovaní poistného za január 2026.
+  § 6
+    Táto vyhláška nadobúda účinnosť 1. januára 2026.
+  Príloha č. 1 k vyhláške č. 418/2025 Z. z.
+    ZOZNAM FARMACEUTICKO-NÁKLADOVÝCH SKUPÍN NA ROK 2026 
+      | Číslo FNS | Kód FNS | Názov FNS podľa choroby alebo spôsobu liečby | ATC skupina | Kód asociovaný s priradenými diagnózami podľa Medzinárodnej klasifikácie chorôb – MKCH – 10. revízie | FNS podľa § 27b ods. 10 zákona |
+      | 1. | AST | Astma a eozinofilná astma | R03 okrem (R03AC18, R03AC19, R03AK03, R03AL01, R03BB, R03BC01, R03CC02, R03CC13, R03DX08) | J40 - J47, J82 | áno |
+      | 2. | AUT | Autoimunitné ochorenia liečené biologickou liečbou | L04AA24, L04AA26, L04AA29, L04AA32, L04AA33, L04AA37, L04AA4 okrem (L04AA40, L04AA42, L04AA43), L04AB, L04AC okrem (L04AC08), L04AX08 | K50 - K52, L40, L73.2, M05 - M09, M30 - M36, M45 |  |
+      | 3. | CFP | Cystická fibróza | J01GB01, J01XB01, R05CB13, R07AX02, R07AX30, R07AX32 | E84 |  |
+      | 4. | CHO | Hypercholesterolémia | C10 okrem (C10AC01, C10BX) | E78 |  |
+      | 5. | CNS | Ochorenia mozgu/miechy | L03AB07, L03AB08, L03AB13, L03AX13, L04AA23, L04AA27, L04AA31, L04AA34, L04AA36, L04AA40, L04AA42, L04AA50, L04AA52, L04AX07 | G35 - G37, G80 - G83, I60 - I69 |  |
+      | 6. | COP | CHOCHP/ťažká astma | R03AC18, R03AC19, R03AL01, R03BB | J40 - J47 |  |
+      | 7. | CRO | Crohnova choroba, ulcerózna kolitída | A07EA06, A07EC02 | K50 - K52 |  |
+      | 8. | DEP | Liečba antidepresívami | N06A okrem (N06AA09) | F00 - F99 | áno |
+      | 9. | DM1 | Diabetes typu I | A10A | E10 - E14 |  |
+      | 10. | DM2 | Diabetes typu II | A10B | E10 - E14 |  |
+      | 11. | EPI | Epilepsia | N03 okrem (N03AE01, N03AX12, N03AX16) | G40, G41 | áno |
+      | 12. | GLA | Glaukóm | S01E | H40 - H42 |  |
+      | 13. | HCH | Hemoragické choroby (ITP, aTPP) | B01AX07, B02BX04, B02BX05, B02BX08 | D69.3, M31.1 |  |
+      | 14. | HEM | Hemofília | B02BD okrem (B02BD01) | D66 - D68 |  |
+      | 15. | HIV | HIV/AIDS | J05AE okrem (J05AE14), J05AF okrem (J05AF05, J05AF07, J05AF08, J05AF10, J05AF11), J05AG, J05AJ, J05AP okrem (J05AP08, J05AP51, J05AP54, J05AP55, J05AP56, J05AP57), J05AR okrem (J05AR08), J05AX okrem (J05AX05, J05AX15, J05AX16, J05AX18, J05AX65, J05AX67) | B20 - B24, Z21 |  |
+      | 16. | HOR | Hormonálna onkoliečba | H01CB okrem (H01CB05), L02 | C00 - D48 |  |
+      | 17. | HUS | Hemolyticko-uremický syndróm | L04AA43 | D59.3 |  |
+      | 18. | HYP | Hypertenzia | C02 okrem (C02KX), C03 okrem (C03CA01, C03DA04, C03DA05), C07 okrem (C07AA05, C07FX05, C07FX06), C08 okrem (C08CA06), C09 okrem (C09AA06, C09DB02, C09DX04) | I10 - I15 |  |
+      | 19. | KVS | Srdcové a cievne choroby | B01AB04, B01AB05, B01AB06, B01AB11, B01AF, C01A, C01B okrem (C01BG11), C01D, C01EB, C03CA01, C04AX21 | I20 - I52, I80 - I87, I10 - I11, D68, I63 - I70, S82 - S83 |  |
+      | 20. | MET | Metabolické ochorenia | A16A okrem (A16AX01, A16AX08, A16AX15) | E70 - E83, E85 - E90 |  |
+      | 21. | NPP | Neuropatická bolesť | A16AX01, N01BB02, N01BX04, N03AX12, N03AX16 | všetky |  |
+      | 22. | ONK | Malignity | L01 okrem (L01BA01, L01BC53, L01EX09, L01XL03, L01XL04), L03AA, L04AX04, L04AX06 | C00 - D48 |  |
+      | 23. | OST | Osteoporóza | H05AA02, M05BA okrem (M05BA03), M05BX okrem (M05BX05, M05BX06) | M80 - M82 |  |
+      | 24. | PAH | Primárna pľúcna hypertenzia | B01AC09, B01AC11, B01AC21, B01AC27, C02KX okrem (C02KX05), G04BE03, G04BE08 | I27.0 |  |
+      [TABUĽKA SKRÁTENÁ: vynechaných 5 riadkov]
+      Vysvetlivky:
+      1. FNS je farmaceuticko-nákladová skupina.
+      2. ATC skupina je anatomicko-terapeuticko-chemická skupina liečiv.
+      3. Ak je v stĺpci ATC skupina uvedených viacero ATC skupín oddelených čiarkou, podmienka vydania alebo podania aspoň 181 štandardných dávok liečiva podľa § 27b ods. 2 zákona je splnená, ak dosiahne aspoň 181 štandardných dávok liečiva v úhrne vo všetkých týchto ATC skupinách.
+      4. Ak je ATC skupina definovaná reťazcom, ktorý má menej ako sedem znakov, zahŕňa všetky ATC kódy, ktoré sa začínajú týmto reťazcom.
+  Príloha č. 2 k vyhláške č. 418/2025 Z. z.
+    ZOZNAM DIAGNOSTICKÝCH SKUPÍN NA ROK 2026 
+      | Číslo DS | Kód DS | Názov DS | Diagnóza | Názov diagnózy |
+      | 1. | ds02 | Septikémia, sepsa, SIRS/šok | A021 | Salmonelová sepsa |
+      | A327 | Listériová sepsa |
+      | A392 | Akútna meningokoková sepsa |
+      | A394 | Meningokoková sepsa, bližšie neurčená |
+      | A400 | Sepsa zapríčinená streptokokom zo skupiny A |
+      | A401 | Sepsa zapríčinená streptokokom zo skupiny B |
+      | A402 | Sepsa zapríčinená streptokokom zo skupiny D |
+      | A403 | Sepsa zapríčinená Streptococcus pneumoniae |
+      | A408 | Iná streptokoková sepsa |
+      | A409 | Sepsa zapríčinená streptokokmi, bližšie neurčená |
+      | A410 | Sepsa zapríčinená Staphylococcus aureus |
+      | A411 | Sepsa zapríčinená iným bližšie určeným stafylokokom |
+      | A412 | Sepsa zapríčinená bližšie neurčeným stafylokokom |
+      | A413 | Sepsa zapríčinená Haemophilus influenzae |
+      | A414 | Sepsa zapríčinená anaeróbnou baktériou |
+      | A4151 | Sepsa zapríčinená Escherichia coli [E. coli] |
+      | A4152 | Sepsa zapríčinená pseudomonas |
+      | A4158 | Sepsa zapríčinená inou gramnegatívnou baktériou |
+      | A418 | Iná sepsa, bližšie určená |
+      | A419 | Sepsa, bližšie neurčená |
+      | A483 | Syndróm toxického šoku |
+      | B007 | Diseminovaná herpetická choroba |
+      | B377 | Kandidová sepsa |
+      | P360 | Sepsa u novorodenca, zapríčinená streptokokom zo skupiny B |
+      [TABUĽKA SKRÁTENÁ: vynechaných 1811 riadkov]
+      Vysvetlivky:
+      1. DS je diagnostická skupina.
+  Príloha č. 3 k vyhláške č. 418/2025 Z. z.
+    ZOZNAM DIAGNOSTICKO-NÁKLADOVÝCH SKUPÍN NA ROK 2026 
+      | Číslo DNS | Číslo DS, ktorú DNS obsahuje | Kód DS, ktorú DNS obsahuje | Názov DS, ktorú DNS obsahuje |
+      | 1. | 1; 6; 11; 14; 15; 31; 33; 38; 39; 56; 57 | ds02; ds07; ds12; ds16; ds17; ds37; ds39; ds45; ds46; ds71; ds72 | Septikémia, sepsa, SIRS/šok; Rakovina hrubého čreva, močového mechúra a iné druhy rakoviny; Proteínová malabsorpcia; Cirhóza pečene; Chronická hepatitída; Myasthenia gravis/nervovosvalové choroby a Guillainov-Barrého syndróm/zápalová a toxická neuropatia; Roztrúsená skleróza; Srdcovo-pľúcne zlyhanie a šok; Zlyhávanie srdca; Chronický vred kože okrem dekubitov; Ťažké popáleniny alebo popáleninové stavy |
+      | 2. | 2; 13; 28 | ds03; ds15; ds34 | Oportunistické infekcie; Konečné štádium ochorenia pečene; Postihnutie/poškodenie chrbtice |
+      | 3. | 3 | ds04 | Metastázujúca rakovina a akútna leukémia |
+      | 4. | 4; 5; 22; 29 | ds05; ds06; ds24; ds35 | Rakovina pľúc a iné závažné druhy rakoviny; Lymfóm a iné druhy rakoviny; Poruchy imunity; Amyotrofická laterálna skleróza a iné choroby motorického neurónu |
+      | 5. | 7; 8; 9; 10; 18; 20; 24; 26; 34; 41; 42; 45; 46; 47; 49; 54 | ds08; ds09; ds10; ds11; ds20; ds22; ds26; ds28; ds40; ds54; ds55; ds59; ds60; ds61; ds63; ds68 | Rakovina prsníka, prostaty a iné druhy rakoviny; Diabetes s akútnymi komplikáciami; Diabetes s chronickými komplikáciami; Diabetes bez komplikácií; Zápalové ochorenie čriev; Reumatoidná artritída a zápalová choroba spojiva; Demencia; Porucha psychiky a správania zapríčinená užívaním psychoaktívnych látok (ľahká) okrem kanabisu; Parkinsonova a Huntingtonova choroba; Monoplégia, iné paralytické syndrómy; Ateroskleróza končatinových tepien s ulceráciami alebo gangrénou; Chronická obštrukčná choroba pľúc; Pľúcna fibróza a iné chronické choroby dýchacej sústavy; Aspiračné a bližšie určené bakteriálne pneumónie; Proliferatívna diabetická retinopatia a krvácanie do sklovca; Chronická choroba obličiek, stredne ťažká (3. štádium) |
+      | 6. | 12; 16; 17; 19; 25; 27; 30; 35; 37; 40; 43; 44; 48; 55 | ds14; ds18; ds19; ds21; ds27; ds30; ds36; ds41; ds44; ds50; ds56; ds57; ds62; ds69 | Iné endokrinné a metabolické poruchy; Obštrukcia/perforácia čriev; Chronická pankreatitída; Infekcie/nekrózy kostí/kĺbov/svalov; Porucha psychiky a správania zapríčinená užívaním psychoaktívnych látok (stredne ťažká/ťažká) alebo užívanie psychoaktívnych látok s komplikáciami; Ťažké depresívne, bipolárna a paranoidné poruchy, reaktívna a bližšie neurčená psychóza; Detská mozgová obrna; Záchvaty a kŕče; Zastavenie dýchania; Bližšie určené srdcové arytmie; Cievna choroba s komplikáciami; Cievna choroba; Zápal pľúc zapríčinený pneumokokmi, empyém, absces pľúc; Dekubitový vred s nekrózou |
+      | 7. | 21; 52 | ds23; ds66 | Závažné hematologické ochorenia; Chronická choroba obličiek (5. štádium) |
+      | 8. | 23; 51 | ds25; ds65 | Poruchy zrážanlivosti krvi a iné bližšie určené hematologické ochorenia; Akútne zlyhanie obličiek |
+      | 9. | 32; 36; 53 | ds38; ds42; ds67 | Svalová dystrofia; Kóma, kompresia mozgu/anoxické poškodenie; Chronická choroba obličiek, ťažká (4. štádium) |
+      | 10. | 50 | ds64 | Dialytický stav |
+      Vysvetlivky:
+      1. DS je diagnostická skupina.
+      2. DNS je diagnosticko-nákladová skupina.
+      3. Diagnosticko-nákladová skupina je určená diagnostickými skupinami podľa zoznamu, pre poistenca s ukončenou hospitalizáciou s diagnózou podľa diagnostickej skupiny, uhradenou k dátumu spracúvania podkladov zdravotnou poisťovňou.
+  Príloha č. 4 k vyhláške č. 418/2025 Z. z.
+    ZOZNAM NÁKLADOVÝCH SKUPÍN ZDRAVOTNÍCKYCH POMÔCOK NA ROK 2026 
+      | Číslo NSZP | Kód NSZP | Názov NSZP | Kód podskupiny uhrádzaných zdravotníckych pomôcok | Dĺžka sledovaného obdobia v mesiacoch | Minimálny počet mesiacov v sledovanom období, v ktorých bola poistencovi poskytnutá uhrádzaná zdravotnícka pomôcka |
+      | 1. | DEK | Pomôcky pri dekubitoch | K3.1, K3.2 | 12 | 1 |
+      | 2. | OBV | Individuálne zhotovovaná obuv | I1 | 12 | 1 |
+      | 3. | INK | Inkontinenčné pomôcky | B1, B2, B3, B4, B5 | 12 | 3 |
+      | 4. | STO | Stomické pomôcky | F | 12 | 3 |
+      | 5. | KAT | Pomôcky na autokatéterizaciu | B10 | 12 | 3 |
+      | 6. | VHR | Pomôcky pri vlhkom hojení rán | A8 | 12 | 3 |
+      Vysvetlivky:
+      1. NSZP je nákladová skupina zdravotníckych pomôcok.
+      2. Dĺžka sledovaného obdobia udáva počet kalendárnych mesiacov, predchádzajúcich mesiacu za ktorý sa vykonáva prerozdelenie.
+      3. Ak je v stĺpci Kód podskupiny uhrádzaných zdravotníckych pomôcok uvedených viacero kódov podskupín uhrádzaných zdravotníckych pomôcok, hodnota ustanovená v stĺpci Minimálny počet mesiacov v sledovanom období, v ktorých bola poistencovi poskytnutá uhrádzaná zdravotnícka pomôcka musí byť splnená spoločne za uvedené kódy podskupín uhrádzaných zdravotníckych pomôcok.
+      4. Uhrádzaná zdravotnícka pomôcka predstavuje zdravotnícku pomôcku podľa kódu skupiny a podskupiny zdravotníckych pomôcok, ktorá bola poistencovi poskytnutá a k dátumu spracúvania podkladov zdravotnou poisťovňou uhradená.
+</regulation_text>

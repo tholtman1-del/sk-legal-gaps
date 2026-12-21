@@ -1,4 +1,4 @@
-# Batch A050 (analysis, 7 regulations)
+# Batch A050 (analysis, 4 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,10 +6,7 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2023-0375.txt` | 375/2023: ktorým sa vyhlasuje prírodná rezervácia Devínska Kobyla | `results/analysis/2023-0375.json` |
-| 2 | `2023-0380.txt` | 380/2023: ktorým sa vyhlasuje chránený areál Stolica | `results/analysis/2023-0380.json` |
-| 3 | `2023-0386.txt` | 386/2023: ktorým sa vyhlasuje Národný park Slovenský kras, jeho zóny a ochranné pásmo | `results/analysis/2023-0386.json` |
-| 4 | `2023-0427.txt` | 427/2023: ktorým sa vyhlasuje Národný park Veľká Fatra, jeho zóny a ochranné pásmo | `results/analysis/2023-0427.json` |
-| 5 | `2023-0451.txt` | 451/2023: ktorým sa ustanovuje národný zoznam území európskeho významu | `results/analysis/2023-0451.json` |
-| 6 | `2025-0367.txt` | 367/2025: ktorým sa vyhlasuje chránený areál Oravské hradné bralo a jeho ochranné pásmo | `results/analysis/2025-0367.json` |
-| 7 | `2026-0015.txt` | 15/2026: ktorým sa vyhlasuje prírodná rezervácia Katarína | `results/analysis/2026-0015.json` |
+| 1 | `2008-0031.txt` | 31/2008: ktorou sa vyhlasuje Chránené vtáčie územie Žitavský luh | `results/analysis/2008-0031.json` |
+| 2 | `2008-0032.txt` | 32/2008: ktorou sa vyhlasuje Chránené vtáčie územie Sĺňava | `results/analysis/2008-0032.json` |
+| 3 | `2008-0437.txt` | 437/2008: ktorou sa vyhlasuje Chránené vtáčie územie Úľanská mokraď | `results/analysis/2008-0437.json` |
+| 4 | `2008-0440.txt` | 440/2008: ktorou sa vyhlasuje Chránené vtáčie územie Dunajské luhy | `results/analysis/2008-0440.json` |

@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2018-0158.txt` | 158/2018: o postupe pri posudzovaní vplyvu na ochranu osobných údajov | `results/analysis/2018-0158.json` |
-| 2 | `2023-0376.txt` | 376/2023: ktorou sa ustanovujú číselníky trestných činov a trestov | `results/analysis/2023-0376.json` |
-| 3 | `2006-0437.txt` | 437/2006: ktorou sa vydáva Poriadok výkonu väzby | `results/analysis/2006-0437.json` |
-| 4 | `2026-0171.txt` | 171/2026: o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu tro | `results/analysis/2026-0171.json` |
-| 5 | `2013-0327.txt` | 327/2013: ktorou sa ustanovujú podrobnosti o výberovom konaní na funkciu súdneho exekútora | `results/analysis/2013-0327.json` |
-| 6 | `2014-0355.txt` | 355/2014: o centrálnom registri exekúcií | `results/analysis/2014-0355.json` |
-| 7 | `2017-0068.txt` | 68/2017: ktorou sa vykonávajú niektoré ustanovenia zákona Národnej rady Slovenskej republiky č. 233 | `results/analysis/2017-0068.json` |
-| 8 | `2017-0301.txt` | 301/2017: o zložení, organizácii práce a postupe hodnotiacej komisie | `results/analysis/2017-0301.json` |
-| 9 | `2026-0203.txt` | 203/2026: ktorou sa ustanovuje zoznam zápisových podkladov prikladaných k návrhu na registráciu | `results/analysis/2026-0203.json` |
-| 10 | `2005-0618.txt` | 618/2005: o tvorbe spisu orgánmi činnými v trestnom konaní a súdmi | `results/analysis/2005-0618.json` |
+| 1 | `2019-0263.txt` | 263/2019: ktorou sa ustanovuje zoznam zdravotníckych pomôcok, ktoré je možné predpísať na preskripčn | `results/analysis/2019-0263.json` |
+| 2 | `2019-0264.txt` | 264/2019: ktorou sa ustanovuje zoznam humánnych liekov so špecifickými podmienkami výroby a dodania  | `results/analysis/2019-0264.json` |
+| 3 | `2022-0314.txt` | 314/2022: ktorou sa ustanovujú podrobnosti o vyhotovení tlačív veterinárneho lekárskeho predpisu, os | `results/analysis/2022-0314.json` |
+| 4 | `2011-0422.txt` | 422/2011: o podrobnostiach farmako-ekonomického rozboru lieku | `results/analysis/2011-0422.json` |
+| 5 | `2011-0423.txt` | 423/2011: o podrobnostiach medicínsko-ekonomického rozboru zdravotníckej pomôcky | `results/analysis/2011-0423.json` |
+| 6 | `2011-0424.txt` | 424/2011: o podrobnostiach medicínsko-ekonomického rozboru dietetickej potraviny | `results/analysis/2011-0424.json` |
+| 7 | `2011-0434.txt` | 434/2011: ktorou sa ustanovuje zoznam liečiv určených na podpornú alebo doplnkovú liečbu | `results/analysis/2011-0434.json` |
+| 8 | `2022-0280.txt` | 280/2022: o spôsobe určenia štandardnej dávky liečiva, určenia, zníženia a zvýšenia maximálnej výšky | `results/analysis/2022-0280.json` |
+| 9 | `2022-0298.txt` | 298/2022: ktorou sa ustanovujú podrobnosti výpočtu príslušného násobku hrubého domáceho produktu pre | `results/analysis/2022-0298.json` |
+| 10 | `2025-0183.txt` | 183/2025: o posudzovaní zdravotnej spôsobilosti a psychickej spôsobilosti na prijatie do dobrovoľnej | `results/analysis/2025-0183.json` |

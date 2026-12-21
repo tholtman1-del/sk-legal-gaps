@@ -1,4 +1,4 @@
-# Batch A039 (analysis, 10 regulations)
+# Batch A039 (analysis, 8 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,11 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2018-0200.txt` | 200/2018: ktorou sa ustanovujú podrobnosti o zaobchádzaní so znečisťujúcimi látkami, o náležitostiac | `results/analysis/2018-0200.json` |
-| 2 | `2023-0326.txt` | 326/2023: o podrobnostiach manažmentu rizík v súvislosti s plochami povodia pre miesta odberu vody u | `results/analysis/2023-0326.json` |
-| 3 | `2016-0011.txt` | 11/2016: ktorou sa vykonáva zákon č. 39/2013 Z. z. o integrovanej prevencii a kontrole znečisťovani | `results/analysis/2016-0011.json` |
-| 4 | `2014-0085.txt` | 85/2014: ktorou sa ustanovuje celkové množstvo kvót znečisťujúcich látok | `results/analysis/2014-0085.json` |
-| 5 | `2002-0223.txt` | 223/2002: ktorou sa vykonáva zákon č. 435/2001 Z. z. o patentoch, dodatkových ochranných osvedčeniac | `results/analysis/2002-0223.json` |
-| 6 | `2015-0033.txt` | 33/2015: ktorou sa vykonávajú niektoré ustanovenia zákona č. 44/1988 Zb. o ochrane a využití nerast | `results/analysis/2015-0033.json` |
-| 7 | `2003-0397.txt` | 397/2003: ktorou sa ustanovujú podrobnosti o meraní množstva vody dodanej verejným vodovodom a množs | `results/analysis/2003-0397.json` |
-| 8 | `2004-0055.txt` | 55/2004: ktorou sa ustanovujú náležitosti prevádzkových poriadkov verejných vodovodov a verejných k | `results/analysis/2004-0055.json` |
-| 9 | `2004-0315.txt` | 315/2004: ktorou sa ustanovuje rozsah a početnosť odberu vzoriek a požiadavky na rozsah a vykonávani | `results/analysis/2004-0315.json` |
-| 10 | `2005-0605.txt` | 605/2005: o podrobnostiach poskytovania údajov z majetkovej evidencie a prevádzkovej evidencie o obj | `results/analysis/2005-0605.json` |
+| 1 | `1998-0081.txt` | 81/1998: o Chránenej krajinnej oblasti Dunajské luhy | `results/analysis/1998-0081.json` |
+| 2 | `2001-0138.txt` | 138/2001: o Chránenej krajinnej oblasti Malé Karpaty | `results/analysis/2001-0138.json` |
+| 3 | `2001-0431.txt` | 431/2001: o Chránenej krajinnej oblasti Poľana | `results/analysis/2001-0431.json` |
+| 4 | `2001-0433.txt` | 433/2001: o Chránenej krajinnej oblasti Cerová vrchovina | `results/analysis/2001-0433.json` |
+| 5 | `2011-0352.txt` | 352/2011: ktorou sa vykonávajú niektoré ustanovenia zákona č. 3/2010 Z. z. o národnej infraštruktúre | `results/analysis/2011-0352.json` |
+| 6 | `2019-0347.txt` | 347/2019: ktorou sa vykonávajú niektoré ustanovenia zákona o zálohovaní jednorazových obalov na nápo | `results/analysis/2019-0347.json` |
+| 7 | `2002-0726.txt` | 726/2002: ktorou sa ustanovujú vlastnosti elektrickej požiarnej signalizácie, podmienky jej prevádzk | `results/analysis/2002-0726.json` |
+| 8 | `2006-0162.txt` | 162/2006: o vlastnostiach, konkrétnych podmienkach prevádzkovania a o zabezpečení pravidelnej kontro | `results/analysis/2006-0162.json` |

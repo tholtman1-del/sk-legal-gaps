@@ -1,4 +1,4 @@
-# Batch A053 (analysis, 2 regulations)
+# Batch A053 (analysis, 3 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,5 +6,6 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2015-0371.txt` | 371/2015: ktorou sa vykonávajú niektoré ustanovenia zákona o odpadoch | `results/analysis/2015-0371.json` |
-| 2 | `2015-0373.txt` | 373/2015: o rozšírenej zodpovednosti výrobcov vyhradených výrobkov a o nakladaní s vyhradenými prúdm | `results/analysis/2015-0373.json` |
+| 1 | `2010-0192.txt` | 192/2010: ktorou sa vyhlasuje Chránené vtáčie územie Slovenský kras | `results/analysis/2010-0192.json` |
+| 2 | `2010-0193.txt` | 193/2010: ktorou sa vyhlasuje Chránené vtáčie územie Slanské vrchy | `results/analysis/2010-0193.json` |
+| 3 | `2010-0194.txt` | 194/2010: ktorou sa vyhlasuje Chránené vtáčie územie Veľká Fatra | `results/analysis/2010-0194.json` |

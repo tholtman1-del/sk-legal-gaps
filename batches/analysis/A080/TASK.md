@@ -1,4 +1,4 @@
-# Batch A080 (analysis, 10 regulations)
+# Batch A080 (analysis, 8 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,11 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2016-0327.txt` | 327/2016: ktorým sa uznáva kúpeľné miesto Červený Kláštor a vydáva Štatút kúpeľného miesta Červený K | `results/analysis/2016-0327.json` |
-| 2 | `2017-0251.txt` | 251/2017: ktorou sa ustanovujú ochranné pásma prírodného liečivého zdroja v Červenom Kláštore a druh | `results/analysis/2017-0251.json` |
-| 3 | `2017-0325.txt` | 325/2017: ktorou sa ustanovujú ochranné pásma prírodného minerálneho zdroja v Kamienke a druhy zakáz | `results/analysis/2017-0325.json` |
-| 4 | `2019-0114.txt` | 114/2019: ktorou sa ustanovujú ochranné pásma prírodných minerálnych zdrojov s označením vrt LH-2A,  | `results/analysis/2019-0114.json` |
-| 5 | `2020-0002.txt` | 2/2020: ktorou sa ustanovujú ochranné pásma prírodných liečivých zdrojov v Bardejove a druhy zakáz | `results/analysis/2020-0002.json` |
-| 6 | `2020-0041.txt` | 41/2020: ktorou sa ustanovujú ochranné pásma prírodných liečivých zdrojov v Piešťanoch a druhy zaká | `results/analysis/2020-0041.json` |
-| 7 | `2022-0079.txt` | 79/2022: ktorou sa ustanovujú ochranné pásma prírodných liečivých zdrojov a prírodných minerálnych  | `results/analysis/2022-0079.json` |
-| 8 | `2023-0077.txt` | 77/2023: ktorou sa ustanovujú ochranné pásma prírodných minerálnych zdrojov v Baldovciach a druhy z | `results/analysis/2023-0077.json` |
-| 9 | `2023-0141.txt` | 141/2023: ktorou sa ustanovujú ochranné pásma prírodných minerálnych zdrojov v Lipovciach a druhy za | `results/analysis/2023-0141.json` |
-| 10 | `2023-0452.txt` | 452/2023: ktorou sa ustanovujú ochranné pásma prírodného liečivého zdroja v Čilistove a druhy zakáza | `results/analysis/2023-0452.json` |
+| 1 | `2012-0430.txt` | 430/2012: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 374/2006 Z. z. o technických po | `results/analysis/2012-0430.json` |
+| 2 | `2012-0431.txt` | 431/2012: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 366/2006 Z. z. o technických po | `results/analysis/2012-0431.json` |
+| 3 | `2013-0393.txt` | 393/2013: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 369/2006 Z. z. o technických po | `results/analysis/2013-0393.json` |
+| 4 | `2013-0418.txt` | 418/2013: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 336/2011 Z. z., ktorým sa vydáv | `results/analysis/2013-0418.json` |
+| 5 | `2014-0177.txt` | 177/2014: ktorým sa zrušujú niektoré nariadenia vlády Slovenskej republiky o technických požiadavkác | `results/analysis/2014-0177.json` |
+| 6 | `2015-0070.txt` | 70/2015: o sprístupňovaní pyrotechnických výrobkov na trhu | `results/analysis/2015-0070.json` |
+| 7 | `2015-0220.txt` | 220/2015: o podmienkach vydávania povolení na dovoz a vývoz poľnohospodárskych výrobkov a potravinár | `results/analysis/2015-0220.json` |
+| 8 | `2015-0234.txt` | 234/2015: o sprístupňovaní jednoduchých tlakových nádob na trhu | `results/analysis/2015-0234.json` |

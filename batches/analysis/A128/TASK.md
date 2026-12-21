@@ -1,4 +1,4 @@
-# Batch A128 (analysis, 2 regulations)
+# Batch A128 (analysis, 10 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,5 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2018-0139.txt` | 139/2018: ktorou sa ustanovujú podrobnosti v oblasti kontroly originality | `results/analysis/2018-0139.json` |
-| 2 | `2018-0140.txt` | 140/2018: ktorou sa ustanovujú podrobnosti v oblasti montáže plynových zariadení | `results/analysis/2018-0140.json` |
+| 1 | `1997-0257.txt` | 257/1997: ktorým sa určuje rozsah a podmienky ručenia štátu za záväzky štátnych peňažných ústavov | `results/analysis/1997-0257.json` |
+| 2 | `2011-0498.txt` | 498/2011: ktorým sa ustanovujú podrobnosti o zverejňovaní zmlúv v Centrálnom registri zmlúv a náleži | `results/analysis/2011-0498.json` |
+| 3 | `2009-0300.txt` | 300/2009: ktorou sa vykonáva zákon Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a | `results/analysis/2009-0300.json` |
+| 4 | `2004-0216.txt` | 216/2004: ktorým sa ustanovujú oblasti utajovaných skutočností | `results/analysis/2004-0216.json` |
+| 5 | `1996-0258.txt` | 258/1996: ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy | `results/analysis/1996-0258.json` |
+| 6 | `1997-0180.txt` | 180/1997: o rozdelení niektorých obcí a o zmene nariadenia vlády Slovenskej republiky č. 258/1996 Z. | `results/analysis/1997-0180.json` |
+| 7 | `1998-0071.txt` | 71/1998: o rozdelení niektorých obcí, o zmene názvu obce Maršová a o zmene a doplnení nariadenia vl | `results/analysis/1998-0071.json` |
+| 8 | `1998-0403.txt` | 403/1998: o zmene názvu obce Starý Smokovec a o zmene nariadenia vlády Slovenskej republiky č. 258/1 | `results/analysis/1998-0403.json` |
+| 9 | `1999-0167.txt` | 167/1999: o rozdelení niektorých obcí a o zmene a doplnení nariadenia vlády Slovenskej republiky č.  | `results/analysis/1999-0167.json` |
+| 10 | `2000-0197.txt` | 197/2000: o rozdelení niektorých obcí, o zmene názvu niektorých obcí a o zmene a doplnení nariadenia | `results/analysis/2000-0197.json` |

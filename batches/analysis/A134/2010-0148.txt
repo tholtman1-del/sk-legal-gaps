@@ -1,0 +1,99 @@
+<regulation>
+id: 148/2010 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva zdravotníctva Slovenskej republiky
+issued: 2010-03-26 (z 26. marca 2010)
+effective from: 2010-05-01
+still in force: True
+title: o podrobnostiach o účele, obsahu a rámcových programoch rekondičného pobytu
+opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 30 ods. 3 písm. c) zákona č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov v znení zákona č. 132/2010 Z. z. ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 30 ods. 3 písm. c) of act 124/2006 (printed as „§ 30 ods. 3 písm. c) zákona č. 124/2006 Z. z.“)
+[version 20080501: PROVISION NOT FOUND]
+[version 20100501] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví
+[version 20100501] cited unit:
+  c) podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
+[version 20100501] enclosing section:
+  § 30
+  Splnomocňovacie ustanovenia
+    (1) Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+      a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+      b) podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie, overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti,
+      c) technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia,
+    (2) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky po dohode so Štatistickým úradom Slovenskej republiky, ustanoví vzor záznamu o registrovanom pracovnom úraze, ktorý bude obsahovať klasifikačné prvky podľa osobitného predpisu.31)
+    (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví
+      a) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
+      b) spôsob hlásenia, registrácie a evidencie choroby z povolania a ohrozenia chorobou z povolania,
+      c) podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 124/2006 o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov (version(s): 20080501, 20100501)
+- [paragraf-16.odsek-3.pismeno-c] Osvedčenie na vykonávanie činnosti a preukaz na vykonávanie činnosti
+  c) ustanovenie všeobecne záväzného právneho predpisu, podľa ktorého sa vydáva osvedčenie alebo preukaz,
+- [paragraf-23.odsek-5.pismeno-d] Bezpečnostný technik
+  d) ustanovenie všeobecne záväzného právneho predpisu, podľa ktorého sa osvedčenie bezpečnostného technika vydáva,
+- [paragraf-24.odsek-7.pismeno-b] Autorizovaný bezpečnostný technik
+  b) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa vydáva osvedčenie autorizovaného bezpečnostného technika,
+- [paragraf-27.odsek-12.pismeno-c] Výchova a vzdelávanie
+  c) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa oprávnenie na výchovu a vzdelávanie vydáva,
+- [paragraf-30.odsek-1] Splnomocňovacie ustanovenia
+  (1) Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+    a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+    b) podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie, overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti,
+    c) technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia,
+- [paragraf-30.odsek-2] Splnomocňovacie ustanovenia
+  (2) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky po dohode so Štatistickým úradom Slovenskej republiky, ustanoví vzor záznamu o registrovanom pracovnom úraze, ktorý bude obsahovať klasifikačné prvky podľa osobitného predpisu.31)
+- [paragraf-30.odsek-3] Splnomocňovacie ustanovenia
+  (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví
+    a) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
+    b) spôsob hlásenia, registrácie a evidencie choroby z povolania a ohrozenia chorobou z povolania,
+    c) podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 30 ods. 3 písm. c) (124/2006) is now § 30 ods. 3 (reworded; 100% of key words shared: „Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví podrobnosti o úče“) in the version in force today; the delegation survives
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    (1) Rekondičný pobyt zabezpečuje individuálny režim na podporu zdravia zamestnanca a jeho účelom je
+      a) kompenzácia predpokladaných možných poškodení zdravia vykonávanou prácou,
+      b) zvyšovanie celkovej fyzickej a psychickej kondície,
+      c) zvyšovanie celkovej odolnosti,
+      d) zvyšovanie zdravotného uvedomenia,
+      e) osvojenie si správnych postojov k ochrane zdravia pri práci,
+      f) získanie správnych stravovacích návykov,
+      g) obmedzenie fajčenia.
+    (2) Obsahom rekondičného pobytu sú rehabilitačné cvičenia, odborné inštruktáže, vodoliečebné a teploliečebné procedúry, plávanie, vhodný druh športu a pobyt v prírode.
+    (3) Rámcové programy rekondičného pobytu pre zamestnancov exponovaných faktorom práce a pracovného prostredia sú uvedené v prílohe.
+  § 2
+    Táto vyhláška nadobúda účinnosť 1. mája 2010.
+  Príloha k vyhláške č. 148/2010 Z. z.
+      1. Rámcový program rekondičného pobytu pre zamestnancov exponovaných pevnému aerosólu (prachu), chemickým faktorom alebo karcinogénnym a mutagénnym faktorom
+      1.1. Kondičné cvičenie. Cvičenie v prírode. Súčasťou cvičenia je odborná inštruktáž zameraná na nácvik správneho dýchania a vykašliavania.
+      1.2. Inhalácie s použitím vhodnej prírodnej liečivej vody alebo vhodnej prírodnej liečivej vody plnenej do spotrebiteľského obalu.
+      1.3. Pobyt v prírode, najmä prechádzky, turistika, vhodný druh športu, otužovanie.
+      1.4. Procedúry s preventívnym zameraním, najmä prostriedky vodoliečby zvyšujúce odolnosť organizmu.
+      1.5. Odborná inštruktáž zameraná na racionálnu výživu.
+      1.6. Odborná inštruktáž zameraná na obmedzenie fajčenia.
+      2. Rámcový program rekondičného pobytu pre zamestnancov exponovaných vibráciám, dlhodobému, nadmernému a jednostrannému zaťaženiu, nevyhovujúcim mikroklimatickým podmienkam, zvýšenému tlaku vzduchu alebo nadmernej fyzickej záťaži
+      2.1. Cvičenie zamerané na relaxáciu skrátených svalov a posilňovanie oslabených svalov, kondičné cvičenie. Súčasťou je odborná inštruktáž zameraná na šetrenie kĺbov a chrbtice pri práci.
+      2.2. Procedúry s preventívnym zameraním, najmä prostriedky teploliečby, ako parafín, horúci zábal, peloidy a prostriedky vodoliečby, plávanie.
+      2.3. Masáže, fyzioterapeutické techniky.
+      2.4. Pobyt v prírode, najmä prechádzky, turistika, vhodný druh športu, otužovanie.
+      2.5. Odborná inštruktáž o racionálnej výžive zameraná na odstránenie obezity, doplňovanie minerálov, pitný režim.
+      2.6. Odborná inštruktáž zameraná na obmedzenie fajčenia.
+      3. Rámcový program rekondičného pobytu pre zamestnancov exponovaných hluku, psychickej pracovnej záťaži alebo ionizujúcemu žiareniu
+      3.1. Kondičné a relaxačné cvičenie, odborná inštruktáž autogénneho tréningu alebo jogy.
+      3.2. Vodoliečebné procedúry alebo plávanie s relaxačným charakterom.
+      3.3. Tréning na zvládanie stresu.
+      3.4. Pobyt v prírode, najmä prechádzky, turistika, vhodný druh športu, otužovanie.
+      3.5. Odborná inštruktáž zameraná na racionálnu výživu.
+      3.6. Odborná inštruktáž zameraná na obmedzenie fajčenia.
+</regulation_text>

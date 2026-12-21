@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2004-0767.txt` | 767/2004: o náležitostiach správy o činnosti zdravotnej poisťovne | `results/analysis/2004-0767.json` |
-| 2 | `2004-0771.txt` | 771/2004: o forme a náležitostiach pitevného protokolu, o zozname pracovísk, na ktorých sa vykonávaj | `results/analysis/2004-0771.json` |
-| 3 | `2009-0365.txt` | 365/2009: o liekoch a zdravotníckych pomôckach, ktoré môže obstarať zdravotná poisťovňa | `results/analysis/2009-0365.json` |
-| 4 | `2015-0180.txt` | 180/2015: o spôsobe preukazovania splnenia podmienok na vydanie povolenia na vykonávanie verejného z | `results/analysis/2015-0180.json` |
-| 5 | `2018-0020.txt` | 20/2018: ktorou sa ustanovuje minimálny počet lôžok na účely poskytovania ošetrovateľskej starostli | `results/analysis/2018-0020.json` |
-| 6 | `2018-0115.txt` | 115/2018: ktorým sa ustanovuje výška úhrad zdravotnej poisťovne za poskytovanie zubno-lekárskej poho | `results/analysis/2018-0115.json` |
-| 7 | `2022-0009.txt` | 9/2022: ktorou sa ustanovuje percento určené pre jednotlivé typy zdravotnej starostlivosti z celko | `results/analysis/2022-0009.json` |
-| 8 | `2023-0100.txt` | 100/2023: ktorou sa ustanovuje percento určené pre jednotlivé typy zdravotnej starostlivosti a minim | `results/analysis/2023-0100.json` |
-| 9 | `2024-0055.txt` | 55/2024: ktorou sa ustanovuje minimálna celková suma z celkovej sumy výdavkov určenej na zdravotnú  | `results/analysis/2024-0055.json` |
-| 10 | `2025-0062.txt` | 62/2025: ktorou sa definujú podmienky úhrady a úhrada podľa klasifikačného systému pre definovanú č | `results/analysis/2025-0062.json` |
+| 1 | `2006-0387.txt` | 387/2006: o požiadavkách na zaistenie bezpečnostného a zdravotného označenia pri práci | `results/analysis/2006-0387.json` |
+| 2 | `2006-0391.txt` | 391/2006: o minimálnych bezpečnostných a zdravotných požiadavkách na pracovisko | `results/analysis/2006-0391.json` |
+| 3 | `2006-0392.txt` | 392/2006: o minimálnych bezpečnostných a zdravotných požiadavkách pri používaní pracovných prostried | `results/analysis/2006-0392.json` |
+| 4 | `2006-0396.txt` | 396/2006: o minimálnych bezpečnostných a zdravotných požiadavkách na stavenisko | `results/analysis/2006-0396.json` |
+| 5 | `2008-0290.txt` | 290/2008: o zdravotných požiadavkách na živočíchy a produkty hospodárskeho chovu rýb a o prevencii a | `results/analysis/2008-0290.json` |
+| 6 | `2008-0375.txt` | 375/2008: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 524/2004 Z. z. o požiadavkách n | `results/analysis/2008-0375.json` |
+| 7 | `2009-0120.txt` | 120/2009: ktorým sa ustanovujú analytické normy, toxikologicko-farmakologické normy, klinické normy  | `results/analysis/2009-0120.json` |
+| 8 | `2009-0346.txt` | 346/2009: ktorým sa ustanovujú chemické, farmaceutické a analytické postupy, skúšky bezpečnosti a re | `results/analysis/2009-0346.json` |
+| 9 | `2010-0078.txt` | 78/2010: ktorým sa ustanovujú podmienky poskytnutia jednorazovej podpory v sektore produkcie mlieka | `results/analysis/2010-0078.json` |
+| 10 | `2021-0444.txt` | 444/2021: ktorým sa zrušujú niektoré nariadenia vlády Slovenskej republiky z oblasti rastlinolekársk | `results/analysis/2021-0444.json` |

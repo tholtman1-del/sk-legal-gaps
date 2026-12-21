@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2012-0135.txt` | 135/2012: ktorou sa ustanovujú podrobnosti o odbornej príprave, o odbornej skúške a o výkone činnost | `results/analysis/2012-0135.json` |
-| 2 | `2011-0326.txt` | 326/2011: ktorou sa ustanovuje vzor predbežnej žiadosti o poskytnutie bytovej náhrady, vzor žiadosti | `results/analysis/2011-0326.json` |
-| 3 | `2016-0044.txt` | 44/2016: ktorou sa vykonáva zákon č. 280/2006 Z. z. o povinnej základnej kvalifikácii a pravidelnom | `results/analysis/2016-0044.json` |
-| 4 | `2024-0269.txt` | 269/2024: ktorou sa vykonávajú niektoré ustanovenia zákona o verejnej osobnej doprave | `results/analysis/2024-0269.json` |
-| 5 | `2025-0003.txt` | 3/2025: o regulácii cestovného v železničnej doprave a o podrobnostiach o postupe pri regulácii ce | `results/analysis/2025-0003.json` |
-| 6 | `2001-0022.txt` | 22/2001: ktorou sa ustanovujú podrobnosti o zaradení vodných ciest a ich jednotlivých úsekov do prí | `results/analysis/2001-0022.json` |
-| 7 | `2001-0059.txt` | 59/2001: ktorou sa ustanovujú podrobnosti o ciachovaní plavidla | `results/analysis/2001-0059.json` |
-| 8 | `2001-0123.txt` | 123/2001: ktorou sa ustanovujú podrobnosti o obsahu, rozsahu a priebehu skúšky a o forme osvedčenia  | `results/analysis/2001-0123.json` |
-| 9 | `2014-0080.txt` | 80/2014: ktorou sa ustanovujú podrobnosti o školení a skúške bezpečnostného poradcu a odborníka na  | `results/analysis/2014-0080.json` |
-| 10 | `2021-0381.txt` | 381/2021: ktorou sa ustanovujú podrobnosti o kvalifikačných predpokladoch člena posádky plavidla vyk | `results/analysis/2021-0381.json` |
+| 1 | `2004-0438.txt` | 438/2004: ktorou sa vydáva klasifikácia štatistických územných jednotiek | `results/analysis/2004-0438.json` |
+| 2 | `2010-0323.txt` | 323/2010: ktorou sa vydáva Štatistická klasifikácia stavieb | `results/analysis/2010-0323.json` |
+| 3 | `2012-0112.txt` | 112/2012: ktorou sa vydáva Štatistický číselník krajín | `results/analysis/2012-0112.json` |
+| 4 | `2014-0257.txt` | 257/2014: ktorou sa vydáva štatistická klasifikácia výdavkov verejnej správy (SK COFOG) | `results/analysis/2014-0257.json` |
+| 5 | `2023-0432.txt` | 432/2023: o správe o kvalite zostavenej štatistiky | `results/analysis/2023-0432.json` |
+| 6 | `2024-0048.txt` | 48/2024: ktorou sa vydáva štatistický číselník ústredných orgánov štátnej správy | `results/analysis/2024-0048.json` |
+| 7 | `2011-0066.txt` | 66/2011: o zložení komisie, rozhodovaní komisie, organizácii práce, postupe komisie pri vyhodnocova | `results/analysis/2011-0066.json` |
+| 8 | `2012-0452.txt` | 452/2012: ktorým sa ustanovujú podrobnosti o zložení komisie, rozhodovaní komisie, organizácii práce | `results/analysis/2012-0452.json` |
+| 9 | `2017-0113.txt` | 113/2017: ktorým sa ustanovujú odbory štátnej služby | `results/analysis/2017-0113.json` |
+| 10 | `2017-0136.txt` | 136/2017: ktorou sa ustanovujú podrobnosti o služobnom hodnotení | `results/analysis/2017-0136.json` |

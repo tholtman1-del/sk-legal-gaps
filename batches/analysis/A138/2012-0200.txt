@@ -1,0 +1,50 @@
+<regulation>
+id: 200/2012 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2012-07-06 (zo 6. júla 2012,)
+effective from: 2012-07-15
+still in force: True
+title: ktorým sa ustanovuje spôsob určenia poistno-matematického ekvivalentu nároku na starobný dôchodok vo vzťahu k dôchodkovému systému Európskej únie alebo jej inštitúcie
+opening formula: Vláda Slovenskej republiky na vykonanie zákona č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov (ďalej len „zákon“) nariaďuje:
+</regulation>
+
+<cited_provisions>
+- whole-act reference to 461/2003: „461/2003 Z. z.“
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 461/2003 o sociálnom poistení (version(s): 20120401)
+- [paragraf-128.odsek-6] Platitelia poistného na nemocenské poistenie, starobné poistenie, invalidné poistenie, úrazové poistenie, garančné poistenie, poistenie v nezamestnanosti a platitelia poistného do rezervného fondu solidarity
+  (6) Zúčtovanie poistného na starobné poistenie a príspevkov na starobné dôchodkové sporenie,1) poistného na invalidné poistenie a poistného do rezervného fondu solidarity platené štátom ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo po dohode s Ministerstvom financií Slovenskej republiky (ďalej len „ministerstvo financií“).
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- NO_PROVISION_CITED (info): Preamble links to no specific provision (a government regulation may rest on Art. 120(1) Constitution): „Vláda Slovenskej republiky na vykonanie zákona č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov (ďalej len „zákon“) nariaďuje:“
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Toto nariadenie vlády ustanovuje spôsob určenia poistno-matematického ekvivalentu nároku na starobný dôchodok (ďalej len „poistno-matematický ekvivalent“) získaného v dôchodkovom systéme Slovenskej republiky na jeho prevod do dôchodkového systému Európskej únie alebo jej inštitúcie (ďalej len „dôchodkový systém Európskej únie“).
+  § 2
+    (1) Poistno-matematický ekvivalent získaný v dôchodkovom systéme Slovenskej republiky sa určí ako súčin jednotkovej hodnoty odloženého starobného dôchodku a predpokladanej sumy starobného dôchodku.
+    (2) Jednotková hodnota odloženého starobného dôchodku sa určí podľa veku, ktorý žiadateľ dovŕšil v celých rokoch k rozhodujúcemu dňu, úmrtnostných tabuliek vykázaných Štatistickým úradom Slovenskej republiky jednotných pre mužov a ženy za kalendárny rok, ktorý dva roky predchádza rozhodujúcemu dňu a maximálnej technickej úrokovej miery podľa osobitného predpisu.1) Rozhodujúci deň je deň doručenia žiadosti o prevod dôchodkových práv získaných v dôchodkovom systéme Slovenskej republiky inštitúcii alebo orgánu Európskej únie alebo deň, v ktorom podľa osobitného predpisu2) vzniklo právo na prevod dôchodkových práv získaných v dôchodkovom systéme Slovenskej republiky, ak žiadosť bola podaná pred týmto dňom. Jednotková hodnota odloženého starobného dôchodku sa určí podľa vzorca uvedeného v prílohe a zaokrúhľuje sa na jedno desatinné miesto nahor.
+    (3) Na určenie predpokladanej sumy starobného dôchodku podľa § 66 zákona sa obdobie dôchodkového poistenia, priemerný osobný mzdový bod a dôchodková hodnota zisťujú k rozhodujúcemu dňu. Na určenie predpokladanej sumy starobného dôchodku sa z obdobia dôchodkového poistenia získaného v dôchodkovom systéme Slovenskej republiky vylučuje obdobie účasti v dôchodkovom systéme Európskej únie. Ak v rozhodujúcom období na zistenie priemerného osobného mzdového bodu na určenie predpokladanej sumy starobného dôchodku je kalendárny rok, v ktorom je obdobie dôchodkového poistenia získané v dôchodkovom systéme Slovenskej republiky a obdobie účasti v dôchodkovom systéme Európskej únie, suma všeobecného vymeriavacieho základu na určenie osobného mzdového bodu za tento kalendárny rok sa určí ako súčin počtu dní dôchodkového poistenia získaných v dôchodkovom systéme Slovenskej republiky v tomto kalendárnom roku a sumy všeobecného vymeriavacieho základu za tento kalendárny rok pripadajúcej na jeden deň.
+    (4) Poistno-matematický ekvivalent získaný v dôchodkovom systéme Slovenskej republiky sa zvyšuje o sumu určenú ako úrok z poistno-matematického ekvivalentu za obdobie od rozhodujúceho dňa do dňa, ktorý predchádza dňu prevodu dôchodkových práv z účtu Sociálnej poisťovne v Štátnej pokladnici na účet dôchodkového systému Európskej únie. Suma určená ako úrok z poistno-matematického ekvivalentu sa vypočíta zloženým úrokovaním s maximálnou technickou úrokovou mierou podľa osobitného predpisu1) a zaokrúhľuje sa na dve desatinné miesta nahor.
+  § 3
+    Toto nariadenie vlády nadobúda účinnosť 15. júla 2012.
+  Príloha k nariadeniu vlády č. 200/2012 Z. z.
+      Jednotková hodnota odloženého starobného dôchodku (JHOD) sa vypočíta podľa vzorca
+    VZOREC NA VÝPOČET JEDNOTKOVEJ HODNOTY ODLOŽENÉHO STAROBNÉHO DÔCHODKU 
+      kde
+      v je vek v celých rokoch, ktorý žiadateľ dosiahol ku dňu rozhodujúcemu na výpočet,
+      r je rozdiel medzi dôchodkovým vekom žiadateľa a vekom, ktorý žiadateľ dosiahol v celých rokoch ku dňu rozhodujúcemu na výpočet,
+      ω je najvyšší vek uvedený v úmrtnostných tabuľkách,
+      kpv je pravdepodobnosť, že osoba, ktorá sa dožila veku v, sa dožije veku v + k, pričom táto pravdepodobnosť sa určí podľa úmrtnostných tabuliek,
+      koeficient 0,17 je súčin pravdepodobnosti poskytnutia pozostalostného dôchodku a jeho výšky v porovnaní so starobným dôchodkom.
+      Na určenie pravdepodobnosti kpv sa použijú úmrtnostné tabuľky vykázané Štatistickým úradom Slovenskej republiky za kalendárny rok, ktorý dva roky predchádza rozhodujúcemu dňu.
+POZNÁMKY POD ČIAROU
+  1) § 29 ods. 4 zákona č. 8/2008 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov.
+  2) Nariadenie Rady (EHS, Euratom, ESUO) č. 259/1968 z 29. februára 1968, ktorým sa ustanovuje Služobný poriadok a podmienky zamestnávania ostatných zamestnancov Európskych spoločenstiev a osobitné pravidlá, ktoré sa dočasne uplatňujú na úradníkov Komisie (Ú. v. ES L 56, 4. 3. 1968) v platnom znení.
+</regulation_text>

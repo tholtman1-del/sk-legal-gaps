@@ -1,4 +1,4 @@
-# Batch A047 (analysis, 2 regulations)
+# Batch A047 (analysis, 4 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,5 +6,7 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2021-0170.txt` | 170/2021: ktorou sa vykonáva zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších  | `results/analysis/2021-0170.json` |
-| 2 | `2021-0193.txt` | 193/2021: ktorým sa vyhlasuje chránený areál Hradná dolina | `results/analysis/2021-0193.json` |
+| 1 | `2008-0020.txt` | 20/2008: ktorou sa vyhlasuje Chránené vtáčie územie Poiplie | `results/analysis/2008-0020.json` |
+| 2 | `2008-0021.txt` | 21/2008: ktorou sa vyhlasuje Chránené vtáčie územie Kráľová | `results/analysis/2008-0021.json` |
+| 3 | `2008-0022.txt` | 22/2008: ktorou sa vyhlasuje Chránené vtáčie územie Košická kotlina | `results/analysis/2008-0022.json` |
+| 4 | `2008-0023.txt` | 23/2008: ktorou sa vyhlasuje Chránené vtáčie územie Parížske močiare | `results/analysis/2008-0023.json` |

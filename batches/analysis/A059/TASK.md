@@ -1,4 +1,4 @@
-# Batch A059 (analysis, 10 regulations)
+# Batch A059 (analysis, 6 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,9 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2014-0030.txt` | 30/2014: o požiadavkách na nápoje | `results/analysis/2014-0030.json` |
-| 2 | `2014-0132.txt` | 132/2014: o spracovanom ovocí a zelenine, jedlých hubách, olejninách, suchých škrupinových plodoch,  | `results/analysis/2014-0132.json` |
-| 3 | `2014-0163.txt` | 163/2014: o podmienkach používania dobrovoľného označovania poľnohospodárskych produktov a potravín  | `results/analysis/2014-0163.json` |
-| 4 | `2014-0164.txt` | 164/2014: o podmienkach používania dobrovoľného označovania potravín obsahujúcich glykozidy steviolu | `results/analysis/2014-0164.json` |
-| 5 | `2015-0243.txt` | 243/2015: o požiadavkách na označovanie potravín | `results/analysis/2015-0243.json` |
-| 6 | `2015-0309.txt` | 309/2015: o pochutinách, jedlej soli, dehydrovaných pokrmoch, polievkových prípravkoch a o ochucovad | `results/analysis/2015-0309.json` |
-| 7 | `2016-0083.txt` | 83/2016: o mäsových výrobkoch | `results/analysis/2016-0083.json` |
-| 8 | `2016-0179.txt` | 179/2016: o požiadavkách na zahustené mlieko a sušené mlieko | `results/analysis/2016-0179.json` |
-| 9 | `2016-0180.txt` | 180/2016: o potravinárskych kazeínoch a potravinárskych kazeinátoch | `results/analysis/2016-0180.json` |
-| 10 | `2017-0215.txt` | 215/2017: ktorou sa zrušuje vyhláška Ministerstva pôdohospodárstva a rozvoja vidieka Slovenskej repu | `results/analysis/2017-0215.json` |
+| 1 | `2016-0069.txt` | 69/2016: ktorým sa vyhlasuje Národný park Slovenský raj, jeho zóny a ochranné pásmo | `results/analysis/2016-0069.json` |
+| 2 | `2020-0159.txt` | 159/2020: ktorým sa vyhlasuje chránený areál Nesvadské piesky | `results/analysis/2020-0159.json` |
+| 3 | `2020-0160.txt` | 160/2020: ktorým sa vyhlasuje chránený areál Jurský Chlm | `results/analysis/2020-0160.json` |
+| 4 | `2020-0161.txt` | 161/2020: ktorým sa vyhlasuje chránený areál Bradlo | `results/analysis/2020-0161.json` |
+| 5 | `2020-0162.txt` | 162/2020: ktorým sa vyhlasuje chránený areál Mostová | `results/analysis/2020-0162.json` |
+| 6 | `2020-0163.txt` | 163/2020: ktorým sa vyhlasuje chránený areál Vinište | `results/analysis/2020-0163.json` |

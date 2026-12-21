@@ -469,3 +469,16 @@ def test_prompt_says_when_the_cited_act_is_repealed():
     text = render_record(record, [])
     assert "NO LONGER IN FORCE (repealed by 303/1995, last day in force 1995-12-31)" in text
     assert "provision still exists" not in text
+
+
+def test_annexes_outside_the_regulation_element_are_part_of_the_body():
+    from sklegal.parse import parse_regulation
+
+    html = (
+        '<div id="predpis"><div class="paragraf" id="paragraf-1"><div class="text">Telo predpisu.</div></div></div>'
+        '<div class="prilohy" id="prilohy"><div class="priloha Skupina">'
+        '<div class="prilohaOznacenie">Príloha č. 1</div><div class="text">Text prílohy.</div></div></div>'
+    )
+    body = parse_regulation(f"<html><body>{html}</body></html>", "1/2000").body
+    assert "Telo predpisu." in body and "Príloha č. 1" in body and "Text prílohy." in body
+    assert body.count("Text prílohy.") == 1

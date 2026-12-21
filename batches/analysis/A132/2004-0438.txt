@@ -1,0 +1,62 @@
+<regulation>
+id: 438/2004 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Štatistického úradu Slovenskej republiky
+issued: 2004-07-19 (z 19. júla 2004,)
+effective from: 2004-08-01
+still in force: True
+title: ktorou sa vydáva klasifikácia štatistických územných jednotiek
+opening formula: Štatistický úrad Slovenskej republiky podľa § 19 ods. 2 zákona č. 540/2001 Z. z. o štátnej štatistike ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 19 ods. 2 of act 540/2001 (printed as „§ 19 ods. 2 zákona č. 540/2001 Z. z.“)
+[version 20040501] cited unit:
+  (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+[version 20040501] enclosing section:
+  § 19
+  Štatistické klasifikácie a štatistické číselníky
+    (1) Úrad v spolupráci s ministerstvami a štátnymi organizáciami vytvára štatistické klasifikácie (ďalej len „klasifikácie“) a štatistické číselníky (ďalej len „číselníky“) a poskytuje o nich informácie.
+    (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+    (3) Klasifikácie a číselníky sú záväzné pre orgány vykonávajúce štátnu štatistiku a pre spravodajské jednotky pri poskytovaní údajov na štatistické zisťovanie, pri ich spracúvaní a v tých prípadoch, keď to ustanovuje osobitný predpis.6)
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 540/2001 o štátnej štatistike (version(s): 20040501)
+- [paragraf-12.odsek-1] Program zisťovaní
+  (1) Štatistické zisťovanie sa riadi programom zisťovaní, ktorý zostavuje úrad v súčinnosti s ministerstvami a štátnymi organizáciami na trojročné obdobie. Úrad vydáva program zisťovaní vyhláškou najneskôr 60 dní pred jeho účinnosťou.
+- [paragraf-12.odsek-4] Program zisťovaní
+  (4) V rokoch, keď sa nový program zisťovaní nezostavuje, môže úrad na základe vlastného rozhodnutia alebo na základe požiadaviek ministerstiev alebo štátnych organizácií vydať vyhláškou zmeny a doplnenia programu zisťovaní.
+- [paragraf-19.odsek-2] Štatistické klasifikácie a štatistické číselníky
+  (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Táto vyhláška upravuje klasifikáciu štatistických územných jednotiek (ďalej len „klasifikácia“) pre potreby regionálnej štatistiky, na poskytovanie porovnateľných údajov regionálnej štatistiky v rámci Európskeho štatistického systému a na analytické účely. Klasifikácia je uvedená v prílohe.
+    (2) V Slovenskej republike má klasifikácia tieto úrovne:
+      a) regionálne úrovne
+    |  | slovenský akronym | anglický akronym |
+    | krajina | RŠÚJ 0 | - |
+    | územie celej krajiny | RŠÚJ 1 | NUTS 1 |
+    | oblasť | RŠÚJ 2 | NUTS 2 |
+    | kraj | RŠÚJ 3 | NUTS 3 |
+      b) lokálne úrovne
+    |  | slovenský akronym | anglický akronym |
+    | okres | LŠÚJ 1 | LAU 1 |
+    | obec | LŠÚJ 2 | LAU 2 |
+    (3) Oblasti regionálnej úrovne RŠÚJ 2 sú:
+      a) Bratislavský kraj - oblasť je vymedzená územím Bratislavského kraja,
+      b) Západné Slovensko - oblasť je vymedzená územím Trnavského kraja, Trenčianskeho kraja a Nitrianskeho kraja,
+      c) Stredné Slovensko - oblasť je vymedzená územím Žilinského kraja a Banskobystrického kraja,
+      d) Východné Slovensko - oblasť je vymedzená územím Prešovského kraja a Košického kraja.
+  § 2
+    Zrušuje sa opatrenie Štatistického úradu Slovenskej republiky č. 75/1998 Z. z., ktorým sa ustanovuje Číselník štatistických územných jednotiek Slovenskej republiky.
+  § 3
+    Táto vyhláška nadobúda účinnosť 1. augusta 2004.
+  Prílohak vyhláške č. 438/2004 Z. z.
+  Prevziať prílohu - Klasifikácia štatistických územných jednotiek
+</regulation_text>

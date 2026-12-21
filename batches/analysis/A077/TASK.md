@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2012-0196.txt` | 196/2012: ktorou sa ustanovujú podrobnosti o obsahu protokolu veterinárneho klinického skúšania, spô | `results/analysis/2012-0196.json` |
-| 2 | `2015-0158.txt` | 158/2015: o požiadavkách na správnu prax prípravy transfúznych liekov | `results/analysis/2015-0158.json` |
-| 3 | `2018-0089.txt` | 89/2018: ktorou sa vydáva zoznam zdravotníckych pomôcok, ktoré je oprávnená predpísať sestra alebo  | `results/analysis/2018-0089.json` |
-| 4 | `2018-0146.txt` | 146/2018: ktorou sa ustanovuje zoznam humánnych liekov, ktoré nie je možné predpísať na lekársky pre | `results/analysis/2018-0146.json` |
-| 5 | `2019-0263.txt` | 263/2019: ktorou sa ustanovuje zoznam zdravotníckych pomôcok, ktoré je možné predpísať na preskripčn | `results/analysis/2019-0263.json` |
-| 6 | `2019-0264.txt` | 264/2019: ktorou sa ustanovuje zoznam humánnych liekov so špecifickými podmienkami výroby a dodania  | `results/analysis/2019-0264.json` |
-| 7 | `2022-0314.txt` | 314/2022: ktorou sa ustanovujú podrobnosti o vyhotovení tlačív veterinárneho lekárskeho predpisu, os | `results/analysis/2022-0314.json` |
-| 8 | `2011-0422.txt` | 422/2011: o podrobnostiach farmako-ekonomického rozboru lieku | `results/analysis/2011-0422.json` |
-| 9 | `2011-0423.txt` | 423/2011: o podrobnostiach medicínsko-ekonomického rozboru zdravotníckej pomôcky | `results/analysis/2011-0423.json` |
-| 10 | `2011-0424.txt` | 424/2011: o podrobnostiach medicínsko-ekonomického rozboru dietetickej potraviny | `results/analysis/2011-0424.json` |
+| 1 | `2014-0163.txt` | 163/2014: o podmienkach používania dobrovoľného označovania poľnohospodárskych produktov a potravín  | `results/analysis/2014-0163.json` |
+| 2 | `2014-0164.txt` | 164/2014: o podmienkach používania dobrovoľného označovania potravín obsahujúcich glykozidy steviolu | `results/analysis/2014-0164.json` |
+| 3 | `2015-0243.txt` | 243/2015: o požiadavkách na označovanie potravín | `results/analysis/2015-0243.json` |
+| 4 | `2015-0309.txt` | 309/2015: o pochutinách, jedlej soli, dehydrovaných pokrmoch, polievkových prípravkoch a o ochucovad | `results/analysis/2015-0309.json` |
+| 5 | `2016-0083.txt` | 83/2016: o mäsových výrobkoch | `results/analysis/2016-0083.json` |
+| 6 | `2016-0179.txt` | 179/2016: o požiadavkách na zahustené mlieko a sušené mlieko | `results/analysis/2016-0179.json` |
+| 7 | `2016-0180.txt` | 180/2016: o potravinárskych kazeínoch a potravinárskych kazeinátoch | `results/analysis/2016-0180.json` |
+| 8 | `2017-0215.txt` | 215/2017: ktorou sa zrušuje vyhláška Ministerstva pôdohospodárstva a rozvoja vidieka Slovenskej repu | `results/analysis/2017-0215.json` |
+| 9 | `2017-0232.txt` | 232/2017: o požiadavkách na extrakčné rozpúšťadlá | `results/analysis/2017-0232.json` |
+| 10 | `2018-0082.txt` | 82/2018: o mrazených potravinách a mrazených výrobkoch | `results/analysis/2018-0082.json` |

@@ -1,4 +1,4 @@
-# Batch A087 (analysis, 9 regulations)
+# Batch A087 (analysis, 7 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,12 +6,10 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2018-0402.txt` | 402/2018: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2019 | `results/analysis/2018-0402.json` |
-| 2 | `2018-0403.txt` | 403/2018: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2019 | `results/analysis/2018-0403.json` |
-| 3 | `2018-0404.txt` | 404/2018: ktorou sa ustanovuje zoznam viacročných nákladových skupín | `results/analysis/2018-0404.json` |
-| 4 | `2019-0446.txt` | 446/2019: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2020 | `results/analysis/2019-0446.json` |
-| 5 | `2019-0447.txt` | 447/2019: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2020 | `results/analysis/2019-0447.json` |
-| 6 | `2020-0431.txt` | 431/2020: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2021 | `results/analysis/2020-0431.json` |
-| 7 | `2020-0432.txt` | 432/2020: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2021 | `results/analysis/2020-0432.json` |
-| 8 | `2021-0377.txt` | 377/2021: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2022 | `results/analysis/2021-0377.json` |
-| 9 | `2021-0399.txt` | 399/2021: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2022 | `results/analysis/2021-0399.json` |
+| 1 | `2012-0212.txt` | 212/2012: ktorou sa upravujú tabakové výrobky | `results/analysis/2012-0212.json` |
+| 2 | `2014-0380.txt` | 380/2014: ktorou sa vykonávajú niektoré ustanovenia zákona o spotrebiteľskom rozhodcovskom konaní a  | `results/analysis/2014-0380.json` |
+| 3 | `2013-0465.txt` | 465/2013: o technických požiadavkách na elektrické zariadenia a elektronické zariadenia | `results/analysis/2013-0465.json` |
+| 4 | `2006-0684.txt` | 684/2006: ktorou sa ustanovujú podrobnosti o technických požiadavkách na návrh, projektovú dokumentá | `results/analysis/2006-0684.json` |
+| 5 | `2003-0258.txt` | 258/2003: ktorou sa vykonáva zákon o environmentálnom označovaní výrobkov | `results/analysis/2003-0258.json` |
+| 6 | `2025-0131.txt` | 131/2025: ktorou sa ustanovujú vzory tlačív používaných na podávanie a vykonávanie žiadosti o presun | `results/analysis/2025-0131.json` |
+| 7 | `2014-0345.txt` | 345/2014: o ohňostrojných prácach | `results/analysis/2014-0345.json` |

@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2021-0423.txt` | 423/2021: ktorou sa ustanovujú podrobnosti o kvalifikačných predpokladoch člena posádky plavidla vyk | `results/analysis/2021-0423.json` |
-| 2 | `2001-0220.txt` | 220/2001: ktorou sa ustanovujú podrobnosti o používaní štátnej vlajky Slovenskej republiky a iných v | `results/analysis/2001-0220.json` |
-| 3 | `2002-0054.txt` | 54/2002: ktorou sa ustanovujú podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej | `results/analysis/2002-0054.json` |
-| 4 | `2008-0438.txt` | 438/2008: ktorou sa ustanovujú pravidlá vypúšťania znečisťujúcich látok z námorných lodí do mora | `results/analysis/2008-0438.json` |
-| 5 | `2014-0286.txt` | 286/2014: ktorou sa ustanovujú podrobnosti o technickej spôsobilosti námornej jachty a o odbornej sp | `results/analysis/2014-0286.json` |
-| 6 | `2019-0181.txt` | 181/2019: o výške dotácie na obstaranie nájomného bytu, obstaranie technickej vybavenosti a odstráne | `results/analysis/2019-0181.json` |
-| 7 | `2025-0266.txt` | 266/2025: ktorou sa ustanovuje vzor žiadosti o poskytnutie dotácie na rozvoj bývania | `results/analysis/2025-0266.json` |
-| 8 | `2013-0476.txt` | 476/2013: ktorou sa vykonávajú niektoré ustanovenia zákona o výbere mýta za užívanie vymedzených úse | `results/analysis/2013-0476.json` |
-| 9 | `2020-0228.txt` | 228/2020: ktorou sa vymedzujú úseky diaľnic, ciest I. triedy a ciest II. triedy s výberom mýta | `results/analysis/2020-0228.json` |
-| 10 | `2024-0418.txt` | 418/2024: ktorým sa ustanovuje spôsob výpočtu mýta, sadzby mýta, spôsob určenia emisnej triedy vozid | `results/analysis/2024-0418.json` |
+| 1 | `2025-0377.txt` | 377/2025: o podrobnostiach výpočtu platového koeficientu na účely zahraničného funkčného platu | `results/analysis/2025-0377.json` |
+| 2 | `2009-0122.txt` | 122/2009: ktorým sa ustanovuje suma zahraničného príspevku, kategórie operácie v závislosti od miery | `results/analysis/2009-0122.json` |
+| 3 | `2003-0590.txt` | 590/2003: o skúškach odbornej spôsobilosti príslušníkov obecnej polície a o odbornej príprave príslu | `results/analysis/2003-0590.json` |
+| 4 | `2020-0253.txt` | 253/2020: ktorým sa predlžuje trvanie dočasnej ochrany | `results/analysis/2020-0253.json` |
+| 5 | `2025-0045.txt` | 45/2025: ktorou sa ustanovujú podrobnosti o náhradnom cestovnom doklade Európskej únie, podrobnosti | `results/analysis/2025-0045.json` |
+| 6 | `2021-0552.txt` | 552/2021: o predĺžení lehôt na účely poskytnutia finančnej pomoci pre seniorov | `results/analysis/2021-0552.json` |
+| 7 | `2017-0298.txt` | 298/2017: ktorou sa ustanovujú požiadavky na petičný systém, spôsob ich posudzovania, spôsob identif | `results/analysis/2017-0298.json` |
+| 8 | `1999-0249.txt` | 249/1999: o postupe likvidátora štátneho podniku pri predkladaní žiadosti na prevod majetku štátu in | `results/analysis/1999-0249.json` |
+| 9 | `2024-0112.txt` | 112/2024: o údajoch poskytovaných do centrálneho informačného systému štátnej služby a o používateľs | `results/analysis/2024-0112.json` |
+| 10 | `1996-0194.txt` | 194/1996: ktorým sa ustanovuje percento zvýšenia porovnateľného zárobku na posudzovanie podstatného  | `results/analysis/1996-0194.json` |

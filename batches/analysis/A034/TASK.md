@@ -1,4 +1,4 @@
-# Batch A034 (analysis, 7 regulations)
+# Batch A034 (analysis, 4 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,10 +6,7 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2023-0253.txt` | 253/2023: o požiadavkách na skladovanie, plnenie a prepravu benzínu | `results/analysis/2023-0253.json` |
-| 2 | `2023-0254.txt` | 254/2023: ktorou sa vykonávajú niektoré ustanovenia zákona o ochrane ovzdušia | `results/analysis/2023-0254.json` |
-| 3 | `2023-0255.txt` | 255/2023: ktorou sa ustanovujú informácie podávané Európskej komisii a požiadavky na vypracovanie ná | `results/analysis/2023-0255.json` |
-| 4 | `2023-0299.txt` | 299/2023: ktorou sa ustanovujú jednotlivé notifikačné požiadavky pre špecifický odbor oprávnených te | `results/analysis/2023-0299.json` |
-| 5 | `2005-0110.txt` | 110/2005: ktorou sa vykonávajú niektoré ustanovenia zákona o ochrane druhov voľne žijúcich živočícho | `results/analysis/2005-0110.json` |
-| 6 | `2019-0449.txt` | 449/2019: ktorým sa vydáva zoznam inváznych nepôvodných druhov vzbudzujúcich obavy Slovenskej republ | `results/analysis/2019-0449.json` |
-| 7 | `2019-0450.txt` | 450/2019: ktorou sa ustanovujú podmienky a spôsoby odstraňovania inváznych nepôvodných druhov | `results/analysis/2019-0450.json` |
+| 1 | `2022-0503.txt` | 503/2022: ktorou sa ustanovuje teplota teplej vody na odbernom mieste a pravidlá rozpočítavania nákl | `results/analysis/2022-0503.json` |
+| 2 | `2022-0425.txt` | 425/2022: ktorým sa ustanovuje suma za jednu MWh plynu a suma za jednu MWh elektriny pre určenie výš | `results/analysis/2022-0425.json` |
+| 3 | `2015-0198.txt` | 198/2015: ktorou sa vykonávajú niektoré ustanovenia zákona č. 128/2015 Z. z. o prevencii závažných p | `results/analysis/2015-0198.json` |
+| 4 | `2023-0248.txt` | 248/2023: o požiadavkách na stacionárne zdroje znečisťovania ovzdušia | `results/analysis/2023-0248.json` |

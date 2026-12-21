@@ -350,6 +350,10 @@ def parse_regulation(html_text: str, reg_id: str) -> Regulation:
         if e.get("id") in drop:
             body_root.remove(e)
     body_lines: list[str] = render(body_root)
+    # Annexes (prílohy) live outside #predpis on the published-text pages.
+    annexes = doc.get_element_by_id("prilohy", None)
+    if annexes is not None and root not in annexes.iterancestors():
+        body_lines += render(annexes)
     # Footnotes (poznámky pod čiarou) live outside #predpis on some pages.
     notes = doc.get_element_by_id("poznamky", None)
     if notes is not None and notes.getparent() is not root:

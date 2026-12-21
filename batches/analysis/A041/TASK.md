@@ -1,4 +1,4 @@
-# Batch A041 (analysis, 10 regulations)
+# Batch A041 (analysis, 7 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,10 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2005-0216.txt` | 216/2005: ktorou sa vyhlasuje Chránené vtáčie územie Malé Karpaty | `results/analysis/2005-0216.json` |
-| 2 | `2005-0377.txt` | 377/2005: ktorou sa vyhlasuje Chránené vtáčie územie Lehnice | `results/analysis/2005-0377.json` |
-| 3 | `2006-0234.txt` | 234/2006: ktorou sa vyhlasuje Chránené vtáčie územie Sysľovské polia | `results/analysis/2006-0234.json` |
-| 4 | `2006-0593.txt` | 593/2006: ktorou sa vyhlasuje Chránené vtáčie územie Dolné Považie | `results/analysis/2006-0593.json` |
-| 5 | `2008-0017.txt` | 17/2008: ktorou sa vyhlasuje Chránené vtáčie územie Tribeč | `results/analysis/2008-0017.json` |
-| 6 | `2008-0018.txt` | 18/2008: ktorou sa vyhlasuje Chránené vtáčie územie Ostrovné lúky | `results/analysis/2008-0018.json` |
-| 7 | `2008-0019.txt` | 19/2008: ktorou sa vyhlasuje Chránené vtáčie územie Ondavská rovina | `results/analysis/2008-0019.json` |
-| 8 | `2008-0020.txt` | 20/2008: ktorou sa vyhlasuje Chránené vtáčie územie Poiplie | `results/analysis/2008-0020.json` |
-| 9 | `2008-0021.txt` | 21/2008: ktorou sa vyhlasuje Chránené vtáčie územie Kráľová | `results/analysis/2008-0021.json` |
-| 10 | `2008-0022.txt` | 22/2008: ktorou sa vyhlasuje Chránené vtáčie územie Košická kotlina | `results/analysis/2008-0022.json` |
+| 1 | `2005-0029.txt` | 29/2005: ktorou sa ustanovujú podrobnosti o určovaní ochranných pásiem vodárenských zdrojov, o opat | `results/analysis/2005-0029.json` |
+| 2 | `2005-0101.txt` | 101/2005: ktorou sa ustanovujú podrobnosti o výkone vodnej stráže | `results/analysis/2005-0101.json` |
+| 3 | `2005-0211.txt` | 211/2005: ktorou sa ustanovuje zoznam vodohospodársky významných vodných tokov a vodárenských vodnýc | `results/analysis/2005-0211.json` |
+| 4 | `2005-0433.txt` | 433/2005: ktorou sa ustanovujú podrobnosti o využívaní hydroenergetického potenciálu vodných tokov | `results/analysis/2005-0433.json` |
+| 5 | `2005-0457.txt` | 457/2005: ktorou sa ustanovujú podrobnosti o náležitostiach manipulačného poriadku vodnej stavby | `results/analysis/2005-0457.json` |
+| 6 | `2010-0269.txt` | 269/2010: ktorým sa ustanovujú požiadavky na dosiahnutie dobrého stavu vôd | `results/analysis/2010-0269.json` |
+| 7 | `2010-0282.txt` | 282/2010: ktorým sa ustanovujú prahové hodnoty a zoznam útvarov podzemných vôd | `results/analysis/2010-0282.json` |

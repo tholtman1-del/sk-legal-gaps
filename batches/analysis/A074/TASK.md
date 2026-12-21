@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2023-0283.txt` | 283/2023: ktorým sa ustanovujú požiadavky na prístupnosť služieb pre osoby so zdravotným postihnutím | `results/analysis/2023-0283.json` |
-| 2 | `2007-0448.txt` | 448/2007: o podrobnostiach o faktoroch práce a pracovného prostredia vo vzťahu ku kategorizácii prác | `results/analysis/2007-0448.json` |
-| 3 | `2007-0521.txt` | 521/2007: o podrobnostiach o požiadavkách na pieskoviská | `results/analysis/2007-0521.json` |
-| 4 | `2007-0525.txt` | 525/2007: o podrobnostiach o požiadavkách na telovýchovno-športové zariadenia | `results/analysis/2007-0525.json` |
-| 5 | `2007-0526.txt` | 526/2007: ktorou sa ustanovujú podrobnosti o požiadavkách na zotavovacie podujatia | `results/analysis/2007-0526.json` |
-| 6 | `2007-0533.txt` | 533/2007: o podrobnostiach o požiadavkách na zariadenia spoločného stravovania | `results/analysis/2007-0533.json` |
-| 7 | `2007-0534.txt` | 534/2007: o podrobnostiach o požiadavkách na zdroje elektromagnetického žiarenia a na limity expozíc | `results/analysis/2007-0534.json` |
-| 8 | `2007-0539.txt` | 539/2007: o podrobnostiach o limitných hodnotách optického žiarenia a požiadavkách na objektivizáciu | `results/analysis/2007-0539.json` |
-| 9 | `2007-0542.txt` | 542/2007: o podrobnostiach o ochrane zdravia pred fyzickou záťažou pri práci, psychickou pracovnou z | `results/analysis/2007-0542.json` |
-| 10 | `2007-0549.txt` | 549/2007: ktorou sa ustanovujú podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a o  | `results/analysis/2007-0549.json` |
+| 1 | `2023-0244.txt` | 244/2023: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 115/2020 Z. z. o niektorých opa | `results/analysis/2023-0244.json` |
+| 2 | `2001-0221.txt` | 221/2001: ktorou sa ustanovujú podrobnosti o opatreniach, ktoré sa majú vykonať pri narodení dieťaťa | `results/analysis/2001-0221.json` |
+| 3 | `2022-0093.txt` | 93/2022: o niektorých opatreniach v oblasti sociálnych vecí, rodiny a služieb zamestnanosti v čase  | `results/analysis/2022-0093.json` |
+| 4 | `2011-0022.txt` | 22/2011: ktorou sa vykonávajú niektoré ustanovenia zákona č. 544/2010 Z. z. o dotáciách v pôsobnost | `results/analysis/2011-0022.json` |
+| 5 | `2020-0103.txt` | 103/2020: o niektorých opatreniach v oblasti dotácií v pôsobnosti Ministerstva práce, sociálnych vec | `results/analysis/2020-0103.json` |
+| 6 | `2022-0131.txt` | 131/2022: o niektorých opatreniach v oblasti dotácií v pôsobnosti Ministerstva práce, sociálnych vec | `results/analysis/2022-0131.json` |
+| 7 | `2019-0107.txt` | 107/2019: o podrobnostiach o výške príspevkov a o náležitostiach žiadostí o poskytnutie príspevkov p | `results/analysis/2019-0107.json` |
+| 8 | `2008-0251.txt` | 251/2008: ktorou sa ustanovujú ďalšie podrobné pravidlá pre duálne zobrazovanie a pre prepočty a zao | `results/analysis/2008-0251.json` |
+| 9 | `2019-0084.txt` | 84/2019: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 349/2010 Z. z., ktorým sa ustan | `results/analysis/2019-0084.json` |
+| 10 | `2014-0255.txt` | 255/2014: o označovaní balení kontrolných známok určených na označovanie spotrebiteľského balenia ta | `results/analysis/2014-0255.json` |

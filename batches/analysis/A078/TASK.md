@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2011-0434.txt` | 434/2011: ktorou sa ustanovuje zoznam liečiv určených na podpornú alebo doplnkovú liečbu | `results/analysis/2011-0434.json` |
-| 2 | `2022-0280.txt` | 280/2022: o spôsobe určenia štandardnej dávky liečiva, určenia, zníženia a zvýšenia maximálnej výšky | `results/analysis/2022-0280.json` |
-| 3 | `2022-0298.txt` | 298/2022: ktorou sa ustanovujú podrobnosti výpočtu príslušného násobku hrubého domáceho produktu pre | `results/analysis/2022-0298.json` |
-| 4 | `2025-0183.txt` | 183/2025: o posudzovaní zdravotnej spôsobilosti a psychickej spôsobilosti na prijatie do dobrovoľnej | `results/analysis/2025-0183.json` |
-| 5 | `2016-0051.txt` | 51/2016: ktorou sa ustanovujú zdravotné výkony, ktoré sú súčasťou lekárskej prehliadky vrcholového  | `results/analysis/2016-0051.json` |
-| 6 | `2006-0033.txt` | 33/2006: o podrobnostiach posudzovania zdravotnej spôsobilosti osôb na poskytovanie služieb v oblas | `results/analysis/2006-0033.json` |
-| 7 | `2006-0027.txt` | 27/2006: ktorou sa ustanovuje spôsob platby úhrady za odber vody z prírodného liečivého zdroja aleb | `results/analysis/2006-0027.json` |
-| 8 | `2006-0087.txt` | 87/2006: o požiadavkách na klimatické podmienky vhodné na liečenie a o rozsahu a podmienkach ich mo | `results/analysis/2006-0087.json` |
-| 9 | `2006-0100.txt` | 100/2006: ktorou sa ustanovujú požiadavky na prírodnú liečivú vodu a prírodnú minerálnu vodu, podrob | `results/analysis/2006-0100.json` |
-| 10 | `2006-0101.txt` | 101/2006: ktorou sa ustanovuje minimálne materiálno-technické a personálne vybavenie prírodných lieč | `results/analysis/2006-0101.json` |
+| 1 | `2026-0213.txt` | 213/2026: o niektorých výrobkoch z mlieka | `results/analysis/2026-0213.json` |
+| 2 | `2018-0173.txt` | 173/2018: o zákonných meracích jednotkách | `results/analysis/2018-0173.json` |
+| 3 | `2018-0188.txt` | 188/2018: o spotrebiteľskom balení, o fľaši ako odmernej nádobe, o požiadavkách na kontrolu množstva | `results/analysis/2018-0188.json` |
+| 4 | `2019-0161.txt` | 161/2019: o meradlách a metrologickej kontrole | `results/analysis/2019-0161.json` |
+| 5 | `2011-0385.txt` | 385/2011: ktorou sa vykonávajú niektoré ustanovenia zákona č. 179/2011 Z. z. o hospodárskej mobilizá | `results/analysis/2011-0385.json` |
+| 6 | `2011-0473.txt` | 473/2011: ktorou sa ustanovujú podrobnosti o predaji životne dôležitých výrobkov alebo životne dôlež | `results/analysis/2011-0473.json` |
+| 7 | `2024-0281.txt` | 281/2024: o regulácii cien nájmu bytov vo verejnom sektore | `results/analysis/2024-0281.json` |
+| 8 | `2025-0015.txt` | 15/2025: o oznamovaní cenových informácií o vybraných tovaroch | `results/analysis/2025-0015.json` |
+| 9 | `2004-0384.txt` | 384/2004: o dostupnosti spotrebiteľských informácií o spotrebe paliva a o emisiách CO2 pri predaji a | `results/analysis/2004-0384.json` |
+| 10 | `2004-0448.txt` | 448/2004: ktorým sa ustanovujú podrobnosti označovania krištáľového skla a metódy skúšania jeho zlož | `results/analysis/2004-0448.json` |

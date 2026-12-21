@@ -1,4 +1,4 @@
-# Batch A038 (analysis, 8 regulations)
+# Batch A038 (analysis, 10 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,11 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2010-0269.txt` | 269/2010: ktorým sa ustanovujú požiadavky na dosiahnutie dobrého stavu vôd | `results/analysis/2010-0269.json` |
-| 2 | `2010-0282.txt` | 282/2010: ktorým sa ustanovujú prahové hodnoty a zoznam útvarov podzemných vôd | `results/analysis/2010-0282.json` |
-| 3 | `2010-0418.txt` | 418/2010: o vykonaní niektorých ustanovení vodného zákona | `results/analysis/2010-0418.json` |
-| 4 | `2011-0073.txt` | 73/2011: ktorou sa ustanovujú podrobnosti o stanovení významných a trvalo vzostupných trendov konce | `results/analysis/2011-0073.json` |
-| 5 | `2011-0416.txt` | 416/2011: o hodnotení chemického stavu útvaru podzemných vôd | `results/analysis/2011-0416.json` |
-| 6 | `2016-0119.txt` | 119/2016: ktorou sa ustanovujú podrobnosti o výkone odborného technicko-bezpečnostného dohľadu nad v | `results/analysis/2016-0119.json` |
-| 7 | `2016-0242.txt` | 242/2016: ktorou sa ustanovujú podrobnosti o vymedzení správneho územia povodia, environmentálnych c | `results/analysis/2016-0242.json` |
-| 8 | `2017-0174.txt` | 174/2017: ktorým sa ustanovujú citlivé oblasti a zraniteľné oblasti | `results/analysis/2017-0174.json` |
+| 1 | `2012-0220.txt` | 220/2012: ktorou sa ustanovujú podrobnosti o zásobovaní vodou na obdobie krízovej situácie | `results/analysis/2012-0220.json` |
+| 2 | `2004-0274.txt` | 274/2004: o opatreniach na ochranu životného prostredia pred hlukom z lietadiel | `results/analysis/2004-0274.json` |
+| 3 | `2011-0201.txt` | 201/2011: ktorým sa ustanovujú technické špecifikácie pre chemickú analýzu a monitorovanie stavu vôd | `results/analysis/2011-0201.json` |
+| 4 | `2015-0167.txt` | 167/2015: o environmentálnych normách kvality v oblasti vodnej politiky | `results/analysis/2015-0167.json` |
+| 5 | `2018-0342.txt` | 342/2018: o technickej spôsobilosti plavidiel prevádzkovaných na vnútrozemských vodných cestách | `results/analysis/2018-0342.json` |
+| 6 | `2018-0383.txt` | 383/2018: o technických podmienkach návrhu rybovodov a monitoringu migračnej priechodnosti rybovodov | `results/analysis/2018-0383.json` |
+| 7 | `2006-0113.txt` | 113/2006: ktorou sa ustanovujú podrobnosti o odbornej spôsobilosti na účely posudzovania vplyvov na  | `results/analysis/2006-0113.json` |
+| 8 | `2025-0354.txt` | 354/2025: o kritériách pre rozvoj veternej energetiky | `results/analysis/2025-0354.json` |
+| 9 | `2011-0217.txt` | 217/2011: ktorou sa ustanovuje cenová regulácia výroby, distribúcie a dodávky pitnej vody verejným v | `results/analysis/2011-0217.json` |
+| 10 | `2011-0218.txt` | 218/2011: ktorou sa ustanovuje cenová regulácia poskytovania vodohospodárskych služieb súvisiacich s | `results/analysis/2011-0218.json` |

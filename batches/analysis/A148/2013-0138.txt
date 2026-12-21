@@ -1,0 +1,75 @@
+<regulation>
+id: 138/2013 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva hospodárstva Slovenskej republiky
+issued: 2013-05-30 (z 30. mája 2013)
+effective from: 2013-06-15
+still in force: True
+title: o úhradách za niektoré úkony Puncového úradu Slovenskej republiky
+opening formula: Ministerstvo hospodárstva Slovenskej republiky podľa § 48 zákona č. 94/2013 Z. z. o puncovníctve a skúšaní drahých kovov (puncový zákon) a o zmene niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 48 of act 94/2013 (printed as „§ 48 zákona č. 94/2013 Z. z.“)
+[version 20130601] cited unit:
+  § 48
+    Za úkony, ktoré vykonáva úrad podľa § 7 písm. c) a h), sa vyberajú správne poplatky.23) Ostatné úkony úradu sa vykonávajú za úhradu, ktorej druh a výšku ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 94/2013 o puncovníctve a skúšaní drahých kovov (puncový zákon) a o zmene niektorých zákonov (version(s): 20130601)
+- [paragraf-45.odsek-7] 
+  (7) Zriadenie a činnosť komisie, rozsah skúšky, priebeh skúšky a vzor osvedčenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-48.odsek-1] 
+  Za úkony, ktoré vykonáva úrad podľa § 7 písm. c) a h), sa vyberajú správne poplatky.23) Ostatné úkony úradu sa vykonávajú za úhradu, ktorej druh a výšku ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+- [paragraf-50] Splnomocňovacie ustanovenie
+  § 50
+  Splnomocňovacie ustanovenie
+  Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) opis a vyobrazenie puncových značiek, označenia „METAL“, značky úradu a úradného znaku na označovanie zliatkov,
+    b) podrobnosti puncovej kontroly a skúšania výrobkov z drahých kovov,
+    c) zloženie klenotníckych zliatin,
+    d) rýdzosť spájok,
+    e) tovar s veľmi nízkou hmotnosťou,
+    f) starý tovar, ktorý nepodlieha puncovej kontrole,
+    g) spôsob výberu predkladaných vzoriek z razby mincí na overenie rýdzosti podľa § 27,
+    h) podrobnosti označovania zliatkov podľa § 29 ods. 2.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Za úkony Puncového úradu Slovenskej republiky podľa § 7 písm. a), d) až f), g) a j) zákona sa vyberajú úhrady podľa sadzobníka úhrad, ktorý je uvedený v prílohe.
+  § 2
+    Táto vyhláška nadobúda účinnosť 15. júna 2013.
+  Príloha k vyhláške č. 138/2013 Z. z.
+  SADZOBNÍK ÚHRAD
+    | Položka 1 |
+    | Skúšanie rýdzosti nedeštruktívnou metódou |
+    | a) | tuzemského tovaru alebo cudzieho tovaru, za 1g zliatiny |
+    |  | 1. | striebra | 0,05 eura |
+    |  | 2. | zlata | 0,40 eura |
+    |  | 3. | platiny | 0,50 eura |
+    | b) | starého tovaru alebo opraveného tovaru, za 1 g zliatiny |
+    |  | 1. | striebra | 0,15 eura |
+    |  | 2. | zlata | 2 eurá |
+    |  | 3. | platiny | 3 eurá |
+    | Položka 2 |
+    | Úradné označenie tovaru puncovou značkou alebo iným spôsobom |
+    | a) | za každú puncovú značku na |
+    |  | 1. | strieborný tovar | 0,20 eura |
+    |  | 2. | zlatý tovar | 0,40 eura |
+    |  | 3. | platinový tovar | 0,60 eura |
+    | b) | za každé doznačenie tovaru | 0,12 eura |
+    | c) | za zavesenie plomby, za každú plombu | 0,30 eura |
+    | d) | za vydanie osvedčenia o rýdzosti tovaru | 5 eur |
+    | e) | za každú laserom vypálenú puncovú značku na zlatý, strieborný alebo platinový tovar alebo doznačenie tovaru zodpovednostnou značkou, rýdzostným číslom alebo označením metal | 1,50 eura |
+    | f) | za každú puncovú značku pri jej oprave alebo zrušenie puncovej značky | 0,25 eura |
+    | Položka 3 |
+    | Kvalitatívne zistenie drahého kovu v zliatine za každú skúšku striebra, zlata, platiny alebo iného kovu | 1,50 eura |
+    | Položka 4 |
+    | Určenie obsahu drahých kovov v predložených výrobkoch z drahých kovov a zlomkoch za každý kus alebo za každú voľne oddeliteľnú časť výrobku |  |
+    [TABUĽKA SKRÁTENÁ: vynechaných 39 riadkov]
+</regulation_text>

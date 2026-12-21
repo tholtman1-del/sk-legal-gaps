@@ -1,0 +1,618 @@
+<regulation>
+id: 431/2011 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu jadrového dozoru Slovenskej republiky
+issued: 2011-11-16 (zo 16. novembra 2011)
+effective from: 2012-01-01
+still in force: True
+title: o systéme manažérstva kvality
+opening formula: Úrad jadrového dozoru Slovenskej republiky (ďalej len „úrad“) podľa § 25 ods. 6 zákona č. 541/2004 Z. z. o mierovom využívaní jadrovej energie (atómový zákon) a o zmene a doplnení niektorých zákonov v znení zákona č. 350/2011 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 25 ods. 6 of act 541/2004 (printed as „§ 25 ods. 6 zákona č. 541/2004 Z. z.“)
+[version 20111101] cited unit:
+  (6) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o požiadavkách na
+    a) rozsah, obsah, hierarchiu, štruktúru a preskúmavanie systému manažérstva kvality žiadateľa o povolenie a držiteľa povolenia,
+    b) rozsah, obsah, hierarchiu a štruktúru jeho dokumentácie,
+    c) zabezpečenie kvality jadrových zariadení,
+    d) zabezpečenie kvality vybraných zariadení a podrobnosti o rozsahu ich schvaľovania.
+[version 20111101] enclosing section:
+  § 25
+  Systém manažérstva kvality
+    (1) Žiadateľ o súhlas alebo žiadateľ o povolenie a držiteľ súhlasu alebo držiteľ povolenia na činnosti podľa § 5 ods. 2 a ods. 3 písm. a) až g), j) a k) je povinný vytvoriť, zdokumentovať, zaviesť, udržiavať a preskúmavať systém manažérstva kvality, dodržiavať dokumentáciu systému manažérstva kvality, ako aj zlepšovať jeho efektívnosť, a to aj vtedy, ak tieto činnosti vykonáva pre žiadateľa o povolenie alebo pre držiteľa povolenia tretia osoba.
+    (2) Žiadateľ o povolenie a držiteľ povolenia je povinný určiť a dodržiavať požiadavky na kvalitu jadrových zariadení a vybraných zariadení v oblasti využívania jadrovej energie vrátane dodávok zariadení a služieb, kategorizáciu vybraných zariadení do bezpečnostných tried.
+    (3) Požiadavky na kvalitu podľa odseku 2 určujú záväzné technické parametre ovplyvňujúce jadrovú bezpečnosť, interval a spôsob ich kontroly, odolnosť voči prevádzkovým médiám, pracovnému prostrediu a vnútorným vplyvom a vonkajším vplyvom.
+    (4) Požiadavky na kvalitu podľa odseku 2 musia zodpovedať významu zariadení a významu činností z hľadiska jadrovej bezpečnosti.
+    (5) Žiadateľ o povolenie a držiteľ povolenia je povinný zabezpečiť finančné, technické a ľudské zdroje na vytvorenie a udržanie systému manažérstva kvality, pričom tieto zdroje musia byť v súlade so zdrojmi na zabezpečenie jadrovej bezpečnosti.
+    (6) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o požiadavkách na
+      a) rozsah, obsah, hierarchiu, štruktúru a preskúmavanie systému manažérstva kvality žiadateľa o povolenie a držiteľa povolenia,
+      b) rozsah, obsah, hierarchiu a štruktúru jeho dokumentácie,
+      c) zabezpečenie kvality jadrových zariadení,
+      d) zabezpečenie kvality vybraných zariadení a podrobnosti o rozsahu ich schvaľovania.
+[version 20120101] cited unit:
+  (6) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o požiadavkách na
+    a) rozsah, obsah, hierarchiu, štruktúru a preskúmavanie systému manažérstva kvality žiadateľa o povolenie a držiteľa povolenia,
+    b) rozsah, obsah, hierarchiu a štruktúru jeho dokumentácie,
+    c) zabezpečenie kvality jadrových zariadení,
+    d) zabezpečenie kvality vybraných zariadení a podrobnosti o rozsahu ich schvaľovania.
+[version 20120101] enclosing section:
+  § 25
+  Systém manažérstva kvality
+    (1) Žiadateľ o súhlas alebo žiadateľ o povolenie a držiteľ súhlasu alebo držiteľ povolenia na činnosti podľa § 5 ods. 2 a ods. 3 písm. a) až g), j) a k) je povinný vytvoriť, zdokumentovať, zaviesť, udržiavať a preskúmavať systém manažérstva kvality, dodržiavať dokumentáciu systému manažérstva kvality, ako aj zlepšovať jeho efektívnosť, a to aj vtedy, ak tieto činnosti vykonáva pre žiadateľa o povolenie alebo pre držiteľa povolenia tretia osoba.
+    (2) Žiadateľ o povolenie a držiteľ povolenia je povinný určiť a dodržiavať požiadavky na kvalitu jadrových zariadení a vybraných zariadení v oblasti využívania jadrovej energie vrátane dodávok zariadení a služieb, kategorizáciu vybraných zariadení do bezpečnostných tried.
+    (3) Požiadavky na kvalitu podľa odseku 2 určujú záväzné technické parametre ovplyvňujúce jadrovú bezpečnosť, interval a spôsob ich kontroly, odolnosť voči prevádzkovým médiám, pracovnému prostrediu a vnútorným vplyvom a vonkajším vplyvom.
+    (4) Požiadavky na kvalitu podľa odseku 2 musia zodpovedať významu zariadení a významu činností z hľadiska jadrovej bezpečnosti.
+    (5) Žiadateľ o povolenie a držiteľ povolenia je povinný zabezpečiť finančné, technické a ľudské zdroje na vytvorenie a udržanie systému manažérstva kvality, pričom tieto zdroje musia byť v súlade so zdrojmi na zabezpečenie jadrovej bezpečnosti.
+    (6) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o požiadavkách na
+      a) rozsah, obsah, hierarchiu, štruktúru a preskúmavanie systému manažérstva kvality žiadateľa o povolenie a držiteľa povolenia,
+      b) rozsah, obsah, hierarchiu a štruktúru jeho dokumentácie,
+      c) zabezpečenie kvality jadrových zariadení,
+      d) zabezpečenie kvality vybraných zariadení a podrobnosti o rozsahu ich schvaľovania.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 541/2004 o mierovom využívaní jadrovej energie (atómový zákon) a o zmene a doplnení niektorých zákonov (version(s): 20111101, 20120101)
+- [paragraf-3.odsek-13] Zásady mierového využívania jadrovej energie
+  (13) Podrobnosti o rozsahu, obsahu a spôsobe oznamovania podľa odsekov 11 a 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-11.odsek-4] Jadrové materiály, špeciálne materiály a zariadenia
+  (4) Špeciálne materiály a zariadenia, ktoré spadajú pod dozor úradu, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-12.odsek-8] Nakladanie s jadrovými materiálmi
+  (8) Podrobnosti o požiadavkách pri nakladaní s jadrovými materiálmi ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-13.odsek-2] Evidencia a kontrola jadrových materiálov
+  (2) Podrobnosti o vedení prevádzkových záznamov, podrobnosti o vykonávaní inšpekčnej činnosti úradom, podrobnosti o vypracúvaní a predkladaní správ o zmene inventára a o spôsobe ohlasovania a informovania o udalostiach súvisiacich s činnosťou dozorných zariadení a s jadrovými materiálmi ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-15.odsek-4] Preprava rádioaktívnych materiálov
+  (4) Prepravu rádioaktívnych materiálov možno uskutočňovať len v prepravných zariadeniach, ktorých typy schválil úrad. Úrad rozhodne o žiadosti o schválenie typu prepravného zariadenia v lehote do 12 mesiacov od začatia konania. Držiteľ rozhodnutia o schválenom type prepravného zariadenia je povinný oznámiť úradu výrobné čísla prepravných zariadení. Podrobnosti o náležitostiach žiadosti a o dokladoch, ktoré je nutné k žiadosti doložiť, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-15.odsek-14] Preprava rádioaktívnych materiálov
+  (14) Podrobnosti o požiadavkách pri preprave rádioaktívnych materiálov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-17.odsek-3] Umiestnenie stavieb jadrových zariadení
+  (3) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode A ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-18.odsek-5] Stavebné povolenie na stavby jadrových zariadení
+  (5) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode B ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-19.odsek-9] Uvádzanie jadrových zariadení do prevádzky a prevádzka jadrových zariadení
+  (9) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode C a správy podľa odsekov 4 a 6 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-20.odsek-10] Vyraďovanie
+  (10) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bodoch D a F ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-21.odsek-13] Nakladanie s rádioaktívnymi odpadmi a s vyhoretým jadrovým palivom
+  (13) Podrobnosti o požiadavkách na nakladanie s vyhoretým jadrovým palivom s dôrazom na jeho skladovanie a ukladanie a na nakladanie s rádioaktívnymi odpadmi vrátane ich tvorby, roztriedenia rádioaktívnych odpadov do tried a podrobnosti o požiadavkách pri ich dovoze, o požiadavkách na rozsah a obsah dokumentácie pri nakladaní s rádioaktívnymi odpadmi, o požiadavkách na zariadenia na nakladanie s rádioaktívnymi odpadmi, o požiadavkách na evidenciu nakladania s rádioaktívnymi odpadmi ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-22.odsek-6] Uzatvorenie úložiska a inštitucionálne opatrenia
+  (6) Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bode E ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-23.odsek-2.pismeno-f] Jadrová bezpečnosť
+  f) vykonávať hodnotenie jadrovej bezpečnosti podľa písmena e) v intervaloch a v rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá úrad,
+- [paragraf-23.odsek-5] Jadrová bezpečnosť
+  (5) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví
+    a) podrobnosti o technických, organizačných, administratívnych, finančných a personálnych požiadavkách na jadrovú bezpečnosť jadrových zariadení pri ich umiestňovaní, projektovaní, výstavbe, uvádzaní do prevádzky, prevádzke, vyraďovaní a uzatvorení úložiska,
+    b) kritériá pre kategorizáciu vybraných zariadení do bezpečnostných tried,
+    c) podrobnosti o hodnotení rozsahu, obsahu a vplyvov zmien,
+    d) podrobnosti o vyhodnocovaní, dokumentovaní, rozsahu spätnej väzby,
+    e) rozsah a obsah pravdepodobnostného hodnotenia jadrovej bezpečnosti, ukazovatele a parametre jadrovej bezpečnosti ním sledované.
+- [paragraf-24.odsek-9] Odborná spôsobilosť
+  (9) Zamestnanci prevádzkovateľa špecializovaného zariadenia, ktorí vykonávajú odbornú teoretickú prípravu vybraných zamestnancov a ich výcvik na simulátore (ďalej len „lektori“), môžu túto činnosť vykonávať len na základe preukazu o odbornej spôsobilosti v oblasti danej odbornej prípravy. Podrobnosti o overovaní a podmienky overenia odbornej spôsobilosti lektorov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-24.odsek-10] Odborná spôsobilosť
+  (10) Zamestnanci prevádzkovateľa špecializovaného zariadenia, ktorí vykonávajú odbornú prípravu vybraných zamestnancov alebo odborne spôsobilých zamestnancov počas ich stáže a výcviku na pracovnom mieste (ďalej len „inštruktori“), môžu túto činnosť vykonávať po splnení kvalifikačných požiadaviek ustanovených vo všeobecne záväznom právnom predpise, ktorý vydá úrad.
+- [paragraf-24.odsek-18] Odborná spôsobilosť
+  (18) Podrobnosti o odbornej príprave, o činnostiach odborne spôsobilých zamestnancov a vybraných zamestnancov držiteľov povolení podľa § 5 ods. 3 písm. b) až g) a j) a o ich poverovaní na výkon pracovných činností, o podmienkach overovania ich odbornej spôsobilosti a osobitnej odbornej spôsobilosti vrátane vydávaní preukazov o osobitnej odbornej spôsobilosti, o zriaďovaní odbornej komisie a skúšobnej komisie, o dokumentácii potrebnej k žiadosti o vydanie povolenia podľa odseku 8, o požiadavkách na lektorov odbornej prípravy a inštruktorov odbornej prípravy a o podmienkach overovania ich odbornej spôsobilosti vrátane vydávaní preukazov o odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-25.odsek-6] Systém manažérstva kvality
+  (6) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o požiadavkách na
+    a) rozsah, obsah, hierarchiu, štruktúru a preskúmavanie systému manažérstva kvality žiadateľa o povolenie a držiteľa povolenia,
+    b) rozsah, obsah, hierarchiu a štruktúru jeho dokumentácie,
+    c) zabezpečenie kvality jadrových zariadení,
+    d) zabezpečenie kvality vybraných zariadení a podrobnosti o rozsahu ich schvaľovania.
+- [paragraf-26.odsek-11] Fyzická ochrana
+  (11) Podrobnosti o požiadavkách na zabezpečenie fyzickej ochrany vrátane zaradenia jadrového zariadenia alebo jadrového materiálu do kategórií na zabezpečenie fyzickej ochrany ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-27.odsek-7] Prevádzkové udalosti na jadrovom zariadení a udalosti pri preprave rádioaktívnych materiálov
+  (7) Podrobnosti o spôsobe ohlasovania prevádzkových udalostí a udalostí pri preprave, podrobnosti o zisťovaní ich príčin ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-28.odsek-22] Havarijné plánovanie a havarijná pripravenosť
+  (22) Podrobnosti o obsahu havarijných plánov, podrobnosti o postupe pri ich predkladaní a schvaľovaní, opatreniach, postupoch a činnostiach vrátane stanovenia stupňov závažnosti udalostí podľa medzinárodných kritérií, podrobnosti o informovaní úradu a verejnosti, podrobnosti o náležitostiach podkladov potrebných k žiadosti o schválenie veľkosti oblasti ohrozenia, veľkosti spoločnej oblasti ohrozenia vrátane termínu predloženia žiadosti, podrobnosti o systémoch monitorovania, podrobnosti o školeniach, o precvičovaní a o aktualizácii havarijných plánov, podrobnosti o poskytovaných dátach a časovom priebehu nehody alebo havárie na jadrových zariadeniach a pri preprave rádioaktívnych materiálov ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-30.odsek-4] Finančné krytie zodpovednosti za jadrovú škodu
+  (4) Z krytia zodpovednosti za jadrovú škodu sú vyňaté jadrové udalosti spôsobené malými množstvami jadrových materiálov a rádioaktívnych odpadov, pri ktorých sa nepredpokladá spôsobenie vzniku jadrovej škody. Podrobnosti o maximálnych limitách takýchto množstiev ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Predmet úpravy
+    Vyhláška ustanovuje podrobnosti o požiadavkách na rozsah, obsah, hierarchiu, štruktúru a preskúmavanie systému manažérstva kvality žiadateľa o povolenie a držiteľa povolenia, ako aj podrobnosti o požiadavkách na rozsah, obsah, hierarchiu a štruktúru jeho dokumentácie, podrobnosti o požiadavkách na zabezpečenie kvality jadrových zariadení, podrobnosti o požiadavkách na zabezpečenie kvality vybraných zariadení a podrobnosti o rozsahu ich schvaľovania.
+  § 2
+  Vymedzenie niektorých pojmov
+    (1) Dokumentácia systému manažérstva kvality je súbor dokumentov, záznamov a informácií, bez ohľadu na médium, na ktorom sa nachádzajú, ktoré definujú základné požiadavky, určujú zodpovednosti, postupy a kritériá tak, aby bola dosiahnutá požadovaná kvalita procesov, zaznamenávajú dosiahnutú úroveň kvality a poskytujú dôkaz o vykonaných činnostiach.
+    (2) Nezávislé hodnotenie systému manažérstva kvality je činnosť vykonávaná formou auditov alebo dozorných činností s cieľom stanoviť úroveň plnenia požiadaviek, vyhodnotiť jeho efektívnosť a identifikáciu príležitostí na zlepšovanie. Nezávislé hodnotenie môže vykonávať žiadateľ o povolenie alebo držiteľ povolenia, dozorný orgán alebo nezávislá externá osoba akreditovaná podľa zásad uvedených v osobitnom predpise1) v oblasti systémov manažérstva kvality.2)
+    (3) Kvalifikácia je potvrdenie, že vybrané zariadenia sú schopné splniť počas svojej projektovej prevádzkovej životnosti požiadavky na vykonávanie ich funkcií z pohľadu jadrovej bezpečnosti pri zohľadnení vplyvu okolitých podmienok v čase ich použitia, pričom okolité podmienky musia zahŕňať očakávané zmeny v prevádzke so zreteľom na ich starnutie, opotrebovanie a vplyv udalostí.
+    (4) Odstupňovaný prístup je odstupňovanie požiadaviek na procesy, činnosti, dokumentáciu systému manažérstva kvality, na zabezpečovanie kvality jadrového zariadenia, na kvalitu jadrového zariadenia, na zabezpečovanie kvality vybraných zariadení, na kvalitu vybraných zariadení, nakladanie s jadrovými materiálmi, s rádioaktívnymi odpadmi, s vyhoretým jadrovým palivom, na personál a na zdroje podľa ich
+      a) dôležitosti a zložitosti každej činnosti a jej produktov,
+      b) veľkosti rizika a možných následkov spojených s jednotlivými činnosťami a produktmi,
+      c) možných následkov v prípade, že daná činnosť bude vykonaná nesprávne, alebo ak produkt zlyhá.
+    (5) Preskúmanie vrcholovým manažmentom3) je pravidelné a systematické vyhodnocovanie systému manažérstva kvality na účel identifikácie jeho vhodnosti, primeranosti, efektívnosti, účinnosti a prijímanie nápravných opatrení vo vzťahu k politikám a cieľom držiteľa povolenia.
+    (6) Procesný prístup je systematická identifikácia a riadenie procesov využívaných žiadateľom o povolenie alebo držiteľom povolenia a identifikácia interakcií medzi týmito procesmi.
+    (7) Riadenie dokumentácie systému manažérstva kvality je proces, ktorý vyžaduje, aby na všetkých pracovných miestach žiadateľa o povolenie alebo držiteľa povolenia boli k dispozícii platné a čitateľné vydania potrebnej dokumentácie, aby dokumentácia systému manažérstva kvality spĺňala požiadavky na obsah a formu, aby zamestnanci a dodávatelia žiadateľa o povolenie alebo držiteľa povolenia boli s dokumentáciou preukázateľne oboznámení a aby sa zabránilo použitiu neplatných alebo neaktuálnych dokumentov.
+    (8) Samohodnotenie3) je pravidelné a systematické preskúmanie procesov a ich výsledkov žiadateľa o povolenie alebo držiteľa povolenia v porovnaní s požiadavkami systému manažérstva kvality. Samohodnotenie je vykonávané na všetkých úrovniach manažmentu žiadateľa o povolenie alebo držiteľa povolenia s cieľom zabezpečiť sústavné zlepšovanie.
+    (9) Špecifická kontrola4) sú skúšky vykonávané u výrobcu podľa príslušnej špecifikácie výrobku na výrobkoch určených na dodávanie alebo na vzorkách odobratých z týchto výrobkov na zistenie, či výrobky zodpovedajú vlastnostiam uvedeným v požiadavkách na kvalitu alebo v technickej dokumentácii príslušného vybraného zariadenia.
+    (10) Trvalé zlepšovanie systému manažérstva kvality je proces zlepšovania merateľných ukazovateľov alebo hodnotiteľných ukazovateľov založených na politike kvality a cieľoch kvality žiadateľa o povolenie alebo držiteľa povolenia prostredníctvom výsledkov auditu, analýzy údajov, nápravných a preventívnych činností a preskúmania vrcholovým manažmentom.
+    (11) Typová skúška je overenie schopnosti vybraného zariadenia daného typu spĺňať špecifikované požiadavky podrobením reprezentatívneho kusu alebo niekoľkých kusov tohto typu pôsobeniu príslušnej množiny fyzikálnych podmienok, chemických podmienok, podmienok okolitého prostredia a prevádzkových alebo havarijných podmienok.
+    (12) Zabezpečovanie kvality3) je časť systému manažérstva kvality zameraná na poskytovanie dôvery, že sa splnia požiadavky na kvalitu. V oblasti využívania jadrovej energie má zabezpečovanie kvality priamy vplyv na zabezpečovanie jadrovej bezpečnosti.
+  § 3
+  Systém manažérstva kvality
+    (1) Systém manažérstva kvality žiadateľa o povolenie a držiteľa povolenia musí byť vytvorený, udržiavaný a trvale zlepšovaný.
+    (2) Systém manažérstva kvality je založený na
+      a) zavádzaní a uplatňovaní systému manažérstva kvality na základe riadenia procesov prebiehajúcich u žiadateľa o povolenie a držiteľa povolenia,
+      b) systematickom, objektívnom a pravidelnom hodnotení systému manažérstva kvality a jeho trvalom zlepšovaní na základe dosahovaných výsledkov,
+      c) aktívnom prístupe všetkých zamestnancov žiadateľa o povolenie alebo držiteľa povolenia a ich pochopení a osvojení si záväzkov, politík a cieľov vedenia,
+      d) informovanosti všetkých zamestnancov žiadateľa o povolenie alebo držiteľa povolenia o systéme manažérstva kvality a o ich podpore, zapojení a aktívnej účasti v ňom,
+      e) aktívnom prístupe žiadateľa o povolenie alebo držiteľa povolenia k informovaniu verejnosti a ďalších zainteresovaných osôb o svojom správaní a otvorenom dialógu medzi nimi.
+    (3) Systém manažérstva kvality žiadateľa o povolenie alebo držiteľa povolenia zahŕňa opis systému riadenia vrátane politiky kvality, cieľov kvality a záväzku manažmentu, organizačnú štruktúru, zodpovednosti a právomoci zamestnancov na všetkých úrovniach riadenia, procesy systému manažérstva kvality, ich opis, vzájomné väzby, meranie, analýzu a zlepšovanie, dokumentáciu systému manažérstva kvality a zdroje na zabezpečovanie kvality vrátane ľudských zdrojov.
+    (4) Žiadateľ o povolenie alebo držiteľ povolenia musí v rámci systému manažérstva kvality určiť osobu z vrcholového manažmentu zodpovednú za zabezpečenie efektívneho fungovania systému manažérstva kvality a musí určiť jej povinnosti a právomoci pri riadení systému manažérstva kvality.
+    (5) Žiadateľ o povolenie alebo držiteľ povolenia musí v rámci systému manažérstva kvality zaviesť pravidelné preskúmanie a hodnotenie efektívnosti3) vlastného systému manažérstva kvality manažmentom vrátane hodnotenia z hľadiska jadrovej bezpečnosti na základe merateľných cieľov kvality stanovených v súlade s politikou kvality s cieľom dosahovať trvalé zlepšovanie systému manažérstva kvality. Toto preskúmanie sa musí zdokumentovať.
+    (6) Žiadateľ o povolenie alebo držiteľ povolenia musí priebežne zavádzať do praxe výsledky vyplývajúce z pravidelného preskúmavania a hodnotenia systému manažérstva kvality.
+    (7) Žiadateľ o povolenie alebo držiteľ povolenia musí aplikovať požiadavky systému manažérstva kvality odstupňovaným prístupom na všetkých úrovniach systému manažérstva kvality v súlade s aktuálnym stavom jadrového zariadenia na účel zvyšovania kultúry bezpečnosti a priradenia potrebných zdrojov.
+    (8) Žiadateľ o povolenie alebo držiteľ povolenia musí v rámci systému manažérstva kvality zaviesť
+      a) procesný prístup s dôrazom na procesy, ktoré môžu ovplyvniť bezpečnosť jadrového zariadenia,
+      b) merateľné ukazovatele alebo hodnotiteľné ukazovatele výkonnosti procesov a hodnotenia kultúry bezpečnosti,
+      c) pravidelné vyhodnocovanie tendencie vývoja procesov.
+    (9) Žiadateľ o povolenie alebo držiteľ povolenia musí mať v dokumentácii systému manažérstva kvality určené zodpovednosti a právomoci svojich zamestnancov na všetkých úrovniach riadenia s dôrazom na pracovné funkcie s priamym vplyvom na jadrovú bezpečnosť a s vplyvom na jadrovú bezpečnosť.
+    (10) Žiadateľ o povolenie alebo držiteľ povolenia musí mať dokumentovanú a jasne zdôvodnenú organizačnú štruktúru.
+    (11) Žiadateľ o povolenie alebo držiteľ povolenia musí systematicky analyzovať, dokumentovať a zabezpečiť potrebný počet svojich zamestnancov s potrebnými kompetenciami a právomocami nevyhnutných na zabezpečenie jadrovej bezpečnosti a manažérstva kvality.
+    (12) Požiadavky na systém manažérstva kvality žiadateľa o povolenie a držiteľa povolenia sú uvedené v prílohe č. 1.
+  § 4
+  Dokumentácia systému manažérstva kvality
+    (1) Dokumentácia systému manažérstva kvality žiadateľa o povolenie alebo držiteľa povolenia opisuje najmä:
+      a) systém vnútorného riadenia so zreteľom na zabezpečovanie kvality,
+      b) implementáciu politiky zameranej na kvalitu, bezpečnosť a odbornú prípravu zamestnancov,
+      c) monitorovanie dodržiavania jadrovej bezpečnosti.
+    (2) Dokumentácia systému manažérstva kvality obsahuje
+      a) politiku kvality a ciele kvality,
+      b) politiku bezpečnosti a bezpečnostné ciele,
+      c) príručku kvality,
+      d) organizačnú štruktúru a jej opis,
+      e) dokumentované predpisy, programy, postupy a záznamy,
+      f) požiadavky na zabezpečovanie kvality jadrového zariadenia,
+      g) požiadavky na kvalitu jadrového zariadenia,
+      h) kategorizáciu vybraných zariadení do bezpečnostných tried alebo zoznam vybraných zariadení,
+      i) požiadavky na zabezpečovanie kvality vybraných zariadení,
+      j) požiadavky na kvalitu vybraných zariadení.
+    (3) Dokumentácia systému manažérstva kvality žiadateľa o povolenie podľa § 5 ods. 3 písm. a) až d), f) a g) zákona musí obsahovať dokumentáciu podľa odseku 2 písm. a) až h).
+    (4) Dokumentácia systému manažérstva kvality držiteľa povolenia podľa § 5 ods. 3 písm. a) až d), f) a g) zákona musí obsahovať dokumentáciu podľa odseku 2 písm. a) až g), a ak sú súčasťou predmetného jadrového zariadenia vybrané zariadenia, aj dokumentáciu podľa odseku 2 písm. h) až j).
+    (5) Dokumentácia systému manažérstva kvality žiadateľa o povolenie alebo držiteľa povolenia podľa § 5 ods. 3 písm. e) zákona musí obsahovať dokumentáciu podľa odseku 2 písm. a) až g).
+    (6) Dokumentácia systému manažérstva kvality žiadateľa o povolenie alebo držiteľa povolenia podľa § 5 ods. 3 písm. j) zákona musí obsahovať dokumentáciu podľa odseku 2 písm. a), c), e), a ak sú pri preprave použité vybrané zariadenia, aj dokumentáciu podľa odseku 2 písm. h) až j).
+    (7) Dokumentácia systému manažérstva kvality žiadateľa o povolenie alebo držiteľa povolenia podľa § 5 ods. 3 písm. k) zákona musí obsahovať dokumentáciu podľa odseku 2 písm. a) až e).
+    (8) Požiadavky na dokumentáciu systému manažérstva kvality žiadateľa o povolenie a držiteľa povolenia sú uvedené v prílohe č. 2.
+    (9) Žiadateľ o povolenie alebo držiteľ povolenia musí vypracovať a udržiavať príručku kvality, ktorá opisuje jeho systém manažérstva kvality, vo väzbe na procesy, ktoré v ňom prebiehajú. Požiadavky na obsah príručky kvality sú uvedené v prílohe č. 2 časť C.
+    (10) Okrem plnenia povinnosti uvedenej v § 10 ods. 1 písm. b) zákona žiadateľ o povolenie alebo držiteľ povolenia musí dodržiavať aj požiadavky stanovené v nadväzujúcej platnej dokumentácii systému manažérstva kvality.
+    (11) Dokumentácia systému manažérstva kvality musí byť držiteľom povolenia pravidelne preskúmavaná a aktualizovaná podľa skutočného stavu systému manažérstva kvality žiadateľa o povolenie alebo držiteľa povolenia a stavu jadrového zariadenia. Preskúmavanie aktuálnosti dokumentácie systému manažérstva kvality sa musí vykonať najmenej jedenkrát za tri roky. Ak z tohto preskúmania vznikne potreba aktualizácie dokumentácie, ktorú úrad neschvaľuje alebo neposudzuje, držiteľ povolenia musí vykonať jej revíziu do troch mesiacov od preskúmania.
+    (12) Všetky činnosti, ktoré majú vplyv na kvalitu jadrových zariadení alebo na kvalitu vybraných zariadení, sa vykonávajú podľa dokumentácie systému manažérstva kvality schválenej pred výkonom týchto činností.
+    (13) Rozsah úradom schvaľovanej dokumentácie systému manažérstva kvality podľa § 4 ods. 2 písm. a) druhého bodu zákona je ustanovený v prílohe č. 3.
+  § 5
+  Požiadavky na zabezpečovanie kvality jadrového zariadenia
+    (1) Požiadavky na zabezpečovanie kvality jadrového zariadenia sú obsiahnuté v programoch zabezpečovania kvality pre konkrétne jadrové zariadenie alebo skupinu jadrových zariadení.
+    (2) Programy zabezpečovania kvality jadrového zariadenia sa delia na
+      a) zadávací program zabezpečovania kvality jadrového zariadenia (ďalej len „zadávací program“), v ktorom sú rozpracované základné požiadavky na zabezpečovanie kvality pre všetky etapy existencie jadrového zariadenia,
+      b) etapový program zabezpečovania kvality jadrového zariadenia (ďalej len „etapový program“), v ktorom sú rozpracované požiadavky na zabezpečovanie kvality pre konkrétnu etapu existencie jadrového zariadenia.
+    (3) Etapy existencie jadrového zariadenia na účely odseku 2 sú:
+      a) projektovanie,
+      b) výstavba,
+      c) uvádzanie do prevádzky,
+      d) prevádzka,
+      e) jednotlivé etapy vyraďovania,
+      f) uzatvorenie úložiska.
+    (4) Požiadavky na obsah zadávacieho programu a etapového programu sú uvedené v prílohe č. 4.
+    (5) Zadávací program zabezpečovania kvality jadrového zariadenia je platný od jeho schválenia do doby vyňatia jadrového zariadenia z pôsobnosti zákona. Etapové programy zabezpečovania kvality sú platné od ich schválenia do skončenia etapy existencie jadrového zariadenia, pre ktorú boli vypracované.
+    (6) Programy zabezpečovania kvality jadrového zariadenia sa vo všetkých etapách jeho existencie musia pravidelne aktualizovať v súlade so skutočným stavom a etapou jeho existencie. Aktualizácia sa musí vykonať najneskôr súčasne k termínu komplexného a systematického hodnotenia jadrovej bezpečnosti podľa § 23 ods. 2 písm. e) a f) zákona. Aktualizované programy zabezpečovania kvality musia byť predložené na opätovné schválenie úradu v súlade s požiadavkami podľa § 9.
+  § 6
+  Požiadavky na zabezpečovanie kvality vybraných zariadení
+    (1) Požiadavky na zabezpečovanie kvality vybraných zariadení sú ustanovené v plánoch kvality vybraných zariadení (ďalej len „plány kvality“), ktoré
+      a) rozpracúvajú zásady zabezpečovania kvality vybraných zariadení ustanovené v programoch zabezpečovania kvality jadrového zariadenia,
+      b) sú platné od ich schválenia do skončenia životnosti vybraných zariadení, pre ktoré boli vypracované,
+      c) sa vypracúvajú pre každé vybrané zariadenie zaradené do bezpečnostných tried I, II a III,
+      d) sa pre vybrané zariadenia rovnakého druhu, konštrukcie a rozmeru zaradené do bezpečnostnej triedy I môžu vypracovať ako združené plány kvality,
+      e) sa pre vybrané zariadenia rovnakého druhu a typorozmeru zaradené do bezpečnostnej triedy II môžu vypracovať ako združené plány kvality,
+      f) sa pre vybrané zariadenia rovnakého druhu zaradené do bezpečnostnej triedy III môžu vypracovať ako združené plány kvality,
+      g) sa vypracúvajú samostatne pre každý systém kontroly a riadenia vrátane jeho softvérového vybavenia zahrnujúci snímače, zariadenia na prenos a spracovanie signálov a zariadenia na výstupy na akčné orgány,
+      h) sú v prípade združených plánov kvality vypracované len pre vybrané zariadenia zaradené do rovnakej bezpečnostnej triedy.
+    (2) Plány kvality sa spravidla vypracúvajú v dvoch etapách:
+      a) pred výberom dodávateľa vybraného zariadenia (ďalej len „plán kvality pre prvú etapu“),
+      b) pred začatím výroby vybraného zariadenia, v prípade potrubných trás pred začatím ich montáže (ďalej len „plán kvality pre druhú etapu“).
+    (3) Pre vybrané zariadenia zaradené do bezpečnostnej triedy IV sa plány kvality nevypracúvajú. Pre vybrané zariadenia zaradené do bezpečnostnej triedy IV sa vypracúvajú analýzy ich možného vplyvu na vybrané zariadenia zaradené do vyšších bezpečnostných tried (ďalej len „analýzy vplyvu“).
+    (4) Za vypracovanie plánov kvality a analýz vplyvu je zodpovedný žiadateľ o povolenie alebo držiteľ povolenia.
+    (5) Žiadateľ o povolenie alebo držiteľ povolenia predkladá úradu na schválenie pred výberom dodávateľa vybraných zariadení zaradených do bezpečnostných tried I až III plány kvality pre prvú etapu.
+    (6) Žiadateľ o povolenie alebo držiteľ povolenia predkladá úradu na schválenie pred začatím výroby vybraných zariadení zaradených do bezpečnostných tried I až III plány kvality pre druhú etapu.
+    (7) Žiadateľ o povolenie alebo držiteľ povolenia predkladá úradu na schválenie dokumentáciu podľa odsekov 5 a 6 v listinnej forme v jednom vyhotovení a zároveň v elektronickej forme na prenosnom médiu.
+    (8) Požiadavky na obsah plánov kvality a na analýzy vplyvu sú uvedené v prílohe č. 5.
+  § 7
+  Požiadavky na kvalitu jadrových zariadení
+    (1) Rozsah predkladaných požiadaviek na kvalitu jadrových zariadení je uvedený v prílohe č. 6.
+    (2) Dosiahnutý stav kvality jadrového zariadenia, jeho zmeny a vývoj vo vzťahu na jadrovú bezpečnosť sú opísané v správe zo systematického komplexného hodnotenia jadrovej bezpečnosti podľa § 23 ods. 2 písm. e) zákona.
+  § 8
+  Požiadavky na kvalitu vybraných zariadení
+    (1) Požiadavky na kvalitu vybraných zariadení obsahujú
+      a) výpočty a výsledky výpočtov na preukázanie odolnosti vybraného zariadenia proti seizmicite a účinkom prostredia pri všetkých skúšobných, prevádzkových a projektom uvažovaných havarijných podmienkach,
+      b) zaradenie do bezpečnostnej triedy,
+      c) požiadavky na kvalitu vybraných zariadení uvedené v prílohe č. 7.
+    (2) Požiadavky na kvalitu vybraných zariadení zaradených do bezpečnostných tried I až III žiadateľ o povolenia alebo držiteľ povolenia predkladá úradu na schválenie pred začatím výroby vybraných zariadení, v prípade potrubných trás pred začatím ich montáže, v listinnej forme v jednom vyhotovení a zároveň v elektronickej forme na prenosnom médiu.
+    (3) Vybrané zariadenia musia byť kvalifikované na ich požadovanú funkčnú spôsobilosť a predpokladané účinky prostredia na projektom uvažované podmienky vrátane seizmickej odolnosti počas uvádzania do prevádzky, prevádzky, vyraďovania, uzatvárania úložiska a počas havárií. Metóda kvalifikácie je primeraná zaradeniu vybraného zariadenia do bezpečnostnej triedy.
+    (4) Pre vybrané zariadenia zaradené do bezpečnostných tried I a II, okrem systémov kontroly a riadenia, stavebných objektov, tlakových nádob a potrubných trás vrátane ich statických podpôr a závesov, sa pri ich kvalifikácii použije metóda – typová skúška.
+    (5) Pre systémy kontroly a riadenia klasifikované ako vybrané zariadenia zaradené do bezpečnostnej triedy II sa pri ich kvalifikácii môžu použiť nasledujúce metódy, pričom sa povinne, na základe možnej realizovateľnosti, použije už uvedená metóda
+      a) typová skúška,
+      b) prevádzková skúsenosť,
+      c) deterministická analýza.
+    (6) Pre systémy kontroly a riadenia klasifikované ako vybrané zariadenia zaradené do bezpečnostnej triedy III sa pri ich kvalifikácii môžu použiť nasledujúce metódy:
+      a) typová skúška,
+      b) prevádzková skúsenosť,
+      c) analýza,
+      d) kombinácia spôsobov uvedených v písmenách a) až c).
+    (7) Pre systémy kontroly a riadenia klasifikované ako vybrané zariadenia zaradené do bezpečnostnej triedy IV, ktoré môžu ovplyvniť zariadenia uvedené v odsekoch 5 a 6, sa pri ich kvalifikácii postupuje podľa odseku 6.
+    (8) Pre systémy kontroly a riadenia klasifikované ako vybrané zariadenia zaradené do bezpečnostnej triedy IV, ktoré nemôžu ovplyvniť zariadenia uvedené v odseku 5 a 6, sa akceptuje kvalifikácia na úrovni komerčného priemyselného štandardu.
+    (9) Pre vybrané zariadenia typu stavebných objektov, veľkorozmerných tlakových nádob a potrubných trás vrátane ich statických podpôr a závesov, zaradených do bezpečnostných tried I a II, sa pri ich kvalifikácii použije metóda – výpočtová analýza.
+    (10) Pre vybrané zariadenia typu ostatných tlakových nádob vrátane ich statických podpôr a závesov, zaradených do bezpečnostných tried I a II, sa pri ich kvalifikácii použijú metódy – výpočtová analýza a typová skúška.
+    (11) Pre vybrané zariadenia zaradené do bezpečnostných tried III a IV, okrem systémov kontroly a riadenia, sa pri ich kvalifikácii môžu použiť nasledujúce metódy:
+      a) typová skúška,
+      b) prevádzková skúsenosť,
+      c) analýza,
+      d) výpočtová analýza,
+      e) kombinácia metód podľa písmena a) až d).
+    (12) Kvalita a vlastnosti materiálu hutníckych výrobkov a prídavných materiálov na zváranie použitých na výrobu vybraných zariadení zaradených do bezpečnostných tried I a II sa preukazuje dokumentom kontroly vydanom na základe špecifickej kontroly s uvedenými výsledkami skúšok, v ktorom oprávnený zástupca kontroly nezávislý od výrobného útvaru výrobcu a oprávnený zástupca kontroly odberateľa alebo inšpektor ustanovený v úradných predpisoch potvrdzuje, že dodávané výrobky spĺňajú požiadavky uvedené v úradom schválených požiadavkách na kvalitu daného vybraného zariadenia. Výrobca vybraného zariadenie môže do dokumentu kontroly prevziať výsledky skúšok, ktorými sa na základe špecifickej kontroly skúšali ním použité vstupné materiály za predpokladu, že použil proces zabezpečujúci spätnú sledovateľnosť a môže príslušný dokument predložiť.
+    (13) Kvalita a vlastnosti materiálu hutníckych výrobkov a prídavných materiálov na zváranie použitých na výrobu vybraných zariadení zaradených do bezpečnostnej triedy III sa preukazuje dokumentom kontroly vydanom na základe špecifickej kontroly s uvedenými výsledkami skúšok, v ktorom oprávnený zástupca kontroly nezávislý od výrobného útvaru výrobcu potvrdzuje, že dodávané výrobky spĺňajú požiadavky uvedené v úradom schválených požiadavkách na kvalitu daného vybraného zariadenia. Výrobca vybraného zariadenia môže do dokumentu kontroly prevziať výsledky skúšok, ktorými sa na základe špecifickej kontroly skúšali ním použité vstupné materiály za predpokladu, že použil proces zabezpečujúci spätnú sledovateľnosť a môže príslušný dokument predložiť.
+    (14) Kvalita a vlastnosti materiálu hutníckych výrobkov a prídavných materiálov na zváranie použitých na výrobu vybraných zariadení zaradených do bezpečnostnej triedy IV sa preukazuje dokumentom kontroly vydanom na základe špecifickej kontroly s uvedenými výsledkami skúšok, v ktorom oprávnený zástupca kontroly nezávislý od výrobného útvaru výrobcu potvrdzuje, že dodávané výrobky spĺňajú požiadavky uvedené v technickej dokumentácii daného vybraného zariadenia. Výrobca vybraného zariadenia môže do dokumentu kontroly prevziať výsledky skúšok, ktorými sa na základe špecifickej kontroly skúšali ním použité vstupné materiály za predpokladu, že použil proces zabezpečujúci spätnú sledovateľnosť a môže príslušný dokument predložiť.
+    (15) Splnenie požiadaviek na kvalitu vybraných zariadení sa dokumentuje v sprievodnej technickej dokumentácii.
+    (16) Požiadavky na sprievodnú technickú dokumentáciu vybraných zariadení sú uvedené v prílohe č. 8.
+    (17) Žiadateľ o povolenie alebo držiteľ povolenia skontroluje zhodu vybraného zariadenia s požiadavkami na kvalitu vybraného zariadenia a sprievodnou technickou dokumentáciou pri jeho dodaní na stavenisko a vyhotoví o tom záznam.
+    (18) Žiadateľ o povolenie alebo držiteľ povolenia skontroluje zhodu vybraného zariadenia s požiadavkami na kvalitu vybraného zariadenia a sprievodnou technickou dokumentáciou, plánmi kvality, zhodu sprievodnej technickej dokumentácie s prílohou č. 8 po ukončení montáže vybraných zariadení do ucelených systémov alebo ich častí (ďalej len „pomontážne skúšky“) a vyhotoví o tom záznam.
+    (19) V súlade s § 10 ods. 1 písm. f) zákona držiteľ povolenia oznamuje úradu termín vykonania pomontážnych skúšok najmenej desať dní vopred.
+  § 9
+  Riadenie zmien v systéme manažérstva kvality
+    (1) Zmeny podľa § 2 písm. v) zákona musia byť vopred zdôvodnené, starostlivo naplánované a po ich zavedení vyhodnotené.
+    (2) Zmeny podľa § 2 písm. v) a w) zákona sa vykonávajú podľa zásad a požiadaviek platných pre pôvodné zariadenie alebo dokumentáciu. Uplatnenie odchýlok od pôvodných projektových požiadaviek alebo zavedenie nových požiadaviek je potrebné zdôvodniť a dokladovať ich akceptovateľnosť príslušnými analýzami.
+    (3) Súčasne so zmenou podľa § 2 písm. v) zákona žiadateľ o povolenie alebo držiteľ povolenia predkladá
+      a) analýzu príčin navrhovanej zmeny s odôvodnením cieľa zmeny,
+      b) hodnotenie vplyvu zmeny na jadrovú bezpečnosť,
+      c) návrh opatrení na vylúčenie možných negatívnych vplyvov nového zariadenia na existujúce zariadenia pri jeho montáži, kontrolách, skúškach, údržbe a prevádzke,
+      d) návrh opatrení na vylúčenie možných negatívnych vplyvov zmeny vrátane jej začlenenia do dokumentácie systému manažérstva kvality alebo odbornej prípravy zamestnancov,
+      e) zoznam dokumentácie systému manažérstva kvality, ktorej sa zmena dotkne, a zmenenú dokumentáciu systému manažérstva kvality, ak podlieha schvaľovaniu úradu alebo ak si ju úrad vyžiada na nahliadnutie,
+      f) hodnotenie bezpečnosti navrhovanej zmeny spracované nezávislou osobou metódou analýzy rizík,
+      g) posúdenie návrhu na zmenu osobou, ktorá vyhotovila pôvodný projekt, alebo inou kvalifikovanou osobou.
+    (4) Súčasne so zmenou podľa § 2 písm. w) zákona žiadateľ o povolenie alebo držiteľ povolenia predkladá
+      a) hodnotenie vplyvu zmeny na jadrovú bezpečnosť,
+      b) analýzu príčin navrhovanej zmeny s odôvodnením cieľa zmeny,
+      c) návrh opatrení na vylúčenie možných negatívnych vplyvov zmeny na existujúce zariadenia vrátane jej začlenenia do dokumentácie systému manažérstva kvality alebo odbornej prípravy zamestnancov, ak sú potrebné,
+      d) zoznam dokumentácie systému manažérstva kvality, ktorej sa zmena dotkne, a zmenenú dokumentáciu systému manažérstva kvality, ak podlieha schvaľovaniu úradu alebo ak si ju úrad vyžiada na nahliadnutie.
+    (5) Žiadateľ o povolenie alebo držiteľ povolenia predkladá úradu dokumentáciu zmeny na schválenie alebo oznámenie podľa § 2 písm. v) a w) zákona v listinnej forme v jednom vyhotovení a zároveň v elektronickej forme na prenosnom médiu.
+    (6) Po zavedení zmeny musí žiadateľ o povolenie alebo držiteľ povolenia v ním určenom časovom intervale vyhodnotiť efektívnosť zavedenia zmeny vrátane jej prínosov alebo negatívnych vplyvov.
+  § 10
+  Prechodné ustanovenie
+    Požiadavky na zabezpečovanie kvality vybraných zariadení podľa § 6 a požiadavky na kvalitu vybraných zariadení podľa § 8 sa v prípade jadrových zariadení, ktoré sú ku dňu nadobudnutia účinnosti tejto vyhlášky vo výstavbe, riadia doterajším predpisom do 31. decembra 2014.
+  § 11
+  Zrušovacie ustanovenie
+    Zrušuje sa vyhláška Úradu jadrového dozoru Slovenskej republiky č. 56/2006 Z. z., ktorou sa ustanovujú podrobnosti o požiadavkách na dokumentáciu systému kvality držiteľa povolenia, ako aj podrobnosti o požiadavkách na kvalitu jadrových zariadení, podrobnosti o požiadavkách na kvalitu vybraných zariadení a podrobnosti o rozsahu ich schvaľovania.
+  § 12
+    Táto vyhláška bola prijatá v súlade s právne záväzným aktom Európskej únie v oblasti technických noriem a technických predpisov.5)
+  § 13
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. januára 2012.
+  Príloha č. 1 k vyhláške č. 431/2011 Z. z.
+      Systém manažérstva kvality žiadateľa o povolenie a držiteľa povolenia musí zahŕňať
+      a) zabezpečovanie kvality, procesný prístup, odstupňovaný prístup a dokumentáciu systému manažérstva kvality podľa požiadaviek tejto vyhlášky tak, aby systém manažérstva kvality umožňoval dosiahnutie stanovených cieľov a požadovanej úrovne jadrovej bezpečnosti a radiačnej ochrany účinným a efektívnym spôsobom,
+      b) opis systému riadenia v súvislosti so zabezpečovaním kvality vrátane zámerov, cieľov a strategických rozhodnutí tak, aby bolo zabezpečené riadenie ich vplyvu na jadrovú bezpečnosť,
+      c) dokumentovanú politiku kvality, ktorá obsahuje
+        1. písomný záväzok vrcholového manažmentu prednostne dosiahnuť, udržiavať a neustále rozvíjať vysokú úroveň jadrovej bezpečnosti a radiačnej ochrany,
+        2. písomný záväzok manažmentu na všetkých úrovniach riadenia o vytvorení, zavedení, hodnotení a trvalom zlepšovaní systému manažérstva kvality,
+      d) dokumentovanú politiku bezpečnosti vrátane požiadaviek na plnenie a monitorovanie bezpečnostných cieľov,
+      e) zavedenie politiky kvality vrátane politiky bezpečnosti v praxi a jej oznámenie všetkým zamestnancom tak, aby bola správne pochopená a uplatnená,
+      f) merateľné ciele v súlade s politikou kvality a vyhodnocovanie plnenia týchto cieľov,
+      g) použitie odstupňovaného prístupu pri stanovovaní požiadaviek na zabezpečovanie kvality a požiadaviek na kvalitu,
+      h) príručku kvality a jej pravidelné preskúmavanie,
+      i) pravidelné preskúmavanie a hodnotenie politiky kvality, politiky bezpečnosti, politiky odbornej prípravy a všetkých ich súčastí vrátane politiky bezpečnosti a cieľov kvality, pričom toto hodnotenie sa musí vykonávať v stanovených intervaloch, častejšie, ako je vykonávané, pravidelné komplexné a systematické hodnotenie jadrovej bezpečnosti podľa § 23 ods. 2 písm. e) a f) zákona,
+      j) pravidelné preskúmanie a hodnotenie systému manažérstva kvality manažmentom na základe auditov, merania procesov, preventívnych opatrení, nápravných opatrení a spätnej väzby vrátane hodnotenia systému manažérstva kvality z hľadiska jadrovej bezpečnosti,
+      k) pravidelné nezávislé hodnotenie systému manažérstva kvality a jeho procesov vykonávaných organizačnou jednotkou nezávislou od hodnotených oblastí alebo nezávislou externou osobou podľa § 2 ods. 2, pričom musia mať zabezpečenú náležitú právomoc a kompetencie na výkon tohto hodnotenia,
+      l) samohodnotenie činností, prác a procesov manažmentom alebo zamestnancami, ktorí za ne zodpovedajú,
+      m) priebežnú implementáciu výsledkov vyplývajúcich z hodnotení vykonaných podľa písmen f) až l),
+      n) riadenie zmien podľa § 2 písm. v) alebo w) zákona vrátane stanovenia požiadaviek na tento proces, ich evidencie, rozdelenia na dočasné a trvalé, identifikácie, preskúmania, stanovenia významnosti, určenia vplyvov a rizík, potvrdenia primeranosti, vyhodnotenia po ich realizácii, pre dočasné zmeny na technologických zariadeniach alebo vybraných zariadeniach aj ich zoznam, aktuálny stav, termín platnosti, záznamy, podľa ktorých boli schválené alebo povolené, a označenie samotného zariadenia a jeho ovládacích prvkov,
+      o) politiku odbornej prípravy vyjadrujúcej záväzok vrcholového manažmentu prednostne zabezpečiť požadovaný počet odborne spôsobilých zamestnancov a osobitne odborne spôsobilých zamestnancov podľa § 24 ods. 2 a 3 zákona a podľa osobitného predpisu,6)
+      p) stanovenie zodpovedností a právomocí zamestnancov, ich funkčné povinnosti a oprávnenia vrátane opisu organizačnej štruktúry obsahujúcom stanovenie vplyvu konkrétnej pracovnej funkcie na jadrovú bezpečnosť podľa osobitného predpisu6) vrátane zodpovednosti za zabezpečovanie kvality a riadenie systému manažérstva kvality,
+      q) požiadavky na ľudské zdroje, na postup pri nábore, výbere a obsadzovaní pracovných funkcií s priamym vplyvom na jadrovú bezpečnosť a s vplyvom na jadrovú bezpečnosť, kvalifikáciu a udržiavanie kompetencií zamestnancov s dôrazom na schopnosť zabezpečiť vysokú úroveň kultúry bezpečnosti, na evidenciu a záznamy o výstupoch odbornej prípravy zamestnancov,
+      r) požiadavky na zaistenie a dostupnosť finančných, materiálnych, technických a personálnych zdrojov, vybavenie zamestnancov, pracovné priestory, pracovné a technologické zariadenia, jadrovú bezpečnosť, fyzickú ochranu, havarijnú pripravenosť, dopravu, komunikáciu, hardvér a softvér,
+      s) jeho identifikované a primerane dokumentované procesy a ich interakcie vrátane procesov vykonávaných externými osobami,
+      t) požiadavky na procesy vrátane kritérií a metód ich monitorovania a merania, trvalého zlepšovania, zabezpečenie dostupnosti zdrojov a informácií, implementáciu potrebných nápravných opatrení,
+      u) požiadavky súvisiace s procesmi zahŕňajúcimi plánovanie, návrhy, overovanie, realizáciu, výrobu, prevádzku, poskytovanie služieb, kontroly, skúšky, údržbu a opravy vrátane požiadaviek na havarijnú pripravenosť, fyzickú ochranu, jadrovú bezpečnosť a radiačnú ochranu, kultúru bezpečnosti, projektové zmeny a modifikácie, vybrané zariadenia a plány kvality vybraných zariadení,
+      v) havarijnú pripravenosť vrátane požiadaviek na zisťovanie možností vzniku havárií a havarijných situácií, postupov havarijnej pripravenosti a požiadavky na pravidelné precvičovanie týchto postupov,
+      w) riadenie jeho dokumentácie a jej zmien vrátane riadenia externých dokumentov a pravidiel oboznamovania zamestnancov s touto dokumentáciou,
+      x) riadenie a uchovávanie záznamov vznikajúcich pri jeho procesoch, ako aj spôsob ich preukazovania úradu,
+      y) hodnotenie a kritériá výberu dodávateľov vrátane vedenia záznamov o dodávateľoch,
+      z) požiadavky na obstarávanie a nakupovanie tovarov a služieb vrátane požiadaviek na vstupné kontroly nakupovaných produktov,
+      aa) požiadavky na systémy manažérstva kvality dodávateľov tovarov a služieb, ktoré majú alebo môžu mať vplyv na jadrovú bezpečnosť jadrového zariadenia vrátane požiadaviek na spôsob a rozsah preverovania systémov manažérstva kvality týchto dodávateľov,
+      ab) dodržiavanie a oboznámenie dodávateľov s politikou kvality vrátane politiky bezpečnosti tak, aby bola dodávateľmi akceptovaná a rozpracovaná na podmienky dodávateľa,
+      ac) kontroly dodávateľov a činností vykonávaných dodávateľmi vrátane umožnenia kontrolných auditov u dodávateľov a spoluúčasti inšpektorov úradu na týchto auditoch,
+      ad) požiadavky na kvalifikáciu zamestnancov vykonávajúcich kontroly a skúšky špecifikovaných objektov, zariadení, tovarov, služieb a procesov, ich nezávislosť a požiadavky na úroveň týchto kontrol a skúšok,
+      ae) požiadavky na zmluvy a zmluvné podmienky s dodávateľmi so zahrnutím požiadaviek podľa písmen g), j), p), q), y) až ad) vrátane určenia konkrétnych zamestnancov v rámci organizačnej štruktúry zodpovedných za plnenie povinností uvedených v týchto písmenách,
+      af) monitorovanie a meranie tovarov alebo služieb vrátane požiadaviek na rozsah kontrol a použité zariadenia na monitorovanie a meranie,
+      ag) riadenie zariadení na meranie a monitorovanie7) vrátane vedenia evidencie, pravidelnej kalibrácie a údržby, ochrany a skladovania,
+      ah) požiadavky na identifikáciu a sledovateľnosť tovarov a služieb, na značenie technológie a zariadení, na záznamy o projektových zmenách, kontrolách, skúškach a zvaroch,
+      ai) požiadavky na ochranu tovarov pri doprave, balení, skladovaní, podmienky skladovania a vedenia evidencie pri týchto činnostiach,
+      aj) audity systému manažérstva kvality vrátane plánov, programov a záznamov z auditov,
+      ak) systém riadenia a určenia príčin nezhôd alebo nezhodných produktov,
+      al) nápravnú a preventívnu činnosť vrátane vedenia záznamov o nezhodách, o nápravných a preventívnych opatreniach, výsledkoch a kritériách prijateľnosti vykonaných nápravných opatrení,
+      am) trvalé zlepšovanie a zvyšovanie efektívnosti jeho procesov na základe vstupov z procesov samohodnotenia, nezávislého hodnotenia, preskúmania manažmentom, monitorovania a merania s dôrazom na jadrovú bezpečnosť, radiačnú ochranu a kultúru bezpečnosti vrátane plánov na poskytnutie primeraných zdrojov pre tieto činnosti,
+      an) zabezpečenie potrebnej internej komunikácie medzi rôznymi úrovňami riadenia a organizačnej štruktúry vrátane riadenia komunikácie s externými osobami a dozornými orgánmi,
+      ao) identifikáciu povinných požiadaviek a požiadaviek dozorných orgánov na zariadenia, tovary a služby, procesy alebo činnosti a zabezpečenie zhody s týmito požiadavkami,
+      ap) zabezpečovanie a udržiavanie primeranej úrovne kultúry bezpečnosti,
+      aq) zabezpečovanie a udržiavanie primeranej úrovne jadrovej bezpečnosti, havarijnej pripravenosti, fyzickej ochrany a odbornej prípravy zamestnancov,
+      ar) využívanie a uplatňovanie prevádzkových skúseností, medzinárodných štandardov bezpečnosti, nových poznatkov výskumu a vývoja, ich systematickú analýzu a neustále zlepšovanie činnosti prevádzky.
+  Príloha č. 2 k vyhláške č. 431/2011 Z. z.
+      A. Dokumentácia systému manažérstva kvality musí byť
+        a) vypracovaná a dokladovaná
+          1. v rozsahu potrebnom na zabezpečovanie požiadaviek všeobecne záväzných právnych predpisov vrátane zoznamu platnej dokumentácie,
+          2. v rozsahu a v podrobnostiach, ktoré zodpovedajú významu a zložitosti činností, použitým metódam, znalostiam a odbornej príprave zamestnancov, ktorí tieto činnosti vykonávajú,
+        b) riadená podľa určených pravidiel a postupov vrátane
+          1. používanej externej dokumentácie a dokumentácie vypracovanej inými osobami,
+          2. stanovenia zodpovedností týkajúcich sa jej vypracovania, posudzovania, schvaľovania, evidencie, distribúcie, uchovávania, zmien a zrušenia,
+        c) kategorizovaná a chránená vzhľadom na svoj obsah, formu a vzájomné vzťahy,
+        d) pravidelne preskúmavaná z hľadiska aktuálnosti a primeranosti,
+        e) schválená oprávnenými zamestnancami,
+        f) ľahko identifikovateľná, aktuálna, zrozumiteľná, jednoznačne čitateľná a ľahko dostupná na mieste používania,
+        g) označená dátumom vydania alebo platnosti,
+        h) zrušená podľa určených pravidiel, ak jej obsah nezodpovedá aktuálnemu stavu, a nahradená upravenou a schválenou dokumentáciou,
+        i) označená a zabezpečená proti možnému použitiu neaktuálnej alebo neplatnej dokumentácie vrátanie opatrení na stiahnutie takej dokumentácie z používania,
+        j) uchovávaná po určený čas a podľa určených pravidiel8) vrátane neplatnej dokumentácie.
+      B. Záznamy systému manažérstva kvality musia byť
+        a) riadené a dokladované podľa určených postupov vrátane stanovenia zodpovedností a pravidiel týkajúcich sa ich vypracovania, kategorizácie, označovania, vypĺňania, kontroly, evidencie, ochrany, uchovávania a lehôt uchovávania,
+        b) špecifikované v dokumentácii systému manažérstva kvality,
+        c) vypracúvané najmenej v rozsahu, ktorý umožňuje
+          1. preukázanie schopnosti bezpečnej prevádzky jadrového zariadenia,
+          2. preukázanie údržby, opráv alebo modifikácií vybraných zariadení,
+          3. určovanie príčin prevádzkových udalostí alebo porúch vybraných zariadení,
+          4. efektívne plánovanie, riadenie a realizáciu činností a procesov,
+          5. preukázať kto, kedy a s akým výsledkom činnosť vykonal,
+        d) jednoznačne čitateľné, kompletné a ľahko identifikovateľné,
+        e) označené dátumom, menom a priezviskom a podpisom osoby, ktorá ho vyhotovila,
+        f) uložené, evidované a udržiavané takým spôsobom, aby boli ľahko dostupné a chránené proti poškodeniu, znehodnoteniu alebo strate,
+        g) uchovávané aspoň desať rokov po ukončení prevádzky jadrového zariadenia, ak ide o záznamy dôležité z hľadiska jadrovej bezpečnosti a stavu vybraných zariadení.
+      C. Príručka kvality musí
+        a) obsahovať predmet systému manažérstva kvality,
+        b) obsahovať politiku kvality a ciele kvality systému manažérstva kvality alebo odkazy na dokumenty, v ktorých sú stanovené,
+        c) určiť a stručne opísať procesy identifikované v systéme manažérstva kvality,
+        d) obsahovať opis postupností a interakcií medzi procesmi zahrnutými do systému manažérstva kvality,
+        e) obsahovať stanovenie požiadaviek, zdrojov, kritérií a metód potrebných na zabezpečenie správneho riadenia, priebehu a monitorovania procesov systému manažérstva kvality vrátane určenia zodpovedností a právomocí,
+        f) stanoviť vo vzťahu k procesom systému manažérstva kvality dokumentované postupy systému manažérstva kvality.
+  Príloha č. 3 k vyhláške č. 431/2011 Z. z.
+      (1) Príručka kvality alebo príručka opisujúca riadenie kvality žiadateľa o povolenie alebo držiteľa povolenia.
+      (2) Zadávacie programy zabezpečovania kvality.
+      (3) Etapové programy zabezpečovania kvality.
+      (4) Plány kvality.
+      (5) Programy predprevádzkových kontrol vybraných zariadení.
+      (6) Programy prevádzkových kontrol vybraných zariadení.
+  Príloha č. 4 k vyhláške č. 431/2011 Z. z.
+      I. Zadávací program obsahuje
+        a) stručný opis jadrového zariadenia,
+        b) súhrn a postupnosť činností, ktoré podmieňujú kvalitu jadrového zariadenia vo všetkých etapách existencie jadrového zariadenia,
+        c) určenie členenia a postupnosti spracovania etapových programov, určenie zodpovednosti za ich spracovanie a aktualizáciu, určenie požiadaviek, ktoré v nich treba rozpracovať,
+        d) určenie zodpovednosti za zabezpečovanie kvality v jednotlivých etapách existencie jadrového zariadenia a podmienky preberania tejto zodpovednosti,
+        e) zásady riadenia dokumentácie systému manažérstva kvality a záznamov a ich prenosu medzi jednotlivými etapami vrátane ich nezávislého overovania, určenie požiadaviek na preskúmanie, aktualizáciu a operatívne riadenie zadávacieho programu,
+        f) požiadavky na zabezpečovanie kvality, na organizačné a technické zabezpečenie činností a procesov dôležitých na zabezpečovanie kvality jadrového zariadenia v etapách projektovania, navrhovania, obstarávania, konštruovania, výroby, dovozu, výstavby, uvádzania do prevádzky, prevádzky, údržby, kontroly a vyraďovania uplatnených pri zabezpečovaní kvality jadrového zariadenia,
+        g) zásady odstupňovaného prístupu k zabezpečovaniu kvality vybraných zariadení podľa ich kategorizácie do bezpečnostných tried a významu pre jadrovú bezpečnosť v etapách projektovania, navrhovania, obstarávania, konštruovania, výroby, dovozu, výstavby, uvádzania do prevádzky, prevádzky, údržby, kontroly a vyraďovania,
+        h) požiadavky na metrológiu,
+        i) zoznam všeobecne záväzných právnych predpisov a základných normatívno-technických dokumentov, ktoré budú použité pri vypracovaní projektu jadrového zariadenia,
+        j) údaje dôležité z hľadiska jadrovej bezpečnosti, požiadavky na rozsah prieskumov, štúdií, analýz a výpočtov, funkčné požiadavky a požiadavky spoľahlivosti, požiadavky na podmienky prostredia, požiadavky úradu, osobitných predpisov a slovenských technických noriem a požiadavky na zabezpečenie ich overenia,
+        k) opis plánovania a koordinácie umiestňovania,
+        l) návrh zásad kategorizácie vybraných zariadení do bezpečnostných tried,
+        m) požiadavky na výber lokality, spôsob výberu ochranného pásma so zdôvodnením jeho veľkosti, súlad činností pri umiestňovaní s požiadavkami podľa písmen a) až i) a overenie použitých metodík na hodnotenie vybranej lokality.
+      II. Etapový program obsahuje
+        a) stručný opis jadrového zariadenia,
+        b) súhrn a postupnosť procesov a činností, ktoré podmieňujú kvalitu a jadrovú bezpečnosť jadrového zariadenia v danej etape,
+        c) požiadavky na procesy a činnosti, ktoré podmieňujú kvalitu jadrového zariadenia a jadrovú bezpečnosť v danej etape vrátane činností vykonávaných dodávateľským spôsobom,
+        d) požiadavky na riadenie a uchovávanie dokumentácie a záznamov systému manažérstva kvality vrátane ich prenosu medzi nasledujúcimi etapami,
+        e) požiadavky na pravidelné preskúmanie, aktualizáciu a riadenie príslušného etapového programu,
+        f) požiadavky na systém identifikácie a značenia zariadení, systémov, komponentov a stavebných konštrukcií jadrového zariadenia,
+        g) požiadavky na kategorizáciu vybraných zariadení do bezpečnostných tried a požiadavky na tvorbu zoznamu vybraných zariadení s rozdelením do bezpečnostných tried,
+        h) požiadavky na proces riadenia zmien a modifikácií vykonaných na jadrovom zariadení v príslušnej etape vrátane dokladovania stavu jadrového zariadenia pri odovzdávaní a preberaní do nasledujúcej etapy,
+        i) požiadavky na procesy a postupy pre prípady neštandardných situácií, abnormálnych alebo havarijných stavov jadrového zariadenia vrátane seizmických udalostí a iných extrémnych externých vplyvov,
+        j) vymedzenie právomocí, zodpovedností a požiadaviek na kvalifikáciu zamestnancov vykonávajúcich činnosti a procesy dôležité z hľadiska jadrovej bezpečnosti a zabezpečovania kvality jadrového zariadenia v danej etape,
+        k) požiadavky na prieskumy, štúdie, analýzy a výpočty v danej etape jadrového zariadenia,
+        l) požiadavky na spoľahlivosť a funkčnosť jadrového zariadenia a jeho najdôležitejších systémov a komponentov v danej etape,
+        m) všeobecné požiadavky na postupy kvalifikácie, verifikácie a validácie vybraných zariadení,
+        n) požiadavky na kvalifikáciu metód nedeštruktívneho skúšania komponentov vybraných zariadení,
+        o) požiadavky na podmienky prevádzkového a pracovného prostredia jadrového zariadenia zahŕňajúce fyzikálne, sociálne, psychologické a environmentálne faktory,
+        p) plnenie požiadaviek úradu, všeobecne záväzných právnych predpisov, osobitných predpisov a slovenských technických noriem a požiadavky na zabezpečenie ich overenia,
+        q) súhrn všeobecne záväzných právnych predpisov a normatívno-technickej dokumentácie použitej v danej etape jadrového zariadenia,
+        r) požiadavky na dokladovanie vhodnosti použitých hutných polotovarov a prídavných materiálov na zváranie,
+        s) všeobecné požiadavky na dokladovanie súladu dodaných vybraných zariadení a ich komponentov s ich úradom schválenou špecifikáciou,
+        t) vzťah k bezpečnostným návodom vydávaných úradom,
+        u) požiadavky na zabezpečenie kontroly vykonávaných činností, ktoré podmieňujú kvalitu jadrového zariadenia v danej etape vrátane činností vykonávaných dodávateľsky a spôsob preverovania týchto činností,
+        v) požiadavky na kontrolné, preventívne a nápravné činnosti na preukázanie súladu s požiadavkami podľa písmen a) až u) vrátane uvedenia použitých metodík.
+  Príloha č. 5 k vyhláške č. 431/2011 Z. z.
+      I. Plán kvality pre prvú etapu obsahuje
+        a) vymenovanie vybraných zariadení, na ktoré sa vzťahuje,
+        b) identifikačné údaje vybraného zariadenia, ak sú v prvej etape známe,
+        c) kategorizáciu vybraného zariadenia do bezpečnostnej triedy,
+        d) všeobecné technické podmienky pre vybrané zariadenie, najmä parametre, údaje a požiadavky, ktoré musí vybrané zariadenie spĺňať počas svojej prevádzky,
+        e) súhrn vlastností vybraného zariadenia s vplyvom na jadrovú bezpečnosť vrátane bezpečnostnej funkcie, ktorú plní a bezpečnostnej triedy, do ktorej je zaradené,9)
+        f) stanovenie rozsahu kvalifikácie; pre systémy kontroly a riadenia vrátane požiadaviek na elektromagnetickú kompatibilitu,
+        g) požiadavky na riadenie starnutia vybraného zariadenia,
+        h) všeobecný súhrn a postupnosť činností, ktoré podmieňujú kvalitu vybraného zariadenia v prvej etape,
+        i) organizačné a technické zabezpečenie činností a procesov dôležitých na zabezpečovanie kvality vybraného zariadenia v prvej etape vrátane vymedzenia právomocí, zodpovednosti a požiadaviek na odbornú spôsobilosť zamestnancov vykonávajúcich tieto činnosti,
+        j) všeobecné požiadavky na procesy obstarávania, návrhu, výroby, skladovania, prepravy, montáže, uvádzania do prevádzky, prevádzky vybraného zariadenia,
+        k) všeobecné zásady riadenia dokumentácie a záznamov systému manažérstva kvality súvisiacich s vybraným zariadením,
+        l) potvrdenie súladu s požiadavkami zákona a všeobecne záväznými právnymi predpismi vydanými na jeho základe.
+      II. Plán kvality pre druhú etapu obsahuje
+        a) vymenovanie vybraných zariadení, na ktoré sa vzťahuje,
+        b) identifikačné údaje vybraného zariadenia,
+        c) kategorizáciu vybraného zariadenia do bezpečnostnej triedy,
+        d) technické podmienky pre vybrané zariadenie, najmä parametre, údaje a požiadavky, ktoré musí vybrané zariadenie spĺňať počas svojej prevádzky,
+        e) súhrn vlastností vybraného zariadenia s vplyvom na jadrovú bezpečnosť vrátane bezpečnostnej funkcie, ktorú plní a bezpečnostnej triedy, do ktorej je zaradené,9)
+        f) súhrn a postupnosť činností a procesov, ktoré podmieňujú kvalitu vybraného zariadenia vo všetkých etapách jeho existencie vrátane požiadaviek na interné audity a procesy návrhu, výroby, skladovania, prepravy, montáže, uvádzania do prevádzky, prevádzky, údržby, monitorovania a merania,
+        g) organizačné a technické zabezpečenie činností a procesov dôležitých na zabezpečovanie kvality vybraného zariadenia vo všetkých etapách jeho existencie podľa písmena f),
+        h) vymedzenie právomocí, zodpovednosti a požiadaviek na odbornú spôsobilosť zamestnancov vykonávajúcich činnosti a procesy podľa písmena f),
+        i) požiadavky na technologické postupy výroby, spôsob a rozsah kontroly predvýrobných, výrobných a montážnych operácií,
+        j) požiadavky na technologické postupy prevádzky a údržby vrátane požiadaviek na spôsob a rozsah predprevádzkových a prevádzkových kontrol,
+        k) požiadavky na identifikáciu materiálov, dielov a súčastí podľa vopred stanovených zásad týkajúcich sa aj čiastočne vyrobených podzostáv a polotovarov, prídavného materiálu a náhradných dielov a materiálov, ktoré sú zachované počas výrobných operácií, skladovania, prepravy, prípravy na montáž, montáže, uvádzania do prevádzky a v prevádzke,
+        l) zásady riadenia dokumentácie a záznamov systému manažérstva kvality súvisiacich s vybraným zariadením vrátane povinnosti udržiavať identifikačné záznamy a súvisiacu dokumentáciu systému manažérstva kvality počas celého obdobia existencie vybraného zariadenia,
+        m) analýzu vhodnosti použitých hutných polotovarov a prídavných materiálov na zváranie vrátane uplatnených technických noriem alebo požiadaviek iných relevantných dokumentov,
+        n) spôsob dokladovania súladu dodaných vybraných zariadení a ich komponentov s ich úradom schválenou špecifikáciou,
+        o) vzťah k bezpečnostným návodom vydávaných úradom a inej normatívno-technickej dokumentácii obdobného určenia,
+        p) postupy a metódy kvalifikácie, verifikácie a validácie vybraných zariadení,
+        q) pre vybrané zariadenia zaradené do bezpečnostných tried I a II požiadavky na vedenie záznamov o overení návrhu a o potvrdení platnosti tohto návrhu,
+        r) potvrdenie súladu s požiadavkami zákona a všeobecne záväznými právnymi predpismi vydanými na jeho základe.
+      III. Požiadavky na analýzy vplyvu
+        A. Analýza vplyvu obsahuje
+          a) názov zariadenia a jeho projektové označenie,
+          b) umiestnenie a súhrn vlastností zariadenia ako
+            1. technické parametre,
+            2. funkčné požiadavky,
+            3. technologické vlastnosti,
+            4. použiteľnosť v normálnej a abnormálnej prevádzke a počas havarijných stavov,
+            5. opis funkcie, ktorú plní,
+          c) určenie ovplyvňovaných zariadení bezpečnostných tried I až III,
+          d) určenie metódy vypracovania analýzy, napríklad výpočtom, odborným posúdením,
+          e) definovanie rozsahu možných udalostí,
+          f) určenie vzájomného vplyvu medzi zariadeniami zaradenými v rôznych bezpečnostných triedach,
+          g) zhodnotenie vplyvu na jadrovú bezpečnosť.
+        B. Množina možných udalostí podľa časti A písmena e)
+          a) jednoduchá porucha,
+          b) porucha so spoločnou príčinou,
+          c) šírenie porúch zo zariadení zaradených do bezpečnostnej triedy IV na vybrané zariadenia zaradené do bezpečnostných tried I až III,
+          d) interferencia pri strate stability alebo pri deštrukcii na vybrané zariadenia zaradené do bezpečnostných tried I až III,
+          e) vplyv prúdenia média alebo kvapalín z porušených vybraných zariadení bezpečnostnej triedy IV,
+          f) porušenie integrity,
+          g) strata tesnosti,
+          h) strata stability,
+          i) falošné zapracovanie,
+          j) strata elektronapájania,
+          k) vplyv skratových prúdov,
+          l) strata chladiacich médií,
+          m) strata riadiacich médií,
+          n) strata riadiacich povelov alebo signálov,
+          o) porucha softvérového a hardvérového vybavenia,
+          p) seizmická udalosť,
+          q) vplyv interných a externých udalostí vrátane vzniknutých vibrácií a otrasov,
+          r) vonkajšie vplyvy,
+          s) vplyv aktivity,
+          t) vplyv neutrónového toku,
+          u) únava materiálu,
+          v) starnutie,
+          w) požiar,
+          x) nesprávny postup obsluhy.
+  Príloha č. 6 k vyhláške č. 431/2011 Z. z.
+      Požiadavky na kvalitu jadrových zariadení obsahujú
+      a) základné východiská projektu a bezpečnostné ciele,
+      b) kategorizáciu iniciačných udalostí,
+      c) spôsob zabezpečenia ochrany do hĺbky,
+      d) realizáciu fyzických bariér,
+      e) spôsob zabezpečenia predchádzaniu haváriám,
+      f) prístup k zmierneniu následkov havárií,
+      g) kvantitatívne bezpečnostné ciele zahŕňajúce
+        1. radiačné ciele,
+        2. pravdepodobnostné bezpečnostné ciele,
+        3. pravdepodobnostné kritériá bezpečnosti a ich vzťah k medzinárodne akceptovaným požiadavkám,
+        4. metodológiu pravdepodobnostného hodnotenia bezpečnosti,
+      h) použité deterministické analýzy, detaily ich metód, limity použitia,
+      i) kvantifikáciu projektových havárií,
+      j) seizmickú odolnosť,
+      k) riešenie nadprojektových a ťažkých havárií vrátane pravidiel ich hodnotenia,
+      l) opis následkov ťažkých havárií,
+      m) analýzu vnútorných a vonkajších rizík,
+      n) kvantifikácia parametrov prijateľných rizík,
+      o) určenie bezpečnostných funkcií,
+      p) opatrenia na dosiahnutie spoľahlivosti bezpečnostných funkcií,
+      q) nároky na kvalifikáciu zariadení,
+      r) úroveň ochrany proti požiaru,
+      s) vzťah k ľudskému faktoru,
+      t) úroveň zabezpečenia hlavného, núdzového a havarijného riadenia prevádzky,
+      u) zabezpečenie obývateľnosti dozorní v prípade havárií,
+      v) kritériá prijateľnosti zachovania integrity bariér pre
+        1. normálnu prevádzku,
+        2. očakávané udalosti,
+        3. projektové havárie,
+        4. vybrané nadprojektové havárie,
+        5. ťažké havárie,
+        6. nevýkonové prevádzkové režimy,
+      w) kategorizáciu systémov kontroly a riadenia s použitím odstupňovaného prístupu a požiadavky na ich funkčnosť a spoľahlivosť vo všetkých prevádzkových stavoch,
+      x) spôsob zabezpečenia verifikácie a validácie softvérových a hardvérových prostriedkov pre systémy kontroly a riadenia na báze počítačovej techniky,
+      y) rozsah systému pohavarijného monitorovania a kvantifikácia jeho technických parametrov, spoľahlivosti a funkčnosti vo všetkých prevádzkových stavoch,
+      z) rozsah kvalifikácie komponentov systému pohavarijného monitorovania,
+      aa) rozsah systému zobrazovania bezpečnostne dôležitých parametrov,
+      ab) rozsah monitorovania kritických bezpečnostných funkcií,
+      ac) zabezpečenie systémov elektrického napájania a jeho spoľahlivosť,
+      ad) spôsob vyvedenia výkonu a jeho spoľahlivosť,
+      ae) zabezpečenie diagnostickými systémami,
+      af) kvantifikácia parametrov systému ochrannej obálky,
+      ag) parametre životnosti zariadení jadrového zariadenia.
+  Príloha č. 7 k vyhláške č. 431/2011 Z. z.
+      Požiadavky na kvalitu vybraných zariadení zahŕňajú
+      a) vstupné projektové podklady špecifické pre dané vybrané zariadenie s opisom zmien oproti úvodnému projektu,
+      b) kategorizáciu vybraného zariadenia do bezpečnostnej triedy,
+      c) označenie predpísanej kvality a stavu hutníckych polotovarov a prídavných materiálov s určením rozsahu technických dodacích podmienok na ich stanovenú kvalitatívnu úroveň a spôsob ich dokladovania,
+      d) požiadavky na odolnosť voči vonkajším vplyvom,
+      e) rozmery, hrúbky stien a údaje potrebné na ich dimenzovanie,
+      f) umiestnenie, druh, rozmery, hodnoty súčiniteľov zvarových spojov a ich klasifikačný stupeň,
+      g) skúšobné médiá, druh skúšok a ich kritériá úspešnosti,
+      h) výsledky výpočtov vypracovaných podľa technických noriem, technických podmienok, prípadne podľa nových poznatkov vedy a techniky určených v etapovom programe,
+      i) výpočty alebo výsledky výpočtov a dôležité technické údaje o parametroch poistných zariadení so zameraním na ich druh, veľkosť, priepustnosť, umiestnenie, istenie, ochranu, selektivitu,
+      j) technologické postupy výroby a výstavby, návrh na ich overenie a postupy ich prípadných opráv,
+      k) montážne predpisy a technologické postupy montáže,
+      l) technické podmienky na výrobu, výstavbu, montáž a opravy, ktoré musia obsahovať
+        1. spôsob, druh a rozsah tepelného spracovania pri zariadeniach, respektíve častiach strojnotechnologických vybraných zariadení bezpečnostných tried I a II,
+        2. vstupné, medzioperačné a výstupné výrobné kontroly a pomontážne kontroly, ako aj kritériá prijateľnosti ich výsledkov,
+        3. údaje o plánovanej dobe životnosti zariadenia,
+        4. údaje o spoľahlivosti zariadenia,
+        5. údaje o seizmickej odolnosti zariadenia,
+      m) technologické postupy zásahov zváraním do existujúcich vybraných zariadení bezpečnostných tried I a II, ktoré posúdi osoba oprávnená pre oblasť zvárania, tepelného spracovania, fyzikálnej metalurgie, skúšania vlastností a defektoskopickej kontroly materiálov a zvarových spojov vybraných zariadení,
+      n) technologické postupy zvárania, ktoré sa musia vypracovať v súlade s technickou normou a musí v nich byť stanovená kvalifikácia zvárača,
+      o) konštrukčné vyhotovenie zariadení tak, aby nemohlo dôjsť k ich náhlemu porušeniu pri všetkých skúšobných, prevádzkových stavoch a stavoch uvažovaných v projekte,
+      p) riešenie prehliadok, kontrol a funkčných skúšok, opravy a údržbu zariadení,
+      q) dimenzovanie zariadení a ich zdrojov energie, polohové riešenie armatúr, konštrukciu, počet a polohu indikátorov hladín pracovného média v zariadeniach, signalizáciu hraničných polôh hladín, hodnôt tlakov a teplôt, dimenzovanie, umiestnenie a určenie druhu poistných zariadení a meracích prístrojov a prístupu k nim, systém signalizácie normálnej prevádzky a poruchových stavov, systém ovládania a blokovania príslušného technického zariadenia, nastavenie medzných hodnôt teplôt, tlakov a hladín a poistných a regulačných zariadení,
+      r) fyzickú separáciu jednotlivých bezpečnostných systémov, vnútorných elektrických rozvodov pre striedavú a jednosmernú časť, odolnosť proti účinkom skratových prúdov, nastavenie elektrických ochrán a ich selektívneho pôsobenia,
+      s) požiadavky na ukladanie betónov a kontrolu ich kvality, na vyhotovenie betonárskej výstuže, priechodiek, dverí, príklopov, uzáverov, povrchových úprav stavebných konštrukcií a vyhotovenie stavebnej elektroinštalácie.
+  Príloha č. 8 k vyhláške č. 431/2011 Z. z.
+      A. Sprievodná technická dokumentácia vybraných zariadení obsahuje
+        a) atesty a protokoly o kontrole kvality použitých materiálov so zameraním na základné materiály, hutné polotovary, prídavné materiály zariadení a ich častí, armatúr, poistných zariadení, spojovacích prvkov, káblov, prístrojov, priechodiek, betónov,
+        b) protokoly, zápisy a iné záznamy zo skúšok a kontrol s ich vyhodnotením,
+        c) doklady o kvalifikácii zariadení,
+        d) osvedčenia o kvalite a kompletnosti dodávky, montáže alebo výstavby dokladované protokolmi o výsledkoch predpísaných skúšok vykonaných počas a po skončení montáže a prípadnými ďalšími dokladmi o skutočnom stave zariadenia,
+        e) výkresovú dokumentáciu s vyznačením odchýlok zodpovedajúcu skutočnému vyhotoveniu,
+        f) programy prevádzkových kontrol,
+        g) pokyny na údržbu a opravy,
+        h) návod na obsluhu a bezpečné používanie.
+      B. Sprievodná technická dokumentácia strojnotechnologických vybraných zariadení charakteru tlakových nádob ďalej obsahuje
+        a) záznamy o prípadnej aktualizácii pevnostných výpočtov a ich výsledky,
+        b) údaje o tepelnom spracovaní,
+        c) zoznamy zváračov, ktorí vykonali zváračské práce, s vyznačením druhu a platnosti osvedčenia,
+        d) zoznamy zamestnancov, ktorí vykonali defektoskopické skúšky, s vyznačením druhu a platnosti ich oprávnenia,
+        e) protokoly o kontrole kvality zvarových spojov,
+        f) údaje o opravách chýb počas výroby,
+        g) záznamy o registrovaných indikáciách pri vybraných zariadeniach bezpečnostných tried I a II,
+        h) záznamy o odchýlkach od dokumentácie systému manažérstva kvality počas výroby a vyhodnotenie zmeny vlastností oproti pôvodnému návrhu.
+      C. Sprievodná technická dokumentácia jednotlivých ucelených okruhov, vetiev a systémov vybraných zariadení s charakterom potrubných systémov a točivých strojov ďalej obsahuje
+        a) záznamy o prípadnej aktualizácii pevnostných výpočtov a ich výsledky,
+        b) zoznam zváračov, ktorí vykonali zváračské práce pri montáži, s vyznačením druhu a platnosti osvedčenia,
+        c) zoznam zamestnancov, ktorí vykonali nedeštruktívne skúšky, s vyznačením druhu a platnosti ich oprávnení,
+        d) zápisy o kontrole a potvrdenie o vnútornej čistote zariadení,
+        e) protokoly o kontrole kvality zvarových spojov,
+        f) protokoly o skúškach tesnosti a pevnosti,
+        g) údaje o opravách chýb počas montáže.
+      D. Sprievodná technická dokumentácia jednotlivých ucelených okruhov, vetiev a systémov vybraných elek- trických zariadení so zameraním na napájanie a ochranu havarijných systémov a systémov dochladzovania reaktora ďalej obsahuje
+        a) atesty prístrojov alebo doklady o zhode podľa osobitného predpisu,10)
+        b) vnútorné zapojenie,
+        c) protokoly o individuálnom a funkčnom vyskúšaní,
+        d) revíznu správu o odbornej prehliadke a skúške,
+        e) protokoly o nastavení elektrických ochrán,
+        f) protokoly o verifikácii a validácii softvérového vybavenia a hardvérového vybavenia a potvrdenie o spoľahlivosti.
+      E. Sprievodná technická dokumentácia zariadení stavebných objektov so zameraním na hermetické priestory a zariadenia zabezpečujúce ich tesnosť a pevnosť v stavoch uvažovaných v projekte ďalej obsahuje
+        a) záznamy o prípadnej aktualizácii pevnostných výpočtov a ich výsledky,
+        b) protokoly o kvalite betónov dokladované výsledkami deštruktívnych skúšok,
+        c) zoznam zváračov, ktorí vykonali zváračské práce pri montáži, s vyznačením druhu a platnosti osvedčení,
+        d) zoznam zamestnancov, ktorí vykonali nedeštruktívne skúšky, s vyznačením druhu a platnosti ich oprávnení,
+        e) protokoly o kontrole kvality zvarových spojov,
+        f) zápisy o kontrole a potvrdenie o vnútornej čistote priestorov,
+        g) protokoly o skúškach tesnosti a pevnosti hermetických priestorov,
+        h) protokoly z meraní náklonov a meraní priehybov podláh, stien a stropov.
+        Sprievodná technická dokumentácia podľa písmen a) až g) sa vypracúva pre jednotlivé priestory a miestnosti stavebných objektov.
+POZNÁMKY POD ČIAROU
+  1) Nariadenie Európskeho parlamentu a Rady (ES) č. 765/2008 z 9. júla 2008, ktorým sa stanovujú požiadavky akreditácie a dohľadu nad trhom v súvislosti s uvádzaním výrobkov na trh a ktorým sa zrušuje nariadenie (EHS) č. 339/93 (Ú. v. EÚ L 218, 13. 8. 2008).
+  2) STN EN ISO/IEC 17021: 2011 Posudzovanie zhody. Požiadavky na orgány vykonávajúce audit a certifikátu systémov manažérstva.
+  3) STN EN ISO 9000 Systémy manažérstva kvality. Základy a slovník (ISO 9000: 2005).
+  4) Napríklad STN EN 10204 Kovové výrobky. Druhy dokumentov kontroly.
+  5) Smernica Európskeho parlamentu a Rady 98/34/ES z 22. júna 1998, ktorou sa ustanovuje postup pri poskytovaní informácií v oblasti technických noriem a predpisov, ako aj pravidiel vzťahujúcich sa na služby informačnej spoločnosti (Mimoriadne vydanie Ú. v. EÚ, kap. 13/zv. 20) v platnom znení. Čl. 30 až 33 Konsolidovaného znenia Zmluvy o založení Európskeho spoločenstva pre atómovú energiu (Ú. v. EÚ C 84, 30. 3. 2010).
+  6) Vyhláška Úradu jadrového dozoru Slovenskej republiky č. 52/2006 Z. z. o odbornej spôsobilosti.
+  7) Napríklad STN EN ISO 9001 Systémy manažérstva kvality. Požiadavky (ISO 9001: 2008).
+  8) Napríklad zákon č. 395/2002 Z. z. o archívoch a registratúrach a o doplnení niektorých zákonov v znení neskorších predpisov, vyhláška Ministerstva vnútra Slovenskej republiky č. 628/2002 Z. z., ktorou sa vykonávajú niektoré ustanovenia zákona o archívoch a registratúrach a o doplnení niektorých zákonov v znení neskorších predpisov.
+  9) Príloha č. 1 vyhlášky Úradu jadrového dozoru Slovenskej republiky č. 430/2011 Z. z. o požiadavkách na jadrovú bezpečnosť.
+  10) Napríklad zákon č. 264/1999 Z. z. o technických požiadavkách na výrobky a o posudzovaní zhody a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+</regulation_text>

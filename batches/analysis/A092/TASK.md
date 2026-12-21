@@ -1,4 +1,4 @@
-# Batch A092 (analysis, 8 regulations)
+# Batch A092 (analysis, 10 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,11 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2018-0099.txt` | 99/2018: o zabezpečení radiačnej ochrany | `results/analysis/2018-0099.json` |
-| 2 | `2018-0101.txt` | 101/2018: ktorou sa ustanovujú podrobnosti o zabezpečení radiačnej ochrany pri vykonávaní lekárskeho | `results/analysis/2018-0101.json` |
-| 3 | `2024-0045.txt` | 45/2024: o obmedzovaní ožiarenia obyvateľov z pitnej vody, z prírodnej minerálnej vody a z vody vho | `results/analysis/2024-0045.json` |
-| 4 | `2024-0057.txt` | 57/2024: ktorou sa ustanovujú podrobnosti o obmedzovaní ožiarenia pracovníkov a obyvateľov z prírod | `results/analysis/2024-0057.json` |
-| 5 | `2005-0322.txt` | 322/2005: ktorou sa ustanovuje zameranie psychologických vyšetrení inštruktorov autoškôl a ich rozsa | `results/analysis/2005-0322.json` |
-| 6 | `2014-0397.txt` | 397/2014: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2015 | `results/analysis/2014-0397.json` |
-| 7 | `2015-0142.txt` | 142/2015: ktorou sa vykonáva zákon č. 125/2015 Z. z. o registri adries a o zmene a doplnení niektorý | `results/analysis/2015-0142.json` |
-| 8 | `1994-0302.txt` | 302/1994: ktorou sa vykonávajú niektoré ustanovenia zákona Národnej rady Slovenskej republiky o matr | `results/analysis/1994-0302.json` |
+| 1 | `2000-0287.txt` | 287/2000: ktorou sa vyhlasuje prírodný zdroj minerálnej vody v obci Mníchova Lehota za prírodný zdro | `results/analysis/2000-0287.json` |
+| 2 | `2001-0477.txt` | 477/2001: ktorou sa vyhlasuje zdroj podzemnej vody v obci Mošovce za prírodný zdroj minerálnej stolo | `results/analysis/2001-0477.json` |
+| 3 | `2001-0480.txt` | 480/2001: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Cigeľke | `results/analysis/2001-0480.json` |
+| 4 | `2001-0482.txt` | 482/2001: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Smrdákoch | `results/analysis/2001-0482.json` |
+| 5 | `2002-0112.txt` | 112/2002: ktorou sa vyhlasuje zdroj podzemnej vody v meste Vysoké Tatry, v katastrálnom území Starý  | `results/analysis/2002-0112.json` |
+| 6 | `2003-0261.txt` | 261/2003: ktorou sa vyhlasuje zdroj podzemnej vody v meste Piešťany za prírodný liečivý zdroj | `results/analysis/2003-0261.json` |
+| 7 | `2003-0262.txt` | 262/2003: ktorou sa vyhlasuje zdroj podzemnej vody v obci Fiľakovo za prírodný zdroj minerálnej stol | `results/analysis/2003-0262.json` |
+| 8 | `2003-0263.txt` | 263/2003: ktorou sa vyhlasuje zdroj podzemnej vody v obci Hrnčiarska Ves, časť Maštinec, za prírodný | `results/analysis/2003-0263.json` |
+| 9 | `2004-0591.txt` | 591/2004: ktorou sa vyhlasuje prírodný zdroj podzemnej vody s označením vrt ST-1 s názvom Grácia v o | `results/analysis/2004-0591.json` |
+| 10 | `2005-0055.txt` | 55/2005: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Sulíne | `results/analysis/2005-0055.json` |

@@ -1,4 +1,4 @@
-# Batch A027 (analysis, 6 regulations)
+# Batch A027 (analysis, 5 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -11,4 +11,3 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 | 3 | `2025-0353.txt` | 353/2025: ktorým sa vykonávajú niektoré ustanovenia zákona o adresnej energopomoci | `results/analysis/2025-0353.json` |
 | 4 | `2007-0409.txt` | 409/2007: ktorým sa ustanovujú pravidlá pre fungovanie trhu s plynom | `results/analysis/2007-0409.json` |
 | 5 | `2011-0189.txt` | 189/2011: o rozsahu cenovej regulácie v sieťových odvetviach a spôsobe jej vykonania | `results/analysis/2011-0189.json` |
-| 6 | `2011-0216.txt` | 216/2011: ktorou sa ustanovuje cenová regulácia v plynárenstve | `results/analysis/2011-0216.json` |

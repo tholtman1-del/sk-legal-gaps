@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2020-0445.txt` | 445/2020: ktorou sa ustanovuje rozsah a spôsob získavania údajov o hazardných hrách zo servera prevá | `results/analysis/2020-0445.json` |
-| 2 | `2025-0267.txt` | 267/2025: o výške odvodu pri niektorých hazardných hrách | `results/analysis/2025-0267.json` |
-| 3 | `2025-0412.txt` | 412/2025: ktorým sa ustanovujú podrobnosti rozpisu finančných prostriedkov zo štátneho rozpočtu pre  | `results/analysis/2025-0412.json` |
-| 4 | `2018-0330.txt` | 330/2018: ktorým sa ustanovuje výška sadzieb poplatkov za uloženie odpadov a podrobnosti súvisiace s | `results/analysis/2018-0330.json` |
-| 5 | `2026-0175.txt` | 175/2026: ktorou sa ustanovuje obsah ročnej správy o vykonaných vnútorných auditoch | `results/analysis/2026-0175.json` |
-| 6 | `2015-0446.txt` | 446/2015: ktorou sa ustanovujú podrobnosti preverovania finančných účtov oznamujúcimi finančnými inš | `results/analysis/2015-0446.json` |
-| 7 | `2021-0233.txt` | 233/2021: ktorou sa ustanovuje vzor informačného formulára o jednotlivých zložkách poistného | `results/analysis/2021-0233.json` |
-| 8 | `1998-0295.txt` | 295/1998: ktorou sa zrušuje vyhláška Ministerstva financií Slovenskej republiky č. 197/1997 Z. z. o  | `results/analysis/1998-0295.json` |
-| 9 | `2000-0451.txt` | 451/2000: ktorou sa zrušuje vyhláška Ministerstva financií Slovenskej republiky č. 118/1999 Z. z. o  | `results/analysis/2000-0451.json` |
-| 10 | `2006-0599.txt` | 599/2006: ktorou sa ustanovujú podrobnosti o výdavkoch na civilnú ochranu obyvateľstva z prostriedko | `results/analysis/2006-0599.json` |
+| 1 | `2015-0410.txt` | 410/2015: o podrobnostiach výkonu správy registratúry orgánov verejnej moci a o tvorbe spisu | `results/analysis/2015-0410.json` |
+| 2 | `2011-0499.txt` | 499/2011: o určení sumy finančných prostriedkov potrebných na pokrytie nákladov spojených s pobytom  | `results/analysis/2011-0499.json` |
+| 3 | `2023-0434.txt` | 434/2023: ktorým sa dočasne obnovuje kontrola na vnútornej hranici Slovenskej republiky s Maďarskom | `results/analysis/2023-0434.json` |
+| 4 | `2023-0461.txt` | 461/2023: ktorým sa predlžuje dočasné obnovenie kontroly na vnútornej hranici Slovenskej republiky s | `results/analysis/2023-0461.json` |
+| 5 | `2025-0067.txt` | 67/2025: ktorým sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach Slovenskej republiky s | `results/analysis/2025-0067.json` |
+| 6 | `2025-0106.txt` | 106/2025: ktorým sa predlžuje dočasné obnovenie kontroly hraníc na vnútorných hraniciach Slovenskej  | `results/analysis/2025-0106.json` |
+| 7 | `2025-0182.txt` | 182/2025: ktorým sa ustanovuje maximálny počet žiadostí o udelenie prechodného pobytu na účel podnik | `results/analysis/2025-0182.json` |
+| 8 | `1998-0314.txt` | 314/1998: o podrobnostiach na zabezpečovanie hospodárenia s materiálom civilnej ochrany | `results/analysis/1998-0314.json` |
+| 9 | `2006-0388.txt` | 388/2006: o podrobnostiach na zabezpečovanie technických a prevádzkových podmienok informačného syst | `results/analysis/2006-0388.json` |
+| 10 | `2006-0523.txt` | 523/2006: o podrobnostiach na zabezpečenie záchranných prác a organizovania jednotiek civilnej ochra | `results/analysis/2006-0523.json` |

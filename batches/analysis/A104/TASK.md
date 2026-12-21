@@ -1,4 +1,4 @@
-# Batch A104 (analysis, 10 regulations)
+# Batch A104 (analysis, 9 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,12 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2006-0395.txt` | 395/2006: o minimálnych požiadavkách na poskytovanie a používanie osobných ochranných pracovných pro | `results/analysis/2006-0395.json` |
-| 2 | `2005-0043.txt` | 43/2005: ktorým sa ustanovujú podrobnosti o strategických hlukových mapách a akčných plánoch ochran | `results/analysis/2005-0043.json` |
-| 3 | `1997-0257.txt` | 257/1997: ktorým sa určuje rozsah a podmienky ručenia štátu za záväzky štátnych peňažných ústavov | `results/analysis/1997-0257.json` |
-| 4 | `2011-0498.txt` | 498/2011: ktorým sa ustanovujú podrobnosti o zverejňovaní zmlúv v Centrálnom registri zmlúv a náleži | `results/analysis/2011-0498.json` |
-| 5 | `2009-0300.txt` | 300/2009: ktorou sa vykonáva zákon Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a | `results/analysis/2009-0300.json` |
-| 6 | `2004-0216.txt` | 216/2004: ktorým sa ustanovujú oblasti utajovaných skutočností | `results/analysis/2004-0216.json` |
-| 7 | `1996-0258.txt` | 258/1996: ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy | `results/analysis/1996-0258.json` |
-| 8 | `1997-0180.txt` | 180/1997: o rozdelení niektorých obcí a o zmene nariadenia vlády Slovenskej republiky č. 258/1996 Z. | `results/analysis/1997-0180.json` |
-| 9 | `1998-0071.txt` | 71/1998: o rozdelení niektorých obcí, o zmene názvu obce Maršová a o zmene a doplnení nariadenia vl | `results/analysis/1998-0071.json` |
-| 10 | `1998-0403.txt` | 403/1998: o zmene názvu obce Starý Smokovec a o zmene nariadenia vlády Slovenskej republiky č. 258/1 | `results/analysis/1998-0403.json` |
+| 1 | `2016-0084.txt` | 84/2016: ktorou sa ustanovujú určujúce znaky jednotlivých druhov zdravotníckych zariadení | `results/analysis/2016-0084.json` |
+| 2 | `2017-0225.txt` | 225/2017: o minimálnych požiadavkách na personálne zabezpečenie a materiálno-technické vybavenie zdr | `results/analysis/2017-0225.json` |
+| 3 | `2017-0349.txt` | 349/2017: ktorou sa ustanovujú podrobnosti o náležitostiach žiadosti, kritériách hodnotenia žiadostí | `results/analysis/2017-0349.json` |
+| 4 | `2019-0074.txt` | 74/2019: o kritériách a spôsobe hodnotenia sústavného vzdelávania zdravotníckeho pracovníka | `results/analysis/2019-0074.json` |
+| 5 | `2019-0189.txt` | 189/2019: ktorou sa ustanovujú minimálne požiadavky na personálne zabezpečenie a materiálno-technick | `results/analysis/2019-0189.json` |
+| 6 | `2019-0444.txt` | 444/2019: o minimálnych požiadavkách na interný systém hodnotenia bezpečnosti pacienta | `results/analysis/2019-0444.json` |
+| 7 | `2020-0042.txt` | 42/2020: ktorou sa ustanovujú podrobnosti o koordinátoroch odberového programu a transplantačného p | `results/analysis/2020-0042.json` |
+| 8 | `2020-0182.txt` | 182/2020: o minimálnych požiadavkách na personálne zabezpečenie a materiálno-technické vybavenie epi | `results/analysis/2020-0182.json` |
+| 9 | `2020-0183.txt` | 183/2020: o minimálnych požiadavkách na personálne zabezpečenie a materiálno-technické vybavenie mob | `results/analysis/2020-0183.json` |

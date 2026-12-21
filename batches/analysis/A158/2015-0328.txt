@@ -1,0 +1,75 @@
+<regulation>
+id: 328/2015 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky
+issued: 2015-11-20 (z 20. novembra 2015)
+effective from: 2016-01-01
+still in force: True
+title: o minimálnom obsahu ďalšieho odborného vzdelávania správcov bytových domov a vzoroch žiadostí o zápis do zoznamu správcov bytových domov
+opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovenskej republiky podľa § 21 zákona č. 246/2015 Z. z. o správcoch bytových domov a o zmene a doplnení zákona Národnej rady Slovenskej republiky č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 21 of act 246/2015 (printed as „§ 21 zákona č. 246/2015 Z. z.“)
+[version 20160101] cited unit:
+  § 21
+  Splnomocňovacie ustanovenia
+    Ministerstvo ustanoví všeobecne záväzným právnym predpisom
+      a) minimálny obsah a podrobnosti ďalšieho odborného vzdelávania,
+      b) vzory žiadostí o zápis do zoznamu.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 246/2015 o správcoch bytových domov a o zmene a doplnení zákona Národnej rady Slovenskej republiky č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov v znení neskorších predpisov (version(s): 20160101)
+- [paragraf-21.odsek-1] Splnomocňovacie ustanovenia
+  Ministerstvo ustanoví všeobecne záväzným právnym predpisom
+    a) minimálny obsah a podrobnosti ďalšieho odborného vzdelávania,
+    b) vzory žiadostí o zápis do zoznamu.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Minimálny obsah ďalšieho odborného vzdelávania ustanovuje príloha č. 1.
+    (2) Vzor žiadosti o zápis do zoznamu správcov
+      a) fyzickej osoby podnikateľa ustanovuje príloha č. 2,
+      b) právnickej osoby ustanovuje príloha č. 3.
+  § 2
+    Táto vyhláška nadobúda účinnosť 1. januára 2016.
+  Príloha č. 1 k vyhláške č. 328/2015 Z. z.
+    MINIMÁLNY OBSAH ĎALŠIEHO ODBORNÉHO VZDELÁVANIA 
+      | Blok I. Právo a legislatíva |
+      | I. - Právne predpisy |
+      | 1. Právne predpisy upravujúce správu a vlastníctvo bytov a nebytových priestorov |
+      | 2. Občiansky zákonník |
+      | 3. Obchodný zákonník |
+      | 4. Právne predpisy upravujúce kataster nehnuteľností a zápisy vlastníckych a iných práv k nehnuteľnostiam |
+      | 5. Právne predpisy upravujúce stavebné konanie |
+      | 6. Právne predpisy upravujúce energetickú hospodárnosť budov a energetickú efektívnosť |
+      | 7. Právne predpisy upravujúce teplotu teplej úžitkovej vody na odbernom mieste, pravidlá rozpočítavania množstva tepla dodaného na prípravu teplej úžitkovej vody a rozpočítavania množstva dodaného tepla |
+      | 8. Právne predpisy upravujúce Štátny fond rozvoja bývania |
+      | 9. Právne predpisy upravujúce poskytovanie dotácií na rozvoj bývania |
+      | 10. Právne predpisy upravujúce exekučnú činnosť (správa a vymáhanie pohľadávok) |
+      | 11. Právne predpisy upravujúce ochranu osobných údajov |
+      | Blok II. Administratívne zabezpečenie správy bytových domov |
+      | II. 1 – Správa bytových domov |
+      | 1. Správca, vlastníci bytov a nebytových priestorov, ich zodpovednosť, práva a povinnosti |
+      | 2. Zmluva o výkone správy |
+      | 3. Zmluvné vzťahy s dodávateľmi |
+      | 4. Práva k pozemku |
+      | 5. Prevod vlastníctva |
+      | 6. Rozhodovanie vlastníkov bytov a nebytových priestorov, schôdza vlastníkov a zhromaždenie |
+      | 7. Účet bytového domu, fond prevádzky, údržby a opráv a úhrady spojené s užívaním bytu a nebytového priestoru |
+      | II. 2 – Facility management |
+      | 1. Facility management a správa bytového domu a ďalšie súvisiace služby |
+      | 2. Slovenské technické normy1) |
+      [TABUĽKA SKRÁTENÁ: vynechaných 52 riadkov]
+  Príloha č. 2 k vyhláške č. 328/2015 Z. z.
+    Žiadosť o zápis fyzickej osoby podnikateľa do zoznamu správcov bytových domov Prevziať prílohu - VZOR
+  Príloha č. 3 k vyhláške č. 328/2015 Z. z.
+    Žiadosť o zápis právnickej osoby do zoznamu správcov bytových domov Prevziať prílohu - VZOR
+POZNÁMKY POD ČIAROU
+  1) súbor STN EN 15221 Facility management (96 2001).
+</regulation_text>

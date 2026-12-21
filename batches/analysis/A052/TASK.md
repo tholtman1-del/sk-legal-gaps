@@ -1,4 +1,4 @@
-# Batch A052 (analysis, 2 regulations)
+# Batch A052 (analysis, 3 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,5 +6,6 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2015-0365.txt` | 365/2015: ktorou sa ustanovuje Katalóg odpadov | `results/analysis/2015-0365.json` |
-| 2 | `2015-0366.txt` | 366/2015: o evidenčnej povinnosti a ohlasovacej povinnosti | `results/analysis/2015-0366.json` |
+| 1 | `2009-0439.txt` | 439/2009: ktorou sa vyhlasuje Chránené vtáčie územie Muránska planina – Stolica | `results/analysis/2009-0439.json` |
+| 2 | `2010-0187.txt` | 187/2010: ktorou sa vyhlasuje Chránené vtáčie územie Veľkoblahovské rybníky | `results/analysis/2010-0187.json` |
+| 3 | `2010-0189.txt` | 189/2010: ktorou sa vyhlasuje Chránené vtáčie územie Nízke Tatry | `results/analysis/2010-0189.json` |

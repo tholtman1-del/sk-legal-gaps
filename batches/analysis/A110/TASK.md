@@ -1,4 +1,4 @@
-# Batch A110 (analysis, 10 regulations)
+# Batch A110 (analysis, 7 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,10 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2024-0112.txt` | 112/2024: o údajoch poskytovaných do centrálneho informačného systému štátnej služby a o používateľs | `results/analysis/2024-0112.json` |
-| 2 | `1996-0194.txt` | 194/1996: ktorým sa ustanovuje percento zvýšenia porovnateľného zárobku na posudzovanie podstatného  | `results/analysis/1996-0194.json` |
-| 3 | `1997-0183.txt` | 183/1997: ktorým sa ustanovuje percento zvýšenia porovnateľného zárobku na posudzovanie podstatného  | `results/analysis/1997-0183.json` |
-| 4 | `2006-0500.txt` | 500/2006: ktorou sa ustanovuje vzor záznamu o registrovanom pracovnom úraze | `results/analysis/2006-0500.json` |
-| 5 | `2007-0356.txt` | 356/2007: ktorou sa ustanovujú podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti | `results/analysis/2007-0356.json` |
-| 6 | `2010-0045.txt` | 45/2010: ktorou sa ustanovujú podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri poľnohospo | `results/analysis/2010-0045.json` |
-| 7 | `2010-0046.txt` | 46/2010: ktorou sa ustanovujú podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri lesnej prá | `results/analysis/2010-0046.json` |
-| 8 | `2010-0148.txt` | 148/2010: o podrobnostiach o účele, obsahu a rámcových programoch rekondičného pobytu | `results/analysis/2010-0148.json` |
-| 9 | `2013-0147.txt` | 147/2013: ktorou sa ustanovujú podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri stavebných | `results/analysis/2013-0147.json` |
-| 10 | `2002-0117.txt` | 117/2002: o minimálnych požiadavkách na bezpečnosť a ochranu zdravia zamestnancov pri banskej činnos | `results/analysis/2002-0117.json` |
+| 1 | `2021-0399.txt` | 399/2021: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2022 | `results/analysis/2021-0399.json` |
+| 2 | `2022-0461.txt` | 461/2022: ktorou sa ustanovujú podrobnosti o kritériách na zaradenie farmaceuticko-nákladovej skupin | `results/analysis/2022-0461.json` |
+| 3 | `2023-0051.txt` | 51/2023: ktorou sa ustanovujú dátové rozhrania na zasielanie údajov | `results/analysis/2023-0051.json` |
+| 4 | `2023-0056.txt` | 56/2023: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2023 | `results/analysis/2023-0056.json` |
+| 5 | `2023-0063.txt` | 63/2023: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín, diagnostických skupín, diagn | `results/analysis/2023-0063.json` |
+| 6 | `2023-0477.txt` | 477/2023: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2024 | `results/analysis/2023-0477.json` |
+| 7 | `2023-0497.txt` | 497/2023: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín, diagnostických skupín, diagn | `results/analysis/2023-0497.json` |

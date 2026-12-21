@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2007-0401.txt` | 401/2007: o technických podmienkach a požiadavkách na protipožiarnu bezpečnosť pri inštalácii a prev | `results/analysis/2007-0401.json` |
-| 2 | `2012-0422.txt` | 422/2012: ktorou sa ustanovuje postup pri pravidelnej kontrole vykurovacieho systému, rozšírenej kon | `results/analysis/2012-0422.json` |
-| 3 | `2015-0088.txt` | 88/2015: ktorou sa ustanovuje rozsah hodnotenia, spôsob výpočtu a hodnoty energetickej účinnosti zd | `results/analysis/2015-0088.json` |
-| 4 | `2015-0099.txt` | 99/2015: ktorou sa ustanovujú podrobnosti pri poskytovaní podpornej energetickej služby a garantova | `results/analysis/2015-0099.json` |
-| 5 | `2015-0179.txt` | 179/2015: o energetickom audite | `results/analysis/2015-0179.json` |
-| 6 | `2015-0319.txt` | 319/2015: o skúške odbornej spôsobilosti na výkon činnosti energetického audítora | `results/analysis/2015-0319.json` |
-| 7 | `2015-0327.txt` | 327/2015: o výpočte a plnení cieľov energetickej efektívnosti | `results/analysis/2015-0327.json` |
-| 8 | `2016-0013.txt` | 13/2016: ktorou sa ustanovujú podrobnosti o súbore údajov poskytovaných domonitorovacieho systému e | `results/analysis/2016-0013.json` |
-| 9 | `2016-0192.txt` | 192/2016: o monitorovaní energetickej náročnosti verejných budov | `results/analysis/2016-0192.json` |
-| 10 | `2016-0074.txt` | 74/2016: ktorou sa ustanovuje spôsob poskytnutia a výška štátneho príspevku odberateľovi plynu v do | `results/analysis/2016-0074.json` |
+| 1 | `2009-0314.txt` | 314/2009: ktorou sa vykonáva zákon o fluórovaných skleníkových plynoch a o zmene a doplnení niektorý | `results/analysis/2009-0314.json` |
+| 2 | `2019-0021.txt` | 21/2019: ktorým sa ustanovuje výška ročného odvodu určeného na úhradu historického dlhu z dodanej e | `results/analysis/2019-0021.json` |
+| 3 | `2022-0478.txt` | 478/2022: ktorým sa ustanovuje výška povinného príspevku a povinnej platby a podrobnosti o spôsobe v | `results/analysis/2022-0478.json` |
+| 4 | `2009-0490.txt` | 490/2009: ktorou sa ustanovujú podrobnosti o podpore obnoviteľných zdrojov energie, vysoko účinnej k | `results/analysis/2009-0490.json` |
+| 5 | `2009-0599.txt` | 599/2009: ktorou sa vykonávajú niektoré ustanovenia zákona o podpore obnoviteľných zdrojov energie a | `results/analysis/2009-0599.json` |
+| 6 | `2011-0373.txt` | 373/2011: ktorou sa vykonávajú niektoré ustanovenia zákona č. 309/2009 Z. z. o podpore obnoviteľných | `results/analysis/2011-0373.json` |
+| 7 | `2012-0133.txt` | 133/2012: ktorou sa ustanovuje rozsah odbornej prípravy, rozsah skúšky, podrobnosti o zriaďovaní a č | `results/analysis/2012-0133.json` |
+| 8 | `2016-0015.txt` | 15/2016: ktorou sa ustanovuje spôsob výpočtu ročnej výroby tepla pri výrobe elektriny | `results/analysis/2016-0015.json` |
+| 9 | `2019-0106.txt` | 106/2019: ktorou sa ustanovuje zoznam oprávnených priemyselných odvetví, rozsah a štruktúra správy a | `results/analysis/2019-0106.json` |
+| 10 | `2019-0202.txt` | 202/2019: ktorou sa ustanovujú podmienky účasti v aukcii na výber výkupcu elektriny a určenie výšky  | `results/analysis/2019-0202.json` |

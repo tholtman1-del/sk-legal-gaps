@@ -1,4 +1,4 @@
-# Batch A113 (analysis, 10 regulations)
+# Batch A113 (analysis, 6 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,9 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2013-0016.txt` | 16/2013: ktorou sa ustanovujú podrobnosti o písomnej dohode o odvádzaní dobrovoľných príspevkov na  | `results/analysis/2013-0016.json` |
-| 2 | `2026-0134.txt` | 134/2026: ktorým sa ustanovuje výška sadzby na jednu hodinu osobnej asistencie a výška peňažného prí | `results/analysis/2026-0134.json` |
-| 3 | `2022-0109.txt` | 109/2022: o niektorých opatreniach v oblasti sociálnych služieb v čase mimoriadnej situácie, núdzové | `results/analysis/2022-0109.json` |
-| 4 | `2023-0113.txt` | 113/2023: o záujme Slovenskej republiky udeliť národné vízum vybraným skupinám štátnych príslušníkov | `results/analysis/2023-0113.json` |
-| 5 | `2023-0383.txt` | 383/2023: o záujme Slovenskej republiky udeliť národné vízum vybraným skupinám štátnych príslušníkov | `results/analysis/2023-0383.json` |
-| 6 | `2025-0160.txt` | 160/2025: o záujme Slovenskej republiky udeliť národné vízum vybraným skupinám štátnych príslušníkov | `results/analysis/2025-0160.json` |
-| 7 | `2012-0200.txt` | 200/2012: ktorým sa ustanovuje spôsob určenia poistno-matematického ekvivalentu nároku na starobný d | `results/analysis/2012-0200.json` |
-| 8 | `2018-0011.txt` | 11/2018: ktorou sa ustanovuje súbor otázok súvisiacich s príjmom spotrebiteľa | `results/analysis/2018-0011.json` |
-| 9 | `2020-0076.txt` | 76/2020: o spôsobe určenia poklesu čistého obratu a príjmov z podnikania a z inej samostatnej zárob | `results/analysis/2020-0076.json` |
-| 10 | `2020-0101.txt` | 101/2020: o predĺžení podporného obdobia v nezamestnanosti počas trvania mimoriadnej situácie, núdzo | `results/analysis/2020-0101.json` |
+| 1 | `2024-0055.txt` | 55/2024: ktorou sa ustanovuje minimálna celková suma z celkovej sumy výdavkov určenej na zdravotnú  | `results/analysis/2024-0055.json` |
+| 2 | `2025-0062.txt` | 62/2025: ktorou sa definujú podmienky úhrady a úhrada podľa klasifikačného systému pre definovanú č | `results/analysis/2025-0062.json` |
+| 3 | `2025-0064.txt` | 64/2025: o rozdelení výdavkov verejného zdravotného poistenia podľa jednotlivých typov zdravotnej s | `results/analysis/2025-0064.json` |
+| 4 | `2026-0017.txt` | 17/2026: o rozdelení výdavkov verejného zdravotného poistenia podľa jednotlivých typov zdravotnej s | `results/analysis/2026-0017.json` |
+| 5 | `2008-0247.txt` | 247/2008: ktorou sa upravujú postupy, spôsoby a ďalšie podrobné pravidlá pre duálne zobrazovanie a p | `results/analysis/2008-0247.json` |
+| 6 | `2023-0366.txt` | 366/2023: ktorým sa predlžuje uplatňovanie niektorých opatrení po odvolaní mimoriadnej situácie vyhl | `results/analysis/2023-0366.json` |

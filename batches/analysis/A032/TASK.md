@@ -1,4 +1,4 @@
-# Batch A032 (analysis, 8 regulations)
+# Batch A032 (analysis, 10 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,11 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2020-0112.txt` | 112/2020: ktorou sa ustanovujú špeciálne materiály a zariadenia, ktoré spadajú pod dozor Úradu jadro | `results/analysis/2020-0112.json` |
-| 2 | `2012-0364.txt` | 364/2012: ktorou sa vykonáva zákon č. 555/2005 Z. z. o energetickej hospodárnosti budov a o zmene a  | `results/analysis/2012-0364.json` |
-| 3 | `2005-0328.txt` | 328/2005: ktorou sa určuje spôsob overovania hospodárnosti prevádzky sústavy tepelných zariadení, uk | `results/analysis/2005-0328.json` |
-| 4 | `2016-0308.txt` | 308/2016: ktorou sa ustanovuje postup pri výpočte faktora primárnej energie systému centralizovaného | `results/analysis/2016-0308.json` |
-| 5 | `2022-0503.txt` | 503/2022: ktorou sa ustanovuje teplota teplej vody na odbernom mieste a pravidlá rozpočítavania nákl | `results/analysis/2022-0503.json` |
-| 6 | `2022-0425.txt` | 425/2022: ktorým sa ustanovuje suma za jednu MWh plynu a suma za jednu MWh elektriny pre určenie výš | `results/analysis/2022-0425.json` |
-| 7 | `2015-0198.txt` | 198/2015: ktorou sa vykonávajú niektoré ustanovenia zákona č. 128/2015 Z. z. o prevencii závažných p | `results/analysis/2015-0198.json` |
-| 8 | `2023-0248.txt` | 248/2023: o požiadavkách na stacionárne zdroje znečisťovania ovzdušia | `results/analysis/2023-0248.json` |
+| 1 | `2016-0013.txt` | 13/2016: ktorou sa ustanovujú podrobnosti o súbore údajov poskytovaných domonitorovacieho systému e | `results/analysis/2016-0013.json` |
+| 2 | `2016-0192.txt` | 192/2016: o monitorovaní energetickej náročnosti verejných budov | `results/analysis/2016-0192.json` |
+| 3 | `2016-0074.txt` | 74/2016: ktorou sa ustanovuje spôsob poskytnutia a výška štátneho príspevku odberateľovi plynu v do | `results/analysis/2016-0074.json` |
+| 4 | `2002-0050.txt` | 50/2002: o úhrade za dobývací priestor, úhrade za vydobyté nerasty a o úhrade za uskladňovanie plyn | `results/analysis/2002-0050.json` |
+| 5 | `2010-0107.txt` | 107/2010: o podrobnostiach vydania osvedčenia o vhodnosti prírodných horninových štruktúr a podzemný | `results/analysis/2010-0107.json` |
+| 6 | `2015-0170.txt` | 170/2015: ktorou sa ustanovuje zoznam rádioaktívnych materiálov, ich množstvá a ich fyzikálne a chem | `results/analysis/2015-0170.json` |
+| 7 | `2006-0048.txt` | 48/2006: ktorou sa ustanovujú podrobnosti o spôsobe ohlasovania prevádzkových udalostí a udalostí p | `results/analysis/2006-0048.json` |
+| 8 | `2006-0051.txt` | 51/2006: ktorou sa ustanovujú podrobnosti o požiadavkách na zabezpečenie fyzickej ochrany | `results/analysis/2006-0051.json` |
+| 9 | `2006-0054.txt` | 54/2006: o evidencii a kontrole jadrových materiálov a o oznamovaní vybraných činností | `results/analysis/2006-0054.json` |
+| 10 | `2006-0057.txt` | 57/2006: ktorou sa ustanovujú podrobnosti o požiadavkách pri preprave rádioaktívnych materiálov | `results/analysis/2006-0057.json` |

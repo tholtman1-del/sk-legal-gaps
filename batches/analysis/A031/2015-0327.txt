@@ -1,0 +1,344 @@
+<regulation>
+id: 327/2015 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva hospodárstva Slovenskej republiky
+issued: 2015-11-09 (z 9. novembra 2015)
+effective from: 2016-01-01
+still in force: True
+title: o výpočte a plnení cieľov energetickej efektívnosti
+opening formula: Ministerstvo hospodárstva Slovenskej republiky podľa § 31 ods. 1 písm. b) zákona č. 321/2014 Z. z. o energetickej efektívnosti a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 31 ods. 1 písm. b) of act 321/2014 (printed as „§ 31 ods. 1 písm. b) zákona č. 321/2014 Z. z.“)
+[version 20141201] lead-in of enclosing unit: Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+[version 20141201] cited unit:
+  b) v oblasti určovania cieľov energetickej efektívnosti podľa § 5
+    1. postup pri výpočte národného cieľa, úspor energie na plnenie národného cieľa a úspor energie na plnenie cieľa u konečného spotrebiteľa do roku 2016 a cieľa u konečného spotrebiteľa do roku 2020,
+    2. životnosť opatrení na zlepšenie energetickej efektívnosti a spôsob zohľadnenia životnosti pri výpočtoch podľa prvého bodu,
+    3. prepočítavacie koeficienty celkovej spotreby energie na rovnakú fyzikálnu jednotku,
+[version 20141201] enclosing section:
+  § 31
+  Splnomocňovacie ustanovenia
+    (1) Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+      a) náležitosti, rozsah, obsah a podrobnosti ekonomicko-technického hodnotenia podľa § 4 ods. 1 písm. e),
+      b) v oblasti určovania cieľov energetickej efektívnosti podľa § 5
+        1. postup pri výpočte národného cieľa, úspor energie na plnenie národného cieľa a úspor energie na plnenie cieľa u konečného spotrebiteľa do roku 2016 a cieľa u konečného spotrebiteľa do roku 2020,
+        2. životnosť opatrení na zlepšenie energetickej efektívnosti a spôsob zohľadnenia životnosti pri výpočtoch podľa prvého bodu,
+        3. prepočítavacie koeficienty celkovej spotreby energie na rovnakú fyzikálnu jednotku,
+      c) v oblasti energetickej účinnosti zdrojov a rozvodov energie podľa § 7
+        1. spôsob výpočtu energetickej účinnosti premeny energie a hodnoty energetickej účinnosti premeny energie podľa § 7 ods. 1,
+        2. rozsah hodnotenia a spôsob výpočtu energetickej účinnosti prenosu a distribúcie elektriny, energetickej náročnosti prepravy a distribúcie plynu a prepravy pohonných látok a ropy, energetickej účinnosti rozvodu tepla a energetickej náročnosti prevádzky verejného vodovodu a prevádzky verejnej kanalizácie,
+      d) v oblasti obnovy budov ústredných orgánov štátnej správy podľa § 10
+        1. štruktúru údajov na monitorovanie energetickej náročnosti verejných budov podľa § 10 ods. 8,
+        2. rozsah správy z monitorovania energetickej náročnosti verejných budov podľa § 10 ods. 10,
+        3. metodiku výpočtu úspor energie dosiahnutých obnovou verejných budov,
+      e) technické požiadavky na tepelnú izoláciu rozvodov tepla a teplej vody podľa § 11 ods. 1 písm. d),
+      f) obsah žiadosti o absolvovanie skúšky odbornej spôsobilosti, zriadenie a činnosť skúšobnej komisie, rozsah, priebeh a spôsob vyhodnotenia skúšky odbornej spôsobilosti a vzor osvedčenia o odbornej spôsobilosti podľa § 12,
+      g) v oblasti energetického auditu podľa § 14
+        1. postup pri výkone energetického auditu,
+        2. obsah písomnej správy z energetického auditu,
+        3. formu súhrnného informačného listu,
+        4. súbor údajov pre monitorovací systém,
+      h) podrobnosti o forme oznámenia a potvrdenia o splnení oznamovacej povinnosti o začiatku, zmene alebo ukončení poskytovania podpornej energetickej služby podľa § 16 ods. 2,
+      i) obsah žiadosti o absolvovanie skúšky odbornej spôsobilosti na poskytovanie garantovanej energetickej služby, zriadenie a činnosť skúšobnej komisie, rozsah, priebeh a spôsob vyhodnotenia skúšky odbornej spôsobilosti na poskytovanie garantovanej energetickej služby, vzor osvedčenia o odbornej spôsobilosti na poskytovanie garantovanej energetickej služby a podrobnosti o forme oznámenia a potvrdenia o splnení oznamovacej povinnosti o začiatku, zmene alebo ukončení poskytovania garantovanej energetickej služby podľa § 19,
+      j) podrobnosti o súbore údajov poskytovaných do monitorovacieho systému, o zásadách a pravidlách monitorovacieho systému, o spôsobe monitorovania údajov a spracovaní informácií podľa § 24.
+    (2) Ministerstvo dopravy vydá všeobecne záväzný právny predpis, ktorým ustanoví podrobnosti o pláne obnovy podľa § 10 ods. 1.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 321/2014 o energetickej efektívnosti a o zmene a doplnení niektorých zákonov (version(s): 20141201)
+- [paragraf-31.odsek-1] Splnomocňovacie ustanovenia
+  (1) Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) náležitosti, rozsah, obsah a podrobnosti ekonomicko-technického hodnotenia podľa § 4 ods. 1 písm. e),
+    b) v oblasti určovania cieľov energetickej efektívnosti podľa § 5
+      1. postup pri výpočte národného cieľa, úspor energie na plnenie národného cieľa a úspor energie na plnenie cieľa u konečného spotrebiteľa do roku 2016 a cieľa u konečného spotrebiteľa do roku 2020,
+      2. životnosť opatrení na zlepšenie energetickej efektívnosti a spôsob zohľadnenia životnosti pri výpočtoch podľa prvého bodu,
+      3. prepočítavacie koeficienty celkovej spotreby energie na rovnakú fyzikálnu jednotku,
+    c) v oblasti energetickej účinnosti zdrojov a rozvodov energie podľa § 7
+      1. spôsob výpočtu energetickej účinnosti premeny energie a hodnoty energetickej účinnosti premeny energie podľa § 7 ods. 1,
+      2. rozsah hodnotenia a spôsob výpočtu energetickej účinnosti prenosu a distribúcie elektriny, energetickej náročnosti prepravy a distribúcie plynu a prepravy pohonných látok a ropy, energetickej účinnosti rozvodu tepla a energetickej náročnosti prevádzky verejného vodovodu a prevádzky verejnej kanalizácie,
+    d) v oblasti obnovy budov ústredných orgánov štátnej správy podľa § 10
+      1. štruktúru údajov na monitorovanie energetickej náročnosti verejných budov podľa § 10 ods. 8,
+      2. rozsah správy z monitorovania energetickej náročnosti verejných budov podľa § 10 ods. 10,
+      3. metodiku výpočtu úspor energie dosiahnutých obnovou verejných budov,
+    e) technické požiadavky na tepelnú izoláciu rozvodov tepla a teplej vody podľa § 11 ods. 1 písm. d),
+    f) obsah žiadosti o absolvovanie skúšky odbornej spôsobilosti, zriadenie a činnosť skúšobnej komisie, rozsah, priebeh a spôsob vyhodnotenia skúšky odbornej spôsobilosti a vzor osvedčenia o odbornej spôsobilosti podľa § 12,
+    g) v oblasti energetického auditu podľa § 14
+      1. postup pri výkone energetického auditu,
+      2. obsah písomnej správy z energetického auditu,
+      3. formu súhrnného informačného listu,
+      4. súbor údajov pre monitorovací systém,
+    h) podrobnosti o forme oznámenia a potvrdenia o splnení oznamovacej povinnosti o začiatku, zmene alebo ukončení poskytovania podpornej energetickej služby podľa § 16 ods. 2,
+    i) obsah žiadosti o absolvovanie skúšky odbornej spôsobilosti na poskytovanie garantovanej energetickej služby, zriadenie a činnosť skúšobnej komisie, rozsah, priebeh a spôsob vyhodnotenia skúšky odbornej spôsobilosti na poskytovanie garantovanej energetickej služby, vzor osvedčenia o odbornej spôsobilosti na poskytovanie garantovanej energetickej služby a podrobnosti o forme oznámenia a potvrdenia o splnení oznamovacej povinnosti o začiatku, zmene alebo ukončení poskytovania garantovanej energetickej služby podľa § 19,
+    j) podrobnosti o súbore údajov poskytovaných do monitorovacieho systému, o zásadách a pravidlách monitorovacieho systému, o spôsobe monitorovania údajov a spracovaní informácií podľa § 24.
+- [paragraf-31.odsek-2] Splnomocňovacie ustanovenia
+  (2) Ministerstvo dopravy vydá všeobecne záväzný právny predpis, ktorým ustanoví podrobnosti o pláne obnovy podľa § 10 ods. 1.
+- [predpis.clanok-3.bod-15] 
+  15. V § 18 ods. 11 sa slová "dodaného tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad" nahrádzajú slovami "tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo".
+- [paragraf-38aa.odsek-2] Prechodné ustanovenie účinné od 1. decembra 2014
+  (2) Do nadobudnutia účinnosti všeobecne záväzného právneho predpisu vydaného na základe zákona účinného od 1. decembra 2014 zostáva v platnosti a účinnosti vyhláška Úradu pre reguláciu sieťových odvetví č. 630/2005 Z. z., ktorou sa ustanovuje teplota teplej úžitkovej vody na odbernom mieste, pravidlá rozpočítavania množstva tepla dodaného na prípravu teplej úžitkovej vody a rozpočítavania množstva dodaného tepla v znení vyhlášky č. 358/2009 Z. z.“.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Táto vyhláška upravuje
+      a) postup pri výpočte národného cieľa energetickej efektívnosti pre rok 2020 (ďalej len „národný cieľ“),
+      b) postup pri výpočte úspor energie na plnenie národného cieľa,
+      c) postup pri výpočte úspor energie na plnenie cieľa úspor energie u konečného spotrebiteľa do roku 2016 (ďalej len „cieľ do roku 2016“) a cieľa úspor energie u konečného spotrebiteľa do roku 2020 (ďalej len „cieľ do roku 2020“),
+      d) životnosť opatrení na zlepšenie energetickej efektívnosti,
+      e) spôsob zohľadnenia životnosti opatrení na zlepšenie energetickej efektívnosti pri výpočtoch podľa písmen a) a b),
+      f) prepočítavacie koeficienty celkovej spotreby energie na rovnakú fyzikálnu jednotku.
+  § 2
+    Postup pri výpočte národného cieľa je uvedený v prílohe č. 1.
+  § 3
+    (1) Úspora energie na plnenie cieľa do roku 2016, úspora energie na plnenie cieľa do roku 2020 a úspora energie na plnenie národného cieľa sa pre jednotlivé opatrenia na zlepšenie energetickej efektívnosti vypočíta ako
+      a) predpokladaná úspora energie,
+      b) skutočná úspora energie,
+      c) technická úspora energie alebo
+      d) úspora energie na základe prieskumu.
+    (2) Úspora energie na plnenie cieľa do roku 2016 pre opatrenia na zlepšenie energetickej efektívnosti, prvýkrát vykonané v rokoch 2014 až 2016, a cieľa do roku 2020 pre opatrenia na zlepšenie energetickej efektívnosti, prvýkrát vykonané v rokoch 2014 až 2020, sa vypočíta podľa prílohy č. 2.
+    (3) Do úspory energie podľa odseku 2 možno započítať iba opatrenie na zlepšenie energetickej efektívnosti s určeným
+      a) názvom,
+      b) číslom a identifikačným číslom v monitorovacom systéme energetickej efektívnosti,
+      c) subjektom zodpovedným za jeho vykonanie,
+      d) spôsobom financovania a
+      e) rokom začiatku realizácie a rokom ukončenia realizácie.
+  § 4
+    Predpokladaná úspora energie sa určí pred začiatkom vykonávania opatrenia na zlepšenie energetickej efektívnosti
+      a) porovnaním plánovaného opatrenia na zlepšenie energetickej efektívnosti s porovnateľným vykonaným opatrením na zlepšenie energetickej efektívnosti alebo
+      b) výpočtom na základe
+        1. údajov o úspore energie v dôsledku porovnateľného vykonaného alebo prebiehajúceho opatrenia na zlepšenie energetickej efektívnosti alebo
+        2. odborného technického odhadu alebo podľa technického výpočtu; odborný technický odhad môže vykonať len osoba podľa § 13 ods. 1 alebo § 19 ods. 1 zákona.
+  § 5
+    Skutočná úspora energie sa vypočíta ako rozdiel spotreby energie nameranej určeným meradlom1) pred zavedením opatrenia na zlepšenie energetickej efektívnosti a spotreby energie nameranej určeným meradlom po zavedení opatrenia na zlepšenie energetickej efektívnosti za porovnateľné obdobie; pri výpočtoch sa zohľadnia dennostupne.
+  § 6
+    (1) Technická úspora energie sa vypočíta po ukončení vykonávania opatrenia na zlepšenie energetickej efektívnosti na základe odborného technického odhadu; pri výpočtoch sa zohľadnia dennostupne. Odborný technický odhad môže vykonať len osoba podľa § 13 ods. 1 alebo podľa § 19 ods. 1 zákona.
+    (2) Výpočet podľa odseku 1 sa použije, ak
+      a) z technických dôvodov nemožno odmerať úsporu energie alebo nainštalovať meracie zariadenie, alebo
+      b) náklady na meranie úspory energie sú vyššie ako 10 % z celkových investičných nákladov na vykonanie opatrenia na zlepšenie energetickej efektívnosti.
+  § 7
+    (1) Zistený stav úspory energie na základe prieskumu sa použije na účely
+      a) prieskumu dosahovania úspor energie u konečných spotrebiteľov,
+      b) poradenstva pre dosahovanie úspor energie u konečných spotrebiteľov,
+      c) informačnej kampane zameranej na dosahovanie úspor energie konečnými spotrebiteľmi,
+      d) podpory zmien správania konečných spotrebiteľov zameraných na dosahovanie úspor energie.
+    (2) Úspora energie na základe prieskumu sa vypočíta podľa prílohy č. 3.
+  § 8
+    Úspora energie na plnenie cieľa do roku 2016 a cieľa do roku 2020 v oblasti aplikácie výkonovej emisnej normy pre nové osobné automobily,2) aplikácie výkonovej emisnej normy pre nové ľahké komerčné vozidlá,3) zákazu uvádzania energeticky významných výrobkov na trh,4) alebo úrovne zdaňovania palív5) sa vypočíta podľa vzorca:
+    UP = SUP – NUP,
+    kdeUP je úspora energie na plnenie cieľa do roku 2016 a cieľa do roku 2020 vyjadrená v MWh,SUP je úspora energie skutočne dosiahnutá v dôsledku zavedenia opatrenia na zlepšenie energetickej efektívnosti vyjadrená v MWh,NUP je úspora energie skutočne dosiahnutá v dôsledku zavedenia opatrenia na zlepšenie energetickej efektívnosti, ktorú nemožno započítať do cieľa do roku 2016 a cieľa do roku 2020 vyjadrená v MWh.
+  § 9
+    Životnosť opatrení na zlepšenie energetickej efektívnosti je uvedená v prílohe č. 4.
+  § 10
+    Prepočítavacie koeficienty celkovej spotreby energie na rovnakú fyzikálnu jednotku sú uvedené v prílohe č. 5.
+  § 11
+    Touto vyhláškou sa preberajú právne záväzné akty Európskej únie uvedené v prílohe č. 6.
+  § 12
+    Táto vyhláška nadobúda účinnosť 1. januára 2016.
+  Príloha č. 1 k vyhláške č. 327/2015 Z. z.
+      A. Cieľ úspor energie u konečného spotrebiteľa
+        Cieľ úspor energie u konečného spotrebiteľa sa vypočíta pre príslušný kalendárny rok podľa tabuľky:
+      | Rok | Cieľ Cksi | Výpočet |
+      | 2014 | Cks2014 | Cks2014 = Uskk |
+      | 2015 | Cks2015 | Cks2015 = Uskk x 3 |
+      | 2016 | Cks2016 | Cks2016 = Uskk x 6 |
+      | 2017 | Cks2017 | Cks2017 = Uskk x 10 |
+      | 2018 | Cks2018 | Cks2018 = Uskk x 15 |
+      | 2019 | Cks2019 | Cks2019 = Uskk x 21 |
+      | 2020 | Cks2020 | Cks2020 = Uskk x 28 |
+        Cks2014 – cieľ úspor energie u konečného spotrebiteľa pre rok 2014 vyjadrený v PJ,
+        Cksi – cieľ úspor energie u konečného spotrebiteľa pre príslušný kalendárny rok vyjadrený v PJ,
+        Uskk – výpočtová úspora energie vo forme konečnej energetickej spotreby pre rok 2014 vyjadrená v PJ.
+      B. Postup pri úprave cieľa úspor energie u konečného spotrebiteľa
+        1. Ak sa nedosiahne úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vo výške určenej podľa tabuľky uvedenej v časti A, cieľ úspor energie u konečného spotrebiteľa pre nasledujúci kalendárny rok sa upraví podľa vzorca:
+          Cksi+1rev = Cksi+1 + Rn1,i ,
+          kde
+          Cksi+1rev je upravený cieľ úspor energie u konečného spotrebiteľa pre nasledujúci kalendárny rok vyjadrený v PJ,
+          Cksi+1 je cieľ úspor energie u konečného spotrebiteľa pre nasledujúci kalendárny rok vyjadrený v PJ,
+          Rn1,i je rozdiel plnenia cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vyjadrený v PJ.
+          Rozdiel plnenia cieľa úspor energie u konečného spotrebiteľa sa pre príslušný kalendárny rok vypočíta podľa vzorca:
+          Rn1,i = Cksi - Usi ,
+          kde
+          Rn1,i je rozdiel plnenia cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vyjadrený v PJ,
+          Cksi je cieľ úspor energie u konečného spotrebiteľa pre príslušný kalendárny rok podľa tabuľky uvedenej v časti A vyjadrený v PJ,
+          Usi je úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa dosiahnutá v príslušnom kalendárnom roku podľa prílohy č. 2 časti B vyjadrená v PJ.
+        2. Ak sa prekročí úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vo výške určenej podľa tabuľky uvedenej v časti A, cieľ úspor energie u konečného spotrebiteľa pre nasledujúci kalendárny rok sa upraví podľa vzorca:
+          Cksi+1rev = Cksi+1 - Rn2,i ,
+          kde
+          Cksi+1rev je upravený cieľ úspor energie u konečného spotrebiteľa pre nasledujúci kalendárny rok vyjadrený v PJ,
+          Cksi+1 je cieľ úspor energie u konečného spotrebiteľa pre nasledujúci kalendárny rok podľa tabuľky uvedenej v časti A vyjadrený v PJ,
+          Rn2,i je rozdiel plnenia cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vyjadrený v PJ.
+          Rozdiel plnenia cieľa úspor energie u konečného spotrebiteľa sa pre príslušný kalendárny rok vypočíta podľa vzorca:
+          Rn2,i = Usi - Cksi ,
+          kde
+          Rn2,i je rozdiel plnenia cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vyjadrený v PJ,
+          Cksi je cieľ úspor energie u konečného spotrebiteľa pre príslušný kalendárny rok podľa tabuľky uvedenej v časti A vyjadrený v PJ,
+          Usi je úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa dosiahnutá v príslušnom kalendárnom roku podľa prílohy č. 2 časti B vyjadrená v PJ.
+      C. Rozdiel plnenia cieľa bez kumulácie
+        Ak sa nedosiahne úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vo výške určenej podľa tabuľky uvedenej v časti A, rozdiel plnenia národného cieľa bez kumulácie sa vypočíta pre jednotlivé kalendárne roky podľa tabuľky:
+        Rnb1,i – rozdiel plnenia národného cieľa bez kumulácie,
+        Rn1,i – rozdiel plnenia cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vyjadrený v PJ.
+        Ak sa prekročí úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vo výške určenej podľa tabuľky uvedenej v časti A, rozdiel plnenia národného cieľa bez kumulácie sa vypočíta pre jednotlivé kalendárne roky podľa tabuľky:
+        Rnb2,i – rozdiel plnenia národného cieľa bez kumulácie,
+        Rn2,i – rozdiel plnenia cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vyjadrený v PJ.
+      D. Národný cieľ vo forme konečnej energetickej spotreby
+        Ak sa nedosiahne úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vo výške určenej podľa tabuľky uvedenej v časti A, národný cieľ vo forme konečnej energetickej spotreby sa pre nasledujúci kalendárny rok vypočíta ako absolútna hodnota konečnej energetickej spotreby podľa vzorca:
+        CieľKESi+1 = 378 – Rnb1,i ,
+        kde
+        CieľKESi+1 je národný cieľ vo forme konečnej energetickej spotreby pre nasledujúci kalendárny rok vyjadrený v PJ,
+        Rnb1,i je rozdiel plnenia národného cieľa bez kumulácie pre príslušný kalendárny rok vyjadrený v PJ.
+        Ak sa prekročí úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vo výške určenej podľa tabuľky uvedenej v časti A, národný cieľ vo forme konečnej energetickej spotreby sa pre nasledujúci kalendárny rok vypočíta ako absolútna hodnota konečnej energetickej spotreby podľa vzorca:
+        CieľKESi+1 = 378 + Rnb2,i ,
+        kde
+        CieľKESi+1 je národný cieľ vo forme konečnej energetickej spotreby pre nasledujúci kalendárny rok vyjadrený v PJ,
+        Rnb2,i je rozdiel plnenia národného cieľa bez kumulácie pre príslušný kalendárny rok vyjadrený v PJ.
+      E. Národný cieľ vo forme primárnej energetickej spotreby
+        Ak sa nedosiahne úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vo výške určenej podľa tabuľky uvedenej v časti A, národný cieľ vo forme primárnej energetickej spotreby sa pre nasledujúci kalendárny rok vypočíta ako absolútna hodnota primárnej energetickej spotreby podľa vzorca:
+        kde
+        Cieľ PESi+1 je národný cieľ vo forme primárnej energetickej spotreby pre nasledujúci kalendárny rok vyjadrený v PJ,
+        Rnb1,i je rozdiel plnenia národného cieľa bez kumulácie pre príslušný kalendárny rok vyjadrený v PJ.
+        Ak sa prekročí úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa v príslušnom kalendárnom roku vo výške určenej podľa tabuľky uvedenej v časti A, národný cieľ vo forme primárnej energetickej spotreby sa pre nasledujúci kalendárny rok vypočíta ako absolútna hodnota primárnej energetickej spotreby podľa vzorca:
+        kde
+        Cieľ PESi+1 je národný cieľ vo forme primárnej energetickej spotreby pre nasledujúci kalendárny rok vyjadrený v PJ,
+        Rnb2,i je rozdiel plnenia národného cieľa bez kumulácie pre príslušný kalendárny rok vyjadrený v PJ.
+  Príloha č. 2 k vyhláške č. 327/2015 Z. z.
+      A. Kumulatívna úspora energie
+        Kumulatívna úspora energie sa vypočíta ako súčin úspory energie v dôsledku zavedenia opatrenia na zlepšenie energetickej efektívnosti v príslušnom kalendárnom roku a kumulatívneho počtu kalendárnych rokov, ktoré uplynuli od zavedenia opatrenia na zlepšenie energetickej efektívnosti.
+        Kumulatívna úspora energie vo forme konečnej energetickej spotreby sa pre jednotlivé roky vypočíta podľa tabuľky:
+      | Rok začiatku opatrenia | Kumulatívna úspora energie v jednotlivých rokoch Usdkij |
+      | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+      | 2020 |  |  |  |  |  |  | Usdk |
+      | 2019 |  |  |  |  |  | Usdk | Usdk x 2 |
+      | 2018 |  |  |  |  | Usdk | Usdk x 2 | Usdk x 6 |
+      | 2017 |  |  |  | Usdk | Usdk x 2 | Usdk x 6 | Usdk x 10 |
+      | 2016 |  |  | Usdk | Usdk x 2 | Usdk x 6 | Usdk x 10 | Usdk x 15 |
+      | 2015 |  | Usdk | Usdk x 2 | Usdk x 6 | Usdk x 10 | Usdk x 15 | Usdk x 21 |
+      | 2014 | Usdk | Usdk x 2 | Usdk x 6 | Usdk x 10 | Usdk x 15 | Usdk x 21 | Usdk x 28 |
+        Usdk – úspora energie vo forme konečnej energetickej spotreby v dôsledku zavedenia opatrenia na zlepšenie energetickej efektívnosti vyjadrená v PJ,
+        Usdkij – kumulatívna úspora energie vo forme konečnej energetickej spotreby pre príslušný kalendárny rok dosiahnutá v dôsledku zavedenia opatrenia na zlepšenie energetickej efektívnosti vyjadrená v PJ.
+        Ak je životnosť opatrenia na zlepšenie energetickej efektívnosti uvedená v prílohe č. 4 nižšia ako počet rokov od začiatku vykonávania opatrenia na zlepšenie energetickej efektívnosti zostávajúcich do roku 2020, kumulatívna úspora energie sa vypočíta len pre roky, v ktorých trvá životnosť opatrenia.
+      B. Výpočet dosiahnutej úspory energie
+        Dosiahnutá úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa za jednotlivé roky sa vypočíta ako súčet kumulatívnych úspor energie dosiahnutých v dôsledku zavedenia všetkých opatrení na zlepšenie energetickej efektívnosti podľa vzorca:
+        kde
+        Usi je úspora energie na plnenie cieľa úspor energie u konečného spotrebiteľa dosiahnutá v príslušnom kalendárnom roku vyjadrená v PJ,
+        n je počet všetkých opatrení na zlepšenie energetickej efektívnosti vykonaných v príslušnom kalendárnom roku,
+        j je počet opatrení na zlepšenie energetickej efektívnosti vykonaných v príslušnom kalendárnom roku,
+        Usdkij je kumulatívna úspora energie dosiahnutá opatrením na zlepšenie energetickej efektívnosti vypočítaná podľa tabuľky uvedenej v časti A pre príslušný kalendárny rok.
+  Príloha č. 3 k vyhláške č. 327/2015 Z. z.
+      1. Úspora energie na základe prieskumu na účely prieskumu dosahovania úspor energie u konečných spotrebiteľov sa vypočíta podľa vzorca:
+        Usps = (psps – frps) × pse × fse,
+        kde
+        Usps je úspora energie na základe prieskumu na účely prieskumu dosahovania úspor energie u konečných spotrebiteľov vyjadrená v kWh,
+        psps je počet konečných spotrebiteľov zúčastnených v prieskume,
+        frps je počet konečných spotrebiteľov zúčastnených v prieskume, ktorí nevykonajú žiadne opatrenie na zlepšenie energetickej efektívnosti,
+        pse je priemerná spotreba energie predmetu opatrenia na zlepšenie energetickej efektívnosti vyjadrená v kWh,
+        fse je faktor úspory energie.
+        Počet konečných spotrebiteľov zúčastnených v prieskume, ktorí nevykonajú žiadne opatrenie na zlepšenie energetickej efektívnosti, sa vypočíta podľa vzorca:
+        frps = 0,99 × psps,
+        kde
+        frps je počet konečných spotrebiteľov zúčastnených v prieskume, ktorí nevykonajú žiadne opatrenie na zlepšenie energetickej efektívnosti,
+        psps je počet konečných spotrebiteľov zúčastnených v prieskume.
+      Faktor úspory energie sa určí podľa tabuľky:
+      | Spôsob prieskumu | Faktor úspory energie |
+      | Poradenské centrum | 0,5 % |
+      | Telefonický prieskum | 0,25 % |
+      | Internetový prieskum | 0,25 % |
+      2. Úspora energie na základe prieskumu na účely poradenstva pre dosahovanie úspor energie u konečných spotrebiteľov sa vypočíta podľa vzorca:
+        Usp = (psp – frp) × pse × fse,
+        kde
+        Usp je úspora energie na základe prieskumu na účely poradenstva pre dosahovanie úspor energie u konečných spotrebiteľov vyjadrená v kWh,
+        psp je počet konečných spotrebiteľov zúčastnených v prieskume, ktorým bolo poskytnuté poradenstvo,
+        frp je počet konečných spotrebiteľov zúčastnených v prieskume, ktorí nevykonajú žiadne opatrenie na zlepšenie energetickej efektívnosti,
+        pse je priemerná spotreba energie predmetu opatrenia na zlepšenie energetickej efektívnosti vyjadrená v kWh,
+        fse je faktor úspory energie.
+        Počet konečných spotrebiteľov zúčastnených v prieskume, ktorí nevykonajú žiadne opatrenie na zlepšenie energetickej efektívnosti, sa vypočíta podľa vzorca:
+        Frps = 0,5 × psps,
+        kde
+        frps je počet konečných spotrebiteľov zúčastnených v prieskume, ktorí nevykonajú žiadne opatrenie na zlepšenie energetickej efektívnosti,
+        psps je počet konečných spotrebiteľov zúčastnených v prieskume.
+      Faktor úspory energie sa určí podľa spôsobu a doby poskytovania poradenstva podľa tabuľky:
+      |  | viac ako 15 minút | Viac ako 30 minút | Viac ako 60 minút |
+      | Poradenstvo na mieste úspory energie |  | 1 % | 3 % |
+      | Poradenské centrum | 0,25 % | 1 % | 3 % |
+      | Telefonický kontakt | 0,25 % | 1 % |  |
+      | Internetová stránka | 0,25 % |  |  |
+      3. Úspora energie na základe prieskumu na účely informačnej kampane zameranej na dosahovanie úspor energie konečnými spotrebiteľmi sa vypočíta podľa vzorca:
+        Usk = ps × zs × pse × fse,
+        kde
+        Usk je úspora energie na základe prieskumu na účely informačnej kampane zameranej na dosahovanie úspor energie konečnými spotrebiteľmi vyjadrená v kWh,
+        psk je počet oslovených subjektov v kampani,
+        zs je zásah kampane,
+        pse je priemerná spotreba energie plánovaného opatrenie na zlepšenie energetickej efektívnosti vyjadrená v kWh,
+        fse je faktor úspory energie.
+      Zásah kampane a faktor úspory energie sa určia podľa tabuľky:
+      |  | Zásah kampane | Faktor |
+      | Cielený leták | 1 % | 5 % |
+      | Telefonický prieskum | 0,75% | 3 % |
+      | Internetová kampaň | 0,5 % | 2 % |
+      4. Úspora energie na základe prieskumu na účely podpory zmien správania konečných spotrebiteľov zameraných na dosahovanie úspor energie sa vypočíta ako rozdiel spotreby energie pred zmenou správania konečného spotrebiteľa a spotreby energie po zmene správania konečného spotrebiteľa. Tento výpočet sa použije, iba ak nemožno identifikovať dôvod zmeny spotrebiteľského správania podľa bodov 1, 2 alebo bodu 3.
+  Príloha č. 4 k vyhláške č. 327/2015 Z. z.
+    ŽIVOTNOSŤ OPATRENÍ NA ZLEPŠENIE ENERGETICKEJ EFEKTÍVNOSTI 
+      | Číslo | Domácnosti - technické opatrenia alebo programy | Harmonizovanáživotnosť | Základná životnosť |
+      | 1a | Významná rekonštrukcia obytnej budovy zahŕňajúca najmä zateplenie | 25 |  |
+      | 1b | Izolácia: plášť budovy - izolácia stien | 30 |  |
+      | 1c | Izolácia: plášť budovy - izolácia povaly/strechy | 25 |  |
+      | 1d | Izolácia: zateplenie podlahy alebo stropu nad nevykurovaným podlažím | 30 |  |
+      | 2 | Ochrana proti prievanu: Materiál ktorý vypĺňa medzery okolo dverí, okien atď. na zlepšenie vzduchotesnosti budovy | 10 | 5 |
+      | 3 | Okná/zasklenie s dobrými tepelnými vlastnosťami | 30 |  |
+      | 4 | Výmena nového zásobníka teplej vody s penovou izoláciou | 15 |  |
+      | 5 | Izolácia teplovodných rozvodov v nevykurovaných priestoroch | 20 |  |
+      | 6 | Teplo odrážajúce panely radiátorov: Izolačný materiál inštalovaný medzi radiátormi a stenou, aby sa teplo odrážalo do miestnosti | 18 |  |
+      | 7 | Malé kotle do 30 kW | 20 |  |
+      | 8 | Veľké kotle nad 30 kW | 20 |  |
+      | 9 | Riadenie tepla: časové riadenia, termostaty a termoregulačné ventily na radiátore | 10 | 10 |
+      | 10 | Systémy spätného získavania tepla - rekuperácia | 20 |  |
+      | 11 | Batérie šetriace teplú vodu s perlátorom | 15 |  |
+      | 12a | Tepelné čerpadlá: vzduch - vzduch | 25 |  |
+      | 12b | Tepelné čerpadlá: vzduch - voda | 25 |  |
+      | 12c | Tepelné čerpadlá: voda - voda | 25 |  |
+      | 12d | Tepelné čerpadlá: zem - voda | 25 |  |
+      | 13 | Chladiče alebo klimatizačné jednotky | 15 |  |
+      | 14 | Nové alebo modernizované CZT | 30 |  |
+      | 15 | Solárne kolektory pre dodávku teplej vody | 20 |  |
+      | 16 | Chladiace spotrebiče (napr. chladničky, mrazničky) | 15 |  |
+      | 17 | Spotrebiče využívajúce vodu (napr. umývačky riadu, práčky, sušičky bubnové) | 12 |  |
+      | 18a | Spotrebná elektronika (napr. DVD prehrávač, set top box, domáci počítač) | 3 | 3 |
+      [TABUĽKA SKRÁTENÁ: vynechaných 63 riadkov]
+  Príloha č. 5 k vyhláške č. 327/2015 Z. z.
+    PREPOČÍTAVACIE KOEFICIENTY CELKOVEJ SPOTREBY ENERGIE NA ROVNAKÚ FYZIKÁLNU JEDNOTKU 
+      | Druh a množstvo produktu | množstvo | jednotka | Výhrevnosť/prepočítavací koeficient |
+      |  |  |  | MWh | GJ |
+      | zemný plyn | 1 | tis. mN3 | 9,522 | 34,278 |
+      | skvapalnený zemný plyn | 1 | t | 12,553 | 45,19 |
+      | čierne uhlie | 1 | t | 4,778 - 8,528 | 17,2 - 30,7 |
+      | koks čiernouhoľný | 1 | t | 7,917 | 28,5 |
+      | lignit | 1 | t | 2,917 - 5,833 | 10,5 - 21 |
+      | hnedouhoľné brikety | 1 | t | 5,556 | 20 |
+      | hnedé uhlie | 1 | t | 1,556 - 2,917 | 5,6 - 10,5 |
+      | roponosná bridlica | 1 | t | 2,222 - 2,5 | 7 - 8 |
+      | rašelina | 1 | t | 2,167 - 3,833 | 7,8 - 13,8 |
+      | rašelinové brikety | 1 | t | 4,444 - 4,667 | 16 - 16,8 |
+      | ťažký vykurovací olej | 1 | t | 11,111 | 40 |
+      | ľahký vykurovací olej | 1 | t | 11,750 | 42,3 |
+      | benzín motorový | 1 | t | 12,222 | 44 |
+      | nafta motorová | 1 | t | 11,663 | 42 |
+      | parafín | 1 | t | 11,111 | 40 |
+      | skvapalnený uhľovodíkový plyn (LPG) | 1 | t | 12,778 | 46 |
+      | drevo (vlhkosť 25 %) | 1 | t | 3,833 | 13,8 |
+      | drevené pelety/brikety | 1 | t | 4,667 | 16,8 |
+      | odpad | 1 | t | 2,056 - 2,972 | 7,4 - 10,7 |
+      | získané teplo | 1 | GJ | 0,278 | 1 |
+      | elektrina | 1 | MWh | 1 | 3,6 |
+  Príloha č. 6 k vyhláške č. 327/2015 Z. z.
+      Smernica Európskeho parlamentu a Rady 2012/27/EÚ z 25. októbra 2012 o energetickej efektívnosti, ktorou sa menia a dopĺňajú smernice 2009/125/ES a 2010/30/EÚ a ktorou sa zrušujú smernice 2004/8/ES a 2006/32/ES (Ú. v. EÚ L 315, 14. 11. 2012) v znení smernice Rady 2013/12/EÚ z 13. mája 2013 (Ú. v. EÚ L 141, 28. 5. 2013).
+POZNÁMKY POD ČIAROU
+  1) § 8 zákona č. 142/2000 Z. z. o metrológii a o zmene a doplnení niektorých zákonov v znení zákona č. 431/2004 Z. z.
+  2) Nariadenie Európskeho parlamentu a Rady (ES) č. 443/2009 z 23. apríla 2009, ktorým sa stanovujú výkonové emisné normy nových osobných automobilov ako súčasť integrovaného prístupu Spoločenstva na zníženie emisií CO2 z ľahkých úžitkových vozidiel (Ú. v. EÚ L 140, 5. 6. 2009) v platnom znení.
+  3) Nariadenie Európskeho parlamentu a Rady (EÚ) č. 510/2011 z 11. mája 2011, ktorým sa stanovujú emisné normy pre nové ľahké úžitkové vozidlá ako súčasť integrovaného prístupu Únie na zníženie emisií CO2 z ľahkých vozidiel (Ú. v. EÚ L 145, 31. 5. 2011) v platnom znení.
+  4) Zákon č. 529/2010 Z. z. o environmentálnom navrhovaní a používaní výrobkov (zákon o ekodizajne).
+  5) Napríklad § 6 zákona č. 98/2004 Z. z. o spotrebnej dani z minerálneho oleja v znení neskorších predpisov.
+</regulation_text>

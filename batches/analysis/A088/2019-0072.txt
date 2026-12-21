@@ -1,0 +1,100 @@
+<regulation>
+id: 72/2019 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky
+issued: 2019-02-22 (z 22. februára 2019,)
+effective from: 2019-04-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o základných požiadavkách, postupoch posudzovania zhody a spôsobe označovania strelnej zbrane a streliva na civilné použitie
+opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky podľa § 18 zákona č. 64/2019 Z. z. o sprístupňovaní strelných zbraní a streliva na civilné použitie na trhu (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 18 of act 64/2019 (printed as „§ 18 zákona č. 64/2019 Z. z.“)
+[version 20190401] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 20190401] cited unit:
+  § 18
+  Splnomocňovacie ustanovenie
+    Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o
+      a) základných požiadavkách na rozmery strelnej zbrane,
+      b) homologizácii, odbere vzorky, overení označenia typu, overení zhody rozmerov hlavných častí strelnej zbrane s tabuľkami stálej komisie, overení odolnosti materiálu pri streľbe, overení bezpečnej funkcie pri streľbe, homologizácii expanzného prístroja a akustickej strelnej zbrani, pádovej skúške,
+      c) kusovom overení, kontrole pred streľbou, skúšobnom strelive, skúšobnej streľbe, kontrole po streľbe, vyššej skúške, kusovom overení strelnej zbrane s hladkým vývrtom hlavne nabíjanej zozadu, kusovom overení strelnej zbrane, ktorá je nabíjaná čiernym prachom,
+      d) skúške typu streliva, odbere vzoriek streliva pre skúšku typu streliva, strelive s vysokým výkonom, strelive určenom pre expanznú strelnú zbraň na granule, novom strelive, kontrole a spôsobilosti referenčného streliva, menovitom tlaku, kontrole nábojov s bezolovenými brokmi, metóde merania deformácie pri heterogénnych brokoch, metóde merania tvrdosti jadra pri homogénnych brokoch,
+      e) inšpekcii, odbere vzoriek, kontrole výroby, vizuálnej kontrole, kontrole rozmerov, kontrole maximálneho tlaku, metóde merania kinetickej energie a kontrole bezpečnej funkcie streliva,
+      f) metóde merania a postupe kalibrácie,
+      g) overovacej značke a národnej overovacej značke strelnej zbrane a streliva a o jej grafickom vyobrazení.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 64/2019 o sprístupňovaní strelných zbraní a streliva na civilné použitie na trhu (version(s): 20190401)
+- [paragraf-18.odsek-1] Splnomocňovacie ustanovenie
+  Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o
+    a) základných požiadavkách na rozmery strelnej zbrane,
+    b) homologizácii, odbere vzorky, overení označenia typu, overení zhody rozmerov hlavných častí strelnej zbrane s tabuľkami stálej komisie, overení odolnosti materiálu pri streľbe, overení bezpečnej funkcie pri streľbe, homologizácii expanzného prístroja a akustickej strelnej zbrani, pádovej skúške,
+    c) kusovom overení, kontrole pred streľbou, skúšobnom strelive, skúšobnej streľbe, kontrole po streľbe, vyššej skúške, kusovom overení strelnej zbrane s hladkým vývrtom hlavne nabíjanej zozadu, kusovom overení strelnej zbrane, ktorá je nabíjaná čiernym prachom,
+    d) skúške typu streliva, odbere vzoriek streliva pre skúšku typu streliva, strelive s vysokým výkonom, strelive určenom pre expanznú strelnú zbraň na granule, novom strelive, kontrole a spôsobilosti referenčného streliva, menovitom tlaku, kontrole nábojov s bezolovenými brokmi, metóde merania deformácie pri heterogénnych brokoch, metóde merania tvrdosti jadra pri homogénnych brokoch,
+    e) inšpekcii, odbere vzoriek, kontrole výroby, vizuálnej kontrole, kontrole rozmerov, kontrole maximálneho tlaku, metóde merania kinetickej energie a kontrole bezpečnej funkcie streliva,
+    f) metóde merania a postupe kalibrácie,
+    g) overovacej značke a národnej overovacej značke strelnej zbrane a streliva a o jej grafickom vyobrazení.
+- [paragraf-22.odsek-1] Zrušovacie ustanovenie
+  Zrušuje sa nariadenie vlády Slovenskej republiky č. 397/1999 Z. z., ktorým sa ustanovujú podrobnosti o technických požiadavkách a postupoch posudzovania zhody na strelné zbrane a strelivo v znení nariadenia vlády Slovenskej republiky č. 296/2000 Z. z., nariadenia vlády Slovenskej republiky č. 380/2003 Z. z., nariadenia vlády Slovenskej republiky č. 182/2006 Z. z., nariadenia vlády Slovenskej republiky č. 202/2011 Z. z. a nariadenia vlády Slovenskej republiky č. 269/2014 Z. z.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Predmet úpravy
+    Táto vyhláška upravuje podrobnosti o
+      a) základných požiadavkách na rozmery strelnej zbrane na civilné použitie (ďalej len „strelná zbraň“),
+      b) homologizácii, odbere vzorky, overení označenia typu, overení zhody rozmerov hlavných častí strelnej zbrane s tabuľkami Medzinárodnej stálej komisie na skúšky ručných palných zbraní1) (ďalej len „stála komisia“), overení odolnosti materiálu pri streľbe, overení bezpečnej funkcie pri streľbe, homologizácii expanzného prístroja a akustickej zbrane, pádovej skúške,
+      c) kusovom overení, kontrole pred streľbou, skúšobnom strelive, skúšobnej streľbe, kontrole po streľbe, vyššej skúške, kusovom overení strelnej zbrane s hladkým vývrtom hlavne nabíjanej zozadu, kusovom overení strelnej zbrane, ktorá je nabíjaná čiernym prachom,
+      d) skúške typu streliva, odbere vzoriek streliva na civilné použitie (ďalej len „strelivo“) pre skúšku typu streliva, strelive s vysokým výkonom, strelive určenom pre expanznú strelnú zbraň na granule, novom strelive, kontrole a spôsobilosti referenčného streliva, menovitom tlaku, kontrole nábojov s bezolovenými brokmi, metóde merania deformácie pri heterogénnych brokoch, metóde merania tvrdosti jadra pri homogénnych brokoch,
+      e) inšpekcii, odbere vzoriek, kontrole výroby, vizuálnej kontrole, kontrole rozmerov, kontrole maximálneho tlaku, metóde merania kinetickej energie a kontrole bezpečnej funkcie streliva,
+      f) metóde merania a postupe kalibrácie,
+      g) overovacej značke a národnej overovacej značke strelnej zbrane a streliva a o jej grafickom vyobrazení.
+  § 2
+  Základné pojmy
+    Na účely tejto vyhlášky sa rozumie
+      a) jatočnou strelnou zbraňou expanzný prístroj podľa § 4 ods. 1 písm. a) šestnásteho bodu zákona používaný na usmrtenie zvierat vniknutím smrtiaceho komponentu do mozgu zvieraťa, pričom smrtiaci komponent je súčasťou expanzného prístroja,
+      b) citlivosťou pomer medzi elektrickým nábojom a kalibračným tlakom,
+      c) kalibračnou krivkou čiara vypočítaná metódou najmenších štvorcov na základe pomeru medzi vstupným a výstupným signálom,
+      d) statickou kalibráciou kalibrácia meracieho prístroja v statickom stave pomocou referenčného snímača,
+      e) kontinuálnou kalibráciou alternatívna kalibrácia ku kalibrácii podľa písmena d), ktorá sa vykonáva pomocou referenčného snímača,
+      f) dynamickou kalibráciou fakultatívna a doplnková kalibrácia ku kalibrácii podľa písmena d) alebo e), ktorá sa vykonáva pomocou referenčného snímača.
+  § 3
+  Základné požiadavky na rozmery strelnej zbrane a postupy posudzovania zhody
+    (1) Podrobnosti o základných požiadavkách na rozmery strelnej zbrane podľa prílohy č. 1 časti A bodu 2.2 zákona sú uvedené v prílohe č. 1.
+    (2) Homologizácia strelnej zbrane sa vykonáva podľa § 12 ods. 1 písm. a) zákona postupom uvedeným v prílohe č. 2.
+    (3) Kusové overenie sa vykonáva podľa § 12 ods. 1 písm. c) zákona postupom uvedeným v prílohe č. 3.
+    (4) Skúška typu streliva sa vykonáva podľa § 12 ods. 2 písm. a) zákona postupom uvedeným v prílohe č. 4.
+    (5) Inšpekcia sa vykonáva podľa § 12 ods. 2 písm. b) zákona postupom uvedeným v prílohe č. 5.
+    (6) Metóda merania používaná pri posudzovaní zhody strelnej zbrane a streliva je uvedená v prílohe č. 6.
+    (7) Postup kalibrácie zariadenia používaného na meranie charakteristík strelnej zbrane a streliva je uvedený v prílohe č. 7.
+    (8) Značky podľa § 14 ods. 1 zákona sú uvedené v prílohe č. 8.
+  § 4
+    Táto vyhláška bola prijatá v súlade s právne záväzným aktom Európskej únie v oblasti technických predpisov.2)
+  § 5
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. apríla 2019.
+  Príloha č. 1k vyhláške č. 72/2019 Z. z.
+  Prevziať prílohu - Rozmery strelnej zbrane
+  Príloha č. 2k vyhláške č. 72/2019 Z. z.
+  Prevziať prílohu - Homologizácia
+  Príloha č. 3k vyhláške č. 72/2019 Z. z.
+  Prevziať prílohu - Kusové overenie
+  Príloha č. 4k vyhláške č. 72/2019 Z. z.
+  Prevziať prílohu - Skúška typu streliva
+  Príloha č. 5k vyhláške č. 72/2019 Z. z.
+  Prevziať prílohu - Inšpekcia
+  Príloha č. 6k vyhláške č. 72/2019 Z. z.
+  Prevziať prílohu - Metódy merania
+  Príloha č. 7k vyhláške č. 72/2019 Z. z.
+  Prevziať prílohu - Postup kalibrácie
+  Príloha č. 8k vyhláške č. 72/2019 Z. z.
+  Prevziať prílohu - Overovacie značky a národné overovacie značky strelenj zbrane a streliva
+POZNÁMKY POD ČIAROU
+  1) Dohovor o vzájomnom uznávaní skúšobných značiek ručných palných zbraní (vyhláška ministra zahraničných vecí č. 70/1975 Zb.).
+  2) Smernica Európskeho parlamentu a Rady (EÚ) 2015/1535 z 9. septembra 2015, ktorou sa stanovuje postup pri poskytovaní informácií v oblasti technických predpisov a pravidiel vzťahujúcich sa na služby informačnej spoločnosti (Ú. v. EÚ L 241, 17. 9. 2015).
+</regulation_text>

@@ -1,4 +1,4 @@
-# Batch A075 (analysis, 9 regulations)
+# Batch A075 (analysis, 10 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,12 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2007-0553.txt` | 553/2007: ktorou sa ustanovujú podrobnosti o požiadavkách na prevádzku zdravotníckych zariadení z hľ | `results/analysis/2007-0553.json` |
-| 2 | `2007-0554.txt` | 554/2007: o podrobnostiach o požiadavkách na zariadenia starostlivosti o ľudské telo | `results/analysis/2007-0554.json` |
-| 3 | `2008-0259.txt` | 259/2008: o podrobnostiach o požiadavkách na vnútorné prostredie budov a o minimálnych požiadavkách  | `results/analysis/2008-0259.json` |
-| 4 | `2008-0585.txt` | 585/2008: ktorou sa ustanovujú podrobnosti o prevencii a kontrole prenosných ochorení | `results/analysis/2008-0585.json` |
-| 5 | `2012-0308.txt` | 308/2012: o požiadavkách na kvalitu vody, kontrolu kvality vody a o požiadavkách na prevádzku, vybav | `results/analysis/2012-0308.json` |
-| 6 | `2012-0309.txt` | 309/2012: o požiadavkách na vodu určenú na kúpanie | `results/analysis/2012-0309.json` |
-| 7 | `2014-0208.txt` | 208/2014: o podrobnostiach o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odb | `results/analysis/2014-0208.json` |
-| 8 | `2014-0209.txt` | 209/2014: ktorou sa ustanovuje rozsah odbornej prípravy, rozsah požadovaných vedomostí pre skúšky od | `results/analysis/2014-0209.json` |
-| 9 | `2014-0233.txt` | 233/2014: o podrobnostiach hodnotenia vplyvov na verejné zdravie | `results/analysis/2014-0233.json` |
+| 1 | `2010-0289.txt` | 289/2010: o predkladaní údajov veriteľmi poskytujúcimi spotrebiteľské úvery | `results/analysis/2010-0289.json` |
+| 2 | `2019-0353.txt` | 353/2019: ktorou sa ustanovuje vzor formulára s informáciami k sprostredkovaniu spotrebiteľského úve | `results/analysis/2019-0353.json` |
+| 3 | `2013-0162.txt` | 162/2013: ktorou sa ustanovuje zoznam skupín stavebných výrobkov a systémy posudzovania parametrov | `results/analysis/2013-0162.json` |
+| 4 | `2023-0256.txt` | 256/2023: o regulovaných výrobkoch s obsahom organických rozpúšťadiel | `results/analysis/2023-0256.json` |
+| 5 | `2008-0493.txt` | 493/2008: ktorým sa ustanovuje výpočet výdavkov orgánov úradnej kontroly potravín a orgánov štátnej  | `results/analysis/2008-0493.json` |
+| 6 | `2012-0037.txt` | 37/2012: ktorou sa upravujú niektoré cukry | `results/analysis/2012-0037.json` |
+| 7 | `2012-0039.txt` | 39/2012: o kávových extraktoch a čakankových extraktoch | `results/analysis/2012-0039.json` |
+| 8 | `2012-0040.txt` | 40/2012: o kakau a čokoláde | `results/analysis/2012-0040.json` |
+| 9 | `2012-0041.txt` | 41/2012: o mede | `results/analysis/2012-0041.json` |
+| 10 | `2012-0044.txt` | 44/2012: o ovocných džemoch, rôsoloch, marmeládach a sladenom gaštanovom pyré | `results/analysis/2012-0044.json` |

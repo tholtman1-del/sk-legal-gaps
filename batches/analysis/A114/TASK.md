@@ -1,4 +1,4 @@
-# Batch A114 (analysis, 10 regulations)
+# Batch A114 (analysis, 4 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,13 +6,7 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2020-0131.txt` | 131/2020: o splatnosti poistného na sociálne poistenie v čase mimoriadnej situácie, núdzového stavu  | `results/analysis/2020-0131.json` |
-| 2 | `2021-0103.txt` | 103/2021: o ďalšom predĺžení podporného obdobia v nezamestnanosti počas trvania mimoriadnej situácie | `results/analysis/2021-0103.json` |
-| 3 | `2024-0392.txt` | 392/2024: ktorou sa ustanovuje vzor dôchodkovej prognózy | `results/analysis/2024-0392.json` |
-| 4 | `2025-0148.txt` | 148/2025: ktorou sa zverejňuje neupravený všeobecný dôchodkový vek a ustanovuje všeobecný dôchodkový | `results/analysis/2025-0148.json` |
-| 5 | `2026-0072.txt` | 72/2026: ktorou sa zverejňuje neupravený všeobecný dôchodkový vek a ustanovuje všeobecný dôchodkový | `results/analysis/2026-0072.json` |
-| 6 | `2013-0106.txt` | 106/2013: ktorou sa vykonáva zákon č. 5/2004 Z. z. o službách zamestnanosti a o zmene a doplnení nie | `results/analysis/2013-0106.json` |
-| 7 | `2017-0190.txt` | 190/2017: ktorou sa ustanovuje zoznam odvetví sezónnych zamestnaní | `results/analysis/2017-0190.json` |
-| 8 | `2021-0521.txt` | 521/2021: o záujme Slovenskej republiky udeliť národné vízum vysokokvalifikovaným štátnym príslušník | `results/analysis/2021-0521.json` |
-| 9 | `2022-0269.txt` | 269/2022: o záujme Slovenskej republiky udeliť národné vízum relokovaným štátnym príslušníkom tretej | `results/analysis/2022-0269.json` |
-| 10 | `2020-0449.txt` | 449/2020: ktorou sa vydáva štatistická klasifikácia zamestnaní | `results/analysis/2020-0449.json` |
+| 1 | `2018-0096.txt` | 96/2018: ktorou sa ustanovujú podrobnosti o činnosti radiačnej monitorovacej siete | `results/analysis/2018-0096.json` |
+| 2 | `2018-0099.txt` | 99/2018: o zabezpečení radiačnej ochrany | `results/analysis/2018-0099.json` |
+| 3 | `2018-0101.txt` | 101/2018: ktorou sa ustanovujú podrobnosti o zabezpečení radiačnej ochrany pri vykonávaní lekárskeho | `results/analysis/2018-0101.json` |
+| 4 | `2024-0045.txt` | 45/2024: o obmedzovaní ožiarenia obyvateľov z pitnej vody, z prírodnej minerálnej vody a z vody vho | `results/analysis/2024-0045.json` |

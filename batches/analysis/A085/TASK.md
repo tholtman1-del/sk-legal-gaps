@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2026-0113.txt` | 113/2026: ktorou sa ustanovujú minimálne požiadavky na personálne zabezpečenie a materiálno-technick | `results/analysis/2026-0113.json` |
-| 2 | `2025-0116.txt` | 116/2025: ktorou sa ustanovujú sídla staníc záchrannej zdravotnej služby, typy ambulancií záchrannej | `results/analysis/2025-0116.json` |
-| 3 | `2012-0262.txt` | 262/2012: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na obdobie od 1. júla 2012 do | `results/analysis/2012-0262.json` |
-| 4 | `2012-0264.txt` | 264/2012: ktorou sa ustanovujú podrobnosti o zaraďovaní poistencov do farmaceuticko-nákladových skup | `results/analysis/2012-0264.json` |
-| 5 | `2012-0265.txt` | 265/2012: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na obdobie od 1. júl | `results/analysis/2012-0265.json` |
-| 6 | `2012-0417.txt` | 417/2012: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2013 | `results/analysis/2012-0417.json` |
-| 7 | `2012-0418.txt` | 418/2012: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2013 | `results/analysis/2012-0418.json` |
-| 8 | `2013-0341.txt` | 341/2013: ktorou sa ustanovuje cezhraničná zdravotná starostlivosť, ktorá podlieha predchádzajúcemu  | `results/analysis/2013-0341.json` |
-| 9 | `2013-0447.txt` | 447/2013: ktorou sa ustanovuje zoznam farmaceuticko-nákladových skupín na rok 2014 | `results/analysis/2013-0447.json` |
-| 10 | `2013-0448.txt` | 448/2013: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2014 | `results/analysis/2013-0448.json` |
+| 1 | `2003-0153.txt` | 153/2003: ktorým sa ustanovuje počiatočná úroveň objemu dovozov pre poľnohospodárske výrobky na účel | `results/analysis/2003-0153.json` |
+| 2 | `2008-0406.txt` | 406/2008: o zložení, rozhodovaní, organizácii práce a postupe komisie na posudzovanie podmienok v sp | `results/analysis/2008-0406.json` |
+| 3 | `2023-0289.txt` | 289/2023: ktorou sa vykonávajú niektoré ustanovenia zákona č. 261/2023 Z. z. o žalobách na ochranu k | `results/analysis/2023-0289.json` |
+| 4 | `2002-0177.txt` | 177/2002: ktorým sa ustanovujú podrobnosti o označovaní hluku na spotrebičoch pre domácnosť | `results/analysis/2002-0177.json` |
+| 5 | `2002-0210.txt` | 210/2002: ktorým sa ustanovujú podrobnosti označovania kombinovaných práčok so sušičkou pre domácnos | `results/analysis/2002-0210.json` |
+| 6 | `2010-0085.txt` | 85/2010: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 594/2002 Z. z., ktorým sa ustan | `results/analysis/2010-0085.json` |
+| 7 | `2010-0209.txt` | 209/2010: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 425/2000 Z. z., ktorým sa ustan | `results/analysis/2010-0209.json` |
+| 8 | `2011-0299.txt` | 299/2011: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 178/2002 Z. z., ktorým sa ustan | `results/analysis/2011-0299.json` |
+| 9 | `2011-0300.txt` | 300/2011: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 211/2002 Z. z., ktorým sa ustan | `results/analysis/2011-0300.json` |
+| 10 | `2011-0301.txt` | 301/2011: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 199/2002 Z. z., ktorým sa ustan | `results/analysis/2011-0301.json` |

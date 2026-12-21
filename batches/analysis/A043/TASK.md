@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2009-0434.txt` | 434/2009: ktorou sa vyhlasuje Chránené vtáčie územie Strážovské vrchy | `results/analysis/2009-0434.json` |
-| 2 | `2009-0435.txt` | 435/2009: ktorou sa vyhlasuje Chránené vtáčie územie Dubnické štrkovisko | `results/analysis/2009-0435.json` |
-| 3 | `2009-0436.txt` | 436/2009: ktorou sa vyhlasuje Chránené vtáčie územie Senianske rybníky | `results/analysis/2009-0436.json` |
-| 4 | `2009-0438.txt` | 438/2009: ktorou sa vyhlasuje Chránené vtáčie územie Laborecká vrchovina | `results/analysis/2009-0438.json` |
-| 5 | `2009-0439.txt` | 439/2009: ktorou sa vyhlasuje Chránené vtáčie územie Muránska planina – Stolica | `results/analysis/2009-0439.json` |
-| 6 | `2010-0187.txt` | 187/2010: ktorou sa vyhlasuje Chránené vtáčie územie Veľkoblahovské rybníky | `results/analysis/2010-0187.json` |
-| 7 | `2010-0189.txt` | 189/2010: ktorou sa vyhlasuje Chránené vtáčie územie Nízke Tatry | `results/analysis/2010-0189.json` |
-| 8 | `2010-0192.txt` | 192/2010: ktorou sa vyhlasuje Chránené vtáčie územie Slovenský kras | `results/analysis/2010-0192.json` |
-| 9 | `2010-0193.txt` | 193/2010: ktorou sa vyhlasuje Chránené vtáčie územie Slanské vrchy | `results/analysis/2010-0193.json` |
-| 10 | `2010-0194.txt` | 194/2010: ktorou sa vyhlasuje Chránené vtáčie územie Veľká Fatra | `results/analysis/2010-0194.json` |
+| 1 | `2018-0200.txt` | 200/2018: ktorou sa ustanovujú podrobnosti o zaobchádzaní so znečisťujúcimi látkami, o náležitostiac | `results/analysis/2018-0200.json` |
+| 2 | `2023-0326.txt` | 326/2023: o podrobnostiach manažmentu rizík v súvislosti s plochami povodia pre miesta odberu vody u | `results/analysis/2023-0326.json` |
+| 3 | `2016-0011.txt` | 11/2016: ktorou sa vykonáva zákon č. 39/2013 Z. z. o integrovanej prevencii a kontrole znečisťovani | `results/analysis/2016-0011.json` |
+| 4 | `2014-0085.txt` | 85/2014: ktorou sa ustanovuje celkové množstvo kvót znečisťujúcich látok | `results/analysis/2014-0085.json` |
+| 5 | `2002-0223.txt` | 223/2002: ktorou sa vykonáva zákon č. 435/2001 Z. z. o patentoch, dodatkových ochranných osvedčeniac | `results/analysis/2002-0223.json` |
+| 6 | `2015-0033.txt` | 33/2015: ktorou sa vykonávajú niektoré ustanovenia zákona č. 44/1988 Zb. o ochrane a využití nerast | `results/analysis/2015-0033.json` |
+| 7 | `2003-0397.txt` | 397/2003: ktorou sa ustanovujú podrobnosti o meraní množstva vody dodanej verejným vodovodom a množs | `results/analysis/2003-0397.json` |
+| 8 | `2004-0055.txt` | 55/2004: ktorou sa ustanovujú náležitosti prevádzkových poriadkov verejných vodovodov a verejných k | `results/analysis/2004-0055.json` |
+| 9 | `2004-0315.txt` | 315/2004: ktorou sa ustanovuje rozsah a početnosť odberu vzoriek a požiadavky na rozsah a vykonávani | `results/analysis/2004-0315.json` |
+| 10 | `2005-0605.txt` | 605/2005: o podrobnostiach poskytovania údajov z majetkovej evidencie a prevádzkovej evidencie o obj | `results/analysis/2005-0605.json` |

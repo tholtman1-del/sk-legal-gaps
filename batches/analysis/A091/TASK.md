@@ -1,4 +1,4 @@
-# Batch A091 (analysis, 5 regulations)
+# Batch A091 (analysis, 10 regulations)
 
 Follow `batches/README.md`. Instructions and output schema: `batches/ANALYST.md`.
 Write one result per prompt to `results/analysis/<same name>.json`, then run
@@ -6,8 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2025-0064.txt` | 64/2025: o rozdelení výdavkov verejného zdravotného poistenia podľa jednotlivých typov zdravotnej s | `results/analysis/2025-0064.json` |
-| 2 | `2026-0017.txt` | 17/2026: o rozdelení výdavkov verejného zdravotného poistenia podľa jednotlivých typov zdravotnej s | `results/analysis/2026-0017.json` |
-| 3 | `2008-0247.txt` | 247/2008: ktorou sa upravujú postupy, spôsoby a ďalšie podrobné pravidlá pre duálne zobrazovanie a p | `results/analysis/2008-0247.json` |
-| 4 | `2023-0366.txt` | 366/2023: ktorým sa predlžuje uplatňovanie niektorých opatrení po odvolaní mimoriadnej situácie vyhl | `results/analysis/2023-0366.json` |
-| 5 | `2018-0096.txt` | 96/2018: ktorou sa ustanovujú podrobnosti o činnosti radiačnej monitorovacej siete | `results/analysis/2018-0096.json` |
+| 1 | `2026-0210.txt` | 210/2026: o poskytnutí podpory v sektoroch mlieka a bravčového mäsa | `results/analysis/2026-0210.json` |
+| 2 | `2011-0229.txt` | 229/2011: o postupe pri posudzovaní zdravotnej spôsobilosti a psychickej spôsobilosti na držanie ale | `results/analysis/2011-0229.json` |
+| 3 | `2005-0195.txt` | 195/2005: o podrobnostiach o požadovaných údajoch poskytovaných k strategickým hlukovým mapám | `results/analysis/2005-0195.json` |
+| 4 | `2000-0002.txt` | 2/2000: ktorou sa vyhlasuje prírodný zdroj minerálnej vody v obci Budiš a v obci Trenčianske Mitic | `results/analysis/2000-0002.json` |
+| 5 | `2000-0017.txt` | 17/2000: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Brusne | `results/analysis/2000-0017.json` |
+| 6 | `2000-0018.txt` | 18/2000: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v Číži | `results/analysis/2000-0018.json` |
+| 7 | `2000-0024.txt` | 24/2000: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov vo Vyšných Ružbachoch | `results/analysis/2000-0024.json` |
+| 8 | `2000-0066.txt` | 66/2000: ktorou sa vyhlasujú ochranné pásma prírodných zdrojov minerálnych stolových vôd v Trenčian | `results/analysis/2000-0066.json` |
+| 9 | `2000-0089.txt` | 89/2000: o vyhlásení prírodných liečivých zdrojov a prírodných zdrojov minerálnych stolových vôd | `results/analysis/2000-0089.json` |
+| 10 | `2000-0179.txt` | 179/2000: ktorou sa vyhlasuje prírodný zdroj vody v obci Dudince za prírodný liečivý zdroj | `results/analysis/2000-0179.json` |

@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2021-0434.txt` | 434/2021: ktorou sa ustanovuje paušálna suma trov disciplinárneho konania | `results/analysis/2021-0434.json` |
-| 2 | `2026-0127.txt` | 127/2026: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 7/2023 Z. z. o výške pracovnej  | `results/analysis/2026-0127.json` |
-| 3 | `2008-0001.txt` | 1/2008: ktorou sa vykonáva zákon č. 517/2007 Z. z. o úžitkových vzoroch a o zmene a doplnení niekt | `results/analysis/2008-0001.json` |
-| 4 | `2011-0430.txt` | 430/2011: o požiadavkách na jadrovú bezpečnosť | `results/analysis/2011-0430.json` |
-| 5 | `2004-0655.txt` | 655/2004: o odmenách a náhradách advokátov za poskytovanie právnych služieb | `results/analysis/2004-0655.json` |
-| 6 | `2021-0024.txt` | 24/2021: o vykonávaní pojednávaní, hlavných pojednávaní a verejných zasadnutí v čase mimoriadnej si | `results/analysis/2021-0024.json` |
-| 7 | `2005-0118.txt` | 118/2005: o náležitostiach rozvrhu práce | `results/analysis/2005-0118.json` |
-| 8 | `2005-0119.txt` | 119/2005: o vnútornej revízii súdu | `results/analysis/2005-0119.json` |
-| 9 | `2005-0120.txt` | 120/2005: ktorou sa ustanovujú podrobnosti o používaní úradného odevu sudcami, prokurátormi a advoká | `results/analysis/2005-0120.json` |
-| 10 | `2011-0149.txt` | 149/2011: o pravidlách určovania počtu miest sudcov, zamestnancov súdov, voľných miest sudcov a rozd | `results/analysis/2011-0149.json` |
+| 1 | `2020-0002.txt` | 2/2020: ktorou sa ustanovujú ochranné pásma prírodných liečivých zdrojov v Bardejove a druhy zakáz | `results/analysis/2020-0002.json` |
+| 2 | `2020-0041.txt` | 41/2020: ktorou sa ustanovujú ochranné pásma prírodných liečivých zdrojov v Piešťanoch a druhy zaká | `results/analysis/2020-0041.json` |
+| 3 | `2022-0079.txt` | 79/2022: ktorou sa ustanovujú ochranné pásma prírodných liečivých zdrojov a prírodných minerálnych  | `results/analysis/2022-0079.json` |
+| 4 | `2023-0077.txt` | 77/2023: ktorou sa ustanovujú ochranné pásma prírodných minerálnych zdrojov v Baldovciach a druhy z | `results/analysis/2023-0077.json` |
+| 5 | `2023-0141.txt` | 141/2023: ktorou sa ustanovujú ochranné pásma prírodných minerálnych zdrojov v Lipovciach a druhy za | `results/analysis/2023-0141.json` |
+| 6 | `2023-0452.txt` | 452/2023: ktorou sa ustanovujú ochranné pásma prírodného liečivého zdroja v Čilistove a druhy zakáza | `results/analysis/2023-0452.json` |
+| 7 | `2025-0040.txt` | 40/2025: ktorou sa zrušuje vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 35/2025 Z. z | `results/analysis/2025-0040.json` |
+| 8 | `2023-0531.txt` | 531/2023: o kategorizácii ústavnej zdravotnej starostlivosti | `results/analysis/2023-0531.json` |
+| 9 | `2025-0139.txt` | 139/2025: ktorou sa ustanovujú podrobnosti o podmienkach pre tvorbu siete kategorizovaných nemocníc  | `results/analysis/2025-0139.json` |
+| 10 | `2017-0035.txt` | 35/2017: o poskytovaní podpory v sektore mlieka a bravčového mäsa | `results/analysis/2017-0035.json` |

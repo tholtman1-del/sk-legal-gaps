@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2002-0495.txt` | 495/2002: ktorou sa ustanovujú náležitosti žiadosti o udelenie predchádzajúceho súhlasu podľa § 6 od | `results/analysis/2002-0495.json` |
-| 2 | `2013-0286.txt` | 286/2013: o predkladaní údajov o poplatkoch uvedených v cenníkoch pre fyzické osoby-nepodnikateľov b | `results/analysis/2013-0286.json` |
-| 3 | `2016-0041.txt` | 41/2016: o základnom bankovom produkte | `results/analysis/2016-0041.json` |
-| 4 | `2016-0042.txt` | 42/2016: o platobnom účte so základnými funkciami | `results/analysis/2016-0042.json` |
-| 5 | `2013-0490.txt` | 490/2013: ktorou sa vykonávajú niektoré ustanovenia zákona č. 486/2013 Z. z. o presadzovaní práv duš | `results/analysis/2013-0490.json` |
-| 6 | `1998-0192.txt` | 192/1998: o podmienkach oslobodenia novovzniknutých daňových subjektov od dane z príjmov právnických | `results/analysis/1998-0192.json` |
-| 7 | `2005-0450.txt` | 450/2005: o zániku daňového nedoplatku zodpovedajúceho nezaplatenej sankcii prislúchajúcej k zaplate | `results/analysis/2005-0450.json` |
-| 8 | `2006-0418.txt` | 418/2006: o zániku daňového nedoplatku zodpovedajúceho nezaplatenej sankcii prislúchajúcej k zaplate | `results/analysis/2006-0418.json` |
-| 9 | `2014-0419.txt` | 419/2014: o limitoch výdavkov na obstaranie osobných automobilov štátnymi rozpočtovými organizáciami | `results/analysis/2014-0419.json` |
-| 10 | `2015-0155.txt` | 155/2015: o poskytovaní dotácií zo štátneho rozpočtu na úhradu nákladov preneseného výkonu štátnej s | `results/analysis/2015-0155.json` |
+| 1 | `2012-0007.txt` | 7/2012: ktorou sa ustanovujú podrobnosti o odbornej spôsobilosti na úseku civilnej ochrany obyvate | `results/analysis/2012-0007.json` |
+| 2 | `2012-0328.txt` | 328/2012: ktorou sa ustanovujú podrobnosti o evakuácii | `results/analysis/2012-0328.json` |
+| 3 | `2026-0224.txt` | 224/2026: o záujme Slovenskej republiky udeliť národné vízum vybraným skupinám štátnych príslušníkov | `results/analysis/2026-0224.json` |
+| 4 | `2005-0634.txt` | 634/2005: ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v | `results/analysis/2005-0634.json` |
+| 5 | `2007-0469.txt` | 469/2007: ktorou sa ustanovujú hranice horských oblastí, v ktorých vykonáva činnosť Horská záchranná | `results/analysis/2007-0469.json` |
+| 6 | `2007-0570.txt` | 570/2007: ktorou sa ustanovuje minimálny rozsah a požiadavky horských aktivít, obsah tém a rozsah vs | `results/analysis/2007-0570.json` |
+| 7 | `2016-0097.txt` | 97/2016: ktorou sa ustanovujú minimálny rozsah horských aktivít, obsaha rozsah vstupného testu, oso | `results/analysis/2016-0097.json` |
+| 8 | `2003-0532.txt` | 532/2003: ktorou sa vykonávajú niektoré ustanovenia zákona Slovenskej národnej rady č. 564/1991 Zb.  | `results/analysis/2003-0532.json` |
+| 9 | `2008-0265.txt` | 265/2008: ktorou sa ustanovujú ďalšie podrobné pravidlá pre duálne zobrazovanie, prepočty a zaokrúhľ | `results/analysis/2008-0265.json` |
+| 10 | `2009-0151.txt` | 151/2009: o podrobnostiach o služobnej rovnošate Policajného zboru a jej vyobrazení | `results/analysis/2009-0151.json` |

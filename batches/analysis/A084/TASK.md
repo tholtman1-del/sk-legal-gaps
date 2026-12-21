@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2020-0042.txt` | 42/2020: ktorou sa ustanovujú podrobnosti o koordinátoroch odberového programu a transplantačného p | `results/analysis/2020-0042.json` |
-| 2 | `2020-0182.txt` | 182/2020: o minimálnych požiadavkách na personálne zabezpečenie a materiálno-technické vybavenie epi | `results/analysis/2020-0182.json` |
-| 3 | `2020-0183.txt` | 183/2020: o minimálnych požiadavkách na personálne zabezpečenie a materiálno-technické vybavenie mob | `results/analysis/2020-0183.json` |
-| 4 | `2021-0096.txt` | 96/2021: ktorou sa ustanovujú kritériá určovania poradia očkovania osôb proti ochoreniu COVID-19 | `results/analysis/2021-0096.json` |
-| 5 | `2022-0132.txt` | 132/2022: ktorou sa ustanovujú podrobnosti o priebehu overenia ovládania štátneho jazyka a hodnotení | `results/analysis/2022-0132.json` |
-| 6 | `2022-0133.txt` | 133/2022: ktorou sa ustanovujú vzory diplomov o špecializácii a certifikátov | `results/analysis/2022-0133.json` |
-| 7 | `2022-0417.txt` | 417/2022: o minimálnych požiadavkách na personálne zabezpečenie a materiálno-technické vybavenie det | `results/analysis/2022-0417.json` |
-| 8 | `2024-0208.txt` | 208/2024: ktorou sa určuje rozsah ošetrovateľskej praxe poskytovanej sestrou samostatne, samostatne  | `results/analysis/2024-0208.json` |
-| 9 | `2025-0042.txt` | 42/2025: o verejnej optimálnej sieti poskytovateľov všeobecnej ambulantnej starostlivosti, poskytov | `results/analysis/2025-0042.json` |
-| 10 | `2025-0236.txt` | 236/2025: o minimálnych požiadavkách na personálne zabezpečenie a materiálno-technické vybavenie vyb | `results/analysis/2025-0236.json` |
+| 1 | `2016-0262.txt` | 262/2016: o vybavení námorných lodí | `results/analysis/2016-0262.json` |
+| 2 | `2018-0116.txt` | 116/2018: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 393/1999 Z. z., ktorým sa ustan | `results/analysis/2018-0116.json` |
+| 3 | `2018-0117.txt` | 117/2018: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 35/2008Z. z., ktorým sa ustanov | `results/analysis/2018-0117.json` |
+| 4 | `2018-0124.txt` | 124/2018: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 183/2002 Z. z., ktorým sa ustan | `results/analysis/2018-0124.json` |
+| 5 | `2018-0125.txt` | 125/2018: ktorým sa zrušujú niektoré nariadenia vlády Slovenskej republiky o technických požiadavkác | `results/analysis/2018-0125.json` |
+| 6 | `2018-0126.txt` | 126/2018: ktorým sa zrušujú niektoré nariadenia vlády Slovenskej republiky o technických požiadavkác | `results/analysis/2018-0126.json` |
+| 7 | `2019-0078.txt` | 78/2019: ktorým sa ustanovujú podrobnosti o technických požiadavkách a postupoch posudzovania zhody | `results/analysis/2019-0078.json` |
+| 8 | `2019-0185.txt` | 185/2019: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 65/2006 Z. z. o technických pož | `results/analysis/2019-0185.json` |
+| 9 | `2026-0089.txt` | 89/2026: ktorým sa ustanovujú technické požiadavky na prístupnosť výrobkov | `results/analysis/2026-0089.json` |
+| 10 | `2003-0516.txt` | 516/2003: o technickom postupe pri znehodnocovaní, ničení a výrobe rezov strelnej zbrane a streliva  | `results/analysis/2003-0516.json` |

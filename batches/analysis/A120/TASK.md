@@ -6,13 +6,13 @@ Write one result per prompt to `results/analysis/<same name>.json`, then run
 
 | # | Prompt | Regulation | Result |
 |---|---|---|---|
-| 1 | `2019-0174.txt` | 174/2019: o podmienkach vypracovania štúdie uskutočniteľnosti investície a štúdie uskutočniteľnosti  | `results/analysis/2019-0174.json` |
-| 2 | `2011-0537.txt` | 537/2011: ktorou sa ustanovujú podrobnosti o požiadavkách na usporiadanie výrobného zariadenia na vý | `results/analysis/2011-0537.json` |
-| 3 | `2011-0538.txt` | 538/2011: o povolených denaturačných prostriedkoch, ich ustanovených množstvách na denaturáciu liehu | `results/analysis/2011-0538.json` |
-| 4 | `2014-0256.txt` | 256/2014: o označovaní balení kontrolných známok určených na označovanie spotrebiteľského balenia li | `results/analysis/2014-0256.json` |
-| 5 | `2019-0108.txt` | 108/2019: ktorou sa ustanovuje vzor oznámenia o výrobe destilátu | `results/analysis/2019-0108.json` |
-| 6 | `2011-0378.txt` | 378/2011: o spôsobe označovania platby dane | `results/analysis/2011-0378.json` |
-| 7 | `2014-0229.txt` | 229/2014: ktorou sa ustanovuje rozsah daňových predpisov, ku ktorých uplatneniu možno vydať záväzné  | `results/analysis/2014-0229.json` |
-| 8 | `2015-0090.txt` | 90/2015: o zániku daňového nedoplatku zodpovedajúceho nezaplatenej sankcii prislúchajúcej k zaplate | `results/analysis/2015-0090.json` |
-| 9 | `2020-0048.txt` | 48/2020: o zániku daňového nedoplatku zodpovedajúceho nezaplatenej sankcii prislúchajúcej k zaplate | `results/analysis/2020-0048.json` |
-| 10 | `2021-0056.txt` | 56/2021: o upustení od uloženia pokuty za nepodanie priznania k miestnym daniam a čiastkového prizn | `results/analysis/2021-0056.json` |
+| 1 | `2016-0331.txt` | 331/2016: o podrobnostiach o služobnej rovnošate Zboru väzenskej a justičnej stráže a jej vyobrazení | `results/analysis/2016-0331.json` |
+| 2 | `2026-0018.txt` | 18/2026: o hodnotách výstrojných súčastí pre príslušníkov Policajného zboru na výkon služby v roku  | `results/analysis/2026-0018.json` |
+| 3 | `2026-0032.txt` | 32/2026: o hodnotách výstrojných súčastí pre príslušníkov Národného bezpečnostného úradu na výkon s | `results/analysis/2026-0032.json` |
+| 4 | `2026-0033.txt` | 33/2026: o hodnotách výstrojných súčastí pre príslušníkov Zboru väzenskej a justičnej stráže na rok | `results/analysis/2026-0033.json` |
+| 5 | `2022-0195.txt` | 195/2022: ktorou sa vykonávajú niektoré ustanovenia zákona č. 111/2022 Z. z. o riešení hroziaceho úp | `results/analysis/2022-0195.json` |
+| 6 | `2022-0443.txt` | 443/2022: ktorou sa ustanovujú podmienky a rozsah náhrady zvýšených výdavkov v súvislosti so zriaden | `results/analysis/2022-0443.json` |
+| 7 | `2018-0158.txt` | 158/2018: o postupe pri posudzovaní vplyvu na ochranu osobných údajov | `results/analysis/2018-0158.json` |
+| 8 | `2023-0376.txt` | 376/2023: ktorou sa ustanovujú číselníky trestných činov a trestov | `results/analysis/2023-0376.json` |
+| 9 | `2006-0437.txt` | 437/2006: ktorou sa vydáva Poriadok výkonu väzby | `results/analysis/2006-0437.json` |
+| 10 | `2026-0171.txt` | 171/2026: o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu tro | `results/analysis/2026-0171.json` |

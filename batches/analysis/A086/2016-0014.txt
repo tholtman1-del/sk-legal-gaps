@@ -1,0 +1,101 @@
+<regulation>
+id: 14/2016 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva hospodárstva Slovenskej republiky
+issued: 2015-12-07 (zo 7. decembra 2015,)
+effective from: 2016-01-01
+still in force: True
+title: ktorou sa ustanovujú technické požiadavky na tepelnú izoláciu rozvodov tepla a teplej vody
+opening formula: Ministerstvo hospodárstva Slovenskej republiky podľa § 31 ods. 1 písm. e) zákona č. 321/2014 Z. z. o energetickej efektívnosti a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 31 ods. 1 písm. e) of act 321/2014 (printed as „§ 31 ods. 1 písm. e) zákona č. 321/2014 Z. z.“)
+[version 20141201] lead-in of enclosing unit: Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+[version 20141201] cited unit:
+  e) technické požiadavky na tepelnú izoláciu rozvodov tepla a teplej vody podľa § 11 ods. 1 písm. d),
+[version 20141201] enclosing section:
+  § 31
+  Splnomocňovacie ustanovenia
+    (1) Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+      a) náležitosti, rozsah, obsah a podrobnosti ekonomicko-technického hodnotenia podľa § 4 ods. 1 písm. e),
+      b) v oblasti určovania cieľov energetickej efektívnosti podľa § 5
+        1. postup pri výpočte národného cieľa, úspor energie na plnenie národného cieľa a úspor energie na plnenie cieľa u konečného spotrebiteľa do roku 2016 a cieľa u konečného spotrebiteľa do roku 2020,
+        2. životnosť opatrení na zlepšenie energetickej efektívnosti a spôsob zohľadnenia životnosti pri výpočtoch podľa prvého bodu,
+        3. prepočítavacie koeficienty celkovej spotreby energie na rovnakú fyzikálnu jednotku,
+      c) v oblasti energetickej účinnosti zdrojov a rozvodov energie podľa § 7
+        1. spôsob výpočtu energetickej účinnosti premeny energie a hodnoty energetickej účinnosti premeny energie podľa § 7 ods. 1,
+        2. rozsah hodnotenia a spôsob výpočtu energetickej účinnosti prenosu a distribúcie elektriny, energetickej náročnosti prepravy a distribúcie plynu a prepravy pohonných látok a ropy, energetickej účinnosti rozvodu tepla a energetickej náročnosti prevádzky verejného vodovodu a prevádzky verejnej kanalizácie,
+      d) v oblasti obnovy budov ústredných orgánov štátnej správy podľa § 10
+        1. štruktúru údajov na monitorovanie energetickej náročnosti verejných budov podľa § 10 ods. 8,
+        2. rozsah správy z monitorovania energetickej náročnosti verejných budov podľa § 10 ods. 10,
+        3. metodiku výpočtu úspor energie dosiahnutých obnovou verejných budov,
+      e) technické požiadavky na tepelnú izoláciu rozvodov tepla a teplej vody podľa § 11 ods. 1 písm. d),
+      f) obsah žiadosti o absolvovanie skúšky odbornej spôsobilosti, zriadenie a činnosť skúšobnej komisie, rozsah, priebeh a spôsob vyhodnotenia skúšky odbornej spôsobilosti a vzor osvedčenia o odbornej spôsobilosti podľa § 12,
+      g) v oblasti energetického auditu podľa § 14
+        1. postup pri výkone energetického auditu,
+        2. obsah písomnej správy z energetického auditu,
+        3. formu súhrnného informačného listu,
+        4. súbor údajov pre monitorovací systém,
+      h) podrobnosti o forme oznámenia a potvrdenia o splnení oznamovacej povinnosti o začiatku, zmene alebo ukončení poskytovania podpornej energetickej služby podľa § 16 ods. 2,
+      i) obsah žiadosti o absolvovanie skúšky odbornej spôsobilosti na poskytovanie garantovanej energetickej služby, zriadenie a činnosť skúšobnej komisie, rozsah, priebeh a spôsob vyhodnotenia skúšky odbornej spôsobilosti na poskytovanie garantovanej energetickej služby, vzor osvedčenia o odbornej spôsobilosti na poskytovanie garantovanej energetickej služby a podrobnosti o forme oznámenia a potvrdenia o splnení oznamovacej povinnosti o začiatku, zmene alebo ukončení poskytovania garantovanej energetickej služby podľa § 19,
+      j) podrobnosti o súbore údajov poskytovaných do monitorovacieho systému, o zásadách a pravidlách monitorovacieho systému, o spôsobe monitorovania údajov a spracovaní informácií podľa § 24.
+    (2) Ministerstvo dopravy vydá všeobecne záväzný právny predpis, ktorým ustanoví podrobnosti o pláne obnovy podľa § 10 ods. 1.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 321/2014 o energetickej efektívnosti a o zmene a doplnení niektorých zákonov (version(s): 20141201)
+- [paragraf-31.odsek-1] Splnomocňovacie ustanovenia
+  (1) Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) náležitosti, rozsah, obsah a podrobnosti ekonomicko-technického hodnotenia podľa § 4 ods. 1 písm. e),
+    b) v oblasti určovania cieľov energetickej efektívnosti podľa § 5
+      1. postup pri výpočte národného cieľa, úspor energie na plnenie národného cieľa a úspor energie na plnenie cieľa u konečného spotrebiteľa do roku 2016 a cieľa u konečného spotrebiteľa do roku 2020,
+      2. životnosť opatrení na zlepšenie energetickej efektívnosti a spôsob zohľadnenia životnosti pri výpočtoch podľa prvého bodu,
+      3. prepočítavacie koeficienty celkovej spotreby energie na rovnakú fyzikálnu jednotku,
+    c) v oblasti energetickej účinnosti zdrojov a rozvodov energie podľa § 7
+      1. spôsob výpočtu energetickej účinnosti premeny energie a hodnoty energetickej účinnosti premeny energie podľa § 7 ods. 1,
+      2. rozsah hodnotenia a spôsob výpočtu energetickej účinnosti prenosu a distribúcie elektriny, energetickej náročnosti prepravy a distribúcie plynu a prepravy pohonných látok a ropy, energetickej účinnosti rozvodu tepla a energetickej náročnosti prevádzky verejného vodovodu a prevádzky verejnej kanalizácie,
+    d) v oblasti obnovy budov ústredných orgánov štátnej správy podľa § 10
+      1. štruktúru údajov na monitorovanie energetickej náročnosti verejných budov podľa § 10 ods. 8,
+      2. rozsah správy z monitorovania energetickej náročnosti verejných budov podľa § 10 ods. 10,
+      3. metodiku výpočtu úspor energie dosiahnutých obnovou verejných budov,
+    e) technické požiadavky na tepelnú izoláciu rozvodov tepla a teplej vody podľa § 11 ods. 1 písm. d),
+    f) obsah žiadosti o absolvovanie skúšky odbornej spôsobilosti, zriadenie a činnosť skúšobnej komisie, rozsah, priebeh a spôsob vyhodnotenia skúšky odbornej spôsobilosti a vzor osvedčenia o odbornej spôsobilosti podľa § 12,
+    g) v oblasti energetického auditu podľa § 14
+      1. postup pri výkone energetického auditu,
+      2. obsah písomnej správy z energetického auditu,
+      3. formu súhrnného informačného listu,
+      4. súbor údajov pre monitorovací systém,
+    h) podrobnosti o forme oznámenia a potvrdenia o splnení oznamovacej povinnosti o začiatku, zmene alebo ukončení poskytovania podpornej energetickej služby podľa § 16 ods. 2,
+    i) obsah žiadosti o absolvovanie skúšky odbornej spôsobilosti na poskytovanie garantovanej energetickej služby, zriadenie a činnosť skúšobnej komisie, rozsah, priebeh a spôsob vyhodnotenia skúšky odbornej spôsobilosti na poskytovanie garantovanej energetickej služby, vzor osvedčenia o odbornej spôsobilosti na poskytovanie garantovanej energetickej služby a podrobnosti o forme oznámenia a potvrdenia o splnení oznamovacej povinnosti o začiatku, zmene alebo ukončení poskytovania garantovanej energetickej služby podľa § 19,
+    j) podrobnosti o súbore údajov poskytovaných do monitorovacieho systému, o zásadách a pravidlách monitorovacieho systému, o spôsobe monitorovania údajov a spracovaní informácií podľa § 24.
+- [paragraf-31.odsek-2] Splnomocňovacie ustanovenia
+  (2) Ministerstvo dopravy vydá všeobecne záväzný právny predpis, ktorým ustanoví podrobnosti o pláne obnovy podľa § 10 ods. 1.
+- [predpis.clanok-3.bod-15] 
+  15. V § 18 ods. 11 sa slová "dodaného tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad" nahrádzajú slovami "tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo".
+- [paragraf-38aa.odsek-2] Prechodné ustanovenie účinné od 1. decembra 2014
+  (2) Do nadobudnutia účinnosti všeobecne záväzného právneho predpisu vydaného na základe zákona účinného od 1. decembra 2014 zostáva v platnosti a účinnosti vyhláška Úradu pre reguláciu sieťových odvetví č. 630/2005 Z. z., ktorou sa ustanovuje teplota teplej úžitkovej vody na odbernom mieste, pravidlá rozpočítavania množstva tepla dodaného na prípravu teplej úžitkovej vody a rozpočítavania množstva dodaného tepla v znení vyhlášky č. 358/2009 Z. z.“.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Minimálna hrúbka tepelnej izolácie rozvodov tepla a teplej vody z oceľových rúrok v budovách podľa § 11 ods. 1 zákona pri izolačnom materiáli s tepelnou vodivosťou 0,035 W. m-1. K-1 pri teplote 0 °C je uvedená v prílohe č. 1.
+    (2) Ak sa použijú iné materiály rozvodov tepla a teplej vody ako oceľové rúrky alebo sa zvolí izolačný materiál s inou tepelnou vodivosťou ako 0,035 W. m-1. K-1 pri teplote 0 °C, vypočíta sa minimálna hrúbka tepelnej izolácie rozvodov tepla a teplej vody v budovách podľa § 11 ods. 1 zákona podľa prílohy č. 2.
+  § 2
+    Táto vyhláška nadobúda účinnosť 1. januára 2016.
+  Príloha č. 1 k vyhláške č. 14 /2016 Z. z.
+      1. Minimálna hrúbka tepelnej izolácie rozvodov tepla a teplej vody z oceľových rúrok pri izolačnom materiáli s tepelnou vodivosťou 0,035 W.m-1.K-1 pri teplote 0 °C je uvedená v tabuľke:
+      | P. č. | Vnútorný priemer potrubia alebo armatúry | Minimálna hrúbka izolácie |
+      | 1 | do 22 mm vrátane | 20 mm |
+      | 2 | nad 22 mm do 35 mm vrátane | 30 mm |
+      | 3 | nad 35 mm do 100 mm vrátane | rovnaká ako vnútorný priemer potrubia |
+      | 4 | nad 100 mm | 100 mm |
+      2. Pre rozdeľovače a zberače tepla, v miestach križovania potrubí, v miestach spájania potrubí a pre potrubia a armatúry inštalované v prestupoch stien a stropov sa môže minimálna hrúbka izolácie znížiť o 50 % hodnoty hrúbky izolácie uvedenej v príslušnom riadku tabuľky.
+  Príloha č. 2 k vyhláške č. 14 /2016 Z. z.
+      1. Minimálna hrúbka tepelnej izolácie rozvodov tepla a teplej vody z iných materiálov ako oceľových rúrok alebo pri zvolenom izolačnom materiáli sIZ sa vypočíta z rovníc:
+        Pri výpočte sa nemusí zohľadniť súčiniteľ prestupu tepla na vnútornej strane rúrky α1 a pre súčiniteľ prestupu tepla na povrchu izolácie α2 je možné použiť hodnotu 10 W.m-2.K-1.
+      2. Pre rozdeľovače a zberače tepla, v miestach križovania potrubí, v miestach spájania potrubí a pre potrubia a armatúry inštalované v prestupoch stien a stropov sa môže minimálna hrúbka izolácie znížiť o 50 % vypočítanej hodnoty hrúbky izolácie.
+</regulation_text>

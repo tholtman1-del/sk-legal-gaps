@@ -1,0 +1,50 @@
+<regulation>
+id: 449/2020 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Štatistického úradu Slovenskej republiky
+issued: 2020-12-18 (z 18. decembra 2020,)
+effective from: 2021-01-01
+still in force: True
+title: ktorou sa vydáva štatistická klasifikácia zamestnaní
+opening formula: Štatistický úrad Slovenskej republiky podľa § 19 ods. 2 zákona č. 540/2001 Z. z. o štátnej štatistike ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 19 ods. 2 of act 540/2001 (printed as „§ 19 ods. 2 zákona č. 540/2001 Z. z.“)
+[version 20200505] cited unit:
+  (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+[version 20200505] enclosing section:
+  § 19
+  Klasifikácie a číselníky
+    (1) Úrad v spolupráci s ministerstvami a štátnymi organizáciami vytvára klasifikácie a číselníky, zabezpečuje ich súlad s právne záväznými aktmi Európskej únie, medzinárodnými normami a medzinárodnými štandardmi a zverejňuje ich na svojom webovom sídle.
+    (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+    (3) Klasifikácie a číselníky sú záväzné pre orgány vykonávajúce štátnu štatistiku a pre spravodajské jednotky pri poskytovaní údajov na štatistické zisťovanie, pri ich spracúvaní a v tých prípadoch, keď to ustanovuje osobitný predpis.6)
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 540/2001 o štátnej štatistike (version(s): 20200505)
+- [paragraf-12.odsek-1] Program štátnych štatistických zisťovaní
+  (1) Štatistické zisťovanie sa riadi programom štátnych štatistických zisťovaní, ktorý zostavuje úrad v súčinnosti s ministerstvami a štátnymi organizáciami na trojročné obdobie. Úrad vydáva program štátnych štatistických zisťovaní vyhláškou najneskôr 60 dní pred jeho účinnosťou.
+- [paragraf-12.odsek-4] Program štátnych štatistických zisťovaní
+  (4) V rokoch, keď sa nový program štátnych štatistických zisťovaní nezostavuje, môže úrad na základe vlastného rozhodnutia alebo na základe požiadaviek ministerstiev alebo štátnych organizácií vydať vyhláškou zmeny a doplnenia programu štátnych štatistických zisťovaní.
+- [paragraf-18.odsek-6] Spravodajské jednotky
+  (6) Podrobnosti o spôsobe poskytovania údajov spravodajskými jednotkami ustanoví úrad vyhláškou.
+- [paragraf-19.odsek-2] Klasifikácie a číselníky
+  (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Vydáva sa štatistická klasifikácia zamestnaní podľa medzinárodnej štandardnej klasifikácie zamestnaní,1) ktorá je uvedená v prílohe.
+  § 2
+    Zrušuje sa vyhláška Štatistického úradu Slovenskej republiky č. 384/2015 Z. z., ktorou sa vydáva štatistická klasifikácia zamestnaní v znení vyhlášky č. 286/2019 Z. z.
+  § 3
+    Táto vyhláška nadobúda účinnosť 1. januára 2021.
+  Príloha k vyhláške č. 449/2020 Z. z.
+  Prevziať prílohu - ŠTATISTICKÁ KLASIFIKÁCIA ZAMESTNANÍ
+POZNÁMKY POD ČIAROU
+  1) Odporúčanie Komisie č. 2009/824/ES z 29. októbra 2009 k používaniu medzinárodnej štandardnej klasifikácie zamestnaní (ISCO-08) (Ú. v. EÚ L 292, 10. 11. 2009).
+</regulation_text>
