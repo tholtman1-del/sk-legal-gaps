@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment implementing Act 302/2019 on deposit-return of single-use beverage containers: which containers are subject to deposit (§ 1), minimum deposit (§ 2), marking (§ 3), records and reporting by the system administrator (§ 4), technical-regulation clause (§ 5).",
+ "basis_assessment": [
+  {
+   "citation": "§ 9 ods. 3 písm. a) zákona č. 302/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of deposit-bearing single-use beverage containers and the minimum deposit.",
+   "notes": "Covers § 1 and § 2."
+  },
+  {
+   "citation": "§ 9 ods. 3 písm. b) zákona č. 302/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of marking of deposit-bearing containers.",
+   "notes": "Covers § 3."
+  },
+  {
+   "citation": "§ 9 ods. 3 písm. c) zákona č. 302/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the record-keeping and reporting duties.",
+   "notes": "Covers § 4, including the reporting deadline and the five-year retention of the reported data."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 3, 4 and 7 of Act 302/2019, to which the decree's headings refer, were not supplied. It could not be checked that the container types and volume limits of § 1 and the administrator's duties in § 4 are consistent with those provisions.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A039"
+ }
+}
