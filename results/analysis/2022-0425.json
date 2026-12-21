@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A034"},
+ "regulation_summary": "Government Regulation No. 425/2022 Z. z. fixes the amount per MWh of gas (99 EUR) and per MWh of electricity (199 EUR) used to calculate the subsidy for additional costs caused by energy price increases.",
+ "basis_assessment": [
+  {"citation": "§ 13e ods. 12 zákona č. 71/2013 Z. z.", "is_valid_delegation": true, "addressee": "Government of the Slovak Republic (regulation)", "addressee_matches_issuer": true, "delegated_subject_matter": "The amount per MWh of gas and per MWh of electricity for determining the subsidy under § 13e ods. 1.", "notes": "§ 1 sets exactly these two amounts; § 2 is the entry-into-force clause."}
+ ],
+ "findings": [],
+ "limitations": "The act was supplied in the version of 2022-11-30. The state aid scheme and EU temporary crisis framework under which the subsidy is granted were not supplied; they do not affect the statutory authority to set the two amounts."
+}

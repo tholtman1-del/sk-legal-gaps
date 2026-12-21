@@ -1,0 +1,22 @@
+{
+ "_meta": {"mode": "session", "batch": "A034"},
+ "regulation_summary": "Decree of the Ministry of Environment No. 198/2015 Z. z. implements Act 128/2015 on the prevention of major industrial accidents: notification template, risk assessment and risk acceptability criteria, prevention programme and safety management system, safety report, internal emergency plan and its exercise and review, reporting of accident data and content of professional training; it transposes Directive 2012/18/EU.",
+ "basis_assessment": [
+  {"citation": "§ 23 ods. 3 zákona č. 128/2015 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of Environment", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of the notification (and its template), risk assessment (§ 6), prevention programme and safety management system (§ 7), safety report (§ 8), internal emergency plan including its drafting, keeping, review and exercise (§ 10), collection of data on major accidents and their notification (§ 17), and content of professional training (§ 19).", "notes": "Each part of the decree (§ 1, §§ 2-4, §§ 5-6, §§ 7-14, §§ 15-22, §§ 23-24, § 25) falls under one of the letters a) to g)."}
+ ],
+ "findings": [
+  {
+   "provision": "§ 19 ods. 1 (also § 19 ods. 2 and § 20 ods. 4)",
+   "regulation_quote": "obsahuje údaje podľa § 17 písm. a) druhého, tretieho a piateho bodu a písm. b) až e), § 18 ods. 1 písm. d) a e), § 19 ods. 2 písm. e), ods. 4 písm. e), ods. 5 písm. b) a d) a ods. 6, 7 a 9",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 23 ods. 3 písm. e) zákona č. 128/2015 Z. z.",
+   "delegation_quote": "obsahu vnútorného havarijného plánu, o jeho vypracúvaní, uchovávaní, prehodnocovaní a precvičení podľa § 10",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The subject matter is covered by the delegation, so this is not a lack of authority but a defect of legal certainty. The cross-references defining the mandatory content of the graphic documentation of the internal emergency plan point to provisions that do not exist: § 17 has no fifth point under letter a), § 18 ods. 1 has no letters d) and e), and § 19 has only two paragraphs and no lettered units. The pattern indicates that the numbering is shifted by one section (§ 16, § 17 ods. 1 and § 18 were evidently meant), but the text as published does not say so. § 19 ods. 2 and § 20 ods. 4 likewise refer to the requirements of § 17 where § 16 appears to be meant.",
+   "practical_consequence": "Operators of category B establishments cannot determine from the text what the graphic documentation must contain. A sanction for omitting a particular item could be contested as lacking a sufficiently clear legal duty; inspectors and courts would probably resolve it by systematic interpretation. An amendment of the decree would cure the defect.",
+   "harm_potential": "low",
+   "confidence": "high"
+  }
+ ],
+ "limitations": "Only § 23 of Act 128/2015 was supplied. §§ 5, 6, 7, 8, 10, 15, 17 and 19 were not, so it could not be checked (a) whether the numerical risk acceptability thresholds in § 4 stay within 'podrobnosti o posúdení rizika podľa § 6', (b) whether the Act itself requires the prevention programme to be available to the public (§ 5 ods. 1 písm. e)) and communicated to staff (písm. d)), and (c) whether the exclusion of category A operators from §§ 7 to 22 (§ 26) matches the scope of §§ 8 and 10 of the Act. These are not reported as findings. Annexes 1 to 6 were not reproduced. § 4 ods. 3 also refers to the procedure 'podľa § 4' where § 3 appears to be meant."
+}
