@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation 107/2010 on the certificate of suitability of natural rock structures and underground spaces for storing gases and liquids: suitability conditions (§ 2), content and completion of the application (§ 3), content and distribution of the certificate (§ 4).",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 ods. 6 zákona č. 44/1988 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on issuing the certificate of suitability of rock structures and underground spaces created by mining oil, natural gas, usable natural gas or salt for storing gases and liquids.",
+   "notes": "The delegation's wording does not repeat the not-yet-mined or still-mined deposits that § 5(2) also makes certifiable; the Government's general power under Art. 120(1) to implement § 5(2) covers them."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 51/1988, the Geological Act 569/2007 and other footnoted provisions were not supplied, nor was the general clause on the applicability of the Administrative Procedure Act to certificate proceedings; the latter would matter for assessing § 3(4) (non-issue of the certificate with mere notification), which was treated as a procedural detail of issuing.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A032"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "regulation_summary": "Nuclear Regulatory Authority decree 54/2006 on accounting and control of nuclear material (documentation, inventory-change reports, operating records) and on notifying selected activities and imports/exports of special materials and equipment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 13 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Nuclear Regulatory Authority)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the scope, content and manner of notification under § 3(11) and (12).",
+   "notes": "Covers how activities are notified; per the automatic check now § 3 ods. 15."
+  },
+  {
+   "citation": "§ 13 ods. 2 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Nuclear Regulatory Authority)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of operating records, the authority's inspections, inventory-change reports, and reporting of events concerning safeguards equipment and nuclear material.",
+   "notes": "Covers §§ 3 to 5 in substance."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 6 ods. 2 and 4",
+   "regulation_quote": "Osoba podľa odseku 1 predloží úradu desaťročný plán výkonu týchto činností. Aktualizáciu tohto plánu predkladá úradu vždy do 31. marca príslušného kalendárneho roka.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 3 ods. 13 zákona č. 541/2004 Z. z.",
+   "delegation_quote": "Podrobnosti o rozsahu, obsahu a spôsobe oznamovania podľa odsekov 11 a 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 3 ods. 12 obliges persons only to notify the start and scope of the listed activities ('oznámiť začatie a rozsah týchto činností'). The decree adds a separate forward-looking duty to file a ten-year plan and update it every year, and in ods. 4 a five-year retention duty. A delegation for details of the scope, content and manner of that notification does not reach a new planning and annual reporting obligation on anyone performing these activities, including private research bodies and manufacturers (Art. 13 ods. 1 písm. a) and Art. 123 of the Constitution). The likely source is the state's safeguards Additional Protocol, but that was not supplied and, as far as known, addresses the state rather than imposing this duty directly on persons.",
+   "practical_consequence": "A research institute or cask manufacturer could refuse to file the plan or its updates and contest any sanction; an administrative court could refer the question under Art. 144 ods. 2. The state would then depend on voluntary data for its international safeguards declarations.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 2 ods. 2",
+   "regulation_quote": "Vybranými činnosťami nie sú činnosti vzťahujúce sa na a) teoretický alebo základný vedecký výskum, b) výskum a vývoj priemyselného použitia rádioizotopov,",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 3 ods. 13 zákona č. 541/2004 Z. z.",
+   "delegation_quote": "vykonáva výskumné a vývojové činnosti súvisiace s konverziou jadrových materiálov, s obohacovaním, s výrobou palivových článkov, s reaktormi, s kritickými súbormi, s prepracovaním a nakladaním s vysokoaktívnymi a stredneaktívnymi rádioaktívnymi odpadmi obsahujúcimi osobitné štiepne materiály, je povinný oznámiť",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 3 ods. 12 makes all research and development related to the listed fuel-cycle fields notifiable, with no exception. The decree removes theoretical or basic research and other categories from the notifiable activities, which narrows a statutory duty under a delegation limited to scope, content and manner of notification. The exclusions appear to follow the definition in the IAEA Additional Protocol, which may support an interpretation consistent with international obligations, and several excluded categories would not fall within the statutory wording anyway.",
+   "practical_consequence": "A researcher doing basic reactor or fuel-cycle research could rely on the decree and not notify, although the statute on its face requires it. A dispute is unlikely; the sensible remedy is to put the exclusions into the statute.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 6 ods. 1",
+   "regulation_quote": "Najmenej šesť týždňov pred začatím vybraných činností podľa § 1 ods. 2 písm. b) až d) je každý, kto tieto vybrané činnosti vykonáva, povinný oznámiť úradu",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 3 ods. 13 zákona č. 541/2004 Z. z.",
+   "delegation_quote": "Podrobnosti o rozsahu, obsahu a spôsobe oznamovania podľa odsekov 11 a 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The advance-notification duty is defined by reference to '§ 1 ods. 2 písm. b) až d)', but § 1 has no paragraph 2 (§ 1 is a single list of the decree's subject matter). The intended reference is evidently § 2 ods. 1 písm. b) až d). As published in the supplied text, the group of activities subject to the six-week deadline is not correctly identified, which is a legal-certainty defect in a provision imposing a duty (Art. 1 ods. 1 and Art. 13 ods. 1 of the Constitution).",
+   "practical_consequence": "A person sanctioned for late notification could argue that the six-week deadline does not identify the activities it applies to; an authority or court would probably read it as § 2 ods. 1, but sanctions are open to challenge. The statutory duty to notify remains.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "§§ 2 and 11 of Act 541/2004 (definitions, including whether 'nakladanie' with special materials covers import and export) were not supplied, so § 7 (notifying each import or export within 30 days) was not flagged; it should be checked against those definitions. Euratom Regulation 302/2005 and the Additional Protocol were not supplied. § 5 ods. 4 (same-day electronic and paper copies to meet § 13 ods. 1 písm. b)) goes slightly beyond the listed subjects of § 13 ods. 2 but was treated as a detail of an existing statutory duty. It was not checked whether a later correction fixed the reference in § 6 ods. 1.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A032"
+ }
+}

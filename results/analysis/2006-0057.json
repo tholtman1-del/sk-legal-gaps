@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Nuclear Regulatory Authority decree 57/2006 on the transport of radioactive materials: carrier responsibilities and notifications, safety documentation, package and transport conditions, physical protection in transit, type approval of transport equipment, and package design and test requirements (annexes).",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 4 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Nuclear Regulatory Authority)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the particulars of an application for type approval of transport equipment and of the documents to be attached.",
+   "notes": "Covers § 7."
+  },
+  {
+   "citation": "§ 15 ods. 14 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Nuclear Regulatory Authority)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements in the transport of radioactive materials.",
+   "notes": "Broad enough for §§ 3 to 6 and annexes, including safety documentation for the permit and physical protection in transit (the latter also falls within § 26 ods. 9, not cited, same issuer)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 2 and 3 appear only as download placeholders and formulas in annex 1 are incomplete. Annex 2 to Act 541/2004 and §§ 21 and 26 were not supplied. Annex 1 part IX lets the authority set different requirements for type B(M) packages and permit venting; this was treated as part of its approval competence, though an unspecified power to 'ustanoviť iné požiadavky' would merit attention if used outside individual approval decisions. § 7 ods. 1 písm. a) refers to carrier identification data 'podľa § 4 ods. 1', which contains none; this is an immaterial drafting error.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A032"
+ }
+}

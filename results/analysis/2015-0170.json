@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Nuclear Regulatory Authority decree 170/2015 listing the radioactive materials, quantities and physical/chemical parameters that justify a low risk of nuclear damage, for transport and for installations in decommissioning, which takes them outside nuclear liability and the duty of financial cover.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 ods. 6 zákona č. 54/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Nuclear Regulatory Authority)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of materials under § 5(5), their quantities and physical and chemical parameters justifying a low risk of nuclear damage.",
+   "notes": "The supplied 20150330 version marks the cited paragraph as not found, although the list of enabling clauses shows it for both the 20150330 and 20160101 versions; this appears to be an extraction artefact. The decree took effect on 1 January 2016, when the provision is shown in force."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (A2 values) is only a download placeholder and the formulas in § 2 appear as 'VZOREC', so they were not checked. Whether the thresholds (for example below 100 times A2 per conveyance) really correspond to a 'low risk' of nuclear damage, or to international exclusion criteria, is a technical question not assessable from the material. §§ 4 and 6 of Act 54/2015 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A032"
+ }
+}

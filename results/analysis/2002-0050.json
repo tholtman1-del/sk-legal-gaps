@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation 50/2002 on the mining-area fee, the royalty on extracted minerals and the fee for storing gases or liquids: calculation (§§ 1, 3, 5), payment accounts (§§ 2, 4, 6, 7), royalty rates by mineral (annex 2), phased reduction of two rates (§ 8).",
+ "basis_assessment": [
+  {
+   "citation": "§ 32a ods. 14 zákona č. 44/1988 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the three mining fees, their rates, method of calculation and payment.",
+   "notes": "Rates are bounded by § 32a(2) (max 10 % of market price) and (3) (max 0,02 Sk per m3 or t); the area fee is fixed in § 32a(1)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The return forms (annexes 1, 3 and 4) appear only as download placeholders and two rows of the rate table in annex 2 were omitted from the supplied text. It was assumed, but could not be verified for the omitted rows, that no rate exceeds the statutory 10 % ceiling. Only § 32a and the list of enabling clauses of Act 44/1988 were supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A032"
+ }
+}
