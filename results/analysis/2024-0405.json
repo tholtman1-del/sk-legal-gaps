@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A015"},
+ "regulation_summary": "Ministry of Education decree implementing act 292/2024 on adult education: quality-assurance documents, qualification cards, accredited programmes and their documentation and certificates, micro-credentials, qualification and practice of guarantors, lecturers and authorised persons, professional qualification certificates, portfolio, registration on the individual learning account platform and the inspection protocol.",
+ "basis_assessment": [
+  {
+   "citation": "§ 34 zákona č. 292/2024 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Items a) to n): requisites of quality-assurance documents, qualification card, certificates, micro-credentials, portfolio and inspection protocol; details of programme proposals and documentation; qualification and practice of guarantors, lecturers, authorised persons and national guarantors; scope of one credit; technical procedure for using the platform for individual learning accounts.",
+   "notes": "§§ 1 to 14 follow items a) to n) one by one. The act takes effect on 1 January 2025, the same day as the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "Apart from § 34, the provisions of act 292/2024 were not supplied. It could not be checked whether the data fields of the platform registration forms in § 13, which go somewhat beyond a purely technical procedure and include personal data, have a counterpart in the act, or whether the act allows the alternative quality document in § 1 ods. 4 and the waiver of practice in § 4 ods. 2 and § 10 ods. 3."
+}

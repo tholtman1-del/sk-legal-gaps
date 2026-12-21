@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A015"},
+ "regulation_summary": "Ministry of Education decree on the catalogue of innovations in education: content of the application for entry, structure and data of the catalogue, assessment of innovations, requirements for assessors, and deletion of entries.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14a ods. 8 zákona č. 245/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requisites of the application for entry, data kept in the catalogue, details of assessing conformity with the principles and aims of education, requirements on the assessor, and details of entry and deletion.",
+   "notes": "Inserted by act 290/2024 with effect from 1 January 2025. It was therefore not yet effective when the decree was issued on 13 December 2024, but the amending act had been promulgated and the decree takes effect on the same day as the delegation, which is permissible."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 3, 4 and 14 of act 245/2008 were not supplied. The reference in § 5 ods. 2 to a procedure under '§ 14a ods. 1 písm. b) zákona', a provision that defines kinds of innovation and lays down no procedure, appears to be a drafting error rather than a gap in authority."
+}

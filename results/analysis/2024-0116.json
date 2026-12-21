@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A015"},
+ "regulation_summary": "Ministry of Defence decree setting the required secondary and university study fields and professional competence for posts of professional soldiers by rank corps and military specialisation, equivalent education, recognised foreign education and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 35 ods. 3 zákona č. 281/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Defence ('ministerstvo' within the meaning of the act)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Required study and apprenticeship fields of secondary education, required study fields of university education for a post, and required professional competence for certain professional activities in state service.",
+   "notes": "Exists in both versions supplied and in the current act. §§ 1 to 5 set the requirements, and §§ 6 to 8 define what else counts as meeting them, which belongs to the same subject matter."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provisions of act 281/2015 on the level of education required for each rank corps were not supplied, so it was not checked whether the levels stated alongside the study fields (e.g. second-degree university education for officers in § 3 ods. 1) match the statute."
+}

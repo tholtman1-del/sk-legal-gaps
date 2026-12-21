@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A015"},
+ "regulation_summary": "Ministry of Education decree listing the pedagogical documentation and other documentation of schools and school facilities, the form in which it is kept, the extent of bilingual documentation, and its registry value and retention periods.",
+ "basis_assessment": [
+  {
+   "citation": "§ 11 ods. 4 zákona č. 245/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of pedagogical documentation and other documentation, and the extent of documentation kept bilingually.",
+   "notes": "Exists in both versions supplied and in the current act. It covers the lists of documents (§§ 1 to 5 and 8), the form of keeping (§ 6), the bilingual extent (§ 6 ods. 5 and annex) and, as details of the documentation, the retention periods (§ 7)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 395/2002 on archives and registries was not supplied, so it was not checked whether the registry value marks and retention periods in § 7 are consistent with its rules on registry plans. The annex on bilingual documentation was not reviewed in detail."
+}
