@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A031"
+ },
+ "regulation_summary": "Decree of the Ministry of Economy on model notifications and confirmations for providers of supporting and guaranteed energy services, and on the professional competence examination for guaranteed energy services (application, examination board, scope, course, evaluation, certificate).",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 1 písm. h) of Act 321/2014",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the form of notification and confirmation for supporting energy services under § 16 ods. 2.",
+   "notes": "Covers §§ 2 and 3 as to supporting services."
+  },
+  {
+   "citation": "§ 31 ods. 1 písm. i) of Act 321/2014",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content of the examination application, establishment and activity of the board, scope, course and evaluation of the exam, model certificate, and form of notification and confirmation for guaranteed energy services.",
+   "notes": "Covers §§ 2 to 8."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 16, 19 and 25 of Act 321/2014 and annexes 1 to 6 (model forms) were not supplied, so it could not be checked whether the forms require data beyond the Act or whether the attachments in § 4 ods. 2 match § 19 ods. 5 and 6. The applicant's bearing of interpreting costs when asking to sit the exam in another language (§ 7 ods. 5) is treated as part of the course of the exam."
+}

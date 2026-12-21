@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A031"
+ },
+ "regulation_summary": "Decree of the Ministry of Environment on sustainability and GHG-saving criteria for biofuels, bioliquids, biomass fuels, recycled-carbon fuels and RFNBOs: proof and sustainability certificates, emission calculation, mass balance, expert verifiers, SHMÚ supervision, Union database; transposes Directive 2018/2001 as amended and repeals Decree 271/2011.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19b ods. 1 of Act 309/2009 (as amended by 259/2025)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Letters a) to n): criteria and GHG savings; details of proof; qualification, application, examination and certificate of expert verifiers; calculation methodology; mass balance; SHMÚ control and interval; sustainability certificate; fee schedule; supply-chain and Union database data.",
+   "notes": "§ 1 falls under a) and b); § 2 under b), j) and l); § 3 under f); § 4 under g); § 5 under c) to e); § 6 under h) and k); § 7 under m) and n)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 14b, § 14d, § 14g and the substantive parts of § 14h of the Act were not supplied, and the text of annexes 1 to 5 (including the fee schedule in annex 4) was not reproduced. Three points could not be fully checked and are not raised as findings: (1) § 5 ods. 1 allows an application for the verifier certificate only 'na základe výzvy' published by the ministry, a time limit on access to a regulated activity that needs support in § 14d of the Act; (2) § 5 ods. 7 lets persons certified in another Member State act in Slovakia and be entered in the register, which goes beyond issuing the Slovak certificate under § 19b ods. 1 písm. c) to e) unless § 14d provides for recognition; (3) § 6 ods. 2 publication of records of serious non-compliance rests on the general wording of § 19b ods. 1 písm. h) and k). EU acts were not checked for transposition accuracy."
+}

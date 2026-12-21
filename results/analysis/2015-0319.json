@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A031"
+ },
+ "regulation_summary": "Decree of the Ministry of Economy on the professional competence examination for energy auditors: application, examination board, scope, course, evaluation and model certificate.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 1 písm. f) of Act 321/2014",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content of the examination application, establishment and activity of the board, scope, course and evaluation of the exam and model certificate under § 12.",
+   "notes": "Valid delegation covering §§ 2 to 6."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 12 and 25 of Act 321/2014 and annexes 1 and 2 were not supplied. The case-study audit report required with the application (§ 2 ods. 2 písm. c)) and defended in the oral part (§ 5 ods. 7) is treated as part of the content of the application and the course of the exam; whether § 12 of the Act exhaustively lists what an applicant must submit could not be checked."
+}

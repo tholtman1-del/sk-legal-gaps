@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A031"
+ },
+ "regulation_summary": "Decree of the Ministry of Economy on calculating the 2020 national energy-efficiency target and energy savings towards it and the final-consumer targets, lifetimes of efficiency measures and conversion coefficients; transposes Directive 2012/27/EU.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 1 písm. b) of Act 321/2014",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure for calculating the national target and the savings towards the national and final-consumer targets; lifetimes of measures and how they are taken into account; conversion coefficients.",
+   "notes": "§ 2 and annex 1 (target calculation), §§ 3 to 8 and annexes 2 and 3 (savings), § 9 and annex 4 (lifetimes), § 10 and annex 5 (coefficients)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 5, 13 and 19 of Act 321/2014 were not supplied, so the parameters in annex 1 (including the value 378 PJ and the annual adjustment of targets) could not be compared with the Act. They are treated as elements of the calculation procedure. §§ 4 and 6 allow expert technical estimates only by persons under § 13 ods. 1 or § 19 ods. 1 of the Act; this is treated as a quality condition of the calculation method, not an independent restriction on business. Annex 4 was shortened and some formulae in annexes 1 and 2 were not reproduced."
+}

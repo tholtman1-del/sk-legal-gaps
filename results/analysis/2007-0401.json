@@ -1,0 +1,44 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A031"
+ },
+ "regulation_summary": "Decree of the Ministry of Interior on technical conditions and fire-safety requirements for installing and operating fuel and electric heating appliances and central heating, building and using chimneys and flues, and intervals for their cleaning and inspection; repeals Decree 95/2004.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 písm. m) of Act 314/2001",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "technické podmienky a požiadavky protipožiarnej bezpečnosti pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a lehoty ich čistenia a vykonávania kontrol",
+   "notes": "Valid and express delegation. It covers installation and operating rules, chimney and flue construction, cleaning and inspection intervals and, by implication, how cleaning, inspection and testing are carried out. It does not extend to placing appliances on the market."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 2, second and fourth sentences (also § 12 ods. 8)",
+   "regulation_quote": "Spotrebič, ktorý nie je určeným výrobkom alebo stavebným výrobkom, musí spĺňať požiadavky podľa osobitného predpisu,7) pričom výrobca spotrebiča vydá vyhlásenie o zhode podľa technických noriem.8)",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 4 písm. m) of Act 314/2001",
+   "delegation_quote": "technické podmienky a požiadavky protipožiarnej bezpečnosti pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a lehoty ich čistenia a vykonávania kontrol",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns fire-safety conditions for installing and operating appliances. The provision requires manufacturers of appliances that are not regulated or construction products to issue a declaration of conformity according to technical standards, and the fourth sentence extends this to such central heating equipment. That is a product conformity obligation placed on manufacturers as a precondition of installation, a matter for product-regulation statutes. A decree cannot create it under Art. 13(1)(a) and Art. 123 of the Constitution unless another statute imposes it; the footnoted general product safety and consumer rules are cited for requirements, not for any declaration duty. § 12 ods. 8 (manufacturer must supply instructions and documentation) is closer to installation conditions and is less doubtful.",
+   "practical_consequence": "Manufacturers, sellers and installers of appliances lacking such a declaration could face fire-supervision findings and fines under Act 314/2001 for installing them. A sanctioned person could object in the administrative action and the court could refer the matter under Art. 144(2); the likely result is that the declaration requirement is not enforced or loses effect, while the installation requirements remain.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 23 ods. 3, first clause",
+   "regulation_quote": "musí ten, kto čistenie a kontrolu komína alebo dymovodu alebo preskúšanie komína vykonal, túto skutočnosť bez zbytočného odkladu oznámiť obci alebo miestne príslušnému orgánu vykonávajúcemu štátny požiarny dozor",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 4 písm. m) of Act 314/2001",
+   "delegation_quote": "technické podmienky a požiadavky protipožiarnej bezpečnosti pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a lehoty ich čistenia a vykonávania kontrol",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation allows technical conditions, fire-safety requirements and intervals. A duty of the chimney sweep or inspecting technician to report defects in another person's chimney to the municipality or the fire supervision authority is a duty to inform public authorities, not a technical condition of installing, operating, building or using a chimney. No supplied statutory text imposes it. The ban on using the defective chimney in the second clause is a requirement for use and is covered.",
+   "practical_consequence": "Chimney sweeps and technicians bear the duty and the owner is exposed to supervision on the strength of the report. A person sanctioned for failing to report could challenge the sanction and the court could refer the provision. The safety purpose is strong, and a statute (for example on the chimney sweeps' chamber or trade rules, not supplied) may already contain a similar duty.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 14 and the sanction provisions of Act 314/2001 were supplied only in part (the delegation in § 4 is worded as a duty of legal persons and entrepreneurs, while the decree also reaches natural persons; this is assumed to rest on the duties of natural persons in § 14). Act 161/1998 on the Chamber of Chimney Sweeps, Act 264/1999 and Act 90/1998 were not supplied. Outside the question of statutory authority, § 26 exempts products from other EU and EEA states from § 7 ods. 2, § 8 ods. 3, § 9 ods. 2 and § 14 ods. 7 without any equivalent-safety condition, which a specialist may wish to review. Annexes 11 and 12 and the drawings were not reproduced."
+}
