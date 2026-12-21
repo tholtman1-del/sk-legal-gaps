@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree 250/2023 of the Ministry of Environment on ambient air quality: limit values, critical levels, target values and long-term objectives, PM2.5 exposure indicator and targets, reference methods, data quality objectives, assessment thresholds, siting and minimum number of sampling points, information and alert thresholds with smog warning rules, zones and agglomerations, minimum content of air quality programmes and information made public; transposes Directives 2004/107/EC, 2008/50/EC and 2015/1480; effective 1 July 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. a) až d) (§ 62 ods. 1 písm. a)–d)) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Permissible air pollution levels and their dates and tolerances; reference methods, data quality objectives, assessment thresholds, sampling point siting and numbers; zones and agglomerations, minimum content of air quality programmes, information made available to the public; information and alert thresholds and smog warning system rules.",
+   "notes": "Valid and in existence on the date of issue and effect; § 1 ods. 1–13 of the decree follow its items."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1, 3, 4 and 6 to 11 are only referred to ('Prevziať prílohu') and their text was not supplied, so the values, siting criteria, zones and smog warning rules in them were not reviewed. Substantive provisions of Act 146/2023 (e.g. §§ 7–14) were not supplied, so consistency of the annexes with the Act could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A035"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree 249/2023 of the Ministry of Environment on monitoring emissions from stationary air-pollution sources and ambient air quality around them: methods for determining emission quantities and compliance with emission limits and operating conditions, periodic and continuous measurement, automated measuring systems and their checks, methodologies for authorised technical activities, public information and notification, with transitional rules; effective 1 July 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. g) (§ 62 ods. 1 písm. g)) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements for monitoring emissions and ambient air quality around sources; methods, time limits and requirements for determining emission quantities and demonstrating compliance with emission limits and operating conditions; automated measuring systems and their control; methodologies for calculation, measurement, calibration, testing and conformity inspection; public information on results of authorised technical activities; continuous-measurement data and reports; particulars of notification.",
+   "notes": "A very detailed delegation whose items are mirrored almost verbatim in § 1; it existed on the date of issue and effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 62 of Act 146/2023 was supplied, not its substantive provisions (e.g. §§ 22, 26, 34, 44, 58, 61). It could therefore not be checked: (1) whether § 58 ods. 5 and 6 of the Act itself provides for objections to a notification, as § 17 ods. 2 of the decree presupposes (the delegation in point g covers only 'náležitosti notifikácie'); (2) whether the authority's powers referred to in § 2 ods. 1 and § 6 ods. 3 match the Act; (3) Annex 5 part B point 13 (applied transitionally via § 18 ods. 6) contains rules on how emissions are assigned to fee regimes ('Poplatkový režim sa vyhodnocuje ...'), which is outside § 62 písm. g) unless the separate legislation on air pollution charges, not supplied, relies on or covers these rules. Annexes 2 and 6 are not reproduced in the text ('Prevziať prílohu') and were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A035"
+ }
+}
