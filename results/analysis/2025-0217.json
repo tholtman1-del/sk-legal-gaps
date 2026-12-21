@@ -1,0 +1,24 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education on the system of fields of education for secondary schools (groups of study and apprenticeship fields, their follow-on options and length, maximum pupils per vocational training master) and on the subject-matter competence of professional organisations for individual fields.",
+  "basis_assessment": [
+    {
+      "citation": "§ 47 písm. a) zákona č. 61/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo školstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "System of fields of education for secondary schools, their continuity, length of education in each field and maximum number of pupils in a group per training master, practice teacher or chief instructor.",
+      "notes": "Covers §§ 1 to 3 and the transitional rule in § 5."
+    },
+    {
+      "citation": "§ 47 písm. b) zákona č. 61/2015 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo školstva",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Subject-matter competence of the relevant professional or trade organisation for individual study and apprenticeship fields.",
+      "notes": "Covers § 4 and annex 9."
+    }
+  ],
+  "findings": [],
+  "limitations": "Annexes 1 to 9 are not included in the supplied text, so their content (field lists, lengths, group sizes, assignment of organisations) was not reviewed. The statutory definitions of stavovská and profesijná organizácia were not supplied, so the short forms introduced in § 4 ods. 1 were not compared with them.",
+  "_meta": {"mode": "session", "batch": "A017"}
+}

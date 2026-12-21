@@ -1,0 +1,29 @@
+{
+  "regulation_summary": "Government approximation regulation on the performance of heat generators for space heating and hot water in non-industrial buildings and on insulation of heat distribution: required efficiency, checks at manufacture or installation, inspection reports and labels, and reporting to the European Commission.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards, within the limits of § 2 ods. 2 (no limits on fundamental rights and no matters reserved to statute).",
+      "notes": "Art. 120 ods. 2 of the Constitution in conjunction with Act No. 19/2002. The subject (efficiency of heat generators) falls within technical regulations."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 3 ods. 16 druhá veta",
+      "regulation_quote": "Uvedenie takého zdroja do trvalej prevádzky podlieha rozhodnutiu ministerstva.",
+      "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "closest_delegation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z. (limited by § 2 ods. 2)",
+      "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The provision creates a power of the Ministry of Economy to decide whether an owner or operator may put a non-compliant heat source into permanent operation. It sets no criteria, time limit, procedure or remedy. This is a new power of a state body over the use of property and over business activity, which Art. 2 ods. 2 and Art. 13 of the Constitution reserve to statute, and § 2 ods. 2 of Act No. 19/2002 excludes from approximation regulations. The counter-argument is that the rule only enforces the efficiency requirement of the transposed directive.",
+      "practical_consequence": "An operator whose source was refused permanent operation could challenge the ministry's decision before an administrative court and argue that no statute confers the power; the court could refer the provision under Art. 144(2), and a group of deputies or the ombudsperson could petition the Constitutional Court. Loss of the provision would leave the prohibition in practice without an enforcement decision.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Annex 1 (inspection procedure), the transposed EU act in annex 2 and other statutes that might give the ministry the decision power in § 3 ods. 16 (for example on energy or technical requirements for products) were not supplied. The designation of one ministry organisation as the only competent inspector in § 3 ods. 8 may raise a similar concern, but it was not flagged because Act No. 264/1999 and other sector statutes were not available to judge it.",
+  "_meta": {"mode": "session", "batch": "A017"}
+}
