@@ -1,0 +1,59 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries on price regulation of gas supply to small enterprises for 2013: scope, eligible costs, reasonable profit, contents of the price proposal, definition and grouping of small enterprises, price components and the maximum-price formula, including in-year changes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 1 písm. a) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of price regulation.",
+   "notes": "Covers § 1 and the delimitation in § 6 ods. 1."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. b) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Manner of carrying out price regulation.",
+   "notes": "Covers the maximum-price method (§§ 1, 6, 7)."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. c) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure and conditions for applying prices.",
+   "notes": "Covers customer groups, two-part price, ban on cross-subsidies (§ 6) and in-year change (§ 7 ods. 8)."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. e) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope, structure and level of economically eligible costs and how they are recovered.",
+   "notes": "Covers § 3 and cost rules in §§ 6 and 7."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. h) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Manner of determining reasonable profit, including a maximum.",
+   "notes": "Covers § 4 and § 7 ods. 7."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. i) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Supporting documents for a price proposal and manner of submitting it.",
+   "notes": "Covers § 5."
+  }
+ ],
+ "findings": [],
+ "limitations": "The definitions of a vulnerable customer and of a small enterprise in Act 250/2012 and Act 251/2012 were not supplied, so the 100 000 kWh threshold and reference year in § 6 ods. 1 could not be compared with the statute. The provisions of Act 250/2012 on the contents of a price proposal were not supplied; § 5 ods. 1 písm. g) (approval of the proposal by the company's supreme body) is treated as a supporting document under letter i). Formulas in § 7 and the annexes are missing from the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A018"
+ }
+}

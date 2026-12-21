@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries setting quality standards for heat supply: standards and fault-removal deadlines, excusing circumstances, required compliance level, compensation payments and calculation, monitoring, publication, archiving and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 2 zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Quality standards and indicators under § 22 and related deadlines; monitoring, recording, evaluation, publication and archiving; required level; amount and calculation of compensation; manner and conditions of its payment (letters a to g).",
+   "notes": "§§ 2 and 3 fall under letters a), §§ 5 under e), §§ 6 and 7 under f) and g), § 8 under b) to d). § 1 definitions (including the three-hour threshold) and § 4 excusing circumstances delimit the standards themselves."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 22 of Act 250/2012 and Act 657/2004 on thermal energy were not supplied, so it could not be checked whether the definitions in § 1 and the excusing circumstances in § 4 match statutory notions. The formulas in § 7 ods. 2 and the annexes are missing from the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A018"
+ }
+}

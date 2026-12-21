@@ -1,0 +1,59 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries on price regulation of electricity supply to small enterprises for 2013: scope, eligible costs, reasonable profit, contents of the price proposal, tariff classes, definition of a small enterprise and the maximum-price formula.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 1 písm. a) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of price regulation.",
+   "notes": "Covers § 1 and the delimitation in § 7."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. b) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Manner of carrying out price regulation.",
+   "notes": "Covers maximum-price method and formulas (§§ 1, 7, 8)."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. c) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure and conditions for applying prices.",
+   "notes": "Covers tariff classes (§ 6) and price composition (§ 8 ods. 5)."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. e) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope, structure and level of economically eligible costs and how they are recovered.",
+   "notes": "Covers § 3 and the cost caps in § 8."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. h) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Manner of determining reasonable profit, including a maximum.",
+   "notes": "Covers § 4 with § 8."
+  },
+  {
+   "citation": "§ 40 ods. 1 písm. i) zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Supporting documents for a price proposal and manner of submitting it.",
+   "notes": "Covers § 5."
+  }
+ ],
+ "findings": [],
+ "limitations": "The definition of a vulnerable customer and of a small enterprise (§ 2 of Act 250/2012 and Act 251/2012) was not supplied, so it could not be checked that the 30 000 kWh threshold and reference year in § 7 ods. 2 match the statute. The provisions of Act 250/2012 on the contents of a price proposal were also not supplied; the requirement in § 5 ods. 1 písm. g) that the company's supreme body approve the proposal is treated as a supporting document under letter i). The formulas in § 8 and the annex are missing from the supplied text. § 8 refers to tariffs 'podľa § 5' although they are listed in § 6 (drafting error).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A018"
+ }
+}

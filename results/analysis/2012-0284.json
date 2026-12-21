@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries laying down rules for the sale of electricity by auction: definitions, registration, announcement, participation conditions, minimum bid, evaluation, publication of results and record-keeping.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 3 zákona č. 250/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Rules for electricity auctions by producer-suppliers and suppliers: announcement, contents of the notice, participation conditions, minimum bid rule, offer and supporting documents, course of the auction, committee, evaluation criteria, evaluation and notification of results (letters a to j).",
+   "notes": "Covers §§ 1 to 7 in substance, including the minimum-bid rule in § 5 (letter d) and the shareholding exclusion in § 4 ods. 2 (letter c). The approval power in § 2 ods. 2 is not covered. The duty to keep auction records for two years (§ 7 ods. 4) is treated as ancillary to evaluation."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 2, posledná veta (súvisiaco § 2 ods. 2 tretia veta)",
+   "regulation_quote": "Podmienky účasti na aukcii uvedené vo výzve na účasť v aukcii sa schvaľujú úradom.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 40 ods. 3 písm. c) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "ustanoví pravidlá pre predaj elektriny formou aukcií pre výrobcu elektriny, ktorý je aj dodávateľom elektriny a pre dodávateľa elektriny, a to ... c) podmienky účasti v aukcii,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation lets the Office lay down, as a general rule, the conditions of participation in the auction. The decree goes further and reserves to the Office a power to approve, case by case, the conditions each auction organiser puts in its invitation. That is a new individual decision-making competence over private undertakings, with no stated criteria, time limit or procedure, although the invitation need only reach the Office 24 hours before the auction notice is published. None of letters a) to j) covers conferring an approval power on the Office; under Art. 2 ods. 2 of the Constitution such a competence needs a statutory basis. No such basis appears in the supplied enabling clauses.",
+   "practical_consequence": "Electricity producer-suppliers and suppliers organising auctions, and bidders disputing an auction, are affected. An organiser refused approval, or sanctioned for auctioning without it, could challenge the act in administrative court proceedings, where the court could refer the decree to the Constitutional Court (Art. 144 ods. 2). The likely result would be that the approval requirement is not applied or loses effect, while the other auction rules remain.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only the enabling clauses of Act 250/2012 and § 9 ods. 1 písm. a) were supplied. Whether another provision of the act (on the Office's competences or on auctions) empowers the Office to approve participation conditions or to require the notifications in § 2 ods. 1 and 2 could not be checked; if it does, the finding falls away.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A018"
+ }
+}
