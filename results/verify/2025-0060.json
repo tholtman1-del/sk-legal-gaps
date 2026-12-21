@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The acts in §§ 8 to 22 are produced, recorded and delivered through the information system, so their data elements could be treated as its structure (§ 39 ods. 1 písm. c)) or as forms used by it (uncited § 39 ods. 1 písm. e)); several elements may only restate what the Stavebný zákon or § 47 of the Administrative Procedure Code already requires, and the 15-day notification in § 16 písm. j) and § 17 písm. e) may repeat a statutory duty of the builder. The defence does not carry the provisions as a whole: the content of binding opinions, clauses and decisions is neither the structure of a system nor the content of a „podanie“ or of construction documentation, §§ 8 to 22 are not form templates, and the complete lists in § 83 of act 25/2025 and § 39 ods. 1 of act 200/2022 contain no head for the content of public bodies' acts. To the extent an element merely restates the statute it is harmless, not authorised.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. The provisions apply until a Constitutional Court ruling under Art. 125 (on an Art. 130 motion or a court referral under Art. 144(2)). An act omitting a decree-only element would hardly be unlawful for that reason alone. Where elements mirror the Stavebný zákon or § 47 správneho poriadku, those statutes would continue to govern, so practical harm is low.",
+   "human_checks": [
+    "Compare each item of §§ 8 to 22 with act 25/2025 (especially §§ 21, 22, 50 to 70) to separate restatements from new requirements.",
+    "Check whether the 15-day notification duty in § 16 písm. j) and § 17 písm. e) and the network operator's duty to give reasons in § 10 are imposed by the statute itself.",
+    "Check for a delegation elsewhere in act 25/2025 or a later amendment (outside § 83) and the decree's explanatory report."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V008"
+ }
+}
