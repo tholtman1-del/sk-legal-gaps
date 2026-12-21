@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Education on the government scholarship for citizens of partner countries: contents of the notification of conditions, application and attachments, deadlines, delivery of notices and monthly payment through the university.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 12 zákona č. 392/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model application and list of attachments; details of the time and manner of submitting applications, of the manner of providing the scholarship and of the contents of the notification under § 10 ods. 2.",
+   "notes": "§ 1 (notification), § 2 (application, attachments, submission), §§ 3-4 (notices and payment) fall within these items. Payment through the university by the 10th day of the month to an account kept in Slovakia is a detail of the manner of providing the scholarship."
+  }
+ ],
+ "findings": [],
+ "limitations": "The model application in the annex is not part of the supplied text. Only § 10 of Act 392/2015 and its enabling clauses were supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A016"
+ }
+}

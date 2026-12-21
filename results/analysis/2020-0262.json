@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Education fixing the fraction of a stabilisation loan written off for each year of practising a listed shortage regulated profession, graduated by loan amount.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13d ods. 6 zákona č. 396/2012 Z. z. v znení zákona č. 140/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of the proportional part of the stabilisation loan by which the unpaid principal is reduced, for individual shortage regulated professions.",
+   "notes": "§ 1 sets the same graduated fractions for every profession on the list under § 13a ods. 2; setting a common amount for all listed professions is within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 13a and 13c of Act 396/2012 (list of shortage professions and eligible debtors) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A016"
+ }
+}

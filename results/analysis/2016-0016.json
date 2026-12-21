@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Education listing recognised professional organisations whose members practise a regulated profession with the right to use professional titles, and regulated professions with coordinated training.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 zákona č. 422/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of recognised professional organisations whose members practise a regulated profession with the right to use professional titles, and list of regulated professions with coordinated training.",
+   "notes": "§§ 1 and 2 issue exactly these two lists."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 and 2 (the lists themselves) are not part of the supplied text apart from two footnotes, so their entries could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A016"
+ }
+}

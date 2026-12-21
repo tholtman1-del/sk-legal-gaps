@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Education setting the model form for the proportionality test of the regulation of professions, with a transposition annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8 ods. 1 zákona č. 391/2020 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model form for carrying out the proportionality test.",
+   "notes": "§ 1 issues the form; § 2 is the transposition clause and § 3 the entry into force."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (the form) and annex 2 (list of transposed EU acts) are not part of the supplied text, so it could not be checked whether the form imposes content or duties beyond Act 391/2020.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A016"
+ }
+}

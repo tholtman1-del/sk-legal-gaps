@@ -1,0 +1,76 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice implementing Act 382/2004 on experts, interpreters and translators: the list of experts, registration documents, professional exams, training, verification of professional competence, equalisation exam, stamps, diary, form of expert opinions and translations, list of expert fields and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 písm. b) zákona č. 382/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of continuing and specialised education and the professional minimum; scope, form and date of the professional exam and competence verification; further conditions and proof of conditions for registration; further data entered in the list.",
+   "notes": "Covers §§ 2-3 and 5-14 in principle. It does not mention costs or remedies."
+  },
+  {
+   "citation": "§ 33 písm. c) zákona č. 382/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of expert fields and branches, list of languages and the content of the fields and branches.",
+   "notes": "Covers § 1 ods. 7-8, the annexes and the reassignment of experts in § 21."
+  },
+  {
+   "citation": "§ 33 písm. e) zákona č. 382/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Identification marks, keeping of the diary, outline and content of expert opinions and translations.",
+   "notes": "Covers §§ 16-19."
+  },
+  {
+   "citation": "§ 33 písm. f) zákona č. 382/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Designation of individual fields, proof of comparable activity, scope, form, manner and date of the equalisation exam.",
+   "notes": "Covers §§ 4 and 15."
+  },
+  {
+   "citation": "§ 33 písm. g) zákona č. 382/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the scope and conditions of supervision over the activity.",
+   "notes": "The decree contains no separate provisions on supervision."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 ods. 11 and § 14 ods. 6",
+   "regulation_quote": "Proti výsledku overenia odbornej spôsobilosti nie je prípustné podať opravný prostriedok.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 33 písm. b) zákona č. 382/2004 Z. z.",
+   "delegation_quote": "o rozsahu, forme a termíne výkonu odbornej skúšky a overenia odbornej spôsobilosti",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers the scope, form and date of the professional exam and of competence verification. Excluding any remedy against their results (§ 5 ods. 11 for the exam: 'Proti výsledku odbornej skúšky nie je prípustné podať opravný prostriedok'; § 14 ods. 6 for verification) is a rule on the legal protection of the person concerned, not a matter of scope, form or date. Art. 46 of the Constitution reserves the conditions of judicial and other legal protection to statute. The finding falls if the act itself excludes these remedies; the relevant sections were not supplied.",
+   "practical_consequence": "An applicant who failed the exam, or a registered expert, interpreter or translator assessed as 'nevyhovel', could bring an administrative action despite the clause; the administrative court could disregard it or refer it to the Constitutional Court under Art. 144(2). Judicial review is not excluded by the wording itself.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 12 ods. 8 (with § 14 ods. 3 písm. b)) and § 5 ods. 4",
+   "regulation_quote": "Overovaná osoba uhrádza paušálnu náhradu nákladov overenia odbornej spôsobilosti vo výške navrhnutej poverenou osobou a schválenej ministerstvom",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 33 písm. b) zákona č. 382/2004 Z. z.",
+   "delegation_quote": "o rozsahu, forme a termíne výkonu odbornej skúšky a overenia odbornej spôsobilosti",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree imposes a duty to pay the costs of a compulsory competence verification and makes non-payment in itself a failed result (§ 14 ods. 3 písm. b)). § 5 ods. 4 likewise bars an exam applicant who has not paid the costs set by the organiser. None of the cited delegations authorises the imposition of a payment duty or the determination of its amount (Art. 13 ods. 1 písm. a) of the Constitution). The finding falls if the act itself puts these costs on the person concerned; the relevant sections were not supplied.",
+   "practical_consequence": "A verified expert, interpreter or translator assessed as 'nevyhovel' for not paying could contest that result and any sanction based on it before an administrative court, which could refer the provision to the Constitutional Court under Art. 144(2). Fees already paid could be disputed.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 7 ods. 3 and § 33 of Act 382/2004 were supplied. The act's sections on registration conditions (§ 5), the list, exams, competence verification and supervision were not, so it could not be checked whether they provide for the costs, the exclusion of remedies, publication of persons struck off the list (§ 1 ods. 2), the requirement that practice still be ongoing (§ 2 ods. 1 písm. f)), the waiting periods after failed exams (§ 5 ods. 12-13) or the expiry of earlier authorisations (§ 20 ods. 5). The annexes are not part of the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A016"
+ }
+}

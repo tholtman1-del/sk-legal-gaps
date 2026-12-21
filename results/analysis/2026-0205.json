@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Education implementing the Higher Education Act 300/2025: content of study information, study field descriptions, diploma and supplement, mobility agreements, credit system and grading, use of titles, higher education registers, theses data exchange, habilitation and inauguration procedure, social scholarships and the system of study fields. Issued 21 July 2026, effective 1 September 2026.",
+ "basis_assessment": [
+  {
+   "citation": "§ 144 zákona č. 300/2025 Z. z. v znení zákona č. 121/2026 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Education",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements of study information, study field description, diploma, diploma supplement and mobility agreement; details of the credit system, register data (structure, form, manner and time limits of entry), final theses and internship records, support services for students with specific needs, docent and professor procedures, social scholarship, use of titles, application for study; system of study fields.",
+   "notes": "The provision is absent from the version of 1 March 2026 and present in the version of 1 September 2026, the day the decree takes effect. Issuing the decree after promulgation of the act with effect from the date the delegation takes effect is not treated as a defect."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 14 ods. 3",
+   "regulation_quote": "Do registra študijných programov nemožno zapísať údaje o študijnom programe, ktorý bol schválený orgánom vysokej školy viac ako 120 dní pred doručením žiadosti ministerstvu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 144 písm. b) bod 2 zákona č. 300/2025 Z. z.",
+   "delegation_quote": "podrobnosti o ... údajoch, ktoré sa zapisujú do registra ... študijných programov, ich štruktúre, forme, spôsobe zapisovania a lehote na ich zápis a aktualizáciu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers which data are entered, their structure and form, how they are entered and the time limit for entry and updating. § 14(3) instead lays down a substantive bar: a programme approved more than 120 days before the request reaches the ministry may not be registered at all. This is a preclusive condition on the university's ability to have an approved programme registered, not a detail of the manner of entry. The counter-argument is that it is a 'lehota na zápis'; in addition § 135 of the act, which was not supplied, may itself contain the limit.",
+   "practical_consequence": "A university whose registration request was refused because the approval was older than 120 days could challenge the refusal before an administrative court, which could refer the provision to the Constitutional Court under Art. 144(2). The university can normally avoid harm by having the programme approved again.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 144 and a few other enabling clauses of Act 300/2025 were supplied. The substantive sections on study information, registers (including § 135 and § 137), habilitation and inauguration (§ 51, § 140) and social scholarships were not, so it could not be checked whether they contain the rules on publication and languages (§ 1(3)), the data recorded (§ 12(1)), commission composition and voting (§§ 19-24), the household, income threshold, amount and duration of social scholarships (§§ 26-30) or the 120-day limit (§ 14(3)). Whether these rules contradict the act could not be assessed. Annexes 1-5 are not part of the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A016"
+ }
+}
