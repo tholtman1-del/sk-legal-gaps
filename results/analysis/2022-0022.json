@@ -1,0 +1,24 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education 22/2022 on school educational facilities: organisation and operation of school children's clubs and leisure-time centres, admission and end of attendance, material equipment, and the organisation, staffing, group sizes, admission and end of stay in school boarding houses.",
+  "basis_assessment": [
+    {
+      "citation": "§ 117 ods. 10 zákona č. 245/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of Education",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Organisation of the educational process in school boarding houses; details of numbers of children and pupils in groups; personnel and material provision.",
+      "notes": "Covers §§ 5 and 6. The group sizes in § 6 ods. 3 stay within the statutory maximum of 30 in § 117 ods. 4. The admission and end-of-stay rules in § 6 ods. 6 and 7 are procedural and treated as part of the organisation."
+    },
+    {
+      "citation": "§ 119 zákona č. 245/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of Education",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Method of organisation and operation of school children's clubs and leisure-time centres, and their material and technical equipment.",
+      "notes": "Covers §§ 1 to 4, including supervision ratios, handover of children, operating hours, admission and end of attendance as matters of organisation and operation."
+    }
+  ],
+  "findings": [],
+  "limitations": "§§ 58, 114 and 116 of Act 245/2008, Act 138/2019 Z. z. (pedagogical and professional employees), Act 596/2003 Z. z. and the Labour Code were not supplied. It therefore could not be checked whether § 3 ods. 3 (educational activity in centres performed also by other employees and volunteer youth workers) fits the statutory rules on who may perform it, a point that 'organisation and operation' in § 119 would not by itself settle; whether the exclusion mentioned in § 4 ods. 1 and § 6 ods. 7 exists as a statutory measure for these facilities; or whether § 5 ods. 4 (standby duty and night work) matches labour law. § 1 ods. 6, which places responsibility for a child's move to a centre outside school premises on the legal representative, was read as marking where the club's responsibility ends rather than creating a new parental duty.",
+  "_meta": {"mode": "session", "batch": "A014"}
+}

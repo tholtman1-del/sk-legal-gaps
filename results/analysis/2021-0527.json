@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education 527/2021 on educational publications: service life of textbooks, workbooks and electronic publications, amounts and forms of compensation for loss, destruction or damage, and return of publications at the end of the school year.",
+  "basis_assessment": [
+    {
+      "citation": "§ 13a ods. 5 zákona č. 245/2008 Z. z. v znení zákona č. 415/2021 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of Education",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the manner of using educational publications and of the manner and amount of compensation for their loss, destruction or damage.",
+      "notes": "The wording relied on took effect on 1 January 2022, the same day as the decree. The decree was issued on 17 December 2021, after the amending act had been enacted, and does not take effect before it, so this is the ordinary issuing of an implementing decree in advance, not a missing basis. In the version of 19 November 2021 the equivalent delegation was in § 13a ods. 7."
+    }
+  ],
+  "findings": [],
+  "limitations": "The promulgation date of Act 415/2021 Z. z. was not supplied; it is assumed to precede the issue of the decree on 17 December 2021. The deeming rule in § 3 (a publication not returned by the end of the school year counts as lost) was treated as part of the manner of use and compensation.",
+  "_meta": {"mode": "session", "batch": "A014"}
+}

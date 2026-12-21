@@ -1,0 +1,53 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education 321/2008 on language schools: school organisation and deputies, course types and sizes, content and levels, admission, assessment, state language examinations (types, eligibility, registration, refunds, commissions, grading) and conditions for obtaining authorisation to hold them.",
+  "basis_assessment": [
+    {
+      "citation": "§ 53 ods. 11 zákona č. 245/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of Education",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Method of admission to language schools, method of organising education there, content of education, method of assessing study results and difficulty levels of state language examinations, organisation and procedure for obtaining authorisation to hold state language examinations.",
+      "notes": "Covers most of the decree. It does not mention eligibility conditions for sitting state examinations, examination fees or their refund, or any paid examination other than the state language examination."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 7 ods. 5 (related: § 7 ods. 7)",
+      "regulation_quote": "Základnú štátnu jazykovú skúšku možno vykonať po dovŕšení sedemnásteho roku veku; ostatné druhy skúšok po dovŕšení osemnásteho roku veku.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 53 ods. 11 zákona č. 245/2008 Z. z.",
+      "delegation_quote": "spôsob hodnotenia študijných výsledkov a stupne náročnosti štátnych jazykových skúšok, organizáciu a postup získania oprávnenia vykonávať štátne jazykové skúšky",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The decree bars persons under 17 or 18 from sitting a state language examination, subject only to a director's discretionary exception. § 53 ods. 3 of the act opens the examination also to candidates who never attended a language school and sets no age condition, and the delegation covers difficulty levels, assessment and organisation, not who may be a candidate. § 7 ods. 7 similarly makes the special examination depend in principle on a university philology qualification. A minimum age is a condition of access, not a level of difficulty. The counter-argument is that eligibility is part of the organisation of the examinations.",
+      "practical_consequence": "A younger candidate refused registration could challenge the refusal and ask a court to refer the question or to disregard the age limit; the Constitutional Court could be seised by those entitled under Art. 130. In practice the exception clause softens the effect and litigation is unlikely.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 8 ods. 6 and ods. 7",
+      "regulation_quote": "jazyková škola na požiadanie vráti úhradu zníženú o päť percent, ktoré predstavujú náklady spojené s registráciou uchádzača o vykonanie skúšky. [...] Ak uchádzač nepríde včas na skúšku a neospravedlní sa do troch dní od dátumu konania skúšky, jazyková škola mu úhradu za vykonanie štátnej jazykovej skúšky nevráti.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 53 ods. 11 zákona č. 245/2008 Z. z.",
+      "delegation_quote": "organizáciu a postup získania oprávnenia vykonávať štátne jazykové skúšky",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "These rules decide who keeps money paid for the examination: a 5 % deduction on cancellation and forfeiture for unexcused absence. The act (§ 53 ods. 10) only says the examination is taken for payment whose amount the director sets; it regulates refunds for course tuition (§ 53 ods. 8 and 9) itself but delegates nothing on refunds or forfeiture of examination fees. Property consequences of this kind are not a matter of the method of organising or assessing examinations.",
+      "practical_consequence": "A candidate denied a refund could claim the money in civil or administrative proceedings, where the court may refuse to apply the decree rule under Art. 144(1) or refer the matter. The sums are small.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 6 ods. 6",
+      "regulation_quote": "Osvedčenie vydáva na základe úspešne vykonanej skúšky za úhradu určenú riaditeľom jazykovej školy aj osobám, ktoré v jazykovej škole neštudujú.",
+      "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "closest_delegation": "§ 53 ods. 11 zákona č. 245/2008 Z. z.",
+      "delegation_quote": "spôsob hodnotenia študijných výsledkov a stupne náročnosti štátnych jazykových skúšok",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "Besides the state language examinations, the decree creates a further examination and certificate on course levels and lets the director set a payment for it. The act provides for tuition, enrolment fees and payment for the state language examination (§ 53 ods. 5 to 10) but for no such charge, and the delegation does not mention payments. Art. 59(2) of the Constitution requires fees to be imposed by or on the basis of a statute. The counter-argument is that this is a voluntary service priced by the school, not a public fee.",
+      "practical_consequence": "A person charged could dispute the payment; the point could reach the Constitutional Court by court referral under Art. 144(2). The service is voluntary, so a challenge is improbable and the stakes are minor.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "Act 596/2003 Z. z. and the examination rules annexed to the decree (skúšobný poriadok) were not supplied and were not reviewed. Points considered but not flagged as too uncertain: numbers of deputy directors (§ 2 ods. 1 and 3); restriction of course types for municipal language schools (§ 3 ods. 3); the requirement that examination-commission chairs be appointed on the proposal of the state examinations commission chair (§ 9 ods. 2, which adds to § 53 ods. 4 of the act); and substantive conditions for authorisation (§ 11 ods. 2 and 3) under a delegation worded as 'postup získania oprávnenia'.",
+  "_meta": {"mode": "session", "batch": "A014"}
+}

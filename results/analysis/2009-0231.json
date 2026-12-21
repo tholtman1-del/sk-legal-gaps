@@ -1,0 +1,53 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education 231/2009 on the organisation of the school year: start and end of the teaching period, semesters, school holidays, extraordinary interruption of teaching, director's days off, and operation of school facilities and canteens during holidays.",
+  "basis_assessment": [
+    {
+      "citation": "§ 150 ods. 6 zákona č. 245/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of Education",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Dates of school holidays during the teaching period and further details of the organisation of the school year.",
+      "notes": "Covers holiday dates and ordinary organisational detail. It must stay within § 150 ods. 3 to 5, which fix the end of the teaching period and the director's power to grant days off."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 3 ods. 8 (with § 3 ods. 9)",
+      "regulation_quote": "môže minister školstva Slovenskej republiky mimoriadne prerušiť alebo zmeniť obdobie vyučovania v školách a prevádzku školských zariadení na nevyhnutný čas",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 150 ods. 6 zákona č. 245/2008 Z. z.",
+      "delegation_quote": "termíny školských prázdnin v období školského vyučovania a ďalšie podrobnosti o organizácii školského roka",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The provision does not regulate a detail of the school year; it creates a new discretionary power of the minister to suspend or alter teaching and the operation of school facilities in emergencies. Under Art. 2 ods. 2 of the Constitution a state organ's powers must be laid down by statute, and a power to interrupt education (Art. 42) cannot be created by a decree issued under a 'details' clause. The supplied version of § 150 contains no such power. The reference to pandemics suggests the text was amended later; whether the act has since been amended to give the minister this power could not be checked.",
+      "practical_consequence": "If no statutory power exists, a closure ordered solely under this provision could be challenged by parents, pupils or founders (administrative court action, court referral under Art. 144(2), petition under Art. 130), with disputes over missed teaching and related costs. Closures on public-health or crisis-management grounds would have their own statutory basis and be unaffected.",
+      "harm_potential": "medium",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 3 ods. 10, first sentence",
+      "regulation_quote": "Poskytnúť voľno podľa § 150 ods. 5 zákona možno z organizačných dôvodov alebo prevádzkových dôvodov len so súhlasom orgánu miestnej štátnej správy v školstve.",
+      "gap_type": "CONTRA_LEGEM",
+      "closest_delegation": "§ 150 ods. 6 zákona č. 245/2008 Z. z.",
+      "delegation_quote": "V období školského vyučovania môže riaditeľ školy poskytnúť žiakom zo závažných dôvodov, najmä organizačných a prevádzkových, najviac päť dní voľna. (§ 150 ods. 5)",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The statute gives the head teacher the power to grant up to five days off for serious reasons, naming organisational and operational reasons expressly, with no approval requirement. The decree makes exactly those cases conditional on the consent of the local state school administration, transferring the final say to another body and narrowing a statutory competence.",
+      "practical_consequence": "A head teacher or founder refused consent could maintain that the statute requires none; a court could disregard the decree requirement or refer it under Art. 144(2). Disputes are likely to stay internal to school administration.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    },
+    {
+      "provision": "§ 2 ods. 2, second sentence",
+      "regulation_quote": "Ak 30. jún pripadne na sobotu, nedeľu alebo pondelok, vyučovanie sa končí už v predchádzajúci piatok.",
+      "gap_type": "CONTRA_LEGEM",
+      "closest_delegation": "§ 150 ods. 6 zákona č. 245/2008 Z. z.",
+      "delegation_quote": "Obdobie školského vyučovania sa končí 30. júna príslušného kalendárneho roka (§ 150 ods. 3)",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The statute fixes the end of the teaching period at 30 June. For a weekend the decree only reflects that there is no teaching, but where 30 June is a Monday, a working day, it ends teaching on 27 June and so moves the statutory date. A 'details' delegation cannot amend it. Related early-ending rules in § 2 ods. 3 and 4 are tied to compulsory vocational practice and were not treated as a separate finding.",
+      "practical_consequence": "The effect is one teaching day in some years. It could matter only marginally (for example for childcare or staff duties) and is unlikely ever to be litigated.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Only the version of § 150 in force on 1 April 2009 was supplied, while the decree text appears to include later amendments (references to epidemic and pandemic). Later amendments of § 150 of Act 245/2008, which may give the minister an emergency power or change the dates, could not be checked and should be verified before relying on the finding on § 3 ods. 8. § 43 ods. 6 of the act (practice during holidays) was not supplied.",
+  "_meta": {"mode": "session", "batch": "A014"}
+}

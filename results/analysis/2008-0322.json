@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education 322/2008 on special schools: types of schools by disability, organisation of teaching, internal differentiation, naming, class sizes, length of education, individual programmes, admission, and assessment of pupils.",
+  "basis_assessment": [
+    {
+      "citation": "§ 102 zákona č. 245/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of Education",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of organisation, internal differentiation and length of education in special schools; diagnosis and admission; particularities of education; assessment and classification; numbers of pupils per class; system of apprenticeship fields in vocational training establishments and practical schools; form and content of the report under § 24; naming of schools.",
+      "notes": "Wide delegation. §§ 2 to 9 fall within organisation, differentiation, naming, class sizes, length, admission, assessment or particularities of education. Safety deviations (§ 2 ods. 24) and group sizes are treated as particularities of educating pupils with disabilities. School clubs and interest activities (§ 6 ods. 9 to 12) may also rest on § 119 ods. 1 (uncited)."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 67 ods. 1 (admission commissions, relevant to § 8 ods. 1 of the decree), §§ 94 to 101 (types of special schools and their pupils) and § 24 of Act 245/2008, and Act 596/2003 Z. z. (establishment of schools, relevant to § 6 ods. 5 on schools in social service homes) were not supplied. The annex with the apprenticeship fields was not included in the text. Parts of § 5 ods. 2 (class sizes under letters b) to h)) appear truncated in the supplied text.",
+  "_meta": {"mode": "session", "batch": "A014"}
+}

@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education 307/2008 on the education of intellectually gifted pupils: diagnosis, admission to schools and classes for the gifted, forms of education and individual integration, accelerated progression, and removal from the gifted programme.",
+  "basis_assessment": [
+    {
+      "citation": "§ 106 ods. 6 zákona č. 245/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of Education",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the diagnosis, upbringing and education of gifted children and pupils, the organisation, admission, course and completion of their education.",
+      "notes": "Broad delegation; §§ 1-11 all concern diagnosis, admission, organisation or course of education of intellectually gifted pupils."
+    }
+  ],
+  "findings": [],
+  "limitations": "§ 19 (early admission to primary school), the provisions on special educational needs and on commission examinations of Act 245/2008 were not supplied, so consistency of § 2 ods. 12 and §§ 5-7 with them was not checked in detail. § 10 makes removal mandatory where rediagnosis does not confirm giftedness, whereas § 106 ods. 5 of the act says the head teacher 'môže rozhodnúť' about exclusion for non-fulfilment of requirements; this was treated as consistent because the decree's condition is the loss of the diagnosed giftedness itself, not mere non-fulfilment.",
+  "_meta": {"mode": "session", "batch": "A014"}
+}
