@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation 463/2023 Z. z. sets crisis maximum prices for part of the regulated gas supply to households and for electricity and gas supply to selected vulnerable customers in 2024, with the conditions of application: supplier compensation paid by the Ministry of Economy, compensation caps, later settlement and repayment of excess compensation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16a zákona č. 250/2012 Z. z. v znení zákona č. 433/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Crisis regulation in network industries: the Government sets prices and the conditions of their application by government regulation (§ 16a(3)), for at most one year, extendable (§ 16a(2)).",
+   "notes": "§ 16a(4) expressly contemplates settling the difference between the Office's prices and the Government's prices by payment from the state budget, which supports the compensation rules."
+  }
+ ],
+ "findings": [],
+ "limitations": "Not supplied: § 2(k) of Act 250/2012 (categories of vulnerable customers referred to in §§ 3 and 5), the regulations and decrees referred to for the price calculation (19/2023, 465/2022, 450/2022, 107/2023 Z. z.), and whether the Ministry's proposal and the conditions for crisis regulation under § 16a(1) were met. § 2(2) leaves details of the interim compensation mechanism to a ministry guideline ('usmernenie'); this was not treated as a gap because it appears to concern payment administration only, but the guideline's content was not available and it could not bind suppliers beyond the regulation. The state-budget payment rules that may apply to the compensation and its repayment (§§ 2 and 7) were not supplied either.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A022"
+ }
+}
