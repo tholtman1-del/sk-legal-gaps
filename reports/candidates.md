@@ -3,9 +3,9 @@
 **Machine-generated candidates for expert review. None of these is a legal conclusion.** See `docs/LEGAL_BACKGROUND.md` for the legal test and `DISCLOSURE.md` before sharing.
 
 * Regulations screened by lint: 6042; with at least one lint flag (score > 0): 340
-* Regulations analysed by the model: 349
-* Candidate findings: 98 (CONFIRMED: 24, REBUTTED: 11, WEAKENED: 63)
-* Shown below: 87; withheld for private disclosure (high harm potential): 0
+* Regulations analysed by the model: 519
+* Candidate findings: 170 (CONFIRMED: 32, REBUTTED: 12, WEAKENED: 106, unverified: 20)
+* Shown below: 158; withheld for private disclosure (high harm potential): 0
 
 ## By area
 
@@ -20,16 +20,16 @@ Primary area per regulation; a regulation may carry several tags (see `sklegal/a
 | Dane a financie (tax and finance) | 551 | 26 | 9 | 5 |
 | Zdravotníctvo (health) | 658 | 15 | 12 | 4 |
 | Pôdohospodárstvo a potraviny (agriculture and food) | 749 | 114 | 154 | 35 |
-| Energetika a sieťové odvetvia (energy and networks) | 309 | 0 | 0 | 0 |
+| Energetika a sieťové odvetvia (energy and networks) | 309 | 0 | 94 | 43 |
 | Doprava (transport) | 394 | 10 | 3 | 1 |
-| Životné prostredie (environment) | 477 | 23 | 8 | 0 |
+| Životné prostredie (environment) | 477 | 23 | 41 | 10 |
 | Stavebníctvo a regionálny rozvoj (construction and regional development) | 93 | 1 | 26 | 5 |
-| Školstvo a veda (education and research) | 274 | 9 | 2 | 1 |
+| Školstvo a veda (education and research) | 274 | 9 | 44 | 19 |
 | Justícia a trestné právo (courts and criminal law) | 275 | 30 | 3 | 3 |
 | Vnútro a verejná správa (interior and public administration) | 207 | 4 | 0 | 0 |
 | Obrana (defence) | 13 | 3 | 6 | 0 |
 | Kultúra a šport (culture and sport) | 25 | 0 | 12 | 1 |
-| Informatizácia a elektronické komunikácie (digital government, telecoms) | 72 | 0 | 32 | 5 |
+| Informatizácia a elektronické komunikácie (digital government, telecoms) | 72 | 0 | 33 | 5 |
 | Ostatné (other) | 366 | 40 | 7 | 0 |
 
 ## Candidates
@@ -1629,9 +1629,907 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 **Human checks before publication:**
 - [ ] Find the competence-succession provision.
 
+### Energetika a sieťové odvetvia (energy and networks)
+
+#### 72. 207/2023 Z. z.: § 5 ods. 4 a 5 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovujú pravidlá pre fungovanie vnútorného trhu s elektrinou, obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou a rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/207/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: CONFIRMED**
+
+> môže prevádzkovateľ sústavy na základe rozhodnutia úradu vydaného na návrh prevádzkovateľa sústavy toto pripojenie zrušiť ... Odpojenie a odstránenie elektroenergetických zariadení prevádzkovateľa sústavy sa oprávňuje vykonať na základe rozhodnutia úradu.
+
+**Closest delegation:** § 40 ods. 4 písm. c) zákona č. 250/2012 Z. z.: „pravidlá trhu, a to podmienky ... c) pripojenia do sústavy a siete“
+
+**Analysis:** The decree creates a ground for permanently cancelling an existing grid connection ('toto pripojenie sa pre prevádzkovateľa sústavy stane technicky a ekonomicky neopodstatneným') and a corresponding individual decision-making power of the Office. 'Conditions of connection' concerns how one gets and stays connected under contract, not an administrative removal of a connection. A new competence of a state body to decide on users' rights needs a statute (Art. 2(2), Art. 13 of the Constitution). No supplied clause gives it; § 95 ods. 2 písm. n) of Act 251/2012 (uncited) also covers only connection. The later provisions on connection contracts (§ 57 ods. 3 písm. k) and § 59 ods. 3 list 'zrušenie pripojenia' only as a contract clause; they give no statutory competence to the Office.
+
+**Practical consequence:** A user facing cancellation could challenge the Office's decision before an administrative court, which could disapply or refer the decree provision (Art. 144(2)); entitled petitioners could go to the Constitutional Court under Art. 125. Loss of the decision route would not by itself allow the operator to disconnect unilaterally; that would depend on the contract and statute.
+
+**Strongest defence (verifier):** 'Podmienky pripojenia' (§ 40 ods. 4 písm. c)) can be read to cover when a connection ends, and the decree itself treats 'zrušenie pripojenia' as a clause of the connection contract (§ 57 ods. 3 písm. k), § 59 ods. 3). Requiring the Office's decision, 36 months' notice and the user's statement protects users against a unilateral operator act, and the Office may have a statutory dispute-settlement role (Art. 60 of Directive 2019/944). This can carry the substantive condition, but not a new individual decision-making power of a state body over an existing connection, with authority to remove equipment: a state body acts only to the extent laid down by statute (Art. 2(2)), and no supplied provision, nor one identifiable with confidence, gives the Office that power.
+
+**Human checks before publication:**
+- [ ] Check the full Act 250/2012 (competences of the Office, § 9, and dispute-settlement provisions) for a power to decide on cancellation of a connection.
+- [ ] Check Act 251/2012 (rights and duties of system operators, §§ 28 and 31) for a statutory ground to cancel a connection.
+- [ ] Establish whether the Office has ever issued a decision under § 5 ods. 4, and on what statutory basis.
+
+#### 73. 236/2005 Z. z.: § 3 ods. 16 druhá veta (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Nariadenie vlády Slovenskej republiky o výkone zdrojov tepla na vykurovanie priestorov a prípravu teplej úžitkovej vody v nepriemyselných budovách*  
+Areas: energy, environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2005/236/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: CONFIRMED**
+
+> Uvedenie takého zdroja do trvalej prevádzky podlieha rozhodnutiu ministerstva.
+
+**Closest delegation:** § 2 ods. 1 písm. h) zákona č. 19/2002 Z. z. (limited by § 2 ods. 2): „Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.“
+
+**Analysis:** The provision creates a power of the Ministry of Economy to decide whether an owner or operator may put a non-compliant heat source into permanent operation. It sets no criteria, time limit, procedure or remedy. This is a new power of a state body over the use of property and over business activity, which Art. 2 ods. 2 and Art. 13 of the Constitution reserve to statute, and § 2 ods. 2 of Act No. 19/2002 excludes from approximation regulations. The counter-argument is that the rule only enforces the efficiency requirement of the transposed directive.
+
+**Practical consequence:** The sentence is not void automatically. An owner or operator refused permission could challenge the ministry's decision before an administrative court, which could refer the question under Art. 144(2); authorised petitioners under Art. 130 could also bring it before the Constitutional Court. Practical impact is probably small and the rule may rarely or never have been applied.
+
+**Strongest defence (verifier):** The regulation transposes Council Directive 78/170/EEC in the field of technical regulations (§ 2 ods. 1 písm. h) of Act 19/2002) and may also rest on Art. 120(1) of the Constitution. § 3 ods. 1 and 5 already require heat generators to reach the guaranteed efficiency, so the ministry's decision can be read as a relaxation: without it a non-compliant source could not be put into permanent operation at all, and the decision only enforces the technical requirement. The defence does not hold well: neither the supplied text of Act 19/2002 nor any plainly identifiable statute gives the Ministry of Economy a power to decide on putting a heat source into permanent operation, a government regulation cannot create such an individual decision-making competence (Art. 2 ods. 2, Art. 13 ods. 1 písm. a) of the Constitution), and § 2 ods. 2 of Act 19/2002 excludes matters reserved to statute. No criteria, time limit or procedure are set.
+
+**Human checks before publication:**
+- [ ] Check whether Act 264/1999, Act 657/2004 on thermal energy or another statute in force on 15 June 2005 gave the ministry competence to decide on putting heat sources into operation.
+- [ ] Check whether Directive 78/170/EEC, as amended by 82/885/EEC, contains any authorisation requirement for non-compliant sources.
+- [ ] Check later amendments of regulation 236/2005 and whether an energy-efficiency statute has since taken over or replaced it.
+
+#### 74. 464/2022 Z. z.: § 1 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje limit nárastu schválenej alebo určenej ceny tepla*  
+Areas: energy, goods_consumer  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2022/464/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: CONFIRMED**
+
+> Cena tepla určená podľa odseku 1, dodaná regulovaným subjektom pre koncových odberateľov v bytových objektoch1) v roku 2023, nemôže presiahnuť 199 eur na MWh vrátane dane z pridanej hodnoty.
+
+**Closest delegation:** § 45j ods. 2 zákona č. 250/2012 Z. z.: „Limit nárastu schválenej alebo určenej ceny ustanoví vláda voči naposledy úradom schválenej alebo určenej cene cenovým rozhodnutím pre príslušnú lokalitu na posledný rok regulačného obdobia končiaceho 31. decembrom 2022, pričom limit nárastu môže byť diferencovaný na jednotlivé zložky maximálnej ceny tepla a na charakter odberu tepla.“
+
+**Analysis:** The Government may set a limit on the increase measured against the last approved price for the locality. An absolute ceiling of EUR 199/MWh is independent of that earlier price: where 115 % of the 2022 price exceeds EUR 199, it cuts the permitted price below the increase limit and can even forbid any increase or require a decrease. That is a maximum price, not a limit of increase. A counter-argument is that the ceiling only further restricts the increase and stays within the purpose of § 45j.
+
+**Uncited basis that might cover it:** § 16a ods. 3 zákona č. 250/2012 Z. z. (price setting by government regulation, only where crisis regulation is carried out); not cited and its conditions are not shown to be met.
+
+**Practical consequence:** The provision is not void automatically. A supplier whose permitted price is cut by the absolute ceiling could raise it in a dispute over price or compensation (referral under Art. 144(2)) or through an Art. 130 petitioner before the Constitutional Court. The practical effect exists only in localities where the ceiling is lower than 115 % of the 2022 price, and compensation for 2023 may have neutralised the financial loss.
+
+**Strongest defence (verifier):** The EUR 199 ceiling can be seen as a second, tighter element of the increase limit, serving the consumer-protection purpose of § 45j, and where 115 % of the 2022 price exceeds EUR 199 but the 2022 price does not, it still only restricts the increase. But § 45j ods. 2 requires the limit to be set against the last approved price for the locality, and an absolute ceiling is not measured against it; where the 2022 price already exceeded EUR 199 it forces a decrease. Permitted differentiation is by price component and type of consumption only. § 16a ods. 3 would require a crisis regulation of heat prices, which is neither cited nor shown.
+
+**Human checks before publication:**
+- [ ] Whether any locality had a 2022 one-component price at which the EUR 199 ceiling actually applied, especially above EUR 199.
+- [ ] Whether the Government had decided on crisis regulation of heat under § 16a ods. 1 on a ministry proposal by 15.12.2022.
+- [ ] Explanatory reports to Act 433/2022 and regulation 464/2022 on an absolute ceiling.
+- [ ] Whether compensation covered the full difference, affecting a supplier's interest in challenging.
+
+#### 75. 154/2024 Z. z.: § 8 ods. 2, 7 a 9 (with príloha č. 3 a č. 4) (MISCITED_BASIS, formal)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovuje cenová regulácia v elektroenergetike a niektoré podmienky vykonávania regulovaných činností v elektroenergetike*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2024/154/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: CONFIRMED**
+
+> zodpovedá niektorému z kódov činnosti podniku ... uvedených v zozname podľa prílohy č. 3 a zároveň jeho elektroenergetická náročnosť podľa odseku 3 sa rovná alebo je väčšia ako elektroenergetická náročnosť podľa odseku 7
+
+**Closest delegation:** § 40 ods. 1 písm. n) zákona č. 250/2012 Z. z.: „podrobnosti o uplatňovaní tarify za prevádzkovanie systému a o individuálnych sadzbách tarify za systémové služby a tarify za prevádzkovanie systému“
+
+**Analysis:** The list of eligible industries, the required electricity intensity and the scope and structure of the report are delegated specifically by letter o) ('zoznam oprávnených priemyselných odvetví podľa § 12 ods. 7 písm. b), výšku elektroenergetickej náročnosti podniku ... a rozsah a štruktúru správy podľa § 12 ods. 8'). The opening formula cites letters a) to i) and l) to n) and omits o).
+
+**Uncited basis that might cover it:** § 40 ods. 1 písm. o) zákona č. 250/2012 Z. z.
+
+**Practical consequence:** Formal defect only. The provisions are covered by § 40 ods. 1 písm. o) of Act 250/2012, so a customer refused the individual rate would not succeed on the missing citation.
+
+**Strongest defence (verifier):** § 40 ods. 1 písm. n) ('podrobnosti o uplatňovaní tarify za prevádzkovanie systému') is cited and could be read broadly enough to include who qualifies for the individual rate. The Slovak Constitution has no express duty to cite, and a valid delegation to the same authority exists. The defence removes any substantive problem but not the citation defect: písm. o) specifically names the list of eligible industries, the required electricity intensity and the scope and structure of the report (§ 8 ods. 2, 7 and 9, prílohy č. 3 and 4), and the opening formula stops at písm. n).
+
+**Human checks before publication:**
+- [ ] Confirm the opening formula in the official Zbierka zákonov text omits písm. o) and that no corrigendum or amendment added it.
+- [ ] Confirm that § 12 ods. 7 and 8 of Act 250/2012 (not supplied) match the content of § 8 and prílohy č. 3 and 4.
+
+#### 76. 169/2026 Z. z.: § 2 písm. c) (OTHER, formal)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovujú kritériá na účely uplatnenia individuálnej tarify za systémové služby a individuálnej tarify za prevádzkovanie systému*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2026/169/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: CONFIRMED**
+
+> elektroenergetická náročnosť podniku je najmenej vo výške podľa § 40 ods. 1 písm. n) zákona
+
+**Closest delegation:** § 40 ods. 6 zákona č. 250/2012 Z. z.: „Nariadenie vlády ustanoví kritériá pre koncových odberateľov elektriny na účely § 12 ods. 6 a 7, založené najmä na spotrebe elektriny, podiele nákladov na elektrinu na výrobných nákladoch a na druhu činnosti.“
+
+**Analysis:** The regulation does not set the required level of electro-energy intensity itself but refers to § 40 ods. 1 písm. n) of the Act. In the version in force from 2026-07-01 that point contains no level at all; it only empowers the regulatory office to lay down 'podrobnosti o uplatňovaní tarify za systémové služby a tarify za prevádzkovanie systému a podmienky ich uplatňovania a podrobnosti o individuálnych sadzbách'. The reference is therefore either empty (apparently a wrong or outdated cross-reference) or, read as pointing to the office's decree under that point, passes to the office the setting of a qualifying criterion which § 40 ods. 6 reserves to a government regulation. A power to lay down details and conditions of applying the tariff does not clearly include defining who qualifies, which § 12 ods. 7 ties to 'kritériá ustanovené nariadením vlády'.
+
+**Practical consequence:** No automatic nullity. The third criterion in § 2 písm. c) has no threshold in the regulation and points to a provision that fixes none, so it is either unascertainable or depends on a value set by the office without a clear power. A consumer refused the individual operation tariff, or another affected party, could raise this against the office's decision in administrative court; the court could refer the question to the Constitutional Court (Art. 144(2)). A corrective amendment is the likely remedy.
+
+**Strongest defence (verifier):** The reference can be read as a dynamic reference to the level of electro-energy intensity that the regulatory office sets in its decree under § 40 ods. 1 písm. n), which covers 'podrobnosti o uplatňovaní' the tariff, its 'podmienky' and individual rates. The Government would then still have set the criterion (a minimum intensity) and left only its numerical value to the office. This is weak: in the version in force on 1 July 2026 point n) says nothing about intensity or about who qualifies, whereas § 40 ods. 6 and § 12 ods. 7 reserve the qualifying criteria to a government regulation. An earlier version of § 40 ods. 1 (2024, shown in another prompt of this batch) named the 'výšku elektroenergetickej náročnosti podniku' expressly in a separate point, which is no longer there.
+
+**Human checks before publication:**
+- [ ] Check the consolidated § 40 ods. 1 of zákon č. 250/2012 as amended by zákon č. 116/2026, including lettering, and whether the reference to písm. n) is a drafting error.
+- [ ] Check whether the office's decree in force from July 2026 sets an intensity level and on which enabling provision it relies.
+- [ ] Read § 12 ods. 7 and any transitional provisions of zákon č. 116/2026 for a definition or level of electro-energy intensity.
+
+#### 77. 15/2016 Z. z.: § 1 ods. 2 až 6 and § 2 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva hospodárstva Slovenskej republiky, ktorou sa ustanovuje spôsob výpočtu ročnej výroby tepla pri výrobe elektriny*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2016/15/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> Do percentuálneho posúdenia podielu dodávky využiteľného tepla z ročnej výroby tepla sa započítava technologická spotreba tepla, najviac však do výšky 25 % z ročnej výroby tepla.
+
+**Closest delegation:** § 3 ods. 11 zákona č. 309/2009 Z. z.: „Spôsob výpočtu ročnej výroby tepla ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo hospodárstva Slovenskej republiky.“
+
+**Analysis:** The delegation concerns only the denominator of the statutory test, the annual production of heat. The decree also determines the numerator: it counts the plant's own technological consumption (biogas production and storage, fuel treatment, even by third parties) as supply of useful heat, caps it at 25 %, deems it to be 10 % where unmeasured (15 % for 2015 and 2016) and excludes heat used in electricity production. These rules decide whether the statutory 30 % price reduction applies and so are substantive conditions, not a method of calculating heat production. Counter-argument: the Act's express exclusion of heat used to process digestate suggests that other internal uses may count as useful heat, so part of these rules could be seen as restating the Act; the cap and flat rates would still go beyond the delegated subject.
+
+**Practical consequence:** A producer whose price is cut by 30 % because of the 25 % ceiling or a flat rate could ask a court to disapply those rules or to refer them (Art. 144(2)). The formula for annual heat production in § 1 ods. 1 is unaffected. Because the counting rules mostly help producers, a successful challenge to all of them is unlikely to be pursued by those who have standing.
+
+**Strongest defence (verifier):** The last sentence of § 3 ods. 11 serves one purpose, applying the 50 % test, and annual heat production cannot be applied to that test without saying which uses of the heat count against it; a court may read 'spôsob výpočtu' purposively. The Act excludes only heat used to process digestate from useful heat and counts it at 50 % for some small plants, which implies that other technological uses can count. Excluding heat used in electricity production and a flat rate for unmeasured consumption are ordinary elements of a calculation method. The definition of useful heat elsewhere in Act 309/2009 or in the CHP rules was not supplied and may already dictate part of these rules. The 25 % ceiling remains the hardest element to defend, because it can push out of the numerator heat actually consumed.
+
+**Human checks before publication:**
+- [ ] Read the definitions of 'využiteľné teplo' and 'technologická spotreba' in § 2 of Act 309/2009 (version of 2016-01-01) and in the related CHP decree.
+- [ ] Check the later versions of § 3 ods. 11 and of the delegation, and whether decree 15/2016 was amended.
+- [ ] Compare with the repealed decree 372/2011 and its enabling clause to see how long the counting rules have existed.
+- [ ] Check case law or regulator decisions applying the 25 % ceiling.
+
+#### 78. 154/2024 Z. z.: § 31 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovuje cenová regulácia v elektroenergetike a niektoré podmienky vykonávania regulovaných činností v elektroenergetike*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2024/154/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> Ak sa pridelená maximálna rezervovaná kapacita po uplynutí 12 mesiacov od zmluvne dohodnutého termínu nevyužíva aspoň na 50 %, zníži sa na 50 % pôvodne dohodnutej maximálnej rezervovanej kapacity ... jednostranne sa zníži na skutočne využívanú hodnotu za posledných 12 mesiacov
+
+**Closest delegation:** § 40 ods. 1 písm. c) a d) zákona č. 250/2012 Z. z.: „postup a podmienky uplatňovania cien ... podmienky vykonávania regulovaných činností“
+
+**Analysis:** The provision does not set or apply a price. It cuts a contractually agreed connection capacity automatically or unilaterally (down to 0 kW if nothing is drawn within 12 months), after which restoring it can require paying the connection price again. This is a substantive change of the user's contractual and property position. The statute assigns conditions of connection to the market rules (§ 40 ods. 4 písm. c)), a separate delegation that this price decree does not invoke. A general clause on conditions of performing regulated activities is a weak basis for removing acquired capacity without the holder's consent (Art. 13 ods. 1 and 2 of the Constitution). The counter-argument is that connection is a regulated activity and capacity hoarding is a legitimate subject of its conditions.
+
+**Uncited basis that might cover it:** § 40 ods. 4 písm. c) zákona č. 250/2012 Z. z. (pravidlá trhu: podmienky pripojenia do sústavy a siete), at most partly; it is exercised through the market-rules decree under § 24.
+
+**Practical consequence:** No automatic invalidity. A customer whose capacity was cut could contest it in a dispute with the distribution operator (before the úrad or a civil court). The court could refer the matter to the Constitutional Court (Art. 144 ods. 2). The outcome is uncertain because of the broad wording of § 40 ods. 1 písm. d) and the free re-assignment safeguard, which does not help where the operator lacks capacity or the 12 months have passed.
+
+**Strongest defence (verifier):** Connection to the system is a regulated activity within price regulation (§ 2 ods. 1 písm. a)), and reserved capacity is the quantity on which connection and access prices are calculated. § 40 ods. 1 písm. c) and d) of Act 250/2012 expressly let the úrad set 'postup a podmienky uplatňovania cien' and 'podmienky vykonávania regulovaných činností', and § 29 is headed to include conditions of performing regulated activities. A use-it-or-lose-it rule against capacity hoarding is a recognisable condition of that kind. It is tied to pricing: § 25 ods. 3 písm. h) sets off revenue forgone by not applying the reduction. It is also mitigated: the first cut yields to a contrary agreement, 15 days' notice precedes the second, and capacity is re-assigned free of charge on request within 12 months if the operator has enough capacity. Against this, § 40 ods. 4 písm. c) assigns conditions of connection to the separate market-rules decree under § 24, which this decree does not invoke, and the provision removes contractually agreed capacity rather than setting a price. The point stays arguable.
+
+**Human checks before publication:**
+- [ ] Check Act 251/2012 (not supplied) for any rule on reducing unused maximum reserved capacity or on the distribution operator's rights under the connection contract.
+- [ ] Check whether vyhláška 207/2023 (market rules, § 40 ods. 4 písm. c)) already regulates or authorises the reduction.
+- [ ] Check later amendments to § 31 ods. 5 of vyhláška 154/2024 and any Constitutional Court or civil case law on it.
+- [ ] Check how the rule applies to connection contracts concluded before 1 July 2024 (retroactivity).
+
+#### 79. 207/2023 Z. z.: § 10 ods. 1 až 3 (WRONG_ISSUER, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovujú pravidlá pre fungovanie vnútorného trhu s elektrinou, obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou a rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/207/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> Na napäťovej úrovni nn sa pri každej výmene určeného meradla alebo pri montáži nového určeného meradla v odbernom mieste bezodplatne namontuje určené meradlo s meraním typu A podľa § 95 ods. 1 písm. h) zákona o energetike.
+
+**Closest delegation:** § 95 ods. 1 písm. h) body 1 až 4 zákona č. 251/2012 Z. z. (addressed to the Ministry; not cited): „Ministerstvo vydá všeobecne záväzný právny predpis, ktorým ustanoví ... h) v oblasti zavádzania a prevádzky inteligentných meracích systémov podľa § 42 1. kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny, 2. lehoty na zavedenie inteligentných meracích systémov“
+
+**Analysis:** § 10 sets when and at whose cost interval meters with remote reading (type A) must be installed: at every HV/VHV offtake point, at every new or replaced LV meter free of charge, on request, and at points with generation. Criteria, conditions and time limits for introducing such metering are delegated to the Ministry, and the provision itself refers to § 95 ods. 1 písm. h). None of the Office's cited delegations (market conditions, handling of metered data) covers the roll-out of meters. The argument depends on type A metering under § 10 being the intelligent metering system of § 95 ods. 1 písm. h), which the decree's own reference suggests.
+
+**Practical consequence:** The point is confined to the installation duties in § 10 ods. 1 to 3, not the data-transmission rules. A distribution operator could raise it against a sanction or price decision relying on § 10; a court could refer under Art. 144(2). Nothing is automatically void, and if the Ministry's decree already imposes the same duties the practical effect would be nil.
+
+**Strongest defence (verifier):** The Office may lay down conditions of distribution, connection, handling of metered data and substitute determination of values (§ 40 ods. 4 písm. c), e), y), am) Act 250/2012), and metering at the connection point is a normal condition of distribution. 'Meranie typu A' (§ 2 písm. q): interval metering with remote reading) is a market-rules category not necessarily identical to the 'inteligentný merací systém' of § 95 ods. 1 písm. h) Act 251/2012; the reference in § 10 to that provision can be read as deferring to, or restating, the Ministry's roll-out rules. The on-request installation at the applicant's cost follows Art. 21 of Directive 2019/944, and the data-transmission sentences are clearly covered. The weak point: the free-of-charge installation at every new or replaced LV meter and at all HV/VHV points reads as a roll-out criterion, which the statute expressly gives to the Ministry, and no delegation to the Office mentions meter installation.
+
+**Human checks before publication:**
+- [ ] Compare § 10 with the Ministry's decree on intelligent metering systems (under § 95 ods. 1 písm. h)) in force on 1 July 2023: does it already impose the same installation duties?
+- [ ] Check whether 'meranie typu A' meters are treated as intelligent metering systems under § 42 Act 251/2012.
+- [ ] Check the metering provisions of Act 251/2012 (e.g. § 40), not supplied, for a statutory installation duty or a basis for the Office.
+
+#### 80. 208/2023 Z. z.: § 5 ods. 12 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovujú pravidlá pre fungovanie vnútorného trhu s plynom, obsahové náležitosti prevádzkového poriadku prevádzkovateľa siete a prevádzkovateľa zásobníka a rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa siete*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/208/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Oprávnenosť námietky podanej podľa tohto odseku sa úradom preverí a vysporiada do 5 pracovných dní od doručenia námietky.
+
+**Closest delegation:** § 40 ods. 4 písm. a) zákona č. 250/2012 Z. z.: „prístupu do sústavy a siete a k akumulácii plynu a na organizovaný krátkodobý trh s elektrinou“
+
+**Analysis:** Besides letting the large distribution operator credit-rate network users (§ 5(10)-(11)), the decree gives the Office itself a new review procedure: it decides on an objection to the operator's rating, changes the rating and the amount of financial security between two private parties, subject to a three-day filing limit. A delegation on the conditions of network access does not extend to creating a competence of the issuing authority; under Art. 2(2) of the Constitution a state body acts only within powers laid down by law. The general dispute and complaint procedures of Act 250/2012 were not supplied and are not referred to.
+
+**Practical consequence:** The provision is not automatically void. The operator, if the Office changed its rating, or a user whose objection was refused could challenge the Office's competence or procedure before the administrative courts, with a possible referral under Art. 144(2). Even if the objection route fell, any statutory dispute procedure before the Office and the courts would remain.
+
+**Strongest defence (verifier):** The objection is part of the conditions of network access (§ 40 ods. 4 písm. a) and e)): it is a safeguard for the network user against the dominant distributor's credit rating, which determines the financial security required for access. The Office is the sector regulator and Act 250/2012 gives it dispute and complaint competence (the decree itself refers to §§ 37 and 38 of that Act in another context); those provisions were not supplied. Art. 41(11) of Directive 2009/73/EC also gives any party a right to complain to the regulatory authority against a distribution system operator, so a complaint route has a basis outside the decree. Against this: the decree sets up its own procedure with a three-working-day filing limit, a five-working-day review and a change of the rating and security between two private parties, and a delegation on access conditions does not plainly allow the issuer to define a new competence for itself (Art. 2(2) Constitution).
+
+**Human checks before publication:**
+- [ ] Check §§ 9, 37 and 38 of Act 250/2012 (version in force on 1 July 2023) for a competence of the Office covering objections or disputes about a distribution operator's credit rating, and whether their time limits and procedure conflict with § 5 ods. 12.
+- [ ] Check § 24 of Act 250/2012 on the content of market rules.
+- [ ] Check how Art. 41(11) of Directive 2009/73/EC was transposed.
+- [ ] Ascertain whether the Office treats its handling of an objection as a binding decision and what remedy it offers.
+
+#### 81. 21/2019 Z. z.: § 2 ods. 2 až 7 (with § 3 and the annex) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje výška ročného odvodu určeného na úhradu historického dlhu z dodanej elektriny koncovým odberateľom elektriny a podrobnosti o spôsobe jeho výberu pre Národný jadrový fond, jeho použití a o spôsobe a lehotách jeho úhrady*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2019/21/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> Efektívna sadzba odvodu koncového odberateľa elektriny, ktorý je podnikom vykonávajúcim činnosť výrobcu v niektorom z odvetví uvedených v prílohe a ktorého elektroenergetická náročnosť dosahuje najmenej 60 %, je 25 % efektívnej sadzby odvodu podľa odseku 1.
+
+**Closest delegation:** § 10 ods. 6 zákona č. 308/2018 Z. z.: „Výšku ročného odvodu, ktorú možno do ceny dodanej elektriny započítať, ustanoví vláda nariadením na základe kvantifikácie podľa schváleného vnútroštátneho programu.“
+
+**Analysis:** The delegation is to set the amount of the annual levy from the quantification in the national programme; neither it nor the rest of the supplied § 10 provides for relief to selected consumers. The regulation creates a selective regime: reduced rates of 70 % and 25 % for undertakings in three NACE branches (refined petroleum, iron and steel, aluminium), with its own eligibility thresholds (electricity intensity, share of gross value added), a proof procedure before the Ministry and a list published by the Ministry. Who is relieved of a compulsory payment, and on what conditions, is a primary policy choice touching equality and competition rather than the setting of an amount or a detail of collection. Counter-argument: § 10 ods. 14 speaks of the "efektívna sadzba odvodu podľa odseku 6", which may be read as allowing the Government to set differentiated or effective rates; that wording does not, however, say that categories of consumers may be favoured or by what criteria.
+
+**Practical consequence:** Not void automatically. A non-favoured consumer or competitor could raise it in a dispute over the levy (referral under Art. 144(2)), or an Art. 130 petitioner could bring it to the Constitutional Court. The outcome is open because of the statutory reference to an effective rate; a successful challenge would remove the relief in § 2 ods. 2 to 7, with possible State aid questions assessed separately.
+
+**Strongest defence (verifier):** § 10 ods. 14 of Act 308/2018 itself speaks of the 'efektívna sadzba odvodu podľa odseku 6', so the legislature expected the regulation under ods. 6 to set an effective rate, a concept that makes most sense where rates are differentiated. Ods. 6 leaves the amount 'ktorú možno do ceny dodanej elektriny započítať' to the Government without requiring a single uniform rate, and a government regulation may in addition rest on Art. 120(1) to implement the Act. Against this, nothing in the supplied § 10 names favoured consumers, NACE branches or electricity-intensity criteria, so the doubt remains.
+
+**Human checks before publication:**
+- [ ] Explanatory report to Act 308/2018 on 'efektívna sadzba' in § 10 ods. 14 and on reliefs for energy-intensive undertakings.
+- [ ] The schválený vnútroštátny program: does its quantification assume reduced rates?
+- [ ] Whether another statute (energy or regulation acts) provides for reliefs for energy-intensive consumers.
+- [ ] State aid decisions or notifications concerning the reduced levy.
+- [ ] Later amendments of § 10 and of regulation 21/2019.
+
+#### 82. 21/2019 Z. z.: § 1 ods. 10 (self-consumption at the place of production) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje výška ročného odvodu určeného na úhradu historického dlhu z dodanej elektriny koncovým odberateľom elektriny a podrobnosti o spôsobe jeho výberu pre Národný jadrový fond, jeho použití a o spôsobe a lehotách jeho úhrady*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2019/21/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> Výrobca elektriny, ktorý elektrinu vyrobenú vo vlastnom zariadení na výrobu elektriny dodáva priamym vedením koncovým odberateľom elektriny alebo spotrebúva v mieste výroby elektriny, [...] uhrádza odvod za príslušný rok prevádzkovateľovi sústavy, do ktorej je pripojený.
+
+**Closest delegation:** § 10 ods. 7 zákona č. 308/2018 Z. z. (with § 10 ods. 1 písm. c)): „odvod je súčasťou ceny elektriny dodanej koncovým odberateľom elektriny“
+
+**Analysis:** The statute defines the levy as part of the price of electricity supplied to end consumers and delegates only its amount and the details of collection, use, records and payment. A producer consuming its own electricity at the place of production is not supplied electricity for a price; charging that consumption (beyond technological own consumption, which is excluded) extends the levy base and the circle of obliged persons. A "spôsob výberu" delegation does not authorise that (Art. 13(1)(a) Constitution). The supply by direct line to end consumers, mentioned in the same paragraph, is within the statute and is not challenged. The finding would fall if another statute treated such a self-consuming producer as an end consumer for this levy.
+
+**Practical consequence:** Not void automatically. A self-producer could contest the billed levy in a civil dispute with the system operator and ask the court to refer the question under Art. 144(2); the result depends on how 'koncový odberateľ' and the levy base are read together with energy legislation.
+
+**Strongest defence (verifier):** § 10 ods. 14 describes the levy as received 'zo spotreby elektriny', and ods. 6 and 7 leave the amount and method of collection to the Government, which can be read to reach all final consumption, including on-site consumption, so that self-producers cannot avoid the historical debt. Energy legislation not supplied may also treat a self-consuming producer as an end consumer. The text of § 10 ods. 1 písm. c), which ties the levy to the price of electricity supplied to end consumers, still points the other way.
+
+**Human checks before publication:**
+- [ ] Definitions of 'koncový odberateľ elektriny' and 'dodávka elektriny' in Act 251/2012 as in force on 1.2.2019, including amendment 309/2018 (§ 26 ods. 5).
+- [ ] Whether Act 308/2018 or another statute expressly makes self-consumption subject to the levy.
+- [ ] Treatment of self-consumption under predecessor regulation 426/2010 as amended and any case law on it.
+- [ ] Explanatory reports to Act 308/2018 and to regulation 21/2019 on the levy base.
+
+#### 83. 225/2011 Z. z.: § 13 ods. 2, 5, 6 a 7 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovuje cenová regulácia v elektroenergetike*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2011/225/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> sa uplatňuje tarifa za prevádzkovanie systému TPSt v eurách na jednotku množstva elektriny za prenesenú elektrinu vrátane elektriny vyrobenej v jeho vlastnom zariadení na výrobu elektriny a spotrebovanej na vlastnú spotrebu elektriny tohto odberateľa elektriny alebo dodanej iným odberateľom elektriny bez použitia prenosovej sústavy
+
+**Closest delegation:** § 12 ods. 10 písm. a) a b) zákona č. 276/2001 Z. z.: „postup a podmienky uplatňovania cien“
+
+**Analysis:** The system operation tariff recovers the costs of supporting domestic coal, renewable and cogeneration electricity and of the short-term market (§ 1 písm. g)). The decree charges it also on electricity that a customer generates and consumes itself, or receives directly without using the transmission or distribution system (ods. 7: the producer collects it). No regulated good or service is supplied for those quantities, so the charge works as a levy. A power to set prices and the conditions for applying them does not by itself define who must pay for electricity that never enters a regulated system (Art. 13 ods. 1 písm. a) and Art. 59 ods. 2 of the Constitution).
+
+**Practical consequence:** Customers charged on self-generated or direct-line electricity could contest the invoiced amounts in civil proceedings, where the court could decline to apply the decree or refer the question (Art. 144 ods. 2). The outcome is uncertain and depends on the unsupplied energy legislation. The delegating act was repealed with effect from 2012-09-01, so the issue mainly concerns payments for the period up to the decree's replacement, although the supplied data still mark the decree as in force.
+
+**Strongest defence (verifier):** The tariff is a regulated price whose calculation method and conditions of application the Office must lay down (§ 12 ods. 10 písm. a), b) and h) of Act 276/2001). Fixing the quantity base is part of the method. It is levied on end consumption (§ 1 písm. g)) to share the cost of general-interest support among all consumers, so counting self-generated and direct-line electricity prevents avoidance. The duty itself may also rest on the energy act and the government market rules (nariadenie vlády č. 317/2007 Z. z.), neither supplied. The counter-argument remains serious: a pricing power does not evidently allow a charge on electricity that never enters a regulated system, and no supplied provision names those consumers as payers.
+
+**Human checks before publication:**
+- [ ] Whether nariadenie vlády č. 317/2007 Z. z. (as amended by č. 211/2010 Z. z.) or Act 656/2004 imposed the system operation tariff on self-consumed and direct-line electricity.
+- [ ] The wording of § 3 of Act 276/2001, to which § 12 ods. 10 písm. h) refers.
+- [ ] Whether Act 309/2009 as then in force provided how support costs are recovered and from whom.
+- [ ] Any court or Constitutional Court decisions on the tariff for own consumption.
+- [ ] Whether and from when the decree was in fact repealed or superseded.
+
+#### 84. 225/2011 Z. z.: § 37 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovuje cenová regulácia v elektroenergetike*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2011/225/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> Ak sa pridelená maximálna rezervovaná kapacita po uplynutí dvoch rokov od zmluvne dohodnutého termínu nevyužíva, zníži sa na skutočnú hodnotu využívania, najviac však na 50 % pôvodne dohodnutej maximálnej rezervovanej kapacity, ak sa žiadateľ s prevádzkovateľom sústavy nedohodne inak.
+
+**Closest delegation:** § 12 ods. 10 písm. b) zákona č. 276/2001 Z. z.: „postup a podmienky uplatňovania cien“
+
+**Analysis:** The provision does not set a price or a condition for applying one. It orders the reduction of a contractually agreed connection capacity for non-use, which the connected party has paid for through the connection charge. Free restoration is available only on a request filed within two years (third sentence). This is a substantive interference with contractual and property-type rights, belonging to the energy act or the market rules. None of the supplied delegations (price method, price proposal, cost allocation under § 19 ods. 2 písm. c) of Act 309/2009) covers it.
+
+**Practical consequence:** A connected party whose capacity was reduced could sue the distribution system operator, and the court could decline to apply the sentence or refer it. Success is uncertain, and parties who agreed otherwise are unaffected.
+
+**Strongest defence (verifier):** The rule is a default only: it applies 'ak sa žiadateľ s prevádzkovateľom sústavy nedohodne inak'. It is tied to the connection price (restoration free of charge and, in ods. 6 and 7, no new charge), so it can be read as a condition of applying that regulated price (§ 12 ods. 10 písm. b)). Connection is itself price-regulated (§ 12 ods. 1 písm. c) and d)), and písm. h) covers 'spôsob, postupy a podmienky pre predmet regulácie podľa § 3', which may include conditions of connection. Against this, cutting an agreed reserved capacity is a substantive change to a contractual entitlement, not a price or a price condition.
+
+**Human checks before publication:**
+- [ ] The wording of § 3 of Act 276/2001 and whether it makes conditions of connection a subject of regulation.
+- [ ] Whether Act 656/2004 or the market rules (nariadenie vlády č. 317/2007 Z. z.) provided for reducing unused reserved capacity.
+- [ ] Whether distribution operators applied the reduction through contracts or approved operating rules, which would give it a contractual basis.
+
+#### 85. 225/2011 Z. z.: § 47 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovuje cenová regulácia v elektroenergetike*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2011/225/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> distribúcia elektriny a dodávka elektriny do odberných miest spoločných častí a spoločných zariadení bytového domu sa považuje za distribúciu elektriny pre domácnosti a dodávku elektriny pre domácnosti
+
+**Closest delegation:** § 12 ods. 10 písm. b) zákona č. 276/2001 Z. z. (v spojení s § 12 ods. 1 písm. h)): „dodávka elektriny pre domácnosti“
+
+**Analysis:** The statute subjects supply to households to price regulation. By a legal fiction the decree treats supply to the common parts of apartment buildings, contracted by a building manager or owners' association, as household supply. That widens the group entitled to the regulated maximum price and so the scope of regulation imposed on suppliers. A condition of applying a price cannot redefine the statutory category. The statutory household definition (Act 656/2004) was not supplied.
+
+**Practical consequence:** A supplier could contest application of the regulated household price to such delivery points in price or sanction proceedings. A court would probably weigh the consumer-protection purpose, so success is doubtful.
+
+**Strongest defence (verifier):** Supply to common parts used only by households is in substance household consumption, and the fiction applies only on proof of that exclusive use. The Office also sets the scope of price regulation by decree (§ 12 ods. 3 and 4 of Act 276/2001, not cited) and may regulate further supplies for consumer protection (§ 12 ods. 12), so defining which delivery points get the household price may be covered. The statutory definition of a household customer was not supplied and may itself be wide enough. Against this, ods. 12 has its own conditions, and a price-conditions clause cannot enlarge a statutory category.
+
+**Human checks before publication:**
+- [ ] The definition of 'odberateľ elektriny v domácnosti' in Act 656/2004 as in force in 2011.
+- [ ] Whether the scope of price regulation announced under § 12 ods. 4 of Act 276/2001 already included common parts of apartment buildings.
+- [ ] Whether the conditions of § 12 ods. 12 of Act 276/2001 were relied on.
+
+#### 86. 225/2011 Z. z.: § 6 ods. 12 (v spojení s § 6 ods. 8 a 9 a § 3 ods. 3) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovuje cenová regulácia v elektroenergetike*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2011/225/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> Referenčné hodnoty investičných nákladov na obstaranie novej technologickej časti zariadenia výrobcu elektriny na rok t v členení podľa jednotlivých technológií výroby elektriny a spôsob výpočtu príplatku Pznit zohľadňujúceho vývoj ceny primárneho paliva sa uverejňujú na webovom sídle úradu.
+
+**Closest delegation:** § 12 ods. 10 písm. a) zákona č. 276/2001 Z. z.; § 19 ods. 2 písm. d) zákona č. 309/2009 Z. z.: „Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví“
+
+**Analysis:** The delegations require the price or its calculation method to be laid down in a generally binding regulation. The reference investment costs decide how far the price of a reconstructed or modernised installation is reduced (by up to 100 %, § 6 ods. 8 and 9), yet they are left to publication on the Office's website, outside any normative form, procedure or promulgation. § 3 ods. 3 similarly leaves the WACC parameters for 2013–2016 to website publication, although partly within ranges fixed in § 3 ods. 2.
+
+**Practical consequence:** A producer whose price was reduced could attack the price decision by appeal and in the administrative court, arguing that the reference value has no basis in a legal regulation and is not reasoned. A court could annul the decision if the Office cannot justify the value. The WACC point is weaker because § 3 ods. 2 fixes ranges for several parameters.
+
+**Strongest defence (verifier):** The decree itself fixes the method: the reduction bands in § 6 ods. 8 and 9, the Pznit formula in § 7 ods. 3 and the 2012 values and ranges for WACC in § 3 ods. 2. The website publishes only factual or technical inputs that change yearly, and the binding effect comes from the individual price decision, which is reasoned and subject to appeal and judicial review. Act 309/2009 § 6 (not supplied) may itself provide for publication of reference values. Against this, the reference investment costs can remove the price entirely (ods. 8 písm. a), ods. 9 písm. a)), and the decree gives no criteria for determining them, although the delegation requires a generally binding regulation.
+
+**Human checks before publication:**
+- [ ] § 6 of Act 309/2009 as amended by č. 136/2011 Z. z.: whether it provides for reference investment costs and their publication by the Office.
+- [ ] What the Office actually published for 2012 onwards and whether price decisions stated reasons for the values used.
+- [ ] Whether RM, RD and RF for 2013 to 2016 were constrained anywhere, since § 3 ods. 2 gives ranges only for some parameters.
+
+#### 87. 373/2011 Z. z.: § 8 ods. 6 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva hospodárstva Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 309/2009 Z. z. o podpore obnoviteľných zdrojov energie a vysoko účinnej kombinovanej výroby*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2011/373/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Na účely preukazovania plnenia národných povinností využitia energie z obnoviteľných zdrojov vzťahujúcich sa na prevádzkovateľov a na účely výpočtu podľa odseku 2 sa prínos biopalív vyrobených z odpadov vrátane odpadového kuchynského oleja, zvyškov, nepotravinárskych celulózových materiálov a lignocelulózových materiálov považuje v porovnaní s inými biopalivami za dvojnásobný.
+
+**Closest delegation:** § 19 ods. 1 písm. i) zákona č. 309/2009 Z. z.: „spôsob výpočtu národného cieľa a podielu energie z obnoviteľných zdrojov energie uvedených v Národnom akčnom pláne pre energiu z obnoviteľných zdrojov“
+
+**Analysis:** The double-counting rule is within the delegation as far as it serves the calculation under odsek 2. The first limb extends it to how operators demonstrate compliance with their own renewable-energy obligations, which changes the extent of what private undertakings must supply. The delegation concerns only the calculation of the national target and share, and no other supplied clause lets the Ministry of Economy regulate fulfilment of operators' obligations. The provision mirrors Art. 21(2) of Directive 2009/28/EC, but EU origin does not widen a ministry's delegation under Art. 123 Constitution.
+
+**Practical consequence:** At most the words extending double counting to operators' compliance with national obligations are exposed. An authority or court applying a statutory blending obligation could decline to rely on the decree for that limb (referral under Art. 144(2) is possible), with the directive-conform reading as a likely answer. The statistical calculation of the target and share is unaffected.
+
+**Strongest defence (verifier):** § 19 ods. 1 písm. i) covers the method of calculating the national target and the renewable share shown in the National Action Plan, which includes the transport share; double counting is an element of that method. § 8 ods. 6 reproduces Art. 21(2) of Directive 2009/28/EC, which states the two purposes (operators' obligations and the transport target) in one sentence, and the decree declares the transposition (§ 12, Annex 4). The first limb imposes no duty by itself: any operator obligation must come from a statute or another instrument, and the rule only says how a contribution is counted, in the operators' favour. Read in conformity with the delegation and the directive, it is a restatement of EU law with no independent burden.
+
+**Human checks before publication:**
+- [ ] Check whether Act 309/2009 (in particular § 14a in the version in force on 2011-11-15 and later) itself provides for double counting or regulates how operators demonstrate compliance with the biofuel obligation.
+- [ ] Check whether any Slovak instrument actually applies § 8 ods. 6 to operators' blending obligations.
+- [ ] Check whether the double-counting wording was later amended (Directive (EU) 2015/1513) and whether the decree was amended or the delegation changed.
+
+#### 88. 464/2022 Z. z.: § 1 ods. 5 až 7 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje limit nárastu schválenej alebo určenej ceny tepla*  
+Areas: energy, goods_consumer  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2022/464/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> Finančné prostriedky na pokrytie nákladov súvisiacich s ustanovením limitu nárastu ceny tepla pre koncových odberateľov v bytových objektoch1) sa regulovanému subjektu poukazujú do 25. dňa mesiaca predchádzajúceho príslušnému štvrťroku dodávky tepla. ... Údaje o vykonanom zúčtovaní ... sa predkladajú do 30. júna 2024. ... Rozdiely medzi sumou poukázanou regulovanému subjektu podľa odseku 5 v roku 2023 a skutočnými nákladmi ... sa vysporiadajú do 31. augusta 2024.
+
+**Closest delegation:** § 45j ods. 2 zákona č. 250/2012 Z. z.: „Limit nárastu schválenej alebo určenej ceny ustanoví vláda voči naposledy úradom schválenej alebo určenej cene cenovým rozhodnutím pre príslušnú lokalitu na posledný rok regulačného obdobia končiaceho 31. decembrom 2022, pričom limit nárastu môže byť diferencovaný na jednotlivé zložky maximálnej ceny tepla a na charakter odberu tepla.“
+
+**Analysis:** The delegation concerns only the level of the price-increase limit and its differentiation by price component and type of consumption. Paragraphs 5 to 7 instead set up a public payment scheme: advance quarterly transfers to suppliers, a duty to submit settlement and consumption data, and settlement of over- or under-payments by fixed dates. § 45j ods. 5, as supplied, leaves compensation of the price difference to a subsidy under a separate act ('je možné uplatniť dotáciu podľa osobitného predpisu') and gives the Government no power to regulate it by this regulation. None of the other enabling clauses supplied covers these rules. The reporting and settlement duties bind suppliers (Art. 13 ods. 1 and Art. 2 ods. 3 of the Constitution).
+
+**Practical consequence:** No automatic nullity. A supplier disputing repayment or a late or refused payment could question the footing of the deadlines and duties (referral under Art. 144(2)); the outcome turns on what the subsidy act and the individual subsidy terms already require.
+
+**Strongest defence (verifier):** A government regulation needs no specific delegation (Art. 120(1)); it may implement a statute and stay within it. § 45j ods. 5 of Act 250/2012 expressly provides for a subsidy covering the difference between the approved and the capped price 'podľa osobitného predpisu', and § 1 ods. 5 to 7 can be read as implementing that compensation mechanism together with the subsidy act (not supplied), which plainly exists and may itself provide for advances, data reporting and settlement. Settlement of advances against actual costs is inherent in any such subsidy. The doubt is that § 45j ods. 5 sends the matter to another statute, and the supplied material shows no provision letting this regulation set the deadlines.
+
+**Human checks before publication:**
+- [ ] Identify the act in footnote 59 of Act 250/2012 and check whether, as amended by Act 433/2022, it regulates advances, reporting and settlement or delegates them to the Government.
+- [ ] Explanatory report to regulation 464/2022 and the subsidy terms actually used.
+- [ ] Whether the payer of the compensation is identified elsewhere, since § 1 ods. 5 names none.
+
+#### 89. 147/2024 Z. z.: § 20 ods. 7 tretia veta (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovuje cenová regulácia regulovaných činností v plynárenstve a niektoré podmienky vykonávania regulovaných činností v plynárenstve*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2024/147/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Ak odberateľ plynu v domácnosti uzatvorí zmluvu o združenej dodávke plynu s dodávateľom poslednej inštancie, odberateľovi plynu v domácnosti sa dodávateľom poslednej inštancie po skončení dodávky poslednej inštancie vráti 50 % z rozdielu medzi skutočne uplatnenou cenou za dodávku poslednej inštancie a cenou zmluvne dohodnutou v zmluve o združenej dodávke plynu platnou po skončení dodávky poslednej inštancie.
+
+**Closest delegation:** § 40 ods. 1 písm. c) a d) zákona č. 250/2012 Z. z.: „c) postup a podmienky uplatňovania cien, d) podmienky vykonávania regulovaných činností,“
+
+**Analysis:** The sentence obliges the supplier of last resort to pay money back to a household customer only if that customer then signs a bundled supply contract with the same supplier, in an amount measured against that later contract price. This goes beyond fixing the last-resort price or the conditions of applying it: it attaches a payment duty to the customer's later commercial choice and works as an incentive to stay with that supplier. No cited or other supplied letter of § 40 ods. 1 delegates loyalty rebates or the terms of follow-on contracts. The counter-argument is that it is a conditional reduction of the regulated last-resort price and therefore a condition of applying it under písm. c); that reading is tenable, hence low confidence.
+
+**Practical consequence:** The sentence stays binding unless the Constitutional Court finds it non-conforming (Art. 125(1)(b), 125(3)); it is not void automatically. A supplier of last resort could raise the point in a civil refund dispute, where the court could suspend the proceedings and petition the Constitutional Court (Art. 144(2)), or through those entitled to petition under Art. 130. Competing suppliers have no direct petition of their own. The likely outcome is open, with a real chance the provision is upheld as a price condition. If it lost effect, household customers would lose the conditional 50 % refund.
+
+**Strongest defence (verifier):** The sentence is part of the price formula for last-resort supply, which § 20 ods. 1 to 8 regulate as a whole. § 40 ods. 1 písm. a) to c) of Act 250/2012 delegate the scope of price regulation, the manner of carrying it out and the 'postup a podmienky uplatňovania cien'. A refund of half the difference between the applied last-resort price and the later contract price is a conditional, ex post reduction of the regulated price, hence a condition of applying it. It follows the two preceding sentences, which limit the sadzba applied to household customers to 130 % of a reference maximum rate and let the supplier claim the unapplied costs in the price proceeding. § 29 ods. 1 písm. b) of the Act binds the regulated subject to follow price regulation laid down in the Office's decree, so the duty on the supplier rests on a statutory basis (Art. 13(1)(a)). The provision protects household customers, who did not choose the last-resort supplier. The defence is weakened because the refund depends on the customer's later choice to contract with that same supplier and is measured against an unregulated or later contract price. This looks more like a retention rebate, or a term of a follow-on contract, than a condition of applying the last-resort price. Market rules on last-resort supply and contract contents sit in § 40 ods. 4 písm. aa) and ab), which are not cited and belong to a different decree under § 24; neither clearly covers a price refund.
+
+**Human checks before publication:**
+- [ ] Check whether the Office's later amendments of vyhláška 147/2024 changed or removed § 20 ods. 7, and whether the electricity price decree has a parallel rule.
+- [ ] Read § 18 of Act 251/2012 (supply of last resort, not supplied) and the Office's market rules decree for any statutory or regulatory basis for a refund or follow-on contract terms.
+- [ ] Read § 11 of Act 250/2012 and the price-regulation definitions (not supplied) to see whether conditional or ex post price reductions fall within price regulation.
+- [ ] Read the Office's explanatory report (dôvodová správa) for the stated purpose of the refund.
+- [ ] Assess compatibility with the EU gas market rules on free choice and switching of supplier, since the refund rewards staying with the last-resort supplier.
+- [ ] Search Slovak case law and prosecutor or supplier objections concerning this refund.
+
+#### 90. 154/2024 Z. z.: § 47 ods. 9 (NO_STATUTORY_BASIS, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovuje cenová regulácia v elektroenergetike a niektoré podmienky vykonávania regulovaných činností v elektroenergetike*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2024/154/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> sa spolu so žiadosťou výrobcu elektriny o vydanie potvrdenia o pôvode elektriny vyrobenej vysoko účinnou kombinovanou výrobou predkladá aj potvrdenie o pôvode paliva, v ktorom sa uvedie názov výrobcu paliva, chemické zloženie paliva a jeho výhrevnosť, ktoré je preskúšané v akreditovanom laboratóriu
+
+**Closest delegation:** § 40 ods. 1 písm. d) a i) zákona č. 250/2012 Z. z.: „podmienky vykonávania regulovaných činností ... podklady návrhu ceny a spôsob predkladania návrhu ceny“
+
+**Analysis:** The duty attaches to the application for a certificate of origin, not to a price proposal. None of the cited letters of § 19 ods. 2 of Act 309/2009, nor any other supplied clause, lets the úrad add attachments or accredited-laboratory testing to that application; the contents of the application appear to be set by § 8 of Act 309/2009 (not supplied). A court might nevertheless treat it as a condition for assigning the price category by fuel type.
+
+**Practical consequence:** A CHP producer refused a certificate of origin for lack of the fuel document could challenge the refusal in the administrative courts and ask for the decree provision to be disregarded or referred. The burden is limited to particular fuel technologies, and success is uncertain until § 8 of Act 309/2009 is checked.
+
+**Strongest defence (verifier):** The fuel-origin document fixes which fuel-specific price category in § 47 applies, so it can be read as a condition of applying prices and of performing the regulated activity (§ 40 ods. 1 písm. c) and d) of Act 250/2012). The opening formula also cites § 19 ods. 2 písm. i) and j) of Act 309/2009 on calculating the extent of support and the surcharge for CHP. Uncited § 19 ods. 2 písm. a) and h) concern records on biomass quality and biomass quality requirements and may cover part of it. § 8 of Act 309/2009, which governs the certificate application, is not supplied and may already require fuel data. The weakness remains that the provision adds an attachment and accredited-laboratory testing to a statutory certificate application, which none of the supplied clauses clearly allows.
+
+**Human checks before publication:**
+- [ ] Read § 8 of Act 309/2009 for the required content and attachments of the certificate-of-origin application and any delegation attached to it.
+- [ ] Identify the technologies listed in § 47 ods. 2, 4 and 6 (price tables are not reproduced in the supplied text) and whether they are biomass fuels within § 19 ods. 2 písm. h) of Act 309/2009.
+- [ ] Note that the supplied annex resolves 'd), i), j), l), m)' to § 19 ods. 1 of Act 309/2009, while the opening formula cites § 19 ods. 2; assess against ods. 2.
+- [ ] Check whether the decree on support of renewables (footnote 40) or earlier price decrees carried the same requirement and on what basis.
+
+#### 91. 19/2023 Z. z.: § 7 ods. 1 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovujú maximálne ceny za časť regulovanej dodávky plynu pre koncových odberateľov plynu v domácnosti a malých odberateľov plynu a regulovanej dodávky elektriny pre malých odberateľov elektriny a podmienky ich uplatnenia*  
+Areas: energy, goods_consumer  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/19/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Ustanoveniami tohto nariadenia vlády sa spravujú aj plnenia poskytnuté na základe rozhodnutia ministerstva vydaného na základe všeobecného hospodárskeho záujmu v oblasti zabezpečenia bezpečnosti, pravidelnosti, kvality a ceny dodávok plynu pre odberateľov plynu v domácnosti.
+
+**Closest delegation:** § 16a ods. 3 zákona č. 250/2012 Z. z.: „Pri vykonaní krízovej regulácie vláda určí ceny a podmienky ich uplatnenia nariadením vlády.“
+
+**Analysis:** The provision brings payments already made under a separate individual decision of the ministry, adopted on a different legal title, under this regulation, including its settlement and return rules. That is neither the setting of a price nor a condition of applying a price under crisis regulation; it changes the legal regime of earlier payments after the fact, which raises an issue of non-retroactivity and legal certainty (Art. 1 ods. 1). It could be defended as a transitional rule that only counts earlier payments as advance compensation.
+
+**Practical consequence:** No automatic nullity. Only a supplier that received money under the ministry decision on terms more favourable than the regulation could contest a repayment claim, with a possible referral under Art. 144(2); if the decision foresaw this settlement, the objection falls away.
+
+**Strongest defence (verifier):** § 7 ods. 1 is a transitional rule that counts payments already made by the ministry to secure household gas prices towards compensation under this regulation, so that the same supply is not paid for twice. That is part of the conditions of applying the crisis price (§ 16a ods. 3 and 4) and of settling it from the state budget, and the earlier ministry decision may itself have foreseen later settlement under the regulation. If that decision set different terms, subjecting past payments to new return duties raises a retroactivity problem.
+
+**Human checks before publication:**
+- [ ] Text of the ministry decision on general economic interest: legal basis, terms of payment and whether it refers to later settlement.
+- [ ] Explanatory report to regulation 19/2023 on § 7 ods. 1.
+- [ ] Whether any supplier disputed the settlement.
+
+#### 92. 207/2023 Z. z.: § 7 ods. 7 až 11 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovujú pravidlá pre fungovanie vnútorného trhu s elektrinou, obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou a rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/207/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Technická špecifikácia prevádzkovateľa regionálnej distribučnej sústavy je záväzná pre prevádzkovateľa regionálnej distribučnej sústavy a účastníka trhu s elektrinou do nej pripojeného. ... Zmena technickej špecifikácie ... je možná len na základe súhlasu všetkých prevádzkovateľov regionálnych distribučných sústav
+
+**Closest delegation:** § 40 ods. 4 písm. e) a m) zákona č. 250/2012 Z. z.: „Úrad vydá všeobecne záväzný právny predpis podľa § 24, ktorý ustanoví pravidlá trhu, a to podmienky ... e) distribúcie elektriny a plynu“
+
+**Analysis:** The delegation requires the Office itself to lay down the conditions. The decree instead lets regional distribution operators jointly draw up and amend a specification binding on all connected market participants, as the exclusive form of communication, without any approval by the Office; participants only have a right to comment, and the operators evaluate the comments themselves. Annex 2 sets principles, but the binding content is left to private undertakings. This is sub-delegation of norm-making without statutory authority. The same technique appears in § 41 ods. 9 až 11, where the technical specification of the short-term market operator, published and amended by that operator, is to be followed by all market participants.
+
+**Practical consequence:** A market participant could dispute the binding force of a unilaterally changed specification before the Office or a civil court where no contract or approved operating order incorporates it. Low practical exposure.
+
+**Strongest defence (verifier):** The Office may set conditions of distribution and of providing data (§ 40 ods. 4 písm. e), m), y)). The decree itself fixes the subject, the principles and the change procedure (§ 7 ods. 7-12, Annex 2); a data-exchange format is a technical interoperability standard of a kind usually left to system operators, like technical conditions and operating orders. It applies only once an access or framework distribution contract exists (§ 7 ods. 10), so it can bind through contract and the Office-approved operating order (Annex 2 refers processes and time limits to it). The remaining doubt is that § 7 ods. 8-9 declares a document written and amended by private operators, without the Office's approval, binding by force of the decree on all connected market participants; § 41 ods. 9-12 does the same for the market operator.
+
+**Human checks before publication:**
+- [ ] Check whether the operating orders approved by the Office incorporate the technical specification and its amendments.
+- [ ] Check Act 251/2012 (technical conditions, § 19) and EU implementing rules on data interoperability for a basis for operator-made specifications.
+
+#### 93. 207/2023 Z. z.: § 26 ods. 1 a 5 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovujú pravidlá pre fungovanie vnútorného trhu s elektrinou, obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou a rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/207/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> Odmietnuť verifikáciu možno výlučne z dôvodov neukončenia zmluvy o dodávke elektriny najneskôr ku dňu technickej zmeny dodávateľa elektriny alebo existencie pohľadávok pôvodného dodávateľa elektriny voči odberateľovi elektriny po lehote splatnosti viac ako päť pracovných dní a súčasne v sume presahujúcej 100 eur
+
+**Closest delegation:** § 40 ods. 4 písm. u) zákona č. 250/2012 Z. z.: „u) postupu pri zmene dodávateľa elektriny, agregátora, dodávateľa plynu a koncového odberateľa elektriny alebo koncového odberateľa plynu v odbernom mieste“
+
+**Analysis:** The delegation concerns the conditions of the switching procedure. The decree turns unpaid debts to the old supplier into a bar on switching and gives that supplier a veto by refusing verification, a substantive limit on the customer's choice of supplier and a private debt-enforcement tool. A court could nonetheless read 'podmienky postupu' as permitting preconditions, and the statute may contain a related rule that was not supplied. § 32 ods. 1 extends § 26 ods. 5 až 9 'primerane' to a change of the end customer at an offtake point, so the same refusal ground can affect that process too.
+
+**Practical consequence:** A customer refused a switch (or a change of customer under § 32 ods. 1) could complain to the Office or sue; a court could refer the provision. The outcome is open.
+
+**Strongest defence (verifier):** The lead-in of § 40 ods. 4 gives the Office the 'podmienky' of the 'postup pri zmene dodávateľa' (písm. u)) and of supply (písm. g)); conditions of a switching procedure can naturally include when the old supplier may refuse to verify it. The refusal is narrowly limited (overdue more than five working days and above EUR 100), an unjustified refusal gives rise to damages (§ 26 ods. 8), and it protects payment discipline in the market. Against this, it makes a disputed private debt a bar to the choice of supplier, which is a substantive limit more than a procedural condition, and it sits uneasily with the right to switch under Art. 12 of Directive 2019/944. No supplied statute provides for it.
+
+**Human checks before publication:**
+- [ ] Check Act 251/2012 (supplier-switching and customer-rights provisions), not supplied, for a debt-based precondition to switching.
+- [ ] Have an EU-law specialist assess compatibility with Art. 12 of Directive 2019/944.
+- [ ] Check whether the Office or courts have dealt with refusals on this ground.
+
+#### 94. 207/2023 Z. z.: § 52 ods. 1 a 2, § 53 ods. 1 a 8, § 54 ods. 1 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovujú pravidlá pre fungovanie vnútorného trhu s elektrinou, obsahové náležitosti prevádzkového poriadku prevádzkovateľa sústavy, organizátora krátkodobého trhu s elektrinou a rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa sústavy*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/207/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> Užívateľ sústavy je povinný poskytnúť alebo doplniť finančnú zábezpeku v zmysle pravidiel tejto vyhlášky do siedmich dní od doručenia výzvy prevádzkovateľa sústavy
+
+**Closest delegation:** § 40 ods. 4 písm. a), e) a z) zákona č. 250/2012 Z. z.: „z) spôsobu určenia finančnej zábezpeky subjektu zúčtovania“
+
+**Analysis:** The only supplied delegation on financial security is limited to the balance responsible party (subjekt zúčtovania). The decree also introduces credit rating and mandatory security for every user of a regional distribution system with a framework distribution contract or an access and distribution contract (40 % to 200 % of the expected monthly price, partly combined with advances; 150 % and at least EUR 5 000 for new users), and obliges the operator to terminate the contract if the debt is not paid in the additional period. The wording of § 52 ods. 1 does not exclude end customers, including households, that hold their own access contract. The counter-argument is that conditions of access to and distribution in the system (písm. a) and e)) may include security; the separate letter z) for balance responsible parties only speaks against reading them so widely. § 52 ods. 6 and 7 additionally let the Office decide on objections and change the operator's rating, a competence for which no supplied clause provides.
+
+**Practical consequence:** A user required to deposit security, or whose contract is terminated, could dispute it before the Office or a civil court, which could refer the decree provisions. The objection route in § 52 ods. 6-7 is the most exposed part.
+
+**Strongest defence (verifier):** Payment security is a classic commercial condition of access to and distribution in the system (§ 40 ods. 4 písm. a) and e)), and the scope of operators' commercial conditions is for the Office to set (§ 95 ods. 2 písm. k) Act 251/2012; cf. § 59 ods. 5 písm. d)). Uniform graded rules restrain the operator's discretion and secure non-discrimination; the separate písm. z) concerns the balance responsible party's relation to the market operator and need not exclude security in other relations. The Office's review of objections (§ 52 ods. 6-7) may rest on its statutory dispute or supervisory powers, not supplied. Doubts remain: the express letter for balance parties only, the reach to any user with an own access contract, possibly including households, the mandatory termination (§ 54 ods. 1), and an unanchored Office decision on objections.
+
+**Human checks before publication:**
+- [ ] Check Act 251/2012 (§§ 26, 31) for a statutory basis for security or for termination of access for non-payment.
+- [ ] Check Act 250/2012 for an Office competence that covers objections against credit rating.
+- [ ] Establish whether household end customers with own access contracts are in practice subject to §§ 52-54.
+
+#### 95. 208/2023 Z. z.: § 39 ods. 10 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovujú pravidlá pre fungovanie vnútorného trhu s plynom, obsahové náležitosti prevádzkového poriadku prevádzkovateľa siete a prevádzkovateľa zásobníka a rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa siete*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/208/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> považuje sa jeho odber plynu za odber plynu na základe konkludentne uzatvorenej zmluvy o združenej dodávke plynu na dobu neurčitú v sadzbe produkte a cene určenej dodávateľom poslednej inštancie
+
+**Closest delegation:** § 40 ods. 4 písm. aa) a ab) zákona č. 250/2012 Z. z.: „začatia a ukončenia dodávky elektriny a dodávky plynu dodávateľom poslednej inštancie, výkonu činnosti dodávateľa poslednej inštancie, dodávky elektriny a dodávky plynu dodávateľom poslednej inštancie“
+
+**Analysis:** The decree creates by legal fiction an indefinite-term private-law contract between a household and the last-resort supplier, at a tariff, product and price the supplier determines, once three months have passed and the household keeps consuming and paying. The delegations cover the start, end and performance of last-resort supply and the requisites of contracts ('náležitostí zmlúv'). Neither extends to how a contract is formed or to deeming consent, which is a matter of private and consumer law reserved to statute. The household is bound to a supplier and price it did not expressly choose.
+
+**Practical consequence:** The provision is not automatically void. A household disputing the deemed contract (price, product, termination) could raise it in civil proceedings or a consumer dispute; a court doubting conformity could refer the question to the Constitutional Court under Art. 144(2). A court might equally find an implied contract under general civil law from continued offtake and payment, so the practical effect of the provision losing effect may be limited.
+
+**Strongest defence (verifier):** § 40 ods. 4 of Act 250/2012 delegates the conditions of gas supply (písm. g)), of the start and end of last-resort supply and the procedure of market participants (písm. aa)) and the requisites of gas-market contracts (písm. ab)). § 39 ods. 10 governs what happens to a household when last-resort supply (at most three months, § 39 ods. 9) runs out: it applies only if the household keeps taking gas and duly pays the prescribed amounts, which is conduct that general civil law can already treat as acceptance, so the rule largely restates how an implied contract arises and protects the household against disconnection and unauthorised offtake. Act 251/2012 may itself regulate the transition from last-resort supply; its substantive provisions on last-resort supply were not supplied. Against this: conditions of supply do not plainly include deeming a contract of indefinite duration at a product and price chosen by the supplier; contract formation is private law normally reserved to statute, and the delegation on contracts speaks of their requisites (náležitosti), not their conclusion.
+
+**Human checks before publication:**
+- [ ] Check the provisions of Act 251/2012 on last-resort supply (in particular § 18) and household supply contracts, in the version in force on 1 July 2023, for a statutory rule on a deemed or implied contract after last-resort supply ends.
+- [ ] Check whether Civil Code rules on acceptance by conduct and on consumer contracts support or contradict the deemed contract.
+- [ ] Check whether the price for such a household is fixed by the Office's price regulation, which reduces the supplier's unilateral discretion, and what termination right the household has.
+- [ ] Check whether an earlier market-rules decree contained the same rule and whether it has been challenged.
+
+#### 96. 216/2011 Z. z.: § 17 ods. 2 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovuje cenová regulácia v plynárenstve*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2011/216/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Na účely tejto vyhlášky sa pod pojmom odberateľ plynu v domácnosti rozumie odberateľ plynu v domácnosti so spotrebou plynu za 12 po sebe nasledujúcich mesiacov najviac 68 575 kWh.
+
+**Closest delegation:** § 12 ods. 10 písm. a), b) and h) zákona č. 276/2001 Z. z.: „priame určenie maximálnej ceny ... alebo určí spôsob výpočtu maximálnej ceny ...; postup a podmienky uplatňovania cien“
+
+**Analysis:** § 12 ods. 1 písm. l) subjects 'dodávka plynu pre domácnosti' to price regulation without a consumption ceiling. The definition narrows the statutory category, so the household price cap of §§ 17-19 does not reach households consuming more than 68 575 kWh a year. The scope of regulation is for the Regulatory Council to approve (§ 12 ods. 3) and is declared under § 12 ods. 4; the cited § 12 ods. 10 delegates how prices are set and applied, not which customers are regulated.
+
+**Uncited basis that might cover it:** § 12 ods. 4 zákona č. 276/2001 Z. z. (decree declaring the scope of price regulation approved by the Regulatory Council), if the approved scope contained this limit; that material was not supplied.
+
+**Practical consequence:** If the approved scope of regulation did not contain the limit, a household above it could argue the definition is ultra vires and a court could disapply or refer it. Act 276/2001 has been repealed since 2012, so only historical disputes are conceivable.
+
+**Strongest defence (verifier):** The definition applies only 'na účely tejto vyhlášky' and fixes to whom the maximum-price method applies, which can be a condition of applying prices (§ 12 ods. 10 písm. b) and h)) and part of the method of calculation (písm. a)). More importantly, the scope of price regulation is approved by the Regulatory Council and declared in a separate decree of the Office (§ 12 ods. 3 and 4), which very plausibly contains the same 68 575 kWh limit; that material was not supplied. Doubt remains because § 12 ods. 1 písm. l) speaks of gas supply to households without a ceiling and the cited § 12 ods. 10 does not itself delegate the delimitation of regulated customers.
+
+**Human checks before publication:**
+- [ ] Check the Office decree declaring the scope and manner of price regulation for the 2012-2016 period for the 68 575 kWh limit.
+- [ ] Check the definition of household gas customer in Act 656/2004 as in force in July 2011.
+- [ ] Check whether decree 216/2011 is in fact still applicable or has been replaced.
+
+#### 97. 216/2011 Z. z.: § 4 ods. 1 písm. d), ods. 2 písm. c), ods. 3 písm. f), ods. 4 písm. d), ods. 5 písm. d) a ods. 6 písm. c) (the open 'other documents as required by the Office' clauses) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví, ktorou sa ustanovuje cenová regulácia v plynárenstve*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2011/216/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> prípadne iné potrebné podklady podľa požiadaviek úradu
+
+**Closest delegation:** § 14 ods. 3 písm. c) zákona č. 276/2001 Z. z.: „ostatné podklady určené všeobecne záväzným právnym predpisom, ktorý vydá úrad“
+
+**Analysis:** The statute requires the additional contents of a price proposal to be determined by a generally binding regulation. These clauses instead leave part of them to unspecified ad hoc requirements of the Office, although an incomplete proposal can be rejected and a price then set on the Office's own initiative (§ 14 ods. 4). This passes the delegated norm-setting on to individual requests.
+
+**Practical consequence:** A regulated undertaking whose proposal was rejected only for failing to supply an unlisted ad hoc document could challenge the rejection; the listed requirements are unaffected. The statute has since been repealed, so the point is mainly historical.
+
+**Strongest defence (verifier):** The decree determines the documents in detail, as § 14 ods. 3 písm. c) requires, and § 12 ods. 10 písm. g) lets it set details of the price proposal and its submission. The residual clause 'prípadne iné potrebné podklady' only reflects the authority's ordinary power to require material needed to establish the facts in administrative proceedings, which apply under § 14 ods. 9. Doubt remains because § 14 ods. 3 písm. c) requires the further documents to be determined by regulation and an incomplete proposal can be rejected under § 14 ods. 4.
+
+**Human checks before publication:**
+- [ ] Check whether rejections under § 14 ods. 4 were ever based on unlisted documents.
+- [ ] Check case law on open-ended documentation clauses in regulatory decrees.
+
+#### 98. 284/2012 Z. z.: § 2 ods. 2, posledná veta (súvisiaco § 2 ods. 2 tretia veta) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu pre reguláciu sieťových odvetví o pravidlách pre predaj elektriny formou aukcií*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2012/284/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Podmienky účasti na aukcii uvedené vo výzve na účasť v aukcii sa schvaľujú úradom.
+
+**Closest delegation:** § 40 ods. 3 písm. c) zákona č. 250/2012 Z. z.: „ustanoví pravidlá pre predaj elektriny formou aukcií pre výrobcu elektriny, ktorý je aj dodávateľom elektriny a pre dodávateľa elektriny, a to ... c) podmienky účasti v aukcii,“
+
+**Analysis:** The delegation lets the Office lay down, as a general rule, the conditions of participation in the auction. The decree goes further and reserves to the Office a power to approve, case by case, the conditions each auction organiser puts in its invitation. That is a new individual decision-making competence over private undertakings, with no stated criteria, time limit or procedure, although the invitation need only reach the Office 24 hours before the auction notice is published. None of letters a) to j) covers conferring an approval power on the Office; under Art. 2 ods. 2 of the Constitution such a competence needs a statutory basis. No such basis appears in the supplied enabling clauses.
+
+**Practical consequence:** Only the last sentence of § 2 ods. 2 is exposed. An organiser refused approval, or penalised for auctioning without it, could contest the measure in administrative court, which could decline to apply the sentence or refer the decree under Art. 144 ods. 2. The sentence is not void automatically and the other auction rules would stand.
+
+**Strongest defence (verifier):** § 40 ods. 3 lets the Office set 'podmienky účasti v aukcii' and, under other letters, the whole course of the auction. An organiser writes the concrete conditions, and the Office may make their use conditional on its approval as part of the rule on conditions of participation, so that a vertically integrated producer-supplier cannot draft conditions that exclude competitors. The auctions belong to a regulated market over which the Office has supervisory powers under Act 250/2012; § 9 and the Office's other competence provisions were not supplied in full and may include approval or supervision over auction terms. The defence is weak on the text of § 40 ods. 3 alone, which speaks of rules, not of individual approvals.
+
+**Human checks before publication:**
+- [ ] Read the full competence catalogue of the Office in Act 250/2012 (§ 9 and related provisions, version of 2012-09-25 and current) and Act 251/2012 for any power to approve auction conditions.
+- [ ] Check whether the decree has been amended on this point and whether the Office in practice issues approval decisions.
+- [ ] Check which procedure (Act 250/2012 or the Administrative Procedure Act) applies to such an approval and whether any remedy exists.
+
+#### 99. 358/2013 Z. z.: § 3 ods. 5 (last alternative of category 4), with § 8 ods. 1 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva hospodárstva Slovenskej republiky, ktorou sa ustanovuje postup a podmienky v oblasti zavádzania a prevádzky inteligentných meracích systémov v elektroenergetike*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2013/358/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> koncový odberateľ, u ktorého prevádzkovateľ distribučnej sústavy na základe vyhodnotenia informácií, ktoré sú prevádzkovateľovi distribučnej sústavy známe z jeho činnosti, rozhodne o sledovaní výkonových a kvalitatívnych parametrov elektriny
+
+**Closest delegation:** § 95 ods. 1 písm. h) bod 1 zákona č. 251/2012 Z. z.: „kritériá a podmienky na zavedenie inteligentných meracích systémov pre jednotlivé kategórie koncových odberateľov elektriny“
+
+**Analysis:** The Ministry is empowered to lay down the criteria and conditions for installing smart meters. This alternative lays down no criterion: any final customer falls into category 4 if the distribution system operator, a private undertaking, decides to monitor power and quality parameters on the basis of information it holds. The selection that the act entrusted to the Ministry is thereby passed to the operator without limits. The consequence for the customer is a duty to permit installation and operation (§ 8 ods. 1) of a meter with the most extensive functions, which include remote disconnection and current or power limitation where technically possible (§ 4 ods. 3 and 4). The counter-argument is that the operator needs some discretion to monitor grid quality and that this is a technical condition of introduction.
+
+**Practical consequence:** A customer selected only under the open-ended alternative could dispute the duty to cooperate and ask a court to refer it (Art. 144(2)); the likely response would first be a narrowing reading that requires an objective grid-operation reason. Under § 8 ods. 3 a refusal leads to non-installation and a suspended deadline, so the decree itself attaches little direct sanction. The other category 4 criteria are unaffected.
+
+**Strongest defence (verifier):** § 95 ods. 1 písm. h) bod 1 covers 'kritériá a podmienky' for introducing smart meters by customer category, and bod 4 the required technical parameters. A technical need to monitor power and quality parameters, assessed by the distribution system operator from its operational information, is a workable criterion: the operator is responsible for quality and safe operation of the grid, and such needs cannot be listed by thresholds in advance. The preceding alternative (adverse feedback effects found by the operator) shows the same technique, and the decision must rest on an evaluation of known information, so it is not arbitrary. The duty to permit installation of a meter also has a footing in the operator's statutory metering rights under Act 251/2012, which were not supplied. Against this, the wording states no substantive test for when the operator may decide.
+
+**Human checks before publication:**
+- [ ] Read § 42 of Act 251/2012 and the provisions on the distribution system operator's metering and monitoring rights and the customer's duty to allow meter installation (version of 2013-11-15 and current).
+- [ ] Check whether the decree was amended (§ 3 ods. 5) and how operators apply the last alternative in practice.
+- [ ] Check whether remote disconnection or power limitation of such a meter may be used only on statutory grounds.
+
+#### 100. 38/2023 Z. z.: § 5 ods. 1 a 2 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje spôsob určenia výšky nadmerného príjmu z predaja vyrobenej elektriny, strop trhového príjmu, náklad na odchýlku, rozsah informácií potrebných na monitorovanie a podávanie správ Európskej komisii a pevné ceny elektriny pre stanovenie stropu trhového príjmu elektriny vyrobenej z bioplynu, biomasy alebo vyrobenej vysoko účinnou kombinovanou výrobou*  
+Areas: energy, goods_consumer  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/38/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> určuje sa pre rok 2023 výška pevnej ceny elektriny pre stanovenie stropu trhového príjmu získaného z predaja 1 MWh vyrobenej elektriny
+
+**Closest delegation:** § 16a ods. 3 zákona č. 250/2012 Z. z.; § 25f ods. 2 zákona č. 251/2012 Z. z.: „Pri vykonaní krízovej regulácie vláda určí ceny a podmienky ich uplatnenia nariadením vlády. / ... sa vypočíta ako rozdiel ceny elektriny za jednotku množstva elektriny schválenej alebo určenej úradom podľa osobitného predpisu“
+
+**Analysis:** § 5 does not set a price at which anyone sells electricity. It substitutes, only as an input of the levy cap, a higher figure (the § 2 cap less 8 EUR) wherever the Office's fixed price is lower. § 25f ods. 2 builds the cap for these producers on the price approved or set by the Office and leaves the government only the imbalance cost; the power to set a higher cap in § 25f ods. 5 is given for sources under ods. 1, which excludes installations under ods. 2. § 16a allows the government to set prices for regulated activities in a crisis, not obviously to rewrite one element of a levy threshold. The counter-argument is that § 16a ods. 3 and 5 let a government price displace the Office's price decision, including for the purpose of its application.
+
+**Practical consequence:** Arguable only. The doubt is that § 25f ods. 2 builds the cap on the price 'schválenej alebo určenej úradom', and § 5 sets a price used only as a levy input, not one at which electricity is sold. Producers gain from the provision and would not challenge it. Review would need a petition to the Constitutional Court by an entitled applicant (Art. 130) or a referral in a levy dispute (Art. 144(2)). The provision is not void automatically, and any effect of a finding on 2023 levies already settled is doubtful.
+
+**Strongest defence (verifier):** The opening formula cites § 16a of Act 250/2012. Under § 16a ods. 3, in crisis regulation 'vláda určí ceny a podmienky ich uplatnenia nariadením vlády' and may set prices for regulated activities under § 11. § 5 itself ties the replaced price to an Office decision under § 11 ods. 1, so it is a price for a regulated activity (RES and CHP generation). It is limited to 2023, within the one-year limit of § 16a ods. 2. Limiting its use to the levy cap is a 'podmienka uplatnenia', and § 16a ods. 5 displaces the Office's decision where the government sets the price. § 6 also speaks of the § 5 prices as set 'pre stanovenie podpory a stropu trhového príjmu', i.e. as real regulatory prices. Separately, § 25f ods. 5 (uncited) lets the government set a higher cap for 'zdroje podľa odseku 1', and ods. 2 itself describes these producers' sources as 'zdrojov podľa odseku 1'; raising the price input raises their cap. The provision only benefits producers and imposes no duty.
+
+**Human checks before publication:**
+- [ ] Whether the government formally resolved to carry out crisis regulation under § 16a ods. 1 (proposal of the ministry, situation on the market) covering RES and CHP generation prices for 2023.
+- [ ] Whether § 25f ods. 5 reaches producers under ods. 2, given that ods. 1 excludes installations under ods. 2 and 3; check the explanatory memorandum to Act 433/2022.
+- [ ] The content of footnotes 50f and 50g to § 25f ods. 2 (not supplied), in particular whether 50f can include a government price under § 16a.
+- [ ] Whether the § 5 price also feeds into the support (doplatok) under Act 309/2009, as the wording of § 6 suggests, and whether an Office decree or decision implements it.
+- [ ] Later amendments to §§ 5 and 6 of regulation 38/2023 and any amendment of § 25f.
+
+#### 101. 38/2023 Z. z.: § 6 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje spôsob určenia výšky nadmerného príjmu z predaja vyrobenej elektriny, strop trhového príjmu, náklad na odchýlku, rozsah informácií potrebných na monitorovanie a podávanie správ Európskej komisii a pevné ceny elektriny pre stanovenie stropu trhového príjmu elektriny vyrobenej z bioplynu, biomasy alebo vyrobenej vysoko účinnou kombinovanou výrobou*  
+Areas: energy, goods_consumer  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/38/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> a odvod z nadmerného príjmu za odvodové obdobie v roku 2023 podľa § 1 sa zohľadnia pri stanovení korekcie podľa osobitného predpisu2) pri cenovej regulácii výroby elektriny z obnoviteľných zdrojov energie a výroby elektriny vyrobenej vysoko účinnou kombinovanou výrobou podľa § 11 ods. 1 zákona o regulácii na rok 2024 a nasledujúce roky
+
+**Closest delegation:** § 16a ods. 3 a 4 zákona č. 250/2012 Z. z.: „Rozdiel medzi cenami schválenými alebo určenými úradom pri vykonávaní cenovej regulácie podľa tohto zákona a cenami určenými nariadením vlády podľa odseku 3 úrad zohľadní pri vykonávaní cenovej regulácie podľa tohto zákona pre nasledujúce obdobie v trvaní najviac štyroch rokov po skončení krízovej regulácie“
+
+**Analysis:** The statute itself provides for the Office to reflect the difference between its prices and crisis prices, for at most four years. § 6 goes further: it directs the Office to reflect also the excess revenue levy in the correction under § 6 ods. 5 of Act 309/2009, for 2024 and following years without limit. None of §§ 25b ods. 4, 25f, 25j ods. 5 of Act 251/2012 or § 16a of Act 250/2012 delegates to the government the content of the Office's later price corrections, apart from what can be read into 'podmienky ich uplatnenia'.
+
+**Practical consequence:** The restatement for § 5 prices is defensible. The doubtful part is the direction that the Office reflect the 2023 excess revenue levy in the Act 309/2009 correction, which none of the supplied delegations expressly covers and § 16a ods. 4 (price differences only) does not mention. An affected producer could raise it against the Office's price decision in the administrative courts, which could refer § 6 to the Constitutional Court (Art. 144(2)). The outcome is uncertain and nothing is void automatically.
+
+**Strongest defence (verifier):** § 16a ods. 4 of Act 250/2012 already requires the Office to reflect the difference between its prices and government crisis prices in later price regulation, for at most four years unless settled from the state budget. For the § 5 prices, § 6 largely restates that duty. 'Na rok 2024 a nasledujúce roky' can be read in conformity with the statute as limited to those four years. The levy is a consequence of applying the crisis price and the cap, so including it in the existing correction under § 6 ods. 5 of Act 309/2009 can be presented as a 'podmienka uplatnenia' under § 16a ods. 3, or as merely confirming what that correction already takes into account. § 6 imposes no duty on private persons.
+
+**Human checks before publication:**
+- [ ] The text of § 6 ods. 5 of Act 309/2009 in the version effective on 3 February 2023 (not supplied): whether the correction already covers levies or actual revenue, or delegates its content to the Office.
+- [ ] Whether the Office's price regulation decree for electricity takes the levy and the § 5 prices into account on its own basis.
+- [ ] Whether inclusion of the levy in the correction helps or harms producers, and who bears the cost, to assess standing and interest in a challenge.
+- [ ] Whether the four-year limit of § 16a ods. 4 has been applied in practice to § 6, and any later amendment of § 6.
+
+#### 102. 382/2024 Z. z.: § 1 ods. 5 druhá veta (OTHER, formal)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje maximálna cena za regulovanú dodávku tepla pre vybraných koncových odberateľov tepla na rok 2025 a podmienky jej uplatnenia*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2024/382/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Podrobnosti mechanizmu pre priebežné vyplácanie úhrady dodávateľom tepla v súvislosti s uplatňovaním tohto nariadenia vlády sú uvedené v usmernení ministerstva.
+
+**Closest delegation:** § 16a ods. 3 zákona č. 250/2012 Z. z.: „Pri vykonaní krízovej regulácie vláda určí ceny a podmienky ich uplatnenia nariadením vlády.“
+
+**Analysis:** The regulation leaves the details of how suppliers are paid compensation to a ministry 'usmernenie', which is not a generally binding legal regulation. The statute requires the conditions to be set by government regulation and empowers no ministry to add to them by guidance. The guidance can bind the ministry internally or be agreed with recipients, but as a source of rules for suppliers it is an unauthorised sub-delegation (Art. 120 ods. 1 and Art. 123 of the Constitution).
+
+**Practical consequence:** No automatic nullity and the price cap is unaffected. The guidance cannot by itself bind suppliers or reduce the statutory claim; a supplier disadvantaged by a condition found only in the guidance could rely on § 1 ods. 4 to 6 in a dispute over payment.
+
+**Strongest defence (verifier):** The second sentence of § 1 ods. 5 is informational: it says where the details of the interim payment mechanism are described and does not empower the ministry to make binding rules. The claim to payment, its amount and its timing frame (2025-2026, settlement by 31 December 2026) are fixed in § 1 ods. 4 to 6 by the Government itself, as § 16a ods. 3 requires for prices and the conditions of their application. How the ministry administers a payment from the state budget is internal and budgetary administration for which guidance is an ordinary instrument, and it imposes no duty apart from the regulation. Doubt remains because the guidance is addressed to suppliers outside the ministry's hierarchy and may in practice set conditions for receiving the money.
+
+**Human checks before publication:**
+- [ ] Read the ministry's usmernenie and check whether it imposes duties, deadlines or forfeiture conditions not found in the regulation.
+- [ ] Check whether the guidance is incorporated into an agreement with suppliers or rests on budgetary rules (e.g. zákon č. 523/2004 Z. z.) or a subsidy statute not supplied.
+
+#### 103. 384/2024 Z. z.: § 2 ods. 2, § 4 ods. 2 a § 6 ods. 2 (časť za bodkočiarkou) (OTHER, formal)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje maximálna cena za časť regulovanej dodávky plynu a cena za prístup do prepravnej siete a prepravu plynu pre koncových odberateľov plynu v domácnosti, maximálna cena za časť regulovanej dodávky elektriny pre vybraných zraniteľných odberateľov elektriny a maximálna cena za časť regulovanej dodávky plynu a cena za prístup do prepravnej siete a prepravu plynu pre vybraných zraniteľných odberateľov plynu na rok 2025 a podmienky ich uplatnenia*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2024/384/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> podrobnosti mechanizmu pre priebežné vyplácanie kompenzácie dodávateľom plynu v súvislosti s uplatňovaním tohto nariadenia vlády sú uvedené v usmernení Ministerstva hospodárstva Slovenskej republiky
+
+**Closest delegation:** § 16a ods. 3 zákona č. 250/2012 Z. z.: „Pri vykonaní krízovej regulácie vláda určí ceny a podmienky ich uplatnenia nariadením vlády.“
+
+**Analysis:** Details of the interim compensation payments to gas and electricity suppliers are left to a ministry 'usmernenie', which is not a generally binding legal regulation. The statute requires conditions to be set by government regulation and gives no ministry power to supplement them by guidance, so as a source of rules binding suppliers this is an unauthorised sub-delegation (Art. 120 ods. 1 and Art. 123 of the Constitution). The same suppliers are subject to repayment and set-off duties under this regulation, so the payment mechanics matter to them.
+
+**Practical consequence:** No automatic nullity and the price caps are unaffected. The guidance cannot by itself impose duties on suppliers or reduce the compensation due under the regulation; a supplier disadvantaged by a rule found only in the guidance could rely on the regulation in a payment dispute.
+
+**Strongest defence (verifier):** The clauses after the semicolon are informational: they say the details of the interim payment mechanism are described in ministry guidance, without authorising the ministry to make binding rules. The regulation itself fixes the substance as § 16a ods. 3 requires: the compensation formulas, the basis for interim payments (expected monthly volume), the settlement periods, the duty to return a positive difference and the set-off (§ 2 ods. 3, § 4 ods. 1, § 6 ods. 1), and repayment on ending business (§ 7). The guidance therefore concerns how the ministry administers payments from the state budget, which is internal and budgetary administration. Doubt remains because the guidance is addressed to private suppliers outside the ministry's hierarchy and may in practice set conditions for receiving payments.
+
+**Human checks before publication:**
+- [ ] Read the ministry's usmernenie and check for duties, deadlines, reductions or set-off rules not contained in the regulation.
+- [ ] Check whether the guidance is made binding through agreements with suppliers or rests on budgetary legislation or a subsidy statute not supplied.
+
+#### 104. 353/2025 Z. z.: Príloha č. 5 body 3 a 5 (in conjunction with § 14 ods. 6) (OTHER, formal)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa vykonávajú niektoré ustanovenia zákona o adresnej energopomoci*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2025/353/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> podrobnosti mechanizmu pre priebežné vyplácanie kompenzácie dodávateľom plynu v súvislosti s uplatňovaním tohto nariadenia vlády určí ministerstvo hospodárstva usmernením. … Ak je rozdiel podľa odseku 4 kladný, dodávateľ sumu tohto rozdielu vráti; podrobnosti mechanizmu určí ministerstvo hospodárstva usmernením.
+
+**Closest delegation:** § 14 ods. 4 písm. j) zákona č. 260/2025 Z. z.: „formu a rozsah adresnej energopomoci a podrobnosti o energopoukážke, spôsob výpočtu jej hodnoty a podmienky jej výplaty podľa § 6“
+
+**Analysis:** The regulation passes the details of the mechanism for advance payment of compensation to gas suppliers, and for its return, to the Ministry of Economy to be laid down by 'usmernenie' (guidance). No clause supplied empowers the Ministry to regulate this. Under Art. 123 of the Constitution a ministry may issue generally binding rules only on statutory authority, and a Government regulation cannot create that authority or move rules affecting suppliers' rights and duties into a non-promulgated instrument. Neither § 14 ods. 4 nor any other supplied enabling clause mentions such guidance or the settlement itself. The finding would fall away if § 6 of the Act (not supplied) provides for ministry guidance, or if the guidance is purely internal and administrative.
+
+**Practical consequence:** No automatic nullity; the settlement and repayment duties set out in the annex itself are unaffected. The guidance cannot by itself impose further duties on suppliers, who could contest a condition found only there in a payment dispute; a general court could disregard the guidance, and a challenge to the annex wording would go to the Constitutional Court.
+
+**Strongest defence (verifier):** The Government fixes the substantive rules itself in príloha č. 5: who settles, the formulas, the advance basis, the 24-month settlement period, the duty to return a positive difference and set-off. Only the technical handling of payments between the ministry, as payer, and suppliers is left to guidance, which is ordinary budgetary administration and need not be a generally binding regulation. § 6 ods. 3 of zákon č. 260/2025, which governs this settlement, was not supplied and may itself assign the mechanism to the ministry, while § 14 ods. 4 písm. j) (podmienky výplaty podľa § 6) covers the framework. The difficulty is the wording 'určí ministerstvo hospodárstva usmernením', which reads as assigning a rule-setting power, including for repayment by private suppliers, that no supplied provision confers.
+
+**Human checks before publication:**
+- [ ] Read § 6 ods. 3 of zákon č. 260/2025 for any reference to ministry guidance or a delegation on the settlement mechanism.
+- [ ] Read the ministry's usmernenie and check whether it adds duties, deadlines or forfeiture conditions for suppliers.
+- [ ] Check whether the guidance is incorporated into contracts with suppliers or rests on budgetary legislation.
+
+#### 105. 308/2016 Z. z.: Príloha č. 1, bod 4 (and the reference to the CO2 emission factor in § 1 ods. 2 písm. a)) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva hospodárstva Slovenskej republiky, ktorou sa ustanovuje postup pri výpočte faktora primárnej energie systému centralizovaného zásobovania teplom*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2016/308/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
+
+> Faktor emisií oxidu uhličitého systému centralizovaného zásobovania teplom vyjadrený v kilogramoch na kilowatthodinu sa vypočíta podľa prvého bodu nahradením združeného faktora primárnej energie paliva a združeného faktora primárnej energie elektriny faktorom emisií fCO2 podľa tabuľky.
+
+**Closest delegation:** § 25 ods. 7 zákona č. 657/2004 Z. z.: „Postup pri výpočte faktora primárnej energie systému centralizovaného zásobovania teplom ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** The delegation covers only the procedure for the primary energy factor. The decree also lays down how to calculate a separate quantity, the CO2 emission factor of the district heating system, with its own fuel values. A CO2 emission factor is not a detail or an input of the primary energy factor. § 25 ods. 5 likewise obliges producers and suppliers to determine only the primary energy factor, and no other enabling clause supplied for Act 657/2004 covers emission factors.
+
+**Practical consequence:** The figure can feed into CO2 data in building energy certificates, affecting heat suppliers, building owners and certifiers. A party disputing a certificate or classification could argue the calculation rule for CO2 is not binding; a court could disapply it through a referral under Art. 144(2). Energy classes based on primary energy would be unaffected.
+
+#### 106. 401/2007 Z. z.: § 3 ods. 2, second and fourth sentences (also § 12 ods. 8) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva vnútra Slovenskej republiky o technických podmienkach a požiadavkách na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivového spotrebiča, elektrotepelného spotrebiča a zariadenia ústredného vykurovania a pri výstavbe a používaní komína a dymovodu a o lehotách ich čistenia a vykonávania kontrol*  
+Areas: energy, construction_regional  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2007/401/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
+
+> Spotrebič, ktorý nie je určeným výrobkom alebo stavebným výrobkom, musí spĺňať požiadavky podľa osobitného predpisu,7) pričom výrobca spotrebiča vydá vyhlásenie o zhode podľa technických noriem.8)
+
+**Closest delegation:** § 4 písm. m) of Act 314/2001: „technické podmienky a požiadavky protipožiarnej bezpečnosti pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a lehoty ich čistenia a vykonávania kontrol“
+
+**Analysis:** The delegation concerns fire-safety conditions for installing and operating appliances. The provision requires manufacturers of appliances that are not regulated or construction products to issue a declaration of conformity according to technical standards, and the fourth sentence extends this to such central heating equipment. That is a product conformity obligation placed on manufacturers as a precondition of installation, a matter for product-regulation statutes. A decree cannot create it under Art. 13(1)(a) and Art. 123 of the Constitution unless another statute imposes it; the footnoted general product safety and consumer rules are cited for requirements, not for any declaration duty. § 12 ods. 8 (manufacturer must supply instructions and documentation) is closer to installation conditions and is less doubtful.
+
+**Practical consequence:** Manufacturers, sellers and installers of appliances lacking such a declaration could face fire-supervision findings and fines under Act 314/2001 for installing them. A sanctioned person could object in the administrative action and the court could refer the matter under Art. 144(2); the likely result is that the declaration requirement is not enforced or loses effect, while the installation requirements remain.
+
+#### 107. 51/2006 Z. z.: § 7 ods. 4, second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Úradu jadrového dozoru Slovenskej republiky, ktorou sa ustanovujú podrobnosti o požiadavkách na zabezpečenie fyzickej ochrany*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2006/51/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
+
+> právnické osoby zamestnávajúce osoby, ktoré zabezpečujú alebo vykonávajú záchranné akcie, predložia dodatočne bez zbytočného odkladu, najneskôr však do 24 hodín od bezprostredného skončenia záchranných akcií, držiteľovi povolenia zoznamy osôb
+
+**Closest delegation:** § 26 ods. 9 zákona č. 541/2004 Z. z.: „Podrobnosti o požiadavkách na zabezpečenie fyzickej ochrany vrátane zaradenia jadrového zariadenia alebo jadrového materiálu do kategórií na zabezpečenie fyzickej ochrany ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“
+
+**Analysis:** The decree imposes a duty with a 24-hour deadline on third parties: any legal person whose employees take part in a rescue operation must hand the licence holder a list of those persons. These employers (rescue, fire, medical or contractor organisations) are not licence holders. § 26 places responsibility for physical protection on the licence holder (ods. 3) and requires the holder to ensure that persons present with its consent comply (ods. 4); none of the supplied text imposes a reporting duty on outside employers. A 'podrobnosti o požiadavkách na zabezpečenie fyzickej ochrany' delegation covers how protection is to be ensured, not new duties for persons outside the regulated relationship (Art. 13 ods. 1 písm. a) and Art. 123 of the Constitution). The lists also contain personal data.
+
+**Practical consequence:** An employer of rescuers could decline to supply the list or contest any sanction for not doing so; a court hearing such a case could disregard the decree or refer the matter under Art. 144 ods. 2. The licence holder's own entry records would be the fallback. A dispute is unlikely because rescue organisations would normally cooperate and other civil-protection law may require similar records.
+
+#### 108. 54/2006 Z. z.: § 6 ods. 2 and 4 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu jadrového dozoru Slovenskej republiky o evidencii a kontrole jadrových materiálov a o oznamovaní vybraných činností*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2006/54/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: not run**
+
+> Osoba podľa odseku 1 predloží úradu desaťročný plán výkonu týchto činností. Aktualizáciu tohto plánu predkladá úradu vždy do 31. marca príslušného kalendárneho roka.
+
+**Closest delegation:** § 3 ods. 13 zákona č. 541/2004 Z. z.: „Podrobnosti o rozsahu, obsahu a spôsobe oznamovania podľa odsekov 11 a 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“
+
+**Analysis:** § 3 ods. 12 obliges persons only to notify the start and scope of the listed activities ('oznámiť začatie a rozsah týchto činností'). The decree adds a separate forward-looking duty to file a ten-year plan and update it every year, and in ods. 4 a five-year retention duty. A delegation for details of the scope, content and manner of that notification does not reach a new planning and annual reporting obligation on anyone performing these activities, including private research bodies and manufacturers (Art. 13 ods. 1 písm. a) and Art. 123 of the Constitution). The likely source is the state's safeguards Additional Protocol, but that was not supplied and, as far as known, addresses the state rather than imposing this duty directly on persons.
+
+**Practical consequence:** A research institute or cask manufacturer could refuse to file the plan or its updates and contest any sanction; an administrative court could refer the question under Art. 144 ods. 2. The state would then depend on voluntary data for its international safeguards declarations.
+
+#### 109. 364/2012 Z. z.: § 6 ods. 2 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky, ktorou sa vykonáva zákon č. 555/2005 Z. z. o energetickej hospodárnosti budov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov*  
+Areas: energy, transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2012/364/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> druhé je súčasťou registratúry oprávnenej osoby podľa § 7 ods. 1 písm. a) zákona s lehotou uloženia 10 rokov. Ostatným oprávneným osobám, ktoré sa podieľali na energetickej certifikácii, sa vydá kópia energetického certifikátu, ktorú uchovávajú na čas platnosti energetického certifikátu.
+
+**Closest delegation:** § 9 ods. 2 písm. b) a c) zákona č. 555/2005 Z. z.: „podrobnosti o náležitostiach obsahu energetického certifikátu [...] vzor energetického certifikátu pre jednotlivé kategórie budov“
+
+**Analysis:** The provision imposes on certifiers a ten-year retention duty and on other participating qualified persons a duty to keep copies. Neither the content of the certificate nor its template covers record retention. The previous wording of § 9 ods. 2 mentioned details of registering certificates, but the wording in force from 1.1.2013, which the decree cites, does not, and even the old wording concerned central registration rather than private retention duties.
+
+**Practical consequence:** Affects authorised persons issuing energy certificates. A certifier sanctioned or challenged for not keeping a certificate could argue the duty lacks a statutory basis (Art. 13(1)(a), Art. 123); an administrative court could set the duty aside via a referral under Art. 144(2). Other registry or contractual duties would be unaffected.
+
+#### 110. 401/2007 Z. z.: § 23 ods. 3, first clause (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva vnútra Slovenskej republiky o technických podmienkach a požiadavkách na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivového spotrebiča, elektrotepelného spotrebiča a zariadenia ústredného vykurovania a pri výstavbe a používaní komína a dymovodu a o lehotách ich čistenia a vykonávania kontrol*  
+Areas: energy, construction_regional  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2007/401/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> musí ten, kto čistenie a kontrolu komína alebo dymovodu alebo preskúšanie komína vykonal, túto skutočnosť bez zbytočného odkladu oznámiť obci alebo miestne príslušnému orgánu vykonávajúcemu štátny požiarny dozor
+
+**Closest delegation:** § 4 písm. m) of Act 314/2001: „technické podmienky a požiadavky protipožiarnej bezpečnosti pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a lehoty ich čistenia a vykonávania kontrol“
+
+**Analysis:** The delegation allows technical conditions, fire-safety requirements and intervals. A duty of the chimney sweep or inspecting technician to report defects in another person's chimney to the municipality or the fire supervision authority is a duty to inform public authorities, not a technical condition of installing, operating, building or using a chimney. No supplied statutory text imposes it. The ban on using the defective chimney in the second clause is a requirement for use and is covered.
+
+**Practical consequence:** Chimney sweeps and technicians bear the duty and the owner is exposed to supervision on the strength of the report. A person sanctioned for failing to report could challenge the sanction and the court could refer the provision. The safety purpose is strong, and a statute (for example on the chimney sweeps' chamber or trade rules, not supplied) may already contain a similar duty.
+
+#### 111. 51/2006 Z. z.: § 3 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu jadrového dozoru Slovenskej republiky, ktorou sa ustanovujú podrobnosti o požiadavkách na zabezpečenie fyzickej ochrany*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2006/51/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> vlastnou ochranou, pokiaľ je súčasne držiteľom licencie podľa osobitného predpisu1), a zásahovou jednotkou vytvorenou na základe zmluvy podľa § 26 ods. 8 zákona (ďalej len „zásahová jednotka“) alebo b) súkromnou bezpečnostnou službou2) a zásahovou jednotkou.
+
+**Closest delegation:** § 26 ods. 9 zákona č. 541/2004 Z. z., read with § 26 ods. 8: „Ak držiteľ povolenia nie je schopný zabezpečiť fyzickú ochranu jadrového zariadenia, jadrových materiálov, rádioaktívnych odpadov alebo vyhoretého jadrového paliva v súlade so všeobecne záväznými právnymi predpismi, so schválenou dokumentáciou a s podmienkami povolenia, je povinný ju na základe preukázateľnej žiadosti zabezpečiť v súčinnosti s Policajným zborom.“
+
+**Analysis:** Under § 26 ods. 8 contractual cooperation with the Police Force is a duty only where the licence holder is not able to ensure physical protection itself. The decree requires, under both permitted arrangements, an intervention unit formed by the contract under § 26 ods. 8, so every licence holder concerned must enter into that contract whatever its own capability. This turns a conditional statutory duty (with its costs) into an unconditional one. The counter-argument is that requiring an armed response unit is itself a protection requirement and that no private body could provide it.
+
+**Practical consequence:** A licence holder able to meet all requirements without a police unit (for example one holding only low-category material) could challenge a licence condition or sanction based on § 3 ods. 2 before an administrative court, which could refer the question under Art. 144 ods. 2. The effect would be on cost allocation; security practice would be unlikely to change.
+
+#### 112. 54/2006 Z. z.: § 2 ods. 2 (CONTRA_LEGEM, material)
+
+*Vyhláška Úradu jadrového dozoru Slovenskej republiky o evidencii a kontrole jadrových materiálov a o oznamovaní vybraných činností*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2006/54/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> Vybranými činnosťami nie sú činnosti vzťahujúce sa na a) teoretický alebo základný vedecký výskum, b) výskum a vývoj priemyselného použitia rádioizotopov,
+
+**Closest delegation:** § 3 ods. 13 zákona č. 541/2004 Z. z.: „vykonáva výskumné a vývojové činnosti súvisiace s konverziou jadrových materiálov, s obohacovaním, s výrobou palivových článkov, s reaktormi, s kritickými súbormi, s prepracovaním a nakladaním s vysokoaktívnymi a stredneaktívnymi rádioaktívnymi odpadmi obsahujúcimi osobitné štiepne materiály, je povinný oznámiť“
+
+**Analysis:** § 3 ods. 12 makes all research and development related to the listed fuel-cycle fields notifiable, with no exception. The decree removes theoretical or basic research and other categories from the notifiable activities, which narrows a statutory duty under a delegation limited to scope, content and manner of notification. The exclusions appear to follow the definition in the IAEA Additional Protocol, which may support an interpretation consistent with international obligations, and several excluded categories would not fall within the statutory wording anyway.
+
+**Practical consequence:** A researcher doing basic reactor or fuel-cycle research could rely on the decree and not notify, although the statute on its face requires it. A dispute is unlikely; the sensible remedy is to put the exclusions into the statute.
+
+#### 113. 58/2006 Z. z.: § 22 ods. 3 and § 26 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu jadrového dozoru Slovenskej republiky, ktorou sa ustanovujú podrobnosti o rozsahu, obsahu a spôsobe vyhotovovania dokumentácie jadrových zariadení potrebnej k jednotlivým rozhodnutiam*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2006/58/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> Koncepčný plán vyraďovania sa aktualizuje každých desať rokov. [...] Upresnenie plánu etapy vyraďovania sa vykonáva raz za päť rokov.
+
+**Closest delegation:** § 20 ods. 7 zákona č. 541/2004 Z. z.: „Podrobnosti o rozsahu, obsahu a spôsobe vyhotovenia dokumentácie uvedenej v prílohe č. 1 bodoch D a F“
+
+**Analysis:** The delegations cover the scope, content and manner of preparation of documentation filed with particular decisions. A fixed cycle for updating the conceptual decommissioning plan (10 years) and refining the decommissioning stage plan (5 years) is a recurring obligation of the licence holder, not a matter of content or manner of preparation. None of the statutory text supplied sets these intervals, and no supplied enabling clause lets the authority set them for these documents (§ 23 ods. 7 concerns only periodic nuclear safety assessment).
+
+**Practical consequence:** Affects licence holders in operation and decommissioning. A holder sanctioned for failing to update on time could argue there is no statutory basis for the interval (Art. 13(1)(a), Art. 123); an administrative court could refer the question under Art. 144(2). The likely result is that only the two intervals would be unenforceable, unless the statute or a licence condition imposes them independently.
+
+#### 114. 54/2006 Z. z.: § 6 ods. 1 (OTHER, formal)
+
+*Vyhláška Úradu jadrového dozoru Slovenskej republiky o evidencii a kontrole jadrových materiálov a o oznamovaní vybraných činností*  
+Areas: energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2006/54/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
+
+> Najmenej šesť týždňov pred začatím vybraných činností podľa § 1 ods. 2 písm. b) až d) je každý, kto tieto vybrané činnosti vykonáva, povinný oznámiť úradu
+
+**Closest delegation:** § 3 ods. 13 zákona č. 541/2004 Z. z.: „Podrobnosti o rozsahu, obsahu a spôsobe oznamovania podľa odsekov 11 a 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“
+
+**Analysis:** The advance-notification duty is defined by reference to '§ 1 ods. 2 písm. b) až d)', but § 1 has no paragraph 2 (§ 1 is a single list of the decree's subject matter). The intended reference is evidently § 2 ods. 1 písm. b) až d). As published in the supplied text, the group of activities subject to the six-week deadline is not correctly identified, which is a legal-certainty defect in a provision imposing a duty (Art. 1 ods. 1 and Art. 13 ods. 1 of the Constitution).
+
+**Practical consequence:** A person sanctioned for late notification could argue that the six-week deadline does not identify the activities it applies to; an authority or court would probably read it as § 2 ods. 1, but sanctions are open to challenge. The statutory duty to notify remains.
+
 ### Doprava (transport)
 
-#### 72. 164/2003 Z. z.: whole decree (§ 1–3) (BASIS_LATER_REPEALED, formal)
+#### 115. 164/2003 Z. z.: whole decree (§ 1–3) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú podrobnosti o organizácii telekomunikačných služieb na obdobie krízovej situácie*  
 Areas: transport  
@@ -1654,9 +2552,161 @@ In force: True · Lint score: 4 · Analyst confidence: high · Harm potential: m
 - [ ] Check whether the electronic communications acts (610/2003, 351/2011, 452/2021) contain a delegation on priority connections and whether any regulation has been issued under it that implicitly replaces 164/2003.
 - [ ] Check Slov-Lex for the current status of 164/2003 and whether it was repealed by a later decree.
 
+### Životné prostredie (environment)
+
+#### 116. 274/2019 Z. z.: § 14 a § 15 ods. 2 a 3 (NO_STATUTORY_BASIS, material)
+
+*Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 151/2002 Z. z. o používaní genetických technológií a geneticky modifikovaných organizmov v znení neskorších predpisov*  
+Areas: environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2019/274/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
+
+> Do evidencie geneticky modifikovaných organizmov podľa § 24 ods. 1 písm. c) zákona sa zapisujú geneticky modifikované organizmy, ktoré sú výsledkom použitia genetických technológií. ... Do evidencie vedúcich projektov sa zapisuje a) meno a priezvisko vedúceho projektu a jeho telefónne číslo a emailová adresa
+
+**Closest delegation:** § 39 písm. f) zákona č. 151/2002 Z. z.: „obsahu dokumentácie a o spôsobe jej vedenia a ukladania (§ 5, 9 a 19)“
+
+**Analysis:** § 14 and § 15 ods. 2 and 3 fix what is entered in the registers of GMOs, project leaders and safety committees, including personal data (name, telephone, e-mail). No letter of § 39 delegates the content of these registers. Letter f) concerns documentation under §§ 5, 9 and 19 of the act, and letter h) concerns the requisites of notifications (it covers § 15 ods. 4, not the registers). The decree's own statement of subject matter in § 1 ods. 1 does not mention registers either. No other enabling clause supplied covers them. If § 24 of the act already lists these data, the provisions only restate the statute and the point falls away.
+
+**Practical consequence:** Mainly project leaders, safety-committee members and users whose data are recorded. A data subject could object to processing that rests only on the decree (complaint to the data protection authority or an administrative action, with a possible referral under Art. 144(2)). The likely result is that the legal basis would have to be moved into the act.
+
+#### 117. 354/2025 Z. z.: § 1 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva životného prostredia Slovenskej republiky o kritériách pre rozvoj veternej energetiky*  
+Areas: environment, energy  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2025/354/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: not run**
+
+> sa postupuje podľa metodiky pre rozvoj veternej energetiky v Slovenskej republike – príprava akceleračných zón vhodných na rozvoj veternej energie, ktorá sa uverejňuje na webovom sídle Ministerstva životného prostredia Slovenskej republiky.
+
+**Closest delegation:** § 64b zákona č. 24/2006 Z. z.: „Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví osobitné podrobnosti a kritériá ... ktorým sa určí metodika pre rozvoj veternej energetiky v Slovenskej republike“
+
+**Analysis:** The statute requires the methodology to be set by a generally binding legal regulation. § 1 does not set it out. Instead it makes a document published only on the Ministry's website mandatory for identifying, delimiting and assessing acceleration zones. That document is not promulgated in the Collection of Laws and the Ministry can change it at any time without legislative procedure. This is an unauthorised sub-delegation of the rule-making power in Art. 123 of the Constitution. The annex sets some criteria but not the methodology that § 1 makes binding.
+
+**Practical consequence:** Developers, municipalities and members of the public affected by the designation or refusal of an acceleration zone could argue that the website methodology cannot bind them, or that the zone was assessed by rules never validly adopted. This could be raised in comments, in actions before administrative courts against decisions or the zoning outcome, or by a prosecutor, with a referral under Art. 144(2). It creates legal uncertainty for zone designation and later permitting, including the simplified environmental regime in those zones.
+
+#### 118. 383/2018 Z. z.: § 4 ods. 3 a 4 (odborne spôsobilá osoba – ichtyológ a zoznam vedený ministerstvom) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva životného prostredia Slovenskej republiky o technických podmienkach návrhu rybovodov a monitoringu migračnej priechodnosti rybovodov*  
+Areas: environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2018/383/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
+
+> Za odborne spôsobilú osobu – ichtyológa možno považovať osobu s vysokoškolským vzdelaním druhého stupňa, ktorá absolvovala skúšku z rybárstva, ichtyológie alebo ekológie rýb; zoznam vedie ministerstvo životného prostredia.
+
+**Closest delegation:** § 42 ods. 3 zákona č. 216/2018 Z. z.: „Technické podmienky návrhu rybovodov a monitoringu migračnej priechodnosti rybovodov ustanoví všeobecne záväzný právny predpis“
+
+**Analysis:** The decree sets the educational and examination requirements for who may carry out the ichthyological survey, states that this person is authorised to take fish samples from all types of water bodies ('oprávnená odoberať zo všetkých typov vodných útvarov vzorky rýb') and has the Ministry keep a list of such persons. The delegation covers technical design and monitoring conditions, not access to a professional activity, an authorisation to sample fish or an official register. Conditions for performing an activity belong to statute (Art. 35 ods. 2 and Art. 13 Constitution). None of the other clauses of § 42 supplied covers this.
+
+**Practical consequence:** A specialist excluded from the list, or an investor whose survey is rejected because its author does not meet the decree's criteria, could object in the permitting procedure and before an administrative court, which could refer the question under Art. 144(2). The likely result is that the list and qualification rule could not be enforced as a binding condition.
+
+#### 119. 383/2018 Z. z.: § 8 ods. 1 písm. b), ods. 2 a 4, § 9 ods. 1 (dozor stavby, nápravné opatrenia, povinnosti prevádzkovateľa) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva životného prostredia Slovenskej republiky o technických podmienkach návrhu rybovodov a monitoringu migračnej priechodnosti rybovodov*  
+Areas: environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2018/383/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: not run**
+
+> Prevádzkovateľ rybovodu celoročne zabezpečuje trvalý stanovený prietok rybovodom počas celej doby trvania migračnej bariéry. / vykonajú sa nápravné opatrenia uložené orgánom ochrany prírody
+
+**Closest delegation:** § 42 ods. 3 zákona č. 216/2018 Z. z.: „Technické podmienky návrhu rybovodov a monitoringu migračnej priechodnosti rybovodov“
+
+**Analysis:** These provisions go past design and monitoring into construction and operation. They require ecological supervision of construction by a qualified ecologist, presuppose a power of the nature protection authority to impose corrective measures, require downstream-migration and anti-turbine-mortality measures (mechanical and electric barriers), and impose a year-round duty on the operator to keep a set flow. The delegation gives no power to create operating duties or to found powers of a state authority (Art. 2 ods. 2 and Art. 13 ods. 1 Constitution). Footnote 1 to § 55 of Act 543/2002 was not supplied and is not a delegation to this decree.
+
+**Practical consequence:** Operators of hydropower plants and weirs, or investors, could contest corrective measures, supervision costs or flow requirements that rest only on the decree, in administrative proceedings and before administrative courts, with a referral under Art. 144(2) or a petition under Art. 130. Where the duty is also contained in a water-law or nature-protection decision or statute it would still apply.
+
+#### 120. 110/2005 Z. z.: § 11 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona o ochrane druhov voľne žijúcich živočíchov a voľne rastúcich rastlín reguláciou obchodu s nimi a o zmene a doplnení niektorých zákonov*  
+Areas: environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2005/110/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> Za nezameniteľné označenie exemplárov druhov uvedených v prílohe A osobitného predpisu,2) sa považuje označenie podľa odseku 1 a profil DNA, ktorý preukazuje identitu exemplára, rodičovstvo a dosiahnutú generáciu
+
+**Closest delegation:** § 15 ods. 5 písm. f) zákona č. 15/2005 Z. z.: „podrobnosti o vedení evidencie exemplárov, o ich nezameniteľnom označení, o potvrdení o registrácii, ako aj o preukaze o pôvode“
+
+**Analysis:** For annex A birds and mammals of native protected species, and for other annex A birds and mammals used for reproduction including their offspring, the decree makes a DNA profile a mandatory part of the marking, so holders must have DNA analysis done as a general rule. The delegation covers only 'podrobnosti' on marking. The act treats DNA testing as something the ministry may order (§ 15 ods. 2 písm. l): 'môže nariadiť vykonanie analýzy krvi alebo iného tkaniva (test DNA) na preukázanie identity exemplára, rodičovstva a dosiahnutej generácie'), for the same purposes. Turning that individual discretionary power into a blanket duty by decree adds a new, costly obligation (Art. 13 ods. 1 písm. a) and Art. 123 of the Constitution). The point fails if § 13 of the act, which was not supplied, itself requires or allows a DNA profile as part of the marking.
+
+**Practical consequence:** Breeders and holders of annex A birds and mammals bear the cost of DNA profiling and risk sanctions for improperly marked specimens. A sanctioned holder could raise the defect in an administrative action, and the court could refer the provision to the Constitutional Court under Art. 144(2); a successful challenge would remove the DNA requirement while other marking duties remain.
+
+#### 121. 254/2023 Z. z.: § 8 ods. 3 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona o ochrane ovzdušia*  
+Areas: environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/254/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: not run**
+
+> Ak je niektorá časť programu znižovania emisií utajovanou skutočnosťou prevádzkovateľa veľkého zdroja znečisťovania ovzdušia alebo prevádzkovateľa stredného zdroja znečisťovania ovzdušia, oznámi túto skutočnosť príslušnému povoľujúcemu orgánu podľa § 2 ods. 3 zákona; predmetná časť programu sa nezverejní.
+
+**Closest delegation:** § 62 písm. k) zákona č. 146/2023 Z. z.: „k) obsah programu znižovania emisií zo stacionárnych zdrojov a obsah údajov a spôsob informovania verejnosti“
+
+**Analysis:** The delegation lets the Ministry determine what the public is told and how. § 8 ods. 3 goes further: it creates a ground for withholding part of an environmental document from the public, triggered by the operator's own notification, with no stated criteria, review or decision by an authority. The term 'utajovaná skutočnosť prevádzkovateľa' is not defined in the decree and does not say whether it means classified information or trade secret. A limit on access to environmental information affects Art. 45 and Art. 26 of the Constitution, and under Art. 26 ods. 4 and Art. 13 it may be set only by statute. Grounds for refusing information are laid down in statute (e.g. Act 211/2000, which also limits trade-secret protection for pollution data). The finding would fall away if Act 146/2023 itself contains this exception to the publication duty, which could not be checked.
+
+**Practical consequence:** Members of the public, environmental associations or municipalities could find parts of an operator's emission reduction programme withheld. They could request the information under Act 211/2000 or environmental-information rules and challenge a refusal before an administrative court, which would have to apply the statutory grounds and could disregard § 8 ods. 3 or refer it under Art. 144(2). Until then operators could keep emission-relevant content off their websites on their own assertion.
+
+#### 122. 274/2019 Z. z.: § 23 ods. 4 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 151/2002 Z. z. o používaní genetických technológií a geneticky modifikovaných organizmov v znení neskorších predpisov*  
+Areas: environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2019/274/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> Každá zmena obchodného názvu podľa odseku 2 písm. a) po uvedení výrobku z geneticky modifikovaných organizmov na trh sa oznamuje orgánu, ktorý vydal súhlas na uvedenie výrobku na trh.
+
+**Closest delegation:** § 39 písm. h) a i) zákona č. 151/2002 Z. z.: „náležitostiach jednotlivých ohlásení a o posudzovaní ich obsahu (§ 32)“
+
+**Analysis:** This is a free-standing, continuing duty to report after a consent has been granted. Letter i) covers only further requisites of consent applications, and letter h) covers the requisites and assessment of notifications the act provides for, not the creation of a new notification duty (Art. 13 ods. 1 písm. a) and Art. 123 of the Constitution). The duty appears to mirror the EU directive listed in annex 6, but transposition by decree still needs a statutory basis. It would be covered if § 32 or the market-placing provisions of the act, which were not supplied, already require such a notification.
+
+**Practical consequence:** A consent holder sanctioned for not reporting a new trade name could argue that the duty has no statutory basis. The court could disapply the provision through a referral under Art. 144(2). The practical effect is minor.
+
+#### 123. 449/2019 Z. z.: Príloha č. 1, položka „Fallopia sp. (syn. Reynoutria)“ (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa vydáva zoznam inváznych nepôvodných druhov vzbudzujúcich obavy Slovenskej republiky*  
+Areas: environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2019/449/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> Fallopia sp. (syn. Reynoutria) | pohánkovec (krídlatka)
+
+**Closest delegation:** § 2 ods. 1 zákona č. 150/2019 Z. z.: „Invázne nepôvodné druhy uvedené v zozname inváznych nepôvodných druhov vzbudzujúcich obavy Slovenskej republiky“
+
+**Analysis:** The delegation allows the Government to list invasive alien species. The entry lists a whole genus ('Fallopia sp.'). On general botanical knowledge, not on the material supplied, the genus Fallopia in Slovakia also contains native or long-established species that are not invasive aliens, such as Fallopia dumetorum (and the common field weed F. convolvulus). Read literally, the entry subjects them to the statutory bans and removal duty, which goes beyond 'invázne nepôvodné druhy'. The reference to the synonym Reynoutria and the Slovak name 'krídlatka' show that knotweeds were meant, so an interpretation in conformity with the act is likely to limit the entry to them.
+
+**Practical consequence:** A landowner or user could in theory be required to remove, or be sanctioned for keeping, a native Fallopia species. The point could be raised in a sanction proceeding and administrative action; a court would most likely interpret the entry narrowly rather than refer it to the Constitutional Court under Art. 144(2).
+
+#### 124. 198/2015 Z. z.: § 19 ods. 1 (also § 19 ods. 2 and § 20 ods. 4) (OTHER, formal)
+
+*Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 128/2015 Z. z. o prevencii závažných priemyselných havárií a o zmene a doplnení niektorých zákonov*  
+Areas: environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2015/198/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: high · Harm potential: low · **Verifier: not run**
+
+> obsahuje údaje podľa § 17 písm. a) druhého, tretieho a piateho bodu a písm. b) až e), § 18 ods. 1 písm. d) a e), § 19 ods. 2 písm. e), ods. 4 písm. e), ods. 5 písm. b) a d) a ods. 6, 7 a 9
+
+**Closest delegation:** § 23 ods. 3 písm. e) zákona č. 128/2015 Z. z.: „obsahu vnútorného havarijného plánu, o jeho vypracúvaní, uchovávaní, prehodnocovaní a precvičení podľa § 10“
+
+**Analysis:** The subject matter is covered by the delegation, so this is not a lack of authority but a defect of legal certainty. The cross-references defining the mandatory content of the graphic documentation of the internal emergency plan point to provisions that do not exist: § 17 has no fifth point under letter a), § 18 ods. 1 has no letters d) and e), and § 19 has only two paragraphs and no lettered units. The pattern indicates that the numbering is shifted by one section (§ 16, § 17 ods. 1 and § 18 were evidently meant), but the text as published does not say so. § 19 ods. 2 and § 20 ods. 4 likewise refer to the requirements of § 17 where § 16 appears to be meant.
+
+**Practical consequence:** Operators of category B establishments cannot determine from the text what the graphic documentation must contain. A sanction for omitting a particular item could be contested as lacking a sufficiently clear legal duty; inspectors and courts would probably resolve it by systematic interpretation. An amendment of the decree would cure the defect.
+
+#### 125. 252/2023 Z. z.: § 17 ods. 3 (OTHER, formal)
+
+*Vyhláška Ministerstva životného prostredia Slovenskej republiky o odbornej spôsobilosti v ochrane ovzdušia, podrobnostiach odborných posudkov a výkone kontroly malých spaľovacích zariadení na tuhé palivo a kvapalné palivo*  
+Areas: environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2023/252/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
+
+> Kontroly malých spaľovacích zariadení spaľujúcich tuhé palivo a kvapalné palivo upraví metodický pokyn, ktorý vydá ministerstvo.
+
+**Closest delegation:** § 62 písm. o) zákona č. 146/2023 Z. z.: „Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví … o) podrobnosti o výkone kontroly malých spaľovacích zariadení na tuhé palivo a kvapalné palivo“
+
+**Analysis:** The statute requires the details of the inspections to be laid down in a generally binding legal regulation. Instead of doing so, the decree says the inspections will be governed by a methodological instruction of the Ministry. Apart from a cross-reference to § 51 ods. 4 of the Act (§ 17 ods. 1) and an optional sampling rule (§ 17 ods. 2), the delegated subject is left to an act that is not a legal regulation under Art. 123 of the Constitution, is not published in the Collection of Laws and can be changed at will. This is an impermissible onward transfer of the delegated rule-making power. It is not a lack of power to issue the decree, and the instruction cannot itself bind owners of the devices.
+
+**Practical consequence:** Owners of small combustion devices and inspectors could not be bound by duties or procedures found only in the instruction (Art. 13 of the Constitution). A person facing adverse consequences from an inspection carried out under the instruction could object in administrative proceedings or before an administrative court, which could disregard the instruction or refer § 17 ods. 3 under Art. 144(2). The likely result is that the instruction is treated as internal guidance only.
+
 ### Stavebníctvo a regionálny rozvoj (construction and regional development)
 
-#### 73. 60/2025 Z. z.: § 8 až § 22 (obsah záväzných stanovísk, záväzných vyjadrení, doložiek súladu, overovacích doložiek, rozhodnutí a kolaudačných osvedčení) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 126. 60/2025 Z. z.: § 8 až § 22 (obsah záväzných stanovísk, záväzných vyjadrení, doložiek súladu, overovacích doložiek, rozhodnutí a kolaudačných osvedčení) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre územné plánovanie a výstavbu Slovenskej republiky o štruktúre a prevádzke informačného systému územného plánovania a výstavby, o obsahu podaní a obsahu a rozsahu dokumentácie stavby*  
 Areas: construction_regional  
@@ -1678,7 +2728,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether the 15-day notification duty in § 16 písm. j) and § 17 písm. e) and the network operator's duty to give reasons in § 10 are imposed by the statute itself.
 - [ ] Check for a delegation elsewhere in act 25/2025 or a later amendment (outside § 83) and the decree's explanatory report.
 
-#### 74. 119/1993 Z. z.: § 2 ods. 3 and § 3 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 127. 119/1993 Z. z.: § 2 ods. 3 and § 3 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva financií Slovenskej republiky o niektorých opatreniach na dofinancovanie družstevnej a individuálnej bytovej výstavby*  
 Areas: construction_regional  
@@ -1701,7 +2751,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Confirm when Act 567/1992 was repealed (the finding says end of 1995, the supplied data marks the provision as still existing).
 - [ ] Check whether Decree 119/1993 has been expressly repealed or is only listed as in force.
 
-#### 75. 69/2024 Z. z.: § 15 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 128. 69/2024 Z. z.: § 15 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre územné plánovanie a výstavbu Slovenskej republiky o územnotechnických požiadavkách na výstavbu*  
 Areas: construction_regional, goods_consumer  
@@ -1724,7 +2774,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the explanatory report to the decree and whether an earlier decree or statute contained the same rule.
 - [ ] Check how act 25/2025 (Stavebný zákon) affects the application of § 15 ods. 2.
 
-#### 76. 453/2000 Z. z.: § 28 (Dokumentácia vedenia stavby – stavebný denník) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 129. 453/2000 Z. z.: § 28 (Dokumentácia vedenia stavby – stavebný denník) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia stavebného zákona*  
 Areas: construction_regional, environment  
@@ -1746,7 +2796,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether another provision of Act 50/1976 not listed (for example on documentation presented at occupancy proceedings) covers the log.
 - [ ] Confirm the current status of Decree 453/2000 after the replacement of Act 50/1976.
 
-#### 77. 327/2022 Z. z.: § 3 ods. 4 (OTHER, formal)
+#### 130. 327/2022 Z. z.: § 3 ods. 4 (OTHER, formal)
 
 *Nariadenie vlády Slovenskej republiky o niektorých opatreniach v súvislosti so štátnou podporou nájomného bývania*  
 Areas: construction_regional  
@@ -1771,7 +2821,394 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 ### Školstvo a veda (education and research)
 
-#### 78. 323/2008 Z. z.: whole decree, in particular § 1–8, § 14 and § 15 (organisation of the educational process, re-education programmes, forms and methods, groups) (BASIS_LATER_REPEALED, formal)
+#### 131. 224/2022 Z. z.: § 32 ods. 1 (social scholarship during school holidays) (CONTRA_LEGEM, material)
+
+*Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o strednej škole*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2022/224/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: CONFIRMED**
+
+> Sociálne štipendium sa poskytuje v období školského vyučovania a v období školských prázdnin mesačne vo výške
+
+**Closest delegation:** § 149 ods. 10 zákona č. 245/2008 Z. z.: „Podrobnosti o náležitostiach žiadosti, kritériách na priznanie štipendia, druhoch štipendií, výške štipendia a kritériách na poskytnutie nepeňažného plnenia“
+
+**Analysis:** § 149 ods. 2 of the act, supplied with the delegation, states: 'Štipendium sa poskytuje od začiatku školského roka na príslušný školský rok v období školského vyučovania.' The decree extends the monthly social scholarship also to the period of school holidays. The delegation covers the amount and criteria, not the period for which the scholarship is paid. The contrast with § 32 ods. 3, where the extraordinary scholarship is limited to the teaching period, shows that the extension is deliberate. A possible counter-reading is that the words refer only to holidays falling within the teaching period, but the text of the decree distinguishes the two periods without that limitation.
+
+**Practical consequence:** The decree is not void automatically. Because it favours recipients, a challenge is unlikely; it could surface in financial control of state-budget spending or in a dispute on recovery or non-payment, where a court could refer the question under Art. 144(2). Recipients who received holiday payments under the published decree would have a good-faith argument against recovery.
+
+**Strongest defence (verifier):** One could argue that § 149 ods. 2 only fixes when entitlement starts and runs ('od začiatku školského roka na príslušný školský rok') and does not forbid payment in holidays, which belong to the same school year, and that § 149 ods. 10 lets the ministry set the amount of the scholarship. The first reading gives no effect to the express words 'v období školského vyučovania', which the statute distinguishes from holidays, and the delegation on amount and criteria does not cover the period of payment. The decree itself keeps the two periods apart and limits the extraordinary scholarship in § 32 ods. 3 to the teaching period.
+
+**Human checks before publication:**
+- [ ] Wording of § 149 ods. 2 of Act 245/2008 as in force on 1.7.2022 and later (the supplied version is that of 1.6.2022); an amendment adding school holidays would remove the gap.
+- [ ] Whether another statute (e.g. on school financing) provides for social scholarships during holidays.
+- [ ] Explanatory report to the decree and the practice under the predecessor decree 65/2015.
+
+#### 132. 231/2009 Z. z.: § 3 ods. 10, first sentence (CONTRA_LEGEM, material)
+
+*Vyhláška Ministerstva školstva Slovenskej republiky o podrobnostiach o organizácii školského roka na základných školách, na stredných školách, na základných umeleckých školách, na praktických školách, na odborných učilištiach a na jazykových školách*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2009/231/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: CONFIRMED**
+
+> Poskytnúť voľno podľa § 150 ods. 5 zákona možno z organizačných dôvodov alebo prevádzkových dôvodov len so súhlasom orgánu miestnej štátnej správy v školstve.
+
+**Closest delegation:** § 150 ods. 6 zákona č. 245/2008 Z. z.: „V období školského vyučovania môže riaditeľ školy poskytnúť žiakom zo závažných dôvodov, najmä organizačných a prevádzkových, najviac päť dní voľna. (§ 150 ods. 5)“
+
+**Analysis:** The statute gives the head teacher the power to grant up to five days off for serious reasons, naming organisational and operational reasons expressly, with no approval requirement. The decree makes exactly those cases conditional on the consent of the local state school administration, transferring the final say to another body and narrowing a statutory competence.
+
+**Practical consequence:** A director or founder refused consent could argue that the statute requires none; a court could decline to apply the decree sentence or refer it under Art. 144(2). The sentence is not void automatically and disputes are likely to stay within school administration.
+
+**Strongest defence (verifier):** The consent requirement can be presented as a procedural detail of the organisation of the school year that ensures the statutory condition of serious reasons is met, with the local state school administration supervising. The defence does not hold well: § 150 ods. 5 gives the decision to the school director, names organisational and operational reasons expressly and requires no approval; § 150 ods. 6 delegates only holiday dates and details of the school year, not a veto over a statutory competence of the director.
+
+**Human checks before publication:**
+- [ ] Check whether § 150 ods. 5 of Act 245/2008 was later amended to require consent or whether another statute (e.g. Act 596/2003) does so.
+- [ ] Check when the first sentence of § 3 ods. 10 took effect.
+
+#### 133. 424/2015 Z. z.: § 4 ods. 3, second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o ďalšom vzdelávaní a preskúšaní mediátorov*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2015/424/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: CONFIRMED**
+
+> Náklady preskúšania znáša mediátor.
+
+**Closest delegation:** § 10a ods. 5 zákona č. 420/2004 Z. z.: „Podrobnosti o ďalšom vzdelávaní a o preskúšaní mediátora ministerstvom upraví všeobecne záväzný právny predpis“
+
+**Analysis:** The decree puts the costs of the re-examination on the mediator. § 10a of the act obliges the mediator to attend an ordered re-examination and provides for removal from the register on failure to sit or pass it, but says nothing about costs. 'Podrobnosti o preskúšaní' covers how the examination is conducted, not a new pecuniary duty, which needs a statutory basis (Art. 13 ods. 1 písm. a) of the Constitution; Art. 59 ods. 2 for levies). The decree also sets neither an amount nor a method of determining it.
+
+**Practical consequence:** A mediator asked to pay the Ministry's examination costs could refuse or reclaim them, and a court could decline to apply the sentence or refer it under Art. 144(2). With no amount or mechanism in the decree, enforcement is unlikely and the practical effect is small; the sentence is not void automatically.
+
+**Strongest defence (verifier):** § 10a ods. 4 itself obliges the mediator to sit an ordered re-examination, which follows from the mediator's own failure to attend a seminar, and 'podrobnosti o preskúšaní' (§ 10a ods. 5) can be said to include who bears its costs. The sentence could also be read as covering only the participant's own expenses (travel, lost time), which everyone bears anyway, especially as the decree sets no amount, payee or method of payment. This does not carry the natural meaning of 'náklady preskúšania', which are the costs of the examination itself; § 10a, supplied in full, says nothing about costs or a fee, and a power to regulate details does not include creating a pecuniary duty.
+
+**Human checks before publication:**
+- [ ] Check Act 145/1995 on administrative fees and the whole of Act 420/2004 (version of 2016-01-01 and current) for any fee or cost rule covering re-examination.
+- [ ] Check whether the Ministry actually charges mediators anything for re-examination and on what basis.
+- [ ] Check the explanatory memorandum for whether only the mediator's own expenses were meant.
+
+#### 134. 201/2026 Z. z.: § 3 ods. 1 až 5 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú druhy záchranných činností a odborných činností*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2026/201/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Vstupný test a špecializovanú prípravu na získanie odbornej spôsobilosti na záchrannú činnosť na zaistených trasách je možné vykonať až po získaní odbornej spôsobilosti podľa § 1 ods. 1 písm. e) alebo písm. g).
+
+**Closest delegation:** § 12 ods. 16 zákona č. 544/2002 Z. z.: „Druhy záchranných činností a odborných činností, obsah a rozsah vstupného testu, špecializovanej prípravy, skúšky, školenia a preskúšania ustanoví všeobecne záväzný právny predpis“
+
+**Analysis:** These paragraphs make admission to the entrance test and specialised training for five kinds of rescue activity conditional on already holding another qualification. The act itself lists how competence is acquired (§ 12 ods. 2) and what an application must contain and attach (§ 12 ods. 4: health fitness and a first aid course). The delegation covers the kinds of activities and the content and scope of tests, training and examinations, not additional entry conditions. The counter-argument is that the ministry may grade the kinds of activity and that the order of training is part of its scope.
+
+**Practical consequence:** No automatic nullity. An applicant refused the entrance test for lack of a prior qualification could challenge the refusal and argue the decree adds an admission condition; a court could disregard it or refer it to the Constitutional Court (Art. 144(2)). The outcome is uncertain given the safety-related grading of the specialisations.
+
+**Strongest defence (verifier):** § 12 ods. 16 lets the ministry determine the kinds of rescue activities and the content and scope of the entrance test and specialised training. Defining kinds that build on one another, some including others (§ 3 ods. 6 and 7), is part of that structure: advanced training, for example helicopter rope technique or avalanche rescue, presupposes the skills of a basic qualification, so the prerequisite describes where the training starts and protects life and safety. Against this, § 12 ods. 2 and 4 set out how competence is acquired and what an applicant must attach, and nothing there or in ods. 16 mentions a prior qualification as a condition of admission.
+
+**Human checks before publication:**
+- [ ] Read § 2a of zákon č. 544/2002 (not supplied) on who performs which rescue activities and whether it presupposes graded qualifications.
+- [ ] Check whether any other provision of the Act allows entry conditions for specialised training, and how repealed decree č. 23/2006 handled prerequisites.
+
+#### 135. 201/2026 Z. z.: § 4 ods. 2 (NO_STATUTORY_BASIS, material)
+
+*Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú druhy záchranných činností a odborných činností*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2026/201/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Podrobnosti o priebehu skúšky, preskúšania a hodnotení žiadateľa o získanie odbornej spôsobilosti ustanovuje skúšobný poriadok Horskej záchrannej služby.
+
+**Closest delegation:** § 12 ods. 16 zákona č. 544/2002 Z. z.: „obsah a rozsah vstupného testu, špecializovanej prípravy, skúšky, školenia a preskúšania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo“
+
+**Analysis:** The decree passes rule-making on the course of the examination and the assessment of applicants to an internal examination order of the Mountain Rescue Service. The act gives the Service no such power and gives the ministry no power to sub-delegate. The order would apply to persons outside the Service whose competence, and so their access to the activity, depends on the outcome.
+
+**Practical consequence:** No automatic nullity; the pass rule in § 4 ods. 1 stands. The examination order cannot by itself impose binding conditions on outside applicants; a failed applicant could contest a result that rests on a rule found only in the order, and a court could disregard that rule.
+
+**Strongest defence (verifier):** The decree itself fixes what decides the applicant's rights: the split into theoretical and practical parts, the two grades and the rule that both must be passed (§ 4 ods. 1), and the content and scope are in the annexes. The examination order then covers only the organisation of the commission's work, which the Service, whose director appoints the commission under § 12 ods. 2 and 9, can regulate as the body running the examination. Against this, § 4 ods. 2 expressly leaves 'hodnotení žiadateľa' to an internal order with no statutory basis, and applicants outside the Service are affected.
+
+**Human checks before publication:**
+- [ ] Obtain the skúšobný poriadok and check whether it sets assessment criteria, deadlines, exclusion grounds or other conditions affecting applicants.
+- [ ] Check whether any provision of zákon č. 544/2002 (e.g. on the status or internal rules of the Service or the examination commission) provides for an examination order.
+
+#### 136. 224/2022 Z. z.: § 30 ods. 2 písm. c) (further criteria set by the school) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o strednej škole*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2022/224/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> ďalšie kritériá určené strednou školou
+
+**Closest delegation:** § 149 ods. 10 zákona č. 245/2008 Z. z.: „Podrobnosti o náležitostiach žiadosti, kritériách na priznanie štipendia, druhoch štipendií, výške štipendia a kritériách na poskytnutie nepeňažného plnenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo školstva.“
+
+**Analysis:** The act entrusts the setting of scholarship criteria to the ministry's generally binding regulation. The decree passes part of that power on to each secondary school, without any limit on the content of the additional criteria and without authorisation to sub-delegate.
+
+**Practical consequence:** A refused pupil could argue that a school-made criterion is unlawful or discriminatory and ask a court to refer or disregard the clause; the national criteria in § 30 ods. 2 písm. a) and b) would remain. Effect is limited by the discretionary, donation-funded character of the scholarship.
+
+**Strongest defence (verifier):** The decree itself sets the binding criteria of § 30 ods. 2 písm. a) and b); letter c) only lets the school say how it will choose among pupils who already meet them. The extraordinary scholarship is discretionary (§ 149 ods. 1 'možno poskytnúť', the director decides under ods. 6) and paid from donations to that school, so school criteria structure the director's discretion rather than exercise normative power. The clause nevertheless places no limit on the content of the added criteria, while ods. 10 gives the setting of criteria to the ministry's regulation.
+
+**Human checks before publication:**
+- [ ] Whether Act 245/2008, Act 596/2003 or other statute gives directors power to set scholarship conditions.
+- [ ] Whether proceedings on scholarships are reviewable and whether schools publish their additional criteria.
+
+#### 137. 231/2009 Z. z.: § 3 ods. 8 (with § 3 ods. 9) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva školstva Slovenskej republiky o podrobnostiach o organizácii školského roka na základných školách, na stredných školách, na základných umeleckých školách, na praktických školách, na odborných učilištiach a na jazykových školách*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2009/231/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> môže minister školstva Slovenskej republiky mimoriadne prerušiť alebo zmeniť obdobie vyučovania v školách a prevádzku školských zariadení na nevyhnutný čas
+
+**Closest delegation:** § 150 ods. 6 zákona č. 245/2008 Z. z.: „termíny školských prázdnin v období školského vyučovania a ďalšie podrobnosti o organizácii školského roka“
+
+**Analysis:** The provision does not regulate a detail of the school year; it creates a new discretionary power of the minister to suspend or alter teaching and the operation of school facilities in emergencies. Under Art. 2 ods. 2 of the Constitution a state organ's powers must be laid down by statute, and a power to interrupt education (Art. 42) cannot be created by a decree issued under a 'details' clause. The supplied version of § 150 contains no such power. The reference to pandemics suggests the text was amended later; whether the act has since been amended to give the minister this power could not be checked.
+
+**Practical consequence:** If no statute in force gives the minister this power, a closure ordered solely under § 3 ods. 8 could be challenged and the provision referred to the Constitutional Court; it is not void automatically. Measures under public-health or crisis legislation have their own basis.
+
+**Strongest defence (verifier):** § 150 ods. 6 delegates 'ďalšie podrobnosti o organizácii školského roka', which can include how the teaching period is changed when teaching is physically impossible or dangerous; the ministry is the central body for schools and the wording referring to epidemics and pandemics points to a later amendment of the decree that may have accompanied an amendment of the school act not supplied here. Doubt about the defence is serious: the supplied version of § 150 gives the minister no power to interrupt teaching or the operation of school facilities, and a details clause does not readily create a new discretionary power (Art. 2 ods. 2 of the Constitution).
+
+**Human checks before publication:**
+- [ ] Establish when the pandemic wording was inserted into § 3 ods. 8 and on what statutory basis.
+- [ ] Check amendments to Act 245/2008 (in particular from 2020 onwards) for an express power of the minister to interrupt or change teaching.
+- [ ] Check powers under Act 355/2007, Act 42/1994 and crisis legislation.
+
+#### 138. 231/2009 Z. z.: § 2 ods. 2, second sentence (CONTRA_LEGEM, material)
+
+*Vyhláška Ministerstva školstva Slovenskej republiky o podrobnostiach o organizácii školského roka na základných školách, na stredných školách, na základných umeleckých školách, na praktických školách, na odborných učilištiach a na jazykových školách*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2009/231/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Ak 30. jún pripadne na sobotu, nedeľu alebo pondelok, vyučovanie sa končí už v predchádzajúci piatok.
+
+**Closest delegation:** § 150 ods. 6 zákona č. 245/2008 Z. z.: „Obdobie školského vyučovania sa končí 30. júna príslušného kalendárneho roka (§ 150 ods. 3)“
+
+**Analysis:** The statute fixes the end of the teaching period at 30 June. For a weekend the decree only reflects that there is no teaching, but where 30 June is a Monday, a working day, it ends teaching on 27 June and so moves the statutory date. A 'details' delegation cannot amend it. Related early-ending rules in § 2 ods. 3 and 4 are tied to compulsory vocational practice and were not treated as a separate finding.
+
+**Practical consequence:** The effect is at most one teaching day in some years; litigation is very unlikely.
+
+**Strongest defence (verifier):** § 150 ods. 6 lets the ministry set holiday dates within the teaching period and further details of the school year, so the shortened end can be read as a day off adjacent to the weekend, and § 150 ods. 5 shows the statute tolerates days without teaching. For a 30 June falling on a weekend the rule only reflects reality. Doubt remains because for a Monday the decree says teaching ends on the preceding Friday, while § 150 ods. 3 fixes its end on 30 June, and the day is not designated as a holiday.
+
+**Human checks before publication:**
+- [ ] Check whether § 150 ods. 3 of Act 245/2008 was amended to allow an earlier end of teaching.
+- [ ] Check the current wording of § 2 ods. 2 of the decree.
+
+#### 139. 321/2008 Z. z.: § 7 ods. 5 (related: § 7 ods. 7) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva školstva Slovenskej republiky o jazykovej škole*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2008/321/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Základnú štátnu jazykovú skúšku možno vykonať po dovŕšení sedemnásteho roku veku; ostatné druhy skúšok po dovŕšení osemnásteho roku veku.
+
+**Closest delegation:** § 53 ods. 11 zákona č. 245/2008 Z. z.: „spôsob hodnotenia študijných výsledkov a stupne náročnosti štátnych jazykových skúšok, organizáciu a postup získania oprávnenia vykonávať štátne jazykové skúšky“
+
+**Analysis:** The decree bars persons under 17 or 18 from sitting a state language examination, subject only to a director's discretionary exception. § 53 ods. 3 of the act opens the examination also to candidates who never attended a language school and sets no age condition, and the delegation covers difficulty levels, assessment and organisation, not who may be a candidate. § 7 ods. 7 similarly makes the special examination depend in principle on a university philology qualification. A minimum age is a condition of access, not a level of difficulty. The counter-argument is that eligibility is part of the organisation of the examinations.
+
+**Practical consequence:** A younger candidate refused registration could challenge the refusal and a court could refer the question; the age limit would not lapse automatically. The director's exception makes a dispute unlikely.
+
+**Strongest defence (verifier):** The state language examination is one way of completing a language school programme (§ 53 ods. 3), so conditions for sitting it fall under the delegation on the organisation of education in language schools, and the minimum age can be tied to the difficulty level of the examination (B2 to C2, roughly upper secondary attainment), which § 53 ods. 11 expressly delegates. The age limit is softened by the director's exception for two of the examination types. Doubt remains: the words 'organizáciu a postup' in § 53 ods. 11 grammatically attach to obtaining the authorisation, § 53 ods. 3 opens the examination also to persons who did not study at the school, and an age bar is a condition of access rather than a difficulty level.
+
+**Human checks before publication:**
+- [ ] Check the original statute and explanatory report for any age or eligibility condition for state language examinations.
+- [ ] Check whether the predecessor rules contained the same age limits and on what basis.
+- [ ] Check later amendments of § 53 of Act 245/2008 and of § 7 of the decree.
+
+#### 140. 321/2008 Z. z.: § 8 ods. 6 and ods. 7 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva školstva Slovenskej republiky o jazykovej škole*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2008/321/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> jazyková škola na požiadanie vráti úhradu zníženú o päť percent, ktoré predstavujú náklady spojené s registráciou uchádzača o vykonanie skúšky. [...] Ak uchádzač nepríde včas na skúšku a neospravedlní sa do troch dní od dátumu konania skúšky, jazyková škola mu úhradu za vykonanie štátnej jazykovej skúšky nevráti.
+
+**Closest delegation:** § 53 ods. 11 zákona č. 245/2008 Z. z.: „organizáciu a postup získania oprávnenia vykonávať štátne jazykové skúšky“
+
+**Analysis:** These rules decide who keeps money paid for the examination: a 5 % deduction on cancellation and forfeiture for unexcused absence. The act (§ 53 ods. 10) only says the examination is taken for payment whose amount the director sets; it regulates refunds for course tuition (§ 53 ods. 8 and 9) itself but delegates nothing on refunds or forfeiture of examination fees. Property consequences of this kind are not a matter of the method of organising or assessing examinations.
+
+**Practical consequence:** A candidate refused a refund could claim it before a court, which may refer the question or decline to apply the decree rule. The sums are small and only the 5 % deduction and the forfeiture conditions are really exposed.
+
+**Strongest defence (verifier):** The examination is a paid service under § 53 ods. 10, and rules on registration, cancellation, missed dates and substitute dates are part of organising it. § 8 ods. 6 gives the candidate a refund the statute does not provide, and non-refund after an unexcused absence in § 8 ods. 7 only states what would follow from the payment having been made for a date that was offered and not used; the excused candidate gets a free substitute date. Doubt remains because § 53 ods. 11 names no payment or refund matter, while the statute itself regulates refunds only for tuition (§ 53 ods. 8 and 9).
+
+**Human checks before publication:**
+- [ ] Check how Slovak law characterises the examination fee relationship (private-law or administrative) and whether general rules on refunds would apply.
+- [ ] Check whether Act 596/2003 or another statute regulates school payments and refunds.
+
+#### 141. 110/2016 Z. z.: § 5 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o odbornej príprave na nadobudnutie odbornej spôsobilosti v športe*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2016/110/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Ak ide o odbornú spôsobilosť na výkon špecializovanej činnosti v oblasti telesnej kultúry v kategórii tréner nadobudnutú podľa predpisov účinných do 31. augusta 2008, považuje sa a) diplomovaný tréner za trénera V. kvalifikačného stupňa,
+
+**Closest delegation:** § 100 ods. 1 písm. f) zákona č. 440/2015 Z. z.: „rozsah vzdelávania, vedomosti, schopnosti a zručnosti, ktoré sa vyžadujú na nadobudnutie odbornej spôsobilosti na výkon odbornej činnosti tréner podľa jednotlivých kvalifikačných stupňov“
+
+**Analysis:** The provision does not say what education or skills are needed to acquire competence. It converts qualifications already acquired under earlier rules into the new coach qualification levels, for all purposes. This decides which persons hold a statutory qualification level and is a transitional rule that would ordinarily belong in the act. Letters f) to h) do not cover recognition or conversion of earlier qualifications. It would be harmless only if the act's transitional provisions, which were not supplied, contain the same equivalence or authorise it.
+
+**Practical consequence:** Only if the equivalence is applied outside the decree's training context (for example to decide who may work as a coach at a given level) could a coach mapped to a lower level ask a court to disapply it or refer it (Art. 144(2)). The likely first response would be to read it as limited to the decree or to rely on the Act's own transitional rule.
+
+**Strongest defence (verifier):** § 5 ods. 4 can be read within the decree's own subject: the decree makes a given coach level a condition for further training (Annex 1: level II and III require the previous level) and for providing training (§ 3 ods. 3 and 4), so it must say which older qualifications count as those levels. That is an element of the requirements under § 100 ods. 1 písm. f) and of the competence of training providers under písm. h). The transitional provisions of Act 440/2015 were not supplied; they may preserve earlier qualifications and leave only the matching of names to levels. Against this, the wording 'považuje sa' is not expressly limited to the purposes of the decree.
+
+**Human checks before publication:**
+- [ ] Read the transitional provisions of Act 440/2015 on qualifications acquired before 2016 (version of 2016-03-01) and compare them with § 5 ods. 4.
+- [ ] Check later amendments of § 100 ods. 1: the supplied data says the cited provision no longer exists in the current version, so check whether the letters were renumbered and whether the decree still has a basis.
+- [ ] Check whether sports federations or the register of persons in sport apply § 5 ods. 4 outside training admission.
+
+#### 142. 205/2026 Z. z.: § 14 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva školstva, výskumu, vývoja a mládeže Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia vysokoškolského zákona*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2026/205/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Do registra študijných programov nemožno zapísať údaje o študijnom programe, ktorý bol schválený orgánom vysokej školy viac ako 120 dní pred doručením žiadosti ministerstvu.
+
+**Closest delegation:** § 144 písm. b) bod 2 zákona č. 300/2025 Z. z.: „podrobnosti o ... údajoch, ktoré sa zapisujú do registra ... študijných programov, ich štruktúre, forme, spôsobe zapisovania a lehote na ich zápis a aktualizáciu“
+
+**Analysis:** The delegation covers which data are entered, their structure and form, how they are entered and the time limit for entry and updating. § 14(3) instead lays down a substantive bar: a programme approved more than 120 days before the request reaches the ministry may not be registered at all. This is a preclusive condition on the university's ability to have an approved programme registered, not a detail of the manner of entry. The counter-argument is that it is a 'lehota na zápis'; in addition § 135 of the act, which was not supplied, may itself contain the limit.
+
+**Practical consequence:** No automatic nullity. A university refused registration because the approval was older than 120 days could challenge the refusal and argue the decree adds a preclusive condition; a court could disregard it or refer it to the Constitutional Court (Art. 144(2)). The practical harm is limited because the programme can normally be approved again.
+
+**Strongest defence (verifier):** § 144 písm. b) bod 2 expressly covers the manner of entry and the 'lehota na ich zápis a aktualizáciu'. A rule that a registration request must reach the ministry within 120 days of the programme's approval can be read as that time limit, keeping the register current and preventing late entry of outdated programmes; the university can cure it by approving the programme again. Entry of a new programme is also governed by § 135 ods. 5 of the Act (cited in § 14 ods. 2, not supplied), which may itself contain or presuppose the limit. Against this, the wording is a bar ('nemožno zapísať') with legal effect on the university, which goes further than a procedural detail.
+
+**Human checks before publication:**
+- [ ] Read § 135 (especially ods. 5) of zákon č. 300/2025 for a 120-day limit or a rule on when a new programme must be submitted for registration.
+- [ ] Check the other provisions of the Act on the register of study programmes and any transitional rule, and whether the previous legislation had the same limit in statute or decree.
+
+#### 143. 223/2022 Z. z.: § 6 ods. 6 (the accident insurance requirement) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o základnej škole*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2022/223/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Na účasť žiaka na športovom výcviku sa vyžaduje poistenie úrazu a potvrdenie všeobecného lekára pre deti a dorast o zdravotnej spôsobilosti absolvovať športový výcvik.
+
+**Closest delegation:** § 30 ods. 7 zákona č. 245/2008 Z. z.: „organizáciu a zabezpečovanie výchovno-vzdelávacej činnosti v základnej škole vrátane integrácie žiakov so špeciálnymi výchovno-vzdelávacími potrebami a mimo nej, pravidlá hodnotenia a klasifikáciu a pravidlá o bezpečnosti a ochrane zdravia žiakov“
+
+**Analysis:** The medical fitness certificate is a health and safety rule. Accident insurance is different: it protects nobody's safety or health but requires a private contract, and in practice a payment, as a condition for a pupil to take part in a sports course that is part of the educational process. § 30 ods. 6 of the act, as supplied, makes such activities depend only on the informed consent of the legal representative. A court could still read the requirement as part of the 'zabezpečovanie' of educational activity, so the point is arguable.
+
+**Practical consequence:** The condition stays applicable unless the Constitutional Court finds otherwise (Art. 125(1)(b), on an Art. 130 petition or an Art. 144(2) referral). The realistic effect of a successful challenge is limited to the insurance requirement in § 6 ods. 6; the medical certificate would remain.
+
+**Strongest defence (verifier):** § 30 ods. 7 of Act 245/2008 covers 'organizáciu a zabezpečovanie výchovno-vzdelávacej činnosti' and 'pravidlá o bezpečnosti a ochrane zdravia žiakov'. A sports course is a higher-risk activity, and requiring accident cover sits alongside the medical certificate as part of how the activity is organised and pupils are protected against the consequences of injury. Participation is voluntary (informed consent under § 30 ods. 6) and substitute teaching is provided, so no free-standing duty is imposed. The weak point is that insurance secures compensation rather than safety and requires a private contract, usually paid for.
+
+**Human checks before publication:**
+- [ ] Other provisions of Act 245/2008 and Act 596/2003 on free education, pupil safety and costs of school activities (not supplied).
+- [ ] Whether the predecessor decree 320/2008 contained the same requirement and whether it was ever questioned (e.g. by the Public Defender of Rights or a prosecutor).
+- [ ] Whether schools or founders in practice pay the insurance, or parents do.
+
+#### 144. 224/2022 Z. z.: § 31 ods. 8 and § 33 ods. 2 (sources of funding) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o strednej škole*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2022/224/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Sociálne štipendium sa poskytuje z finančných prostriedkov zo štátneho rozpočtu. Mimoriadne štipendium sa poskytuje z finančných prostriedkov z darov poskytnutých strednej škole.
+
+**Closest delegation:** § 149 ods. 10 zákona č. 245/2008 Z. z.: „Podrobnosti o náležitostiach žiadosti, kritériách na priznanie štipendia, druhoch štipendií, výške štipendia a kritériách na poskytnutie nepeňažného plnenia“
+
+**Analysis:** The delegation does not include the financing of scholarships or benefits. The decree decides that social scholarships are a charge on the state budget and that extraordinary scholarships and non-cash benefits may be paid only from donations. A statute on school financing, not supplied, may provide for part of this, at least for the state-budget funding.
+
+**Practical consequence:** At most the donations-only limit could be disregarded or challenged by an entitled applicant under Art. 130; it would most likely matter only in financial control of a school or founder using other resources. No automatic invalidity.
+
+**Strongest defence (verifier):** Stating where each type of scholarship is paid from is part of defining the 'druhy štipendií' under § 149 ods. 10, and funding of social scholarships from the state budget very likely has a basis in school-financing and budgetary legislation that was not supplied. For extraordinary scholarships and non-cash benefits the statute gives no public funding title, so the decree may only record that donations are the available source. The wording can still be read as excluding other own resources, for which the supplied delegation gives nothing.
+
+**Human checks before publication:**
+- [ ] Act 597/2003 on financing of schools and Act 523/2004 on budgetary rules: funding of school scholarships and permitted sources.
+- [ ] Whether any statute allows founders to fund extraordinary scholarships or benefits from own resources.
+
+#### 145. 228/2018 Z. z.: § 5 ods. 11 and § 14 ods. 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa vykonáva zákon č. 382/2004 Z. z. o znalcoch, tlmočníkoch a prekladateľoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2018/228/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Proti výsledku overenia odbornej spôsobilosti nie je prípustné podať opravný prostriedok.
+
+**Closest delegation:** § 33 písm. b) zákona č. 382/2004 Z. z.: „o rozsahu, forme a termíne výkonu odbornej skúšky a overenia odbornej spôsobilosti“
+
+**Analysis:** The delegation covers the scope, form and date of the professional exam and of competence verification. Excluding any remedy against their results (§ 5 ods. 11 for the exam: 'Proti výsledku odbornej skúšky nie je prípustné podať opravný prostriedok'; § 14 ods. 6 for verification) is a rule on the legal protection of the person concerned, not a matter of scope, form or date. Art. 46 of the Constitution reserves the conditions of judicial and other legal protection to statute. The finding falls if the act itself excludes these remedies; the relevant sections were not supplied.
+
+**Practical consequence:** An affected applicant or registered expert can still seek judicial review where the result affects their rights or leads to a decision (refusal of registration or removal); the court would examine the assessment within that review and need not give effect to the decree's clause. The practical loss caused by the clause is mainly an internal administrative remedy that no supplied statute confers.
+
+**Strongest defence (verifier):** The clauses do not exclude judicial protection. They only state that there is no administrative appeal against an examination or verification result, which is an assessment of knowledge rather than an individual administrative decision; no statute supplied grants such an appeal, so the sentences describe the legal position. They can also be seen as part of the 'forma' of the examination and verification under § 33 písm. b). Act 382/2004 itself was not supplied beyond § 7 ods. 3 and § 33 and may exclude the general administrative procedure or remedies. Against this, a negative verification result can carry consequences for registration, and a decree may not rule on legal protection.
+
+**Human checks before publication:**
+- [ ] Read the sections of Act 382/2004 (version of 2018-08-01) on the professional exam, competence verification and the application of the Administrative Procedure Act, for any exclusion of remedies.
+- [ ] Check what consequence the Act attaches to a failed verification (for example removal from the list) and what remedy lies against that decision.
+- [ ] Check administrative case law on reviewability of examination results of experts, interpreters and translators.
+
+#### 146. 228/2018 Z. z.: § 12 ods. 8 (with § 14 ods. 3 písm. b)) and § 5 ods. 4 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa vykonáva zákon č. 382/2004 Z. z. o znalcoch, tlmočníkoch a prekladateľoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2018/228/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Overovaná osoba uhrádza paušálnu náhradu nákladov overenia odbornej spôsobilosti vo výške navrhnutej poverenou osobou a schválenej ministerstvom
+
+**Closest delegation:** § 33 písm. b) zákona č. 382/2004 Z. z.: „o rozsahu, forme a termíne výkonu odbornej skúšky a overenia odbornej spôsobilosti“
+
+**Analysis:** The decree imposes a duty to pay the costs of a compulsory competence verification and makes non-payment in itself a failed result (§ 14 ods. 3 písm. b)). § 5 ods. 4 likewise bars an exam applicant who has not paid the costs set by the organiser. None of the cited delegations authorises the imposition of a payment duty or the determination of its amount (Art. 13 ods. 1 písm. a) of the Constitution). The finding falls if the act itself puts these costs on the person concerned; the relevant sections were not supplied.
+
+**Practical consequence:** If the Act contains no cost rule, a person rated 'nevyhovel' solely for non-payment (§ 14 ods. 3 písm. b)) or barred from the exam could contest this in administrative court, which could decline to apply the provision or refer it under Art. 144(2). If the Act imposes the costs, only the determination of the amount and the deemed failure remain to be checked.
+
+**Strongest defence (verifier):** The charges are reimbursements of actual costs of an examination or verification, limited in § 12 ods. 8 to expected purposefully spent costs and approved by the Ministry. Act 382/2004 regulates both the exam and verification of competence and, in sections not supplied, very likely provides that the applicant or the verified person bears these costs, in which case the decree only sets out the procedure and the consequence of non-payment as part of the 'forma' of the exam and verification under § 33 písm. b). Without such a statutory rule the decree could not support the payment duty or the automatic 'nevyhovel' result, because § 33 písm. b) says nothing about costs.
+
+**Human checks before publication:**
+- [ ] Read Act 382/2004 (version of 2018-08-01) for any provision on who bears the costs of the professional exam and of competence verification and how the amount is set.
+- [ ] Check whether the Act treats non-payment as failure of verification or attaches sanctions to it.
+- [ ] Check Act 145/1995 on administrative fees for overlapping fees.
+
+#### 147. 30/2018 Z. z.: § 6 ods. 1 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o doplňujúcej skúške*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2018/30/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Ak sa žiadateľ na doplňujúcej skúške nezúčastnil, uznaná vzdelávacia inštitúcia mu na základe riadneho písomného ospravedlnenia vráti poplatok podľa § 18a ods. 10 zákona a všetky zaslané prílohy k žiadosti o vykonanie doplňujúcej skúšky.
+
+**Closest delegation:** § 62 písm. c) zákona č. 422/2015 Z. z.: „podrobnosti o obsahu, priebehu a hodnotení doplňujúcej skúšky, zložení skúšobnej komisie a opakovaní doplňujúcej skúšky“
+
+**Analysis:** The refund of the statutory examination fee is a financial claim between the applicant and the institution. It does not concern the content, course or grading of the examination, the board or repetition. The decree also conditions the refund on a 'riadne písomné ospravedlnenie', which links the applicant's property claim to a condition set by a decree. § 18a ods. 10, which the decree refers to, was not supplied; if the act itself provides for the same refund, this is only a restatement and there is no defect.
+
+**Practical consequence:** In a dispute over a refund, a court could decline to apply the condition of a written excuse, or the whole sentence, and decide under the Act and general rules; a referral under Art. 144(2) is possible but unlikely given the small amounts.
+
+**Strongest defence (verifier):** The decree refers to the fee 'podľa § 18a ods. 10 zákona', a provision that was not supplied and that may itself regulate refunds, in which case § 6 ods. 1 only restates it. Failing that, the consequences of non-attendance and the excuse required belong to the course ('priebeh') of the examination and to its repetition under § 62 písm. c). The rule favours the applicant: without it a fee for an examination not held would be recoverable at most on general grounds. Against this, a refund duty of the institution and a condition on the applicant's money claim are not on the face of the delegation.
+
+**Human checks before publication:**
+- [ ] Read § 18a ods. 10 of Act 422/2015 (version of 2018-02-15) for any rule on refunding the fee and on excusing absence.
+- [ ] If the Act is silent, check the explanatory memorandum of the decree for the basis of the refund rule.
+- [ ] Check whether the Act or the decree has since been amended.
+
+#### 148. 321/2008 Z. z.: § 6 ods. 6 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva školstva Slovenskej republiky o jazykovej škole*  
+Areas: education  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2008/321/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Osvedčenie vydáva na základe úspešne vykonanej skúšky za úhradu určenú riaditeľom jazykovej školy aj osobám, ktoré v jazykovej škole neštudujú.
+
+**Closest delegation:** § 53 ods. 11 zákona č. 245/2008 Z. z.: „spôsob hodnotenia študijných výsledkov a stupne náročnosti štátnych jazykových skúšok“
+
+**Analysis:** Besides the state language examinations, the decree creates a further examination and certificate on course levels and lets the director set a payment for it. The act provides for tuition, enrolment fees and payment for the state language examination (§ 53 ods. 5 to 10) but for no such charge, and the delegation does not mention payments. Art. 59(2) of the Constitution requires fees to be imposed by or on the basis of a statute. The counter-argument is that this is a voluntary service priced by the school, not a public fee.
+
+**Practical consequence:** A dispute over the charge is improbable because the service is voluntary; at most a court would refuse to apply the payment clause or refer it.
+
+**Strongest defence (verifier):** The certificate records the assessment of study results, which § 53 ods. 11 delegates, and the examination for non-students is a voluntary service whose price the school director sets, not a tax or fee within Art. 59 ods. 2 of the Constitution; nobody is obliged to use it. Doubt remains because the statute provides only for tuition, enrolment fees and payment for the state language examination, and the delegation does not mention this further examination or any payment.
+
+**Human checks before publication:**
+- [ ] Check whether language schools may charge for such services as supplementary activity under Act 596/2003 or the budgetary rules.
+- [ ] Check whether the examination in § 6 ods. 6 has any separate basis in Act 245/2008.
+
+#### 149. 323/2008 Z. z.: whole decree, in particular § 1–8, § 14 and § 15 (organisation of the educational process, re-education programmes, forms and methods, groups) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva školstva Slovenskej republiky o špeciálnych výchovných zariadeniach*  
 Areas: education  
@@ -1798,7 +3235,7 @@ In force: True · Lint score: 4 · Analyst confidence: medium · Harm potential:
 
 ### Justícia a trestné právo (courts and criminal law)
 
-#### 79. 31/1993 Z. z.: § 19 ods. 2 (with § 9 ods. 1 písm. b) and § 18 ods. 1 písm. b)) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 150. 31/1993 Z. z.: § 19 ods. 2 (with § 9 ods. 1 písm. b) and § 18 ods. 1 písm. b)) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmenách a náhradách notárov*  
 Areas: justice  
@@ -1820,7 +3257,7 @@ In force: True · Lint score: 1 · Analyst confidence: medium · Harm potential:
 - [ ] Check the current consolidated text of vyhláška 31/1993 Z. z.: whether § 19 (and § 9, § 18) still exist in this form or were re-enacted after a widened delegation.
 - [ ] Check Slovak case law or commentary on whether 'odmena' in § 95 ods. 3 is read broadly to include náhrady.
 
-#### 80. 423/2002 Z. z.: Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 151. 423/2002 Z. z.: Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmene Notárskej komore Slovenskej republiky a o zmene a doplnení vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 31/1993 Z. z. o odmenách a náhradách notárov v znení vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 209/1994 Z. z.*  
 Areas: justice  
@@ -1842,7 +3279,7 @@ In force: True · Lint score: 1 · Analyst confidence: medium · Harm potential:
 - [ ] Check the current consolidated text of vyhláška 31/1993 Z. z. (§ 19) and whether the rate was later re-enacted under a widened delegation.
 - [ ] Check Slovak case law or commentary on whether 'odmena' in § 95 ods. 3 is read broadly.
 
-#### 81. 135/1994 Z. z.: whole decree (§ 1–8) (BASIS_LATER_REPEALED, formal)
+#### 152. 135/1994 Z. z.: whole decree (§ 1–8) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o vyhosťovaní osôb, ktorým bol súdom uložený trest vyhostenia*  
 Areas: justice  
@@ -1866,7 +3303,7 @@ In force: True · Lint score: 2 · Analyst confidence: medium · Harm potential:
 
 ### Kultúra a šport (culture and sport)
 
-#### 82. 253/2010 Z. z.: § 3 ods. 3 and ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 153. 253/2010 Z. z.: § 3 ods. 3 and ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva kultúry Slovenskej republiky, ktorou sa vykonáva zákon č. 49/2002 Z. z. o ochrane pamiatkového fondu v znení neskorších predpisov*  
 Areas: culture_sport  
@@ -1891,7 +3328,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 
 ### Informatizácia a elektronické komunikácie (digital government, telecoms)
 
-#### 83. 291/2022 Z. z.: § 8 (first sentence) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 154. 291/2022 Z. z.: § 8 (first sentence) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb, ktorou sa ustanovujú prevádzkové podmienky pre amatérske stanice*  
 Areas: digital  
@@ -1913,7 +3350,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether Decree 283/2022 under § 52 ods. 7 repeats the conditions, and on what basis.
 - [ ] Check whether an international instrument binding Slovakia (ITU Radio Regulations Art. 25, CEPT recommendations) requires prior experience; CEPT recommendations alone would not be a statutory basis.
 
-#### 84. 368/2022 Z. z.: § 3 ods. 4 and 5, § 4 ods. 2, § 6 ods. 2 (category-based preferences) (CONTRA_LEGEM, material)
+#### 155. 368/2022 Z. z.: § 3 ods. 4 and 5, § 4 ods. 2, § 6 ods. 2 (category-based preferences) (CONTRA_LEGEM, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o zozname telefónnych čísel na vyjadrenie nesúhlasu s volaním na priamy marketing*  
 Areas: digital  
@@ -1936,7 +3373,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the explanatory memorandum and the Authority's published guidance on whether a partially listed number may be called in non-selected categories.
 - [ ] Check the Authority's sanction practice and any court decision on calls to partially listed numbers.
 
-#### 85. 474/2022 Z. z.: § 2 ods. 1 písm. c) (with § 1 písm. c)) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 156. 474/2022 Z. z.: § 2 ods. 1 písm. c) (with § 1 písm. c)) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb, ktorou sa ustanovuje minimálna rýchlosť prenosu dát v oboch smeroch*  
 Areas: digital  
@@ -1959,7 +3396,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether § 96 ods. 4 or decree 474/2022 has since been amended.
 - [ ] Check Directive (EU) 2018/1972 Art. 84 and its transposition for quality parameters beyond bandwidth.
 
-#### 86. 431/2022 Z. z.: § 7 ods. 3 (CONTRA_LEGEM, material)
+#### 157. 431/2022 Z. z.: § 7 ods. 3 (CONTRA_LEGEM, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o podrobnostiach prenositeľnosti čísla*  
 Areas: digital  
@@ -1982,7 +3419,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the Authority's practice on who must pay where the donor caused the delay.
 - [ ] Check whether decree 431/2022 has been amended.
 
-#### 87. 368/2022 Z. z.: § 5 ods. 2 second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 158. 368/2022 Z. z.: § 5 ods. 2 second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o zozname telefónnych čísel na vyjadrenie nesúhlasu s volaním na priamy marketing*  
 Areas: digital  
