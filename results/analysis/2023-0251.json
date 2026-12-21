@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree 251/2023 of the Ministry of Environment on fuel quality: quality requirements (notably sulphur content) for solid fossil fuels, heating oils, motor fuels, marine fuels and waste-derived fuels; sampling and proof of quality; operating records on fuels and data that producers, importers and sellers provide to consumers, the National Emission Information System and district offices; transposes Directives 98/70/EC and (EU) 2016/802; effective 1 July 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. l) (§ 62 ods. 1 písm. l)) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Fuel quality requirements; requirements on keeping operating records on fuels; data that a business producing, importing and selling fuels must provide to consumers, to the information system and to the district office.",
+   "notes": "Valid and in existence on the date of issue and effect; corresponds to § 1 ods. 1 of the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 9 are only referred to ('Prevziať prílohu') and were not reviewed (including the fuel quality parameters, emission abatement methods for ships, sampling and proof requirements and record forms). Only § 62 of Act 146/2023 was supplied, so it could not be verified which duties the Act itself places on fuel businesses and users; this matters for § 8 (sampling, analysis and proof of quality, including who may perform them under § 8 ods. 4), § 6 (marine fuels and emission abatement methods), § 7 ods. 2 (installations for which secondary fuel is intended) and § 9 ods. 17 (notice of cessation or change of the business). These were treated as accessory to the delegated fuel quality and record-keeping matters.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A035"
+ }
+}
