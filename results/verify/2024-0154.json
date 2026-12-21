@@ -1,0 +1,42 @@
+{
+ "_meta": {"mode": "session", "batch": "V017"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Connection to the system is a regulated activity within price regulation (§ 2 ods. 1 písm. a)), and reserved capacity is the quantity on which connection and access prices are calculated. § 40 ods. 1 písm. c) and d) of Act 250/2012 expressly let the úrad set 'postup a podmienky uplatňovania cien' and 'podmienky vykonávania regulovaných činností', and § 29 is headed to include conditions of performing regulated activities. A use-it-or-lose-it rule against capacity hoarding is a recognisable condition of that kind. It is tied to pricing: § 25 ods. 3 písm. h) sets off revenue forgone by not applying the reduction. It is also mitigated: the first cut yields to a contrary agreement, 15 days' notice precedes the second, and capacity is re-assigned free of charge on request within 12 months if the operator has enough capacity. Against this, § 40 ods. 4 písm. c) assigns conditions of connection to the separate market-rules decree under § 24, which this decree does not invoke, and the provision removes contractually agreed capacity rather than setting a price. The point stays arguable.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. A customer whose capacity was cut could contest it in a dispute with the distribution operator (before the úrad or a civil court). The court could refer the matter to the Constitutional Court (Art. 144 ods. 2). The outcome is uncertain because of the broad wording of § 40 ods. 1 písm. d) and the free re-assignment safeguard, which does not help where the operator lacks capacity or the 12 months have passed.",
+   "human_checks": [
+    "Check Act 251/2012 (not supplied) for any rule on reducing unused maximum reserved capacity or on the distribution operator's rights under the connection contract.",
+    "Check whether vyhláška 207/2023 (market rules, § 40 ods. 4 písm. c)) already regulates or authorises the reduction.",
+    "Check later amendments to § 31 ods. 5 of vyhláška 154/2024 and any Constitutional Court or civil case law on it.",
+    "Check how the rule applies to connection contracts concluded before 1 July 2024 (retroactivity)."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 40 ods. 1 písm. n) ('podrobnosti o uplatňovaní tarify za prevádzkovanie systému') is cited and could be read broadly enough to include who qualifies for the individual rate. The Slovak Constitution has no express duty to cite, and a valid delegation to the same authority exists. The defence removes any substantive problem but not the citation defect: písm. o) specifically names the list of eligible industries, the required electricity intensity and the scope and structure of the report (§ 8 ods. 2, 7 and 9, prílohy č. 3 and 4), and the opening formula stops at písm. n).",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Formal defect only. The provisions are covered by § 40 ods. 1 písm. o) of Act 250/2012, so a customer refused the individual rate would not succeed on the missing citation.",
+   "human_checks": [
+    "Confirm the opening formula in the official Zbierka zákonov text omits písm. o) and that no corrigendum or amendment added it.",
+    "Confirm that § 12 ods. 7 and 8 of Act 250/2012 (not supplied) match the content of § 8 and prílohy č. 3 and 4."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The fuel-origin document fixes which fuel-specific price category in § 47 applies, so it can be read as a condition of applying prices and of performing the regulated activity (§ 40 ods. 1 písm. c) and d) of Act 250/2012). The opening formula also cites § 19 ods. 2 písm. i) and j) of Act 309/2009 on calculating the extent of support and the surcharge for CHP. Uncited § 19 ods. 2 písm. a) and h) concern records on biomass quality and biomass quality requirements and may cover part of it. § 8 of Act 309/2009, which governs the certificate application, is not supplied and may already require fuel data. The weakness remains that the provision adds an attachment and accredited-laboratory testing to a statutory certificate application, which none of the supplied clauses clearly allows.",
+   "revised_gap_type": "NO_STATUTORY_BASIS",
+   "revised_practical_consequence": "A CHP producer refused a certificate of origin for lack of the fuel document could challenge the refusal in the administrative courts and ask for the decree provision to be disregarded or referred. The burden is limited to particular fuel technologies, and success is uncertain until § 8 of Act 309/2009 is checked.",
+   "human_checks": [
+    "Read § 8 of Act 309/2009 for the required content and attachments of the certificate-of-origin application and any delegation attached to it.",
+    "Identify the technologies listed in § 47 ods. 2, 4 and 6 (price tables are not reproduced in the supplied text) and whether they are biomass fuels within § 19 ods. 2 písm. h) of Act 309/2009.",
+    "Note that the supplied annex resolves 'd), i), j), l), m)' to § 19 ods. 1 of Act 309/2009, while the opening formula cites § 19 ods. 2; assess against ods. 2.",
+    "Check whether the decree on support of renewables (footnote 40) or earlier price decrees carried the same requirement and on what basis."
+   ]
+  }
+ ]
+}
