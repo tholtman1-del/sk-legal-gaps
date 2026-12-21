@@ -1,0 +1,116 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries (ÚRSO) on price regulation in electricity for the 2012–2016 regulatory period: eligible costs and reasonable profit, content of price proposals, fixed prices for electricity from renewable sources, high-efficiency cogeneration and domestic coal, the system operation and system services tariffs, transmission and distribution prices, household and last-resort supply, connection charges, short-term market operator fees and transitional rules. It repeals výnos 2/2008.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 ods. 9 zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of individual system services rates and the criteria for allocating them to customers with balanced consumption.",
+   "notes": "Covers the load-profile coefficient Kvd as far as it concerns the system services tariff (§ 20, § 25)."
+  },
+  {
+   "citation": "§ 12 ods. 10 zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Direct price setting or price calculation method; procedure and conditions of applying prices; eligible costs; settlement; investments; reasonable profit; price proposal details; regulation under § 3.",
+   "notes": "Main basis of the decree. It does not extend to market rules, connection conditions or levies unconnected with a regulated good or service."
+  },
+  {
+   "citation": "§ 14 ods. 3 písm. c) zákona č. 276/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Other documents forming part of the price proposal.",
+   "notes": "Covers § 4, § 21, § 26, § 29, § 33, § 44 and the annexes."
+  },
+  {
+   "citation": "§ 18 ods. 2 zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Electricity price used to determine the surcharge (doplatok) for installations commissioned before 1 January 2010.",
+   "notes": "Covers § 8 for pre-2010 installations."
+  },
+  {
+   "citation": "§ 19 ods. 2 písm. c) zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Allocation of connection and distribution system extension costs between producer and system operator.",
+   "notes": "Covers the producer coefficients in § 38 to § 40."
+  },
+  {
+   "citation": "§ 19 ods. 2 písm. d) zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The coefficient under § 6 ods. 4 of that act and its application.",
+   "notes": "Covers the fuel price supplement in § 7."
+  },
+  {
+   "citation": "§ 19 ods. 2 písm. j) zákona č. 309/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of determining the surcharge for cogeneration plants using renewable sources wholly or partly.",
+   "notes": "Relevant to § 6 and § 14."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 13 ods. 2, 5, 6 a 7",
+   "regulation_quote": "sa uplatňuje tarifa za prevádzkovanie systému TPSt v eurách na jednotku množstva elektriny za prenesenú elektrinu vrátane elektriny vyrobenej v jeho vlastnom zariadení na výrobu elektriny a spotrebovanej na vlastnú spotrebu elektriny tohto odberateľa elektriny alebo dodanej iným odberateľom elektriny bez použitia prenosovej sústavy",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 12 ods. 10 písm. a) a b) zákona č. 276/2001 Z. z.",
+   "delegation_quote": "postup a podmienky uplatňovania cien",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The system operation tariff recovers the costs of supporting domestic coal, renewable and cogeneration electricity and of the short-term market (§ 1 písm. g)). The decree charges it also on electricity that a customer generates and consumes itself, or receives directly without using the transmission or distribution system (ods. 7: the producer collects it). No regulated good or service is supplied for those quantities, so the charge works as a levy. A power to set prices and the conditions for applying them does not by itself define who must pay for electricity that never enters a regulated system (Art. 13 ods. 1 písm. a) and Art. 59 ods. 2 of the Constitution).",
+   "practical_consequence": "Industrial self-generators, customers in local distribution systems and direct-line customers paid the tariff on their own consumption. They could dispute the invoiced amounts in civil or price proceedings, where a court could refer the question under Art. 144 ods. 2 or decline to apply the decree; success would expose system operators to repayment claims and leave a shortfall in the support financing. The decree has lapsed, so only past payments are affected.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 37 ods. 5",
+   "regulation_quote": "Ak sa pridelená maximálna rezervovaná kapacita po uplynutí dvoch rokov od zmluvne dohodnutého termínu nevyužíva, zníži sa na skutočnú hodnotu využívania, najviac však na 50 % pôvodne dohodnutej maximálnej rezervovanej kapacity, ak sa žiadateľ s prevádzkovateľom sústavy nedohodne inak.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 12 ods. 10 písm. b) zákona č. 276/2001 Z. z.",
+   "delegation_quote": "postup a podmienky uplatňovania cien",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision does not set a price or a condition for applying one. It orders the reduction of a contractually agreed connection capacity for non-use, which the connected party has paid for through the connection charge. Free restoration is available only on a request filed within two years (third sentence). This is a substantive interference with contractual and property-type rights, belonging to the energy act or the market rules. None of the supplied delegations (price method, price proposal, cost allocation under § 19 ods. 2 písm. c) of Act 309/2009) covers it.",
+   "practical_consequence": "A customer or producer whose reserved capacity was cut could sue the distribution system operator to keep the contracted capacity or to recover a new connection charge; the court could refer the decree to the Constitutional Court or not apply it. Developers holding unused capacity are the most affected.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 47 ods. 3",
+   "regulation_quote": "distribúcia elektriny a dodávka elektriny do odberných miest spoločných častí a spoločných zariadení bytového domu sa považuje za distribúciu elektriny pre domácnosti a dodávku elektriny pre domácnosti",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 12 ods. 10 písm. b) zákona č. 276/2001 Z. z. (v spojení s § 12 ods. 1 písm. h))",
+   "delegation_quote": "dodávka elektriny pre domácnosti",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute subjects supply to households to price regulation. By a legal fiction the decree treats supply to the common parts of apartment buildings, contracted by a building manager or owners' association, as household supply. That widens the group entitled to the regulated maximum price and so the scope of regulation imposed on suppliers. A condition of applying a price cannot redefine the statutory category. The statutory household definition (Act 656/2004) was not supplied.",
+   "practical_consequence": "An electricity supplier could refuse to apply the regulated household price to such delivery points, or contest a sanction for not doing so, and argue that the decree exceeds the statute; a court could disapply or refer it. Building owners would then lose the price protection.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 6 ods. 12 (v spojení s § 6 ods. 8 a 9 a § 3 ods. 3)",
+   "regulation_quote": "Referenčné hodnoty investičných nákladov na obstaranie novej technologickej časti zariadenia výrobcu elektriny na rok t v členení podľa jednotlivých technológií výroby elektriny a spôsob výpočtu príplatku Pznit zohľadňujúceho vývoj ceny primárneho paliva sa uverejňujú na webovom sídle úradu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 12 ods. 10 písm. a) zákona č. 276/2001 Z. z.; § 19 ods. 2 písm. d) zákona č. 309/2009 Z. z.",
+   "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegations require the price or its calculation method to be laid down in a generally binding regulation. The reference investment costs decide how far the price of a reconstructed or modernised installation is reduced (by up to 100 %, § 6 ods. 8 and 9), yet they are left to publication on the Office's website, outside any normative form, procedure or promulgation. § 3 ods. 3 similarly leaves the WACC parameters for 2013–2016 to website publication, although partly within ranges fixed in § 3 ods. 2.",
+   "practical_consequence": "A producer whose price was reduced on the basis of website values could challenge the price decision in an appeal and in administrative court, arguing that the decisive parameter has no basis in a legal regulation; the court could annul the decision. This affects support payments and tariffs borne by consumers.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Acts 656/2004 (energy, including the household definition, connection rules and general-economic-interest obligations), 251/2012, the market rules (nariadenie vlády č. 317/2007 Z. z.) and most of Act 309/2009 (§ 3, § 5, § 6, § 6b) and Act 276/2001 (information duties of regulated entities, § 3, § 15a) were not supplied. So it could not be checked: whether the reconstruction reductions in § 6 ods. 8–9 match § 6 of Act 309/2009; whether the offtake of domestic-coal electricity by large suppliers (§ 12 ods. 1) only restates a ministerial decision; whether the periodic data duties (§ 13 ods. 9, § 15 ods. 2–3, § 22 ods. 2 and 8, § 31 ods. 6, § 32 ods. 2) rest on statutory information duties. Weaker points not reported as findings: the resale rule for surplus electricity (§ 14 ods. 2), the limit of one producer and installation per building for the solar price (§ 11 ods. 3), and the technical connection and construction rules (§ 35 ods. 1, § 36 ods. 1 and 5, § 37 ods. 1 and 9). Some tables are shortened and formulas are missing from the supplied text. Act 276/2001 was repealed by 250/2012; the decree was carried over only until 31 December 2013 and has lapsed, so the findings matter for past periods only.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A029"
+ }
+}
