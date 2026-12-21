@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Economy Decree 449/2012 setting the method of calculating damage caused by unauthorised gas offtake: price multipliers, estimation of the quantity taken (appliance input, days, daily hours, fallbacks), duration rules, use of meter or load-profile data, and addition of the network operator's necessary detection and removal costs.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 1 písm. l) zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of calculating damage caused by unauthorised gas offtake under § 82 ods. 3.",
+   "notes": "Present in both supplied versions (20120901, 20130101). The whole decree concerns that subject."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 82 of Act 251/2012 was not supplied, so it could not be checked how the act defines unauthorised offtake, whether it limits the damage to actual loss, or whether it covers the operator's costs of detection and removal (§ 1 ods. 14). The multipliers of 1,5 and 2 times the reference price (§ 1 ods. 1) and the statutory presumptions of consumption (§ 1 ods. 4, 5, 8) could be argued to go beyond a 'spôsob výpočtu škody' by adding a sanction element; this was not flagged, since the reference price may stand in for the full loss and the comparison with § 82 is not possible on the material. Regulation 269/2012 and the other rules referred to in the footnotes were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A026"
+ }
+}

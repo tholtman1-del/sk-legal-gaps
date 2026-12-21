@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Regulatory Office Decree 92/2023 setting the conditions of tenders by transmission and distribution system operators for electricity storage services: announcement and content of the tender, eligibility, bids, financial security, evaluation and conclusion of the contract.",
+ "basis_assessment": [
+  {
+   "citation": "§ 95 ods. 2 písm. j) zákona č. 251/2012 Z. z. v znení zákona č. 256/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Conditions of the tender for the provision of services of an electricity storage facility under § 32b.",
+   "notes": "Present in the supplied version 20230205. § 96h ods. 12 písm. a) set 31 December 2022 as the date for issue; the later issue does not affect validity."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 32b of Act 251/2012 was not supplied, so it could not be checked whether the decree is consistent with it, in particular as to who may participate (§ 2 ods. 1 písm. a) limits participation to legal persons seated in the EU or EEA), the evaluation criteria (§ 5 ods. 2 and 3), the operator's power to add its own conditions (§ 1 ods. 2 písm. l), § 2 ods. 2) and the use of the financial security to pay a 'pokuta' (§ 4), which was read as a contractual penalty forming part of the tender conditions.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A026"
+ }
+}

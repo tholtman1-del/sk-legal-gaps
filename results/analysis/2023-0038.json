@@ -1,0 +1,76 @@
+{
+ "regulation_summary": "Government Regulation 38/2023 on the levy on excess revenue from electricity sales: method of determining excess market revenue (including hedges) and proving it, market revenue caps by source, imbalance cost, scope of information for reporting to the Commission, fixed electricity prices used to set the cap for biogas, biomass and CHP producers in 2023, and their reflection in later price regulation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 25b ods. 4 zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method by which the levy payer determines excess revenue from sales of generated electricity, including the effect of hedging trades, and method of proving the levy amount.",
+   "notes": "Covers § 1."
+  },
+  {
+   "citation": "§ 25f ods. 1 zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Market revenue cap per MWh by source type, within 50 to 250 EUR, except for installations under ods. 2 and 3.",
+   "notes": "The caps in § 2 (100 to 240 EUR) are within the statutory range."
+  },
+  {
+   "citation": "§ 25f ods. 2 zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of the imbalance cost used in the cap formula for supported renewable and CHP producers.",
+   "notes": "Covers § 3. It does not delegate the price element of the formula, which the act ties to the price approved or set by the Regulatory Office."
+  },
+  {
+   "citation": "§ 25j ods. 5 zákona č. 251/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of information the Financial Directorate provides to the Ministry for monitoring and reporting to the European Commission.",
+   "notes": "Covers § 4."
+  },
+  {
+   "citation": "§ 16a zákona č. 250/2012 Z. z. v znení zákona č. 433/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (na návrh ministerstva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Crisis regulation: the government sets prices and the conditions of their application (ods. 3) for at most one year, extendable.",
+   "notes": "Relied on for §§ 5 and 6."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 ods. 1 a 2",
+   "regulation_quote": "určuje sa pre rok 2023 výška pevnej ceny elektriny pre stanovenie stropu trhového príjmu získaného z predaja 1 MWh vyrobenej elektriny",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 16a ods. 3 zákona č. 250/2012 Z. z.; § 25f ods. 2 zákona č. 251/2012 Z. z.",
+   "delegation_quote": "Pri vykonaní krízovej regulácie vláda určí ceny a podmienky ich uplatnenia nariadením vlády. / ... sa vypočíta ako rozdiel ceny elektriny za jednotku množstva elektriny schválenej alebo určenej úradom podľa osobitného predpisu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 5 does not set a price at which anyone sells electricity. It substitutes, only as an input of the levy cap, a higher figure (the § 2 cap less 8 EUR) wherever the Office's fixed price is lower. § 25f ods. 2 builds the cap for these producers on the price approved or set by the Office and leaves the government only the imbalance cost; the power to set a higher cap in § 25f ods. 5 is given for sources under ods. 1, which excludes installations under ods. 2. § 16a allows the government to set prices for regulated activities in a crisis, not obviously to rewrite one element of a levy threshold. The counter-argument is that § 16a ods. 3 and 5 let a government price displace the Office's price decision, including for the purpose of its application.",
+   "practical_consequence": "The provision favours producers (higher cap, lower levy), so they have no reason to challenge it. It could be reviewed on a petition under Art. 130 (e.g. by a group of MPs or the Public Prosecutor General) or if a tax court in a levy dispute referred it under Art. 144(2). If it fell, the cap would revert to the statutory formula using the Office's price, with possible additional levy for 2023.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 6",
+   "regulation_quote": "a odvod z nadmerného príjmu za odvodové obdobie v roku 2023 podľa § 1 sa zohľadnia pri stanovení korekcie podľa osobitného predpisu2) pri cenovej regulácii výroby elektriny z obnoviteľných zdrojov energie a výroby elektriny vyrobenej vysoko účinnou kombinovanou výrobou podľa § 11 ods. 1 zákona o regulácii na rok 2024 a nasledujúce roky",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 16a ods. 3 a 4 zákona č. 250/2012 Z. z.",
+   "delegation_quote": "Rozdiel medzi cenami schválenými alebo určenými úradom pri vykonávaní cenovej regulácie podľa tohto zákona a cenami určenými nariadením vlády podľa odseku 3 úrad zohľadní pri vykonávaní cenovej regulácie podľa tohto zákona pre nasledujúce obdobie v trvaní najviac štyroch rokov po skončení krízovej regulácie",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute itself provides for the Office to reflect the difference between its prices and crisis prices, for at most four years. § 6 goes further: it directs the Office to reflect also the excess revenue levy in the correction under § 6 ods. 5 of Act 309/2009, for 2024 and following years without limit. None of §§ 25b ods. 4, 25f, 25j ods. 5 of Act 251/2012 or § 16a of Act 250/2012 delegates to the government the content of the Office's later price corrections, apart from what can be read into 'podmienky ich uplatnenia'.",
+   "practical_consequence": "Renewable and CHP producers whose support is corrected in 2024 or later, or consumers who bear the cost of support, could dispute the Office's price decision in the administrative courts, which could refer § 6 under Art. 144(2). If it fell, the correction would follow Act 309/2009 and § 16a ods. 4 alone.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The formulas in § 1 ods. 1 and 8 are not reproduced. § 2 (definitions, including 'elektrizačná sústava') and § 25a to § 25i of Act 251/2012 other than those quoted, Council Regulation (EU) 2022/1854, § 11 of Act 250/2012 and § 6 ods. 5 of Act 309/2009 were not supplied. In particular § 1 ods. 6 písm. b) counts revenue from electricity supplied to customers not directly connected to the transmission or distribution system, including over a direct line, whereas § 25b ods. 3 limits market revenue to electricity 'dodanú do elektrizačnej sústavy'; whether this widens the levy base depends on the statutory definition of 'elektrizačná sústava', so no finding was made. It could not be verified that the conditions of § 16a ods. 1 were met or that the Ministry proposed the crisis regulation. § 4 (information 'na vyžiadanie', aggregated) was treated as fixing the scope of information.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A026"
+ }
+}
