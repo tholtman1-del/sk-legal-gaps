@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Government approximation regulation 377/2012 on the protection of animals used for scientific or educational purposes (transposing EU law listed in an annex): replacement/reduction/refinement, permitted purposes of procedures, killing methods, restrictions on endangered species, primates, wild-caught and stray animals, approval of breeders, suppliers and users, staffing, records, project evaluation and authorisation, inspections, reporting and transitional rules.",
+  "basis_assessment": [
+    {
+      "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. (v znení zákona č. 207/2002 Z. z.)",
+      "is_valid_delegation": true,
+      "addressee": "Government of the Slovak Republic",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Approximation regulations in the area of agriculture (pôdohospodárstva), subject to the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget or other statute-reserved matters, no new state body).",
+      "notes": "Protection of laboratory animals sits within veterinary and agricultural law (the footnotes tie it to Act 39/2007 on veterinary care, and approvals are given by the existing veterinary administration), so the area covers it and no new state body is created. The supplied wording of § 2 ods. 1 speaks of the Europe Agreement and certain international treaties; reliance on it after EU accession is the general practice under Art. 120(2) of the Constitution and is not treated as a gap specific to this regulation."
+    }
+  ],
+  "findings": [],
+  "limitations": "Act No. 39/2007 Z. z. (veterinary care), to which the regulation links approvals, permits, sanctions-type procedure (§ 6 ods. 2, § 39 ods. 11, § 42) and the national committee, was not supplied, nor was the transposed EU directive. It therefore could not be checked (a) whether the authorisation duties and research restrictions (§ 4, § 7, § 19, § 34), which touch freedom of scientific research and enterprise, have their own statutory anchor, given that § 2 ods. 2 of Act 19/2002 forbids approximation regulations to set limits on fundamental rights, or (b) whether national details such as the five-year term of approvals in § 19 ods. 1 go beyond what transposition requires or what the statute allows. The annexes (prílohy č. 1 to 7) were not included in the supplied text and were not reviewed.",
+  "_meta": {"mode": "session", "batch": "A014"}
+}

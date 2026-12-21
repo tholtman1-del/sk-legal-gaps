@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Health 364/2009 laying down medical fitness criteria (general health, hearing, vision) for applicants to health-care study programmes at secondary level, with confirmation by a general practitioner and an exception for the massage programme for persons with disabilities.",
+  "basis_assessment": [
+    {
+      "citation": "§ 62 ods. 13 zákona č. 245/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of Health",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Medical fitness criteria which applicants must meet to be admitted to health-care study programmes.",
+      "notes": "§ 1 ods. 1 and 3 set the criteria and an exception to them. § 1 ods. 2 (confirmation by a general practitioner) is the ordinary way of showing that the criteria are met and is treated as accessory to them."
+    }
+  ],
+  "findings": [],
+  "limitations": "§§ 63 to 68 of Act 245/2008 (application and admission procedure, including any rule on medical confirmation of fitness) were not supplied. Whether the vision and hearing thresholds are compatible with anti-discrimination law is a question of substantive proportionality, not of statutory authority, and was not assessed.",
+  "_meta": {"mode": "session", "batch": "A014"}
+}

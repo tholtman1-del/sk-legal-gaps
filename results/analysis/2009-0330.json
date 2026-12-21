@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education 330/2009 on school catering facilities: tasks and organisation of school canteens and serving canteens, meal preparation and norms, school buffets, meals pupils may take, quality control, operating staff numbers, documentation and equipment.",
+  "basis_assessment": [
+    {
+      "citation": "§ 142 zákona č. 245/2008 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of Education",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Method of organisation and operation of school catering facilities, determination of staff numbers, quality control of meals, material and technical equipment of school canteens, details of the sale of supplementary meals in school buffets.",
+      "notes": "The five subjects match the structure of the decree (§ 1 repeats the delegation). §§ 2 to 4, 6 and 9 concern organisation and operation, § 5 buffets, § 7 quality control, § 8 staff numbers, § 10 equipment."
+    }
+  ],
+  "findings": [],
+  "limitations": "§§ 139 to 141 of Act 245/2008 (types of catering facilities, who may be served, contributions) were not supplied, so it could not be checked whether § 2 ods. 1 (meals for employees, former employees and other persons) and § 5 ods. 1 (buffets providing services only where catering facilities cannot, on a contract with the founder) match the statute. § 5 ods. 1 was read as concerning buffets substituting school meals and was not flagged, although read as a general condition for operating a buffet it would go beyond 'podrobnosti o predaji doplnkových jedál'. Annexes 1 to 7 were not included in the supplied text.",
+  "_meta": {"mode": "session", "batch": "A014"}
+}

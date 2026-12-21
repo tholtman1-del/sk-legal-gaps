@@ -1,0 +1,16 @@
+{
+  "regulation_summary": "Decree of the Ministry of Education 541/2021 on kindergartens: class composition and daily hours, operation, management and advisory bodies, staffing per class, handover of children, safety supervision ratios, individual education, adaptation and diagnostic stays, interest activities and excursions.",
+  "basis_assessment": [
+    {
+      "citation": "§ 28 ods. 18 zákona č. 245/2008 Z. z. v znení zákona č. 273/2021 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of Education",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of the organisation and provision of educational activity in kindergartens, of their management and operation, and of individual education of children.",
+      "notes": "In force in that position when the decree was issued and took effect. The automatic check notes that the delegation is now § 28 ods. 19 after a later renumbering, with substantially the same wording; the decree therefore still has its basis. §§ 1 to 6 fall within organisation, management, operation or individual education; safety supervision (§ 4) is part of the operation and provision of activity."
+    }
+  ],
+  "findings": [],
+  "limitations": "§§ 28b, 59 to 59a and 150a of Act 245/2008, § 5 of Act 596/2003 Z. z. and § 24 of Act 355/2007 Z. z. were not supplied. In particular it could not be checked whether the head teacher's power in § 6 ods. 1 to interrupt the attendance of a child after unsuccessful adaptation, and the teacher's refusal to accept an unwell child (§ 3 ods. 5), rest on an express statutory rule; because such a basis is likely in the unsupplied provisions, neither was flagged.",
+  "_meta": {"mode": "session", "batch": "A014"}
+}
