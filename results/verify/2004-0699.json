@@ -1,0 +1,16 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 5 písm. a) of Act 314/2001 lets the Ministry set the conditions of operation of fire equipment, including water supply for firefighting, and the holder must keep it operable (§ 5 písm. a) and d)). Telling the Fire and Rescue Corps about changes in the number, operability or accessibility of take-off points, and supplying the network plan, can be read as a condition of operating that equipment, since the Corps depends on the information to use it. Other parts of the Act not supplied (notably the letters of § 4 that carry no delegation and the provisions on state fire supervision) may impose information duties. The defence is strained: § 5 supplied in full contains reporting duties only for fires and investigations (písm. i) and j)). The amendment by Act 562/2005 may also have affected the wording of § 9, which would matter if the Act itself worded these subsections.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A legal person or entrepreneur fined only for not reporting changes or not sending the plan could contest the fine, and the court could refer § 9 ods. 5 or 6 under Art. 144(2). The outcome depends on whether the Act elsewhere imposes such an information duty.",
+   "human_checks": [
+    "Check the whole of §§ 4 and 5 and the supervision provisions of Act No. 314/2001 Coll. for a duty to report changes to take-off points or to supply network plans.",
+    "Check which provisions of the decree Act No. 562/2005 Coll. itself amended and whether § 9 ods. 5 or 6 were inserted or worded by that Act.",
+    "Check whether fines are in practice imposed for breach of these subsections."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Item 4 was probably lawful when inserted: an intermediate version of § 31 ods. 1 of Act 581/2004, not supplied, may have listed permits for emergency medical service ambulances issued by the Authority, or another statute such as the one on emergency medical service may have provided for the fee. It may also still matter for old proceedings under a transitional rule. None of this gives the item a basis today on the supplied material: neither the current nor the 2004 and 2005 versions of § 31 ods. 1 list such a permit, and § 31 ods. 4 covers only the acts in ods. 1. Item 7 also leaves item 4 out.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The item is most likely obsolete and unapplied, so the effect is negligible; it is a candidate for repeal. If the 98 euro fee were demanded today the payer could dispute it for lack of a statutory basis. If an earlier version of the Act did cover it, the correct description is that the basis was later repealed.",
+   "human_checks": [
+    "Trace all intermediate versions of § 31 ods. 1 of Act No. 581/2004 Coll. for a letter on ambulance permits of the emergency medical service, and classify the item as basis later repealed if one is found.",
+    "Check which body now issues emergency medical service ambulance permits and whether any fee is set by another statute.",
+    "Check transitional provisions for pending proceedings in which the Authority may still charge the fee."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence states a general procedural principle: while a clearance of the same entrepreneur is not finally concluded, the matter is pending and a second application for the same confirmation is inadmissible. § 45 ods. 2 to 7 assume a single clearance started by the application, and a change of the requested level or type is handled by asking to discontinue it under ods. 7 (which § 3 ods. 4 of the decree applies) and applying again. On that reading the sentence is a detail of industrial security under § 6 ods. 10. The weakness is that the bar is absolute, covers a different level or type of access and pending appeals, and no supplied provision of the Act states it.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "An entrepreneur refused a new application while an earlier clearance is pending could bring an administrative action; the court could refer § 2 ods. 8 under Art. 144(2). The entrepreneur can usually avoid the bar by having the earlier clearance discontinued, so harm is small.",
+   "human_checks": [
+    "Check Act No. 215/2004 Coll. for a bar on repeated applications and for whether the general Administrative Procedure Code (including its rules on pending proceedings) applies to clearance proceedings.",
+    "Check which amendment inserted § 2 ods. 8 and what its explanatory report says."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The consolidated decree is the version of 2025-08-01, while the newest supplied version of the Act is 2025-05-01. An amendment of Act 215/2004 taking effect between these dates may require filing through the specialised portal, which would make the sentences mere restatement; the timing of the 2025 decree amendment suggests this is possible. Filing through a portal can also be seen as a procedural detail of industrial security under § 6 ods. 10. Without such a statutory rule, a delegation for details does not clearly allow paper filing to be excluded.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Unless the Act itself now requires portal filing, an applicant filing on paper could challenge the disregard of the application in the administrative courts. The finding should not be published before the Act in force on 2025-08-01 and today has been checked.",
+   "human_checks": [
+    "Check the version of Act No. 215/2004 Coll. in force from 2025-08-01 and today for a duty to file through a specialised portal.",
+    "Check whether Act No. 305/2013 Coll. or another statute obliges entrepreneurs to file electronically in these proceedings."
+   ]
+  }
+ ]
+}

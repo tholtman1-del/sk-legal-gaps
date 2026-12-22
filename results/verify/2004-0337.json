@@ -1,0 +1,16 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 54 ods. 5 of Act 215/2004 already makes a certificate's validity conditional („podmienkou jeho platnosti je dodržanie podmienok a pravidiel používania v ňom určených“), so validity may depend on facts and not only on an act of the Authority. A device that no longer meets the tested parameters is no longer the certified device, and § 5 písm. c) states that consequence as a detail of certification and use under § 54 ods. 11. § 54 ods. 10 covers the different case where the Authority finds that a device lacks the prescribed properties and cancels the certificate. Písm. b) reflects that certification attests conformity with the security standard, which § 54 ods. 11 and § 53 let the Authority set. The weak point is that the tested parameters are not the „podmienky a pravidlá používania“ of ods. 5, and písm. c) overlaps closely with ods. 10 while dropping the Authority's decision.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "In a dispute or sanction case on physical security a holder or user could argue that the certificate remains valid until the Authority cancels it under § 54 ods. 10; a court could apply the Act directly or refer § 5 under Art. 144(2). The provision is not void and the outcome is open.",
+   "human_checks": [
+    "Check the current wording of § 5 and whether § 54 ods. 5 or ods. 10 were different when it was adopted.",
+    "Check how the Authority handles a device that no longer meets the parameters: by a formal cancellation or by treating the certificate as lapsed.",
+    "Check whether the certificate itself lists the final report parameters among its conditions of use."
+   ]
+  }
+ ]
+}
