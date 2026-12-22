@@ -1,0 +1,48 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health on the criteria for removing pharmaceutical cost groups (PCG), diagnostic cost groups (DCG) and medical device cost groups from the lists used in redistribution of health insurance premiums: thresholds for additional costs, share of total costs and an F-test, the order of testing, a 30 %/50 % indication-share test for PCGs, an annex describing the F-test, repeal of decree 263/2012 and entry into force on 22 December 2022.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 16 písm. c) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health, in agreement with the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the criteria for inclusion of a PCG in the list of PCGs and for its removal.",
+   "notes": "Covers § 1 ods. 1 to 3 and the F-test annex in subject matter. The annex could also rest on the uncited § 27b ods. 11 (description of the use of the F-test)."
+  },
+  {
+   "citation": "§ 28 ods. 16 písm. e) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health, in agreement with the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the criteria for inclusion of an ICD diagnosis in the list of diagnostic groups, change of a diagnostic group and removal from that list.",
+   "notes": "Present in the version of 1 December 2022 (Act 392/2022), before the decree took effect. It speaks of diagnoses and diagnostic groups, not of diagnostic cost groups; see the finding. The automatic check wrongly matched this letter to letter c)."
+  },
+  {
+   "citation": "§ 28 ods. 16 písm. f) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health, in agreement with the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the criteria for inclusion of a reimbursed medical device in the list of medical device cost groups, change of the group and removal from the list.",
+   "notes": "Present from the version of 1 December 2022. Covers § 1 ods. 6 and 7."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 4 and 5",
+   "regulation_quote": "Zo zoznamu diagnosticko-nákladových skupín sa vyraďuje taká diagnosticko-nákladová skupina, pri ktorej",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 28 ods. 16 písm. e) zákona č. 580/2004 Z. z.",
+   "delegation_quote": "podrobnosti o kritériách na zaradenie diagnózy podľa Medzinárodnej klasifikácie chorôb do zoznamu diagnostických skupín, zmenu diagnostickej skupiny a na jej vyradenie z tohto zoznamu",
+   "uncited_basis_that_would_cover_it": "Possibly § 28 ods. 16 písm. b) (podrobnosti o výpočte indexu rizika nákladov) for the order of testing and recalculation of the regression in ods. 5.",
+   "explanation": "The cited letter e) delegates criteria for placing a diagnosis in the list of diagnostic groups and for changing or removing a diagnostic group. The Act treats the list of diagnostic groups and the list of diagnostic cost groups as two different lists (§ 28 ods. 12 písm. d): 'zoznam diagnostických skupín a zoznam diagnosticko-nákladových skupín'). The decree regulates removal from the list of diagnostic cost groups and says nothing about placing diagnoses in diagnostic groups. No other delegation supplied names criteria for diagnostic cost groups. The defect may be a drafting slip in the Act, and ods. 4 may only restate criteria set in § 27d ods. 6, which was not supplied; in that case the gap is formal.",
+   "practical_consequence": "Health insurers could be affected financially if a diagnostic cost group is removed and redistribution shares change. An insurer could complain to the Ministry or raise the point in proceedings on a redistribution decision, where the court may refer it under Art. 144(2); a successful challenge is unlikely if the criteria follow § 27d of the Act.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 27b, § 27d and § 27e of Act 580/2004 were not supplied. It could not be checked whether the thresholds in § 1 ods. 1, 4 and 6 restate the statute, or whether the additional 30 % and 50 % indication-share tests in § 1 ods. 3 stay within details of the statutory criteria for PCGs or add a new criterion. The annex describing the F-test is referenced but its text was not supplied. Decree 266/2012, to which the footnotes refer, was not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A110"
+ }
+}

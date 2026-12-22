@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health establishing for 2023 the lists of pharmaceutical cost groups, diagnostic groups, diagnostic cost groups and medical device cost groups (annexes 1 to 4), their first use in the March 2023 monthly redistribution for January 2023, and entry into force on 1 March 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. b) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of pharmaceutical cost groups.",
+   "notes": "Covers § 1."
+  },
+  {
+   "citation": "§ 28 ods. 12 písm. d) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of diagnostic groups and list of diagnostic cost groups.",
+   "notes": "Covers §§ 2 and 3."
+  },
+  {
+   "citation": "§ 28 ods. 12 písm. e) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of medical device cost groups.",
+   "notes": "Covers § 4. All three letters carry the deadline of 31 December of the preceding year; the decree was issued on 8 February 2023. § 5 (first use) was treated as an ancillary application provision."
+  }
+ ],
+ "findings": [],
+ "limitations": "The statutory deadline in § 28 ods. 12 (31 December 2022) had passed when the decree was issued on 8 February 2023, and § 28 ods. 13 allows the lists to be changed only as of 1 January, while the decree took effect on 1 March 2023 and applies from the January 2023 premium. Only enabling clauses and § 28 of the version of 1 January 2023 were supplied, so it could not be checked whether a transitional provision of Act 392/2022 or a later amendment provides for this; it should be verified. The four annexes with the lists were not supplied, so their content (including any explanatory rules in them) was not reviewed. § 27 and §§ 27b to 27e of the Act were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A110"
+ }
+}

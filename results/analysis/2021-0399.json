@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health establishing the list of pharmaceutical cost groups (PCG) for 2022 used in redistribution of public health insurance premiums: an annex with 13 groups defined by ATC codes and associated ICD-10 codes with explanatory notes, a clause on first use in monthly redistribution, and entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. b) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of pharmaceutical cost groups, by a decree issued by 31 December of the year preceding the year for which the cost risk index is set.",
+   "notes": "In force in the versions of 1 October 2021 and 1 January 2022; the decree was issued on 11 October 2021, within the deadline."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 27b ods. 2 and 4 of Act 580/2004 (the 181 standard daily dose threshold and the criteria for inclusion of a group) and § 27 (monthly redistribution) were not supplied. It could not be checked whether explanatory note 2 (aggregation of doses across several ATC groups of one PCG) and § 2 (first use in March 2022 for January 2022) match them; both were treated as ancillary to the list. Details of assigning insured persons to groups belong to § 28 ods. 16 písm. d), which needs agreement with the Ministry of Finance and is not cited. Whether each group meets the statutory criteria, and the correctness of the ATC and ICD codes, was not reviewed.",
+ "_meta": {"mode": "session", "batch": "A110"}
+}

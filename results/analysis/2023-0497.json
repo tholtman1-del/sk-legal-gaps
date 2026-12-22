@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health establishing for 2024 the lists of pharmaceutical cost groups, diagnostic groups, diagnostic cost groups and medical device cost groups (annexes 1 to 4), their first use in the March 2024 monthly redistribution for January 2024, and entry into force on 1 January 2024.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. b) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of pharmaceutical cost groups.",
+   "notes": "Covers § 1."
+  },
+  {
+   "citation": "§ 28 ods. 12 písm. d) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of diagnostic groups and list of diagnostic cost groups.",
+   "notes": "Covers §§ 2 and 3."
+  },
+  {
+   "citation": "§ 28 ods. 12 písm. e) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of medical device cost groups.",
+   "notes": "Covers § 4. Issued on 11 December 2023, within the 31 December deadline, and effective 1 January 2024, consistent with § 28 ods. 13. § 5 (first use) was treated as an ancillary application provision."
+  }
+ ],
+ "findings": [],
+ "limitations": "The four annexes with the lists were not supplied, so their content (including any explanatory rules in them) was not reviewed. § 27 and §§ 27b to 27e of the Act were not supplied, so compliance of the groups with the statutory criteria and the timing in § 5 were not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A110"
+ }
+}

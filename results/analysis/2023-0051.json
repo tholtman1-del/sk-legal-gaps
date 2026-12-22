@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health (consolidated text as amended by 424/2024) setting the data interfaces for data that health insurers and the Health Care Surveillance Authority send to the Ministry for redistribution of premiums and calculation of the cost risk index: references to annexes 1 to 9, the error protocol with a list of error codes (annex 10), corrected data, the means of delivery, repeal of decree 191/2012 and entry into force on 1 March 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 16 písm. g) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health, in agreement with the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Data interface for sending the data listed in § 28 ods. 4 písm. a) to g) and ods. 9 and 10.",
+   "notes": "Covers § 1 ods. 1, 2 and 4 and the means of delivery in ods. 5. The error protocol (ods. 3 and annex 10, § 28 ods. 8 of the Act) is not named, but it consists of the ods. 4 data records with an added error code and was treated as part of the interface. Some error codes also state plausibility limits (e.g. code 010, more than 100 times the standard dose); these specify the Act's category 'prekročené počty balení liekov' and could also rest on the uncited § 28 ods. 16 písm. b)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 9 were not supplied (only their headings), so it could not be checked whether they require data items beyond those listed in § 28 ods. 4 and 10. The amending decree 424/2024 is visible only through the consolidated text. § 28 ods. 4 písm. h) in the later version of the Act (excess reinsurance group) is not listed in letter g) and is not addressed by the decree text supplied. Decrees 78/2020 and 107/2015, to which the footnotes refer, were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A110"
+ }
+}
