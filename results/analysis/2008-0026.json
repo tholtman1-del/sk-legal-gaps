@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree 26/2008 of the Ministry of Environment declares the Medzibodrožie Special Protection Area for birds (33 753,7 ha, districts Michalovce and Trebišov), sets its boundaries (annex 1, with parcel lists), lists prohibited activities (clear-cut regeneration felling in the parts listed in annex 2; twelve activities across the whole area, some only where the district environmental office so determines) and states where the maps are deposited.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR (\"Ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring habitats of birds on the approved list as a Special Protection Area, defining its boundaries, and setting the list of prohibited activities under § 26 ods. 5 including territorial and temporal limits on their performance.",
+   "notes": "Express delegation in force both at issue and at effect. It covers § 1, § 2 in substance and annexes 1 and 2."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 2 písm. a), c), d) a k)",
+   "regulation_quote": "vykonávanie lesohospodárskej činnosti v blízkosti hniezda bociana čierneho, haje tmavej a včelára lesného, ak tak určí obvodný úrad životného prostredia",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the Ministry itself to set, by generally binding regulation, the prohibited activities and their territorial and temporal limits. In letters a), c), d) and k) (with the same formula in each) whether and where the prohibition applies is left to a determination by the district environmental office. The decree sets no form, procedure, criteria or publication for that determination, and no supplied provision of Act 543/2002 authorises the district office to make it. In substance the Ministry passes part of its delegated norm-setting to another body; the addressee of the ban cannot learn its scope from the decree (terms such as \"v blízkosti\" are not quantified). The counter-argument is that the condition only narrows a ban the Ministry could have imposed outright.",
+   "practical_consequence": "A forester or farmer sanctioned for breaching one of these conditional prohibitions could argue that the obligation was created by an informal act of the district office without statutory basis; an administrative court could refer the provision to the Constitutional Court (Art. 144 ods. 2). If it succeeded, the conditional protection of nests, nest trees and wetland and meadow sites would be unenforceable; where the office never issued a determination, the prohibitions have no effect in any case.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 543/2002 provisions on the general competence of the district environmental office (e.g. the rest of § 68 and any individual-decision procedure usable for \"ak tak určí\") were not supplied, so a separate statutory basis for the district office determination cannot be fully excluded. The government-approved list of special protection areas was not supplied, so the species in § 1 and the correspondence of the boundaries with the listed site could not be checked. The accuracy of the parcel numbers in the annexes was not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A049"
+ }
+}
