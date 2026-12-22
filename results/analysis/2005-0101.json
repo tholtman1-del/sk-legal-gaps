@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "mode": "session",
+    "batch": "A041"
+  },
+  "regulation_summary": "Decree of the Ministry of the Environment with details of the water guard (vodná stráž): number of appointed members, content of the appointment proposal, the exam, the service card and badge, grounds for removal, and duties of whoever proposes a candidate.",
+  "basis_assessment": [
+    {
+      "citation": "§ 81 ods. 2 písm. i) zákona č. 364/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of the Environment of the Slovak Republic ('ministerstvo')",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of 'výkone vodnej stráže (§ 69)'.",
+      "notes": "A 'podrobnosti' delegation tied to § 69; it covers the organisation and performance of the water guard as regulated there."
+    }
+  ],
+  "findings": [],
+  "limitations": "The text of § 69 of Act No. 364/2004 was not supplied, so three points could not be decided and were not flagged: (1) whether the grounds for removal in § 5(1) ('Člena vodnej stráže možno odvolať, ak ...') reproduce or have a footing in the act, or add new grounds beyond 'výkon vodnej stráže'; (2) whether the act provides for the duties in § 6 placed on the person proposing a candidate (exam preparation, obtaining fine-ticket blocks, keeping records and accounting for them), which would otherwise be an obligation imposed by decree (Art. 13(1) Constitution); (3) whether the data and criminal-record extract required by § 1(2)-(3) correspond to statutory appointment conditions. A follow-up with § 69 should check these three."
+}
