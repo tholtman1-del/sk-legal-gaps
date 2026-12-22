@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "V031"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The basis was added after the regulation was issued (17 September 2009). Act 145/2010, in force from 1 May 2010, gave the district office the power in § 68 of act 543/2002 (now § 68 písm. i)) that it 'určuje územné a časové obmedzenie výkonu činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26 ods. 6'. § 2 písm. a) and b) list the activities and leave exactly that territorial and temporal limitation to the district office ('ak tak určí obvodný úrad životného prostredia'). The missing distance and time limit are what the office's determination supplies, so under the law in force today the structure is expressly provided for by statute. From 1 November 2009 to 30 April 2010 the statute had no such power and § 26 ods. 6 required the ministry itself to set the limitation; for that period the objection had real force.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No current gap: district office determinations under § 2 písm. a) and b) rest on § 68 of act 543/2002 as amended from 1 May 2010. Only a determination or sanction dating from 1 November 2009 to 30 April 2010 could still be questioned on this ground.",
+   "human_checks": [
+    "Confirm the wording and effective date (1 May 2010) of the § 68 power inserted by act 145/2010, and any transitional provision for decrees issued earlier.",
+    "Check that the power has not since been moved or narrowed, and that individual determinations follow the form and procedure the act now requires."
+   ]
+  }
+ ]
+}
