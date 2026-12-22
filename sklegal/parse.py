@@ -514,6 +514,46 @@ def find_delegations(html_text: str) -> list[Delegation]:
     return out
 
 
+def _reference_pattern(anchor: str) -> re.Pattern | None:
+    """How other provisions of the same act would refer to this unit."""
+    parts = dict(p.split("-", 1) for p in anchor.split(".") if "-" in p)
+    par = parts.get("paragraf", "").split("~")[0]
+    if not par:
+        return None
+    odsek = parts.get("odsek", "").split("~")[0]
+    letter = parts.get("pismeno", "").split("~")[0]
+    rx = rf"§\s*{re.escape(par)}(?![0-9a-z])"
+    if odsek:  # also inside lists: "§ 26 ods. 5 a 6"
+        rx += rf"\s+ods\.\s*(?:\d+[a-z]?\s*(?:,|a|až|alebo)\s*)*{re.escape(odsek)}(?![0-9a-z])"
+    if letter:
+        rx += rf"\s+písm\.\s*{re.escape(letter)}\)"
+    return re.compile(rx)
+
+
+def find_back_references(html_text: str, anchor: str, limit: int = 6) -> list[tuple[str, str]]:
+    """(label, text) of units elsewhere in the act that mention the unit at `anchor`. A power tied to a
+    delegation is often granted there, e.g. to an authority that sets conditions under the regulation."""
+    rx = _reference_pattern(anchor)
+    root = _doc(html_text).get_element_by_id("predpis", None)
+    if rx is None or root is None:
+        return []
+    own = anchor.split(".")[0]
+    out: list[tuple[str, str]] = []
+    seen: set[str] = set()
+    for el in root.xpath('.//div[contains(concat(" ", @class, " "), " text ")]'):
+        if not rx.search(_own_text(el)):
+            continue
+        unit = el.getparent()
+        uid = unit.get("id", "")
+        if not uid or uid in seen or ".citat" in uid or own in uid.split("."):
+            continue
+        seen.add(uid)
+        out.append((anchor_label(uid), "\n".join(lead_texts(unit) + [element_text(unit, 1500)])))
+        if len(out) >= limit:
+            break
+    return out
+
+
 def anchor_label(anchor: str) -> str:
     """'paragraf-36.odsek-2.pismeno-e' -> '§ 36 ods. 2 písm. e)'."""
     parts = []

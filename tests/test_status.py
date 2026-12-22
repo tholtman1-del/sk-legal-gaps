@@ -482,3 +482,16 @@ def test_annexes_outside_the_regulation_element_are_part_of_the_body():
     body = parse_regulation(f"<html><body>{html}</body></html>", "1/2000").body
     assert "Telo predpisu." in body and "Príloha č. 1" in body and "Text prílohy." in body
     assert body.count("Text prílohy.") == 1
+
+
+def test_back_references_find_powers_granted_elsewhere_in_the_act():
+    from sklegal.parse import find_back_references
+
+    unit = '<div id="{}"><div class="text">{}</div></div>'
+    html = ('<div id="predpis">'
+            + '<div id="paragraf-26">' + unit.format("paragraf-26.odsek-6", "Ministerstvo ustanoví zoznam podľa § 26 ods. 6.") + "</div>"
+            + unit.format("paragraf-68.pismeno-j", "určuje obmedzenie činností podľa § 26 ods.\xa05 a 6,")
+            + unit.format("paragraf-70", "konanie podľa § 26 ods. 60 a § 126 ods. 6")
+            + "</div>")
+    found = find_back_references(html, "paragraf-26.odsek-6")
+    assert [label for label, _ in found] == ["§ 68 písm. j)"]

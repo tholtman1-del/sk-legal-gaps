@@ -221,6 +221,13 @@ def render_record(r: dict, lint_flags: list[dict] | None = None) -> str:
         out.append("")
     out.append("</cited_provisions>\n")
 
+    if r.get("back_references"):
+        out.append("<provisions_referring_to_the_cited_ones>")
+        out.append("Units of the current version of the cited acts that mention a cited provision.")
+        for b in r["back_references"]:
+            out.append(f"## {b['label']} of act {b['target']} (mentions {b['cites']})\n{b['text']}")
+        out.append("</provisions_referring_to_the_cited_ones>\n")
+
     out.append("<other_enabling_clauses_in_cited_acts>")
     for t, a in r["acts"].items():
         vers = ", ".join(v["version"] for v in a["versions_checked"])

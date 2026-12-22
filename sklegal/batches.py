@@ -20,6 +20,8 @@ import shutil
 from pathlib import Path
 
 from . import llm
+from .parse import find_back_references
+from .slovlex import SlovLex
 
 STAGES = {"analysis": ("A", "ANALYST.md"), "verify": ("V", "VERIFIER.md")}
 
@@ -111,10 +113,27 @@ def _pack(items: list[tuple[str, str, str]], max_chars: int, max_items: int) -> 
     return batches
 
 
+def add_back_references(r: dict, sl) -> dict:
+    """The record with units of each cited act's current version that refer to a cited provision."""
+    refs = []
+    for c in r["citations"]:
+        version = (r["acts"].get(c["target"]) or {}).get("current_version")
+        if not c.get("anchor") or not version:
+            continue
+        num, year = c["target"].split("/")
+        html_text = sl.version(int(year), int(num), version)
+        if not html_text:
+            continue
+        for label, text in find_back_references(html_text, c["anchor"]):
+            refs.append({"target": c["target"], "cites": c["label"], "label": label, "text": text})
+    return r | {"back_references": refs}
+
+
 def make(stage: str, data: Path, root: Path = Path("."), max_chars: int = 900_000, max_items: int = 30,
          include_repealed: bool = False, include_amendments: bool = False) -> list[dict]:
     from .corpus import load_records
     prefix, guide = STAGES[stage]
+    sl = SlovLex(data / "cache")
     recs = {r["id"]: r for r in load_records(data / "records")}
     lint = {x["id"]: x for x in json.loads((data / "lint.json").read_text(encoding="utf-8"))}
     done = _done(stage, root, data)
@@ -155,7 +174,7 @@ def make(stage: str, data: Path, root: Path = Path("."), max_chars: int = 900_00
                     continue
                 findings = "\n\n".join(f"### Finding {i}\n{json.dumps(f, ensure_ascii=False, indent=1)}"
                                        for i, f in enumerate(res["findings"]))
-                text = (llm.render_record(recs[rid_of(s)]) + f"\n\n<candidate_findings>\n{findings}\n"
+                text = (llm.render_record(add_back_references(recs[rid_of(s)], sl)) + f"\n\n<candidate_findings>\n{findings}\n"
                         "</candidate_findings>\n\nReturn one verdict per finding, using its index.")
                 items.append(((s,), (s, text, "all")))
     items.sort(key=lambda x: x[0])
