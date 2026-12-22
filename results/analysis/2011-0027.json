@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment No. 27/2011 declaring the Špačinsko-nižnianske polia Special Protection Area for birds: purpose (saker falcon), cadastral areas and size (§ 1, annex), one conditional restriction on mechanised agricultural and forestry work and land recultivation near saker falcon nests from 1 March to 30 June, applying if the district environment office so determines (§ 2), yearly determination of the limit, deposit of maps, land register entry, effect.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 of act 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the habitats of bird species in the approved list of bird areas a protected bird area, defining its boundaries, and the list of activities under § 26 ods. 5 including the territorial and temporal limitation of their performance.",
+   "notes": "In force in the version of 1 May 2010. § 1 and the annex carry out the declaration and boundaries; § 2 carries out the list of activities with its territorial and temporal limits."
+  }
+ ],
+ "findings": [],
+ "limitations": "The government-approved list of bird areas (§ 26 ods. 2) was not supplied, so species and extent could not be compared with it. The annex coordinate table is shortened in the material, so the boundaries were not checked. The conditional wording 'ak tak určí obvodný úrad životného prostredia' in § 2 is not reported: per the additional material, § 68 of act 543/2002 expressly empowers the district office to determine territorial and temporal limits of activities listed in a regulation issued under § 26 ods. 6.",
+ "_meta": {"mode": "session", "batch": "A056"}
+}
