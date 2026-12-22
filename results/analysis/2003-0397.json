@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment on measuring water supplied by public water mains and wastewater discharged to public sewers, calculating unmetered wastewater and surface runoff, and standard water consumption figures.",
+ "basis_assessment": [
+  {
+   "citation": "§ 29 ods. 9 zákona č. 442/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (životného prostredia SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on measuring supplied water and discharged wastewater, method of calculating the quantity of wastewater and of surface runoff discharged to the public sewer, and standard consumption figures.",
+   "notes": "Valid delegation covering §§ 1-6 and Annexes 1 and 2; § 29 ods. 4 and 5 of the act also refer to a ministry regulation on these calculations."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha č. 2, vysvetlivky k formuláru, bod 6 (second sentence)",
+   "regulation_quote": "Ak producent neposkytne požadované údaje, vlastník verejnej kanalizácie alebo prevádzkovateľ verejnej kanalizácie určí celkovú plochu nehnuteľnosti odhadom a túto plochu zaradí do kategórie A.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 29 ods. 9 zákona č. 442/2002 Z. z.",
+   "delegation_quote": "spôsob výpočtu množstva vôd z povrchového odtoku odvádzaných do verejnej kanalizácie",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers the method of calculating runoff. The explanatory note to a specimen form adds a default rule for a producer who does not cooperate: the operator estimates the area and treats the whole of it as category A (roofs, concrete, asphalt, coefficient 0,9), even where it is partly permeable or vegetated (0,05). This works as an adverse presumption raising the charge rather than a way of measuring the runoff. The statutory duty to supply data in § 29 ods. 6 is worded for wastewater determined by expert calculation and attaches no such consequence. It can be defended as a necessary fallback within the calculation method, hence low confidence.",
+   "practical_consequence": "Affects property owners who pay for runoff discharged to the public sewer and fail to supply area data; their charge may be computed on an inflated basis. In a civil dispute over the sewerage charge the court could refer the provision under Art. 144 ods. 2 or the debtor could argue it should not be applied; a petition under Art. 130 is also possible. The effect would be limited to recalculation of charges.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§§ 30 and 31 of Act 442/2002 (metering faults, sewerage charges and any statutory exemptions from charging runoff) were not supplied, so § 6 ods. 4 was read only as restating that water not discharged to the sewer is not charged. The specimen form in Annex 2 is not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A043"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment on handling polluting substances (requirements for structures and installations, tightness tests, inspections, retention basins, pipelines), the contents and updating of the accident prevention plan (havarijný plán) and the procedure for dealing with extraordinary deterioration of waters.",
+ "basis_assessment": [
+  {
+   "citation": "§ 81 ods. 2 písm. g) zákona č. 364/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (životného prostredia SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on handling polluting substances, contents of the accident plan and the procedure for resolving extraordinary deterioration of waters (§ 39 and 41).",
+   "notes": "Valid delegation to the issuer; its three heads match § 1 of the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The texts of § 39 and § 41 of Act 364/2004 were not supplied. It therefore cannot be checked whether the operator duties in § 2, § 3 and § 4 (tightness-test intervals, inspections, prior statements of the watercourse manager and sewer operator under § 4 ods. 1-3 with a 30-day period, updating and re-approval under § 4 ods. 4) and the tasks of the Inspectorate in § 5 restate, specify or go beyond those sections. § 4 ods. 1-3 concerns the approval procedure rather than the contents of the plan and is the point most worth checking against § 39; it is not flagged because the statute may itself require it and it is closely connected with the delegated subject matter.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A043"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment on risk management for catchment areas of abstraction points of water intended for human consumption: risk analysis (hazard identification, catchment description, monitoring parameters), risk assessment and evaluation, and risk management measures; transposes Directive (EU) 2020/2184.",
+ "basis_assessment": [
+  {
+   "citation": "§ 81 ods. 2 písm. o) zákona č. 364/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (životného prostredia SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on risk management in connection with catchment areas for abstraction points of water intended for human consumption.",
+   "notes": "Valid delegation, reinforced by § 7a ods. 2 and 3 of the act, which refer to it for details of the risk-management process and preventive measures."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of Annex No. 1 (determination of risk level and priority) is not reproduced in the supplied material (only its heading), so it was not reviewed. § 7a ods. 1 and § 5 ods. 2 and 3 of the act were not supplied; the decree's provisions read as methodology within the delegation and impose no apparent duties on private persons.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A043"
+ }
+}

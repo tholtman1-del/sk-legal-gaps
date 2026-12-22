@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment setting the total quota of sulphur oxides (as SO2) for 2015, broken down by district.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 2 písm. a) zákona č. 414/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (životného prostredia SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "National emission ceilings and the total quantity of pollutant quotas for the relevant trading period, by district.",
+   "notes": "Valid when the decree was issued and took effect (version of 2 January 2014) and covers the district table. According to the supplied check the provision no longer exists in the current act."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "whole decree (§ 1 and Annex)",
+   "regulation_quote": "Celkové množstvo kvót oxidov síry vyjadrených ako oxid siričitý na rok 2015 je uvedené v prílohe.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 26 ods. 2 písm. a) zákona č. 414/2012 Z. z.",
+   "delegation_quote": "národné emisné stropy25) a celkové množstvo kvót znečisťujúcich látok pre príslušné obchodovateľné obdobie v členení podľa okresov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree is still formally in force although its enabling provision no longer exists in the current version of Act 414/2012. It was validly issued; the defect is only that a measure limited to the year 2015 was never expressly repealed.",
+   "practical_consequence": "No practical effect: the quota concerned 2015 only and is spent. No one is realistically affected or likely to litigate; the appropriate step is formal repeal in legislative housekeeping.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The amending act that removed § 26 ods. 2 písm. a), and any transitional provision preserving the decree, were not supplied. 63 rows of the district table are omitted from the supplied text; they are of the same kind as those shown.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A043"
+ }
+}

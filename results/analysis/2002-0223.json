@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Industrial Property Office implementing the Patent Act 435/2001: contents of patent applications and other requests, priority, deposit of biological material, international and European applications, divisional applications, licence offers, secret applications, register entries and gazette publications, supplementary protection certificates, filing and service.",
+ "basis_assessment": [
+  {
+   "citation": "§ 80 písm. a) až p) zákona č. 435/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad priemyselného vlastníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on priority, applications, deposit conditions for biological material, divisional applications and corrections, various requests, international and European applications, certificates, forms of filing and service, entries in the register, licence offers, register and gazette data, secret-application regime, conversion of author's certificates, and length of time limits set by the office.",
+   "notes": "Valid delegations to the issuer. §§ 1-27 follow letters a)-o). § 28 is covered by letter j), supported by § 79 ods. 9 (not cited). Letter p) is cited but the decree does not set time-limit lengths."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the enabling provisions of the act were supplied, not the substantive sections (§§ 35-48, 58-66, 75-79), so it could not be checked whether rules such as the priority date and examination request of divisional applications (§ 13 ods. 2 and 3), the required enclosures in § 16 ods. 3 or the rebuttable deemed service of electronic notices (§ 28 ods. 4) restate or depart from the statute. On their face they fall within the delegated subject matter. The current version of the act and later changes to electronic filing and service (e.g. e-Government legislation) were not assessed for implied displacement of § 28.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A043"
+ }
+}

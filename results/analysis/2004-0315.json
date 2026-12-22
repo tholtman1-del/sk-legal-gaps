@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment on the scope and frequency of wastewater sampling and on requirements for analyses: operational and inspection monitoring of public sewers, monitoring programmes, records and their retention, recommended analytical methods.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 ods. 3 zákona č. 442/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (životného prostredia SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope and frequency of wastewater sampling and requirements for the scope and performance of wastewater analyses.",
+   "notes": "Valid when issued and in force on 1 July 2004. According to the automatic check the delegation has since been renumbered to § 13 ods. 4 with essentially identical wording, so the basis continues."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of the table in Annex 4 is shortened (38 rows omitted). The provisions of Act 442/2002 on producers' duties and the owner's right of access for control were not supplied; the decree's inspection monitoring at industrial producers (§ 1 ods. 2, § 2, Annex 3) was read as regulating the sewer owner's sampling and not as creating a separate duty for producers. The record-keeping and retention rules of § 1 ods. 8 to 12 (notably the accident book kept for 15 years) go to the edge of 'požiadavky na vykonávanie rozborov' but were treated as ancillary to monitoring and not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A043"
+ }
+}

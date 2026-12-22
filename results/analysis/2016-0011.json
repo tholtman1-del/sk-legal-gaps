@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment implementing the IPPC Act 39/2013: application, examination and certificate for authorised IPPC consultants; content and preparation phases of the baseline report; the annex and criteria for requests for derogating emission limits; content of the IPPC information system registers.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 3 zákona č. 39/2013 Z. z. (v znení zákona č. 262/2015 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (životného prostredia SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on the competence-certificate application, examination and validity; content of the baseline report and of the record; content of and access to the information system; method of setting criteria for derogating emission limit values and their evaluation.",
+   "notes": "The version effective 1 January 2016 (including letter d) covers §§ 1-5 of the decree in subject matter. The decree was issued on 26 November 2015 citing the act as amended by Act 262/2015."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 ods. 4 (with § 1 ods. 1 to 3)",
+   "regulation_quote": "Register oprávnených osôb obsahuje údaje uvedené v § 1 ods. 1 až 3 a kontaktné údaje oprávnenej osoby, a to meno a priezvisko, telefónne číslo a e-mailovú adresu.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 31 ods. 3 písm. c) zákona č. 39/2013 Z. z.",
+   "delegation_quote": "obsahu informačného systému a o sprístupňovaní informácií v informačnom systéme",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 1 ods. 1 písm. a) includes 'meno, priezvisko a bydlisko žiadateľa', so the register of authorised persons takes over the home address of natural persons, together with telephone number and e-mail. Under § 31 ods. 1 písm. b) the ministry makes the content of the information system accessible on its website. A general delegation on the 'content' of an information system is a doubtful basis for publishing home addresses (Art. 13 ods. 2 and Art. 19 ods. 3 of the Constitution; the list of processed personal data is normally set by statute). The finding falls away if § 38 or § 5 of the act (not supplied) itself lists these data for the register or restricts public access to them.",
+   "practical_consequence": "Affects certified IPPC consultants, whose residence address may be disclosed. A person concerned could complain to the Office for Personal Data Protection or challenge the publication before an administrative court, which could refer the provision under Art. 144 ods. 2; a petition under Art. 130 is also possible. The likely result would be removal of the address from the public register rather than any wider effect.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 5, § 8, § 22 and § 38 of Act 39/2013 were not supplied, so it could not be checked whether the register contents, the operator's phases for deciding whether a baseline report is needed (§ 3 ods. 2) and the content of the derogation application (§ 4) follow the statute. Annexes 1 and 2 are only headings in the supplied text. § 4 ods. 4 places 'hodnotiace tabuľky a kritériá' on the ministry's website; if those contain binding criteria beyond § 4 ods. 2 and 3, they would have to be in the decree itself, which cannot be judged from the material. The decree does not appear to set the content of the 'záznam' mentioned in letter b) (an omission, not a gap in authority).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A043"
+ }
+}

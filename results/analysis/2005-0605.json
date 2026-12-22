@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment on providing data from the asset and operational records of public water mains and public sewers: scope of data, electronic format and channels, and annual and quarterly deadlines.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 6 zákona č. 442/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (životného prostredia SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on the provision of the data that owners of public water mains must supply (situation reports, conceptual work, asset and operational records).",
+   "notes": "Valid delegation covering the water-mains part."
+  },
+  {
+   "citation": "§ 16 ods. 6 zákona č. 442/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (životného prostredia SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on the provision of the corresponding data by owners of public sewers.",
+   "notes": "Valid delegation covering the sewer part."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 3 are reproduced only as their headings and identification fields, so the detailed data items could not be checked for information going beyond asset and operational records. § 1 ods. 6 refers to electronic form 'podľa požiadaviek ministerstva'; this leaves format details to requirements outside the Collection of Laws but was not treated as a gap in authority on the material supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A043"
+ }
+}
