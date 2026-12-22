@@ -1,0 +1,8 @@
+{
+ "regulation_summary": "Ministry of Interior decree fixing the value of the uniform and its components for members of the Fire and Rescue Corps for 2026 (annex with items, quantities and purchase prices), repealing the 2025 decree.",
+ "basis_assessment": [
+  {"citation": "§ 33 ods. 4 zákona č. 315/2001 Z. z.", "is_valid_delegation": true, "addressee": "ministry (Ministry of Interior)", "addressee_matches_issuer": true, "delegated_subject_matter": "Annual determination of the value of the uniform and its components according to real purchase prices.", "notes": "The annex with per-item purchase prices matches the delegation."}
+ ],
+ "findings": [],
+ "limitations": "Three rows of the annex table were omitted from the supplied text, and the underlying real purchase prices could not be verified."
+}

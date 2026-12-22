@@ -1,0 +1,8 @@
+{
+ "regulation_summary": "Ministry of Interior decree, agreed with the finance ministry, setting the lump sum for the costs of minor-offence proceedings (27,50 euro; 85 euro with a psychiatric expert; 57 euro with another expert), with transitional and repeal provisions.",
+ "basis_assessment": [
+  {"citation": "§ 79 ods. 1 zákona č. 372/1990 Zb.", "is_valid_delegation": true, "addressee": "Ministry of Interior, in agreement with the Ministry of Finance", "addressee_matches_issuer": true, "delegated_subject_matter": "The lump sum in which the costs of minor-offence proceedings are paid.", "notes": "Valid in all supplied versions. The version in force from 2026-09-01 halves the sum by statute for persons under eighteen at the time of the offence, which operates alongside the decree."}
+ ],
+ "findings": [],
+ "limitations": "Only the consolidated text was supplied; the transitional provisions, if any, of the amending decrees 531/2008 and 16/2025 are not visible in it."
+}

@@ -1,0 +1,8 @@
+{
+ "regulation_summary": "Ministry of Interior decree setting the catalogue of state-service activities in the Fire and Rescue Corps: for salary classes 1 to 9 it lists qualification prerequisites, functions and the activities assigned to each class (consolidated text as amended by 48/2003).",
+ "basis_assessment": [
+  {"citation": "§ 104 ods. 3 zákona č. 315/2001 Z. z.", "is_valid_delegation": true, "addressee": "ministry (Ministry of Interior)", "addressee_matches_issuer": true, "delegated_subject_matter": "Catalogue of state-service activities: the most demanding activity arising from the description of each function, by complexity, responsibility and mental or physical strain, in line with annex 1 to the act and the competence of service offices.", "notes": "The delegation existed in all supplied versions and still exists."}
+ ],
+ "findings": [],
+ "limitations": "Annex 1 to Act 315/2001 (characteristics of salary classes and qualification prerequisites) was not supplied, so it could not be checked whether the qualification prerequisites and functions repeated in the catalogue match the annex, in particular its wording in force today."
+}
