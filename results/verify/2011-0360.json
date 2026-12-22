@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 2 ods. 1 písm. k) of Act 19/2002 covers approximation regulations in agriculture, and § 7a can be presented as national flexibility within the EU hygiene package (Regulation (EC) No 852/2004 lets Member States adapt hygiene requirements nationally, e.g. for small producers and traditional methods). Independently, Art. 120(1) lets the Government issue a regulation to implement a statute without a specific delegation; footnotes 19i to 19k show § 7a building on Act 152/1995 (registration, food safety, health fitness), so most duties of the producer restate or specify that act. The regime also relaxes requirements for small producers rather than adding burdens. Doubt remains: the only power invoked is for approximation, § 1 does not even mention processed plant products, the annual ceilings and labelling and record duties are not shown to come from any EU act or statute, and Art. 120(1) helps only if a statute is actually being implemented within its limits (Art. 13 ods. 1).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A producer penalised under § 7a could raise it in administrative court proceedings with a possible referral under Art. 144(2); a finding of non-conformity is unlikely if the court reads § 7a as implementing Act 152/1995 or as permitted national flexibility.",
+   "human_checks": [
+    "Identify which amendment inserted § 7a and read its explanatory memorandum.",
+    "Check Act 152/1995 § 6 and any enabling clause there addressed to the Government or a ministry, including a possible uncited delegation for small quantities.",
+    "Check whether the ceilings and producer duties were notified or justified under Art. 13 of Regulation (EC) No 852/2004.",
+    "Check the internal reference in § 7a ods. 2 to 'odseku 4' for drafting accuracy."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V039"
+ }
+}

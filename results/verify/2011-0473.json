@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "An inventory of the goods subject to rationing and the municipality's supply request are practical preconditions of the rationed sale that § 40 ods. 1 písm. b) lets the Ministry detail. Act 179/2011 itself, in provisions not supplied, governs the duties of municipalities (§ 6 ods. 2 then only sets the procedure) and allows traders to be designated as subjects of economic mobilisation (§ 4 ods. 1 písm. d), referred to in § 1 ods. 4) and ordered to perform measures, so 'predajňa na postihnutom území' can be read as the shops selling the regulated goods under a mobilisation measure. The duties bite only in a declared crisis. Doubt remains because § 6 ods. 1 is worded for any shop, not only the 'určená predajňa' used in ods. 4 to 6, and no statutory inventory or reporting duty is shown in the material.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "If no provision of the Act supports it, a non-designated shop sanctioned for not submitting an inventory could contest the sanction, with a possible referral under Art. 144(2). No automatic nullity; relevant only after extraordinary regulatory measures are declared.",
+   "human_checks": [
+    "Read Act 179/2011 (current wording) on duties of traders and municipalities when extraordinary regulatory measures are declared (e.g. § 5 písm. e), § 17 to § 19).",
+    "Check whether any sanction attaches to breach of § 6 ods. 1 of the decree.",
+    "Check whether the government regulation ordering the measure would itself designate the shops and impose the duty."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V039"
+ }
+}
