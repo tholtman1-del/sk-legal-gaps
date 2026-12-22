@@ -3686,5 +3686,15 @@
   "chars": 101170,
   "approx_tokens": 33723,
   "group": "all"
+ },
+ "V038": {
+  "stage": "verify",
+  "items": [
+   "2001-0221",
+   "2020-0103"
+  ],
+  "chars": 35967,
+  "approx_tokens": 11989,
+  "group": "all"
  }
 }
