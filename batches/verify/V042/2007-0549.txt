@@ -1,0 +1,582 @@
+<regulation>
+id: 549/2007 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva zdravotníctva Slovenskej republiky
+issued: 2007-08-16 (zo 16. augusta 2007,)
+effective from: 2007-12-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a o požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí
+opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 62 písm. m) zákona č. 355/2007 Z. z. o ochrane, podpore a rozvoji verejného zdravia a o zmene a doplnení niektorých zákonov ustanovuje:
+</regulation>
+
+<text_version>
+The regulation text below is the consolidated version in force on 20090701, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 237/2009 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 62 písm. m) zákona č. 355/2007 Z. z. o ochrane, podpore a rozvoji verejného zdravia a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
+<cited_provisions>
+## § 62 písm. m) of act 355/2007 (printed as „§ 62 písm. m) zákona č. 355/2007 Z. z.“)
+[version 20070901] lead-in of enclosing unit: Ministerstvo ustanoví všeobecne záväznými právnymi predpismi a) podrobnosti o prevencii a kontrole prenosných ochorení, b) podrobnosti o požiadavkách na prevádzku zdravotníckych zariadení z hľadiska ochrany zdravia, c) rozsah požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti komisií na preskúšanie odbornej spôsobilosti a obsah osvedčenia o odbornej spôsobilosti, d) podrobnosti o požiadavkách na výrobky určené na styk s pitnou vodu, e) podrobnosti o požiadavkách na kvalitu vody kúpalísk, vody na kúpanie a jej kontrolu a na kúpaliská, f) podrobnosti o požiadavkách na vnútorné prostredie budov, o minimálnych požiadavkách na byty nižšieho štandardu a na ubytovacie zariadenia, g) podrobnosti o požiadavkách na telovýchovno-športové zariadenia, h) podrobnosti o požiadavkách na zariadenia starostlivosti o ľudské telo, i) podrobnosti o požiadavkách na zariadenia pre deti a mládež, j) podrobnosti o požiadavkách na pieskoviská, k) podrobnosti o požiadavkách na zotavovacie podujatia, l) podrobnosti o požiadavkách na zariadenia spoločného stravovania, m) podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí, n) podrobnosti o požiadavkách na zdroje elektromagnetického žiarenia a na limity expozície obyvateľov elektromagnetickému žiareniu v životnom prostredí, o) podrobnosti o limitných hodnotách optického žiarenia a požiadavkách na objektivizáciu optického žiarenia v životnom prostredí, p) podrobnosti o faktoroch práce a pracovného prostredia vo vzťahu ku kategorizácii prác z hľadiska zdravotných rizík a náležitosti návrhu na zaradenie prác do kategórií, q) podrobnosti o požiadavkách na osvetlenie pri práci, r) podrobnosti ochrane zdravia pred záťažou teplom a chladom pri práci, s) podrobnosti o ochrane zdravia pred fyzickou záťažou pri práci, psychickou pracovnou záťažou a senzorickou záťažou pri práci, t) podrobnosti o radiačnej monitorovacej sieti, u) podrobnosti o požiadavkách na zabezpečenie radiačnej ochrany pri činnostiach vedúcich k ožiareniu a činnostiach dôležitých z hľadiska radiačnej ochrany, v) podrobnosti o požiadavkách na obmedzenie ožiarenia z prírodného žiarenia.
+[version 20070901] cited unit:
+  m) podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí,
+[version 20070901] enclosing section:
+  § 62
+  Splnomocňovacie ustanovenia
+  Ministerstvo ustanoví všeobecne záväznými právnymi predpismi a) podrobnosti o prevencii a kontrole prenosných ochorení, b) podrobnosti o požiadavkách na prevádzku zdravotníckych zariadení z hľadiska ochrany zdravia, c) rozsah požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti komisií na preskúšanie odbornej spôsobilosti a obsah osvedčenia o odbornej spôsobilosti, d) podrobnosti o požiadavkách na výrobky určené na styk s pitnou vodu, e) podrobnosti o požiadavkách na kvalitu vody kúpalísk, vody na kúpanie a jej kontrolu a na kúpaliská, f) podrobnosti o požiadavkách na vnútorné prostredie budov, o minimálnych požiadavkách na byty nižšieho štandardu a na ubytovacie zariadenia, g) podrobnosti o požiadavkách na telovýchovno-športové zariadenia, h) podrobnosti o požiadavkách na zariadenia starostlivosti o ľudské telo, i) podrobnosti o požiadavkách na zariadenia pre deti a mládež, j) podrobnosti o požiadavkách na pieskoviská, k) podrobnosti o požiadavkách na zotavovacie podujatia, l) podrobnosti o požiadavkách na zariadenia spoločného stravovania, m) podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí, n) podrobnosti o požiadavkách na zdroje elektromagnetického žiarenia a na limity expozície obyvateľov elektromagnetickému žiareniu v životnom prostredí, o) podrobnosti o limitných hodnotách optického žiarenia a požiadavkách na objektivizáciu optického žiarenia v životnom prostredí, p) podrobnosti o faktoroch práce a pracovného prostredia vo vzťahu ku kategorizácii prác z hľadiska zdravotných rizík a náležitosti návrhu na zaradenie prác do kategórií, q) podrobnosti o požiadavkách na osvetlenie pri práci, r) podrobnosti ochrane zdravia pred záťažou teplom a chladom pri práci, s) podrobnosti o ochrane zdravia pred fyzickou záťažou pri práci, psychickou pracovnou záťažou a senzorickou záťažou pri práci, t) podrobnosti o radiačnej monitorovacej sieti, u) podrobnosti o požiadavkách na zabezpečenie radiačnej ochrany pri činnostiach vedúcich k ožiareniu a činnostiach dôležitých z hľadiska radiačnej ochrany, v) podrobnosti o požiadavkách na obmedzenie ožiarenia z prírodného žiarenia.
+[version 20260801] lead-in of enclosing unit: Ministerstvo ustanoví všeobecne záväznými právnymi predpismi
+[version 20260801] cited unit:
+  m) podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí,
+[version 20260801] enclosing section:
+  § 62
+  Splnomocňovacie ustanovenia
+    (1) Ministerstvo ustanoví všeobecne záväznými právnymi predpismi
+      a) podrobnosti o prevencii a kontrole prenosných ochorení,
+      b) podrobnosti o požiadavkách na prevádzku zdravotníckych zariadení z hľadiska ochrany zdravia,
+      c) rozsah odbornej prípravy, rozsah požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti komisií na preskúšanie odbornej spôsobilosti, podrobnosti o skúške pred komisiou na preskúšanie odbornej spôsobilosti, obsah osvedčenia o odbornej spôsobilosti a rozsah aktualizačnej odbornej prípravy,
+      d) podrobnosti o požiadavkách na výrobky určené na styk s pitnou vodu,
+      e) požiadavky na kvalitu vody, kontrolu kvality vody a požiadavky na prevádzku, vybavenie prevádzkových plôch, priestorov a zariadení na prírodnom kúpalisku a na umelom kúpalisku,
+      f) podrobnosti o požiadavkách na vnútorné prostredie budov, o minimálnych požiadavkách na byty nižšieho štandardu a na ubytovacie zariadenia,
+      g) podrobnosti o požiadavkách na telovýchovno-športové zariadenia,
+      h) podrobnosti o požiadavkách na zariadenia starostlivosti o ľudské telo,
+      i) podrobnosti o požiadavkách na zariadenia pre deti a mládež,
+      j) podrobnosti o požiadavkách na pieskoviská,
+      k) podrobnosti o požiadavkách na zotavovacie podujatia,
+      l) podrobnosti o požiadavkách na zariadenia spoločného stravovania,
+      m) podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí,
+      n) podrobnosti o požiadavkách na zdroje elektromagnetického žiarenia a na limity expozície obyvateľov elektromagnetickému žiareniu v životnom prostredí,
+      o) podrobnosti o limitných hodnotách optického žiarenia a požiadavkách na objektivizáciu optického žiarenia v životnom prostredí,
+      p) podrobnosti o faktoroch práce a pracovného prostredia vo vzťahu ku kategorizácii prác z hľadiska zdravotných rizík a náležitosti návrhu na zaradenie prác do kategórií,
+      q) podrobnosti o požiadavkách na osvetlenie pri práci,
+      r) podrobnosti ochrane zdravia pred záťažou teplom a chladom pri práci,
+      s) podrobnosti o ochrane zdravia pred fyzickou záťažou pri práci,
+      t) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
+      u) podrobnosti o hodnotení vplyvov na verejné zdravie,
+      v) požiadavky na vodu určenú na kúpanie,
+      w) ukazovatele a limity kvality pitnej vody a kvality teplej vody, metódy odberov vzoriek a metódy analýz pitnej vody, monitorovania pitnej vody, programy monitorovania a postupy pri určení miery rizika, manažmente rizík systému zásobovania pitnou vodou a manažmente rizík domových rozvodných systémov, vymedzenie prioritných priestorov, opatrenia na zníženie rizika spojeného s domovým rozvodným systémom a rozsah informácií poskytovaných dodávateľom pitnej vody zásobovaným obyvateľom,
+      x) podrobnosti o ochrane zdravia pred psychickou pracovnou záťažou.
+    (2) Úrad verejného zdravotníctva a regionálny úrad verejného zdravotníctva nariaďujú všeobecne záväznými právnymi predpismi opatrenia podľa § 12 alebo § 48 ods. 4 v rozsahu a za podmienok ustanovených týmto zákonom (§ 59b).
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 355/2007 o ochrane, podpore a rozvoji verejného zdravia a o zmene a doplnení niektorých zákonov (version(s): 20070901, 20260801)
+- [paragraf-47.odsek-5] Ožiarenie prírodným ionizujúcim žiarením
+  (5) Stavebný výrobok sa nesmie použiť na výstavbu stavieb, ak index hmotnostnej aktivity prírodných rádionuklidov v stavebnom výrobku je vyšší, ako ustanovuje vykonávací predpis podľa § 62 písm. v).
+- [paragraf-47.odsek-6] Ožiarenie prírodným ionizujúcim žiarením
+  (6) Objemové aktivity vybraných prírodných rádionuklidov v dodávanej pitnej vode nesmú prekročiť hodnoty ustanovené vykonávacím predpisom podľa odseku 5. Ak voda obsahuje viac rádionuklidov, nesmie byť súčet podielov objemových aktivít jednotlivých rádionuklidov a hodnôt, ktoré ustanovuje vykonávací predpis podľa § 62 písm. v), väčší ako jeden.
+- [paragraf-62] Splnomocňovacie ustanovenia
+  § 62
+  Splnomocňovacie ustanovenia
+  Ministerstvo ustanoví všeobecne záväznými právnymi predpismi a) podrobnosti o prevencii a kontrole prenosných ochorení, b) podrobnosti o požiadavkách na prevádzku zdravotníckych zariadení z hľadiska ochrany zdravia, c) rozsah požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti komisií na preskúšanie odbornej spôsobilosti a obsah osvedčenia o odbornej spôsobilosti, d) podrobnosti o požiadavkách na výrobky určené na styk s pitnou vodu, e) podrobnosti o požiadavkách na kvalitu vody kúpalísk, vody na kúpanie a jej kontrolu a na kúpaliská, f) podrobnosti o požiadavkách na vnútorné prostredie budov, o minimálnych požiadavkách na byty nižšieho štandardu a na ubytovacie zariadenia, g) podrobnosti o požiadavkách na telovýchovno-športové zariadenia, h) podrobnosti o požiadavkách na zariadenia starostlivosti o ľudské telo, i) podrobnosti o požiadavkách na zariadenia pre deti a mládež, j) podrobnosti o požiadavkách na pieskoviská, k) podrobnosti o požiadavkách na zotavovacie podujatia, l) podrobnosti o požiadavkách na zariadenia spoločného stravovania, m) podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí, n) podrobnosti o požiadavkách na zdroje elektromagnetického žiarenia a na limity expozície obyvateľov elektromagnetickému žiareniu v životnom prostredí, o) podrobnosti o limitných hodnotách optického žiarenia a požiadavkách na objektivizáciu optického žiarenia v životnom prostredí, p) podrobnosti o faktoroch práce a pracovného prostredia vo vzťahu ku kategorizácii prác z hľadiska zdravotných rizík a náležitosti návrhu na zaradenie prác do kategórií, q) podrobnosti o požiadavkách na osvetlenie pri práci, r) podrobnosti ochrane zdravia pred záťažou teplom a chladom pri práci, s) podrobnosti o ochrane zdravia pred fyzickou záťažou pri práci, psychickou pracovnou záťažou a senzorickou záťažou pri práci, t) podrobnosti o radiačnej monitorovacej sieti, u) podrobnosti o požiadavkách na zabezpečenie radiačnej ochrany pri činnostiach vedúcich k ožiareniu a činnostiach dôležitých z hľadiska radiačnej ochrany, v) podrobnosti o požiadavkách na obmedzenie ožiarenia z prírodného žiarenia.
+- [paragraf-17a.odsek-8] Výnimka na použitie pitnej vody, ktorá nespĺňa limitnú hodnotu ukazovateľa kvality pitnej vody
+  (8) Ak regionálny úrad verejného zdravotníctva určí nesplnenie limitnej hodnoty ukazovateľa kvality pitnej vody ako nevýznamné, nariadi výnimku na použitie pitnej vody, ktorá nespĺňa limitnú hodnotu ukazovateľa kvality pitnej vody, nariadením opatrenia podľa § 12 ods. 2 písm. p) alebo podľa § 12 ods. 3 písm. k); v rozhodnutí o nariadení opatrenia určí len najvyššiu povolenú hodnotu prekročeného ukazovateľa kvality pitnej vody a lehotu na obnovenie kvality pitnej vody.
+- [paragraf-17d.odsek-1] Manažment rizík domových rozvodných systémov
+  (1) Manažment rizík domových rozvodných systémov sa povinne vykonáva v prioritných priestoroch; za prioritné priestory sa považujú priestory využívané verejnosťou, ktorých zoznam ustanovuje všeobecne záväzný právny predpis vydaný podľa § 62 ods. 1 písm. w).
+- [paragraf-62.odsek-1] Splnomocňovacie ustanovenia
+  (1) Ministerstvo ustanoví všeobecne záväznými právnymi predpismi
+    a) podrobnosti o prevencii a kontrole prenosných ochorení,
+    b) podrobnosti o požiadavkách na prevádzku zdravotníckych zariadení z hľadiska ochrany zdravia,
+    c) rozsah odbornej prípravy, rozsah požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti komisií na preskúšanie odbornej spôsobilosti, podrobnosti o skúške pred komisiou na preskúšanie odbornej spôsobilosti, obsah osvedčenia o odbornej spôsobilosti a rozsah aktualizačnej odbornej prípravy,
+    d) podrobnosti o požiadavkách na výrobky určené na styk s pitnou vodu,
+    e) požiadavky na kvalitu vody, kontrolu kvality vody a požiadavky na prevádzku, vybavenie prevádzkových plôch, priestorov a zariadení na prírodnom kúpalisku a na umelom kúpalisku,
+    f) podrobnosti o požiadavkách na vnútorné prostredie budov, o minimálnych požiadavkách na byty nižšieho štandardu a na ubytovacie zariadenia,
+    g) podrobnosti o požiadavkách na telovýchovno-športové zariadenia,
+    h) podrobnosti o požiadavkách na zariadenia starostlivosti o ľudské telo,
+    i) podrobnosti o požiadavkách na zariadenia pre deti a mládež,
+    j) podrobnosti o požiadavkách na pieskoviská,
+    k) podrobnosti o požiadavkách na zotavovacie podujatia,
+    l) podrobnosti o požiadavkách na zariadenia spoločného stravovania,
+    m) podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí,
+    n) podrobnosti o požiadavkách na zdroje elektromagnetického žiarenia a na limity expozície obyvateľov elektromagnetickému žiareniu v životnom prostredí,
+    o) podrobnosti o limitných hodnotách optického žiarenia a požiadavkách na objektivizáciu optického žiarenia v životnom prostredí,
+    p) podrobnosti o faktoroch práce a pracovného prostredia vo vzťahu ku kategorizácii prác z hľadiska zdravotných rizík a náležitosti návrhu na zaradenie prác do kategórií,
+    q) podrobnosti o požiadavkách na osvetlenie pri práci,
+    r) podrobnosti ochrane zdravia pred záťažou teplom a chladom pri práci,
+    s) podrobnosti o ochrane zdravia pred fyzickou záťažou pri práci,
+    t) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
+    u) podrobnosti o hodnotení vplyvov na verejné zdravie,
+    v) požiadavky na vodu určenú na kúpanie,
+    w) ukazovatele a limity kvality pitnej vody a kvality teplej vody, metódy odberov vzoriek a metódy analýz pitnej vody, monitorovania pitnej vody, programy monitorovania a postupy pri určení miery rizika, manažmente rizík systému zásobovania pitnou vodou a manažmente rizík domových rozvodných systémov, vymedzenie prioritných priestorov, opatrenia na zníženie rizika spojeného s domovým rozvodným systémom a rozsah informácií poskytovaných dodávateľom pitnej vody zásobovaným obyvateľom,
+    x) podrobnosti o ochrane zdravia pred psychickou pracovnou záťažou.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Predmet úpravy
+    (1) Táto vyhláška ustanovuje podrobnosti o prípustných hodnotách určujúcich veličín hluku, infrazvuku a vibrácií a požiadavky na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí.
+    (2) Táto vyhláška sa vzťahuje na hluk, infrazvuk a vibrácie, ktoré sa vyskytujú trvale alebo prerušovane vo vonkajšom prostredí alebo vo vnútornom prostredí budov v súvislosti s aktivitami ľudí alebo činnosťou zariadení.
+    (3) Táto vyhláška sa nevzťahuje na hluk, infrazvuk a vibrácie
+      a) na pracoviskách,
+      b) v dopravných prostriedkoch na miestach cestujúcich,
+      c) na plochách dopravného vybavenia územia,
+      d) pri plnení úloh súvisiacich so zdolávaním požiaru, pri vykonávaní záchranných prác, pri havárii, živelnej pohrome alebo pri inej mimoriadnej udalosti.
+  § 2
+  Základné pojmy
+  Na účely tejto vyhlášky
+    a) zvuk je akustické vlnenie, ktoré vyvoláva u človeka vnem. Základnou fyzikálnou veličinou je akustický tlak,
+    b) počuteľný zvuk je zvuk vo frekvenčnom rozsahu tretinooktávových pásiem s menovitými strednými frekvenciami od 20 Hz do 20 kHz,
+    c) hluk je každý rušivý, obťažujúci, nepríjemný, nežiaduci, neprimeraný alebo škodlivý zvuk. Vo vonkajšom prostredí sa hodnotí hluk najmä z týchto vonkajších zdrojov:
+      i) hluk z dopravy na pozemných komunikáciách a vodných plochách vrátane miestnej hromadnej dopravy,
+      ii) hluk z koľajovej dopravy na železničných dráhach,
+      iii) hluk z leteckej dopravy a hluk v okolí letísk,
+      iv) hluk z iných zdrojov, napríklad hluk stacionárnych zdrojov, hluk z priemyselnej, stavebnej a výrobnej činnosti, hluk z mimopracovných aktivít človeka.
+      i) hluk z vnútorných zdrojov v budove, napríklad hluk z technických zariadení budov, hluk z aktivít človeka v budove,
+      ii) hluk prenikajúci z vonkajších zdrojov, napríklad hluk z dopravy, hluk z iných zdrojov,
+    d) infrazvuk je zvuk vo frekvenčnom rozsahu tretinooktávových pásiem s menovitými strednými frekvenciami pod 16 Hz,
+    e) frekvenčné pásmo je oblasť frekvencií ohraničená dolnou hraničnou frekvenciou a hornou hraničnou frekvenciou. Rozloženie zvuku do frekvenčných pásiem tvorí frekvenčné spektrum zvuku. Frekvenčné pásmo charakterizuje menovitá stredná frekvencia fs podľa slovenskej technickej normy,1)
+    f) vibrácie (mechanické kmitanie) je pohyb mechanickej sústavy alebo jej časti, ktorý vyvolá u človeka vnem a pri ktorom veličina opisujúca polohu, zrýchlenie, rýchlosť alebo stav uvedenej sústavy je striedavo väčšia a menšia ako rovnovážna alebo vzťažná hodnota tejto veličiny. Základnou fyzikálnou veličinou je zrýchlenie vibrácií,
+    g) otras je náhla jednorazová alebo opakovaná zmena zrýchlenia vibrácií,
+    h) vibrácie pôsobiace na celé telo sú vibrácie, ktoré sa v budovách prenášajú na stojacu, sediacu alebo ležiacu osobu cez kontaktný povrch a predstavujú riziko pre zdravie človeka alebo pôsobia rušivo,
+    i) priebežná efektívna hodnota fyzikálnej veličiny je hodnota tejto veličiny určená podľa vzťahu
+    j) akustický tlak je priebežná efektívna hodnota časovej funkcie akustického tlaku p(t) určená podľa písmena i).
+    k) hladina akustického tlaku; priebežná hladina akustického tlaku je veličina určená vzťahom
+    l) hladina akustického tlaku vo frekvenčnom pásme je priebežná hladina akustického tlaku určená podľa písmena k), pričom sa použije akustický tlak z príslušného frekvenčného pásma.
+    m) hladina A zvuku; hladina zvuku s frekvenčným vážením A je priebežná hladina akustického tlaku podľa písmena k), ktorý je korigovaný frekvenčnou váhovou funkciou A danou v slovenskej technickej norme.2)
+    n) hladina G infrazvuku; hladina infrazvuku s frekvenčným vážením G je priebežná hladina akustického tlaku podľa písmena k), ktorý je korigovaný frekvenčnou váhovou funkciou G danou v slovenskej technickej norme.3)
+    o) ekvivalentná hladina A zvuku je veličina určená vzťahom
+    p) ekvivalentná hladina akustického tlaku vo frekvenčnom pásme je veličina určená vzťahom
+    r) hladina A zvukovej expozície je veličina určená vzťahom
+    s) maximálna hladina A zvuku je najvyššia hodnota hladiny A zvuku v sledovanom časovom intervale pri použití časovej váhovej funkcie F. V odôvodnených prípadoch je možné stanoviť maximálnu hladinu A zvuku na základe štatistického výskytu hladín.
+    t) ustálený hluk je súvislý zvuk, ktorého hladina akustického tlaku sa v mieste a v čase pozorovania významne nemení,
+    u) premenný hluk je súvislý zvuk, ktorého hladina akustického tlaku sa v mieste a v čase pozorovania významne mení, ale nie je impulzový (napríklad hluk z parkovísk, letných terás alebo športovísk, hluk pri nakladaní a odvoze komunálneho odpadu alebo pri zásobovaní tovarom, zvonenie zvonov, štekot psov),
+    v) prerušovaný hluk je zvuk, ktorý sa v mieste pozorovania vyskytuje v pravidelných alebo nepravidelných časových intervaloch, pričom trvanie každého intervalu je spravidla dlhšie ako 5 s (napríklad prejazdy motorových vozidiel, prejazd vlaku, prelet lietadla, prerušovaná činnosť kompresora),
+    w) zvlášť rušivý hluk je zvuk, ktorý individuálne ruší alebo obťažuje človeka (napríklad výrazné rytmické alebo tónové zložky vo zvuku, hlasitá reč, hudba, intenzívne a náhodne sa opakujúce zvukové impulzy, prerušovaný alebo premenný hluk s veľkým rozdielom hladín),
+    x) tónový hluk je zvuk, ktorému možno subjektívne prisúdiť výšku. Zvuk sa považuje za tónový, ak je tónová zložka počuteľná a pôsobí rušivo.
+    y) zvukový impulz je jednorazový akustický dej charakterizovaný náhlym nárastom akustického tlaku a krátkym trvaním,
+    z) impulzový hluk je rušivý alebo nepríjemný zvuk, ktorý vzniká v dôsledku jedného alebo viacerých zvukových impulzov. Impulzový hluk v závislosti od druhu zdroja, ktorým môže byť bežný impulzový, vysokoimpulzový a vysokoenergetický impulzový zdroj, sa primerane posudzuje podľa slovenskej technickej normy,4)
+      za) špecifický hluk je časová alebo frekvenčná zložka zvuku, ktorá je človekom vnímaná ako rušivý, obťažujúci alebo nepríjemný hluk a ktorá spravidla súvisí s konkrétnym zdrojom zvuku.
+      zb) zrýchlenie vibrácií je priebežná efektívna hodnota zrýchlenia vibrácií určená z časovej funkcie zrýchlenia vibrácií podľa písmena i),
+      zc) vážené zrýchlenie vibrácií je zrýchlenie vibrácií korigované frekvenčnou váhovou funkciou danou v technickej norme5) podľa druhu prenosu a smeru pôsobenia vibrácií,
+      zd) ekvivalentné zrýchlenie vibrácií je efektívna hodnota zrýchlenia definovaná vzťahom
+      ze) ekvivalentné vážené zrýchlenie vibrácií je ekvivalentné zrýchlenie vibrácií získané použitím frekvenčnej váhovej funkcie podľa písmena zc) na časovú funkciu zrýchlenia vibrácií.
+      zf) maximálne vážené zrýchlenie vibrácií je najvyššia hodnota váženého zrýchlenia vibrácií v sledovanom časovom intervale a v danom mieste s použitím časovej váhovej funkcie S.
+      zg) určujúca veličina je fyzikálna veličina, ktorá charakterizuje hluk, infrazvuk alebo vibrácie a používa sa na hodnotenie nepriaznivých účinkov hluku, infrazvuku alebo vibrácií z hľadiska ochrany verejného zdravia,
+      zh) referenčný časový interval je časový interval, na ktorý sa vzťahuje posudzovaná alebo prípustná hodnota. Referenčný časový interval pre deň je od 6.00 h do 18.00 h (12 h), pre večer od 18.00 h do 22.00 h (4 h) a pre noc od 22.00 h do 6.00 h (8 h).
+      zi) posudzovaná hodnota je hodnota, ktorá sa porovnáva s prípustnou hodnotou.
+    zj) prípustné hodnoty určujúcich veličín sú dohodnuté úrovne určujúcich veličín, ktorých neprekračovanie sa považuje za dostatočné zabezpečenie ochrany verejného zdravia podľa súčasného stavu poznania a ekonomickej úrovne spoločnosti.
+    zk) neistota merania je parameter priradený k výsledkom merania charakterizujúci rozptyl hodnôt, ktoré sa môžu zdôvodnene priraďovať k meranej veličine. Stanovuje sa v súlade s metrologickou praxou,
+    zl) hluk pozadia, šum pozadia je hluk alebo iné vplyvy registrované meracími prístrojmi aj vtedy, ak zvuk, infrazvuk alebo vibrácie, ktoré sa majú na základe merania posudzovať, nepôsobia.
+    zm) korekcia na hluk pozadia je záporná hodnota, ktorá sa môže pripočítať k nameranej hladine posudzovaného zvuku, ak rozdiel ΔL posudzovanej hladiny a hladiny hluku pozadia v zodpovedajúcom frekvenčnom pásme je v intervale od 3,0 dB do 18,0 dB. Určuje sa podľa nasledovného vzťahu:
+    zn) chránený priestor je vnútorné alebo vonkajšie prostredie, v ktorom sa zdržujú ľudia trvale alebo opakovane a pre ktorý sú stanovené prípustné hodnoty určujúcich veličín hluku, infrazvuku a vibrácií (napríklad chránená obytná miestnosť, chránené územie),
+    zo) vonkajšie prostredie je chránený vonkajší priestor
+      i) mimo budov, v ktorom sa zdržiavajú ľudia z oddychových, rekreačných, liečebných alebo iných ako pracovných dôvodov,
+      ii) pred obvodovými stenami bytových budov, škôl, zariadení zdravotnej starostlivosti a iných budov vyžadujúcich tiché prostredie,
+    zp) vnútorné prostredie budov je chránený vnútorný priestor budov, v ktorom sa zdržiavajú ľudia trvale alebo opakovane dlhodobo, najmä obytné miestnosti v budovách na bývanie, v domovoch dôchodcov, ubytovniach, izby pacientov v zariadeniach zdravotnej starostlivosti, miestnosti s aktivitami vyžadujúcimi tiché prostredie alebo dorozumievanie rečou (napríklad učebne, študovne, čakárne).
+    Stavebné prvky, konštrukcie a zariadenia chránia vnútorné prostredie budov pred hlukom prenikajúcim z vonkajších a vnútorných zdrojov pri súčasnom zabezpečení ostatných vlastností vnútorných priestorov, napríklad vetranie, vykurovanie, osvetlenie,
+    zr) podstatná rekonštrukcia dopravnej stavby a súvisiacej dopravnej infraštruktúry je rekonštrukcia, v dôsledku ktorej je možné predpokladať zmenu posudzovanej hodnoty hluku v súvisiacom vonkajšom prostredí o viac ako 1 dB bez protihlukových úprav,
+    zs) okolie je
+      1) územie do vzdialenosti 100 m od osi priľahlej koľaje železničnej dráhy,
+      2) územie do vzdialenosti 500 m od okraja pohybových plôch letísk, územie do vzdialenosti 1 000 m od osi vzletových a pristávacích dráh a územie do vzdialenosti 1 000 m od kolmého priemetu určených letových trajektórií9)11)s dĺžkou priemetu 9 000 m od okraja vzletových a pristávacích dráh letísk,
+    zt) objektivizácia je stanovenie posudzovanej hodnoty určujúcej veličiny,
+    zu) hodnotenie je porovnanie posudzovanej hodnoty určujúcej veličiny s príslušnou prípustnou hodnotou.
+  § 3
+  Ochrana zdravia pred hlukom, infrazvukom a vibráciami
+    (1) Ochrana zdravia pred hlukom, infrazvukom a vibráciami je zabezpečená, ak posudzované hodnoty určujúcich veličín hluku, infrazvuku a vibrácií nie sú vyššie ako prípustné hodnoty.
+  § 4
+  Prípustné hodnoty určujúcich veličín hluku a infrazvuku a miesta, na ktoré sa vzťahujú
+    (1) Na ochranu zdravia pred hlukom a infrazvukom sú v prílohe ustanovené prípustné hodnoty určujúcich veličín hluku vo vonkajšom prostredí a prípustné hodnoty určujúcich veličín hluku a infrazvuku vo vnútornom prostredí budov pre deň, večer a noc.
+    (2) V ochrannom hlukovom pásme vyhlásenom podľa osobitného predpisu6) platia vo vonkajšom prostredí podmienky a prípustné hodnoty určujúcich veličín hluku uvedené v záväznom stanovisku vydanom príslušným regionálnym úradom verejného zdravotníctva.
+  § 5
+  Prípustné hodnoty určujúcich veličín vibrácií a miesta, na ktoré sa vzťahujú
+    (1) Na ochranu zdravia pred vibráciami vo vnútornom prostredí budov sú v prílohe ustanovené prípustné hodnoty určujúcich veličín vibrácií pre deň, večer a noc.
+  § 6
+  Požiadavky na meranie a hodnotenie hluku, infrazvuku a vibrácií
+    (1) Na meranie hluku, infrazvuku a vibrácií je potrebné použiť postupy, ktoré umožnia stanoviť posudzované hodnoty určujúcich veličín uvedené v prílohe.
+    (2) Hluk, infrazvuk a vibrácie sa merajú určenými meradlami. Ak osobitný predpis7) neustanovuje takéto určené meradlá, meranie sa vykonáva kalibrovaným meradlom. Výber meracích prístrojov a metódy merania sa určujú s ohľadom na podmienky merania, časové a frekvenčné vlastnosti meraného hluku, infrazvuku a vibrácií, expozíciu a faktory prostredia.
+    (3) Hluk a infrazvuk sa hodnotia v miestach, na ktoré sa vzťahujú prípustné hodnoty podľa § 3 takto:
+      a) hluk vo vonkajšom prostredí mimo budov sa hodnotí vo výške 1,5 ± 0,2 m nad terénom,
+      b) hluk vo vonkajšom prostredí pred obvodovou stenou budov sa hodnotí vo vzdialenosti 1,5 m ± 0,5 m od steny a vo výške 1,5 m ± 0,2 m nad podlahou príslušného podlažia,
+      c) letecký hluk vo vonkajšom prostredí sa hodnotí vo výške 4m ± 0,2 m nad horizontálnou plochou, v mieste, kde je vplyv odrazu zvuku od okolitých objektov zanedbateľný, napríklad nad strechou najvyššej budovy,
+      d) hluk a infrazvuk vo vnútornom prostredí budov sa hodnotí vo výške 1,5 ± 0,2 m nad podlahou a najmenej 0,5 m od stien miestnosti. Pri meraní v bytoch, lôžkových oddeleniach nemocníc, škôlkach a v iných miestnostiach určených na spanie sa meria i v blízkosti miesta hlavy pri spaní a v miestach maxím zvukového poľa, ak sa takéto miesta nachádzajú v priestore zdržovania sa ľudí.
+    (4) Vibrácie sa hodnotia v miestach zdržiavania sa ľudí, na ktoré sa vzťahujú prípustné hodnoty vibrácií podľa prílohy .
+    (5) Nameraná hodnota sa zväčší o hodnotu rozšírenej neistoty merania stanovenej v súlade s metrologickou praxou a v prípade potreby o ďalšie korekcie v súlade s prílohou a ak je to potrebné, stanoví sa pre príslušný referenčný časový interval. Takto získaná posudzovaná hodnota sa porovnáva s prípustnou hodnotou.
+  § 7
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. decembra 2007.
+  Príloha k vyhláške č. 549/2007 Z. z.
+      1. PRÍPUSTNÉ HODNOTY URČUJÚCICH VELIČÍN HLUKU VO VONKAJŠOM PROSTREDÍ
+      1.1 Určujúcimi veličinami hluku pri hodnotení vo vonkajšom prostredí sú ekvivalentná hladina A zvuku LAeq a pre hluk z leteckej dopravy aj maximálna hladina A zvuku LASmax .
+        Pre hluk z vysokoenergetických impulzových zdrojov je určujúcou veličinou hladina C zvukovej expozície.13)
+      1.2 Posudzovaná hodnota vo vonkajšom prostredí je ekvivalentná hladina zvuku pre deň, večer a noc.
+        Pre hluk z leteckej dopravy je posudzovanou hodnotou aj maximálna hladina A zvuku pre noc.
+        Posudzovaná hodnota pre bežný impulzový hluk, vysokoimpulzový hluk, tónový hluk alebo zvlášť rušivý hluk sa stanovuje pripočítaním korekcie K podľa tabuľky č. 2 k ekvivalentnej hladine A zvuku. Korekcie sa uplatňujú pre časový interval trvania špecifického hluku. V danom časovom intervale sa uplatňuje iba korekcia s najvyššou hodnotou.
+      1.3 Prípustné hodnoty určujúcich veličín hluku vo vonkajšom prostredí sú uvedené v tabuľke č. 1 pre príslušné kategórie územia, referenčné časové intervaly a zdroje hluku.
+      1.4 Prípustné hodnoty uvedené v tabuľke č. 1 sa nevzťahujú na hluk zariadení, ktoré sú v prevádzke iba výnimočne, napríklad výstražná zvuková signalizácia. Prípustná hodnota určujúcej veličiny týchto zariadení je v miestach a v čase možného pobytu ľudí LAmax,p = 118 dB.
+      1.5 Ak sú pri objektivizácii hluku z leteckej dopravy dostupné potrebné údaje,8)
+        a) posudzovaná hodnota LR,Aeq sa určuje pre kategóriu územia III ako priemerná ekvivalentná hladina A zvuku pre sedem po sebe nasledujúcich 24 hodinových dní za predpokladu, že ani v jednom takomto dni nebudú prekročené prípustné hodnoty LAeq,p uvedené v tabuľke č. 1 o viac ako o 5 dB,
+        b) posudzovaná hodnota LR,ASmax sa určuje ako druhá najvyššia hodnota pre noc.
+      1.6 Ak je preukázané, že jestvujúci hluk z pozemnej a koľajovej dopravy prekračujúci prípustné hodnoty podľa tabuľky č. 1 pre kategórie územia II a III zapríčinený postupným narastaním dopravy nie je možné obmedziť dostupnými technickými opatreniami alebo organizačnými opatreniami bez podstatného narušenia dopravného výkonu, posudzovaná hodnota pre kategóriu územia II môže prekročiť prípustné hodnoty určujúcich veličín hluku z pozemnej dopravy uvedené v tabuľke č. 1 najviac o 5 dB a pre kategórie územia III a IV najviac o 10 dB.
+        Ak sú ustanovené letové postupy pre odlety a prílety s presným špecifikovaním trajektórie letu podľa osobitného predpisu,9) môže pre dohodnuté územie príslušný orgán na ochranu zdravia povoliť prekročenie prípustných hodnôt hluku o 5 dB pre kategórie územia II a III.
+      | Kategóriaúzemia | Opis chráneného územia | Ref. čas.inter. | Prípustné hodnotya) (dB) |
+      | Hluk z dopravy | Hluk z iných zdrojov LAeq,p |
+      | Pozemná a vodná dopravab)c) LAeq,p | Železničné dráhyc) LAeq,p | Letecká doprava |
+      | LAeq,p | LASmax,p |
+      | I. | Územie s osobitnou ochranou pred hlukom (napríklad kúpeľné miesta,10) kúpeľné a liečebné areály). | deň večer noc | 45 45 40 | 45 45 40 | 50 50 40 | – – 60 | 45 45 40 |
+      | II. | Priestor pred oknami obytných miestností bytových a rodinných domov, priestor pred oknami chránených miestností školských budov, zdravotníckych zariadení a iných chránených objektov,d) vonkajší priestor v obytnom a rekreačnom území. | deň večer noc | 50 50 45 | 50 50 45 | 55 55 45 | – – 65 | 50 50 45 |
+      | III. | Územie ako v kategórii II v okolí diaľnic, ciest I. a II. triedy, miestnych komunikácií s hromadnou dopravou, železničných dráh a letísk,9)11) mestské centrá. | deň večer noc | 60 60 50 | 60 60 55 | 60 60 50 | – – 75 | 50 50 45 |
+      | IV. | Územie bez obytnej funkcie a bez chránených vonkajších priestorov, výrobné zóny, priemyselné parky, areály závodov. | deň večer noc | 70 70 70 | 70 70 70 | 70 70 70 | – – 95 | 70 70 70 |
+        a) Prípustné hodnoty platia pre suchý povrch vozovky a nezasnežený terén. Ak ide o sezónne zariadenia, hluk sa hodnotí pri podmienkach, ktoré je možné pri ich prevádzke predpokladať.
+        b) Pozemná doprava je doprava na pozemných komunikáciách vrátane električkovej dopravy. 11)
+        c) Zastávky miestnej hromadnej dopravy, autobusovej, železničnej, vodnej dopravy a stanovištia taxislužieb určené iba na nastupovanie a vystupovanie osôb sa hodnotia ako súčasť pozemnej a vodnej dopravy.
+        d) Prípustné hodnoty pred fasádou nebytových objektov sa uplatňujú v čase ich používania (napríklad školy počas vyučovania).
+      1.7 V pracovných dňoch od 7.00 do 21.00 h a v sobotu od 8.00 do 13.00 h sa pri hodnotení hluku zo stavebnej činnosti vo vonkajšom prostredí stanovuje posudzovaná hodnota pripočítaním korekcie K = (-10) dB k ekvivalentnej hladine A zvuku v uvedených časových intervaloch. V týchto časových intervaloch sa neuplatňujú korekcie podľa tabuľky č. 2.
+      1.8 Ak hladina hluku z iných zdrojov podľa tabuľky č. 1 prekračuje prípustnú hodnotu a vzniká spolupôsobením viacerých zdrojov hluku rôznych prevádzkovateľov, posudzovaná hodnota pre jednotlivých prevádzkovateľov sa určuje s pripočítaním korekcie K = +3dB pri dvoch prevádzkovateľoch alebo K = +5dB pri troch a viacerých prevádzkovateľoch.
+      1.9 Na základe stanoviska príslušného orgánu verejného zdravotníctva sa môžu umiestňovať nové budovy na bývanie a budovy vyžadujúce tiché prostredie okrem škôl, škôlok, nemocničných izieb a účelovo podobných budov aj v území, kde hluk z dopravy prekračuje hodnoty uvedené v tabuľke č. 1 pre kategóriu územia II, alebo v území, kde takéto prekročenie je možné v budúcnosti očakávať,
+        a) ak sa vykonajú opatrenia na ochranu ich vnútorného prostredia,12)
+        b) ak posudzovaná hodnota hluku z dopravy v primeranej časti priľahlého vonkajšieho prostredia budovy na bývanie alebo oddychovej zóny v blízkosti budovy na bývanie neprekročí prípustné hodnoty uvedené v tabuľke č. 1 pre kategóriu územia III o viac ako 5 dB.
+      1.10 Ak sa umiestňujú administratívne budovy alebo iné budovy s pracoviskami vyžadujúcimi tiché prostredie v kategórii územia IV podľa tabuľky č. 1, prípustné hodnoty pre hluk z dopravy a hluk z iných zdrojov pred oknami určenými k vetraniu pracovísk s trvalým pobytom osôb sú LAeq,p = 65 dB pre deň, večer a noc.
+        Tabuľka č. 2: Korekcie K na stanovenie posudzovaných hodnôt hluku vo vonkajšom prostredí
+      | Špecifický hluk | Kna stanovenie LR(dB) |
+      | Zvlášť rušivý hluk, tónový hluk bežný impulzový hluk | +5a) |
+      | Vysokoimpulzový hluk | +12a) |
+      | Vysokoenergetický impulzový hluk | podľa b) |
+        a) Korekcie sa uplatňujú pre časový interval trvania špecifického hluku.
+        b) Pri hodnotení vysokoenergetického impulzového hluku sa primerane postupuje podľa slovenskej technickej normy.13)
+      2. PRÍPUSTNÉ HODNOTY URČUJÚCICH VELIČÍN HLUKU A INFRAZVUKU VO VNÚTORNOM PROSTREDÍ BUDOV
+      2.1 Hluk a infrazvuk vo vnútornom prostredí budov sa hodnotí, najmä ak
+        a) preniká do chránenej miestnosti z vnútorných zdrojov,
+        b) preniká do chránenej miestnosti z vonkajších zdrojov, napríklad cez podložie alebo konštrukcie,
+        c) preniká do chránenej miestnosti z vonkajšieho prostredia a pred oknami chránenej miestnosti podľa § 6 ods. 3 písm. b) alebo v prípade leteckého hluku na miestach podľa § 6 ods. 3 písm. c) sú prekračované prípustné hodnoty uvedené v tabuľke č. 1 pre kategóriu územia II a ak sa na budove vykonali protihlukové opatrenia, ktoré zohľadňujú uvedené prekročenie.
+      2.2 Určujúcou veličinou vo vnútornom prostredí budov je maximálna hladina A zvuku LAmax alebo ekvivalentná hladina A zvuku LAeq .
+        Pri hodnotení infrazvuku je určujúcou veličinou ekvivalentná hladina G infrazvuku LGeq.
+      2.3 Posudzovanou hodnotou vo vnútornom prostredí budov je
+        a) maximálna hladina A zvuku pre deň, večer a noc pre kategórie vnútorného priestoru A, B podľa tabuľky č. 3,
+        b) ekvivalentná hladina A zvuku pre deň, večer a noc alebo iný referenčný časový interval pre kategórie vnútorného priestoru A, B, C, D, E podľa tabuľky č. 3 .
+          Posudzovaná hodnota pre špecifický hluk sa stanovuje pripočítaním korekcie K = +5 dB k maximálnej hladine A zvuku alebo k ekvivalentnej hladine A zvuku, ak nie je uvedené inak.
+          Korekcia K pre deň a večer sa uplatňuje iba vtedy, ak celkové trvanie špecifického hluku prekračuje hodnotu 10 minút za deň alebo 5 minút za večer.
+          Posudzovanou hodnotou pri hodnotení infrazvuku je najnepriaznivejšia jednohodinová ekvivalentná hladina G infrazvuku pre deň, večer a noc.
+      2.4 Prípustné hodnoty určujúcich veličín hluku vo vnútornom prostredí budov sú uvedené v tabuľke č. 3 pre kategórie vnútorných priestorov, referenčné časové intervaly a zdroje hluku.
+      2.5 Prípustná hodnota infrazvuku je LGeq,1h,p = 90 dB pre najnepriaznivejšiu hodinu pre deň, večer a noc.
+      2.6 Prípustná hodnota určujúcej veličiny hluku z hudobnej produkcie v spoločenských priestoroch v miestach zdržiavania sa ľudí je LAeq,4h,p = 95 dB pre štvorhodinový referenčný časový interval.
+        Pre deti do 15 rokov je prípustná hodnota určujúcej veličiny hluku pre elektronicky zosilňovanú hudbu LAeq,2h.p = 85 dB pre dvojhodinový referenčný časový interval.
+        Neprekračovanie uvedených hodnôt nie je zárukou dodržania prípustných hodnôt hluku podľa tejto vyhlášky v iných chránených priestoroch ovplyvňovaných touto hudobnou produkciou.
+      2.7 Prípustné hodnoty uvedené v tabuľke č. 3 sa nevzťahujú na hluk zariadení, ktoré sú v prevádzke iba výnimočne (napríklad výstražná zvuková signalizácia). Prípustná hodnota určujúcej veličiny týchto zariadení je v miestach a v čase možného pobytu ľudí LAmax,p = 118 dB.
+      2.8 V pracovných dňoch od 8.00 h do 19.00 h sa pri hodnotení hluku zo stavebnej činnosti vo vnútri budov posudzovaná hodnota stanovuje pripočítaním korekcie K = (-15) dB k maximálnej hladine A zvuku. Pri hodnotení hluku zo stavebnej činnosti sa neuplatňuje korekcia pre špecifický hluk podľa bodu 2.3.
+      | Kategória vnútornéhopriestoru | Opis chránenej miestnosti v budovách | Referenčnýčasovýinterval | Prípustné hodnoty g)(dB) |
+      | hluk z vnútorných zdrojov d)LAmax,p | hluk z vonkajšieho prostredia e) LAeq,p |
+      | A | Nemocničné izby, ubytovanie pacientov v kúpeľoch | deň večer noc | 35 30 25 a) | 35 30 25 |
+      | B | Obytné miestnosti, ubytovne, domovy dôchodcov, škôlky a jasleb) | deň večer noc | 40 40 30 a) | 40 c) 40 c) 30c) |
+      |  | L Aeq,p |
+      | C | Učebne, posluchárne, čitárne, študovne, konferenčné miestnosti, súdne siene | počas používania | 40 | 40 |
+      | D | Miestnosti pre pre styk s verejnosťou, informačné strediská | počas používania | 45 | 45 |
+      | E | Priestory vyžadujúce dorozumievanie rečou, napr. školské dielne, čakárne, vestibuly | počas používania | 50 | 50 |
+        a) Posudzovaná hodnota pre impulzový hluk, ktorý vzniká činnosťou osobných výťahov, sa stanovuje pripočítaním korekcie K= (-7) dB k LAmax pre noc.
+        b) Prípustné hodnoty pre škôlky a jasle sa uplatňujú v čase ich používania.
+        c) Posudzovaná hodnota pre hluk z dopravy v kategórii územia III podľa tabuľky č. 1 sa stanovuje pripočítaním korekcie K= (-5) dB k LAeq pre deň, večer a noc.
+        d) Prípustné hodnoty platia pre hodnotenie podľa bodu 2.1 písm. a) a b).
+        e) Prípustné hodnoty platia pre hodnotenie podľa bodu 2.1 písm. c).
+        g) Prípustné hodnoty platia pri súčasnom zabezpečení ostatných vlastností chránenej miestnosti, napríklad vetranie, vykurovanie, osvetlenie.
+      3. PRÍPUSTNÉ HODNOTY URČUJÚCICH VELIČÍN VIBRÁCIÍ VO VNÚTORNOM PROSTREDÍ BUDOV
+      3.1 Určujúcou veličinou pri hodnotení vibrácií vo vnútornom prostredí budov je ekvivalentná hodnota frekvenčne váženého zrýchlenia vibrácií posudzovaného vo frekvenčnom rozsahu 1 Hz až 80 Hz v súlade so slovenskou technickou normou.14)
+        V prípade veľkého súčiniteľa výkmitu otrasov v súlade so slovenskou technickou normou,15) ktorých energia je obsiahnutá v uvedenom frekvenčnom rozsahu, je určujúcou veličinou aj maximálna hodnota váženého zrýchlenia vibrácií (pre T = 1s alebo meraná s časovou váhovou funkciou Slow).
+      3.2 Určujúce veličiny sa stanovujú v mieste zdržovania sa ľudí a v smere osí bázicentrickej súradnicovej sústavy v súlade so slovenskou technickou normou,16) pričom hodnotenie vibrácií pôsobiacich na celé telo sa vykonáva pre smer a miesto s najvyššími hodnotami vibrácií zistenými v chránenej miestnosti. Pri porovnateľných hodnotách v rôznych osiach sa hodnotia vibrácie pre všetky osi zvlášť.
+      3.3 Posudzovanou hodnotou je ekvivalentná hodnota frekvenčne váženého zrýchlenia vibrácií stanovená v čase výskytu vibrácií a maximálna hodnota váženého zrýchlenia vibrácií súlade s bodom 3.1.
+      3.4 Prípustné hodnoty vibrácií sú uvedené v tabuľke č. 4.
+      3.5 Pri meraní a vyhľadávaní zdrojov vibrácií je potrebné brať do úvahy aj iné sprievodné javy (hluk, vizuálne pozorovania), pričom je potrebné postupovať najmä v súlade s pokynmi uvedenými v slovenskej technickej norme.15)
+      | Opis chránenej miestnosti v budovách | Referenčný časový interval | Neprerušované alebo prerušované periodické alebo ustálené náhodné vibrácie a) | Otrasy a vibrácie s veľkou dynamikou vyskytujúce sa niekoľkokrát za deň |
+      | aweq(m.s-2) | awmax(m.s-2)a) b) |
+      | Priestory so zvýšenou ochranou (napríklad nemocničné izby, ubytovanie pacientov v kúpeľoch) | Čas výskytu pre deň, večer a noc | 0,004 | 0,008 |
+      | Obytné miestnosti, ubytovne, domovy dôchodcov. | Čas výskytu pre deň večer noc | 0,008 0,008 0,005 | 0,11 0,11 0,05 |
+      | Škôlky a jasle, školy, čitárne. | Čas výskytu počas používania miestnosti | 0,008 | 0,11 |
+        a) Zahrnuté sú aj kvázistacionárne vibrácie vyvolané opakovanými otrasmi.
+        b) Ak je dynamický rozsah maximálnych hodnôt zistených pre jednotlivé udalosti menší ako polovica najväčšej amplitúdy, použije sa ich aritmetický priemer. V ostatných prípadoch sa hodnotia maximálne hodnoty.
+POZNÁMKY POD ČIAROU
+  1) STN EN 61260: Elektroakustika. Oktávové a zlomkovo-oktávové filtre, STN EN ISO 266: Akustika. Normalizované frekvencie.
+  2) STN EN 61672-1: 2005 Elektroakustika. Zvukomery. Časť 1: Technické požiadavky.
+  3) STN ISO 7196: 2001 Akustika. Frekvenčná váhová funkcia na meranie infrazvuku.
+  4) STN ISO 1996-1: 2006 Akustika. Opis, meranie a posudzovanie hluku vo vonkajšom prostredí. Časť 1: Základné veličiny a postupy posudzovania.
+  5) STN ISO 2631-1:1999 Mechanické kmitanie a otrasy. Hodnotenie expozície človeka kmitaniu na celé telo. Časť1: Všeobecné požiadavky, STN ISO 2631-2:2004 Mechanické kmitanie a otrasy. Hodnotenie expozície človeka kmitaniu na celé telo. Časť 2: Kmitanie v budovách (od 1Hz do 80 Hz).
+  6) § 32 zákona č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku (stavebný zákon) v znení neskorších predpisov.
+  7) § 8 ods. 2 zákona č. 142/2000 Z. z. o metrológii a o zmene a doplnení niektorých zákonov. Vyhláška Úradu pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky č. 210/2000 Z. z. o meradlách a metrologickej kontrole v znení neskorších predpisov.
+  8) § 52 ods. 1 písm. c) zákona č. 355/2007 Z. z. o ochrane, podpore a rozvoji verejného zdravia a o zmene a doplnení niektorých zákonov.
+  9) Notifikácia sukcesie Slovenskej republiky do Dohovoru o medzinárodnom civilnom letectve (oznámenie č. 196/1995 Z. z.).
+  10) § 35 zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  11) Zákon č. 135/1961 Z. z. o pozemných komunikáciách (cestný zákon) v znení neskorších predpisov. Zákon Národnej rady Slovenskej republiky č. 164/1996 Z. z. o dráhach a o zmene zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov v znení neskorších predpisov. Zákon č. 143/1998 Z. z. o civilnom letectve (letecký zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  12) § 20 a 27 zákona č. 355/2007 Z. z.
+  13) STN ISO 1996-1: 2006 Akustika. Opis, meranie a posudzovanie hluku vo vonkajšom prostredí. Časť 1: Základné veličiny a postupy posudzovania vrátane prílohy B.
+  14) STN ISO 2631-2:2004 Mechanické kmitanie a otrasy. Hodnotenie expozície človeka kmitaniu na celé telo. Časť 2: Kmitanie v budovách (od 1Hz do 80 Hz).
+  15) STN ISO 2041 Mechanické kmitanie a otrasy. Názvoslovie.
+  16) STN ISO 2631-1:1999 Mechanické kmitanie a otrasy. Hodnotenie expozície človeka kmitaniu na celé telo. Časť1: Všeobecné požiadavky.
+</regulation_text>
+
+<additional_statute_text>
+Act 355/2007, current version 20260801. Sections that mention the subject of the findings, supplied because the analyst did not have them. This is a keyword selection, not the whole Act.
+
+  § 7
+  Pôsobnosť orgánov verejného zdravotníctva mimo rezortu zdravotníctva
+    (1) Orgány verejného zdravotníctva uvedené v § 3 ods. 1 písm. d) až g) v rozsahu svojej pôsobnosti
+      a) spolupracujú s ministerstvom pri riešení významných programov verejného zdravotníctva, pri vypracúvaní návrhov zásadných smerov, priorít a podmienok výkonu politiky verejného zdravia,
+      b) vykonávajú monitoring vzťahov determinantov zdravia a verejného zdravia,
+      c) vykonávajú objektivizáciu a testovanie zložiek životného prostredia a pracovného prostredia,
+      d) plnia úlohy na úseku prevencie ochorení a iných porúch zdravia podľa § 10 a poskytujú súčinnosť úradu verejného zdravotníctva a regionálnym úradom verejného zdravotníctva pri plnení ich úloh,
+      e) vydávajú ako dotknutý orgán záväzné stanoviská podľa § 13 ods. 2 a 3 a rozhodujú o návrhoch podľa § 13 ods. 4 písm. a) až g),
+      f) zriaďujú komisie na preskúšanie odbornej spôsobilosti podľa § 16 ods. 4 a vydávajú a odoberajú osvedčenia o odbornej spôsobilosti na činnosti uvedené v § 15 ods. 1 písm. e) až h) a j),
+      g) v rámci výkonu štátneho zdravotného dozoru na úseku ochrany zdravia pri práci kontrolujú plnenie povinností pracovnej zdravotnej služby podľa § 30c a § 30d ods. 1 písm. c) až f),
+      h) prešetrujú pracovné podmienky a spôsob práce fyzickej osoby pri podozrení na chorobu z povolania alebo ohrozenie chorobou z povolania a podmienky výkonu práce u ostatných zamestnancov rovnakej profesie na tom istom pracovisku,
+      i) požiadajú príslušný inšpektorát práce13b) alebo príslušný orgán dozoru,13c) ak je to potrebné, aby prešetril bezpečnostné a technické príčiny vzniku choroby z povolania a ohrozenia chorobou z povolania,13d)
+      j) nariaďujú a zrušujú opatrenia podľa § 12 alebo podľa § 48; tým nie je dotknutá právomoc úradu verejného zdravotníctva a regionálnych úradov verejného zdravotníctva nariaďovať a zrušovať opatrenia podľa § 12 alebo podľa § 48 aj počas krízovej situácie,
+      k) poskytujú súčinnosť kontaktnému miestu pri ohrození verejného zdravia,
+      l) vykonávajú štátny zdravotný dozor, epidemiologické vyšetrovanie, vydávajú pokyny a ukladajú opatrenia na odstránenie nedostatkov zistených pri výkone štátneho zdravotného dozoru a opatrenia na predchádzanie vzniku a šíreniu prenosných ochorení podľa § 54 a 55,
+      m) prejednávajú priestupky a iné správne delikty a ukladajú pokuty podľa § 56 a 57,
+      n) vedú register rizikových prác (§ 31 ods. 6); osobné údaje súvisiace s registrom rizikových prác sú uvedené v prílohe č. 11,
+      o) spracúvajú osobné údaje fyzických osôb súvisiace s ich zdravotným stavom na účely ochrany, podpory a rozvoja verejného zdravia,
+      p) uchovávajú osobné údaje súvisiace s prešetrovaním podozrenia na chorobu z povolania alebo ohrozenia chorobou z povolania, s hlásením choroby z povolania alebo ohrozenia chorobou z povolania a s evidenciou choroby z povolania alebo ohrozenia chorobou z povolania podľa prílohy č. 14 písm. a), 40 rokov od dátumu vypracovania odborného stanoviska z prešetrenia pracovných podmienok a spôsobu práce posudzovanej osoby pri podozrení na chorobu z povolania alebo ohrozenie chorobou z povolania podľa § 31a ods. 4,
+      q) povoľujú a zrušujú výnimky podľa § 32 až 34,
+      r) poskytujú národnému centru údaje v rámci štatistického zisťovania v zdravotníctve a údaje do Národného registra zdravotníckych pracovníkov,12c)
+      s) vykonávajú pre svojich zamestnancov poradenskú činnosť v oblasti podpory a ochrany zdravia primerane podľa § 14 ods. 3.
+    (2) Orgán verejného zdravotníctva uvedený v § 3 ods. 1 písm. e) môže počas krízovej situácie z dôvodu ochorenia COVID-19 zabezpečovať odber vzoriek biologického materiálu na zistenie ochorenia COVID-19 a následnú diagnostiku ochorenia COVID-19 a na tento účel uzatvárať zmluvu s poskytovateľom zdravotnej starostlivosti, so Slovenským Červeným krížom alebo s územným spolkom Slovenského Červeného kríža.
+    (3) Orgán verejného zdravotníctva uvedený v § 3 ods. 1 písm. f) má pôsobnosť podľa tohto zákona voči
+      a) osobe, ktorá vykonáva činnosť v oblasti civilného letectva, železničnej dopravy, vodnej dopravy, správy diaľnic a ciest I. triedy, medzinárodnej autobusovej dopravy, elektronických komunikácií a poštových služieb,
+      b) osobe, ktorej sídlo, miesto podnikania, podnik, organizačná zložka podniku alebo prevádzkareň sa nachádza v stavbe alebo v priestore, ktorý je vo vlastníctve, v správe alebo v užívaní osoby podľa písmena a).
+    (4) Orgán verejného zdravotníctva uvedený v § 3 ods. 1 písm. f) je dotknutým orgánom, ktorý uplatňuje záujmy ochrany verejného zdravia
+      a) záväzným stanoviskom podľa § 13 ods. 3 vo vzťahu k stavbám dopravnej infraštruktúry, k stavbám elektronických komunikácií a stavbám na poskytovanie poštových služieb,
+      b) záväzným stanoviskom podľa § 13 ods. 3 vo vzťahu k stavbám určeným na bývanie z hľadiska možnej expozície hluku z prevádzky diaľnic, rýchlostných ciest, ciest I. triedy, civilného letectva, železničnej dopravy a vodnej dopravy,
+      c) záväzným stanoviskom k ohláseniu nových stavieb verejnej elektronickej komunikačnej siete, ktoré môžu mať vplyv na zdravé životné podmienky alebo zdravé pracovné podmienky.
+
+  § 13
+  Posudková činnosť
+    (1) Posudková činnosť na účely tohto zákona je proces posudzovania a vyhodnocovania opatrení a návrhov z hľadiska ich možného negatívneho vplyvu na verejné zdravie, ktorého výsledkom je vydanie záväzného stanoviska alebo rozhodnutia.
+    (2) Orgány oprávnené podľa osobitných predpisov15) rozhodnúť vo veciach, ktoré posudzuje príslušný orgán verejného zdravotníctva z hľadiska ich možného negatívneho vplyvu na verejné zdravie, rozhodnú až po vydaní kladného záväzného stanoviska príslušného orgánu verejného zdravotníctva; to neplatí, ak ide o schvaľovanie podľa osobitného predpisu16) alebo ak osobitný predpis ustanovuje inak.15a)
+    (3) Ak v tomto zákone nie je ustanovené inak, úrad verejného zdravotníctva alebo regionálny úrad verejného zdravotníctva je dotknutým orgánom a vydáva záväzné stanovisko k
+      a) návrhom na posúdenie strategických dokumentov,16aaa) k návrhom na posúdenie navrhovaných činností,16aaa) k zmenám navrhovaných činností16aaa) a k žiadostiam,16aab)
+      b) územným plánom v rozsahu, v akom ovplyvňujú zdravé životné podmienky alebo zdravé pracovné podmienky podľa piatej časti tohto zákona,
+      c) návrhu stavebného zámeru pri prerokovaní stavebného zámeru, v konaní o stavebnom zámere, ak ide o stavbu, ktorá ovplyvňuje zdravé životné podmienky alebo zdravé pracovné podmienky podľa piatej časti tohto zákona okrem bytových budov, ktoré sú jednoduchými stavbami podľa osobitného predpisu,16aaba)
+      d) doložke súladu projektu stavby s podmienkami určenými v záväznom stanovisku podľa písmena c), ak si to v záväznom stanovisku vyhradil,
+      e) povoleniu skúšobnej prevádzky16aac) a k povoleniu predčasného užívania stavby,16aad) ak ide o stavbu, ktorá ovplyvňuje zdravé životné podmienky alebo zdravé pracovné podmienky podľa piatej časti tohto zákona,
+      f) kolaudácii stavby alebo pri zmene v užívaní stavby, ak ide o stavbu, ktorá ovplyvňuje zdravé životné podmienky alebo zdravé pracovné podmienky podľa piatej časti tohto zákona,
+      g) návrhom na určenie ochranných pásiem vodárenských zdrojov.16aa)
+    (4) Ak v tomto zákone nie je ustanovené inak, úrad verejného zdravotníctva alebo regionálny úrad verejného zdravotníctva
+      a) rozhoduje o návrhoch na uvedenie priestorov do prevádzky vrátane návrhov na zmenu v ich prevádzkovaní a ak si to vyžaduje objektivizáciu faktorov životného prostredia alebo pracovného prostredia, o návrhoch na uvedenie priestorov do skúšobnej prevádzky; pri rozhodnutí sa môže odchýliť od obsahu záväzného stanoviska ku kolaudácii stavby len v rozsahu, v akom došlo k zmene posudzovaných skutočností, alebo ak ide o skutočnosti, ktoré pri kolaudácii stavby neexistovali,
+      b) schvaľuje prevádzkové poriadky a návrhy na ich zmenu, ak to ustanovuje tento zákon alebo osobitný predpis,16a)
+      c) rozhoduje o návrhoch na uvedenie potravinárskych objektov do užívania; pri rozhodnutí sa môže odchýliť od obsahu záväzného stanoviska ku kolaudácii stavby len v rozsahu, v akom došlo k zmene posudzovaných skutočností, alebo ak ide o skutočnosti, ktoré pri kolaudácii stavby neexistovali,
+      d) rozhoduje o návrhoch na používanie biologických faktorov a na zmenu ich použitia,
+      e) rozhoduje o návrhoch na skladovanie a manipuláciu s akútne toxickými látkami a zmesami zaradenými do triedy a kategórie nebezpečnosti16b) akútna toxicita kategórie 1 a kategórie 2 s výstražnými upozorneniami H300, H310, H330, na pracovisku vrátane ich použitia pri dezinfekcii, regulácii živočíšnych škodcov a na ochranu rastlín,17)
+      f) rozhoduje o návrhoch na činnosti pri výkone práce zaradenej do druhej kategórie, tretej kategórie alebo štvrtej kategórie s expozíciou
+        1. látkam alebo zmesiam, ktoré spĺňajú kritériá klasifikácie ako karcinogén kategórie 1A alebo kategórie 1B podľa osobitného predpisu,16b) alebo látkam, zmesiam alebo pracovným procesom uvedeným v osobitnom predpise17a) alebo látkam alebo zmesiam uvoľňovaným v pracovných procesoch, ktoré sú uvedené v osobitnom predpise17a) (ďalej len „karcinogénne faktory“),
+        2. látkam alebo zmesiam, ktoré spĺňajú kritériá klasifikácie ako mutagén zárodočných buniek kategórie 1A alebo kategórie 1B podľa osobitného predpisu,16b) alebo látkam, zmesiam alebo pracovným procesom uvedeným v osobitnom predpise17a) alebo látkam alebo zmesiam uvoľňovaným v pracovných procesoch, ktoré sú uvedené v osobitnom predpise17a) (ďalej len „mutagénne faktory“),
+        3. látkam alebo zmesiam, ktoré spĺňajú kritériá klasifikácie ako reprodukčne toxická látka kategórie 1A alebo kategórie 1B podľa osobitného predpisu16b) (ďalej len „reprodukčne toxické faktory“),
+      g) rozhoduje o návrhoch na zaradenie prác do tretej kategórie alebo štvrtej kategórie ako aj o návrhoch na zmenu alebo vyradenie prác z tretej kategórie alebo štvrtej kategórie (§ 31 ods. 6),
+      h) rozhoduje o výnimke na použitie pitnej vody, ktorá nespĺňa limitnú hodnotu ukazovateľa kvality pitnej vody,
+      i) rozhoduje o manažmente rizík systému zásobovania pitnou vodou a jeho zmene vrátane miest odberu vzoriek pitnej vody v programe monitorovania na základe stanoviska okresného úradu,19)
+      j) rozhoduje o zmene v programe monitorovania na základe stanoviska okresného úradu19a) alebo na základe žiadosti Ministerstva životného prostredia Slovenskej republiky.19b)
+    (5) Príslušný orgán verejného zdravotníctva vydáva záväzné stanovisko podľa odseku 3 a rozhoduje o návrhoch podľa odseku 4 na základe žiadosti, ktorá obsahuje
+      a) identifikačné údaje žiadateľa v rozsahu
+        1. obchodné meno, právna forma, sídlo, telefonický kontakt alebo emailová adresa a identifikačné číslo organizácie, ak je žiadateľom právnická osoba,
+        2. meno, priezvisko, obchodné meno, miesto podnikania, telefonický kontakt alebo emailová adresa a identifikačné číslo organizácie, ak je žiadateľom fyzická osoba – podnikateľ,
+        3. meno, priezvisko a bydlisko, telefonický kontakt alebo emailová adresa, ak je žiadateľom v konaní podľa odseku 3 fyzická osoba,
+      b) meno, priezvisko a adresu trvalého pobytu alebo obchodné meno a miesto podnikania, telefonický kontakt alebo emailovú adresu osoby zodpovednej za prevádzkovanie posudzovanej činnosti,
+      c) dokumentáciu s opisom činnosti, ktorá je predmetom návrhu na posúdenie,
+      d) posúdenie hlukovej záťaže, ak ide o stavbu diaľnice a cesty I. triedy, stavbu dráhy, stavbu vodnej cesty a stavbu letiska s prevádzkou motorových lietadiel.
+    (6) Príslušný orgán verejného zdravotníctva si môže vyžiadať ďalšie doklady potrebné na vydanie záväzného stanoviska alebo rozhodnutia.
+
+  § 22
+  Telovýchovno-športové zariadenia
+    (1) Telovýchovno-športové zariadenie je krytý alebo otvorený objekt určený na telovýchovné a športové podujatia v rámci telesnej kultúry.
+    (2) Telovýchovno-športové zariadenie sa umiestňuje tak, aby jeho činnosť neovplyvňovala nepriaznivo okolie, najmä obytnú zástavbu hlukom, prachom alebo svetlom.
+    (3) Fyzická osoba-podnikateľ a právnická osoba, ktoré prevádzkujú telovýchovno-športové zariadenia (ďalej len „prevádzkovateľ telovýchovno-športového zariadenia“), sú povinné
+      a) zabezpečiť požiadavky na vnútorné prostredie, priestorové usporiadanie a funkčné členenie, vybavenie a na prevádzku telovýchovno-športového zariadenia,
+      b) používať len také telovýchovné náradie a zariadenia, aby sa pri ich používaní podľa návodu výrobcu neohrozilo alebo nepoškodilo zdravie ich užívateľov,
+      c) vypracovať prevádzkový poriadok a predložiť ho príslušnému orgánu verejného zdravotníctva.
+
+  § 27
+  Hluk, infrazvuk a vibrácie v životnom prostredí
+    (1) Fyzická osoba-podnikateľ a právnická osoba, ktoré používajú alebo prevádzkujú zdroje hluku, infrazvuku alebo vibrácií, správca pozemných komunikácií, 33a) prevádzkovateľ vodnej cesty, 33b) prevádzkovateľ dráhy, 33c) prevádzkovateľ letiska33d) a prevádzkovatelia ďalších objektov, ktorých prevádzkou vzniká hluk, infrazvuk a vibrácie (ďalej len „prevádzkovateľ zdrojov hluku, infrazvuku alebo vibrácií“), sú povinní zabezpečiť, aby expozícia obyvateľov a ich prostredia bola čo najnižšia a neprekročila prípustné hodnoty ustanovené vykonávacím predpisom podľa § 62 ods. 1 písm. m) (ďalej len „vykonávací predpis“).
+    (2) Pri návrhu a výstavbe dopravnej infraštruktúry alebo jej modernizácii, ktorej dôsledkom je zvýšenie dopravného výkonu alebo zvýšenie hlukovej záťaže voči existujúcemu stavu, hluk z dopravnej infraštruktúry v súvisiacom chránenom priestore nesmie prekročiť prípustné hodnoty ustanovené vykonávacím predpisom pri existujúcom a predpokladanom dopravnom zaťažení.
+    (3) Pri návrhu a výstavbe iných zdrojov alebo ich modernizácii, ktorej dôsledkom je zvýšenie hlukovej záťaže voči existujúcemu stavu, hluk z iných zdrojov v súvisiacom chránenom priestore nesmie prekročiť prípustné hodnoty ustanovené vykonávacím predpisom pri ich existujúcom a predpokladanom prevádzkovom režime.
+    (4) Pri návrhu, umiestňovaní, povoľovaní, výstavbe alebo významnej obnove budov je stavebník povinný zabezpečiť ochranu vnútorného prostredia budovy pred hlukom z prevádzky dopravnej infraštruktúry a hlukom z iných zdrojov pri súčasnom zachovaní ostatných požadovaných vlastností vnútorného prostredia pri existujúcom a predpokladanom zaťažení hlukom z prevádzky dopravnej infraštruktúry a prevádzky iných zdrojov. Pri takto umiestňovanej a povolenej budove alebo jej časti je vlastník budovy povinný zabezpečiť zachovanie účinnosti realizovaných protihlukových opatrení a zabezpečiť, aby boli vo vnútornom prostredí budovy trvale dodržané prípustné hodnoty hluku pri existujúcom a predpokladanom zaťažení hlukom z prevádzky dopravnej infraštruktúry a prevádzky iných zdrojov.
+    (5) Vlastník budovy nemá povinnosť zabezpečiť, aby boli vo vnútornom prostredí budovy trvale dodržané prípustné hodnoty hluku podľa odseku 4, ak ide o zvýšenie hlukovej záťaže súvisiacej s činnosťami podľa odsekov 2 a 3, presahujúcej hodnotu doterajšieho predpokladaného zaťaženia hlukom z prevádzky dopravnej infraštruktúry a z prevádzky iných zdrojov, ktoré nemajú priamu súvislosť s prevádzkou danej budovy.
+    (6) Budovu na bývanie alebo budovu, ktorá vyžaduje podľa vykonávacieho predpisu tiché prostredie, rozširovanie obytnej zástavby, zmenu účelu využívania existujúcej budovy na takýto účel je možné navrhnúť, umiestniť, povoliť, postaviť alebo významne obnoviť, ak stavebník zabezpečí ochranu vnútorného prostredia a primeranej časti priľahlého vonkajšieho prostredia budovy pri existujúcom a predpokladanom zaťažení hlukom z prevádzky dopravnej infraštruktúry a prevádzky iných zdrojov v súlade s požiadavkami vyplývajúcimi z vykonávacieho predpisu pri súčasnom splnení podmienok vyplývajúcich z § 20 a v súlade s požiadavkami ustanovenými pre kategóriu územia v čase kolaudácie stavby alebo ak sa kolaudácia nevyžaduje v čase ukončenia realizácie stavebných prác. Stavebník nie je povinný zabezpečiť ochranu vonkajšieho prostredia v prípade významnej obnovy budovy. Pri takto umiestňovanej a povolenej budove alebo jej časti je vlastník budovy povinný zabezpečiť zachovanie účinnosti realizovaných protihlukových opatrení a zabezpečiť, aby boli vo vnútornom prostredí a primeranej časti priľahlého vonkajšieho prostredia budovy trvale dodržané prípustné hodnoty hluku pri existujúcom a predpokladanom zaťažení hlukom z prevádzky dopravnej infraštruktúry a prevádzky z iných zdrojov.
+    (7) Vlastník budovy nemá povinnosť zabezpečiť, aby boli vo vnútornom prostredí a vonkajšom prostredí budovy trvale dodržané prípustné hodnoty hluku podľa odseku 6, ak ide o zvýšenie hlukovej záťaže súvisiacej s činnosťami podľa odsekov 2 a 3 presahujúcej hodnotu doterajšieho predpokladaného zaťaženia hlukom z prevádzky dopravnej infraštruktúry a z prevádzky iných zdrojov, ktoré nemajú priamu súvislosť s prevádzkou danej budovy.
+    (8) Dodržanie povinností vyplývajúcich z odsekov 2 a 3 pri návrhu, výstavbe alebo modernizácii stavieb dopravnej infraštruktúry a iných zdrojov a povinností z odsekov 4 a 6 pri návrhu, umiestňovaní, povoľovaní, výstavbe alebo významnej obnove budovy je stavebník povinný preukázať objektivizáciou a hodnotením hluku pri kolaudácii, a ak sa kolaudácia nevyžaduje, pri ukončení realizácie stavebných prác. Objektivizáciu hluku, infrazvuku a vibráciám môžu vykonávať len osoby odborne spôsobilé na činnosť podľa § 15 ods. 1 písm. a).
+    (9) Obce sú oprávnené objektivizovať expozíciu obyvateľov a ich prostredia hluku a vibráciám v súlade s požiadavkami ustanovenými vykonávacím predpisom. Objektivizáciu expozície obyvateľov a ich prostredia hluku, infrazvuku a vibráciám môžu vykonávať len osoby odborne spôsobilé na činnosť podľa § 15 ods. 1 písm. a).
+
+  § 32
+  Ochrana zamestnancov pred hlukom pri práci
+    (1) Zamestnávateľ, ktorý používa alebo prevádzkuje zariadenia, ktoré sú zdrojom hluku, je povinný zabezpečiť v súlade s osobitným predpisom39) technické, organizačné a iné opatrenia, ktoré vylúčia alebo znížia na najnižšiu možnú a dosiahnuteľnú mieru expozíciu zamestnancov hluku a zabezpečia ochranu zdravia a bezpečnosti zamestnancov.
+    (2) Ak by vzhľadom na charakter práce mohlo úplné a riadne používanie chráničov sluchu spôsobiť väčšie riziko pre zdravie a bezpečnosť ako ich nepoužívanie, príslušný orgán verejného zdravotníctva môže vo výnimočných prípadoch povoliť výnimku. Zamestnávateľ je povinný o povolenie výnimky požiadať.
+    (3) Žiadosť o povolenie výnimky obsahuje
+      a) dôvod žiadosti o povolenie výnimky,
+      b) počet zamestnancov, na ktorých sa výnimka vzťahuje,
+      c) opatrenia na ochranu zdravia zamestnancov, na ktorých sa výnimka vzťahuje.
+    (4) Príslušný orgán verejného zdravotníctva môže povoliť výnimku podľa odseku 2 po prerokovaní so zamestnávateľom, so zástupcom zamestnancov pre bezpečnosť a ochranu zdravia pri práci a s Národným inšpektorátom práce alebo príslušným inšpektorátom práce. V rozhodnutí o povolení výnimky príslušný orgán verejného zdravotníctva určí podmienky, ktoré je zamestnávateľ povinný vzhľadom na osobitné okolnosti splniť, aby sa výsledné riziká znížili na najnižšiu možnú mieru a exponovaní zamestnanci sa podrobili zdravotnému dohľadu. Príslušný orgán verejného zdravotníctva výnimku povolí na štyri roky a zruší ju bezodkladne po tom, ako pominú okolnosti, ktoré viedli k jej povoleniu, a bezodkladne informuje úrad verejného zdravotníctva o povolených výnimkách.
+    (5) Zamestnávateľ je povinný bezodkladne informovať príslušný orgán verejného zdravotníctva o zmene okolností, ktoré viedli k povoleniu výnimky.
+
+  § 53
+  Povinnosti a oprávnenia obce
+    (1) Obce sú povinné
+      a) plniť opatrenia na predchádzanie ochoreniam nariadené príslušným orgánom verejného zdravotníctva,
+      b) predkladať opatrenia a návrhy uvedené v § 13 na posúdenie príslušnému orgánu verejného zdravotníctva a do času kladného posúdenia zdržať sa vykonávania posudzovaných opatrení alebo činností,
+      c) spolupracovať s príslušným orgánom verejného zdravotníctva pri plnení jeho úloh a poskytovať mu údaje a informácie, ktoré majú k dispozícii alebo sú oprávnené ich zisťovať alebo vyžadovať,
+      d) sprístupniť aktuálne informácie o kvalite vody na kúpanie pre verejnosť na dostupnom a viditeľnom mieste v blízkosti vody určenej na kúpanie, ktorá nie je prírodným kúpaliskom, ak sa nachádza v ich katastrálnom území,
+      e) podporovať používanie pitnej vody z verejného vodovodu, ak je to technicky možné nainštalovaním vonkajších a vnútorných zariadení vo verejných priestoroch.
+    (2) Obec je oprávnená na svojom území alebo v určitých častiach svojho územia na účel vytvárania a zachovania zdravých životných podmienok obyvateľov obce všeobecne záväzným nariadením
+      a) upraviť režimovo prevádzku zdrojov hluku a vibrácií alebo činnosti, ktoré sú zdrojom hluku v prípade opakovane preukázaného nedodržania povinnosti podľa § 27 ods. 1 vrátane verejnej produkcie hudby,
+      b) nariadiť vykonanie jarnej a jesennej deratizácie; o nariadení je povinná informovať 60 dní vopred.
+
+  § 57
+  Iné správne delikty
+    (1) Správneho deliktu na úseku verejného zdravotníctva sa dopustí fyzická osoba-podnikateľ alebo právnická osoba, ktorá poruší niektorú z povinností podľa § 17a, § 17c, § 17d alebo § 17e.
+    (2) Správneho deliktu na úseku verejného zdravotníctva sa dopustí fyzická osoba – podnikateľ alebo právnická osoba, ktorá vyrába alebo dodáva materiály alebo filtračné média určené na styk s pitnou vodou alebo chemické látky na úpravu vody na pitnú vodu v rozpore s § 18.
+    (3) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ prírodného kúpaliska, ak poruší niektorú z povinností podľa § 19 ods. 7 a 8.
+    (4) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ umelého kúpaliska, ak poruší niektorú z povinností podľa § 19 ods. 9.
+    (5) Správneho deliktu na úseku verejného zdravotníctva sa dopustí fyzická osoba – podnikateľ a právnická osoba, ktoré v blízkosti vodných plôch využívaných na kúpanie, ktoré nie sú vodou určenou na kúpanie alebo prírodným kúpaliskom, prevádzkujú zariadenia uvedené v § 21, 22 a 26 a v ponuke svojich služieb spotrebiteľovi alebo v reklame výslovne ponúkajú možnosť kúpania, ak neposkytnú verejnosti aktuálnu informáciu o kvalite vody.
+    (6) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ budovy, ak nezabezpečuje kvalitu vnútorného ovzdušia podľa § 20 ods. 3.
+    (7) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ ubytovacieho zariadenia, ak poruší niektorú z povinností podľa § 21 ods. 3.
+    (8) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ telovýchovno-športového zariadenia, ak poruší niektorú z povinností podľa § 22 ods. 3.
+    (9) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ zariadenia starostlivosti o ľudské telo, ak poruší niektorú z povinností podľa § 23 ods. 3 alebo vykonáva činnosť v rozpore s § 23 ods. 4.
+    (10) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ solária aj vtedy, ak poruší niektorú z povinností podľa § 23 ods. 5 alebo obmedzenie podľa § 23 ods. 6.
+    (11) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ sauny aj vtedy, ak poruší niektorú z povinností podľa § 23 ods. 7.
+    (12) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ zariadenia pre deti a mládež, ak poruší niektorú z povinností podľa § 24 ods. 5.
+    (13) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ predškolského zariadenia, ak nedodrží niektorú z požiadaviek na umiestnenie dieťaťa v predškolskom zariadení podľa § 24 ods. 6 až 8 alebo niektorú z povinností podľa § 24 ods. 9.
+    (14) Správneho deliktu na úseku verejného zdravotníctva sa dopustí fyzická osoba-podnikateľ alebo právnická osoba oprávnená prevádzkovať živnosť starostlivosti o deti do šesť rokov veku, ktorá prevádzkuje živnosť v prevádzkarni, ak poruší niektorú z povinností podľa § 24 ods. 10.
+    (15) Správneho deliktu na úseku verejného zdravotníctva sa dopustí fyzická osoba-podnikateľ alebo právnická osoba oprávnená prevádzkovať živnosť výchovy a mimoškolského vzdelávania detí a mládeže, ktorá prevádzkuje živnosť v prevádzkarni, ak poruší niektorú z povinností podľa § 24 ods. 11.
+    (16) Správneho deliktu na úseku verejného zdravotníctva sa dopustí organizátor zotavovacieho podujatia, ak poruší niektorú z povinností podľa § 25 ods. 2.
+    (17) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ zariadenia spoločného stravovania, ak poruší niektorú z povinností podľa § 26 ods. 3, 4 a 6; to neplatí, ak ide o nesplnenie povinnosti podľa § 26 ods. 4 písm. i) a j) v prevádzke verejného stravovania, v stánku s rýchlym občerstvením a iných zariadeniach s ambulantným predajom pokrmov a nápojov a na hromadných podujatiach.
+    (18) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ zariadenia spoločného stravovania pre deti a mládež, ak poruší niektorú z povinností podľa § 26 ods. 4 a 8.
+    (19) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ zdrojov hluku, infrazvuku alebo vibrácií, ak poruší niektorú z povinností podľa § 27 ods. 1.
+    (20) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ zdrojov elektromagnetického žiarenia, ak nezabezpečí technické, organizačné a iné opatrenia podľa § 28 ods. 1.
+    (21) Správneho deliktu na úseku verejného zdravotníctva sa dopustí prevádzkovateľ umelých zdrojov optického žiarenia, ak poruší niektorú z povinností podľa § 29.
+    (22) Správneho deliktu na úseku verejného zdravotníctva v oblasti ochrany zdravia pri práci sa dopustí fyzická osoba – podnikateľ alebo právnická osoba, ak
+      a) nezabezpečí opatrenia podľa § 30 ods. 1 písm. a),
+      b) nezabezpečí posúdenie zdravotného rizika z expozície faktorom práce a pracovného prostredia a nezabezpečí vypracovanie posudku o riziku s kategorizáciou prác z hľadiska zdravotného rizika v spolupráci s pracovnou zdravotnou službou podľa § 30 ods. 1 písm. b),
+      c) nezabezpečí posúdenie zdravotného rizika z expozície faktorom práce a pracovného prostredia na pracovisku, na ktorom zamestnanci vykonávajú prácu zaradenú do druhej kategórie najmenej raz za 24 mesiacov alebo na pracovisku, na ktorom zamestnanci vykonávajú prácu zaradenú do tretej kategórie alebo štvrtej kategórie najmenej raz za rok podľa § 30 ods. 1 písm. c) a nezabezpečí vypracovanie posudku o riziku,
+      d) nezabezpečí pre zamestnancov posudzovanie zdravotnej spôsobilosti na prácu podľa § 30 ods. 1 písm. f),
+      e) nepredloží lekárovi, ktorý vykonáva lekárske preventívne prehliadky vo vzťahu k práci, zoznam zamestnancov podľa § 30 ods. 1 písm. g),
+      f) neuchová lekárske posudky o zdravotnej spôsobilosti na prácu zamestnancov podľa § 30 ods. 1 písm. h),
+      g) nevypracuje prevádzkový poriadok podľa § 30 ods. 1 písm. i),
+      h) nevedie a neuchová evidenciu zamestnancov, ktorí vykonávajú prácu zaradenú do druhej kategórie, tretej kategórie alebo štvrtej kategórie podľa § 30 ods. 1 písm. j),
+      i) nepredloží príslušnému orgánu verejného zdravotníctva v spolupráci s pracovnou zdravotnou službou návrhy na zaradenie prác do tretej kategórie alebo štvrtej kategórie alebo návrhy na zmenu alebo vyradenie prác z tretej kategórie alebo štvrtej kategórie podľa § 30 ods. 1 písm. k),
+      j) nevypracuje v spolupráci s pracovnou zdravotnou službou každoročne k 31. decembru informáciu o výsledkoch posúdenia zdravotného rizika a opatreniach vykonaných na ich zníženie alebo odstránenie na pracoviskách, na ktorých zamestnanci vykonávajú prácu zaradenú do tretej kategórie alebo štvrtej kategórie, s hodnotením zdravotného stavu zamestnancov vo vzťahu k práci a do 15. januára nasledujúceho roku ju nepredloží príslušnému orgánu verejného zdravotníctva podľa § 30 ods. 1 písm. l),
+      k) neposkytne príslušnému orgánu verejného zdravotníctva súčinnosť pri prešetrovaní pracovných podmienok a spôsobu práce posudzovanej osoby pri podozrení na chorobu z povolania alebo ohrozenie chorobou z povolania podľa § 30 ods. 1 písm. m),
+      l) neodovzdá po zániku živnostenského oprávnenia alebo po zániku obchodnej spoločnosti dokumentáciu vedenú podľa § 30 ods. 1 písm. b), h) a j) príslušnému orgánu verejného zdravotníctva podľa § 30 ods. 1 písm. n),
+      m) nezabezpečí zamestnancom mimoriadnu lekársku preventívnu prehliadku vo vzťahu k práci nariadenú úradom verejného zdravotníctva alebo príslušným orgánom verejného zdravotníctva podľa § 30e ods. 15.
+    (23) Správneho deliktu na úseku verejného zdravotníctva v oblasti ochrany zdravia pri práci sa dopustí fyzická osoba – podnikateľ, ktorá nezamestnáva iné fyzické osoby a vykonáva prácu zaradenú do tretej kategórie alebo štvrtej kategórie, ak
+      a) si nezabezpečí posúdenie zdravotného rizika z expozície faktorom práce a pracovného prostredia a nezabezpečí si vypracovanie posudku o riziku s kategorizáciou prác z hľadiska zdravotného rizika podľa § 30 ods. 7 písm. a),
+      b) nezabezpečí opatrenia podľa § 30 ods. 7 písm. b),
+      c) nezabezpečí posudzovanie svojej zdravotnej spôsobilosti na prácu podľa § 30 ods. 7 písm. c),
+      d) nepredloží príslušnému orgánu verejného zdravotníctva návrh na zaradenie svojej práce do tretej kategórie alebo štvrtej kategórie alebo návrh na zmenu alebo vyradenie svojej práce z tretej kategórie alebo štvrtej kategórie podľa § 30 ods. 7 písm. d),
+      e) neuchová posudky o svojej zdravotnej spôsobilosti na prácu podľa § 30 ods. 7 písm. e).
+    (24) Správneho deliktu na úseku verejného zdravotníctva v oblasti ochrany zdravia pri práci sa dopustí držiteľ oprávnenia na pracovnú zdravotnú službu, ktorý
+      a) nepredloží písomne úradu verejného zdravotníctva do 30 dní od získania živnostenského oprávnenia doklady podľa § 30b ods. 6,
+      b) nezabezpečí zdravotníckych pracovníkov v tíme pracovnej zdravotnej služby podľa § 30d ods. 1 písm. a) alebo písm. b),
+      c) nemá povolenie na prevádzkovanie ambulancie alebo zmluvu na prenájom ambulancie s poskytovateľom zdravotnej starostlivosti, ktorý má povolenie na prevádzkovanie ambulancie podľa § 30d ods. 1 písm. c),
+      d) nevykonáva odborné činnosti podľa osobitných predpisov podľa § 30d ods. 1 písm. d),
+      e) nevykonáva odborné činnosti v súlade so zistenými a preukázateľnými informáciami o vykonávanej práci a o pracovisku s dôrazom na ochranu zdravia zamestnancov podľa § 30d ods. 1 písm. e),
+      f) nevykonáva činnosť pracovnej zdravotnej služby nestranne podľa § 30d ods. 1 písm. f),
+      g) nevedie dokumentáciu o vykonávaní odborných činností podľa § 30ab, § 30ad alebo dokumentáciu súvisiacu s povinnosťami zamestnávateľa podľa § 30d ods. 1 písm. g),
+      h) neoznámi bezodkladne písomne úradu verejného zdravotníctva zmenu vedúceho tímu pracovnej zdravotnej služby podľa § 30d ods. 1 písm. h),
+      i) neumožní úradu verejného zdravotníctva kontrolu plnenia podmienok výkonu pracovnej zdravotnej služby, na základe ktorých bolo vydané oprávnenie na pracovnú zdravotnú službu podľa § 30d ods. 1 písm. i) prvého bodu,
+      j) neumožní úradu verejného zdravotníctva kontrolu plnenia povinností pracovnej zdravotnej služby podľa § 30d ods. 1 písm. i) druhého bodu,
+      k) neumožní príslušnému orgánu verejného zdravotníctva kontrolu plnenia povinností pracovnej zdravotnej služby podľa § 30d ods. 1 písm. j).
+    (25) Správneho deliktu na úseku verejného zdravotníctva v oblasti ochrany zdravia pri práci sa dopustí fyzická osoba-podnikateľ alebo právnická osoba, ktorá používa alebo prevádzkuje zariadenia, ktoré sú zdrojom hluku, ak
+      a) nezabezpečí technické, organizačné alebo iné opatrenia podľa § 32 ods. 1,
+      b) nepožiada o povolenie výnimky podľa § 32 ods. 2,
+      c) poruší podmienky určené v rozhodnutí o povolení výnimky podľa § 32 ods. 4,
+      d) nesplní povinnosť podľa § 32 ods. 5.
+    (26) Správneho deliktu na úseku verejného zdravotníctva v oblasti ochrany zdravia pri práci sa dopustí fyzická osoba-podnikateľ alebo právnická osoba, ktorá používa alebo prevádzkuje zariadenia, ktoré sú zdrojom vibrácií, ak
+      a) nezabezpečí technické, organizačné alebo iné opatrenia podľa § 33 ods. 1,
+      b) nepožiada o povolenie výnimky podľa § 33 ods. 2 alebo 3,
+      c) poruší podmienky určené v rozhodnutí o povolení výnimky podľa § 33 ods. 5,
+      d) nesplní povinnosť podľa § 33 ods. 6.
+    (27) Správneho deliktu na úseku verejného zdravotníctva v oblasti ochrany zdravia pri práci sa dopustí fyzická osoba-podnikateľ alebo právnická osoba, ktorá používa alebo prevádzkuje zdroje elektromagnetického žiarenia, ak nezabezpečí technické, organizačné alebo iné opatrenia podľa § 34.
+    (28) Správneho deliktu na úseku verejného zdravotníctva v oblasti ochrany zdravia pri práci sa dopustí fyzická osoba-podnikateľ alebo právnická osoba, ktorá používa alebo prevádzkuje zdroje optického žiarenia, ak nezabezpečí technické, organizačné a
+[TEXT SKRÁTENÝ: vynechaných 11568 znakov]
+
+  § 62
+  Splnomocňovacie ustanovenia
+    (1) Ministerstvo ustanoví všeobecne záväznými právnymi predpismi
+      a) podrobnosti o prevencii a kontrole prenosných ochorení,
+      b) podrobnosti o požiadavkách na prevádzku zdravotníckych zariadení z hľadiska ochrany zdravia,
+      c) rozsah odbornej prípravy, rozsah požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti komisií na preskúšanie odbornej spôsobilosti, podrobnosti o skúške pred komisiou na preskúšanie odbornej spôsobilosti, obsah osvedčenia o odbornej spôsobilosti a rozsah aktualizačnej odbornej prípravy,
+      d) podrobnosti o požiadavkách na výrobky určené na styk s pitnou vodu,
+      e) požiadavky na kvalitu vody, kontrolu kvality vody a požiadavky na prevádzku, vybavenie prevádzkových plôch, priestorov a zariadení na prírodnom kúpalisku a na umelom kúpalisku,
+      f) podrobnosti o požiadavkách na vnútorné prostredie budov, o minimálnych požiadavkách na byty nižšieho štandardu a na ubytovacie zariadenia,
+      g) podrobnosti o požiadavkách na telovýchovno-športové zariadenia,
+      h) podrobnosti o požiadavkách na zariadenia starostlivosti o ľudské telo,
+      i) podrobnosti o požiadavkách na zariadenia pre deti a mládež,
+      j) podrobnosti o požiadavkách na pieskoviská,
+      k) podrobnosti o požiadavkách na zotavovacie podujatia,
+      l) podrobnosti o požiadavkách na zariadenia spoločného stravovania,
+      m) podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí,
+      n) podrobnosti o požiadavkách na zdroje elektromagnetického žiarenia a na limity expozície obyvateľov elektromagnetickému žiareniu v životnom prostredí,
+      o) podrobnosti o limitných hodnotách optického žiarenia a požiadavkách na objektivizáciu optického žiarenia v životnom prostredí,
+      p) podrobnosti o faktoroch práce a pracovného prostredia vo vzťahu ku kategorizácii prác z hľadiska zdravotných rizík a náležitosti návrhu na zaradenie prác do kategórií,
+      q) podrobnosti o požiadavkách na osvetlenie pri práci,
+      r) podrobnosti ochrane zdravia pred záťažou teplom a chladom pri práci,
+      s) podrobnosti o ochrane zdravia pred fyzickou záťažou pri práci,
+      t) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
+      u) podrobnosti o hodnotení vplyvov na verejné zdravie,
+      v) požiadavky na vodu určenú na kúpanie,
+      w) ukazovatele a limity kvality pitnej vody a kvality teplej vody, metódy odberov vzoriek a metódy analýz pitnej vody, monitorovania pitnej vody, programy monitorovania a postupy pri určení miery rizika, manažmente rizík systému zásobovania pitnou vodou a manažmente rizík domových rozvodných systémov, vymedzenie prioritných priestorov, opatrenia na zníženie rizika spojeného s domovým rozvodným systémom a rozsah informácií poskytovaných dodávateľom pitnej vody zásobovaným obyvateľom,
+      x) podrobnosti o ochrane zdravia pred psychickou pracovnou záťažou.
+    (2) Úrad verejného zdravotníctva a regionálny úrad verejného zdravotníctva nariaďujú všeobecne záväznými právnymi predpismi opatrenia podľa § 12 alebo § 48 ods. 4 v rozsahu a za podmienok ustanovených týmto zákonom (§ 59b).
+
+  § 65
+  Zrušovacie ustanovenia
+    Zrušujú sa:
+      1. čl. I zákona č. 126/2006 Z. z. o verejnom zdravotníctve a o zmene a doplnení niektorých zákonov,
+      2. nariadenie vlády Slovenskej republiky č. 247/2006 Z. z. o podrobnostiach o ochrane zdravia pred záťažou teplom a chladom pri práci,
+      3. nariadenie vlády Slovenskej republiky č. 252/2006 Z. z. o podrobnostiach o prevádzke kúpalísk a podrobnostiach o požiadavkách na kvalitu vody kúpalísk, vody na kúpanie a jej kontrolu,
+      4. nariadenie vlády Slovenskej republiky č. 269/2006 Z. z. o podrobnostiach o požiadavkách na osvetlenie pri práci,
+      5. nariadenie vlády Slovenskej republiky č. 298/2006 Z. z. o podrobnostiach o požiadavkách na zariadenia spoločného stravovania,
+      6. nariadenie vlády Slovenskej republiky č. 313/2006 Z. z. o podrobnostiach o požiadavkách na telovýchovné zariadenia a o náležitostiach ich prevádzkového poriadku,
+      7. nariadenie vlády Slovenskej republiky č. 325/2006 Z. z. o podrobnostiach o požiadavkách na zdroje elektromagnetického poľa a na limity expozície obyvateľov elektromagnetickému poľu v životnom prostredí,
+      8. nariadenie vlády Slovenskej republiky č. 331/2006 Z. z. o podrobnostiach o požiadavkách na prevádzku zdravotníckych zariadení z hľadiska ochrany zdravia,
+      9. nariadenie vlády Slovenskej republiky č. 334/2006 Z. z. o podrobnostiach o nakladaní s inštitucionálnymi rádioaktívnymi odpadmi,
+      10. nariadenie vlády Slovenskej republiky č. 337/2006 Z. z. o podrobnostiach o prevencii a kontrole prenosných ochorení,
+      11. nariadenie vlády Slovenskej republiky č. 339/2006 Z. z., ktorým sa ustanovujú podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a o požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií,
+      12. nariadenie vlády Slovenskej republiky č. 347/2006 Z. z., ktorým sa ustanovujú podrobnosti o radiačnej monitorovacej sieti,
+      13. nariadenie vlády Slovenskej republiky č. 349/2006 Z. z., ktorým sa ustanovujú podrobnosti o požiadavkách na zabezpečenie radiačnej ochrany pri preprave rádioaktívnych žiaričov a rádioaktívnych látok,
+      14. nariadenie vlády Slovenskej republiky č. 350/2006 Z. z., ktorým sa ustanovujú podrobnosti o požiadavkách na obmedzenie ožiarenia z prírodného žiarenia,
+      15. nariadenie vlády Slovenskej republiky č. 351/2006 Z. z. o podrobnostiach o ochrane zdravia pred účinkami optického žiarenia pri práci,
+      16. nariadenie vlády Slovenskej republiky č. 352/2006 Z. z., ktorým sa ustanovujú podrobnosti o požiadavkách na zariadenia, pri ktorých prevádzke dochádza ku kontaktu s ľudským telom, a náležitosti ich prevádzkového poriadku,
+      17. nariadenie vlády Slovenskej republiky č. 353/2006 Z. z. o podrobnostiach o požiadavkách na vnútorné prostredie budov a o minimálnych požiadavkách na byty nižšieho štandardu a na ubytovacie zariadenia,
+      18. nariadenie vlády Slovenskej republiky č. 357/2006 Z. z. o podrobnostiach o faktoroch práce a pracovného prostredia vo vzťahu ku kategorizácii pracovných činností a o náležitostiach návrhu na zaradenie pracovných činností do kategórií z hľadiska zdravotných rizík,
+      19. nariadenie vlády Slovenskej republiky č. 359/2006 Z. z. o podrobnostiach o ochrane zdravia pred nepriaznivými účinkami nadmernej fyzickej, psychickej a senzorickej záťaže pri práci,
+      20. nariadenie vlády Slovenskej republiky č. 360/2006 Z. z., ktorým sa ustanovujú podrobnosti o rozsahu požadovaných vedomostí pre skúšky odbornej spôsobilosti, o zriaďovaní a činnosti skúšobných komisií a o obsahu osvedčenia o odbornej spôsobilosti,
+      21. nariadenie vlády Slovenskej republiky č. 361/2006 Z. z., ktorým sa ustanovujú podrobnosti o požiadavkách na zotavovacie podujatia a požiadavky na použitie epidemiologicky rizikových potravín na zotavovacích podujatiach,
+      22. nariadenie vlády Slovenskej republiky č. 362/2006 Z. z. o podrobnostiach o požiadavkách na výchovné a výchovno-vzdelávacie zariadenia pre deti a mladistvých,
+      23. nariadenie vlády Slovenskej republiky č. 89/2007 Z. z., ktorým sa ustanovujú podrobnosti o požiadavkách na výrobky určené na styk s vodou určenou na ľudskú spotrebu,
+      24. nariadenie vlády Slovenskej republiky č. 87/2008 Z. z. o požiadavkách na prírodné kúpaliská.
+      25. nariadenie vlády Slovenskej republiky č. 348/2004 Z. z., ktorým sa ustanovujú analytické metódy na kontrolu zloženia kozmetických výrobkov,
+      26. nariadenie vlády Slovenskej republiky č. 658/2005 Z. z., ktorým sa ustanovujú požiadavky na kozmetické výrobky v znení neskorších predpisov,
+      27. nariadenie vlády Slovenskej republiky č. 354/2006 Z. z., ktorým sa ustanovujú požiadavky na vodu určenú na ľudskú spotrebu a kontrolu kvality vody určenej na ľudskú spotrebu v znení neskorších predpisov,
+      28. výnos Ministerstva vnútra Slovenskej republiky z 29. mája 2003 č. 30 o organizácii a úlohách na úseku ochrany zdravia v pôsobnosti Ministerstva vnútra Slovenskej republiky (oznámenie č. 208/2003 Z. z.),
+      29. vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 550/2007 Z. z. o podrobnostiach o požiadavkách na výrobky určené na styk s pitnou vodou.
+</additional_statute_text>
+
+<candidate_findings>
+### Finding 0
+{
+ "provision": "§ 4 ods. 2",
+ "regulation_quote": "V ochrannom hlukovom pásme vyhlásenom podľa osobitného predpisu6) platia vo vonkajšom prostredí podmienky a prípustné hodnoty určujúcich veličín hluku uvedené v záväznom stanovisku vydanom príslušným regionálnym úradom verejného zdravotníctva.",
+ "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+ "closest_delegation": "§ 62 písm. m) zákona č. 355/2007 Z. z.",
+ "delegation_quote": "Ministerstvo ustanoví všeobecne záväznými právnymi predpismi ... podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií",
+ "uncited_basis_that_would_cover_it": "",
+ "explanation": "The delegation requires the ministry to set the details of permissible noise values itself, in a generally binding regulation. In protective noise zones the decree instead lets the values and further 'conditions' be fixed case by case in a regional authority's binding opinion, with no criteria, ceiling or floor. This passes the normative task to individual administrative acts and displaces the general limits.",
+ "practical_consequence": "Residents inside a noise protection zone (typically around airports) or operators of noise sources could challenge the individually fixed values in proceedings in which the binding opinion is applied; an administrative court could refer the question under Art. 144(2). The likely result would be that the general table values apply, unless the act itself gives the regional office this power (not verifiable from the material).",
+ "harm_potential": "medium",
+ "confidence": "low"
+}
+
+### Finding 1
+{
+ "provision": "Príloha bod 1.6, druhá veta",
+ "regulation_quote": "môže pre dohodnuté územie príslušný orgán na ochranu zdravia povoliť prekročenie prípustných hodnôt hluku o 5 dB pre kategórie územia II a III.",
+ "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+ "closest_delegation": "§ 62 písm. m) zákona č. 355/2007 Z. z.",
+ "delegation_quote": "podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a požiadavkách na objektivizáciu hluku, infrazvuku a vibrácií v životnom prostredí",
+ "uncited_basis_that_would_cover_it": "",
+ "explanation": "The sentence does not merely state a limit value; it creates a discretionary power of a public health authority to permit exceedance of the limits for an 'agreed territory', without criteria or procedure. A competence to grant exemptions is not a detail of permissible values, and state authorities may act only to the extent and in the manner laid down by statute (Art. 2(2) Constitution).",
+ "practical_consequence": "Residents under specified flight paths could be exposed to 5 dB more noise on the strength of such a permit and could attack it in administrative court proceedings, with a possible referral under Art. 144(2). A statutory power elsewhere in Act 355/2007 would remove the defect.",
+ "harm_potential": "medium",
+ "confidence": "low"
+}
+</candidate_findings>
+
+Return one verdict per finding, using its index.
