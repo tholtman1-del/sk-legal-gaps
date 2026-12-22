@@ -363,6 +363,15 @@
   "version": "20030601"
  },
  {
+  "id": "258/2003",
+  "index": 0,
+  "provision": "§ 5 ods. 1 až 4 a § 6 ods. 1 a 2",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20070601"
+ },
+ {
   "id": "278/2003",
   "index": 0,
   "provision": "§ 20 ods. 5",
@@ -403,6 +412,42 @@
   "status": "unchanged",
   "differing": [],
   "version": "20031101"
+ },
+ {
+  "id": "516/2003",
+  "index": 0,
+  "provision": "§ 5 ods. 1 písm. f) (cross-reference to § 2 ods. 1 písm. c))",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20160601"
+ },
+ {
+  "id": "94/2004",
+  "index": 0,
+  "provision": "§ 99",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20190101"
+ },
+ {
+  "id": "94/2004",
+  "index": 1,
+  "provision": "§ 100",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20190101"
+ },
+ {
+  "id": "94/2004",
+  "index": 2,
+  "provision": "§ 1a, § 4 ods. 1, § 47b, § 79 ods. 4, § 80 ods. 1 (and similar references to technical standards)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20190101"
  },
  {
   "id": "153/2004",
@@ -448,6 +493,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20060101"
+ },
+ {
+  "id": "591/2004",
+  "index": 0,
+  "provision": "§ 1 ods. 1 a 2",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20041115"
  },
  {
   "id": "681/2004",
@@ -510,10 +564,28 @@
   "version": "20150301"
  },
  {
+  "id": "162/2005",
+  "index": 0,
+  "provision": "§ 1 ods. 1 a 2",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20050501"
+ },
+ {
   "id": "236/2005",
   "index": 0,
   "provision": "§ 3 ods. 16 druhá veta",
   "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20050615"
+ },
+ {
+  "id": "239/2005",
+  "index": 0,
+  "provision": "§ 1 ods. 1 a 2",
+  "verdict": "unverified",
   "status": "unchanged",
   "differing": [],
   "version": "20050615"
@@ -766,6 +838,69 @@
   "version": "20070901"
  },
  {
+  "id": "525/2007",
+  "index": 0,
+  "provision": "§ 3 ods. 3 (staffing of the medical room)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20190501"
+ },
+ {
+  "id": "533/2007",
+  "index": 0,
+  "provision": "Opening formula; provisions of the decree as originally issued (§§ 1 to 13 and annexes)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20230401"
+ },
+ {
+  "id": "539/2007",
+  "index": 0,
+  "provision": "§ 3 ods. 2",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20071201"
+ },
+ {
+  "id": "542/2007",
+  "index": 0,
+  "provision": "§ 1 písm. i) a j), § 2 ods. 2, § 8, § 9 a príloha č. 6 (senzorická záťaž pri práci)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20071201"
+ },
+ {
+  "id": "549/2007",
+  "index": 0,
+  "provision": "§ 4 ods. 2",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20090701"
+ },
+ {
+  "id": "549/2007",
+  "index": 1,
+  "provision": "Príloha bod 1.6, druhá veta",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20090701"
+ },
+ {
+  "id": "553/2007",
+  "index": 0,
+  "provision": "§ 12 ods. 3 a 4",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20150901"
+ },
+ {
   "id": "17/2008",
   "index": 0,
   "provision": "§ 2 ods. 2 písm. a) and b)",
@@ -892,6 +1027,15 @@
   "version": "20080701"
  },
  {
+  "id": "259/2008",
+  "index": 0,
+  "provision": "§ 5 ods. 4",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250904"
+ },
+ {
   "id": "321/2008",
   "index": 0,
   "provision": "§ 7 ods. 5 (related: § 7 ods. 7)",
@@ -930,6 +1074,15 @@
    "paragraf-6"
   ],
   "version": "20220101"
+ },
+ {
+  "id": "406/2008",
+  "index": 0,
+  "provision": "§ 2 ods. 3, tretia a štvrtá veta",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20170601"
  },
  {
   "id": "437/2008",
@@ -980,6 +1133,24 @@
   "status": "unchanged",
   "differing": [],
   "version": "20090101"
+ },
+ {
+  "id": "585/2008",
+  "index": 0,
+  "provision": "§ 20 ods. 2",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250601"
+ },
+ {
+  "id": "585/2008",
+  "index": 1,
+  "provision": "Príloha č. 2, bod 9 (povinné a odporúčané očkovanie osôb vystavených zvýšenému nebezpečenstvu)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250601"
  },
  {
   "id": "231/2009",
@@ -1222,6 +1393,42 @@
    "paragraf-6.odsek-9"
   ],
   "version": "20120701"
+ },
+ {
+  "id": "229/2011",
+  "index": 0,
+  "provision": "§ 3 ods. 16",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20261101"
+ },
+ {
+  "id": "229/2011",
+  "index": 1,
+  "provision": "§ 2 ods. 9 tretia veta",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20261101"
+ },
+ {
+  "id": "229/2011",
+  "index": 2,
+  "provision": "§ 2 ods. 3 prvá veta",
+  "verdict": "REBUTTED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20261101"
+ },
+ {
+  "id": "229/2011",
+  "index": 3,
+  "provision": "§ 2 ods. 1 druhá až štvrtá veta a príloha č. 1; § 3 ods. 1 tretia a štvrtá veta a príloha č. 4",
+  "verdict": "REBUTTED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20261101"
  },
  {
   "id": "360/2011",
@@ -1929,6 +2136,15 @@
   "version": "20230201"
  },
  {
+  "id": "446/2022",
+  "index": 0,
+  "provision": "§ 4 (with príloha č. 4 as applied to serving soldiers)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20230101"
+ },
+ {
   "id": "464/2022",
   "index": 0,
   "provision": "§ 1 ods. 5 až 7",
@@ -2191,6 +2407,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20240401"
+ },
+ {
+  "id": "146/2024",
+  "index": 0,
+  "provision": "§ 2 ods. 2",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20240701"
  },
  {
   "id": "147/2024",
