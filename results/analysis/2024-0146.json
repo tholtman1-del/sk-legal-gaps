@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Regulatory Office for Network Industries (146/2024) defining the economically justified costs caused by a heat customer disconnecting from the supplier's system (physical disconnection costs and compensation for unamortised assets) and how to calculate them.",
+ "basis_assessment": [
+  {
+   "citation": "§ 20 ods. 5 zákona č. 657/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre reguláciu sieťových odvetví",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of the economically justified costs caused by disconnection and the method of their calculation; the second sentence of the subsection itself limits them to costs arising directly from the physical disconnection and compensation for the unamortised part of the assets.",
+   "notes": "§§ 1 and 2(1), (3)–(5) fall within the delegation in subject matter. The proxy in § 2(3) (three times the annual depreciation instead of the actual unamortised value) is a debatable calculation method, not flagged separately. § 2(2) is the subject of the finding."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 2",
+   "regulation_quote": "Súčasťou nákladov, ktoré vznikli priamo v dôsledku fyzického odpojenia objektu spotreby tepla od sústavy tepelných zariadení dodávateľa, je aj úplná úhrada fixnej zložky maximálnej ceny tepla s primeraným ziskom za regulačný príkon v roku, v ktorom sa odberateľ odpája od sústavy tepelných zariadení dodávateľa.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 20 ods. 5 zákona č. 657/2004 Z. z.",
+   "delegation_quote": "Ekonomicky oprávnené náklady vyvolané odpojením odberateľa od sústavy tepelných zariadení dodávateľa zahŕňajú náklady, ktoré vznikli priamo v dôsledku fyzického odpojenia objektu spotreby tepla od sústavy tepelných zariadení dodávateľa, a náhradu neamortizovanej časti prostriedkov potrebných na výrobu a rozvod tepla",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute names two cost heads: costs arising directly from the physical disconnection, and compensation for unamortised assets. The decree declares the whole annual fixed component of the maximum heat price, including the supplier's reasonable profit, for the year of disconnection to be a cost arising directly from the physical disconnection. It is a component of the regulated price (lost revenue and margin), not a cost caused by physically disconnecting the building, and it is charged in full irrespective of the date of disconnection. Under § 20 ods. 3 the customer may end the supply only after paying these costs, so the extra item raises the statutory price of exit. A counter-argument is that fixed costs are planned per year by regulatory input and would otherwise shift to other customers, but the statute does not list such a head, and the netting in § 2 ods. 4 refers only to PNP.",
+   "practical_consequence": "Customers (typically owners of apartment buildings) leaving a district-heating system must pay the year's fixed price component with profit before they can disconnect. They can dispute the amount in civil proceedings with the supplier, where the court may refer the matter to the Constitutional Court (Art. 144(2)) or disregard the sub-statutory rule's application pending that; a petition under Art. 130 by entitled applicants (e.g. deputies, the Public Defender of Rights) is also possible. A finding of non-conformity would remove § 2 ods. 2 and reduce the exit payment.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Decree 312/2022 on price regulation (definition of the fixed component and annual settlement), act 250/2012 and the explanatory memorandum were not supplied; whether the fixed component is refunded or credited elsewhere in the settlement could not be checked. The formula in § 2(3) was not reproduced in the supplied text. Decree 283/2010, which may have contained the same rule, was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A088"
+ }
+}

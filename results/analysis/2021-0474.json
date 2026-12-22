@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Defence (474/2021) on explosives, explosive articles and ammunition for national defence as designated products: scope, basic requirements, conformity-assessment procedures and time limits, contents of the final protocol and conformity decision, transitional and repeal provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 87 ods. 2 písm. a) zákona č. 58/2014 Z. z. v znení zákona č. 259/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo obrany SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Which explosives and ammunition assessed under § 57(2) are for national defence, basic requirements for them, time limits and procedures of conformity assessment, other details of assessment and particulars of the output documents.",
+   "notes": "The wording in force from 1 May 2022 covers §§ 1–7. § 2(2) specifies the basic requirements partly by reference to technical documentation, standards and internal military regulations; this is a drafting weakness (incorporation of internal acts) rather than a subject outside the delegation. §§ 8–9 are transitional and repeal provisions."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 57 ods. 2 of act 58/2014, the transitional provisions of act 259/2021 and act 56/2018 (general conformity-assessment rules, including the decision on conformity) were not supplied, so consistency of § 1(2), § 6(6) (no conformity decision for second and third category) and the transitional fiction in § 8 with those statutes could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A088"
+ }
+}

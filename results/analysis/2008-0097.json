@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy (97/2008) with details of dual (koruna/euro) price display for consumer protection: definitions, exemptions, display methods for particular goods and services, and decimal places for certain unit prices.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 10 písm. a) prvý bod zákona č. 659/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Methods and detailed rules of dual display, conversion and rounding, the range of values displayed, values with a special number of decimals, values exceptionally exempted, and other details, for consumer protection in sales and services outside the areas reserved to other bodies.",
+   "notes": "An unusually broad delegation which expressly includes exemptions and special decimal places; it covers §§ 1–5. The exemptions in § 3 are in line with the burden/cost criterion of § 18 ods. 7. The decree remains formally in force although the dual-display period (one year after euro introduction) has expired."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 2 of act 659/2007 (principles the decree must respect) and the later versions of § 18 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A088"
+ }
+}

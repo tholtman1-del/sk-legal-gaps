@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance (100/2019) setting how the unique identifier for tobacco products is made (length of the alphanumeric code for unit packets and aggregated packaging) and the fee per identifier.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12a ods. 15 zákona č. 89/2016 Z. z. v znení zákona č. 92/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Manner of making the unique identifier and the amount of the fee for it.",
+   "notes": "§ 1 and § 2 correspond exactly to the two delegated matters. The provision was inserted by act 92/2019 and exists on the decree's effective date of 20 April 2019; the decree was issued on 15 April 2019, shortly before."
+  }
+ ],
+ "findings": [],
+ "limitations": "Commission Implementing Regulation (EU) 2018/574 and the promulgation date of act 92/2019 were not supplied; consistency of the character lengths with EU requirements and the fee level were not examined.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A088"
+ }
+}

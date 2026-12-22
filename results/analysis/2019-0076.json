@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Office for Standards, Metrology and Testing (76/2019) setting fees for providing technical standards, the bulletin, related activities, STN-online and citation consent, with definitions and rules on granting consent to cite.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 zákona č. 60/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre normalizáciu, metrológiu a skúšobníctvo SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Fees for providing standards, the bulletin, citation consent and related activities; minimum and user fees for STN-online; manner of providing standards; details of granting citation consent with application and consent templates; discounts.",
+   "notes": "Covers §§ 1–2 and, under písm. e), § 3 and annex 2. The delegation also asks for a template of the consent itself, which does not appear in the decree's text (§ 1(7) refers only to the application template); this is incomplete use, not an excess."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 14 of act 60/2018 (citation consent) was not supplied, so it could not be checked whether the deemed consent for citing a non-substantial part in § 3(1) and the conditions in § 3(2)–(3) correspond to the statute or go beyond 'podrobnosti o udelení súhlasu'. Annexes 1 and 2 (fee schedule and forms) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A088"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Office for Standards, Metrology and Testing (72/2019, consolidated as of 1 February 2025) with details of dimensional requirements, conformity-assessment procedures, measurement and calibration methods and marks for firearms, ammunition and suppressors for civilian use.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 zákona č. 64/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre normalizáciu, metrológiu a skúšobníctvo SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of dimensional requirements, homologation and related tests, individual verification, ammunition type testing, inspection, measurement methods and calibration, and verification marks.",
+   "notes": "§§ 1–3 track písm. a)–g) of § 18 one to one."
+  },
+  {
+   "citation": "§ 18 písm. g) zákona č. 64/2019 Z. z. v znení zákona č. 268/2022 Z. z. (cited by amendments 279/2022 and 13/2025)",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre normalizáciu, metrológiu a skúšobníctvo SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the uniform verification mark, national identification mark and national verification mark of firearms, ammunition and suppressors and their graphic depiction.",
+   "notes": "Covers § 1(g), § 3(8) and annex 8 as far as they concern marks, including suppressors."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1–8, which contain the substantive technical rules (and any changes made by the 2022 and 2025 amendments, which cite only písm. g)), were not supplied; it could not be checked whether they stay within the respective letters of § 18 or impose duties beyond technical detail. §§ 4, 12 and 14 of act 64/2019 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A088"
+ }
+}

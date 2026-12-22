@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy (152/2005, consolidated as of 1 December 2022) fixing the heating period, daily supply times and quality of heat (room and hot water temperatures) for final consumers, with a transitional energy-saving rule for public administration offices.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16 ods. 2 zákona č. 657/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The determined time and determined quality of heat supply (now: of heat) for the final consumer.",
+   "notes": "Covers §§ 1–3 and the annex. The hot-water outlet temperature in § 2(3) concerns quality at the final consumer's tap; in 2005 the temperature at the delivery point (odberné miesto) was delegated to the regulatory office (§ 17 ods. 6), and today both matters belong to the ministry."
+  },
+  {
+   "citation": "§ 16 ods. 2 zákona č. 657/2004 Z. z. v znení zákona č. 321/2014 Z. z. (cited by amendment 379/2022)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Same delegation.",
+   "notes": "Covers the transitional § 3a (heating temperature in offices of public administration bodies in winter 2022/2023), which is a matter of supply quality."
+  }
+ ],
+ "findings": [],
+ "limitations": "The current wording of § 16 ods. 1 (version 20260701) places the duty to ensure time and quality on the final customer who apportions heat, while the decree still addresses the supplier; act §§ 2, 17 and 19 and the amending act were not supplied, so no conflict could be established. Most annex rows were truncated.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A088"
+ }
+}
