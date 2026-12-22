@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Government regulation declaring Slovenský raj National Park (19 413,67 ha), its zones A-D with protection levels 5, 4, 3 and 2, and a buffer zone (5 474,76 ha) with level 2; annexes set out the subject of protection and the boundaries (description and parcel lists); § 9 repeals older acts declaring the park and reserves within it.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 3 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Authority declaring the protected area (the Government for a national park)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of a buffer zone of a national park and other listed protected areas, in the same manner as the area itself.",
+   "notes": "Covers § 7 and Annex 4."
+  },
+  {
+   "citation": "§ 19 ods. 1 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of an area as a national park by regulation.",
+   "notes": "Covers § 1."
+  },
+  {
+   "citation": "§ 19 ods. 5 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the territorial protection of a national park and its buffer zone and delimitation of boundaries.",
+   "notes": "Covers boundaries (§§ 1, 7, 8, Annexes 2 and 4). In the current version of the act the delegation is in § 19 ods. 6 (automatic check)."
+  },
+  {
+   "citation": "§ 30 ods. 5 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Authority empowered to declare the protected area (Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of zones and subzones including protection levels, details of their protection and delimitation of boundaries.",
+   "notes": "Covers §§ 2-6 and Annex 3. Zone levels correspond to § 30 ods. 2. In the current version the delegation is in § 30 ods. 7 (automatic check)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the 20150101 version of Act 543/2002 was supplied. The maps (images) are not included, and some rows of the habitat table in Annex 1 are shortened in the prompt. Parcel lists and boundary descriptions were not verified against the cadastre or the stated areas (beyond the zone areas adding up to the park area). The older acts repealed by § 9 and listed in footnote 1 were not supplied; the repeal clause was not assessed. Whether the statutory procedure for declaring the area (§ 50) was followed cannot be assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A059"
+ }
+}
