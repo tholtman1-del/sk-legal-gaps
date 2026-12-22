@@ -17,11 +17,21 @@ h) and i), which the government issues.
 
 ## District office clause in bird-area decrees ("ak tak určí obvodný úrad")
 
-One legal question repeated across many decrees; count it once. § 26 ods. 6 of
-Act 543/2002 (2006 and 2007 versions) gives the ministry the list of banned
-activities and their territorial and time limits. A search found no provision
-giving district offices a say over bird areas. A general competence elsewhere in
-the act has not been ruled out. Verdicts so far: all WEAKENED.
+**The finding does not hold under the law in force today.** Act 543/2002 § 68
+gives the district office the power "určuje územné a časové obmedzenie výkonu
+činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26
+ods. 6". It was added by act 145/2010, in force from 2010-05-01. It is absent
+from the version in force 2009-01-01 to 2010-04-30 and from earlier ones.
+
+The decrees listed below were analysed without § 68, so treat the finding as
+rebutted whatever the recorded verdict says. What remains is historical: the
+affected decrees were issued before the power existed. An earlier version of this
+note said no such provision had been found; that search read only the 2006 and
+2007 versions and was too narrow.
+
+One finding each (24 decrees): 234/2006, 593/2006, 17, 18, 19, 21, 22, 23, 24, 25,
+26, 27, 30, 31, 437 and 440/2008, 434, 436, 438 and 439/2009, 189, 192, 193 and
+194/2010. The other finding on 24/2008 (species not named in § 1) is not affected.
 
 ## Not recorded as findings
 
