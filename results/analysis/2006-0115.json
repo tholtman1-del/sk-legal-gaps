@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation (consolidated as amended by 555/2006) transposing Directive 2003/10/EC on protection of workers from noise: exposure limit and action values (plus national action values by work group and for infrasound, low- and high-frequency sound and ultrasound), risk assessment, reduction measures, hearing protectors, information, health surveillance, measurement, records, operating rules and transitional periods.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace, within the limits of § 2 ods. 2 (no limits on fundamental rights, state budget, matters reserved to statute, or new state bodies).",
+   "notes": "The regulation concerns protection of workers against noise and implements the directive in annex 3; the exposure values in annex 2 point 1.2 are those of an approximation measure. The group-of-work and special-frequency action values (annex 2 point 2, § 4 ods. 4 and 5) appear to be stricter national additions to a minimum-requirements directive; they stay within the area of worker protection and can also be seen as implementing the employer's statutory prevention duty under Art. 120 ods. 1 of the Constitution, so they are not reported as a gap. § 13, which tells the Ministry of Health to regulate details for the music and entertainment sector, is backed by the statutory power in § 3 ods. 2 of Act 19/2002 ('Podrobnosti o veciach upravených aproximačným nariadením môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo'); the government regulation could not itself confer that power."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 2003/10/EC, Act 124/2006, Act 126/2006 and the earlier national noise rules were not supplied; the comparison with the directive (and the view that annex 2 point 2 goes beyond it) rests on general knowledge. It was not verified whether § 3 ods. 2 of Act 19/2002 remains in force today, on which any later decree under § 13 would depend, or whether such a decree was issued. Formulas and some notation in annex 1 are missing or garbled in the supplied text and were not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A135"
+ }
+}
