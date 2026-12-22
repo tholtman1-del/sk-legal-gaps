@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Privatisation Ministry decree on how the liquidator of a state enterprise disposes of state property: public auction as the rule, other methods only with the ministry's written consent after consultation with the founder, the documents to be filed with a request, free transfers and the content of the consent.",
+ "basis_assessment": [
+  {
+   "citation": "§ 47c ods. 5 zákona č. 92/1991 Zb. (v znení zákona NR SR č. 56/1996 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "the ministry (of administration and privatisation of national property)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "the procedure under §§ 47b and 47c",
+   "notes": "A procedural delegation addressed to the issuer. In the current text of the act the same wording is in § 47c ods. 6."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 47b of Act 92/1991, which the delegation covers and on which most of the decree rests, was not supplied, nor was § 15d of Act 111/1990 on auctions. It therefore could not be checked whether the consent requirement (§ 2 ods. 2), the exception allowing free transfer without a prior attempt to sell (§ 4) and the content of the consent (§ 5) match or go beyond the statutory rules on methods of transfer and acquirers. On the material supplied they read as procedure under § 47b. Footnote 4a) refers to an internal ministerial instruction for assessing environmental liabilities; it sits only in a footnote and was not treated as a gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A133"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation (consolidated with amendment 8/2022) extending the vaccination and registration deadlines that condition the financial aid for seniors under § 30t of Act 67/2020.",
+ "basis_assessment": [
+  {
+   "citation": "§ 30t ods. 7 zákona č. 67/2020 Z. z. (v znení zákona č. 469/2021 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "the Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "extension, by at most eight weeks, of the deadlines for vaccination or for registration for vaccination, including the conditions of the extension",
+   "notes": "Cited both by the original regulation and by amendment 8/2022. All extensions (to 15 January, 31 January and 15 March 2022) are well within eight weeks of the statutory dates."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 1 ods. 3, apparently added by amendment 8/2022, reopens a vaccination deadline that had already expired on 31 December 2021 ('ktorá uplynula'). Whether a power of 'predĺženie lehôt' covers reviving a lapsed deadline is arguable; it was not flagged because it only widens entitlement, stays within the eight-week ceiling and the deadline was part of a scheme still running. The amending regulation 8/2022 was not supplied separately, so its effective date and wording could not be checked point by point. The measure has run its course.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A133"
+ }
+}

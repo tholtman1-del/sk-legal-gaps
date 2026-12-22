@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government Office decree on petition systems for electronic collection of support: system requirements, who audits them and how, the application for audit and the content, validity and publication of the attestation certificate.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4a ods. 1 zákona č. 85/1990 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "the Government Office (Úrad vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "requirements on the petition system, the method of assessing them, the method of identifying the system and the particulars (náležitosti) of the attestation certificate",
+   "notes": "Delegation exists and is addressed to the issuer. § 4a ods. 2 makes a valid certificate a condition for using the system but sets no period of validity and no rules on who attests."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 2",
+   "regulation_quote": "(2) Výrok audítora podľa odseku 1 platí tri roky.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 4a ods. 1 zákona č. 85/1990 Zb.",
+   "delegation_quote": "Požiadavky na petičný systém, spôsob ich posudzovania, spôsob identifikácie petičného systému a náležitosti osvedčenia o atestácii petičného systému",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers the particulars of the certificate, meaning what it must contain, not how long it lasts. The act allows a system to provide its function only on a 'platné osvedčenie' (§ 4a ods. 2) and neither limits that validity nor delegates its duration. The three-year expiry is a substantive limit on the authorisation: after it the operator may not use the system without a new paid audit. The counter-argument is that periodic reassessment belongs to the 'spôsob ich posudzovania', which a court could well accept.",
+   "practical_consequence": "Affects operators of petition systems and, indirectly, petitioners whose electronic support is collected through a system whose three-year statement has lapsed. An operator, or a petitioner whose support was disregarded on that ground, could raise it in an administrative-court case, where the court could decline to apply the decree provision or the matter could be taken to the Constitutional Court under Art. 125(1)(b). The likely practical effect is small.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 2 ods. 1 (qualification and independence of auditors), § 1 písm. e) (deletion of data by the operator) and § 4 ods. 4 (publication of the certificate on the website) also touch on duties and conditions of activity; they were treated as reachable through 'požiadavky na petičný systém' and 'spôsob ich posudzovania'. § 2 ods. 1 in particular could be questioned under Art. 35 ods. 2 of the Constitution. The data protection act and the information system standards referred to were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A133"
+ }
+}

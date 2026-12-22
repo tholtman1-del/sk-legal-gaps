@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation setting the foreign allowance for public-service employees posted abroad on operations: a basic allowance by pay class, a supplement by risk category of the operation, the criteria of the four risk categories, repeal of regulation 336/2002 and entry into force on 1 April 2009.",
+ "basis_assessment": [
+  {
+   "citation": "§ 24 ods. 5 zákona č. 553/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "amount of the foreign allowance, categories of operations by degree of risk and further details of providing the allowance",
+   "notes": "Delegation present in the version in force from 1 January 2009 and addressed to the Government. The amounts (basic allowance plus category supplement) total between 680 and 2 710 eur and so stay within the 200 to 4 000 eur range of § 24 ods. 1."
+  }
+ ],
+ "findings": [],
+ "limitations": "The metadata give an effective date of 2008-04-01, but § 6 of the text says 1 April 2009; the automatic 'not found' for the 2008 version of § 24 ods. 5 follows from that date and was disregarded. The pay-class catalogue (regulation 341/2004) and Act 321/2002, referred to in the footnotes, were not supplied, so it was not checked whether every posted employee falls into one of the classes listed in § 2.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A133"
+ }
+}

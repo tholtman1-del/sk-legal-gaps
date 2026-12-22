@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Foreign Ministry decree transposing Directive (EU) 2019/997 and 2024/1986: form, sticker, security features, data fields, validity calculation and storage of the EU Emergency Travel Document, and the template of the application.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14 ods. 7 zákona č. 647/2007 Z. z. (v znení zákona č. 377/2024 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "the foreign ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the EU Emergency Travel Document, details of the application for its issue and the application template",
+   "notes": "Delegation is present in the version of the act effective 9 December 2025, the day the decree takes effect. It was not yet part of the consolidated text of 15 January 2025, so the decree, issued 21 February 2025, was made ahead of the amendment's effectiveness."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (application template) was not included, so it was not checked whether it asks for data beyond § 14 ods. 6 (which in písm. i) allows further necessary data). The Directive and the Commission implementing decisions referred to were not supplied, so fidelity of transposition was not assessed. Issue before the enabling provision took effect was not treated as a gap: the amending act 377/2024 had evidently been published already and the decree takes effect only with it; the text of that act was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A133"
+ }
+}

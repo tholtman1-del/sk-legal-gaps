@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Foreign and European Affairs (in agreement with the Ministry of Finance) laying down details of how the salary coefficient for the foreign function salary of civil servants posted abroad is calculated (formula, inputs, regulation coefficient), fixing the regulation coefficient at 1 for 2026 and repealing výnos 424/2009.",
+ "basis_assessment": [
+  {
+   "citation": "§ 149 ods. 4 zákona č. 55/2017 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry of foreign affairs, in agreement with the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the calculation of the salary coefficient",
+   "notes": "Delegation is addressed to the issuer; the required agreement of the Ministry of Finance is recited. The decree implements the formula of § 149 ods. 1 as worded from 1 January 2026, when the decree takes effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "The formulas in § 1 are not reproduced in the supplied text, so their arithmetic could not be compared with § 149 ods. 1. § 2 fixes the regulation coefficient for 2026 although § 149 ods. 1 písm. c) has it determined by the Ministry of Finance in cooperation with the foreign ministry, and § 1 ods. 1 tells that determination to take r1 × r2 into account; both were not flagged because the decree is issued in agreement with the Ministry of Finance, § 2 works as a one-off transitional rule and 'zohľadní' leaves the determination open. The amending act that introduced the 2026 wording of § 149 and its transitional provisions were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A133"
+ }
+}
