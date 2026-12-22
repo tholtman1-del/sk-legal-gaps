@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree declaring well HVD-1 in Dudince a natural healing source and describing its type of water.",
+ "basis_assessment": [
+  {
+   "citation": "§ 65 ods. 14 zákona NR SR č. 277/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of a natural source as a natural healing source or a natural mineral table water source and of its protection zone, or cancellation of that declaration (\"ktorým sa vyhlasuje prírodný zdroj ... a ochranné pásmo tohto zdroja\").",
+   "notes": "Correct numbering after Act 80/2000 (from 1 April 2000). The description of the water in § 1 ods. 2 is also supported by the classification power in ods. 13, which is not cited."
+  }
+ ],
+ "findings": [],
+ "limitations": "The factual conditions of § 65 ods. 2, 4 and 7 cannot be verified from the material supplied. Act 277/1994 was repealed by Act 538/2005; according to the automatic check the latter's transitional provision (§ 50) preserves earlier declarations, but it was supplied only in part.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A091"
+ }
+}

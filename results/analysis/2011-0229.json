@@ -1,0 +1,68 @@
+{
+ "regulation_summary": "Health Ministry decree (consolidated, in force 1 November 2026) on assessing medical and psychological fitness to hold or carry firearms: examination procedure, contraindications (Annexes 1 and 4), health-record extracts, form and content of the medical and psychological certificates, registers kept by assessors.",
+ "basis_assessment": [
+  {
+   "citation": "§ 20 ods. 8 zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure for assessing medical and psychological fitness to hold or carry weapons and ammunition, and the particulars of the medical and psychological certificates.",
+   "notes": "Covers examination steps, documents used in the assessment and certificate forms. It does not mention time bars on re-assessment, new duties of licence holders or the circle of assessors."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 16",
+   "regulation_quote": "možno ďalšie psychologické vyšetrenie žiadateľa alebo držiteľa na účel posúdenia jeho psychickej spôsobilosti vykonať najskôr po uplynutí 12 mesiacov odo dňa vydania psychologického posudku o jeho psychickej nespôsobilosti",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 20 ods. 8 zákona č. 190/2003 Z. z.",
+   "delegation_quote": "Postup pri posudzovaní zdravotnej spôsobilosti a psychickej spôsobilosti na držanie alebo nosenie zbraní a streliva a náležitosti lekárskeho posudku a psychologického posudku",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "A 12-month waiting period before a person found unfit may be examined again is not a step of the assessment or a particular of the certificate. It is a substantive bar: for a year the person cannot prove the statutory condition needed to obtain or keep a firearms licence, whatever their actual state. Nothing in the supplied § 20 provides or delegates such a period.",
+   "practical_consequence": "A person with a negative psychological report who seeks an earlier re-examination could argue the bar lacks statutory basis, for instance in administrative-court proceedings about the licence, where the court could refer or disregard the provision. If it fell, repeated examinations (and shopping for a different psychologist) could follow immediately.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 2 ods. 9 tretia veta",
+   "regulation_quote": "sa na základe zváženia posudzujúceho lekára alebo lekára poskytujúceho špecializovanú ambulantnú starostlivosť v ním určenej lehote podrobuje potrebným vyšetreniam, pričom sa postupuje primerane podľa § 20 ods. 4 až 7 zákona",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 20 ods. 8 zákona č. 190/2003 Z. z.",
+   "delegation_quote": "Postup pri posudzovaní zdravotnej spôsobilosti a psychickej spôsobilosti na držanie alebo nosenie zbraní a streliva",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statutory duty to appear and be examined (§ 20 ods. 6) applies \"V prípadoch uvedených v odseku 4\", i.e. where a doctor or psychologist finds or suspects a disqualifying condition. The decree creates a further duty of periodic examinations at a doctor-set deadline for holders certified as fit despite a Part II contraindication and extends § 20 ods. 4 to 7, including reporting to the police, to them by analogy. A procedure delegation does not allow imposing a new continuing duty.",
+   "practical_consequence": "A licence holder who misses such a follow-up and is reported to the police, or faces loss of the licence, could contest the duty in the licence-withdrawal proceedings and judicial review. The statutory route under § 20 ods. 4 and 7 would remain available where real doubts exist.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 2 ods. 3 prvá veta",
+   "regulation_quote": "musí mať so žiadateľom a s držiteľom uzatvorenú platnú dohodu o poskytovaní zdravotnej starostlivosti",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 20 ods. 8 zákona č. 190/2003 Z. z. read with § 20 ods. 2",
+   "delegation_quote": "lekár so špecializáciou v špecializačnom odbore všeobecné lekárstvo, ktorý poskytuje všeobecnú ambulantnú zdravotnú starostlivosť pre dospelých",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 20 ods. 2 itself defines who may issue the medical report: any doctor of the named specialisations providing general outpatient care. The decree narrows this to the applicant's own contracted general practitioner or provider. That is a condition on the choice of assessor, not an assessment procedure delegated by ods. 8. A court could nevertheless accept it as procedural, since the assessment relies on the applicant's medical record.",
+   "practical_consequence": "An applicant without a general-care agreement, or wishing to use another general practitioner, cannot obtain the report; they could challenge a refusal indirectly in the licence proceedings. Invalidity would mainly widen the choice of doctor.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 2 ods. 1 druhá až štvrtá veta a príloha č. 1; § 3 ods. 1 tretia a štvrtá veta a príloha č. 4",
+   "regulation_quote": "Ak sú pri posudzovaní zdravotnej spôsobilosti žiadateľa alebo držiteľa zistené kontraindikácie ustanovené v prílohe č. 1 časti I, nemožno vydať lekársky posudok osvedčujúci jeho zdravotnú spôsobilosť.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 20 ods. 8 zákona č. 190/2003 Z. z.",
+   "delegation_quote": "Postup pri posudzovaní zdravotnej spôsobilosti a psychickej spôsobilosti na držanie alebo nosenie zbraní a streliva",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The annexes fix the diseases, disorders and personality traits that exclude a licence, i.e. the substantive content of the statutory condition of fitness defined only generally in § 20 ods. 1. The delegation speaks of procedure and certificate particulars, not of the scope of contraindications. The counter-argument is that an assessment procedure necessarily needs assessment criteria, which a Slovak court may well accept.",
+   "practical_consequence": "A person refused a licence on a listed contraindication could ask the administrative court to refer or disregard the annex. If accepted, fitness would be left to the assessor's judgement under the general statutory definition, weakening uniform exclusion of risky persons.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 190/2003 was supplied only as § 20 and other enabling clauses; § 17 (referred to in § 2 ods. 1 and 10) and other provisions that might contain contraindications, a waiting period or follow-up duties were not available, nor were Act 576/2004 (health-record extracts, consent to tests) and Act 577/2004. Annexes 2, 3, 5 and 6 forms were not reproduced. The special registers with birth numbers (§ 2 ods. 11, § 3 ods. 19) and the blood-alcohol test at the applicant's expense (§ 2 ods. 6) raise possible Art. 13 and data-protection questions but were treated as arguably part of the assessment procedure and not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A091"
+ }
+}

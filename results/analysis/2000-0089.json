@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree listing natural healing sources and natural mineral table water sources that are considered declared under the Act's transitional clause, with classification annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 65 ods. 13 zákona NR SR č. 277/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of a natural source as a natural healing source or a natural mineral table water source and of its protection zone, or cancellation of that declaration (\"ktorým sa vyhlasuje prírodný zdroj ... a ochranné pásmo tohto zdroja\").",
+   "notes": "Ods. 13 was the declaration clause when the decree was issued (6 March 2000). Act 80/2000, effective on the decree's own effective date (1 April 2000), moved it to ods. 14 and put into ods. 13 the power to set the classification (\"Rozdelenie\") of such sources, which covers the annexes. Footnote 1 refers to the deeming clause, then ods. 15, later ods. 16."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 1 lists sources as already deemed declared under the statutory fiction; whether each listed source was in fact declared or recognised under earlier rules could not be checked. If one was not, the list would act as a fresh declaration, which the declaration power also covers. The annexes were not reproduced. Act 277/1994 was repealed by Act 538/2005; according to the automatic check the latter's transitional provision (§ 50) preserves earlier declarations, but it was supplied only in part.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A091"
+ }
+}
