@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Interior decree on professional qualification in civil protection: applications, content and extent of training and examinations, examination board, documentation and certificate template.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18a ods. 9 of act 42/1994",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of professional qualification (odborná spôsobilosť) in civil protection",
+   "notes": "Express and broad 'podrobnosti' delegation covering training, examination, board and documentation within § 18a."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 8",
+   "regulation_quote": "Priebeh skúšky, opravnej skúšky a preskúšania vrátane kritérií ich hodnotenia sa riadi skúšobným poriadkom ministerstva.",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 18a ods. 9 of act 42/1994",
+   "delegation_quote": "Podrobnosti o odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the details of professional qualification to be laid down by a generally binding legal regulation. The decree passes the conduct of the examinations and the criteria for assessing them on to an examination order of the ministry, an internal act that is not a generally binding regulation. The criteria that decide whether an applicant acquires or loses the qualification (§ 18a ods. 2 and 6) are therefore set outside the form the statute and Art. 123 require. This is an impermissible sub-delegation at least as regards the assessment criteria.",
+   "practical_consequence": "An applicant who fails the examination or retraining test (and may thereby lose the qualification) could argue that the criteria applied have no published legal basis, in a challenge to the refusal to issue a certificate before an administrative court, which could disregard the internal order or refer the decree under Art. 144(2).",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The content of the ministry's examination order and the certificate template annex were not supplied. Whether a court would treat the reference as mere organisational detail is open.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A119"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "regulation_summary": "Ministry of Interior decree (consolidated, in force 2026) on the qualification of mountain guides: minimum mountaineering experience, entrance test, structure and content of special training, examination, further training and the certificate.",
+ "basis_assessment": [
+  {
+   "citation": "§ 11a ods. 9 of act 544/2002 (original citation; delegation now in § 11a ods. 10)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Originally: minimum scope and requirements of mountain activities, topics and scope of the entrance test and special training, details of examinations, contents of the certificate",
+   "notes": "The current § 11a ods. 9 holds other text; the delegation continues in ods. 10."
+  },
+  {
+   "citation": "§ 11a ods. 10 of act 544/2002",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum scope of mountain activities; content and scope of the entrance test, special training, examination, further training and re-examination; certificate particulars",
+   "notes": "Cited by the amending decrees 205/2019 and 197/2026."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3a ods. 3, § 4 (a § 2 ods. 6)",
+   "regulation_quote": "Témy ďalšej osobitnej odbornej prípravy určuje asociácia a zverejňujú sa na webovom sídle asociácie.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 11a ods. 10 of act 544/2002",
+   "delegation_quote": "Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the content of further special training and of the examinations to be laid down by a generally binding regulation of the ministry. The decree instead leaves the topics of further training to the guides' association, to be published on its website, and § 4 refers details on the entrance test, the content and course of further training and re-examination and the assessment of applicants to the association's examination order; § 2 ods. 6 likewise binds special training to the association's methodology. A delegated power cannot be passed on to a private body in a non-binding, unpublished-in-the-Collection form (Art. 123).",
+   "practical_consequence": "A guide who loses the qualification after failing re-examination (§ 11a ods. 7), or an applicant failed under the association's rules, could contest the decision in court and argue that the content and criteria have no lawful normative basis; the court could disregard the internal rules or refer the decree (Art. 144(2)).",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 2 ods. 2 tretia veta",
+   "regulation_quote": "školiace stredisko asociácie môže na základe aplikačnej praxe určiť aj nadstavbový obsah a rozsah tém a hodnotenia, avšak maximálne 20 % nad ustanovený obsah a rozsah tém a hodnotenia",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 11a ods. 10 of act 544/2002",
+   "delegation_quote": "Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the ministry itself to set the content and scope of special training. Allowing the association's training centre to add up to 20 % more content and assessment transfers that power to a private body and lets it raise the requirements for entering the profession and the cost of the paid training (§ 11a ods. 8).",
+   "practical_consequence": "Applicants required to complete or pay for added content, or failed on it, could challenge this in court as a requirement with no statutory basis (Art. 13(1), Art. 35).",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The provisions of act 544/2002 on the competences of the guides' association (§ 2a and following) were not supplied; if the act itself empowers the association to adopt an examination order or set training topics, the first finding would weaken as to those matters. Annexes 3 and 4 were not supplied. It was not established which amendment introduced each sentence.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A119"
+ }
+}

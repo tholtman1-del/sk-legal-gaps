@@ -1,0 +1,136 @@
+{
+ "regulation_summary": "Ministry of Interior decree (consolidated, in force 2024) implementing the Private Security Act: qualification and competence examinations, professional training, card, licence and application templates, uniforms and badge, registers kept by security service operators, inspection book and controller card.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 4",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the content and course of the qualification examination and activity of the examination board",
+   "notes": "Valid express delegation to the ministry."
+  },
+  {
+   "citation": "§ 19 ods. 12 / ods. 13 (now ods. 11)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the content of professional training, the examination application template, content and course of the competence examination",
+   "notes": "Renumbered; the delegation survives."
+  },
+  {
+   "citation": "§ 20 ods. 6 / ods. 4",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Card template (originally also content of shortened training)",
+   "notes": "Valid express delegation to the ministry."
+  },
+  {
+   "citation": "§ 25, § 64 ods. 3, § 55 ods. 3",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Application templates, requirements for colour depiction of the uniform, badge template and placement",
+   "notes": "Valid express delegation to the ministry."
+  },
+  {
+   "citation": "§ 27 ods. 4, § 68 ods. 4, § 71 ods. 6/7",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Licence and application templates",
+   "notes": "Valid express delegation to the ministry."
+  },
+  {
+   "citation": "§ 38 ods. 4/5",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of keeping the register of security service contracts",
+   "notes": "Now § 38 ods. 5."
+  },
+  {
+   "citation": "§ 40 ods. 5 / ods. 1 písm. b)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content of statistical data and its form",
+   "notes": "Valid express delegation to the ministry."
+  },
+  {
+   "citation": "§ 54 ods. 4, § 86 ods. 5",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Identification card and controller card: details and templates",
+   "notes": "Valid express delegation to the ministry."
+  },
+  {
+   "citation": "§ 56 ods. 8, § 58 ods. 2, § 62 ods. 2",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of keeping registers, the intervention record and the inspection book",
+   "notes": "Valid express delegation to the ministry."
+  },
+  {
+   "citation": "§ 81 ods. 2 písm. c), § 83 ods. 1 a 5",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content of training concept and curriculum, notification templates, content and keeping of the training register",
+   "notes": "Valid express delegation to the ministry."
+  },
+  {
+   "citation": "§ 93 ods. 6",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of keeping the information system register",
+   "notes": "No longer exists; no current provision of the decree was found to depend on it."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 3",
+   "regulation_quote": "Na uchádzača o kvalifikačnú skúšku, ktorý sa na kvalifikačnú skúšku nedostavil bez riadneho a včasného ospravedlnenia, sa hľadí ako na uchádzača o kvalifikačnú skúšku, ktorý na kvalifikačnej skúške nevyhovel.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 18 ods. 4 of act 473/2005",
+   "delegation_quote": "Podrobnosti o obsahu a priebehu kvalifikačnej skúšky a o činnosti skúšobnej komisie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree creates a legal fiction that an unexcused no-show is a failed examination. Because § 18 ods. 3 allows the examination to be repeated only once and only after a year („Kvalifikačnú skúšku možno opakovať len raz, a to najskôr po uplynutí jedného roka.“), the fiction consumes an attempt and can permanently bar access to the qualification. That is a substantive consequence, not a detail of the content or course of an examination the person never sat.",
+   "practical_consequence": "A candidate treated as failed could challenge the refusal of a further examination or of the certificate before an administrative court, which could disapply or refer the provision (Art. 144(2)); it touches the right to choose a profession (Art. 35).",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 4 ods. 5 prvá a druhá veta",
+   "regulation_quote": "Odbornú prípravu možno vykonávať v skupine s celkovým počtom najviac 30 účastníkov.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 19 ods. 12 (now ods. 11) of act 473/2005",
+   "delegation_quote": "Podrobnosti o obsahu odbornej prípravy, vzore prihlášky na skúšku, obsahu a priebehu skúšky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers the content of professional training, not its organisation as a business activity. A cap of 30 participants per group restricts how accredited persons may provide training; neither § 81 ods. 2 písm. c) (content of the training concept and curriculum) nor § 83 ods. 5 (details of the training register) empowers the ministry to set it.",
+   "practical_consequence": "An accredited training provider sanctioned or refused for larger groups could argue the cap is an obligation without statutory basis (Art. 13(1), Art. 35) in administrative court proceedings.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 20 ods. 1 písm. e)",
+   "regulation_quote": "priezvisko, meno, titul, rodné číslo a adresu trvalého pobytu osoby, proti ktorej bol zásah vedený, ak táto osoba bola zistená",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 56 ods. 8 and § 58 ods. 2 of act 473/2005",
+   "delegation_quote": "Podrobnosti o vedení evidencií, zázname o zásahu a inšpekčnej knihe dozoru uvedených v odseku 1 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree determines which personal data private operators record about third persons subjected to an intervention, including the birth number. The statute orders a register of interventions but, on the supplied text, does not set the scope of data about the person concerned, whereas for the register of the operator's own guards it lists the data itself (§ 56 ods. 1 písm. c) includes rodné číslo). A power to lay down details of keeping a register is a doubtful basis for defining the scope of personal data processed (Art. 19(3), Art. 13(2), Art. 22 of the Constitution and data protection law).",
+   "practical_consequence": "Operators are required to collect and keep birth numbers of persons they intervened against; an affected person could complain to the data protection authority or a court, which could refer the provision to the Constitutional Court.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The current text of § 19 and of the parts of act 473/2005 on technical services, training providers (§§ 79 to 80), guards' powers and data processing was not supplied. So it could not be checked whether the statute itself limits training group size, authorises recording the data in § 20, or extends the contract register duty in § 14 to technical service operators. § 4 ods. 5 (content of the training certificate) falls under § 83 ods. 3, which none of the opening formulas cites; it was not flagged because it could not be established which amendment inserted it. Annex templates were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A119"
+ }
+}

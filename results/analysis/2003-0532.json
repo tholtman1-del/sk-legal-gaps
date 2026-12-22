@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Ministry of Interior decree (consolidated) setting the model of the municipal police uniform and the period, structure and content of the annual report on municipal police activity, with a statistical form.",
+ "basis_assessment": [
+  {
+   "citation": "§ 22 ods. 9 of act 564/1991",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model depiction of the uniform of municipal police officers",
+   "notes": "Valid express delegation covering § 1 and annex 1."
+  },
+  {
+   "citation": "§ 26a ods. 3 of act 564/1991",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of submitting the municipal police activity report and its content requirements",
+   "notes": "Valid express delegation covering § 2 and annex 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes (uniform model and statistical form) were not supplied. § 2 ods. 4 písm. a) requires personal data of officers, including permanent address, in the report; it was treated as falling within the delegated 'content requirements' of the report, but its compatibility with data protection law and with any other provision of act 564/1991 not supplied was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A119"
+ }
+}

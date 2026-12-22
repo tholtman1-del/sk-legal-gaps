@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Interior decree (consolidated, in force 2026) on the Police Force service uniform: types, specific insignia, components, wearing by retired officers, transitional rules and depiction.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 5 of act 73/1998",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the service uniform and its depiction",
+   "notes": "Valid express delegation; all amending decrees cite it."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with depictions was not supplied. § 2 ods. 4 (use of protective and tactical equipment also on civilian clothing) and § 11 (trial wearing of components not regulated by the decree) sit at the edge of 'details of the service uniform'; they are permissions addressed only to police officers in service matters, impose nothing on the public, and were not treated as gaps.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A119"
+ }
+}

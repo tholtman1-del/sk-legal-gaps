@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation declaring when granting a national visa to third-country nationals holding Education Ministry scholarships in higher education, research and development is in the interest of the Slovak Republic, with visa duration, supporting document and cases of non-fulfilment of purpose.",
+ "basis_assessment": [
+  {
+   "citation": "čl. 120 ods. 1 Ústavy SR (in implementation of act 404/2011)",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Implementation of a statute within its limits (act 404/2011, national visa in the interest of the Slovak Republic, § 15 ods. 1 písm. d))",
+   "notes": "General constitutional power to issue implementing regulations; no express statutory delegation is needed. The regulation gives content to the statutory concept of the Slovak Republic's interest."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of §§ 15 and 17 of act 404/2011 (conditions, duration, repeated grant, proof of purpose and revocation of a national visa) was not supplied, so it could not be checked whether § 1 ods. 2 to 4, § 3 and § 4 stay within or contradict those provisions. In particular § 4 písm. c), which treats a decision granting residence as non-fulfilment of the visa's purpose, stretches the ordinary meaning of that concept and should be compared with § 17 ods. 10 of the act.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A119"
+ }
+}

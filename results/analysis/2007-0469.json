@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Interior decree defining, in text and map annexes, the boundaries of the mountain areas in which the Mountain Rescue Service operates.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 2 of act 544/2002",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Boundaries of the mountain areas listed in § 3 ods. 1",
+   "notes": "Valid express delegation. The twelve areas delimited in annex 1 match those listed in § 3 ods. 1 as currently in force."
+  }
+ ],
+ "findings": [],
+ "limitations": "The map annex (annex 2) was not supplied; the consistency of the described boundary lines with geography or with the maps was not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A119"
+ }
+}

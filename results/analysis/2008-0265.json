@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Interior decree (with the Ministry of Defence) on dual display, conversion and rounding of payments in the social security of police officers and professional soldiers on the changeover to the euro.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 10 písm. a) šiesty bod of act 659/2007",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior in cooperation with the Ministry of Defence",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Methods and further rules of dual display, conversion and rounding of payments and other values, their scope, decimals and exemptions, in social security of police officers and soldiers",
+   "notes": "Valid express delegation; the decree was issued in cooperation with the Ministry of Defence as required. It covers both dual display (§§ 2 to 8) and conversion and rounding (§§ 9 to 20)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The general conversion and rounding rules and principles of act 659/2007 (§§ 2, 3 and related) were not supplied, so it was not checked whether the directional rounding (up for benefits, down for debts and assessment bases, whole korunas for informative display after the changeover) is consistent with them. The dual-display rules are spent in practice.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A119"
+ }
+}

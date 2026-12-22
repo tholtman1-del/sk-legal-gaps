@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Interior decree (consolidated, in force 2026) on the qualification of mountain hiking guides: minimum mountain activities, content and scope of the entrance test, training, examination and further training, and certificate particulars.",
+ "basis_assessment": [
+  {
+   "citation": "§ 11a ods. 10 of act 544/2002",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum scope of mountain activities; content and scope of the entrance test, special training, examination, further training and re-examination; certificate particulars",
+   "notes": "Valid express delegation covering §§ 1 to 3 and 6 and the annexes."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4",
+   "regulation_quote": "Podrobnosti o priebehu vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a o hodnotení žiadateľa ustanovuje skúšobný poriadok asociácie.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 11a ods. 10 of act 544/2002",
+   "delegation_quote": "Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers content and scope, not the course of tests and training or the assessment of applicants. The decree nevertheless confers on the guides' association, a private body, the power to regulate these, including how applicants are assessed, by its own examination order outside any generally binding regulation. The ministry cannot pass on or create rule-making power that the delegation does not give it.",
+   "practical_consequence": "An applicant failed or a guide losing the qualification on the basis of the association's assessment rules could challenge their legal basis in court, which could disregard them or refer the provision (Art. 144(2)).",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The provisions of act 544/2002 on the competences of the hiking guides' association (including § 2f) were not supplied; if the act itself empowers the association to issue an examination order, § 4 only refers to that power and the finding falls away. Annexes 2 to 4 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A119"
+ }
+}

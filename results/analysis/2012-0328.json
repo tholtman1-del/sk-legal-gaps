@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Interior decree on evacuation: announcement, planning, evacuation measures and facilities, evacuation of people, animals and property, commissions, support arrangements and documentation templates.",
+ "basis_assessment": [
+  {
+   "citation": "§ 36 ods. 3 písm. c) of act 42/1994",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details for securing evacuation (podrobnosti na zabezpečenie evakuácie)",
+   "notes": "Valid express delegation; its subject matter covers the planning, organisation and support arrangements regulated."
+  }
+ ],
+ "findings": [],
+ "limitations": "The full text of act 42/1994 (duties of natural and legal persons, carriers, tasks of municipalities and district offices) and of acts on the Police Force, transport and veterinary care was not supplied. § 11 ods. 3 (possible temporary restriction of other transport) and § 11 ods. 5 to 7 (luggage marking, duties of the carrier and the party ordering transport) affect third parties and rely on a statutory anchor in those acts that could not be checked; on the material supplied they read as organisational detail of securing evacuation and are not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A119"
+ }
+}
