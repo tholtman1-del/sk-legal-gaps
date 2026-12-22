@@ -93,3 +93,12 @@ Analysts noted these in `limitations` and did not raise findings because the rel
 
 This is a common pattern, not limited to these two: the end re-check should go through the `limitations` of analyses without findings and supply the missing sections.
 - 422/2011 § 1 ods. 3, 6 and 7 (comparator rules); 280/2022 § 4 ods. 2 and § 6 ods. 6-7; 298/2022 § 2c ods. 2 (new reference GDP applied to earlier applications); 183/2025 § 3 ods. 4 and § 4 ods. 6 (psychological fitness for § 52 applicants). Added after batch A098.
+
+## Text dropped by the parser (fixed 2026-12-22)
+
+Until this fix the renderer dropped unlabelled list items (the dash lines), the closing words after a
+list and free text blocks, in regulations and in the statutes they are checked against. Records and all
+unfinished prompts have been rebuilt. Finished analyses whose prompt lacked more than 40 characters are
+listed in `parser_fix_affected.tsv`: re-check them at the end, starting with those that have findings
+(a finding may rest on an incomplete Act), then those missing the most text (a gap may have been missed).
+The amounts include harmless material such as signatures and map captions.

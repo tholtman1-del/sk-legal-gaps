@@ -83,9 +83,11 @@ Amended by:
     Týmto nariadením vlády sa preberajú právne záväzné akty Európskej únie uvedené v prílohe č. 2.
   § 5
     Toto nariadenie vlády nadobúda účinnosť 15. februára 2005.
+Mikuláš Dzurinda v. r.
   Príloha č. 1 k nariadeniu vlády č. 43/2005 Z. z.
       1. Hlukové indikátory vo vonkajšom prostredí
       1.1 Hladina deň - večer - noc Ldvn (Lden, hlukový indikátor pre deň, večer, noc) v decibeloch (dB) je hlukový indikátor pre celkové obťažovanie a je definovaný nasledujúcim vzorcom:
+    v ktorom
       a) Ldeň (Lday, hlukový indikátor pre deň) je hlukový indikátor obťažovania počas dňa; je to A vážená dlhodobá priemerná hladina hluku určená počas všetkých dní roka,3)
       b) Lvečer (Levening, hlukový indikátor pre večer) je hlukový indikátor obťažovania počas večera; je to A vážená dlhodobá priemerná hladina hluku určená počas všetkých večerov roka,3)
       c) Lnoc (Lnight, hlukový indikátor pre noc) je hlukový indikátor rušenia spánku; je to A vážená dlhodobá priemerná hladina hluku určená počas všetkých nocí roka,3)
@@ -121,6 +123,7 @@ Amended by:
         e) tónový priemyselný hluk,
         f) impulzový priemyselný hluk a iné špeciálne prípady.
       3. Strategické hlukové mapy aglomerácií
+    Strategické hlukové mapy aglomerácií obsahujú najmenej tieto údaje:
       a) stručný opis polohy a veľkosti aglomerácie, počtu obyvateľov v aglomerácii,
       b) zodpovedné fyzické osoby-podnikatelia a právnické osoby,
       c) programy na potláčanie hluku, ktoré sa realizovali v minulosti, a miestne protihlukové opatrenia,
@@ -132,6 +135,7 @@ Amended by:
       i) informácie o tom, ako k údajom v bodoch e) až h) prispievajú väčšie pozemné komunikácie, väčšie železničné dráhy a väčšie letiská,
       j) izofóny 60, 65, 70 a 75 dB v grafickom vyhotovení strategických hlukových máp v obrázkovom formáte (JPEG) a v dátovom formáte na ukladanie vektorových priestorových údajov (ESRI Shapefile).
       4. Strategické hlukové mapy väčších pozemných komunikácií, strategické hlukové mapy väčších železničných dráh a väčších letísk
+    Strategické hlukové mapy väčších pozemných komunikácií, strategické hlukové mapy väčších železničných dráh, strategické hlukové mapy väčších letísk obsahujú najmenej tieto údaje:
       a) všeobecný opis pozemných komunikácií, železníc alebo letísk, ich miesto, veľkosť a informácie o doprave,
       b) charakteristiku prostredia aglomerácie, obcí, krajiny alebo iné informácie o využívaní územia a hlavných zdrojoch hluku,
       c) programy na kontrolu a znižovanie hluku, ktoré sa realizovali v minulosti, a informácie o protihlukových opatreniach,

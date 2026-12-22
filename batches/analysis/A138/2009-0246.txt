@@ -144,6 +144,8 @@ Amended by:
   (7) Národná banka Slovenska ustanoví všeobecne záväzným právnym predpisom podrobnosti o pravidlách činnosti pri správe dôchodkových fondov podľa odsekov 1 až 4 a podrobnosti o tom, čo sa rozumie vynaložením odbornej starostlivosti.
 - [paragraf-63.odsek-4] Odplata dôchodkovej správcovskej spoločnosti
   (4) Odplata dôchodkovej správcovskej spoločnosti podľa odseku 1 písm. b) je 1 % zo sumy mesačného príspevku pripísaného na bežný účet dôchodkového fondu po pripísaní dôchodkových jednotiek na osobný dôchodkový účet sporiteľa. Postup pri výpočte a zúčtovaní odplaty za správu dôchodkového fondu a odplaty za vedenie osobného dôchodkového účtu môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá Národná banka Slovenska.
+- [paragraf-72.odsek-1] 
+  (1) Dôchodkový fond tvoria príspevky, penále a majetok doplnený podľa § 63c ods. 3, majetok nadobudnutý z týchto príspevkov a penále ich investovaním, výnosy z majetku nadobudnutého z príspevkov a penále a majetok nadobudnutý z výnosov z majetku nadobudnutého z príspevkov a penále (ďalej len „majetok v dôchodkovom fonde“). Metódy a postupy stanovenia hodnoty majetku v dôchodkovom fonde ustanoví osobitný predpis, ktorý vydá Národná banka Slovenska.
 - [paragraf-81.odsek-1.pismeno-g] Majetok v dôchodkovom fonde
   g) pohľadávky a záväzky vznikajúce pri obchodoch určených výlučne na obmedzenie devízového rizika, ak tieto obchody slúžia na zmierňovanie rizika zo zmeny kurzov cudzích mien a udržanie hodnoty podkladového aktíva v majetku dôchodkového fondu; zoznam typov obchodov určených na obmedzenie devízového rizika ustanoví Národná banka Slovenska všeobecne záväzným právnym predpisom.
 - [paragraf-81.odsek-7] Majetok v dôchodkovom fonde
@@ -214,11 +216,13 @@ Amended by:
       1. § 7 znie:
       „§ 7
         Spôsob určenia hodnoty majetku v doplnkovom dôchodkovom fonde upravuje osobitný predpis.8)“.
+    Poznámka pod čiarou k odkazu 8 znie:
       „8) Vyhláška Národnej banky Slovenska č. 246/2009 Z. z. o spôsobe určenia hodnoty majetku v dôchodkovom fonde a doplnkovom dôchodkovom fonde a o zmene vyhlášky Ministerstva financií Slovenskej republiky č. 217/2005 Z. z. o vlastných zdrojoch doplnkovej dôchodkovej spoločnosti a o metódach a postupoch stanovenia hodnoty majetku v doplnkových dôchodkových fondoch v znení neskorších predpisov.“.
     2. V prílohe časti C. Primeranosť vlastných zdrojov riadok 11 znie: „Vlastné zdroje sú primerané [§ 33 ods. 3 písm. a) zákona]“.
     3. V prílohe časti C. Primeranosť vlastných zdrojov riadok 12 znie: „Vlastné zdroje sú primerané [§ 33 ods. 3 písm. b) zákona]“.
   Čl. III
     Táto vyhláška nadobúda účinnosť 1. júla 2009.
+Ivan Šramko v. r.
   Príloha č. 1 k vyhláške č. 246/2009 Z. z.
       Alikvotný úrokový výnos sa vypočíta podľa vzorca:
       AÚV = C.N.cont(t),
@@ -238,6 +242,7 @@ Amended by:
       d – daň z príjmov vyberaná zrážkou podľa § 43 zákona č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov v percentuálnom vyjadrení.
   Príloha č. 3 k vyhláške č. 246/2009 Z. z.
       (1) Teoretická cena dlhového cenného papiera so splatnosťou kratšou ako jeden rok vrátane sa vypočíta postupom:
+      ,
         kde
         P – teoretická cena dlhového cenného papiera vrátane alikvotného úrokového výnosu,
         ri – požadovaný úrokový výnos určený podľa prílohy č. 15,
@@ -250,6 +255,7 @@ Amended by:
         tn – počet dní do splatnosti dlhového cenného papiera v dňoch,
         con() – dĺžka obdobia vypočítaná podľa konvencie v emisných podmienkach príslušného dlhového cenného papiera.
       (2) Teoretická cena dlhového cenného papiera so splatnosťou dlhšou ako jeden rok sa vypočíta postupom:
+      ,
         kde
         P – teoretická cena dlhového cenného papiera vrátane alikvotného úrokového výnosu,
         ri – požadovaný úrokový výnos určený podľa prílohy č. 15,
@@ -263,6 +269,7 @@ Amended by:
         con() – dĺžka obdobia vypočítaná podľa konvencie v emisných podmienkach príslušného dlhového cenného papiera.
   Príloha č. 4 k vyhláške č. 246/2009 Z. z.
       (1) Teoretická cena pokladničnej poukážky sa vypočíta postupom:
+      ,
         kde
         P – teoretická cena pokladničnej poukážky,
         N – menovitá hodnota pokladničnej poukážky,
@@ -271,7 +278,9 @@ Amended by:
         con() – dĺžka obdobia vypočítaná podľa konvencie v emisných podmienkach.
       (2) Teoretická cena vkladového listu sa vypočíta postupom:
         a) teoretická cena vkladového listu so splatnosťou kratšou ako jeden rok vrátane:
+        ,
         b) teoretická cena vkladového listu so splatnosťou dlhšou ako jeden rok:
+        ,
           kde
           N – nominálna hodnota vkladového listu,
           rvl – ročná úroková sadzba vkladového listu platná pre aktuálne obdobie v percentuálnom vyjadrení,
@@ -282,6 +291,8 @@ Amended by:
   Príloha č. 5 k vyhláške č. 246/2009 Z. z.
       (1) Teoretická cena forwardu so splatnosťou kratšou ako jeden rok vrátane sa vypočíta postupom:
         P = Ppoh – Pzav,
+      ,
+      ,
         kde
         P – teoretická cena forwardu,
         Ppoh – hodnota diskontovaných pohľadávok z forwardu,
@@ -294,6 +305,8 @@ Amended by:
       (2) Teoretická cena forwardu so splatnosťou dlhšou ako jeden rok sa vypočíta postupom:
         P = Ppoh – Pzav,
         kde
+      ,
+      ,
         kde
         P – teoretická cena forwardu,
         Ppoh – hodnota diskontovaných pohľadávok z forwardu,
@@ -308,6 +321,8 @@ Amended by:
         a) deň t2,
           Ppoh = N(1+rfra.con(tfra)) a Fzav = N(1+rdeal.con(tfra)), ak sa platí dohodnutá forwardová úroková miera a prijíma sa forwardová úroková miera príslušného dňa, alebo Fpoh = N(1+rdeal.con(tfra)) a Fzav = N(1+rfra.con(tfra)), ak sa platí forwardová úroková miera príslušného dňa a prijíma sa dohodnutá forwardová úroková miera,
         b) deň t1,
+        , ak sa platí dohodnutá forwardová úroková miera a prijíma sa forwardová úroková miera príslušného dňa, alebo
+        a Fzav = N, ak sa platí forwardová úroková miera príslušného dňa a prijíma sa dohodnutá forwardová úroková miera,
           kde
           N – dohodnutá istina,
           rdeal – dohodnutá forwardová úroková miera na obdobie od t1 do t2,
@@ -316,7 +331,13 @@ Amended by:
           con() – dĺžka obdobia vypočítaná podľa konvencie v podmienkach príslušného derivátu.
       (2) Teoretická cena FRA obchodu so splatnosťou dlhšou ako jeden rok sa vypočíta postupom uvedeným v prílohe č. 5, pričom ak k finančnému vysporiadaniu dôjde v
         a) deň t2,
+        a
+        , ak sa platí dohodnutá forwardová úroková miera a prijíma sa forwardová úroková miera príslušného dňa,
+        a
+        , ak sa platí forwardová úroková miera príslušného dňa a prijíma sa dohodnutá forwardová úroková miera,
         b) deň t1,
+        , ak sa platí dohodnutá forwardová úroková miera a prijíma sa forwardová úroková miera príslušného dňa,
+        a Fzav = N, ak sa platí forwardová úroková miera príslušného dňa a prijíma sa dohodnutá forwardová úroková miera,
           kde
           N – dohodnutá istina,
           rdeal – dohodnutá forwardová úroková miera na obdobie od t1 do t2,
@@ -324,6 +345,7 @@ Amended by:
           tfra = t2 – t1 – perióda FRA obchodu v dňoch,
           con() – dĺžka obdobia vypočítaná podľa konvencie v podmienkach príslušného derivátu.
       (3) Ak forwardová úroková miera príslušného dňa na obdobie od t1 do t2 nie je dostupná, určí sa podľa vzorca:
+      ,
         kde
         rfra – forwardová úroková miera na obdobie (t2– t1) platná od t1,
         r1 – požadovaný úrokový výnos vypočítaný podľa prílohy č. 15 na obdobie t1,
@@ -340,7 +362,11 @@ Amended by:
         FRzav – forwardový kurz referenčnej meny k predanej mene ku dňu realizácie obchodu.
       (2) Ak forwardový kurz cudzej meny k domácej mene alebo inej určenej mene ku dňu, ku ktorému sa FX forward oceňuje, nie je dostupný, vypočíta sa postupom:
         a) pre FX forwardy so splatnosťou kratšou ako jeden rok vrátane:
+        ,
+        ,
         b) pre FX forwardy so splatnosťou dlhšou ako jeden rok:
+        ,
+        ,
           kde
           FRpoh – forwardový kurz referenčnej meny k nakúpenej mene ku dňu, ku ktorému sa FX forward oceňuje,
           FRzav – forwardový kurz referenčnej meny k predanej mene ku dňu, ku ktorému sa FX forward oceňuje,
@@ -380,9 +406,13 @@ Amended by:
       (1) Teoretická cena swapu so splatnosťou kratšou ako jeden rok vrátane sa vypočíta spôsobom:
         P = Ppoh – Pzav,
         kde
+      ,
+      .
       (2) Teoretická cena swapu so splatnosťou dlhšou ako jeden rok sa vypočíta spôsobom:
         P = Ppoh – Pzav,
         kde
+      ,
+      ,
         kde
         P – teoretická cena swapu,
         Ppoh – hodnota oddiskontovaných pohľadávok zo swapu,
@@ -405,6 +435,10 @@ Amended by:
         tswap,i – dĺžka i-tého úrokového obdobia v dňoch,
         con() – dĺžka obdobia vypočítaná podľa konvencie v podmienkach príslušného derivátu.
       (2) Teoretická cena IRS swapu so splatnosťou dlhšou ako jeden rok sa vypočíta postupom uvedeným v prílohe č. 9, pričom:
+      a
+      , ak ide o nákup dohodnutej úrokovej sadzby a predaj swapovej úrokovej sadzby,
+      a
+      , ak ide o predaj dohodnutej úrokovej sadzby a nákup swapovej úrokovej sadzby,
         kde
         N – dohodnutá istina (nocionálna hodnota),
         rswap,i – swapová úroková miera i-tej platby swapu v deň, ku ktorému sa IRS swap oceňuje,
@@ -412,6 +446,7 @@ Amended by:
         tswap,i – dĺžka i-tého úrokového obdobia v dňoch,
         con() – dĺžka obdobia vypočítaná podľa konvencie v podmienkach príslušného derivátu.
       (3) Ak swapová úroková miera i-tej platby swapu v deň, ku ktorému sa IRS swap oceňuje, nie je dostupná, vypočíta sa podľa vzorca:
+      ,
         kde
         ti – dĺžka obdobia do i-tej platby swapu v dňoch,
         ti-1 – dĺžka obdobia do i – 1-ej platby swapu v dňoch,
@@ -429,7 +464,11 @@ Amended by:
         FRzav,i – forwardový kurz i-tej zámeny referenčnej meny k predanej mene v deň, ku ktorému sa swap oceňuje.
       (2) Ak forwardový kurz i-tej zámeny referenčnej meny k nakúpenej alebo predanej mene v deň, ku ktorému sa swap oceňuje, nie je dostupný, určí sa postupom, ak ide o
         a) FX swap so splatnosťou kratšou ako jeden rok vrátane,
+        ,
+        ,
         b) FX swap so splatnosťou dlhšou ako jeden rok,
+        ,
+        ,
           kde
           SRpoh – spotový kurz nakúpenej meny k referenčnej mene ku dňu, ku ktorému sa swap oceňuje,
           SRzav – spotový kurz predanej meny k referenčnej mene ku dňu, ku ktorému sa swap oceňuje,
@@ -447,6 +486,8 @@ Amended by:
         rswap.i – dĺžka i-tého úrokového obdobia v dňoch,
         con() – dĺžka obdobia vypočítaná podľa konvencie v podmienkach príslušného derivátu.
       (2) Na výpočet teoretickej ceny bázického swapu so splatnosťou dlhšou ako jeden rok sa použije postup uvedený v prílohe č. 9, pričom:
+      a
+      ,
         kde
         N – dohodnutá istina (nocionálna hodnota),
         rpoh,i – swapová úroková miera pohľadávky i-tej platby swapu v deň, ku ktorému sa swap oceňuje,
@@ -455,7 +496,11 @@ Amended by:
         con() – dĺžka obdobia vypočítaná podľa konvencie v podmienkach príslušného derivátu.
   Príloha č. 13 k vyhláške č. 246/2009 Z. z.
       (1) Teoretická cena krížového menovo-úrokového swapu so splatnosťou kratšou ako jeden rok vrátane sa vypočíta postupom:
+      ,
+      .
       (2) Teoretická cena krížového menovo-úrokového swapu so splatnosťou dlhšou ako jeden rok sa vypočíta postupom:
+      ,
+      ,
         kde
         Ppoh – hodnota diskontovaných pohľadávok zo swapu,
         Pzav – hodnota diskontovaných záväzkov zo swapu,
@@ -474,6 +519,9 @@ Amended by:
         rzav,j – swapová úroková miera záväzku j-tej platby swapu ku dňu, ku ktorému sa swap oceňuje.
   Príloha č. 14 k vyhláške č. 246/2009 Z. z.
       (1) Teoretická cena európskej call opcie na kapitálový cenný papier, z ktorého sa nevypláca dividenda, sa vypočíta postupom:
+      , pričom
+      ,
+      ,
         kde
         P – teoretická cena európskej call opcie,
         S0 – cena kapitálového cenného papiera v deň, ku ktorému sa opcia oceňuje,
@@ -484,6 +532,9 @@ Amended by:
         r – požadovaný spojitý úrokový výnos na obdobie t,
         N() – kumulatívna distribučná funkcia normálneho rozdelenia so strednou hodnotou 0 a varianciou 1.
       (2) Teoretická cena európskej put opcie na kapitálový cenný papier, z ktorého sa nevypláca dividenda, sa vypočíta postupom:
+      , pričom
+      ,
+      ,
         kde
         P – teoretická cena európskej call opcie,
         S0 – cena kapitálového cenného papiera v deň, ku ktorému sa opcia oceňuje,
@@ -498,7 +549,11 @@ Amended by:
         kde
         rd – požadovaný úrokový výnos vypočítaný podľa prílohy č. 15 na obdobie t.
       (4) Ak historická volatilita príslušného kapitálového cenného papiera nie je dostupná, vypočíta sa postupom:
+      ,
         pričom
+      ,
+      ,
+      ,
         kde
         σ – historická volatilita kapitálového cenného papiera vyjadrená v rokoch,
         σd – historická volatilita kapitálového cenného papiera vyjadrená v dňoch,
@@ -507,6 +562,7 @@ Amended by:
         i=1, 2, 3... – index obchodných dní od začiatku kótovania ceny kapitálového cenného papiera.
   Príloha č. 15 k vyhláške č. 246/2009 Z. z.
       (1) Požadovaný úrokový výnos peňažných tokov plynúcich z finančného nástroja (ďalej len „požadovaný úrokový výnos“) sa určuje metódou lineárnej interpolácie z výnosovej krivky dlhopisu s nulovým kupónom, a to podľa vzorca:
+      ,
         kde
         r – požadovaný úrokový výnos,
         t – doba splatnosti peňažného toku z finančného nástroja,

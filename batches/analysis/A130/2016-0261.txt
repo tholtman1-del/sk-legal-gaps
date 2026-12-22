@@ -56,6 +56,7 @@ opening formula: Vláda Slovenskej republiky podľa § 68 ods. 4 zákona č. 440
     Metodika zisťovania hodnôt a parametrov na výpočet percentuálneho podielu uznaného športu podľa vzorca na rok 2017 je uvedená v prílohe.
   § 2
     Toto nariadenie vlády nadobúda účinnosť dňom vyhlásenia.
+Robert Fico v. r.
   Prílohak nariadeniu vlády č. 261/2016 Z. z.
         VZOREC Č. 1
         Ak člen medzinárodnej športovej organizácie SportAccord alebo člen Medzinárodného olympijského výboru (ďalej len „svetová federácia“) vedie rebríček krajín a Slovenská republika v tomto rebríčku je uvedená,
@@ -104,16 +105,19 @@ opening formula: Vláda Slovenskej republiky podľa § 68 ods. 4 zákona č. 440
         vysl(2013), vysl(2014), vysl(2015) a vysl(2016) sú najlepšie výsledky dosiahnuté v rozhodujúcom období na rozhodujúcich podujatiach v počte rozhodujúceho počtu výsledkov, posunuté voči výsledkom na majstrovstvách sveta podľa vzorca
         | vysl = skutočný výsledok + PMS. |
         Rozhodujúce obdobie pre koeficienty KMRÚ a vysl je uvedené v tabuľke č. 1. Rozhodujúce podujatia a ich posun voči výsledkom na majstrovstvách sveta (PMS) sú uvedené v tabuľke č. 2.
+      Tabuľka č. 1
       | koeficient KMRÚ | koeficient vysl | rozhodujúce obdobie |
       | KMRÚ(2013) | vysl(2013) | od 1. októbra 2012 do 30. septembra 2013 |
       | KMRÚ(2014) | vysl(2014) | od 1. októbra 2013 do 30. septembra 2014 |
       | KMRÚ(2015) | vysl(2015) | od 1. októbra 2014 do 30. septembra 2015 |
       | KMRÚ(2016) | vysl(2016) | od 1. októbra 2015 do 30. septembra 2016 |
+      Tabuľka č. 2
       | rozhodujúce podujatia | PMS |
       | OH | -10 |
       | SHNŠ , MS, SP, OHM | 0 |
       | EH, ME, HMS, MSKB, SMS, GJ | 10 |
       | HME, MEKB, SME | 20 |
+      Vysvetlivky
       | OH | olympijské hry |
       | SHNŠ | svetové hry neolympijských športov |
       | MS | majstrovstvá sveta |

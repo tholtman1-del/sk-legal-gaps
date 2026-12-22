@@ -114,6 +114,7 @@ Amended by:
     V roku 2013 sa na rozdeľovanie výnosu dane obciam podľa § 2 ods. 1 písm. a), b) a d) použijú údaje o počte obyvateľov s trvalým pobytom na území obce k 1. januáru 2011.
   § 5
     Toto nariadenie nadobúda účinnosť 1. januára 2005.
+Mikuláš Dzurinda v. r.
   Príloha č. 1 k nariadeniu vlády č. 668/2004 Z. z.
     NADMORSKÁ VÝŠKA OBCE/MESTA (V METROCH) ZA OBCE/MESTÁ SLOVENSKEJ REPUBLIKY 
       | Kód obce | Obec/mesto | Kódokresu | Kód kraja | Nadmorskávýška | Koeficientnadmorskejvýšky |
@@ -194,6 +195,20 @@ Amended by:
       | n | - | počet obcí |
   Príloha č. 5 k nariadeniu vlády č. 668/2004 Z. z.
     VZOREC na výpočet podielu vyššieho územného celku na výnose dane 
+    Vysvetlivky:
+    PDj – podiel vyššieho územného celku „j“ na výnose dane v eurách
+    VD – výnos dane podľa § 3 zákona v eurách
+    OBj – počet obyvateľov vyššieho územného celku „j“ k 1. januáru predchádzajúceho kalendárneho roka
+    OB – počet obyvateľov Slovenskej republiky k 1. januáru predchádzajúceho kalendárneho roka
+    OBj 15-18 – počet obyvateľov vyššieho územného celku „j“ vo veku pätnásť až osemnásť rokov s trvalým pobytom na jeho území k 1. januáru predchádzajúceho kalendárneho roka
+    OB 15-18 – počet obyvateľov Slovenskej republiky vo veku pätnásť až osemnásť rokov k 1. januáru predchádzajúceho kalendárneho roka
+    OBj pp – počet obyvateľov vyššieho územného celku „j“, ktorí dovŕšili vek šesťdesiatdva rokov k 1. januáru predchádzajúceho kalendárneho roka
+    OBpp – počet obyvateľov Slovenskej republiky, ktorí dovŕšili vek šesťdesiatdva rokov k 1. januáru predchádzajúceho kalendárneho roka
+    Hustj – hustota obyvateľstva vyššieho územného celku „j“ k 1. januáru predchádzajúceho kalendárneho roka
+    DCj – dĺžka ciest II. triedy a III. triedy vo vlastníctve vyššieho územného celku „j“ k 1. januáru predchádzajúceho kalendárneho roka
+    Rj – rozloha vyššieho územného celku „j“
+    R – rozloha Slovenskej republiky
+    j – údaj týkajúci sa príslušného vyššieho územného celku
   Príloha č. 6 k nariadeniu vlády č. 668/2004 Z. z.
     KOEFICIENTY NA VÝPOČET PODIELU VYŠŠIEHO ÚZEMNÉHO CELKU NA VÝNOSE DANE 
       | Vyšší územný celok | Rok |

@@ -86,6 +86,8 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 38a 
     | 15. | od 70 do 74 rokov | 1,3388 | 1,1973 | 1,2192 | 1,6618 |
     | 16. | od 75 do 79 rokov | 1,0627 | 1,1044 | 1,2847 | 1,8004 |
     | 17. | od 80 rokov | 0,3992 | 0,5842 | 1,2087 | 1,4906 |
+  * IRŽ (i) – index rizika ženy i-tej vekovej skupiny a IRM (i) – index rizika muža i-tej vekovej skupiny, za ktorých platiteľom poistného nie je štát.
+  ** IRŽ (i) – index rizika ženy i-tej vekovej skupiny a IRM (i) – index rizika muža i-tej vekovej skupiny, za ktorých platiteľom poistného je štát.
   § 2
     Index rizika nákladov na zdravotnú starostlivosť sa na obdobie od 1. júla 2012 do 31. decembra 2012 pre jednotlivé farmaceuticko-nákladové skupiny na účely prerozdeľovania poistného ustanovuje takto:
     | Číslo | Kód | Názov | Index rizika nákladov |
@@ -115,4 +117,5 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 38a 
     | 24. | NPP | Neuropatická bolesť | 3,9726 |
   § 3
     Táto vyhláška nadobúda účinnosť 10. septembra 2012.
+Zuzana Zvolenská v. r.
 </regulation_text>

@@ -179,6 +179,7 @@ Amended by:
     Pri vypracovaní znaleckého posudku vychádza znalec z podkladov, ktoré mu predložil zadávateľ znaleckého posudku.
   § 6
     Táto vyhláška nadobúda účinnosť 1. septembra 2004.
+Daniel Lipšic v. r.
   Príloha č. 1 k vyhláške č. 492/2004 Z. z.
       1. Majetková metóda stanovenia všeobecnej hodnoty podniku a častí podniku
       Všeobecná hodnota podniku a častí podniku stanovená majetkovou metódou sa stanoví takto:
@@ -197,6 +198,7 @@ Amended by:
       kde je
       HOZ – všeobecná hodnota odčerpateľných zdrojov počas hodnoteného obdobia [€],
     ZÁKLADNÉ POSTUPY STANOVENIA VŠEOBECNEJ HODNOTY PODNIKU A ČASTÍ PODNIKU OZt – odčerpateľné zdroje počas hodnoteného obdobia [€],
+    i – miera kapitalizácie v percentách, ktorá sa do výpočtu dosadzuje v desatinnom tvare [%/100],
       n – dĺžka sledovaného obdobia [rok].
       Miera kapitalizácie (i) sa stanoví takto:
       CK = PK + VK [€],
@@ -238,6 +240,25 @@ Amended by:
       VŠHCZ – všeobecná hodnota cudzích zdrojov [€],
       VŠHNL – všeobecná hodnota nákladov súvisiacich s likvidáciou (napr. odmena likvidátora, odmeny za znalecké posudky, likvidácia škôd, vyraďovanie investičného majetku, nárok zamestnancov na odstupné a pod.) [€].
       b) Všeobecná hodnota podniku a časti podniku pri skončení podnikateľskej činnosti konkurzom sa stanoví likvidačnou metódou takto:
+    kde
+    VŠHLK – všeobecná hodnota podniku stanovená likvidačnou metódou [€],
+    – súčet všeobecných hodnôt všetkých zložiek majetku, ktoré sú predmetom ohodnotenia [€],
+    VŠHFÚ – všeobecná hodnota finančných účtov, ktorými sa rozumejú peniaze v pokladni a ceniny, účty v bankách, pričom pri tejto metóde ku všeobecnej hodnote finančných účtov nepatrí všeobecná hodnota krátkodobého finančného majetku,
+    kS – súhrnný koeficient speňažiteľnosti majetku ako celku zohľadňujúci mimoriadne špecifiká, ktoré sa nebrali do úvahy pri stanovení všeobecných hodnôt jednotlivých zložiek majetku a majú vplyv na výslednú všeobecnú hodnotu majetku ako celku. Výšku súhrnného koeficientu speňažiteľnosti a v ňom zahrnuté mimoriadne špecifiká znalecká organizácia preskúmateľne zdôvodní. Spravidla sa koeficient speňažiteľnosti rovná približne 1,0 [–].
+    Všeobecná hodnota majetku, ktorý slúži na zabezpečenie pohľadávok oddelených veriteľov a tovaru pod colným dohľadom, sa v znaleckom posudku stanoví aj samostatne.
+    4. Kombinovaná metóda stanovenia všeobecnej hodnoty podniku a častí podniku
+    kde
+    VŠHK – všeobecná hodnota podniku a časti podniku vypočítaná kombinovanou metódou [€],
+    VŠHP – všeobecná hodnota podniku a časti podniku stanovená podnikateľskou metódou [€],
+    VŠHM – všeobecná hodnota podniku a časti podniku stanovená majetkovou metódou [€],
+    a – váha korigujúca podnikateľskú hodnotu podniku [–],
+    b – váha korigujúca majetkovú hodnotu podniku [–].
+    V prípadoch, keď sa všeobecná hodnota stanovená podnikateľskou a majetkovou metódou približne rovnajú, alebo v prípadoch, keď je všeobecná hodnota stanovená podnikateľskou metódou vyššia, platí a = b = 1. V ostatných prípadoch platí: a > b.
+    5. Porovnávacia metóda stanovenia všeobecnej hodnoty podniku a častí podniku
+    Všeobecná hodnota podniku a častí podniku podľa transakčného prístupu sa stanoví porovnaním so vzorovými podnikmi rovnakého odvetvia a zamerania, porovnateľnej veľkosti a štruktúry, ktoré boli kúpené alebo predané v nedávnom čase. Hodnota podniku alebo jeho častí sa stanoví pomocou cenových násobkov vybraných ukazovateľov vzorových podnikov, ktoré sa použijú na ohodnocovaný podnik alebo časť podniku.
+    Všeobecná hodnota podniku alebo jeho častí podľa vzorového prístupu sa stanoví porovnaním so vzorovými podnikmi sumarizáciou finančných ukazovateľov po zohľadnení rizikových faktorov, kontrolných príplatkov, diskontov predajnosti.
+    Všeobecná hodnota podniku alebo jeho častí podľa burzového prístupu sa stanoví ako súčet diskontovaných budúcich dividend počas sledovaného obdobia a očakávanej majetkovej hodnoty na konci sledovaného obdobia.
+    Výber použitých metód stanovenia všeobecnej hodnoty podniku a časti podniku znalec právnická osoba jednoznačne zdôvodní.
   Príloha č. 2 k vyhláške č. 492/2004 Z. z.
       1. Všeobecná hodnota zriaďovacích nákladov
         Všeobecná hodnota zriaďovacích nákladov sa stanoví len pri tých zložkách majetku, ktoré k dátumu ohodnotenia vykazujú majetkovú podstatu. Všeobecná hodnota sa stanovuje podľa príloh tejto vyhlášky a tiež na základe technicko-ekonomického určenia zriaďovacích nákladov.
@@ -425,12 +446,49 @@ Amended by:
           kPD – koeficient polohovej diferenciácie vyjadrujúci vplyv polohy a ostatných faktorov vplývajúcich na všeobecnú hodnotu v mieste a čase [–] podľa metodiky určenej ministerstvom.
           Koeficient polohovej diferenciácie sa môže stanoviť pre skupinu stavieb alebo jednotlivo pre každú stavbu.
           Pri určení koeficientu polohovej diferenciácie sa váhovým priemerom zohľadnia spravidla tieto faktory:
+        – trh s nehnuteľnosťami – kúpna sila obyvateľstva,
+        – poloha nehnuteľnosti v danej obci – vzťah k centru obce,
+        – súčasný technický stav nehnuteľnosti,
+        – prevládajúca zástavba v okolí nehnuteľnosti,
+        – príslušenstvo nehnuteľnosti,
+        – typ nehnuteľnosti,
+        – pracovné možnosti obyvateľstva,
+        – skladba obyvateľstva v mieste stavby,
+        – orientácia nehnuteľnosti k svetovým stranám,
+        – konfigurácia terénu,
+        – pripravenosť inžinierskych sietí v blízkosti stavby,
+        – doprava v okolí nehnuteľnosti,
+        – občianska vybavenosť,
+        – prírodná lokalita v bezprostrednom okolí stavby,
+        – kvalita životného prostredia v bezprostrednom okolí stavby,
+        – možnosti zmeny v zástavbe – územný rozvoj,
+        – možnosti ďalšieho rozšírenia,
+        – dosahovanie výnosu z nehnuteľnosti,
+        – názor znalca,
+        – iné faktory.
         Vypočíta sa podľa základného vzťahu
           VŠHB = TH . kPD [€],
           kde
           TH – technická hodnota bytu, nebytového priestoru [€],
           kPD – koeficient polohovej diferenciácie vyjadrujúci vplyv polohy a ostatných faktorov vplývajúcich na všeobecnú hodnotu v mieste a čase [–].
           Pri určení koeficientu polohovej diferenciácie sa váhovým priemerom zohľadnia spravidla tieto faktory:
+        – trh s bytmi v danej lokalite – na sídlisku,
+        – poloha bytového domu v danej obci – vzťah k centru obce,
+        – súčasný technický stav bytu a bytového domu,
+        – prevládajúca zástavba v bezprostrednom okolí bytového domu,
+        – príslušenstvo bytového domu,
+        – vybavenosť a príslušenstvo bytu,
+        – pracovné možnosti obyvateľstva – miera nezamestnanosti,
+        – skladba obyvateľstva v obytnom dome – na sídlisku,
+        – orientácia obytných miestností k svetovým stranám,
+        – umiestnenie bytu v bytovom dome,
+        – počet bytov vo vchode – v bloku,
+        – doprava v okolí bytového domu,
+        – občianska vybavenosť v okolí bytového domu,
+        – prírodná lokalita v bezprostrednom okolí bytového domu,
+        – kvalita životného prostredia v bezprostrednom okolí bytového domu,
+        – názor znalca,
+        – iné faktory.
         Všeobecná hodnota stavieb, ktoré príslušný stavebný úrad nariadil alebo povolil odstrániť, sa vypočíta ako rozdiel všeobecnej hodnoty použiteľného materiálu, ktorý možno získať odstránením stavby, a nákladov na odstránenie stavby s odprataním nevyužiteľného materiálu a jeho uložením na skládku.
           Všeobecná hodnota stavby určenej na odstránenie na účely tejto vyhlášky nemôže byť záporná.
       E. VŠEOBECNÁ HODNOTA POZEMKOV (VŠHPOZ)
@@ -815,9 +873,30 @@ Amended by:
           Vyjadruje mieru morálneho opotrebenia zložky majetku. Znalec ho stanoví v súlade s časťou B.3.
           A.16 Vstupná cena zložky majetku VC [€, cudzia mena]
           Vstupná cena sa stanovuje k času hodnotenia zložky majetku z podkladov poskytnutých zadávateľom posudku. Môže byť v úrovni s daňou, resp. s DPH alebo bez dane, resp. bez DPH. Za vstupnú cenu zložky majetku možno na účely stanovenia hodnoty zložky majetku považovať
+        – obstarávaciu cenu,
+        – vlastné náklady.
         (1) Obstarávacia cena – OC [€, cudzia mena]
           Do obstarávacej ceny možno zahrnúť nasledujúce položky:
+        – cena zložky majetku,
+        – náklady na projektovú prípravu,
+        – náklady na inžiniersku činnosť (technologický dozor, autorský dozor, stavebný dozor, odborné prehliadky, odborné skúšky, úradné skúšky a pod.),
+        – pri prototype náklady na vývoj a vyhotovenie prototypu či funkčných vzoriek
+        – náklady na dopravu,
+        – náklady na montáž,
+        – náklady na softvér, ak nie je súčasťou ceny zložky majetku,
+        – clo, dovozná prirážka,
+        – daň z obratu, resp. daň z pridanej hodnoty u majiteľa, ktorý nie je platiteľom DPH.
           Do obstarávacej ceny zložky majetku sa nezahŕňajú
+        – penále, poplatky z omeškania a peňažné náhrady škôd súvisiace s obstaraním zložky majetku,
+        – výdavky na prípravu pracovníkov pre obsluhu zložky majetku (zaškolenie),
+        – výdavky súvisiace s prípravou a zabezpečením zložky majetku, ktoré vznikli po uvedení obstaranej investície do používania,
+        – výdavky na opravy a udržiavanie zložky majetku,
+        – dane súvisiace s obstaraním zložky majetku, ktoré zákon o daniach z príjmov neuznáva za výdavky na dosiahnutie, zabezpečenie a udržanie príjmov,
+        – spotrebný materiál (napr. nástroje, papier na tlač a pod.),
+        – výdavky na vybavenie zložky majetku zásobami a náhradnými dielmi, ktoré vznikli po uvedení obstaranej investície do používania,
+        – zabezpečovacie, konzervačné, udržiavacie, dekonzervačné práce v prípade zastavenia obstarávanej investície,
+        – poplatky za lízing,
+        – úroky z úverov na obstaranie zložky majetku.
           Takto stanovenú obstarávaciu cenu OC možno považovať v plnom rozsahu za vstupnú cenu VC.
           Ak sa OC určená znalcom líši od hodnoty OC z účtovnej evidencie uvedenej v časti II posudku, znalec v časti III posudku túto skutočnosť uvedie. Znalec ním stanovenú úroveň OC a jej postup zdôvodní.
           OC pri zahraničnej zložke majetku, ak ju majiteľ zložky majetku nemá uvedenú v €, ale v cudzej mene, uvedie sa v tejto mene.
@@ -866,6 +945,8 @@ Amended by:
         Východisková hodnota zložky majetku sa používa na výpočet hodnoty zložky majetku. Znalec východiskovú hodnotu stanoví buď ako obstarávaciu cenu zložky majetku pre dátum ohodnocovania zložky, alebo ako objektivizovanú cenu z pôvodnej obstarávacej ceny zložky majetku, pričom znalec zdôvodní postup tejto objektivizácie.
         B.1.1 Východisková hodnota zložky majetku, ktorý má VC uvedenú v €
         a) Východisková hodnota VH zložky majetku bez ohľadu na krajinu jej obstarania, ak zložka majetku
+        – bola obstaraná pred viac ako 10 rokmi (vzhľadom na dátum jej hodnotenia),
+        – v súčasnosti sa už nevyrába, spravidla sa stanoví ako pôvodná VC, resp. porovnateľná hodnota PH:
           VH = VC [€] alebo
           VH = PH [€],
           kde
@@ -874,6 +955,9 @@ Amended by:
           podľa časti A.18 [€].
           V odôvodnených prípadoch znalec pri stanovení VH podľa tohto bodu môže sa od tohto pravidla odchýliť a môže aj pre zložku majetku obstaranú pred viac ako 10 rokmi (ak je jej predpokladaná životnosť Ž vyššia ako 10 rokov) a tiež pre zložku majetku, ktorej životnosť je nižšia ako 10 rokov a bola obstaraná pred viac rokmi, ako je jej životnosť, stanoviť VH podľa časti B.1.1 písmen b) a c) tejto kapitoly;
         b) východisková hodnota VH zložky majetku bez ohľadu na krajinu jej obstarania, ktorá má vstupnú cenu uvedenú v €, ak zložka majetku
+        – bola obstaraná pred menej ako 10 rokmi (vrátane desiateho roku obstarania),
+        – v súčasnosti sa bez významných zmien vyrába,
+        – je známa jej VC, resp. PH platná pre rok jej hodnotenia, stanoví sa ako VC, resp. porovnateľná hodnota PH v roku hodnotenia:
           VH = VC [€] alebo
           VH = PH [€],
           kde
@@ -881,6 +965,8 @@ Amended by:
           PH – porovnateľná hodnota zložky majetku v roku hodnotenia zložky majetku, stanovená
           podľa časti A.18 [€];
         c) východisková hodnota VH zložky majetku s ohľadom na krajinu jej obstarania, ktorá má vstupnú cenu uvedenú v €, ak zložka majetku
+        – bola obstaraná pred menej ako 10 rokmi (vrátane desiateho roku obstarania),
+        – v súčasnosti sa bez významných zmien vyrába,
           – nie je známa jej VC, resp. PH platná pre rok jej hodnotenia, stanoví sa ako pôvodná VC, resp. porovnateľná hodnota PH, vynásobená koeficientom indexov cien kIC, resp. kICZ:
           VH = VC • kIC(kICZ) [€],
           VH = PH • kIC(kICZ) [€],
@@ -906,6 +992,8 @@ Amended by:
           Znalec v posudku postup stanovenia VH zdôvodní.
           B.1.2 Východisková hodnota zložky majetku, ktorý má vstupnú cenu uvedenú v cudzej mene
         a) Východisková hodnota VH zložky majetku pre zložku majetku bez ohľadu na krajinu jej obstarania, ktorá má vstupnú cenu uvedenú v cudzej mene, ak zložka majetku
+        – bola obstaraná pred viac ako 10 rokmi (vzhľadom na dátum jej hodnotenia),
+        – v súčasnosti sa už nevyrába, stanoví sa podľa vzťahov
           VH = VCCM • kCM [€] alebo
           VH = PHCM • kCM [€],
           kde
@@ -915,6 +1003,9 @@ Amended by:
           kCM – kurz cudzej meny podľa platného referenčného výmenného kurzu tejto meny podľa ECB pre dátum obstarania zložky majetku [–].
           V technicky odôvodnených prípadoch sa znalec pri stanovovaní VH podľa tohto bodu môže od tohto pravidla odchýliť a môže aj pre zložku majetku vekovo staršiu alebo mladšiu, ako je uvedené vyššie, stanoviť VH podľa časti B.1.2 písmen b) alebo c);
         b) východisková hodnota VH zložky majetku, ktorá má vstupnú cenu uvedenú v cudzej mene, bez ohľadu na krajinu jej obstarania, ak zložka majetku
+        – bola obstaraná pred menej ako 10 rokmi (vrátane desiateho roku obstarania),
+        – v súčasnosti sa bez významných zmien vyrába,
+        – je známa jej VCCM, resp. PHCM platná pre rok jej hodnotenia, stanoví sa ako VC, resp. porovnateľná hodnota PH v roku hodnotenia vypočítaná podľa vzťahov
           VH = VCCM • kCM [€] alebo
           VH = PHCM • kCM [€],
           kde
@@ -923,6 +1014,9 @@ Amended by:
           PHCM – porovnateľná hodnota zahraničnej zložky majetku v cudzej mene pre rok hodnotenia zložky majetku [cudzia mena],
           kCM – kurz cudzej meny podľa platného referenčného výmenného kurzu tejto meny podľa ECB k dátumu hodnotenia zložky majetku [–];
         c) východisková hodnota VH zložky majetku, ktorá má vstupnú cenu uvedenú v cudzej mene, ak zložka majetku
+        – bola obstaraná pred menej ako 10 rokmi (vrátane desiateho roku obstarania),
+        – v súčasnosti sa bez významných zmien vyrába,
+        – nie je známa jej VCCM, resp. PHCM platná pre rok jej hodnotenia, stanoví sa podľa vzťahov
           VH = VCCM • kCM • kI [€] alebo
           VH = PHCM • kCM • kI[€],
           kde
@@ -1319,12 +1413,22 @@ Amended by:
           a) na základe vykonanej obhliadky, alebo ak nemožno obhliadku vykonať na základe hodnoverných a dostupných podkladov, pričom Z Є ( – 100 ; 100> %,
         b) v prípade, že nie sú k dispozícii hodnoverné podklady a obhliadku nemožno vykonať, znalec zvolí hodnotu parametra Z = 0, resp. na základe údajov majiteľa.
           Na obhliadke zložky majetku na účely stanovenia parametra Z znalec skúma predovšetkým:
+        – celkový technický stav zložky majetku ako celku s dôrazom na kompletnosť a funkčnosť,
+        – stav, funkčnosť a úplnosť základnej konštrukcie,
+        – stav, funkčnosť a úplnosť pracovnej časti,
+        – stav, funkčnosť a úplnosť príslušenstva,
+        – stav, funkčnosť a úplnosť mimoriadnej výbavy,
+        – vykonaním skúšobnej prevádzky, resp. iným vhodným spôsobom overuje technické parametre uvedené v technickej dokumentácii,
+        – frekvenciu a spôsob vykonávania predpísaných prác podľa predpisov výrobcu zložky majetku, resp. platných STN (údržba, opravy, prípadne odborné prehliadky a skúšky).
           Z vykonanej obhliadky môže znalec vypracovať záznam, spravidla vyhotoví fotografickú dokumentáciu, ktorú priloží k posudku. Hodnotu parametra Z, ktorú znalec určí pre konkrétnu zložku majetku alebo skupinu (ak zložku majetku hodnotí rozčlenenú na skupiny), v posudku zdôvodní.
           B.3.5 Koeficient morálneho opotrebenia zložky majetku – kMO [–]
           Koeficient morálneho opotrebenia je funkciou vstupnej ceny, konštrukčného riešenia zložky a môže dosahovať hodnoty kMO Є (0;1>, pričom znalec v posudku príslušne zdôvodní hodnotu koeficienta kMO. Pre potreby tohto predpisu sa rozlišujú dve skupiny morálneho opotrebenia:
         a) morálne opotrebenie I – vzniká pre rast produktivity práce, keď sa nová zložka majetku vyrába a predáva lacnejšie, preto klesá hodnota rovnakých zložiek majetku vyrobených skôr, pričom technická úroveň zložiek vyrobených skôr je v podstate rovnaká ako technická úroveň novej zložky majetku,
         b) morálne opotrebenie II – vzniká pre technický pokrok, keď sa už vyrábajú zložky s technicky dokonalejšími parametrami, čím klesá hodnota skôr vyrobených zložiek s menšou výkonnosťou, pričom nové zložky zväčša plnia svoje funkcie kvalitnejšie, efektívnejšie a spravidla aj s vyšším výkonom,
           c) pri voľbe číselnej úrovne kMO znalec zohľadní:
+        – technickú úroveň zložiek vyrábaných v súčasnosti v kontexte s hodnotenou zložkou majetku a jej obstarávacej ceny,
+        – úžitkové vlastnosti zložiek vyrábaných v súčasnosti v kontexte s hodnotenou zložkou majetku,
+        – rozvoj výrobnej základne a produktivity práce v príslušnom výrobnom odvetví.
           V prípade, že nemožno vykonať obhliadku hodnotenej zložky majetku a nie sú k dispozícii hodnoverné podklady, znalec stanoví hodnotu kMO podľa porovnateľných zložiek predávaných na trhu v období obstarávania hodnotenej zložky majetku v kontexte s technicky porovnateľnými výrobkami v čase hodnotenia.
           B.4 Výpočet technickej hodnoty strojového zariadenia, dráhového vozidla, plavidla, lietadla (TH)
           B.4.1 Technická hodnota strojového zariadenia, dráhového vozidla, plavidla, lietadla nečleneného na skupiny sa vypočíta podľa vzťahu
@@ -1408,6 +1512,10 @@ Amended by:
             Pri stanovení VŠH ako nepeňažného vkladu do spoločnosti v zmysle zákona č. 500/2001 Z. z. znalec uvedie údaje podľa § 59 ods. 3.
             B.6 Výška škody na zložke majetku – VŠ [€]
             (1) Výpočet výšky škody vychádza z týchto predpokladov:
+        – zložka majetku bola pred poškodením v prevádzkyschopnom stave,
+        – poškodenie spôsobilo úplné znemožnenie alebo čiastočné obmedzenie používania zložky majetku, poškodením sa zmenili vlastnosti alebo technické parametre zložky majetku, pričom poškodenie mohli spôsobiť rôzne vplyvy (nesprávna prevádzka, chyba konštrukcie, materiálu, chyba montáže, havária, iné vplyvy),
+        – zložka majetku bola po poškodení vykonaním opravy, resp. iného zásahu uvedená do štandardne prevádzkyschopného stavu, t. j. obnovili sa jej parametre, funkčné a úžitkové vlastnosti v rozsahu, v akom boli pred opravou, alebo
+        – zložka majetku nebola po poškodení opravená. V takom prípade sa predpokladá oprava štandardnou technológiou a pre takú sa vyčíslia predpokladané objektívne náklady na opravu zložky majetku, aby zložka majetku bola uvedená do štandardne prevádzkyschopného stavu.
           (2) V prípade, že zložka majetku je alebo by bola po vykonanej oprave v inom technickom stave (lepšom alebo horšom), ako to bolo pred opravou, znalec túto skutočnosť zohľadní.
           (3) V prípade poškodenia zložky majetku sa určuje len tzv. skutočná škoda, t. j. priama majetková ujma spočívajúca v zmene hodnoty zložky majetku k tzv. rozhodujúcemu dátumu. Výška škody sa vypočíta podľa vzťahu
             VŠ = NO + (VŠH1 - VŠH2) - VŠHZ [€],
@@ -1420,6 +1528,10 @@ Amended by:
           (4) Výška škody pri totálnom zničení zložky majetku bez využiteľných zvyškov sa vypočíta podľa vzťahu:
             VŠ = VŠH1 [€].
           (5) Náklady na opravu tvoria v zásade tieto položky:
+        – náklady na materiál,
+        – mzdové náklady súvisiace s opravou,
+        – režijné náklady súvisiace s opravou,
+        – iné náklady (likvidácia odpadov…), ak neboli zahrnuté do predošlých položiek.
           (6) Náklady na opravu (aj zamýšľanej) sa stanovia rozpočtom na základe cenníkov opravárskych prác platných pre dátum hodnotenia v autorizovanej opravovni výrobcom predpísanými postupmi za predpokladu dodržania predpísanej kvality alebo podľa kalkulácie na vykonanie opravy stanovenej znalcom. Ak pre daný typ zložky majetku neexistuje cenník opravárskych prác, použije sa cenník platný pre porovnateľný typ zložky majetku alebo náklady na opravu stanoví znalec odborným odhadom.
           (7) V prípade, že už bola vykonaná oprava zložky majetku a existujú doklady o jej vykonaní, náklady na opravu sa nestanovujú rozpočtom, ale podľa skutočne vynaložených nákladov na vykonanú opravu. Znalec preskúma doklady, či opravárenské práce a materiál boli skutočne vynaložené len na opravy súvisiace s posudzovaným poškodením zložky majetku a či sú úmerné rozsahu vykonanej opravy zložky majetku. Ak opravu poškodenia nevykonala autorizovaná opravovňa, resp. ak pri oprave neboli dodržané výrobcom alebo dodávateľom predpísané postupy, stanoví znalec TS zložky majetku po oprave poškodenia s prihliadnutím na tieto skutočnosti.
           (8) Znalec postup stanovenia VŠ zdôvodní.
@@ -1433,6 +1545,10 @@ Amended by:
             NL – náklady na likvidáciu zložky majetku, pričom NL môžu byť väčšie alebo menšie ako VŠH.
             *) Znalec VŠH môže stanoviť aj ako hodnotu kovového odpadu.
           (3) Náklady na likvidáciu zložky majetku sú náklady, ktoré je nevyhnutné vynaložiť na:
+        – odstavenie zložky majetku z prevádzky (ak je v prevádzke) vrátane archivácie histórie prevádzky, technickej dokumentácie, programov, prevádzkových záznamov a podobne,
+        – demontáž zložky majetku,
+        – dopravu na miesto likvidácie, resp. odovzdanie prvému prepravcovi, resp. bez dopravy na miesto likvidácie,
+        – náklady na likvidáciu, detoxikáciu vzniknutých odpadov a ich zneškodnenie.
           Nebezpečné odpady a prípadné náklady na ich detoxikáciu a ich zneškodnenie deklaruje a dokladuje majiteľ zložky majetku. Výšku nákladov znalec v posudku zdôvodní.
     1) Zákon Národnej rady Slovenskej republiky č. 164/1996 Z. z. o dráhach a o zmene zákona č. 455/1991 Zb.o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov. Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky č. 250/1997 Z. z., ktorou sa vydáva dopravný poriadok dráh.
     2) § 2 písm. b) zákona č. 143/1998 Z. z. o civilnom letectve (letecký zákon) a o zmene a doplnení niektorých zákonov.
@@ -1549,6 +1665,10 @@ Amended by:
           VŠHZ – všeobecná hodnota zvyškov EZ, ktoré zostanú po vykonaní zásahu a je predpoklad ich ďalšieho speňaženia [€]
           NO – náklady na opravu [€]
         6. Likvidačná hodnota EZ sa stanovuje len v nasledujúcich prípadoch:
+        - vlastník zariadenia končí podnikateľskú činnosť likvidáciou
+        - vlastník zariadenia končí podnikateľskú činnosť konkurzom, pričom nenasleduje likvidácia
+        - vlastník zariadenia končí podnikateľskú činnosť konkurzom, pričom nasleduje likvidácia
+        - vlastník zariadenia končí podnikateľskú činnosť iným spôsobom.
           Pri stanovení likvidačnej hodnoty zariadenia musí byť jednoznačne stanovené, či zariadenie je určené na ďalšiu prevádzku alebo na odstránenie – znehodnotenie (do šrotu). V prípade zariadenia určeného na znehodnotenie sa likvidačná hodnota určí podľa vzťahu:
           VŠHLO = VŠH – NL [€],
           kde
@@ -1903,9 +2023,39 @@ Amended by:
           Identifikácia vozidla sa vykonáva overením údajov v dokumentácii vozidla (napríklad technický preukaz, osvedčenie o evidencii vozidla, pri vozidlách bez evidenčného čísla v technickej dokumentácii) a ich porovnaním so skutočne zistenými údajmi pri obhliadke vozidla.
           Znalec zistí, či typ vozidla zodpovedá typu uvedenému v dokumentácii. Ďalej sa zameria najmä na výrobné číslo vozidla (VIN), čísla karosérie, rámu, motora a porovná, či tieto čísla v skutočnosti sú zhodné s číslami uvedenými v dokumentácii.
           Znalec v znaleckom posudku uvedie zhodnosť alebo nezhodnosť typu a výrobných čísel hodnoteného vozidla s údajmi uvedenými v dokumentácii. Identifikácia vozidla obsahuje nasledujúce údaje:
+        – druh vozidla,
+        – značka a typ vozidla,
+        – výrobca,
+        – rok výroby vozidla,
+        – dátum prvého uvedenia do prevádzky,
+        – zdvihový objem valcov motora (pri vozidlách s piestovým motorom),
+        – maximálny výkon motora (pri motorových vozidlách),
+        – predpísané palivo (pri vozidlách so spaľovacím motorom),
+        – užitočná hmotnosť (povinné, len ak ide o vozidlo zaradené do kategórií 4, 7 alebo 8),
+        – celková hmotnosť vozidla (povinné, len ak ide o vozidlo zaradené do kategórií 4, 7 alebo 8),
+        – evidenčné číslo vozidla (pri vozidlách s prideleným evidenčným číslom),
+        – držiteľ (meno a adresa),
+        – počet predchádzajúcich držiteľov,
+        – technický preukaz – číslo (pri vozidlách podliehajúcich evidencii),
+        – osvedčenie o evidencii vozidla – číslo (pri vozidlách podliehajúcich evidencii),
+        – platnosť technickej kontroly (pri vozidlách podliehajúcich pravidelnej kontrole technického stavu),
+        – platnosť emisnej kontroly (len ak je povinná),
+        – výrobné číslo vozidla (VIN),
+        – výrobné číslo karosérie (pri vozidlách s karosériou),
+        – výrobné číslo motora (pri vozidlách s motorom),
+        – počet najazdených km (pri vozidlách vybavených počítačom najazdených km)
+        – podľa počítača najazdených km,
+        – podľa záznamov držiteľa,
+        – počet odpracovaných motohodín (pri vozidlách vybavených počítačom odpracovaných motohodín – platí aj pre nadstavby)
+        – podľa počítača odpracovaných motohodín,
+        – podľa záznamov držiteľa.
         2. Údaje o opravách a poškodení vozidla, opravách hlavných skupín a ich výmene
           Údaje o predchádzajúcich opravách a poškodení vozidla, opravách hlavných skupín a ich výmene majú podstatný vplyv na následné vyhodnotenie ich technického stavu. V znaleckom posudku je potrebné uviesť, či na vozidle boli vykonávané opravy a či údaje o nich existujú
+        – v záznamoch v TP,
+        – v dokladoch držiteľa,
           alebo znalec tieto údaje akceptoval na základe
+        – oznámenia držiteľa,
+        – vlastného zistenia na vozidle (v zmysle bodu 6 tejto kapitoly).
         3. Výbava vozidla
           V znaleckom posudku je potrebné uviesť opis a zoznam výbavy a to, či táto výbava podľa údajov výrobcu zodpovedá alebo nezodpovedá uvedenému typu a modelu vozidla, prípadne či výbava nie je úplná.
           Znalec takisto uvedie druh a stav mimoriadnej výbavy, pokiaľ ju vozidlo má.
@@ -1925,6 +2075,11 @@ Amended by:
           c) pre vozidlá vyrobené v ČSSR, ČSFR a v bývalých socialistických štátoch do roku výroby 1992 je východiskovou hodnotou posledná predajná cena uvedeného typu nového vozidla na trhu v bývalej ČSSR, resp. ČSFR. Pokiaľ ohodnocovaný typ vozidla nebol predávaný na trhu v bývalej ČSSR, resp. ČSFR, stanoví sa jeho východisková hodnota podľa písmena d) alebo e) tohto bodu. Pri určovaní východiskovej hodnoty podľa tohto písmena znalec prihliada na prípadné technické zlepšenia a modernizáciu príslušného typu;
           d) pre vozidlá, ktoré sa v sieti predajcov SR, resp. ČSSR, ČSFR nepredávajú a ani nepredávali, je východiskovou hodnotou VH posledná predajná cena nového vozidla predmetného typu a predmetnej výbavy na trhu v SRN zistená z cenníka autorizovaných predajcov, prípadne z iných preskúmateľných zdrojov, prepočítaná na eurá. Pokiaľ je k dispozícii iba údaj o cene vozidla v DEM, prepočíta sa tento údaj hodnotou kurzu NBS DEM k EUR k 30. 12. 2001. Pokiaľ sa predmetný typ vozidla na trhu v SRN nepredával, určí znalec VH vozidla na základe cenníkov autorizovaných predajcov iných krajín Európskej únie, prípadne pomocou iných hodnoverných a preskúmateľných prameňov, ktoré v znaleckom posudku uvedie. Ak je cena vozidla v pôvodnej mene krajiny EÚ, ktorá sa stala členom Európskej menovej únie, prepočíta túto menu konverzným kurzom ku dňu vstupu tejto krajiny do Európskej menovej únie. Ak znalec počíta všeobecnú alebo reprodukčnú obstarávaciu hodnotu vozidla v úrovni s DPH, zohľadní východiskovú hodnotu vozidla vrátane DPH v krajine, ktorej cenu uvažoval. Pokiaľ sa predmetný typ vozidla ako nový nepredával v žiadnej z krajín Európskej únie, znalec určí východiskovú hodnotu vozidla na základe poslednej predajnej ceny nového vozidla v krajine jeho pôvodu. Od tejto ceny sa odpočíta daň z pridanej hodnoty a prípadne aj iné dane, ak tvoria súčasť ceny v krajine pôvodu vozidla. Takto získaná suma v pôvodnej mene sa prepočíta na eurá k dátumu ohodnotenia. Pokiaľ takéto vozidlo na základe krajiny svojho pôvodu podlieha platbe cla, prípadne iným povinným poplatkom, znalec tieto poplatky zaráta do jeho východiskovej hodnoty. Ak znalec počíta všeobecnú alebo reprodukčnú obstarávaciu hodnotu vozidla v úrovni s DPH, pripočíta ju k východiskovej hodnote vozidla;
           e) vo výnimočných prípadoch, keď nie je možné jednoznačne použiť určenie východiskovej hodnoty podľa písmen a) až d), použije znalec na výpočet hodnoty vozidla tzv. porovnateľnú východiskovú hodnotu. Pri jej určovaní dodržiava nasledujúci postup:
+          – porovná zdvihový objem valcov, výkon a konštrukciu motora oboch vozidiel,
+          – porovná prevodové ústrojenstvo oboch vozidiel,
+          – porovnaná rozmery a hmotnosti oboch vozidiel,
+          – porovnaná príslušenstvo a výbavu oboch vozidiel,
+          – porovnaná značku, typ a rok výroby oboch vozidiel – nie je možné porovnávať generačne rozdielne vozidlá.
             Tieto údaje je znalec povinný uviesť v znaleckom posudku;
           f) Pri určovaní všetkých východiskových hodnôt je potrebné vychádzať z cien nových vozidiel.
         8. Rozdelenie vozidiel do kategórií
@@ -2341,6 +2496,12 @@ Amended by:
       1. Všeobecná hodnota zásob použiteľných v podnikateľskej činnosti hodnoteného podniku alebo častí podniku
         a) Všeobecná hodnota materiálu vychádza z východiskovej hodnoty ku dňu spracovania znaleckého posudku; zohľadní sa špecifické postavenie majiteľa zásob materiálu na relevantnom trhu, skutočný fyzický a morálny stav, využiteľnosť vo výrobnom procese a možnosť transformácie na peňažné prostriedky.
           Všeobecná hodnota zásob materiálu sa stanoví z týchto častí:
+        – základného materiálu,
+        – pomocného materiálu,
+        – prevádzkového materiálu,
+        – náhradných dielov,
+        – obalov,
+        – ostatného materiálu.
         b) Všeobecná hodnota nedokončenej výroby a polotovarov sa stanoví z výrobných nákladov ku dňu spracovania znaleckého posudku po zohľadnení postavenia majiteľa zásob nedokončenej výroby a polotovarov na relevantnom trhu, skutočného fyzického a morálneho stavu, využiteľnosti vo výrobnom procese a možnosti transformácie na peňažné prostriedky.
         c) Všeobecná hodnota hotových výrobkov sa stanoví z aktuálnych výrobných nákladov ku dňu spracovania znaleckého posudku; zohľadnia sa trhové hodnoty porovnateľných produktov, špecifické postavenie majiteľa zásob na relevantnom trhu, skutočné kvantitatívne a kvalitatívne parametre a možnosť transformácie na peňažné prostriedky.
         d) Všeobecná hodnota zvierat sa stanoví z východiskovej hodnoty; zohľadní sa úžitkovosť zistená ku dňu spracovania znaleckého posudku, trhové hodnoty porovnateľných druhov zvierat, biologická podstata a zdravotný stav hodnotených zvierat, špecifické postavenie majiteľa zásob na trhu, skutočné kvantitatívne a kvalitatívne parametre a možnosť ich transformácie na peňažné prostriedky.
@@ -2421,6 +2582,13 @@ Amended by:
       Zhodnocuje sa najmä, v ktorých smeroch hodnotený objekt dodržuje, prípadne v ktorých nemôže dodržiavať platné právne predpisy na ochranu životného prostredia, s vyčíslením nákladov, ktoré sú nevyhnutné na dosiahnutie súladu s týmito predpismi, a vyčíslenie škôd na životnom prostredí spôsobené doterajšou činnosťou objektu. Predstavuje vyhodnotenie záväzkov podniku z hľadiska ochrany životného prostredia, ktoré sa vzťahujú na tento majetok. Environmentálny dlh tvoria negatívne následky minulých antropogénnych aktivít na súčasný stav životného prostredia.
       V peňažnom vyjadrení environmentálny dlh predstavuje náklady, ktoré je potrebné vynaložiť na odstránenie alebo aspoň na eliminovanie negatívnych následkov doterajšej činnosti na jednotlivé zložky životného prostredia.
       Do ohodnotenia environmentálneho dlhu treba zahrnúť náklady, ktoré je potrebné vynaložiť na odstránenie nesúladu s príslušnou legislatívou v oblasti
+    – ochrany ovzdušia,
+    – ochrany a využívania nerastného bohatstva,
+    – ochrany a racionálneho využívania podzemných a povrchových vôd,
+    – ochrany a racionálneho využívania pôdy (poľnohospodárska a lesná),
+    – ochrany prírody a krajiny vrátane lesného fondu,
+    – odpadového hospodárstva,
+    – územného plánovania a stavebného poriadku.
   Príloha č. 14 k vyhláške č. 492/2004 Z. z.
       Tabuľka č. I
       Základná hodnota lesného pozemku pri priemernej polohe v € za ha
@@ -2870,7 +3038,12 @@ Amended by:
         Na stanovenie všeobecnej hodnoty odčerpateľného zdroja sa použijú nasledujúce modely:
         a) Stanovenie všeobecnej hodnoty odčerpateľného zdroja pre podnik s výnimkou finančných inštitúcií, ktorý využíva alebo bude využívať len vlastný kapitál alebo vlastný kapitál aj požičaný kapitál
           Odčerpateľným zdrojom sa pre tento prípad rozumie výsledok hospodárenia z hospodárskej činnosti po zdanení zvýšený o
+        – odpisy a
+        – ostatné náklady započítané do výsledku hospodárenia z hospodárskej činnosti, ktoré nie sú výdavkami v bežnom období, napríklad tvorba rezerv, opravných položiek k majetku,
           a znížený o
+        – investície do upraveného prevádzkovo-nutného pracovného kapitálu, pričom upravený pracovný kapitál sa stanoví odpočítaním len neúročených krátkodobých záväzkov od obežných aktív,
+        – investície do obstarania prevádzkovo-nutného dlhodobého majetku a
+        – výnosy započítané do výsledku hospodárenia z hospodárskej činnosti, ktoré nie sú príjmami v bežnom období, napríklad rozpustenie rezerv, rozpustenie opravných položiek k majetku.
           Ak hodnotený podnik využíva alebo bude využívať vlastný kapitál aj požičaný kapitál, miera kapitalizácie (i) sa vypočíta takto:
           CK = PK + VK [€],
           kde je
@@ -2886,8 +3059,21 @@ Amended by:
           Ak hodnotený podnik využíva alebo bude využívať len vlastný kapitál, miera kapitalizácie (i) sa stanoví na úrovni nákladov vlastného kapitálu, pričom náklady vlastného kapitálu sa stanovia na úrovni bezrizikovej úrokovej miery, ktorá sa rovná výške priemerného výnosu zo štátneho dlhopisu s najdlhšou dobou splatnosti na trhu dlhopisov v Slovenskej republike.
         b) Stanovenie všeobecnej hodnoty odčerpateľného zdroja finančných inštitúcií
           Odčerpateľným zdrojom sa pre tento prípad rozumie čistý úrokový výnos zvýšený o
+        – výnosy z cenných papierov s premenlivým výnosom,
+        – čisté výnosy z poplatkov a provízií,
+        – zisk finančných operácií,
+        – ostatné výnosy z bežnej činnosti,
+        – použitie rezerv a opravných položiek
           a znížený o
+        – všeobecné prevádzkové náklady, ktorými sa rozumejú náklady na zamestnancov, ostatné prevádzkové náklady,
+        – tvorbu rezerv a opravných položiek,
+        – daň z príjmov,
+        – kapitálové požiadavky na základe kapitálovej primeranosti,
+        – predpokladané investície nutné na zaistenie požadovaného rastu zisku,
+        – prídely do zákonného rezervného fondu a do štatutárnych fondov,
+        – eventuálne obmedzujúce finančné prostriedky na základe Obchodného zákonníka.
         Miera kapitalizácie (i) sa v tomto prípade stanoví na úrovni nákladov vlastného kapitálu, pričom náklady vlastného kapitálu sa stanovia na úrovni bezrizikovej úrokovej miery, ktorá sa rovná výške priemerného výnosu zo štátneho dlhopisu s najdlhšou dobou splatnosti na trhu dlhopisov v Slovenskej republike.
+        Pri stanovovaní všeobecnej hodnoty akcií podľa tejto prílohy sa v znaleckom posudku uvádza aj charakteristika a špecifiká hodnoteného podniku vrátane ekonomicko-finančnej analýzy, popisu a zdôvodnenia použitých metód a postupov.
     1) § 118g ods. 5, § 118i ods. 7 a § 118i ods. 12 zákona č. 566/2001 Z. z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch) v znení zákona č. 209/2007 Z. z.
     2) Zákon č. 566/2001 Z. z. v znení neskorších predpisov.
   Príloha č. 17 k vyhláške č. 492/2004 Z. z.

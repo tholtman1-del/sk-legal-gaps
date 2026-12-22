@@ -98,6 +98,7 @@ Amended by:
       a) vykázal záporný hospodársky výsledok (ďalej len „strata"),
       b) dosiahol zisk a patrí do odvetvia bankovníctva4) a poisťovníctva5),
       c) dosiahol zisk a patrí do odvetvia výroby a rozvodu elektriny, plynu, pary a teplej vody6),
+    sa výška regulačného odvodu vypočíta ako rozdiel súčtu vyplatených miezd a ostatných osobných nákladov za hodnotené obdobie a východiskovej základne.
     (3) Vyplatené mzdy a ostatné osobné náklady sa zistia zo štatistických výkazov podľa osobitného predpisu.2)
     (4) Východiskovou základňou podľa odseku 2 je objem vyplatených miezd a ostatných osobných nákladov za obdobie predchádzajúceho roka, ktoré je zhodné s hodnoteným obdobím, vynásobený pomerom počtu pracovníkov za hodnotené obdobie a za rovnaké obdobie predchádzajúceho roka a zvýšený o percento prírastku priemernej nominálnej mzdy (ďalej len „smerný rast miezd") vyplývajúce z odsekov 6 a 7.
     (5) Východiskovú základňu zaokrúhli podnikateľský subjekt na celé tisíckoruny nahor a výšku regulačného odvodu zaokrúhli na celé tisíckoruny nadol.
@@ -122,8 +123,22 @@ Amended by:
       Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky môže so súhlasom Ministerstva financií Slovenskej republiky, ak je na tom ekonomický záujem, v prípadoch mimoriadnych štrukturálnych vplyvov a náhodných vplyvov (kalamity, živelné pohromy, sucho a pod.) poskytnúť podnikateľskému subjektu na základe jeho žiadosti doloženej číselnými údajmi za hodnotené obdobie a za rovnaké obdobie predchádzajúceho roka úľavy na zamedzenie tvrdosti pri jeho vyrovnaní sa s regulačným odvodom.
     § 8
       Toto nariadenie nadobúda účinnosť dňom vyhlásenia.
+Jozef Moravčík v.r.
   Príloha nariadenia vlády Slovenskej republiky č. 165/1994 Z. z.
   1. POSTUP VÝPOČTU SUMY REGULAČNÉHO ODVODU
+  R = M1 - Z M1 Z
+  R - regulačný odvod
+  M - objem vyplatených miezd a ostatných osobných nákladov
+  Z - východisková základňa
+  P - priemerný evidenčný prepočítaný počet pracovníkov
+  1 - hodnotené obdobie
+  o - rovnaké obdobie predchádzajúceho roka (zhodné s hodnoteným obdobím)
+  S - smerný rast miezd
+  pre podnikateľské subjekty uvedené v § 4 ods. 6 písm. b) sa vypočíta podľa vzorca
+  pre podnikateľské subjekty uvedené v § 4 ods. 7 písm. b) sa vypočíta podľa vzorca
+  d - počet kalendárnych dní v 4. štvrťroku do zániku subjektu
+  Hodnoty jednotlivých zlomkov sa vyčíslujú s presnosťou na tri desatinné miesta.
+  Prevziať prílohu - 2. Vzor tabuľky
 POZNÁMKY POD ČIAROU
   1) § 10 ods. 2 zákona Národnej rady Slovenskej republiky č. 325/1993 Z.z. o štátnom rozpočte Slovenskej republiky na rok 1994 a o zmenách niektorých ďalších zákonov.
   2) Opatrenie Štatistického úradu Slovenskej republiky č. 25/1993 Z.z., ktorým sa vyhlasuje Program štátnych štatistických zisťovaní pre potreby Slovenskej republiky na rok 1993. Opatrenie Štatistického úradu Slovenskej republiky č. 329/1993 Z.z., ktorým sa vyhlasuje Program štátnych štatistických zisťovaní pre potreby Slovenskej republiky na rok 1994.

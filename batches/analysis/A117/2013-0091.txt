@@ -98,6 +98,7 @@ opening formula: Ministerstvo vnútra Slovenskej republiky (ďalej len „minist
     Zrušuje sa vyhláška Ministerstva vnútra Slovenskej republiky č. 612/2008 Z. z. o podrobnostiach poskytovania zobrazovania identifikácie volajúcej stanice a poskytovania lokalizačných údajov koordinačnému stredisku alebo operačnému stredisku integrovaného záchranného systému.
   § 9
     Táto vyhláška nadobúda účinnosť 1. júla 2013.
+Robert Kaliňák v. r.
   Príloha k vyhláške č. 91/2013 Z. z.
   TVAR POSKYTOVANÝCH IDENTIFIKAČNÝCH A LOKALIZAČNÝCH ÚDAJOV
         a) Telefónne číslo volajúceho pri národnom volaní: Calling Party Number = Národný cieľový kód (NDC) + účastnícke číslo (SN) Nature of Address Indicator = National alebo Calling Party Number = Medzinárodné smerové číslo (CC = 421) + Národný cieľový kód (NDC) + účastnícke číslo (SN) Nature of Address Indicator = International.

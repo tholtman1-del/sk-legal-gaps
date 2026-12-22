@@ -522,6 +522,11 @@ _TEXT_HOLDERS = ".//div[" + " or ".join(
     f'contains(concat(" ", @class, " "), " {c} ")' for c in ("text", "text2", "neoznacenaPolozka")) + "]"
 
 
+def _is_quoted_block(el) -> bool:
+    """Wording an amending article inserts into another act: held outside `.text` and opened by a quote."""
+    return "text" not in _classes(el) and _own_text(el).startswith("„")
+
+
 def find_delegations(html_text: str) -> list[Delegation]:
     """All smallest units (odsek/písmeno/paragraf text) of a statute that look like enabling clauses."""
     doc = _doc(html_text)
@@ -532,7 +537,7 @@ def find_delegations(html_text: str) -> list[Delegation]:
     seen: set[str] = set()
     for el in root.xpath(_TEXT_HOLDERS):
         t = _own_text(el)
-        if not t or not is_delegation(t):
+        if not t or not is_delegation(t) or _is_quoted_block(el):
             continue
         unit = el.getparent()
         anchor = unit.get("id", "")
@@ -576,7 +581,7 @@ def find_back_references(html_text: str, anchor: str, limit: int = 6) -> list[tu
     out: list[tuple[str, str]] = []
     seen: set[str] = set()
     for el in root.xpath(_TEXT_HOLDERS):
-        if not rx.search(_own_text(el)):
+        if not rx.search(_own_text(el)) or _is_quoted_block(el):
             continue
         unit = el.getparent()
         uid = unit.get("id", "")

@@ -68,6 +68,7 @@ Amended by:
     (4) Poistno-matematický ekvivalent získaný v dôchodkovom systéme Slovenskej republiky sa zvyšuje o sumu určenú ako úrok z poistno-matematického ekvivalentu za obdobie od rozhodujúceho dňa do dňa, ktorý predchádza dňu prevodu dôchodkových práv z účtu Sociálnej poisťovne v Štátnej pokladnici na účet dôchodkového systému Európskej únie. Suma určená ako úrok z poistno-matematického ekvivalentu sa vypočíta zloženým úrokovaním s maximálnou technickou úrokovou mierou podľa osobitného predpisu1) a zaokrúhľuje sa na dve desatinné miesta nahor.
   § 3
     Toto nariadenie vlády nadobúda účinnosť 15. júla 2012.
+Robert Fico v. r.
   Príloha k nariadeniu vlády č. 200/2012 Z. z.
       Jednotková hodnota odloženého starobného dôchodku (JHOD) sa vypočíta podľa vzorca
     VZOREC NA VÝPOČET JEDNOTKOVEJ HODNOTY ODLOŽENÉHO STAROBNÉHO DÔCHODKU 
@@ -76,6 +77,7 @@ Amended by:
       r je rozdiel medzi dôchodkovým vekom žiadateľa a vekom, ktorý žiadateľ dosiahol v celých rokoch ku dňu rozhodujúcemu na výpočet; ak vek žiadateľa dosiahnutý v celých rokoch ku dňu rozhodujúcemu na výpočet JHOD bude vyšší ako dôchodkový vek žiadateľa, potom r = 0,
       ω je najvyšší vek uvedený v úmrtnostných tabuľkách,
       kpv je pravdepodobnosť, že osoba, ktorá sa dožila veku v, sa dožije veku v + k, pričom táto pravdepodobnosť sa určí podľa úmrtnostných tabuliek,
+    je diskontný faktor zodpovedajúci maximálnej technickej úrokovej miere,1)
       koeficient 0,17 je súčin pravdepodobnosti poskytnutia pozostalostného dôchodku a jeho výšky v porovnaní so starobným dôchodkom.
       Na určenie pravdepodobnosti kpv sa použijú úmrtnostné tabuľky vykázané Štatistickým úradom Slovenskej republiky za kalendárny rok, ktorý dva roky predchádza rozhodujúcemu dňu.
 POZNÁMKY POD ČIAROU
