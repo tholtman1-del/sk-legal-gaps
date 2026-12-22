@@ -1,0 +1,44 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A128"
+ },
+ "regulation_summary": "Decree of the Geodesy, Cartography and Cadastre Office implementing Act 215/1995 on geodesy and cartography (consolidated text of 1 August 2025): binding geodetic reference systems, geodetic control points and survey marks, the information system (including data on buildings and premises), state map works, standardisation of geographical names, selected surveying activities, certificates of special professional competence, authorisation and official verification, and the surveyor's card.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 1 zákona č. 215/1995 Z. z. (písm. a), b), f), h), i) cited by the amending decrees)",
+   "is_valid_delegation": true,
+   "addressee": "the Office of Geodesy, Cartography and Cadastre (úrad)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of geodetic systems, geodetic control, surveying and cartographic activities, standardisation of names, the information system and provision of information from it, certificates and verification, metadata, the surveyor's card, and (letter j) recording of data on family houses, apartment buildings and flats",
+   "notes": "Valid delegation in all supplied versions. The current letter j) is not named in any of the supplied opening formulas of the amending decrees, although § 1 písm. k) reproduces its wording."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 9a ods. 1",
+   "regulation_quote": "O stavbe, byte a nebytovom priestore sa na základe dokladu o kolaudácii a jeho príloh zapisujú údaje o",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 28 ods. 1 písm. j) zákona č. 215/1995 Z. z. (also písm. f))",
+   "delegation_quote": "evidovanie údajov o rodinnom dome, bytovom dome a byte v bytovom dome, ktoré sa zapisujú do informačného systému geodézie, kartografie a katastra",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The specific delegation on recording building data is limited to family houses, apartment buildings and flats in apartment buildings. § 9a requires data to be entered for any construction ('stavba'), flat and non-residential premises, including lifts in 'ostatnej budove'; only engineering structures and security and defence objects are excluded (ods. 8). The general power over 'spravovanie informačného systému' (písm. f)) could be read to cover this, but that would leave the limiting wording of písm. j) with little meaning. The finding falls away if Act 215/1995 or the cadastre act itself prescribes these data for all buildings and non-residential premises.",
+   "practical_consequence": "Affects the district offices that enter the data and, indirectly, owners of non-residential buildings and premises whose data are recorded. A court would face the question only in a dispute over an entry (referral under Art. 144(2)); the likely result would be that the extra entries lack a basis in the decree. No sanctions or rights in the property depend on § 9a itself.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 24b ods. 1 písm. a)",
+   "regulation_quote": "na umiestnenie meračskej značky na poľnohospodárskom pozemku sa nevzťahuje ochrana poľnohospodárskej pôdy",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 28 ods. 1 písm. b) zákona č. 215/1995 Z. z.",
+   "delegation_quote": "správu geodetických základov, zriaďovanie a aktualizáciu bodov geodetických základov, bodov podrobného polohového bodového poľa, geodetických bodov štátnych hraníc a hraničných znakov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree declares that the protection of agricultural land does not apply to placing a survey mark. That is an exemption from a regime laid down by another statute (protection of agricultural land), which a central authority's decree cannot grant under a power to regulate in more detail how control points are established. No footnote points to a statutory exemption. If Act 220/2004 or Act 215/1995 contains the same exemption, the clause only restates it and there is no gap; neither text on this point was supplied.",
+   "practical_consequence": "Affects owners and users of agricultural land and the agricultural-land protection authorities. If there is no statutory exemption, a mark placed without the steps required by the land protection act could be challenged by an owner or user, and a court would disapply the clause or refer it (Art. 144(2)). The land take per mark is very small.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 13 and § 28 of Act 215/1995 were supplied; Act 220/2004 on agricultural land protection, the cadastre act 162/1995, Acts 487/2021, 205/2023 and administrative fee legislation were not. It could not be checked whether the statute itself provides for: the notification duty of property owners in § 5 ods. 1; the competence of the administrator to decide on establishing, removing and relocating control points (§ 4 ods. 2 písm. d)); the Central Register of Surveyors in § 46a ods. 4 and 5; or the time limits for official verification in § 46. The six-month wait before repeating the qualification exam (§ 39) was treated as part of the certificate procedure. § 46 ods. 1 still refers to the 'katastrálny úrad', which appears obsolete. It could not be determined which amending decree inserted § 9a. Annexes 1 and 3 are not reproduced."
+}

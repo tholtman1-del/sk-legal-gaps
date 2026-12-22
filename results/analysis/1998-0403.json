@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A128"
+ },
+ "regulation_summary": "Government regulation renaming the municipality of Starý Smokovec to Vysoké Tatry and amending the district list in Regulation 258/1996 accordingly.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 2 zákona č. 221/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (vláda nariadením vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Determining and changing the name of a municipality",
+   "notes": "Valid and express delegation in the version supplied. No longer exists in the current Act; the change was one-off."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Čl. II",
+   "regulation_quote": "V Prešovskom kraji v okrese Poprad sa vypúšťajú slová „18. Starý Smokovec“",
+   "gap_type": "MISCITED_BASIS",
+   "closest_delegation": "§ 4 ods. 2 zákona č. 221/1996 Z. z.",
+   "delegation_quote": "Názov obce určuje alebo mení vláda nariadením vlády.",
+   "uncited_basis_that_would_cover_it": "§ 10 zákona č. 221/1996 Z. z.",
+   "explanation": "Čl. II amends the annex of Regulation 258/1996 (the list of municipalities by district), which is issued under § 10. The opening formula cites only § 4 ods. 2, which concerns names of municipalities. The same Government holds the § 10 power, and the change only follows the renaming, so this is a formal defect.",
+   "practical_consequence": "No practical effect: the list reflects a renaming made under a valid power. A challenge in the Constitutional Court or a referral would be very unlikely to succeed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The municipality's consent to the renaming required by § 4 ods. 2 could not be checked from the material. The later repeal of § 3 ods. 1 and § 4 ods. 2 is not reported because the regulation made a one-off change on its effective date."
+}

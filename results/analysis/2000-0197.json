@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A128"
+ },
+ "regulation_summary": "Government regulation dividing two municipalities (Lefantovce, Družstevná pri Hornáde), renaming Matejovce and Kalnica, and amending the district list in Regulation 258/1996, with effect on the day of the general municipal elections.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 zákona č. 221/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (vláda nariadením vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Creating, dissolving, dividing and merging municipalities",
+   "notes": "Valid delegation; § 3 ods. 3 allows division only with effect on the day of general elections, which Čl. III respects. No longer exists in the current Act; one-off change."
+  },
+  {
+   "citation": "§ 4 ods. 2 zákona č. 221/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (vláda nariadením vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Determining and changing the name of a municipality",
+   "notes": "Valid and express delegation in the version supplied. No longer exists in the current Act; the change was one-off."
+  },
+  {
+   "citation": "§ 10 zákona č. 221/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (vláda nariadením vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The list of municipalities and military districts forming the districts",
+   "notes": "Covers the consequential amendment of the annex to Regulation 258/1996."
+  }
+ ],
+ "findings": [],
+ "limitations": "The consent of the municipalities and the opinion of the regional office required by § 3 ods. 2, and the consent to the renamings required by § 4 ods. 2, could not be checked. The metadata gives 25 November 2000 as the effective date, while Čl. III ties effect to the day of the general municipal elections; the election date and its announcement were not supplied, so this was not examined further. The later repeal of § 3 ods. 1 and § 4 ods. 2 is not reported because the regulation made a one-off change on its effective date."
+}

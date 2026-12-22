@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A128"
+ },
+ "regulation_summary": "Government regulation listing the areas in which classified information may arise under Act 215/2004, and requiring heads of legal persons to specify their classified items in a written, reasoned and public list.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 písm. a) zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (svojím nariadením)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The areas in which classified information may arise",
+   "notes": "Valid delegation for § 1. § 2 of the regulation is not about the areas as such; it rests on the Government's general implementing power under Art. 120(1) of the Constitution in connection with § 8 ods. 2 písm. a) of the Act (footnote 8)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Of Act 215/2004 only § 2 and the other enabling clauses were supplied; § 8 was not. It could therefore not be checked whether the Act itself requires the written list, its reasoned content and its public nature (§ 2 ods. 2 and 3). Because a government regulation needs no specific delegation to implement a statute, and § 2 gives detail to the head's statutory task referred to in footnote 8, no finding is made; a reviewer with § 8 should confirm that the content and publicity rules stay within it."
+}

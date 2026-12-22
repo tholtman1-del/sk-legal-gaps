@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A128"
+ },
+ "regulation_summary": "Government regulation, as amended by 48/2022, on how contracts are published in the Central Register of Contracts kept by the Government Office (file format, accompanying data, general terms, registration, correction of obvious errors) and on the particulars of the information on conclusion of a contract under § 5a(3) of the Freedom of Information Act.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5a ods. 15 zákona č. 211/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "„Podrobnosti o zverejňovaní zmlúv v registri a náležitosti informácie podľa § 5a ods. 3“",
+   "notes": "Inserted by Act 382/2011; still in force with the same wording. Also the power relied on by the amending regulation 48/2022."
+  }
+ ],
+ "findings": [],
+ "limitations": "Acts on personal data protection, public procurement and the public-administration information systems were not supplied. Points considered and not reported: § 2 ods. 1 requires the published file to omit signatures, the date of signature and stamps and to state the signatories' names (treated as a detail of the form of publication; the date of conclusion is published under § 2 ods. 2 písm. f)); § 2 ods. 2 písm. d) requires a link to the procurement profile, and § 4 and § 5 govern correction and registration (treated as details of publication in the register)."
+}
