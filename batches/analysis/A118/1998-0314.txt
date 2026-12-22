@@ -9,6 +9,15 @@ title: o podrobnostiach na zabezpečovanie hospodárenia s materiálom civilnej 
 opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 písm. f) zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. o civilnej ochrane obyvateľstva v znení zákona č. 117/1998 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20071001, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 203/2002 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 písm. f) zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. o civilnej ochrane obyvateľstva v znení zákona č. 117/1998 Z. z. ustanovuje:
+- 414/2004 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 písm. f) zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. o civilnej ochrane obyvateľstva v znení zákona č. 117/1998 Z. z. ustanovuje:
+- 441/2007 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 písm. f) zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. o civilnej ochrane obyvateľstva v znení zákona č. 117/1998 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 36 ods. 3 písm. f) of act 42/1994 (printed as „§ 36 ods. 3 písm. f) zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z.“)
 [version 19980501] lead-in of enclosing unit: Ministerstvo vnútra ustanoví všeobecne záväzným právnym predpisom podrobnosti na zabezpečenie
@@ -28,12 +37,29 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
       f) hospodárenia s materiálom civilnej ochrany,
       g) technických a prevádzkových podmienok informačného systému,
       h) prípravy na civilnú ochranu.
+[version 20250701] lead-in of enclosing unit: Ministerstvo vnútra ustanoví všeobecne záväzným právnym predpisom podrobnosti na zabezpečenie
+[version 20250701] cited unit:
+  f) hospodárenia s materiálom civilnej ochrany,
+[version 20250701] enclosing section:
+  § 36
+  Prechodné a záverečné ustanovenia
+    (1) Ak sa v zákonoch20) alebo iných všeobecne záväzných právnych predpisoch používajú slová civilná obrana, rozumie sa tým civilná ochrana podľa tohto zákona.
+    (2) Prevádzkovateľ vodohospodárskeho diela, ktoré je už v prevádzke, je povinný splniť úlohy uvedené v § 16 ods. 6 do šiestich rokov od nadobudnutia účinnosti tohto zákona.
+    (3) Ministerstvo vnútra ustanoví všeobecne záväzným právnym predpisom podrobnosti na zabezpečenie
+      a) ochrany obyvateľstva pred účinkami nebezpečných látok,
+      b) stavebnotechnických požiadaviek na stavby a technických podmienok zariadení vzhľadom na požiadavky civilnej ochrany,
+      c) evakuácie,
+      d) záchranných prác,
+      e) organizovania jednotiek civilnej ochrany,
+      f) hospodárenia s materiálom civilnej ochrany,
+      g) technických a prevádzkových podmienok informačného systému,
+      h) prípravy na civilnú ochranu.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 42/1994 o civilnej ochrane obyvateľstva (version(s): 19980501)
+## Act 42/1994 o civilnej ochrane obyvateľstva (version(s): 19980501, 20250701)
 - [paragraf-5.odsek-4] Financovanie civilnej ochrany
   (4) Podrobnosti o výdavkoch na civilnú ochranu z prostriedkov štátneho rozpočtu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.4a)
 - [paragraf-6.odsek-4] 
@@ -52,31 +78,40 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
     f) hospodárenia s materiálom civilnej ochrany,
     g) technických a prevádzkových podmienok informačného systému,
     h) prípravy na civilnú ochranu.
+- [paragraf-5.odsek-3] Financovanie civilnej ochrany
+  (3) Podrobnosti o výdavkoch na civilnú ochranu z prostriedkov štátneho rozpočtu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.4a)
+- [paragraf-18a.odsek-9] Odborná spôsobilosť
+  (9) Podrobnosti o odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.
+- [paragraf-28.odsek-1] Jednorazové mimoriadne odškodnenie
+  (1) Vláda ustanoví nariadením, v ktorých prípadoch a v akom rozsahu
+    a) patrí poškodenému a pozostalým po poškodenom okrem nárokov podľa osobitných predpisov aj jednorazové mimoriadne odškodnenie,
+    b) sa zvyšuje jednorazové odškodnenie patriace podľa osobitných predpisov pozostalým po poškodenom a kedy možno takéto odškodnenie priznať osobám, ktoré boli na poškodeného odkázané výživou, a rodičom poškodeného.
+- [paragraf-36.odsek-3] Prechodné a záverečné ustanovenia
+  (3) Ministerstvo vnútra ustanoví všeobecne záväzným právnym predpisom podrobnosti na zabezpečenie
+    a) ochrany obyvateľstva pred účinkami nebezpečných látok,
+    b) stavebnotechnických požiadaviek na stavby a technických podmienok zariadení vzhľadom na požiadavky civilnej ochrany,
+    c) evakuácie,
+    d) záchranných prác,
+    e) organizovania jednotiek civilnej ochrany,
+    f) hospodárenia s materiálom civilnej ochrany,
+    g) technických a prevádzkových podmienok informačného systému,
+    h) prípravy na civilnú ochranu.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
-§ 1
-  Úvodné ustanovenia
-  Materiál civilnej ochrany1) (ďalej len „materiál“) sa člení na
-    a) špeciálny materiál, ktorý je vyrobený výlučne pre potreby civilnej ochrany,
-    b) ostatný materiál, ktorý je využiteľný aj pre potreby civilnej ochrany.
-    § 2
-    Obstarávanie a správa
-      (1) Špeciálny materiál a časť ostatného materiálu obstaráva centrálne Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) spravidla nákupom alebo prevodom správy. Centrálne obstarávaný materiál je uvedený v prílohe č. 1.
-      (2) Časť ostatného materiálu, ktorý neobstaráva ministerstvo, môže obstarať okresný úrad
-        a) prevodom správy2) od správcov, ktorým neslúži a ani v budúcnosti nebude slúžiť na plnenie úloh civilnej ochrany,3)
-        b) nákupom po predchádzajúcom súhlase krajského úradu.
-      (3) Okresný úrad prednostne prenecháva materiál do výpožičky4) obci alebo inej právnickej osobe, alebo fyzickej osobe, ktoré zriaďujú jednotky civilnej ochrany pre potrebu územia.
-      (4) Materiál, ktorý neslúži a ani v budúcnosti nebude slúžiť na plnenie úloh civilnej ochrany v rámci okresu, ponúkne okresný úrad prednostne krajskému úradu. Krajský úrad rozhodne o prevode jeho správy na iný okres v rámci kraja, ktorému by mohol účelne slúžiť na plnenie úloh civilnej ochrany.
-      (5) Materiál, ktorý neslúži a ani v budúcnosti nebude slúžiť na plnenie úloh civilnej ochrany v rámci kraja, ponúkne krajský úrad prednostne ministerstvu. Ministerstvo rozhodne o jeho ďalšom využití.
-      (6) S neupotrebiteľným materiálom sa nakladá spôsobom ustanoveným osobitným predpisom,5) pričom s centrálne obstarávaným materiálom sa nakladá aj podľa pokynov ministerstva.
+§ 2
+      Materiál civilnej ochrany1) (ďalej len „materiál") uvedený v prílohe č. 1 obstaráva2) a spravuje Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo").
+    § 2a
+      (1) Obvodný úrad na základe výsledkov analýzy územia z hľadiska možných mimoriadnych udalostí môže v súlade s písomnou zmluvou a len na účely civilnej ochrany prenechať materiál okrem prístrojov na monitorovanie radiačnej situácie a zariadení a prostriedkov na zabezpečenie hlásnej a informačnej služby do výpožičky4) právnickej osobe vrátane obce alebo fyzickej osobe. Prednostne ho prenecháva právnickej osobe alebo fyzickej osobe, ktoré zriaďujú jednotky pre potrebu územia.
+      (2) Prístroje na monitorovanie radiačnej situácie a zariadenia a prostriedky na zabezpečenie hlásnej a informačnej služby prenecháva ministerstvo v súlade s písomnou zmluvou do výpožičky4) obvodnému úradu.
+      (3) S neupotrebiteľným materiálom sa nakladá spôsobom ustanoveným osobitným predpisom.5a)
     § 3
     Evidencia materiálu
       (1) Materiál sa eviduje podľa všeobecných predpisov o účtovníctve.6)
       (2) Správca materiálu vedie evidenciu toho materiálu, ktorý má v správe alebo v spoločnej správe s iným správcom.
       (3) Evidencia materiálu sa vedie na osobitnom podsúvahovom účte. Analytická evidencia sa vedie v jednotkách množstva a člení sa podľa druhu materiálu a miesta jeho uloženia.
-      (4) Skutočný stav materiálu sa zisťuje každoročne inventarizáciou podľa osobitného predpisu,7) ktorá sa vykonáva podľa stavu k 31. decembru.
+      (4) Skutočný stav materiálu sa zisťuje každoročne inventarizáciou podľa osobitného predpisu7) a podľa pokynov ministerstva. Inventarizácia sa vykonáva so stavom k 31. decembru.
     § 4
       (1) Materiál sa skladuje v sklade civilnej ochrany (ďalej len „sklad“), ktorý je určený na jeho skladovanie a ktorý na tento účel
         a) je vybavený na zabezpečenie jeho skladovania, ochrany, prehliadok, ošetrovania a výdaja,
@@ -108,19 +143,17 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
     § 5
       (1) Materiál sa používa pri mimoriadnej udalosti a počas mimoriadnej situácie na účely ochrany života, zdravia a majetku osôb.
       (2) Prostriedky individuálnej ochrany sa vydávajú bezodplatne všetkým obyvateľom Slovenskej republiky spravidla za brannej pohotovosti štátu.
-      (3) Pri príprave na civilnú ochranu sa používa materiál najstarších ročníkov výroby a v množstve, ktoré neprekročí 10 % z celkových zásob. Použitie materiálu pri príprave na civilnú ochranu povoľuje okresný úrad.
+      (3) Pri príprave na civilnú ochranu sa používa materiál najstarších ročníkov výroby a v množstve, ktoré neprekročí 10 % z celkových zásob. Použitie materiálu pri príprave na civilnú ochranu povoľuje obvodný úrad.
       (4) Filtre ochranných masiek používané pri príprave na civilnú ochranu sa označujú farebným, spravidla červeným pruhom, evidujú sa a skladujú oddelene od ostatného materiálu.
       (5) Materiál určený na monitorovanie radiačnej situácie a pre informačný systém civilnej ochrany9) sa po obstaraní spravidla neukladá do skladu, ale inštaluje sa na vopred určené miesta na účely zabezpečenia monitorovania, hlásnej a informačnej služby.
       (6) Spôsob ošetrovania materiálu je uvedený v prílohe č. 3.
       (7) Materiál, ktorý sa označuje medzinárodným rozoznávacím znakom civilnej ochrany, je uvedený v prílohe č. 1.
     § 6
     Skúšky a opravy materiálu
-      (1) Centrálne obstarávaný materiál skúša a opravuje opravárenské zariadenie ministerstva.
-      (2) Skúšky materiálu a vyhodnocovanie zistených hodnôt sa vykonávajú podľa technických podmienok určených výrobcom pre každý druh centrálne obstarávaného materiálu.
-      (3) Organizáciu sústreďovania centrálne obstarávaného materiálu na vykonanie skúšok a opráv, ako aj odsunu opraveného materiálu zabezpečujú v okruhu svojej pôsobnosti krajské úrady a okresné úrady podľa pokynov ministerstva.
-      (4) Požiadavky na vykonanie mimoriadnych skúšok a opráv centrálne obstarávaného materiálu predkladajú obce, právnické osoby a fyzické osoby prostredníctvom príslušného okresného úradu.
-      (5) Požiadavky podľa odseku 4 predkladajú okresné úrady krajskému úradu, ktorý ich realizáciu uplatňuje v opravárenskom zariadení ministerstva.
-      (6) Skúšky a opravy materiálu, ktorý neobstaráva ministerstvo, zabezpečuje okresný úrad podľa údajov výrobcu alebo podľa pokynov krajského úradu.
+      (1) Skúšky a opravy materiálu zabezpečuje ministerstvo.
+      (2) Skúšky materiálu a vyhodnocovanie zistených hodnôt sa vykonávajú podľa technických podmienok určených výrobcom pre každý druh materiálu.
+      (3) Organizáciu sústreďovania materiálu na vykonanie skúšok a opráv, ako aj odsunu opraveného materiálu zabezpečujú v okruhu svojej pôsobnosti obvodné úrady podľa pokynov ministerstva.
+      (4) Požiadavky na vykonanie mimoriadnych skúšok a opráv materiálu predkladajú obce, právnické osoby a fyzické osoby prostredníctvom príslušného obvodného úradu, ktorý ich uplatňuje na ministerstve.
     § 7
     Kontrola skladovania materiálu
       (1) Podmienky skladovania a stav skladovaného materiálu sa zisťujú kontrolou.10)
@@ -133,27 +166,36 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
       (3) Kontrola skladov neuvedených v odseku 2 sa vykonáva najmenej raz za päť rokov.
     § 8
     Škody na materiáli
-      (1) So zamestnancom, ktorý sa stará o materiál, sa uzatvára dohoda o hmotnej zodpovednosti podľa osobitného predpisu.11)
-      (2) Na účely určenia výšky škody12) sa za dobu životnosti materiálu považuje tridsať rokov, ak výrobca jednotlivého druhu materiálu neurčil inak.
-      (3) Príjmy z náhrady škôd na materiáli sú príjmami štátneho rozpočtu a sústreďujú sa oddelene na osobitnom účte ministerstva.
+      (1) So zamestnancom, ktorý sa stará o materiál, sa uzatvára dohoda o hmotnej zodpovednosti.
+      (2) Príjmy z náhrady škôd na materiáli sú príjmami štátneho rozpočtu a sústreďujú sa oddelene na osobitnom účte ministerstva.
   § 9
   Účinnosť
     Táto vyhláška nadobúda účinnosť 1. novembra 1998.13)
   Príloha č. 1 k vyhláške č. 314/1998 Z. z.
-      1. Špeciálny materiál
-        a) prostriedky individuálnej ochrany a súvisiaci materiál
-        b) zdravotnícke prostriedky
-        c) prostriedky osobnej dozimetrie
-        d) ochranné odevy
-        e) dozimetrické prístroje
-        f) prístroje na monitorovanie radiačnej situácie
-        g) prístroje chemickej kontroly
-        h) prostriedky špeciálnej očisty
-          i) zariadenia a prostriedky informačného systému civilnej ochrany
-        j) prostriedky na zabezpečenie funkčnosti ochranných stavieb civilnej ochrany
-        k) prostriedky preukazovania príslušnosti k civilnej ochrane
-        l) programové prostriedky
-      2. Ostatný materiál
+      1. PROSTRIEDKY INDIVIDUÁLNEJ OCHRANY OBYVATEĽSTVA A SÚVISIACI MATERIÁL
+      2. MATERIÁL NA PLNENIE ÚLOH JEDNOTKAMI CIVILNEJ OCHRANY
+        a) prostriedky individuálnej ochrany príslušníkov jednotiek civilnej ochrany
+        b) dozimetrické prístroje
+        c) prístroje na monitorovanie radiačnej situácie
+        d) prístroje chemickej kontroly
+        e) prostriedky na dekontamináciu
+        f) prostriedky na poskytnutie prvej pomoci
+        g) telekomunikačné prostriedky
+        h) prostriedky na zabezpečenie funkčnosti ochranných stavieb
+          i) prostriedky preukazovania príslušnosti k civilnej ochrane
+        j) prostriedky na zisťovanie prízemnej meteorologickej situácie
+        k) prostriedky na zabezpečenie núdzového stravovania
+      3. ZARIADENIA A PROSTRIEDKY NA ZABEZPEČENIE HLÁSNEJ A INFORMAČNEJ SLUŽBY
+        a) technické zariadenia
+        b) programové prostriedky
+          na zisťovanie a zber radiačných dát grafického, informačného a geodátového systému
+          na zabezpečenie varovania a vyrozumenia
+          na zisťovanie meteorologickej situácie
+      4. PROSTRIEDKY NA ZABEZPEČENIE EVIDENCIE, SERVISNEJ A OPRAVÁRENSKEJ ČINNOSTI
+        softvér na evidenciu materiálu
+        skúšobné zariadenia na vykonávanie skúšok materiálu
+        opravárenské zariadenia na vykonávanie opráv materiálu
+        náhradné diely k materiálu
   Príloha č. 2 k vyhláške č. 314/1998 Z. z.
       1. Prostriedky individuálnej ochrany sa skladujú v pôvodných obaloch, pričom detské ochranné vaky a detské ochranné kazajky sa skladujú maximálne v piatich vrstvách na sebe.
       2. Ak skladovanie prostriedkov individuálnej ochrany nie je možné v pôvodných obaloch, skladujú sa
@@ -171,17 +213,16 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
       4. Ošetrovanie ostatných druhov materiálu sa vykonáva v súlade s návodom na použitie prístrojov a techniky.
 POZNÁMKY POD ČIAROU
   1) § 3 ods. 19 zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. o civilnej ochrane obyvateľstva v znení zákona č. 117/1998 Z. z. (úplné znenie č. 261/1998 Z. z.).
-  2) § 9 ods. 1 zákona Národnej rady Slovenskej republiky č. 278/1993 Z. z. o správe majetku štátu v znení zákona Národnej rady Slovenskej republiky č. 374/1996 Z. z.
-  3) § 6 zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. v znení zákona č. 117/1998 Z. z.
-  4) § 13 ods. 1 zákona Národnej rady Slovenskej republiky č. 278/1993 Z. z. v znení zákona Národnej rady Slovenskej republiky č. 374/1996 Z. z.
+  2) Zákon č. 523/2003 Z. z. o verejnom obstarávaní a o zmene zákona č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov.
+  4) § 659 až 662 Občianskeho zákonníka.
   5) § 14 zákona Národnej rady Slovenskej republiky č. 278/1993 Z. z. v znení zákona Národnej rady Slovenskej republiky č. 374/1996 Z. z.
-  6) Zákon č. 563/1991 Zb. o účtovníctve v znení zákona Národnej rady Slovenskej republiky č. 272/1996 Z. z.
-  7) § 29 a 30 zákona č. 563/1991 Zb.
-  8) § 34 ods. 2 a 4 zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z.
-  9) Napríklad § 3 ods. 13 zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. v znení zákona č. 117/1998 Z. z., vyhláška Ministerstva vnútra Slovenskej republiky č. 86/1996 Z. z. o zabezpečovaní technických a prevádzkových podmienok informačného systému civilnej ochrany.
+  5a) § 14 zákona Národnej rady Slovenskej republiky č. 278/1993 Z. z. v znení neskorších predpisov.
+  6) Zákon č. 431/2002 Z. z. o účtovníctve v znení zákona č. 562/2003 Z. z.
+  7) § 29 a 30 zákona č. 431/2002 Z. z.
+  8) § 34 ods. 3 zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. v znení neskorších predpisov.
+  9) Napríklad § 3 ods. 14 zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. v znení zákona č. 117/1998 Z. z., vyhláška Ministerstva vnútra Slovenskej republiky č. 348/1998 Z. z. o zabezpečovaní technických a prevádzkových podmienok informačného systému civilnej ochrany v znení neskorších predpisov.
   10) Napríklad § 6 ods. 2 zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. v znení zákona č. 117/1998 Z. z., zákon Národnej rady Slovenskej republiky č. 10/1996 Z. z. o kontrole v štátnej správe.
   11) § 179 až 186 Zákonníka práce.
   12) § 180 Zákonníka práce.
   13) Týmto dňom stráca platnosť predpis Hospodárenie s materiálom u nevojenskej časti civilnej obrany ČSFR (CO-21-1/s a CO-21-1/č), vydaný Ministerstvom národnej obrany Československej socialistickej republiky v roku 1982, a Smernice pre zabezpečenie obyvateľstva prostriedkami individuálnej protichemickej ochrany (CO-2-4/s a CO-2-4/č), vydané Ministerstvom národnej obrany Československej socialistickej republiky v roku 1981.
-  1) Materiál sa označuje medzinárodným rozoznávacím znakom civilnej ochrany.
 </regulation_text>

@@ -9,6 +9,14 @@ title: o podrobnostiach farmako-ekonomického rozboru lieku
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo“) podľa § 10 ods. 5 zákona č. 363/2011 Z. z. o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20261201, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 177/2021 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 10 ods. 5 zákona č. 363/2011 Z. z. o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov ustanovuje:
+- 294/2026 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 10 ods. 6 zákona č. 363/2011 Z. z. o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov v znení zákona č. 258/2026 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 10 ods. 5 of act 363/2011 (printed as „§ 10 ods. 5 zákona č. 363/2011 Z. z.“)
 [version 20111201] cited unit:
@@ -48,12 +56,65 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
         3. významné súhrnné články z odbornej literatúry,
         4. farmako-ekonomický rozbor lieku.
     (5) Podrobnosti o farmako-ekonomickom rozbore lieku ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20261101] cited unit:
+  (5) Žiadateľ k žiadosti nemusí priložiť podklady podľa odseku 4, ktoré už boli predložené v rámci spoločného klinického hodnotenia zdravotníckych technológií, bola vydaná správa o spoločnom klinickom hodnotení a od vydania správy o spoločnom klinickom hodnotení nedošlo k ich aktualizácii.
+[version 20261101] enclosing section:
+  § 10
+  Žiadosť o zaradenie lieku do zoznamu kategorizovaných liekov a úradné určenie ceny lieku
+    (1) Žiadosť o zaradenie lieku do zoznamu kategorizovaných liekov a úradné určenie ceny lieku podáva ministerstvu držiteľ registrácie.
+    (2) Žiadosť obsahuje
+      a) meno, priezvisko a adresu trvalého pobytu alebo obchodné meno a sídlo držiteľa registrácie; ak je určený splnomocnený zástupca, aj meno, priezvisko a adresu trvalého pobytu alebo obchodné meno a sídlo splnomocneného zástupcu,
+      b) názov lieku, liekovú formu, cestu podania, veľkosť balenia, kód lieku pridelený Štátnym ústavom pre kontrolu liečiv, identifikáciu lieku uvedením položky alebo podpoložky kombinovanej nomenklatúry colného sadzobníka8) a anatomicko-terapeuticko-chemickú skupinu liečiva obsiahnutého v lieku,
+      c) kvalitatívne a kvantitatívne zloženie lieku s uvedením všetkých v ňom obsiahnutých liečiv,
+      d) úradne určenú cenu lieku v iných členských štátoch; uvádza sa v príslušnej národnej mene,
+      e) informáciu o tom, že liek svojou charakteristikou
+        1. nepatrí do žiadnej referenčnej skupiny zaradenej v zozname kategorizovaných liekov alebo
+        2. patrí do niektorej referenčnej skupiny zaradenej v zozname kategorizovaných liekov; uvedie sa aj táto referenčná skupina,
+      f) návrh úradne určenej ceny lieku a prepočet tejto ceny na maximálnu cenu lieku vo verejnej lekárni,
+      g) registračné číslo lieku,
+      h) informáciu o tom, či ide o originálny liek, generický liek, alebo biologicky podobný liek
+      i) počet štandardných dávok liečiva v jednom balení lieku, ak ide o liek podľa písmena e) druhého bodu.
+    (3) Ak ide o liek podľa odseku 2 písm. e) prvého bodu, žiadosť obsahuje aj
+      a) návrh štandardnej dávky liečiva a počet navrhovaných štandardných dávok liečiva v jednom balení lieku,
+      b) zdôvodnenie návrhu štandardnej dávky liečiva,
+      c) návrh maximálnej výšky úhrady zdravotnej poisťovne za liek a odôvodnenie tohto návrhu alebo návrh maximálnej výšky úhrady zdravotnej poisťovne za liek pre jednotlivé indikácie osobitne vymedzené v indikačnom obmedzení a odôvodnenie tohto návrhu,
+      d) návrh preskripčného obmedzenia na špecializačný odbor lekára alebo zubného lekára,
+      e) návrh indikačného obmedzenia,
+      f) návrh obmedzenia úhrady zdravotnej poisťovne na jej predchádzajúci súhlas,
+      g) zoznam členských štátov, v ktorých má liek úradne určenú cenu, s uvedením overiteľných zdrojov údajov o cene lieku podľa § 94 ods. 8, ak ide o liek podľa § 16 ods. 6,
+      h) návrh sumy úhrad zdravotných poisťovní za liek na 12, 24 a 36 po sebe nasledujúcich mesiacov od nadobudnutia vykonateľnosti rozhodnutia o zaradení lieku do zoznamu kategorizovaných liekov na každé obdobie 12 po sebe nasledujúcich mesiacov samostatne, ak predmetom žiadosti je liek podľa odseku 2 písm. e) prvého bodu.
+    (4) Žiadateľ k žiadosti priloží
+      a) súhrn charakteristických vlastností lieku,
+      b) právoplatné rozhodnutie o registrácii lieku alebo jeho osvedčenú kópiu; ak ide o právoplatné rozhodnutie o registrácii lieku vydané Európskou komisiou, kópia právoplatného rozhodnutia o registrácii lieku nemusí byť osvedčená,
+      c) doklad o pridelení kódu lieku Štátnym ústavom pre kontrolu liečiv,
+      d) ak ide o liek podľa odseku 2 písm. e) prvého bodu a neuplatní sa odsek 7, aj
+        1. údaje o účinnosti lieku podložené výsledkami klinických skúšok,
+        2. prehľad významných porovnávacích klinických skúšok,
+        3. významné súhrnné články z odbornej literatúry,
+        4. farmako-ekonomický rozbor lieku ak odsek 7 neustanovuje inak,
+        5. výpočet prahovej hodnoty posudzovaného lieku s uvedením overiteľných zdrojov údajov pre všetky hodnotiace kritériá na výpočet prahovej hodnoty tohto lieku podľa všeobecne záväzného právneho predpisu vydaného podľa § 7 ods. 6.
+    (5) Žiadateľ k žiadosti nemusí priložiť podklady podľa odseku 4, ktoré už boli predložené v rámci spoločného klinického hodnotenia zdravotníckych technológií, bola vydaná správa o spoločnom klinickom hodnotení a od vydania správy o spoločnom klinickom hodnotení nedošlo k ich aktualizácii.
+    (6) Podrobnosti farmako-ekonomického rozboru lieku, príslušnú metodiku na jeho vypracovanie a hodnotenie a podrobnosti o stanovení relevantného komparátora a zdroje údajov týkajúce sa relevantného komparátora ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+    (7) Žiadateľ nemusí priložiť k žiadosti farmako-ekonomický rozbor lieku, ak
+      a) predmetom žiadosti je liek podľa odseku 2 písm. e) prvého bodu a
+        1. návrh maximálnej výšky úhrady zdravotnej poisťovne za štandardnú dávku liečiva neprevyšuje maximálnu výšku úhrady zdravotnej poisťovne za štandardnú dávku liečiva určenú pre referenčnú skupinu zaradenú v zozname kategorizovaných liekov, do ktorej patrí liek s rovnakou účinnou látkou a liekovou formou ako posudzovaný liek alebo ak výška nákladov na jeden deň liečby alebo jeden cyklus liečby posudzovaným liekom nepresahuje výšku nákladov na jeden deň liečby alebo jeden cyklus liečby liekom, ktorý má rovnakú účinnú látku a liekovú formu ako posudzovaný liek a patrí do referenčnej skupiny zaradenej v zozname kategorizovaných liekov, a
+        2. indikácia uvedená v súhrne charakteristických vlastností posudzovaného lieku alebo návrh indikačného obmedzenia je rovnaký ako indikácia uvedená v súhrne charakteristických vlastností alebo indikačné obmedzenie určené pre referenčnú skupinu zaradenú v zozname kategorizovaných liekov, do ktorej patrí liek s rovnakou účinnou látkou a liekovou formou ako posudzovaný liek,
+      b) predmetom žiadosti je liek obsahujúci kombináciu liečiv podľa odseku 2 písm. e) prvého bodu a
+        1. návrh maximálnej výšky úhrady zdravotnej poisťovne za štandardnú dávku liečiva neprevyšuje súčet maximálnych výšok úhrad zdravotnej poisťovne za štandardnú dávku liečiva určených pre referenčné skupiny zaradené v zozname kategorizovaných liekov, do ktorých patria lieky s rovnakými účinnými látkami a liekovými formami ako sú obsiahnuté v kombinácii liečiv posudzovaného lieku alebo ak výška nákladov na jeden deň liečby alebo jeden cyklus liečby posudzovaným liekom nepresahuje súčet nákladov na jeden deň liečby alebo jeden cyklus liečby liekmi s rovnakými účinnými látkami a liekovými formami ako sú obsiahnuté v kombinácii liečiv posudzovaného lieku a patria do referenčných skupín zaradených v zozname kategorizovaných liekov, a
+        2. indikácia uvedená v súhrne charakteristických vlastností posudzovaného lieku alebo návrh indikačného obmedzenia je rovnaký ako indikácia uvedená v súhrne charakteristických vlastností alebo indikačné obmedzenie určené pre referenčné skupiny zaradené v zozname kategorizovaných liekov, do ktorých patria lieky s rovnakými účinnými látkami a liekovými formami ako sú obsiahnuté v kombinácii liečiv posudzovaného lieku.
+[current version of the act] provision still exists: True
+
+## § 10 ods. 6 of act 363/2011 (printed as „§ 10 ods. 6 zákona č. 363/2011 Z. z. [cited by the amending instrument 294/2026]“)
+[version 20261101] cited unit:
+  (6) Podrobnosti farmako-ekonomického rozboru lieku, príslušnú metodiku na jeho vypracovanie a hodnotenie a podrobnosti o stanovení relevantného komparátora a zdroje údajov týkajúce sa relevantného komparátora ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20261101] enclosing section:
+[the same section as shown above for act 363/2011]
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 363/2011 o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov (version(s): 20111201)
+## Act 363/2011 o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov (version(s): 20111201, 20261101)
 - [paragraf-6.odsek-10] 
   (10) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví spôsob určenia
     a) štandardnej dávky liečiva,
@@ -66,6 +127,23 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
   (5) Podrobnosti o medicínsko-ekonomickom rozbore zdravotníckej pomôcky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-60.odsek-5] Žiadosť o zaradenie dietetickej potraviny do zoznamu kategorizovaných dietetických potravín a úradné určenie ceny dietetickej potraviny
   (5) Podrobnosti o medicínsko-ekonomickom rozbore dietetickej potraviny ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-2.pismeno-ac] Vymedzenie základných pojmov
+  ac) relevantným komparátorom liek, iná medicínska intervencia alebo ich kombinácia, ktorá predstavuje štandardnú klinickú prax pre cieľovú populáciu v posudzovanej indikácii a môže byť úplne alebo čiastočne nahradená použitím posudzovaného lieku. Podrobnosti o určení relevantného komparátora ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-6.odsek-9] 
+  (9) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví spôsob
+    a) určenia štandardnej dávky liečiva,
+    b) určenia maximálnej výšky úhrady zdravotnej poisťovne za štandardnú dávku liečiva, ak nie je ustanovený podľa odseku 8, a spôsob zníženia a zvýšenia maximálnej výšky úhrady zdravotnej poisťovne podľa § 20 ods. 8 a 9 a § 21,
+    c) určenia úhradovej skupiny, zmeny úhradovej skupiny a zrušenia úhradovej skupiny.
+- [paragraf-7.odsek-3] Kritériá kategorizácie liekov
+  (3) Prahová hodnota posudzovaného lieku za jeden získaný rok života štandardizovanej kvality je príslušný násobok hrubého domáceho produktu Slovenskej republiky, ktorý nesmie byť vyšší ako 3; ak predmetom žiadosti je liek na ojedinelé ochorenie, liek na pediatrickú indikáciu alebo liek na inovatívnu liečbu, príslušný násobok hrubého domáceho produktu Slovenskej republiky nesmie byť vyšší ako 10. Podrobnosti výpočtu násobku podľa prvej vety ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo. Na účely výpočtu prahovej hodnoty podľa tohto odseku sa použije hodnota hrubého domáceho produktu Slovenskej republiky definovaná v tomto všeobecne záväznom právnom predpise (ďalej len „referenčná hodnota HDP“). Referenčná hodnota HDP sa nemení počas obdobia 3 rokov. Po uplynutí tohto obdobia ministerstvo referenčnú hodnotu HDP aktualizuje všeobecne záväzným právnym predpisom.
+- [paragraf-7.odsek-6] Kritériá kategorizácie liekov
+  (6) V zozname kategorizovaných liekov nemôžu byť zaradené lieky s obsahom liečiv určených na podpornú alebo doplnkovú liečbu. Zoznam liečiv určených na podpornú alebo doplnkovú liečbu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-10.odsek-6] Žiadosť o zaradenie lieku do zoznamu kategorizovaných liekov a úradné určenie ceny lieku
+  (6) Podrobnosti farmako-ekonomického rozboru lieku, príslušnú metodiku na jeho vypracovanie a hodnotenie a podrobnosti o stanovení relevantného komparátora a zdroje údajov týkajúce sa relevantného komparátora ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-90.odsek-4] 
+  (4) Spôsob a podrobnosti určenia, či verejné prostriedky určené podľa osobitného predpisu18c) postačujú podľa odseku 3 na úhradu liekov, zdravotníckych pomôcok, špeciálnych zdravotníckych materiálov a dietetických potravín uhrádzaných na základe verejného zdravotného poistenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-98h.odsek-3] 
+  (3) Ministerstvo zverejní prvý zoznam úhradových skupín podľa tohto zákona v znení účinnom od 1. augusta 2022 v deň nadobudnutia účinnosti tohto zákona v znení účinnom od 1. augusta 2022. Ministerstvo v zozname, ktorý zverejní ako prvý zoznam úhradových skupín, určí za úhradové skupiny úhradové skupiny ustanovené všeobecne záväzným právnym predpisom vydaným podľa § 6 ods. 9 v znení účinnom do 31. júla 2022.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -78,31 +156,64 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
     (1) Farmako-ekonomický rozbor lieku obsahuje
       a) tieto epidemiologické údaje:
         1. incidencia a prevalencia choroby v Slovenskej republike, na ktorej liečbu je liek určený,
-        2. opis cieľovej skupiny pacientov, prípadných podskupín pacientov a ich charakteristika,
-        3. predpokladaný počet liečených pacientov v roku, v ktorom sa farmako-ekonomický rozbor predkladá, a v nasledujúcich piatich rokoch,
-      b) klinický prínos liečby liekom preukázaný významným upravením merateľných parametrov, ktoré majú vzťah k patogenéze choroby,
-      c) porovnanie odhadovaných nákladov verejného zdravotného poistenia pri použití lieku s odhadovanými nákladmi na doterajšiu liečbu
-        1. liekmi, ktoré obsahujú rovnaké liečivo a majú rozdielnu liekovú formu, a to za jeden liečebný cyklus, ak ide o lieky určené na liečbu akútnych chorôb, alebo za jeden mesiac alebo rok liečby, ak ide o lieky určené na liečbu chronických chorôb,
-        2. liekmi, ktoré obsahujú iné liečivo, a to za jeden liečebný cyklus, ak ide o lieky určené na liečbu akútnych chorôb, alebo za jeden mesiac alebo rok liečby, ak ide o lieky určené na liečbu chronických chorôb, alebo
-        3. inými medicínskymi intervenciami, a to za jeden liečebný cyklus, ak ide o lieky určené na liečbu akútnych chorôb, alebo za jeden mesiac alebo rok liečby, ak ide o lieky určené na liečbu chronických chorôb,
+        2. opis cieľovej skupiny pacientov, ak je to relevantné, aj podskupín pacientov a ich charakteristika,
+        3. predpokladaný počet liečených pacientov v piatich po sebe nasledujúcich dvanásťmesačných obdobiach od predpokladaného dátumu zaradenia lieku do zoznamu kategorizovaných liekov,
+      b) klinický prínos liečby liekom preukázaný významným upravením merateľných parametrov na základe primárnych a sekundárnych ukazovateľov účinnosti a ukazovateľov bezpečnosti,
+      c) porovnanie odhadovaných nákladov verejného zdravotného poistenia pri použití posudzovaného lieku s odhadovanými nákladmi verejného zdravotného poistenia pri použití relevantného komparátora, a to za jeden liečebný cyklus, ak ide o lieky určené na liečbu akútnych chorôb, alebo za jeden mesiac alebo rok liečby, ak ide o lieky určené na liečbu chronických chorôb; ak je to relevantné, držiteľ registrácie lieku poskytne aj porovnanie za dlhšie časové obdobie,
       d) typ farmako-ekonomickej analýzy, odôvodnenie výberu analýzy a jej výsledky,
-      e) výsledky analýzy vplyvu na rozpočet verejného zdravotného poistenia v roku, v ktorom sa farmako-ekonomický rozbor predkladá, a v nasledujúcich piatich rokoch,
-      f) predpokladanú spotrebu lieku v roku, v ktorom sa farmako-ekonomický rozbor predkladá, a v nasledujúcich piatich rokoch vyjadrenú počtom a veľkosťou balení lieku,
-      g) diskontáciu; diskontná sadzba pre náklady verejného zdravotného poistenia aj prínosy spojené s použitím lieku je 5 % ročne,
+      e) výsledky analýzy vplyvu na rozpočet verejného zdravotného poistenia v piatich po sebe nasledujúcich dvanásťmesačných obdobiach od predpokladaného dátumu zaradenia lieku do zoznamu kategorizovaných liekov vyjadrené počtom a veľkosťou balení lieku,
+      f) predpokladanú spotrebu lieku v piatich po sebe nasledujúcich dvanásťmesačných obdobiach od predpokladaného dátumu zaradenia lieku do zoznamu kategorizovaných liekov, vyjadrenú počtom a veľkosťou balení lieku, a ak sa posudzuje viacero veľkostí balení, aj počtom balení v jednotlivých veľkostiach,
+      g) diskontáciu; diskontná sadzba pre náklady verejného zdravotného poistenia aj prínosy spojené s použitím lieku je 3,5 % ročne, pričom v analýze vplyvu na rozpočet verejného zdravotného poistenia sa diskontácia nevykonáva,
       h) analýzu citlivosti,
-      i) zdroje použitých údajov podľa písmen a) až h) vrátane metodiky, v prípade extrapolácie aj jej odôvodnenie,
-      j) výsledky klinických skúšok realizovaných na princípoch medicíny založenej na dôkazoch preukazujúce účinnosť a bezpečnosť lieku; vyžadujú sa najmä výsledky klinických skúšok, ktoré porovnávajú dosiahnutie klinicky relevantných cieľových parametrov s iným liekom alebo inou medicínskou intervenciou, ktoré môžu byť posudzovaným liekom v podmienkach bežnej terapeutickej praxe plne alebo čiastočne nahradené a sú podkladom pre farmako-ekonomický rozbor,
-      k) výšku úhrady lieku na základe verejného zdravotného poistenia v iných členských štátoch Európskej únie vyjadrenú v percentách.
-    (2) Pri porovnaní odhadovaných nákladov verejného zdravotného poistenia podľa odseku 1 písm. c) sa zvolí liek, iná medicínska intervencia alebo ich kombinácia, ktorá je štandardne používaná v podmienkach bežnej terapeutickej praxe, môže byť plne alebo čiastočne nahradená použitím posudzovaného lieku a vo vzťahu k verejnému zdravotnému poisteniu je nákladovo najefektívnejšia. Na mechanizmus účinku liečiv sa neprihliada. Rozdiely v dĺžke liečby a dávkovaní liekov sa zohľadnia primerane.
-    (3) Pri výbere typu farmako-ekonomickej analýzy podľa odseku 1 písm. d) sa vyžaduje analýza
-      a) minimalizácie nákladov,
-      b) efektívnosti nákladov alebo
-      c) užitočnosti nákladov.
-    (4) Pri výpočte odhadovaných nákladov a vplyvov na rozpočet verejného zdravotného poistenia sa vychádza z cien liekov, zdravotníckych pomôcok, dietetických potravín alebo zdravotných výkonov a služieb, ktoré sú regulované vecne príslušným orgánom, inak z objektívne overiteľných cien; vychádza sa z cien platných v deň podania farmako-ekonomického rozboru ministerstvu.
-    (5) Analýza citlivosti podľa odseku 1 písm. h) pozostáva z modelov vychádzajúcich z
-      a) najpravdepodobnejších hodnôt neurčitých parametrov,
-      b) najpravdepodobnejších hodnôt neurčitých parametrov znížených najmenej o 30 % a
-      c) najpravdepodobnejších hodnôt neurčitých parametrov zvýšených najmenej o 30 %.
+      i) analýzu alternatívnych scenárov,
+      j) zdroje použitých údajov podľa písmen a) až i) a k) až m) vrátane metodiky; pri extrapolácii aj jej odôvodnenie,
+      k) výsledky klinických skúšok realizovaných na princípoch medicíny založenej na dôkazoch alebo výsledky nepriamych porovnaní preukazujúce účinnosť a bezpečnosť lieku; najmä výsledky klinických skúšok alebo nepriamych porovnaní, ktoré porovnávajú dosiahnutie klinicky relevantných cieľových parametrov s relevantným komparátorom a sú podkladom pre farmako-ekonomický rozbor lieku,
+      l) farmako-ekonomický model lieku a model vplyvu na rozpočet verejného zdravotného poistenia, v ktorých je možné zobraziť a upravovať všetky parametre, vzorce a zdrojový kód, ktoré sa podieľajú na správnom fungovaní týchto modelov, pri nezávisle validovaných modeloch, pri ktorých nie je z objektívnych dôvodov možné predložiť model v offline podobe a ktorých použitie je vzhľadom na povahu a účel modelu odôvodnené, sa model sprístupní v čo najvyššej možnej miere tak, aby bolo možné validovať vstupné parametre a overiť výsledky základného scenára aj pri alternatívnych nastaveniach modelu; v takom prípade sa nevyžaduje sprístupnenie zdrojového kódu, ktorý je vo vlastníctve tretej strany,
+      m) opis záťaže choroby a nenaplnenej medicínskej potreby.
+    (2) Pri určovaní relevantného komparátora sa overuje, či je príslušná terapeutická alternatíva dostupná, používaná a hradená z verejného zdravotného poistenia, a prihliada sa najmä na
+      a) štandardnú klinickú prax v posudzovanej indikácii a cieľovej populácii,
+      b) národné a medzinárodné odborné odporúčania liečby, ak sú dostupné,
+      c) aktuálny trhový podiel terapeutických možností v posudzovanej indikácii,
+      d) možnosť nahradenia relevantného komparátora posudzovaným liekom.
+    (3) Pri určovaní relevantného komparátora nemožno žiadne z kritérií podľa odseku 2 samostatne považovať za dostatočné na určenie štandardnej klinickej praxe. V analýze scenárov podľa odseku 1 písm. i) možno ako relevantný komparátor určiť aj liek, ktorý v čase posudzovania ešte nie je zaradený v zozname kategorizovaných liekov, ale možno odôvodnene očakávať jeho použitie v klinickej praxi v posudzovanej indikácii a cieľovej populácii (ďalej len „očakávaný relevantný komparátor“). Odôvodnené očakávanie použitia očakávaného relevantného komparátora v klinickej praxi sa posudzuje najmä na základe štandardnej klinickej praxe v porovnateľných zahraničných zdravotných systémoch, národných a medzinárodných odborných odporúčaní a dostupných údajov o jeho používaní v klinickej praxi. Za očakávaný relevantný komparátor sa považuje liek určený pre rovnakú posudzovanú indikáciu a cieľovú populáciu, ktorý má podanú žiadosť o zaradenie do zoznamu kategorizovaných liekov.
+    (4) Liek hradený na základe výnimky podľa zákona možno určiť ako relevantný komparátor, ak spĺňa tieto podmienky:
+      a) liek je štandardnou klinickou praxou v posudzovanej indikácii,
+      b) liek sa v posudzovanej indikácii používa u významnej časti pacientov,
+      c) posudzovaný liek môže úplne alebo čiastočne nahradiť liek hradený na základe výnimky podľa zákona a
+      d) relevantnosť lieku ako komparátora je potvrdená odborným posúdením odborníka v príslušnom medicínskom odbore.
+    (5) Ak je relevantný komparátor hradený na základe výnimky podľa zákona, zdrojom údaja o dohodnutej úhrade za tento liek na účely farmako-ekonomického rozboru lieku je informácia poskytnutá zdravotnou poisťovňou hodnotiteľovi na jeho žiadosť. Rovnako sa postupuje pri údaji o cene alebo úhrade lieku, ktorý podlieha centrálnemu nákupu.
+    (6) Liek kategorizovaný na základe § 7 ods. 5 zákona možno určiť ako relevantný komparátor, ak je vo vzťahu k indikačnému obmedzeniu prehodnotený podľa § 93 ods. 2 zákona a vzhľadom na podmienky dohodnuté v zmluve o podmienkach úhrady lieku uzatvorenej podľa § 7a ods. 1 zákona spĺňa podmienky kategorizácie podľa § 7 ods. 2 zákona. Ak podmienky podľa prvej vety nie sú splnené, liek kategorizovaný na základe § 7 ods. 5 zákona nemožno použiť ako relevantný komparátor v základnom scenári farmako-ekonomickej analýzy.
+    (7) Ak bolo určených viac relevantných komparátorov, farmako-ekonomická analýza sa vykoná pre každý z nich. Nákladovo efektívna úhrada sa určí tak, aby posudzovaný liek spĺňal podmienky nákladovej efektívnosti vo vzťahu ku každému relevantnému komparátoru. Úhradu určujúcim výsledkom je výsledok, ktorý zodpovedá najnižšej úhrade. Použitie váženého terapeutického mixu relevantných komparátorov je možné len pri prehodnotení nákladovej efektívnosti už kategorizovaného lieku podľa § 93 ods. 1 a 3 zákona.
+    (8) Pri výbere typu farmako-ekonomickej analýzy podľa odseku 1 písm. d) sa vyžaduje analýza
+      a) minimalizácie nákladov alebo
+      b) užitočnosti nákladov.
+    (9) Pri výpočte odhadovaných nákladov a vplyvu na rozpočet verejného zdravotného poistenia sa vychádza z cien a úhrad liekov, zdravotníckych pomôcok, dietetických potravín alebo zdravotných výkonov a služieb, ktoré sú regulované vecne príslušným orgánom, inak z objektívne overiteľných cien a úhrad.
+    (10) Analýza citlivosti podľa odseku 1 písm. h) pozostáva z jednosmernej deterministickej analýzy citlivosti a pravdepodobnostnej analýzy citlivosti. Analýza citlivosti sa vykonáva len pre základný scenár farmako-ekonomickej analýzy.
+    (11) Pri deterministickej analýze citlivosti sa rozsah neistoty neurčitých parametrov určuje podľa dostupných údajov, najmä na základe intervalu spoľahlivosti na úrovni 95 %, štandardnej chyby alebo smerodajnej odchýlky podľa charakteru parametra. Ak rozsah neistoty nemožno určiť na základe týchto údajov, použije sa primeraný a klinicky odôvodnený percentuálny rozsah zníženia a zvýšenia hodnoty parametra.
+    (12) Pri pravdepodobnostnej analýze citlivosti sa pre neurčité parametre použijú pravdepodobnostné rozdelenia primerané charakteru parametra a dostupným údajom.
+    (13) Analýza scenárov podľa odseku 1 písm. i) je určená na posúdenie vplyvu neistoty súvisiacej najmä so štruktúrou farmako-ekonomického modelu lieku, použitými metodickými postupmi, klinickými predpokladmi, výberom zdrojov údajov a inými predpokladmi, ktorých neistota nie je primerane zachytená analýzou citlivosti podľa odseku 1 písm. h). Analýza scenárov sa vykonáva nezávisle od analýzy citlivosti.
+    (14) V analýze scenárov sa posudzujú alternatívne klinicky a metodicky odôvodnené predpoklady, najmä ak ide o
+      a) výber relevantného komparátora, zloženie relevantných komparátorov alebo zohľadnenie očakávaného relevantného komparátora podľa odseku 3, ak existuje klinicky a metodicky odôvodnená neistota týkajúca sa ich zahrnutia do základného scenára,
+      b) vymedzenie cieľovej populácie alebo klinicky relevantnej podskupiny pacientov, ak existuje odôvodnená neistota o populácii relevantnej pre rozhodovanie,
+      c) dĺžku liečby, prerušenie alebo ukončenie liečby, intenzitu dávkovania lieku, dodržiavanie liečby a spôsob podania lieku, ak existuje významná neistota týkajúca sa týchto predpokladov,
+      d) spôsob extrapolácie klinických prínosov,
+      e) obdobie, na ktoré sa vzťahuje farmako-ekonomická analýza,
+      f) následnú liečbu, poradie jednotlivých línií liečby alebo zloženie liečebného režimu,
+      g) podiel jednotlivých relevantných komparátorov alebo terapeutických možností v klinickej praxi v prípadoch podľa odseku 7, ak tento podiel ovplyvňuje výsledky analýzy,
+      h) iný predpoklad, ktorý môže mať významný vplyv na výsledok farmako-ekonomickej analýzy alebo analýzy vplyvu na rozpočet verejného zdravotného poistenia.
+    (15) Alternatívne predpoklady použité v analýze scenárov musia byť riadne odôvodnené dostupnými vedeckými dôkazmi alebo údajmi z klinickej praxe, odbornými odporúčaniami alebo odborným posúdením.
+    (16) Pre každý scenár sa uvádza
+      a) opis predpokladu alebo predpokladov, ktorými sa scenár odlišuje od základného scenára,
+      b) odôvodnenie jeho použitia a zdroj údajov,
+      c) hodnoty alebo nastavenia použité v základnom scenári a v alternatívnom scenári,
+      d) výsledné náklady a prínosy posudzovaného lieku a relevantného komparátora,
+      e) rozdiel v nákladoch a rozdiel v prínosoch,
+      f) výsledok farmako-ekonomickej analýzy vrátane inkrementálneho pomeru nákladov a prínosov, ak je relevantný,
+      g) zmena výsledku oproti základnému scenáru,
+      h) výsledok analýzy vplyvu na rozpočet verejného zdravotného poistenia, ak sa scenár týka predpokladov, ktoré majú vplyv na analýzu vplyvu na rozpočet verejného zdravotného poistenia.
+    (17) Farmako-ekonomický model lieku podľa odseku 1 písm. l) musí umožňovať overenie a opätovný výpočet výsledkov základného scenára a jednotlivých scenárov podľa odsekov 13 až 16 a samostatnú zmenu predpokladov a vstupných údajov, ktorými sa jednotlivé scenáre odlišujú od základného scenára, bez potreby zmeny vzorcov alebo zdrojového kódu modelu. Ak spôsob vykonania konkrétneho scenára nie je z farmako-ekonomického modelu lieku jednoznačne zrejmý, súčasťou farmako-ekonomického rozboru lieku musí byť opis postupu, vstupných údajov a nastavení potrebných na jeho vykonanie a overenie výsledku. Pri zmene jedného predpokladu alebo skupiny vzájomne súvisiacich predpokladov zostávajú ostatné predpoklady a vstupné údaje zhodné so základným scenárom, ak ich súčasná zmena nie je vecne odôvodnená.
+  § 1a
+    Pri žiadostiach podľa § 10 a § 14 zákona podaných do 30. novembra 2026 sa použijú ustanovenia tejto vyhlášky v znení účinnom do 30. novembra 2026.
   § 2
     Zrušuje sa vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 343/2008 Z. z. o podrobnostiach farmako-ekonomického rozboru lieku.
   § 3

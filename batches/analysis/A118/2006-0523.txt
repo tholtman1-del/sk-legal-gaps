@@ -9,6 +9,13 @@ title: o podrobnostiach na zabezpečenie záchranných prác a organizovania jed
 opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 písm. d) a e) zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. o civilnej ochrane obyvateľstva v znení zákona č. 117/1998 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20071001, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 443/2007 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 písm. d) a e) zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z. o civilnej ochrane obyvateľstva v znení zákona č. 117/1998 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 36 ods. 3 písm. d) of act 42/1994 (printed as „§ 36 ods. 3 písm. d) a e) zákona Národnej rady Slovenskej republiky č. 42/1994 Z. z.“)
 [version 20060101] lead-in of enclosing unit: Ministerstvo vnútra ustanoví všeobecne záväzným právnym predpisom podrobnosti na zabezpečenie
@@ -28,12 +35,29 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
       f) hospodárenia s materiálom civilnej ochrany,
       g) technických a prevádzkových podmienok informačného systému,
       h) prípravy na civilnú ochranu.
+[version 20250701] lead-in of enclosing unit: Ministerstvo vnútra ustanoví všeobecne záväzným právnym predpisom podrobnosti na zabezpečenie
+[version 20250701] cited unit:
+  d) záchranných prác,
+[version 20250701] enclosing section:
+  § 36
+  Prechodné a záverečné ustanovenia
+    (1) Ak sa v zákonoch20) alebo iných všeobecne záväzných právnych predpisoch používajú slová civilná obrana, rozumie sa tým civilná ochrana podľa tohto zákona.
+    (2) Prevádzkovateľ vodohospodárskeho diela, ktoré je už v prevádzke, je povinný splniť úlohy uvedené v § 16 ods. 6 do šiestich rokov od nadobudnutia účinnosti tohto zákona.
+    (3) Ministerstvo vnútra ustanoví všeobecne záväzným právnym predpisom podrobnosti na zabezpečenie
+      a) ochrany obyvateľstva pred účinkami nebezpečných látok,
+      b) stavebnotechnických požiadaviek na stavby a technických podmienok zariadení vzhľadom na požiadavky civilnej ochrany,
+      c) evakuácie,
+      d) záchranných prác,
+      e) organizovania jednotiek civilnej ochrany,
+      f) hospodárenia s materiálom civilnej ochrany,
+      g) technických a prevádzkových podmienok informačného systému,
+      h) prípravy na civilnú ochranu.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 42/1994 o civilnej ochrane obyvateľstva (version(s): 20060101)
+## Act 42/1994 o civilnej ochrane obyvateľstva (version(s): 20060101, 20250701)
 - [paragraf-5.odsek-3] Financovanie civilnej ochrany
   (3) Podrobnosti o výdavkoch na civilnú ochranu z prostriedkov štátneho rozpočtu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.4a)
 - [paragraf-6.odsek-4] 
@@ -52,6 +76,8 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
     f) hospodárenia s materiálom civilnej ochrany,
     g) technických a prevádzkových podmienok informačného systému,
     h) prípravy na civilnú ochranu.
+- [paragraf-18a.odsek-9] Odborná spôsobilosť
+  (9) Podrobnosti o odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -64,7 +90,7 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
     (4) Špecifické podmienky a charakter vykonávania záchranných prác pri ozbrojenom konflikte sú uvedené v prílohe č. 3 a špecifické podmienky a charakter vykonávania záchranných prác pri teroristickom útoku sú uvedené v prílohe č. 4.
   § 2
     (1) Záchranné práce sa riadia na základe skutočnej situácie a jej predpokladaného vývoja vyjadreného na mape v pláne alebo v geografickom informačnom systéme.
-    (2) Ministerstvo vnútra Slovenskej republiky, krajský úrad a obvodný úrad môžu pri nebezpečenstve vzniku alebo po vzniku mimoriadnej udalosti vyslať do miesta vzniku mimoriadnej udalosti, do štábu veliteľa zásahu2) alebo do krízového štábu nižšieho stupňa riadenia výjazdovú skupinu. Výjazdová skupina ako kontaktný, informačný a poradný orgán sa vysiela najmä
+    (2) Ministerstvo vnútra Slovenskej republiky, obvodný úrad v sídle kraja a obvodný úrad môžu pri nebezpečenstve vzniku alebo po vzniku mimoriadnej udalosti vyslať do miesta vzniku mimoriadnej udalosti, do štábu veliteľa zásahu2) alebo do krízového štábu nižšieho stupňa riadenia výjazdovú skupinu. Výjazdová skupina ako kontaktný, informačný a poradný orgán sa vysiela najmä
       a) pred vydaním príkazu na vykonanie záchranných prác pri potrebe zistenia a určenia rozsahu následkov mimoriadnej udalosti,
       b) počas riadenia záchranných prác, najmä pri náhlych zmenách vývoja situácie,
       c) pri potrebe hodnotenia úspešnosti riadenia, vykonávania a celkového zabezpečenia činnosti pri záchranných prácach,
@@ -109,7 +135,7 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
         a) záchranné jednotky civilnej ochrany,
         b) špeciálne jednotky civilnej ochrany,
         c) jednotky civilnej ochrany na činnosť evakuačných zariadení civilnej ochrany
-          1. jednotky, ktoré plnia úlohy v územnom obvode obvodného úradu alebo krajského úradu,
+          1. jednotky, ktoré plnia úlohy v územnom obvode obvodného úradu alebo v územnom obvode kraja,
           2. jednotky, ktoré plnia úlohy iba na území obce.
       (3) Odborné jednotky civilnej ochrany uvedené v odseku 2 písm. a), b) a c) prvom bode sú jednotkami pre potreby územia.
       (4) Záchranné jednotky civilnej ochrany možno združovať do spoločnej záchrannej jednotky civilnej ochrany (ďalej len „spoločná jednotka“) s možnosťou vykonávania záchranných prác aj mimo územného obvodu obvodného úradu. Spoločná jednotka sa vytvára s využitím personálnych, materiálnych a technických zdrojov nachádzajúcich sa v územnom obvode obvodného úradu.
@@ -181,7 +207,7 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
         d) podieľa sa na zisťovaní stavu a priechodnosti pozemných komunikácií a ich použiteľnosť pri záchranných prácach,
         e) podieľa sa na zisťovaní charakteru a rozsahu rozrušenia budov, rozvodných sietí a pozemných komunikácií,
         f) organizuje spojenie, materiálne a technické zabezpečenie záchranných prác, stravovanie, zásobovanie a odpočinok jednotiek.
-      (4) Spoločná jednotka plní úlohy uvedené v § 11 ods. 2 podľa príkazu veliteľa spoločnej jednotky na vykonanie záchranných prác v priestore vzniku mimoriadnej udalosti na základe určenia obvodného úradu alebo krajského úradu.
+      (4) Spoločná jednotka plní úlohy uvedené v § 11 ods. 2 podľa príkazu veliteľa spoločnej jednotky na vykonanie záchranných prác v priestore vzniku mimoriadnej udalosti na základe určenia obvodného úradu alebo obvodného úradu v sídle kraja.
     § 12
     Dokumentácia
       (1) Na zabezpečenie záchranných prác sa spracúva, vedie a eviduje dokumentácia. Po skončení záchranných prác sa robí výber dokumentácie na jej ďalšie využitie.
@@ -190,16 +216,16 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 36 ods. 3 p
         b) výkazové a informačné dokumenty, najmä vyplnené tlačivá, tabuľky, denník záznamov,
         c) pomocné dokumenty, najmä záznamy výpočtov, prehľady, záznamové a evidenčné pomôcky, pripravené tlačivá.
       (3) Obsah, rozsah a formu spracúvanej a vedenej dokumentácie určí právnická osoba a fyzická osoba – podnikateľ pre činnosti vykonávané v priestoroch, ktoré vlastní alebo užíva.
-      (4) Obsah, rozsah a formu spracúvanej a vedenej dokumentácie určí obec, obvodný úrad a krajský úrad pre činnosti vykonávané vo svojej pôsobnosti.
+      (4) Obsah, rozsah a formu spracúvanej a vedenej dokumentácie určí obec, obvodný úrad a obvodný úrad v sídle kraja pre činnosti vykonávané vo svojej pôsobnosti.
       (5) V súvislosti s organizovaním jednotiek civilnej ochrany vedie
-        a) krajský úrad
-          1. zámer vytvorenia spoločných jednotiek v územnom obvode krajského úradu,
-          2. prehľad vytvorených spoločných jednotiek v územnom obvode krajského úradu,
-          3. súhrnný prehľad o jednotkách civilnej ochrany vytvorených pre potreby územia v územnom obvode krajského úradu,
+        a) obvodný úrad v sídle kraja
+          1. zámer vytvorenia spoločných jednotiek v územnom obvode kraja,
+          2. prehľad vytvorených spoločných jednotiek v územnom obvode kraja,
+          3. súhrnný prehľad o jednotkách civilnej ochrany vytvorených pre potreby územia v územnom obvode kraja,
         b) obvodný úrad
           1. zámer na vytvorenie jednotiek civilnej ochrany pre potrebu územia a spoločných jednotiek v územnom obvode obvodného úradu,
           2. prehľad rozhodnutí o povinnosti vytvoriť jednotky civilnej ochrany pre potreby územia,
-          3. prehľad vytvorených spoločných jednotiek v územnom obvode krajského úradu,
+          3. prehľad vytvorených spoločných jednotiek v územnom obvode kraja,
           4. karty civilnej ochrany obci, právnických osôb a fyzických osôb – podnikateľov,
           5. súhrnný prehľad o vytvorených jednotkách civilnej ochrany,
           6. prehľad o materiálnom a technickom vybavení jednotiek civilnej ochrany vytvorených pre potreby územia a prehľad o ďalšom materiáli a technike v územnom obvode obvodného úradu vhodného na využitie pri záchranných prácach,

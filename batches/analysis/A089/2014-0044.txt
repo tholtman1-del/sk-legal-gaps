@@ -9,6 +9,14 @@ title: ktorou sa ustanovujú podrobnosti o postupe, metódach, okruhu spravodajs
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 1 písm. c) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 223/2018 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 1 písm. c) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov ustanovuje:
+- 430/2024 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 1 písm. c) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 14 ods. 1 písm. c) of act 153/2013 (printed as „§ 14 ods. 1 písm. c) zákona č. 153/2013 Z. z.“)
 [version 20140101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
@@ -26,12 +34,26 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
       f) formu a náležitosti elektronického preukazu zdravotníckeho pracovníka,
       g) podrobnosti o požiadavkách na overenie zhody informačného systému poskytovateľa zdravotnej starostlivosti.
     (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky.
+[version 20260801] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+[version 20260801] cited unit:
+  c) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie a ich charakteristiky,
+[version 20260801] enclosing section:
+  § 14
+  Splnomocňovacie ustanovenie
+    (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+      a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
+      b) charakteristiky a podrobnosti o obsahu národných zdravotných registrov, o postupe, o metódach, o okruhu spravodajských jednotiek a o lehotách hlásení údajov do národných zdravotných registrov,
+      c) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie a ich charakteristiky,
+      d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
+      e) rozsah údajov poskytovaných národnému centru, okruh spravodajských jednotiek a lehoty poskytovania údajov,
+      f) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra pracovníkov v zdravotníctve s prístupom do elektronickej zdravotnej knižky a jeho charakteristiky.
+    (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky a lehoty poskytovania údajov.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 153/2013 o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov (version(s): 20140101)
+## Act 153/2013 o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov (version(s): 20140101, 20260801)
 - [paragraf-14.odsek-1] Splnomocňovacie ustanovenie
   (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
     a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
@@ -43,13 +65,24 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
     g) podrobnosti o požiadavkách na overenie zhody informačného systému poskytovateľa zdravotnej starostlivosti.
 - [paragraf-14.odsek-2] Splnomocňovacie ustanovenie
   (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky.
+- [paragraf-14.odsek-1] Splnomocňovacie ustanovenie
+  (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+    a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
+    b) charakteristiky a podrobnosti o obsahu národných zdravotných registrov, o postupe, o metódach, o okruhu spravodajských jednotiek a o lehotách hlásení údajov do národných zdravotných registrov,
+    c) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie a ich charakteristiky,
+    d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
+    e) rozsah údajov poskytovaných národnému centru, okruh spravodajských jednotiek a lehoty poskytovania údajov,
+    f) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra pracovníkov v zdravotníctve s prístupom do elektronickej zdravotnej knižky a jeho charakteristiky.
+- [paragraf-14.odsek-2] Splnomocňovacie ustanovenie
+  (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky a lehoty poskytovania údajov.
+- [paragraf-10a.odsek-9] Preukaz poistenca
+  (9) Formu a náležitosti preukazu poistenca ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.“.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
-    (1) Podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie podľa § 10 ods. 1 písm. b) až e) a g) až l) zákona a ich charakteristiky sú uvedené v prílohe.
-    (2) Hlásenie o úmrtí a príčinách smrti podľa § 10 ods. 1 písm. a) zákona sa získava spracovaním údajov z listu o prehliadke mŕtveho a štatistického hlásenia o úmrtí.
+    Podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie podľa § 10 ods. 1 písm. b) až e) a g) až n) zákona a ich charakteristiky sú uvedené v prílohe.
   § 2
     Zrušuje sa vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 763/2004 Z. z., ktorou sa ustanovujú záväzné štandardy pre zdravotnícku štatistiku.
   § 3
@@ -102,8 +135,8 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
           Poskytovateľ ústavnej zdravotnej starostlivosti s oddelením gynekológia a pôrodníctvo alebo poskytovateľ jednodňovej zdravotnej starostlivosti s odborným zameraním gynekológia a pôrodníctvo.
         d) Podrobnosti o lehote hlásenia:
           Periodicita zisťovania: za kalendárny mesiac.
-          Lehota na odovzdanie štatistických údajov spravodajskou jednotkou: do 20. kalendárneho dňa po sledovanom období.
-      5. Hlásenie pohlavnej choroby
+          Lehota na odovzdanie štatistických údajov spravodajskou jednotkou: do 10. kalendárneho dňa po sledovanom období.
+      5. Hlásenie pohlavne prenosnej choroby
         Značka zisťovania: Z (MZ SR) 8-12
         a) Vecná charakteristika a postupy štatistického zisťovania:
           Obsahom zbieraných a spracovávaných údajov sú ukazovatele týkajúce sa počtu a charakteru chorôb prenášaných sexuálnym stykom. Údaje sa sledujú vo vzťahu k diagnózam, veku, pohlaviu a k územiu.
@@ -111,7 +144,7 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
         b) Použitá metóda získavania údajov:
           Vyčerpávajúce štatistické zisťovanie.
         c) Okruh spravodajských jednotiek:
-          Regionálny úrad verejného zdravotníctva so sídlom v Banskej Bystrici.
+          Úrad verejného zdravotníctva Slovenskej republiky.
         d) Podrobnosti o lehote hlásenia:
           Periodicita zisťovania: za kalendárny mesiac.
           Lehota na odovzdanie štatistických údajov spravodajskou jednotkou: do 20. kalendárneho dňa po sledovanom období.
@@ -175,4 +208,26 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
         d) Podrobnosti o lehote hlásenia:
           Periodicita zisťovania: za kalendárny mesiac.
           Lehota na odovzdanie štatistických údajov spravodajskou jednotkou: do 10. kalendárneho dňa po sledovanom období.
+      11. Hlásenie o pacientovi s diagnostikovanou chorobou patologického hráčstva
+        Značka zisťovania: ZS (MZ SR) 6-99
+          a) Vecná charakteristika a postupy štatistického zisťovania:
+            Obsahom spracovávaných údajov sú ukazovatele týkajúce sa pacientov, ktorí dovŕšili 18 rokov veku a bola im diagnostikovaná choroba patologického hráčstva. Údaje sa sledujú vo vzťahu k diagnózam, veku a pohlaviu. Štatistické zisťovanie sa vykonáva v elektronickej podobe.
+          b) Použitá metóda získavania údajov:
+            Vyčerpávajúce štatistické zisťovanie.
+          c) Okruh spravodajských jednotiek:
+            Poskytovateľ zdravotnej starostlivosti s oddelením, ambulanciou alebo stacionárom s odborným zameraním psychiatria, medicína drogových závislostí a gerontopsychiatria.
+          d) Podrobnosti o lehote hlásenia:
+            Periodicita zisťovania: priebežne.
+            Lehota na odovzdanie štatistických údajov spravodajskou jednotkou: do troch pracovných dní odo dňa diagnostikovania choroby.
+      12. Hlásenie o tom, že pacient s diagnostikovanou chorobou patologického hráčstva sa považuje za vyliečeného
+        Značka zisťovania: ZS (MZ SR) 7-99
+          a) Vecná charakteristika a postupy štatistického zisťovania:
+            Obsahom spracovávaných údajov sú ukazovatele týkajúce sa pacientov, ktorí dovŕšili 18 rokov veku a bola u nich ukončená liečba. Údaje sa sledujú vo vzťahu k diagnózam, veku a pohlaviu. Štatistické zisťovanie sa vykonáva v elektronickej podobe.
+          b) Použitá metóda získavania údajov:
+            Vyčerpávajúce štatistické zisťovanie.
+          c) Okruh spravodajských jednotiek:
+            Poskytovateľ zdravotnej starostlivosti s oddelením, ambulanciou alebo stacionárom s odborným zameraním psychiatria, medicína drogových závislostí a gerontopsychiatria.
+          d) Podrobnosti o lehote hlásenia:
+            Periodicita zisťovania: priebežne.
+            Lehota na odovzdanie štatistických údajov spravodajskou jednotkou: do troch pracovných dní odo dňa ukončenia liečby.
 </regulation_text>

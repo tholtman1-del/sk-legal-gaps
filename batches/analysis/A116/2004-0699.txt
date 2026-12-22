@@ -9,6 +9,13 @@ title: o zabezpečení stavieb vodou na hasenie požiarov
 opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 5 písm. a) zákona č. 314/2001 Z. z. o ochrane pred požiarmi ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20060101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 562/2005 (ZÁKON): Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+</text_version>
+
 <cited_provisions>
 ## § 5 text of act 314/2001 (printed as „§ 5 písm. a) zákona č. 314/2001 Z. z.“)
 [version 20040701] lead-in of enclosing unit: Právnická osoba a podnikajúca fyzická osoba na účely zabezpečenia podmienok na účinné zdolávanie požiarov je povinná
@@ -27,12 +34,28 @@ Právnická osoba a podnikajúca fyzická osoba na účely zabezpečenia podmien
     h) zriaďovať protipožiarne hliadky a zabezpečiť plnenie ich úloh a odbornú prípravu; druhy protipožiarnych hliadok, ich úlohy a obsah a rozsah odbornej prípravy a lehoty jej vykonávania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
     i) oznámiť bez zbytočného odkladu príslušnému okresnému riaditeľstvu Hasičského a záchranného zboru (ďalej len „okresné riaditeľstvo“) každý požiar, ktorý vznikol v objektoch, priestoroch alebo na veciach v jej vlastníctve, správe alebo v užívaní,
     j) poskytovať potrebné doklady, súčinnosť a pomoc pri zisťovaní príčiny vzniku požiaru.
+[version 20250401] lead-in of enclosing unit: Právnická osoba a fyzická osoba-podnikateľ na účely zabezpečenia podmienok na účinné zdolávanie požiarov je povinná, ak tento zákon neustanovuje inak,
+[version 20250401] cited unit:
+Právnická osoba a fyzická osoba-podnikateľ na účely zabezpečenia podmienok na účinné zdolávanie požiarov je povinná, ak tento zákon neustanovuje inak,
+[version 20250401] enclosing section:
+  § 5
+  Právnická osoba a fyzická osoba-podnikateľ na účely zabezpečenia podmienok na účinné zdolávanie požiarov je povinná, ak tento zákon neustanovuje inak,
+    a) obstarávať a inštalovať v objektoch, zariadeniach a priestoroch so zreteľom na nebezpečenstvo vzniku požiaru vhodné druhy požiarnych zariadení, hasiace látky, hasičskú techniku, vecné prostriedky ochrany pred požiarmi, prevádzkovať ich v akcieschopnom stave, zabezpečovať vykonávanie ich kontroly a údržby osobou s odbornou spôsobilosťou, ak tak ustanovuje tento zákon, viesť a uchovávať dokumentáciu o ich prevádzkovaní; vlastnosti, podmienky projektovania, inštalácie, označovania a prevádzkovania požiarnych zariadení a vlastnosti a podmienky prevádzkovania hasičskej techniky, vecných prostriedkov ochrany pred požiarmi vrátane podmienok zabezpečenia ich akcieschopnosti a podmienok, za ktorých je možné dočasne neprevádzkovať uvedené zariadenia, obsah kontroly vrátane lehôt, rozsah údržby, spôsob vedenia dokumentácie o ich prevádzkovaní, vzory dokladov o údržbe a kontrole týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    b) označovať a udržiavať trvale voľné únikové cesty, únikové východy a zásahové cesty, nástupné plochy a prístup k nim, ako aj prístup k uzáverom rozvodných zariadení elektrickej energie, plynu, vody a k požiarnym zariadeniam,
+    c) strpieť umiestnenie signalizačného zariadenia alebo poplachového zariadenia slúžiaceho na účely ochrany pred požiarmi za primeranú náhradu; ustanovenia osobitných predpisov o náhrade škody týmto nie sú dotknuté,
+    d) udržiavať zdroje vody na hasenie požiarov v takom stave, aby bola zabezpečená možnosť jej čerpania,
+    e) vykonať najmenej raz za 12 mesiacov cvičný požiarny poplach v objektoch právnickej osoby a fyzickej osoby-podnikateľa, v ktorých nie sú jednoduché podmienky na evakuáciu osôb; zásady posudzovania objektov z hľadiska podmienok evakuácie osôb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    f) zriadiť a vybaviť potrebný počet ohlasovní požiarov; podmienky zriaďovania a vybavenia a počet ohlasovní požiarov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    g) spracovať na základe rozhodnutia krajského riaditeľstva Hasičského a záchranného zboru (ďalej len „krajské riaditeľstvo“) analýzu nebezpečenstva vzniku požiaru vo svojich objektoch a priestoroch a na jej základe zriadiť hasičskú jednotku, ak tak rozhodlo krajské riaditeľstvo,
+    h) zriaďovať protipožiarne hliadky a zabezpečiť plnenie ich úloh a odbornú prípravu; druhy protipožiarnych hliadok, ich úlohy a obsah a rozsah odbornej prípravy a lehoty jej vykonávania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    i) oznámiť bez zbytočného odkladu príslušnému okresnému riaditeľstvu Hasičského a záchranného zboru (ďalej len „okresné riaditeľstvo“) každý požiar, ktorý vznikol v objektoch, priestoroch alebo na veciach v jej vlastníctve, správe alebo v užívaní,
+    j) poskytovať potrebné doklady, súčinnosť a pomoc pri zisťovaní príčiny vzniku požiaru.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 314/2001 o ochrane pred požiarmi (version(s): 20040701)
+## Act 314/2001 o ochrane pred požiarmi (version(s): 20040701, 20250401)
 - [paragraf-4.pismeno-a] 
   a) zabezpečiť v objektoch a v priestoroch vykonávanie preventívnych protipožiarnych prehliadok a odstraňovať zistené nedostatky; obsah a lehoty preventívnych protipožiarnych prehliadok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
 - [paragraf-4.pismeno-b] 
@@ -97,6 +120,93 @@ Právnická osoba a podnikajúca fyzická osoba na účely zabezpečenia podmien
   (2) Zásady poskytovania vecných darov a peňažných darov ustanoví vláda Slovenskej republiky nariadením.
 - [paragraf-52.odsek-3] Jednorazové mimoriadne odškodnenie
   (3) Vláda Slovenskej republiky ustanoví nariadením, v ktorých prípadoch a v akom rozsahu prislúcha poškodenému alebo pozostalým po poškodenom, okrem nárokov podľa predpisov o odškodňovaní pracovných úrazov, aj jednorazové mimoriadne odškodnenie a kedy možno takéto odškodnenie priznať osobám, ktoré boli na poškodeného odkázané výživou; v tomto nariadení sa upraví tiež jednorazové mimoriadne odškodnenie príslušníkovi, zamestnancovi a členovi hasičskej jednotky a pozostalým po nich.
+- [paragraf-4.pismeno-e] 
+  e) zabezpečovať školenie a overovanie vedomostí o ochrane pred požiarmi zamestnancov a osôb, ktoré sa s vedomím právnickej osoby alebo fyzickej osoby-podnikateľa zdržujú v jej objektoch a priestoroch; obsah, rozsah, lehoty školenia o ochrane pred požiarmi, vymedzenie okruhu osôb podliehajúcich školeniu a overovaniu a spôsob overovania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-f] 
+  f) vypracúvať, viesť a udržiavať dokumentáciu ochrany pred požiarmi v súlade so skutočným stavom a potrebou riešenia protipožiarnej bezpečnosti objektov a priestorov; druhy dokumentácie, jej obsah, účel, spôsob a potrebu jej vypracovania a uloženia a lehoty jej kontroly ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-i] 
+  i) prevádzkovať technické zariadenia a technologické zariadenia z hľadiska ich protipožiarnej bezpečnosti podľa podmienok ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo a podľa pokynov výrobcu,3a)
+- [paragraf-4.pismeno-k] 
+  k) zabezpečiť, aby sa pri vypracúvaní projektovej dokumentácie stavieb, pri zhotovovaní stavieb a pri ich užívaní, ako aj pri zmene užívania stavieb riešili a dodržiavali požiadavky protipožiarnej bezpečnosti stavieb; požiadavky na protipožiarnu bezpečnosť stavieb pri projektovaní stavieb, zhotovovaní stavieb, užívaní stavieb a zmene v užívaní stavieb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-m] 
+  m) zabezpečovať pravidelné čistenie a kontrolu komínov; zabezpečiť odborné preskúšanie komínov osobami s odbornou spôsobilosťou5) pred pripojením palivového spotrebiča na komín, zámenou lokálneho palivového spotrebiča na ústredný zdroj tepla alebo etážový zdroj tepla, zmenou druhu paliva a po stavebných úpravách na telese komína; podrobnosti o čistení komínov a vykonávaní ich kontrol, o lehotách ich čistenia a vykonávania kontrol, ako aj o vykonávaní odborného preskúšania komína a vzor potvrdenia o vykonaní čistenia komína a potvrdenia o vykonaní odborného preskúšania komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-n] 
+  n) dodržiavať technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a zabezpečiť označenie komínu štítkom; technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a vzor štítku o vyhotovení komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-o] 
+  o) dodržiavať pri manipulácii s horľavými látkami a horenie podporujúcimi látkami, s technickými prostriedkami obsahujúcimi horľavé látky alebo horenie podporujúce látky, ako aj pri ich ukladaní a skladovaní požiadavky na protipožiarnu bezpečnosť ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+- [paragraf-5.pismeno-a] 
+  a) obstarávať a inštalovať v objektoch, zariadeniach a priestoroch so zreteľom na nebezpečenstvo vzniku požiaru vhodné druhy požiarnych zariadení, hasiace látky, hasičskú techniku, vecné prostriedky ochrany pred požiarmi, prevádzkovať ich v akcieschopnom stave, zabezpečovať vykonávanie ich kontroly a údržby osobou s odbornou spôsobilosťou, ak tak ustanovuje tento zákon, viesť a uchovávať dokumentáciu o ich prevádzkovaní; vlastnosti, podmienky projektovania, inštalácie, označovania a prevádzkovania požiarnych zariadení a vlastnosti a podmienky prevádzkovania hasičskej techniky, vecných prostriedkov ochrany pred požiarmi vrátane podmienok zabezpečenia ich akcieschopnosti a podmienok, za ktorých je možné dočasne neprevádzkovať uvedené zariadenia, obsah kontroly vrátane lehôt, rozsah údržby, spôsob vedenia dokumentácie o ich prevádzkovaní, vzory dokladov o údržbe a kontrole týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-5.pismeno-e] 
+  e) vykonať najmenej raz za 12 mesiacov cvičný požiarny poplach v objektoch právnickej osoby a fyzickej osoby-podnikateľa, v ktorých nie sú jednoduché podmienky na evakuáciu osôb; zásady posudzovania objektov z hľadiska podmienok evakuácie osôb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-6a.odsek-1] 
+  Vlastník bytového domu, spoločenstvo vlastníkov bytov a nebytových priestorov v bytovom dome a správca bytového domu5a) sú povinní zabezpečiť pri správe bytového domu plnenie úloh ochrany pred požiarmi, ktoré sa týkajú spoločných častí bytového domu a spoločných zariadení bytového domu, podľa § 4 písm. a) až c), g) až i) a k) až p), § 5 písm. a) až c), i) a j) a § 8 písm. f) s tým, že o splnení povinnosti podľa § 4 písm. a) vyhotoví technik požiarnej ochrany záznam; obsah záznamu o vykonaní preventívnej protipožiarnej prehliadky a druhy dokumentácie pre bytové domy ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-6b.odsek-3] 
+  (3) Podrobnosti o spracúvaní a obsahu mapových podkladov, spôsobe a organizácii hliadkovacej činnosti v čase zvýšeného nebezpečenstva vzniku požiaru, rozsahu spracovania osobitných protipožiarnych opatrení pre plochy lesa postihnuté živelnou pohromou,5d) druhoch, počtoch a umiestnení protipožiarneho náradia, požiadavkách na vlastnosti prejazdových ciest, zvážnic, zdrojov vody na hasenie požiarov a rozčleňovacích pásov a priesekov z hľadiska ich využiteľnosti pre zásah hasičskej jednotky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-9.odsek-3.pismeno-a] 
+  a) riešenie protipožiarnej bezpečnosti stavby a umiestnenia technologického zariadenia v projektovej dokumentácii,5e) zdokumentovanie uskutočnených opatrení protipožiarnej bezpečnosti v stavbe v dokumentácii skutočného zhotovenia stavby,5f) zdokumentovanie uskutočnených opatrení protipožiarnej bezpečnosti umiestneného technologického zariadenia v dokumentácii skutočného zhotovenia stavby; podrobnosti o obsahu a rozsahu textovej časti a grafickej časti riešenia protipožiarnej bezpečnosti pre stavbu a pre umiestnenie technologického zariadenia v stavebnom zámere, v projekte stavby, v projekte stavby na ohlásenie, vo vykonávacom projekte a podrobnosti o rozsahu a spôsobe zachytenia uskutočnených opatrení protipožiarnej bezpečnosti v stavbe a pri umiestnení technologického zariadenia v dokumentácii ich skutočného zhotovenia v rozsahu, v akom nemôžu byť tieto podrobnosti ustanovené všeobecne záväzným právnym predpisom vydaným podľa Stavebného zákona, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-11.odsek-16] Odborná spôsobilosť na úseku ochrany pred požiarmi
+  (16) Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví
+    a) obsah a rozsah odbornej prípravy na získanie odbornej spôsobilosti a zachovanie odbornej spôsobilosti na výkon činnosti podľa § 9 ods. 2, 3 a 6,
+    b) náležitosti prihlášky na overenie odbornej spôsobilosti a zoznam dokladov, na základe ktorých je možné absolvovať overenie odbornej spôsobilosti,
+    c) postup, zloženie a vymenovanie členov skúšobnej komisie na overovanie odbornej spôsobilosti,
+    d) rozsah a priebeh skúšky na overovanie odbornej spôsobilosti,
+    e) podrobnosti o osvedčovaní písomností,
+    f) vzor odtlačku pečiatky špecialistu požiarnej ochrany,
+    g) vzor osvedčenia o odbornej spôsobilosti.
+- [paragraf-11a.odsek-5] Uznávanie odbornej kvalifikácie
+  (5) Preskúšanie pozostáva z písomnej časti, ústnej časti a z praktickej časti. Obsahom preskúšania je preverenie vedomostí žiadateľa na získanie odbornej spôsobilosti na úseku ochrany pred požiarmi. Podrobnosti o overovaní odbornej spôsobilosti vrátane podmienok preskúšania a zloženie skúšobnej komisie pri uložení kompenzačného mechanizmu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-11c.odsek-13] Osobitné oprávnenia
+  (13) Vzor osobitného oprávnenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-11d.odsek-7] Povinnosti zhotoviteľa požiarnotechnického zariadenia a registrácia požiarnotechnického zariadenia
+  (7) Podrobnosti o druhoch a typoch požiarnotechnických zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-12.odsek-6.pismeno-c] 
+  c) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa oprávnenie na vykonávanie odbornej prípravy vydáva,
+- [paragraf-12.odsek-13] 
+  (13) Podrobnosti o obsahu projektu odbornej prípravy, učebných textov vrátane vzoru potvrdenia o absolvovaní odbornej prípravy, rozsahu a obsahu odbornej prípravy a o rozsahu materiálno-technického vybavenia pre jednotlivé odborné prípravy ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-13.odsek-3] Protipožiarna hliadka
+  (3) Podrobnosti o zriaďovaní, úlohách a o odbornej príprave protipožiarnych hliadok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-14.odsek-1.pismeno-a] Povinnosti fyzických osôb
+  a) zabezpečiť, aby sa pri zhotovovaní stavby a pri jej užívaní, ako aj pri zmene v užívaní stavby riešili a dodržiavali požiadavky na protipožiarnu bezpečnosť stavby; požiadavky na protipožiarnu bezpečnosť stavby pri zhotovovaní stavby, užívaní stavby a zmene v užívaní stavby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-c] Povinnosti fyzických osôb
+  c) obstarávať a inštalovať v objektoch, zariadeniach a priestoroch so zreteľom na nebezpečenstvo vzniku požiaru požiarne zariadenia, ďalšie hasiace látky, vecné prostriedky ochrany pred požiarmi, prevádzkovať ich v akcieschopnom stave, zabezpečovať vykonávanie ich kontroly a údržby osobou s odbornou spôsobilosťou, ak tak ustanovuje tento zákon, viesť a uchovávať o ich prevádzkovaní dokumentáciu; vlastnosti a podmienky prevádzkovania požiarnych zariadení a vecných prostriedkov ochrany pred požiarmi vrátane podmienok akcieschopnosti, obsah kontroly vrátane lehôt, rozsah údržby, spôsob vedenia dokumentácie o ich prevádzkovaní a vzory dokladov o údržbe a kontrole týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-e] Povinnosti fyzických osôb
+  e) dodržiavať zásady protipožiarnej bezpečnosti pri činnostiach spojených so zvýšeným nebezpečenstvom vzniku požiaru alebo v čase zvýšeného nebezpečenstva vzniku požiaru; čas zvýšeného nebezpečenstva vzniku požiaru, činnosti, ktoré sa považujú za činnosti so zvýšeným nebezpečenstvom vzniku požiaru, a zásady protipožiarnej bezpečnosti v čase zvýšeného nebezpečenstva vzniku požiaru alebo pri činnosti so zvýšeným nebezpečenstvom vzniku požiaru ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-h] Povinnosti fyzických osôb
+  h) zabezpečovať pravidelné čistenie a kontrolu komínov; zabezpečiť odborné preskúšanie komínov osobami s odbornou spôsobilosťou5) pred pripojením palivového spotrebiča na komín, zámenou lokálneho palivového spotrebiča na ústredný zdroj tepla alebo etážový zdroj tepla, zmenou druhu paliva a po stavebných úpravách na telese komína; podrobnosti o čistení komínov a vykonávaní ich kontrol, o lehotách ich čistenia a vykonávania kontrol, ako aj o vykonávaní odborného preskúšania komína a vzor potvrdenia o vykonaní čistenia komína a potvrdenia o vykonaní odborného preskúšania komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-i] Povinnosti fyzických osôb
+  i) dodržiavať technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a zabezpečiť označenie komínu štítkom; technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a vzor štítku o vyhotovení komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-j] Povinnosti fyzických osôb
+  j) prevádzkovať technické zariadenia a technologické zariadenia z hľadiska ich protipožiarnej bezpečnosti podľa pokynov výrobcu a podmienok prevádzkovania a kontroly ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-k] Povinnosti fyzických osôb
+  k) dodržiavať pri manipulácii s horľavými látkami a horenie podporujúcimi látkami, s technickými prostriedkami obsahujúcimi horľavé látky alebo horenie podporujúce látky, ako aj pri ich ukladaní a skladovaní požiadavky na protipožiarnu bezpečnosť ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-n] Povinnosti fyzických osôb
+  n) zabezpečovať plnenie opatrení v súvislosti s ochranou lesov pred požiarmi, ktoré sú v jej vlastníctve, správe alebo v užívaní podľa § 6b; podrobnosti o opatreniach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-o] Povinnosti fyzických osôb
+  o) zabezpečovať plnenie opatrení v súvislosti s prevádzkovaním stavieb z hľadiska protipožiarnej bezpečnosti, ktoré sú v jej vlastníctve, pri ich prenájme, ak sa s nájomcom nedohodne na zabezpečení plnenia povinností inak; podrobnosti o opatreniach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-15.odsek-3] Povinnosti obce
+  (3) Podrobnosti o dokumentácii obce na ochranu pred požiarmi, jej druhoch, obsahu a o spôsobe vypracovania a o označovaní nástupných plôch a prístupových komunikácií ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-17.odsek-1.pismeno-m] 
+  m) zabezpečuje v súčinnosti s autorizovanými osobami skúšanie určených vlastností hasičskej techniky a vecných prostriedkov hasičských jednotiek ustanovených vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+- [paragraf-23.odsek-2] 
+  (2) Podrobnosti o obsahu a o lehotách vykonávania preventívnych protipožiarnych kontrol ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-25.odsek-4] Vykonávanie štátneho požiarneho dozoru
+  (4) Štátny požiarny dozor podľa § 25 ods. 1 písm. b), c) a j) sa nevykonáva na drobných stavbách,7n) jednoduchých stavbách7o) a pri stavebných úpravách,7p) okrem jednoduchých stavieb a drobných stavieb, ktorých zoznam ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo, na ktorých sa vykonáva štátny požiarny dozor podľa § 25 ods. 1 písm. b) a c).
+- [paragraf-30.odsek-6] Hasičské jednotky
+  (6) Podrobnosti o organizácii a riadení hasičských jednotiek uvedených v odseku 5 ustanoví všeobecne záväzný právny predpis, ktorý vydá po dohode s ministerstvom príslušný ústredný orgán.
+- [paragraf-31.odsek-5] Hasičská jednotka právnickej osoby a fyzickej osoby-podnikateľa
+  (5) Podrobnosti o spracovaní analýzy nebezpečenstva vzniku požiaru v objektoch právnickej osoby a fyzickej osoby-podnikateľa ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-33.odsek-8] Dobrovoľný hasičský zbor obce
+  (8) Podrobnosti o zriaďovaní dobrovoľného hasičského zboru obce, kategórie dobrovoľných hasičských zborov obce, podrobnosti o zaraďovaní dobrovoľných hasičských zborov obce do kategórií, postupe pri určovaní počtu členov dobrovoľného hasičského zboru obce a o materiálno-technickom vybavení dobrovoľného hasičského zboru obce ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-34.odsek-2] Celoplošné rozmiestnenie síl a prostriedkov
+  (2) Podrobnosti o postupe pri vypracovaní celoplošného rozmiestnenia síl a prostriedkov a o zaraďovaní do celoplošného rozmiestnenia síl a prostriedkov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-35.odsek-2] Úlohy hasičskej jednotky
+  (2) Podrobnosti o úlohách hasičských jednotiek, zabezpečovaní akcieschopnosti, odborných službách a o dokumentácii hasičských jednotiek ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-37.odsek-4] Povinnosti zriaďovateľa hasičskej jednotky
+  (4) Podrobnosti o vnútornej organizácii hasičskej jednotky a o ohlasovni požiarov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-39.odsek-4] Rovnošata a funkčné označenie
+  (4) Podrobnosti o označení príslušnosti a o funkčnom označení rovnošaty člena dobrovoľného hasičského zboru obce ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-40.odsek-8] Odborná príprava a overovanie vedomostí
+  (8) Podrobnosti o vykonávaní odbornej prípravy hasičských jednotiek, jej rozsahu a obsahu, o preverovaní fyzickej zdatnosti a odborných znalostí a o vykonávaní hasičského športu, okruh funkcií, ktoré sa podrobujú overovaniu odbornej spôsobilosti, a postup overovania odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -188,11 +298,11 @@ Právnická osoba a podnikajúca fyzická osoba na účely zabezpečenia podmien
       (1) Ak nie sú odberné miesta z prevádzkových dôvodov trvalo zavodnené, nesmú byť od zavodneného prívodného potrubia vzdialené viac ako 20 m. Začiatok pripojenia nezavodneného potrubia je uzatváraný armatúrou. Umiestnenie uzatváracej armatúry sa označuje viditeľne podľa vzoru, ktorý je uvedený v prílohe č. 3. Tabuľka sa umiestňuje nad vyústením odberného miesta na zvislej žrdi, ktorá je vysoká 1,8 m.
       (2) Odberné miesta majú hydrostatický pretlak vody najmenej 0,25 MPa.
       (3) Výtokové stojany a plniace miesta možno umiestniť iba po dohode s právnickou osobou, ktorá je vlastníkom verejného vodovodu. Najmenší odber z požiarneho výtokového stojanu je 35 l . s-1, a ak ide o plniace miesto, najmenej 60 l . s-1.
-      (4) Akcieschopnosť zariadení na dodávku vody podľa § 5 ods. 1 zabezpečuje právnická osoba alebo podnikajúca fyzická osoba po celú dobu ich životnosti. Po skončení životnosti musia byť tieto zariadenia nahradené novými zariadeniami, ktoré zabezpečia potrebné množstvo vody na hasenie požiarov.
-      (5) Právnická osoba alebo podnikajúca fyzická osoba oznamuje Hasičskému a záchrannému zboru Slovenskej republiky každú zmenu počtu, funkčnosti a zmenu dostupnosti odberných miest.
-      (6) Právnická osoba alebo podnikajúca fyzická osoba poskytuje Hasičskému a záchrannému zboru Slovenskej republiky aktuálny plán vodovodnej siete a zoznam odberných miest najmenej raz za päť rokov.
-      (7) V obciach, v ktorých je vybudovaný verejný vodovod a nie sú zriadené odberné miesta podľa § 8 ods. 1, obec, právnická osoba alebo podnikajúca fyzická osoba ich zriaďuje vo vzájomnej vzdialenosti podľa prílohy č. 4.
-      (8) V obciach, v ktorých nie je vybudovaný verejný vodovod, potrebu vody na hasenie požiarov zabezpečí obec, právnická osoba alebo podnikajúca fyzická osoba iným spôsobom podľa § 4 ods. 2.
+      (4) Akcieschopnosť zariadení na dodávku vody podľa § 5 ods. 1 zabezpečuje právnická osoba alebo fyzická osoba-podnikateľ po celú dobu ich životnosti. Po skončení životnosti musia byť tieto zariadenia nahradené novými zariadeniami, ktoré zabezpečia potrebné množstvo vody na hasenie požiarov.
+      (5) Právnická osoba alebo fyzická osoba-podnikateľ oznamuje Hasičskému a záchrannému zboru Slovenskej republiky každú zmenu počtu, funkčnosti a zmenu dostupnosti odberných miest.
+      (6) Právnická osoba alebo fyzická osoba-podnikateľ poskytuje Hasičskému a záchrannému zboru Slovenskej republiky aktuálny plán vodovodnej siete a zoznam odberných miest najmenej raz za päť rokov.
+      (7) V obciach, v ktorých je vybudovaný verejný vodovod a nie sú zriadené odberné miesta podľa § 8 ods. 1, obec, právnická osoba alebo fyzická osoba-podnikateľ ich zriaďuje vo vzájomnej vzdialenosti podľa prílohy č. 4.
+      (8) V obciach, v ktorých nie je vybudovaný verejný vodovod, potrebu vody na hasenie požiarov zabezpečí obec, právnická osoba alebo fyzická osoba-podnikateľ iným spôsobom podľa § 4 ods. 2.
     § 10
       (1) Vnútorný požiarny vodovod sa navrhuje na prívod vody k
         a) hadicovým zariadeniam na prvý zásah pri hasení požiaru osobami, ktoré sa bezprostredne nachádzajú v stavbe, alebo
@@ -260,7 +370,7 @@ Právnická osoba a podnikajúca fyzická osoba na účely zabezpečenia podmien
       (5) Jednotlivé časti vnútorného požiarneho vodovodu a jednotlivé časti vonkajšieho vodovodu musia mať preukázanú zhodu vlastností ustanovených podľa osobitného predpisu.6)
     § 15
     Kontrola
-      (1) Pred uvedením zariadení na dodávku vody na hasenie požiarov do užívania právnická osoba alebo podnikajúca fyzická osoba kontroluje
+      (1) Pred uvedením zariadení na dodávku vody na hasenie požiarov do užívania právnická osoba alebo fyzická osoba-podnikateľ kontroluje
         a) realizáciu zariadení na hasenie požiarov vodou podľa schválenej projektovej dokumentácie stavby,
         b) funkčnosť všetkých druhov ochrany potrubí,
         c) funkčnosť odberných miest, uzatváracích a pripájacích armatúr a uzatváracích ventilov, hadíc a hadicových navijakov,
@@ -271,13 +381,13 @@ Právnická osoba a podnikajúca fyzická osoba na účely zabezpečenia podmien
         h) pohotovosť čerpacích zariadení a ich príslušenstva,
         i) množstvo vody v nádrži,
         j) nepriepustnosť nádrže.
-      (2) Kontrolu zariadení na dodávku vody na hasenie požiarov po ich odovzdaní do užívania vykonáva právnická osoba alebo podnikajúca fyzická osoba najmenej raz za 12 mesiacov, ak výrobca jednotlivých častí zariadení neurčí kratšiu lehotu. Kontrola sa vykonáva v rozsahu uvedenom v odseku 1 písm. c) až i).
+      (2) Kontrolu zariadení na dodávku vody na hasenie požiarov po ich odovzdaní do užívania vykonáva právnická osoba alebo fyzická osoba-podnikateľ najmenej raz za 12 mesiacov, ak výrobca jednotlivých častí zariadení neurčí kratšiu lehotu. Kontrola sa vykonáva v rozsahu uvedenom v odseku 1 písm. c) až i).
       (3) O kontrole sa vyhotoví záznam,17) ktorý obsahuje skutočný stav podľa požiadaviek uvedených v odsekoch 1 a 2 s prípadným návrhom na odstránenie zistených nedostatkov a lehôt na ich odstránenie.
     § 16
       (1) Projektovú dokumentáciu vodovodu, ktorá sa začala vypracúvať podľa predpisov platných do 31. decembra 2004, možno dokončiť podľa týchto predpisov; stavebné povolenie na takýto vodovod možno vydať do 30. júna 2005.
       (2) Na požiarnu studňu, ktorá bola vyhotovená pred nadobudnutím účinnosti tejto vyhlášky, sa podmienky uvedené v § 2 písm. d) nevzťahujú.
-      (3) Zdroje podľa § 9 ods. 8 je potrebné v obciach, právnických osobách alebo v podnikajúcich fyzických osobách, v ktorých nie je vybudovaný verejný vodovod, zriadiť najneskôr do 31. decembra 2009.
-      (4) Odberné miesta podľa § 9 ods. 7 je potrebné v obciach, právnických osobách alebo v podnikajúcich fyzických osobách, v ktorých je vybudovaný verejný vodovod, zriadiť najneskôr do 31. decembra 2009.
+      (3) Zdroje podľa § 9 ods. 8 je potrebné v obciach, právnických osobách alebo vo fyzických osobách-podnikateľoch, v ktorých nie je vybudovaný verejný vodovod, zriadiť najneskôr do 31. decembra 2009.
+      (4) Odberné miesta podľa § 9 ods. 7 je potrebné v obciach, právnických osobách alebo vo fyzických osobách-podnikateľoch, v ktorých je vybudovaný verejný vodovod, zriadiť najneskôr do 31. decembra 2009.
       (5) Odberné miesta a hadicové zariadenia uvedené do prevádzky pred nadobudnutím účinnosti tejto vyhlášky, je potrebné označiť podľa § 8 ods. 7 a 8 a § 13 ods. 2 a 3 písm. d), e) a f) najneskôr do 31. decembra 2005.
       (6) Na hadicové zariadenia, ktoré boli umiestnené pred nadobudnutím účinnosti tejto vyhlášky, sa nevzťahuje požiadavka
         a) na výšku umiestnenia uzatváracej armatúry alebo uzatváracieho ventilu podľa ustanovenia § 12 ods. 6,

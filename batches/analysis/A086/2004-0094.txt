@@ -9,6 +9,15 @@ title: ktorou sa ustanovujú technické požiadavky na protipožiarnu bezpečnos
 opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 4 písm. k) zákona č. 314/2001 Z. z. o ochrane pred požiarmi ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20190101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 307/2007 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 4 písm. k) zákona č. 314/2001 Z. z. o ochrane pred požiarmi v znení zákona č. 562/2005 Z. z. ustanovuje:
+- 225/2012 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 4 písm. k) a § 14 písm. a) zákona č. 314/2001 Z. z. o ochrane pred požiarmi v znení neskorších predpisov ustanovuje:
+- 334/2018 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 4 písm. k) a § 14 ods. 1 písm. a) zákona č. 314/2001 Z. z. o ochrane pred požiarmi v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 4 písm. k) of act 314/2001 (printed as „§ 4 písm. k) zákona č. 314/2001 Z. z.“)
 [version 20030101] lead-in of enclosing unit: Právnická osoba a podnikajúca fyzická osoba na účely predchádzania vzniku požiarov je povinná
@@ -32,12 +41,66 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 4 písm. k)
     m) zabezpečovať pravidelné čistenie komínov, vykonávať kontrolu a zabezpečiť odborné preskúšanie komínov osobami s odbornou spôsobilosťou5) pred pripojením spotrebiča na komín, zámenou lokálneho spotrebiča palív na ústredný alebo etážový zdroj tepla, zmenou druhu paliva a po stavebných úpravách na telese komína; technické podmienky a požiadavky protipožiarnej bezpečnosti pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a lehoty ich čistenia a vykonávania kontrol ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
     n) dodržiavať pri skladovaní, ukladaní a pri manipulácii s horľavými látkami požiadavky protipožiarnej bezpečnosti ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
     o) zabezpečiť plnenie ustanovených povinností a určených úloh na úseku ochrany pred požiarmi osobami, ktoré majú požadovanú odbornú spôsobilosť alebo osobitné oprávnenie.
+[version 20250401] lead-in of enclosing unit: Právnická osoba a fyzická osoba-podnikateľ na účely predchádzania vzniku požiarov je povinná, ak tento zákon neustanovuje inak,
+[version 20250401] cited unit:
+  k) zabezpečiť, aby sa pri vypracúvaní projektovej dokumentácie stavieb, pri zhotovovaní stavieb a pri ich užívaní, ako aj pri zmene užívania stavieb riešili a dodržiavali požiadavky protipožiarnej bezpečnosti stavieb; požiadavky na protipožiarnu bezpečnosť stavieb pri projektovaní stavieb, zhotovovaní stavieb, užívaní stavieb a zmene v užívaní stavieb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+[version 20250401] enclosing section:
+  § 4
+  Právnická osoba a fyzická osoba-podnikateľ na účely predchádzania vzniku požiarov je povinná, ak tento zákon neustanovuje inak,
+    a) zabezpečiť v objektoch a v priestoroch vykonávanie preventívnych protipožiarnych prehliadok a odstraňovať zistené nedostatky; obsah a lehoty preventívnych protipožiarnych prehliadok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    b) zabezpečiť plnenie opatrení na ochranu pred požiarmi na miestach so zvýšeným nebezpečenstvom vzniku požiaru, pri činnostiach spojených so zvýšeným nebezpečenstvom vzniku požiaru alebo v čase zvýšeného nebezpečenstva vzniku požiaru, ako aj opatrenia na zabezpečenie ochrany pred požiarmi pri podujatiach, na ktorých sa zúčastňuje väčší počet osôb; opatrenia, miesta a činnosti so zvýšeným nebezpečenstvom vzniku požiaru, čas so zvýšeným nebezpečenstvom vzniku požiaru a podujatia, na ktorých sa zúčastňuje väčší počet osôb, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    c) určovať miesta so zvýšeným nebezpečenstvom vzniku požiaru a označovať ich príslušnými príkazmi, zákazmi a pokynmi podľa všeobecne záväzného právneho predpisu, ktorý vydá ministerstvo,
+    d) zabezpečovať plnenie opatrení na ochranu pred požiarmi v mimopracovnom čase ustanovených vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+    e) zabezpečovať školenie a overovanie vedomostí o ochrane pred požiarmi zamestnancov a osôb, ktoré sa s vedomím právnickej osoby alebo fyzickej osoby-podnikateľa zdržujú v jej objektoch a priestoroch; obsah, rozsah, lehoty školenia o ochrane pred požiarmi, vymedzenie okruhu osôb podliehajúcich školeniu a overovaniu a spôsob overovania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    f) vypracúvať, viesť a udržiavať dokumentáciu ochrany pred požiarmi v súlade so skutočným stavom a potrebou riešenia protipožiarnej bezpečnosti objektov a priestorov; druhy dokumentácie, jej obsah, účel, spôsob a potrebu jej vypracovania a uloženia a lehoty jej kontroly ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    g) umožniť orgánu vykonávajúcemu štátny požiarny dozor a obci vstup do objektov a priestorov na účely vykonania kontroly plnenia povinností na úseku ochrany pred požiarmi, poskytovať mu požadované doklady, dokumentáciu ochrany pred požiarmi a súvisiace podklady a informácie,
+    h) splniť opatrenia na odstránenie zistených nedostatkov uložené orgánom vykonávajúcim štátny požiarny dozor alebo obcou v nimi určených lehotách,
+    i) prevádzkovať technické zariadenia a technologické zariadenia z hľadiska ich protipožiarnej bezpečnosti podľa podmienok ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo a podľa pokynov výrobcu,3a)
+    j) určovať a mať k dispozícii požiarnotechnické charakteristiky výrobkov a látok a zásady ich bezpečného používania a skladovania, ak je ich výrobcom,
+    k) zabezpečiť, aby sa pri vypracúvaní projektovej dokumentácie stavieb, pri zhotovovaní stavieb a pri ich užívaní, ako aj pri zmene užívania stavieb riešili a dodržiavali požiadavky protipožiarnej bezpečnosti stavieb; požiadavky na protipožiarnu bezpečnosť stavieb pri projektovaní stavieb, zhotovovaní stavieb, užívaní stavieb a zmene v užívaní stavieb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    l) zabezpečiť, aby pri zmene užívania stavby4) nedošlo k zníženiu protipožiarnej bezpečnosti stavby alebo jej časti, bezpečnosti osôb alebo k sťaženiu zásahu hasičských jednotiek,
+    m) zabezpečovať pravidelné čistenie a kontrolu komínov; zabezpečiť odborné preskúšanie komínov osobami s odbornou spôsobilosťou5) pred pripojením palivového spotrebiča na komín, zámenou lokálneho palivového spotrebiča na ústredný zdroj tepla alebo etážový zdroj tepla, zmenou druhu paliva a po stavebných úpravách na telese komína; podrobnosti o čistení komínov a vykonávaní ich kontrol, o lehotách ich čistenia a vykonávania kontrol, ako aj o vykonávaní odborného preskúšania komína a vzor potvrdenia o vykonaní čistenia komína a potvrdenia o vykonaní odborného preskúšania komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    n) dodržiavať technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a zabezpečiť označenie komínu štítkom; technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a vzor štítku o vyhotovení komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+    o) dodržiavať pri manipulácii s horľavými látkami a horenie podporujúcimi látkami, s technickými prostriedkami obsahujúcimi horľavé látky alebo horenie podporujúce látky, ako aj pri ich ukladaní a skladovaní požiadavky na protipožiarnu bezpečnosť ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+    p) zabezpečiť plnenie ustanovených povinností a určených úloh na úseku ochrany pred požiarmi osobami, ktoré majú požadovanú odbornú spôsobilosť alebo osobitné oprávnenie.
+[current version of the act] provision still exists: True
+
+## § 14 ods. 1 písm. a) of act 314/2001 (printed as „§ 14 písm. a) zákona č. 314/2001 Z. z. [cited by the amending instrument 225/2012]“)
+[version 20250401] lead-in of enclosing unit: Fyzická osoba je povinná
+[version 20250401] cited unit:
+  a) zabezpečiť, aby sa pri zhotovovaní stavby a pri jej užívaní, ako aj pri zmene v užívaní stavby riešili a dodržiavali požiadavky na protipožiarnu bezpečnosť stavby; požiadavky na protipožiarnu bezpečnosť stavby pri zhotovovaní stavby, užívaní stavby a zmene v užívaní stavby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+[version 20250401] enclosing section:
+  § 14
+  Povinnosti fyzických osôb
+    (1) Fyzická osoba je povinná
+      a) zabezpečiť, aby sa pri zhotovovaní stavby a pri jej užívaní, ako aj pri zmene v užívaní stavby riešili a dodržiavali požiadavky na protipožiarnu bezpečnosť stavby; požiadavky na protipožiarnu bezpečnosť stavby pri zhotovovaní stavby, užívaní stavby a zmene v užívaní stavby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+      b) konať tak, aby nedošlo k vzniku požiaru pri prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov, zariadení ústredného vykurovania a iných spotrebičov, pri skladovaní, ukladaní a pri používaní horľavých látok a pri manipulácii s otvoreným ohňom, a dodržiavať vyznačené zákazy a plniť príkazy a pokyny týkajúce sa ochrany pred požiarmi,
+      c) obstarávať a inštalovať v objektoch, zariadeniach a priestoroch so zreteľom na nebezpečenstvo vzniku požiaru požiarne zariadenia, ďalšie hasiace látky, vecné prostriedky ochrany pred požiarmi, prevádzkovať ich v akcieschopnom stave, zabezpečovať vykonávanie ich kontroly a údržby osobou s odbornou spôsobilosťou, ak tak ustanovuje tento zákon, viesť a uchovávať o ich prevádzkovaní dokumentáciu; vlastnosti a podmienky prevádzkovania požiarnych zariadení a vecných prostriedkov ochrany pred požiarmi vrátane podmienok akcieschopnosti, obsah kontroly vrátane lehôt, rozsah údržby, spôsob vedenia dokumentácie o ich prevádzkovaní a vzory dokladov o údržbe a kontrole týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+      d) umožniť kontrolným skupinám vykonávať v rodinných domoch okrem bytov a v iných stavbách okrem bytov vo vlastníctve alebo užívaní fyzických osôb preventívne protipožiarne kontroly a odstrániť zistené nedostatky,
+      e) dodržiavať zásady protipožiarnej bezpečnosti pri činnostiach spojených so zvýšeným nebezpečenstvom vzniku požiaru alebo v čase zvýšeného nebezpečenstva vzniku požiaru; čas zvýšeného nebezpečenstva vzniku požiaru, činnosti, ktoré sa považujú za činnosti so zvýšeným nebezpečenstvom vzniku požiaru, a zásady protipožiarnej bezpečnosti v čase zvýšeného nebezpečenstva vzniku požiaru alebo pri činnosti so zvýšeným nebezpečenstvom vzniku požiaru ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+      f) strpieť umiestnenie signalizačného alebo poplachového zariadenia slúžiaceho na účely ochrany pred požiarmi za primeranú náhradu; ustanovenia osobitných predpisov o náhrade škody týmto nie sú dotknuté,
+      g) oznámiť bez zbytočného odkladu príslušnému okresnému riaditeľstvu požiar, ktorý vznikol v objektoch, priestoroch alebo na veciach v jej vlastníctve alebo užívaní,
+      h) zabezpečovať pravidelné čistenie a kontrolu komínov; zabezpečiť odborné preskúšanie komínov osobami s odbornou spôsobilosťou5) pred pripojením palivového spotrebiča na komín, zámenou lokálneho palivového spotrebiča na ústredný zdroj tepla alebo etážový zdroj tepla, zmenou druhu paliva a po stavebných úpravách na telese komína; podrobnosti o čistení komínov a vykonávaní ich kontrol, o lehotách ich čistenia a vykonávania kontrol, ako aj o vykonávaní odborného preskúšania komína a vzor potvrdenia o vykonaní čistenia komína a potvrdenia o vykonaní odborného preskúšania komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+      i) dodržiavať technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a zabezpečiť označenie komínu štítkom; technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a vzor štítku o vyhotovení komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+      j) prevádzkovať technické zariadenia a technologické zariadenia z hľadiska ich protipožiarnej bezpečnosti podľa pokynov výrobcu a podmienok prevádzkovania a kontroly ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo,
+      k) dodržiavať pri manipulácii s horľavými látkami a horenie podporujúcimi látkami, s technickými prostriedkami obsahujúcimi horľavé látky alebo horenie podporujúce látky, ako aj pri ich ukladaní a skladovaní požiadavky na protipožiarnu bezpečnosť ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+      l) uchovávať a predkladať kontrolným skupinám obce potvrdenia o vykonaní odborného preskúšania komína a potvrdenia o vykonaní kontroly požiarnotechnických zariadení a hasiacich prístrojov,
+      m) umožniť orgánom štátneho požiarneho dozoru vykonanie potrebných úkonov pri zisťovaní príčin vzniku požiarov,
+      n) zabezpečovať plnenie opatrení v súvislosti s ochranou lesov pred požiarmi, ktoré sú v jej vlastníctve, správe alebo v užívaní podľa § 6b; podrobnosti o opatreniach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+      o) zabezpečovať plnenie opatrení v súvislosti s prevádzkovaním stavieb z hľadiska protipožiarnej bezpečnosti, ktoré sú v jej vlastníctve, pri ich prenájme, ak sa s nájomcom nedohodne na zabezpečení plnenia povinností inak; podrobnosti o opatreniach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+    (2) Fyzická osoba nesmie
+      a) fajčiť alebo používať otvorený plameň na miestach so zvýšeným nebezpečenstvom vzniku požiaru,
+      b) vypaľovať porasty bylín, kríkov a stromov,
+      c) zakladať oheň v priestoroch alebo na miestach, kde môže dôjsť k jeho rozšíreniu,
+      d) vykonávať činnosti, na ktorých výkon nemá osobitné oprávnenie alebo odbornú spôsobilosť, ktoré sa z hľadiska protipožiarnej bezpečnosti vyžadujú na ich vykonávanie podľa osobitných predpisov,
+      e) poškodzovať, zneužívať alebo sťažovať prístup k požiarnym zariadeniam alebo k vecným prostriedkom na ochranu pred požiarmi a k uzáverom rozvodných zariadení, najmä elektrickej energie, plynu alebo vody,
+      f) vyvolať bezdôvodne požiarny poplach, privolať bezdôvodne hasičskú jednotku alebo zneužiť linku tiesňového volania.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 314/2001 o ochrane pred požiarmi (version(s): 20030101)
+## Act 314/2001 o ochrane pred požiarmi (version(s): 20030101, 20250401)
 - [paragraf-4.pismeno-a] 
   a) zabezpečiť v objektoch a v priestoroch vykonávanie preventívnych protipožiarnych prehliadok a odstraňovať zistené nedostatky; obsah a lehoty preventívnych protipožiarnych prehliadok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
 - [paragraf-4.pismeno-b] 
@@ -102,6 +165,93 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 4 písm. k)
   (2) Zásady poskytovania vecných darov a peňažných darov ustanoví vláda Slovenskej republiky nariadením.
 - [paragraf-52.odsek-3] Jednorazové mimoriadne odškodnenie
   (3) Vláda Slovenskej republiky ustanoví nariadením, v ktorých prípadoch a v akom rozsahu prislúcha poškodenému alebo pozostalým po poškodenom, okrem nárokov podľa predpisov o odškodňovaní pracovných úrazov, aj jednorazové mimoriadne odškodnenie a kedy možno takéto odškodnenie priznať osobám, ktoré boli na poškodeného odkázané výživou; v tomto nariadení sa upraví tiež jednorazové mimoriadne odškodnenie príslušníkovi, zamestnancovi a členovi hasičskej jednotky a pozostalým po nich.
+- [paragraf-4.pismeno-e] 
+  e) zabezpečovať školenie a overovanie vedomostí o ochrane pred požiarmi zamestnancov a osôb, ktoré sa s vedomím právnickej osoby alebo fyzickej osoby-podnikateľa zdržujú v jej objektoch a priestoroch; obsah, rozsah, lehoty školenia o ochrane pred požiarmi, vymedzenie okruhu osôb podliehajúcich školeniu a overovaniu a spôsob overovania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-f] 
+  f) vypracúvať, viesť a udržiavať dokumentáciu ochrany pred požiarmi v súlade so skutočným stavom a potrebou riešenia protipožiarnej bezpečnosti objektov a priestorov; druhy dokumentácie, jej obsah, účel, spôsob a potrebu jej vypracovania a uloženia a lehoty jej kontroly ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-i] 
+  i) prevádzkovať technické zariadenia a technologické zariadenia z hľadiska ich protipožiarnej bezpečnosti podľa podmienok ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo a podľa pokynov výrobcu,3a)
+- [paragraf-4.pismeno-k] 
+  k) zabezpečiť, aby sa pri vypracúvaní projektovej dokumentácie stavieb, pri zhotovovaní stavieb a pri ich užívaní, ako aj pri zmene užívania stavieb riešili a dodržiavali požiadavky protipožiarnej bezpečnosti stavieb; požiadavky na protipožiarnu bezpečnosť stavieb pri projektovaní stavieb, zhotovovaní stavieb, užívaní stavieb a zmene v užívaní stavieb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-m] 
+  m) zabezpečovať pravidelné čistenie a kontrolu komínov; zabezpečiť odborné preskúšanie komínov osobami s odbornou spôsobilosťou5) pred pripojením palivového spotrebiča na komín, zámenou lokálneho palivového spotrebiča na ústredný zdroj tepla alebo etážový zdroj tepla, zmenou druhu paliva a po stavebných úpravách na telese komína; podrobnosti o čistení komínov a vykonávaní ich kontrol, o lehotách ich čistenia a vykonávania kontrol, ako aj o vykonávaní odborného preskúšania komína a vzor potvrdenia o vykonaní čistenia komína a potvrdenia o vykonaní odborného preskúšania komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-n] 
+  n) dodržiavať technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a zabezpečiť označenie komínu štítkom; technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a vzor štítku o vyhotovení komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-o] 
+  o) dodržiavať pri manipulácii s horľavými látkami a horenie podporujúcimi látkami, s technickými prostriedkami obsahujúcimi horľavé látky alebo horenie podporujúce látky, ako aj pri ich ukladaní a skladovaní požiadavky na protipožiarnu bezpečnosť ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+- [paragraf-5.pismeno-a] 
+  a) obstarávať a inštalovať v objektoch, zariadeniach a priestoroch so zreteľom na nebezpečenstvo vzniku požiaru vhodné druhy požiarnych zariadení, hasiace látky, hasičskú techniku, vecné prostriedky ochrany pred požiarmi, prevádzkovať ich v akcieschopnom stave, zabezpečovať vykonávanie ich kontroly a údržby osobou s odbornou spôsobilosťou, ak tak ustanovuje tento zákon, viesť a uchovávať dokumentáciu o ich prevádzkovaní; vlastnosti, podmienky projektovania, inštalácie, označovania a prevádzkovania požiarnych zariadení a vlastnosti a podmienky prevádzkovania hasičskej techniky, vecných prostriedkov ochrany pred požiarmi vrátane podmienok zabezpečenia ich akcieschopnosti a podmienok, za ktorých je možné dočasne neprevádzkovať uvedené zariadenia, obsah kontroly vrátane lehôt, rozsah údržby, spôsob vedenia dokumentácie o ich prevádzkovaní, vzory dokladov o údržbe a kontrole týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-5.pismeno-e] 
+  e) vykonať najmenej raz za 12 mesiacov cvičný požiarny poplach v objektoch právnickej osoby a fyzickej osoby-podnikateľa, v ktorých nie sú jednoduché podmienky na evakuáciu osôb; zásady posudzovania objektov z hľadiska podmienok evakuácie osôb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-6a.odsek-1] 
+  Vlastník bytového domu, spoločenstvo vlastníkov bytov a nebytových priestorov v bytovom dome a správca bytového domu5a) sú povinní zabezpečiť pri správe bytového domu plnenie úloh ochrany pred požiarmi, ktoré sa týkajú spoločných častí bytového domu a spoločných zariadení bytového domu, podľa § 4 písm. a) až c), g) až i) a k) až p), § 5 písm. a) až c), i) a j) a § 8 písm. f) s tým, že o splnení povinnosti podľa § 4 písm. a) vyhotoví technik požiarnej ochrany záznam; obsah záznamu o vykonaní preventívnej protipožiarnej prehliadky a druhy dokumentácie pre bytové domy ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-6b.odsek-3] 
+  (3) Podrobnosti o spracúvaní a obsahu mapových podkladov, spôsobe a organizácii hliadkovacej činnosti v čase zvýšeného nebezpečenstva vzniku požiaru, rozsahu spracovania osobitných protipožiarnych opatrení pre plochy lesa postihnuté živelnou pohromou,5d) druhoch, počtoch a umiestnení protipožiarneho náradia, požiadavkách na vlastnosti prejazdových ciest, zvážnic, zdrojov vody na hasenie požiarov a rozčleňovacích pásov a priesekov z hľadiska ich využiteľnosti pre zásah hasičskej jednotky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-9.odsek-3.pismeno-a] 
+  a) riešenie protipožiarnej bezpečnosti stavby a umiestnenia technologického zariadenia v projektovej dokumentácii,5e) zdokumentovanie uskutočnených opatrení protipožiarnej bezpečnosti v stavbe v dokumentácii skutočného zhotovenia stavby,5f) zdokumentovanie uskutočnených opatrení protipožiarnej bezpečnosti umiestneného technologického zariadenia v dokumentácii skutočného zhotovenia stavby; podrobnosti o obsahu a rozsahu textovej časti a grafickej časti riešenia protipožiarnej bezpečnosti pre stavbu a pre umiestnenie technologického zariadenia v stavebnom zámere, v projekte stavby, v projekte stavby na ohlásenie, vo vykonávacom projekte a podrobnosti o rozsahu a spôsobe zachytenia uskutočnených opatrení protipožiarnej bezpečnosti v stavbe a pri umiestnení technologického zariadenia v dokumentácii ich skutočného zhotovenia v rozsahu, v akom nemôžu byť tieto podrobnosti ustanovené všeobecne záväzným právnym predpisom vydaným podľa Stavebného zákona, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-11.odsek-16] Odborná spôsobilosť na úseku ochrany pred požiarmi
+  (16) Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví
+    a) obsah a rozsah odbornej prípravy na získanie odbornej spôsobilosti a zachovanie odbornej spôsobilosti na výkon činnosti podľa § 9 ods. 2, 3 a 6,
+    b) náležitosti prihlášky na overenie odbornej spôsobilosti a zoznam dokladov, na základe ktorých je možné absolvovať overenie odbornej spôsobilosti,
+    c) postup, zloženie a vymenovanie členov skúšobnej komisie na overovanie odbornej spôsobilosti,
+    d) rozsah a priebeh skúšky na overovanie odbornej spôsobilosti,
+    e) podrobnosti o osvedčovaní písomností,
+    f) vzor odtlačku pečiatky špecialistu požiarnej ochrany,
+    g) vzor osvedčenia o odbornej spôsobilosti.
+- [paragraf-11a.odsek-5] Uznávanie odbornej kvalifikácie
+  (5) Preskúšanie pozostáva z písomnej časti, ústnej časti a z praktickej časti. Obsahom preskúšania je preverenie vedomostí žiadateľa na získanie odbornej spôsobilosti na úseku ochrany pred požiarmi. Podrobnosti o overovaní odbornej spôsobilosti vrátane podmienok preskúšania a zloženie skúšobnej komisie pri uložení kompenzačného mechanizmu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-11c.odsek-13] Osobitné oprávnenia
+  (13) Vzor osobitného oprávnenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-11d.odsek-7] Povinnosti zhotoviteľa požiarnotechnického zariadenia a registrácia požiarnotechnického zariadenia
+  (7) Podrobnosti o druhoch a typoch požiarnotechnických zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-12.odsek-6.pismeno-c] 
+  c) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa oprávnenie na vykonávanie odbornej prípravy vydáva,
+- [paragraf-12.odsek-13] 
+  (13) Podrobnosti o obsahu projektu odbornej prípravy, učebných textov vrátane vzoru potvrdenia o absolvovaní odbornej prípravy, rozsahu a obsahu odbornej prípravy a o rozsahu materiálno-technického vybavenia pre jednotlivé odborné prípravy ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-13.odsek-3] Protipožiarna hliadka
+  (3) Podrobnosti o zriaďovaní, úlohách a o odbornej príprave protipožiarnych hliadok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-14.odsek-1.pismeno-a] Povinnosti fyzických osôb
+  a) zabezpečiť, aby sa pri zhotovovaní stavby a pri jej užívaní, ako aj pri zmene v užívaní stavby riešili a dodržiavali požiadavky na protipožiarnu bezpečnosť stavby; požiadavky na protipožiarnu bezpečnosť stavby pri zhotovovaní stavby, užívaní stavby a zmene v užívaní stavby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-c] Povinnosti fyzických osôb
+  c) obstarávať a inštalovať v objektoch, zariadeniach a priestoroch so zreteľom na nebezpečenstvo vzniku požiaru požiarne zariadenia, ďalšie hasiace látky, vecné prostriedky ochrany pred požiarmi, prevádzkovať ich v akcieschopnom stave, zabezpečovať vykonávanie ich kontroly a údržby osobou s odbornou spôsobilosťou, ak tak ustanovuje tento zákon, viesť a uchovávať o ich prevádzkovaní dokumentáciu; vlastnosti a podmienky prevádzkovania požiarnych zariadení a vecných prostriedkov ochrany pred požiarmi vrátane podmienok akcieschopnosti, obsah kontroly vrátane lehôt, rozsah údržby, spôsob vedenia dokumentácie o ich prevádzkovaní a vzory dokladov o údržbe a kontrole týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-e] Povinnosti fyzických osôb
+  e) dodržiavať zásady protipožiarnej bezpečnosti pri činnostiach spojených so zvýšeným nebezpečenstvom vzniku požiaru alebo v čase zvýšeného nebezpečenstva vzniku požiaru; čas zvýšeného nebezpečenstva vzniku požiaru, činnosti, ktoré sa považujú za činnosti so zvýšeným nebezpečenstvom vzniku požiaru, a zásady protipožiarnej bezpečnosti v čase zvýšeného nebezpečenstva vzniku požiaru alebo pri činnosti so zvýšeným nebezpečenstvom vzniku požiaru ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-h] Povinnosti fyzických osôb
+  h) zabezpečovať pravidelné čistenie a kontrolu komínov; zabezpečiť odborné preskúšanie komínov osobami s odbornou spôsobilosťou5) pred pripojením palivového spotrebiča na komín, zámenou lokálneho palivového spotrebiča na ústredný zdroj tepla alebo etážový zdroj tepla, zmenou druhu paliva a po stavebných úpravách na telese komína; podrobnosti o čistení komínov a vykonávaní ich kontrol, o lehotách ich čistenia a vykonávania kontrol, ako aj o vykonávaní odborného preskúšania komína a vzor potvrdenia o vykonaní čistenia komína a potvrdenia o vykonaní odborného preskúšania komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-i] Povinnosti fyzických osôb
+  i) dodržiavať technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a zabezpečiť označenie komínu štítkom; technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a vzor štítku o vyhotovení komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-j] Povinnosti fyzických osôb
+  j) prevádzkovať technické zariadenia a technologické zariadenia z hľadiska ich protipožiarnej bezpečnosti podľa pokynov výrobcu a podmienok prevádzkovania a kontroly ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-k] Povinnosti fyzických osôb
+  k) dodržiavať pri manipulácii s horľavými látkami a horenie podporujúcimi látkami, s technickými prostriedkami obsahujúcimi horľavé látky alebo horenie podporujúce látky, ako aj pri ich ukladaní a skladovaní požiadavky na protipožiarnu bezpečnosť ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-n] Povinnosti fyzických osôb
+  n) zabezpečovať plnenie opatrení v súvislosti s ochranou lesov pred požiarmi, ktoré sú v jej vlastníctve, správe alebo v užívaní podľa § 6b; podrobnosti o opatreniach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-o] Povinnosti fyzických osôb
+  o) zabezpečovať plnenie opatrení v súvislosti s prevádzkovaním stavieb z hľadiska protipožiarnej bezpečnosti, ktoré sú v jej vlastníctve, pri ich prenájme, ak sa s nájomcom nedohodne na zabezpečení plnenia povinností inak; podrobnosti o opatreniach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-15.odsek-3] Povinnosti obce
+  (3) Podrobnosti o dokumentácii obce na ochranu pred požiarmi, jej druhoch, obsahu a o spôsobe vypracovania a o označovaní nástupných plôch a prístupových komunikácií ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-17.odsek-1.pismeno-m] 
+  m) zabezpečuje v súčinnosti s autorizovanými osobami skúšanie určených vlastností hasičskej techniky a vecných prostriedkov hasičských jednotiek ustanovených vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+- [paragraf-23.odsek-2] 
+  (2) Podrobnosti o obsahu a o lehotách vykonávania preventívnych protipožiarnych kontrol ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-25.odsek-4] Vykonávanie štátneho požiarneho dozoru
+  (4) Štátny požiarny dozor podľa § 25 ods. 1 písm. b), c) a j) sa nevykonáva na drobných stavbách,7n) jednoduchých stavbách7o) a pri stavebných úpravách,7p) okrem jednoduchých stavieb a drobných stavieb, ktorých zoznam ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo, na ktorých sa vykonáva štátny požiarny dozor podľa § 25 ods. 1 písm. b) a c).
+- [paragraf-30.odsek-6] Hasičské jednotky
+  (6) Podrobnosti o organizácii a riadení hasičských jednotiek uvedených v odseku 5 ustanoví všeobecne záväzný právny predpis, ktorý vydá po dohode s ministerstvom príslušný ústredný orgán.
+- [paragraf-31.odsek-5] Hasičská jednotka právnickej osoby a fyzickej osoby-podnikateľa
+  (5) Podrobnosti o spracovaní analýzy nebezpečenstva vzniku požiaru v objektoch právnickej osoby a fyzickej osoby-podnikateľa ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-33.odsek-8] Dobrovoľný hasičský zbor obce
+  (8) Podrobnosti o zriaďovaní dobrovoľného hasičského zboru obce, kategórie dobrovoľných hasičských zborov obce, podrobnosti o zaraďovaní dobrovoľných hasičských zborov obce do kategórií, postupe pri určovaní počtu členov dobrovoľného hasičského zboru obce a o materiálno-technickom vybavení dobrovoľného hasičského zboru obce ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-34.odsek-2] Celoplošné rozmiestnenie síl a prostriedkov
+  (2) Podrobnosti o postupe pri vypracovaní celoplošného rozmiestnenia síl a prostriedkov a o zaraďovaní do celoplošného rozmiestnenia síl a prostriedkov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-35.odsek-2] Úlohy hasičskej jednotky
+  (2) Podrobnosti o úlohách hasičských jednotiek, zabezpečovaní akcieschopnosti, odborných službách a o dokumentácii hasičských jednotiek ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-37.odsek-4] Povinnosti zriaďovateľa hasičskej jednotky
+  (4) Podrobnosti o vnútornej organizácii hasičskej jednotky a o ohlasovni požiarov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-39.odsek-4] Rovnošata a funkčné označenie
+  (4) Podrobnosti o označení príslušnosti a o funkčnom označení rovnošaty člena dobrovoľného hasičského zboru obce ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-40.odsek-8] Odborná príprava a overovanie vedomostí
+  (8) Podrobnosti o vykonávaní odbornej prípravy hasičských jednotiek, jej rozsahu a obsahu, o preverovaní fyzickej zdatnosti a odborných znalostí a o vykonávaní hasičského športu, okruh funkcií, ktoré sa podrobujú overovaniu odbornej spôsobilosti, a postup overovania odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -120,16 +270,34 @@ PRVÁ ČASŤ
         h) otvorený sklad je stavba alebo jej časť používaná na skladovanie, ktorá nie je zastrešená, alebo stavba, ktorá má v obvodovej stene a v strešnej konštrukcii viac ako 60 % trvale otvorených otvorov; otvorený sklad môže byť vybavený skladovacou technikou a skladovacím zariadením,
         i) technologický most je stavba líniového charakteru určená na ukladanie káblových a potrubných rozvodov, dopravných zariadení a podobne,
         j) výrobná stavba je stavba alebo jej časť určená na výrobu alebo služby výrobného charakteru; výrobná stavba je aj stavba, ktorá technologicky alebo funkčne súvisí s výrobou, ako je príručný sklad materiálov, elektrorozvodňa a iné,
-        k) stavba poľnohospodárskej výroby je stavba alebo jej časť určená na rastlinnú poľnohospodársku výrobu alebo na živočíšnu poľnohospodársku výrobu, alebo na výrobu, ktorá s ňou technologicky súvisí.
+        k) stavba poľnohospodárskej výroby je stavba alebo jej časť určená na rastlinnú poľnohospodársku výrobu alebo na živočíšnu poľnohospodársku výrobu, alebo na výrobu, ktorá s ňou technologicky súvisí,
+        l) sklad v jednopodlažnej stavbe je jednopodlažná stavba alebo časť jednopodlažnej stavby, ktorá má samostatný konštrukčný celok podľa § 13 ods. 5 a je určená na skladovanie,
+        m) nevýrobná stavba je stavba alebo jej časť, ktorá nie je uvedená v odseku 1 písm. g) až l),
+        n) požiarne zariadenia sú požiarnotechnické zariadenia, hlasová signalizácia požiaru, zariadenia na trvalú dodávku elektrickej energie pri požiari, zariadenia na dodávku vody na hasenie požiarov a iné zariadenia slúžiace na evakuáciu a zásah,
+        o) požiarna konštrukcia je stavebná konštrukcia, konštrukčný prvok alebo stavebný výrobok, ktorá spĺňa požadované kritériá na použitie v podmienkach požiaru,
+        p) zhotoviteľ požiarnej konštrukcie je právnická osoba alebo fyzická osoba-podnikateľ, ktorá zhotovila alebo zabudovala do stavby požiarnu konštrukciu.
       (2) Táto vyhláška sa nevzťahuje na
-        a) stavby Vojenskej správy,3)
-        b) stavby Policajného zboru a Slovenskej informačnej služby,3)
+        a) stavby pre obranu štátu,3)
+        b) stavby pre bezpečnosť štátu,3)
         c) stavby Zboru väzenskej a justičnej stráže Slovenskej republiky,3)
         d) stavby Colnej správy,
-        e) banské diela,
-        f) káblové kanály a káblové mosty,
-        g) cestné tunely a železničné tunely,
-        h) stavby metra.
+        e) stavby metra,
+        f) tieto inžinierske stavby:1)
+          1. nábrežia, chodníky a nekryté parkoviská,
+          2. železničné dráhy, lanové dráhy a iné dráhy,
+          3. vzletové dráhy, pristávacie dráhy a rolovacie dráhy letísk,
+          4. mosty, nadjazdy, tunely,
+          5. plavebné kanály a komory, úpravy tokov, priehrady a ochranné hrádze, závlahové a melioračné sústavy a rybníky,
+          6. diaľkovody horľavých kvapalín, skvapalnených plynov a rozvody plynu,
+          7. diaľkové a miestne rozvody pary a miestne kanalizácie,
+          8. diaľkové a miestne elektronické komunikačné siete a vedenia a telekomunikačné stožiare,
+          9. diaľkové a miestne rozvody elektriny, stožiare a televízne káblové rozvody,
+          10. banské stavby a ťažobné zariadenia,
+          11. stavby na spracovanie a stavby na ukladanie vyhoretého jadrového paliva a rádioaktívneho odpadu.
+    § 1a
+      (1) Na káblové kanály, káblové mosty, káblové šachty a káblové priestory platia požiadavky v rozsahu technickej normy.3a)
+      (2) Požiadavky na kolektory a technické chodby určuje technická norma.3b)
+      (3) Požiadavky na hasičské stanice určuje technická norma.3c)
     § 2
     Protipožiarna bezpečnosť stavby
     Projektová dokumentácia stavby musí obsahovať najmä
@@ -152,24 +320,19 @@ PRVÁ ČASŤ
         (3) Priestory, ktoré musia tvoriť samostatný požiarny úsek, sú uvedené v prílohe č. 1. Súčasťou samostatného požiarneho úseku môžu byť priestory, v ktorých požiarne zaťaženie tvoria iba horľavé látky v konštrukciách okien, dverí a podláh a podľa požiadaviek uvedených v prílohe č. 1 aj iné priestory.
         (4) Požiarny úsek môže tvoriť viac stavieb, ak plocha, na ktorej sú postavené, je menšia, ako je dovolená plocha požiarneho úseku a plocha jednotlivých stavieb je menšia ako 50 m2 a vzdialenosť medzi nimi je menšia ako ich odstupová vzdialenosť.
       § 4
-        (1) Dovolená plocha požiarneho úseku sa určuje, ak ide
-          a) o výrobné stavby, stavby poľnohospodárskej výroby a otvorené technologické zariadenia, podľa predpokladaného rozsahu škôd spôsobených požiarom, podľa vlastností horľavých látok, podľa počtu požiarnych podlaží, podľa vplyvu následných škôd a podľa druhu konštrukčného celku,
-          b) o nevýrobné stavby, podľa vlastností horľavých látok, podľa druhu konštrukčného celku a podľa počtu požiarnych podlaží,
-          c) o sklady v jednopodlažnej stavbe, podľa indexu skladovaných materiálov v nich,
-          d) o radové garáže, počtom miest na státie podľa skupiny garáží a podľa druhu konštrukčného celku,
-          e) o hromadné garáže, podľa skupiny garáží, podľa druhu konštrukčného celku a podľa požiarnej výšky alebo podľa počtu požiarnych podlaží.
-        (2) Dovolená plocha požiarneho úseku sa neurčuje, ak ide o požiarny úsek bez požiarneho rizika a o požiarny úsek chránenej únikovej cesty.
+        (1) Dovolenú plochu požiarneho úseku určuje technická norma.4)
+        (2) Dovolená plocha požiarneho úseku sa neurčuje, ak ide o požiarny úsek bez požiarneho rizika a o požiarny úsek chránenej únikovej cesty a ak pôdorysná plocha požiarneho úseku je najviac 300 m2.
         (3) Ak sa požiarny úsek vybaví požiarnotechnickým zariadením, jeho dovolenú plochu možno zväčšiť, najviac však na dvojnásobnú veľkosť. Požiadavky na zväčšenie dovolenej plochy požiarneho úseku sú určené v technickej norme.4)
         (4) Dovolená plocha požiarneho úseku nevýrobnej stavby sa musí zmenšiť najmenej o 30 %, ak má hasičská jednotka v požiarnom úseku na zásah iba jednu vnútornú zásahovú cestu alebo ak sa nepredpokladá zásah cez vnútornú zásahovú cestu a hasičská jednotka má na zásah v požiarnom úseku prístup iba z jednej strany nevýrobnej stavby; to neplatí, ak ide o požiarny úsek vybavený stabilným hasiacim zariadením.
       § 5
         (1) Požiarne podlažie je každé podlažie stavby alebo jej časti, ak
           a) je na konštrukcii s požiarnou odolnosťou,
           b) má v podlahe otvory s celkovou plochou
-            1. najviac 10 % pôdorysnej plochy nižšieho požiarneho podlažia,
+            1. najviac 10 % pôdorysnej plochy nižšieho požiarneho podlažia, alebo
             2. od 10 % do 20 % pôdorysnej plochy nižšieho požiarneho podlažia a tieto otvory sú oddelené od priestorov s požiarnym rizikom konštrukčnými prvkami druhu D1 s požiarnou odolnosťou najmenej 15 min.; ak otvory v ohraničujúcich konštrukčných prvkoch druhu D1 presahujú 25 % plôch týchto konštrukčných prvkov, musia byť uzatvárateľné požiarnymi uzávermi typu EW-15/D3.
         (2) Za požiarne podlažie sa nepovažuje
-          a) technologické podlažie, na ktorom je najmä strojovňa výťahu, alebo strojovňa vzduchotechniky a ktoré je umiestnené ako posledné nadzemné podlažie, ak v ňom nie je trvalé pracovné miesto alebo dočasné pracovné miesto,
-          b) prístavba a vstavba v jednopodlažnej stavbe, ktoré zaberajú najviac 30 % pôdorysnej plochy požiarneho úseku a ktoré majú súčet podlahových plôch najviac 500 m2, a v ktorých môže byť najviac 50 osôb.
+          a) technické podlažie, na ktorom je najmä strojovňa výťahu, alebo strojovňa vzduchotechniky a ktoré je umiestnené ako posledné nadzemné podlažie, ak v ňom nie je trvalé pracovné miesto alebo dočasné pracovné miesto,
+          b) prístavba a vstavba v jednopodlažnej stavbe, ktoré zaberajú najviac 30 % pôdorysnej plochy požiarneho úseku a ktoré majú súčet podlahových plôch najviac 500 m2, a v ktorých môže byť najviac 50 osôb; to neplatí pre stavby skladov v jednopodlažnej stavbe.
       § 6
         (1) Dovolený počet požiarnych podlaží v požiarnom úseku nevýrobnej stavby sa určuje podľa druhu konštrukčného celku a veľkosti požiarneho rizika.
         (2) Požiarny úsek môže mať najviac
@@ -185,30 +348,35 @@ PRVÁ ČASŤ
           b) priestor uvedený v prílohe č. 1 bode 5 písm. a) až d); strojovňa vzduchotechniky, ktorá je súčasťou takéhoto požiarneho úseku, môže byť umiestnená aj na inom požiarnom podlaží,
           c) podzemné podlažie,
           d) sklad horľavých kvapalín,5)
-          e) sklad s plochou väčšou ako 100 m2, v ktorom je náhodné požiarne zaťaženie viac ako 60 kg.m-2.
+          e) sklad horľavých plynov alebo sklad horenie podporujúcich plynov.5a)
         (7) Podzemné podlažia s plochou menšou ako 1 000 m2 môžu tvoriť
           a) najviac dvojpodlažný požiarny úsek, ak sú vybavené stabilným hasiacim zariadením,
           b) najviac štvorpodlažný požiarny úsek, ak sú vybavené stabilným hasiacim zariadením a zariadením na odvod tepla a splodín horenia.
-        (8) Požiarny úsek podľa odseku 6 písm. e) môže mať viac požiarnych podlaží, ak je vybavený stabilným hasiacim zariadením a zariadením na odvod tepla a splodín horenia.
-        (9) Súčasťou požiarneho úseku na prvom nadzemnom požiarnom podlaží môže byť aj prvé podzemné požiarne podlažie alebo jeho časť s plochou najviac 50 m2. Súčasťou požiarneho úseku, v ktorom je prvé podzemné požiarne podlažie, môže byť aj prvé nadzemné požiarne podlažie alebo jeho časť s plochou najviac 50 m2.
-        (10) Jednopodlažná stavba je stavba s jedným podlažím. Ďalšie podlažie v jednopodlažnej stavbe musí spĺňať požiadavky ustanovené v § 5 ods. 2.
+        (8) Súčasťou požiarneho úseku na prvom nadzemnom požiarnom podlaží môže byť aj prvé podzemné požiarne podlažie alebo jeho časť s plochou najviac 50 m2. Súčasťou požiarneho úseku, v ktorom je prvé podzemné požiarne podlažie, môže byť aj prvé nadzemné požiarne podlažie alebo jeho časť s plochou najviac 50 m2.
+        (9) Jednopodlažná stavba je stavba s jedným podlažím. Ďalšie podlažie v jednopodlažnej stavbe musí spĺňať požiadavky ustanovené v § 5 ods. 2.
       § 7
       Prvé nadzemné požiarne podlažie a požiarna výška
         (1) Prvé nadzemné požiarne podlažie je najnižšie podlažie, ktorého povrch podlahy nie je nižšie ako 1,5 m pod najvyššou úrovňou priľahlého terénu do vzdialenosti 3 m od stavby. Určenie prvého nadzemného požiarneho podlažia je uvedené v prílohe č. 2.
         (2) Za prvé nadzemné požiarne podlažie možno považovať aj podlažie, ktoré je nižšie ako 1,5 m pod najvyššou úrovňou priľahlého terénu do vzdialenosti 3 m od stavby, ak parameter odvetrania je najmenej 0,025 m1/2 alebo súčiniteľ odvetrania je najviac 1,25.
         (3) Ak polohu prvého nadzemného požiarneho podlažia nemožno určiť podľa odseku 1 alebo odseku 2, určuje sa prvé nadzemné požiarne podlažie podľa vstupu do stavby, ku ktorej vedie prístupová komunikácia pre hasičskú jednotku.
         (4) Ak má prvé nadzemné požiarne podlažie niekoľko výškových úrovní, možno s prihliadnutím na členenie stavby na požiarne úseky určiť niekoľko polôh prvého nadzemného požiarneho podlažia. V takom prípade sa stavba člení na požiarne úseky tak, aby do priestoru nad prvým nadzemným požiarnym podlažím nezasahovalo iné podzemné požiarne podlažie alebo prvé nadzemné požiarne podlažie.
-        (5) Požiarna výška je výška nadzemnej časti stavby alebo podzemnej časti stavby meraná od podlahy prvého nadzemného požiarneho podlažia po podlahu posledného požiarneho podlažia. Určenie požiarnej výšky je uvedené v prílohe č. 2.
+        (5) Požiarna výška je výška nadzemnej časti stavby alebo podzemnej časti stavby meraná
+          a) vo výrobnej stavbe od podlahy prvého nadzemného požiarneho podlažia po podlahu posledného požiarneho podlažia,
+          b) v nevýrobnej stavbe od podlahy prvého nadzemného požiarneho podlažia po podlahu posledného požiarneho podlažia alebo po podlahu posledného podlažia, ak sa na ňom nachádza viac ako 10 osôb.
+        (6) Určenie požiarnej výšky je uvedené v prílohe č. 2.
       § 8
       Požiarna odolnosť
-        (1) Požiarna odolnosť6) konštrukcie sa určuje na základe počiatočnej skúšky typu7) alebo výpočtom podľa technickej normy.8) Konštrukcie sa podľa zaťaženia členia na nosné konštrukcie a nenosné konštrukcie.
-        (2) Počiatočná skúška typu podľa odseku 1 a podľa § 9 ods. 1, § 10 ods. 1 a § 11 sa vykonáva v súlade s technickou špecifikáciou.7)
-        (3) Požiarna odolnosť konštrukcie sa hodnotí kritériami a časom v minútach. Pre jednotlivé konštrukcie sú ustanovené triedy požiarnej odolnosti. Kritériá, symboly a triedy na hodnotenie požiarnej odolnosti konštrukcií sú uvedené v prílohe č. 3.
-        (4) Požiarnu odolnosť konštrukcie možno zvýšiť jej úpravou a za podmienok určených v technickej norme.4)
+        (1) Požiarna odolnosť6) požiarnej konštrukcie sa určuje na základe
+        a) skúšky typu7) alebo
+        b) výpočtov podľa technickej normy.8)
+        (2) Požiarna odolnosť požiarnych konštrukcií sa hodnotí kritériami a časom v minútach. Požadované kritériá pre jednotlivé požiarne konštrukcie sú určené v technických normách.8a)
+        (3) Požiarnu odolnosť požiarnej konštrukcie možno zvýšiť jej úpravou a za podmienok určených v technickej norme.4)
+        (4) Spôsob osvedčovania a členenie požiarnych konštrukcií sú uvedené v prílohe č. 3.
+        (5) Zhotoviteľ osvedčuje vlastnosti požiarnej konštrukcie písomnou formou.
       § 9
       Reakcia na oheň
-        (1) Reakcia na oheň5) stavebných výrobkov okrem podlahových krytín sa vyjadruje triedou,9) ktorá sa určuje na základe počiatočnej skúšky typu,7) alebo je ustanovená osobitným predpisom.10)
-        (2) Stavebné výrobky okrem podlahových krytín sa z hľadiska reakcie na oheň zatrieďujú do tried A1, A2, B, C, D, E a F. Pre stavebné výrobky okrem podlahových krytín triedy A2, B, C, D a E sa z hľadiska tvorby horiacich kvapiek a častíc určuje doplnková klasifikácia d0, d1 a d2. Pre stavebné výrobky okrem podlahových krytín triedy A2, B, C, D a E sa z hľadiska tvorby dymu určuje doplnková klasifikácia s1, s2 a s3.
+        (1) Reakcia na oheň stavebných výrobkov sa vyjadruje triedou,9) ktorá sa určuje na základe skúšky typu7) alebo podľa osobitného predpisu.7a)
+        (2) Spôsob osvedčovania požiarnych konštrukcií s reakciou na oheň je uvedený v prílohe č. 3.
       § 10
       Výhrevnosť a požiarna výhrevnosť
         (1) Výhrevnosť je množstvo tepla uvoľnené úplným spálením jednotkového množstva horľavej látky, pričom voda vzniknutá spálením látky zostane v spalinách vo forme pary.
@@ -216,26 +384,47 @@ PRVÁ ČASŤ
         (3) Výhrevnosť a požiarnu výhrevnosť určuje technická norma11) alebo sa určuje skúškou.12)
       § 11
       Šírenie plameňa
-        Šírenie plameňa po povrchu stavebných výrobkov, z ktorých je vyhotovená povrchová úprava obvodovej steny z vonkajšej strany stavby, sa vyjadruje indexom šírenia plameňa,13) ktorý sa určuje na základe počiatočnej skúšky typu.7)
+        Šírenie plameňa po povrchu stavebných výrobkov, z ktorých je vyhotovená povrchová úprava obvodovej steny z vonkajšej strany stavby, sa vyjadruje indexom šírenia plameňa,13) ktorý sa určuje na základe skúšky typu.7)
       § 12
       Konštrukčné prvky
-        (1) Konštrukčné prvky sa podľa ich vplyvu na intenzitu požiaru členia na konštrukčné prvky druhu D1, druhu D2 a druhu D3.8)
-        (2) Konštrukčný prvok druhu D2 možno nahradiť konštrukčným prvkom druhu D1. Konštrukčný prvok druhu D3 možno nahradiť konštrukčným prvkom druhu D2 alebo konštrukčným prvkom druhu D1.
+        (1) Konštrukčné prvky sú stavebné konštrukcie s požadovanými vlastnosťami v podmienkach požiaru. Vytvorené sú zo stavebných materiálov alebo z komponentov. Konštrukčné prvky podľa triedy reakcie na oheň stavebných materiálov alebo komponentov, z ktorých sú zhotovené a ktoré zabezpečujú ich požiarnu odolnosť alebo nosnosť a stabilitu, sa podľa ich vplyvu na intenzitu požiaru triedia na
+          a) konštrukčné prvky druhu D1,
+          b) konštrukčné prvky druhu D2,
+          c) konštrukčné prvky druhu D3.
+        (2) Konštrukčné prvky druhu D1 počas požadovanej požiarnej odolnosti nezvyšujú intenzitu požiaru, pretože stavebné materiály alebo komponenty
+          a) z ktorých sú zhotovené, majú triedu reakcie na oheň A1 alebo A2, alebo
+          b) s triedou reakcie na oheň inou ako A1 alebo A2, ktoré nezabezpečujú nosnosť a stabilitu konštrukčného prvku, sú uzavreté stavebnými materiálmi alebo komponentmi s triedou reakcie na oheň A1 alebo A2 tak, že v požadovanom čase požiarnej odolnosti sa nezapália a neuvoľňuje sa z nich teplo.
+        (3) Konštrukčné prvky druhu D2 počas požadovanej požiarnej odolnosti nezvyšujú intenzitu požiaru, pretože stavebné materiály alebo komponenty s triedou reakcie na oheň inou ako A1 alebo A2 sú uzavreté stavebnými materiálmi alebo komponentmi s triedou reakcie na oheň A1 alebo A2 tak, že v požadovanom čase požiarnej odolnosti sa nezapália a neuvoľňuje sa z nich teplo.
+        (4) Horľavé materiály a komponenty uzavreté vo vnútri konštrukčných prvkov druhu D1 a D2 nesmú počas požadovanej doby požiarnej odolnosti dosiahnuť teplotu vzplanutia; ak táto nie je jednoznačne určená, teplota vzplanutia je 180 °C. Čas potrebný na dosiahnutie teploty vzplanutia je možné preukázať experimentálne alebo výpočtom.
+        (5) Konštrukčné prvky druhu D3 sa počas požadovanej požiarnej odolnosti môžu zapáliť a zvyšovať intenzitu požiaru a nemožno ich posudzovať ako konštrukčné prvky druhu D1 alebo druhu D2.
+        (6) Konštrukčný prvok druhu D2 možno nahradiť konštrukčným prvkom druhu D1. Konštrukčný prvok druhu D3 možno nahradiť konštrukčnými prvkami druhu D2 alebo druhu D1.
+        (7) Stavebné výrobky a ich komponenty, ktoré sa pridávajú na konštrukčné prvky, tvoria ich povrchovú úpravu. Povrchová úprava sa nezohľadňuje pri zatrieďovaní konštrukčného prvku.
+        (8) Na reagujúce nátery zvyšujúce požiarnu odolnosť konštrukčných prvkov zhotovených len zo stavebných materiálov alebo z komponentov triedy reakcie na oheň A1 alebo A2, ktoré majú hrúbku najviac 5 mm a triedu reakcie na oheň najviac C-s2, d0 a ochranné medzivrstvy požiarnych skiel, sa pri zatrieďovaní konštrukčného prvku neprihliada.
       § 13
       Konštrukčné celky
-        (1) Konštrukčné celky sa podľa druhu konštrukčných prvkov použitých v požiarnych deliacich konštrukciách a nosných konštrukciách, ktoré zabezpečujú stabilitu stavby alebo jej časti, členia
-          a) na nehorľavé,
-          b) na zmiešané,
-          c) na horľavé.
-        (2) Nehorľavý konštrukčný celok je konštrukčný systém, v ktorom sú požiarne deliace konštrukcie a nosné konštrukcie, ktoré zabezpečujú stabilitu stavby alebo jej časti, len druhu D1.
-        (3) Zmiešaný konštrukčný celok je konštrukčný systém, v ktorom sú zvislé požiarne deliace konštrukcie a zvislé nosné konštrukcie, ktoré zabezpečujú stabilitu stavby alebo jej časti, len druhu D1; ostatné požiarne deliace konštrukcie a nosné konštrukcie sú druhu D2.
-        (4) Horľavý konštrukčný celok je konštrukčný systém, v ktorom sú požiarne deliace konštrukcie a nosné konštrukcie, ktoré zabezpečujú stabilitu stavby alebo jej časti, druhu D1, alebo druhu D2, alebo druhu D3; tento konštrukčný celok však nespĺňa požiadavky na nehorľavý konštrukčný celok a zmiešaný konštrukčný celok.
-        (5) Konštrukčný celok pre časť stavby sa považuje za samostatný, ak je časť stavby staticky nezávislá a oddelená po celej výške stavby požiarnymi deliacimi konštrukciami vyhotovenými z konštrukčných prvkov druhu D1 a staticky nezávislými konštrukciami na nosných konštrukciách vyhotovených z konštrukčných prvkov druhu D2 alebo z konštrukčných prvkov druhu D3.
-        (6) Stavba, ktorá má iba v podzemných podlažiach požiarne deliace konštrukcie a nosné konštrukcie vyhotovené z konštrukčných prvkov druhu D1 a v nadzemných podlažiach má požiarne deliace konštrukcie a nosné konštrukcie vyhotovené z konštrukčných prvkov druhu D2 alebo požiarne deliace konštrukcie a nosné konštrukcie vyhotovené z konštrukčných prvkov druhu D3, sa považuje za stavbu s nehorľavým konštrukčným celkom len v podzemných podlažiach. V nadzemných podlažiach sa stavba považuje podľa druhu použitých konštrukčných prvkov stavby za stavbu so zmiešaným konštrukčným celkom alebo s horľavým konštrukčným celkom.
-        (7) Pri určovaní konštrukčného celku sa nezohľadňuje
-          a) konštrukčný prvok nad požiarnym stropom posledného požiarneho nadzemného podlažia, ak požiarny strop nie je staticky závislý od tohto konštrukčného prvku,
-          b) konštrukčný prvok v poslednom požiarnom nadzemnom podlaží v stavbe s nehorľavým konštrukčným celkom alebo so zmiešaným konštrukčným celkom, ktorá má viac ako dve nadzemné požiarne podlažia a požiarnu výšku najviac 22,5 m,
-          c) druh požiarnych deliacich konštrukcií a nosných konštrukcií vstavaných častí umiestnených vo väčších požiarnych úsekoch, ak tieto konštrukcie nezabezpečujú stabilitu stavby a ani neohraničujú požiarny úsek, v ktorom sú umiestnené.
+        (1) Konštrukčný celok stavby vyjadruje skladbu konštrukčných prvkov v stavbe.
+        (2) Z hľadiska horľavosti sa konštrukčné celky stavieb alebo ich časti členia na
+          a) nehorľavé,
+          b) zmiešané alebo
+          c) horľavé.
+        (3) Nehorľavý konštrukčný celok má stavba, ak nosné konštrukcie zabezpečujúce stabilitu stavby a požiarne deliace konštrukcie stavby pozostávajú len z konštrukčných prvkov druhu D1.
+        (4) Zmiešaný konštrukčný celok má stavba, ak
+          a) zvislé nosné konštrukcie zabezpečujúce stabilitu stavby a zvislé požiarne deliace konštrukcie stavby sú len druhu D1; ostatné nosné konštrukcie stavby a požiarne deliace konštrukcie stavby môžu byť druhu D2, alebo
+          b) nosné konštrukcie zabezpečujúce stabilitu stavby a požiarne deliace konštrukcie stavby sú len druhu D2, pričom súčasne platí, že
+            1. nosné komponenty týchto konštrukčných prvkov majú triedu reakcie na oheň najmenej D-s2, d0,
+            2. všetky dutiny v týchto konštrukčných prvkoch sú celkom vyplnené komponentmi triedy reakcie na oheň A1 alebo A2 s teplotou tavenia najmenej 1 000 °C,
+            3. upevnenie komponentov v dutinách týchto konštrukčných prvkov vylúči ich pohyb a vypadnutie; to platí aj vtedy, ak vonkajší komponent konštrukčného prvku prestane plniť ochrannú funkciu.
+        (5) Horľavý konštrukčný celok má stavba vtedy, ak nosné konštrukcie zabezpečujúce stabilitu stavby a požiarne deliace konštrukcie stavby sú
+          a) len druhu D2 a tieto nespĺňajú podmienky uvedené v odseku 4 písm. b), alebo
+          b) druhu D1, druhu D2 alebo druhu D3; tento konštrukčný celok však nespĺňa požiadavky na nehorľavý konštrukčný celok stavby alebo zmiešaný konštrukčný celok stavby.
+        (6) Odseky 3 až 5 sa vzťahujú aj na časť stavby.
+        (7) Konštrukčný celok pre časť stavby sa považuje za samostatný, ak je časť stavby staticky nezávislá a oddelená po celej výške stavby požiarnymi deliacimi konštrukciami vyhotovenými z konštrukčných prvkov druhu D1 a staticky nezávislými nosnými a požiarnymi deliacimi konštrukciami na nosných konštrukciách vyhotovených z konštrukčných prvkov druhu D2 alebo druhu D3.
+        (8) Stavba, ktorá má len v podzemných podlažiach požiarne deliace konštrukcie a nosné konštrukcie vyhotovené z konštrukčných prvkov druhu D1 a v nadzemných podlažiach má požiarne deliace konštrukcie a nosné konštrukcie vyhotovené z konštrukčných prvkov druhu D2 alebo požiarne deliace konštrukcie a nosné konštrukcie vyhotovené z konštrukčných prvkov druhu D3, považuje sa za stavbu s nehorľavým konštrukčným celkom len v podzemných podlažiach. V ostatných nadzemných podlažiach sa stavba považuje podľa druhu použitých konštrukčných prvkov za stavbu so zmiešaným konštrukčným celkom alebo s horľavým konštrukčným celkom.
+        (9) Ak má stavba v prvom nadzemnom podlaží požiarne deliace konštrukcie a nosné konštrukcie vyhotovené z konštrukčných prvkov druhu D1 a v ostatných nadzemných podlažiach má požiarne deliace konštrukcie a nosné konštrukcie vyhotovené z konštrukčných prvkov druhu D2 alebo druhu D3, môžu sa požiarne úseky v prvom nadzemnom podlaží posudzovať ako v nehorľavom konštrukčnom celku. V ostatných nadzemných podlažiach sa stavba považuje podľa druhu použitých konštrukčných prvkov za stavbu so zmiešaným konštrukčným celkom alebo s horľavým konštrukčným celkom v stavbe s požiarnou výškou nadzemnej časti a podlažnosťou určenou od úrovne prvého nadzemného podlažia. Takáto stavba nemusí mať žiadne podzemné podlažie.
+        (10) Pri zatrieďovaní konštrukčného celku sa nezohľadňuje konštrukčný prvok
+          a) ktorý sa nachádza nad požiarnym stropom posledného požiarneho nadzemného podlažia, ak požiarny strop nie je staticky závislý od týchto konštrukčných prvkov,
+          b) v poslednom požiarnom nadzemnom podlaží v stavbe s nehorľavým alebo so zmiešaným konštrukčným celkom, ktorá má viac ako dve nadzemné podlažia a požiarnu výšku najviac 22,5 m,
+          c) požiarnych deliacich konštrukcií a nosných konštrukcií v stavbe umiestnených vo väčších požiarnych úsekoch, ak tieto konštrukcie nezabezpečujú stabilitu konštrukčného celku a neohraničujú požiarny úsek, v ktorom sú umiestnené.
   TRETIA ČASŤ
   POŽIARNE ZAŤAŽENIE A POŽIARNE RIZIKO
     PRVÁ HLAVA
@@ -297,7 +486,7 @@ PRVÁ ČASŤ
             c) od súčiniteľa plôch.
           (3) Ekvivalentný čas trvania požiaru možno určiť aj
             a) podľa pravdepodobného času trvania požiaru a prepočtového parametra odvetrania alebo
-            b) výpočtom podľa rovnice energetickej rovnováhy s určením pravdepodobných teplôt plynov v horiacom priestore a pravdepodobného času trvania požiaru pri zohľadnení podmienok ovplyvňujúcich priebeh a intenzitu požiaru.
+            b) výpočtom podľa rovnice energetickej rovnováhy4) s určením pravdepodobných teplôt plynov v horiacom priestore a pravdepodobného času trvania požiaru pri zohľadnení podmienok ovplyvňujúcich priebeh a intenzitu požiaru.
           (4) Pre vybrané požiarne úseky vo výrobnej stavbe a v stavbe poľnohospodárskej výroby je ekvivalentný čas trvania požiaru určený v technickej norme.4)
           (5) Ekvivalentný čas trvania požiaru otvoreného technologického zariadenia, otvoreného skladu a technologického mosta sa neurčuje.
           (6) Požiarne riziko požiarneho úseku vo výrobnej stavbe a v stavbe poľnohospodárskej výroby, ktorý je určený na iný účel, ako je uvedené v § 1 ods. 1 písm. j) a k), možno vyjadriť aj podľa § 33.
@@ -337,8 +526,7 @@ PRVÁ ČASŤ
           Súčiniteľ bezpečnosti sa určuje v závislosti od súčiniteľa počtu podlaží a od súčiniteľa horľavosti konštrukčného celku.
       Požiarne riziko skladu v jednopodlažnej stavbe
         § 28
-          (1) Sklad v jednopodlažnej stavbe je jednopodlažná stavba alebo časť stavby, ktorá má samostatný konštrukčný celok podľa § 13 ods. 5 a je určená na skladovanie.
-          (2) Požiarne riziko požiarneho úseku skladu v jednopodlažnej stavbe sa vyjadruje indexom skladovaných materiálov a indexom ekonomického rizika.
+          Požiarne riziko požiarneho úseku skladu v jednopodlažnej stavbe sa vyjadruje indexom skladovaných materiálov a indexom ekonomického rizika.
         § 29
           (1) Index skladovaných materiálov sa určuje v závislosti od súčiniteľa hmotnosti, od súčiniteľa nebezpečenstva a od súčiniteľa skladovania podľa technickej normy.4)
           (2) Súčiniteľ hmotnosti charakterizuje hmotnosť horľavých materiálov vyskytujúcich sa na 1 m2 pôdorysnej plochy požiarneho úseku. Do hmotnosti horľavých materiálov sa započítava hmotnosť všetkých horľavých skladovaných materiálov a horľavých stavebných látok v konštrukciách.
@@ -364,9 +552,8 @@ PRVÁ ČASŤ
             a) od priemerného požiarneho zaťaženia,
             b) od súčiniteľa horľavých látok,
             c) od súčiniteľa odvetrania.
-          (2) Nevýrobná stavba je stavba, ktorá nie je uvedená v § 1 ods. 1 písm. g) až k) a § 28.
-          (3) Pre vybrané požiarne úseky v nevýrobných stavbách je výpočtové požiarne zaťaženie určené v technickej norme.4)
-          (4) Požiarne riziko požiarneho úseku v nevýrobnej stavbe určeného na účel podľa § 1 ods. 1 písm. j) a k) možno vyjadriť aj podľa § 21 ods. 1.
+          (2) Pre vybrané požiarne úseky v nevýrobných stavbách je výpočtové požiarne zaťaženie určené v technickej norme.4)
+          (3) Požiarne riziko požiarneho úseku v nevýrobnej stavbe určeného na účel podľa § 1 ods. 1 písm. j) a k) možno vyjadriť aj podľa § 21 ods. 1.
         § 34
         Súčiniteľ horľavých látok
           (1) Súčiniteľ horľavých látok sa určuje výpočtom v závislosti od veľkosti požiarneho zaťaženia a od jeho charakteru.
@@ -376,7 +563,7 @@ PRVÁ ČASŤ
           (5) Pre vybrané požiarne úseky je hodnota súčiniteľa horľavých látok určená v technickej norme.4)
         § 35
         Súčiniteľ odvetrania
-          (1) Súčiniteľ odvetrania sa určuje výpočtom v závislosti od veľkosti pôdorysnej plochy, výšky požiarneho úseku, veľkosti plochy otvorov, výšky otvorov a od súčiniteľa geometrie otvorov.
+          (1) Súčiniteľ odvetrania sa určuje výpočtom v závislosti od veľkosti pôdorysnej plochy, veľkosti plochy otvorov, výšky otvorov a od súčiniteľa geometrie otvorov.
           (2) Súčiniteľ geometrie otvorov sa určuje v závislosti
             a) od prevládajúcich veľkostí pôdorysných plôch miestností alebo priestorov v požiarnom úseku oddelených priečkou alebo inou nepohyblivou deliacou konštrukciou,
             b) od celkovej plochy otvorov a výšky otvorov v obvodových konštrukciách a v konštrukciách striech požiarneho úseku alebo v jeho časti,
@@ -390,6 +577,7 @@ PRVÁ ČASŤ
             c) od výšky otvorov,
             d) od svetlej výšky priestorov.
           (6) Hodnoty súčiniteľa geometrie otvorov a pomerového súčiniteľa odvetrania sú určené v technickej norme.4)
+          (7) Súčiniteľ odvetrania v nevýrobnej stavbe možno určiť aj presnejšie riešením rovnice energetickej rovnováhy podľa technickej normy.4)
         § 36
           (1) Bez požiarneho rizika je požiarny úsek v nevýrobnej stavbe, ktorá má nehorľavý konštrukčný celok, v ktorom nie je sústredené požiarne zaťaženie a
             a) výpočtové požiarne zaťaženie je najviac 3,5 kg.m-2 alebo
@@ -423,15 +611,16 @@ PRVÁ ČASŤ
       § 39
         Požiarna odolnosť a druh konštrukčných prvkov požiarnych deliacich konštrukcií skladu v jednopodlažnej stavbe sa určujú v závislosti od indexu skladovaných materiálov.
       § 40
-        (1) Požiarna odolnosť požiarnych deliacich konštrukcií nesmie byť ich zoslabením ani požiarne neuzatvárateľnými otvormi a prestupmi technických zariadení, ani prestupmi technologických zariadení nižšia ako určená požiarna odolnosť.
-        (2) Otvory v požiarnych stenách a otvory v požiarnych stropoch musia byť požiarne uzatvárateľné. Vzduchotechnické potrubia s prierezovou plochou najviac 0,04 m2 môžu prestupovať požiarnymi deliacimi konštrukciami bez požiarnych uzáverov; ich vzájomná vzdialenosť musí však byť najmenej 0,5 m. Celková plocha požiarne neuzatvárateľných prestupov vzduchotechnických potrubí môže byť najviac 1/200 plochy požiarnej deliacej konštrukcie konštrukčného prvku, ktorou vzduchotechnické potrubia prestupujú.
-        (3) Prestupy rozvodov a prestupy inštalácií cez požiarne deliace konštrukcie musia byť utesnené konštrukčnými prvkami takého druhu, ako sú požiarne deliace konštrukcie, ktorými prestupujú. Utesnený prestup musí spĺňať požiadavky na požiarnu odolnosť požiarne deliacej konštrukcie, ktorou prestupuje, najviac však EI 90 min.
-        (4) Prestupy rozvodov a inštalácií cez požiarne deliace konštrukcie s plochou otvoru viac ako 0,04 m2 sa označujú viditeľným, čitateľným a ťažko odstrániteľným nápisom PRESTUP umiestneným priamo na konštrukčnom prvku, ktorý ho utesňuje, alebo v jeho tesnej blízkosti.
-        (5) Označenie prestupov rozvodov a prestupov inštalácií sa umiestňuje aspoň na jednej strane požiarnej deliacej konštrukcie tak, aby bolo pre kontrolu vždy čitateľné, prístupné a ťažko odstrániteľné. Označenie prestupov rozvodov a prestupov inštalácií obsahuje najmä tieto údaje:
-          a) číselnú hodnotu požiarnej odolnosti v minútach,
-          b) druh konštrukčného prvku,
-          c) dátum zhotovenia,
-          d) názov a adresu zhotoviteľa.
+        (1) Požiarne deliace konštrukcie4) musia v celej ploche spĺňať kritériá požiarnej odolnosti vrátane lineárnych stykov stavebných prvkov. Požiarna odolnosť požiarnych deliacich konštrukcií nesmie byť ich zoslabením ani neuzatvárateľnými otvormi a prestupmi rozvodov, prestupmi inštalácií, prestupmi technických zariadení ani prestupmi technologických zariadení nižšia ako určená požiarna odolnosť.
+        (2) Lineárne styky stavebných prvkov požiarnych deliacich konštrukcií musia byť utesnené tak, aby zabránili rozšíreniu požiaru do iného požiarneho úseku. Utesnený lineárny styk musí spĺňať požiadavky na požiarnu odolnosť požiarnej deliacej konštrukcie.
+        (3) Prestupy rozvodov, prestupy inštalácií, prestupy technických zariadení a prestupy technologických zariadení cez požiarne deliace konštrukcie musia byť utesnené tak, aby zabránili rozšíreniu požiaru do iného požiarneho úseku. Utesnený prestup musí spĺňať požiadavky na požiarnu odolnosť požiarnej deliacej konštrukcie, ktorou prestupuje, najviac však EI 90.
+        (4) Tesnenie prestupov cez požiarne deliace konštrukcie s plochou otvoru viac ako 0,04 m2 sa označuje štítkom umiestneným priamo na utesnenom stavebnom prvku alebo v jeho tesnej blízkosti.
+        (5) Štítok označenia tesnenia prestupu sa umiestňuje aspoň na jednej strane požiarnej deliacej konštrukcie tak, aby bol vždy viditeľný, čitateľný, prístupný a ťažko odstrániteľný. Štítok označenia tesnenia prestupu obsahuje najmä tieto údaje:
+          a) nápis PRESTUP,
+          b) symboly kritérií a číselnú hodnotu požiarnej odolnosti,
+          c) názov systému tesnenia prestupu,
+          d) mesiac a rok zhotovenia,
+          e) názov a adresu zhotoviteľa požiarnej konštrukcie.
         (6) Požiarna stena alebo požiarny uzáver sa môže nahradiť automatickým požiarnotechnickým zariadením, ktoré
           a) má experimentálne alebo výpočtom dokázanú schopnosť zamedziť šírenie požiaru najmenej na taký čas, ako je ich požadovaná požiarna odolnosť, alebo
           b) je vyhotovené podľa prílohy č. 6.
@@ -453,7 +642,9 @@ PRVÁ ČASŤ
           b) medzi stavbami, aspoň kritérium EI-M.
         (5) V nevýrobnej stavbe okrem stavby zhromažďovacieho priestoru, ktorý má horľavý konštrukčný celok, môže byť vzdialenosť medzi požiarnymi stenami najviac 60 m; tieto steny musia byť vyhotovené z konštrukčných prvkov druhu D1; na stavby stajní sa toto ustanovenie vzťahuje primerane.
         (6) Na medziľahlé požiarne steny v jednopodlažných stavbách určených na bývanie a ubytovanie sa ustanovenie odseku 5 nevzťahuje.
-        (7) Požiarna stena sa musí stýkať s požiarnym stropom alebo s konštrukciou strechy, ktorá plní funkciu požiarneho stropu, alebo s konštrukciou strechy a strešného plášťa vyhotovených z konštrukčných prvkov druhu D1 s požadovanou požiarnou odolnosťou.
+        (7) Požiarna stena sa musí stýkať s
+          a) požiarnym stropom alebo s konštrukciou strechy, ktorá plní funkciu požiarneho stropu, alebo s konštrukciou strechy a strešného plášťa vyhotovených z konštrukčných prvkov druhu D1 s požadovanou požiarnou odolnosťou,
+          b) obvodovou stenou alebo s požiarnym pásom, ak sa požiarny pás požaduje podľa § 44.
         (8) Ak konštrukcia strechy a strešného plášťa nemá požadovanú požiarnu odolnosť alebo je vyhotovená z konštrukčného prvku druhu D2 alebo z konštrukčného prvku druhu D3, požiarna stena musí prestupovať cez konštrukciu strechy a strešného plášťa a musí prevyšovať vonkajší povrch strešného plášťa najmenej o 450 mm.
         (9) Ak je strešný plášť so šírkou najmenej 1,2 m nahradený z každej strany požiarnej steny konštrukčným prvkom druhu D1 s požadovanou požiarnou odolnosťou alebo ak je výšková úroveň strechy pri požiarnej stene väčšia ako 1,2 m, nemusí požiarna stena prevyšovať vonkajší povrch strešného plášťa.
         (10) Stabilita požiarnych stien medzi jednopodlažnými stavbami a stabilita požiarnych stien, ktoré oddeľujú sklady v jednopodlažných stavbách navzájom alebo ich oddeľujú od iných stavieb, môže závisieť od stability nosných konštrukcií stavieb len vtedy, ak ich požiarna odolnosť má najmenej hodnotu požadovanej požiarnej odolnosti požiarnej steny.
@@ -470,7 +661,13 @@ PRVÁ ČASŤ
           a) nad požiarnym stropom stále alebo náhodné požiarne zaťaženie alebo
           b) nad chránenou únikovou cestou.
         (4) Ak nad požiarnym stropom v poslednom nadzemnom požiarnom podlaží nie je náhodné požiarne zaťaženie, musí tento strop spĺňať najmenej kritérium RE.
-        (5) Požiarnu odolnosť požiarneho stropu možno dosiahnuť aj použitím podhľadovej konštrukcie.
+        (5) Požadovanú požiarnu odolnosť požiarneho stropu možno dosiahnuť aj použitím vodorovnej membrány.13a) V stropnej dutine medzi vodorovnou membránou a konštrukciou stropu nesmú byť vedené inštalácie okrem
+          a) káblov pre svietidlá umiestnené pod vodorovnou membránou,
+          b) inštalácií stabilných a polostabilných hasiacich zariadení a elektrickej požiarnej signalizácie.
+        (6) Požiarny strop môže tvoriť podhľad s nezávislou požiarnou odolnosťou a kritériom EI.
+        (7) Požiarny strop sa musí stýkať s
+          a) požiarnou stenou,
+          b) obvodovou stenou alebo s požiarnym pásom, ak sa požiarny pás požaduje podľa § 44.
       § 43
       Obvodová stena
         (1) Obvodová stena zabezpečujúca stabilitu stavby alebo jej časti a požiarny pás musia z vnútornej strany stavby spĺňať požiadavky na požiarnu odolnosť a druh konštrukčného prvku podľa požiarneho rizika požiarneho úseku, ktorý ohraničujú.
@@ -486,21 +683,24 @@ PRVÁ ČASŤ
       § 44
       Požiarny pás
         (1) Požiarny pás je časť obvodovej steny, ktorá bráni šíreniu požiaru v zvislom smere alebo vo vodorovnom smere do vedľajšieho požiarneho úseku.
-        (2) Požiarny pás musí byť vyhotovený z konštrukčných prvkov druhu D1. Na požiarne pásy sa vzťahuje ustanovenie § 43 ods. 2 a 3 rovnako.
-        (3) Na mieste styku obvodovej steny s požiarnou stenou alebo s požiarnym stropom musí byť v obvodovej stene vyhotovený požiarny pás so šírkou najmenej
-          a) 0,9 m, ak je ekvivalentný čas trvania požiaru najviac 45 min. alebo ak je výpočtové požiarne zaťaženie najviac 45 kg.m-2, alebo ak je index skladovaných materiálov najviac 2,0, alebo
-          b) 1,2 m, ak je ekvivalentný čas trvania požiaru viac ako 45 min. alebo ak je výpočtové požiarne zaťaženie viac ako 45 kg.m-2, alebo ak je index skladovaných materiálov viac ako 2,0.
-        (4) Úpravou podľa odseku 3 nie sú dotknuté ustanovenia osobitných predpisov.5)
-        (5) Požiarny pás možno nahradiť ustúpením líca obvodovej steny alebo predĺžením požiarnej steny alebo požiarneho stropu pred líce obvodovej steny najmenej na hodnotu určenú v technickej norme.4)
-        (6) Požiarny pás nemusí byť vyhotovený,
-          a) ak je aspoň na jednej strane požiarnej steny alebo požiarneho stropu požiarny úsek bez požiarneho rizika; to neplatí na požiarny úsek chránenej únikovej cesty, ak ďalej nie je ustanovené inak,
+        (2) Požiarny pás je konštrukčný prvok druhu D1 s vonkajšou povrchovou úpravou s indexom šírenia plameňa is = 0 a musí sa stýkať s požiarnou stenou alebo s požiarnym stropom. Na požiarny pás sa vzťahuje § 43 ods. 2 a 3 rovnako.
+        (3) Najnižšia požadovaná požiarna odolnosť požiarneho pásu sa určuje podľa požadovanej vyššej požiarnej odolnosti obvodovej steny dvoch susedných požiarnych úsekov, ktoré oddeľuje požiarny pás.
+        (4) Na mieste styku obvodovej steny s požiarnou stenou alebo s požiarnym stropom musí byť v obvodovej stene vyhotovený požiarny pás so šírkou najmenej
+          a) 0,9 m, ak je ekvivalentný čas trvania požiaru najviac 45 min alebo ak je výpočtové požiarne zaťaženie najviac 45 kg.m-2, alebo ak je index skladovaných materiálov najviac 2,0, alebo
+          b) 1,2 m, ak je ekvivalentný čas trvania požiaru viac ako 45 min alebo ak je výpočtové požiarne zaťaženie viac ako 45 kg.m-2, alebo ak je index skladovaných materiálov viac ako 2,0.
+        (5) Úpravou podľa odseku 4 nie sú dotknuté ustanovenia osobitných predpisov.5)
+        (6) Požiarny pás možno nahradiť
+          a) ustúpením alebo vystúpením líca obvodovej steny najmenej o 0,6 m v dĺžke aspoň 1,2 m,
+          b) predĺžením požiarnej steny alebo požiarneho stropu pred líce obvodovej steny tak, že rozvinutý vonkajší obvod predĺženej požiarnej steny alebo požiarneho stropu je najmenej 1,2 m.
+        (7) Požiarny pás nemusí byť vyhotovený
+          a) ak je aspoň na jednej strane požiarnej steny alebo požiarneho stropu požiarny úsek bez požiarneho rizika; to neplatí na požiarny úsek chránenej únikovej cesty,
           b) ak je aspoň na jednej strane požiarnej steny priestor bez požiarneho rizika široký najmenej 2,5 m,
-          c) vo výrobných stavbách, v stavbách poľnohospodárskej výroby a v nevýrobných stavbách s požiarnou výškou najviac 12 m; to neplatí na stavby na ubytovanie,
+          c) vo výrobných stavbách, v stavbách poľnohospodárskej výroby a v nevýrobných stavbách s požiarnou výškou najviac 12 m; to neplatí pre požiarny úsek chránenej únikovej cesty, pre stavby zdravotníckych zariadení a pre stavby, ktoré sú určené pre osoby neschopné samostatného pohybu a osoby s obmedzenou schopnosťou pohybu,
           d) na mieste styku požiarneho stropu s obvodovou stenou nad chránenou únikovou cestou,
           e) na mieste styku požiarnej steny a obvodovej steny, v ktorej sú umiestnené vjazdy do garáže,
-          f) ak sú požiarne úseky na obidvoch stranách požiarnej deliacej konštrukcie chránené stabilným hasiacim zariadením; pre požiarne pásy na mieste styku obvodovej steny a požiarneho stropu to platí najviac na desať nad sebou umiestnených podlaží. Ich súčasťou môže byť aj technologické podlažie podľa § 5 ods. 2 písm. a), ktoré sa do počtu podlaží nezapočítava.
-        (7) V obvodových stenách stavieb na ubytovanie s najviac troma podlažiami sa na mieste ich styku s požiarnou stenou medzi požiarnymi úsekmi tvorenými obytnými bunkami nemusí vyhotoviť požiarny pás, ak požiarnu stenu tvorí konštrukčný prvok druhu D1 a ak tento konštrukčný prvok prechádza až do líca obvodovej steny.
-        (8) Na vyhotovenie požiarnych pásov pri požiarnych stenách medzi stavbami sa ustanovenia odseku 6 písm. a) až e) nevzťahujú.
+          f) ak sú požiarne úseky na obidvoch stranách požiarnej deliacej konštrukcie chránené stabilným hasiacim zariadením; pre požiarne pásy na mieste styku obvodovej steny a požiarneho stropu to platí najviac na desať nad sebou umiestnených podlaží; ich súčasťou môže byť aj technické podlažie podľa § 5 ods. 2 písm. a), ktoré sa do počtu podlaží nezapočítava.
+        (8) V obvodových stenách stavieb na ubytovanie s požiarnou výškou väčšou ako 12 m sa na mieste ich styku s požiarnou stenou medzi požiarnymi úsekmi, ktoré tvoria obytné bunky, nemusí vyhotoviť zvislý požiarny pás, ak požiarnu stenu tvorí konštrukčný prvok druhu D1 a tento konštrukčný prvok presahuje až do líca obvodovej steny.
+        (9) Na vyhotovenie požiarnych pásov pri požiarnych stenách medzi stavbami sa ustanovenia odseku 7 písm. a) až e) nevzťahujú.
       § 45
       Požiarny uzáver
         (1) Požiarny uzáver je konštrukčný prvok zabudovaný v požiarnej deliacej konštrukcii alebo v inej konštrukcii, ktorý bráni šíreniu požiaru.
@@ -513,13 +713,12 @@ PRVÁ ČASŤ
         (6) Požiarny uzáver do chránenej únikovej cesty musí byť typu EI. Požiarny uzáver, ktorý oddeľuje chránenú únikovú cestu od požiarneho úseku bez požiarneho rizika alebo od iného priestoru bez požiarneho rizika, alebo od požiarneho úseku chráneného stabilným hasiacim zariadením, alebo od vonkajšej komunikácie, môže byť typu EW.
         (7) Požiarny uzáver, ktorý oddeľuje požiarnu predsieň chránenej únikovej cesty od ostatných priestorov chránenej únikovej cesty, musí byť typu S.
         (8) Požiarny uzáver, ktorý je umiestnený v požiarne nebezpečnom priestore iného požiarneho úseku, musí byť typu EI a vyhotovený z konštrukčných prvkov druhu D1 s požiarnou odolnosťou, ktorá sa rovná aspoň polovičnej hodnote požadovanej požiarnej odolnosti konštrukcie obvodovej steny, v ktorej je umiestnený; ak je požiarny uzáver umiestnený vo vzdialenosti najmenej 30 % odstupovej vzdialenosti od požiarne otvorenej plochy iného požiarneho úseku, môže byť vyhotovený z konštrukčných prvkov druhu D2.
-        (9) Požiarny uzáver v požiarnej deliacej konštrukcii, ktorá oddeľuje požiarny úsek chránenej únikovej cesty od samostatnej komory v stavbe určenej na bývanie, musí byť typu EI s požiarnou odolnosťou najmenej 30 min.
       § 46
       Konštrukcia schodiska
         (1) Ak je v požiarnom úseku viac schodísk, požiadavky na požiarnu odolnosť a na druh konštrukčných prvkov musí spĺňať iba to schodisko, ktoré je súčasťou únikovej cesty a ktoré je určené na evakuáciu viac ako desiatich osôb.
         (2) V požiarnom úseku musí nosná konštrukcia schodiska spĺňať najmenej kritérium R; to neplatí na schodisko v chránenej únikovej ceste.
       § 47
-      Konštrukcia šachty
+      Výťahová šachta
         (1) Výťahová šachta umiestnená v chránenej únikovej ceste typu A nemusí tvoriť samostatný požiarny úsek, ak spája najviac sedem nadzemných podlaží a jedno podzemné podlažie a priestor šachty je oddelený od únikovej cesty konštrukčnými prvkami druhu D1.
         (2) Ak výťahová šachta netvorí samostatný požiarny úsek, musí byť výťahová kabína vyhotovená zo stavebných výrobkov triedy reakcie na oheň A1 alebo A2.
         (3) Výťahová šachta umiestnená na vonkajšej strane stavby okrem výťahovej šachty, ktorá je v chránenej únikovej ceste, musí byť od požiarnych úsekov v tejto stavbe oddelená požiarnymi deliacimi konštrukciami.
@@ -527,24 +726,26 @@ PRVÁ ČASŤ
         (5) Výťahová šachta na evakuačný výťah a na požiarny výťah môže byť spoločná; v takej výťahovej šachte môžu byť najviac dva výťahy.
         (6) V zariadení hydraulického pohonu evakuačného výťahu a požiarneho výťahu možno použiť iba nehorľavú kvapalinu.
         (7) Ak je strojovňa výťahu umiestnená nad výťahovou šachtou, môže s ňou tvoriť jeden požiarny úsek.
+      § 47a
+      Inštalačný kanál a inštalačná šachta
+        (1) Inštalačný kanál a inštalačná šachta, ktoré tvoria samostatný požiarny úsek, musia byť vyhotovené zo stavebných výrobkov triedy reakcie na oheň A1 alebo A2; konštrukcie inštalačného kanála a inštalačnej šachty sú požiarnymi deliacimi konštrukciami.
+        (2) Montážny alebo kontrolný otvor (uzáver) konštrukcií inštalačného kanála alebo inštalačnej šachty musí spĺňať požiadavku na požiarnu odolnosť požiarnej deliacej konštrukcie a nemusí sa automaticky uzatvárať.
+      § 47b
+      Vzduchotechnické zariadenie
+        Ochranu stavieb proti šíreniu požiaru vzduchotechnickým zariadením určuje technická norma.13b)
       § 48
       Povrchová úprava konštrukcie
-        (1) Ak je povrchová úprava konštrukcie v požiarnom úseku hrubšia ako 2 mm, musí byť vyhotovená z látok, ktorých triedu reakcie na oheň určuje technická norma;4) to sa nevzťahuje na požiarny úsek vybavený stabilným hasiacim zariadením.
-        (2) Na povrchovú úpravu obvodovej steny z vonkajšej strany stavby možno používať len látky, ktorých index šírenia plameňa sa rovná hodnote 0, ak obvodová stena
-          a) tvorí požiarny pás alebo
-          b) má otvory ohraničujúce chránenú únikovú cestu, alebo
-          c) je v požiarne nebezpečnom priestore.
+        Povrchové úpravy stavebných konštrukcií vo vnútri požiarneho úseku a povrchové úpravy a obklady obvodových stien z vonkajšej strany stavby nesmú prispievať k šíreniu požiaru; uvedené sa považuje za splnené aj vtedy, ak sa postupuje podľa osobitného predpisu.4)
       § 49
         (1) Požadovaná požiarna odolnosť a požadovaný druh konštrukcie strešného plášťa sa určujú podľa požiarneho rizika požiarneho úseku, nad ktorým je strešný plášť umiestnený.
         (2) Strešný plášť s požadovanou požiarnou odolnosťou musí spĺňať,
           a) ak obsahuje horľavé materiály, aspoň kritériá EI,
           b) v ostatných prípadoch aspoň kritériá E.
         (3) Strešný plášť s funkciou nosnej konštrukcie strechy musí okrem kritérií uvedených v odseku 2 spĺňať aj kritériá R.
-        (4) Ak strešný plášť alebo jeho časť zasahuje do požiarne nebezpečného priestoru iného požiarneho úseku, musí byť vyhotovený z konštrukčných prvkov druhu D1 a jeho povrchová vrstva z horľavých látok môže mať hrúbku najviac 15 mm a nesmie šíriť oheň.14)
+        (4) Ak strešný plášť alebo jeho časť zasahuje do požiarne nebezpečného priestoru iného požiarneho úseku, musí byť vyhotovený tak, aby spĺňal kritérium BROOF (t3) alebo BROOF (t4).
         (5) Požiarny uzáver v strešnom plášti, ktorý je umiestnený v požiarne nebezpečnom priestore iného požiarneho úseku, musí byť typu EW, vyhotovený z konštrukčných prvkov druhu D1 a s požiarnou odolnosťou, ktorá sa rovná aspoň polovičnej hodnote požadovanej požiarnej odolnosti strešného plášťa, v ktorom je umiestnený.
-        (6) Strešný plášť vyhotovený z konštrukčných prvkov druhu D2 alebo z konštrukčných prvkov druhu D3 môže zasahovať do požiarne nebezpečného priestoru iného požiarneho úseku, len ak povrchová úprava strešného plášťa bráni šíreniu a prieniku ohňa.
-        (7) Strešný plášť, v ktorom je inštalované zariadenie na odvod tepla a splodín horenia alebo na ktorom je inštalované stabilné hasiace zariadenie, musí mať najmenej takú požiarnu odolnosť ako nosná konštrukcia strechy. Požiarnu odolnosť strešného plášťa možno dosiahnuť aj ochladzovaním stabilným hasiacim zariadením.
-        (8) Strecha nad zhromažďovacím priestorom a nosné konštrukcie, od ktorých závisí jej stabilita, musia spĺňať požiadavku požiarnej odolnosti zodpovedajúcej dvojnásobnej hodnote predpokladaného času evakuácie osôb, najmenej však 15 min.
+        (6) Strešný plášť, v ktorom je inštalované zariadenie na odvod tepla a splodín horenia alebo na ktorom je inštalované stabilné hasiace zariadenie, musí mať najmenej takú požiarnu odolnosť ako nosná konštrukcia strechy. Požiarnu odolnosť strešného plášťa možno dosiahnuť aj ochladzovaním stabilným hasiacim zariadením.
+        (7) Strecha nad zhromažďovacím priestorom a nosné konštrukcie, od ktorých závisí jej stabilita, musia spĺňať požiadavku požiarnej odolnosti zodpovedajúcej dvojnásobnej hodnote predpokladaného času evakuácie osôb, najmenej však 15 min.
       § 50
       V konštrukcii strechy alebo podhľadu možno použiť látku, ktorej doplnková klasifikácia reakcie na oheň je d2,9)
         a) v požiarnom úseku alebo v jeho časti s plochou najviac 250 m2, v ktorých pripadá na jednu osobu viac ako 8 m2 podlahovej plochy a v ktorých nie sú osoby s obmedzenou schopnosťou pohybu alebo neschopné samostatného pohybu, alebo
@@ -576,19 +777,19 @@ PRVÁ ČASŤ
           a) od predpokladaného času evakuácie osôb,
           b) od typu chránenej únikovej cesty,
           c) od počtu chránených únikových ciest.
-        (3) Požiarny strop nad chránenou únikovou cestou musí byť vyhotovený z konštrukčných prvkov druhu D1 s požiarnou odolnosťou RE 30 min.
+        (3) Požiarny strop nad chránenou únikovou cestou musí byť vyhotovený z konštrukčných prvkov druhu D1 s požiarnou odolnosťou najmenej REI 30.
       § 53
-        (1) V chránených únikových cestách môžu stále požiarne zaťaženie podľa § 17 tvoriť horľavé látky v konštrukciách okien, dverí, podláh a držadiel.
-        (2) V priestoroch, ktoré sú súčasťou chránenej únikovej cesty a sú určené na vykonávanie dozoru nad prevádzkou v stavbe, môže sa vyskytovať v jednej chránenej únikovej ceste náhodné požiarne zaťaženie podľa § 16; to neplatí na stavbu, v ktorej je len jedna chránená úniková cesta. Náhodné požiarne zaťaženie nemôžu tvoriť predmety s reakciou na oheň triedy C, D, E a F a z plastov.
+        V chránených únikových cestách môžu požiarne zaťaženie tvoriť horľavé látky v konštrukciách dverí, podláh, držadiel a okenných rámov, zariaďovacie predmety v priestoroch vrátnice, recepcie, informačnej služby, umyvární a toaliet. Náhodné požiarne zaťaženie v týchto priestoroch nemôže byť väčšie ako 15 kg.m-2.
       § 54
         (1) Spoločná komunikácia, do ktorej vedú dvere z obytných buniek (§ 94 ods. 2), musí tvoriť
           a) chránenú únikovú cestu alebo
           b) samostatný požiarny úsek bez požiarneho rizika.
         (2) Spoločná komunikácia, do ktorej vedú dvere z obytných buniek v stavbe určenej na bývanie a ubytovanie s požiarnou výškou nadzemnej časti do 12 m, musí tvoriť
           a) chránenú únikovú cestu,
-          b) samostatný požiarny úsek, ktorý tvorí čiastočne chránenú únikovú cestu alebo nechránenú únikovú cestu a v ktorom je
+          b) samostatný požiarny úsek, ktorý tvorí čiastočne chránenú únikovú cestu a v ktorom je
             1. výpočtové požiarne zaťaženie najviac 3,5 kg.m-2 alebo
             2. výpočtové požiarne zaťaženie najviac 7,5 kg.m-2 a súčiniteľ horľavých látok je najviac 1,1.
+        (3) Súčasťou požiarneho úseku spoločnej komunikácie môžu byť priestory vrátnice, recepcie, informačnej služby, umyvární a toaliet. Náhodné požiarne zaťaženie v týchto priestoroch nemôže byť väčšie ako 15 kg.m-2.
       § 55
       Vetranie únikovej cesty
         (1) Chránená úniková cesta vrátane požiarnej predsiene sa musí vetrať prirodzeným vetraním alebo umelým vetraním podľa prílohy č. 7.
@@ -642,14 +843,15 @@ PRVÁ ČASŤ
         § 60
         Náhradná úniková možnosť
           (1) Náhradná úniková možnosť je možnosť mimoriadneho spôsobu úniku z požiarneho úseku alebo otvoreného technologického zariadenia, ktorý je namáhavejší ako chôdza alebo sa vykonáva pomocnými prostriedkami na evakuáciu osôb.
-          (2) Náhradná úniková možnosť sa nezapočítava do počtu a kapacity únikových ciest.
+          (2) Použitie náhradnej únikovej možnosti určuje technická norma.4)
           (3) Náhradná úniková možnosť musí byť zriadená v stavbe, v ktorej je len jedna nechránená úniková cesta, a to z miestnosti
             a) v podzemnom podlaží, ak je v ňom viac ako päť trvalých pracovných miest alebo dočasných pracovných miest,
             b) v nadzemnom podlaží, ak je v ňom viac ako desať trvalých pracovných miest.
           (4) Náhradnou únikovou možnosťou na prekonanie výškových rozdielov je
-            a) únikový rebrík, požiarny rebrík a tunelová plachta pri úniku smerom dolu,
-            b) únikový rebrík a požiarny rebrík pri úniku smerom hore do výšky 6 m,
-            c) sklzná tyč a sklzný žľab s dĺžkou 6 m, ktoré môžu používať iba na to vycvičené osoby.
+            a) otvárateľný otvor v obvodovej konštrukcii so svetlou výškou najmenej 0,8 m a šírkou najmenej 0,6 m a s výškou parapetu najviac 1,2 m nad úrovňou podlahy,
+            b) únikový rebrík, požiarny rebrík a tunelová plachta pri úniku smerom dolu,
+            c) únikový rebrík a požiarny rebrík pri úniku smerom hore do výšky 6 m,
+            d) sklzná tyč a sklzný žľab s dĺžkou 6 m, ktoré môžu používať iba na to vycvičené osoby.
           (5) Iné rovnocenné zariadenia pre náhradné únikové možnosti ako tie, ktoré sú uvedené v odseku 4, možno inštalovať a používať podľa technických podmienok určených výrobcom.
         § 61
         Ak únikový rebrík alebo požiarny rebrík nahrádza čiastočne chránenú únikovú cestu alebo chránenú únikovú cestu, musí byť umiestnený
@@ -673,7 +875,8 @@ PRVÁ ČASŤ
           a) pre nechránenú únikovú cestu po východ zo stavby na voľné priestranstvo alebo po vstup do čiastočne chránenej únikovej cesty, alebo po vstup do chránenej únikovej cesty,
           b) pre čiastočne chránenú únikovú cestu po východ zo stavby na voľné priestranstvo alebo po vstup do chránenej únikovej cesty,
           c) pre chránenú únikovú cestu po východ zo stavby na voľné priestranstvo alebo do priestoru, ktorý nie je ohrozený požiarom.
-        (4) Dovoleným časom evakuácie osôb je najdlhší možný čas bezpečnej evakuácie osôb zo stavby.
+        (4) Dovoleným časom evakuácie osôb je najdlhší možný čas bezpečnej evakuácie osôb na únikových cestách.
+        (5) Požiadavky na únikové cesty výrobnej stavby sa v plnom rozsahu vzťahujú aj na sklad v jednopodlažnej stavbe podľa § 1 ods. 1 písm. l).
       § 63
       Počet únikových ciest
         (1) Z každej stavby alebo z jej časti a z každého miesta požiarneho úseku musia viesť najmenej dve samostatné únikové cesty rôznym smerom na voľné priestranstvo; podmienky, za ktorých môže viesť len jedna úniková cesta, sú určené v technickej norme.4)
@@ -701,18 +904,19 @@ PRVÁ ČASŤ
           b) na osi východu z miestnosti, ktorej podlahová plocha je menšia ako 40 m2, alebo
           c) na osi východu z miestnosti alebo z funkčne ucelenej skupiny miestností s podlahovou plochou najviac 100 m2, ak
             1. vzdialenosť ktoréhokoľvek miesta k východu z miestnosti alebo z funkčne ucelenej skupiny miestností je najviac 15 m,
-            2. v týchto miestnostiach nie sú umiestnené prevádzkarne zaradené do skupiny 6 alebo 7 alebo súčiniteľ rýchlosti horľavých látok nie je vyšší ako 1,1,
-            3. v týchto miestnostiach nie je viac ako 40 osôb.
+            2. v týchto miestnostiach nie sú umiestnené prevádzkarne zaradené do skupiny 6 alebo 7 alebo súčiniteľ horľavých látok nie je vyšší ako 1,1,
+            3. v týchto miestnostiach nie je viac ako 40 osôb,
+            d) na osi východu z bytu.
         (6) Dĺžka nechránenej únikovej cesty je vzdialenosť medzi jej začiatkom a východom z nej na voľné priestranstvo alebo vzdialenosť medzi jej začiatkom a vstupom do chránenej únikovej cesty alebo do čiastočne chránenej únikovej cesty.
         (7) Dĺžka čiastočne chránenej únikovej cesty je vzdialenosť medzi jej začiatkom a východom z nej na voľné priestranstvo alebo vzdialenosť medzi jej začiatkom a vstupom do chránenej únikovej cesty.
         (8) Dĺžka chránenej únikovej cesty je vzdialenosť medzi jej začiatkom a východom z nej na voľné priestranstvo.
         (9) Dĺžka nechránenej únikovej cesty alebo čiastočne chránenej únikovej cesty v priestoroch s pevne zabudovaným zariadením je najkratšia priama vzdialenosť z ktoréhokoľvek miesta požiarneho úseku po východ z požiarneho úseku; to neplatí na požiarne úseky, ktorých plocha je väčšia ako 500 m2, a na požiarne úseky zhromažďovacích priestorov.
         (10) V požiarnych úsekoch s pevne zabudovaným zariadením, ktoré bráni priamemu východu z ktoréhokoľvek miesta požiarneho úseku od začiatku únikovej cesty, ktorých plocha je väčšia ako 500 m2, a v požiarnych úsekoch zhromažďovacích priestorov môže byť najkratšia priama vzdialenosť z ktoréhokoľvek miesta požiarneho úseku po východ z požiarneho úseku najviac 0,7-násobok dovolenej dĺžky nechránenej únikovej cesty; to neplatí, ak je požiarny úsek chránený stabilným hasiacim zariadením.
         (11) V stavbách určených na bývanie najviac so štyrmi nadzemnými podlažiami nie je obmedzená dĺžka čiastočne chránenej únikovej cesty, do ktorej vedú dvere z najviac šiestich obytných buniek na každom podlaží a ktorá vedie na voľné priestranstvo.
-        (12) V stavbách určených na bývanie alebo ubytovanie môže mať čiastočne chránená úniková cesta z obytných buniek a priestorov domového vybavenia dĺžku najviac
+        (12) Čiastočne chránená úniková cesta z obytných buniek a priestorov domového vybavenia môže mať dĺžku najviac
           a) 20 m, ak vedie k jednému východu na voľné priestranstvo alebo do chránenej únikovej cesty,
-          b) 40 m k najbližšiemu východu na voľné priestranstvo alebo do chránenej únikovej cesty, ak čiastočne chránená úniková cesta vedie k dvom alebo k viacerým východom.
-        (13) Najväčšia dĺžka nechránenej únikovej cesty z požiarnych úsekov garáží je určená v technickej norme.4)
+          b) 40 m k najbližšiemu východu na voľné priestranstvo alebo do chránenej únikovej cesty, ak čiastočne chránená úniková cesta vedie najmenej dvomi rôznymi smermi úniku.
+        (13) Čiastočne chránená úniková cesta v nevýrobnej stavbe sa môže použiť na evakuáciu osôb z nadzemných podlaží a najviac z druhého podzemného podlažia. Čiastočne chránenú únikovú cestu v nevýrobnej stavbe možno použiť na evakuáciu osôb aj z druhého podzemného podlažia len vtedy, ak vedie k samostatnému východu zo stavby na voľné priestranstvo.
       § 66
         (1) Rýchlosť pohybu osôb a jednotková kapacita únikového pruhu sú uvedené v prílohe č. 12.
         (2) Jednotková kapacita únikového pruhu je priemerný predpokladaný počet evakuovaných osôb, ktoré prejdú jedným únikovým pruhom za minútu.
@@ -759,7 +963,7 @@ PRVÁ ČASŤ
         § 72
         Schodisko na únikovej ceste
           (1) Schodisko na únikovej ceste určenej na únik viac ako 50 osôb musí mať sklon väčší ako 25 stupňov a menší ako 35 stupňov.
-          (2) Schodisko s kosými stupňami, ktoré je určené na únik pre viac ako desať osôb, musí mať šírku vo vzdialenosti 0,3 m od vnútorného okraja ramena najmenej 0,23 m.
+          (2) Najmenšia šírka kosých stupňov, ktoré sú v započítateľnej šírke únikovej cesty, musí byť vo vzdialenosti 0,30 m od vnútorného okraja ramena aspoň 0,23 m, a to vo všetkých prípadoch, ak schodisko slúži pre viac ako desať osôb.
           (3) Schodiskové rameno a rampa na únikovej ceste musia byť po celej dĺžke rozdelené tak, aby sa ich šírka rovnala najviac štyrom únikovým pruhom; to neplatí na schodiská, ktoré majú najviac šesť schodiskových stupňov.
           (4) Z každého podlažia, na ktorom sú osoby neschopné samostatného pohybu a z ktorého nie je zabezpečená evakuácia osôb priamo na voľné priestranstvo, musí viesť aspoň jedno schodisko s takou šírkou ramena a podesty, ktoré umožňujú prenos osôb na nosidlách.
         § 73
@@ -803,7 +1007,7 @@ PRVÁ ČASŤ
     § 79
     Požiarne nebezpečný priestor
       (1) Požiarne nebezpečný priestor je priestor okolo stavby, otvoreného technologického zariadenia alebo otvoreného skladu, z ktorého sa môže preniesť požiar sálaním tepla alebo padajúcimi časťami horiacej konštrukcie.
-      (2) Požiarne nebezpečný priestor sa určuje pre každú stavbu, otvorené technologické zariadenie a otvorený sklad okrem potrubných mostov, káblových mostov, dopravníkových mostov a technických veží, ktoré majú nosné konštrukčné prvky a ohraničujúce konštrukčné prvky druhu D1.
+      (2) Požiarne nebezpečný priestor sa určuje pre každú stavbu, otvorené technologické zariadenie a otvorený sklad okrem požiarnych úsekov bez požiarneho rizika, potrubných mostov, káblových mostov, dopravníkových mostov a technických veží, ktoré majú nosné konštrukčné prvky a ohraničujúce konštrukčné prvky druhu D1.
       (3) Na zamedzenie prenosu požiaru z horiacej stavby na inú stavbu alebo z horiaceho požiarneho úseku na iný požiarny úsek musia byť stavby alebo požiarne úseky od seba vzdialené najmenej o odstupovú vzdialenosť.
       (4) Požiarne nebezpečný priestor okolo stavby sa vymedzuje odstupovou vzdialenosťou určenou v technickej norme.4)
       (5) V požiarne nebezpečnom priestore môžu byť zriadené iné požiarne úseky, pozemné komunikácie, dopravné a iné pomocné technické a technologické zariadenia, otvorené stavby vodohospodárskych zariadení, sklady a skládky nehorľavých látok podľa technickej normy.4)
@@ -841,6 +1045,7 @@ PRVÁ ČASŤ
         (2) Prístupová komunikácia podľa odseku 1 nemusí byť vybudovaná k samostatne stojacej stavbe, ak náklady na jej vybudovanie by boli neúmerne vysoké alebo ak sa nachádza v ťažko prístupnom mieste alebo na odľahlom mieste.
         (3) Prístupová komunikácia musí mať trvale voľnú šírku najmenej 3 m a jej únosnosť na zaťaženie jednou nápravou vozidla musí byť najmenej 80 kN; do trvale voľnej šírky sa nezapočítava parkovací pruh.
         (4) Vjazdy na prístupové komunikácie a prejazdy na nich musia mať šírku najmenej 3,5 m a výšku najmenej 4,5 m.
+        (5) Každá neprejazdná jednopruhová prístupová komunikácia dlhšia ako 50 m musí mať na konci slučkový objazd alebo plochu umožňujúcu otáčanie vozidla.
       § 83
       Nástupná plocha
         (1) Nástupná plocha nemusí byť vybudovaná pre stavby,
@@ -850,7 +1055,7 @@ PRVÁ ČASŤ
           d) v ktorých sú všetky priestory bez požiarneho rizika,
           e) ku ktorým nemusí viesť prístupová komunikácia.
         (2) Nástupná plocha musí
-          a) byť široká najmenej 3,5 m,
+          a) byť široká najmenej 4 m,
           b) mať sklon najviac 2 %,
           c) mať únosnosť rovnakú ako prístupová komunikácia, najmenej na jednorazové použitie,
           d) byť trvale voľná a označená dopravnou značkou ZÁKAZ STÁTIA,
@@ -892,50 +1097,54 @@ PRVÁ ČASŤ
         (5) Na prekonanie výškových rozdielov konštrukcií striech väčších ako 0,6 m musia byť vybudované požiarne rebríky alebo požiarne schodiská.
         (6) Požiarne rebríky a požiarne schodiská musia byť po obvode stavby umiestnené tak, aby ich vzájomná vzdialenosť bola najviac 200 m.
     TRETIA HLAVA
-    POŽIARNOTECHNICKÉ ZARIADENIA
+    POŽIARNE ZARIADENIA
       § 87
       Vybavenie stavieb požiarnotechnickými zariadeniami
         (1) Požiarny úsek skladu v jednopodlažnej stavbe musí byť vybavený zariadením elektrickej požiarnej signalizácie,18) stabilným hasiacim zariadením a zariadením na odvod tepla a splodín horenia podľa hodnôt indexu skladovaných materiálov a indexu ekonomického rizika; vybavenie požiarneho úseku zariadením elektrickej požiarnej signalizácie, stabilným hasiacim zariadením a zariadením na odvod tepla a splodín horenia sa určuje podľa prílohy č. 13.
         (2) Požiarny úsek skladu v jednopodlažnej stavbe musí byť vybavený stabilným hasiacim zariadením aj vtedy, ak z indexu skladovaných materiálov a z indexu ekonomického rizika vyplýva potreba vybaviť ho elektrickou požiarnou signalizáciou a ak zásah hasičskou jednotkou nie je zabezpečený do 12 min od zistenia požiaru.
-        (3) Stabilným hasiacim zariadením musí byť vybavené
-          a) javisko s povraziskom v zhromažďovacom priestore (ZP2 alebo ZP3) pre viac ako 500 osôb,
-          b) javisko bez povraziska v zhromažďovacom priestore (ZP3) pre viac ako 800 osôb.
+        (3) Stabilným hasiacim zariadením musí byť vybavené javisko
+          a) s povraziskom určené pre vnútorný zhromažďovací priestor hľadiska s viac ako 500 osobami,2)
+          b) bez povraziska určené pre vnútorný zhromažďovací priestor hľadiska s viac ako 800 osobami.2)
         (4) Stabilným hasiacim zariadením musí byť vybavená
           a) ubytovacia časť hotela určeného na ubytovanie viac ako 300 osôb,
           b) ubytovacia časť inej stavby určenej na ubytovanie viac ako 500 osôb,
           c) lôžková časť stavby zdravotníckeho zariadenia určená pre viac ako 800 osôb,
           d) výstavná hala, v ktorej požiarny úsek má plochu viac ako 5 000 m2,
           e) plocha požiarneho úseku obchodných priestorov väčšia ako 1 000 m2; to neplatí, ak požiarny úsek obchodných priestorov sa nachádza v stavbe s jedným nadzemným podlažím a má plochu najviac 2 000 m2 a predpokladaný čas evakuácie je najviac 90 % hodnoty dovoleného času evakuácie (§ 62 ods. 3).
+        (5) Stabilným hasiacim zariadením musí byť vybavená aj nevýrobná stavba s požiarnou výškou nad 60 m.
       § 88
       Zariadenie elektrickej požiarnej signalizácie
         (1) Zariadením elektrickej požiarnej signalizácie musí byť vybavená aj stavba
           a) určená na ubytovanie viac ako 20 osôb, ktorá má konštrukčný celok zmiešaný alebo horľavý,
           b) určená na ubytovanie viac ako 50 osôb, ktorá má konštrukčný celok nehorľavý,
           c) zdravotníckeho zariadenia s lôžkovou časťou,
-          d) v ktorej je zhromažďovací priestor pre viac ako 200 osôb,
-          e) v ktorej sa v podzemných podlažiach zdržuje viac ako 20 osôb.
-        (2) Zariadením elektrickej požiarnej signalizácie musí byť vybavený požiarny úsek, v ktorom je hromadná garáž pre viac ako 50 motorových vozidiel.
-        (3) Zariadenie elektrickej požiarnej signalizácie možno nahradiť stabilným hasiacim zariadením len vtedy, ak z tejto vyhlášky alebo z iného právneho predpisu nevyplýva povinnosť vybaviť požiarny úsek elektrickou požiarnou signalizáciou, ako aj stabilným hasiacim zariadením.
+          d) v ktorej je vnútorný zhromažďovací priestor.
+        (2) Zariadením elektrickej požiarnej signalizácie musí byť vybavená podzemná časť stavby, ak sa v podzemných podlažiach trvale zdržuje viac ako 20 osôb.
+        (3) Zariadením elektrickej požiarnej signalizácie musí byť vybavená nevýrobná stavba s požiarnou výškou nad 45 m.
+        (4) Zariadením elektrickej požiarnej signalizácie musí byť vybavený požiarny úsek, v ktorom je hromadná garáž pre viac ako 50 motorových vozidiel.
+        (5) Zariadenie elektrickej požiarnej signalizácie možno nahradiť stabilným hasiacim zariadením len vtedy, ak z tejto vyhlášky alebo z iného právneho predpisu nevyplýva povinnosť vybaviť požiarny úsek elektrickou požiarnou signalizáciou, ako aj stabilným hasiacim zariadením.
       § 89
       Hasiace prístroje
         Počet hasiacich prístrojov a ich druh sa určujú podľa technickej normy.19) Hasiace prístroje sa v stavbách umiestňujú na stanovištiach hasiacich prístrojov.20)
+      § 89a
+        Požiadavky na zabezpečenie stavby vodou na hasenie požiarov ustanovuje osobitný predpis.20a)
       § 90
-      Domáci rozhlas
-        (1) Domácim rozhlasom musia byť vybavené stavby,
+      Hlasová signalizácia požiaru
+        (1) Hlasovou signalizáciou požiaru20b) musia byť vybavené stavby,
           a) v ktorých sú zhromažďovacie priestory,
-          b) uvedené v § 88 ods. 1,
+          b) uvedené v § 88 ods. 1 a 2,
           c) v ktorých sa predpokladá postupná evakuácia osôb,
           d) v ktorých je viac ako 200 osôb, okrem stavieb určených na bývanie.
-        (2) Zariadenia domáceho rozhlasu musia byť inštalované tak, aby umožňovali dobrú a zreteľnú počuteľnosť.
-        (3) Ak sa v stavbách uvedených v odseku 1 predpokladá prítomnosť osôb s poruchou sluchu, musia byť priestory, v ktorých sa osoby pohybujú, okrem vonkajších zhromažďovacích priestorov, vybavené zariadením na svetelnú signalizáciu požiaru.
+        (2) Súčasti systému hlasovej signalizácie požiaru20c) musia byť inštalované tak, aby umožňovali dobrú a zreteľnú počuteľnosť.
+        (3) Ak sa v stavbách uvedených v odseku 1 predpokladá prítomnosť osôb s poruchou sluchu, musia byť priestory, v ktorých sa osoby pohybujú, okrem vonkajších zhromažďovacích priestorov, vybavené zariadením na vizuálnu signalizáciu požiaru.20d)
       § 91
       Dodávka elektrickej energie
-        (1) Elektrické zariadenia, ktoré sú v prevádzke počas požiaru, musia mať zabezpečenú trvalú dodávku elektrickej energie podľa 1. stupňa.21) Elektrické rozvody pre elektrické zariadenia, ktoré sú v prevádzke počas požiaru, musia byť vedené káblami, ktoré majú ustanovené vlastnosti podľa prílohy č. 14 písm. A.
-        (2) V požiarnych úsekoch, v ktorých sa nachádzajú priestory uvedené v prílohe č. 14 písm. B, musia byť vedené elektrické rozvody káblami, ktoré majú ustanovené vlastnosti.
+        (1) Elektrické zariadenia, ktoré sú v prevádzke počas požiaru, musia mať zabezpečenú trvalú dodávku elektrickej energie. Trvalú dodávku elektrickej energie pri požiari a vlastnosti káblových rozvodov určuje technická norma.21)
+        (2) Trasy káblov na trvalú dodávku elektrickej energie sú vedené po konštrukčných prvkoch, ktorých požiarna odolnosť je stanovená podľa stupňa protipožiarnej bezpečnosti príslušného požiarneho úseku.
   ÔSMA ČASŤ
   OSOBITNÉ POŽIADAVKY PRE NIEKTORÉ DRUHY STAVIEB
       § 92
-        (1) Vnútorný zhromažďovací priestor alebo vonkajší zhromažďovací priestor je priestor na zhromaždenie viac ako 200 osôb, v ktorom pripadá na jednu osobu najmenej 0,4 m2 a najviac 4 m2.
+        (1) Vnútorný zhromažďovací priestor alebo vonkajší zhromažďovací priestor je priestor na zhromaždenie viac ako 200 osôb, v ktorom pripadá na jednu osobu pôdorysná plocha menšia ako 4 m2.
         (2) Vnútorné zhromažďovacie priestory sa podľa veľkosti pôdorysnej plochy na jednu osobu a podľa celkového počtu osôb v týchto priestoroch členia na zhromažďovacie priestory
           a) ZP1,
           b) ZP2,
@@ -943,27 +1152,27 @@ PRVÁ ČASŤ
         (3) Požiadavky na členenie zhromažďovacích priestorov podľa odseku 2 sú určené v technickej norme.4)
         (4) Vnútorným zhromažďovacím priestorom nesmú prechádzať zariadenia uvedené v § 75 ods. 1.
         (5) Z ohlasovne požiarov pre stavby so zhromažďovacím priestorom s veľkosťou ZP2 alebo s veľkosťou ZP3 musia byť ovládané zariadenia, ktoré v prípade požiaru treba uviesť do činnosti alebo uzatvoriť.
-        (6) Vo vnútornom zhromažďovacom priestore, v ktorom má súčiniteľ horľavých látok hodnotu vyššiu ako 0,75, požiarne zaťaženie je väčšie ako 15 kg.m-2 a súčiniteľ odvetrania má hodnotu vyššiu ako 0,8, musí byť zariadenie na odvod tepla a splodín horenia.
-        (7) Vnútorný zhromažďovací priestor, v ktorom nie je zariadenie na odvod dymu a tepla pri požiari, musí mať najmenej polovicu plochy otvorov, ktoré umožňujú prístup vzduchu pri požiari, v hornej tretine výšky obvodových konštrukcií alebo v strešnej konštrukcii.
+        (6) Vnútorný zhromažďovací priestor musí byť vybavený zariadením na odvod tepla a splodín horenia. Vo vnútornom zhromažďovacom priestore, v ktorom má súčiniteľ horľavých látok hodnotu najviac 0,75, priemerné požiarne zaťaženie je najviac 15 kg.m-2 a súčiniteľ odvetrania má hodnotu najviac 0,8, možno nahradiť zariadenie na odvod tepla a splodín horenia otvormi, ktoré umožňujú prístup vzduchu pri požiari, pričom najmenej polovica plochy týchto otvorov je umiestnená v hornej tretine výšky obvodových konštrukcií alebo v strešnej konštrukcii.
       § 93
         (1) Požiarne úseky pod vonkajším zhromažďovacím priestorom musia byť vybavené stabilným hasiacim zariadením alebo musia mať požiarne deliace konštrukcie a nosné konštrukcie z konštrukčných prvkov druhu D1 alebo z konštrukčných prvkov druhu D2; to neplatí na požiarne úseky bez požiarneho rizika.
         (2) Pod zhromažďovacím priestorom nesmú byť umiestnené priestory s nebezpečenstvom výbuchu.
         (3) Požiadavky na únikové cesty z vonkajšieho zhromažďovacieho priestoru, ktoré prechádzajú vnútorným priestorom stavby, sú rovnaké ako na únikové cesty z vnútorného zhromažďovacieho priestoru; to však neplatí, ak všetky požiarne úseky v stavbe, ktorou prechádzajú únikové cesty, sú bez požiarneho rizika.
       § 94
       Stavby na bývanie a ubytovanie
-        (1) Stavby na bývanie a ubytovanie sa podľa počtu obytných buniek v stavbe členia
+        (1) Stavby na bývanie alebo ubytovanie sú stavby alebo ich časti určené na bývanie alebo ubytovanie. Stavby na bývanie a ubytovanie sa podľa počtu obytných buniek v stavbe členia
           a) na stavby skupiny A,
           b) na stavby skupiny B.
         (2) Obytná bunka je
           a) byt,22)
           b) izba alebo skupina izieb s príslušenstvom na ubytovanie najviac 20 osôb.
-        (3) Stavba na bývanie a ubytovanie skupiny A je stavba s najviac dvoma obytnými bunkami.
+        (3) Stavba na bývanie a ubytovanie skupiny A je stavba s najviac dvoma obytnými bunkami. Stavbou na bývanie skupiny A je aj stavba rodinného domu.1)
         (4) Stavba na bývanie a ubytovanie skupiny A môže tvoriť jeden požiarny úsek; to neplatí na priestory uvedené v prílohe č. 1, ktoré sa nachádzajú v tejto stavbe.
         (5) Stavba na bývanie a ubytovanie skupiny B je stavba s viac ako dvoma obytnými bunkami.
-        (6) Úniková cesta v stavbe uvedenej v odseku 4 musí byť široká najmenej 0,9 m a šírka dverí na tejto únikovej ceste nesmie byť menšia ako 0,8 m; to neplatí na priestory, ktoré sú uvedené v prílohe č. 1 bode 4 písm. b) a c).
+        (6) Požiadavky pre stavby na bývanie a ubytovanie platia aj pre obytné bunky v stavbe iného účelu.
+        (7) Úniková cesta v stavbe uvedenej v odseku 4 musí byť široká najmenej 0,9 m a šírka dverí na tejto únikovej ceste nesmie byť menšia ako 0,8 m; to neplatí na priestory, ktoré sú uvedené v prílohe č. 1 bode 4 písm. b) a c).
       § 95
-      Stavby zdravotníckych zariadení
-        (1) V stavbách viacpodlažných zdravotníckych zariadení s lôžkovými oddeleniami a oddeleniami jaslí, z ktorých nie je východ priamo na voľné priestranstvo ani úniková cesta po rovine do vedľajšej stavby, musí byť každé podlažie rozdelené najmenej na dva požiarne úseky; v takto vytvorených požiarnych úsekoch musia byť zabezpečené podmienky na bezpečnú evakuáciu osôb aj z vedľajšieho požiarneho úseku.
+      Stavby zdravotníckych zariadení a stavby so zariadením starostlivosti o deti do troch rokov veku dieťaťa
+        (1) V stavbách viacpodlažných zdravotníckych zariadení s lôžkovými oddeleniami a vo viacpodlažných stavbách so zariadením starostlivosti o deti do troch rokov veku dieťaťa,22a) z ktorých nie je východ priamo na voľné priestranstvo ani úniková cesta po rovine do vedľajšej stavby, musí byť každé podlažie rozdelené najmenej na dva požiarne úseky; v takto vytvorených požiarnych úsekoch musia byť zabezpečené podmienky na bezpečnú evakuáciu osôb aj z vedľajšieho požiarneho úseku.
         (2) Požiarny úsek, do ktorého smeruje evakuácia podľa odseku 1, musí
           a) mať požiarne zaťaženie, ktorého súčiniteľ horľavých látok je najviac 1,0,
           b) mať dostatočnú plochu na umiestnenie pacientov evakuovaných zo susedného požiarneho úseku,
@@ -986,7 +1195,8 @@ PRVÁ ČASŤ
     § 99
     So súhlasom Ministerstva vnútra Slovenskej republiky možno v odôvodnených prípadoch
       a) rozhodnúť, že priestor uvedený v prílohe č. 1 a určený ako samostatný požiarny úsek tvorí súčasť iného požiarneho úseku,
-      b) rozhodnúť o vybavení požiarneho úseku požiarnotechnickými zariadeniami alebo zariadeniami elektrickej požiarnej signalizácie odchylne od ustanovení § 40, § 87 a 88.
+      b) rozhodnúť o vybavení požiarneho úseku požiarnotechnickými zariadeniami odchylne od ustanovení § 40, § 87 a 88,
+      c) rozhodnúť o spojení prvého nadzemného požiarneho podlažia a prvého podzemného požiarneho podlažia do spoločného požiarneho úseku odchylne od ustanovenia § 6 ods. 8.
     § 100
     Príslušný orgán štátneho požiarneho dozoru26) môže požadovať vybavenie požiarnotechnickým zariadením a vykonanie opatrení na zníženie požiarneho rizika v požiarnych úsekoch, v ktorých je náhodné požiarne zaťaženie vyššie ako
       a) 180 kg.m-2 a konštrukčný celok nehorľavý alebo
@@ -997,6 +1207,24 @@ PRVÁ ČASŤ
     § 102
       (1) Stupeň horľavosti, index šírenia plameňa a schopnosť odkvapkávať, ktoré sú určené pre stavebné materiály podľa doterajších predpisov, možno používať do 31. decembra 2007; trieda reakcie na oheň pre stavebné výrobky je určená v technickej norme.9)
       (2) Nástupné plochy pre stavby, v ktorých bola protipožiarna bezpečnosť navrhovaná a realizovaná do 30. septembra 2000 vrátane stavieb, ktorých projektová dokumentácia bola vypracovaná podľa § 101, musia byť trvale voľné a musia byť označené dopravnou značkou ZÁKAZ STÁTIA najneskôr do 31. decembra 2004.
+    § 102aa
+      Na výrobky, ktoré boli vyrobené alebo uvedené na trh v súlade s právom niektorého členského štátu Európskej únie alebo ktoré boli vyrobené v súlade s právom niektorého zo štátov Európskeho združenia voľného obchodu, ktorý je súčasne zmluvnou stranou dohody o Európskom hospodárskom priestore, a neboli do stavby zabudované, sa minimálne požiadavky protipožiarnej bezpečnosti stavieb ustanovené v § 1a, § 5, § 6, § 8, § 9, § 13, § 42, § 44, § 47a, § 47b, § 48, § 49, § 60, § 62, § 87, § 88, § 90 až 92, § 98, § 99, § 102, v prílohe č. 1, v prílohe č. 3 a v prílohe č. 8 neuplatňujú.
+    § 102a
+    Prechodné ustanovenia účinné od 1. augusta 2007
+      (1) Na spracovanie projektovej dokumentácie, ak sa jej spracovanie začalo pred 1. augustom 2007 a ak ju overí stavebný úrad najneskôr do 31. decembra 2007, vzťahujú sa doterajšie predpisy.
+      (2) Doterajšie predpisy sa vzťahujú aj na stavby, ak sa ich uskutočňovanie
+        a) začalo pred 1. augustom 2007,
+        b) začne počas platnosti stavebného povolenia, ktoré nadobudlo právoplatnosť do 31. júla 2007,
+        c) začne počas platnosti stavebného povolenia, ktoré nadobudne právoplatnosť najneskôr do 31. decembra 2007.
+    § 102b
+      Táto vyhláška bola prijatá v súlade s právne záväzným aktom Európskej únie v oblasti technických noriem a technických predpisov.28)
+    § 102ba
+    Prechodné ustanovenie účinné k 15. augustu 2012
+      Stavebné povolenie podľa projektovej dokumentácie, ktorá bola vypracovaná podľa predpisov účinných do 14. augusta 2012, možno vydať do 31. marca 2013.
+    § 102bb
+    Prechodné ustanovenia k úprave účinnej od 1. januára 2019
+      (1) Projektovú dokumentáciu vypracovanú podľa predpisov účinných do 31. decembra 2018 je možné doložiť k žiadosti o stavebné povolenie najneskôr do 30. júna 2019.
+      (2) Ustanovenie § 7 ods. 5 písm. b) sa neuplatňuje na zmeny nevýrobných stavieb realizovaných podľa predpisov účinných do 31. decembra 2018, ak zmenou nedochádza k zvýšeniu počtu podlaží stavby nadstavbou, ktorou sa stavba zvyšuje.
     § 103
     Zrušovacie ustanovenie
       Zrušuje sa vyhláška Ministerstva vnútra Slovenskej republiky č. 288/2000 Z. z., ktorou sa ustanovujú technické požiadavky na požiarnu bezpečnosť pri výstavbe a pri užívaní stavieb.
@@ -1007,7 +1235,7 @@ PRVÁ ČASŤ
       1. Vo všetkých stavbách
       a) chránené únikové cesty,
       b) evakuačné a požiarne výťahy,
-      c) výťahové šachty, káblové šachty a kanály,
+      c) výťahové šachty,
       d) inštalačné šachty a kanály,
       e) šachty na zhadzovanie odpadkov vrátane priestorov, v ktorých sa odpadky zhromažďujú,
       f) strojovne výťahov v stavbách s požiarnou výškou viac ako 22,5 m,
@@ -1017,7 +1245,7 @@ PRVÁ ČASŤ
       j) rozvodne elektrického prúdu, ak majú pôdorysnú plochu väčšiu ako 100 m2.
     ZOZNAM PRIESTOROV, KTORÉ MUSIA TVORIŤ SAMOSTATNÉ POŽIARNE ÚSEKY Ak priestory podľa písmen c) až g) slúžia iba jednému požiarnemu úseku, môžu byť jeho súčasťou.
       2. V stavbe, v ktorej je zhromažďovací priestor
-      a) vnútorný zhromažďovací priestor,
+      a) vnútorný zhromažďovací priestor; súčasťou požiarneho úseku vnútorného zhromažďovacieho priestoru môžu byť aj priestory s náhodným požiarnym zaťažením najviac 5,0 kg.m-2,
       b) javisko s povraziskom, ktorého súčasťou môžu byť, ak ide o javisko
       1. vnútorného zhromažďovacieho priestoru ZP1, všetky pomocné a prevádzkové priestory javiskovej časti stavby (zariadení),
       2. vnútorného zhromažďovacieho priestoru ZP2, všetky pomocné priestory javiska,
@@ -1046,8 +1274,7 @@ PRVÁ ČASŤ
       1. sklad olejov a mazadiel,
       2. sklad náterových hmôt,
       3. sklad pneumatík a sklad čalúnnickej dielne s plochou viac ako10 m2,
-      4. sklad náhradných dielov s plochou viac ako 50 m2 alebo s výškou viac ako 5 m,
-      5. sklad tlakových fliaš na horľavé plyny.
+      4. sklad tlakových fliaš na horľavé plyny.
       7. V stavbách poľnohospodárskej výroby
       a) rozvodňa alebo miestnosť pre rozvádzač bez ohľadu na ich pôdorysnú plochu
       1. v stajni,
@@ -1064,23 +1291,45 @@ PRVÁ ČASŤ
       b) priestory, v ktorých sa zhromažďujú alebo upravujú odpady z horľavých materiálov s plochou viac ako 50 m2,
       c) priestory vstavané do skladu alebo pristavané ku skladu v jednopodlažnej stavbe, ktoré nie sú určené na skladovanie.
   Príloha č. 2 k vyhláške č. 94/2004 Z. z.
-    URČENIE PRVÉHO NADZEMNÉHO POŽIARNEHO PODLAŽIA A POŽIARNEJ VÝŠKY a)
+  Prevziať prílohu - Príloha č. 2 k vyhláške č. 94/2004 Z. z.
   Príloha č. 3 k vyhláške č. 94/2004 Z. z.
-    KRITÉRIÁ, SYMBOLY A TRIEDY NA HODNOTENIE POŽIARNEJ ODOLNOSTI KONŠTRUKCIÍ Na hodnotenie požiarnej odolnosti konštrukcií sa používajú tieto kritériá a symboly:
-      a) nosnosť a stabilita – R,
-      b) celistvosť – E,
-      c) tepelná izolácia – I,
-      d) izolácia riadená radiáciou – W,
-      e) predpokladané zvláštne mechanické vplyvy – M,
-      f) dvere vybavené zariadením na automatické zatváranie – C,
-      g) konštrukcie s osobitným obmedzením prieniku dymu – S.
-      a) nosné konštrukcie
-      1. REI a čas vyjadrený v min. – minimálny čas, počas ktorého sú splnené kritériá nosnosti a stability, celistvosti a tepelnej izolácie, napríklad REI 30,
-      2. RE a čas vyjadrený v min. – minimálny čas, počas ktorého sú splnené kritériá nosnosti a stability a celistvosti, napríklad RE 30,
-      3. R a čas vyjadrený v min. – minimálny čas, počas ktorého sú splnené kritériá nosnosti a stability, napríklad R 30.
-      b) nenosné konštrukcie
-      1. EI a čas vyjadrený v min. – minimálny čas, počas ktorého sú splnené kritériá celistvosti a tepelnej izolácie, napríklad EI 30,
-      2. E a čas vyjadrený v min. – minimálny čas, počas ktorého je splnené kritérium celistvosti, napríklad E 30.
+      1. Osvedčenie požiarnych konštrukcií obsahuje najmä
+      a) názov a miesto stavby,
+      b) obchodné meno a sídlo zhotoviteľa požiarnych konštrukcií, meno a priezvisko osoby zodpovednej za zhotovenie požiarnych konštrukcií,
+      c) názov požiarnych konštrukcií, kritériá a požiarnu odolnosť,
+      d) názov a číslo dokladu preukazujúceho vlastnosti požiarnych konštrukcií, prípadné riešenia špecifických detailov požiarnych konštrukcií,
+      e) miesto a dátum vystavenia, podpis a odtlačok pečiatky zhotoviteľa požiarnych konštrukcií.
+      2. Za osvedčenie požiarnych konštrukcií zhotoviteľom sa považuje najmä
+      a) zoznam požiarnych konštrukcií, pre ktoré je osvedčenie vystavené,
+      b) kópie technických listov, katalógových listov alebo návodov na montáž, podľa ktorých boli požiarne konštrukcie zhotovené,
+      c) kópie dokladov preukazujúcich zhodu stavebných výrobkov použitých na zhotovenie požiarnych konštrukcií,
+      d) vypočítané hodnoty hrúbok ochrany jednotlivých prvkov chránených požiarnych konštrukcií,
+      e) kópie iných dokumentov (napríklad doklad o povinnej odbornej kvalifikácii, doklad o preškolení výrobcom a zoznam tesnení prestupov a lineárnych stykov), ak boli k predmetným požiarnym konštrukciám vydané.
+    OSVEDČOVANIE, POŽADOVANÉ KRITÉRIÁ A KLASIFIKAČNÉ NORMY POŽIARNYCH KONŠTRUKCIÍ Požadované kritériá a klasifikačné normy požiarnych konštrukcií sú napríklad:
+    | Položka | Požiarne konštrukcie | Požadované kritériá | Klasifikácia na základe skúšok podľa technickej normy |
+    | 1. | Nosné prvky bez požiarnej deliacej funkcie (steny, stropy, strechy, nosníky, stľpy, balkóny, lávky a schodištia) | R | STN EN 13501-2 |
+    | 2. | Nosné prvky s požiarnou deliacou funkciou (steny, stropy, strechy a zdvojené podlahy) | RE, REI, REW, REI-M | STN EN 13501-2 |
+    | 3. | Nosné obvodové steny | REI, REW | STN EN 13501-2 |
+    | 4. | Ochrana konštrukcií, obkladmi, nátermi, nástrekmi, vodorovnými membránami a zvislými membránami | R | STN EN 13501-2 |
+    | 5. | Nenosné steny (priečky) | EI | STN EN 13501-2 |
+    | 6. | Fasády (závesové steny) a nenosné vonkajšie steny | EI, EW, orientácia o, i | STN EN 13501-2 |
+    | 7. | Požiarne pásy | REI, REW, EI, EW | STN EN 13501-2 |
+    | 8. | Podhľady s nezávislou požiarnou odolnosťou | EI, orientácia a, b | STN EN 13501-2 |
+    | 9. | Požiarne dvere a uzávery | EI, EI1, EI2, EW, C0 až C5 | STN EN 13501-2 |
+    | 10. | Dvere tesné proti prieniku dymu | Sm, C0 až C5 | STN EN 13501-2 |
+    | 11. | Uzávery dopravníkových systémov | EI, EI1, EI2, EW, C0 až C5, T | STN EN 13501-2 |
+    | 12. | Požiarne tesnenia prestupov | EI, U/U, U/C, C/U, C/C | STN EN 13501-2 |
+    | 13. | Požiarne tesnenia lineárnych stykov | EI, H, V, T, X, M, F, B, W | STN EN 13501-2 |
+    | 14. | Inštalačné kanály a šachty | EI, orientácia o, i, ve, ho | STN EN 13501-2 |
+    | 15. | Vzduchotechnické potrubia s požiarnou odolnosťou | EI, orientácia o, i, ve, ho | STN EN 13501-3 |
+    | 16. | Požiarne klapky | EI, EI-S, E-S | STN EN 13501-3 |
+    | 17. | Potrubia na odvod tepla a splodín horenia v jednom požiarnom úseku | E300, E600-SINGLE | STN EN 13501-4 |
+    | 18. | Potrubia na odvod tepla a splodín horenia, ktoré vedú cez iný požiarny úsek | EI (tlak)-S-MULTI | STN EN 13501-4 |
+    | 19. | Kombinované vzduchotechnické potrubia s požiarnou odolnosťou a súčasne na odvod tepla a splodín horenia | EI (tlak)-S-MULTI | STN EN 13501-4 |
+    | 20. | Dymové klapky | E, E-S, EI, EI-S | STN EN 13 501-4 |
+    | 21. | Dymové zábrany | D, DH | STN EN 12101-1 |
+    | 22. | Strešný plášť | BROOF (t3) alebo BROOF (t4) | STN EN 13501-5 |
+    | 23. | Zariadenia pre trvalú dodávku elektrickej energie pri požiari | Px *) | STN 92 0205 STN 92 0206 |
   Príloha č. 4 k vyhláške č. 94/2004 Z. z.
       Plocha povrchovej vrstvy horľavých látok sa určuje z plochy požiarneho úseku pre horľavé látky podľa vzorca
       Spv = S . k (m2),
@@ -1116,25 +1365,7 @@ PRVÁ ČASŤ
       2. Umelé vetranie sa zabezpečuje prívodom vzduchu v množstve zodpovedajúcom 10-násobnému objemu priestoru chránenej únikovej cesty počas jednej hodiny a odvodom vzduchu pomocou prieduchov, šácht a podobne; prívod vzduchu musí byť zabezpečený bez ohľadu na miesto vzniku požiaru v stavbe v čase 2 tu najmenej počas 10 min.
       3. Pretlakové vetranie je umelé vetranie, ktoré vytvára pretlak vzduchu medzi priestorom únikovej cesty a požiarnou predsieňou, s hodnotou od 15 Pa do 50 Pa a medzi požiarnou predsieňou a vedľajšími požiarnymi úsekmi s hodnotou od 10 Pa do 30 Pa tak, aby bol dodržaný tlakový spád z priestoru únikovej cesty do predsiene.
   Príloha č. 8 k vyhláške č. 94/2004 Z. z.
-    DOVOLENÝ ČAS EVAKUÁCIE OSÔB NA ÚNIKOVÝCH CESTÁCH 
-      | Úniková cesta | Dovolený čas evakuácie osôb*) tumax v min. |
-      | jediná úniková cesta | viac únikových ciest |
-      | Nechránená úniková cesta v požiarnom úseku so súčiniteľom horľavých látok | do 0,7**) | 3,0 | 5,0 |
-      | 0,9 | 2,3 | 4,0 |
-      | 1,1 | 1,7 | 3,5 |
-      | 1,3 | 1,0 | 2,5 |
-      | nad 1,3 | 0,75 | 1,5 |
-      | Nechránená úniková cesta v požiarnom úseku s pravdepodobnosťou vzniku a rozšírenia požiaru | do 0,55**) | 3,0 | 5,0 |
-      | 1,2 | 2,5 | 4,0 |
-      | 2,7 | 1,5 | 2,5 |
-      | nad 2,7 | 0,75 | 1,5 |
-      | Čiastočne chránená úniková cesta v požiarnom úseku |  |  |
-      | - podľa § 51 ods. 4 písm. a) a c), | 4,0 | 6,0 |
-      | - podľa § 51 ods. 4 písm. b) | 3,0 | 4,0 |
-      | Chránená úniková cesta |  |  |
-      | typu A | 6,0 | 10,0 |
-      | typu B | 15,0 | 20,0 |
-      | typu C | 30,0 | 30,0 |
+  Prevziať prílohu - Príloha č. 8 k vyhláške č. 94/2004 Z. z.
   Príloha č. 9 k vyhláške č. 94/2004 Z. z.
       A. V stavbách okrem stavieb zdravotníckych zariadení s lôžkovými oddeleniami
       | Počet únikových ciest z požiarneho | Najnižší typ chránenej únikovej cesty |
@@ -1187,59 +1418,45 @@ PRVÁ ČASŤ
       | po schodoch hore | 20 | 25 |
   Príloha č. 13 k vyhláške č. 94/2004 Z. z.
     VYBAVENIE POŽIARNEHO ÚSEKU ZARIADENÍM ELEKTRICKEJ POŽIARNEJ SIGNALIZÁCIE, STABILNÝM HASIACIM ZARIADENÍM A ZARIADENÍM NA ODVOD TEPLA A SPLODÍN HORENIA 
-  Príloha č. 14 k vyhláške č. 94/2004 Z. z.
-    DRUH KÁBLA PRE ZARIADENIA, KTORÉ SÚ POČAS POŽIARU V PREVÁDZKE, A PRE POŽIARNE ÚSEKY Ak sa v požiarnom úseku nachádza viac priestorov, treba pre požiarny úsek splniť všetky požiadavky ustanovené pre jednotlivé priestory.Vysvetlivky: ZO – odolný proti šíreniu plameňa, BH – bezhalogénový s nízkou hustotou dymu pri horení, PH – počas horenia funkčný v požadovanom čase.
-      | A. Zariadenia, ktoré sú počas požiaru v prevádzke | Druh kábla |
-      | a) domáci rozhlas | ZO, PH |
-      | b) núdzové osvetlenie | ZO, BH, PH |
-      | c) osvetlenie chránených únikových ciest a zásahových ciest | BH, PH |
-      | d) evakuačné a požiarne výťahy | ZO, PH |
-      | e) vetranie únikových ciest | ZO, BH, PH |
-      | f) stabilné hasiace zariadenia | ZO, PH |
-      | g) elektrická požiarna signalizácia | ZO, PH |
-      | h) zariadenie na odvod tepla a splodín horenia | ZO, BH, PH |
-      | i) zosilňovacie čerpadlá požiarneho vodovodu | ZO, PH |
-      | B. Požiarne úseky s priestorom | Druh kábla |
-      | a) zdravotnícke zariadenia |  |
-      | 1. jasle | BH, ZO |
-      | 2. lôžkové oddelenia nemocníc | BH, PH, ZO |
-      | 3. jednotka intenzívnej starostlivosti, anestéziologicko-resuscitačné oddelenie, |  |
-      | operačné oddelenie | BH, PH, ZO |
-      | b) stavby sociálnych služieb - lôžkové časti | BH, PH, ZO |
-      | c) stavby s vnútornými zhromažďovacími priestormi |  |
-      | (divadlá, kiná, kongresové sály, obchody, výstavníctvo) |  |
-      | 1. zhromažďovací priestor | BH, ZO |
-      | 2. priestory, v ktorých sa pohybujú návštevníci | BH |
-      | d) stavby na bývanie (okrem rodinných domov) - komunikačné priestory | BH, ZO |
-      | e) stavby na ubytovanie pre viac ako 20 osôb (hotely, internáty a podobne) |  |
-      | 1. izby | BH, ZO |
-      | 2. spoločné priestory (recepcia, reštaurácia) | BH |
 POZNÁMKY POD ČIAROU
   1) Zákon č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku (stavebný zákon) v znení neskorších predpisov.
-  2) STN 73 0818 Požiarna bezpečnosť stavieb. Obsadenie objektov osobami.
+  2) STN 92 0241 Požiarna bezpečnosť stavieb. Obsadenie stavieb osobami.
   3) § 121 zákona č. 50/1976 Zb. v znení neskorších predpisov.
+  3a) STN 92 0204 Požiarna bezpečnosť stavieb. Priestory káblového rozvodu.
+  3b) STN 73 7505 Kolektory a technické chodby pre združené trasy podzemných vedení.
+  3c) STN 73 5710 Požiarne stanice, požiarne zbrojnice a požiarne bunky.
   4) STN 92 0201 Požiarna bezpečnosť stavieb. Spoločné ustanovenia.
   5) § 18 vyhlášky Ministerstva vnútra Slovenskej republiky č. 96/2004 Z. z., ktorou sa ustanovujú zásady protipožiarnej bezpečnosti pri manipulácii a skladovaní horľavých kvapalín, ťažkých vykurovacích olejov a rastlinných a živočíšnych tukov a olejov.
+  5a) § 12 vyhlášky Ministerstva vnútra Slovenskej republiky č. 124/2000 Z. z., ktorou sa ustanovujú zásady požiarnej bezpečnosti pri činnostiach s horľavými plynmi a horenie podporujúcimi plynmi.
   6) STN EN ISO 13 943 – Požiarna bezpečnosť. Slovník
-  7) Zákon č. 90/1998 Z. z. o stavebných výrobkoch v znení neskorších predpisov.
-  8) STN P ENV 1996-1-2 Eurokód 6. Navrhovanie murovaných konštrukcií. Časť 1 – 2: Všeobecné pravidlá. Navrhovanie konštrukcií na účinný zásah proti požiaru.
-  9) STN EN 13 501 Klasifikácia požiarnych charakteristík stavebných výrobkov a prvkov stavieb. Časť 1: Klasifikácia využívajúca údaje zo skúšok reakcie na oheň.
-  10) Vyhláška Ministerstva výstavby a regionálneho rozvoja Slovenskej republiky č. 520/2001 Z. z., ktorou sa určujú skupiny stavebných výrobkov a podrobnosti o preukazovaní zhody.
+  7) § 8 zákona č. 133/2013 Z. z. o stavebných výrobkoch a o zmene a doplnení niektorých zákonov.
+  7a) Zákon č. 133/2013 Z. z. v znení zákona č. 91/2016 Z. z.
+  8) STN EN 1992-1-2 Eurokód 2. Navrhovanie betónových konštrukcií. Časť 1-2: Všeobecné pravidlá. Navrhovanie konštrukcií na účinky požiaru. STN EN 1992-1-2/NA Eurokód 2. Navrhovanie betónových konštrukcií. Časť 1-2: Všeobecné pravidlá. Navrhovanie konštrukcií na účinky požiaru. Národná príloha. STN EN 1993-1-2 Eurokód 3. Navrhovanie oceľových konštrukcií. Časť 1-2: Všeobecné pravidlá. Navrhovanie konštrukcií na účinky požiaru. STN EN 1993-1-2/NA Eurokód 3. Navrhovanie oceľových konštrukcií. Časť 1-2: Všeobecné pravidlá. Navrhovanie konštrukcií na účinky požiaru. Národná príloha. STN EN 1994-1-2 Eurokód 4. Navrhovanie spriahnutých oceľobetónových konštrukcií. Časť 1-2: Všeobecné pravidlá. Navrhovanie konštrukcií na účinky požiaru. STN EN 1994-1-2/NA Eurokód 4. Navrhovanie spriahnutých oceľobetónových konštrukcií. Časť 1-2: Všeobecné pravidlá. Navrhovanie konštrukcií na účinky požiaru. Národná príloha. STN EN 1995-1-2 Eurokód 5. Navrhovanie drevených konštrukcií. Časť 1-2: Všeobecné pravidlá. Navrhovanie konštrukcií na účinky požiaru. STN EN 1996-1-2 Eurokód 6. Navrhovanie murovaných konštrukcií. Časť 1-2: Všeobecné pravidlá. Navrhovanie konštrukcií na účinky požiaru. STN EN 1999-1-2 Eurokód 9. Navrhovanie hliníkových konštrukcií. Časť 1-2: Všeobecné pravidlá. Navrhovanie konštrukcií na účinky požiaru.
+  8a) STN EN 13 501-2+A1 Klasifikácia požiarnych charakteristík stavebných výrobkov a prvkov stavieb. Časť 2: Klasifikácia využívajúca údaje zo skúšok požiarnej odolnosti (okrem ventilačných zariadení). STN EN 13 501-3+A1 Klasifikácia požiarnych charakteristík stavebných výrobkov a prvkov stavieb. Časť 3: Klasifikácia využívajúca údaje zo skúšok požiarnej odolnosti výrobkov a prvkov používaných v prevádzkových zariadeniach stavieb. Potrubia s požiarnou odolnosťou a požiarne klapky. STN EN 13 501-4+A1 Klasifikácia požiarnych charakteristík stavebných výrobkov a prvkov stavieb. Časť 4: Klasifikácia využívajúca údaje zo skúšok požiarnej odolnosti prvkov zariadení na odvod splodín. STN EN 13 501-5+A1 Klasifikácia požiarnych charakteristík stavebných výrobkov a prvkov stavieb. Časť 5: Klasifikácia využívajúca údaje zo skúšok striech namáhaných vonkajším ohňom. STN 92 0205 Správanie sa stavebných výrobkov a konštrukcií v požiari. Zachovanie funkčnej odolnosti elektrických káblových systémov. Požiadavky a skúšky.
+  9) STN 13 501-1+A1 Klasifikácia požiarnych charakteristík stavebných výrobkov a prvkov stavieb. Časť 1: Klasifikácia využívajúca údaje zo skúšok reakcie na oheň.
   11) STN 73 0824 – Požiarna bezpečnosť stavieb. Výhrevnosť horľavých látok.
   12) Napríklad STN 73 0864 – Požiarnotechnické vlastnosti hmôt. Stanovenie požiarnej výhrevnosti horľavých látok pevného skupenstva.
   13) STN 73 0863 Požiarnotechnické vlastnosti hmôt. Stanovenie šírenia plameňa po povrchu stavebných hmôt.
-  14) STN P ENV 1187 Skúšobné metódy pre skúšanie zaťaženia striech vonkajším ohňom.
+  13a) STN EN 13 501-2+A1 Klasifikácia požiarnych charakteristík stavebných výrobkov a prvkov stavieb: Časť 2: Klasifikácia využívajúca údaje zo skúšok požiarnej odolnosti.
+  13b) STN 73 0872 Požiarna bezpečnosť stavieb. Ochrana stavieb proti šíreniu požiaru vzduchotechnickým zariadením.
   15) STN 92 0101 Požiarna bezpečnosť stavieb. Názvoslovie.
-  16) Príloha č. 4 k nariadeniu vlády Slovenskej republiky č. 444/2001 Z. z. o požiadavkách na používanie označenia, symbolov a signálov na zaistenie bezpečnosti a ochrany zdravia pri práci.
+  16) Príloha č. 4 k nariadeniu vlády Slovenskej republiky č. 387/2006 Z. z. o požiadavkách na zaistenie bezpečnostného a zdravotného označenia pri práci.
   17) Napríklad STN EN 179 Stavebné kovanie. Núdzové východové uzávery ovládané kľučkou alebo tlačidlom. Požiadavky a skúšobné metódy, STN EN 1125 Stavebné kovanie. Panikové východové uzávery ovládané horizontálnym držadlom. Požiadavky a skúšobné metódy.
   18) Vyhláška Ministerstva vnútra Slovenskej republiky č. 726/2002 Z. z., ktorou sa ustanovujú vlastnosti elektrickej požiarnej signalizácie, podmienky jej prevádzkovania a zabezpečenia jej pravidelnej kontroly.
   19) STN 92 0202-1 Požiarna bezpečnosť stavieb. Vybavenie stavieb hasiacimi prístrojmi.
   20) Vyhláška Ministerstva vnútra Slovenskej republiky č. 719/2002 Z. z., ktorou sa ustanovujú vlastnosti, podmienky prevádzkovania a zabezpečovanie pravidelnej kontroly prenosných hasiacich prístrojov a pojazdných hasiacich prístrojov.
-  21) STN 34 1610 Elektrotechnické predpisy STN. Elektrický silnoprúdový rozvod v priemyselných prevádzkach.
+  20a) Vyhláška Ministerstva vnútra Slovenskej republiky č. 699/2004 Z. z. o zabezpečení stavieb vodou na hasenie požiarov.
+  20b) STN EN 54-16 Elektrická požiarna signalizácia. Časť 16: Ústredňa hlasovej signalizácie požiaru.
+  20c) STN EN 54-24 Elektrická požiarna signalizácia. Časť 24: Súčasti systému hlasovej signalizácie požiaru – reproduktory.
+  20d) STN EN 54-23 Elektrická požiarna signalizácia. Časť 23: Zariadenia signalizácie požiaru. Vizuálne signalizačné zariadenia.
+  21) STN 92 0203 Požiarna bezpečnosť stavieb. Trvalá dodávka elektrickej energie pri požiari.
   22) § 121 ods. 2 Občianskeho zákonníka. Zákon Národnej rady Slovenskej republiky č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov v znení neskorších predpisov.
-  23) Zákon č. 195/1998 Z. z. o sociálnej pomoci v znení zákona č. 389/1998 Z. z.
+  22a) § 32b zákona č. 448/2008 Z. z. v znení zákona č. 40/2017 Z. z.
+  23) Zákon č. 448/2008 Z. z. o sociálnych službách a o zmene a doplnení zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov.
   24) § 85 zákona č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku (stavebný zákon) v znení neskorších predpisov.
-  25) STN 73 0834 Požiarna bezpečnosť stavieb. Zmeny stavieb.
+  25) Napríklad STN 73 0834 Požiarna bezpečnosť stavieb. Zmeny stavieb, STN 730802 Požiarna bezpečnosť stavieb. Spoločné ustanovenia, STN 73 0804 Požiarna bezpečnosť stavieb. Výrobné stavby.
   26) § 26 až 28 zákona č. 314/2001 Z. z.
   27) § 66 až 70 zákona č. 50/1976 Zb.
+  28) Smernica Európskeho parlamentu a Rady (EÚ) 2015/1535 z 9. septembra 2015, ktorou sa stanovuje postup pri poskytovaní informácií v oblasti technických predpisov a pravidiel vzťahujúcich sa na služby informačnej spoločnosti (Ú. v. EÚ L 241, 17. 9. 2015).
+  29) STN 73 6057 Jednotlivé a radové garáže. Základné ustanovenia.
 </regulation_text>

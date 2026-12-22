@@ -9,6 +9,13 @@ title: o obsahových náležitostiach vnútorného poriadku v zdravotníckom zar
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 11b ods. 9 zákona č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení zákona č. 495/2022 Z. z. (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250701, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 129/2025 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 11b ods. 9 zákona č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení zákona č. 495/2022 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 11b ods. 9 of act 576/2004 (printed as „§ 11b ods. 9 zákona č. 576/2004 Z. z.“)
 [version 20230301] cited unit:
@@ -37,12 +44,26 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 11b 
     (7) Vnútorný poriadok je dostupný na mieste bežne prístupnom pacientovi alebo sa poskytne pacientovi na požiadanie.
     (8) Vnútorný poriadok musí zohľadňovať špecifiká odlišných režimov zdravotnej starostlivosti poskytovaných osobám umiestneným na jednotlivých oddeleniach zdravotníckeho zariadenia v odbornom zameraní psychiatria a v odbornom zameraní detská psychiatria.
     (9) Podrobnosti o obsahových náležitostiach vnútorného poriadku podľa odseku 1 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+[version 20261202] cited unit:
+  (9) Podrobnosti o obsahových náležitostiach vnútorného poriadku podľa odseku 1 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+[version 20261202] enclosing section:
+  § 11b
+  Vnútorný poriadok v zdravotníckom zariadení ústavnej zdravotnej starostlivosti v odbornom zameraní psychiatria a detská psychiatria
+    (1) Vnútorný poriadok určuje denný režim pacienta hospitalizovaného v zdravotníckom zariadení v odbornom zameraní psychiatria a v odbornom zameraní detská psychiatria a upravuje práva pacienta ustanovené osobitnými predpismi.
+    (2) Účelom vnútorného poriadku je predchádzať krutému, neľudskému či ponižujúcemu zaobchádzaniu s pacientom hospitalizovaným v zdravotníckom zariadení v odbornom zameraní psychiatria a detská psychiatria alebo jeho trestu.
+    (3) Zdravotnícke zariadenie v odbornom zameraní psychiatria a v odbornom zameraní detská psychiatria vydá vnútorný poriadok, ktorým sa upravuje spôsob výkonu práv, obmedzení a povinností osoby hospitalizovanej v zdravotníckom zariadení v odbornom zameraní psychiatria a v odbornom zameraní detská psychiatria podľa § 11a.
+    (5) Zdravotnícke zariadenie v odbornom zameraní psychiatria a v odbornom zameraní detská psychiatria pri prijatí do zdravotníckeho zariadenia preukázateľne oboznámi pacienta alebo jeho zákonného zástupcu, dôverníka alebo opatrovníka ustanoveného súdom14aaa) s vnútorným poriadkom.
+    (6) Pacient je opätovne oboznámený s vnútorným poriadkom v prípade, ak bol do zdravotníckeho zariadenia v odbornom zameraní psychiatria a v odbornom zameraní detská psychiatria prijatý v stave, v ktorom toto oboznámenie nebolo možné realizovať a pacient nebol z objektívnych príčin schopný mu plne porozumieť.
+    (7) Vnútorný poriadok je dostupný na mieste bežne prístupnom pacientovi alebo sa poskytne pacientovi na požiadanie.
+    (8) Vnútorný poriadok musí zohľadňovať špecifiká odlišných režimov zdravotnej starostlivosti poskytovaných osobám umiestneným na jednotlivých oddeleniach zdravotníckeho zariadenia v odbornom zameraní psychiatria a v odbornom zameraní detská psychiatria.
+    (9) Podrobnosti o obsahových náležitostiach vnútorného poriadku podľa odseku 1 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+    (10) Za vnútorný poriadok sa považuje aj ústavný poriadok.14aaaa)
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 576/2004 o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov (version(s): 20230301, 20230501)
+## Act 576/2004 o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov (version(s): 20230301, 20230501, 20261202)
 - [paragraf-2.odsek-19] Vymedzenie základných pojmov
   (19) Ošetrovateľský proces je systematická, racionálna a individualizovaná metóda plánovania, poskytovania a dokumentovania ošetrovateľskej starostlivosti a pôrodnej asistencie. Jeho cieľom je určovať skutočné alebo predpokladané problémy osoby v súvislosti so starostlivosťou o zdravie, naplánovať uspokojenie zistených potrieb, vykonať, dokumentovať a vyhodnotiť špecifické ošetrovateľské zásahy na ich uspokojenie. Súčasťou ošetrovateľského procesu je určenie sesterskej diagnózy. Sesterské diagnózy a diagnózy v pôrodnej asistencii ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo zdravotníctva”).
 - [paragraf-3.odsek-8] Zoznam zdravotných výkonov
@@ -74,6 +95,20 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 11b 
   (3) Organizáciu poskytovania zdravotnej starostlivosti v pôsobnosti Ministerstva obrany Slovenskej republiky, Ministerstva vnútra Slovenskej republiky, Ministerstva dopravy a výstavby Slovenskej republiky a Ministerstva spravodlivosti Slovenskej republiky upravia jednotlivé ústredné orgány štátnej správy všeobecne záväznými právnymi predpismi, ktoré vydajú po dohode s ministerstvom zdravotníctva.
 - [paragraf-47.odsek-4] 
   (4) Organizáciu poskytovania zdravotnej starostlivosti v Slovenskej informačnej službe a Národnom bezpečnostnom úrade ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo vnútra Slovenskej republiky po dohode s ministerstvom zdravotníctva.
+- [paragraf-3.odsek-8] Zoznam zdravotných výkonov
+  (8) Zoznam zdravotných výkonov vydáva vláda Slovenskej republiky nariadením vcelku alebo čiastkovo v členení podľa jednotlivých špecializačných odborov. Pred zaradením nového zdravotného výkonu do zoznamu zdravotných výkonov podľa prvej vety sa musí overiť správnosť zdravotného výkonu jeho zverejnením v číselníku zdravotných výkonov na webovom sídle národného centra zdravotníckych informácií a ministerstva zdravotníctva podľa osobitného predpisu.2bg) Overením správnosti zdravotného výkonu podľa predchádzajúcej vety sa rozumie potvrdenie údaja o trvaní zdravotného výkonu vyjadreného v minútach alebo údaja o jeho početnosti vykazovaním poskytovateľmi zdravotnej starostlivosti.
+- [paragraf-9b.odsek-19] Použitie obmedzovacích prostriedkov
+  (19) Podrobnosti o používaní obmedzovacích prostriedkov, vedení registra obmedzovacích prostriedkov, oznamovaní použitia obmedzovacích prostriedkov, vzdelávaní v používaní obmedzovacích prostriedkov a miernejších spôsobov zvládnutia situácie a vzor zápisu do registra obmedzovacích prostriedkov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-10a.odsek-7] Ošetrovateľská starostlivosť v zariadení sociálnej pomoci
+  (7) Indikačné kritériá na poskytovanie ošetrovateľskej starostlivosti v zariadení sociálnej pomoci podľa odseku 3 a vzor návrhu zodpovednej osoby na indikáciu poskytovania ošetrovateľskej starostlivosti osobe, ktorej sa poskytuje sociálna služba alebo starostlivosť v zariadení sociálnej pomoci, ustanoví ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+- [paragraf-20.odsek-6] 
+  (6) Podrobnosti o vedení zdravotnej dokumentácie a formuláre tlačív zdravotnej dokumentácie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-45a.odsek-3] Zabezpečenie výkonu ochranného liečenia
+  (3) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) podrobnosti o vedení zoznamu zdravotníckych zariadení, v ktorých sa vykonáva ochranné liečenie,
+    b) postup pri určovaní poskytovateľov, u ktorých je možné realizovať výkon súdom nariadených ochranných liečení alebo umiestniť obvineného na základe predbežného príkazu na umiestnenie obvineného do zdravotníckeho zariadenia podľa osobitného predpisu,
+    c) podrobnosti o postupe pri koordinácii výkonu ochranných liečení, predbežných príkazov na umiestnenie obvineného do zdravotníckeho zariadenia podľa osobitného predpisu,52aaaa)predbežných príkazov na umiestnenie odsúdeného do detencie podľa osobitného predpisu52aaab) a výkonu detencie podľa § 45 písm. s),
+    d) zoznam zariadení určených na výkon súdom nariadeného ochranného liečenia.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -86,12 +121,17 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 11b 
       d) podrobnosti o poskytovaní zdravotnej starostlivosti v zdravotníckom zariadení,
       e) určenie spôsobu zabezpečenia práv pacienta a režimových opatrení v zdravotníckom zariadení.
   § 2
-    Vo vnútornom poriadku zdravotníckeho zariadenia sa podľa § 1 písm. d) uvedú najmä podrobnosti
+    (1) Vo vnútornom poriadku zdravotníckeho zariadenia sa podľa § 1 písm. d) uvedú najmä podrobnosti
       a) o postupe pri prijímaní pacienta do zdravotníckeho zariadenia,
       b) o dennom režime zdravotníckeho zariadenia a týždennom režime zdravotníckeho zariadenia,
       c) o liečebnom režime a o vypracovaní individuálneho liečebného plánu a jeho priebežnom vyhodnocovaní v spolupráci s pacientom,
       d) o spôsobe a výške úhrad za poskytovanie služieb, ktoré sa neuhrádzajú na základe verejného zdravotného poistenia,
       e) o postupe pri prepustení pacienta zo zdravotníckeho zariadenia.
+    (2) Vo vnútornom poriadku zdravotníckeho zariadenia sa uvedú podrobnosti podľa odseku 1 osobitne, ak ide
+      a) o hospitalizáciu pacienta na základe informovaného súhlasu podľa § 6 ods. 4 a 7 zákona,
+      b) o hospitalizáciu pacienta bez informovaného súhlasu podľa § 6 ods. 8 a ods. 9 písm. d), § 9 ods. 5, 6 a ods. 7 písm. c) zákona a § 252 až 271 Civilného mimosporového poriadku,
+      c) o hospitalizáciu pacienta na základe predbežného príkazu súdu podľa § 299a Trestného poriadku,
+      d) o výkon súdom nariadeného ochranného liečenia podľa § 73 Trestného zákona, ak sa v zdravotníckom zariadení ochranné liečenie vykonáva.
   § 3
     (1) Vo vnútornom poriadku zdravotníckeho zariadenia sa podľa § 1 písm. e) uvedú najmä podrobnosti
       a) o postupe pri poskytovaní informácií o zdravotnom stave pacienta podľa § 6, § 24 a 25 zákona,
@@ -105,8 +145,25 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 11b 
       i) o fajčení,
       j) o pravidlách správania sa pacienta a o postupe pri porušení vnútorného poriadku,
       k) o podávaní a vybavovaní sťažností,
-      l) o spôsobe plnenia povinnej školskej dochádzky a vykonávania záujmových činností.
+      l) o spôsobe plnenia povinnej školskej dochádzky a vykonávania záujmových činností,
+      m) o režime kontaktu pacienta s vonkajším okolím,
+      n) o spôsobe uplatnenia práva pacienta na prítomnosť osoby podľa § 11 ods. 15 zákona,
+      o) o spôsobe sprevádzania pacienta v ústavnej starostlivosti podľa § 15 zákona.
     (2) Prílohu vnútorného poriadku zdravotníckeho zariadenia tvorí katalóg práv pacienta podľa § 11 a 11a zákona.
+    (3) Vo vnútornom poriadku zdravotníckeho zariadenia sa uvedú podrobnosti podľa odseku 1 osobitne, ak ide
+      a) o hospitalizáciu pacienta na základe informovaného súhlasu podľa § 6 ods. 4 a 7 zákona,
+      b) o hospitalizáciu pacienta bez informovaného súhlasu podľa § 6 ods. 8 a ods. 9 písm. d), § 9 ods. 5, 6 a ods. 7 písm. c) zákona a § 252 až 271 Civilného mimosporového poriadku,
+      c) o hospitalizáciu pacienta na základe predbežného príkazu súdu podľa § 299a Trestného poriadku,
+      d) o výkon súdom nariadeného ochranného liečenia podľa § 73 Trestného zákona, ak sa v zdravotníckom zariadení ochranné liečenie vykonáva.
+  § 3a
+    Ak sa v zdravotníckom zariadení vykonáva súdom nariadené ochranné liečenie podľa § 73 Trestného zákona a § 445 ods. 3 Trestného poriadku, vo vnútornom poriadku zdravotníckeho zariadenia sa uvedú najmä informácie
+      a) o výkone jednotlivých druhov ochranných liečení,
+      b) o dĺžke trvania ochranného liečenia,
+      c) o spôsobe výkonu ochranného liečenia,
+      d) o možnostiach prehodnotenia spôsobu výkonu ochranného liečenia,
+      e) o možnostiach a podmienkach udelenia terapeutickej priepustky,
+      f) o postupe pri prepustení z výkonu ochranného liečenia a
+      g) o postupe pri nedodržaní liečebného režimu, marení výkonu ochranného liečenia a ich trestnoprávnych dôsledkoch.
   § 4
     Táto vyhláška nadobúda účinnosť 1. mája 2023.
 </regulation_text>

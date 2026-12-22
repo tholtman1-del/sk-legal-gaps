@@ -9,6 +9,13 @@ title: o verejnej optimálnej sieti poskytovateľov všeobecnej ambulantnej star
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 5b ods. 3 zákona č. 578/2004 Z. z. o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov v znení zákona č. 360/2024 Z. z. (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20260401, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 46/2026 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 5b ods. 3 zákona č. 578/2004 Z. z. o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 5b ods. 3 of act 578/2004 (printed as „§ 5b ods. 3 zákona č. 578/2004 Z. z.“)
 [version 20250217] cited unit:
@@ -89,12 +96,51 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 5b o
       g) spôsob vyjadrenia a zohľadnenia časovej náročnosti poskytovania zdravotnej starostlivosti,
       h) spôsob výpočtu a zohľadnenia vnútroštátnej migrácie poistencov za poskytovateľmi všeobecnej ambulantnej starostlivosti a poskytovateľmi primárnej špecializovanej gynekologickej ambulantnej starostlivosti,
       i) spôsob určenia počtu ambulancií vo verejnej sieti poskytovateľov všeobecnej ambulantnej starostlivosti, poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti a poskytovateľov špecializovanej ambulantnej starostlivosti.
+[version 20261101] cited unit:
+  (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+    a) spôsob ustanovenia optimálnej siete,
+    b) zoznam špecializovaných ambulancií, pre ktoré sa ustanovuje optimálna sieť,
+    c) územie, pre ktoré sa ustanovuje optimálna sieť,
+    d) spôsob vyjadrenia miestnej dostupnosti poskytovateľov všeobecnej ambulantnej starostlivosti a poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti,
+    e) spôsob výpočtu optimálnej kapacity optimálnej siete,
+    f) podrobnosti o povinných subjektoch a sprístupňovaných údajoch a o výsledkoch vyhodnocovania stavu optimálnej siete,
+    g) spôsob vyjadrenia a zohľadnenia časovej náročnosti poskytovania zdravotnej starostlivosti,
+    h) spôsob výpočtu a zohľadnenia vnútroštátnej migrácie poistencov za poskytovateľmi všeobecnej ambulantnej starostlivosti a poskytovateľmi primárnej špecializovanej gynekologickej ambulantnej starostlivosti,
+    i) spôsob určenia počtu ambulancií vo verejnej sieti poskytovateľov všeobecnej ambulantnej starostlivosti, poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti a poskytovateľov špecializovanej ambulantnej starostlivosti.
+[version 20261101] enclosing section:
+  § 5b
+  Verejná optimálna sieť poskytovateľov všeobecnej ambulantnej starostlivosti, poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti a poskytovateľov špecializovanej ambulantnej starostlivosti
+    (1) Verejná optimálna sieť poskytovateľov všeobecnej ambulantnej starostlivosti, poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti a poskytovateľov špecializovanej ambulantnej starostlivosti (ďalej len „optimálna sieť“) je usporiadanie verejne dostupných ambulancií na príslušnom území v potrebnom počte a zložení (ďalej len „optimálna kapacita“) tak, aby sa zabezpečila efektívne dostupná, plynulá, sústavná a odborná zdravotná starostlivosť s prihliadnutím na
+      a) počet a vekovú štruktúru poistencov príslušného územia,
+      b) chorobnosť poistencov v Slovenskej republike,
+      c) vnútroštátnu migráciu poistencov,
+      d) časovú náročnosť poskytovania zdravotnej starostlivosti,
+      e) miestnu dostupnosť poskytovateľov.
+    (2) Verejne dostupná ambulancia je
+      a) všeobecná ambulancia, v ktorej lekár so špecializáciou v špecializačnom odbore všeobecné lekárstvo alebo v špecializačnom odbore pediatria poskytuje všeobecnú ambulantnú starostlivosť (ďalej len „lekár vo všeobecnej ambulancii“), okrem všeobecnej ambulancie, v ktorej sa poskytuje všeobecná ambulantná starostlivosť výlučne osobám, na ktoré sa nevzťahuje právo na výber poskytovateľa,10ca)
+      b) primárna gynekologicko-pôrodnícka ambulancia, v ktorej lekár so špecializáciou v špecializačnom odbore gynekológia a pôrodníctvo, okrem primárnej gynekologicko-pôrodníckej ambulancie, v ktorej sa poskytuje primárna špecializovaná gynekologická ambulantná starostlivosť výlučne osobám, na ktoré sa nevzťahuje právo na výber poskytovateľa,
+      c) špecializovaná ambulancia podľa prílohy č. 1a, v ktorej lekár so špecializáciou v inom špecializačnom odbore ako všeobecné lekárstvo (ďalej len „lekár v špecializovanej ambulancii“) alebo zubný lekár alebo logopéd so špecializáciou v špecializačnom odbore klinická logopédia, psychológ so špecializáciou v špecializačnom odbore klinická psychológia alebo liečebný pedagóg so špecializáciou v špecializačnom odbore liečebná pedagogika (ďalej len „iný zdravotnícky pracovník v špecializovanej ambulancii“) poskytuje špecializovanú ambulantnú starostlivosť, podľa osobitného predpisu v špecializovanej ambulancii podľa prílohy č. 1a (ďalej len „špecializovaná ambulantná starostlivosť“), okrem špecializovanej ambulancie, v ktorej sa poskytuje
+        1. špecializovaná ambulantná starostlivosť, ktorá priamo súvisí s
+          1a. prijatím osoby do zariadenia ústavnej zdravotnej starostlivosti, hospitalizáciou osoby v zariadení ústavnej zdravotnej starostlivosti alebo prepustením osoby zo zariadenia ústavnej zdravotnej starostlivosti,
+          1b. nadväzujúcou dispenzárnou starostlivosťou po prepustení osoby zo zariadenia ústavnej zdravotnej starostlivosti,
+          1c. činnosťou konzília,10cb)
+        2. špecializovaná ambulantná starostlivosť výlučne na základe odporúčania lekára v špecializovanej ambulancii.
+    (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+      a) spôsob ustanovenia optimálnej siete,
+      b) zoznam špecializovaných ambulancií, pre ktoré sa ustanovuje optimálna sieť,
+      c) územie, pre ktoré sa ustanovuje optimálna sieť,
+      d) spôsob vyjadrenia miestnej dostupnosti poskytovateľov všeobecnej ambulantnej starostlivosti a poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti,
+      e) spôsob výpočtu optimálnej kapacity optimálnej siete,
+      f) podrobnosti o povinných subjektoch a sprístupňovaných údajoch a o výsledkoch vyhodnocovania stavu optimálnej siete,
+      g) spôsob vyjadrenia a zohľadnenia časovej náročnosti poskytovania zdravotnej starostlivosti,
+      h) spôsob výpočtu a zohľadnenia vnútroštátnej migrácie poistencov za poskytovateľmi všeobecnej ambulantnej starostlivosti a poskytovateľmi primárnej špecializovanej gynekologickej ambulantnej starostlivosti,
+      i) spôsob určenia počtu ambulancií vo verejnej sieti poskytovateľov všeobecnej ambulantnej starostlivosti, poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti a poskytovateľov špecializovanej ambulantnej starostlivosti.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 578/2004 o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov (version(s): 20250217, 20250301)
+## Act 578/2004 o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov (version(s): 20250217, 20250301, 20261101)
 - [paragraf-5.odsek-5] 
   (5) Minimálnu sieť podľa odsekov 1 a 3 ustanoví nariadenie vlády Slovenskej republiky.
 - [paragraf-5b.odsek-3] Verejná optimálna sieť poskytovateľov všeobecnej ambulantnej starostlivosti, poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti a poskytovateľov špecializovanej ambulantnej starostlivosti
@@ -156,6 +202,10 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 5b o
   bi) dodržiavať poradie očkovania osôb proti ochoreniu COVID-19; kritériá určovania poradia očkovania osôb proti ochoreniu COVID-19 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva,
 - [paragraf-79.odsek-9] 
   (9) Vzor písomného vyjadrenia, či osoba môže byť umiestnená v cele policajného zaistenia, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-8.odsek-2] Personálne zabezpečenie a materiálno-technické vybavenie zdravotníckeho zariadenia
+  (2) Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie jednotlivých druhov zdravotníckych zariadení podľa § 7 ods. 3 písm. a) prvého bodu až tretieho bodu a piateho bodu až siedmeho bodu a písm. b) až i) a ods. 4 písm. h) a i) a minimálne požiadavky na materiálno-technické vybavenie jednotlivých druhov zdravotníckych zariadení podľa § 7 ods. 4 písm. a) až d) a g) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva. Minimálne požiadavky na personálne zabezpečenie jednotlivých druhov zdravotníckych zariadení podľa § 7 ods. 4 písm. a) až d) a g) sú uvedené v prílohe č. 1b. Požiadavky na špeciálne personálne zabezpečenie, ktoré rozširuje personálne zabezpečenie, a špeciálne materiálno-technické vybavenie, ktoré rozširuje minimálne materiálno-technické vybavenie, zdravotníckych zariadení podľa § 7 ods. 4 písm. a) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva podľa osobitného predpisu.13aaa)
+- [paragraf-8.odsek-6] Personálne zabezpečenie a materiálno-technické vybavenie zdravotníckeho zariadenia
+  (6) Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie ambulancie asistenčnej zdravotnej služby, podrobnosti o označovaní ambulancie asistenčnej zdravotnej služby a o označovaní ochranných odevov zamestnancov ambulancie asistenčnej zdravotnej služby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -265,7 +315,7 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 5b o
       | angiologická ambulancia | kraj |
       | ambulancia čeľustnej ortopédie | kraj |
       | dermatovenerologická ambulancia | okres |
-      | ambulancia detskej psychiatrie | okres |
+      | ambulancia detskej psychiatrie | kraj |
       | ambulancia diabetológie a porúch látkovej premeny a výživy | okres |
       | endokrinologická ambulancia | okres |
       | ambulancia fyziatrie, balneológie a liečebnej rehabilitácie | okres |
@@ -337,9 +387,9 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 5b o
   Príloha č. 6 k vyhláške č. 42/2025 Z. z.
   Prevziať prílohu - Spôsob výpočtu optimálnej kapacity optimálnej siete poskytovateľov všeobecnej ambulantnej starostlivosti a optimálnej siete poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti
   Príloha č. 7 k vyhláške č. 42/2025 Z. z.
-  Prevziať prílohu - Spôsob výpočtu optimálnej kapacity optimálnej siete poskytovateľov špecializovanej ambulantnej starostlivosti
+  Prevziať prílohu - Príloha č. 7 k vyhláške č. 42/2025 Z. z.
   Príloha č. 8 k vyhláške č. 42/2025 Z. z.
-  Prevziať prílohu - Spôsob určenia počtu všeobecných ambulancií vo verejnej sieti poskytovateľov všeobecnej ambulantnej starostlivosti
+  Prevziať prílohu - Príloha č. 8 k vyhláške č. 42/2025 Z. z.
   Príloha č. 9 k vyhláške č. 42/2025 Z. z.
   Prevziať prílohu - Spôsob určenia počtu špecializovaných ambulancií vo verejnej sieti poskytovateľov špecializovanej ambulantnej starostlivosti a počtu primárnych gynekologicko-pôrodníckych ambulancií vo verejnej sieti poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti
   Príloha č. 10 k vyhláške č. 42/2025 Z. z.
@@ -348,28 +398,31 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 5b o
         b) názov poskytovateľa,
         c) informácie o všeobecnej ambulancii, primárnej gynekologicko-pôrodníckej ambulancii a špecializovanej ambulancii uvedenej v prílohe č. 1 v rozsahu
           1. identifikátor zdravotníckeho zariadenia,
-          2. číselný kód poskytovateľa zdravotnej starostlivosti,
-          3. číselný kód obce prevádzkovania zdravotníckeho zariadenia,
-          4. údaje o ordinačných hodinách zdravotníckeho zariadenia v rozsahu
-            a. počet dní v týždni,
-            b. súčet ordinačných hodín v týždni,
-          5. údaje o každom lekárovi, zubnom lekárovi, klinickom psychológovi, klinickom logopédovi a liečebnom pedagógovi, ktorý vykonáva zdravotnícke povolanie v príslušnej ambulancii, v rozsahu
-            a. zdravotnícke povolanie,
-            b. číselný kód zdravotníckeho pracovníka,
-            c. výška úväzku,
-          6. údaje o každom ďalšom zdravotníckom pracovníkovi, ktorý vykonáva zdravotnícke povolanie v príslušnej ambulancii, v rozsahu
-            a. zdravotnícke povolanie,
-            b. číselný kód zdravotníckeho pracovníka, ak zdravotníckemu pracovníkovi bol pridelený číselný kód zdravotníckeho pracovníka,
-            c. číslo registrácie v príslušnej komore, ak zdravotníckemu pracovníkovi nebol pridelený číselný kód zdravotníckeho pracovníka,
-            d. výška úväzku.
+          2. dátum vydania povolenia na prevádzkovanie zdravotníckeho zariadenia,
+          3. údaj, či poskytovateľ zdravotnej starostlivosti má alebo nemá pozastavené povolenie na prevádzkovanie zdravotníckeho zariadenia,
+          4. údaj, či ambulancia je alebo nie je verejne dostupná,
+          5. číselný kód obce, v ktorej je miesto prevádzkovania zdravotníckeho zariadenia,
+          6. názov ulice miesta prevádzkovania zdravotníckeho zariadenia,
+          7. súpisné číslo miesta prevádzkovania zdravotníckeho zariadenia,
+          8. orientačné číslo miesta prevádzkovania zdravotníckeho zariadenia,
+          9. súčet ordinačných hodín zdravotníckeho zariadenia v kalendárnom týždni,
+          10. údaje o každom lekárovi a zubnom lekárovi v ambulancii čeľustnej ortopédie, klinickom psychológovi, klinickom logopédovi a liečebnom pedagógovi, ktorý v ambulancii vykonáva zdravotnícke povolanie, v rozsahu
+            10a. zdravotnícke povolanie,
+            10b. číselný kód zdravotníckeho pracovníka,
+            10c. výška úväzku,
+          11. údaje o každom zdravotníckom pracovníkovi inom ako podľa desiateho bodu, ktorý v ambulancii vykonáva zdravotnícke povolanie, v rozsahu
+            11a. zdravotnícke povolanie,
+            11b. číselný kód zdravotníckeho pracovníka, ak mu bol pridelený,
+            11c. číslo registrácie v komore a rok narodenia, ak mu nebol pridelený číselný kód zdravotníckeho pracovníka,
+            11d. výška úväzku.
       2. Údaje o zmluvnom vzťahu medzi zdravotnými poisťovňami a poskytovateľmi primárnej špecializovanej gynekologickej ambulantnej starostlivosti a poskytovateľmi špecializovanej ambulantnej starostlivosti platné k 1. januáru kalendárneho roka, na ktorý sa ustanovuje optimálna sieť, sprístupňované Úradom pre dohľad nad zdravotnou starostlivosťou (ďalej len „úrad“) sú
         a) identifikačné číslo organizácie poskytovateľa,
-        b) číselný kód poskytovateľa zdravotnej starostlivosti,
+        b) identifikátor zdravotníckeho zariadenia,
         c) číselný kód obce prevádzkovania zdravotníckeho zariadenia,
         d) osobitne uvedená informácia o zmluvnom vzťahu s každou zdravotnou poisťovňou.
       3. Údaje o poskytnutej špecializovanej ambulantnej starostlivosti v kalendárnom roku, ktorý bezprostredne predchádza kalendárnemu roku, na ktorý sa ustanovuje optimálna sieť, sprístupňované Národným centrom zdravotníckych informácií sú
         a) identifikačné číslo organizácie poskytovateľa,
-        b) číselný kód poskytovateľa zdravotnej starostlivosti,
+        b) identifikátor zdravotníckeho zariadenia,
         c) číselný kód obce prevádzkovania zdravotníckeho zariadenia,
         d) pohlavie pacientov,
         e) vek pacientov,
@@ -381,12 +434,13 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 5b o
       5. Údaje o každom lekárovi, zubnom lekárovi, klinickom psychológovi, klinickom logopédovi a liečebnom pedagógovi s prideleným číselným kódom zdravotníckeho pracovníka platné k 1. januáru kalendárneho roka, na ktorý sa ustanovuje optimálna sieť, sprístupňované úradom sú
         a) rok narodenia,
         b) každý pridelený číselný kód zdravotníckeho pracovníka,
-        c) dátum pridelenia každého číselného kódu zdravotníckeho pracovníka.
+        c) dátum začiatku platnosti číselného kódu zdravotníckeho pracovníka,
       6. Údaje o poistencoch platné k 1. januáru kalendárneho roka, na ktorý sa ustanovuje optimálna sieť, sprístupňované úradom sú
         a) číselný kód obce trvalého pobytu poistencov,
         b) pohlavie poistencov,
         c) vek poistencov,
-        d) počet poistencov.
+        d) počet poistencov,
+        e) zdravotná poisťovňa poistencov.
       7. Údaje o kapitovaných poistencoch poskytovateľov všeobecnej ambulantnej starostlivosti a poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti platné v januári kalendárneho roka, na ktorý sa ustanovuje optimálna sieť, sprístupňované úradom sú
         a) identifikačné číslo organizácie poskytovateľa,
         b) číselný kód poskytovateľa zdravotnej starostlivosti,

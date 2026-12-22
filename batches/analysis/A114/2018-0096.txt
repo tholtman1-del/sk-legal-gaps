@@ -9,6 +9,13 @@ title: ktorou sa ustanovujú podrobnosti o činnosti radiačnej monitorovacej si
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 162 ods. 3 zákona č. 87/2018 Z. z. o radiačnej ochrane a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20230501, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 140/2023 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 162 ods. 3 zákona č. 87/2018 Z. z. o radiačnej ochrane a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 162 ods. 3 of act 87/2018 (printed as „§ 162 ods. 3 zákona č. 87/2018 Z. z.“)
 [version 20180401] cited unit:
@@ -50,12 +57,60 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 162 
       d) kritériách kontroly kvality pitnej vody, prírodnej minerálnej vody a pramenitej vody,
       e) určovaní monitorovacích miest pitnej vody,
       f) vode vhodnej na prípravu stravy pre dojčatá.
+[version 20250401] cited unit:
+  (3) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o činnosti radiačnej monitorovacej siete.
+[version 20250401] enclosing section:
+  § 162
+  Splnomocňovacie ustanovenia
+    (1) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis o zabezpečení radiačnej ochrany pri vykonávaní činnosti vedúcej k ožiareniu a pri poskytovaní služby dôležitej z hľadiska radiačnej ochrany, ktorý ustanoví
+      a) podrobnosti o obsahu odbornej prípravy a rozsah vedomostí a znalostí, ktoré je potrebné preukázať pri skúške odbornej spôsobilosti,
+      b) podrobnosti o zabezpečení radiačnej ochrany obyvateľov a pracovníkov pri vykonávaní činností vedúcich k ožiareniu a pri poskytovaní služieb dôležitých z hľadiska radiačnej ochrany,
+      c) kritériá zabezpečenia radiačnej ochrany pri vykonávaní činnosti vedúcej k ožiareniu na pracovisku s generátormi ionizujúceho žiarenia, uzavretými žiaričmi, s otvorenými žiaričmi,
+      d) podrobnosti o bezpečnom ukončení vykonávania činnosti vedúcej k ožiareniu na pracovisku so zdrojom ionizujúceho žiarenia,
+      e) podrobnosti o zaistení bezpečnosti zdrojov;
+      f) kritériá bezpečného skladovania uzavretých a otvorených žiaričov na pracovisku z hľadiska radiačnej ochrany,
+      g) podrobnosti na osobné monitorovanie pracovníkov, monitorovanie výpustí z pracoviska a jeho okolia, druhy monitorovacích úrovní na hodnotenie výsledkov monitorovania výpustí a okolia pracoviska, pravidlá na ich stanovenie a všeobecné postupy pre prípad ich prekročenia,
+      h) podrobnosti o zhromažďovaní, zbere, triedení, spracovaní a skladovaní inštitucionálnych rádioaktívnych odpadov, ich evidencii, sprievodnom liste rádioaktívneho odpadu,
+      i) podrobnosti o pripravenosti na núdzovú situáciu,
+      j) kritériá na prijímanie ochranných opatrení v existujúcej situácii ožiarenia alebo núdzovej situácii ožiarenia,
+      k) podrobnosti o preberacej skúške a skúške dlhodobej stability okrem skúšok zariadení na lekárske ožiarenie, vrátane náležitostí vzorovej metodiky a vzorového protokolu,
+      l) podrobnosti o obsahu
+        1. dokumentácie k žiadosti o registráciu podľa § 25 ods. 1,
+        2. dokumentácie k žiadosti o vydanie povolenia na vykonávanie činnosti vedúcej k ožiareniu,
+        3. dokumentácie k žiadosti o vydanie povolenia na poskytovanie služieb dôležitých z hľadiska radiačnej ochrany,
+        4. dokumentácie k žiadosti o vydanie záväzného stanoviska alebo rozhodnutia,
+        5. programu zabezpečenia radiačnej ochrany,
+        6. vedenia dokumentácie.
+    (2) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis o zabezpečení radiačnej ochrany pri vykonávaní lekárskeho ožiarenia, ktorý ustanoví
+      a) kritériá na výstavbu a vybavenie pracovísk, na ktorých sa vykonáva lekárske ožiarenie,
+      b) podrobnosti o zabezpečení radiačnej ochrany pri prevádzke pracovísk, na ktorých sa vykonáva lekárske ožiarenie,
+      c) kritériá pre program zabezpečenia radiačnej ochrany pri lekárskom ožiarení,
+      d) rozsah preberacej skúšky, skúšky dlhodobej stability a skúšky prevádzkovej stálosti zariadení na lekárske ožiarenie a ich príslušenstva, zobrazovacích zariadení a zariadení na spracovanie filmového materiálu, náležitosti vzorovej metodiky a vzorového protokolu o skúške,
+      e) rozsah, štruktúru a spôsob vedenia záznamov o dávkach pacientov pri lekárskom ožiarení a spôsob ich odovzdávania úradu,
+      f) klasifikáciu neplánovaného lekárskeho ožiarenia podľa jeho závažnosti, postup po zistení neplánovaného lekárskeho ožiarenia, obsah a dobu uchovávania záznamov o neplánovanom lekárskom ožiarení a o prijatých opatreniach a rozsah a termín informovania o neplánovanom lekárskom ožiarení.
+    (3) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o činnosti radiačnej monitorovacej siete.
+    (4) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis o obmedzovaní ožiarenia pracovníkov a obyvateľov z prírodných zdrojov ionizujúceho žiarenia, ktorý ustanoví podrobnosti o
+      a) kritériách na identifikáciu územia so zvýšeným výskytom radónu vo vnútornom ovzduší,
+      b) metódach optimalizácie radiačnej ochrany vo vnútornom ovzduší bytovej budovy a pracoviska,
+      c) kritériách na metódy stanovenia objemovej aktivity radónu a objemovej aktivity dcérskych produktov radónu
+        1. vo vnútornom ovzduší bytovej budovy,
+        2. vo vnútornom ovzduší pracovísk,
+      d) stanovení rádiologických ukazovateľov v stavebnom materiáli a preventívnych opatreniach na zníženie obsahu prírodných rádionuklidov v stavebnom materiáli,
+      e) meraní fyzikálnych veličín na účely hodnotenia veľkosti ožiarenia pracovníkov alebo obyvateľov,
+      f) požiadavkách na vypracovanie monitorovacieho plánu a programu radiačnej ochrany.
+    (5) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis o obmedzovaní ožiarenia obyvateľov z pitnej vody a prírodnej minerálnej vody, ktorý ustanoví podrobnosti o
+      a) monitorovaní pitnej vody,
+      b) stanovení rádiologických ukazovateľov kvality pitnej vody a prírodnej minerálnej vody,
+      c) nápravných opatreniach po prekročení indikačnej hodnoty kvality pitnej vody a prírodnej minerálnej vody,
+      d) kritériách kontroly kvality pitnej vody a prírodnej minerálnej vody,
+      e) určovaní monitorovacích miest pitnej vody,
+      f) vode vhodnej na prípravu stravy pre dojčatá.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 87/2018 o radiačnej ochrane a o zmene a doplnení niektorých zákonov (version(s): 20180401)
+## Act 87/2018 o radiačnej ochrane a o zmene a doplnení niektorých zákonov (version(s): 20180401, 20250401)
 - [paragraf-114.odsek-2] Program zabezpečenia radiačnej ochrany pri lekárskom ožiarení a vykonávanie skúšok
   (2) Vykonávanie skúšok dlhodobej stability a vykonávanie skúšok prevádzkovej stálosti zariadení na lekárske ožiarenie je súčasťou systému kvality podľa osobitného predpisu.57) Kritériá pre program zabezpečenia radiačnej ochrany pri lekárskom ožiarení upraví všeobecne záväzný právny predpis vydaný podľa § 162 ods. 2 písm. c).
 - [paragraf-115.odsek-14] Požiadavky na zariadenie na lekárske ožiarenie
@@ -103,6 +158,44 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 162 
   6. vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 528/2007 Z. z., ktorou sa ustanovujú podrobnosti o požiadavkách na obmedzenie ožiarenia z prírodného žiarenia v znení vyhlášky č. 295/2015 Z. z.,
 - [paragraf-9a.odsek-2] Systém kvality poskytovateľa, ktorý pri poskytovaní zdravotnej starostlivostivykonáva lekárske ožiarenie
   (2) Diagnostická referenčná úroveň je hodnota dávky pri diagnostike v rádiológii alebo v intervenčnej rádiológii alebo hodnota aktivity rádioaktívnej látky aplikovanej v nukleárnej medicíne určená na typické vyšetrenie skupiny štandardných pacientov alebo štandardných fantómov pre definovaný typ zariadenia na lekárske ožiarenie. Diagnostické referenčné úrovne lekárskeho ožiarenia a metodiku ich stanovenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-162.odsek-1] Splnomocňovacie ustanovenia
+  (1) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis o zabezpečení radiačnej ochrany pri vykonávaní činnosti vedúcej k ožiareniu a pri poskytovaní služby dôležitej z hľadiska radiačnej ochrany, ktorý ustanoví
+    a) podrobnosti o obsahu odbornej prípravy a rozsah vedomostí a znalostí, ktoré je potrebné preukázať pri skúške odbornej spôsobilosti,
+    b) podrobnosti o zabezpečení radiačnej ochrany obyvateľov a pracovníkov pri vykonávaní činností vedúcich k ožiareniu a pri poskytovaní služieb dôležitých z hľadiska radiačnej ochrany,
+    c) kritériá zabezpečenia radiačnej ochrany pri vykonávaní činnosti vedúcej k ožiareniu na pracovisku s generátormi ionizujúceho žiarenia, uzavretými žiaričmi, s otvorenými žiaričmi,
+    d) podrobnosti o bezpečnom ukončení vykonávania činnosti vedúcej k ožiareniu na pracovisku so zdrojom ionizujúceho žiarenia,
+    e) podrobnosti o zaistení bezpečnosti zdrojov;
+    f) kritériá bezpečného skladovania uzavretých a otvorených žiaričov na pracovisku z hľadiska radiačnej ochrany,
+    g) podrobnosti na osobné monitorovanie pracovníkov, monitorovanie výpustí z pracoviska a jeho okolia, druhy monitorovacích úrovní na hodnotenie výsledkov monitorovania výpustí a okolia pracoviska, pravidlá na ich stanovenie a všeobecné postupy pre prípad ich prekročenia,
+    h) podrobnosti o zhromažďovaní, zbere, triedení, spracovaní a skladovaní inštitucionálnych rádioaktívnych odpadov, ich evidencii, sprievodnom liste rádioaktívneho odpadu,
+    i) podrobnosti o pripravenosti na núdzovú situáciu,
+    j) kritériá na prijímanie ochranných opatrení v existujúcej situácii ožiarenia alebo núdzovej situácii ožiarenia,
+    k) podrobnosti o preberacej skúške a skúške dlhodobej stability okrem skúšok zariadení na lekárske ožiarenie, vrátane náležitostí vzorovej metodiky a vzorového protokolu,
+    l) podrobnosti o obsahu
+      1. dokumentácie k žiadosti o registráciu podľa § 25 ods. 1,
+      2. dokumentácie k žiadosti o vydanie povolenia na vykonávanie činnosti vedúcej k ožiareniu,
+      3. dokumentácie k žiadosti o vydanie povolenia na poskytovanie služieb dôležitých z hľadiska radiačnej ochrany,
+      4. dokumentácie k žiadosti o vydanie záväzného stanoviska alebo rozhodnutia,
+      5. programu zabezpečenia radiačnej ochrany,
+      6. vedenia dokumentácie.
+- [paragraf-162.odsek-4] Splnomocňovacie ustanovenia
+  (4) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis o obmedzovaní ožiarenia pracovníkov a obyvateľov z prírodných zdrojov ionizujúceho žiarenia, ktorý ustanoví podrobnosti o
+    a) kritériách na identifikáciu územia so zvýšeným výskytom radónu vo vnútornom ovzduší,
+    b) metódach optimalizácie radiačnej ochrany vo vnútornom ovzduší bytovej budovy a pracoviska,
+    c) kritériách na metódy stanovenia objemovej aktivity radónu a objemovej aktivity dcérskych produktov radónu
+      1. vo vnútornom ovzduší bytovej budovy,
+      2. vo vnútornom ovzduší pracovísk,
+    d) stanovení rádiologických ukazovateľov v stavebnom materiáli a preventívnych opatreniach na zníženie obsahu prírodných rádionuklidov v stavebnom materiáli,
+    e) meraní fyzikálnych veličín na účely hodnotenia veľkosti ožiarenia pracovníkov alebo obyvateľov,
+    f) požiadavkách na vypracovanie monitorovacieho plánu a programu radiačnej ochrany.
+- [paragraf-162.odsek-5] Splnomocňovacie ustanovenia
+  (5) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis o obmedzovaní ožiarenia obyvateľov z pitnej vody a prírodnej minerálnej vody, ktorý ustanoví podrobnosti o
+    a) monitorovaní pitnej vody,
+    b) stanovení rádiologických ukazovateľov kvality pitnej vody a prírodnej minerálnej vody,
+    c) nápravných opatreniach po prekročení indikačnej hodnoty kvality pitnej vody a prírodnej minerálnej vody,
+    d) kritériách kontroly kvality pitnej vody a prírodnej minerálnej vody,
+    e) určovaní monitorovacích miest pitnej vody,
+    f) vode vhodnej na prípravu stravy pre dojčatá.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -149,9 +242,10 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 162 
         5. monitorovacie miesta monitorovania rádioaktívnej kontaminácie zložiek potravinového reťazca,
         6. mobilné skupiny, ktoré vykonávajú meranie príkonu dávkového ekvivalentu, in-situ meranie rádionuklidov v teréne, monitorovanie po trase, odbery vzoriek zložiek životného prostredia a potravinového reťazca,
         7. laboratórne skupiny, ktoré vykonávajú analýzy vzoriek životného prostredia a potravinového reťazca,
-      b) meteorologická služba, ktorá poskytuje údaje o aktuálnej meteorologickej situácii.
+      b) meteorologická služba, ktorá poskytuje údaje o aktuálnej meteorologickej situácii,
+      c) sieť včasného varovania, ktorú tvorí systém monitorovacích miest na nepretržité meranie príkonu dávkového ekvivalentu na území Slovenskej republiky na bezodkladné informovanie o jeho zvýšení nad úroveň prírodného radiačného pozadia, v organizáciách určených Ministerstvom životného prostredia Slovenskej republiky (ďalej len „ministerstvo životného prostredia“).
     (4) Pohotovostnými zložkami sú:
-      a) sieť včasného varovania, ktorú tvorí systém monitorovacích miest na nepretržité meranie príkonu dávkového ekvivalentu na území Slovenskej republiky na bezodkladné informovanie o jeho zvýšení nad úroveň prírodného radiačného pozadia, v organizáciách určených Ministerstvom vnútra Slovenskej republiky (ďalej len „ministerstvo vnútra“), Ministerstvom obrany Slovenskej republiky (ďalej len „ministerstvo obrany“) a Ministerstvom životného prostredia Slovenskej republiky (ďalej len „ministerstvo životného prostredia“),
+      a) sieť včasného varovania, ktorú tvorí systém monitorovacích miest na nepretržité meranie príkonu dávkového ekvivalentu na území Slovenskej republiky na bezodkladné informovanie o jeho zvýšení nad úroveň prírodného radiačného pozadia, v organizáciách určených Ministerstvom vnútra Slovenskej republiky (ďalej len „ministerstvo vnútra“) a Ministerstvom obrany Slovenskej republiky (ďalej len „ministerstvo obrany“),
       b) teledozimetrický systém prevádzkovateľa jadrového zariadenia, ktorý vykonáva nepretržité meranie príkonu dávkového ekvivalentu a stanovenie rádionuklidov v ovzduší v okolí jadrového zariadenia v organizáciách určených Ministerstvom hospodárstva Slovenskej republiky (ďalej len „ministerstvo hospodárstva“),
       c) monitorovacie miesta monitorovania rádioaktívnej kontaminácie ovzdušia v organizáciách určených ministerstvom životného prostredia,
       d) monitorovacie miesta monitorovania rádioaktívnej kontaminácie zložiek životného prostredia v organizáciách určených Ministerstvom pôdohospodárstva a rozvoja vidieka Slovenskej republiky (ďalej len „ministerstvom pôdohospodárstva a rozvoja vidieka“), ministerstvom vnútra, ministerstvom hospodárstva a ministerstvom životného prostredia,

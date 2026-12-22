@@ -9,6 +9,13 @@ title: ktorou sa ustanovujú podrobnosti o postupe, metódach, okruhu spravodajs
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 1 písm. a) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 429/2024 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 1 písm. a) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 14 ods. 1 písm. a) of act 153/2013 (printed as „§ 14 ods. 1 písm. a) zákona č. 153/2013 Z. z.“)
 [version 20220401] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
@@ -37,12 +44,26 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
       d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
       e) rozsah údajov poskytovaných národnému centru, okruh spravodajských jednotiek a lehoty poskytovania údajov.
     (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky a lehoty poskytovania údajov.
+[version 20260801] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+[version 20260801] cited unit:
+  a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
+[version 20260801] enclosing section:
+  § 14
+  Splnomocňovacie ustanovenie
+    (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+      a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
+      b) charakteristiky a podrobnosti o obsahu národných zdravotných registrov, o postupe, o metódach, o okruhu spravodajských jednotiek a o lehotách hlásení údajov do národných zdravotných registrov,
+      c) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie a ich charakteristiky,
+      d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
+      e) rozsah údajov poskytovaných národnému centru, okruh spravodajských jednotiek a lehoty poskytovania údajov,
+      f) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra pracovníkov v zdravotníctve s prístupom do elektronickej zdravotnej knižky a jeho charakteristiky.
+    (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky a lehoty poskytovania údajov.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 153/2013 o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov (version(s): 20220401, 20220601)
+## Act 153/2013 o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov (version(s): 20220401, 20220601, 20260801)
 - [paragraf-14.odsek-1] Splnomocňovacie ustanovenie
   (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
     a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
@@ -54,6 +75,14 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
   (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky a lehoty poskytovania údajov.
 - [paragraf-10a.odsek-9] Preukaz poistenca
   (9) Formu a náležitosti preukazu poistenca ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.“.
+- [paragraf-14.odsek-1] Splnomocňovacie ustanovenie
+  (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+    a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
+    b) charakteristiky a podrobnosti o obsahu národných zdravotných registrov, o postupe, o metódach, o okruhu spravodajských jednotiek a o lehotách hlásení údajov do národných zdravotných registrov,
+    c) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie a ich charakteristiky,
+    d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
+    e) rozsah údajov poskytovaných národnému centru, okruh spravodajských jednotiek a lehoty poskytovania údajov,
+    f) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra pracovníkov v zdravotníctve s prístupom do elektronickej zdravotnej knižky a jeho charakteristiky.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -71,7 +100,7 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
   Príloha č. 1 k vyhláške č. 191/2022 Z. z.
       Názov hlásenia: Hlásenie údajov do registraZnačka hlásenia: R (MZ SR) 8-99
       a) Vecná charakteristika a postupy získavania a zhromažďovania údajov
-        Hlásením do registra sa zbierajú údaje o fyzických osobách, ktoré vykonávajú v Slovenskej republike zdravotnícke povolanie, získali odbornú spôsobilosť na výkon zdravotníckeho povolania a sú zapísané v registri príslušnej komory.2) Predmetom hlásenia sú identifikačné údaje osoby, ktorými sú rodné číslo, meno, priezvisko, pohlavie, dátum narodenia a akademický titul pred menom. Ďalej je predmetom hlásenia konkrétny spôsob výkonu zdravotníckeho povolania vyjadrený typom právneho vzťahu so spravodajskou jednotkou, dátum jeho začatia a dátum jeho ukončenia, pracovný úväzok vrátane jeho členenia, zaradenie do evidenčného počtu, vlastný výkon zdravotníckeho povolania, miesto jeho výkonu, dátum jeho začatia a dátum jeho ukončenia, vykonávaná odborná, špecializovaná alebo certifikovaná pracovná činnosť, druh poskytovanej zdravotnej starostlivosti alebo služieb súvisiacich s poskytovaním zdravotnej starostlivosti, kód poskytovateľa zdravotnej starostlivosti, ak bol pridelený, a funkcia. Aktualizácia uvedených údajov v registri sa vykonáva na základe údajov z prijatých elektronických formulárov vo forme kompletných alebo doplňujúcich hlásení. Zabezpečenie aktualizácie údajov o výkone zdravotníckeho povolania spravodajskou jednotkou spočíva
+        Hlásením do registra sa zbierajú údaje o fyzických osobách, ktoré vykonávajú v Slovenskej republike zdravotnícke povolanie, získali odbornú spôsobilosť na výkon zdravotníckeho povolania a sú zapísané v registri príslušnej komory.2) Predmetom hlásenia sú identifikačné údaje osoby, ktorými sú rodné číslo, meno, priezvisko, pohlavie, dátum narodenia a akademický titul pred menom. Ďalej je predmetom hlásenia konkrétny spôsob výkonu zdravotníckeho povolania vyjadrený typom právneho vzťahu so spravodajskou jednotkou, dátum jeho začatia a dátum jeho ukončenia, pracovný úväzok vrátane jeho členenia, zaradenie do evidenčného počtu, vlastný výkon zdravotníckeho povolania, miesto jeho výkonu, dátum jeho začatia a dátum jeho ukončenia, vykonávaná odborná, špecializovaná alebo certifikovaná pracovná činnosť, druh poskytovanej zdravotnej starostlivosti alebo služieb súvisiacich s poskytovaním zdravotnej starostlivosti, číselný kód poskytovateľa zdravotnej starostlivosti, ak bol pridelený, a funkcia. Aktualizácia uvedených údajov v registri sa vykonáva na základe údajov z prijatých elektronických formulárov vo forme kompletných alebo doplňujúcich hlásení. Zabezpečenie aktualizácie údajov o výkone zdravotníckeho povolania spravodajskou jednotkou spočíva
         1. v hlásení skutočnosti zakladajúcej povinnosť hlásiť údaje do registra vyplnením a odoslaním kompletného hlásenia alebo zaslaním požadovaných údajov z informačného systému spravodajskej jednotky vo formáte kompatibilnom s dátovým rozhraním hlásenia do registra podľa štandardov zdravotníckej informatiky podľa § 9 zákona,
         2. v udržiavaní údajov v registri v správnom a aktuálnom stave zapracovaním zmeny alebo opravy do doplňujúceho hlásenia a jeho odoslaním alebo zaslaním požadovaných údajov z informačného systému spravodajskej jednotky vo formáte kompatibilnom s dátovým rozhraním hlásenia do registra podľa štandardov zdravotníckej informatiky podľa § 9 zákona,
         3. v priebežnej kontrole údajov uvedených v doplňujúcom hlásení,
@@ -79,7 +108,7 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
       b) Použitá metóda získavania údajov
         Vyčerpávajúce zisťovanie.
       c) Okruh spravodajských jednotiek
-        Poskytovateľ zdravotnej starostlivosti, operačné stredisko záchrannej zdravotnej služby, Úrad verejného zdravotníctva Slovenskej republiky, regionálny úrad verejného zdravotníctva, Sociálna poisťovňa, Ministerstvo obrany Slovenskej republiky, Ministerstvo vnútra Slovenskej republiky, Ministerstvo dopravy a výstavby Slovenskej republiky, Finančné riaditeľstvo Slovenskej republiky, vyšší územný celok, Generálne riaditeľstvo Zboru väzenskej a justičnej stráže, Ústredie práce, sociálnych vecí a rodiny, držiteľ povolenia na zaobchádzanie s liekmi a so zdravotníckymi pomôckami, zdravotná poisťovňa a Úrad pre dohľad nad zdravotnou starostlivosťou.
+        Poskytovateľ zdravotnej starostlivosti, operačné stredisko záchrannej zdravotnej služby, Úrad verejného zdravotníctva Slovenskej republiky, regionálny úrad verejného zdravotníctva, Sociálna poisťovňa, Ministerstvo obrany Slovenskej republiky, Ministerstvo vnútra Slovenskej republiky, Ministerstvo dopravy Slovenskej republiky, Finančné riaditeľstvo Slovenskej republiky, vyšší územný celok, obec, Generálne riaditeľstvo Zboru väzenskej a justičnej stráže, Ústredie práce, sociálnych vecí a rodiny, držiteľ povolenia na zaobchádzanie s liekmi a so zdravotníckymi pomôckami, zdravotná poisťovňa a Úrad pre dohľad nad zdravotnou starostlivosťou.
       d) Podrobnosti o lehotách hlásení
         Periodicita zisťovania: nepravidelná.
         Lehota na poskytovanie údajov spravodajskou jednotkou

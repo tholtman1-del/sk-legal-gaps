@@ -9,6 +9,14 @@ title: ktorou sa ustanovujú podrobnosti o náležitostiach a hodnotení žiados
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 13 zákona č. 578/2004 Z. z. o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov v znení zákona č. 41/2013 Z. z. (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250522, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 162/2019 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 13 zákona č. 578/2004 Z. z. o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ustanovuje:
+- 115/2025 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 13 zákona č. 578/2004 Z. z. o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 14 ods. 13 of act 578/2004 (printed as „§ 14 ods. 13 zákona č. 578/2004 Z. z.“)
 [version 20130401] cited unit:
@@ -40,12 +48,46 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
       a) vyhodnotenie žiadosti od každého člena výberovej komisie,
       b) vytvorené poradie účastníkov výberového konania od každého člena výberovej komisie.
     (13) Podrobnosti o náležitostiach a hodnotení žiadostí o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+[version 20261101] cited unit:
+  (13) Podrobnosti o náležitostiach a hodnotení žiadostí o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+[version 20261101] enclosing section:
+  § 14
+  Výberové konanie o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby
+    (1) Výberové konanie na vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby uskutočňuje operačné stredisko tiesňového volania záchrannej zdravotnej služby, ak v odseku 17 nie je ustanovené inak.
+    (2) Účastníkmi výberového konania sú žiadatelia o povolenie na prevádzkovanie ambulancie záchrannej zdravotnej služby, ktorí podali žiadosť o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby v lehote vyhlásenej operačným strediskom tiesňového volania záchrannej zdravotnej služby a spĺňajú ustanovené podmienky [§ 12 ods. 2 písm. a), ods. 3 písm. a) a ods. 4 písm. a)].
+    (3) Lehotu na podanie žiadosti o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby podľa odseku 1 a termín výberového konania uverejňuje operačné stredisko tiesňového volania záchrannej zdravotnej služby najmenej v jednom denníku s celoštátnou pôsobnosťou; lehota nesmie byť kratšia ako jeden mesiac.
+    (4) Na vyhodnotenie žiadosti o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby podľa odseku 1 zriaďuje operačné stredisko tiesňového volania záchrannej zdravotnej služby komisiu, ktorá má najmenej troch členov. Ak ide o vyhodnotenie žiadosti o povolenie na prevádzkovanie ambulancie vrtuľníkovej záchrannej zdravotnej služby, členom komisie musí byť aj zástupca Dopravného úradu.17ba) Podrobnosti o členstve v komisii, zániku funkcie člena komisie a pravidlá voľby predsedu komisie upraví štatút, ktorý vydá operačné stredisko tiesňového volania záchrannej zdravotnej služby. Podrobnosti o rokovaní komisie a o účasti na jej zasadnutiach upraví rokovací poriadok, ktorý vydá operačné stredisko tiesňového volania záchrannej zdravotnej služby.
+    (5) Členov komisie vymenúva riaditeľ operačného strediska tiesňového volania záchrannej zdravotnej služby. Za člena komisie môže riaditeľ operačného strediska tiesňového volania záchrannej zdravotnej služby vymenovať len odborne spôsobilú osobu. Za člena komisie riaditeľ operačného strediska tiesňového volania záchrannej zdravotnej služby nesmie vymenovať
+      a) osobu, ktorá je v pracovnom pomere alebo v obdobnom pracovnom vzťahu k niektorému účastníkovi výberového konania alebo k jeho splnomocnenému zástupcovi,
+      b) osobu, ktorá je spoločníkom, štatutárnym orgánom alebo členom štatutárneho orgánu, alebo kontrolného orgánu niektorého z účastníkov výberového konania, alebo jeho splnomocneného zástupcu,
+      c) osobu, ktorá je blízkou osobou19) spoločníka, štatutárneho orgánu alebo člena štatutárneho orgánu, člena kontrolného orgánu alebo vedúceho zamestnanca niektorého účastníka výberového konania, alebo jeho splnomocneného zástupcu,
+      d) osobu, u ktorej so zreteľom na jej pomer k veci, k niektorému z účastníkov výberového konania alebo k jeho splnomocnenému zástupcovi možno mať pochybnosť o jej nezaujatosti,
+      e) zamestnanca operačného strediska tiesňového volania záchrannej zdravotnej služby, ktorý sa zúčastňuje na konaní o vydaní povolenia.
+    (6) Osoba, ktorá má byť vymenovaná za člena komisie, poskytne riaditeľovi operačného strediska tiesňového volania záchrannej zdravotnej služby písomné čestné vyhlásenie o tom, že u nej nie je prekážka podľa odseku 5. Ak sa vyskytne prekážka podľa odseku 5 po začatí výberového konania, člen komisie je povinný bezodkladne o tom upovedomiť riaditeľa operačného strediska tiesňového volania záchrannej zdravotnej služby; riaditeľ operačného strediska tiesňového volania záchrannej zdravotnej služby po odvolaní takého člena komisie vymenuje za člena komisie inú osobu, ktorá spĺňa požiadavky uvedené v odseku 5 a poskytne čestné vyhlásenie.
+    (7) Člen komisie je povinný o všetkých skutočnostiach, o ktorých sa dozvedel pri výkone svojej funkcie alebo v súvislosti s ňou, zachovávať mlčanlivosť, a to aj po skončení svojho členstva v komisii. Člena komisie môže zbaviť povinnosti zachovávať mlčanlivosť riaditeľ operačného strediska tiesňového volania záchrannej zdravotnej služby alebo súd.
+    (8) Komisia vyhodnotí žiadosti o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby. Ak komisia zistí, že účastník výberového konania nespĺňa podmienky na vydanie povolenia alebo v žiadosti o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby uviedol nepravdivé údaje alebo predložil neplatné listiny, oznámi to spolu s odôvodnením vylúčenia ministerstvu zdravotníctva a k odôvodneniu priloží aj ostatnú dokumentáciu; ministerstvo zdravotníctva ho bezodkladne vylúči z výberového konania a zamietne jeho žiadosť o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby.
+    (9) Kritériá hodnotenia žiadostí na prevádzkovanie ambulancie záchrannej zdravotnej služby podľa odseku 8 sú:
+      a) personálne zabezpečenie prevádzkovania ambulancie záchrannej zdravotnej služby,
+      b) materiálno-technické vybavenie ambulancie záchrannej zdravotnej služby,
+      c) výška peňažných prostriedkov vinkulovaných v banke alebo v pobočke zahraničnej banky, ak sa ich vinkulácia vyžaduje [§ 13 ods. 8 písm. c)],
+      d) projekt stratégie a rozvoja záchrannej zdravotnej služby.
+    (10) Ak v druhej vete nie je ustanovené inak, komisia určí pre sídlo stanice záchrannej zdravotnej služby účastníka výberového konania, ktorý spolu získal najvyšší počet bodov za kritériá podľa odseku 9. Ak komisia zistí, že účastník výberového konania podľa prvej vety dosiahol trhový strop, určí pre toto sídlo stanice záchrannej zdravotnej služby v poradí nasledujúceho účastníka výberového konania, ktorý trhový strop nedosiahol. O výsledku výberového konania komisia vyhotoví správu, ktorá spolu s ostatnou dokumentáciou je súčasťou spisu a podkladom na konanie o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby. Účastník výberového konania sa k podkladom na konanie o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby a spôsobu ich zistenia nevyjadruje a nemá možnosť navrhnúť ich doplnenie.
+    (11) Ministerstvo zdravotníctva je pri vydávaní povolení na prevádzkovanie ambulancie záchrannej zdravotnej služby viazané výsledkom výberového konania; po vydaní povolení ministerstvo zdravotníctva zamietne žiadosti o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby ostatných žiadateľov. Odôvodnenie rozhodnutia o zamietnutí žiadosti o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby obsahuje len bodové hodnotenie účastníka výberového konania a celkové poradie účastníkov výberového konania.
+    (12) Správa podľa odseku 10 obsahuje
+      a) vyhodnotenie žiadosti o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby od každého člena výberovej komisie,
+      b) vytvorené poradie účastníkov výberového konania od každého člena výberovej komisie,
+      c) informáciu o tom, že pre sídlo stanice záchrannej zdravotnej služby bol určený v poradí nasledujúci účastník výberového konania, ktorý nedosiahol trhový strop.
+    (13) Podrobnosti o náležitostiach a hodnotení žiadostí o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+    (14) Ak poskytovateľovi záchrannej zdravotnej služby bolo zrušené povolenie na prevádzkovanie ambulancie záchrannej zdravotnej služby podľa § 19 ods. 1, ministerstvo zdravotníctva vydá poverenie na dočasné prevádzkovanie ambulancie záchrannej zdravotnej služby pre sídlo stanice záchrannej zdravotnej služby, pre ktoré bolo povolenie na prevádzkovanie ambulancie záchrannej zdravotnej služby zrušené, inému poskytovateľovi záchrannej zdravotnej služby, ktorý má vydané povolenie na prevádzkovanie ambulancie záchrannej zdravotnej služby.
+    (15) Ak ministerstvo zdravotníctva nevydalo povolenie na prevádzkovanie ambulancie záchrannej zdravotnej služby pre sídlo stanice záchrannej zdravotnej služby, ministerstvo zdravotníctva vydá poverenie na dočasné prevádzkovanie ambulancie záchrannej zdravotnej služby v tomto sídle stanice záchrannej zdravotnej služby poskytovateľovi záchrannej zdravotnej služby, ktorý má vydané povolenie na prevádzkovanie ambulancie záchrannej zdravotnej služby.
+    (16) Ministerstvo zdravotníctva vydá poverenie na dočasné prevádzkovanie ambulancie záchrannej zdravotnej služby podľa odseku 14 alebo odseku 15 najdlhšie do dňa nadobudnutia účinkov nového povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby, a to po dohode s poskytovateľom záchrannej zdravotnej služby, ktorý má vydané povolenie na prevádzkovanie ambulancie záchrannej zdravotnej služby, ak tento spĺňa minimálne požiadavky na materiálno-technické a personálne vybavenie podľa osobitného predpisu;17bb) splnenie minimálnych požiadaviek na materiálno-technické a personálne vybavenie poskytovateľ záchrannej zdravotnej služby preukazuje čestným vyhlásením. Poverenie na dočasné prevádzkovanie ambulancie záchrannej zdravotnej služby sa považuje za povolenie na prevádzkovanie ambulancie záchrannej zdravotnej služby. Pri vydávaní poverení na dočasné prevádzkovanie ambulancií záchrannej zdravotnej služby podľa odsekov 14 a 15 ministerstvo zdravotníctva nie je viazané podmienkou trhového stropu.
+    (17) Ustanovenia o výberovom konaní podľa tohto paragrafu sa nevzťahujú na vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby s vybavením detskej mobilnej intenzívnej jednotky.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 578/2004 o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov (version(s): 20130401)
+## Act 578/2004 o poskytovateľoch zdravotnej starostlivosti, zdravotníckych pracovníkoch, stavovských organizáciách v zdravotníctve a o zmene a doplnení niektorých zákonov (version(s): 20130401, 20261101)
 - [paragraf-5.odsek-5] 
   (5) Minimálnu sieť podľa odsekov 1 a 3 a § 5a ustanoví nariadenie vlády Slovenskej republiky.
 - [paragraf-7.odsek-6] Prevádzkovanie zdravotníckych zariadení
@@ -82,6 +124,43 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
   (6) Kritériá a spôsob hodnotenia sústavného vzdelávania zdravotníckeho pracovníka podľa odsekov 3 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
 - [paragraf-79.odsek-7] 
   (7) Vzor písomného vyjadrenia, či osoba môže byť umiestnená v cele policajného zaistenia, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-5.odsek-5] 
+  (5) Minimálnu sieť podľa odsekov 1 a 3 ustanoví nariadenie vlády Slovenskej republiky.
+- [paragraf-5b.odsek-3] Verejná optimálna sieť poskytovateľov všeobecnej ambulantnej starostlivosti, poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti a poskytovateľov špecializovanej ambulantnej starostlivosti
+  (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+    a) spôsob ustanovenia optimálnej siete,
+    b) zoznam špecializovaných ambulancií, pre ktoré sa ustanovuje optimálna sieť,
+    c) územie, pre ktoré sa ustanovuje optimálna sieť,
+    d) spôsob vyjadrenia miestnej dostupnosti poskytovateľov všeobecnej ambulantnej starostlivosti a poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti,
+    e) spôsob výpočtu optimálnej kapacity optimálnej siete,
+    f) podrobnosti o povinných subjektoch a sprístupňovaných údajoch a o výsledkoch vyhodnocovania stavu optimálnej siete,
+    g) spôsob vyjadrenia a zohľadnenia časovej náročnosti poskytovania zdravotnej starostlivosti,
+    h) spôsob výpočtu a zohľadnenia vnútroštátnej migrácie poistencov za poskytovateľmi všeobecnej ambulantnej starostlivosti a poskytovateľmi primárnej špecializovanej gynekologickej ambulantnej starostlivosti,
+    i) spôsob určenia počtu ambulancií vo verejnej sieti poskytovateľov všeobecnej ambulantnej starostlivosti, poskytovateľov primárnej špecializovanej gynekologickej ambulantnej starostlivosti a poskytovateľov špecializovanej ambulantnej starostlivosti.
+- [paragraf-7.odsek-14] Prevádzkovanie zdravotníckych zariadení
+  (14) Transplantačné centrum podľa odseku 13 si určí transplantačného koordinátora. Podrobnosti o koordinátoroch odberového programu a transplantačného programu určí ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+- [paragraf-8.odsek-2] Personálne zabezpečenie a materiálno-technické vybavenie zdravotníckeho zariadenia
+  (2) Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie jednotlivých druhov zdravotníckych zariadení podľa § 7 ods. 3 písm. a) prvého bodu až tretieho bodu a piateho bodu až siedmeho bodu a písm. b) až i) a ods. 4 písm. h) a i) a minimálne požiadavky na materiálno-technické vybavenie jednotlivých druhov zdravotníckych zariadení podľa § 7 ods. 4 písm. a) až d) a g) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva. Minimálne požiadavky na personálne zabezpečenie jednotlivých druhov zdravotníckych zariadení podľa § 7 ods. 4 písm. a) až d) a g) sú uvedené v prílohe č. 1b. Požiadavky na špeciálne personálne zabezpečenie, ktoré rozširuje personálne zabezpečenie, a špeciálne materiálno-technické vybavenie, ktoré rozširuje minimálne materiálno-technické vybavenie, zdravotníckych zariadení podľa § 7 ods. 4 písm. a) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva podľa osobitného predpisu.13aaa)
+- [paragraf-8.odsek-5] Personálne zabezpečenie a materiálno-technické vybavenie zdravotníckeho zariadenia
+  (5) Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie ambulancie dopravnej zdravotnej služby a dispečingu, podrobnosti o označovaní ambulancie dopravnej zdravotnej služby, označovaní ochranných odevov zamestnancov ambulancie dopravnej zdravotnej služby a vzor žiadanky na prepravu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-8.odsek-6] Personálne zabezpečenie a materiálno-technické vybavenie zdravotníckeho zariadenia
+  (6) Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie ambulancie asistenčnej zdravotnej služby, podrobnosti o označovaní ambulancie asistenčnej zdravotnej služby a o označovaní ochranných odevov zamestnancov ambulancie asistenčnej zdravotnej služby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-9a.odsek-2] Systém kvality poskytovateľa, ktorý pri poskytovaní zdravotnej starostlivosti vykonáva lekárske ožiarenie
+  (2) Diagnostická referenčná úroveň je hodnota dávky pri diagnostike v rádiológii alebo v intervenčnej rádiológii alebo hodnota aktivity rádioaktívnej látky aplikovanej v nukleárnej medicíne určená na typické vyšetrenie skupiny štandardných pacientov alebo štandardných fantómov pre definovaný typ zariadenia na lekárske ožiarenie. Diagnostické referenčné úrovne lekárskeho ožiarenia a metodiku ich stanovenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-9b.odsek-4] 
+  (4) Minimálne požiadavky na interný systém hodnotenia bezpečnosti pacienta ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-9b.odsek-20] 
+  (20) Minimálne požiadavky na rozsah klinického auditu na pracoviskách, kde sa vykonáva lekárske ožiarenie, na osoby oprávnené na výkon klinického auditu a na postupy hodnotenia výsledkov klinického auditu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-14a.odsek-14] Výberové konanie o vydanie povolenia na prevádzkovanie ambulancie pevnej ambulantnej pohotovostnej služby
+  (14) Podrobnosti o náležitostiach žiadostí, kritériách hodnotenia žiadostí a hodnotenia žiadostí o vydanie povolenia na prevádzkovanie ambulancie pevnej ambulantnej pohotovostnej služby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-34b.odsek-13] Ovládanie štátneho jazyka
+  (13) Podrobnosti o priebehu overenia ovládania štátneho jazyka a hodnotení ovládania štátneho jazyka ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-41.odsek-2] Vydávanie diplomov o špecializácii, certifikátov a potvrdení
+  (2) Vzory diplomov o špecializácii a certifikátov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-79.odsek-1.pismeno-bi] 
+  bi) dodržiavať poradie očkovania osôb proti ochoreniu COVID-19; kritériá určovania poradia očkovania osôb proti ochoreniu COVID-19 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva,
+- [paragraf-79.odsek-9] 
+  (9) Vzor písomného vyjadrenia, či osoba môže byť umiestnená v cele policajného zaistenia, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -91,8 +170,8 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
       a) pracovnou zmluvou a dokladom zamestnanca o získanom vzdelaní, alebo
       b) čestným vyhlásením, že žiadateľ zabezpečí personálne obsadenie ambulancie záchrannej zdravotnej služby zamestnancami s požadovaným vzdelaním v pracovnom pomere, alebo
       c) čestným vyhlásením budúceho zamestnanca, že v prípade úspešnosti žiadateľa bude v pracovnom pomere vykonávať zdravotnícke povolanie u žiadateľa a dokladom o získanom vzdelaní.
-    (2) Žiadateľ preukazuje materiálno-technické vybavenie ambulancie záchrannej zdravotnej služby1) dokladmi podľa § 13 ods. 8 písm. a) až c) zákona.
-    (3) Žiadateľ preukazuje personálne zabezpečenie prevádzkovania a materiálno-technické vybavenie ambulancie vrtuľníkovej záchrannej zdravotnej služby1) okrem dokladov uvedených v odsekoch 1 a 2 aj dokladmi podľa § 13 ods. 8 písm. d) zákona.
+    (2) Žiadateľ preukazuje materiálno-technické vybavenie ambulancie záchrannej zdravotnej služby1) dokladmi podľa § 13 ods. 8 písm. a) zákona.
+    (3) Žiadateľ preukazuje personálne zabezpečenie prevádzkovania a materiálno-technické vybavenie ambulancie vrtuľníkovej záchrannej zdravotnej služby1) okrem dokladov uvedených v odsekoch 1 a 2 aj dokladmi podľa § 13 ods. 8 písm. b) a e) zákona.
     (4) Projekt stratégie a rozvoja záchrannej zdravotnej služby (ďalej len „projekt stratégie“) obsahuje tieto časti:
       a) definovanie rozvoja záchrannej zdravotnej služby na obdobie šiestich rokov,
       b) uvedenie dlhodobých a komplexných cieľov,
@@ -101,18 +180,18 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 o
       e) identifikácia technického zázemia,
       f) identifikácia servisného zázemia,
       g) popis systému vnútornej kontroly a kontrolných opatrení na predchádzanie nežiaducim udalostiam,
-      h) definovanie spôsobu zabezpečenia sústavného vzdelávania zdravotníckych pracovníkov,2)
+      h) definovanie spôsobu zabezpečenia sústavného vzdelávania zdravotníckych pracovníkov (§ 42 ods. 6 zákona),
       i) popis spolupráce so záchrannými zložkami integrovaného záchranného systému.3)
     (5) Doklady podľa odsekov 1 až 3 žiadateľ predkladá v origináli alebo v úradne osvedčenej kópii.
-    (6) Žiadosť o vydanie povolenia na prevádzkovanie záchrannej zdravotnej služby spolu s prílohami žiadateľ predloží zviazané a zošité šnúrou; voľné konce šnúry sa prekryjú nálepkou, ktorú žiadateľ opatrí podpisom a dátumom zviazania.
+    (6) Žiadosť o vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby spolu s prílohami žiadateľ predloží v elektronickej podobe4) alebo v listinnej podobe. Ak sa žiadosť podľa prvej vety predkladá v listinnej podobe, predloží sa spolu s prílohami zviazaná a zošitá šnúrou; voľné konce šnúry sa prekryjú nálepkou, ktorú žiadateľ opatrí podpisom a dátumom zviazania.
   § 2
-    (1) Za každé kritérium hodnotenia podľa § 14 ods. 9 zákona pridelí každý člen komisie počet bodov od 0 do 10. Pridelené body sa sčítavajú. Najvyšší možný počet bodov získaných od jedného člena komisie je 40.
-    (2) Poradie úspešnosti žiadateľov na konkrétne sídlo je dané poradím žiadateľov zoradených podľa počtu získaných bodov; prvým v poradí je žiadateľ, ktorý získal najvyšší počet bodov. Ak viacerí žiadatelia získajú rovnaký počet bodov na základe hodnotenia podľa odseku 1, rozhodujúci je počet bodov získaný v hodnotení projektu stratégie.
-    (3) Ak viacerí žiadatelia získajú rovnaký počet bodov v hodnotení projektu stratégie podľa odseku 2, opätovne každý člen komisie vyhodnotí projekty stratégie tých žiadateľov, ktorí získali rovnaký počet bodov. Vyhodnotenie sa uskutoční tak, že sa hodnotia jednotlivé časti projektov stratégie podľa § 1 ods. 4, pričom za každú hodnotenú časť projektu pridelí každý člen komisie jeden bod tomu projektu stratégie, ktorého časť považuje za najlepšiu. Najvyšší možný počet bodov získaných od jedného člena komisie je 9. Pridelené body sa sčítavajú. Poradie úspešnosti žiadateľov na konkrétne sídlo je dané poradím žiadateľov zoradených podľa počtu získaných bodov; prvým v poradí je žiadateľ, ktorý získal najvyšší počet bodov.
+    (1) Za kritériá hodnotenia podľa § 14 ods. 9 písm. a) a d) zákona pridelí každý člen komisie počet bodov od 0 do 10 samostatne za každé kritérium hodnotenia. Za kritériá hodnotenia podľa § 14 ods. 9 písm. b) a c) zákona pridelí každý člen komisie počet bodov od 0 do 10 spolu za obe kritériá hodnotenia. Pridelené body sa sčítavajú. Najvyšší možný počet bodov získaných od jedného člena komisie za kritériá hodnotenia podľa § 14 ods. 9 zákona je 30.
+    (2) Poradie úspešnosti žiadateľov na konkrétne sídlo je dané poradím žiadateľov zoradených podľa počtu získaných bodov; prvým v poradí je žiadateľ, ktorý získal najvyšší počet bodov, ak § 14 ods. 10 druhá veta zákona neustanovuje inak. Ak viacerí žiadatelia získajú rovnaký počet bodov na základe hodnotenia podľa odseku 1, rozhodujúci je počet bodov získaný v hodnotení projektu stratégie.
+    (3) Ak viacerí žiadatelia získajú rovnaký počet bodov v hodnotení projektu stratégie podľa odseku 2, opätovne každý člen komisie vyhodnotí projekty stratégie tých žiadateľov, ktorí získali rovnaký počet bodov. Vyhodnotenie sa uskutoční tak, že sa hodnotia jednotlivé časti projektov stratégie podľa § 1 ods. 4, pričom za každú hodnotenú časť projektu pridelí každý člen komisie jeden bod tomu projektu stratégie, ktorého časť považuje za najlepšiu. Najvyšší možný počet bodov získaných od jedného člena komisie je 9. Pridelené body sa sčítavajú. Poradie úspešnosti žiadateľov na konkrétne sídlo je dané poradím žiadateľov zoradených podľa počtu získaných bodov; prvým v poradí je žiadateľ, ktorý získal najvyšší počet bodov, ak § 14 ods. 10 druhá veta zákona neustanovuje inak.
   § 3
     Táto vyhláška nadobúda účinnosť 1. mája 2013.
 POZNÁMKY POD ČIAROU
   1) Výnos Ministerstva zdravotníctva Slovenskej republiky z 11. marca 2009 č. 10548/2009-OL, ktorým sa ustanovujú podrobnosti o záchrannej zdravotnej službe v znení výnosu Ministerstva zdravotníctva Slovenskej republiky z 9. júla 2010 č. 14016/2010-OL.
-  2) Vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 366/2005 Z. z. o kritériách a spôsobe hodnotenia sústavného vzdelávania zdravotníckych pracovníkov v znení neskorších predpisov.
   3) § 7 zákona č. 129/2002 Z. z. o integrovanom záchrannom systéme v znení zákona č. 10/2006 Z. z.
+  4) § 25 zákona č. 305/2013 Z. z. o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente) v znení neskorších predpisov.
 </regulation_text>

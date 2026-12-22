@@ -9,6 +9,14 @@ title: ktorou sa ustanovuje spôsob platby úhrady za odber vody z prírodného 
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo“) podľa § 53 písm. c) zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20130701, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 541/2008 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 písm. c) zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov ustanovuje:
+- 177/2013 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 písm. c) zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 53 písm. c) of act 538/2005 (printed as „§ 53 písm. c) zákona č. 538/2005 Z. z.“)
 [version 20060101] lead-in of enclosing unit: Ministerstvo zdravotníctva ustanoví všeobecne záväzným právnym predpisom
@@ -23,12 +31,24 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
     d) podrobnosti o spôsobe označovania hraníc kúpeľných území, území s klimatickými podmienkami vhodnými na liečenie a ochranných pásiem prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie,
     e) požiadavky na klimatické podmienky vhodné na liečenie, rozsah a podmienky ich monitorovania,
     f) ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.
+[version 20250401] lead-in of enclosing unit: Ministerstvo zdravotníctva ustanoví všeobecne záväzným právnym predpisom
+[version 20250401] cited unit:
+  c) spôsob platby úhrady za odber vody z prírodného liečivého zdroja alebo z prírodného minerálneho zdroja a sadzby úhrad,
+[version 20250401] enclosing section:
+  § 53
+  Ministerstvo zdravotníctva ustanoví všeobecne záväzným právnym predpisom
+    a) požiadavky na prírodnú liečivú vodu a prírodnú minerálnu vodu, podrobnosti o balneologickom posudku, rozdelenie, rozsah sledovania a obsah analýz prírodných liečivých vôd a prírodných minerálnych vôd a ich produktov a požiadavky pre zápis akreditovaného laboratória do zoznamu vedeného Štátnou kúpeľnou komisiou,
+    b) minimálne materiálno-technické a personálne vybavenie prírodných liečebných kúpeľov a kúpeľných liečební a indikácie podľa prírodných liečivých vôd a klimatických podmienok vhodných na liečenie,
+    c) spôsob platby úhrady za odber vody z prírodného liečivého zdroja alebo z prírodného minerálneho zdroja a sadzby úhrad,
+    d) podrobnosti o spôsobe označovania hraníc kúpeľných území, území s klimatickými podmienkami vhodnými na liečenie a ochranných pásiem prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie,
+    e) požiadavky na klimatické podmienky vhodné na liečenie, rozsah a podmienky ich monitorovania,
+    f) ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 538/2005 o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov (version(s): 20060101)
+## Act 538/2005 o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov (version(s): 20060101, 20250401)
 - [paragraf-5.odsek-2] Uznanie prírodných liečivých vôd a uznanie prírodných minerálnych vôd
   (2) Minerálnu vodu možno uznať za prírodnú liečivú vodu, ak sú počas najmenej piatich rokov preukázané jej liečivé účinky v balneologickej praxi a spĺňa požiadavky ustanovené všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo zdravotníctva. Liečivé účinky možno považovať za preukázané aj vtedy, ak boli takéto účinky overené dlhodobou balneologickou praxou pri využívaní vôd s podobnými fyzikálnymi, chemickými a fyzikálno-chemickými vlastnosťami.
 - [paragraf-5.odsek-6] Uznanie prírodných liečivých vôd a uznanie prírodných minerálnych vôd
@@ -80,42 +100,28 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
     d) podrobnosti o spôsobe označovania hraníc kúpeľných území, území s klimatickými podmienkami vhodnými na liečenie a ochranných pásiem prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie,
     e) požiadavky na klimatické podmienky vhodné na liečenie, rozsah a podmienky ich monitorovania,
     f) ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.
+- [paragraf-5.odsek-4] Uznanie prírodných liečivých vôd a uznanie prírodných minerálnych vôd
+  (4) Za prírodnú minerálnu vodu možno uznať len vodu zo zdroja, ktorá bola najmenej tri roky sledovaná, počas tohto obdobia sa preukázala stálosť všetkých jej rozhodujúcich ukazovateľov a nedošlo k zmene jej výživových vlastností a spĺňa požiadavky ustanovené všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo zdravotníctva. Ak využívateľ zdroja nemôže z technických dôvodov využívať prírodnú minerálnu vodu zo zdroja, na ktorý bolo vydané povolenie využívať zdroj, a požiada o uznanie prírodnej minerálnej vody s rovnakým chemickým zložením z nového zdroja z rovnakého hydrogeologického kolektora,8) podmienka podľa predchádzajúcej vety sa považuje za splnenú. V tomto prípade stabilita vody zo zdroja musí byť preukázaná hydrodynamickou skúškou v dĺžke trvania 30 dní.
+- [paragraf-9~1.odsek-4] Systém kvality
+  (4) Podrobnosti o zabezpečovaní systému kvality môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.“.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
     (1) Úhrada za odber prírodnej liečivej vody alebo prírodnej minerálnej vody sa platí bezhotovostne na príslušný účet ministerstva s vyznačením variabilného symbolu.
-    (2) Úhrada za odber prírodnej liečivej vody sa na každý účel využitia prírodného liečivého zdroja platí samostatne.
-    (3) Variabilný symbol pre platbu za odber vody z prírodného liečivého zdroja je číslo, ktoré pozostáva z čísla povolenia využívať zdroj, z posledného dvojčíslia roku vydania povolenia a z čísla vyjadrujúceho sadzbu úhrady podľa § 2; príklad na určenie variabilného symbolu je uvedený v prílohe.
+    (2) Úhrada za odber prírodnej liečivej vody alebo prírodnej minerálnej vody sa pre každé povolenie využívať zdroj platí samostatne.
+    (3) Variabilný symbol pre platbu za odber vody z prírodného liečivého zdroja alebo prírodného minerálneho zdroja je číslo, ktoré pozostáva z čísla povolenia využívať zdroj a z posledného dvojčíslia roku jeho vydania.
     (4) Variabilný symbol pre platbu za odber vody z prírodného minerálneho zdroja je číslo, ktoré pozostáva z čísla povolenia využívať zdroj, z posledného dvojčíslia roku vydania povolenia a z čísla vyjadrujúceho sadzbu úhrady podľa § 2; príklad na určenie variabilného symbolu je uvedený v prílohe.
   § 2
     (1) Sadzba úhrady za odber prírodnej liečivej vody z prírodného liečivého zdroja na
-      a) liečebné účely na vonkajšie použitie (do vaní, liečebných a rehabilitačných bazénov) je 3,50 Sk za m3,
-      b) liečebné účely na vnútorné použitie (na pitie a inhalácie) je 6 Sk za m3,
-      c) výrobu balených prírodných liečivých vôd je 6 Sk za m3,
-      d) rekreačné účely je 10 Sk za m3,
-      e) energetické účely pri ochladení liečivej vody o 10 OC až 20 OC je 15 Sk za m3,
-      f) energetické účely pri ochladení liečivej vody o 20 OC až 30 OC je 25 Sk za m3,
-      g) energetické účely pre tepelné čerpadlá je 3,50 Sk za m3.
-    (2) Sadzba úhrady za odber prírodnej minerálnej vody z prírodného minerálneho zdroja na výrobu balených prírodných minerálnych vôd je 20 Sk za m3.
+      a) liečebné účely na vonkajšie použitie (do vaní, liečebných a rehabilitačných bazénov) je 0,12 eura za m3,
+      b) liečebné účely na vnútorné použitie (na pitie a inhalácie) je 0,20 eura za m3,
+      c) rekreačné účely je 0,33 eura za m3,
+      d) energetické účely pri ochladení liečivej vody o 10 oC až 20 oC je 0,50 eura za m3,
+      e) energetické účely pri ochladení liečivej vody o 20 oC až 30 oC je 0,83 eura za m3,
+      f) energetické účely pre tepelné čerpadlá je 0,12 eura za m3.
+    (2) Sadzba úhrady za odber prírodnej minerálnej vody z prírodného minerálneho zdroja na výrobu balených prírodných minerálnych vôd je 0,66 eura za m3.
   § 3
     Táto vyhláška nadobúda účinnosť 25. januára 2006.
-  Príloha k vyhláške č. 27/2006 Z. z.
-      Na vyjadrenie sadzby úhrady vo variabilnom symbole podľa § 1 sa číslo vyjadrujúce sadzbu úhrady uvedie takto:
-      a) 11 pre § 2 ods. 1 písm. a),
-        12 pre § 2 ods. 1 písm. b),
-        13 pre § 2 ods. 1 písm. c),
-        14 pre § 2 ods. 1 písm. d),
-        15 pre § 2 ods. 1 písm. e),
-        16 pre § 2 ods. 1 písm. f),
-        17 pre § 2 ods. 1 písm. g),
-      b) 2 pre § 2 ods. 2.
-        Príklady:
-        1. Keď povolenie využívať zdroj bolo vydané rozhodnutím číslo M/378/2002/IKŽ-0131, potom číslo vyjadrujúce číslo povolenia je 378, rozhodnutie bolo vydané v roku 2002, potom číslo vyjadrujúce posledné dvojčíslie roku vydania povolenia je 02, úhrada za odber prírodnej liečivej vody sa platí podľa § 2 ods. 1 písm. a), potom číslo vyjadrujúce sadzbu úhrady podľa § 2 je 11.
-          Číslo variabilného symbolu je 3780211.
-        2. Keď povolenie využívať zdroj bolo vydané rozhodnutím číslo 01368/2005/IKŽ, potom číslo vyjadrujúce číslo povolenia je 01368, rozhodnutie bolo vydané v roku 2005, potom číslo vyjadrujúce posledné dvojčíslie roku vydania povolenia je 05, úhrada za odber prírodnej liečivej vody sa platí podľa § 2 ods. 1 písm. d), potom číslo vyjadrujúce sadzbu úhrady podľa § 2 je 14.
-          Číslo variabilného symbolu je 013680514.
-        3. Keď povolenie využívať zdroj bolo vydané rozhodnutím číslo 31068/2004/IKŽ, potom číslo vyjadrujúce číslo povolenia je 31068, rozhodnutie bolo vydané v roku 2004, potom číslo vyjadrujúce posledné dvojčíslie roku vydania povolenia je 04, úhrada za odber prírodnej minerálnej vody sa platí podľa § 2 ods. 2, potom číslo vyjadrujúce sadzbu úhrady podľa § 2 je 2.
-          Číslo variabilného symbolu je 31068042.
 </regulation_text>

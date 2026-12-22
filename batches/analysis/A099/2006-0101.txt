@@ -9,6 +9,16 @@ title: ktorou sa ustanovuje minimálne materiálno-technické a personálne vyba
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 písm. b) zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20221201, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 342/2010 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 písm. b) zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov ustanovuje:
+- 176/2013 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 písm. b) zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov ustanovuje:
+- 337/2018 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 písm. b) zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov ustanovuje:
+- 320/2022 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 písm. b) zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 53 písm. b) of act 538/2005 (printed as „§ 53 písm. b) zákona č. 538/2005 Z. z.“)
 [version 20060101] lead-in of enclosing unit: Ministerstvo zdravotníctva ustanoví všeobecne záväzným právnym predpisom
@@ -23,12 +33,24 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 p
     d) podrobnosti o spôsobe označovania hraníc kúpeľných území, území s klimatickými podmienkami vhodnými na liečenie a ochranných pásiem prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie,
     e) požiadavky na klimatické podmienky vhodné na liečenie, rozsah a podmienky ich monitorovania,
     f) ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.
+[version 20250401] lead-in of enclosing unit: Ministerstvo zdravotníctva ustanoví všeobecne záväzným právnym predpisom
+[version 20250401] cited unit:
+  b) minimálne materiálno-technické a personálne vybavenie prírodných liečebných kúpeľov a kúpeľných liečební a indikácie podľa prírodných liečivých vôd a klimatických podmienok vhodných na liečenie,
+[version 20250401] enclosing section:
+  § 53
+  Ministerstvo zdravotníctva ustanoví všeobecne záväzným právnym predpisom
+    a) požiadavky na prírodnú liečivú vodu a prírodnú minerálnu vodu, podrobnosti o balneologickom posudku, rozdelenie, rozsah sledovania a obsah analýz prírodných liečivých vôd a prírodných minerálnych vôd a ich produktov a požiadavky pre zápis akreditovaného laboratória do zoznamu vedeného Štátnou kúpeľnou komisiou,
+    b) minimálne materiálno-technické a personálne vybavenie prírodných liečebných kúpeľov a kúpeľných liečební a indikácie podľa prírodných liečivých vôd a klimatických podmienok vhodných na liečenie,
+    c) spôsob platby úhrady za odber vody z prírodného liečivého zdroja alebo z prírodného minerálneho zdroja a sadzby úhrad,
+    d) podrobnosti o spôsobe označovania hraníc kúpeľných území, území s klimatickými podmienkami vhodnými na liečenie a ochranných pásiem prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie,
+    e) požiadavky na klimatické podmienky vhodné na liečenie, rozsah a podmienky ich monitorovania,
+    f) ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 538/2005 o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov (version(s): 20060101)
+## Act 538/2005 o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov (version(s): 20060101, 20250401)
 - [paragraf-5.odsek-2] Uznanie prírodných liečivých vôd a uznanie prírodných minerálnych vôd
   (2) Minerálnu vodu možno uznať za prírodnú liečivú vodu, ak sú počas najmenej piatich rokov preukázané jej liečivé účinky v balneologickej praxi a spĺňa požiadavky ustanovené všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo zdravotníctva. Liečivé účinky možno považovať za preukázané aj vtedy, ak boli takéto účinky overené dlhodobou balneologickou praxou pri využívaní vôd s podobnými fyzikálnymi, chemickými a fyzikálno-chemickými vlastnosťami.
 - [paragraf-5.odsek-6] Uznanie prírodných liečivých vôd a uznanie prírodných minerálnych vôd
@@ -80,6 +102,10 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 p
     d) podrobnosti o spôsobe označovania hraníc kúpeľných území, území s klimatickými podmienkami vhodnými na liečenie a ochranných pásiem prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie,
     e) požiadavky na klimatické podmienky vhodné na liečenie, rozsah a podmienky ich monitorovania,
     f) ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.
+- [paragraf-5.odsek-4] Uznanie prírodných liečivých vôd a uznanie prírodných minerálnych vôd
+  (4) Za prírodnú minerálnu vodu možno uznať len vodu zo zdroja, ktorá bola najmenej tri roky sledovaná, počas tohto obdobia sa preukázala stálosť všetkých jej rozhodujúcich ukazovateľov a nedošlo k zmene jej výživových vlastností a spĺňa požiadavky ustanovené všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo zdravotníctva. Ak využívateľ zdroja nemôže z technických dôvodov využívať prírodnú minerálnu vodu zo zdroja, na ktorý bolo vydané povolenie využívať zdroj, a požiada o uznanie prírodnej minerálnej vody s rovnakým chemickým zložením z nového zdroja z rovnakého hydrogeologického kolektora,8) podmienka podľa predchádzajúcej vety sa považuje za splnenú. V tomto prípade stabilita vody zo zdroja musí byť preukázaná hydrodynamickou skúškou v dĺžke trvania 30 dní.
+- [paragraf-9~1.odsek-4] Systém kvality
+  (4) Podrobnosti o zabezpečovaní systému kvality môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.“.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -96,10 +122,10 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 p
     Indikácie podľa prírodných liečivých vôd a klimatických podmienok vhodných na liečenie sú uvedené v prílohe č. 3.
   § 4
     Táto vyhláška nadobúda účinnosť 1. marca 2006.
-  Príloha č. 1 k vyhláške č. 101/2006 Z. z.
-    MINIMÁLNE MATERIÁLNO-TECHNICKÉ VYBAVENIE PRÍRODNÝCH LIEČEBNÝCH KÚPEĽOV A KÚPEĽNÝCH LIEČEBNÍ Prevziať prílohu - Príloha 01
+  Príloha k vyhláške č. 101/2006 Z. z.
+  Prevziať prílohu - Príloha k vyhláške č. 101/2006 Z. z.
   Príloha č. 2 k vyhláške č. 101/2006 Z. z.
-  Prevziať prílohu - Príloha 02
+  Prevziať prílohu - Príloha č. 2 k vyhláške č. 101/2006 Z. z.
   Príloha č. 3 k vyhláške č. 101/2006 Z. z.
     INDIKÁCIE PODĽA PRÍRODNÝCH LIEČIVÝCH VÔD A KLIMATICKÝCH PODMIENOK VHODNÝCH NA LIEČENIE 
       |  | Indikácia | Prírodná liečivá voda/ Klimatické podmienky vhodné na liečenie |
@@ -115,17 +141,17 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 p
       | prírodná liečivá voda hydrogénuhličitanová |
       | prírodná liečivá voda sírna (choroby pečene) |
       | prírodná liečivá voda chloridovo-sodná - pre indikáciu IV/1 |
-      | klimatické podmienky vhodné na liečenie - pre indikáciu IV/5 |
+      | prírodná liečivá voda jódová – indikácie IV/3,4 a XXIV/2,3 |
+      | klimatické podmienky vhodné na liečenie - pre indikácie IV/3,4 a XXIV/2,3 |
       | V., XXV. | Netuberkulózne choroby dýchacích ciest | prírodná liečivá voda hydrogénuhličitanovo-sodná |
       | prírodná liečivá voda soľanka |
+      | prírodná liečivá voda slaná |
       | prírodná liečivá voda vápenatá |
       | klimatické podmienky vhodné na liečenie |
       | VI., XXVI. | Nervové choroby | prírodná liečivá voda termálna s teplotou nad 35 °C |
       | prírodná liečivá voda sírna |
       | prírodná liečivá voda jódová |
       | prírodná liečivá voda radónová |
-      | VII., XXVII. | Choroby pohybového ústrojenstva | prírodná liečivá voda termálna s teplotou nad 35 °C |
-      | prírodná liečivá voda sírna |
-      | prírodná liečivá voda jódová |
-      [TABUĽKA SKRÁTENÁ: vynechaných 17 riadkov]
+      | VII., XXVII. | Choroby pohybového ústrojenstva |
+      [TABUĽKA SKRÁTENÁ: vynechaných 23 riadkov]
 </regulation_text>

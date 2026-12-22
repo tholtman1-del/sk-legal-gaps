@@ -9,6 +9,13 @@ title: ktorou sa upravujú podrobnosti výkonu služby vojakov pri plnení úloh
 opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 70 ods. 2 zákona Národnej rady Slovenskej republiky č. 171/1993 Z. z. o Policajnom zbore ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20210713, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 274/2021 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 70 ods. 2 zákona Národnej rady Slovenskej republiky č. 171/1993 Z. z. o Policajnom zbore v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 70 of act 171/1993 (printed as „§ 70 ods. 2 zákona Národnej rady Slovenskej republiky č. 171/1993 Z. z.“)
 [version 19930901] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
@@ -16,18 +23,36 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 70 ods. 2 z
   § 70
     (1) Vláda môže na nevyhnutný čas vyčleniť vojakov v činnej službe do podriadenosti Policajného zboru, ak jeho sily a prostriedky nebudú postačovať na zabezpečenie ochrany štátnych hraníc, strážených objektov a verejného poriadku.
     (2) Na vojakov v činnej službe povolaných podľa odseku 1 sa primerane vzťahujú ustanovenia § 8 až 14, § 17 až 20, § 22, § 23, § 26 až 28, § 33 ods. 1, § 34, § 50 až 61, § 63 až 66 a § 80 tohto zákona. Podrobnosti ustanoví Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) všeobecne záväzným právnym predpisom.
+[version 20260701] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 20260701] cited unit:
+  § 70
+    (1) Ak sily a prostriedky Policajného zboru nebudú postačovať na zabezpečenie kontroly hraníc Slovenskej republiky, stráženého objektu, verejného poriadku alebo vedenia boja proti terorizmu a organizovanému zločinu, môže vláda na nevyhnutný čas vyčleniť na tieto účely v stave bezpečnosti27f) profesionálnych vojakov, ozbrojených príslušníkov finančnej správy a príslušníkov Zboru väzenskej a justičnej stráže a v krízovej situácii27g) profesionálnych vojakov, vojakov mimoriadnej služby27h) a príslušníkov Zboru väzenskej a justičnej stráže.
+    (2) Na profesionálnych vojakov, vojakov mimoriadnej služby, ozbrojených príslušníkov finančnej správy a príslušníkov Zboru väzenskej a justičnej stráže vyčlenených podľa odseku 1 sa primerane použijú ustanovenia § 8 až 14, § 17 až 20, § 22, § 23, § 24, § 26 až 28, § 34, § 50 až 61b, § 63 až 66, § 67 a § 80 tohto zákona. Podrobnosti ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+[current version of the act] provision still exists: True
+
+## § 70 ods. 2 of act 171/1993 (printed as „§ 70 ods. 2 zákona Národnej rady Slovenskej republiky č. 171/1993 Z. z. [cited by the amending instrument 274/2021]“)
+[version 20260701] cited unit:
+  (2) Na profesionálnych vojakov, vojakov mimoriadnej služby, ozbrojených príslušníkov finančnej správy a príslušníkov Zboru väzenskej a justičnej stráže vyčlenených podľa odseku 1 sa primerane použijú ustanovenia § 8 až 14, § 17 až 20, § 22, § 23, § 24, § 26 až 28, § 34, § 50 až 61b, § 63 až 66, § 67 a § 80 tohto zákona. Podrobnosti ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+[version 20260701] enclosing section:
+  § 70
+    (1) Ak sily a prostriedky Policajného zboru nebudú postačovať na zabezpečenie kontroly hraníc Slovenskej republiky, stráženého objektu, verejného poriadku alebo vedenia boja proti terorizmu a organizovanému zločinu, môže vláda na nevyhnutný čas vyčleniť na tieto účely v stave bezpečnosti27f) profesionálnych vojakov, ozbrojených príslušníkov finančnej správy a príslušníkov Zboru väzenskej a justičnej stráže a v krízovej situácii27g) profesionálnych vojakov, vojakov mimoriadnej služby27h) a príslušníkov Zboru väzenskej a justičnej stráže.
+    (2) Na profesionálnych vojakov, vojakov mimoriadnej služby, ozbrojených príslušníkov finančnej správy a príslušníkov Zboru väzenskej a justičnej stráže vyčlenených podľa odseku 1 sa primerane použijú ustanovenia § 8 až 14, § 17 až 20, § 22, § 23, § 24, § 26 až 28, § 34, § 50 až 61b, § 63 až 66, § 67 a § 80 tohto zákona. Podrobnosti ustanoví ministerstvo všeobecne záväzným právnym predpisom.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 171/1993 o Policajnom zbore (version(s): 19930901)
+## Act 171/1993 o Policajnom zbore (version(s): 19930901, 20260701)
 - [paragraf-70.odsek-2] 
   (2) Na vojakov v činnej službe povolaných podľa odseku 1 sa primerane vzťahujú ustanovenia § 8 až 14, § 17 až 20, § 22, § 23, § 26 až 28, § 33 ods. 1, § 34, § 50 až 61, § 63 až 66 a § 80 tohto zákona. Podrobnosti ustanoví Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) všeobecne záväzným právnym predpisom.
 - [paragraf-78.odsek-2] 
   (2) Ak došlo k ujme na zdraví alebo k smrti poškodeného, postupuje sa podľa predpisov o odškodňovaní pracovných úrazov pracovníkov. Vláda môže nariadením ustanoviť, v ktorých prípadoch a v akom rozsahu
     a) patrí poškodenému popri nárokoch podľa pracovnoprávnych predpisov jednorazové mimoriadne odškodnenie,
     b) sa zvyšuje jednorazové odškodnenie patriace podľa pracovnoprávnych predpisov pozostalým po poškodenom a kedy možno takéto odškodnenie priznať osobám, ktoré boli na poškodeného odkázané výživou.
+- [paragraf-70.odsek-2] 
+  (2) Na profesionálnych vojakov, vojakov mimoriadnej služby, ozbrojených príslušníkov finančnej správy a príslušníkov Zboru väzenskej a justičnej stráže vyčlenených podľa odseku 1 sa primerane použijú ustanovenia § 8 až 14, § 17 až 20, § 22, § 23, § 24, § 26 až 28, § 34, § 50 až 61b, § 63 až 66, § 67 a § 80 tohto zákona. Podrobnosti ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+- [paragraf-81a.odsek-3] Stravovanie osoby, ktorej bola obmedzená osobná sloboda
+  (3) Hornú hranicu výdavkov na stravovanie vrátane použitého materiálu, ktoré znáša štát, a ďalšie podrobnosti o stravovaní vrátane spôsobu zabezpečovania stravovania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -42,6 +67,8 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 70 ods. 2 z
     (2) Vojaci pri zabezpečovaní verejného poriadku vykonávajú službu len v hliadke, ktorej veliteľom je príslušník Policajného zboru.
   § 4
     Vonkajšie označenie „POLÍCIA“3) vojakov tvorí rukávová páska bielej farby, široká 10 cm, s nápisom „POLÍCIA“ z čiernych písmen veľkosti 4,5 cm. Rukávová páska sa nosí na zálaktí ľavej ruky.
+  § 4a
+    Ustanovenia § 1 až 4 sa vzťahujú aj na ozbrojených príslušníkov finančnej správy a príslušníkov Zboru väzenskej a justičnej stráže vyčlenených do podriadenosti Policajného zboru.1)
   § 5
     Táto vyhláška nadobúda účinnosť 1. januárom 1994.
 POZNÁMKY POD ČIAROU

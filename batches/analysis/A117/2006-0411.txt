@@ -9,6 +9,14 @@ title: ktorou sa ustanovuje paušálna suma trov konania o priestupku
 opening formula: Ministerstvo vnútra Slovenskej republiky po dohode s Ministerstvom financií Slovenskej republiky podľa § 79 ods. 1 zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250301, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 531/2008 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky po dohode s Ministerstvom financií Slovenskej republiky podľa § 79 ods. 1 zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch ustanovuje:
+- 16/2025 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky po dohode s Ministerstvom financií Slovenskej republiky podľa § 79 ods. 1 zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení zákona č. 430/2015 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 79 ods. 1 of act 372/1990 (printed as „§ 79 ods. 1 zákona Slovenskej národnej rady č. 372/1990 Zb.“)
 [version 20060501] cited unit:
@@ -29,23 +37,35 @@ opening formula: Ministerstvo vnútra Slovenskej republiky po dohode s Ministers
     (2) Povinnosť uhradiť trovy konania nemožno uložiť v blokovom konaní (§ 84), ani v rozkaznom konaní (§ 87).
     (3) Z dôvodov hodných osobitného zreteľa možno od uloženia povinnosti uhradiť trovy konania podľa odseku 1 celkom alebo čiastočne upustiť.
     (4) Úhrada trov konania je príjmom štátneho rozpočtu Slovenskej republiky.
+[version 20260901] cited unit:
+  (1) Osobe, ktorá bola uznaná za vinnú z priestupku, ako aj navrhovateľovi, ak bolo konanie začaté na jeho návrh zastavené podľa § 76 ods. 1 písm. a) až c) alebo písm. j), sa uloží povinnosť uhradiť trovy spojené s prejednaním priestupku; to neplatí, ak ide o navrhovateľa na prejednanie priestupku podľa § 22 ods. 1 písm. g). Trovy konania sa uhrádzajú paušálnou sumou, ktorú ustanoví Ministerstvo vnútra Slovenskej republiky po dohode s Ministerstvom financií Slovenskej republiky všeobecne záväzným právnym predpisom. Ak sa povinnosť uhradiť trovy konania ukladá osobe, ktorá v čase spáchania priestupku nedovŕšila osemnásty rok svojho veku, paušálna suma podľa druhej vety sa znižuje na polovicu.
+[version 20260901] enclosing section:
+  § 79
+  Úhrada trov konania
+    (1) Osobe, ktorá bola uznaná za vinnú z priestupku, ako aj navrhovateľovi, ak bolo konanie začaté na jeho návrh zastavené podľa § 76 ods. 1 písm. a) až c) alebo písm. j), sa uloží povinnosť uhradiť trovy spojené s prejednaním priestupku; to neplatí, ak ide o navrhovateľa na prejednanie priestupku podľa § 22 ods. 1 písm. g). Trovy konania sa uhrádzajú paušálnou sumou, ktorú ustanoví Ministerstvo vnútra Slovenskej republiky po dohode s Ministerstvom financií Slovenskej republiky všeobecne záväzným právnym predpisom. Ak sa povinnosť uhradiť trovy konania ukladá osobe, ktorá v čase spáchania priestupku nedovŕšila osemnásty rok svojho veku, paušálna suma podľa druhej vety sa znižuje na polovicu.
+    (2) Povinnosť uhradiť trovy konania nemožno uložiť v blokovom konaní (§ 84), ani v rozkaznom konaní (§ 87).
+    (3) Z dôvodov hodných osobitného zreteľa možno od uloženia povinnosti uhradiť trovy konania podľa odseku 1 celkom alebo čiastočne upustiť.
+    (4) Úhrada trov konania je príjmom štátneho rozpočtu, ak odsek 5 alebo osobitný zákon neustanovuje inak.
+    (5) Úhrada trov konania je príjmom obce, ak priestupok prejednala obec.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 372/1990 o priestupkoch (version(s): 20060501, 20060701)
+## Act 372/1990 o priestupkoch (version(s): 20060501, 20060701, 20260901)
 - [paragraf-79.odsek-1] Náhrada trov konania
   (1) Občanovi, ktorý bol uznaný vinným z priestupku, ako aj navrhovateľovi, ak bolo konanie začaté na jeho návrh zastavené podľa § 76 ods. 1 písm. a), b), c) alebo j), uloží sa povinnosť uhradiť štátu trovy spojené s prejednaním priestupku. Trovy konania sa uhrádzajú paušálnou sumou, ktorú ustanoví Ministerstvo vnútra Slovenskej republiky po dohode s Ministerstvom financií Slovenskej republiky všeobecne záväzným právnym predpisom.
+- [paragraf-79.odsek-1] Úhrada trov konania
+  (1) Osobe, ktorá bola uznaná za vinnú z priestupku, ako aj navrhovateľovi, ak bolo konanie začaté na jeho návrh zastavené podľa § 76 ods. 1 písm. a) až c) alebo písm. j), sa uloží povinnosť uhradiť trovy spojené s prejednaním priestupku; to neplatí, ak ide o navrhovateľa na prejednanie priestupku podľa § 22 ods. 1 písm. g). Trovy konania sa uhrádzajú paušálnou sumou, ktorú ustanoví Ministerstvo vnútra Slovenskej republiky po dohode s Ministerstvom financií Slovenskej republiky všeobecne záväzným právnym predpisom. Ak sa povinnosť uhradiť trovy konania ukladá osobe, ktorá v čase spáchania priestupku nedovŕšila osemnásty rok svojho veku, paušálna suma podľa druhej vety sa znižuje na polovicu.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
   Paušálna suma trov konania o priestupku je
-    a) 500 Sk,
-    b) 1 500 Sk, ak sa pribral znalec z odboru psychiatrie,
-    c) 1 000 Sk, ak sa pribral znalec z iného odboru ako psychiatrie.
+    a) 27,50 eura,
+    b) 85 eur, ak sa pribral znalec z odboru psychiatrie,
+    c) 57 eur, ak sa pribral znalec z iného odboru ako psychiatrie.
   § 2
     Na trovy konania o priestupku, ktoré bolo právoplatne skončené predo dňom účinnosti tejto vyhlášky, sa vzťahuje doterajší predpis.
   § 3

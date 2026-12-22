@@ -9,6 +9,13 @@ title: ktorou sa ustanovuje zoznam liečiv určených na podpornú alebo doplnko
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 7 ods. 5 zákona č. 363/2011 Z. z. o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20230201, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 506/2022 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 7 ods. 6 zákona č. 363/2011 Z. z. o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 7 ods. 5 of act 363/2011 (printed as „§ 7 ods. 5 zákona č. 363/2011 Z.“)
 [version 20111201] cited unit:
@@ -52,12 +59,82 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 7 od
     (3) V zozname kategorizovaných liekov nemôže byť zaradený liek, ak dodatočné náklady vynaložené z verejného zdravotného poistenia na jednotku zlepšenia zdravotného stavu pri použití posudzovaného lieku ako účinkom efektívnejšieho variantu liečby sú vyššie ako 35-násobok referenčnej priemernej mesačnej mzdy za jeden získaný rok života štandardizovanej kvality; to neplatí, ak ide o liek určený na liečbu choroby, ktorej prevalencia v Slovenskej republike je nižšia ako 1:100 000.
     (4) Referenčnou priemernou mesačnou mzdou podľa odsekov 2 a 3 sa rozumie priemerná mesačná mzda zamestnanca v hospodárstve Slovenskej republiky zistená Štatistickým úradom Slovenskej republiky za kalendárny rok, ktorý dva roky predchádza kalendárnemu roku, v ktorom sa táto veličina uplatňuje.
     (5) V zozname kategorizovaných liekov nemôžu byť zaradené lieky s obsahom liečiv určených na podpornú alebo doplnkovú liečbu. Zoznam liečiv určených na podpornú alebo doplnkovú liečbu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20261101] cited unit:
+  (5) Liek môže byť do zoznamu kategorizovaných liekov zaradený, aj ak
+    a) liek
+      1. podľa výsledkov klinického skúšania alebo správy o spoločnom klinickom hodnotení v cieľovej populácii pacientov s daným ochorením v porovnaní s relevantným komparátorom alebo s najlepšou podpornou liečbou ako jedinou dostupnou medicínskou intervenciou preukázal štatisticky významný prínos v primárnom ukazovateli účinnosti, ktorý má vplyv na kvalitu života a preukázal aspoň 30 % zlepšenie, ak ide o priame porovnanie, alebo preukázal aspoň 35 % zlepšenie, ak ide o nepriame porovnanie; ak bol primárnym ukazovateľom účinnosti lieku aj parameter prežívanie bez progresie, tento liek preukázal, že predĺženie strednej doby prežívania bez progresie v priamom porovnaní alebo v nepriamom porovnaní bolo zlepšené najmenej o tri mesiace,
+      2. podľa výsledkov klinického skúšania alebo správy o spoločnom klinickom hodnotení v cieľovej populácii pacientov s daným ochorením v porovnaní s relevantným komparátorom alebo s najlepšou podpornou liečbou ako jedinou dostupnou medicínskou intervenciou preukázal predĺženie strednej doby celkového prežívania aspoň o 30 %, najmenej však o tri mesiace; ak liek nepreukázal predĺženie strednej doby celkového prežívania aspoň o 30 %, považuje sa podmienka podľa tohto bodu za splnenú, ak tento liek preukázal zníženie pomeru rizík celkového prežívania aspoň o 35 % alebo
+      3. je podmienečne registrovaný4aa) a držiteľ registrácie uzatvoril s ministerstvom zmluvu podľa § 7a ods. 1, v ktorej sa zaviazal, že ak dôjde k zániku, zrušeniu alebo uplynutiu doby podmienečnej registrácie tohto lieku, vráti zdravotným poisťovniam náklady, ktoré vynaložili na úhradu tohto lieku v príslušnej indikácii po dobu trvania jeho kategorizácie; za zánik a za uplynutie doby podmienečnej registrácie lieku sa nepovažuje jej nahradenie štandardnou registráciou lieku,4aa)
+    b) predmetom žiadosti podľa § 10 alebo § 14 je liek na ojedinelé ochorenie, liek na inovatívnu liečbu, liek na pediatrickú indikáciu alebo liek určený na liečbu závažného ochorenia,
+    c) držiteľ registrácie lieku, ktorý je predmetom žiadosti podľa § 10 alebo § 14, uzatvoril s ministerstvom zmluvu podľa § 7a ods. 1, v ktorej sa zaviazal, že ak dôjde k vyradeniu lieku alebo jeho príslušnej indikácie zo zoznamu kategorizovaných liekov podľa § 17 ods. 7, uhradí náklady na doliečenie liekom za každého pacienta, ktorému bol tento liek v príslušnej indikácii poskytnutý v súlade s preskripčnými obmedzeniami, indikačnými obmedzeniami a obmedzeniami úhrady zdravotnej poisťovne na jej predchádzajúci súhlas uvedenými v zozname kategorizovaných liekov počas doby jeho zaradenia v zozname kategorizovaných liekov; držiteľ registrácie je povinný uhradiť náklady vynaložené podľa časti vety pred bodkočiarkou iba za dobu odo dňa vyradenia tohto lieku alebo jeho príslušnej indikácie zo zoznamu kategorizovaných liekov podľa § 17 ods. 7 do dňa prevedenia poistenca na pre neho vhodnú, porovnateľne účinnú a bezpečnú liečbu uhrádzanú z prostriedkov verejného zdravotného poistenia, najdlhšie však za dobu 24 mesiacov odo dňa vyradenia tohto lieku alebo jeho príslušnej indikácie zo zoznamu kategorizovaných liekov,
+    d) vynakladanie prostriedkov verejného zdravotného poistenia je účelné a efektívne a
+    e) finančná stabilita systému verejného zdravotného poistenia je zabezpečená.
+[version 20261101] enclosing section:
+  § 7
+  Kritériá kategorizácie liekov
+    (1) Pri kategorizácii liekov ministerstvo zohľadňuje
+      a) účinnosť liečiva potvrdenú klinickými skúškami realizovanými na princípoch medicíny založenej na dôkazoch pri
+        1. záchrane života,
+        2. vyliečení choroby,
+        3. zmiernení príznakov choroby,
+        4. zabránení vzniku závažných zdravotných komplikácií,
+        5. zabránení zhoršenia závažnosti choroby alebo jej prechodu do chronického štádia,
+        6. účinnej profylaxii proti chorobe,
+      b) účinnosť a bezpečnosť lieku potvrdenú v podmienkach bežnej terapeutickej praxe,
+      c) prínos lieku pri znižovaní chorobnosti a úmrtnosti,
+      d) výšku úhrady zdravotnej poisťovne za iné lieky určené na použitie pri rovnakých indikáciách,
+      e) farmaceutické charakteristiky lieku, ktorými sú:
+        1. cesta podania,
+        2. lieková forma,
+        3. množstvo liečiva v liekovej forme,
+        4. dávkovanie lieku,
+      f) porovnanie liečiva a lieku s inými dostupnými možnosťami liečby z hľadiska
+        1. indikácie a kontraindikácie,
+        2. výskytu nežiaducich účinkov,
+        3. liečebnej dávky na danú indikáciu,
+        4. dávkovania liečiva,
+        5. interakcie s inými liečivami,
+        6. liečebného prínosu liečiva,
+        7. nákladovej efektívnosti,
+        8. preskripčného obmedzenia,
+        9. indikačného obmedzenia,
+        10. obmedzenia úhrady zdravotnej poisťovne na jej predchádzajúci súhlas,
+      g) odporúčané terapeutické postupy s prihliadnutím na nákladovú efektívnosť a predpokladaný vplyv na prostriedky verejného zdravotného poistenia,
+      h) skutočnosť, že ide o liek na ojedinelé ochorenie, liek určený na liečbu závažného ochorenia alebo liek na inovatívnu liečbu.
+    (2) Ak v odseku 5 nie je ustanovené inak, v zozname kategorizovaných liekov môže byť liek zaradený, ak vzhľadom na každú indikáciu navrhovaného indikačného obmedzenia posudzovanú samostatne
+      a) dodatočné náklady vynaložené z verejného zdravotného poistenia na jednotku zlepšenia zdravotného stavu pri použití posudzovaného lieku nepresiahnu prahovú hodnotu posudzovaného lieku za jeden získaný rok života štandardizovanej kvality,
+      b) dodatočné náklady vynaložené z verejného zdravotného poistenia na jednotku zlepšenia zdravotného stavu pri použití posudzovaného lieku nepresiahnu prahovú hodnotu posudzovaného lieku za jeden získaný rok života štandardizovanej kvality na základe zmluvy o podmienkach úhrady lieku podľa § 7a ods. 1,
+      c) analýza minimalizácie nákladov
+        1. preukáže na základe priamo porovnávajúcich štúdií alebo nepriamych porovnaní vykonaných s použitím vhodných štatistických metód štatisticky nevýznamný rozdiel v účinnosti a bezpečnosti medzi liekom, ktorý je predmetom žiadosti a relevantnými komparátormi a
+        2. preukáže, že náklady vynaložené z verejného zdravotného poistenia pri použití lieku, ktorý je predmetom žiadosti podľa § 10 alebo 14 v súlade s navrhovaným indikačným obmedzením a navrhovaným preskripčným obmedzením sú nižšie ako náklady vynaložené z verejného zdravotného poistenia pri použití relevantného komparátora, alebo
+      d) analýza minimalizácie nákladov
+        1. preukáže na základe priamo porovnávajúcich štúdií alebo nepriamych porovnaní vykonaných s použitím vhodných štatistických metód štatisticky nevýznamný rozdiel v účinnosti a bezpečnosti medzi liekom, ktorý je predmetom žiadosti a relevantnými komparátormi a
+        2. preukáže, že náklady vynaložené z verejného zdravotného poistenia pri použití lieku, ktorý je predmetom žiadosti podľa § 10 alebo 14 v súlade s navrhovaným indikačným obmedzením a navrhovaným preskripčným obmedzením sú nižšie ako náklady vynaložené z verejného zdravotného poistenia pri použití relevantného komparátora na základe zmluvy o podmienkach úhrady lieku podľa § 7a ods. 1.
+    (3) Prahová hodnota posudzovaného lieku za jeden získaný rok života štandardizovanej kvality je príslušný násobok hrubého domáceho produktu Slovenskej republiky, ktorý nesmie byť vyšší ako 3; ak predmetom žiadosti je liek na ojedinelé ochorenie, liek na pediatrickú indikáciu alebo liek na inovatívnu liečbu, príslušný násobok hrubého domáceho produktu Slovenskej republiky nesmie byť vyšší ako 10. Podrobnosti výpočtu násobku podľa prvej vety ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo. Na účely výpočtu prahovej hodnoty podľa tohto odseku sa použije hodnota hrubého domáceho produktu Slovenskej republiky definovaná v tomto všeobecne záväznom právnom predpise (ďalej len „referenčná hodnota HDP“). Referenčná hodnota HDP sa nemení počas obdobia 3 rokov. Po uplynutí tohto obdobia ministerstvo referenčnú hodnotu HDP aktualizuje všeobecne záväzným právnym predpisom.
+    (4) Hrubým domácim produktom podľa odseku 3 sa rozumie hodnota hrubého domáceho produktu v bežných cenách v Slovenskej republike zistená a zverejnená Štatistickým úradom Slovenskej republiky k 31. októbru za kalendárny rok, ktorý dva roky predchádza kalendárnemu roku, v ktorom sa určuje prahová hodnota posudzovaného lieku, prepočítaná na jedného obyvateľa Slovenskej republiky. Prepočet podľa prvej vety sa vypočíta ako podiel hodnoty hrubého domáceho produktu podľa prvej vety a stredného stavu obyvateľov Slovenskej republiky za ten istý kalendárny rok. Stredným stavom obyvateľov sa rozumie počet obyvateľov zistený Štatistickým úradom Slovenskej republiky za kalendárny rok, ktorý dva roky predchádza kalendárnemu roku, v ktorom sa určuje prahová hodnota posudzovaného lieku.
+    (5) Liek môže byť do zoznamu kategorizovaných liekov zaradený, aj ak
+      a) liek
+        1. podľa výsledkov klinického skúšania alebo správy o spoločnom klinickom hodnotení v cieľovej populácii pacientov s daným ochorením v porovnaní s relevantným komparátorom alebo s najlepšou podpornou liečbou ako jedinou dostupnou medicínskou intervenciou preukázal štatisticky významný prínos v primárnom ukazovateli účinnosti, ktorý má vplyv na kvalitu života a preukázal aspoň 30 % zlepšenie, ak ide o priame porovnanie, alebo preukázal aspoň 35 % zlepšenie, ak ide o nepriame porovnanie; ak bol primárnym ukazovateľom účinnosti lieku aj parameter prežívanie bez progresie, tento liek preukázal, že predĺženie strednej doby prežívania bez progresie v priamom porovnaní alebo v nepriamom porovnaní bolo zlepšené najmenej o tri mesiace,
+        2. podľa výsledkov klinického skúšania alebo správy o spoločnom klinickom hodnotení v cieľovej populácii pacientov s daným ochorením v porovnaní s relevantným komparátorom alebo s najlepšou podpornou liečbou ako jedinou dostupnou medicínskou intervenciou preukázal predĺženie strednej doby celkového prežívania aspoň o 30 %, najmenej však o tri mesiace; ak liek nepreukázal predĺženie strednej doby celkového prežívania aspoň o 30 %, považuje sa podmienka podľa tohto bodu za splnenú, ak tento liek preukázal zníženie pomeru rizík celkového prežívania aspoň o 35 % alebo
+        3. je podmienečne registrovaný4aa) a držiteľ registrácie uzatvoril s ministerstvom zmluvu podľa § 7a ods. 1, v ktorej sa zaviazal, že ak dôjde k zániku, zrušeniu alebo uplynutiu doby podmienečnej registrácie tohto lieku, vráti zdravotným poisťovniam náklady, ktoré vynaložili na úhradu tohto lieku v príslušnej indikácii po dobu trvania jeho kategorizácie; za zánik a za uplynutie doby podmienečnej registrácie lieku sa nepovažuje jej nahradenie štandardnou registráciou lieku,4aa)
+      b) predmetom žiadosti podľa § 10 alebo § 14 je liek na ojedinelé ochorenie, liek na inovatívnu liečbu, liek na pediatrickú indikáciu alebo liek určený na liečbu závažného ochorenia,
+      c) držiteľ registrácie lieku, ktorý je predmetom žiadosti podľa § 10 alebo § 14, uzatvoril s ministerstvom zmluvu podľa § 7a ods. 1, v ktorej sa zaviazal, že ak dôjde k vyradeniu lieku alebo jeho príslušnej indikácie zo zoznamu kategorizovaných liekov podľa § 17 ods. 7, uhradí náklady na doliečenie liekom za každého pacienta, ktorému bol tento liek v príslušnej indikácii poskytnutý v súlade s preskripčnými obmedzeniami, indikačnými obmedzeniami a obmedzeniami úhrady zdravotnej poisťovne na jej predchádzajúci súhlas uvedenými v zozname kategorizovaných liekov počas doby jeho zaradenia v zozname kategorizovaných liekov; držiteľ registrácie je povinný uhradiť náklady vynaložené podľa časti vety pred bodkočiarkou iba za dobu odo dňa vyradenia tohto lieku alebo jeho príslušnej indikácie zo zoznamu kategorizovaných liekov podľa § 17 ods. 7 do dňa prevedenia poistenca na pre neho vhodnú, porovnateľne účinnú a bezpečnú liečbu uhrádzanú z prostriedkov verejného zdravotného poistenia, najdlhšie však za dobu 24 mesiacov odo dňa vyradenia tohto lieku alebo jeho príslušnej indikácie zo zoznamu kategorizovaných liekov,
+      d) vynakladanie prostriedkov verejného zdravotného poistenia je účelné a efektívne a
+      e) finančná stabilita systému verejného zdravotného poistenia je zabezpečená.
+    (6) V zozname kategorizovaných liekov nemôžu byť zaradené lieky s obsahom liečiv určených na podpornú alebo doplnkovú liečbu. Zoznam liečiv určených na podpornú alebo doplnkovú liečbu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[current version of the act] provision still exists: True
+
+## § 7 ods. 6 of act 363/2011 (printed as „§ 7 ods. 6 zákona č. 363/2011 Z. z. [cited by the amending instrument 506/2022]“)
+[version 20261101] cited unit:
+  (6) V zozname kategorizovaných liekov nemôžu byť zaradené lieky s obsahom liečiv určených na podpornú alebo doplnkovú liečbu. Zoznam liečiv určených na podpornú alebo doplnkovú liečbu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20261101] enclosing section:
+[the same section as shown above for act 363/2011]
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 363/2011 o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov (version(s): 20111201)
+## Act 363/2011 o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov (version(s): 20111201, 20261101)
 - [paragraf-6.odsek-10] 
   (10) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví spôsob určenia
     a) štandardnej dávky liečiva,
@@ -70,6 +147,23 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 7 od
   (5) Podrobnosti o medicínsko-ekonomickom rozbore zdravotníckej pomôcky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-60.odsek-5] Žiadosť o zaradenie dietetickej potraviny do zoznamu kategorizovaných dietetických potravín a úradné určenie ceny dietetickej potraviny
   (5) Podrobnosti o medicínsko-ekonomickom rozbore dietetickej potraviny ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-2.pismeno-ac] Vymedzenie základných pojmov
+  ac) relevantným komparátorom liek, iná medicínska intervencia alebo ich kombinácia, ktorá predstavuje štandardnú klinickú prax pre cieľovú populáciu v posudzovanej indikácii a môže byť úplne alebo čiastočne nahradená použitím posudzovaného lieku. Podrobnosti o určení relevantného komparátora ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-6.odsek-9] 
+  (9) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví spôsob
+    a) určenia štandardnej dávky liečiva,
+    b) určenia maximálnej výšky úhrady zdravotnej poisťovne za štandardnú dávku liečiva, ak nie je ustanovený podľa odseku 8, a spôsob zníženia a zvýšenia maximálnej výšky úhrady zdravotnej poisťovne podľa § 20 ods. 8 a 9 a § 21,
+    c) určenia úhradovej skupiny, zmeny úhradovej skupiny a zrušenia úhradovej skupiny.
+- [paragraf-7.odsek-3] Kritériá kategorizácie liekov
+  (3) Prahová hodnota posudzovaného lieku za jeden získaný rok života štandardizovanej kvality je príslušný násobok hrubého domáceho produktu Slovenskej republiky, ktorý nesmie byť vyšší ako 3; ak predmetom žiadosti je liek na ojedinelé ochorenie, liek na pediatrickú indikáciu alebo liek na inovatívnu liečbu, príslušný násobok hrubého domáceho produktu Slovenskej republiky nesmie byť vyšší ako 10. Podrobnosti výpočtu násobku podľa prvej vety ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo. Na účely výpočtu prahovej hodnoty podľa tohto odseku sa použije hodnota hrubého domáceho produktu Slovenskej republiky definovaná v tomto všeobecne záväznom právnom predpise (ďalej len „referenčná hodnota HDP“). Referenčná hodnota HDP sa nemení počas obdobia 3 rokov. Po uplynutí tohto obdobia ministerstvo referenčnú hodnotu HDP aktualizuje všeobecne záväzným právnym predpisom.
+- [paragraf-7.odsek-6] Kritériá kategorizácie liekov
+  (6) V zozname kategorizovaných liekov nemôžu byť zaradené lieky s obsahom liečiv určených na podpornú alebo doplnkovú liečbu. Zoznam liečiv určených na podpornú alebo doplnkovú liečbu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-10.odsek-6] Žiadosť o zaradenie lieku do zoznamu kategorizovaných liekov a úradné určenie ceny lieku
+  (6) Podrobnosti farmako-ekonomického rozboru lieku, príslušnú metodiku na jeho vypracovanie a hodnotenie a podrobnosti o stanovení relevantného komparátora a zdroje údajov týkajúce sa relevantného komparátora ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-90.odsek-4] 
+  (4) Spôsob a podrobnosti určenia, či verejné prostriedky určené podľa osobitného predpisu18c) postačujú podľa odseku 3 na úhradu liekov, zdravotníckych pomôcok, špeciálnych zdravotníckych materiálov a dietetických potravín uhrádzaných na základe verejného zdravotného poistenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-98h.odsek-3] 
+  (3) Ministerstvo zverejní prvý zoznam úhradových skupín podľa tohto zákona v znení účinnom od 1. augusta 2022 v deň nadobudnutia účinnosti tohto zákona v znení účinnom od 1. augusta 2022. Ministerstvo v zozname, ktorý zverejní ako prvý zoznam úhradových skupín, určí za úhradové skupiny úhradové skupiny ustanovené všeobecne záväzným právnym predpisom vydaným podľa § 6 ods. 9 v znení účinnom do 31. júla 2022.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -83,14 +177,14 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 7 od
   § 2
     Táto vyhláška nadobúda účinnosť 1. decembra 2011.
   Príloha k vyhláške č. 434/2011 Z. z.
-    ZOZNAM LIEČIV URČENÝCH NA PODPORNÚ ALEBO DOPLNKOVÚ LIEČBU 
-      | Poradové číslo | Liečivo | Cesta podania |
+    ZOZNAM LIEČIV URČENÝCH NA PODPORNÚ A DOPLNKOVÚ LIEČBU 
+      | Číslo | Liečivo | Cesta podania |
       | 1 | Acetylcysteín | p.o. |
       | 2 | Aciklovir vrátane kombinácií s inými liečivami | loc. |
       | 3 | Aktívne uhlie | p.o. |
       | 4 | Aktívne uhlie v kombinácii s inými liečivami | p.o. |
       | 5 | Alverín v kombinácii so simetikonom | p.o. |
-      | 6 | Ambroxol | p.o. |
+      | 6 | Ambroxol | p.o., inh. |
       | 7 | Antacidá | p.o. |
       | 8 | Antagonisty H2-receptorov | p.o. |
       | 9 | Antiseptiká | loc. |
@@ -105,16 +199,17 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 7 od
       | 18 | Butamirát | p.o. |
       | 19 | Cinarizín | p.o. |
       | 20 | Cinarizín v kombinácii s dimenhydrinátom | p.o. |
-      | 21 | Dexpantenol | loc. |
-      | 22 | Dexpantenol v kombinácii s polyvinylalkoholom | loc. |
-      | 23 | Dexpanthenol | p.o. |
-      | 24 | Dextrometorfán vrátane kombinácií s inými liečivami | p.o. |
-      [TABUĽKA SKRÁTENÁ: vynechaných 106 riadkov]
+      | 21 | Citikolín | p. o., loc |
+      | 22 | Dexpantenol | loc. |
+      | 23 | Dexpantenol v kombinácii s polyvinylalkoholom | loc. |
+      | 24 | Dexpanthenol | p.o. |
+      [TABUĽKA SKRÁTENÁ: vynechaných 107 riadkov]
       Vysvetlivky:
-        | loc. | lokálne podanie |
-        | nas. | nasálne podanie |
-        | parent. | parenterálne podanie |
-        | p.o. | perorálne podanie |
-        | p.rect. | rektálne podanie |
-        | vag. | vaginálne podanie |
+      inh. inhalačné podanie
+      loc. lokálne podanie
+      nas. nasálne podanie
+      parent. parenterálne podanie
+      p.o. perorálne podanie
+      p.rect. rektálne podanie
+      vag. vaginálne podanie
 </regulation_text>

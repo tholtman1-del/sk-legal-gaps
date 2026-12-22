@@ -9,6 +9,15 @@ title: o spôsobe preukazovania splnenia podmienok na vydanie povolenia na vykon
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 34 ods. 3 zákona č. 581/2004 Z. z. o zdravotných poisťovniach, dohľade nad zdravotnou starostlivosťou a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20210415, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 174/2018 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 34 ods. 3 zákona č. 581/2004 Z. z. o zdravotných poisťovniach, dohľade nad zdravotnou starostlivosťou a o zmene a doplnení niektorých zákonov ustanovuje:
+- 166/2019 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 34 ods. 3 zákona č. 581/2004 Z. z. o zdravotných poisťovniach, dohľade nad zdravotnou starostlivosťou a o zmene a doplnení niektorých zákonov ustanovuje:
+- 131/2021 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 34 ods. 3 zákona č. 581/2004 Z. z. o zdravotných poisťovniach, dohľade nad zdravotnou starostlivosťou a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 34 ods. 3 of act 581/2004 (printed as „§ 34 ods. 3 zákona č. 581/2004 Z. z.“)
 [version 20150601] cited unit:
@@ -18,12 +27,19 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 34 o
     (1) Zdravotná poisťovňa môže vydať akcie len v podobe zaknihovaných cenných papierov na meno; zmena podoby a formy akcií sa zakazuje.
     (2) Výška základného imania zdravotnej poisťovne nesmie klesnúť pod 16 600 000 eur [§ 33 ods. 1 písm. a)].
     (3) Podmienky ustanovené v odsekoch 1 a 2 a v § 33 musia byť splnené počas celej doby platnosti povolenia. Spôsob preukazovania plnenia týchto podmienok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+[version 20261101] cited unit:
+  (3) Podmienky ustanovené v odsekoch 1 a 2 a v § 33 musia byť splnené počas celej doby platnosti povolenia. Spôsob preukazovania plnenia týchto podmienok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+[version 20261101] enclosing section:
+  § 34
+    (1) Zdravotná poisťovňa môže vydať akcie len v podobe zaknihovaných cenných papierov na meno; zmena podoby a formy akcií sa zakazuje.
+    (2) Výška základného imania zdravotnej poisťovne nesmie klesnúť pod 16 600 000 eur [§ 33 ods. 1 písm. a)].
+    (3) Podmienky ustanovené v odsekoch 1 a 2 a v § 33 musia byť splnené počas celej doby platnosti povolenia. Spôsob preukazovania plnenia týchto podmienok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 581/2004 o zdravotných poisťovniach, dohľade nad zdravotnou starostlivosťou a o zmene a doplnení niektorých zákonov (version(s): 20150601)
+## Act 581/2004 o zdravotných poisťovniach, dohľade nad zdravotnou starostlivosťou a o zmene a doplnení niektorých zákonov (version(s): 20150601, 20261101)
 - [paragraf-6.odsek-11] Činnosť zdravotnej poisťovne
   (11) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo zdravotníctva“), ustanoví
     a) rozsah plánovanej zdravotnej starostlivosti vedenej v zozname,
@@ -73,13 +89,69 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 34 o
   (9) Na účely nariadenia núteného prevodu odplatným prevodom poistného kmeňa sa rozumie prevod poistného kmeňa alebo jeho častí za odplatu, ktorú určí úrad v rozhodnutí o odplate za prevod poistného kmeňa vo výške
     a) uvedenej v písomnej dohode medzi odovzdávajúcou zdravotnou poisťovňou a preberajúcimi zdravotnými poisťovňami alebo
     b) určenej znalcom ustanoveným úradom na návrh odovzdávajúcej zdravotnej poisťovne a preberajúcich zdravotných poisťovní alebo aj bez návrhu, ak zdravotné poisťovne nenavrhnú znalca do 15 dní odo dňa doručenia výzvy úradu; znalečné znáša odovzdávajúca zdravotná poisťovňa.
+- [paragraf-6.odsek-5] Činnosť zdravotnej poisťovne
+  (5) Zoznam chorôb, pri ktorých sa poskytuje poistencovi dispenzarizácia, frekvenciu vyšetrení a poskytovateľov zdravotnej starostlivosti vykonávajúcich dispenzarizáciu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-7.odsek-7] Uzatváranie zmlúv o poskytovaní zdravotnej starostlivosti
+  (7) Ak osobitný zákon neustanovuje inak,23) indikátory vydáva vláda nariadením; nariadenie vlády ustanoví
+    a) označenie druhu poskytovateľa zdravotnej starostlivosti, ktorý bude indikátorom hodnotený,
+    b) označenie oblasti zdravotnej starostlivosti, na ktorej hodnotenie indikátor slúži,
+    c) názov indikátora,
+    d) popis indikátora,
+    e) úroveň indikátora a prípustnú odchýlku,
+    f) určenie časového obdobia, za ktoré bude indikátor hodnotený,
+    g) označenie zdroja údajov, z ktorých bude indikátor spracovaný.
+- [paragraf-7a.odsek-4] Uzatváranie zmlúv o poskytovaní ošetrovateľskej starostlivosti v zariadení sociálnej pomoci
+  (4) Minimálny počet lôžok na účely poskytovania ošetrovateľskej starostlivosti v zariadeniach sociálnej pomoci uhrádzanej z verejného zdravotného poistenia na príslušný rozpočtový rok sa ustanovuje vždy na obdobie od 1. januára do 31. decembra príslušného roka a musí zabezpečovať medziročný nárast počtu týchto lôžok najmenej o 200 lôžok. Minimálny počet lôžok na účely poskytovania ošetrovateľskej starostlivosti v zariadeniach sociálnej pomoci podľa predchádzajúcej vety a výpočet minimálneho počtu lôžok pre príslušnú zdravotnú poisťovňu podľa podielu jej poistencov na celkovom počte poistencov podľa príslušného samosprávneho kraja a na Slovenskú republiku na príslušný rozpočtový rok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom práce, sociálnych vecí a rodiny Slovenskej republiky a ktorý sa vyhlási v Zbierke zákonov Slovenskej republiky najneskôr do 30. júna kalendárneho roka predchádzajúceho príslušnému kalendárnemu roku.
+- [paragraf-7c.odsek-1] Spoločné ustanovenia k uzatváraniu zmlúv o poskytovaní zdravotnej starostlivosti
+  (1) Ministerstvo zdravotníctva po prerokovaní so zástupcami poskytovateľov zdravotnej starostlivosti, zariadení sociálnej pomoci, zdravotnými poisťovňami a zástupcami odborovej organizácie zastupujúcej zdravotníckych pracovníkov vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) spôsob a formu uvedenia výšky úhrady podľa § 7 ods. 9 písm. c) v zmluve o poskytovaní zdravotnej starostlivosti tak, aby bolo možné vzájomné porovnanie týchto úhrad medzi jednotlivými poskytovateľmi zdravotnej starostlivosti a zariadeniami sociálnej pomoci,
+    b) vzory zmlúv o poskytovaní zdravotnej starostlivosti (§ 7 až § 7b),
+    c) minimálnu úhradu za poskytnutú zdravotnú starostlivosť vo výške ekonomicky oprávnených nákladov,
+    d) ekonomicky oprávnené náklady podľa písmena c).
+- [paragraf-8.odsek-6] Úhrada zdravotnej starostlivosti
+  (6) Zdravotná poisťovňa uhrádza poskytovateľovi zubno-lekárskej pohotovostnej služby27) úhradu za zdravotnú starostlivosť vo výške, ktorú ustanoví vláda nariadením.
+- [paragraf-8.odsek-9] Úhrada zdravotnej starostlivosti
+  (9) Zdravotná poisťovňa uhrádza organizátorovi mesačne paušálnu úhradu za poskytovanie zdravotnej starostlivosti27g) v ambulancii pevnej ambulantnej pohotovostnej služby podľa podielu jej poistencov na celkovom počte poistencov a úhradu za poskytnutú zdravotnú starostlivosť v ambulancii pevnej ambulantnej pohotovostnej služby a doplnkovej ambulantnej pohotovostnej služby. Výšku paušálnej úhrady za poskytovanie zdravotnej starostlivosti v ambulancii pevnej ambulantnej pohotovostnej služby, výšku úhrad za poskytnutú zdravotnú starostlivosť v ambulancii pevnej ambulantnej pohotovostnej služby a doplnkovej ambulantnej pohotovostnej služby, spôsob výpočtu a pravidlá výpočtu týchto úhrad ustanoví vláda nariadením.
+- [paragraf-8.odsek-13] Úhrada zdravotnej starostlivosti
+  (13) Ak odsek 14 neustanovuje inak, zdravotná poisťovňa uhrádza poskytovateľovi zdravotnej starostlivosti, s ktorým má uzatvorenú zmluvu podľa § 7b, paušálnu úhradu za poskytovanie urgentnej zdravotnej starostlivosti27aaa) podľa podielu jej poistencov na celkovom počte poistencov a úhradu za poskytnutú urgentnú zdravotnú starostlivosť v rámci urgentného príjmu 1. typu alebo urgentného príjmu 2. typu. Výšku paušálnej úhrady za poskytovanie urgentnej zdravotnej starostlivosti v rámci urgentného príjmu 1. typu alebo urgentného príjmu 2. typu, výšku úhrady za poskytnutú urgentnú zdravotnú starostlivosť v rámci urgentného príjmu 1. typu alebo urgentného príjmu 2. typu, spôsob výpočtu a pravidlá výpočtu týchto úhrad ustanoví ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+- [paragraf-8.odsek-14] Úhrada zdravotnej starostlivosti
+  (14) Zdravotná poisťovňa uhrádza poskytovateľovi zdravotnej starostlivosti, s ktorým má uzatvorenú zmluvu o poskytovaní zdravotnej starostlivosti na urgentnom príjme 2. typu podľa § 7b a ktorý poskytuje urgentnú zdravotnú starostlivosť v zdravotníckom zariadení ústavnej zdravotnej starostlivosti v pôsobnosti Ministerstva obrany Slovenskej republiky alebo Ministerstva vnútra Slovenskej republiky paušálnu úhradu za poskytovanie urgentnej zdravotnej starostlivosti v rámci urgentného príjmu 1. typu podľa podielu jej poistencov na celkovom počte poistencov a úhradu za poskytnutú urgentnú zdravotnú starostlivosť v rámci urgentného príjmu 1. typu. Výšku paušálnej úhrady za poskytovanie urgentnej zdravotnej starostlivosti v rámci urgentného príjmu 1. typu alebo urgentného príjmu 2. typu, výšku úhrady za poskytnutú urgentnú zdravotnú starostlivosť v rámci urgentného príjmu 1. typu alebo urgentného príjmu 2. typu, spôsob výpočtu a pravidlá výpočtu týchto úhrad ustanoví ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+- [paragraf-8.odsek-15] Úhrada zdravotnej starostlivosti
+  (15) Zdravotná poisťovňa uhrádza zariadeniu sociálnej pomoci, s ktorým má uzatvorenú zmluvu podľa § 7a, paušálnu úhradu za poskytovanie ošetrovateľskej starostlivosti v zariadení sociálnej pomoci podľa podielu jej poistencov na celkovom počte poistencov. Splatnosť úhrady za poskytnutú ošetrovateľskú starostlivosť je 30 dní odo dňa doručenia účtovného dokladu, ak sa zmluvné strany nedohodli inak. Výšku paušálnej úhrady za poskytovanie ošetrovateľskej starostlivosti v zariadení sociálnej pomoci ustanoví ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+- [paragraf-8.odsek-19] Úhrada zdravotnej starostlivosti
+  (19) Zdravotná poisťovňa uhrádza poskytovateľovi zdravotnej starostlivosti, ktorý má vydané povolenie na prevádzkovanie ambulancie vrtuľníkovej záchrannej zdravotnej služby, úhradu za vykonanú neodkladnú prepravu letúnom.16n) Výšku úhrady za vykonanú neodkladnú prepravu letúnom16n) ustanoví ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+- [paragraf-11.odsek-8] 
+  (8) Zdravotná poisťovňa je povinná predkladať ministerstvu zdravotníctva, ministerstvu financií, Ministerstvu hospodárstva Slovenskej republiky, úradu, údaje z účtovníctva a štatistickej evidencie vo forme výkazov, hlásení, prehľadov alebo iných správ ustanoveným spôsobom, v ustanovenom rozsahu a v ustanovených termínoch. Spôsob, rozsah a termíny predkladania údajov z účtovníctva a štatistickej evidencie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií.
+- [paragraf-11.odsek-9] 
+  (9) Zdravotná poisťovňa je povinná vypracovať a predkladať úradu a ministerstvu zdravotníctva aj ďalšie údaje vo forme výkazov, hlásení, prehľadov alebo iných správ ustanoveným spôsobom v ustanovenom rozsahu a v ustanovených termínoch. Spôsob, rozsah a termíny predkladania ďalších údajov a údajov podľa § 15 ods. 1 písm. ao) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií.
+- [paragraf-15.odsek-8] Povinnosti zdravotnej poisťovne
+  (8) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva každoročne do 1. februára po prerokovaní so zdravotnými poisťovňami, združeniami a stavovskými organizáciami zastupujúcimi poskytovateľov zdravotnej starostlivosti pri uzatváraní zmluvy o poskytovaní zdravotnej starostlivosti, ustanoví
+    a) štruktúru výdavkov podľa typov zdravotnej starostlivosti; na účel ustanovenia sumy výdavkov sa vychádza z nákladov na poistné plnenia uvedených v účtovej osnove pre zdravotnú poisťovňu bez zmeny stavu technických rezerv za obdobie kalendárneho roka, za ktorý sa údaje predkladajú a vecne a časovo s ním súvisia,
+    b) limit výdavkov určený na zdravotnú starostlivosť v rozpočte verejnej správy35aal) jednotlivo pre každú zdravotnú poisťovňu,
+    c) percento určené pre jednotlivé typy zdravotnej starostlivosti z celkovej sumy výdavkov určenej na zdravotnú starostlivosť v rozpočte verejnej správy jednotlivo pre každú zdravotnú poisťovňu,
+    d) minimálnu sumu alebo maximálnu sumu výdavkov určenú pre jednotlivé typy zdravotnej starostlivosti v eurách z celkovej sumy výdavkov určenej na zdravotnú starostlivosť v rozpočte verejnej správy jednotlivo pre každú zdravotnú poisťovňu,
+    e) spôsob určenia percentuálnych podielov a minimálnych súm pre typy zdravotnej starostlivosti; ak ide o ústavnú zdravotnú starostlivosť, pri ktorej sa uplatňuje klasifikačný systém, podiel jednotlivých zdravotných poisťovní podľa časti vety pred bodkočiarkou sa určí ako podiel zdravotných poisťovní na celkovom súčte efektívnych relatívnych váh za všetky hospitalizačné prípady uhrádzané podľa klasifikačného systému za obdobie od 1. júla kalendárneho roka, ktorý dva roky predchádza roku, na ktorý sa vydáva tento všeobecne záväzný právny predpis, do 30. júna kalendárneho roka, ktorý jeden rok predchádza roku, na ktorý sa vydáva tento všeobecne záväzný právny predpis po zohľadnení prepoistenia poistencov k 1. januáru kalendárneho roka, na ktorý sa tento všeobecne záväzný právny predpis vydáva,
+    f) spôsob, rozsah a termíny predkladania oznámenia o výdavkoch podľa typov zdravotnej starostlivosti zdravotnou poisťovňou,
+    g) opatrenia z revízie výdavkov pre jednotlivé typy zdravotnej starostlivosti v eurách jednotlivo pre každú zdravotnú poisťovňu,
+    h) minimálnu sumu výdavkov na prevenciu35aam) jednotlivo pre každú zdravotnú poisťovňu,
+    i) minimálnu sumu výdavkov určenú pre subjekty verejnej správy, ktorým sa poskytnutá zdravotná starostlivosť uhrádza z verejného zdravotného poistenia,
+    j) minimálnu sumu výdavkov určenú pre každú kategóriu poskytovateľa ústavnej zdravotnej starostlivosti podľa klasifikačného systému; kategóriou poskytovateľa ústavnej zdravotnej starostlivosti podľa klasifikačného systému sa rozumie skupina charakterovo podobných poskytovateľov ústavnej zdravotnej starostlivosti na účel výpočtu základných sadzieb pre klasifikačný systém podľa metodiky podľa § 67b ods. 3 písm. g),
+    k) minimálnu sumu výdavkov určenú pre poskytovateľov ústavnej zdravotnej starostlivosti v členení podľa účasti v združeniach zastupujúcich poskytovateľov ústavnej zdravotnej starostlivosti a podľa jednotlivých združení zastupujúcich poskytovateľov ústavnej zdravotnej starostlivosti a minimálnu sumu výdavkov určenú pre poskytovateľov ústavnej zdravotnej starostlivosti, ktorí nie sú v združeniach zastupujúcich poskytovateľov ústavnej zdravotnej starostlivosti.
+- [paragraf-15.odsek-8.pismeno-e] Povinnosti zdravotnej poisťovne
+  e) spôsob určenia percentuálnych podielov a minimálnych súm pre typy zdravotnej starostlivosti; ak ide o ústavnú zdravotnú starostlivosť, pri ktorej sa uplatňuje klasifikačný systém, podiel jednotlivých zdravotných poisťovní podľa časti vety pred bodkočiarkou sa určí ako podiel zdravotných poisťovní na celkovom súčte efektívnych relatívnych váh za všetky hospitalizačné prípady uhrádzané podľa klasifikačného systému za obdobie od 1. júla kalendárneho roka, ktorý dva roky predchádza roku, na ktorý sa vydáva tento všeobecne záväzný právny predpis, do 30. júna kalendárneho roka, ktorý jeden rok predchádza roku, na ktorý sa vydáva tento všeobecne záväzný právny predpis po zohľadnení prepoistenia poistencov k 1. januáru kalendárneho roka, na ktorý sa tento všeobecne záväzný právny predpis vydáva,
+- [paragraf-48.odsek-8] Vykonávanie pitvy
+  (8) O vykonaní pitvy sa vyhotoví pitevný protokol. Kópiu pitevného protokolu úrad elektronicky zašle národnému centru a poskytovateľovi zdravotnej starostlivosti,68aa) ktorý vykonal odber ľudského tkaniva alebo ľudských buniek. K pitevnému protokolu sa pripojí správa o odbere orgánov alebo tkanív, ak sa takýto odber uskutočnil. Formu a náležitosti pitevného protokolu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-67a.odsek-1.pismeno-j] Ministerstvo zdravotníctva
+  j) vydáva všeobecne záväzný právny predpis, ktorým definuje podmienky úhrady a úhradu podľa klasifikačného systému pre definovanú časť diagnosticko-terapeutických skupín.
+- [paragraf-86zc.odsek-4.pismeno-a] Prechodné ustanovenia počas trvania mimoriadnej situácie, núdzového stavu alebo výnimočného stavu vyhláseného v súvislosti s ochorením COVID-19
+  a) výška paušálnej úhrady zdravotnej poisťovne za poskytovanie zdravotnej starostlivosti v epidemiologickej ambulancii a v ambulancii pevnej ambulantnej pohotovostnej služby, ktorej bolo vydané rozhodnutie o dočasnej zmene povolenia na prevádzkovanie ambulancie pevnej ambulantnej pohotovostnej služby, je 11 836 eur mesačne na jednu ambulanciu, pričom podiel zdravotnej poisťovne na paušálnej úhrade zodpovedá podielu poistencov zdravotnej poisťovne na celkovom počte poistencov k 1. januáru 2020; ak sa v epidemiologickej ambulancii poskytuje zdravotná starostlivosť aj po odvolaní krízovej situácie, výšku paušálnej úhrady za poskytovanie zdravotnej starostlivosti v epidemiologickej ambulancii po odvolaní krízovej situácie, výšku úhrad za poskytnutú zdravotnú starostlivosť v epidemiologickej ambulancii, spôsob výpočtu a pravidlá výpočtu týchto úhrad ustanoví vláda nariadením,
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
     (1) Splnenie podmienky podľa § 33 ods. 1 písm. a) zákona sa preukazuje písomným vyhlásením správcu vkladu o splatení základného imania v plnej výške alebo výpisom z účtu.
-    (2) Splnenie podmienky podľa § 33 ods. 1 písm. b) zákona sa preukazuje, ak je zakladateľom budúcej zdravotnej poisťovne alebo jedným zo zakladateľov budúcej zdravotnej poisťovne
+    (2) Ak v odseku 11 nie je uvedené inak, splnenie podmienky podľa § 33 ods. 1 písm. b) zákona sa preukazuje, ak je zakladateľom budúcej zdravotnej poisťovne alebo jedným zo zakladateľov budúcej zdravotnej poisťovne
       a) fyzická osoba,
         1. prehľadom o majetkovej a finančnej situácii fyzickej osoby,
         2. dokladmi o príjme fyzickej osoby, ktorá je daňovníkom dane z príjmov fyzických osôb,1) najmenej za bezprostredne predchádzajúce tri roky, napríklad daňovým priznaním k dani z príjmov alebo dokladom o vykonanom ročnom zúčtovaní preddavkov na daň z príjmov zo závislej činnosti za bezprostredne predchádzajúce tri zdaňovacie obdobia, ak fyzická osoba začala poberať príjem zo závislej činnosti pred menej ako troma rokmi pred podaním žiadosti o povolenie na vykonávanie verejného zdravotného poistenia (ďalej len „žiadosť o povolenie“), predkladá sa daňové priznanie alebo doklad o vykonanom ročnom zúčtovaní preddavkov len za obdobie od začatia poberania takéhoto príjmu; ak ide o cudzinca, obdobným dokladom o príjme fyzickej osoby najmenej za bezprostredne predchádzajúce tri roky,
@@ -102,7 +174,7 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 34 o
         5. písomnou informáciou o pôvode peňažných vkladov vložených do základného imania budúcej zdravotnej poisťovne,
         6. výpismi o stavoch na účtoch v bankách, zahraničných bankách a pobočkách zahraničných bánk ku dňu podania žiadosti o povolenie,
         7. písomným vyhlásením právnickej osoby, že finančné prostriedky vložené do základného imania budúcej zdravotnej poisťovne nepochádzajú z trestnej činnosti.2)
-    (3) Splnenie podmienky podľa § 33 ods. 1 písm. c) zákona sa preukazuje
+    (3) Ak v odseku 11 nie je uvedené inak, splnenie podmienky podľa § 33 ods. 1 písm. c) zákona sa preukazuje
       a) dokladmi podľa odseku 2,
       b) zoznamom fyzických osôb s kvalifikovanou účasťou na budúcej zdravotnej poisťovni, zoznamom blízkych osôb,4) ktoré sú v čase podania žiadosti o povolenie v pracovnoprávnom vzťahu alebo v obdobnom pracovnom vzťahu k inej zdravotnej poisťovni alebo k finančnej inštitúcii podľa § 33 ods. 4 zákona, s uvedením obchodného mena, právnej formy, identifikačného čísla a sídla inštitúcie a mien a priezvisk týchto blízkych osôb,
       c) zoznamom právnických osôb s uvedením obchodného mena, právnej formy, identifikačného čísla, sídla, výšky základného imania a percentuálnej výšky podielu, v ktorých má
@@ -129,7 +201,7 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 34 o
       h) výpisom z registra trestov budúceho akcionára, ktorý je fyzickou osobou alebo fyzickou osobou podnikateľom, nie starším ako tri mesiace, ak ide o cudzinca, obdobným potvrdením o bezúhonnosti vydaným príslušným orgánom štátu jeho obvyklého pobytu, nie starším ako tri mesiace; ak je budúcim akcionárom právnická osoba, výpis z registra trestov, nie starší ako tri mesiace sa predkladá za každého člena štatutárneho orgánu, dozornej rady a za prokuristu právnickej osoby,
       i) zoznamom finančných inštitúcií podľa § 33 ods. 4 zákona, zdravotných poisťovní a obchodných spoločností, v ktorých fyzická osoba s kvalifikovanou účasťou na budúcej zdravotnej poisťovni a fyzická osoba, ktorá je spoločníkom, štatutárnym orgánom alebo členom štatutárneho orgánu právnickej osoby s kvalifikovanou účasťou na budúcej zdravotnej poisťovni, pôsobila v posledných desiatich rokoch vo funkcii člena predstavenstva, člena dozornej rady, prokuristu, vedúceho zamestnanca v priamej riadiacej pôsobnosti predstavenstva alebo osoby zodpovednej za výkon vnútornej kontroly,
       j) písomným vyhlásením budúceho akcionára, že fyzické osoby s kvalifikovanou účasťou na budúcej zdravotnej poisťovni a fyzické osoby, ktoré sú spoločníkom, štatutárnym orgánom alebo členom štatutárneho orgánu právnickej osoby s kvalifikovanou účasťou na budúcej zdravotnej poisťovni, spĺňajú podmienky podľa § 33 ods. 3 písm. b) až g) zákona.
-    (4) Splnenie podmienky podľa § 33 ods. 1 písm. d) zákona sa pri fyzických osobách navrhovaných za členov predstavenstva, členov dozornej rady, prokuristov, vedúcich zamestnancov v priamej riadiacej pôsobnosti predstavenstva zdravotnej poisťovne a osôb zodpovedných za výkon vnútornej kontroly preukazuje
+    (4) Ak v odseku 11 nie je uvedené inak, splnenie podmienky podľa § 33 ods. 1 písm. d) zákona sa pri fyzických osobách navrhovaných za členov predstavenstva, členov dozornej rady, prokuristov, vedúcich zamestnancov v priamej riadiacej pôsobnosti predstavenstva zdravotnej poisťovne a osôb zodpovedných za výkon vnútornej kontroly preukazuje
       a) odborným životopisom navrhovanej osoby a dokladmi o dosiahnutom vzdelaní a praxi, ktoré potvrdzujú, že navrhovaná osoba je odborne spôsobilou osobou podľa § 33 ods. 5 zákona,
       b) výpisom z registra trestov navrhovanej osoby nie starším ako tri mesiace; ak ide o cudzinca, obdobným potvrdením o bezúhonnosti vydaným príslušným orgánom štátu jeho obvyklého pobytu, nie starším ako tri mesiace,
       c) zoznamom obsahujúcim obchodné meno, právnu formu, sídlo, identifikačné číslo, ak bolo pridelené, výšku základného imania a percentuálny podiel na základnom imaní zdravotných poisťovní a finančných inštitúcií podľa § 33 ods. 4, na hlasovacích právach v zdravotných poisťovniach a finančných inštitúciách podľa § 33 ods. 4, v ktorých majú osoby navrhované za členov predstavenstva, členov dozornej rady, prokuristov, vedúcich zamestnancov v priamej riadiacej pôsobnosti predstavenstva zdravotnej poisťovne a osoby zodpovednej za výkon vnútornej kontroly najmenej 5-percentnú účasť, sú zastúpené v ich štatutárnych orgánoch alebo kontrolných orgánoch alebo významnou časťou svojho majetku ručia za ich záväzky, rozsah záväzku, za ktorý osoby navrhované za členov predstavenstva, členov dozornej rady, prokuristov, vedúcich zamestnancov v priamej riadiacej pôsobnosti predstavenstva zdravotnej poisťovne a osoby zodpovednej za výkon vnútornej kontroly ručia, a doklady preukazujúce tieto skutočnosti,
@@ -155,7 +227,8 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 34 o
       i) návrhom vnútorného aktu riadenia o pravidlách archivácie dokumentov.
     (8) Splnenie podmienky podľa § 33 ods. 1 písm. i) zákona sa preukazuje predložením dokladov podľa odsekov 4 a 5.
     (9) Splnenie podmienky podľa § 34 ods. 1 zákona sa preukazuje zoznamom akcionárov a výpisom z registra emitentov.
-    (10) Splnenie podmienky podľa § 34 ods. 2 zákona sa preukazuje dokladmi podľa odseku 1 ku koncu kalendárneho roka.
+    (10) Ak v odseku 11 nie je uvedené inak, splnenie podmienky podľa § 34 ods. 2 zákona sa na účely vydania povolenia preukazuje dokladmi podľa odseku 1 a počas platnosti povolenia účtovnou závierkou uloženou v registri účtovných závierok podľa § 11 ods. 5 a 6 zákona.
+    (11) Splnenie podmienok podľa odsekov 2 až 4 a 10, ak ide o údaje evidované v informačných systémoch verejnej správy,4a) je preukázané prostredníctvom príslušných informačných systémov verejnej správy.
   § 2
     (1) Doklady podľa § 1 sa predkladajú v origináloch; ak nemožno predložiť originály dokladov, predkladajú sa ako úradne osvedčené kópie.
     (2) Ak sú doklady podľa § 1 vyhotovené v cudzom jazyku, splnenie podmienok sa preukazuje aj úradne osvedčeným prekladom týchto informácií a dokladov do štátneho jazyka, ak sú doklady vyhotovené v českom jazyku, preklad do slovenského jazyka5) sa nevyžaduje.
@@ -168,5 +241,6 @@ POZNÁMKY POD ČIAROU
   2) Zákon č. 297/2008 Z. z. o ochrane pred legalizáciou príjmov z trestnej činnosti a o ochrane pred financovaním terorizmu a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
   3) Zákon č. 513/1991 Zb. Obchodný zákonník v znení neskorších predpisov.
   4) § 116 Občianskeho zákonníka.
+  4a) Napríklad § 23 zákona č. 431/2002 Z. z. o účtovníctve v znení neskorších predpisov, § 1 zákona proti byrokracii.
   5) § 3 ods. 4 zákona Národnej rady Slovenskej republiky č. 270/1995 Z. z. o štátnom jazyku Slovenskej republiky v znení neskorších predpisov.
 </regulation_text>

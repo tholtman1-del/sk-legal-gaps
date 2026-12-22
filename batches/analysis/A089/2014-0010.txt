@@ -9,6 +9,16 @@ title: ktorou sa ustanovuje zoznam štatistických výkazov v zdravotníctve, po
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo zdravotníctva“) podľa § 14 ods. 1 písm. d) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 94/2018 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 1 písm. d) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov ustanovuje:
+- 33/2023 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 1 písm. d) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov ustanovuje:
+- 237/2023 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 1 písm. d) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov ustanovuje:
+- 428/2024 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 14 ods. 1 písm. d) zákona č. 153/2013 Z. z. o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 14 ods. 1 písm. d) of act 153/2013 (printed as „§ 14 ods. 1 písm. d) zákona č. 153/2013 Z. z.“)
 [version 20140101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
@@ -26,12 +36,26 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
       f) formu a náležitosti elektronického preukazu zdravotníckeho pracovníka,
       g) podrobnosti o požiadavkách na overenie zhody informačného systému poskytovateľa zdravotnej starostlivosti.
     (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky.
+[version 20260801] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+[version 20260801] cited unit:
+  d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
+[version 20260801] enclosing section:
+  § 14
+  Splnomocňovacie ustanovenie
+    (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+      a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
+      b) charakteristiky a podrobnosti o obsahu národných zdravotných registrov, o postupe, o metódach, o okruhu spravodajských jednotiek a o lehotách hlásení údajov do národných zdravotných registrov,
+      c) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie a ich charakteristiky,
+      d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
+      e) rozsah údajov poskytovaných národnému centru, okruh spravodajských jednotiek a lehoty poskytovania údajov,
+      f) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra pracovníkov v zdravotníctve s prístupom do elektronickej zdravotnej knižky a jeho charakteristiky.
+    (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky a lehoty poskytovania údajov.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 153/2013 o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov (version(s): 20140101)
+## Act 153/2013 o národnom zdravotníckom informačnom systéme a o zmene a doplnení niektorých zákonov (version(s): 20140101, 20260801)
 - [paragraf-14.odsek-1] Splnomocňovacie ustanovenie
   (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
     a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
@@ -43,6 +67,18 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
     g) podrobnosti o požiadavkách na overenie zhody informačného systému poskytovateľa zdravotnej starostlivosti.
 - [paragraf-14.odsek-2] Splnomocňovacie ustanovenie
   (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky.
+- [paragraf-14.odsek-1] Splnomocňovacie ustanovenie
+  (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+    a) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra zdravotníckych pracovníkov a jeho charakteristiky,
+    b) charakteristiky a podrobnosti o obsahu národných zdravotných registrov, o postupe, o metódach, o okruhu spravodajských jednotiek a o lehotách hlásení údajov do národných zdravotných registrov,
+    c) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení pri zisťovaní udalostí charakterizujúcich zdravotný stav populácie a ich charakteristiky,
+    d) zoznam štatistických výkazov v zdravotníctve, podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistického zisťovania v zdravotníctve a ich charakteristiky,
+    e) rozsah údajov poskytovaných národnému centru, okruh spravodajských jednotiek a lehoty poskytovania údajov,
+    f) podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásenia údajov do Národného registra pracovníkov v zdravotníctve s prístupom do elektronickej zdravotnej knižky a jeho charakteristiky.
+- [paragraf-14.odsek-2] Splnomocňovacie ustanovenie
+  (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom financií, ustanoví štandardy zdravotníckej informatiky a lehoty poskytovania údajov.
+- [paragraf-10a.odsek-9] Preukaz poistenca
+  (9) Formu a náležitosti preukazu poistenca ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.“.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -53,7 +89,7 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
         1. ekonomike organizácií v zdravotníctve,
         2. vydaných humánnych liekoch, zdravotníckych pomôckach a dietetických potravinách,
         3. predpísaných a vydaných humánnych liekoch, zdravotníckych pomôckach a dietetických potravinách uhrádzaných na základe verejného zdravotného poistenia,
-        4. mzdových prostriedkoch a zamestnancoch v zdravotníctve,
+        4. mzdových prostriedkoch a zamestnancoch vo vybraných organizáciách v zdravotníctve,
         5. mzdových prostriedkoch a štátnych zamestnancoch v zdravotníctve,
       b) ročný výkaz o
         1. ekonomike organizácií v zdravotníctve,
@@ -61,10 +97,15 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
         3. počte a štruktúre štátnych zamestnancov v zdravotníctve,
         4. cezhraničnej zdravotnej starostlivosti,
         5. zdravotníckej technike,
+        6. nehodách spojených s používaním pyrotechnických výrobkov kategórie F1 – F4 (zábavná pyrotechnika,1)
+      c) mesačný výkaz o ekonomike vybraných organizácií v zdravotníctve,
+      d) polročný výkaz o obmedzovacích prostriedkoch.
     (2) Podrobnosti o postupe, metódach, okruhu spravodajských jednotiek a lehotách hlásení v rámci štatistických výkazov v zdravotníctve a ich charakteristiky sú uvedené v prílohe.
   § 2
     (1) Štvrťročné výkazy podľa § 1 ods. 1 písm. a) sa prvýkrát poskytnú za prvý štvrťrok 2014 v lehotách ustanovených v prílohe.
-    (2) Ročné výkazy podľa § 1 ods. 1 písm. b) sa prvýkrát poskytnú za rok 2014 v lehotách ustanovených v prílohe.
+    (2) Ročné výkazy podľa § 1 ods. 1 písm. b) prvého bodu až piateho bodu sa prvýkrát poskytnú za rok 2014 v lehotách ustanovených v prílohe. Ročný výkaz podľa § 1 ods. 1 písm. b) šiesteho bodu sa prvýkrát poskytne za rok 2025 v lehote ustanovenej v prílohe.
+    (3) Mesačné výkazy podľa § 1 ods. 1 písm. c) sa prvýkrát poskytnú za mesiac júl roku 2018 v lehotách ustanovených v prílohe. Do poskytnutia prvého mesačného výkazu podľa predchádzajúcej vety poskytuje spravodajská jednotka podľa bodu 11 písm. c) prílohy štvrťročný výkaz podľa § 1 ods. 1 písm. a) prvého bodu, pričom naposledy sa tento štvrťročný výkaz poskytne za obdobie od 1. apríla 2018 do 30. júna 2018 v lehote ustanovenej v prílohe.
+    (4) Polročné výkazy podľa § 1 ods. 1 písm. d) sa prvýkrát poskytnú za druhý polrok 2023 v lehotách ustanovených v prílohe.
   § 3
     Táto vyhláška nadobúda účinnosť 1. februára 2014.
   Príloha k vyhláške č. 10/2014 Z. z.
@@ -75,7 +116,7 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
         b) Použitá metóda získavania údajov
           Vyčerpávajúce štatistické zisťovanie.
         c) Okruh spravodajských jednotiek
-          Poskytovateľ zdravotnej starostlivosti a služieb súvisiacich s poskytovaním zdravotnej starostlivosti v zriaďovateľskej, zakladateľskej a spoluzakladateľskej pôsobnosti ministerstva zdravotníctva, Ministerstva vnútra Slovenskej republiky, Ministerstva obrany Slovenskej republiky, vyšších územných celkov - príspevkové organizácie, neziskové organizácie a akciové spoločnosti, Národné centrum zdravotníckych informácií, Slovenská zdravotnícka univerzita, Operačné stredisko záchrannej zdravotnej služby.
+          Príspevková organizácia napojená transferom na rozpočet kapitoly ministerstva zdravotníctva, poskytovateľ zdravotnej starostlivosti a poskytovateľ služieb súvisiacich s poskytovaním zdravotnej starostlivosti, ktorého zriaďovateľom, zakladateľom, spoluzakladateľom, akcionárom alebo spoločníkom je ministerstvo zdravotníctva, Ministerstvo vnútra Slovenskej republiky, Ministerstvo obrany Slovenskej republiky, vyšší územný celok – príspevkové organizácie, štátne podniky, akciové spoločnosti, spoločnosti s ručením obmedzeným a neziskové organizácie, okrem poskytovateľa zdravotnej starostlivosti prevádzkujúceho zdravotnícke zariadenie ústavnej zdravotnej starostlivosti všeobecná nemocnica alebo špecializovaná nemocnica, ktorého zriaďovateľom, zakladateľom, spoluzakladateľom, akcionárom alebo spoločníkom je ministerstvo zdravotníctva, Ministerstvo vnútra Slovenskej republiky, Ministerstvo obrany Slovenskej republiky a vyšší územný celok – príspevkové organizácie, akciové spoločnosti, spoločnosti s ručením obmedzeným a neziskové organizácie.
         d) Podrobnosti o lehote hlásenia
           Periodicita zisťovania: za kalendárny štvrťrok. Lehota na poskytovanie štatistických údajov spravodajskou jednotkou: do 25. kalendárneho dňa po sledovanom období.
       2. Ročný výkaz o ekonomike organizácií v zdravotníctve
@@ -85,7 +126,7 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
         b) Použitá metóda získavania údajov
           Vyčerpávajúce štatistické zisťovanie.
         c) Okruh spravodajských jednotiek
-          Poskytovateľ zdravotnej starostlivosti a poskytovateľ služieb súvisiacich s poskytovaním zdravotnej starostlivosti okrem poskytovateľa zdravotnej starostlivosti a poskytovateľa služieb súvisiacich s poskytovaním zdravotnej starostlivosti, ktorý je v zriaďovateľskej, zakladateľskej a spoluzakladateľskej pôsobnosti ministerstva zdravotníctva, Ministerstva vnútra Slovenskej republiky, Ministerstva obrany Slovenskej republiky, vyšších územných celkov.
+          Poskytovateľ zdravotnej starostlivosti a poskytovateľ služieb súvisiacich s poskytovaním zdravotnej starostlivosti okrem poskytovateľa zdravotnej starostlivosti a poskytovateľa služieb súvisiacich s poskytovaním zdravotnej starostlivosti, ktorého zriaďovateľom, zakladateľom, spoluzakladateľom, akcionárom alebo spoločníkom je ministerstvo zdravotníctva, Ministerstvo vnútra Slovenskej republiky, Ministerstvo obrany Slovenskej republiky, vyšší územný celok – príspevkové organizácie, štátne podniky, akciové spoločnosti, spoločnosti s ručením obmedzeným, neziskové organizácie a rozpočtové organizácie; a okrem poskytovateľa zdravotnej starostlivosti prevádzkujúceho zdravotnícke zariadenie ústavnej zdravotnej starostlivosti všeobecná nemocnica alebo špecializovaná nemocnica, ktorého zriaďovateľom, zakladateľom, spoluzakladateľom, akcionárom alebo spoločníkom je ministerstvo zdravotníctva, Ministerstvo vnútra Slovenskej republiky, Ministerstvo obrany Slovenskej republiky, vyšší územný celok, mesto alebo obec – príspevkové organizácie, akciové spoločnosti, spoločnosti s ručením obmedzeným a neziskové organizácie.
         d) Podrobnosti o lehote hlásenia:
           Periodicita zisťovania: ročne. Lehota na poskytovanie štatistických údajov spravodajskou jednotkou: do 15. apríla po sledovanom období.
       3. Štvrťročný výkaz o vydaných humánnych liekoch, zdravotníckych pomôckach a dietetických potravinách
@@ -101,7 +142,8 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
       4. Štvrťročný výkaz o predpísaných a vydaných humánnych liekoch, zdravotníckych pomôckach a dietetických potravinách uhrádzaných na základe verejného zdravotného poistenia
         Značka zisťovania: L (MZ SR) 2-04
         a) Vecná charakteristika a postupy štatistického zisťovania
-          Charakteristika navrhnutých ukazovateľov: ukazovatele vyčerpávajúco charakterizujú vydaný liek, dietetickú potravinu alebo zdravotnícku pomôcku podľa členského štátu, v ktorom bol predpis alebo lekársky poukaz vystavený, kódu, názvu, anatomicko-terapeuticko-chemickej skupiny liečiv, doplnku názvu – doplňujúca identifikácia účinnej látky (liečiva), lieková forma liečiva, forma príp. cesta podania liečiva, množstva spotrebovaného lieku a jeho úhrade poisťovňou a doplatku pacienta. Štatistické zisťovanie sa vykonáva v elektronickej podobe.
+          Charakteristika navrhnutých ukazovateľov: ukazovatele vyčerpávajúco charakterizujú vydaný liek, dietetickú potravinu alebo zdravotnícku pomôcku podľa kódu, názvu, anatomicko-terapeuticko-chemickej skupiny liečiv, doplnku názvu – doplňujúca identifikácia účinnej látky (liečiva), lieková forma liečiva a forma alebo cesta podania liečiva, množstva spotrebovaného lieku, jeho úhrady poisťovňou, doplatku pacienta, osobitných prípadov úhrady a sumy rovnajúcej sa rozdielu medzi reálnou úhradou a podmienenou úhradou;1a) súčasťou ukazovateľov je aj informácia o vykonaní verejného obstarávania u výrobcu2) a informácia o uzavretí zmluvy o podmienkach úhrady podľa osobitného predpisu.3)
+          Štatistické zisťovanie sa vykonáva v elektronickej podobe.
         b) Použitá metóda získavania údajov
           Vyčerpávajúce štatistické zisťovanie.
         c) Okruh spravodajských jednotiek
@@ -115,17 +157,17 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
         b) Použitá metóda získavania údajov
           Vyčerpávajúce štatistické zisťovanie.
         c) Okruh spravodajských jednotiek
-          Poskytovateľ zdravotnej starostlivosti, poskytovateľ služieb súvisiacich so zdravotnou starostlivosťou, ministerstvo zdravotníctva, Štátny ústav pre kontrolu liečiv, Národné centrum zdravotníckych informácií, Slovenská zdravotnícka univerzita, Úrad verejného zdravotníctva Slovenskej republiky, regionálne úrady verejného zdravotníctva, Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovenskej republiky, Operačné stredisko záchrannej zdravotnej služby, držiteľ povolenia na výrobu liekov, držiteľ povolenia na veľkodistribúciu liekov, Slovenská lekárska spoločnosť.
+          Poskytovateľ zdravotnej starostlivosti, poskytovateľ služieb súvisiacich so zdravotnou starostlivosťou, ministerstvo zdravotníctva, rozpočtová organizácia v pôsobnosti ministerstva zdravotníctva, príspevková organizácia napojená transferom na rozpočet kapitoly ministerstva zdravotníctva, nezisková organizácia v zakladateľskej pôsobnosti ministerstva zdravotníctva, Ministerstvo dopravy a výstavby Slovenskej republiky, držiteľ povolenia na výrobu liekov, držiteľ povolenia na veľkodistribúciu liekov.
         d) Podrobnosti o lehote hlásenia
           Periodicita zisťovania: ročne. Lehota na poskytovanie štatistických údajov spravodajskou jednotkou: do 28. februára po uplynutí sledovaného roka.
-      6. Štvrťročný výkaz o mzdových prostriedkoch a zamestnancoch v zdravotníctve
+      6. Štvrťročný výkaz o mzdových prostriedkoch a zamestnancoch vo vybraných organizáciách v zdravotníctve
         Značka zisťovania: M (MZ SR) 2-04
         a) Vecná charakteristika a postupy štatistického zisťovania
           Charakteristika navrhnutých ukazovateľov: ukazovatele poskytujúce prehľad o mzdách a o zložkách miezd a o počte a pohybe zamestnancov podľa jednotlivých povolaní zamestnancov. Štatistické zisťovanie sa vykonáva v elektronickej podobe.
         b) Použitá metóda získavania údajov
           Vyčerpávajúce štatistické zisťovanie.
         c) Okruh spravodajských jednotiek
-          Poskytovateľ zdravotnej starostlivosti v zriaďovateľskej pôsobnosti ministerstva zdravotníctva a vyšších územných celkov, ministerstvo zdravotníctva, Štátny ústav pre kontrolu liečiv, Národné centrum zdravotníckych informácií, Slovenská zdravotnícka univerzita, Úrad verejného zdravotníctva Slovenskej republiky, regionálne úrady verejného zdravotníctva, Operačné stredisko záchrannej zdravotnej služby, Slovenská lekárska spoločnosť.
+          Poskytovateľ zdravotnej starostlivosti, ktorého zriaďovateľom, zakladateľom, spoluzakladateľom, akcionárom alebo spoločníkom je ministerstvo zdravotníctva a vyšší územný celok – príspevkové organizácie, štátne podniky, akciové spoločnosti, spoločnosti s ručením obmedzeným a neziskové organizácie; ministerstvo zdravotníctva, príspevková organizácia napojená transferom na rozpočet kapitoly ministerstva zdravotníctva, nezisková organizácia v zakladateľskej pôsobnosti ministerstva zdravotníctva, rozpočtová organizácia v pôsobnosti ministerstva zdravotníctva.
         d) Podrobnosti o lehote hlásenia
           Periodicita zisťovania: za kalendárny štvrťrok. Lehota na doručenie štatistických údajov spravodajskou jednotkou: do 14. kalendárneho dňa po sledovanom období.
       7. Štvrťročný výkaz o mzdových prostriedkoch a štátnych zamestnancoch v zdravotníctve
@@ -135,7 +177,7 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
         b) Použitá metóda získavania údajov
           Vyčerpávajúce štatistické zisťovanie.
         c) Okruh spravodajských jednotiek
-          ministerstvo zdravotníctva, Štátny ústav pre kontrolu liečiv, Úrad verejného zdravotníctva Slovenskej republiky, regionálne úrady verejného zdravotníctva.
+          Ministerstvo zdravotníctva a rozpočtová organizácia v pôsobnosti ministerstva zdravotníctva.
         d) Podrobnosti o lehote hlásenia
           Periodicita zisťovania: za kalendárny štvrťrok. Lehota na doručenie štatistických údajov spravodajskou jednotkou: do 14. kalendárneho dňa po sledovanom období.
       8. Ročný výkaz o počte a štruktúre štátnych zamestnancov v zdravotníctve
@@ -145,27 +187,72 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky (ďalej len �
         b) Použitá metóda získavania údajov
           Vyčerpávajúce štatistické zisťovanie.
         c) Okruh spravodajských jednotiek
-          ministerstvo zdravotníctva, Štátny ústav pre kontrolu liečiv, Úrad verejného zdravotníctva Slovenskej republiky, regionálne úrady verejného zdravotníctva, Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovenskej republiky.
+          Ministerstvo zdravotníctva, rozpočtová organizácia v pôsobnosti ministerstva zdravotníctva a Ministerstvo dopravy a výstavby Slovenskej republiky.
         d) Podrobnosti o lehote hlásenia
           Periodicita zisťovania: ročne. Lehota na doručenie štatistických údajov spravodajskou jednotkou: do 28. februára po uplynutí sledovaného roka.
       9. Ročný výkaz o zdravotníckej technike
         Značka zisťovania: R (MZ SR) 3-01
         a) Vecná charakteristika a postupy štatistického zisťovania
-          Charakteristika navrhnutých ukazovateľov: ukazovatele vyčerpávajúco charakterizujú predmetný prístroj alebo zariadenie zdravotníckej techniky, a to podľa názvu, typu, výrobcu, štátu výrobcu, inventárneho čísla, kódu zdravotníckej techniky, roku výroby, roku obstarania, roku zaradenia, obstarávacej ceny, zostatkovej ceny, prevádzkyschopnosti, spôsobu obstarania a druhu zmeny. Štatistické zisťovanie sa vykonáva v elektronickej podobe.
+          Charakteristika navrhnutých ukazovateľov: ukazovatele vyčerpávajúco charakterizujú predmetný prístroj alebo zariadenie zdravotníckej techniky, a to podľa názvu, typu, výrobcu, štátu výrobcu, inventárneho čísla, kódu zdravotníckej techniky, roku výroby, roku obstarania, roku zaradenia, obstarávacej ceny, zostatkovej ceny, prevádzkyschopnosti, spôsobu obstarania a vlastníctva. Štatistické zisťovanie sa vykonáva v elektronickej podobe.
         b) Použitá metóda získavania údajov
           Výberové štatistické zisťovanie.
         c) Okruh spravodajských jednotiek
-          Poskytovateľ zdravotnej starostlivosti, Štátny ústav pre kontrolu liečiv, Slovenský register placentárnych krvotvorných buniek, Úrad verejného zdravotníctva Slovenskej republiky, regionálne úrady verejného zdravotníctva, Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovenskej republiky.
+          Poskytovateľ zdravotnej starostlivosti, rozpočtové organizácie v pôsobnosti ministerstva zdravotníctva, Ministerstvo dopravy a výstavby Slovenskej republiky, Slovenský register placentárnych krvotvorných buniek.
         d) Podrobnosti o lehote hlásenia
           Periodicita zisťovania: ročne. Lehota na poskytovanie štatistických údajov spravodajskou jednotkou: do 15. apríla po uplynutí sledovaného obdobia.
       10. Ročný výkaz o cezhraničnej zdravotnej starostlivosti
         Značka zisťovania: U (MZ SR) 1-01
         a) Vecná charakteristika a postupy štatistického zisťovania
-          Charakteristika zisťovaných ukazovateľov: počet poistencov podľa jednotlivých členských štátov Európskej únie, poskytnutej zdravotnej starostlivosti, spôsobu a výšky platby za poskytnutú zdravotnú starostlivosť. Štatistické zisťovanie sa vykonáva v elektronickej podobe.
+          Charakteristika zisťovaných ukazovateľov: poskytnutá zdravotná starostlivosť poistencom podľa jednotlivých členských štátov Európskej únie podľa formy poskytnutej zdravotnej starostlivosti, kódu choroby, spôsobu a výšky platby za poskytnutú zdravotnú starostlivosť. Štatistické zisťovanie sa vykonáva v elektronickej podobe.
         b) Použitá metóda získavania údajov
           Vyčerpávajúce štatistické zisťovanie.
         c) Okruh spravodajských jednotiek
           Poskytovateľ zdravotnej starostlivosti.
         d) Podrobnosti o lehote hlásenia
-          Periodicita zisťovania: ročne Lehota na poskytovanie štatistických údajov spravodajskou jednotkou: do 45. kalendárneho dňa po sledovanom období.
+          Periodicita zisťovania: ročne Lehota na poskytovanie štatistických údajov spravodajskou jednotkou: do 28. februára, bezprostredne nasledujúceho po uplynutí sledovaného kalendárneho roka.
+      11. Mesačný výkaz o ekonomike vybraných organizácií v zdravotníctve
+        Značka zisťovania: E (MZ SR) 3-12
+        a) Vecná charakteristika a postupy štatistického zisťovania
+          Charakteristika navrhnutých ukazovateľov: údaje z účtovnej evidencie v rozsahu údajov týkajúcich sa účtov účtových tried 5 a 6: dátum účtovného prípadu, účtovné obdobie, syntetický účet, analytický účet, kód účtovného strediska, názov účtovného strediska, meno alebo názov účtovného partnera, IČO účtovného partnera, druh dokladu (interný, faktúra, výpis a podobne), variabilný symbol dokladu, číslo dokladu, dátum dodania, dátum vystavenia dokladu, dátum splatnosti, mena, obraty jednotlivých účtov účtovej triedy 5 a účtovej triedy 6, ďalej údaje o pohľadávkach a záväzkoch v rozsahu: označenie vykazovaného obdobia, suma záväzkov v lehote splatnosti a po lehote splatnosti (z toho po lehote splatnosti rozdelené na obdobia kalendárnych rokov) rozdelené podľa istiny a príslušenstva (úrok z omeškania, poplatok z omeškania a iné príslušenstvo spojené s nesplnením záväzku alebo pohľadávky) a podľa druhových skupín záväzkov a pohľadávok, a vybrané ukazovatele o poskytovaní zdravotnej starostlivosti, poskytovaní služieb súvisiacich s poskytovaním zdravotnej starostlivosti a doplňujúce finančné ukazovatele. Štatistické zisťovanie sa vykonáva v elektronickej podobe.
+        b) Použitá metóda získavania údajov
+          Vyčerpávajúce štatistické zisťovanie.
+        c) Okruh spravodajských jednotiek
+          Poskytovateľ zdravotnej starostlivosti prevádzkujúci zdravotnícke zariadenie ústavnej zdravotnej starostlivosti všeobecná nemocnica alebo špecializovaná nemocnica, ktorého zriaďovateľom, zakladateľom, spoluzakladateľom, akcionárom alebo spoločníkom je ministerstvo zdravotníctva, Ministerstvo vnútra Slovenskej republiky, Ministerstvo obrany Slovenskej republiky, vyšší územný celok alebo obec – príspevkové organizácie, akciové spoločnosti, spoločnosti s ručením obmedzeným a neziskové organizácie.
+        d) Podrobnosti o lehote hlásenia
+          Periodicita zisťovania: za kalendárny mesiac.
+          Lehota na poskytovanie štatistických údajov spravodajskou jednotkou: do 26. kalendárneho dňa po sledovanom období.
+      12. Polročný výkaz o obmedzovacích prostriedkoch
+        Značka zisťovania: P (MZ SR) 4-02
+        a) Vecná charakteristika a postup štatistického zisťovania
+          Charakteristika navrhnutých ukazovateľov: údaje o ústavných zdravotníckych zariadeniach a ich odborných útvaroch, v ktorých sa obmedzovacie prostriedky používajú, o celkovom počte použitých obmedzovacích prostriedkov, o počte použitých obmedzovacích prostriedkov za mesiac v členení podľa druhu obmedzovacieho prostriedku4) a typu obmedzovacieho prostriedku,5) o počte a type miernejšieho spôsobu zvládnutia situácie6) u pacienta obmedzeného použitím obmedzovacieho prostriedku, o dôvode použitia obmedzovacieho prostriedku, o dĺžke trvania použitia obmedzovacieho prostriedku, o intervale kontroly pri použití obmedzovacieho prostriedku, o súhlase pacienta s použitím obmedzovacieho prostriedku alebo o nesúhlase pacienta s použitím obmedzovacieho prostriedku, o zdravotníckom povolaní, ktoré použitie obmedzovacieho prostriedku u pacienta nariadi, o zdravotníckom povolaní, ktoré použitie obmedzovacieho prostriedku u pacienta vykoná, o pracovníkovi určenom poskytovateľom ústavnej zdravotnej starostlivosti, ktorý použitie obmedzovacieho prostriedku u pacienta vykoná,7) o pohlaví pacienta a o vekovej kategórii pacienta.
+          Štatistické zisťovanie sa vykonáva v elektronickej podobe.
+        b) Použitá metóda získavania údajov
+          Vyčerpávajúce štatistické zisťovanie.
+        c) Okruh spravodajských jednotiek
+          Poskytovateľ zdravotnej starostlivosti prevádzkujúci zdravotnícke zariadenie ústavnej zdravotnej starostlivosti.
+        d) Podrobnosti o lehote hlásenia
+          Periodicita zisťovania: za kalendárny polrok.
+          Lehota na poskytovanie štatistických údajov spravodajskou jednotkou: do 30 dní po skončení polroka.
+      13. Ročný výkaz o nehodách spojených s používaním pyrotechnických výrobkov kategórie F1 – F4 (zábavná pyrotechnika)
+        Značka zisťovania: A (MZ SR) 40-01
+        a) Vecná charakteristika a postupy štatistického zisťovania
+          Charakteristika navrhnutých ukazovateľov8): údaje o celkovom počte nehôd, ktoré viedli k zraneniam, a počte zranení v súvislosti s používaním pyrotechnických výrobkov kategórie F1 – F4 (zábavná pyrotechnika), ďalej o počte nehôd a zranení podľa vekovej kategórie, o počte nehôd a zranení podľa pohlavia, o počte nehôd a zranení podľa typu, o počte nehôd a zranení podľa stupňa závažnosti, o type pyrotechnického výrobku, ktorý spôsobil nehodu a zranenie, o príčine spôsobenia nehody a o zákonnosti sprístupnenia tohto pyrotechnického výrobku na trhu.
+          Štatistické zisťovanie sa vykonáva v elektronickej podobe.
+        b) Použitá metóda získavania údajov
+          Vyčerpávajúce štatistické zisťovanie.
+        c) Okruh spravodajských jednotiek
+          Poskytovateľ zdravotnej starostlivosti prevádzkujúci ambulanciu alebo ambulanciu centrálneho príjmu a ambulancia ústavnej pohotovostnej služby s odborným zameraním chirurgia, detská chirurgia, úrazová chirurgia, urgentná medicína, urgentný príjem 1. typu, urgentný príjem 2. typu pre dospelých, urgentný príjem 2. typu pre deti a dorast.
+        d) Podrobnosti o lehote hlásenia
+          Periodicita zisťovania: za kalendárny rok.
+          Lehota na poskytovanie štatistických údajov spravodajskou jednotkou: do 28. februára po skončení kalendárneho roka.
+POZNÁMKY POD ČIAROU
+  1) § 4 ods. 2 písm. a) nariadenia vlády Slovenskej republiky č. 70/2015 o sprístupňovaní pyrotechnických výrobkov na trhu.
+  1a) § 98i zákona c. 363/2011 Z. z. o rozsahu a podmienkach úhrady liekov, zdravotníckych pomôcok a dietetických potravín na základe verejného zdravotného poistenia a o zmene a doplnení niektorých zákonov v znení zákona č. 266/2022 Z. z.
+  2) § 6 ods. 6 písm. b) zákona č. 581/2004 Z. z. o zdravotných poisťovniach, dohľade nad zdravotnou starostlivosťou a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  3) § 7a, § 29a a 57a zákona č. 363/2011 Z. z. v znení neskorších predpisov.
+  4) § 2 ods. 40 zákona č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení zákona č. 495/2022 Z. z.
+  5) § 9b ods. 16 zákona č. 576/2004 Z. z. v znení zákona č. 495/2022 Z. z.
+  6) § 9b ods. 1 zákona č. 576/2004 Z. z. v znení zákona č. 495/2022 Z. z.
+  7) § 9b ods. 9 zákona č. 576/2004 Z. z. v znení zákona č. 495/2022 Z. z.
+  8) Vykonávacie rozhodnutie Komisie (EÚ) 2023/1096 z 2. júna 2023, ktorým sa stanovujú pravidlá uplatňovania smernice Európskeho parlamentu a Rady 2013/29/EÚ, pokiaľ ide o zber a aktualizáciu údajov o nehodách spojených s používaním pyrotechnických výrobkov (Ú. v. EÚ L 146, 6. 6. 2023).
 </regulation_text>

@@ -9,6 +9,13 @@ title: ktorou sa vyhlasujú ochranné pásma prírodných liečivých zdrojov v 
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 písm. f) zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20100901, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 327/2010 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 písm. f) zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 53 písm. f) of act 538/2005 (printed as „§ 53 písm. f) zákona č. 538/2005 Z. z.“)
 [version 20070701] lead-in of enclosing unit: Ministerstvo zdravotníctva ustanoví všeobecne záväzným právnym predpisom
@@ -23,12 +30,24 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 p
     d) podrobnosti o spôsobe označovania hraníc kúpeľných území, území s klimatickými podmienkami vhodnými na liečenie a ochranných pásiem prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie,
     e) požiadavky na klimatické podmienky vhodné na liečenie, rozsah a podmienky ich monitorovania,
     f) ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.
+[version 20250401] lead-in of enclosing unit: Ministerstvo zdravotníctva ustanoví všeobecne záväzným právnym predpisom
+[version 20250401] cited unit:
+  f) ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.
+[version 20250401] enclosing section:
+  § 53
+  Ministerstvo zdravotníctva ustanoví všeobecne záväzným právnym predpisom
+    a) požiadavky na prírodnú liečivú vodu a prírodnú minerálnu vodu, podrobnosti o balneologickom posudku, rozdelenie, rozsah sledovania a obsah analýz prírodných liečivých vôd a prírodných minerálnych vôd a ich produktov a požiadavky pre zápis akreditovaného laboratória do zoznamu vedeného Štátnou kúpeľnou komisiou,
+    b) minimálne materiálno-technické a personálne vybavenie prírodných liečebných kúpeľov a kúpeľných liečební a indikácie podľa prírodných liečivých vôd a klimatických podmienok vhodných na liečenie,
+    c) spôsob platby úhrady za odber vody z prírodného liečivého zdroja alebo z prírodného minerálneho zdroja a sadzby úhrad,
+    d) podrobnosti o spôsobe označovania hraníc kúpeľných území, území s klimatickými podmienkami vhodnými na liečenie a ochranných pásiem prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie,
+    e) požiadavky na klimatické podmienky vhodné na liečenie, rozsah a podmienky ich monitorovania,
+    f) ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 538/2005 o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov (version(s): 20070701)
+## Act 538/2005 o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov (version(s): 20070701, 20250401)
 - [paragraf-5.odsek-2] Uznanie prírodných liečivých vôd a uznanie prírodných minerálnych vôd
   (2) Minerálnu vodu možno uznať za prírodnú liečivú vodu, ak sú počas najmenej piatich rokov preukázané jej liečivé účinky v balneologickej praxi a spĺňa požiadavky ustanovené všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo zdravotníctva. Liečivé účinky možno považovať za preukázané aj vtedy, ak boli takéto účinky overené dlhodobou balneologickou praxou pri využívaní vôd s podobnými fyzikálnymi, chemickými a fyzikálno-chemickými vlastnosťami.
 - [paragraf-5.odsek-6] Uznanie prírodných liečivých vôd a uznanie prírodných minerálnych vôd
@@ -82,6 +101,8 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 p
     f) ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.
 - [paragraf-9~1.odsek-4] Systém kvality
   (4) Podrobnosti o zabezpečovaní systému kvality môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.“.
+- [paragraf-5.odsek-4] Uznanie prírodných liečivých vôd a uznanie prírodných minerálnych vôd
+  (4) Za prírodnú minerálnu vodu možno uznať len vodu zo zdroja, ktorá bola najmenej tri roky sledovaná, počas tohto obdobia sa preukázala stálosť všetkých jej rozhodujúcich ukazovateľov a nedošlo k zmene jej výživových vlastností a spĺňa požiadavky ustanovené všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo zdravotníctva. Ak využívateľ zdroja nemôže z technických dôvodov využívať prírodnú minerálnu vodu zo zdroja, na ktorý bolo vydané povolenie využívať zdroj, a požiada o uznanie prírodnej minerálnej vody s rovnakým chemickým zložením z nového zdroja z rovnakého hydrogeologického kolektora,8) podmienka podľa predchádzajúcej vety sa považuje za splnenú. V tomto prípade stabilita vody zo zdroja musí byť preukázaná hydrodynamickou skúškou v dĺžke trvania 30 dní.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -116,28 +137,26 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 53 p
       Všetky zdroje vo výverovej oblasti zachytávajú termominerálnu vodu, ktorá je viazaná a formovaná najmä v karbonátoch chočského príkrovu a neogénnych zlepencoch, len zdroj TTŠ-1 zachytáva vodu, ktorá sa formuje v krížňanskom príkrove s teplotou 53 oC a mineralizáciou 2500 mg.l-1. Termominerálna voda je stredne mineralizovaná, hydrogénuhličitanovo-síranového, vápenato-horečnatého chemického typu, uhličitá, stredne termálna. Z genetického hľadiska ide o prechodný hydrogénuhličitanovo-síranový typ, ktorý je výsledkom intenzity rozpúšťania karbonátov a evaporitov.
   Príloha č. 5 k vyhláške č. 392/2007 Z. z.
     DRUHY ZAKÁZANÝCH ČINNOSTÍ V ochrannom pásme I. stupňa v Turčianskych Tepliciach sa zakazuje
-      1. nakladať s odpadom okrem zberu a odvozu komunálneho odpadu,
+      1. nakladať s odpadom okrem jeho zberu a odvozu,
       2. vykonávať chemický posyp komunikácií,
       3. používať prostriedky na chemickú ochranu rastlín a trávnych porastov okrem prostriedkov zapísaných do zoznamu schválených prípravkov na ochranu rastlín,1)
       4. prepravovať a skladovať ropné látky, pohonné hmoty a chemické látky,
       5. spaľovať všetky druhy odpadov,
-      6. vodiť psov bez náhubku a vôdzky,
-      7. vypúšťať odpadové vody iným spôsobom ako verejnou kanalizáciou,2)
-      8. budovať domové studne a iné vodné zdroje v kvartérnych sedimentoch na rôzne účely,
-      9. vykonávať akékoľvek vrtné a výkopové práce.3)
-      1. zriaďovať skládky odpadov,3)
+      6. vypúšťať odpadové vody iným spôsobom ako verejnou kanalizáciou,2)
+      7. budovať studne a iné vodné zdroje v kvartérnych sedimentoch, povoľovať odber a odoberať z nich podzemné vody bez kladného posúdenia vplyvu na prírodné liečivé zdroje vypracovaného oprávnenou osobou.3)
+      1. zriaďovať skládky odpadov,
       2. spaľovať nebezpečné odpady,
       3. zriaďovať veľkokapacitné farmy zvierat,4)
-      4. používať leteckú aplikáciu hnojív a ochranných chemických látok,3)
-      5. budovať nové dopravné zariadenia a komunikácie bez podrobného inžiniersko-geologického a hydrogeologického prieskumu,
+      4. používať leteckú aplikáciu hnojív a ochranných chemických látok,
+      5. budovať železničné dráhy, pozemné komunikácie a súvisiace objekty bez podrobného inžinierskogeologického a hydrogeologického prieskumu okrem miestnych komunikácií a účelových komunikácií,4a)
       6. vykonávať banskú činnosť a činnosti vykonávané banským spôsobom bez hydrogeologického prieskumu,
-      7. vykonávať geologické práce bez hydrogeologického prieskumu,
-      8. vykonávať ťažbu dreva bez písomného súhlasu odborného lesného hospodára,5)
-      9. povoľovať odber a odoberať podzemné vody v množstve vyššom ako 0,5 l.s-1.3)
+      7. vykonávať ťažbu dreva bez písomného súhlasu odborného lesného hospodára,5)
+      8. povoľovať odber a odoberať podzemné vody v množstve vyššom ako 0,5 l.s-1 bez kladného posúdenia vplyvu na prírodné liečivé zdroje vypracovaného oprávnenou osobou.3)
 POZNÁMKY POD ČIAROU
   1) § 10 zákona č. 193/2005 Z. z. o rastlinolekárskej starostlivosti.
   2) § 36 ods. 1 až 3 zákona č. 364/2004 Z. z. o vodách a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov (vodný zákon).
-  3) § 40 zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov.
+  3) § 4 ods. 1 písm. a) zákona č. 569/2007 Z. z. o geologických prácach (geologický zákon).
   4) § 31 ods. 4 písm. a) bod 6 zákona č. 364/2004 Z. z.
+  4a) § 4b a 22 zákona č. 135/1961 Zb. o pozemných komunikáciách (cestný zákon) v znení neskorších predpisov.
   5) § 23 zákona č. 360/2007 Z. z., ktorým sa mení a dopĺňa zákon č. 326/2005 o lesoch a o zmene zákona č. 217/2004 Z. z. o lesnom reprodukčnom materiáli a o zmene niektorých zákonov v znení zákona č. 545/2004 Z. z.
 </regulation_text>

@@ -9,6 +9,14 @@ title: ktorou sa ustanovujú indikačné kritériá na poskytovanie ošetrovate�
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 10a ods. 7 zákona č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení zákona č. 351/2017 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250301, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 90/2023 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 10a ods. 7 zákona č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení zákona č. 351/2017 Z. z. ustanovuje:
+- 41/2025 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 10a ods. 7 zákona č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení zákona č. 351/2017 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 10a ods. 7 of act 576/2004 (printed as „§ 10a ods. 7 zákona č. 576/2004 Z. z.“)
 [version 20180101] cited unit:
@@ -53,12 +61,34 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 10a 
       f) onkológii.
     (6) Zariadenie sociálnej pomoci podľa odseku 3 poskytuje ošetrovateľskú starostlivosť osobe umiestnenej v zariadení sociálnej pomoci, ktorá spĺňa indikačné kritériá na poskytovanie ošetrovateľskej starostlivosti (ďalej len „indikačné kritériá“). Splnenie indikačných kritérií v súlade so štandardnými diagnostickými postupmi a štandardnými terapeutickými postupmi posudzuje zodpovedná osoba a indikuje všeobecný lekár na základe návrhu zodpovednej osoby o potrebe poskytovania ošetrovateľskej starostlivosti.
     (7) Indikačné kritériá na poskytovanie ošetrovateľskej starostlivosti v zariadení sociálnej pomoci podľa odseku 3 a vzor návrhu zodpovednej osoby na indikáciu poskytovania ošetrovateľskej starostlivosti osobe umiestnenej v zariadení sociálnej pomoci ustanoví ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+[version 20261202] cited unit:
+  (7) Indikačné kritériá na poskytovanie ošetrovateľskej starostlivosti v zariadení sociálnej pomoci podľa odseku 3 a vzor návrhu zodpovednej osoby na indikáciu poskytovania ošetrovateľskej starostlivosti osobe, ktorej sa poskytuje sociálna služba alebo starostlivosť v zariadení sociálnej pomoci, ustanoví ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+[version 20261202] enclosing section:
+  § 10a
+  Ošetrovateľská starostlivosť v zariadení sociálnej pomoci
+    (1) Zariadenie sociálnej pomoci môže poskytovať ošetrovateľskú starostlivosť vrátane ošetrovateľskej starostlivosti poskytovanej v rámci následnej zdravotnej starostlivosti (ďalej len „následná ošetrovateľská starostlivosť“) alebo ošetrovateľskej starostlivosti poskytovanej v rámci dlhodobej zdravotnej starostlivosti, ktorá nie je následnou zdravotnou starostlivosťou (ďalej len „dlhodobá ošetrovateľská starostlivosť“), ak ju poskytuje
+      a) zamestnanec, ktorý spĺňa podmienky na výkon zdravotníckeho povolania podľa osobitného predpisu,9aa)
+      b) pracovník dlhodobej starostlivosti v súlade s § 4 ods. 6 druhou vetou.
+    (2) Zariadenie sociálnej pomoci, ktoré poskytuje ošetrovateľskú starostlivosť, je povinné
+      a) poskytovať ošetrovateľskú starostlivosť v súlade so štandardnými diagnostickými postupmi a štandardnými terapeutickými postupmi,
+      b) spĺňať základné materiálno-technické vybavenie podľa prílohy č. 1,
+      c) viesť zdravotnú dokumentáciu podľa § 19 ods. 2 a vykonávať v nej zápisy podľa § 21 ods. 4 až 6,
+      d) požiadať o pridelenie číselného kódu zariadenia sociálnej pomoci poskytujúceho ošetrovateľskú starostlivosť podľa osobitného predpisu,9aaa) do 14 dní odo dňa začatia poskytovania sociálnej služby.
+    (3) Zariadenie sociálnej pomoci, ktoré má uzatvorenú so zdravotnou poisťovňou zmluvu podľa osobitného predpisu,9ab) musí mať určenú osobu zodpovednú za poskytovanie ošetrovateľskej starostlivosti v zariadení sociálnej pomoci (ďalej len „zodpovedná osoba“). Zodpovedná osoba môže byť určená najviac pre dve zariadenia sociálnej pomoci a musí byť v pracovnoprávnom vzťahu s každým z týchto zariadení sociálnej pomoci.
+    (4) Zodpovedná osoba nesmie vykonávať činnosť odborného zástupcu poskytovateľa.
+    (5) Zodpovedná osoba musí mať vysokoškolské vzdelanie prvého stupňa v študijnom odbore ošetrovateľstvo, trojročnú odbornú prax a musí spĺňať odbornú spôsobilosť na výkon špecializovaných pracovných činností v niektorom zo špecializačných odborov uvedených v osobitných predpisoch9aab) okrem špecializačného odboru
+      a) inštrumentovanie v operačnej sále,
+      b) perfuziológia.
+    (6) Zariadenie sociálnej pomoci podľa odseku 3 poskytuje ošetrovateľskú starostlivosť osobe, ktorej sa poskytuje sociálna služba alebo starostlivosť v zariadení sociálnej pomoci, ktorá spĺňa indikačné kritériá na poskytovanie ošetrovateľskej starostlivosti (ďalej len „indikačné kritériá“). Splnenie indikačných kritérií v súlade so štandardnými diagnostickými postupmi a štandardnými terapeutickými postupmi posudzuje zodpovedná osoba a indikuje všeobecný lekár na základe návrhu zodpovednej osoby o potrebe poskytovania ošetrovateľskej starostlivosti.
+    (7) Indikačné kritériá na poskytovanie ošetrovateľskej starostlivosti v zariadení sociálnej pomoci podľa odseku 3 a vzor návrhu zodpovednej osoby na indikáciu poskytovania ošetrovateľskej starostlivosti osobe, ktorej sa poskytuje sociálna služba alebo starostlivosť v zariadení sociálnej pomoci, ustanoví ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+    (8) Odseky 3 až 5 sa vzťahujú aj na zariadenie sociálnoprávnej ochrany detí a sociálnej kurately, ktoré nemá uzatvorenú zmluvu so zdravotnou poisťovňou.
+    (9) Zariadenie sociálnej pomoci môže poskytovať osobám, ktorým sa poskytuje sociálna služba alebo pre ktoré sú vykonávané opatrenia v zariadení sociálnej pomoci, aj fyzioterapeutickú starostlivosť, ak ju poskytujú zamestnanci tohto zariadenia, ktorí spĺňajú podmienky na výkon zdravotníckeho povolania podľa osobitného predpisu9aa) v povolaní fyzioterapeut.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 576/2004 o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov (version(s): 20180101, 20180401)
+## Act 576/2004 o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov (version(s): 20180101, 20180401, 20261202)
 - [paragraf-2.odsek-19] Vymedzenie základných pojmov
   (19) Ošetrovateľský proces je systematická, racionálna a individualizovaná metóda plánovania, poskytovania a dokumentovania ošetrovateľskej starostlivosti a pôrodnej asistencie. Jeho cieľom je určovať skutočné alebo predpokladané problémy osoby v súvislosti so starostlivosťou o zdravie, naplánovať uspokojenie zistených potrieb, vykonať, dokumentovať a vyhodnotiť špecifické ošetrovateľské zásahy na ich uspokojenie. Súčasťou ošetrovateľského procesu je určenie sesterskej diagnózy. Sesterské diagnózy a diagnózy v pôrodnej asistencii ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo zdravotníctva”).
 - [paragraf-3.odsek-8] Zoznam zdravotných výkonov
@@ -84,12 +114,32 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 10a 
   (3) Organizáciu poskytovania zdravotnej starostlivosti v pôsobnosti Ministerstva obrany Slovenskej republiky, Ministerstva vnútra Slovenskej republiky, Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky a Ministerstva spravodlivosti Slovenskej republiky upravia jednotlivé ústredné orgány štátnej správy všeobecne záväznými právnymi predpismi, ktoré vydajú po dohode s ministerstvom zdravotníctva.
 - [paragraf-47.odsek-4] 
   (4) Organizáciu poskytovania zdravotnej starostlivosti v Slovenskej informačnej službe a Národnom bezpečnostnom úrade ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo vnútra Slovenskej republiky po dohode s ministerstvom zdravotníctva.
+- [paragraf-3.odsek-8] Zoznam zdravotných výkonov
+  (8) Zoznam zdravotných výkonov vydáva vláda Slovenskej republiky nariadením vcelku alebo čiastkovo v členení podľa jednotlivých špecializačných odborov. Pred zaradením nového zdravotného výkonu do zoznamu zdravotných výkonov podľa prvej vety sa musí overiť správnosť zdravotného výkonu jeho zverejnením v číselníku zdravotných výkonov na webovom sídle národného centra zdravotníckych informácií a ministerstva zdravotníctva podľa osobitného predpisu.2bg) Overením správnosti zdravotného výkonu podľa predchádzajúcej vety sa rozumie potvrdenie údaja o trvaní zdravotného výkonu vyjadreného v minútach alebo údaja o jeho početnosti vykazovaním poskytovateľmi zdravotnej starostlivosti.
+- [paragraf-9b.odsek-19] Použitie obmedzovacích prostriedkov
+  (19) Podrobnosti o používaní obmedzovacích prostriedkov, vedení registra obmedzovacích prostriedkov, oznamovaní použitia obmedzovacích prostriedkov, vzdelávaní v používaní obmedzovacích prostriedkov a miernejších spôsobov zvládnutia situácie a vzor zápisu do registra obmedzovacích prostriedkov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-10a.odsek-7] Ošetrovateľská starostlivosť v zariadení sociálnej pomoci
+  (7) Indikačné kritériá na poskytovanie ošetrovateľskej starostlivosti v zariadení sociálnej pomoci podľa odseku 3 a vzor návrhu zodpovednej osoby na indikáciu poskytovania ošetrovateľskej starostlivosti osobe, ktorej sa poskytuje sociálna služba alebo starostlivosť v zariadení sociálnej pomoci, ustanoví ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.
+- [paragraf-10b.odsek-3] Zdravotná starostlivosť v škole
+  (3) Požiadavky na materiálno-technické vybavenie školy pre poskytovanie zdravotnej starostlivosti v škole ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom školstva, vedy, výskumu a športu Slovenskej republiky.
+- [paragraf-11b.odsek-9] Vnútorný poriadok v zdravotníckom zariadení ústavnej zdravotnej starostlivosti v odbornom zameraní psychiatria a detská psychiatria
+  (9) Podrobnosti o obsahových náležitostiach vnútorného poriadku podľa odseku 1 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-20.odsek-6] 
+  (6) Podrobnosti o vedení zdravotnej dokumentácie a formuláre tlačív zdravotnej dokumentácie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-45a.odsek-3] Zabezpečenie výkonu ochranného liečenia
+  (3) Ministerstvo zdravotníctva vydá všeobecne záväzný právny predpis, ktorým ustanoví
+    a) podrobnosti o vedení zoznamu zdravotníckych zariadení, v ktorých sa vykonáva ochranné liečenie,
+    b) postup pri určovaní poskytovateľov, u ktorých je možné realizovať výkon súdom nariadených ochranných liečení alebo umiestniť obvineného na základe predbežného príkazu na umiestnenie obvineného do zdravotníckeho zariadenia podľa osobitného predpisu,
+    c) podrobnosti o postupe pri koordinácii výkonu ochranných liečení, predbežných príkazov na umiestnenie obvineného do zdravotníckeho zariadenia podľa osobitného predpisu,52aaaa)predbežných príkazov na umiestnenie odsúdeného do detencie podľa osobitného predpisu52aaab) a výkonu detencie podľa § 45 písm. s),
+    d) zoznam zariadení určených na výkon súdom nariadeného ochranného liečenia.
+- [paragraf-47.odsek-3] 
+  (3) Organizáciu poskytovania zdravotnej starostlivosti v pôsobnosti Ministerstva obrany Slovenskej republiky, Ministerstva vnútra Slovenskej republiky, Ministerstva dopravy a výstavby Slovenskej republiky a Ministerstva spravodlivosti Slovenskej republiky upravia jednotlivé ústredné orgány štátnej správy všeobecne záväznými právnymi predpismi, ktoré vydajú po dohode s ministerstvom zdravotníctva.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
-    (1) Indikačnými kritériami na poskytovanie ošetrovateľskej starostlivosti osobe umiestnenej v zariadení sociálnych služieb a v zariadení sociálnoprávnej ochrany detí a sociálnej kurately (ďalej len „indikačné kritériá“) sú:
+    (1) Indikačnými kritériami na poskytovanie ošetrovateľskej starostlivosti, vrátane ošetrovateľskej starostlivosti ako následnej zdravotnej starostlivosti alebo dlhodobej ošetrovateľskej starostlivosti osobe umiestnenej v zariadení sociálnych služieb a v zariadení sociálnoprávnej ochrany detí a sociálnej kurately (ďalej len „indikačné kritériá“) sú:
       a) diagnóza ochorenia stanovená lekárom (ďalej len „lekárska diagnóza“),
       b) diagnóza stanovená zodpovednou osobou zariadenia sociálnych služieb a zariadenia sociálnoprávnej ochrany detí a sociálnej kurately podľa zoznamu sesterských diagnóz,
       c) prítomnosť rizika destabilizácie na základe hodnotiacich škál,
@@ -101,6 +151,6 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 10a 
     (6) Návrh potvrdí lekár svojím podpisom a odtlačkom svojej pečiatky.
   § 2
     Táto vyhláška nadobúda účinnosť 1. apríla 2018.
-  Prílohak vyhláške č. 92/2018 Z. z.
-  Prevziať prílohu - príloha
+  Príloha k vyhláške č. 92/2018 Z. z.
+  Prevziať prílohu - Príloha k vyhláške č. 92/2018 Z. z.
 </regulation_text>

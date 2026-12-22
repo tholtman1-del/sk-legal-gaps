@@ -9,11 +9,33 @@ title: o priemyselnej bezpečnosti a o bezpečnostnom projekte podnikateľa
 opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa § 6 ods. 10 a § 45 ods. 12 zákona č. 215/2004 Z. z. o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov v znení zákona č. 668/2007 Z. z. (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250801, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 186/2025 (VYHLÁŠKA): Národný bezpečnostný úrad podľa § 6 ods. 10 zákona č. 215/2004 Z. z. o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 6 ods. 10 of act 215/2004 (printed as „§ 6 ods. 10“)
 [version 20130701] cited unit:
   (10) Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým upraví podrobnosti o personálnej bezpečnosti, administratívnej bezpečnosti, o fyzickej bezpečnosti a objektovej bezpečnosti, o bezpečnosti technických prostriedkov a o priemyselnej bezpečnosti.
 [version 20130701] enclosing section:
+  § 6
+  Ochrana utajovaných skutočností
+    (1) Utajovaná skutočnosť musí byť chránená pred nepovolanou osobou a cudzou mocou spôsobom ustanoveným v tomto zákone, v predpisoch vydaných na jeho vykonanie a v ďalších osobitných predpisoch.4)
+    (2) Ochranou utajovaných skutočností je vytváranie podmienok na personálnu bezpečnosť, administratívnu bezpečnosť, šifrovú ochranu informácií, fyzickú bezpečnosť, objektovú bezpečnosť, bezpečnosť technických prostriedkov a na priemyselnú bezpečnosť.
+    (3) Informácie, ktoré sú utajovanými skutočnosťami, musia byť pri prenose technickými prostriedkami chránené prostriedkami šifrovej ochrany informácií.
+    (4) Personálna bezpečnosť je systém opatrení súvisiacich s výberom, určením a kontrolou osôb, ktoré sa môžu v určenom rozsahu oboznamovať s utajovanými skutočnosťami.
+    (5) Administratívna bezpečnosť je systém opatrení, ktorých cieľom je ochrana utajovaných skutočností pri ich tvorbe, príjme, evidencii, preprave, ukladaní, rozmnožovaní, vyraďovaní a uchovávaní alebo pri inej manipulácii.
+    (6) Fyzická bezpečnosť a objektová bezpečnosť je systém opatrení slúžiaci na ochranu utajovaných skutočností pred nepovolanými osobami a pred neoprávnenou manipuláciou v objektoch a chránených priestoroch.
+    (7) Bezpečnosť technických prostriedkov je systém opatrení na zabezpečenie ochrany utajovaných skutočností, ktoré sa tvoria, spracúvajú, prenášajú alebo ukladajú na technických prostriedkoch.
+    (8) Priemyselná bezpečnosť je súhrn opatrení právnickej osoby alebo fyzickej osoby, ktorá je podnikateľom podľa osobitného zákona5) (ďalej len „podnikateľ“) na ochranu utajovaných skutočností, ktoré jej boli odovzdané alebo ktoré u nej vznikli.
+    (9) Šifrovou ochranou informácií je systém na zabezpečenie ochrany utajovaných skutočností kryptografickými metódami a prostriedkami šifrovej ochrany informácií.
+    (10) Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým upraví podrobnosti o personálnej bezpečnosti, administratívnej bezpečnosti, o fyzickej bezpečnosti a objektovej bezpečnosti, o bezpečnosti technických prostriedkov a o priemyselnej bezpečnosti.
+[version 20250501] cited unit:
+  (10) Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým upraví podrobnosti o personálnej bezpečnosti, administratívnej bezpečnosti, o fyzickej bezpečnosti a objektovej bezpečnosti, o bezpečnosti technických prostriedkov a o priemyselnej bezpečnosti.
+[version 20250501] enclosing section:
   § 6
   Ochrana utajovaných skutočností
     (1) Utajovaná skutočnosť musí byť chránená pred nepovolanou osobou a cudzou mocou spôsobom ustanoveným v tomto zákone, v predpisoch vydaných na jeho vykonanie a v ďalších osobitných predpisoch.4)
@@ -52,12 +74,35 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
     (10) Podnikateľ je povinný na zistenie priemyselnej bezpečnosti umožniť príslušníkom a zamestnancom úradu vstup do budov a priestorov, predložiť požadované písomnosti a poskytnúť pravdivé a úplné informácie o zisťovaných skutočnostiach.
     (11) Podnikateľ je povinný hlásiť úradu vždy do 31. marca a do 30. septembra kalendárneho roka všetky zmeny údajov v bezpečnostnom dotazníku podnikateľa. Táto povinnosť trvá počas doby platnosti potvrdenia o priemyselnej bezpečnosti.
     (12) Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanoví podrobnosti o bezpečnostnom projekte podnikateľa.
+[version 20250501] cited unit:
+  (12) Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanoví podrobnosti o bezpečnostnom projekte podnikateľa.
+[version 20250501] enclosing section:
+  § 45
+  Bezpečnostná previerka podnikateľa
+    (1) Bezpečnostnou previerkou podnikateľa úrad zisťuje, či spĺňa podmienky priemyselnej bezpečnosti podľa § 46.
+    (2) Bezpečnostnú previerku podnikateľa vykonáva úrad na základe žiadosti jeho štatutárneho orgánu.
+    (3) Žiadosť o vydanie potvrdenia o priemyselnej bezpečnosti obsahuje
+      a) písomné odôvodnenie žiadosti,
+      b) stupeň utajenia a obdobie, na ktoré je potvrdenie žiadané,
+      c) bezpečnostný projekt podnikateľa,
+      d) vyplnený bezpečnostný dotazník podnikateľa podľa prílohy č. 4,
+      e) doklady alebo ich osvedčené kópie potvrdzujúce správnosť údajov v bezpečnostnom dotazníku podnikateľa,
+      f) žiadosť o vykonanie bezpečnostnej previerky štatutárneho orgánu na stupeň utajenia Dôverné alebo vyšší stupeň.
+    (4) Bezpečnostná previerka podnikateľa sa začína dňom doručenia žiadosti podľa odseku 3.
+    (5) Ak má žiadosť nedostatky, pre ktoré nie je možné vykonať bezpečnostnú previerku podnikateľa, úrad bezpečnostnú previerku podnikateľa preruší a vyzve podnikateľa, aby nedostatky v určenej lehote odstránil; súčasne ho poučí, že v prípade neodstránenia nedostatkov zastaví bezpečnostnú previerku podnikateľa.
+    (6) Úrad bezpečnostnú previerku podnikateľa preruší v prípade, že u podnikateľa dôjde v priebehu výkonu bezpečnostnej previerky k výmene alebo doplneniu štatutárneho orgánu o osobu, ktorej nebolo vydané osvedčenie úradu podľa § 26 zákona, a to na dobu potrebnú na vykonanie bezpečnostnej previerky uvedenej osoby. Úrad bezpečnostnú previerku podnikateľa preruší aj v prípade, ak prebieha konanie, v ktorom sa rieši otázka, ktorá môže mať význam pre ukončenie bezpečnostnej previerky, a to až do ukončenia tohto konania.
+    (7) Úrad môže zastaviť vykonávanie bezpečnostnej previerky podnikateľa aj na základe jeho písomnej žiadosti. V žiadosti je podnikateľ povinný uviesť dôvody na zastavenie bezpečnostnej previerky.
+    (8) Bezpečnostný projekt podnikateľa je projekt systému ochrany utajovaných skutočností u podnikateľa. Bezpečnostný projekt podnikateľa obsahuje najmä definovanie bezpečnostnej politiky a spôsob jej realizácie v oblasti personálnej bezpečnosti, administratívnej bezpečnosti, objektovej a fyzickej bezpečnosti, šifrovej ochrany informácií a bezpečnosti technických prostriedkov. Jeho súčasťou je tiež zoznam osôb, ktoré sa budú s utajovanými skutočnosťami oboznamovať.
+    (9) Na zistenie priemyselnej bezpečnosti podnikateľa si úrad vyžiada podľa povahy veci vyjadrenie Slovenskej informačnej služby, Vojenského spravodajstva, Policajného zboru alebo iného štátneho orgánu; tie sú povinné žiadosti vyhovieť. Pri zisťovaní priemyselnej bezpečnosti podnikateľa zaoberajúceho sa výskumom, vývojom, výrobou zbraní a obchodovaním so zbraňami je úrad povinný vyžiadať si vyjadrenie Slovenskej informačnej služby, Vojenského spravodajstva a Policajného zboru.
+    (10) Podnikateľ je povinný na zistenie priemyselnej bezpečnosti umožniť príslušníkom a zamestnancom úradu vstup do budov a priestorov, predložiť požadované písomnosti a poskytnúť pravdivé a úplné informácie o zisťovaných skutočnostiach.
+    (11) Podnikateľ je povinný hlásiť úradu vždy do 31. marca a do 30. septembra kalendárneho roka všetky zmeny údajov v bezpečnostnom dotazníku podnikateľa. Táto povinnosť trvá počas doby platnosti potvrdenia o priemyselnej bezpečnosti.
+    (12) Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanoví podrobnosti o bezpečnostnom projekte podnikateľa.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 215/2004 o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov (version(s): 20130701)
+## Act 215/2004 o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov (version(s): 20130701, 20250501)
 - [paragraf-2.pismeno-a] Základné pojmy
   a) utajovanou skutočnosťou informácia alebo vec určená pôvodcom utajovanej skutočnosti, ktorú vzhľadom na záujem Slovenskej republiky treba chrániť pred vyzradením, zneužitím, poškodením, neoprávneným rozmnožením, zničením, stratou alebo odcudzením (ďalej len „neoprávnená manipulácia“) a ktorá môže vznikať len v oblastiach, ktoré ustanoví vláda Slovenskej republiky svojím nariadením,
 - [paragraf-6.odsek-10] Ochrana utajovaných skutočností
@@ -90,9 +135,9 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
     (2) Vytváranie utajovanej skutočnosti je proces, počas ktorého podnikateľ utajovanú skutočnosť vytvára bez využitia technického prostriedku alebo ju vytvára na technickom prostriedku.
   § 2
   Podrobnosti o bezpečnostnej previerke podnikateľa
-    (1) Žiadosť o vydanie potvrdenia o priemyselnej bezpečnosti podnikateľa (ďalej len „potvrdenie“) sa predkladá na predpísanom tlačive, ktoré úrad zverejní na svojom webovom sídle.
-    (2) Bezpečnostný dotazník podnikateľa sa predkladá na tlačive, ktoré úrad zverejní na svojom webovom sídle.
-    (3) Žiadosť o vykonanie bezpečnostnej previerky štatutárneho orgánu na stupeň utajenia Dôverné alebo vyšší stupeň sa k žiadosti o vydanie potvrdenia nepripája, ak táto osoba má platné osvedčenie podľa § 26 ods. 1 zákona príslušného stupňa alebo sa jej vykonáva bezpečnostná previerka príslušného stupňa; v takom prípade sa uvedie číslo a dátum vydania osvedčenia podľa § 26 ods. 1 zákona alebo meno, priezvisko a rodné číslo fyzickej osoby, ktorej bezpečnostná previerka príslušného stupňa už prebieha.
+    (1) Žiadosť o vydanie potvrdenia o priemyselnej bezpečnosti podnikateľa (ďalej len „potvrdenie“) sa predkladá prostredníctvom špecializovaného portálu.1)
+    (2) Bezpečnostný dotazník podnikateľa sa predkladá prostredníctvom špecializovaného portálu.
+    (3) Žiadosť o vykonanie bezpečnostnej previerky štatutárneho orgánu na stupeň utajenia Dôverné alebo vyšší stupeň sa k žiadosti o vydanie potvrdenia nepripája, ak táto osoba má platné osvedčenie podľa § 26 ods. 1 zákona príslušného stupňa alebo sa jej vykonáva bezpečnostná previerka príslušného stupňa; v takom prípade sa uvedie meno, priezvisko a rodné číslo fyzickej osoby, ktorej bezpečnostná previerka príslušného stupňa už prebieha. Predloženie žiadosti o vykonanie bezpečnostnej previerky štatutárneho orgánu na stupeň utajenia Dôverné alebo vyšší stupeň sa považuje za splnené, ak je podaná spoločne so žiadosťou o vydanie potvrdenia podľa odseku 1.
     (4) Za určenie stupňa utajenia v žiadosti o vydanie potvrdenia sa považuje určenie
       a) stupňa utajenia na postúpenie utajovanej skutočnosti v rozsahu podľa § 1 ods. 1 písm. a) a b),
       b) stupňa utajenia na vytváranie utajovanej skutočnosti.
@@ -109,7 +154,7 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
       c) realizáciu bezpečnostnej politiky v súvislosti s technickým zabezpečením ochrany utajovaných skutočností v oblasti
         1. fyzickej bezpečnosti a objektovej bezpečnosti, ktorú tvorí bezpečnostná dokumentácia fyzickej bezpečnosti a objektovej bezpečnosti vypracovaná podľa § 53 ods. 4 zákona,
         2. informačnej bezpečnosti, ktorú tvoria navrhované prostriedky informačnej bezpečnosti, spôsob ich použitia, identifikačné údaje certifikátov certifikovaných technických prostriedkov, ak navrhované prostriedky informačnej bezpečnosti ešte neboli certifikované podľa § 56 zákona aj bezpečnostný projekt na technické prostriedky podľa § 58 zákona alebo dokumentácia k prostriedkom určeným na šifrovú ochranu informácií,
-        3. administratívnej bezpečnosti, ktorú tvorí registratúrny poriadok podnikateľa vypracovaný v súlade s osobitným predpisom.1)
+        3. administratívnej bezpečnosti, ktorú tvorí registratúrny poriadok podnikateľa vypracovaný v súlade s osobitným predpisom.1a)
     (3) Bezpečnostný projekt podnikateľa, ktorý požiadal o vykonanie bezpečnostnej previerky podnikateľa podľa § 1 ods. 1 písm. a), obsahuje iba definovanie a spôsob realizácie bezpečnostnej politiky v oblasti personálnej bezpečnosti podľa odseku 2 písm. b) spracovanú podľa vzoru, ktorý je uvedený v prílohe č. 2.
     (4) Ak počas bezpečnostnej previerky podnikateľa dôjde zo strany podnikateľa k zmene požiadaviek na stupeň utajenia alebo k zmene typu prístupu k utajovaným skutočnostiam podľa § 1, postupuje podnikateľ podľa § 45 ods. 2 a 7 zákona.
     (5) Ak úrad v procese posudzovania bezpečnostného projektu podnikateľa zistí, že sústava opatrení na personálne alebo technické zabezpečenie ochrany utajovaných skutočností nedosahuje požadovanú úroveň ochrany utajovaných skutočností vzhľadom na podnikateľom požadovaný stupeň utajenia a typ prístupu k utajovaným skutočnostiam, vyzve žiadateľa, aby opatrenia na personálne alebo technické zabezpečenie ochrany utajovaných skutočností v určenej lehote zmenil alebo doplnil. Ak žiadateľ v stanovenej lehote tieto nezmení alebo nedoplní, úrad postupuje podľa § 50 ods. 2 zákona.
@@ -130,8 +175,9 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
     (2) Údaje v potvrdení sa uvádzajú v slovenskom jazyku, anglickom jazyku a francúzskom jazyku.
   § 5
   Postup pri strate, krádeži, poškodení alebo zmene údajov v potvrdení
-    (1) Ak dôjde k strate, krádeži, poškodeniu potvrdenia, k zmene obchodného mena podnikateľa bez zmeny právnej formy alebo k zmene sídla podnikateľa, ktorá nemá vplyv na realizáciu bezpečnostnej politiky v súvislosti s technickým zabezpečením ochrany utajovaných skutočností v oblasti fyzickej bezpečnosti a objektovej bezpečnosti, úrad na základe písomnej žiadosti jeho držiteľa vydá nové potvrdenie, ktoré nahrádza pôvodné potvrdenie, s dobou platnosti, na akú je vydané pôvodné potvrdenie; v novom potvrdení sa uvedie identifikácia potvrdenia, ktoré sa nahrádza.
+    (1) Ak dôjde k zmene obchodného mena podnikateľa bez zmeny právnej formy alebo k zmene sídla podnikateľa, ktorá nemá vplyv na realizáciu bezpečnostnej politiky v súvislosti s technickým zabezpečením ochrany utajovaných skutočností v oblasti fyzickej bezpečnosti a objektovej bezpečnosti, na základe žiadosti jeho držiteľa sa vydá nové potvrdenie, ktoré nahrádza pôvodné potvrdenie s dobou platnosti, na akú je vydané pôvodné potvrdenie; v novom potvrdení sa uvedie identifikácia potvrdenia, ktoré sa nahrádza. Žiadosť podľa prvej vety sa predkladá prostredníctvom špecializovaného portálu.
     (2) Ak je tomu istému držiteľovi potvrdenia vydané nové potvrdenie na základe vykonania novej bezpečnostnej previerky podnikateľa, v novom potvrdení sa uvedie identifikácia potvrdenia, ktoré sa nahrádza.
+    (3) Ak dôjde k strate, krádeži alebo poškodeniu potvrdenia vydaného v listinnej podobe, na základe žiadosti jeho držiteľa sa vydá potvrdenie, ktoré nahrádza pôvodné potvrdenie s dobou platnosti, na akú je vydané pôvodné potvrdenie. Žiadosť sa predkladá prostredníctvom špecializovaného portálu.
   § 6
   Zmluva o prístupe podnikateľa k utajovaným skutočnostiam
     (1) Špecifikáciou postupovaných utajovaných skutočností podľa § 44 ods. 2 zákona je uvedenie konkrétneho stupňa utajenia a príslušnej položky zo zoznamu utajovaných skutočností štátneho orgánu.
@@ -186,6 +232,7 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
     BEZPEČNOSTNÝ PROJEKT PODNIKATEĽA
   Prevziať prílohu - príloha 02
 POZNÁMKY POD ČIAROU
-  1) Vyhláška Národného bezpečnostného úradu č. 453/2007 Z. z. o administratívnej bezpečnosti v znení vyhlášky č. 232/2013 Z. z.
+  1) § 5 ods. 1 písm. b) zákona č. 305/2013 Z. z. o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente).
+  1a) Vyhláška Národného bezpečnostného úradu č. 453/2007 Z. z. o administratívnej bezpečnosti v znení vyhlášky č. 232/2013 Z. z.
   2) Napríklad zákon č. 215/2002 Z. z. o elektronickom podpise a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, zákon č. 275/2006 Z. z. o informačných systémoch verejnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
 </regulation_text>

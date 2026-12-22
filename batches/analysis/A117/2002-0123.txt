@@ -9,6 +9,13 @@ title: ktorou sa ustanovuje katalóg činností v Hasičskom a záchrannom zbore
 opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 104 ods. 3 zákona č. 315/2001 Z. z. o Hasičskom a záchrannom zbore ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20030215, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 48/2003 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 104 ods. 3 zákona č. 315/2001 Z. z. o Hasičskom a záchrannom zbore ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 104 ods. 3 of act 315/2001 (printed as „§ 104 ods. 3 zákona č. 315/2001 Z. z.“)
 [version 20011031] cited unit:
@@ -29,12 +36,21 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 104 ods. 3 
     (2) Vykonávanou funkciou sa rozumie funkcia, ktorú príslušník vykonáva na základe rozhodnutia, ktorým vznikol služobný pomer alebo bol zmenený, a do ktorej bol vymenovaný alebo poverený zastupovaním nadriadeného.
     (3) Na účely najnáročnejšej činnosti vyplývajúcej z popisu činnosti príslušnej funkcie z hľadiska jej zložitosti, zodpovednosti, psychickej záťaže alebo fyzickej záťaže v súlade s prílohou č. 1 a pôsobnosťou služobných úradov ustanoví katalóg činností v štátnej službe, ktorý všeobecne záväzným právnym predpisom vydá ministerstvo. Pri ustanovení novej pôsobnosti služobného úradu osobitným predpisom ministerstvo doplní katalóg potrebnými činnosťami tak, aby nadobudol účinnosť odo dňa účinnosti osobitného predpisu.
     (4) Pri určení najnáročnejšej činnosti podľa odseku 3 sa prihliada na jej zložitosť, zodpovednosť, psychickú záťaž alebo fyzickú záťaž.
+[version 20260701] cited unit:
+  (3) Na účely najnáročnejšej činnosti vyplývajúcej z popisu činnosti príslušnej funkcie z hľadiska jej zložitosti, zodpovednosti, psychickej záťaže alebo fyzickej záťaže v súlade s prílohou č. 1, u príslušníka Horskej záchrannej služby v súlade s prílohou č. 1a a pôsobnosťou služobných úradov ustanoví katalóg činností v štátnej službe, ktorý všeobecne záväzným právnym predpisom vydá ministerstvo. Pri ustanovení novej pôsobnosti služobného úradu osobitným predpisom ministerstvo doplní katalóg potrebnými činnosťami tak, aby nadobudol účinnosť odo dňa účinnosti osobitného predpisu.
+[version 20260701] enclosing section:
+  § 104
+  Platová trieda
+    (1) Príslušníkovi okrem čakateľa na základe vymenovania do štátnej služby a k nej prislúchajúcej funkcie podľa § 21 ods. 3 sa poskytuje služobný plat v príslušnej platovej triede.
+    (2) Vykonávanou funkciou sa rozumie funkcia, ktorú príslušník vykonáva na základe rozhodnutia, ktorým vznikol služobný pomer alebo bol zmenený, a do ktorej bol vymenovaný alebo poverený zastupovaním nadriadeného.
+    (3) Na účely najnáročnejšej činnosti vyplývajúcej z popisu činnosti príslušnej funkcie z hľadiska jej zložitosti, zodpovednosti, psychickej záťaže alebo fyzickej záťaže v súlade s prílohou č. 1, u príslušníka Horskej záchrannej služby v súlade s prílohou č. 1a a pôsobnosťou služobných úradov ustanoví katalóg činností v štátnej službe, ktorý všeobecne záväzným právnym predpisom vydá ministerstvo. Pri ustanovení novej pôsobnosti služobného úradu osobitným predpisom ministerstvo doplní katalóg potrebnými činnosťami tak, aby nadobudol účinnosť odo dňa účinnosti osobitného predpisu.
+    (4) Pri určení najnáročnejšej činnosti podľa odseku 3 sa prihliada na jej zložitosť, zodpovednosť, psychickú záťaž alebo fyzickú záťaž.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 315/2001 o Hasičskom a záchrannom zbore (version(s): 20011031, 20020401)
+## Act 315/2001 o Hasičskom a záchrannom zbore (version(s): 20011031, 20020401, 20260701)
 - [paragraf-5.odsek-2] 
   (2) Sídla okresných riaditeľstiev zboru, územné obvody krajských riaditeľstiev zboru a okresných riaditeľstiev zboru, ako aj sídla hasičských staníc ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-17.odsek-6] 
@@ -49,6 +65,22 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 104 ods. 3 
   (3) Zvýšenú stupnicu platových taríf a termín jej účinnosti podľa odsekov 1 a 2 ustanoví vláda nariadením. Stupnica platových taríf uvedená v prílohe č. 2 stráca platnosť ustanovením zvýšenej stupnice platových taríf podľa prvej vety.
 - [paragraf-161.odsek-12] Rekondičný pobyt
   (12) Podrobnosti o rekondičnom pobyte ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-5.odsek-2] 
+  (2) Sídla okresných riaditeľstiev zboru a Hasičského a záchranného útvaru hlavného mesta Slovenskej republiky Bratislavy, územné obvody krajských riaditeľstiev zboru, Hasičského a záchranného útvaru hlavného mesta Slovenskej republiky Bratislavy a okresných riaditeľstiev zboru, ako aj sídla hasičských staníc ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-20.odsek-11] Prijímacie konanie
+  (11) Podrobnosti o prijímacom konaní ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-33.odsek-4] 
+  (4) Hodnotu rovnošaty a jej súčastí podľa reálnych nákupných cien ustanoví každý rok všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-102.odsek-3] 
+  (3) Činnosti zakázané všetkým príslušníčkam, tehotným príslušníčkam, matkám do konca deviateho mesiaca po pôrode a dojčiacim príslušníčkam ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-104.odsek-3] Platová trieda
+  (3) Na účely najnáročnejšej činnosti vyplývajúcej z popisu činnosti príslušnej funkcie z hľadiska jej zložitosti, zodpovednosti, psychickej záťaže alebo fyzickej záťaže v súlade s prílohou č. 1, u príslušníka Horskej záchrannej služby v súlade s prílohou č. 1a a pôsobnosťou služobných úradov ustanoví katalóg činností v štátnej službe, ktorý všeobecne záväzným právnym predpisom vydá ministerstvo. Pri ustanovení novej pôsobnosti služobného úradu osobitným predpisom ministerstvo doplní katalóg potrebnými činnosťami tak, aby nadobudol účinnosť odo dňa účinnosti osobitného predpisu.
+- [paragraf-134ad.odsek-4] Osobitná zodpovednosť
+  (4) Zoznam funkcií a činností, pre ktoré sa vyžaduje písomné zverenie hotovosti, cenín, tovarov, zásob materiálu alebo iných hodnôt, ktoré je príslušník povinný vyúčtovať alebo vrátiť, a podrobnosti o vykonávaní inventúr ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-142.odsek-2] Podanie
+  (2) Podanie sa posudzuje podľa jeho obsahu. Z podania musí byť zrejmé, kto ho podáva, akej veci sa týka a čo účastník konania navrhuje. Podanie musí byť podpísané a označené dátumom podania. Tento zákon alebo všeobecne záväzný právny predpis môže ustanoviť aj ďalšie náležitosti podania.
+- [paragraf-207a.odsek-1] 
+  Suma vyrovnávacieho príspevku, ktorý bol priznaný pred 31. decembrom 2004 vrátane, sa po 1. januári 2005 upraví podľa všeobecne záväzných právnych predpisov účinných od 1. januára 2005. Rozdiel medzi vyrovnávacím príspevkom vyplácaným pred 31. decembrom 2004 vrátane a vyplácaným po 1. januári 2005 sa neposkytuje, nevracia a ani nevymáha.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -73,9 +105,10 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 104 ods. 3 
       2.01 Samostatné vykonávanie rutinných hasiacich prác, záchrana osôb a majetku vyžadujúca zvýšenú psychickú záťaž a fyzickú záťaž s použitím zásahových hasičských automobilov a inej hasičskej techniky, záchranárskej techniky, technických prostriedkov, izolačných dýchacích prístrojov, odevov proti sálavému teplu alebo proti chemicky a biologicky nebezpečným látkam.
       2.02 Samostatné vykonávanie rutinných záchranárskych činností pri haváriách, technických zásahoch, nehodách, povodniach a iných mimoriadnych udalostiach, záchrana osôb a majetku v rizikových podmienkach s použitím odevov proti sálavému teplu alebo proti chemicky a biologicky nebezpečným látkam, izolačných dýchacích prístrojov a oživovacej techniky.
       2.03 Samostatné vykonávanie potápačskej činnosti v hĺbkach do desať metrov, činností vo výškach a nad voľnou hĺbkou s použitím lezeckej techniky.
-      2.04 Vedenie a obsluha zásahových základných hasičských automobilov, záchranárskej a spojovacej techniky.
-      2.05 Vykonávanie rutinných prác pri opravách a údržbe technických prostriedkov, výstroja a výzbroje a objektov požiarnych staníc.
+      2.04 Vedenie a obsluha hasičskej techniky, záchranárskej a spojovacej techniky.
+      2.05 Vykonávanie rutinných prác pri opravách a údržbe technických prostriedkov, výstroja a výzbroje a objektov zariadení Hasičského a záchranného zboru (ďalej len „zbor") a požiarnych staníc.
       2.06 Spracúvanie prehľadov, výkazov alebo štatistík tvoriacich podklad na riadenie alebo rozhodovanie alebo na vykonávanie štátnej správy.
+      2.07 Samostatné vykonávanie rutinných pyrotechnických prác pri záchrane osôb a majetku vyžadujúcich zvýšenú psychickú záťaž a fyzickú záťaž s použitím špeciálnej techniky.
       3. PLATOVÁ TRIEDA
         Kvalifikačné predpoklady: úplné stredné vzdelanie alebo vyššie odborné vzdelanie, odborná prax viac ako štyri roky a osobitný kvalifikačný predpoklad podľa služobného predpisu.
         Funkcia: technik-strojník
@@ -100,8 +133,10 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 104 ods. 3 
       4.07 Samostatné vykonávanie odbornej činnosti vo vecne vymedzenej oblasti rozpočtovania, financovania a materiálno-technického vybavenia.
       4.08 Samostatné vybavovanie odbornej agendy uplatňovania právnych vzťahov vo vecne vymedzenej oblasti v osobnom úrade.
       4.09 Samostatné vykonávanie odbornej činnosti vo vecne vymedzenej oblasti praktickej časti vzdelávania a odborných príprav na úseku ochrany pred požiarmi.
+      4.10 Samostatné vykonávanie najzložitejších pyrotechnických prác pri záchrane osôb a majetku s použitím špeciálnej techniky.
+      4.11 Samostatné vykonávanie odbornej činnosti vo vecne vymedzenej oblasti spracúvania odborných informácií z oblasti ochrany pred požiarmi a hasičskej a záchranárskej činnosti.
       5. PLATOVÁ TRIEDA
-        Kvalifikačné predpoklady: vyššie odborné vzdelanie alebo bakalárske vzdelanie a osobitný kvalifikačný predpoklad podľa služobného predpisu.
+        Kvalifikačné predpoklady: vyššie odborné vzdelanie alebo vysokoškolské vzdelanie prvého stupňa a osobitný kvalifikačný predpoklad podľa služobného predpisu.
         Funkcia: vedúci technik špecialista
         odborný inšpektor
         Činnosti:
@@ -109,14 +144,16 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 104 ods. 3 
       5.02 Samostatné vykonávanie odbornej činnosti zabezpečujúcej nepretržitý príjem a prenos správ o požiaroch, živelných pohromách, nehodách, haváriách a iných mimoriadnych udalostiach spojené s povolávaním a koordináciou hasičských jednotiek, záchranárskych zložiek a špeciálnych služieb na úrovni kraja.
       5.03 Koordinovanie a organizovanie činnosti zmeny pri vykonávaní záchranných prác pri požiaroch, haváriách, živelných pohromách a iných mimoriadnych udalostiach a pri vykonávaní odbornej prípravy.
       5.04 Samostatné vykonávanie odbornej činnosti pri príprave podkladov na spracúvanie návrhov harmonizovaných technických noriem súvisiacich s prípravou všeobecne záväzných právnych predpisov o ochrane pred požiarmi.
-      5.05 Samostatné vykonávanie odborných činností pri vykonávaní štátnej správy na úseku ochrany pred požiarmi vrátane zisťovania príčin vzniku požiarov a pri plnení úloh na obranu štátu na úrovni okresu.
+      5.05 Samostatné vykonávanie odborných činností pri vykonávaní štátnej správy na úseku ochrany pred požiarmi vrátane zisťovania príčin vzniku požiarov alebo na úseku ochrany utajovaných skutočností a pri plnení úloh na obranu štátu na úrovni okresu.
       5.06 Samostatné vykonávanie odborných činností pri príprave rozhodnutí v druhom stupni správneho konania.
       5.07 Samostatné vykonávanie odbornej činnosti pri príprave rozhodnutí v osobnom úrade.
       5.08 Samostatné vykonávanie odbornej činnosti pri zostavovaní rozpočtu v určenom rozsahu a sledovanie plnenia príjmov a výdavkov.
       5.09 Samostatné vykonávanie odborných činností zameraných na praktickú časť vzdelávania v oblasti základných a špecializovaných odborných príprav na úseku ochrany pred požiarmi.
       5.10 Koordinovanie, organizovanie a kontrola činnosti na hasičskej stanici, zabezpečovanie funkčnosti a úplnosti jej materiálno-technického vybavenia.
+      5.11 Koordinovanie a organizovanie činnosti čaty pri vykonávaní záchranných prác pri požiaroch, haváriách, živelných pohromách a iných mimoriadnych udalostiach a pri vykonávaní odbornej prípravy.
+      5.12 Samostatné vykonávanie čiastkovej odbornej činnosti pri príprave podkladov na spracúvanie návrhov všeobecne záväzných právnych predpisov v oblasti ochrany pred požiarmi.
       6. PLATOVÁ TRIEDA
-        Kvalifikačné predpoklady: bakalárske vzdelanie alebo vysokoškolské vzdelanie, odborná prax viac ako tri roky a osobitný kvalifikačný predpoklad podľa služobného predpisu.
+        Kvalifikačné predpoklady: vysokoškolské vzdelanie prvého stupňa alebo vysokoškolské vzdelanie druhého stupňa, odborná prax viac ako tri roky a osobitný kvalifikačný predpoklad podľa služobného predpisu.
         Funkcia: samostatný odborný inšpektor
         Činnosti:
       6.01 Samostatné vykonávanie analýzy stavu operatívno-technických opatrení vrátane samostatnej odbornej činnosti pri riadení a organizovaní výkonu odborných a špecializovaných služieb v hasičských jednotkách na úrovni kraja.
@@ -128,19 +165,28 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 104 ods. 3 
       6.07 Samostatná ucelená odborná činnosť pri príprave návrhov interných predpisov a všeobecne záväzných právnych predpisov.
       6.08 Samostatná ucelená odborná činnosť pri zabezpečovaní právnych vzťahov príslušníkov a pri súvisiacom vykonávaní personálnej práce v osobnom úrade.
       6.09 Samostatná ucelená odborná činnosť v oblasti materiálno-technického zabezpečovania zásahovej činnosti vrátane súvisiaceho finančného zabezpečenia.
+      6.10 Samostatná ucelená odborná činnosť pri riadení, organizovaní a vykonávaní úloh spisovej služby a na úseku ochrany utajovaných skutočností v zariadeniach zboru.
+      6.11 Samostatná ucelená odborná činnosť pri riadení, organizovaní a vykonávaní úloh spojovacej a výpočtovej služby v zariadeniach zboru alebo na úrovni kraja.
+      6.12 Samostatná ucelená odborná činnosť pri zabezpečovaní posudzovania psychologickej spôsobilosti na úseku personálnej práce v zariadeniach zboru.
+      6.13 Samostatná ucelená odborná činnosť pri zabezpečovaní posudzovania fyzickej zdatnosti príslušníkov v zariadeniach zboru.
+      6.14 Samostatná ucelená odborná činnosť pri riadení, organizovaní a vykonávaní úloh v oblasti ochrany pred požiarmi a bezpečnosti a ochrany zdravia pri práci v zariadeniach zboru.
+      6.15 Samostatná ucelená odborná činnosť pri riadení, organizovaní a vykonávaní úloh protipovodňovej, strojnej a ženijnej služby v zariadeniach zboru.
       7. PLATOVÁ TRIEDA
-        Kvalifikačné predpoklady: vysokoškolské vzdelanie, odborná prax viac ako šesť rokov a osobitný kvalifikačný predpoklad podľa služobného predpisu.
+        Kvalifikačné predpoklady: vysokoškolské vzdelanie druhého stupňa, odborná prax viac ako šesť rokov a osobitný kvalifikačný predpoklad podľa služobného predpisu.
         Funkcia: samostatný odborný inšpektor špecialista
         Činnosti:
       7.01 Organizovanie a koordinovanie výkonu štátnej správy vrátane kontrolnej činnosti a rozhodovania o uložení postihu právnickým osobám a podnikajúcim fyzickým osobám na úrovni okresu.
       7.02 Analýza nebezpečenstva vzniku požiarov, posudzovanej projektovej dokumentácie stavieb, technológií a výrobkov z hľadiska protipožiarnej bezpečnosti objektov a technologických zariadení s vysokým požiarnym rizikom na úrovni kraja.
       7.03 Určovanie vlastností zásahovej hasičskej techniky a iných vecných prostriedkov alebo určovanie skúšobných postupov ich merania a rozhodovanie na zaraďovanie do používania v hasičských jednotkách.
       7.04 Samostatná odborná špecializovaná činnosť pri sústreďovaní, nasadzovaní a organizovaní hasičských jednotiek pri zdolávaní rozsiahlych požiarov a vykonávaní zložitých záchranných prác pri haváriách a iných mimoriadnych udalostiach, ako aj pri výkone služby vrátane určovania opatrení na zaistenie bezpečnosti práce.
-      7.05 Samostatná odborná špecializovaná činnosť v oblasti výchovy, vzdelávania, preventívno-výchovného pôsobenia, odbornej prípravy a overovania odbornej spôsobilosti príslušníkov.
+      7.05 Samostatná odborná špecializovaná činnosť v oblasti výchovy, vzdelávania, preventívno-výchovného pôsobenia, odbornej prípravy, overovania odbornej spôsobilosti príslušníkov alebo pri zisťovaní príčin vzniku požiarov a pri vypracúvaní súvisiacich analýz a návrhov opatrení.
       7.06 Samostatná koordinačná, analytická a komparačná činnosť pri zabezpečovaní koncepcie aproximácie technického práva v oblasti ochrany pred požiarmi k právu Európskej únie vrátane vykonávania dohľadu nad určenými výrobkami.
       7.07 Koordinačná, metodická a kontrolná činnosť pri uplatňovaní právnych vzťahov príslušníkov v osobnom úrade.
       7.08 Koncepčná a metodická činnosť v oblasti finančného, materiálneho a technického vybavenia na zásahovú činnosť.
       7.09 Príprava návrhov všeobecne záväzných právnych predpisov vrátane návrhov rezortných predpisov a iných aktov riadenia v pôsobnosti ústredného orgánu.
+      7.10 Samostatné odborné špecializované činnosti na organizačnom, plánovacom, kontrolnom alebo hodnotiacom úseku, alebo spracúvanie riadiacich dokumentov v zariadeniach zboru.
+      7.11 Samostatné odborné špecializované činnosti vo vymedzenom rozsahu na úseku hasičskej a záchranárskej služby v zariadeniach zboru.
+      7.12 Samostatné odborné špecializované činnosti vo vymedzenom rozsahu na úseku hospodárskej mobilizácie, plánovacej, riadiacej a výkazovej činnosti so spracúvaním dokumentov v zariadeniach zboru vrátane zabezpečovania ochrany utajovaných skutočností.
       8. PLATOVÁ TRIEDA
         Kvalifikačné predpoklady: vysokoškolské vzdelanie, odborná prax viac ako deväť rokov a osobitný kvalifikačný predpoklad podľa služobného predpisu.
         Funkcia: vrchný inšpektor

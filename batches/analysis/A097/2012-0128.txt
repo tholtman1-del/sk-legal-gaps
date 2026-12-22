@@ -9,6 +9,13 @@ title: o požiadavkách na správnu výrobnú prax a požiadavkách na správnu 
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky po dohode s Ministerstvom pôdohospodárstva a rozvoja vidieka Slovenskej republiky podľa § 141 ods. 2 písm. b) zákona č. 362/2011 Z. z. o liekoch a zdravotníckych pomôckach a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20220131, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 147/2018 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky po dohode s Ministerstvom pôdohospodárstva a rozvoja vidieka Slovenskej republiky podľa § 141 ods. 2 písm. b) zákona č. 362/2011 Z. z. o liekoch a zdravotníckych pomôckach a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 141 ods. 2 písm. b) of act 362/2011 (printed as „§ 141 ods. 2 písm. b) zákona č. 362/2011 Z. z.“)
 [version 20111201] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom pôdohospodárstva, ustanoví
@@ -36,12 +43,45 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky po dohode s Mi
     (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo pôdohospodárstva ustanoví
       a) podrobnosti o obsahu protokolu veterinárneho klinického skúšania, spôsobe jeho vedenia, podrobnosti o požiadavkách na veterinárne klinické skúšanie a správnu klinickú prax, o rozsahu a štruktúre údajov uvádzaných v správe o výsledkoch veterinárneho klinického skúšania a o spôsobe označovania skúšaného veterinárneho produktu a skúšaného veterinárneho lieku,
       b) podrobnosti o vyhotovení tlačív veterinárneho lekárskeho predpisu, osobitných tlačív veterinárneho lekárskeho predpisu označených šikmým modrým pruhom, podrobnosti o grafických prvkoch, údajoch týchto tlačív a podrobnosti o evidencii osobitných tlačív veterinárneho lekárskeho predpisu.
+[version 20261101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom pôdohospodárstva, ustanoví
+[version 20261101] cited unit:
+  b) požiadavky na správnu výrobnú prax a požiadavky na správnu veľkodistribučnú prax,
+[version 20261101] enclosing section:
+  § 141
+  Splnomocňovacie ustanovenie
+    (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva ustanoví
+      a) požiadavky na správnu lekárenskú prax,
+      b) požiadavky na správnu prax prípravy transfúznych liekov,
+      c) požiadavky na správnu prax individuálnej prípravy liekov na inovatívnu liečbu,
+      d) podrobnosti o požiadavkách na pracovisko, na ktorom sa vykonáva klinické skúšanie, o náležitostiach žiadosti o jeho schválenie, žiadosti o stanovisko k etike klinického skúšania a náležitostiach tohto stanoviska,
+      e) podrobnosti o náležitostiach žiadosti o povolenie terapeutického alebo diagnostického použitia humánneho lieku podľa § 46 ods. 4 a 5 a podrobnosti o náležitostiach žiadosti o jeho úhradu na základe verejného zdravotného poistenia,
+      f) podrobnosti o požiadavkách na sledovanie krvi, zložiek z krvi a transfúznych liekov, na formu a spôsob oznamovania závažných nežiaducich reakcií a závažných nežiaducich udalostí a na vyhodnocovanie ich príčin a na normy a špecifikácie súvisiace so systémom kvality v transfúziologických zariadeniach,
+      g) podrobnosti o vyhotovení liekovej knižky pacienta, o grafických prvkoch a údajoch liekovej knižky a o rozsahu jej zavedenia zdravotnými poisťovňami,
+      h) podrobnosti o vyhotovení tlačív určených na predpisovanie liekov a zdravotníckych pomôcok, o grafických prvkoch a údajoch týchto tlačív a o ich predajných miestach a podrobnosti o evidencii ich výdaja,
+      i) požiadavky na materiálne a priestorové vybavenie očných optík,
+      j) podrobnosti o kusovej evidencii liekov, zdravotníckych pomôcok a dietetických potravín,
+      k) rozsah priameho dodávania humánnych liekov a zdravotníckych pomôcok zdravotníckym zariadeniam ambulantnej zdravotnej starostlivosti držiteľmi povolenia na veľkodistribúciu liekov a zdravotníckych pomôcok,
+      l) zoznam humánnych liekov, ktoré nie je možné predpísať na lekársky predpis, s poznámkou „REPETETUR“,
+      m) zoznam zdravotníckych pomôcok, ktoré je oprávnená predpísať sestra alebo pôrodná asistentka,
+      n) zoznam zdravotníckych pomôcok, ktoré je možné predpísať na preskripčný záznam s poznámkou „REPETATUR“,
+      o) zoznam liekov podľa § 23 ods. 1písm. g) štvrtého a piateho bodu,
+      p) podrobnosti o povoľovaní terapeutického alebo diagnostického použitia hromadne vyrábaných liekov, ktoré nepodliehajú registrácii.
+    (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s ministerstvom pôdohospodárstva, ustanoví
+      a) Slovenský farmaceutický kódex vydáva ministerstvo zdravotníctva,
+      b) požiadavky na správnu výrobnú prax a požiadavky na správnu veľkodistribučnú prax,
+      c) podrobnosti o internetovom výdaji liekov alebo zdravotníckych pomôcok, o spôsobe zverejnenia informácie o internetovom výdaji, o spôsobe balenia zásielky a jej prepravy a o spôsobe reklamácie.
+    (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo pôdohospodárstva ustanoví
+      a) podrobnosti o obsahu protokolu veterinárneho klinického skúšania, spôsobe jeho vedenia, podrobnosti o požiadavkách na veterinárne klinické skúšanie a správnu klinickú prax, o rozsahu a štruktúre údajov uvádzaných v správe o výsledkoch veterinárneho klinického skúšania a o spôsobe označovania skúšaného veterinárneho produktu a skúšaného veterinárneho lieku,
+      b) podrobnosti o vyhotovení tlačív veterinárneho lekárskeho predpisu, osobitných tlačív veterinárneho lekárskeho predpisu označených šikmým modrým pruhom, podrobnosti o grafických prvkoch, údajoch týchto tlačív a podrobnosti o evidencii osobitných tlačív veterinárneho lekárskeho predpisu,
+      c) podrobnosti o spôsobe poskytovania informácií o spotrebe veterinárnych liekov v chove potravinových zvierat.
+    (4) Všeobecne záväzný právny predpis, ktorý môže vydať ministerstvo zdravotníctva, ustanoví širší rozsah uplatňovania bezpečnostného prvku na vonkajšom obale humánneho lieku a vnútornom obale humánnych liekov na účely bezpečnosti pacientov.
+    (5) Všeobecne záväzný právny predpis, ktorý môže vydať ministerstvo zdravotníctva, ustanoví širší rozsah uplatňovania bezpečnostného prvku na vonkajšom obale humánneho lieku a vnútornom obale humánnych liekov, ktorých výdaj je viazaný na lekársky predpis alebo sú uhrádzané na základe verejného zdravotného poistenia, na účely úhrady humánneho lieku na základe verejného zdravotného poistenia alebo dohľadu nad bezpečnosťou humánnych liekov.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 362/2011 o liekoch a zdravotníckych pomôckach a o zmene a doplnení niektorých zákonov (version(s): 20111201)
+## Act 362/2011 o liekoch a zdravotníckych pomôckach a o zmene a doplnení niektorých zákonov (version(s): 20111201, 20261101)
 - [paragraf-141.odsek-1] Splnomocňovacie ustanovenie
   (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva ustanoví
     a) požiadavky na správnu lekárenskú prax,
@@ -66,6 +106,35 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky po dohode s Mi
     b) podrobnosti o vyhotovení tlačív veterinárneho lekárskeho predpisu, osobitných tlačív veterinárneho lekárskeho predpisu označených šikmým modrým pruhom, podrobnosti o grafických prvkoch, údajoch týchto tlačív a podrobnosti o evidencii osobitných tlačív veterinárneho lekárskeho predpisu.
 - [paragraf-145.bod-3] Zrušovacie ustanovenia
   3. Vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 518/2001 Z. z., ktorou sa ustanovujú podrobnosti o registrácii liekov v znení vyhlášky Ministerstva zdravotníctva Slovenskej republiky č. 477/2006 Z. z.
+- [paragraf-141.odsek-1] Splnomocňovacie ustanovenie
+  (1) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva ustanoví
+    a) požiadavky na správnu lekárenskú prax,
+    b) požiadavky na správnu prax prípravy transfúznych liekov,
+    c) požiadavky na správnu prax individuálnej prípravy liekov na inovatívnu liečbu,
+    d) podrobnosti o požiadavkách na pracovisko, na ktorom sa vykonáva klinické skúšanie, o náležitostiach žiadosti o jeho schválenie, žiadosti o stanovisko k etike klinického skúšania a náležitostiach tohto stanoviska,
+    e) podrobnosti o náležitostiach žiadosti o povolenie terapeutického alebo diagnostického použitia humánneho lieku podľa § 46 ods. 4 a 5 a podrobnosti o náležitostiach žiadosti o jeho úhradu na základe verejného zdravotného poistenia,
+    f) podrobnosti o požiadavkách na sledovanie krvi, zložiek z krvi a transfúznych liekov, na formu a spôsob oznamovania závažných nežiaducich reakcií a závažných nežiaducich udalostí a na vyhodnocovanie ich príčin a na normy a špecifikácie súvisiace so systémom kvality v transfúziologických zariadeniach,
+    g) podrobnosti o vyhotovení liekovej knižky pacienta, o grafických prvkoch a údajoch liekovej knižky a o rozsahu jej zavedenia zdravotnými poisťovňami,
+    h) podrobnosti o vyhotovení tlačív určených na predpisovanie liekov a zdravotníckych pomôcok, o grafických prvkoch a údajoch týchto tlačív a o ich predajných miestach a podrobnosti o evidencii ich výdaja,
+    i) požiadavky na materiálne a priestorové vybavenie očných optík,
+    j) podrobnosti o kusovej evidencii liekov, zdravotníckych pomôcok a dietetických potravín,
+    k) rozsah priameho dodávania humánnych liekov a zdravotníckych pomôcok zdravotníckym zariadeniam ambulantnej zdravotnej starostlivosti držiteľmi povolenia na veľkodistribúciu liekov a zdravotníckych pomôcok,
+    l) zoznam humánnych liekov, ktoré nie je možné predpísať na lekársky predpis, s poznámkou „REPETETUR“,
+    m) zoznam zdravotníckych pomôcok, ktoré je oprávnená predpísať sestra alebo pôrodná asistentka,
+    n) zoznam zdravotníckych pomôcok, ktoré je možné predpísať na preskripčný záznam s poznámkou „REPETATUR“,
+    o) zoznam liekov podľa § 23 ods. 1písm. g) štvrtého a piateho bodu,
+    p) podrobnosti o povoľovaní terapeutického alebo diagnostického použitia hromadne vyrábaných liekov, ktoré nepodliehajú registrácii.
+- [paragraf-141.odsek-3] Splnomocňovacie ustanovenie
+  (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo pôdohospodárstva ustanoví
+    a) podrobnosti o obsahu protokolu veterinárneho klinického skúšania, spôsobe jeho vedenia, podrobnosti o požiadavkách na veterinárne klinické skúšanie a správnu klinickú prax, o rozsahu a štruktúre údajov uvádzaných v správe o výsledkoch veterinárneho klinického skúšania a o spôsobe označovania skúšaného veterinárneho produktu a skúšaného veterinárneho lieku,
+    b) podrobnosti o vyhotovení tlačív veterinárneho lekárskeho predpisu, osobitných tlačív veterinárneho lekárskeho predpisu označených šikmým modrým pruhom, podrobnosti o grafických prvkoch, údajoch týchto tlačív a podrobnosti o evidencii osobitných tlačív veterinárneho lekárskeho predpisu,
+    c) podrobnosti o spôsobe poskytovania informácií o spotrebe veterinárnych liekov v chove potravinových zvierat.
+- [paragraf-141.odsek-4] Splnomocňovacie ustanovenie
+  (4) Všeobecne záväzný právny predpis, ktorý môže vydať ministerstvo zdravotníctva, ustanoví širší rozsah uplatňovania bezpečnostného prvku na vonkajšom obale humánneho lieku a vnútornom obale humánnych liekov na účely bezpečnosti pacientov.
+- [paragraf-141.odsek-5] Splnomocňovacie ustanovenie
+  (5) Všeobecne záväzný právny predpis, ktorý môže vydať ministerstvo zdravotníctva, ustanoví širší rozsah uplatňovania bezpečnostného prvku na vonkajšom obale humánneho lieku a vnútornom obale humánnych liekov, ktorých výdaj je viazaný na lekársky predpis alebo sú uhrádzané na základe verejného zdravotného poistenia, na účely úhrady humánneho lieku na základe verejného zdravotného poistenia alebo dohľadu nad bezpečnosťou humánnych liekov.
+- [paragraf-145.bod-7] Zrušovacie ustanovenia
+  7. Nariadenie vlády Slovenskej republiky č. 582/2008 Z. z., ktorým sa ustanovujú podrobnosti o technických požiadavkách a postupoch posudzovania zhody zdravotníckych pomôcok v znení nariadenia vlády Slovenskej republiky č. 215/2013 Z. z.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -88,7 +157,8 @@ PRVÁ ČASŤ
         g) vedenie písomnej dokumentácie o priebehu výroby podľa § 7 tak, aby bolo možné preukázať, že každý výrobný postup v každom stupni a každá vyrobená šarža liekov sa sledovala a že vyrobený liek spĺňa požiadavky kvality, bezpečnosti a účinnosti,
         h) vedenie písomnej dokumentácie o výrobe, kontrole a prepustení lieku do obehu tak, aby sa zaznamenal pohyb každej šarže,
         i) vypracovanie pohotovostného plánu stiahnutia lieku z obehu,
-        j) zisťovanie príčin reklamácie liekov a prijímanie opatrení na ich odstránenie a predchádzanie ďalším reklamáciám.
+        j) zisťovanie príčin reklamácie liekov a prijímanie opatrení na ich odstránenie a predchádzanie ďalším reklamáciám,
+        k) požiadavky podľa osobitných predpisov.1)
       (2) Výrobné operácie sa vykonávajú v súlade so správnou výrobnou praxou a s povolením na výrobu. Toto ustanovenie sa vzťahuje aj na lieky, ktoré sú určené len na vývoz.
       (3) Pri dovoze liekov, skúšaných humánnych produktov a skúšaných humánnych liekov sa overuje, či dovážané lieky, skúšané humánne produkty a skúšané humánne lieky sa vyrobili
         a) v súlade s požiadavkami, ktoré sú rovnocenné s požiadavkami správnej výrobnej praxe ustanovenými v tejto vyhláške,
@@ -96,9 +166,10 @@ PRVÁ ČASŤ
       (4) Výrobné operácie liekov sa vykonávajú v súlade s údajmi uvedenými v dokumentácii, ktorá sa predkladá so žiadosťou o registráciu lieku.
       (5) Výrobné operácie skúšaných humánnych produktov a skúšaných humánnych liekov sa vykonávajú v súlade s údajmi uvedenými v dokumentácii predloženej v žiadosti o povolenie klinického skúšania.
       (6) Výrobné postupy z hľadiska vedeckého a technického pokroku a vývoja lieku, skúšaného humánneho produktu alebo skúšaného humánneho lieku pravidelne kontroluje výrobca lieku.
-      (7) Systém zabezpečovania kvality výroby liekov je celkový úhrn organizačných opatrení vykonaných s cieľom zabezpečiť, aby vyrobené lieky alebo skúšané lieky mali požadovanú kvalitu na určené použitie.
-      (8) Systém zabezpečovania kvality výroby liekov tvorí činnosť odborného zástupcu zodpovedného za výrobu liekov, činnosť odborného zástupcu zodpovedného za zabezpečovanie kvality liekov a činnosti ostatných zamestnancov zapojených do výrobného procesu.
-      (9) Vnútorná kontrola je súčasťou systému zabezpečovania kvality výroby liekov a opakovane sa vykonáva s cieľom kontrolovať používanie a dodržiavanie správnej výrobnej praxe. Ak sa zistia nedostatky, je potrebné navrhovať opatrenia na nápravu. O vnútornej kontrole a každom opatrení na nápravu sa vypracúva a uchováva záznam.
+      (7) Výrobca lieku zriaďuje a vykonáva hygienický program, ktorý je súborom opatrení na zaistenie bezpečnosti a ochrany zdravia pri práci1a) prispôsobených druhu a rozsahu povolenej činnosti.
+      (8) Systém farmaceutickej kvality obsahuje organizačné opatrenia prijaté na zabezpečenie takej kvality liekov, aká sa vyžaduje na ich plánované použitie.
+      (9) Systém farmaceutickej kvality tvorí činnosť odborného zástupcu zodpovedného za výrobu liekov, činnosť odborného zástupcu zodpovedného za zabezpečovanie kvality liekov a činnosti ostatných zamestnancov zapojených do výrobného procesu.
+      (10) Vnútorná kontrola je súčasťou systému farmaceutickej kvality a opakovane sa vykonáva s cieľom kontrolovať používanie a dodržiavanie správnej výrobnej praxe. Ak sa zistia nedostatky, je potrebné navrhovať opatrenia na nápravu. O vnútornej kontrole a každom opatrení na nápravu sa vypracúva a uchováva záznam.
     § 2
     Kontrola kvality
       (1) Pri výrobe liekov sa používa systém kontroly kvality, ktorý vedie a udržiava osoba s požadovanou kvalifikáciou určená odborným zástupcom zodpovedným za zabezpečovanie kvality liekov; táto osoba je nezávislá od činnosti iných výrobných oddelení. Súčasťou systému kontroly kvality je najmenej jedno kontrolné laboratórium, ktoré je personálne zabezpečené a materiálne vybavené na vykonávanie požadovaných kontrolných skúšok vstupných surovín a obalového materiálu, medziproduktov a hotových výrobkov.
@@ -130,7 +201,7 @@ PRVÁ ČASŤ
       (1) Priestory určené na výrobu liekov sa navrhujú, konštruujú, umiestňujú, prispôsobujú a udržujú tak, aby vyhovovali činnostiam, na ktoré sú určené.
       (2) Priestory určené na výrobu liekov sa navrhujú, umiestňujú a prevádzkujú tak, aby sa minimalizovalo riziko chýb a aby sa umožňovalo ich účinné čistenie a údržba s cieľom predchádzať znečisteniu, vneseniu mikrobiálnej, chemickej a časticovej kontaminácie (ďalej len „skrížená kontaminácia“) a vo všeobecnosti každému nepriaznivému vplyvu na kvalitu výrobku.
       (3) Za priestory vhodné na výrobu a skladovanie surovín a liekov možno považovať len priestory, ktoré veľkosťou, počtom, usporiadaním a vybavením umožnia vyrábať lieky podľa požiadaviek určených výrobným predpisom a vykonávať kontrolu ich kvality, bezpečnosti, stálosti a účinnosti.
-      (4) Na výrobu a kontrolu antibiotík, hormónov, rádioaktívnych liekov, liekov pripravovaných biotechnologickými postupmi, vysokotoxických a infekčných látok sa vyžadujú oddelené uzavreté priestory projektované a určené len na takúto výrobu.
+      (4) Oddelené priestory sa vyžadujú, ak pri výrobe lieku nemožno predchádzať skríženej kontaminácii operačnými opatreniami alebo technickými opatreniami.
       (5) Na výrobu a kontrolu sterilných výrobkov sa vyžaduje, aby priestory
         a) boli upravené tak, aby sa zabránilo vneseniu skríženej kontaminácie,
         b) boli oproti okolitým priestorom v pretlaku zabezpečenom prívodom trvale meraného filtrovaného vzduchu,
@@ -143,8 +214,8 @@ PRVÁ ČASŤ
     § 5
     Zariadenia, stroje a prístroje
       (1) Zariadenia, stroje a prístroje určené na výrobu liekov sa navrhujú, konštruujú, umiestňujú, prispôsobujú a udržujú tak, aby vyhovovali výrobným činnostiam, na ktoré sú určené.
-      (2) Pri výrobe lieku možno používať len zariadenia, stroje a prístroje zabezpečujúce požadovanú kvalitu liekov. Zariadenia, stroje a prístroje sa navrhujú, umiestňujú a prevádzkujú tak, aby ich usporiadanie vylúčilo zámeny, kontaminácie a vynechanie výrobných stupňov, ako aj umožnilo dôkladné a ľahké čistenie, prípadne sterilizáciu, najmä pred začatím výroby iného lieku.
-      (3) O čistení, údržbe zariadení, strojov a prístrojov, o ich opravách a použití sa vedú písomné záznamy vrátane záznamov o nakladaní s odpadmi,1) ktoré vznikli pri čistení a údržbe.
+      (2) Pri výrobe lieku možno používať len zariadenia, stroje a prístroje zabezpečujúce požadovanú kvalitu liekov. Zariadenia, stroje a prístroje sa navrhujú, umiestňujú a prevádzkujú tak, aby ich usporiadanie vylúčilo zámeny, skríženú kontamináciu a vynechanie výrobných stupňov, ako aj umožnilo dôkladné a ľahké čistenie, prípadne sterilizáciu, najmä pred začatím výroby iného lieku.
+      (3) O čistení, údržbe zariadení, strojov a prístrojov, o ich opravách a použití sa vedú písomné záznamy vrátane záznamov o nakladaní s odpadmi,1b) ktoré vznikli pri čistení a údržbe.
       (4) Zariadenia, stroje a prístroje používané pri výrobe lieku a jeho kontrole sa pravidelne overujú, kalibrujú a validujú. O týchto činnostiach sa vedú písomné záznamy. Na zabezpečenie jednotnosti a presnosti meradiel sa postupuje podľa osobitných predpisov.2)
       (5) Trvale inštalované potrubia a zariadenia sa zreteľne označujú s uvedením účelu určenia.
     § 6
@@ -187,7 +258,7 @@ PRVÁ ČASŤ
         h) všetky analytické záznamy medzioperačnej kontroly vzťahujúce sa na šaržu,
         i) rozhodnutie o prepustení alebo neprepustení šarže s dátumom a podpisom odborného zástupcu zodpovedného za zabezpečovanie kvality liekov; v prípade neprepustenia šarže určenie spôsobu nakladania s neprepustenou šaržou,
         j) vystavenie príkazu na balenie odborným zástupcom zodpovedným za zabezpečenie kvality liekov.
-      (5) Dokumentácia podľa odsekov 1, 3 a 4 sa vypracúva tak, aby umožnila následné posúdenie každého výrobného stupňa.
+      (5) Dokumentácia podľa odsekov 1, 3 a 4 sa vypracúva v časovej postupnosti vykonávaných výrobných operácií, aby umožnila následné posúdenie každého výrobného stupňa.
       (6) Výrobca lieku vypracúva a zabezpečuje dokumentáciu obsahujúcu všeobecné výrobné postupy a osobitné postupy pre jednotlivé šarže liekov ešte pred začatím výroby liekov.
       (7) Dokumentácia o každej šarži vyrobených liekov sa uchováva najmenej jeden rok po uplynutí času použiteľnosti liekov alebo najmenej päť rokov od vydania analytického certifikátu o prepustení šarže podľa toho, ktorá lehota je dlhšia.
       (8) Dokumentácia o každej šarži vyrobeného skúšaného humánneho produktu alebo skúšaného humánneho lieku sa uchováva najmenej päť rokov od skončenia, pozastavenia, zrušenia alebo zakázania klinického skúšania, pri ktorom sa šarža skúšaného humánneho produktu alebo skúšaného humánneho lieku použila.
@@ -213,8 +284,9 @@ PRVÁ ČASŤ
   SPRÁVNA VEĽKODISTRIBUČNÁ PRAX
     § 12
     Požiadavky na správnu veľkodistribučnú prax
-      (1) Pracovné postupy pri veľkodistribúcii liekov určuje, schvaľuje a kontroluje odborný zástupca zodpovedný za veľkodistribúciu liekov.
-      (2) Zamestnanci veľkodistribútora liekov pri príjme, kontrole dodávok liekov, liečiv, pomocných látok, obalov a pri ich výdaji dodržujú také postupy práce, ktoré negatívne neovplyvnia ich kvalitu pri veľkodistribúcii.
+      (1) Správna veľkodistribučná prax sú požiadavky podľa osobitných predpisov.3a)
+      (2) Pracovné postupy pri veľkodistribúcii liekov určuje, schvaľuje a kontroluje odborný zástupca zodpovedný za veľkodistribúciu liekov.
+      (3) Zamestnanci veľkodistribútora liekov pri príjme, kontrole dodávok liekov, liečiv, pomocných látok, obalov a pri ich výdaji dodržujú také postupy práce, ktoré negatívne neovplyvnia ich kvalitu pri veľkodistribúcii.
     § 13
     Priestorové vybavenie
       (1) Priestory pracoviska na veľkodistribúciu liekov tvoria:
@@ -222,7 +294,7 @@ PRVÁ ČASŤ
         b) priestory na uchovávanie veterinárnych liekov, liečiv, pomocných látok a obalov s plochou najmenej 50 m2; v týchto priestoroch nemožno uchovávať lieky s obsahom omamných látok a psychotropných látok,
         c) oddelené priestory na uchovávanie
           1. omamných látok a psychotropných látok I. a II. skupiny uvedených v zozname omamných látok a psychotropných látok,4)
-          2. liekov obsahujúcich omamné látky a psychotropné látky I. a II. skupiny uvedené v zozname omamných látok a psychotropných látok,4)
+          2. liekov obsahujúcich omamné látky a psychotropné látky II. skupiny uvedené v zozname omamných látok a psychotropných látok,4)
           3. omamných látok a psychotropných látok III. skupiny uvedených v zozname omamných látok a psychotropných látok,4)
           4. liekov obsahujúcich omamné látky a psychotropné látky III. skupiny uvedené v zozname omamných látok a psychotropných látok,4)
           5. rádioaktívnych liekov s plochou najmenej 30 m2,
@@ -233,14 +305,15 @@ PRVÁ ČASŤ
         h) záchod s predsieňou vybavenou umývadlom,
         i) sprcha alebo sprchovací kút,
         j) miestnosť na prípravu čistiacich a dezinfekčných roztokov a na uschovávanie čistiacich prostriedkov.
-      (2) Ak sa v priestoroch podľa odseku 1 písm. c) uchovávajú aj veterinárne lieky, oddeľujú sa priestory na ich uchovávanie od priestoru na uchovávanie humánnych liekov; tieto priestory sa zabezpečujú mrežami na oknách a mrežami a dvoma bezpečnostnými zámkami na dverách.
-      (3) Minimálne materiálno-technické vybavenie priestorov na uchovávanie liekov, liečiv, pomocných látok a obalov tvoria
+      (2) Ak sa v priestoroch podľa odseku 1 písm. c) uchovávajú aj veterinárne lieky, oddeľujú sa priestory na ich uchovávanie od priestoru na uchovávanie humánnych liekov.
+      (3) Oddelené priestory na uchovávanie podľa odseku 1 písm. c) musia byť zabezpečené mrežami na oknách a mrežami a dvoma bezpečnostnými zámkami na dverách.
+      (4) Minimálne materiálno-technické vybavenie priestorov na uchovávanie liekov, liečiv, pomocných látok a obalov tvoria
         a) skrine a police vhodné na uchovávanie,
         b) kalibrované teplomery a vlhkomery vo všetkých priestoroch určených na uchovávanie,
         c) chladničky alebo chladiarenské boxy s kalibrovanými teplomermi na uchovávanie liekov.
-      (4) Prístroje a zariadenia podľa odseku 3 písm. b) a c) sa pravidelne kalibrujú.
-      (5) Požiadavky na priestory podľa odsekov 1 až 3 sa vyžadujú pre každé miesto výkonu veľkodistribúcie liekov.
-      (6) Priestory na uchovávanie liekov, liečiv, pomocných látok a obalov a motorové vozidlá určené na ich prepravu sa udržiavajú v čistote. Osvetlenie, vykurovanie a vzduchotechnické zariadenia priestorov na uchovávanie liekov, liečiv, pomocných látok a obalov a motorových vozidiel určených na ich prepravu sa konštruujú tak, aby negatívne neovplyvňovali uchovávané lieky, liečivá, pomocné látky a obaly.
+      (5) Prístroje a zariadenia podľa odseku 3 písm. b) a c) sa pravidelne kalibrujú.
+      (6) Požiadavky na priestory podľa odsekov 1 až 3 sa vyžadujú pre každé miesto výkonu veľkodistribúcie liekov.
+      (7) Priestory na uchovávanie liekov, liečiv, pomocných látok a obalov a motorové vozidlá určené na ich prepravu sa udržiavajú v čistote. Osvetlenie, vykurovanie a vzduchotechnické zariadenia priestorov na uchovávanie liekov, liečiv, pomocných látok a obalov a motorových vozidiel určených na ich prepravu sa konštruujú tak, aby negatívne neovplyvňovali uchovávané lieky, liečivá, pomocné látky a obaly.
     § 14
     Príjem liekov, liečiv, pomocných látok a obalov
       (1) Priestory určené na vykladanie liekov, liečiv, pomocných látok a obalov z motorových vozidiel sa upravujú tak, aby sa zamedzilo znehodnoteniu vykladaných liekov, liečiv, pomocných látok a obalov.
@@ -277,7 +350,7 @@ PRVÁ ČASŤ
         b) zabránilo ich rozbitiu, rozliatiu alebo ich strate,
         c) nevystavovali nadmernému teplu, chladu, svetlu, vlhkosti, pôsobeniu mikroorganizmov a parazitov.
       (2) Na prepravu liekov, ktorých uchovávanie si vyžaduje kontrolované teplotné podmienky, možno používať len motorové vozidlá, ktoré tieto podmienky spĺňajú.
-      (3) Na prepravu liekov s obsahom omamných látok a psychotropných látok možno používať len motorové vozidlá s mrežami na oknách, dvojitou zámkou na dverách a so zabudovaným trezorom.
+      (3) Na prepravu liekov s obsahom omamných látok a psychotropných látok možno používať len motorové vozidlá s mrežami na oknách, dvojitou zámkou na dverách a so zabudovaným trezorom alebo skriňové motorové vozidlá bez okien s uzamykateľným oddeleným nákladným priestorom.
     § 18
     Dokumentácia
       (1) O veľkodistribúcii liekov sa vedie dokumentácia tak, aby bolo možné sledovať a kontrolovať všetky dôležité úkony veľkodistribúcie liekov. Dokumentácia sa uchováva najmenej päť rokov.
@@ -302,11 +375,14 @@ PRVÁ ČASŤ
       Táto vyhláška nadobúda účinnosť 15. mája 2012.
   Príloha k vyhláške č. 128/2012 Z. z.
       1. Smernica Komisie 91/412/EHS z 23. júla 1991, ktorou sa ustanovujú zásady a pokyny týkajúce sa správnej výrobnej praxe veterinárnych liečiv (Mimoriadne vydanie Ú. v. EÚ, kap. 3/zv. 11).
-      2. Smernica Komisie 2003/94/ES z 8. októbra 2003, ktorou sa ustanovujú zásady a metodické pokyny správnej výrobnej praxe týkajúcej sa liekov na humánne použitie a skúšaných liekov na humánne použitie (Mimoriadne vydanie Ú. v. EÚ, kap. 13/zv. 32).
+      2. Smernica Komisie (EÚ) 2017/1572 z 15. septembra 2017, ktorou sa dopĺňa smernica Európskeho parlamentu a Rady 2001/83/ES, pokiaľ ide o zásady a usmernenia týkajúce sa správnej výrobnej praxe v oblasti liekov na humánne použitie (Ú. v. EÚ L 238/44, 16. 9. 2017).
 POZNÁMKY POD ČIAROU
-  1) § 19 ods. 1 písm. g) zákona č. 223/2001 Z. z. o odpadoch a o zmene a doplnení niektorých zákonov.
+  1) Delegované nariadenie Komisie (EÚ) č. 1252/2014 z 28. mája 2014, ktorým sa dopĺňa smernica Európskeho parlamentu a Rady 2001/83/ES, pokiaľ ide o zásady a usmernenia vzťahujúce sa na správnu výrobnú prax pre účinné látky do liekov na humánne použitie (Ú. v. EÚ L 337, 25. 11. 2014). Delegované nariadenie Komisie (EÚ) 2017/1569 z 23. mája 2017, ktorým sa dopĺňa nariadenie Európskeho parlamentu a Rady (EÚ) č. 536/2014 špecifikovaním zásad a usmernení, ktoré sa týkajú správnej výrobnej praxe v oblasti skúšaných liekov na humánne použitie, ako aj podmienok vykonávania inšpekcií (Ú. v. EÚ L 238/12, 16. 9. 2017).
+  1a) § 6 ods. 3 zákona č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  1b) § 19 ods. 1 písm. g) zákona č. 223/2001 Z. z. o odpadoch a o zmene a doplnení niektorých zákonov.
   2) Zákon č. 142/2000 Z. z. o metrológii a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
   3) Zákon č. 250/2007 Z. z. o ochrane spotrebiteľa a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov v znení neskorších predpisov.
+  3a) Usmernenia č. 2013/C 343/01 z 5. novembra 2013 k správnej distribučnej praxi liekov na humánne použitie (Ú. v. EÚ C 343/1, 23. 11. 2013). Usmernenia č. 2015/C 095/01 z 19. marca 2015 o zásadách správnej distribučnej praxe, pokiaľ ide o účinné látky do liekov na humánne použitie (Ú. v. EÚ C 095/01, 21. 3. 2015).
   4) Príloha č. 1 k zákonu č. 139/1998 Z. z. o omamných látkach, psychotropných látkach a prípravkoch v znení neskorších predpisov.
   5) Zákon č. 223/2001 Z. z. v znení neskorších predpisov.
 </regulation_text>

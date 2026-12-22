@@ -9,6 +9,14 @@ title: ktorou sa ustanovujú podrobnosti o označovaní ulíc a iných verejnýc
 opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 27a ods. 1 zákona Slovenskej národnej rady č. 369/1990 Zb. o obecnom zriadení v znení zákona č. 453/2001 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20220701, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 141/2015 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 27a ods. 1 zákona Slovenskej národnej rady č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov ustanovuje:
+- 226/2022 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 27a ods. 1 zákona Slovenskej národnej rady č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 27a ods. 1 of act 369/1990 (printed as „§ 27a ods. 1 zákona Slovenskej národnej rady č. 369/1990 Zb.“)
 [version 20020508] cited unit:
@@ -17,12 +25,18 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 27a ods. 1 
   § 27a
     (1) Ministerstvo ustanoví všeobecne záväzným právnym predpisom podrobnosti o označovaní ulíc a iných verejných priestranstiev a o číslovaní stavieb.
     (2) Na rozhodovanie o názvoch obcí a názvoch častí obcí, o inej zmene územia obce ako v § 2 ods. 3 a o určení súpisného čísla a orientačného čísla sa nevzťahuje všeobecný predpis o správnom konaní.15)
+[version 20260715] cited unit:
+  (1) Ministerstvo ustanoví všeobecne záväzným právnym predpisom podrobnosti o označovaní ulíc a iných verejných priestranstiev a o číslovaní budov.
+[version 20260715] enclosing section:
+  § 27a
+    (1) Ministerstvo ustanoví všeobecne záväzným právnym predpisom podrobnosti o označovaní ulíc a iných verejných priestranstiev a o číslovaní budov.
+    (2) Na rozhodovanie o názvoch obcí a názvoch častí obcí, o inej zmene územia obce ako v § 2 ods. 3 a o určení súpisného čísla a orientačného čísla sa nevzťahuje správny poriadok.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 369/1990 o obecnom zriadení (version(s): 20020508)
+## Act 369/1990 o obecnom zriadení (version(s): 20020508, 20260715)
 - [paragraf-4.odsek-3.pismeno-m] 
   m) zabezpečuje verejný poriadok v obci; nariadením môže ustanoviť činnosti, ktorých vykonávanie je zakázané alebo obmedzené na určitý čas alebo na určitom mieste,
 - [paragraf-6.odsek-1] Všeobecne záväzné nariadenia obce
@@ -31,14 +45,30 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 27a ods. 1 
   (1) Ministerstvo ustanoví všeobecne záväzným právnym predpisom podrobnosti o označovaní ulíc a iných verejných priestranstiev a o číslovaní stavieb.
 - [paragraf-31.bod-13] Zrušujú sa
   13. nariadenie vlády Slovenskej socialistickej republiky č. 156/1982 Zb., ktorým sa ustanovujú významné veľké mestá a kúpeľné mestá, v znení nariadenia vlády Slovenskej socialistickej republiky č. 28/1989 Zb.;
+- [paragraf-2aa.odsek-1] Pričlenenie obce
+  (1) Obec, ktorá po vykonaní dvoch po sebe idúcich volieb do orgánov samosprávy obcí nemá obecné zastupiteľstvo ani starostu obce (ďalej len „nefunkčná obec“), vláda môže nariadením pričleniť k susediacej obci, ktorá sa nachádza v tom istom okrese ako nefunkčná obec, ak s tým susediaca obec súhlasí.
+- [paragraf-2aa.odsek-7] Pričlenenie obce
+  (7) Obec, ku ktorej bola pričlenená nefunkčná obec, môže do 60 dní od účinnosti nariadenia vlády podľa odseku 1 podať písomnú žiadosť o poskytnutie príspevku okresnému úradu v sídle kraja. Žiadosť obsahuje opis účelu, na ktorý sa príspevok žiada, sumu príspevku, číslo bankového účtu a adresu obecného úradu.
+- [paragraf-4.odsek-5.pismeno-a] Samospráva obce
+  a) ustanoví nariadením
+    1. názvy ulíc a iných verejných priestranstiev, ako aj ich zmeny (§ 2b),
+    2. pravidlá na udržiavanie čistoty v obci a ochranu verejnej zelene [odsek 3 písm. g)],
+    3. pravidlá času predaja v obchode a času prevádzky služieb [odsek 3 písm. i)],
+    4. podrobnosti o organizácii miestneho referenda [odsek 3 písm. m) a § 11a],
+    5. činnosti, ktorých vykonávanie je zakázané alebo obmedzené na určitý čas alebo na určitom mieste [odsek 3 písm. n)],
+    6. ďalšie podrobnosti, ak tak ustanovuje osobitný zákon,
+- [paragraf-4.odsek-5.pismeno-b] Samospráva obce
+  b) môže ustanoviť nariadením iné podrobnosti ako v písmene a).
+- [paragraf-27a.odsek-1] 
+  (1) Ministerstvo ustanoví všeobecne záväzným právnym predpisom podrobnosti o označovaní ulíc a iných verejných priestranstiev a o číslovaní budov.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
-      (1) V obci, v ktorej je viac ulíc alebo iných verejných priestranstiev (ďalej len „ulica“), má každá ulica názov.1) V obci, ktorá sa člení na časti, nemôžu byť v rôznych častiach obce ulice s rovnakým názvom.
+      (1) V obci, v ktorej je viac ulíc alebo iných verejných priestranstiev (ďalej len "ulica"), má každá ulica názov.1) Súčasťou názvu ulice je slovo ulica alebo označenie druhu iného verejného priestranstva; to neplatí, ak sa podľa pravidiel slovenského pravopisu slovo ulica v názve neuvádza. V obci, ktorá sa člení na časti, nemôžu byť v rôznych častiach obce ulice s rovnakým názvom; to neplatí, ak ulica pokračuje súvisle z jednej časti obce do druhej časti obce.
       (2) Ulice sa označujú názvami na orientačných tabuliach rovnakého typu.
-      (3) Orientačná tabuľa s názvom ulice sa umiestňuje na pozemnú stavbu2) (ďalej len „budova“), ktorá sa nachádza najbližšie k miestu vyústenia ulice do stredu obce, a na budovu, ktorou sa ulica končí. Ak do ulice vyúsťuje iná ulica, označuje sa orientačnou tabuľou s názvom ulice aj najbližšia budova pri takomto vyústení ulice.
+      (3) Orientačná tabuľa s názvom ulice sa umiestňuje na pozemnú stavbu2) (ďalej len „budova“), ktorá sa nachádza najbližšie k miestu vyústenia ulice do stredu obce, a na budovu, ktorou sa ulica končí. Ak do ulice vyúsťuje iná ulica, označuje sa orientačnou tabuľou s názvom ulice aj najbližšia budova pri takomto vyústení ulice. Ak sa tým dosiahne lepšia viditeľnosť, je možné umiestniť orientačnú tabuľu s názvom ulice aj na inú stavbu ako je uvedené v prvej vete.
     § 2
       (1) Obec môže označiť ulice okrem orientačných tabúľ s názvami ulíc aj ďalšími orientačnými údajmi na samostatných informačných tabuliach rovnakého typu. Ďalšími orientačnými údajmi sú názvy sídlisk, označenie smeru ulice, umiestnenie významných inštitúcií, budov a iné údaje, ktoré uľahčujú orientáciu v obci.
       (2) Informačné tabule na označenie ulice ďalšími orientačnými údajmi sa umiestňujú spravidla na križovatke ulíc tak, aby neprekážali viditeľnosti dopravných značiek. Osadzujú sa na samostatných stojanoch zapustených do zeme, výnimočne sa môžu umiestniť aj na budovy alebo na iné vhodné miesta.
@@ -47,44 +77,58 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 27a ods. 1 
       (2) Obce, ktoré sú uvedené v osobitnom predpise,4) môžu označiť názvy ulíc a ďalšie orientačné údaje aj v jazyku národnostnej menšiny.5)
       (3) Názvy ulíc v jazyku národnostnej menšiny sa uvádzajú spravidla na jednej orientačnej tabuli pod názvom ulice v štátnom jazyku; to platí aj o označovaní ulíc ďalšími orientačnými údajmi v jazyku národnostnej menšiny.
     § 4
-      Súpisné číslo sa určuje každej budove.
+      Súpisné číslo sa určuje každej budove. Súpisné číslo je číslo, ktoré sa určuje zo samostatného radu kladných celých čísel začínajúceho sa číslom 1.
     § 5
-      (1) Orientačné číslo sa určuje budove na účely orientácie na ulici. Ak má budova viac vstupov z ulice, určuje sa orientačné číslo každému vstupu.
+      (1) Orientačné číslo sa určuje budove na účely orientácie na ulici. Ak má budova viac vstupov z ulice, určuje sa orientačné číslo každému hlavnému vstupu.
       (2) Každá ulica označená názvom má samostatný číselný rad orientačných čísiel, ktorý sa začína číslom 1.
       (3) Pri lineárnej zástavbe majú budovy v smere od stredu obce na ľavej strane ulice nepárne čísla a na pravej strane ulice párne čísla číselného radu orientačných čísiel.
       (4) Pri bodovej zástavbe sa orientačné číslo určí tak, aby bolo čo najvýhodnejšie z orientačného hľadiska, ako aj z hľadiska jeho začlenenia do číselného radu orientačných čísiel ulice.
       (5) Ak sú na ulici pozemky určené na zastavanie, je potrebné vyčleniť v číselnom rade orientačné čísla pre budúce budovy.
       (6) V číselnom rade orientačných čísiel sa nové orientačné číslo utvorí tak, že k najbližšiemu nižšiemu zo susediacich orientačných čísiel sa pridá veľké písmeno abecedy.
     § 6
-      (1) Žiadosť stavebníka o určenie súpisného čísla a orientačného čísla obsahuje
-        a) meno, priezvisko a trvalý pobyt stavebníka, ak je fyzickou osobou, alebo názov, sídlo a identifikačné číslo organizácie, ak je právnickou osobou,
+      (1) Žiadosť o určenie súpisného čísla a orientačného čísla obsahuje
+        a) meno, priezvisko a trvalý pobyt žiadateľa, ak ide o fyzickú osobu, alebo názov, sídlo a identifikačné číslo organizácie, ak ide o právnickú osobu,
         b) predmet žiadosti,
-        c) označenie budovy a termín jej dokončenia,
-        d) prílohy, ktorými sú doklad o vlastníctve pozemku alebo doklad o inom práve k pozemku6) a kolaudačné rozhodnutie.7)
-      (2) Súpisné číslo a orientačné číslo sa určuje budove podľa poradia, v akom sa obci doručila žiadosť stavebníka podľa odseku 1.
-      (3) Rozhodnutie o určení, zmene alebo zrušení súpisného čísla alebo orientačného čísla budove obsahuje
-        a) názov obce a jej číselný kód,8)
+        c) kód druhu stavby6) a termín jej dokončenia,
+        d) prílohy, ktorými sú
+          1. číslo listu vlastníctva spolu s názvom katastrálneho územia, v ktorom sa pozemok nachádza, alebo doklad o inom práve k pozemku,
+          2. kolaudačné rozhodnutie;7) pri rozostavanej stavbe stavebné povolenie,
+          3. zameranie adresného bodu8) a
+          4. údaj o tom, či sa v budove nachádzajú byty, a údaje o číslach bytov a podlažiach, na ktorých sa byty nachádzajú.
+      (2) Súpisné číslo a orientačné číslo sa určujú budove v lehote 30 dní odo dňa doručenia úplnej žiadosti podľa poradia, v akom bola žiadosť obci doručená podľa odseku 1.
+      (3) Ak obec vyhovie žiadosti o určenie súpisného čísla a orientačného čísla, rozhodne o žiadosti zápisom do registra adries9) a bezodkladne o tom písomne informuje žiadateľa s uvedením súpisného čísla a orientačného čísla a údajov podľa odseku 4 písm. a) až f) a j) a s uvedením informácie o tom, či bolo súpisné číslo a orientačné číslo určené stavbe bez kolaudačného rozhodnutia. Ak ide o budovu, ktorá je stavbou pre obranu štátu, stavbou pre bezpečnosť štátu, alebo budovu, ktorá je stavbou jadrového zariadenia alebo stavbou súvisiacou s jadrovým zariadením, nepostupuje sa podľa prvej vety a o určení súpisného čísla a orientačného čísla vydá obec rozhodnutie s uvedením súpisného čísla a orientačného čísla a údajov podľa odseku 4 písm. a) až f) a j), a to po predchádzajúcom písomnom súhlase príslušného orgánu štátnej správy podľa osobitného predpisu.9a)
+      (4) Ak obec nevyhovie žiadosti o určenie súpisného čísla a orientačného čísla, vydá rozhodnutie, ktoré obsahuje
+        a) názov obce a jej číselný kód,9b)
         b) názov časti obce, ak sa obec člení na časti, názov ulice a názov katastrálneho územia, v ktorých sa budova nachádza,
         c) parcelné číslo pozemku, na ktorom je budova postavená; ak je budova postavená na viacerých pozemkoch, uvedú sa všetky parcelné čísla týchto pozemkov,
-        d) označenie budovy,
-        e) dátum vydania a číslo kolaudačného rozhodnutia7) a názov orgánu, ktorý ho vydal,
-        f) meno, priezvisko a trvalý pobyt stavebníka, ak je fyzickou osobou, alebo názov, sídlo a identifikačné číslo organizácie, ak je právnickou osobou,
-        g) výrok o určení, zmene alebo zrušení súpisného čísla alebo orientačného čísla,
+        d) kód druhu stavby,6)
+        e) dátum vydania a číslo kolaudačného rozhodnutia7) a názov orgánu, ktorý ho vydal; pri rozostavanej stavbe dátum vydania a číslo stavebného povolenia a názov orgánu, ktorý ho vydal,
+        f) meno, priezvisko a trvalý pobyt žiadateľa, ak ide o fyzickú osobu, alebo názov, sídlo a identifikačné číslo organizácie, ak ide o právnickú osobu,
+        g) výrok,
         h) odôvodnenie,
         i) poučenie o opravnom prostriedku,
         j) dátum, meno, priezvisko, funkciu a podpis oprávnenej osoby a odtlačok úradnej pečiatky s erbom obce.
-      (4) Zmeniť alebo zrušiť súpisné číslo alebo orientačné číslo možno len výnimočne po predchádzajúcom upovedomení vlastníka budovy.
-      (5) Obec zašle rovnopis rozhodnutia o určení, zmene alebo zrušení súpisného čísla alebo orientačného čísla príslušnej správe katastra.9)
+      (5) Žiadosť o zmenu alebo o zrušenie súpisného čísla a orientačného čísla môže podať vlastník budovy. Žiadosť obsahuje
+        a) meno, priezvisko a trvalý pobyt žiadateľa, ak ide o fyzickú osobu, alebo názov, sídlo a identifikačné číslo organizácie, ak ide o právnickú osobu,
+        b) predmet žiadosti,
+        c) odôvodnenie žiadosti,
+        d) prílohy, ktorými sú
+          1. číslo listu vlastníctva spolu s názvom katastrálneho územia, v ktorom sa budova nachádza, alebo doklad o inom práve k budove,
+          2. zameranie adresného bodu,8) ak zmena zamerania adresného bodu má vplyv na zmenu súpisného čísla alebo orientačného čísla,
+          3. dokumenty, ktoré sú podkladom na odôvodnenie žiadosti.
+      (6) Ak obec žiadosti o zmenu alebo o zrušenie súpisného čísla a orientačného čísla vyhovie, rozhodne o žiadosti zápisom do registra adries9) a bezodkladne o tom písomne informuje žiadateľa s uvedením údajov podľa odseku 4 písm. a) až f) a j) a pôvodného súpisného čísla a orientačného čísla, ak ide o zrušenie súpisného čísla a orientačného čísla, a nového súpisného čísla a orientačného čísla, ak ide o zmenu súpisného čísla a orientačného čísla.
+      (7) Ak obec žiadosti o zmenu alebo o zrušenie súpisného čísla a orientačného čísla nevyhovie, vydá rozhodnutie s uvedením údajov podľa odseku 4 písm. a) až d) a f) až j).
+      (8) Ak obec zmení alebo zruší súpisné číslo a orientačné číslo zápisom do registra adries z dôvodu zmeny územného plánu, zmeny názvu ulice alebo prečíslovania budov, oznámi to bezodkladne písomne vlastníkovi budovy.
     § 7
       (1) Tabuľky so súpisným číslom obstaráva obec na vlastné náklady.10) Tabuľku s orientačným číslom obstaráva na vlastné náklady stavebník; zabezpečuje tiež pripevnenie a údržbu tabuľky so súpisným číslom a tabuľky s orientačným číslom na vlastné náklady.
       (2) Tabuľka so súpisným číslom a tabuľka s orientačným číslom sa umiestňujú vedľa seba tak, aby boli z ulice dobre viditeľné a nepôsobili rušivo na vzhľad budovy.
     § 8
       (1) Evidencia súpisných čísiel a orientačných čísiel sa vedie na evidenčných listoch alebo v elektronických médiách.
-      (2) Evidencia súpisných čísiel a orientačných čísiel obsahuje údaje uvedené v rozhodnutí o určení, zmene alebo zrušení súpisného čísla alebo orientačného čísla (§ 6 ods. 3).
+      (2) Evidencia súpisných čísiel a orientačných čísiel obsahuje údaje podľa § 6 ods. 4 písm. a) až f) a j).
     § 9
       (1) Časť obce, ktorá má vlastné katastrálne územie, môže mať samostatné číslovanie budov súpisnými číslami a orientačnými číslami.
       (2) Určiť, zmeniť alebo zrušiť súpisné číslo a orientačné číslo možno aj jedným rozhodnutím.
-      (3) Súpisné číslo a orientačné číslo možno určiť aj bez kolaudačného rozhodnutia,7) ak tak ustanovuje osobitný predpis11) alebo ak sa budova nekolauduje alebo príslušný orgán od jej kolaudácie upustil.12)
+      (3) Súpisné číslo a orientačné číslo možno určiť aj bez kolaudačného rozhodnutia,7) ak tak ustanovuje osobitný predpis11) alebo ak sa budova nekolauduje alebo príslušný orgán od jej kolaudácie upustil.12) Ak sa budova nekolauduje alebo príslušný orgán od kolaudácie upustil, žiadosť o určenie súpisného čísla a orientačného čísla predkladá vlastník budovy; prílohou k žiadosti je namiesto kolaudačného rozhodnutia doklad príslušného orgánu, že od kolaudácie upustil alebo sa budova nekolauduje, alebo čestné vyhlásenie vlastníka budovy o skutočnostiach podľa prvej vety, ak bola budova postavená do 30. septembra 1976.
     § 10
       Súpisné čísla a orientačné čísla určené pred účinnosťou tejto vyhlášky sa považujú za súpisné čísla a orientačné čísla podľa tejto vyhlášky.
     § 11
@@ -97,10 +141,12 @@ POZNÁMKY POD ČIAROU
   3) § 1 ods. 1, § 3 ods. 3 písm. c) a d) zákona Národnej rady Slovenskej republiky č. 270/1995 Z. z. o štátnom jazyku Slovenskej republiky.
   4) Nariadenie vlády Slovenskej republiky č. 221/1999 Z. z., ktorým sa vydáva zoznam obcí, v ktorých občania Slovenskej republiky patriaci k národnostnej menšine tvoria najmenej 20 % obyvateľstva.
   5) § 4 ods. 1 zákona č. 184/1999 Z. z. o používaní jazykov národnostných menšín.
-  6) § 58 ods. 2 a § 139 ods. 1 zákona č. 50/1976 Zb.
+  6) Príloha č. 7 vyhlášky Úradu geodézie, kartografie a katastra Slovenskej republiky č. 461/2009 Z. z., ktorou sa vykonáva zákon Národnej rady Slovenskej republiky č. 162/1995 Z. z. o katastri nehnuteľností a o zápise vlastníckych a iných práv k nehnuteľnostiam (katastrálny zákon) v znení neskorších predpisov.
   7) § 82 ods. 1 zákona č. 50/1976 Zb.
-  8) Vyhláška Štatistického úradu Slovenskej republiky č. 597/2002 Z. z., ktorou sa vydáva štatistický číselník krajov, štatistický číselník okresov a štatistický číselník obcí.
-  9) § 20 ods. 1 písm. a) zákona Národnej rady Slovenskej republiky č. 162/1995 Z. z. o katastri nehnuteľností a o zápise vlastníckych a iných práv k nehnuteľnostiam (katastrálny zákon).
+  8) § 3 ods. 4 zákona č. 125/2015 Z. z. o registri adries a o zmene a doplnení niektorých zákonov.
+  9) § 5 ods. 1 zákona č. 125/2015 Z. z.
+  9a) § 6 ods. 6 a 7 zákona č. 125/2015 Z. z.
+  9b) Vyhláška Štatistického úradu Slovenskej republiky č. 597/2002 Z. z., ktorou sa vydáva štatistický číselník krajov, štatistický číselník okresov a štatistický číselník obcí v znení vyhlášky Štatistického úradu Slovenskej republiky č. 61/2011 Z. z.
   10) § 2c ods. 2 zákona Slovenskej národnej rady č. 369/1990 Zb. v znení zákona č. 453/2001 Z. z.
   11) § 2c ods. 3 zákona Slovenskej národnej rady č. 369/1990 Zb. v znení zákona č. 453/2001 Z. z.
   12) § 55 ods. 2 a § 81c zákona č. 50/1976 Zb. v znení zákona č. 237/2000 Z. z.

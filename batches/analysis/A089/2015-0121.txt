@@ -9,6 +9,14 @@ title: ktorou sa vydáva zoznam rizikových látok
 opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 16a ods. 4 zákona č. 139/1998 Z. z. o omamných látkach, psychotropných látkach a prípravkoch v znení zákona č. 40/2013 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20181101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 21/2018 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 16a ods. 4 zákona č. 139/1998 Z. z. o omamných látkach, psychotropných látkach a prípravkoch v znení zákona č. 40/2013 Z. z. ustanovuje:
+- 294/2018 (VYHLÁŠKA): Ministerstvo zdravotníctva Slovenskej republiky podľa § 16a ods. 4 zákona č. 139/1998 Z. z. o omamných látkach, psychotropných látkach a prípravkoch v znení zákona č. 40/2013 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 16a ods. 4 of act 139/1998 (printed as „§ 16a ods. 4 zákona č. 139/1998 Z. z.“)
 [version 20140315] cited unit:
@@ -29,12 +37,21 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 16a 
     (2) Ak sa v lehote troch rokov od zaradenia do zoznamu rizikových látok preukáže, že riziková látka má vlastnosti omamnej látky alebo psychotropnej látky, bezodkladne sa zaradí do zoznamu omamných látok a psychotropných látok uvedeného v prílohe č. 1 a súčasne sa vyradí zo zoznamu rizikových látok.
     (3) Zo zoznamu rizikových látok sa bezodkladne vyradí riziková látka, ak sa v lehote troch rokov od zaradenia do zoznamu rizikových látok preukáže, že riziková látka nemá vlastnosti omamnej látky alebo psychotropnej látky. Zo zoznamu rizikových látok sa bezodkladne vyradí riziková látka aj vtedy, ak sa v lehote podľa prvej vety nepreukáže, že riziková látka nemá vlastnosti omamnej látky alebo psychotropnej látky.
     (4) Zoznam rizikových látok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20261115] cited unit:
+  (4) Zoznam rizikových látok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20261115] enclosing section:
+  § 16a
+  Zoznam rizikových látok
+    (1) Riziková látka sa zaradí do zoznamu rizikových látok, ak je odôvodnené podozrenie, že sa zneužíva na trvalé alebo ojedinelé úmyselné a nadmerné užívanie, ktoré je sprevádzané škodlivými fyzickými reakciami alebo duševnými reakciami.
+    (2) Ak sa preukáže, že riziková látka má vlastnosti omamnej látky alebo psychotropnej látky, zaradí sa do zoznamu omamných látok a psychotropných látok uvedeného v prílohe č. 1 a súčasne sa vyradí zo zoznamu rizikových látok.
+    (3) Ak sa preukáže, že riziková látka nemá vlastnosti omamnej látky alebo psychotropnej látky, vyradí sa zo zoznamu rizikových látok.
+    (4) Zoznam rizikových látok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 139/1998 o omamných látkach, psychotropných látkach a prípravkoch (version(s): 20140315, 20151001)
+## Act 139/1998 o omamných látkach, psychotropných látkach a prípravkoch (version(s): 20140315, 20151001, 20261115)
 - [paragraf-16a.odsek-4] Zoznam rizikových látok
   (4) Zoznam rizikových látok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-30.odsek-4] Kniha omamných látok a evidencia dokladov preukazujúcich príjem a výdaj omamných a psychotropných látok
@@ -53,8 +70,6 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 16a 
     ZOZNAM RIZIKOVÝCH LÁTOK 
       | Poradové číslo | Názov rizikovej látky |
       | 1. | AB-FUBINACA, systémový názov N-(1-amino-3-metyl-1-oxobután-2-yl)-1- (4-fluorobenzyl)-1H-indazol-3-karboxamid |
-      | 2. | AB-CHMINACA, systémový názov N-[(1S)-1-(aminokarbonyl)-2- metylpropyl]-1-(cyklohexylmetyl)-1H-indazol-3-karboxamid |
-      | 3. | AB-PINACA, systémový názov N-(1-amino-3-metyl-1-oxobután-2-yl)-1- pentyl-1H-indazol-3-karboxamid |
       | 4. | ADB-PINACA, systémový názov N-(1-amino-3,3-dimetyl-1-oxobután-2-yl)- 1-pentyl-1H-indazol-3-karboxamid |
       | 5. | AKB-48, systémový názov N-(1-adamantyl)-1-pentyl-1H-indol-3-karboxamid |
       | 6. | Brefedrón, 4-BMC, 4-BMAP, 4-bromometkatinón, systémový názov (RS)-1- (4-brómfenyl)-2-metylaminopropán-1-ón |
@@ -72,9 +87,6 @@ opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 16a 
       | 18. | 4-metylbufedrón (4-Me-MABP), systémový názov 2-(metylamino)-1-(4-metylfenyl)bután-1-ón |
       | 19. | N-heptyl analóg UR-144, systémový názov (1-heptyl-1H-indol-3-yl)(2,2,3,3- tetrametylcyklopropyl)-metanón |
       | 20. | á-MT, systémový názov 2-metyltryptamín |
-      | 21. | á-pyrolidínovalerofenón (á-PVP), systémový názov 1-fenyl-2-(1-pyrolidinyl)-1-pentanón |
-      | 22. | STS-135, systémový názov N-(1-adamantyl)-1-(5-fluoropentyl)-1H-indol-3-karboxamid |
-      | 23. | TFMPP, systémový názov 1-(3-trifluorometylfenyl)-piperazín |
-      | 24. | UR-144, systémový názov (1-pentyl-1H-indol-3-yl)-(2,2,3,3- tetrametylcyklopropyl)metanón |
-      [TABUĽKA SKRÁTENÁ: vynechaných 1 riadkov]
+      | 21. | STS-135, systémový názov N-(1-adamantyl)-1-(5-fluoropentyl)-1H-indol-3-karboxamid |
+      | 22. | TFMPP, systémový názov 1-(3-trifluorometylfenyl)-piperazín |
 </regulation_text>
