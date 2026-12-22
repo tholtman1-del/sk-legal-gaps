@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "A register of issued opinions could be called an organisational part of 'posudzovanie zdravotnej spôsobilosti' under § 15 ods. 4: it lets opinions be verified and is a small extension of the doctor's existing duty to keep medical records (Act 576/2004, footnoted by the decree). The defence is weak. The delegation covers how fitness is assessed and the form of the opinion, not a separate filing system kept after issue with the birth number and result. Where Act 473/2005 wants records, it says so expressly ('Podrobnosti o vedení evidencie ...'), and only for security operators and the Ministry of the Interior. The health-records duty covers the entry under § 2 ods. 3, not a separate register.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic invalidity. A doctor facing a sanction over the register, or an applicant objecting to the processing of their data, could raise the point; a court could refer it under Art. 144(2), and the Constitutional Court might find § 3 ods. 3 non-conforming. The entry in the medical record would remain.",
+   "human_checks": [
+    "Check Act 576/2004 (medical records and medical opinions) and the health-professions legislation for a general duty to keep a register of medical opinions.",
+    "Check data protection law (GDPR Art. 6 and 9 and Act 18/2018) for a sufficient legal basis, including for processing the birth number.",
+    "Check whether Act 473/2005 § 15 was amended after the 2006 version in a way that adds a register."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V044"}
+}

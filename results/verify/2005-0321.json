@@ -1,0 +1,39 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 4 does not define nursing practice as such. It lets certain specialised nurses perform the ambulance activities of a zdravotnícky záchranár (§ 3), so it could be read as part of the ambulance scope of 'other' professions under § 28 ods. 2. The defence does not hold well: § 4 sets what a nurse may do independently when providing urgent care, § 28 ods. 2 expressly covers only professions other than those in ods. 1, and ods. 1 includes the nurse. The same ministry holds the ods. 1 power, so the defect is only one of citation.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Formal defect only. § 28 ods. 1 gives the same ministry the power, so § 4 would very unlikely be held non-conforming. The remedy is to cite § 28 ods. 1 at the next amendment.",
+   "human_checks": [
+    "Check whether any amending decree's opening formula in the published Collection also cites § 28 ods. 1.",
+    "Check whether the ministry's separate decree on nursing practice under § 28 ods. 1 also regulates nurses in ambulances, which could create overlap."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 4d and § 4e are transitional conditions on the scope of practice: assistants qualified under older curricula may perform newly added activities only after retraining. Setting the scope includes setting the condition of competence for it, and a ministry could instead have withheld the activities altogether. The employer's part arises only if it wants the assistant to do these activities, so it works more as a condition than a free-standing duty. The weaker points are the fixed 40-hour course run with a secondary medical school and the duty to send a record to the chamber. These look like further education (§ 39 ods. 3, government regulation) and an obligation on employers that 'rozsah praxe' does not plainly cover.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "At most the employer's duty to report to the chamber, and possibly the course parameters, could be disregarded by a court in a dispute. The limit on activities for assistants who have not retrained would likely stand. The affected group is shrinking.",
+   "human_checks": [
+    "Check Act 578/2004 (duties of providers towards chambers, forms of further education) and the Labour Code provisions on employee training for a basis for the employer's role and the record.",
+    "Check the government regulation on further education for whether it covers this retraining."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The Act does not itself require a doctor's recommendation, so the ministry could set the scope with or without it. The decree fixes the default rule and allows only that one condition to be relaxed or changed by the standard preventive, diagnostic and therapeutic procedures, which are professional standards of good practice that probably have their own statutory basis (not supplied). Against this, a document published only on the ministry's website can alter the effect of a generally binding regulation, which amounts to an open dynamic sub-delegation.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "In a supervision or liability case a court or authority might disregard the reference to the standard procedures and apply the recommendation requirement as written. Nothing lapses automatically.",
+   "human_checks": [
+    "Identify the statutory basis and legal status of the 'Štandardné preventívne, diagnostické a terapeutické postupy' (Act 576/2004).",
+    "Check whether any published standard actually departs from the recommendation requirement for physiotherapists.",
+    "Check the internal reference 'podľa odsekov 2 až 5' in § 4cl ods. 5, which includes the odsek itself."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V044"}
+}

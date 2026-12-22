@@ -1,0 +1,15 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The rule is in statute. The supplied current text of § 31 ods. 5 of Act 475/2005 (convicted persons) and § 16 ods. 5 of Act 221/2006 (accused persons) states, in virtually the same words as § 5 ods. 2, that an officer of the same sex may be present in a Corps health facility at the health worker's request, and that such presence must be maintained in other facilities. The decree therefore only restates a statutory limitation and creates none of its own, so Art. 13 ods. 2 is met as to the legal form. Whether the mandatory presence in outside facilities is proportionate is a question about the Acts, not about the decree's authority.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No gap in authority under the current law. A patient could only challenge the statutory provisions themselves on privacy grounds; striking the decree sentence would change nothing while the Acts stand.",
+   "human_checks": [
+    "Check when § 31 ods. 5 of Act 475/2005 and § 16 ods. 5 of Act 221/2006 took effect; if after 1 September 2006, the decree lacked a basis only in the earlier period."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V044"}
+}
