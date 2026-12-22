@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Antimonopoly Office on settlement: how settlement talks start and end, time limits, the content of the settlement submission with admission of liability, and fine reductions of 30 % or 50 %.",
+ "basis_assessment": [
+  {
+   "citation": "§ 64 písm. e) zákona č. 187/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Protimonopolný úrad Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the conditions of settlement, of the course of settlement talks and the amount of the fine reduction",
+   "notes": "Valid delegation. It expressly covers conditions, procedure and the level of reduction, including the time limits, the preclusion of late or repeated requests and the required admission."
+  }
+ ],
+ "findings": [],
+ "limitations": "The settlement provisions of Act 187/2021 and § 51 ods. 2 were not supplied. Consistency of the admission-of-liability condition, the time limits and the combination of the settlement and leniency reductions with the Act could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A127"
+ }
+}

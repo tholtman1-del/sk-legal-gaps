@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation implementing Act 184/1999 on minority languages: a model notice on the right to use a minority language, a duty to give that information also in the information systems at the authority's seat, and the layout of bilingual registry certificates, permits, confirmations and official forms. The model notice is in an annex that was not supplied.",
+ "basis_assessment": [
+  {
+   "citation": "zákon č. 184/1999 Z. z. (whole-act reference, 'na vykonanie zákona'); Art. 120 ods. 1 Constitution",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "implementation of Act 184/1999",
+   "notes": "No specific provision is cited. A government regulation may rest on Art. 120(1) of the Constitution if it implements a statute. The layout rules in §§ 2 to 4 and the model notice give practical detail to rights and duties that the regulation ties to the Act."
+  }
+ ],
+ "findings": [],
+ "limitations": "The prompt does not supply the text of § 2 ods. 3 and the other substantive provisions of Act 184/1999 in the version of 2011-07-01. It therefore cannot be fully verified whether § 1 ods. 2 (information 'aj vo všetkých svojich informačných systémoch umiestnených v sídle orgánu verejnej správy') goes beyond the statutory duty to inform. It is a minor duty addressed to public authorities, including municipalities (cf. Art. 67 ods. 2 of the Constitution), and was not flagged on this material. The annex with the model notice was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A127"
+ }
+}

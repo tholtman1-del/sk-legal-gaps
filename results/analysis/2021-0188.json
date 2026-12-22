@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Antimonopoly Office setting market-share thresholds below which agreements, concerted practices and decisions of associations of undertakings have a negligible effect on competition, with rules on attributing the market shares of connected undertakings.",
+ "basis_assessment": [
+  {
+   "citation": "§ 64 písm. a) zákona č. 187/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Protimonopolný úrad Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "thresholds for determining whether an agreement, concerted practice or decision of an association has a negligible effect on competition",
+   "notes": "Valid delegation. The thresholds, the 2-percentage-point tolerance in § 1 ods. 2, the cumulative-effect case and the group attribution rules in § 3 are all part of defining and applying the thresholds."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 187/2021 (including § 4 and any exclusion of hardcore restrictions from de minimis treatment) were not supplied. Consistency of the decree with them could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A127"
+ }
+}

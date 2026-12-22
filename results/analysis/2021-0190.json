@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Antimonopoly Office setting the monthly remuneration of a member of its Council (500 EUR), pro-rating for part of a month and the pay date.",
+ "basis_assessment": [
+  {
+   "citation": "§ 64 písm. c) zákona č. 187/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Protimonopolný úrad Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "remuneration of a Council member",
+   "notes": "Valid delegation. The amount, pro-rating and pay date fall squarely within it."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provisions of Act 187/2021 on the status and pay of Council members were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A127"
+ }
+}
