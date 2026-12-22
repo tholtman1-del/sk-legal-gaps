@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Ministry of Justice decree (consolidated 2025-10-01, as amended by 246/2025) implementing Act 111/2022 on resolving imminent insolvency: best-alternative scenario, annexes to the restructuring petition and plan, creditor list, administrator remuneration, creditors' committee, informative and approval meetings.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 zákona č. 111/2022 Z. z. (písm. a) až g))",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the best alternative scenario; petition annexes and their content; creditor list; public plan and annexes; administrator's remuneration and expenses; informative and approval meetings; creditors' committee activity",
+   "notes": "Not in force on 2022-05-01 but in force on 2022-07-17, the date the decree took effect together with the delegation."
+  },
+  {
+   "citation": "§ 62 písm. e) a f) zákona č. 111/2022 Z. z. (cited by amending decree 246/2025)",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of administrator remuneration and expenses; details of the informative and approval meetings",
+   "notes": "Present in the 2025-10-01 version."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 62 and other enabling clauses of Act 111/2022 were supplied, not its substantive provisions (e.g. §§ 17, 36 and those on the administrator, the creditors' committee and voting on the plan), so consistency of §§ 3, 6, 7, 8 and 9 with them could not be checked. § 8 ods. 6 (the debtor 'môže zaznamenať' the informative meeting on audio-visual record, applied to the approval meeting by § 9 ods. 1) was considered: a decree cannot create an exception to the consent requirement for recordings of natural persons under general civil and data-protection law (not supplied). It was not flagged because the wording can be read in conformity, as not displacing those requirements. § 3 ods. 3 and § 5 ods. 2 refer permissively to non-binding practical guidance of the Ministry of Economy for a simplified SME format and impose no duty.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A120"
+ }
+}

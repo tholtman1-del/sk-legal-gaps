@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree (consolidated 2024-12-01, as amended by 397/2018 and 306/2024) listing the types of service uniform of the Corps of Prison and Court Guard, their special insignia, the components of each uniform type and optional accessories, with depictions in an annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 5 zákona č. 73/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (for the Corps of Prison and Court Guard, the Ministry of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the service uniform and its depiction",
+   "notes": "Delegation present in the supplied 2016 and 2026 versions of the act."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the depictions is not reproduced in the material. The statutory definition identifying 'ministerstvo' for the Corps as the Ministry of Justice was not supplied; it is assumed. §§ 1 to 13 only enumerate uniform types, components and insignia, which falls within 'podrobnosti o služobnej rovnošate a jej vyobrazenie'; no duties or rights are created.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A120"
+ }
+}

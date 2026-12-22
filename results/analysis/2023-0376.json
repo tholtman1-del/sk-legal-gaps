@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree, made in agreement with the General Prosecutor's Office, setting code lists of criminal offences (against children, by form of fault, by categories of two EU instruments) and of penalties and protective measures, for the criminal records register.",
+ "basis_assessment": [
+  {
+   "citation": "§ 29 ods. 1 zákona č. 192/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti Slovenskej republiky po dohode s generálnou prokuratúrou",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Code lists of criminal offences and penalties for the purposes of tasks under the Act",
+   "notes": "Not found in the 2023-06-01 version but present in the 2023-10-01 version, the date the decree took effect; the decree was issued on 2023-09-20. The opening formula records the required agreement."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes (the code lists themselves) were not supplied, so their content could not be checked against the Criminal Code or the EU instruments. Only § 29 of Act 192/2023 was supplied. Annex 3 also covers protective measures ('ochranných opatrení'), while § 29 ods. 1 speaks only of 'číselníky trestných činov a trestov'. This was not flagged: the list serves the register's purposes, imposes no duty or sanction, and the operative provisions of the Act on what the register records (which may include protective measures) were not available.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A120"
+ }
+}

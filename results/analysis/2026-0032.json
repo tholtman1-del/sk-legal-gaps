@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "National Security Authority (NBÚ) decree setting the values of the items of civilian clothing and accessories, separately for men and women (EUR 1,400 each), for NBÚ members for 2026, repealing decree 119/2025.",
+ "basis_assessment": [
+  {
+   "citation": "§ 129 ods. 8 zákona č. 73/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo; for members of the security authority presumably the Office (NBÚ)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Annual values of the items forming the value of the service uniform; under § 129 ods. 13, for security-authority members this means civilian clothing and accessories",
+   "notes": "§ 129 ods. 13 expressly applies ods. 8 to members of the security authority. The clause making NBÚ the competent issuer in place of 'ministerstvo' was not supplied."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 129 ods. 8 names 'ministerstvo'. The provision of act 73/1998 (or another act) which substitutes the National Security Authority for the ministry with respect to its own members was not supplied; the analysis assumes it exists, given that § 129 ods. 13 extends ods. 8 to these members and NBÚ issued the predecessor decree. Without it, issuer competence cannot be confirmed from the material. Both totals equal exactly EUR 1,400.00; whether the unit prices reflect real purchase prices cannot be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A120"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree setting the values of the uniform items forming the value of the service uniform of members of the Corps of Prison and Court Guard (total EUR 1,214.74) for 2026, repealing decree 27/2025.",
+ "basis_assessment": [
+  {
+   "citation": "§ 129 ods. 8 zákona č. 73/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (for the Corps of Prison and Court Guard, the Ministry of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Values of the uniform items forming the value of the service uniform, set every year according to real purchase prices",
+   "notes": "Delegation present in the supplied 2026 version of the act."
+  }
+ ],
+ "findings": [],
+ "limitations": "The statutory definition identifying 'ministerstvo' for the Corps as the Ministry of Justice was not supplied; it is assumed. Whether the prices reflect real purchase prices cannot be verified. The table total was checked and matches. § 1 does not repeat the year 2026, which is stated in the title and the annual statutory cycle; this has no bearing on statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A120"
+ }
+}
