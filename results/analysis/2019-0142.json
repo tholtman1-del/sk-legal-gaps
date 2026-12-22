@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree laying down technical requirements for equipment and systems used to operate each type of gambling game (server, random number generator, terminals, network, data recording and retention, player accounts and interfaces), with transitional rules for video lottery terminals.",
+ "basis_assessment": [
+  {
+   "citation": "§ 88 ods. 6 zákona č. 30/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements on technical equipment and systems under § 86(2) used for the individual types of gambling games, including details of deposits, stakes and winnings.",
+   "notes": "Covers the common and game-specific requirements in §§ 2-13, including data the systems must record and retain and server premises; §§ 14-15 are transitional rules on applying those requirements."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Act's provisions on player registration and accounts, self-restriction (§ 32) and the definition of equipment in § 86(2) were not supplied. In particular it could not be verified that the player-account data listed in § 2(2)(b)(2), including the birth number (rodné číslo), mirror a statutory list; the decree phrases them as what the server must be able to record, and no finding is made without the statutory text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A142"
+ }
+}

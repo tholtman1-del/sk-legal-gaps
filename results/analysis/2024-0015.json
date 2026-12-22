@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree implementing Act 123/2022 on the central register of accounts: how data are sent to the register, conditions for assigning and using user identifiers, and details of organisational, control, personnel and technical measures, plus transitional deadlines.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 zákona č. 123/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of sending data under § 4(1)-(3) and § 11(2); conditions for assigning and using the unique user identifier under § 5(2); details of measures under § 6(1)-(4).",
+   "notes": "The delegation set a deadline of 1 July 2022; the decree was issued in 2024. Missing that deadline does not extinguish the power to issue the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive text of §§ 4, 5, 6, 8 and 11 of Act 123/2022 was not supplied, so it could not be checked whether the duties in §§ 3-6 (e.g. notification of contact data, reporting of deficiencies, deactivation of identifiers) or the extension in § 2(5) to NBS supervisory use under § 8 match those provisions exactly. On the delegation text they read as details of the measures and conditions delegated.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A142"
+ }
+}

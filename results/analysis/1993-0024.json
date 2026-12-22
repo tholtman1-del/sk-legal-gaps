@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Finance decree on the procedure for claiming deduction of turnover tax and import tax paid on stocks held at the changeover to VAT on 1 January 1993, including a filing deadline, the calculation method, instalments, proof and forfeiture of late claims.",
+ "basis_assessment": [
+  {
+   "citation": "§ 54 ods. 3 zákona č. 222/1992 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Competent state administration body of the Czech Republic and of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure for claiming the deduction of paid turnover tax and import tax.",
+   "notes": "The Act was repealed by 289/1995 with effect from 1 January 1996; the decree is spent."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 and § 5",
+   "regulation_quote": "Nároky na odpočet dane neuplatnené do 12.februára 1993 a neuplatnené v daňovom priznaní za príslušné zdaňovacie obdobie v roku 1993 daňový úrad neprizná.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 54 ods. 3 zákona č. 222/1992 Zb.",
+   "delegation_quote": "Postup pri uplatnení nároku na odpočet zaplatenej dane z obratu a dovoznej dane upraví vyhláškou príslušný orgán štátnej správy",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 54(1) and (2) give the payer a right to the deduction subject to conditions stated in the Act; none of the supplied paragraphs of § 54 sets a time limit for claiming it. The decree introduces one (§ 2: 'najneskôr do 12. februára 1993') and makes missing it extinguish the right (§ 5). A delegation to regulate the 'postup' of claiming covers forms and steps, but a preclusive period that defeats a statutory tax entitlement is a substantive limitation that needs a basis in the statute. The counter-argument is that a filing deadline is a normal part of a claims procedure; that is weaker for the forfeiture in § 5. Relatedly, § 3(3) spreads the confirmed claim over the year in instalments, which also goes to the substance of the right rather than procedure.",
+   "practical_consequence": "Historical only. Payers whose late claims were refused in 1993 could have challenged the refusal in administrative court proceedings, where the court could have declined to apply the decree or referred the question; those proceedings and tax limitation periods are long closed. No present-day effect.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 54 of Act 222/1992 and its other enabling clauses were supplied; a time limit or instalment rule elsewhere in the Act or in 596/1992 could not be excluded. The annexed form was not supplied. The later repeal of the Act is not reported as a separate finding because the decree's one-off transitional content is exhausted.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A142"
+ }
+}

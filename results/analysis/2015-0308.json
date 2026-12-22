@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Ministry of Interior decree (consolidated, amended by 323/2019 and 20/2022) listing the types of election and referendum expenditure paid from the state budget, the budget chapters and bodies through which they are paid, advances to municipalities and regions, and the amount and payment of remuneration for election commission members and recorders.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 8 zákona č. 180/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior, in agreement with the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of remuneration of members and recorders of election commissions and details of its payment.",
+   "notes": "Covers § 5 (amount, supplements for chairs and recorders, paying body, 45-day payment period)."
+  },
+  {
+   "citation": "§ 216 zákona č. 180/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Interior, in agreement with the Statistical Office and the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Types of election expenditure paid from the state budget and the manner of their payment.",
+   "notes": "Covers §§ 1-4, including the allocation between budget chapters and paying bodies and the advances to municipalities and self-governing regions."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 36 of Act 180/2014 (wage compensation of commission members) and the provisions referred to as § 149(3) and § 181(3) were not supplied, so the condition in § 5(1) excluding members entitled to compensation under § 36(1) and the exclusion of advances in § 3(5) could not be compared with the Act; the former appears to reflect the Act's own distinction and the latter is part of the manner of payment.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A142"
+ }
+}
