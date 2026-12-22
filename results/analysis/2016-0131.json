@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government Regulation 131/2016 Z. z. transposes Directive 2014/28/EU on making available on the market of explosives for civil uses. It sets essential safety requirements, duties of manufacturers, authorised representatives, importers and distributors, conformity assessment procedures, CE marking, authorisation and notification of conformity assessment bodies, duties of notified bodies, record-keeping and transitional rules (annexes 1-5).",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany spotrebiteľa (Art. 120(2) Constitution), within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget matters, no matters reserved to statute, no new state authority).",
+   "notes": "Valid in the supplied version (20060101) and still existing."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti technických predpisov a noriem, within the limits of § 2 ods. 2.",
+   "notes": "Covers essential requirements, conformity assessment, CE marking and the related duties of economic operators and notified bodies transposing Directive 2014/28/EU."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 264/1999 Z. z. (technical requirements and conformity assessment), Act 58/2014 Z. z. (explosives) and the text of Directive 2014/28/EU were not supplied; comparisons with them rest on general knowledge and were not relied on for any finding. (1) § 16 ods. 12 makes a notified body reimburse the Office's costs of inspections at the manufacturer's premises; footnote 33 points to § 11 ods. 11 of Act 264/1999 Z. z., which may or may not itself impose this payment duty. If it does not, the duty could rest only on the approximation power (Art. 13(1)(c) with Art. 120(2) of the Constitution), which would be doubtful for a payment duty that does not appear to transpose an EU requirement; this could not be decided. (2) § 1 ods. 2 písm. a) excludes explosives for bodies such as the Fire and Rescue Corps and the Mountain Rescue Service, which appears wider than the Directive's armed forces/police exclusion; this is a possible transposition question, not assessed as a defect of statutory authority. (3) Whether Act 19/2002 Z. z., whose § 2 ods. 1 lead-in still refers to the Association Agreement, remains an adequate basis after EU accession is a general question not specific to this regulation; its footnote 2 (the other treaties covered) was not supplied. Drafting errors noted (§ 6 ods. 2 písm. a) bod 1 refers to § 1 instead of § 11) do not concern the legal basis.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A083"
+ }
+}

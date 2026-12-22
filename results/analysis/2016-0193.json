@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government Regulation 193/2016 Z. z., consolidated as amended by 332/2019, 333/2023 and 95/2026, transposes Directive 2014/53/EU on radio equipment, the common-charger amendments of Directive (EU) 2022/2380 and the emergency procedures of Directive (EU) 2024/2749. It sets essential requirements, information and registration duties, duties of economic operators supplementing Act 56/2018 Z. z., conformity assessment, CE marking, technical documentation, rules for notified bodies, emergency procedures (§ 21a) and annexes 1-8.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany spotrebiteľa (Art. 120(2) Constitution), within the limits of § 2 ods. 2.",
+   "notes": "Cited by the original and all amending instruments; covers in particular the consumer-facing charging, label and unbundling rules."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti technických predpisov a noriem, within the limits of § 2 ods. 2.",
+   "notes": "Covers essential requirements, conformity assessment, marking, operator duties and emergency procedures. Duties may be imposed by an approximation regulation (Art. 13(1)(c) Constitution)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Acts 56/2018 Z. z. and 55/2018 Z. z., Directives 2014/53/EU, (EU) 2022/2380 and (EU) 2024/2749 and the related Commission delegated acts were not supplied; comparisons with them rest on general knowledge. (1) § 7 states that the procedure under Act 55/2018 Z. z. does not apply to notification of certain radio interfaces; this mirrors the Directive exemption as far as known, but consistency with that Act could not be checked. (2) § 3 ods. 3 and § 5 refer to 'certain categories' of radio equipment without identifying them or the Commission acts that do; § 5 also speaks of equipment that 'čiastočne spĺňa základné požiadavky'. These are legal-certainty and transposition-quality questions, not a lack of statutory authority. (3) § 18 ods. 4 lets the surveillance authority require testing at the manufacturer's or importer's expense; it corresponds to the Directive as far as known. (4) References to § 4b of Act 56/2018 Z. z. in § 21a could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A083"
+ }
+}

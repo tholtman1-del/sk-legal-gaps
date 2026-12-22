@@ -1,0 +1,24 @@
+{
+ "regulation_summary": "Government Regulation 149/2016 Z. z., consolidated as amended by 333/2019 and 90/2026, transposes Directive 2014/34/EU (ATEX equipment and protective systems) and the emergency procedures of Directive (EU) 2024/2749. It sets essential requirements, duties of economic operators supplementing Act 56/2018 Z. z., conformity assessment modules, CE and explosion-protection marking, rules for notified bodies, internal-market emergency procedures (§ 17a) and transitional rules (annexes 1-11).",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany spotrebiteľa (Art. 120(2) Constitution), within the limits of § 2 ods. 2.",
+   "notes": "Cited by the original and both amending instruments; valid and still existing in the supplied material."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti technických predpisov a noriem, within the limits of § 2 ods. 2.",
+   "notes": "Covers essential requirements, conformity assessment, marking, operator duties and the emergency procedures transposing Directive (EU) 2024/2749. Act 56/2018 Z. z., on which many provisions build, is not cited in the opening formula."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 56/2018 Z. z. (incl. § 4, § 4b, § 5-8, § 10-23 and market-surveillance provisions), Directive 2014/34/EU and Directive (EU) 2024/2749 were not supplied, so references into them could not be verified. In particular: (1) § 11 ods. 2 gives a presumption of conformity to Slovak technical standards or other technical specifications where no harmonised standard exists; on general knowledge Directive 2014/34/EU provides a presumption only for harmonised standards, but Act 56/2018 Z. z. may itself contain the same rule, so this was not flagged. (2) § 12 ods. 5 lets surveillance authorities authorise products without conformity assessment; it corresponds to a Directive derogation as far as is known, but the statutory allocation of that competence could not be checked. (3) § 17a ods. 2 písm. b) relies on a decision under § 4b ods. 2 of Act 56/2018 Z. z., not supplied.",
+ "_meta": {"mode": "session", "batch": "A083"}
+}
