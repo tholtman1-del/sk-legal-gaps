@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The table only illustrates the two-letter member state designations, which are in practice the standard ISO codes; a producer or inspector would apply LT for Lithuania and LV for Latvia, and the transposed Directive 2008/43/EC could be used to read the annex in conformity. Slovak producers use SK, so the rows rarely matter. This lessens the effect but does not remove the error: annex 1 is normative and, as supplied, pairs Litva with LV and Lotyšsko with LT.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "A drafting error in a transposition annex, to be corrected by amendment or corrigendum. It could be resolved by EU-conforming interpretation; no authority gap and litigation is very unlikely.",
+   "human_checks": [
+    "Check the official Collection of Laws PDF to exclude a data-extraction error.",
+    "Check whether a corrigendum or later amendment has corrected the rows.",
+    "Compare with the list in the annex to Directive 2008/43/EC."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V039"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The crisis plan is itself a set of data documents and information, so § 40 ods. 1 písm. d) ('spôsobe aktualizácie a periodicite údajových dokumentov a informácií'), which the opening formula cites (písm. c) až e)), can carry the update periods, and písm. e) on content can carry the obligation to keep the content current. The duty to have a plan and to submit it comes from the Act (§ 9 ods. 2 refers to § 9, 10, 17 and 39 of the Act, ods. 1 to § 7 ods. 9 and § 19 ods. 6), so the decree only specifies how quickly. § 10 is an ordinary transitional period. Doubt remains for the 90-day and 48-hour limits for first preparation and crisis updating, since the Act distinguishes the plan from data documents and the provisions of the Act that might set periods were not supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "At most the decree-only time limits would be unenforceable against a designated subject; this could be raised in proceedings on a sanction, with a possible referral under Art. 144(2). No automatic nullity.",
+   "human_checks": [
+    "Read § 7, § 9, § 10, § 17, § 19 and § 39 of Act 179/2011 for time limits on preparing and updating the crisis plan.",
+    "Check whether the Act treats the crisis plan as an 'údajový dokument'.",
+    "Check whether any sanction in the Act attaches to missing the decree deadlines."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 40 ods. 1 písm. c) covers details of using the unified information system, which naturally includes access rights and the protection of data each subject enters. § 9 ods. 6 and 7 expressly tie disclosure to § 39 ods. 1 and 2 of the Act and to access rights in the application, so they largely apply the Act; the ownership and consent rule protects the entering subject and does not burden it, and personal data remain governed by § 7 ods. 10 of the Act (cited in § 6 ods. 2 písm. i)) and data protection law. Doubt remains about the first sentence of ods. 7, which lets a 'štátny orgán' receive data on the Ministry's consent without an evident statutory category, and about declaring ownership by decree; § 39 was not supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "If § 39 of the Act does not cover it, a subject or data subject could object to a disclosure in data-protection or administrative proceedings; a court would most likely apply the Act's access rules directly and disregard any wider decree rule.",
+   "human_checks": [
+    "Compare § 9 ods. 6 and 7 with § 39 ods. 1 and 2 of Act 179/2011.",
+    "Check whether the Act regulates ownership of data in the system and access by state bodies.",
+    "Check compatibility with data protection rules for employee data."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V039"
+ }
+}

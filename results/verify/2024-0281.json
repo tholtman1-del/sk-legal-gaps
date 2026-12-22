@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "State, municipal and regional flats were overwhelmingly built or bought with public money, so ownership serves as a practical proxy for 'obstaraných z prostriedkov' public budgets; the title speaks of public-sector rents, § 3 takes out temporarily surplus state flats, market-rent municipal and regional flats and flats regulated elsewhere, and § 11 ods. 1 lets the listed price authority set the scope of regulation. None of this gives competence over the remainder: § 20 ods. 4 defines the Ministry of Transport's competence by the source of acquisition, and § 1 ods. 1 adds public ownership as a separate alternative ('alebo'), which an interpretation in conformity can hardly read away. § 23g concerns control only.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Narrow: only publicly owned flats not acquired from the listed public funds (e.g. gift, inheritance, escheat, other sources). For these a landlord or tenant could dispute the cap, with a possible referral under Art. 144(2); the rest of § 1 is unaffected and nothing is automatically void.",
+   "human_checks": [
+    "Check § 4a and any other provision of Act 18/1996 (not supplied) that could give the Ministry of Transport competence based on public ownership.",
+    "Check § 9aa of Act 138/1991 and § 9a of Act 446/2001 to see how many non-budget-acquired flats § 3 písm. b) already excludes.",
+    "Check the explanatory report and the scope of the repealed Ministry of Finance measure No. 01/R/2008.",
+    "Check whether such publicly owned, otherwise-acquired flats exist in practice."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V040"
+ }
+}

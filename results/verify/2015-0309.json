@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 3 ods. 1 gives the Ministry of Agriculture the general power over food requirements (plant, animal and mixed foods, labelling) and § 3 ods. 3 as supplied assumes composition requirements for all foods are set under ods. 1 and 2; edible salt is a condiment traditionally regulated together with the other 'pochutiny' in the same food code chapter, issued jointly by the two ministries and repealed by § 25. Iodisation defines what edible salt of a given type is, rather than regulating the voluntary fortification of foods that the Health Ministry's písm. n) is aimed at. Doubt remains: salt is neither of animal nor of plant origin, and compulsory addition of iodine and permitted fluoride levels fall naturally within 'požiadavky na pridávanie vitamínov a minerálnych látok do potravín', which belongs to the Ministry of Health; § 30 ods. 1 (technical specifications) does not help.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "If the point succeeded, the iodisation duty and the limits would lose effect until reissued by the competent ministry; it could be raised by a sanctioned producer or importer through a referral under Art. 144(2) or by an entitled applicant under Art. 130. Until then the provisions remain applicable.",
+   "human_checks": [
+    "Check whether another decree or statute of the Ministry of Health already requires iodisation of salt.",
+    "Check the explanatory report and interministerial comments for the Health Ministry's position or agreement.",
+    "Check how § 3 ods. 1 and 2 as amended by Act 30/2015 allocate competence for salt, including transitional rules on the earlier food code.",
+    "Check the current wording of § 3 of Act 152/1995 (ods. 2 on added vitamins and minerals)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V040"
+ }
+}

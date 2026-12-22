@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 3 ods. 1 písm. a) expressly lets the Ministry of Agriculture set requirements on foods of animal origin, and casein and caseinates are such foods. The lead limit is one of the product-specific criteria of Directive (EU) 2015/2203, placed in its annexes next to moisture, fat and impurities, which decide whether the product may be used in food (§ 3 ods. 1 of the decree); transposing the product directive as a whole in one decree is coherent. The Health Ministry's head on contaminants can be read as concerning contaminants in foods generally (horizontal limits), not quality criteria of a single commodity. Doubt remains because the Act assigns 'požiadavky na kontaminanty v potravinách' to the Ministry of Health without reservation and the Agriculture Ministry's decree contains a maximum contaminant level.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "If the point succeeded, only the lead limits would lose effect until reissued by the competent ministry, leaving a transposition gap partly filled by general EU food law. It could be raised through a referral under Art. 144(2) by an affected producer; success is doubtful.",
+   "human_checks": [
+    "Check whether any decree of the Ministry of Health or EU contaminant regulation (Regulation (EU) 2023/915) sets a lead level for casein.",
+    "Check the explanatory report and interministerial comments for the Health Ministry's position.",
+    "Check the current wording of § 3 of Act 152/1995 on contaminants (ods. 2 písm. f))."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V040"
+ }
+}

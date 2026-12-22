@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 4 transposes Directive 1999/94/EC (§ 10, annex 6), which obliges the Member State to have a fuel-economy guide compiled at least annually and made available free of charge to consumers at the point of sale. § 2 ods. 1 písm. g) of Act 19/2002 covers consumer protection, and a regulation issued on the basis of that act is an imposition of duties 'na základe zákona' (Art. 13 ods. 1 písm. a)). § 2 ods. 2 forbids creating a new state body, not giving an existing inspectorate a task connected with the market it already supervises. 'Obstarať na vlastné náklady' need not mean a fee payable to the Inspection; it can mean that the dealer bears the cost of getting copies and may not charge customers. Doubt remains because neither the directive as implemented here nor Act 19/2002 clearly assigns a publishing task to the Inspection, whose competence is ordinarily set by statute (Art. 2 ods. 2), and no statute on the Inspection giving that task was supplied.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic nullity. A dealer sanctioned for not obtaining the guide could raise the point in administrative court proceedings, and the court could refer § 4 to the Constitutional Court (Art. 144 ods. 2). Success is uncertain; the duty to make the guide available free to consumers would most likely be upheld as transposition.",
+   "human_checks": [
+    "Check Act 128/2002 (state control of the internal market) and any statute in force on the Inspection for a task of compiling information publications.",
+    "Compare § 4 with Art. 4 of Directive 1999/94/EC on who compiles the guide and who bears the cost.",
+    "Verify whether the Inspection actually charges dealers for the guide.",
+    "Check whether the regulation has been amended since the text supplied."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V039"
+ }
+}

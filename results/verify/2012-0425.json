@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 3 ods. 1 of Act 152/1995 covers details of safety and quality requirements and of the handling and circulation ('obeh') of particular foods, and the note concerns fish listed as market fish for food use; § 31ad ods. 1 keeps decrees issued under § 3 in force. But a flat ban on importing named species alive is not a detail of a food requirement: no safety, hygiene or quality ground is stated, the body of the decree contains nothing it would specify, and the same act (§ 7a ods. 3) reserves restrictions on free movement of foods for legitimate national interests to a government regulation. § 31ad preserves the decree but cannot widen the authority it had.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The note could be refused application or challenged by an importer (administrative court with referral under Art. 144(2), or a motion by an entitled applicant under Art. 130); only the note would be affected. Fisheries, nature protection, invasive species or veterinary law may restrict the same imports independently. An EU free movement objection (Art. 34 to 36 TFEU) may also arise.",
+   "human_checks": [
+    "Check fisheries, nature protection, veterinary and EU invasive alien species rules for an independent ban on the marked species.",
+    "Check whether the decree has been amended and the note removed.",
+    "Check whether any other enabling provision of Act 152/1995 addressed to the Ministry covers import restrictions.",
+    "Check whether the ban was notified as a technical regulation and how it is justified under Art. 36 TFEU."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V039"
+ }
+}

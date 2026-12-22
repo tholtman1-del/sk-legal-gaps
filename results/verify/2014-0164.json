@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 3 ods. 1 covers 'rozsah a spôsob ich označovania' and the 'obeh' of foods, and in food information law (Art. 7 ods. 4 of Regulation (EU) No 1169/2011) the rules on labelling claims extend to advertising and presentation, so the wording used for marketing can be seen as an annex to labelling. § 31ad ods. 1 keeps the decree in force. The defence is weak on the text: the same act treats use for 'propagácia a marketing' as a separate subject with its own delegation (§ 9b ods. 1, § 9a ods. 14), and the decree's title follows that wording, but only § 3 ods. 1 is cited.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Formal defect for the advertising, marketing and promotion rules: § 9b ods. 1 would very likely be treated as sufficient, at least within its limits. No automatic nullity and little prospect of a successful challenge.",
+   "human_checks": [
+    "Check the wording of § 9b ods. 1 and 2 as in force on 1 July 2014, including any limitation to foods produced and placed on the market in Slovakia (not supplied).",
+    "Check the current wording of § 9b and whether the decree has been replaced.",
+    "Consider whether the closed list of permitted wordings is compatible with Regulation (EU) No 1169/2011."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V039"
+ }
+}

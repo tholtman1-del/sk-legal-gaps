@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "This is an evident clerical error (ods. 2 for ods. 1): § 3 ods. 1 písm. d) ('označovanie potravín') existed on issue and is addressed to the same ministry that issued the decree; amending decree 81/2018 cites it correctly; there is no constitutional duty to cite. The defence removes any practical effect but not the defect itself: the cited § 3 ods. 2 písm. d) concerned microbiological requirements regulated by the Ministry of Health.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Formal defect only. The content is covered by § 3 ods. 1 písm. d) and a court would very likely uphold the decree; no automatic nullity.",
+   "human_checks": [
+    "Check the published Collection of Laws text of the opening formula and any corrigendum.",
+    "Confirm the numbering of § 3 as in force on 6 October 2015."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V039"
+ }
+}
