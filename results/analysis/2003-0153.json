@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation fixing, for calendar year 2003, the initial (trigger) import volume levels for selected agricultural products for the purpose of introducing an additional duty; repeals the 2002 equivalent (288/2002).",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 4 zákona č. 240/1998 Z. z. v znení zákona č. 361/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of agricultural goods on whose import an additional duty may be introduced, the amount of the additional duty and the period of application.",
+   "notes": "Addressed to the Government. The wording does not mention the trigger volume expressly, but the regulation lists the goods, is limited to 2003 and states the quantitative threshold needed to apply § 7 ods. 1 and 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 to Act 240/1998 (method for determining the decisive import quantity, referred to in § 7 ods. 2) was not supplied, so the correctness of the figures and whether the Act assigns publication of the trigger volume to the Government could not be checked. Fixing the initial volume is not literally among the three items in § 7 ods. 4; it was treated as implementation of § 7 ods. 1-2 within Art. 120(1) of the Constitution. The table also shows quota volumes and in-quota rates, apparently informative restatements; this was not verifiable. The regulation is spent (year 2003) and Act 240/1998 was repealed as of 2003-12-31, so any later-repeal issue has no practical effect.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A085"
+ }
+}

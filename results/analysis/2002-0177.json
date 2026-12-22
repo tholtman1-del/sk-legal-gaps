@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Government (approximation) regulation on indicating airborne noise emitted by household appliances (transposing Directive 86/594/EEC): product group, definitions, measurement and statistical verification methods, noise information duties of manufacturers or their representatives, and surveillance steps (consolidated version with amendment 210/2010).",
+ "basis_assessment": [
+  {
+   "citation": "§ 9 ods. 3 zákona č. 264/1999 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of technical requirements: groups of specified products, removal or mitigation of risk by specifying technical requirements, and manner of marking with conformity marks.",
+   "notes": "Covers the product group (§ 1), definitions and technical methods (§§ 2-3)."
+  },
+  {
+   "citation": "§ 12 ods. 8 zákona č. 264/1999 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on placing specified products on the market, conformity assessment procedures, documentation and declaration of conformity.",
+   "notes": "Supports the market-related rules in § 4."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards.",
+   "notes": "With Art. 120(2) of the Constitution this covers transposition of Directive 86/594/EEC, including the duties on manufacturers in § 4; § 2 ods. 2 limits are not evidently crossed."
+  }
+ ],
+ "findings": [],
+ "limitations": "According to the automatic check, 56/2018 kept the regulation in force only until 2022-05-25, so it has lapsed by statute although Slov-Lex shows no end date; Act 264/1999 was repealed as of 2018-03-31. No practical consequence therefore arises today. Directive 86/594/EEC was not supplied, so fidelity of transposition was not checked. § 1 ods. 2 contains an apparent drafting error ('podľa odseku 2' should refer to odsek 1), which is not an authority defect.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A085"
+ }
+}

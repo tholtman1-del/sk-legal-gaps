@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Justice Ministry decree prescribing the forms of the collective-action notice (žalobný zámer), the consumer's application to join it and the withdrawal of consent, and fixing the fees for filing an application (EUR 20) and a withdrawal (EUR 10), plus VAT where the notary is a VAT payer.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 1 zákona č. 261/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Template of the žalobný zámer published in the Commercial Gazette.",
+   "notes": "Covers § 2 ods. 1 and annex 1."
+  },
+  {
+   "citation": "§ 16 ods. 2 zákona č. 261/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Template of the application to join the žalobný zámer.",
+   "notes": "Covers § 2 ods. 2 and annex 2."
+  },
+  {
+   "citation": "§ 16 ods. 5 zákona č. 261/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Template of the withdrawal of consent to participate.",
+   "notes": "Covers § 2 ods. 3 and annex 3."
+  },
+  {
+   "citation": "§ 16 ods. 6 zákona č. 261/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of the fee for filing an application and for withdrawing consent.",
+   "notes": "Covers § 3; adding VAT for VAT-registered notaries is part of fixing the amount."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes (the three templates) are not included in the supplied text ('Prevziať prílohu'), so it could not be checked whether the forms require data or declarations beyond § 15 ods. 3 and § 16 ods. 3 of the Act. The VAT Act and the rules on notaries' remuneration were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A085"
+ }
+}

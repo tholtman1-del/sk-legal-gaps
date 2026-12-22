@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Government regulation repealing Regulation 425/2000 (as amended) on energy-efficiency requirements and conformity assessment for household refrigerators and freezers, in connection with Commission Regulation (EC) No 643/2009.",
+ "basis_assessment": [
+  {
+   "citation": "§ 9 ods. 3 zákona č. 264/1999 Z. z. v znení neskorších predpisov",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of technical requirements for specified products: groups, mitigation of risk, marking, proof of conformity and documentation.",
+   "notes": "The power to regulate these matters includes repealing the Government's own regulation on them."
+  },
+  {
+   "citation": "§ 12 ods. 8 zákona č. 264/1999 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on placing specified products on the market, conformity assessment procedures, documentation and declaration of conformity.",
+   "notes": "Supports the repeal together with § 9 ods. 3."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards.",
+   "notes": "Removing national transposing rules superseded by a directly applicable EU act falls within this field; Art. 120 of the Constitution."
+  }
+ ],
+ "findings": [],
+ "limitations": "According to the automatic check, 56/2018 kept the regulation in force only until 2022-05-25, so it has lapsed by statute although Slov-Lex shows no end date; Act 264/1999 was repealed as of 2018-03-31. The repealed regulation and Regulation (EC) No 643/2009 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A085"
+ }
+}
