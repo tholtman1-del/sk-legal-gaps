@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The ministry itself names the prohibited conduct in § 2 ods. 2 písm. a) and b), ties it to imperial eagle nests and, in point b), limits it to 15 February to 15 July. § 26 ods. 5 of Act 543/2002 already bans activities that may harm the object of protection, and ods. 6 has the ministry list them with territorial and temporal limits, so an unconditional ban would plainly be allowed; making it depend on the district environment office is less restrictive. Nest sites change and cannot sensibly be fixed or published in a decree, so the office can be read as identifying where the ministry's rule applies, which is application of law rather than further rule-making. The missing time limit in point a) simply means the ban applies all year. The doubt that remains is that 'ak tak určí' lets the office decide whether the ban binds at all, 'v blízkosti' has no distance, and the decree gives no criteria, form, procedure or publication; the supplied provisions give the office no such competence.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; the decree binds until the Constitutional Court finds non-conformity. A forest user or hunting-ground user restricted or sanctioned on the basis of a district office determination could challenge that measure in administrative court proceedings, and the court could refer the two points under Art. 144(2). The likely worst outcome is annulment of the individual measure or loss of effect of the conditional wording; the designation and the other prohibitions would stand. A court may well accept the arrangement as concretisation of a permissible ban.",
+   "human_checks": [
+    "Check whether another provision of Act 543/2002 (for example the district office competences in § 68) or the Act on administrative procedure gives the office power and a procedure to make and notify this determination.",
+    "Check the consolidated versions of the Act and decree in force from 1 February 2008 and any later amendments to § 2 ods. 2.",
+    "Check how district offices make these determinations in practice (individual decision, notice to affected owners and hunting-ground users) and whether courts or the prosecutor have challenged the formula.",
+    "Check whether the same formula in other bird-area decrees has been reviewed, so that the points are assessed consistently."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V023"
+ }
+}

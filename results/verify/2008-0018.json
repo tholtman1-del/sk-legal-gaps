@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The ministry itself names the prohibited conduct in § 2 ods. 1 písm. a), d) and h): the acts (liquidating or shrinking, spraying, economic activity other than farming, ploughing), their object (waterlogged depressions, red-footed falcon nests, tawny pipit nesting biotopes such as material-pit banks and road edges) and, in point d), the season. § 26 ods. 5 of Act 543/2002 already bans activities that may harm the object of protection, and ods. 6 has the ministry list them with territorial and temporal limits, so an unconditional ban would plainly be allowed; making it depend on the district environment office is less restrictive. Wet depressions, nests and nesting sites change from year to year and cannot be fixed in a decree, so the office can be read as identifying where the ministry's rule applies, which is application of law. The doubt that remains is that 'ak tak určí' lets the office decide whether the ban binds at all, 'v blízkosti' has no distance, and the decree gives no criteria, form, procedure or publication; the supplied provisions give the office no such competence.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; the decree binds until the Constitutional Court finds non-conformity. A farmer, forest user or landowner restricted or sanctioned on the basis of a district office determination could challenge that measure in administrative court proceedings, and the court could refer the three points under Art. 144(2). The likely worst outcome is annulment of the individual measure or loss of effect of the conditional wording; the designation and the other prohibitions would stand. A court may well accept the arrangement as concretisation of a permissible ban.",
+   "human_checks": [
+    "Check whether another provision of Act 543/2002 (for example the district office competences in § 68) or the Act on administrative procedure gives the office power and a procedure to make and notify this determination.",
+    "Check the consolidated versions of the Act and decree in force from 1 February 2008 and any later amendments to § 2 ods. 1.",
+    "Check how district offices make these determinations in practice (individual decision, notice to affected owners and users) and whether courts or the prosecutor have challenged the formula.",
+    "Assess this together with the same formula in other bird-area decrees, so that the points are treated consistently."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V023"
+ }
+}
