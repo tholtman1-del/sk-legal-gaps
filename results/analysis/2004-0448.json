@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation on the labelling of crystal glass products and methods of testing their composition (Directive 69/493/EEC), consolidated as amended by 399/2007.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of technical regulations and standards",
+   "notes": "Covers product naming, labelling and test methods for crystal glass; limited by § 2 ods. 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (categories of crystal glass) is not reproduced and Directive 69/493/EEC was not supplied, so fidelity of transposition was not checked. The Act 19/2002 text ties § 2 ods. 1 to the Europe Agreement; the effect of Slovakia's EU accession on 1 May 2004 (before this regulation was issued) on that power is a systemic question affecting all approximation regulations of this period and was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A078"
+ }
+}

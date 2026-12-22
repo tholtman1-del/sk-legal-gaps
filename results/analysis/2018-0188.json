@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "ÚNMS decree on prepackaging, measuring container bottles, quantity control of prepackaged products, nominal quantity ranges and the shape of the 'e' mark (consolidated text as amended by 433/2019).",
+ "basis_assessment": [
+  {
+   "citation": "§ 59 písm. m) zákona č. 157/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ÚNMS",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of prepackaging, requirements and nominal quantities for certain prepackaged products, quantity control and reference method, shape of the 'e' mark, details of measuring container bottles and their volume control",
+   "notes": "Valid; its subject matter matches §§ 1-7 and the annexes."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1-6 are not reproduced in the supplied text, so their content could not be checked. The substantive provisions of Act 157/2018 (§ 2, § 18, § 52) and Directives 75/107/EEC, 76/211/EEC and 2007/45/EC were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A078"
+ }
+}

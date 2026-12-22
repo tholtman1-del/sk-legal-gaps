@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport regulating rents of flats in the public sector: maximum annual rent of 5 % of the flat's value, indexation and adjustments of that value, exclusions, a 20 % cap on increases for existing tenancies, repeal of the former Finance Ministry measure and an annex on valuation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 11 ods. 1 zákona č. 18/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of price regulation under §§ 5-7, set by the price authorities in § 20(1)(a)-(c), (e), (j) and § 23e(1) by generally binding regulation",
+   "notes": "Valid delegation; the Ministry of Transport is the authority in § 20(1)(c)."
+  },
+  {
+   "citation": "§ 20 ods. 1 písm. c) a ods. 4 zákona č. 18/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Competence under § 20(2)(b)-(h) for rent prices of flats obtained with funds of the state budget, state funds and budgets of regions and municipalities, excluding rents under § 20(8)",
+   "notes": "Defines the Ministry's material competence; includes setting conditions for agreeing and regulating prices."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 1 (first limb)",
+   "regulation_quote": "Cena ročného nájmu bytu vo vlastníctve štátu, obce alebo vyššieho územného celku alebo bytu obstaraného z prostriedkov štátneho rozpočtu, štátneho fondu, rozpočtu obce alebo rozpočtu vyššieho územného celku sa určuje najviac vo výške 5 % z hodnoty bytu",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 11 ods. 1 v spojení s § 20 ods. 4 zákona č. 18/1996 Z. z.",
+   "delegation_quote": "v oblasti cien nájmu bytov obstaraných z prostriedkov štátneho rozpočtu, štátnych fondov, rozpočtov vyšších územných celkov a rozpočtov obcí okrem nájmu bytov podľa odseku 8",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The Act ties the Ministry's competence to how a flat was obtained (from public funds). The decree adds a separate, alternative criterion, ownership by the state, a municipality or a region. It therefore also caps rents of publicly owned flats not obtained with those funds, for example flats acquired by gift, inheritance or escheat, or built from other sources. No supplied provision gives the Ministry price competence over those flats.",
+   "practical_consequence": "Affects public landlords holding flats not acquired with public funds, and their tenants. A landlord fined for breach of price discipline, or a party in a rent dispute, could argue that the cap does not apply; the court could refer § 1 under Art. 144(2). The likely result would be that the cap falls away only for that category of flats.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The substantive provisions of Act 18/1996 (§§ 4a, 5-7) and the special act referred to in § 20(8) were not supplied, so it could not be checked whether another provision extends price regulation to all publicly owned flats. The valuation formula in part B of the annex is not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A078"
+ }
+}

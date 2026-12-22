@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture on certain milk products: definitions, composition, heat treatment, naming and labelling of liquid milk, cream, fermented products, cheeses, whey cheeses, cheese products and processed cheese; a mutual-recognition clause, transitional periods and repeal of decree 343/2016.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 písm. a) zákona č. 152/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Agriculture and Rural Development",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements on food of animal origin",
+   "notes": "Covers definitions, composition, processing and heat-treatment requirements for milk and milk products."
+  },
+  {
+   "citation": "§ 3 ods. 1 písm. d) zákona č. 152/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Agriculture and Rural Development",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements on food labelling",
+   "notes": "Covers the naming and labelling rules."
+  },
+  {
+   "citation": "§ 30 ods. 1 zákona č. 152/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Agriculture and Rural Development",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of certain required characteristics or procedures from a product technical specification",
+   "notes": "Not needed for any provision; § 3 ods. 1 already covers the content."
+  }
+ ],
+ "findings": [],
+ "limitations": "Compatibility of the national composition and naming rules with directly applicable EU law (Regulations 1308/2013, 853/2004, 1169/2011, 1924/2006) was not assessed, as those texts were not supplied. Formulae in Annex 2 are not reproduced in the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A078"
+ }
+}
