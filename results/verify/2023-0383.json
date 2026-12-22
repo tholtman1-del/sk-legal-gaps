@@ -1,0 +1,21 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V061"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The Government defines, under § 15 ods. 1 písm. d) of act 404/2011, the interest for which the visa exists, and here it ties that interest to work for the employer named on the visa. An application for temporary residence to work for someone else can be read as showing that the holder is giving up that purpose, so the clause only specifies how the statutory ground 'neplní účel' applies; cancellation is a discretionary and reviewable power ('je oprávnený zrušiť'). Against this, filing an application is not in itself non-performance while the holder still does the approved work, and no supplied provision lets the Government define or extend the cancellation ground. The reference to § 17 ods. 8 písm. c) also does not match the supplied 2026/10 wording, where the ground is § 17 ods. 10 písm. c). The point is arguable either way.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Largely spent: under § 6a the declaration of interest ran to 31 December 2024 and visas last at most one year. It matters only in proceedings about a visa cancelled on this ground, where the court could test whether the purpose was actually unfulfilled or refer the provision (Art. 144 ods. 2). No automatic nullity.",
+   "human_checks": [
+    "Check the numbering of § 17 of act 404/2011 when the regulation was issued (ods. 8 vs ods. 10 písm. c).",
+    "Check whether act 404/2011 itself bars or regulates a national visa holder's application for temporary residence with another employer.",
+    "Check police and court practice on cancelling national visas on this ground.",
+    "Check whether any national visa granted under this regulation is still valid or the subject of pending proceedings."
+   ]
+  }
+ ]
+}
