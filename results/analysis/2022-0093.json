@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation adjusting, for the crisis situation caused by the mass arrival of foreigners from Ukraine and the period immediately after it, the conditions of entitlement to the child-care allowance, foster-care support contributions and assistance in material need for persons under special protection.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7b zákona č. 453/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "For the crisis situation or the period immediately after it: deadlines, preservation of entitlements, conditions of entitlement to state social benefits, assistance in material need, substitute maintenance and disability contributions, their payment, duration and amount, changes to office procedures and to medical assessment activity.",
+   "notes": "§§ 2 to 6 set conditions of entitlement to benefits and to assistance in material need, which § 7b ods. 1 písm. a) tretí bod expressly allows; § 7b ods. 2 allows deviations from the special acts."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 4 ods. 6 and § 5 ods. 7 of Act 453/2003 and the benefit acts (561/2008, 627/2005, 417/2013) were not supplied; it was assumed that the child-care allowance and foster-care contributions belong to the area of state administration and the benefits to which § 7b refers.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A074"
+ }
+}
