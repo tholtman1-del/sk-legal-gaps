@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 55/2024 sets, for 2024, the minimum total amount in euros for individual types of health care for each health insurer (annex table 1) and each insurer's total budgeted health care expenditure (annex table 2). Effective on promulgation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 8 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Annual decree on the structure of insurers' expenditure by type of health care, the percentage per type and the minimum total amount in euros per type, with the minimum amount and the total public health insurance expenditure divided among the insurers by the ministry.",
+   "notes": "§ 1(1) falls under the minimum amount per type of care; § 1(2) under the ministry's division of total expenditure among insurers. The statute asks for issue by 15 January; the decree was issued on 19 March 2024. This looks like a non-preclusive administrative deadline and does not remove the competence."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with both tables was not supplied (only a download link), so its content could not be checked, in particular whether it contains anything beyond amounts per type of care and per insurer, or whether the division follows the statutory ratio of past expenditure. Compliance with the prior consultation requirement cannot be assessed from the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A113"
+ }
+}

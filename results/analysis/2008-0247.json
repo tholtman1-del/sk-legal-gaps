@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Ministry of Health Decree No. 247/2008 on dual display, conversion, rounding and reporting of monetary data on the changeover to the euro in health care: definitions, exemptions from dual display, methods of dual display, conversion of receivables and liabilities of health insurers, premium payers and providers, rounding rules, use of koruna amounts on certain forms and six decimal places for unit prices of health services.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16 ods. 2 zákona č. 659/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Detailed rules, scope and procedure for reporting and converting monetary data, including reporting for health insurance, in connection with the changeover to the euro, respecting the principles of § 2.",
+   "notes": "Covers § 5, § 7, § 9, § 10 and the conversion of insurance receivables and liabilities."
+  },
+  {
+   "citation": "§ 18 ods. 10 písm. a) štvrtý bod zákona č. 659/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Methods and procedures of dual display, further rules on conversion and rounding, scope of amounts subject to dual display, special numbers of decimal places and exceptional exemptions, for health insurance, health care and related services, health sector prices and rental of non-residential premises in health facilities.",
+   "notes": "Covers § 1 to § 4, § 6, § 8, § 11 and § 12."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 2 of act 659/2007 (principles the decree must respect) and the act's specific rounding provisions were not supplied, and part of the supplied list of enabling clauses is shortened. The directional rounding in § 6 ods. 1, § 8 ods. 1 and § 9 (in favour of premium payers) was therefore not checked against those principles or against Council Regulation (EC) No 1103/97; it was not flagged. The transition obligations are now largely historical.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A113"
+ }
+}

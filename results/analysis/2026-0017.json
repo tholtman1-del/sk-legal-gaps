@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Ministry of Health Decree No. 17/2026 on the division of public health insurance expenditure by type of health care for 2026: lists the types of care, sets (in annex 1) each insurer's expenditure limit and the minimum sums by type of care, for prevention, for public-sector entities, for categories of inpatient providers and by provider association, lays down the method for computing minimum sums and percentage shares, regulates insurers' expenditure notifications and lists the public-administration entities (annex 4).",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 8 písm. a) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Structure of expenditure by type of health care, based on insurance claim costs.",
+   "notes": "Covers § 1 ods. 1; the detailed structure is taken by reference from annex 8 of Decree 522/2023."
+  },
+  {
+   "citation": "§ 15 ods. 8 písm. b) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Health care expenditure limit for each insurer.",
+   "notes": "Covers § 1 ods. 2 písm. a)."
+  },
+  {
+   "citation": "§ 15 ods. 8 písm. d) až f) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum or maximum sums by type of care; method of determining percentage shares and minimum sums; method, scope and deadlines of insurers' notifications of expenditure by type of care.",
+   "notes": "Covers § 1 ods. 2 písm. b), § 2, § 3 and § 4."
+  },
+  {
+   "citation": "§ 15 ods. 8 písm. h) až k) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum sums for prevention, for public-administration entities, for each category of inpatient provider under the classification system, and by provider association membership.",
+   "notes": "Covers § 1 ods. 2 písm. c) to f); annex 4 specifies the entities relevant to písm. i)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 3 were not supplied and annex 4 was shortened. § 4 ods. 3 to 6 require notifications of spending on prevention, public entities, provider categories and associations, while písm. f) speaks of notifications of expenditure 'podľa typov zdravotnej starostlivosti'; this was treated as ancillary reporting of actual expenditure against the minimum sums set under písm. h) to k), though a narrower reading is possible. Whether the list in annex 4 matches the statutory register of public-administration entities could not be verified. The decree does not appear to set the items in písm. c) and g), which were not cited (an omission, not reported). It was issued after the statutory date of 1 February, treated as a non-preclusive deadline. Decree 522/2023 was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A113"
+ }
+}

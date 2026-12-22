@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government Regulation No. 366/2023 extends two COVID-19 measures of act 67/2020 beyond 30 September 2023: the measure under § 36c ods. 3 for COVID-19 medicines and related medical devices owned by the state and administered by the Ministry of Health (at the latest until 31 December 2026, by when the property must be handed over), and the measure under § 36f on voting by owners of flats and non-residential premises using ICT (at the latest until 31 December 2024).",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 2 zákona č. 67/2020 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Extending by government regulation the application of measures under the act beyond the periods of § 2 ods. 1 where the economic, social or health situation connected with the pandemic requires it, and setting the extent, special conditions and details of application.",
+   "notes": "§ 36c ods. 3 and § 36f are not among the provisions for which § 2 ods. 3 fixes an earlier end of the pandemic period. § 1 ods. 1 limits the extent of application and § 1 ods. 2 sets a condition of application, both within the power."
+  }
+ ],
+ "findings": [],
+ "limitations": "The texts of § 36c ods. 3 and § 36f of act 67/2020 were not supplied, so it could not be checked whether either measure has its own time limit in the act or whether the handover condition in § 1 ods. 2 fits its content. Whether the pandemic-related economic, social or health situation actually required extension until 2024 and 2026 is a factual question not assessable from the material. The date the emergency situation was withdrawn was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A113"
+ }
+}
