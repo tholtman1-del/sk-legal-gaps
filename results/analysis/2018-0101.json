@@ -1,0 +1,44 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A114"
+ },
+ "regulation_summary": "Decree 101/2018 Z. z. of the Ministry of Health (consolidated with 340/2019) on radiation protection in medical exposure: construction and equipment of workplaces, optimisation, operation of radiology, dental, radiation oncology and nuclear medicine workplaces, release of patients after radionuclide application, biomedical research information, protection programme, equipment tests, unplanned and accidental medical exposure, patient dose records and their transmission to the Public Health Authority.",
+ "basis_assessment": [
+  {
+   "citation": "§ 162 ods. 2 zákona č. 87/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "a) kritériá na výstavbu a vybavenie pracovísk; b) radiačná ochrana pri prevádzke pracovísk s lekárskym ožiarením; c) kritériá pre program zabezpečenia radiačnej ochrany; d) rozsah a náležitosti skúšok zariadení; e) záznamy o dávkach pacientov a ich odovzdávanie; f) neplánované lekárske ožiarenie",
+   "notes": "Express and valid delegation, in force at issue and today; also the power cited by amending decree 340/2019."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 8 ods. 5 druhá veta",
+   "regulation_quote": "Intravenóznu aplikáciu rádioaktívnej látky pacientovi môže vykonávať len lekár so špecializáciou v špecializačnom odbore nukleárna medicína4) alebo lekár zaradený v rámci špecializačného štúdia do špecializačného odboru nukleárna medicína pod vedením lekára so špecializáciou v špecializačnom odbore nukleárna medicína.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 162 ods. 2 písm. b) zákona č. 87/2018 Z. z.",
+   "delegation_quote": "podrobnosti o zabezpečení radiačnej ochrany pri prevádzke pracovísk, na ktorých sa vykonáva lekárske ožiarenie",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence reserves a particular healthcare act to specialist physicians (and supervised trainees) and so excludes other health professions. That is a rule on professional competence to perform an act, which restricts professional activity, rather than a detail of how radiation protection is ensured while the workplace operates. None of letters a) to f) delegates the allocation of professional competences. A defender could argue that restricting who injects radiopharmaceuticals is itself a protective measure within letter b), or that the Act or health-profession legislation already imposes the same limit; neither was supplied.",
+   "practical_consequence": "A health worker or provider excluded or sanctioned on the basis of this sentence (for example where a nurse or radiology technician administered the injection) could argue that competence cannot be restricted by this decree; a court could disapply it or refer it under Art. 144(2). Patient safety is not put at risk by the defect itself, since the rule is restrictive.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "Príloha č. 2 ods. 4 (v spojení s § 9 ods. 13)",
+   "regulation_quote": "Osoba s aplikovanou rádioaktívnou látkou môže po prepustení zo zdravotníckeho zariadenia do domácej starostlivosti nastúpiť do zamestnania a) po uplynutí obdobia osobitného režimu bezpečného správania sa z hľadiska radiačnej ochrany",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 162 ods. 2 písm. b) zákona č. 87/2018 Z. z.",
+   "delegation_quote": "podrobnosti o zabezpečení radiačnej ochrany pri prevádzke pracovísk, na ktorých sa vykonáva lekárske ožiarenie",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The annex states when a discharged patient may return to work: only after the special regime ends where the job involves close contact with others or food handling, otherwise after at least three days unless the treating physician decides otherwise. Read as binding, this limits the patient's exercise of employment (Art. 35 and Art. 13 Constitution) outside the operation of the medical workplace, and none of letters a) to f) delegates it. It may instead be read as non-binding content of the safety instructions the provider hands to the patient (§ 9 ods. 9, 10 and 13), and the Act (for example § 111, not supplied) may itself impose duties on released patients.",
+   "practical_consequence": "An employee kept from work, or an employer relying on the annex to refuse work, would have no clear statutory title for the restriction. The question could arise in a labour or sickness-benefit dispute, where the court could treat the annex as a recommendation or refer it under Art. 144(2). In practice the treating physician and temporary incapacity rules would usually govern.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The substantive provisions of Act 87/2018 on medical exposure (notably §§ 76, 85, 109-115 and the annexes) and the health-profession legislation were not supplied, so it could not be checked whether the restrictions on patients and staff (§ 8 ods. 5, § 9 ods. 6, § 10 ods. 7, Annex 2) or the information duty in biomedical research (§ 12, which none of letters a) to f) expressly names and which § 1 does not announce) restate or elaborate statutory rules; § 12 was treated as arguably within radiation protection in medical exposure and not reported. § 17 ods. 3 and § 28 ods. 2 leave the scope of some constancy tests and the structure of the dose data file to manufacturers, standards or the Public Health Authority; this was not reported because Annex 6 is not reproduced ('Prevziať prílohu') and the Authority may hold a statutory power (§ 14 ods. 2 refers to § 6 ods. 1 písm. d) of the Act). Annexes 1 and 6 were not reviewed and three rows of the table in Annex 3 are truncated."
+}
