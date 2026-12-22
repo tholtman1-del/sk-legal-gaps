@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 68 písm. i) of act 543/2002 (current version), listed among the provisions referring to § 26 ods. 6, expressly provides that the district office 'určuje územné a časové obmedzenie výkonu činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26 ods. 6'. The words 'ak tak určí obvodný úrad životného prostredia' in § 2 ods. 1 písm. d) and f), ods. 2 písm. b) and ods. 3 písm. b) refer to this statutory power (now of the okresný úrad). The Ministry lists the activities itself, with a seasonal window for hunting and fishing and named species for nest protection; settling where (and, for d), when) the restriction applies on the ground is the territorial and temporal restriction the statute gives to the office. A conditional ban is also milder than a blanket one. The material shows only the current wording of § 68 písm. i), not whether it was already in force when the decree was issued in October 2008, so it may be a later addition; under the law in force today the basis exists.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No gap under the law in force: the office determination rests on § 68 písm. i) of act 543/2002 together with the decree. Complaints about the undefined 'v blízkosti hniezda' or about notice would be aimed at the individual determination rather than at the decree.",
+   "human_checks": [
+    "Check in the consolidated history whether § 68 písm. i) or an equivalent power of the obvodný úrad životného prostredia was in force on 15 November 2008, or when it was inserted.",
+    "Check how district offices define the area near nests and publish their determinations.",
+    "Separately (not part of this finding), check the headings of annexes 3 to 5, which refer to § 2 ods. 3, 4 and 5 although § 2 ods. 2, 3 and 4 refer to those annexes."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V029"
+ }
+}

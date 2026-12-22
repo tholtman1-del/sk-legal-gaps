@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 68 písm. i) of act 543/2002 (current version), listed among the provisions referring to § 26 ods. 6, expressly provides that the district office 'určuje územné a časové obmedzenie výkonu činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26 ods. 6'. The words 'ak tak určí obvodný úrad životného prostredia' in § 2 ods. 1 písm. b), c) and f) refer to this statutory power (now of the okresný úrad). The decree names the activities and, for b) and c), the season (1 March to 31 July) and the object protected (nests of four named species); fixing the actual territorial extent 'v blízkosti hniezda' for nests whose location changes from year to year is exactly a territorial restriction the statute leaves to the office. A conditional ban is also milder than a blanket one. The material shows only the current wording of § 68 písm. i), not whether it was already in force when the decree was issued in October 2008, so it may be a later addition; under the law in force today the basis exists.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No gap under the law in force: the office determination rests on § 68 písm. i) of act 543/2002 together with the decree. Disputes about vagueness of 'v blízkosti hniezda' or about notice to owners would be aimed at the individual determination rather than at the decree.",
+   "human_checks": [
+    "Check in the consolidated history whether § 68 písm. i) or an equivalent power of the obvodný úrad životného prostredia was in force on 15 November 2008, or when it was inserted.",
+    "Check how district offices define the distance from nests and notify affected owners and users.",
+    "Separately check § 2 ods. 2, which refers only to písm. b) in connection with forest management plans, for a drafting error (not part of this finding)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V029"
+ }
+}
