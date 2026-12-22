@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A054"
+ },
+ "regulation_summary": "Decree 196/2010 of the Ministry of Environment declares the Volovské vrchy Special Protection Area (121 420.6500 ha): purpose and protected bird species, cadastral territories and area (§ 1), two activities deemed to have a negative effect on the object of protection, namely forestry near the nests of named species if the district environment office so determines, and certain mechanised mowing or mulching from 1 May to 30 June (§ 2), deposit of maps (§ 3), entry into force (§ 4), and an annex with the boundary description and parcel lists.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the habitats of bird species on the approved list as a bird protection area, defining its boundaries, and listing the activities under § 26 ods. 5 including the territorial and time limits on carrying them out.",
+   "notes": "Valid and in force both when the decree was issued (version 20090101) and when it took effect (version 20100501). It covers § 1, § 2 and the boundary annex. The district-office determination clause in § 2 písm. a) has an express statutory counterpart in § 68 of Act 543/2002 as in force from 1 May 2010, before the decree took effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "The government resolution approving the national list of bird protection areas was not supplied, so conformity of the species, cadastral territories and area with the approved list was not checked. § 68 of Act 543/2002 (district office competence, in force from 1 May 2010) was taken from the supplementary material of the batch instructions, not from the prompt file. The maps and parcel lists were not verified against the described boundaries."
+}
