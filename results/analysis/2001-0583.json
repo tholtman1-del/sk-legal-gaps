@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Divides six municipalities into two each with effect from the 2002 municipal elections and adds the new municipalities to the list in 258/1996.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 of Act 221/1996",
+   "is_valid_delegation": true,
+   "addressee": "Government (presumed)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Not supplied; presumably the establishment or division of municipalities by government regulation",
+   "notes": "The text of § 3 ods. 1 was not included in the material, so its wording could not be verified."
+  },
+  {
+   "citation": "§ 4 ods. 2 of Act 221/1996",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Determining or changing municipality names by government regulation",
+   "notes": "Cited in the opening formula; covers the naming of the new municipalities."
+  },
+  {
+   "citation": "§ 10 of Act 221/1996",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of municipalities and military districts forming the individual districts",
+   "notes": "Valid in the versions supplied; covers the amendment of the annex to 258/1996."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 3 ods. 1 of Act 221/1996 (cited for the division in Čl. I) and of § 4 ods. 2 is not reproduced in the cited-provisions block; the validity of § 3 ods. 1 is assumed from the citation and could not be verified. Procedural preconditions for dividing municipalities (local referendum or council consent) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A129"
+ }
+}

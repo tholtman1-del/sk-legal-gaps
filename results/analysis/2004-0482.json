@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Raises the foster-care one-off contribution, the recurring contribution and the foster parent's remuneration from 1 September 2004.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 ods. 3 of Act 265/1998",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Increase of the one-off contribution amounts as of 1 September",
+   "notes": "Covers § 1."
+  },
+  {
+   "citation": "§ 15 ods. 3 of Act 265/1998",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Increase of the recurring contribution amounts as of 1 September",
+   "notes": "Covers § 2."
+  },
+  {
+   "citation": "§ 17 ods. 2 of Act 265/1998",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Increase of the foster parent's remuneration as of 1 September",
+   "notes": "Covers § 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "All amounts are increases over the 1 January 2004 statutory amounts and match the consolidated text of 1 September 2004. The act sets no index or ceiling in the material supplied; Act 601/2003 was supplied only as a whole-act reference. The act was repealed as of 31 December 2005.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A129"
+ }
+}
