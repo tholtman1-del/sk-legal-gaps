@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Ministry of Interior decree 169/2006 on the properties of fixed and semi-fixed fire-extinguishing systems, their operating conditions and regular inspection: technical design, marking, signalling, extinguishing agents, power supply, maintenance, documentation, inspections and functional tests, transitional rules for existing systems, a mutual-recognition clause and two annexes with inspection content.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry (Ministry of Interior)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Properties, specific operating conditions and securing of regular inspection of the fire-technical equipment and other means that legal persons and natural-person entrepreneurs must procure, install and keep operable.",
+   "notes": "Fixed and semi-fixed extinguishing systems, water curtains and fixed cooling equipment fall within fire-technical equipment. The bulk of the decree (§ 1-15, annexes) is technical detail within this clause. § 14 ods. 5 (content of staff training) is also covered by the uncited § 4 písm. e), at most a formal point."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 16 ods. 8",
+   "regulation_quote": "Existujúce stabilné hasiace zariadenie možno odinštalovať len so súhlasom orgánu vykonávajúceho štátny požiarny dozor.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "vlastnosti, konkrétne podmienky prevádzkovania a zabezpečenie pravidelnej kontroly týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision creates a prior-consent regime for removing an installed system and gives the state fire supervision authority a power to grant or refuse that consent. The delegation covers properties, operating conditions and regular inspection; removal of a system is none of these. The supplied clause on state fire supervision (§ 25 ods. 5, 'Podrobnosti o vykonávaní štátneho požiarneho dozoru') allows details of how supervision is carried out, not a new authorisation requirement. No statutory criteria or procedure for the consent exist in the supplied material, which also raises Art. 2 ods. 2 and Art. 13 ods. 1 of the Constitution.",
+   "practical_consequence": "An owner refused consent to dismantle a system (for example after a change of use), or sanctioned for dismantling it without consent, could object that the consent requirement has no statutory basis; an administrative court could refer the matter under Art. 144 ods. 2 or refuse to apply the decree provision. The duty under § 5 písm. a) of the act to have suitable equipment would still apply, which limits the safety impact.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 11 ods. 2, 5, 6, 10; § 12 ods. 2-3; § 13 ods. 1; § 16 ods. 1, 2, 5, 9",
+   "regulation_quote": "Kontrolu stabilného hasiaceho zariadenia zabezpečuje a za jej vykonávanie zodpovedá vlastník (správca) nehnuteľnosti, v ktorej je inštalované stabilné hasiace zariadenie.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "Právnická osoba a fyzická osoba-podnikateľ na účely zabezpečenia podmienok na účinné zdolávanie požiarov je povinná",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statutory duties to keep the equipment operable and (§ 4 písm. i)) to secure its regular inspection lie on legal persons and natural-person entrepreneurs. The decree places the operating, documentation, inspection and retrofit duties on the 'vlastník (správca) nehnuteľnosti', whoever that is, including a natural person who is not an entrepreneur, and regardless of whether another entity (e.g. a tenant business) is the statutory duty-bearer. A power to set operating conditions and the manner of inspection does not obviously extend to changing or widening the class of obliged persons.",
+   "practical_consequence": "A non-entrepreneur owner, or an owner whose premises are run by a tenant, sanctioned for failing to perform these duties could contest that the act addresses them to someone else; the question would be decided in administrative judicial review, possibly with a referral under Art. 144 ods. 2. Courts may well read the duties as limited to owners who are also statutory duty-bearers.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 4, § 5 and the enabling clauses of act 314/2001 were supplied. It could not be checked whether other provisions of the act (e.g. duties of natural persons in § 14 or the powers of fire supervision in § 23-25) impose duties on property owners or give the supervision authority a consent power over removal of equipment. The technical standards referred to in the decree were not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A040"
+ }
+}

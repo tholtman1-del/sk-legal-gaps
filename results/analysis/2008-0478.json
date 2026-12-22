@@ -1,0 +1,64 @@
+{
+ "regulation_summary": "Ministry of Interior decree 478/2008 on the properties, operating conditions and regular inspection of fire closures (fire and smoke doors, windows, dampers, conveyor closures, separating structures): classification, fire resistance, closing and panic mechanisms, marking, documentation, operating and maintenance conditions, operability, inspection, transitional rules including rules on opening systems of non-fire-rated escape doors.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 písm. i) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry (Ministry of Interior)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Time limits for regular inspection of the state of fire-technical, technical and technological equipment, firefighting technology and fire protection items.",
+   "notes": "Covers inspection intervals only; present both at issue (version 20080101) and at effect (20090101)."
+  },
+  {
+   "citation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry (Ministry of Interior)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Properties, specific operating conditions and securing of regular inspection of the equipment that legal persons and natural-person entrepreneurs must procure, install and keep operable.",
+   "notes": "Covers the core of the decree on fire closures (§ 3-11, annexes)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 12 ods. 12 až 15 a ods. 21",
+   "regulation_quote": "Údržbou a kontrolou bezpečnostného mechanizmu a vstupného uzáveru (ďalej len „otvárací systém“) inštalovaného na dverách bez požiarnej odolnosti na únikovej ceste sú úkony uvedené v § 2 písm. h) a i).",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "vlastnosti, konkrétne podmienky prevádzkovania a zabezpečenie pravidelnej kontroly týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo",
+   "uncited_basis_that_would_cover_it": "§ 4 písm. k) zákona č. 314/2001 Z. z. (fire safety requirements for buildings in use) arguably covers hardware on escape-route doors, at least in part; it is not cited.",
+   "explanation": "These provisions regulate opening systems on doors that have no fire resistance, i.e. things that are not fire closures. They require certificates and operating instructions, maintenance, training of the responsible person, forbid modification and prescribe how parts and whole systems may be replaced. The decree's subject (§ 1 ods. 1) and § 5 písm. a) concern fire-technical equipment such as the fire closure; § 4 písm. i) only allows inspection time limits. Placing the rules among 'common and transitional provisions' does not bring them within the cited delegations.",
+   "practical_consequence": "Owners and tenants of buildings with panic or emergency hardware on ordinary escape doors bear maintenance, training and replacement duties. A person fined by the fire supervision authority for breaching them could challenge the basis in administrative judicial review, with a possible referral under Art. 144 ods. 2; the outcome would turn largely on whether the uncited § 4 písm. k) is accepted as sufficient.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 10 ods. 2 písm. a)",
+   "regulation_quote": "Za akcieschopný sa považuje aj požiarny uzáver, ktorý nespĺňa požiadavky uvedené v odseku 1, ak a) ide o dôvod neakcieschopnosti, ktorý nemožno bez zbytočného odkladu odstrániť, do prevádzkového denníka bol vykonaný záznam podľa § 8 ods. 3 písm. e)",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "obstarávať a inštalovať vhodné druhy požiarnotechnických zariadení, ... a udržiavať ich v akcieschopnom stave",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The act requires the equipment to be kept operable. The decree deems a closure that does not meet the operability conditions to be operable if the defect cannot be removed without undue delay, it has been logged and steps to restore operability have been taken; no interim compensating measure is required under letter a) (that is a separate alternative in letter c)). A power to set operating conditions does not extend to declaring inoperable equipment operable and so relaxing the statutory duty. The counter-argument is that the provision only defines when a temporary, unavoidable failure is not a breach.",
+   "practical_consequence": "An obliged person with a defective fire door or damper could rely on the deeming rule against a sanction, possibly for a long period since no time limit is set. Fire supervision authorities or a court (Art. 144 ods. 2) could question the rule; a successful challenge would remove the safe harbour, leaving the statutory duty.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 8 ods. 3 a 4; § 9 ods. 5 a 6; § 12 ods. 14 a 15",
+   "regulation_quote": "Vlastník (správca) nehnuteľnosti alebo nájomca nehnuteľnosti vedie prevádzkový denník",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "Právnická osoba a fyzická osoba-podnikateľ na účely zabezpečenia podmienok na účinné zdolávanie požiarov je povinná",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The cited duties and delegations are addressed to legal persons and natural-person entrepreneurs. The decree places record-keeping, training and maintenance duties on any owner (administrator) or tenant of the property, which includes non-entrepreneur natural persons, for example in residential buildings. A power to set operating conditions does not obviously extend the class of obliged persons.",
+   "practical_consequence": "A private owner or residential tenant sanctioned for not keeping the operating log or not arranging maintenance could argue that the act imposes these duties only on legal persons and entrepreneurs; a court would likely either read the decree restrictively or refer the question under Art. 144 ods. 2.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 4, § 5 and the enabling clauses of act 314/2001 were supplied. Duties of natural persons (§ 14) and any statutory definition of 'akcieschopnosť' could not be checked. The technical standards and annex drawings, and the omitted rows of annex 2, were not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A040"
+ }
+}
