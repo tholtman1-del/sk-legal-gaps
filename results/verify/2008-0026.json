@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 26 ods. 6 of Act 543/2002 delegates a list of activities under ods. 5 'vrátane územného a časového obmedzenia ich výkonu', so the Ministry may limit where and when a prohibition applies. The listed activities could have been banned outright; making them apply only where the district environment office so determines narrows the burden (a maiore ad minus). Nest sites of the black stork, short-toed eagle and honey buzzard, nest trees and nesting localities of the corncrake and redshank move from year to year and cannot sensibly be fixed in a decree, so the office's 'určenie' can be read as the concrete ascertainment, by the competent nature protection authority, of the spatial limit of a prohibition whose content the decree itself defines. § 26 ods. 5 already prohibits by statute activities that may harm the subject of protection. The residual doubt is that the decree makes the existence of the duty in a given place depend on an act of the office whose form, procedure, addressees, publication and review the decree does not regulate, and no cited or supplied provision empowers the office to issue it; 'v blízkosti' is also unquantified.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A person sanctioned under one of the conditional prohibitions could contest, in the administrative proceedings and then before the administrative court, whether a valid and properly notified 'určenie' of the district office existed; the court could refer § 2 ods. 2 písm. a), c), d), k) to the Constitutional Court (Art. 144 ods. 2). A referral is uncertain to succeed, since a conditional ban is milder than an unconditional one. Where no determination has been made, the conditional prohibitions do not operate.",
+   "human_checks": [
+    "Whether Act 543/2002 (version 20071201) contains a provision, e.g. among the district office's powers in § 68 or the general provisions on restricting or prohibiting activities, under which the office may make such determinations and in what form",
+    "How district offices in practice issue the 'určenie' (individual decision, notice, opinion) and whether affected owners can challenge it",
+    "Any Slovak case law or prosecutor's protest on 'ak tak určí obvodný úrad životného prostredia' clauses in bird area decrees",
+    "Whether § 26 ods. 5 and the sanction provisions make breach of a listed activity punishable independently of the office's determination"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V028"
+ }
+}

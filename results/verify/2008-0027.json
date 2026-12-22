@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 26 ods. 6 of Act 543/2002 delegates a list of activities under ods. 5 'vrátane územného a časového obmedzenia ich výkonu'. The Ministry defines the activities itself (extraction or disturbance of soil cover, with a fixed window of 5 May to 20 August; reclamation of extraction walls) and the area (the listed parcels). It could have banned them unconditionally, so requiring in addition a determination by the district environment office only narrows the burden (a maiore ad minus). Bee-eater colonies occupy particular faces of particular pits and shift between seasons, so the office's 'určenie' can be read as the concrete ascertainment of the spatial limit by the competent nature protection authority, not as law-making. § 26 ods. 5 already prohibits by statute activities that may harm the subject of protection. The residual doubt is that whether the duty exists in a given place depends on an act of the office whose form, criteria, addressees, publication and review the decree does not regulate, with no cited or supplied provision empowering the office to issue it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A pit owner or operator sanctioned under § 2 písm. a) or b) could contest in the administrative proceedings and before the administrative court whether a valid, properly notified determination existed; the court could refer the two points to the Constitutional Court (Art. 144 ods. 2). Success of a referral is uncertain, because a conditional ban is milder than an unconditional one. Without a determination the two prohibitions do not operate.",
+   "human_checks": [
+    "Whether Act 543/2002 (version 20071201), e.g. § 68 or the general provisions on restricting or prohibiting activities, empowers the district office to make such determinations and prescribes their form",
+    "How the Nové Zámky and Levice district offices issue the 'určenie' in practice and whether it is reviewable",
+    "Any case law or prosecutor's protest on 'ak tak určí obvodný úrad životného prostredia' clauses in bird area decrees",
+    "Whether breach of a listed activity is sanctionable independently of the determination"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V028"
+ }
+}
