@@ -87,6 +87,24 @@
   "version": "19940930"
  },
  {
+  "id": "302/1994",
+  "index": 0,
+  "provision": "§ 28a",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20180101"
+ },
+ {
+  "id": "302/1994",
+  "index": 1,
+  "provision": "§ 36 ods. 2 tretia veta",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20180101"
+ },
+ {
   "id": "157/1996",
   "index": 0,
   "provision": "§ 7 ods. 8 až 10",
@@ -318,6 +336,24 @@
   "version": "20090101"
  },
  {
+  "id": "628/2002",
+  "index": 0,
+  "provision": "§ 14b",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20240101"
+ },
+ {
+  "id": "628/2002",
+  "index": 1,
+  "provision": "§ 40 ods. 5",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20240101"
+ },
+ {
   "id": "652/2002",
   "index": 0,
   "provision": "§ 1 ods. 1, § 3 ods. 2 and § 4 ods. 4",
@@ -468,6 +504,42 @@
   "version": "20040601"
  },
  {
+  "id": "337/2004",
+  "index": 0,
+  "provision": "§ 5 písm. c) (in part also písm. b))",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20120101"
+ },
+ {
+  "id": "339/2004",
+  "index": 0,
+  "provision": "§ 2 ods. 12",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20040601"
+ },
+ {
+  "id": "339/2004",
+  "index": 1,
+  "provision": "§ 11 ods. 2, druhá veta",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20040601"
+ },
+ {
+  "id": "339/2004",
+  "index": 2,
+  "provision": "§ 9 ods. 1",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20040601"
+ },
+ {
   "id": "342/2004",
   "index": 0,
   "provision": "§ 4 ods. 4",
@@ -513,6 +585,15 @@
   "version": "20050101"
  },
  {
+  "id": "699/2004",
+  "index": 0,
+  "provision": "§ 9 ods. 5 a 6",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20060101"
+ },
+ {
   "id": "755/2004",
   "index": 0,
   "provision": "§ 1 ods. 5",
@@ -542,6 +623,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20240309"
+ },
+ {
+  "id": "765/2004",
+  "index": 0,
+  "provision": "Príloha, Položka 4",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20230501"
  },
  {
   "id": "776/2004",
@@ -661,6 +751,33 @@
   "status": "unchanged",
   "differing": [],
   "version": "20051201"
+ },
+ {
+  "id": "634/2005",
+  "index": 0,
+  "provision": "§ 2 ods. 3",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20240101"
+ },
+ {
+  "id": "634/2005",
+  "index": 1,
+  "provision": "§ 4 ods. 5 prvá a druhá veta",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20240101"
+ },
+ {
+  "id": "634/2005",
+  "index": 2,
+  "provision": "§ 20 ods. 1 písm. e)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20240101"
  },
  {
   "id": "665/2005",
@@ -971,6 +1088,24 @@
   "status": "unchanged",
   "differing": [],
   "version": "20150901"
+ },
+ {
+  "id": "570/2007",
+  "index": 0,
+  "provision": "§ 3a ods. 3, § 4 (a § 2 ods. 6)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260801"
+ },
+ {
+  "id": "570/2007",
+  "index": 1,
+  "provision": "§ 2 ods. 2 tretia veta",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260801"
  },
  {
   "id": "17/2008",
@@ -1568,6 +1703,15 @@
   "version": "20160601"
  },
  {
+  "id": "7/2012",
+  "index": 0,
+  "provision": "§ 4 ods. 8",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20120201"
+ },
+ {
   "id": "13/2012",
   "index": 0,
   "provision": "§ 7 ods. 4",
@@ -1678,6 +1822,33 @@
   "version": "20140801"
  },
  {
+  "id": "91/2013",
+  "index": 0,
+  "provision": "the decree as a whole (§ 1 to § 7 and the annex)",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20130701"
+ },
+ {
+  "id": "301/2013",
+  "index": 0,
+  "provision": "§ 2 ods. 8",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250801"
+ },
+ {
+  "id": "301/2013",
+  "index": 1,
+  "provision": "§ 2 ods. 1 a 2 (also § 5 ods. 1 and 3, application sentences)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250801"
+ },
+ {
   "id": "358/2013",
   "index": 0,
   "provision": "§ 3 ods. 5 (last alternative of category 4), with § 8 ods. 1",
@@ -1692,7 +1863,7 @@
   "id": "448/2013",
   "index": 0,
   "provision": "§ 3",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20131231"
@@ -1864,6 +2035,15 @@
   "version": "20260201"
  },
  {
+  "id": "97/2016",
+  "index": 0,
+  "provision": "§ 4",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260801"
+ },
+ {
   "id": "110/2016",
   "index": 0,
   "provision": "§ 5 ods. 4",
@@ -1938,10 +2118,46 @@
   "version": "20180215"
  },
  {
+  "id": "99/2018",
+  "index": 0,
+  "provision": "§ 4 ods. 7",
+  "verdict": "REBUTTED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20180401"
+ },
+ {
+  "id": "101/2018",
+  "index": 0,
+  "provision": "§ 8 ods. 5 druhá veta",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20191101"
+ },
+ {
+  "id": "101/2018",
+  "index": 1,
+  "provision": "Príloha č. 2 ods. 4 (v spojení s § 9 ods. 13)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20191101"
+ },
+ {
+  "id": "115/2018",
+  "index": 0,
+  "provision": "§ 3 ods. 3 (rovnako § 4a ods. 3)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260115"
+ },
+ {
   "id": "159/2018",
   "index": 0,
   "provision": "§ 10 ods. 1",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250701"
@@ -2193,6 +2409,15 @@
   "version": "20250101"
  },
  {
+  "id": "9/2022",
+  "index": 0,
+  "provision": "§ 1 ods. 2",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20220115"
+ },
+ {
   "id": "19/2022",
   "index": 0,
   "provision": "§ 3 ods. 4 and Príloha č. 1 (parcel lists of zone A and of the protective belt, k. ú. Rača)",
@@ -2301,7 +2526,7 @@
   "id": "461/2022",
   "index": 0,
   "provision": "§ 1 ods. 4 and 5",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20221222"
@@ -2692,10 +2917,37 @@
   "version": "20250401"
  },
  {
+  "id": "64/2025",
+  "index": 0,
+  "provision": "§ 4 ods. 3",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250401"
+ },
+ {
+  "id": "67/2025",
+  "index": 0,
+  "provision": "§ 1 ods. 2",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250408"
+ },
+ {
+  "id": "106/2025",
+  "index": 0,
+  "provision": "§ 1 ods. 2",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250508"
+ },
+ {
   "id": "236/2025",
   "index": 0,
   "provision": "Príloha, odsek (6) of the paediatric ambulance part (staffing 'pediater alebo neonatológ'), and odsek (3) of the part on the ambulance of vascular and non-vascular interventional radiology",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250922"
@@ -2704,7 +2956,7 @@
   "id": "236/2025",
   "index": 1,
   "provision": "Príloha, parts on the clinical psychology day facilities (odsek (4) for preschool children and for children and adolescents, odsek (5) for adults) and on the Centre of clinical psychology and mental health support (odsek (2))",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250922"
@@ -2746,6 +2998,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20251222"
+ },
+ {
+  "id": "38/2026",
+  "index": 0,
+  "provision": "§ 64 ods. 3 až 6",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20261001"
  },
  {
   "id": "112/2026",
