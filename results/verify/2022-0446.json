@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 134 ods. 1 písm. p) tretí bod of act 281/2015 itself obliges the soldier to undergo a medical and psychological examination to assess health and psychological fitness for service, so the burden on privacy rests on statute. § 101 ods. 6 charges the ministry with 'posudzovanie zdravotnej spôsobilosti' of serving soldiers, and the § 4 examination, done by a clinical psychologist to exclude clinical-psychological symptomatology and identify signs of illness under annex 4 (largely mental disorders), is assessment of mental health, hence of health fitness. Against this: the Act names health and psychological fitness separately (§ 18 ods. 4, § 134), and the delegation for the method of assessing psychological fitness (§ 18 ods. 9 písm. b)) is limited to applicants.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Arguable drafting gap in the delegation. A soldier found unfit on the basis of the five-yearly examination could raise it in administrative court (Art. 144(2)), but the statutory duty to be examined would remain and a court may well read § 101 ods. 6 to include mental health.",
+   "human_checks": [
+    "Whether § 101 or another provision of act 281/2015 (current wording) mentions psychological fitness of serving soldiers or contains a further delegation or a služobný predpis clause for it.",
+    "The explanatory memorandum to act 281/2015 and act 420/2022 on whether 'zdravotná spôsobilosť' was meant to include psychological fitness.",
+    "How a 'psychický stav nekompenzovaný' result feeds into the prieskumné konanie."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V043"
+ }
+}

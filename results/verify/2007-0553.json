@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Who manages sterile-supply care and who answers for central sterilisation is a core operational requirement for preventing hospital infections, so it falls within 'požiadavky na prevádzku zdravotníckych zariadení z hľadiska ochrany zdravia' (§ 62 ods. 1 písm. b)); § 52 of act 355/2007 binds providers to those operating requirements. The decree creates no new qualification: it assigns a function to holders of specialisations and certifications that already exist under the health-professions rules, as staffing requirements routinely do. Against this: reserving a function to named professional categories also limits who may perform it (Art. 35(2)), which the delegation does not expressly mention and which health-professions legislation normally regulates.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Weak but arguable. A provider sanctioned over the qualification of the person in charge, or an excluded health worker, could raise it in administrative proceedings (Art. 144(2)); a court would more likely treat it as a permissible operating requirement. No automatic nullity; other sterilisation duties unaffected.",
+   "human_checks": [
+    "Consolidated wording of § 12 ods. 3 and 4 and current list of specialisations and certified activities (NV 296/2010 Z. z. and later), including whether the named categories still exist.",
+    "Whether act 578/2004 or its staffing decree independently sets the same personnel requirement for central sterilisation."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V043"
+ }
+}

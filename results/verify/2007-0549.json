@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A noise protection zone is a separate instrument declared under building law (footnote 6, § 32 of act 50/1976), with its own conditions; the public-health authority takes part by a binding opinion (§ 13 of act 355/2007), and the decree only states that inside such a zone the conditions of that procedure apply instead of the general table, which delimits where the general limits apply. Against this: § 27 ods. 1 of the Act requires compliance with values 'ustanovené vykonávacím predpisom' and § 62 ods. 1 písm. m) tells the ministry to set them, while § 4 ods. 2 leaves both values and conditions to a case-by-case opinion with no criteria or ceiling; § 13 itself confers no power to set limit values.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Arguable. Residents or operators in a noise protection zone could attack the individually fixed values where the opinion is applied, with possible referral under Art. 144(2); if § 4 ods. 2 fell, the general table values would apply. No automatic nullity.",
+   "human_checks": [
+    "How noise protection zones are declared under the construction legislation now in force (act 50/1976 § 32 has been replaced) and whether it empowers the health authority to set values.",
+    "Practice of regional public-health offices: whether binding opinions fix values above the decree's table.",
+    "Provisions of act 355/2007 not in the keyword selection that mention ochranné hlukové pásmo."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The sentence can be read as a conditional limit value (+5 dB in an agreed territory under published flight procedures), i.e. a detail of permissible values, applied by the competent authority; airport noise management also has a basis in EU law. This does not hold up well: it is framed as a discretionary permit ('môže ... povoliť') without criteria or procedure, § 27 of the Act requires operators, including airport operators, to keep within the decree's values and provides no exemption, the Act's permits of exceptions (§ 32 to 34, § 7 ods. 1 písm. q)) concern only employee protection, and a delegation on limit values does not let a ministry create a power of an authority to relax them.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Residents under specified flight paths could challenge a permit issued under bod 1.6 in administrative proceedings, with referral to the Constitutional Court under Art. 144(2); the likely result of non-conformity is loss of effect of that sentence only, leaving the table values. No automatic nullity.",
+   "human_checks": [
+    "Whether the aviation act or another statute (e.g. on noise-related operating restrictions at airports, Regulation (EU) No 598/2014) gives a public-health or aviation authority this power.",
+    "Whether any such permit has ever been issued, and by which authority.",
+    "Full text of act 355/2007 for any general exemption power for environmental noise."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V042"
+ }
+}

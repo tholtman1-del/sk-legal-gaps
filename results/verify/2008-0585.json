@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Act 355/2007 itself now imposes most of these duties: § 51 ods. 1 písm. d) (medical examinations, heightened supervision, medical surveillance), § 51 ods. 1 písm. c) (report circumstances relevant to prevention, including in relation to work performed), § 51 ods. 2 (a carrier must inform on admission to health-care and social-service facilities and the operator for epidemiologically serious work), and § 56 ods. 1 sanctions the breaches. Points a), d) and most of c) and e) therefore restate statute. What is left (the blanket ban on endangering activities, following the doctor's instructions, informing before each procedure) reflects the general duty not to endanger others and is detail of prevention and control under § 62 písm. a). The residual doubt is that the Act does not expressly lay down a self-executing activity ban for carriers; § 12 ods. 2 provides for bans ordered by the authority.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Limited to the parts of § 20 ods. 2 that go beyond § 51 (chiefly the general activity ban and duty to follow instructions). A sanction can rest on the statutory duties; annulment of the whole paragraph is unlikely.",
+   "human_checks": [
+    "Compare each letter of § 20 ods. 2 with the current § 51 and § 56 of act 355/2007.",
+    "Whether any statute (for example § 12 or § 15 of the Act) prohibits carriers from particular activities without an authority's decision."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence concerns expert vaccination schemes for people at increased risk, a technical matter for the national public health authority. The Act gives that authority its own power to order special and extraordinary vaccination and vaccination of particular population groups (§ 12 ods. 2 písm. d) with § 12 ods. 5) and to run the immunisation programme, so the decree points to a statutory competence more than it delegates rule-making. The decree and the product information (§ 13 ods. 1) still govern the compulsory procedures. Against this: § 62 písm. a) charges the ministry with laying down the details, and the sentence sets no form, criteria or publication for the authority's determination.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A procedure fixed by the authority only in non-binding guidance could not by itself ground a sanction or bind a doctor; schedules in the decree are unaffected. Low practical impact.",
+   "human_checks": [
+    "The authority's competences in § 5 of act 355/2007 (not supplied) regarding vaccination procedures and the immunisation programme.",
+    "How and in what form the authority publishes these procedures and whether any sanction relies on them."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V043"
+ }
+}

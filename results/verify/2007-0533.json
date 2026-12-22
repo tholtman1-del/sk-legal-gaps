@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Formal slip only: § 62 písm. l) (now ods. 1 písm. l)), addressed to the same ministry and in force when the decree was issued, covers the whole subject; the amending decrees 125/2017, 102/2019 and 82/2023 cite it; § 26 ods. 3 of the Act refers to the decree issued under § 62 ods. 1 písm. l); the Constitution has no express duty to cite. None of this changes the fact that the original opening formula names the delegation for recovery events (písm. k)).",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Formal defect only. A court or the Constitutional Court would very probably not remove any provision, since a valid delegation to the same issuer covers the content and the Act itself refers to the decree; no practical effect on operators. Correct the citation at the next amendment or recodification.",
+   "human_checks": [
+    "Printed Zbierka text of 533/2007 and of act 355/2007 as promulgated, to confirm the lettering in § 62 and that no corrigendum (redakčné oznámenie) fixed the citation."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V042"
+ }
+}

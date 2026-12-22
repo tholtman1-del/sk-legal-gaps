@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "EU law (Directive 80/777/EEC) recognises natural mineral waters irrespective of a 1 g/l CO2 minimum, so the threshold in § 65 ods. 5 písm. a) had to be disapplied; § 65 ods. 3, which states when a source 'môže byť uznaný', sets no threshold. The measured 978,8 mg/l is only about 2 % below the limit, and the decree speaks of gaseous CO2, not necessarily the dissolved content. Act 538/2005 appears to carry the recognition over. The textual conflict with ods. 5 nevertheless remains arguable.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Mainly historical. The conflict with the literal wording of the then act 277/1994 could matter for the validity of the recognition when issued, but § 65 is repealed and act 538/2005 (not supplied) appears to carry earlier recognitions over, so a challenge today is very unlikely to affect the use of the source. No automatic nullity and no health risk from the low CO2 content as such.",
+   "human_checks": [
+    "Text of § 65 ods. 5 písm. a) of act 277/1994 as in force on the date of issue, and whether 'obsah plynu CO2' in the decree is the same quantity as dissolved CO2.",
+    "Directive 80/777/EEC (now 2009/54/EC) and NV 263/2004 Z. z.: neither is understood to require a minimum CO2 content; confirm and assess whether the statutory threshold had to be disapplied.",
+    "Transitional provisions of act 538/2005 Z. z. (not supplied): whether this recognition is deemed valid and whether the current act has any CO2 threshold."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V042"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 62 písm. g) (now § 62 ods. 1 písm. g)) is widely worded ('podrobnosti o požiadavkách na telovýchovno-športové zariadenia'), and § 22 ods. 3 písm. a) makes the operator responsible for requirements on 'vybavenie' and 'prevádzku'. A medical room with minimum material and staffing standards is a public-health requirement on the operation of a large new sports hall; staffing standards are borrowed from the health-care legislation, not newly invented, and can be read as applying when care is actually provided. Against this: nothing in § 22 mentions medical care or personnel, and a standing duty to secure a doctor and nurse is a new obligation rather than a detail.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Arguable point limited to the words on staffing in § 3 ods. 3 for newly built specialised halls; it could be raised by an operator against a sanction or refusal, with referral under Art. 144(2). No automatic nullity; the room and ventilation requirements would stand.",
+   "human_checks": [
+    "Whether public-health authorities actually require permanent medical staffing on the basis of § 3 ods. 3 or only the room and its equipment.",
+    "Whether another act (sport or health-care legislation, e.g. the act on organisation of public sports events or act 578/2004) imposes medical cover at such halls.",
+    "Current staffing decree replacing 428/2006 and whether it covers sports-medicine ambulances in halls."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V042"
+ }
+}
