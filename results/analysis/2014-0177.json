@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Repeals a set of Government regulations on technical requirements for EC type-approval of motor vehicles (with effect from 1 November 2014; the tyre regulation 195/2006 from 1 November 2017) in view of Regulation (EC) No 661/2009 as amended.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti dopravy",
+   "notes": "General approximation authorisation for the Government in the field of transport; it also covers repealing the Government's own approximation regulation once directly applicable EU law takes over the subject (actus contrarius)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The repealed regulations and the listed EU acts were not supplied; whether any repealed provision contained purely national rules that EU law does not replace could not be checked. The staggered dates of repeal were not checked against the transitional provisions of Regulation (EC) No 661/2009.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A080"
+ }
+}

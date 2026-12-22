@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Repeals Government Regulation 374/2006 (technical requirements for measuring CO2 emissions and fuel consumption of motor vehicles), because the matter is governed by Regulation (EC) No 715/2007 as amended. Contains only the repeal, an EU-act clause with annex, and entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti dopravy",
+   "notes": "General approximation authorisation for the Government in the field of transport; it also covers repealing the Government's own approximation regulation once directly applicable EU law takes over the subject (actus contrarius)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The repealed regulations and the listed EU acts were not supplied; whether any repealed provision contained purely national rules that EU law does not replace could not be checked. ",
+ "_meta": {
+  "mode": "session",
+  "batch": "A080"
+ }
+}

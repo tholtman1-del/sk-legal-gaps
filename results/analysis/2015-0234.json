@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation on making simple pressure vessels available on the market (consolidated version of 30 May 2026, as amended by 93/2026): essential safety requirements, duties of economic operators, conformity assessment, CE marking, authorisation, notification and duties of conformity assessment bodies, market surveillance by reference, and internal-market emergency procedures; transposes Directives 2014/29/EU and (EU) 2024/2749.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti technických predpisov a noriem",
+   "notes": "General approximation authorisation for the Government; also named in the opening formula of amendment 93/2026. It covers transposition of the product directives, including the authorisation requirements for conformity assessment bodies in § 17 (among them liability insurance and confidentiality) and the emergency procedures in § 21a. § 2 ods. 2 excludes limits of fundamental rights and matters reserved to statute."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 56/2018 Coll. (authorisation and notification in §§ 10-20, market surveillance, and the emergency powers in § 4b as amended by Act No. 88/2026) and Directives 2014/29/EU and (EU) 2024/2749 were not supplied; whether § 17 ods. 2 to 6 and § 19 stay within or duplicate Act No. 56/2018, and whether each provision matches the directives, rests on the cross-references in the text and on general knowledge.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A080"
+ }
+}
