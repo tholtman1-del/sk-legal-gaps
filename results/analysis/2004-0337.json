@@ -1,0 +1,30 @@
+{
+ "regulation_summary": "Decree of the National Security Authority (NBÚ) No. 337/2004 (consolidated, as amended by 314/2006 and 479/2011) on details of certification of mechanical barrier devices and technical security devices used to protect classified information, and on their use: categorisation by classification level, type and individual certification, applications, the role of authorised persons, expiry of certificates and continued use after expiry.",
+ "basis_assessment": [
+  {
+   "citation": "§ 54 ods. 11 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of certification of mechanical barrier devices and technical security devices and of their use.",
+   "notes": "Valid and still existing; also cited by both amending decrees. It covers the categorisation, procedure, application contents, role of authorised persons and conditions of use. § 54 ods. 9 additionally lets the Authority set conditions for use after expiry of a type certificate; § 5a is worded generically ('po skončení platnosti certifikátu') and should be read in conformity with that limitation."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 písm. c) (in part also písm. b))",
+   "regulation_quote": "Platnosť certifikátu mechanického zábranného prostriedku a certifikátu technického zabezpečovacieho prostriedku sa skončí ... c) ak mechanický zábranný prostriedok alebo technický zabezpečovací prostriedok prestal spĺňať parametre uvedené v záverečnom protokole.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 54 ods. 11 in conjunction with § 54 ods. 10 of Act 215/2004",
+   "delegation_quote": "(10) Ak úrad zistí, že mechanický zábranný prostriedok alebo technický zabezpečovací prostriedok nemá vlastnosti ustanovené na ochranu objektov alebo chránených priestorov, zruší platnosť certifikátu.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute provides that where the device lacks the prescribed properties, the Authority establishes this and cancels the certificate (an act of the Authority). The decree instead makes validity end automatically once the device 'prestal spĺňať parametre', measured against the final test report, with no finding or cancellation by the Authority. A delegation for 'podrobnosti o certifikácii' does not allow the statutory mechanism of cancellation to be replaced by lapse by operation of law. Point b) (lapse on any change of parameters in the security standard) is a further statute-unsupported ground, though it is more easily defended as a condition of validity.",
+   "practical_consequence": "A certificate holder or user (manufacturer, distributor, public body or cleared entrepreneur) could be treated as using an uncertified device without any decision it could challenge. It could be raised in a dispute or sanction proceedings over physical-security compliance, where a court could refer the question under Art. 144(2) or apply § 54 ods. 10 directly; the likely result is that loss of validity on this ground requires a cancellation by the Authority.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 215/2004 § 59 (authorisation) and the procedural provisions of the Act (application of the Administrative Procedure Code to certification) were not supplied. Annexes 1 to 3 (application forms and the statement of the user's statutory body) are only referenced, not reproduced. Only the 2004 and 2025 versions of § 54 were supplied."
+,
+ "_meta": {"mode": "session", "batch": "A116"}
+}

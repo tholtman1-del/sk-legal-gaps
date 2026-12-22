@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the National Security Authority No. 134/2016 on personnel security (consolidated, as amended by 185/2025): level I security clearance evaluation, procedure for level II to IV clearance applications, records of designation and its termination, content and replacement of the Authority's clearance certificate and of certificates for EU, NATO or foreign classified information, reporting of changes, registers, and special rules for the intelligence services and the Police.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 10 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of personnel security (the system of measures for selecting, designating and checking persons who may acquaint themselves with classified information), among other security areas.",
+   "notes": "Also the only basis cited by amending decree 185/2025. It covers procedural details, document contents, forms and registers within personnel security."
+  }
+ ],
+ "findings": [],
+ "limitations": "Apart from § 6, the provisions of Act 215/2004 that the decree implements (§§ 8, 10, 16 to 20, 38, 42, 60 and Annexes 2 and 3) were not supplied, nor was the wording in force on 1 August 2025. It therefore could not be verified whether the following rest on the Act: the bars on filing a level II to IV application (§ 2 ods. 2 and 3), which a delegation for 'podrobnosti' would not by itself support; mandatory filing through the specialised portal (§ 2 ods. 4, § 3 ods. 3, § 5 ods. 5); the duty to show a public document when reporting changes (§ 6); the personal data kept in registers (§ 7); and the certificate rules of § 5 ods. 4. These should be checked against the full Act.",
+ "_meta": {"mode": "session", "batch": "A116"}
+}

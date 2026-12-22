@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Interior No. 258/2007 on fire safety requirements for storing, piling and handling solid combustible materials: plant material stores, drying of wilted fodder, stacks, solid fuel stores and timber yards, including temperature monitoring, storage logs, prohibitions and safety distances.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 písm. n) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Fire safety requirements for storing, piling and handling combustible substances, which legal persons and natural-person entrepreneurs must observe.",
+   "notes": "A broad delegation for the requirements themselves; it covers the storage rules, temperature measurement, logs, distances and prohibitions. The structural requirements for plant stores (§ 3 ods. 1 to 3 and 5, § 4 ods. 2 to 7) are tied to safe storage and are in any event also within the uncited § 4 písm. k) (fire safety of buildings); the storage log as fire protection documentation also touches the uncited § 4 písm. f). § 19 ods. 6, last sentence, leaving storage conditions of pellets to the manufacturer, corresponds to the statutory role of manufacturers under § 4 písm. j)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the 2006 version of Act 314/2001 was supplied; the opening check was made against it. The duties of natural persons under § 14 were supplied only in part. The referenced technical standards and Decrees No. 94/2004 and 121/2002 were not supplied. § 19 ods. 8 refers to '§ 19' where § 18 is evidently meant; this is a drafting error rather than a gap in statutory authority.",
+ "_meta": {"mode": "session", "batch": "A116"}
+}

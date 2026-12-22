@@ -1,0 +1,49 @@
+{
+ "regulation_summary": "Decree of the National Security Authority No. 301/2013 (consolidated, as amended by 186/2025) on industrial security and the entrepreneur's security project: types of access to classified information, applications in the security clearance of entrepreneurs, content of the security project, the industrial security confirmation and its replacement, and the content of contracts on access to classified information.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 10 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of personnel, administrative, physical, object, technical-means and industrial security.",
+   "notes": "Also the basis cited by amending decree 186/2025. Covers details of industrial security, including the clearance documents, the confirmation and the contract under § 44, but not new conditions of admissibility or new duties."
+  },
+  {
+   "citation": "§ 45 ods. 12 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the entrepreneur's security project.",
+   "notes": "Covers § 3 and the annexes."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 8",
+   "regulation_quote": "Žiadosť o vydanie potvrdenia nemožno podať, ak predchádzajúca bezpečnostná previerka podnikateľa ešte nebola právoplatne ukončená.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 6 ods. 10 zákona č. 215/2004 Z. z.",
+   "delegation_quote": "upraví podrobnosti o ... priemyselnej bezpečnosti",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision creates a bar to filing an application for an industrial security confirmation. § 45 ods. 2 to 7 regulate when and how the clearance is carried out, interrupted and discontinued, and § 45 ods. 4 states that it begins on delivery of the application; none of the supplied provisions excludes a new application while an earlier clearance is not finally concluded. Whether an application may be lodged is a condition of access to the procedure, not a detail of industrial security.",
+   "practical_consequence": "An entrepreneur whose earlier clearance is still pending (for example on appeal or in an interrupted procedure) cannot apply again, for instance for a new contract requiring a different level or type of access. The refused applicant could challenge the refusal in the administrative courts, which could refer the question under Art. 144(2) or disregard the sentence unless the Act itself contains a bar.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 2 ods. 1 a 2 (also § 5 ods. 1 and 3, application sentences)",
+   "regulation_quote": "Žiadosť o vydanie potvrdenia o priemyselnej bezpečnosti podnikateľa (ďalej len „potvrdenie“) sa predkladá prostredníctvom špecializovaného portálu.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 6 ods. 10 zákona č. 215/2004 Z. z.",
+   "delegation_quote": "upraví podrobnosti o ... priemyselnej bezpečnosti",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree makes the electronic specialised portal the only route for the application and the questionnaire. § 45 ods. 3 lists what the application contains but, in the supplied versions, does not require electronic filing, and the footnoted § 5 of Act 305/2013 only defines the portal. A delegation for details of industrial security does not clearly allow a mandatory form of filing that excludes paper submission.",
+   "practical_consequence": "An applicant filing on paper could have the application disregarded. The applicant could challenge this in the administrative courts; the outcome depends on whether another statute or a later wording of Act 215/2004 imposes electronic filing.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The wording of Act 215/2004 in force on 1 August 2025 was not supplied (only 2013-07-01 and 2025-05-01 versions), so a statutory basis for electronic filing introduced later cannot be excluded. §§ 44, 46 and 50 of the Act (contract on access, conditions of industrial security, the confirmation) and the relevant parts of Act 305/2013 were not supplied; § 4 to § 6 were assessed on the assumption that they are consistent with them. Annex 2 and the forms are not reproduced.",
+ "_meta": {"mode": "session", "batch": "A116"}
+}

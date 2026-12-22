@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the National Security Authority No. 48/2019 on details of the administrative security of classified information: marking, numbering, receipt, registration, files, carrying, copying, transformation, storage and destruction of classified records, objects and media, special regimes, unauthorised handling, and the system of registers for foreign and internationally exchanged classified information.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 10 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of administrative security (among other security areas); § 6 ods. 5 defines it as measures protecting classified information during its creation, receipt, registration, carrying, storage, copying, disposal, preservation or other handling.",
+   "notes": "The handling rules of the decree fall within the statutory definition of administrative security. § 24 ods. 2 and 3 leave special regimes to internal rules of heads of bodies while requiring an adequate level of protection under the Act and the decree; this was read as internal management, not as a transfer of the power to make generally binding law."
+  }
+ ],
+ "findings": [],
+ "limitations": "Apart from § 6, the provisions of Act 215/2004 implemented by the decree (notably §§ 3, 8, 42, 44, 60, 61 and the parts on storage and destruction) were not supplied. In particular it could not be verified whether § 61 supports the procedure for approving registers and the Authority's power to revoke that approval for loss of conditions or repeated breach (§ 29 ods. 3 to 7); a delegation for 'podrobnosti' would not by itself support such a revocation power, so this should be checked. The same applies to the deemed registration by monthly list (§ 33 ods. 2, § 34 ods. 5), the reporting duties on unauthorised handling (§ 27) and the task given to the Ministry of Foreign and European Affairs for cross-border carriage (§ 19 ods. 1).",
+ "_meta": {"mode": "session", "batch": "A116"}
+}

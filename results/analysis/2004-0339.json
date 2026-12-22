@@ -1,0 +1,77 @@
+{
+ "regulation_summary": "Decree of the National Security Authority No. 339/2004 on the security of technical means (IT and other equipment) that create, process, transmit, store or archive classified information: minimum security functions, approval for operation, usage directive, user identification, type and individual certification, system software, information system roles, the security project and security standards.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 10 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of personnel, administrative, physical, object, technical-means and industrial security.",
+   "notes": "Covers the security requirements of technical means in §§ 2, 5 and 10."
+  },
+  {
+   "citation": "§ 55 ods. 9 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of approval of technical means for operation, their use and requirements on technical means processing classified information.",
+   "notes": "Covers §§ 3 to 5 and 9, within the limits of § 55 ods. 1 to 4."
+  },
+  {
+   "citation": "§ 56 ods. 7 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the procedure for certification of technical means.",
+   "notes": "Covers §§ 6 to 8."
+  },
+  {
+   "citation": "§ 58 ods. 4 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of how the security project for technical means is drawn up, and of issuing and using security standards.",
+   "notes": "Covers §§ 11 and 12 as regards content and elaboration; it does not mention approval of the project by the Authority."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 12",
+   "regulation_quote": "Technický prostriedok schválený do prevádzky pre nižší stupeň utajenia, ako je stupeň utajovaných skutočností na ňom spracúvaných, možno vo výnimočných prípadoch používať so súhlasom úradu za podmienky zachovania požadovanej úrovne bezpečnosti",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 55 ods. 9 zákona č. 215/2004 Z. z.",
+   "delegation_quote": "podrobnosti o schvaľovaní technických prostriedkov do prevádzky, ich použití a podrobnosti o požiadavkách kladených na technické prostriedky",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 55 ods. 2 allows technical means to be used only in accordance with the conditions set in their certificate; § 56 ods. 3 grants the certificate for a specific classification level and ods. 4 extends it only to lower levels ('platí aj pre nižší stupeň utajenia'); § 55 ods. 3 and 4 permit only certified and approved means. The decree creates an exception allowing a device certified and approved for a lower level to process information of a higher level with the Authority's consent. The supplied statute contains no such exception and a delegation for details of use cannot create one.",
+   "practical_consequence": "State bodies and cleared entrepreneurs could process higher-classified information on equipment never certified for that level, relying on an informal consent. A breach would lead to disputes over liability and sanctions, in which the consent would give doubtful protection; a court could refer the matter under Art. 144(2) or a qualified petitioner could challenge it under Art. 130, with the likely result that the exception is found inconsistent with §§ 55 and 56.",
+   "harm_potential": "high",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 11 ods. 2, druhá veta",
+   "regulation_quote": "Bezpečnostný projekt a dodatok k nemu podliehajú schvaľovaciemu konaniu úradu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 58 ods. 4 zákona č. 215/2004 Z. z.",
+   "delegation_quote": "podrobnosti o spracúvaní bezpečnostného projektu na technické prostriedky a o vydávaní a používaní bezpečnostných štandardov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence introduces a separate approval proceeding of the Authority for every security project and every amendment to it. § 56 ods. 2 only makes 'posúdenie bezpečnostného projektu' a condition of certification, and § 55 ods. 3 gives approval for operation to the head of the body or enterprise. Details of how the project is drawn up do not cover an authorisation requirement before the Authority.",
+   "practical_consequence": "Public bodies and entrepreneurs would need the Authority's approval before relying on a new or amended project, which can delay putting equipment into operation. An addressee refused approval could contest the requirement in administrative court proceedings, where the court could refer the question under Art. 144(2) or disregard the sentence.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 9 ods. 1",
+   "regulation_quote": "Na prácu s utajovanými skutočnosťami možno použiť len odporúčaný systémový prostriedok s odporúčaným bezpečnostným nastavením pre daný stupeň utajenia ... Zoznam odporúčaných systémových prostriedkov bude uverejňovaný na internetovej stránke úradu.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 55 ods. 9 and § 58 ods. 4 zákona č. 215/2004 Z. z. (with § 58 ods. 3)",
+   "delegation_quote": "§ 58 ods. 3: ak to umožňuje ich charakter, sa používajú systémové prostriedky s odporúčaným bezpečnostným nastavením alebo metódy a prostriedky ochrany podľa vydaných bezpečnostných štandardov.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute allows either recommended system means or methods and means of protection according to issued security standards, and only where the nature of the equipment permits. The decree permits exclusively recommended system means, dropping both the alternative and the qualification, and leaves the binding list to publication on the Authority's website.",
+   "practical_consequence": "Operators using system software protected according to security standards but not on the website list could be treated as in breach, although § 58 ods. 3 allows it. It would be raised in certification or supervision proceedings and, on review, the statute would be likely to prevail.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only the 2004 version of Act 215/2004 was supplied. Provisions on the Authority's general powers (which could mention approval of security projects or recommended system means) and on changes of classification level of media (§ 2 ods. 6 and 7) were not supplied. Annexes 1 and 2 are not reproduced.",
+ "_meta": {"mode": "session", "batch": "A116"}
+}

@@ -1,0 +1,29 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Interior No. 699/2004 (consolidated) on supplying buildings with water for firefighting: water sources, external and internal fire water mains, hydrants and other take-off points, hose equipment, marking, pressure tests, inspections and transitional deadlines.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Properties, specific conditions of operation and regular inspection of fire equipment, fire water mains and water sources that legal persons and natural-person entrepreneurs must procure; in the current wording also conditions of their design, installation and marking, content of inspections, maintenance and documentation.",
+   "notes": "The wording at issue in 2004 did not expressly mention design; the current wording does. Design requirements for buildings were also covered by the uncited § 4 písm. k), so the design and siting rules of §§ 3 to 13 are treated as covered."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 9 ods. 5 a 6",
+   "regulation_quote": "Právnická osoba alebo fyzická osoba-podnikateľ oznamuje Hasičskému a záchrannému zboru Slovenskej republiky každú zmenu počtu, funkčnosti a zmenu dostupnosti odberných miest. ... poskytuje Hasičskému a záchrannému zboru Slovenskej republiky aktuálny plán vodovodnej siete a zoznam odberných miest najmenej raz za päť rokov.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "vlastnosti, konkrétne podmienky prevádzkovania a zabezpečenie pravidelnej kontroly týchto zariadení ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The two subsections impose standing reporting duties towards the Fire and Rescue Corps: notification of every change in the number, functionality or accessibility of take-off points and periodic delivery of the network plan and list. These are not properties of the equipment, conditions of its operation or its inspection, nor building design requirements. None of the supplied parts of § 5 or of the enabling clauses empowers the Ministry to impose information duties; § 5 písm. i) and j) deal only with reporting fires and assisting in the investigation of their cause.",
+   "practical_consequence": "Owners and operators of water networks (municipal water companies, industrial sites, other legal persons and entrepreneurs) could be sanctioned in state fire supervision for failing to report or send plans. A sanctioned person could contest the fine in administrative court proceedings, where the court could refer the question under Art. 144(2) or disregard the duty unless the Act imposes it elsewhere.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 314/2001 was supplied only in part: § 4 non-enabling points and § 15 (duties of municipalities) were not supplied in full. It could therefore not be verified whether § 15 imposes on municipalities the duties that § 9 ods. 7 and 8 and § 16 ods. 3 and 4 place on them (establishing take-off points and ensuring firefighting water). If it does not, those provisions would raise a serious question under Art. 13 and Art. 67 of the Constitution. It also could not be excluded that another provision of the Act supports the reporting duties of § 9 ods. 5 and 6.",
+ "_meta": {"mode": "session", "batch": "A116"}
+}
