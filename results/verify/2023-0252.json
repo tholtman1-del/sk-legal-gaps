@@ -1,0 +1,17 @@
+{
+ "_meta": {"mode": "session", "batch": "V021"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 17 ods. 3 imposes no duty and grants no right; it only announces that the Ministry will issue a methodological instruction, which a central authority may always do as internal or interpretive guidance without any delegation. § 62 písm. o) does not require the decree to regulate the inspection exhaustively: the inspection itself is governed by the Act (§ 17 ods. 1 refers to § 51 ods. 4) and § 17 ods. 2 adds a detail on sampling of ash and flue deposits. Read constitutionally, the instruction can contain only non-binding technical guidance, so no rule-making power is validly transferred and no one can be bound by it. The point against the defence is the wording 'Kontroly ... upraví metodický pokyn', which reads as moving the regulation of the inspections, part of the delegated subject, into an act that is not a generally binding regulation under Art. 123.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic effect on the validity of the decree. The instruction cannot impose duties on owners of small combustion devices or bind courts; inspected persons could object in administrative proceedings or before an administrative court to any requirement found only in the instruction. § 17 ods. 3 itself is largely declaratory, so this is mainly a drafting defect with limited practical effect.",
+   "human_checks": [
+    "Read § 51 ods. 4 of Act 146/2023 (not supplied) to see how completely the Act already regulates the conduct of the inspection.",
+    "Obtain the Ministry's methodological instruction and check whether it contains duties or procedures addressed to owners or inspectors that go beyond the Act and the decree.",
+    "Check whether § 17 ods. 3 has been amended or deleted in a later version of the decree."
+   ]
+  }
+ ]
+}
