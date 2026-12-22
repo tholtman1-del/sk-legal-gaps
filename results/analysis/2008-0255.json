@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree declaring protection zones I and II of the natural healing sources in Bojnice (maps, boundary description, hydrogeology) and listing the activities prohibited in each zone.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection zones of natural healing and mineral sources and of climatic conditions suitable for treatment, and the kinds of prohibited activities.",
+   "notes": "§ 26 ods. 5, also supplied, delegates the same subject matter to the same ministry."
+  }
+ ],
+ "findings": [],
+ "limitations": "Maps (annexes 1 and 2) are not reproduced and parts of the coordinate tables are shortened. The substantive rules of § 26 of Act 538/2005 on the content of protection zones were not supplied, so the individual prohibitions could not be compared with statutory limits; they fall on their face within 'druhy zakázaných činností'.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A100"
+ }
+}

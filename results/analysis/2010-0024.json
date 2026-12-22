@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree establishing protection zones I and II (with a partial zone of higher protection inside zone II) of natural mineral sources in Tornaľa, listing prohibited activities and repealing Decree 114/2002.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection zones of natural healing and mineral sources and of climatic conditions suitable for treatment, and the kinds of prohibited activities.",
+   "notes": "§ 26 ods. 5, also supplied, delegates the same subject matter to the same ministry."
+  }
+ ],
+ "findings": [],
+ "limitations": "Maps are not reproduced. The substantive provisions of § 26 of Act 538/2005 on the grading of protection zones were not supplied, so it cannot be verified whether the 'čiastkové pásmo s vyšším stupňom ochrany' within zone II has an express statutory counterpart; on the wording of the delegation ('ochranné pásma ... a druhy zakázaných činností') it is treated as covered.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A100"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree establishing protection zones I and II of the natural healing sources in Nimnica and, by reference to an annex, the activities prohibited in them.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection zones of natural healing and mineral sources and of climatic conditions suitable for treatment, and the kinds of prohibited activities.",
+   "notes": "§ 26 ods. 5, also supplied, delegates the same subject matter to the same ministry."
+  }
+ ],
+ "findings": [],
+ "limitations": "The supplied regulation text ends after the bare headings of annexes 1 and 2. Annex 3 (boundary description), annex 4 (hydrogeological description) and annex 5 (the prohibited activities referred to in § 2) are missing, so the prohibitions, which are the only duty-imposing content, could not be reviewed. This appears to be an incomplete source text and should be checked against the Collection of Laws.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A100"
+ }
+}

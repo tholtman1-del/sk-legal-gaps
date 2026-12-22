@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree establishing protection zones I (Kláštor pod Znievom, Socovce) and a common zone II of natural mineral sources, listing prohibited activities, and repealing Decrees 525/2001 and 662/2004.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection zones of natural healing and mineral sources and of climatic conditions suitable for treatment, and the kinds of prohibited activities.",
+   "notes": "§ 26 ods. 5, also supplied, delegates the same subject matter to the same ministry."
+  }
+ ],
+ "findings": [],
+ "limitations": "Maps are not reproduced. Decree 662/2004, repealed by § 3 point 2, by its title also declared the Socovce source to be a mineral table water source; the transitional provisions of Act 538/2005 on the survival of such recognition were not supplied, so it cannot be assessed whether the repeal has effects beyond the protection zones. The statutory rules on the content of protection zones in § 26 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A100"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree (consolidated as amended by 4/2020) establishing protection zones I and II of natural mineral sources (boreholes LH-2A, LH-3, LH-4, LH-5) in Legnava and, by reference to an annex, the prohibited activities.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection zones of natural healing and mineral sources and of climatic conditions suitable for treatment, and the kinds of prohibited activities.",
+   "notes": "Also the basis named by amending decree 4/2020; § 26 ods. 5 delegates the same subject matter."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 4 are only placeholders, including annex 4 with the prohibited activities, which is the only duty-imposing content, so the prohibitions could not be reviewed. § 2 refers to zones established 'podľa § 1 ods. 1 až 3' although paragraph 3 only refers to the description annex; this is a drafting slip, not a gap in authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A100"
+ }
+}

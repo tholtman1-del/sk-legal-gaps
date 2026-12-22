@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree establishing protection zones I and II of the natural mineral source in Kamienka and listing prohibited activities.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection zones of natural healing and mineral sources and of climatic conditions suitable for treatment, and the kinds of prohibited activities.",
+   "notes": "§ 26 ods. 5 delegates the same subject matter to the same ministry."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 3 (maps, boundary description, hydrogeology) are not reproduced. The annex headings in the supplied text read 'k vyhláške č. 325/2018 Z. z.' although the decree is 325/2017; this looks like a drafting or source-text error, not a gap in authority. The substantive provisions of § 26 of Act 538/2005 and the waste, geological and mining acts referred to were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A100"
+ }
+}

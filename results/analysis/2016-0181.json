@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree establishing protection zones I and II of the natural healing source FPJ-1 in Oravská Polhora and listing prohibited activities.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection zones of natural healing and mineral sources and of climatic conditions suitable for treatment, and the kinds of prohibited activities.",
+   "notes": "§ 26 ods. 5, also supplied, delegates the same subject matter to the same ministry."
+  }
+ ],
+ "findings": [],
+ "limitations": "Maps and the content of annex 4 (hydrogeological description) are not reproduced. The substantive provisions of § 26 of Act 538/2005 and the acts referred to in the prohibitions (waste, geology, mining) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A100"
+ }
+}

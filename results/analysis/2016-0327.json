@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation recognising Červený Kláštor as a spa place and issuing its Statute (extent of the spa place and spa territory, and protective measures).",
+ "basis_assessment": [
+  {
+   "citation": "§ 35 ods. 10 zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Recognition of a spa place and issue of its statute by government regulation.",
+   "notes": "§ 35 ods. 3 provides that the statute determines the extent of the spa territory; § 35 ods. 9 refers to 'opatrenia ním určené', so protective measures are a contemplated part of the statute."
+  }
+ ],
+ "findings": [],
+ "limitations": "The statutory provision on the required content of the spa place statute (apparently following § 35 of Act 538/2005) was not supplied. The general measures in the annex (limits on buildings and operations that disturb spa care, forestry in line with the spa environment, upkeep of buildings) affect owners and were treated as covered by the statute's role of setting 'opatrenia' under § 35 ods. 9; that should be confirmed against the content rule. The images are not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A100"
+ }
+}
