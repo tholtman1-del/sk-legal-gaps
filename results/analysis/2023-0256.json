@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Environment on regulated products containing organic solvents (paints, varnishes and vehicle refinishing products): list of products, maximum VOC content limits, packaging labels, requirements for placing on the market or own use, analytical methods, and transposition of Directive 2004/42/EC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. m) zákona č. 146/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of regulated products, maximum VOC content limit values, labelling of packaging of regulated products, requirements for limiting VOC emissions from the use of organic solvents in regulated products; details of data sent to the National Emission Information System on regulated products.",
+   "notes": "§ 1–3 and Annexes 1–3 fall within these items; § 3 ods. 1 (placing on the market or own use only within limit values) and ods. 4 (analytical methods) are requirements for limiting emissions and the means of applying the limit values."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 2 (limit values) and 3 (analytical methods) were not reproduced. § 38 of Act 146/2023, to which § 3 ods. 1 refers, and the statutory definitions in § 2 of the Act were not supplied, so consistency of the prohibition, its exception and the definitions in § 2 of the decree with the Act could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A075"
+ }
+}

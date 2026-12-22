@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance on reporting of data on newly granted consumer credits by creditors: content and structure of the quarterly report (form in the annex), deadlines, paper and electronic submission to the Ministry and the National Bank of Slovakia, publication of aggregate information, transitional and repeal clauses, and instructions for completing the form.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 4 zákona č. 129/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií SR (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope and structure of data on newly granted consumer credits, deadlines and manner of submission, content of information on these data, manner and deadlines of its publication.",
+   "notes": "Express delegation addressed to the issuer; § 1, § 2 and the annex instructions fall within it. Act 129/2010 was repealed by 312/2025 with effect after 2026-11-19; according to the automatic check, 312/2025 keeps this decree in force by a transitional clause."
+  }
+ ],
+ "findings": [],
+ "limitations": "The specimen report form in the annex is not reproduced, only the completion instructions. The text of the transitional clause in Act 312/2025 was not supplied; the conclusion that the decree remains in force relies on the automatic check and the metadata.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A075"
+ }
+}

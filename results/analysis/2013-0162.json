@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport, Construction and Regional Development listing groups of construction products subject to assessment of performance, defining the assessment systems (I+, I, II+, III, IV) for national technical specifications, rules on classification by reaction to fire, the specimen SK declaration of performance, a mutual recognition clause and a transitional deadline.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 ods. 2 zákona č. 133/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy, výstavby a regionálneho rozvoja SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of product groups subject to assessment of performance, the systems of assessment of performance, and the specimen SK declaration of performance.",
+   "notes": "§ 1–5 and the annexes fall within this subject matter (§ 4 on susceptibility of reaction-to-fire performance serves the allocation of assessment systems). § 4 ods. 3 zákona expressly refers to the systems laid down by this implementing regulation."
+  }
+ ],
+ "findings": [],
+ "limitations": "508 rows of Annex 1 and the specimen declaration in Annex 2 were not supplied. Only the delegation and cross-referring provisions of Act 133/2013 were supplied: it could not be checked whether the Act itself contains a mutual recognition rule corresponding to § 6 („Požiadavky ustanovené v § 2 a § 3 ods. 1 a 2 sa neuplatnia…“), which is not among the three subjects of § 13 ods. 2; the clause relieves rather than burdens and is a customary EU-law clause, so it was not flagged. Similarly, the transitional deadline in § 7 was treated as ancillary to the assessment systems.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A075"
+ }
+}

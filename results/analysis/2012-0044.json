@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on fruit jams, jellies, marmalades and sweetened chestnut purée (transposing Directive 2001/113/EC): definitions, minimum fruit content, permitted ingredients and treatments, names and labelling.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 zákona NR SR č. 152/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on food composition and quality, ingredients, technology used in production, packaging, scope and manner of labelling, storage, transport, handling and circulation, sampling and examination.",
+   "notes": "§ 1–5 and Annex 1 concern composition, ingredients, processing methods and labelling and fall within the delegation. § 4 ods. 4 písm. d) (sulphur dioxide as a processing aid) leaves maximum levels to the separate rules on additives."
+  }
+ ],
+ "findings": [],
+ "limitations": "The separate rules on food additives referred to in § 4 ods. 3 and 4 (§ 3 ods. 2 zákona; Regulation (EC) No 1333/2008) were not supplied. The annex listing the transposed EU act appears cut off after „v znení“.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A075"
+ }
+}

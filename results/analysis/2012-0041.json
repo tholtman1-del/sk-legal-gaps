@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on honey (transposing Directive 2001/110/EC): definition and types of honey, composition and quality criteria, prohibition of additions and removal of pollen, names and labelling including country of origin.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 zákona NR SR č. 152/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on food safety, composition and quality, ingredients, technology, packaging, scope and manner of labelling, storage, transport, handling and circulation, sampling and examination.",
+   "notes": "§ 1–5 and Annex 1 concern definitions, composition, quality and labelling of honey and fall within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "",
+ "_meta": {
+  "mode": "session",
+  "batch": "A075"
+ }
+}
