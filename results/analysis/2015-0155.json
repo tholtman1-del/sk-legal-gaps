@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree (výnos) of the Ministry of the Interior setting the scope and manner of subsidies to municipalities for the costs of the transferred state administration of the address register: annual payment by 31 March for the previous year, a flat sum of EUR 18 (EUR 9 for 2015) and EUR 1.60 per act.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8a ods. 2 zákona č. 523/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "správca kapitoly, ktorý je orgánom štátnej správy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "rozsah, spôsob a ďalšie podrobnosti o poskytovaní dotácií na úhradu nákladov preneseného výkonu štátnej správy",
+   "notes": "The Ministry of the Interior is a budget chapter administrator and a state administration body. The delegation covers amounts (rozsah), timing and manner (spôsob)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 125/2015 Z. z. on the address register (cited in footnotes) was not supplied, so it was not checked that the acts listed in § 2 match the municipalities' transferred tasks under it. It was assumed that the Ministry of the Interior is the relevant chapter administrator. Adequacy of the amounts was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A145"
+ }
+}

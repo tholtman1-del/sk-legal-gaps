@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation setting the value thresholds above which public-sector bodies must prepare feasibility studies for investments and concessions (EUR 40 million; EUR 10 million for IT investments; VAT included) and the minimum content of the studies, with an annex of IT budget sub-items.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19a ods. 3 zákona č. 523/2004 Z. z. v znení zákona č. 372/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "hodnota investície a koncesie, pri ktorých sa vypracúvajú a zverejňujú štúdie uskutočniteľnosti, a podmienky ich vypracovania",
+   "notes": "Not in the version of 1 January 2019, present in the version of 1 January 2020, when the regulation took effect. Issuing on a published but not yet effective delegation with effect aligned to it is not a defect. Now moved to § 19a ods. 8 (reworded) according to the automatic check."
+  }
+ ],
+ "findings": [],
+ "limitations": "The amending Act No. 372/2018 Z. z. itself was not supplied; its publication before 17 April 2019 and the effect of § 19a ods. 3 from 1 January 2020 were inferred from the opening formula and the two consolidated versions. The current § 19a ods. 8 was supplied only as a truncated excerpt, so consistency with the later wording was not assessed. One row of the annex table is shortened.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A145"
+ }
+}

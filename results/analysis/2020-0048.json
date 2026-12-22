@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation extinguishing, on 1 January 2021, unpaid penalties for late income-tax returns and late payment (periods with filing deadlines from March to May 2020), and for late withholding-tax notifications and remittance by health-care providers, provided the filing and payment were made by 30 June 2020.",
+ "basis_assessment": [
+  {
+   "citation": "§ 160 ods. 3 zákona č. 563/2009 Z. z. v znení zákona č. 269/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (nariadením)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podmienky zániku daňového nedoplatku a prípady, v ktorých zaniká nedoplatok zodpovedajúci nezaplatenej sankcii, ak je do určeného termínu zaplatená aspoň daň",
+   "notes": "Both groups of cases require the tax to be paid or remitted by the set date and concern penalties belonging to that tax."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Income Tax Act and any pandemic-related legislation on filing deadlines were not supplied; their interaction with the deadlines in § 1 was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A145"
+ }
+}

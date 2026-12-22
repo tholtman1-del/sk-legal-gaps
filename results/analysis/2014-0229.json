@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree defining for which provisions of the tax laws the Financial Directorate may issue a binding opinion: selected income-tax and VAT provisions and the Financial Transaction Tax Act (consolidated text as of 1 September 2025).",
+ "basis_assessment": [
+  {
+   "citation": "§ 53a ods. 1 zákona č. 563/2009 Z. z. v znení zákona č. 435/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "rozsah daňových predpisov, ku ktorých uplatneniu možno vydať záväzné stanovisko",
+   "notes": "Inserted by Act 435/2013 and in force from 1 September 2014, matching the decree's effective date. The delegation covers selecting both whole tax acts and individual provisions."
+  }
+ ],
+ "findings": [],
+ "limitations": "The definition of „daňový predpis“ in the Tax Code and Act No. 279/2024 Z. z. were not supplied; it was assumed that the latter is a tax regulation within § 53a ods. 1. The income-tax and VAT provisions referred to were not checked for renumbering or repeal.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A145"
+ }
+}

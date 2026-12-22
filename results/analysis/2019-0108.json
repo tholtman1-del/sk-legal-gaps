@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree setting the template of the notification of distillate production by a private distiller (form in the annex), effective 1 May 2019.",
+ "basis_assessment": [
+  {
+   "citation": "§ 49a ods. 4 zákona č. 530/2011 Z. z. v znení zákona č. 290/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "vzor tlačiva oznámenia o výrobe destilátu",
+   "notes": "The delegation exists in the versions of 1 January and 1 May 2019 and is addressed to the issuer. The contents of the notification are listed in the Act (letters a to d)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the form itself was not supplied (only the placeholder „Prevziať prílohu“). It was therefore not possible to check whether the form asks for data beyond those in § 49a ods. 4 písm. a) to d) and ordinary identification of the notifier, or adds declarations or duties.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A145"
+ }
+}
