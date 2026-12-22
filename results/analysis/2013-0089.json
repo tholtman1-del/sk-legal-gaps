@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A103"},
+ "regulation_summary": "Health Ministry decree on the contents and scoring of applications for a permit to operate an emergency medical service ambulance: proof of staffing and equipment, the strategy project, form of submission, points per criterion and tie-breaks.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14 ods. 13 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the contents and evaluation of applications for a permit to operate an emergency medical service ambulance.",
+   "notes": "Covers § 1 (contents and proof) and § 2 (scoring and ties), including the joint score for the criteria in § 14 ods. 9 písm. b) and c) of the Act, which is a matter of how applications are evaluated."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 11 to 13 of the Act (conditions for the permit and documents referred to in § 13 ods. 8) and measure 10548/2009-OL were not supplied; some footnote references appear dated."
+}

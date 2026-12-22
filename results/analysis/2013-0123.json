@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A103"},
+ "regulation_summary": "Health Ministry decree laying down the model written statement a health care provider issues, at a police officer's request, on whether a person can be placed in a police detention cell.",
+ "basis_assessment": [
+  {
+   "citation": "§ 79 ods. 7 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The model of the written statement on whether a person can be placed in a police detention cell.",
+   "notes": "The delegation has since moved to § 79 ods. 9 with identical wording; this renumbering is not a defect."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the model form was not supplied, so it could not be checked whether the form collects data or imposes statements going beyond the question set by § 79 ods. 1 písm. zd) of the Act."
+}

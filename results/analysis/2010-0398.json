@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A103"},
+ "regulation_summary": "Health Ministry decree setting minimum requirements for the first aid course and the first aid instructor course: duration, content, participants, instructors and lecturers, equipment, examinations and certificates.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 24 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health, in agreement with the Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum requirements for the first aid course and the first aid instructor course.",
+   "notes": "Covers course structure, content, staffing, equipment and the final examination and certificate as parts of the course. The opening formula records agreement with the Interior Ministry."
+  }
+ ],
+ "findings": [],
+ "limitations": "Decree 143/2009 on first aid kits and the Act on archives and registries were not supplied. The examination rules, including replacement dates in § 5 ods. 5, were read as belonging to the minimum requirements of the course."
+}

@@ -1,0 +1,24 @@
+{
+ "_meta": {"mode": "session", "batch": "A103"},
+ "regulation_summary": "Interior Ministry decree on the identifying features and minimum staffing and equipment requirements of health care facilities under the ministry, with specific requirements for the ambulances of the Fire and Rescue Corps and the Mountain Rescue Service.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 7 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior, in agreement with the Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Identifying features of health care facilities under the Interior Ministry.",
+   "notes": "Covers §§ 1 to 3 and the identifying features referred to in § 2 ods. 2. The opening formula records agreement with the Health Ministry."
+  },
+  {
+   "citation": "§ 8 ods. 4 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior, in agreement with the Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum staffing and material-technical requirements of health care facilities under the Interior Ministry.",
+   "notes": "Covers § 2 ods. 2, § 4 and the two annexes. Adopting the Health Ministry's requirements by reference is a way of exercising the power."
+  }
+ ],
+ "findings": [],
+ "limitations": "The regulations adopted by reference (Health Ministry decrees and measures on identifying features, minimum requirements and emergency medical service) were not supplied, and several of them have since been replaced; whether the references are up to date was not checked."
+}

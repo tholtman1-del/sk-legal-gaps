@@ -1,0 +1,37 @@
+{
+ "_meta": {"mode": "session", "batch": "A103"},
+ "regulation_summary": "Health Ministry decree (as amended by 43/2025) with details on the use of restraints in inpatient care: definitions of restraint types and the seclusion room, who may carry them out, patient checks, visits, staff training, the restraint register and notification of use.",
+ "basis_assessment": [
+  {
+   "citation": "§ 9b ods. 16 zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "When issued: details of the use of restraints, keeping of the restraint register and the internal rules (vnútorný poriadok).",
+   "notes": "The delegation has since moved to § 9b ods. 19 (reworded); § 9b ods. 16 now governs notification. The renumbering is not a defect."
+  },
+  {
+   "citation": "§ 9b ods. 19 zákona č. 576/2004 Z. z. (cited by 43/2025)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the use of restraints, keeping of the register, notification of use, training in restraints and milder methods, and the model register entry.",
+   "notes": "Covers §§ 2 to 4 and the annex in subject matter. It does not allow departure from the statutory rules in § 9b ods. 9 and 10 on who may carry out a restraint."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 2 (with § 1 písm. c))",
+   "regulation_quote": "môže fyzické obmedzenie, mechanické obmedzenie alebo izoláciu v spolupráci so zdravotníckym pracovníkom vykonať na základe nariadenia lekára alebo sestry osoba určená poskytovateľom ústavnej starostlivosti na poskytovanie asistencie a ochrany zdravotníckemu pracovníkovi",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 9b ods. 19 zákona č. 576/2004 Z. z.",
+   "delegation_quote": "Podrobnosti o používaní obmedzovacích prostriedkov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 9b ods. 9 of the current Act says: 'Použitie obmedzovacieho prostriedku môže vykonať len zdravotnícky pracovník pravidelne školený'. Under § 9b ods. 10 the person designated by the provider only 'poskytne asistenciu a ochranu' to the health worker, and only where necessary. The earlier statutory wording, which also let a 'pracovník na tento účel určený' carry out restraints, has been replaced. The decree nevertheless says that such a designated person may carry out (vykonať) physical and mechanical restraint and isolation on a doctor's or nurse's order, and § 1 písm. c) likewise defines physical restraint as holding or immobilisation by a designated worker. The words 'v spolupráci so zdravotníckym pracovníkom' could be read as mere assistance, but the decree uses 'vykonať', the verb the statute reserves to health workers. Details of use cannot widen the circle of persons who may use coercion on a patient.",
+   "practical_consequence": "Non-health staff (e.g. security or auxiliary personnel) could physically or mechanically restrain or seclude patients relying on the decree. A patient, relative, prosecutor supervising the facility or the ombudsman could challenge it; a court hearing a damages or personality-protection claim could disapply the provision or refer it to the Constitutional Court (Art. 144(2)), with Art. 17 and Art. 16 of the Constitution engaged.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "§ 2 ods. 40 of Act 576/2004 (definition of restraint types) and the special regulations referred to in footnotes were not supplied; neither was the annex. Not flagged, but worth a look by a specialist: camera observation of restrained patients (§ 2 ods. 7), medical approval of visits (§ 2 ods. 9) and the wording of § 3 ods. 2 limiting access to register data to persons carrying out control and supervision, compared with § 9b ods. 14; these can be read as details of use and of register keeping."
+}
