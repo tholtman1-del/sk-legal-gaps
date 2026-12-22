@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A060"
+ },
+ "regulation_summary": "Government regulation declaring the protected area (chránený areál) Devínske jazero (1 268.899 ha, district Malacky), including SKUEV0313. It defines the boundary and the zone boundaries (Annex 1), the purposes (§ 2, Annex 2), establishes zone A (247.9438 ha, fifth level of protection) and zone C (1 020.9552 ha, third level) in § 3, and takes effect on 1 March 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring as a protected area a locality (as a rule up to 500 ha) with habitats of European or national importance, or habitat of such species, whose favourable state depends on human management.",
+   "notes": "The 1 268.899 ha exceeds the usual size, but the statute says 'spravidla' (as a rule), so it is not a hard limit. Alluvial meadows (6440, 6510) are management-dependent habitats."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Level of protection, boundaries of the area and its protective zone, details of territorial protection.",
+   "notes": "Covers § 1 and the levels set in § 3; the third and fifth levels are permitted by § 21 ods. 3."
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The body authorised to declare a protected territory (here the Government) declares its zones and subzones, details of their territorial protection and their boundaries.",
+   "notes": "Covers § 2 ods. 2 and § 3. Zone A with the fifth level and zone C with the third level match § 30 ods. 2; the zone areas add up to the total area."
+  }
+ ],
+ "findings": [],
+ "limitations": "The maps, the parcel attachment and the national list of sites of European importance (výnos č. 3/2004-5.1 as amended) were not supplied, so consistency of the boundary, zoning and protection levels with them could not be checked. Footnote 2 states that a 1981 úprava of the Ministry of Culture and one item of regional decree č. 1/2004 (Bratislava) cease to be valid on the effective date; the operative text contains no repeal clause and those instruments were not supplied. Annex 2 also names inorganic phenomena and the alluvial landscape complex as objects of protection; this imposes no separate duty and could in any case draw on § 21 ods. 2, which is not cited. Whether the ecological preconditions of § 21 ods. 1 are met across the whole area, including zone A left to natural processes, is a factual question not decidable from the material."
+}

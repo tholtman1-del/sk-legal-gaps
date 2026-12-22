@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A060"
+ },
+ "regulation_summary": "Government regulation declaring the protected area (chránený areál) Kamenínske slaniská (119.4971 ha, four parts, district Nové Zámky), including SKUEV0066. It defines the boundary (Annex 1), purpose and protected saline and meadow habitats (§ 2, Annex 2), applies the fourth level of protection (§ 3) and takes effect on 15 September 2020.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring as a protected area a locality (as a rule up to 500 ha) with habitats of European or national importance whose favourable state depends on human management.",
+   "notes": "119.4971 ha with habitats 1340*, 1530* and 6510 fits the description."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Level of protection, boundaries of the area and its protective zone, details of territorial protection.",
+   "notes": "Covers § 1 and § 3; the fourth level is permitted by § 21 ods. 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "The maps, parcel attachment and national list (výnos č. 3/2004-5.1 as amended) were not supplied. Footnote 2 states that four earlier instruments (a 1983 úprava of the Ministry of Culture, regional decree č. 2/2001 and two items of decree č. 1/2004) cease to be valid on the effective date. The operative text contains no repeal clause and those instruments and any statutory rule producing that effect were not supplied, so whether they were effectively displaced could not be verified; this concerns the footnote's informative statement, not the statutory authority for the regulation's provisions."
+}
