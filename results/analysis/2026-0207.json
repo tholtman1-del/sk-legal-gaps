@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A122"
+ },
+ "regulation_summary": "Ministry of Justice decree 207/2026 setting the amounts per registration that the Chamber of Notaries refunds to the Ministry for part of the costs of running the commercial register information system, and the procedure for reporting, notification and payment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 29 ods. 12 of SNR Act 323/1992 Zb. (Notársky poriadok)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount and method of the Chamber's refund to the Ministry of part of the expenditure on the commercial register information system, according to the number of registrations in the previous year.",
+   "notes": "The statute itself imposes the duty to refund (\"Komora je povinná refundovať ministerstvu\"). The decree sets the amounts and the method, including the annual report of numbers and the payment deadline."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 29 and other enabling clauses of Act 323/1992 were supplied. Whether the categories of registration in § 1 ods. 1 match the registrations notaries carry out under the commercial register legislation was not checked, nor whether the amounts correspond to only part of the actual expenditure."
+}

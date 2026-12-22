@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A122"
+ },
+ "regulation_summary": "Ministry of Justice decree 322/2016 (consolidated text in force on 8 June 2024) on the composition, decision-making, organisation of work and procedure of the commissions evaluating grant applications under Act 302/2016, and on the evaluation criteria.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 5 of Act 302/2016 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Composition, decision-making, organisation of work and procedure of the commission in evaluating applications, and the criteria for evaluating them.",
+   "notes": "Cited by the decree and by all amending decrees. It covers membership, quorum, voting, procedure and criteria. It does not mention duties of confidentiality for members."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 4 písm. g) (in conjunction with § 2 ods. 4)",
+   "regulation_quote": "zachováva mlčanlivosť o všetkých skutočnostiach, o ktorých sa dozvedel pri výkone funkcie člena komisie alebo v súvislosti s ňou a ktoré v záujme činnosti komisie nemožno oznamovať iným osobám",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 6 ods. 5 of Act 302/2016 Coll.",
+   "delegation_quote": "Zloženie, rozhodovanie, organizáciu práce a postup komisie pri vyhodnocovaní žiadosti a kritériá pre vyhodnocovanie žiadosti ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree imposes on commission members, who include outside experts as well as ministry and other public representatives, an open-ended duty of confidentiality and makes its breach a ground for compulsory removal (§ 2 ods. 4). A duty of silence restricts the freedom to impart information (Art. 26 of the Constitution), which may be limited only by statute, and obligations may be imposed only by statute or on its basis (Art. 13). A power to regulate composition, decision-making, organisation of work, procedure and criteria does not clearly extend to a personal secrecy duty, and no supplied provision of the Act establishes one. The counter-argument is that membership is voluntary and the clause is an internal working rule of the commission.",
+   "practical_consequence": "Only a commission member could realistically be affected, for example an outside expert removed for disclosing how applications were assessed, who could argue that the ground for removal lacks a statutory basis. A court could refer the question under Art. 144(2), or those entitled under Art. 130 could petition the Constitutional Court. The effect would be limited to this clause and the related removal ground.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 6 of Act 302/2016 was supplied. §§ 2, 5 and 7 and the other sections were not, so it could not be checked whether the Act contains a confidentiality duty, or whether § 5 ods. 2 (exclusion of applications not completed within five working days or filed late), § 5 ods. 12 to 13 (reserve fund; grant given to the next applicant) and § 5 ods. 15 (notifications after the minister's decision) match the Act; these were not treated as findings. The annex with the evaluation criteria was not reproduced and was not reviewed."
+}

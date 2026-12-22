@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A122"
+ },
+ "regulation_summary": "Ministry of Justice decree 491/2004 (consolidated text of 1 August 2018) setting how the fees, expense reimbursements and compensation for lost time of experts, interpreters and translators are determined and their amounts: hourly, share-based, flat and tariff fees, increases, expenses, billing and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 písm. a) of Act 382/2004 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the amount, type, method and conditions of determining expert fees, the fee for an overview and interpreting fees, and the conditions for acting for an increased or reduced fee or free of charge.",
+   "notes": "The same wording applied in 2004 and in the 20220701 version. Cited by the decree and by the amending decrees."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 33 of Act 382/2004 (and a reference in § 7 ods. 3) was supplied; the Act's substantive provisions on the right to a fee, expenses and compensation for lost time (including § 16 and § 17) were not. It could not be checked whether § 2 (the fee includes any claim to lost wages), § 14 (agreed lump sums for expenses, travel rules) and § 16 ods. 4 (the body commissioning an autopsy pays expenses and auxiliary work directly to the person bearing them) match the Act. The formula in § 4 ods. 2 was not reproduced."
+}

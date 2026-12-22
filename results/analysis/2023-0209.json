@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A122"
+ },
+ "regulation_summary": "Ministry of Justice decree 209/2023 on how documents and computers covered by advocate's confidentiality are secured, transported, stored, opened and handed over when a search is carried out at premises where an advocate practises (§ 106a Code of Criminal Procedure).",
+ "basis_assessment": [
+  {
+   "citation": "§ 106a ods. 3 of Act 301/2005 (Trestný poriadok)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details and procedure of securing and seizing a document (\"Podrobnosti a postup zabezpečenia a zaistenia listiny\"); under § 106a ods. 5 a document includes data carriers and computer data.",
+   "notes": "Covers both details and procedure, so procedural steps of the bodies involved (chamber representative, pre-trial judge, court staff, law enforcement body) fall within it."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 105 Code of Criminal Procedure (persons present at a search, record) was not supplied; the references to it were not checked. § 2 ods. 5 (handing a computer to an expert consultant or institute) was read as resting on § 106a ods. 5, which allows such persons to be engaged; the decree adds no express safeguard for that stage, but the statutory duty to protect the content (§ 106a ods. 3) still applies."
+}

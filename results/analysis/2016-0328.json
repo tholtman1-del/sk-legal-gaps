@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A122"
+ },
+ "regulation_summary": "Ministry of Justice decree 328/2016 (consolidated text of 1 November 2019) prescribing the model forms for submissions to the register of public sector partners, their electronic (XML) form on the central public administration portal, and which forms are used for two particular filings.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16 ods. 1 of Act 315/2016 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model forms of submissions under the Act (\"Vzory podaní podľa tohto zákona\").",
+   "notes": "§ 1 to § 3 concern the model forms, their electronic version and their use, and stay within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes (the forms themselves) were not reproduced, so it could not be checked whether any form requires data or attachments that the Act does not require. §§ 4, 10, 11 and 23 of Act 315/2016 were not supplied; the references in § 3 to § 10 ods. 2 and § 23 ods. 1 were not checked against their text."
+}
