@@ -3572,5 +3572,48 @@
   "chars": 139757,
   "approx_tokens": 46585,
   "group": "all"
+ },
+ "V027": {
+  "stage": "verify",
+  "items": [
+   "2008-0024",
+   "2008-0025"
+  ],
+  "chars": 250597,
+  "approx_tokens": 83532,
+  "group": "all"
+ },
+ "V028": {
+  "stage": "verify",
+  "items": [
+   "2008-0026",
+   "2008-0027",
+   "2008-0030"
+  ],
+  "chars": 294938,
+  "approx_tokens": 98312,
+  "group": "all"
+ },
+ "V029": {
+  "stage": "verify",
+  "items": [
+   "2008-0031",
+   "2008-0437",
+   "2008-0440"
+  ],
+  "chars": 201156,
+  "approx_tokens": 67052,
+  "group": "all"
+ },
+ "V030": {
+  "stage": "verify",
+  "items": [
+   "2009-0434",
+   "2009-0436",
+   "2009-0438"
+  ],
+  "chars": 268938,
+  "approx_tokens": 89646,
+  "group": "all"
  }
 }
