@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Interior decree 55/2002 setting the seats and territorial districts of the regional and district directorates of the Fire and Rescue Corps and the seats of fire stations.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 ods. 2 zákona č. 315/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry (Ministry of Interior)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Seats of district directorates, territorial districts of regional and district directorates, and seats of fire stations.",
+   "notes": "The clause does not mention seats of regional directorates, which § 5 ods. 1 of the act addresses itself ('spravidla obec, ktorá je sídlom kraja'). § 2 of the decree names exactly the regional seat towns, so it only restates the statutory default. §§ 3-11 fall within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 221/1996 on the territorial and administrative division (seats of regions and district names) was not supplied; it was assumed that the towns named in § 2 are the seats of the regions. Later territorial changes or amendments to the act were not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A040"
+ }
+}

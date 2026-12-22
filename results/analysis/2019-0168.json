@@ -1,0 +1,64 @@
+{
+ "regulation_summary": "Ministry of Finance decree 168/2019 implementing Act 35/2019 on the financial administration: list, seats and districts of customs offices; content of the records on a body search and on the bystander's consent; design of the service card and badge; composition, insignia and wearing of the service uniform; meals of persons brought in or detained.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 1 zákona č. 35/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of customs offices, their seats and territorial districts.",
+   "notes": "Covers § 1 and annex 1."
+  },
+  {
+   "citation": "§ 40 ods. 5 zákona č. 35/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content of the official record of a body search and of the record of the bystander's consent.",
+   "notes": "Covers §§ 2-3."
+  },
+  {
+   "citation": "§ 91 ods. 2 zákona č. 35/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Design of the service card and service badge.",
+   "notes": "Covers § 4 and annexes 2-3."
+  },
+  {
+   "citation": "§ 93 ods. 6 zákona č. 35/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the service uniform and of wearing it.",
+   "notes": "Covers §§ 5-7 and annexes 4-8, apart from the point raised below."
+  },
+  {
+   "citation": "§ 315 ods. 3 zákona č. 35/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Further details on meals of a person brought in or detained.",
+   "notes": "Covers §§ 8-9."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 7 ods. 10",
+   "regulation_quote": "Pri výkone štátnej služby možno v odôvodnených prípadoch príslušníkovi finančnej správy, ktorý vykonáva štátnu službu v služobnej rovnošate, povoliť na nevyhnutný čas nosiť namiesto služobnej rovnošaty občiansky odev.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 93 ods. 6 zákona č. 35/2019 Z. z.",
+   "delegation_quote": "Príslušník finančnej správy vykonáva štátnu službu v služobnej rovnošate, ak odseky 4 a 5 neustanovujú inak.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 93 ods. 2 of the act requires service in uniform and allows exceptions only under ods. 4 (functions designated by the president's internal regulation) and ods. 5. The decree adds a further, open-ended exception: permission to wear civilian clothes 'v odôvodnených prípadoch', without saying who may grant it. 'Podrobnosti o služobnej rovnošate a jej nosení' does not extend to dispensing from the statutory duty. The counter-argument is that a short, case-by-case permission is a detail of how the uniform is worn.",
+   "practical_consequence": "Mainly internal to the service: a disciplinary dispute over wearing civilian clothes, or a challenge by a person subjected to an action by an officer not in uniform, could raise it; a court would most likely treat it as a minor defect and it would rarely decide a case.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annexes 1-3 and 8 are not reproduced in the supplied text, so the customs office list, card and badge designs and rank insignia were not checked. § 94 of the act (ranks) and any statute on the legislative timing were not supplied. The cited provisions do not appear in the act's version of 1 April 2019, current when the decree was issued (22 May 2019); they appear in the version of 1 July 2019, the decree's effective date, and this was treated as ordinary issuing ahead of effect.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A040"
+ }
+}

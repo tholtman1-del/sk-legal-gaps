@@ -1,0 +1,56 @@
+{
+ "regulation_summary": "Government regulation 755/2004 on water-use charging: non-regulated payments, payments regulated by the network industries regulator (surface water, hydropower, energy water), fee rates for groundwater abstraction and wastewater discharge, fee notices and returns, monitoring and verification, fee reductions, late-payment penalty, transitional and repeal provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 81 ods. 1 písm. e) zákona č. 364/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of non-regulated payments, amount of fees, and details connected with charging for water use (§§ 78 and 79 of the act).",
+   "notes": "A broad clause that covers rates, calculation, measurement, notices, returns, deadlines and verification (most of §§ 1-13 and the annexes). Its outer limits depend on §§ 78-79, which were not supplied."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 5",
+   "regulation_quote": "Formu, rozsah a termíny predkladania podkladov preukazujúcich skutočne vynaložené náklady na služby realizované podľa odseku 1 a postup pre ročné zúčtovanie poskytnutých bežných výdavkov štátneho rozpočtu na úhradu týchto nákladov upraví ministerstvo vo svojom vestníku.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 81 ods. 1 písm. e) zákona č. 364/2004 Z. z.",
+   "delegation_quote": "výšku neregulovaných platieb, výšku poplatkov a podrobnosti súvisiace so spoplatnením užívania vôd (§ 78 a 79)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The act entrusts these details to the Government. The Government passes part of them on to the Ministry of Environment, to be laid down in its bulletin (vestník), which is not a generally binding legal regulation. Neither the delegation nor any supplied clause (§ 81 ods. 2 lists ministry subjects; payments for water use are not among them) allows this sub-delegation; Art. 123 of the Constitution requires a statutory empowerment for ministry rules.",
+   "practical_consequence": "Mainly affects the watercourse administrator claiming reimbursement from the state budget. Requirements published only in the bulletin could not bind as law; a dispute over a rejected claim or a budget audit could raise it, with the bulletin rules treated at most as internal instructions.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 14 ods. 2",
+   "regulation_quote": "je ten, komu poplatková povinnosť vznikla, povinný zaplatiť za každý deň omeškania penále vo výške 1 promile zo sumy včas nezaplatenej",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 81 ods. 1 písm. e) zákona č. 364/2004 Z. z.",
+   "delegation_quote": "výšku neregulovaných platieb, výšku poplatkov a podrobnosti súvisiace so spoplatnením užívania vôd (§ 78 a 79)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "A daily late-payment penalty is a sanction and an additional monetary obligation. The delegation allows the Government to set fee amounts and details of charging; it does not mention penalties or interest for late payment, and Art. 13 ods. 1 of the Constitution requires a statutory basis and limits for obligations. The finding depends on §§ 78-79 of the act not themselves providing for this penalty, which could not be checked.",
+   "practical_consequence": "A fee payer charged the penalty could contest it in the payment dispute or enforcement proceedings, and a court could refer the provision under Art. 144 ods. 2. If it fell, penalties owed to the Environmental Fund could not be collected on this basis and paid ones might be claimed back.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 9 ods. 12 (veta štvrtá)",
+   "regulation_quote": "Ministerstvo môže znečisťovateľovi na základe žiadosti predĺžiť lehotu na uhradenie doplatku, prípadne určiť platobné podmienky inak.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 81 ods. 1 písm. e) zákona č. 364/2004 Z. z.",
+   "delegation_quote": "výšku neregulovaných platieb, výšku poplatkov a podrobnosti súvisiace so spoplatnením užívania vôd (§ 78 a 79)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The Government confers on a ministry an individual decision-making power to defer or re-set payment of a public fee back-payment, with no criteria, limits or procedure. 'Podrobnosti súvisiace so spoplatnením' does not clearly extend to creating a new competence of a state body to grant relief (Art. 2 ods. 2 of the Constitution). §§ 78-79, which might provide for it, were not supplied.",
+   "practical_consequence": "Polluters refused or granted relief would have no statutory standard to rely on; the issue could surface in judicial review of a refusal or in an audit of unequal treatment affecting Environmental Fund revenue.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§§ 78 and 79 of act 364/2004 were not supplied, so it could not be checked whether they already provide for the late-payment penalty, the 50 % fee reduction (§ 9 ods. 7-12), ministry deferral, the laboratory costs rule (§ 13 ods. 5) or payment of the administrator's costs from the Environmental Fund (§ 14 ods. 1; Act 587/2004 also not supplied). Acts 666/2004 and the regulator's legislation were not assessed. Annexes 1, 4 and 5 are not reproduced. The supplied heading of annex 2 refers to discharge into groundwater ('DO PODZEMNÝCH VÔD') while § 9 applies it to discharge into surface water; this looks like a drafting or transcription error worth checking against the Collection of Laws.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A040"
+ }
+}
