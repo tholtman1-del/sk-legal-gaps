@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health ministry decree (consolidated as of 2025-07-01) listing the required contents of the internal rules of inpatient psychiatric and child psychiatric facilities, including particulars of care, patients' rights and regime measures, and court-ordered protective treatment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 11b ods. 9 zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the content requirements of the internal rules under § 11b ods. 1 (daily regime and patients' rights)",
+   "notes": "Valid and addressed to the issuer; amending decree 129/2025 cites the same power."
+  }
+ ],
+ "findings": [],
+ "limitations": "The decree only prescribes what the internal rules must contain and creates no restriction of its own; restrictions written into a facility's rules (forbidden items, visits, communication, consequences of breaches) must still rest on §§ 11a, 11b and other statutes, which were not all supplied. Items such as identification data and charges for services not covered by insurance (§ 2 ods. 1 písm. d)) were treated as informational content within 'obsahové náležitosti'.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A102"
+ }
+}

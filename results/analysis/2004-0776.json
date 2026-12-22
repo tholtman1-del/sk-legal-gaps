@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Government regulation (consolidated as of 2018-09-01) issuing the Catalogue of health procedures (annex) under Act 576/2004; § 1(2) extends the annex to procedures fully reimbursed from public health insurance.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 2 zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": false,
+   "addressee": "none (definition of 'zdravotný výkon')",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "Definition of a health procedure; no delegation",
+   "notes": "Can be 'implemented' under Art. 120(1), but it contains no instruction to issue a catalogue. 246/2018 relied on this provision alone."
+  },
+  {
+   "citation": "§ 3 ods. 1 zákona č. 576/2004 Z. z. (with § 3 ods. 9, version 20050101)",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Catalogue of health procedures: procedures, frequencies and indication limits by disease",
+   "notes": "Valid at issue (§ 3 ods. 9). The current text of § 3 no longer knows a 'Katalóg'; § 3 ods. 8 empowers the Government to issue a 'Zoznam zdravotných výkonov' with different prescribed content."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 and the annex (Katalóg zdravotných výkonov) as a whole",
+   "regulation_quote": "Katalóg zdravotných výkonov je uvedený v prílohe.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 3 ods. 8 zákona č. 576/2004 Z. z. (current version)",
+   "delegation_quote": "Zoznam zdravotných výkonov vydáva vláda Slovenskej republiky nariadením vcelku alebo čiastkovo v členení podľa jednotlivých špecializačných odborov.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The regulation was issued to implement the statutory 'Katalóg zdravotných výkonov' (§ 3 ods. 1 and 9: 'súhrn zdravotných výkonov, ich frekvencií a indikačných obmedzení patriacich k jednotlivým chorobám podľa prílohy č. 1'). That instrument is no longer in the Act. The present § 3 provides for a 'Zoznam zdravotných výkonov' with a different definition and mandatory content (codes, classification, characteristics, professional qualification, place and bearer of the procedure), and no transitional provision keeping the Catalogue alive is in the supplied material. What remains is § 2 ods. 2, a mere definition. Against this: the Government still has power over the same broad subject matter, and a nariadenie needs no specific delegation under Art. 120(1), so a court might treat the Catalogue as surviving implementation of § 3.",
+   "practical_consequence": "Providers and health insurers could dispute reliance on the Catalogue (e.g. indication or frequency limits, coding of procedures) in reimbursement disputes; a general court could refer the question under Art. 144(2) or disapply doubt through interpretation. The likely practical effect is limited: the remedy is a new regulation issuing the Zoznam under § 3 ods. 8 or formal repeal.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The annex (the Catalogue itself) was not supplied, so its individual entries could not be checked. Only the 2005-01-01 and current versions of Act 576/2004 were supplied; the amendment that replaced § 3 and any transitional provision are unknown. The metadata says both 'still in force: True' and 'repealed by 576/2004', which could not be reconciled; if the regulation has in fact been repealed or displaced, the finding is moot. § 1(2) (annex also applies to fully reimbursed procedures) sits uneasily with the 2005 wording of § 3 ods. 1, which excluded such procedures, but not with the current § 3 ods. 1, so it was not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A102"
+ }
+}

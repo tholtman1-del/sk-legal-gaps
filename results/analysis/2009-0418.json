@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health ministry decree setting the conditions for inclusion in the ministry's published list of organisations offering financial, material or psychological help to pregnant women, and the data shown in that list.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6c ods. 2 zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details and conditions of publication in the list ('Podrobnosti a podmienky zverejnenia v zozname')",
+   "notes": "Expressly covers conditions, not only technical details."
+  }
+ ],
+ "findings": [],
+ "limitations": "The documents, website, telephone line and qualified guarantor required by § 1 are conditions of voluntary inclusion and fall within the express power to set 'podmienky'. Publication of the guarantor's name (§ 1 ods. 3 písm. b)) was treated as a detail of publication. The statute speaks of organisations providing financial, material 'a' psychological help while the decree uses 'alebo'; this widens eligibility in line with the decree's title and § 6b information and was not flagged. Data-protection legislation was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A102"
+ }
+}

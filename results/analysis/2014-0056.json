@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health ministry decree on the instruction preceding informed consent to sterilisation (given without delay after the request by the attending health professional) and model consent forms in the state language and minority languages (annexes).",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 6 písm. a) a b) zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the instruction preceding informed consent to sterilisation; model consent forms in the state and minority languages",
+   "notes": "Valid and addressed to the issuer. The reference to Act 41/2013 only identifies the amending act."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 and 2 (the model consent forms) were not supplied, so their content (for example any extra declarations, data or conditions) and the completeness of the minority-language versions could not be checked. § 1 ods. 1 (timing and person giving the instruction) was treated as a detail of the instruction, consistent with § 6 and § 40 ods. 3 of the Act; § 6 itself was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A102"
+ }
+}

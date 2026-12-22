@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health ministry decree (consolidated as of 2025-03-01) setting indication criteria for nursing care in social services facilities and facilities of social and legal protection of children and social guardianship, and the model proposal of the responsible person (annex).",
+ "basis_assessment": [
+  {
+   "citation": "§ 10a ods. 7 zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Indication criteria for nursing care in a social assistance facility and the model proposal of the responsible person",
+   "notes": "Valid and addressed to the issuer; amending decrees 90/2023 and 41/2025 cite the same power. Current § 10a ods. 8 shows that facilities of social and legal protection of children fall within the scope of § 10a."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex (scales and model proposal) was not supplied ('Prevziať prílohu'), so it could not be checked for content beyond criteria and form. § 1 ods. 3 and 4 ('považuje sa to za indikáciu') were read in conformity with § 10a ods. 6, under which the general practitioner still indicates the care on the responsible person's proposal (cf. § 1 ods. 6); a literal reading that a scale result alone indicates care would conflict with that. The decree refers to persons 'umiestnenej' in a facility, while current § 10a ods. 6–7 refer to persons to whom a social service or care is provided; this narrower wording is an incomplete implementation rather than an excess of authority. The statutory definition of 'zariadenie sociálnej pomoci' was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A102"
+ }
+}

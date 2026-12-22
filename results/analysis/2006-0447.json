@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Justice ministry decree organising health care in the Corps of Prison and Court Guard: facilities, forms and recipients of care, designation of where care is provided, consulting hours and presence of a Corps officer during care of accused and convicted persons.",
+ "basis_assessment": [
+  {
+   "citation": "§ 47 ods. 3 zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministries of Defence, Interior, Transport and Justice, in agreement with the health ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Organisation of the provision of health care within the ministry's remit",
+   "notes": "The opening formula records the agreement with the health ministry."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 ods. 2",
+   "regulation_quote": "v miestnosti, kde sa starostlivosť poskytuje, prítomný príslušník zboru rovnakého pohlavia, ak o to požiada ošetrujúci zdravotnícky pracovník ... ak sa zdravotná starostlivosť poskytuje v inom zdravotníckom zariadení, ako je uvedené v § 1 ods. 2, prítomnosť príslušníka zboru rovnakého pohlavia musí byť zachovaná.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 47 ods. 3 zákona č. 576/2004 Z. z.",
+   "delegation_quote": "Organizáciu poskytovania zdravotnej starostlivosti v pôsobnosti ... Ministerstva spravodlivosti Slovenskej republiky upravia ... všeobecne záväznými právnymi predpismi",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The presence of a prison officer in the room where an accused or convicted person is examined or treated interferes with the patient's privacy and the confidentiality of health data (Art. 16(1), Art. 19(2) and (3) of the Constitution). Under Art. 13(2) such limits may be set only by statute. A power to regulate the 'organisation' of health care does not extend to security supervision of patients. The second sentence makes presence mandatory in outside (civilian) facilities regardless of any individual risk or request by the health worker. No statute authorising this is cited or supplied.",
+   "practical_consequence": "Accused or convicted persons (and civilian health staff bound by the rule) could raise it in complaints to the supervising prosecutor, in administrative or civil personality-rights proceedings, or before the Constitutional Court; a court could refer § 5 ods. 2 under Art. 144(2). If the rule has no basis in the statutes on custody and imprisonment or on the Corps, it could be held non-conforming, and the presence during care would need an individualised statutory ground.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 221/2006 (custody), Act 475/2005 (execution of sentence), Act 4/2001 (the Corps) and their successors were not supplied; any of them may authorise the presence of an officer during health care, in which case § 5 ods. 2 would only repeat or detail a statutory rule. §§ 3 ods. 2 and 4 ods. 3–4 (who may be treated and where Corps members receive care) were treated as organisational; the statutory rules on choice of provider (§§ 11–12 of Act 576/2004) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A102"
+ }
+}

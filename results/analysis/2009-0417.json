@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health ministry decree on information given to a woman requesting termination of pregnancy: timing, content of the notification that information was provided, the body receiving notifications (National Health Information Centre) and, in the annex, the model written information.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6c ods. 1 písm. a) až c) zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the information under § 6b ods. 2, model written information, details of the notification, and designation of the organisation receiving and evaluating notifications and checking the statutory waiting period",
+   "notes": "Valid and addressed to the issuer."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 6b ods. 2–3 and annex No. 2 point 5a of Act 576/2004 were not supplied, so it could not be verified that the timing rule in § 1, the woman's declaration and signature and the doctor's data in § 2, or the statements in the annex (including that the woman pays for the procedure and the follow-up sonography) match the Act and the reimbursement legislation. They were treated as details covered by § 6c ods. 1 or as factual information. § 3 names only receipt and evaluation and not the check of the waiting period, which is an omission rather than an excess.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A102"
+ }
+}

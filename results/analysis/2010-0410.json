@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Interior ministry decree organising health care within its remit: types of health facilities and forms of care, categories of health workers, and the persons to whom care is provided.",
+ "basis_assessment": [
+  {
+   "citation": "§ 47 ods. 3 zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministries of Defence, Interior, Transport and Justice, in agreement with the health ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Organisation of the provision of health care within the ministry's remit",
+   "notes": "Agreement with the health ministry is recorded. § 47 ods. 4 (care in SIS and NBÚ) is a further, uncited power of the same ministry."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 3 ods. 2 (other persons receive care on the basis of an agreement under the conditions of a special act, otherwise only urgent care) was read as a restatement of the Act referred to in footnote 7. §§ 11–12 of Act 576/2004, which determine when an agreement is needed and when care may be refused, were not supplied, so it could not be checked whether the decree narrows access to specialised or inpatient care beyond the statute. The listing of SIS and NBÚ members (§ 3 ods. 1 písm. d), e)) was treated as organisation of care in ministry facilities; § 47 ods. 4 would in any event support it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A102"
+ }
+}

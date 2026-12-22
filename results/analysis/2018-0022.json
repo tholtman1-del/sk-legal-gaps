@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health ministry decree (consolidated as of 2024-12-01) determining the catchment areas and fixed points for fixed outpatient emergency service clinics, separately for adults and for children and adolescents (two annexes).",
+ "basis_assessment": [
+  {
+   "citation": "§ 8a ods. 13 zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Catchment areas and fixed points for fixed outpatient emergency service clinics",
+   "notes": "Valid and addressed to the issuer; the amending decrees 243/2018, 369/2023 and 314/2024 cite the same power."
+  }
+ ],
+ "findings": [],
+ "limitations": "Both annex tables are shortened in the supplied text (51 and 16 rows omitted), so compliance of every entry with § 2 ods. 30–31 of the Act (a fixed point is a town or municipality; a catchment area consists of at least one district) could not be checked. In the visible rows the areas consist of whole districts; the footnote placing the seat of one Košice fixed point in the city part Košice-Šaca was treated as a detail within the city of Košice.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A102"
+ }
+}

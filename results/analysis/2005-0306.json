@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health ministry decree setting out the list of nursing diagnoses (annex), followed by explanatory rules defining a nursing diagnosis and nursing problem, the structure of actual and potential diagnoses, and the coding system.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 18 zákona č. 576/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of nursing diagnoses ('Zoznam sesterských diagnóz')",
+   "notes": "Valid at issue. Now renumbered to § 2 ods. 19 and worded 'Sesterské diagnózy a diagnózy v pôrodnej asistencii ustanoví...', which still covers the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The explanatory points 1–7 after the list (definitions, three-part and two-part formulation of a diagnosis) go slightly beyond a bare 'list' but were treated as integral to how the listed diagnoses are identified and recorded, especially under the current wording 'Sesterské diagnózy ... ustanoví'; they were not flagged. The absence of separate midwifery diagnoses, which the current wording mentions, is an omission rather than an excess of authority. The current full version of Act 576/2004 was not supplied beyond the automatic check.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A102"
+ }
+}
