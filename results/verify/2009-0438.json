@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The current version of Act 543/2002, § 68 písm. i), expressly provides that the district office (okresný úrad) 'určuje územné a časové obmedzenie výkonu činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26 ods. 6'. This covers what § 2 písm. a), b), c) and e) leave to the office: the decree names the activity and the species, and the office fixes where and when it is restricted, including the distance from a nest, the nesting period and the localities of the named species. The conditional form restricts less than an unconditional ban that § 26 ods. 5 and 6 would allow. The material does not show that § 68 písm. i) existed when the decree was issued in 2009 (only the 2009 text of § 26 is supplied), so the express basis may have been added afterwards, with the okresný úrad replacing the obvodný úrad životného prostredia. Even then, a court could read the power to set territorial and temporal limits as allowing a narrower, individually triggered limitation.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Under the law in force today no gap in authority is apparent: a district office determination rests on § 68 písm. i) of Act 543/2002. An affected forest user, hunting ground user or water manager could still challenge a particular determination for indeterminacy or procedural defects in administrative proceedings.",
+   "human_checks": [
+    "Establish when § 68 písm. i) (or an equivalent competence of the obvodný úrad životného prostredia) entered Act 543/2002 and whether it was in force on 2009-11-01.",
+    "If it was added later, check whether any determinations or sanctions from the earlier period are still open to challenge.",
+    "Confirm the transfer of competence from the obvodný úrad životného prostredia named in the decree to the okresný úrad.",
+    "Check whether decree 438/2009 has been amended in § 2.",
+    "Check the official text of the annex: the supplied version shows only a table of map sheets and no boundary description (not part of this finding)."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V030"}
+}

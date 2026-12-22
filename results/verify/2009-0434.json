@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The current version of Act 543/2002, § 68 písm. i), expressly provides that the district office (okresný úrad) 'určuje územné a časové obmedzenie výkonu činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26 ods. 6'. That is a statutory competence for exactly what § 2 ods. 1 písm. a) and c) leave to the office: the decree names the activity (§ 26 ods. 5 and 6) and the office fixes where and when it is restricted, which also settles how far 'v blízkosti hniezda' reaches at a given nest or quarry. The conditional form restricts less than a blanket ban on the same activity would, which the delegation plainly allows. The material does not show that this provision existed when the decree was issued in 2009: only the 2009 text of § 26 is supplied, so the express basis may have been added afterwards (and the former obvodný úrad životného prostredia has since been replaced by the okresný úrad). Even without it, a defensible reading is that the decree may set a narrower, individually triggered limitation within its power to fix territorial and temporal limits.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Under the law in force today no gap in authority is apparent: a district office determination rests on § 68 písm. i) of Act 543/2002. A person affected could still challenge an individual determination for indeterminacy or procedural defects in administrative proceedings, and the position between 2009 and the insertion of the express competence, if it was inserted later, would matter only for measures from that period.",
+   "human_checks": [
+    "Establish when § 68 písm. i) (or an equivalent competence of the obvodný úrad životného prostredia) entered Act 543/2002 and whether it was in force on 2009-11-01.",
+    "If it was added later, check whether any district office determinations or sanctions from the earlier period are still open to challenge.",
+    "Confirm that the competence passed from the obvodný úrad životného prostredia named in the decree to the okresný úrad by the transitional rules of the state administration reform.",
+    "Check whether decree 434/2009 has been amended in § 2 ods. 1."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V030"}
+}
