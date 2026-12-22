@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 13 ods. 1 lets the Government set the reintroduction of control \"v rozsahu a spôsobom, ktorý zodpovedá danej situácii\", which covers limiting where the border may be crossed. § 13 ods. 2 applies the external border provisions of the Act appropriately, and the Schengen Borders Code (Regulation (EU) 2016/399, Art. 32 read with Art. 5) applies the external border rules mutatis mutandis during reintroduced control, including crossing at designated points. The ban therefore has a basis in statute and directly applicable EU law, and the Ministry choice of places is an operational implementation. The footnoted text of Art. 32 and the external border provisions of the Act were not supplied. Against the defence, § 1 ods. 2 frames a prohibition whose places the Ministry fixes in no stated legal form or publication.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. A driver sanctioned for crossing at a closed place could argue the ban was not validly determined or published, in a misdemeanour review or administrative action, with a possible referral (Art. 144(2)). Physical closures and Code rules would still support enforcement. The period has expired, so only past cases are affected.",
+   "human_checks": [
+    "Verify Arts. 5 and 32 of Regulation (EU) 2016/399 in the version then in force, including changes made by Regulation (EU) 2024/1717.",
+    "Read the external border provisions of Act 404/2011 and Act 171/1993 on restricting crossing and designating places.",
+    "Check how and where the Ministry published the places and whether any sanction attaches to breach.",
+    "Check whether later extension regulations repeat the same wording."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V052"
+ }
+}
