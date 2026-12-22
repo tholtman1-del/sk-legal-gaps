@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government regulation (consolidated as of 1 June 2015) listing work and workplaces prohibited for pregnant women, mothers up to nine months after birth and breastfeeding women (Príloha č. 1) and those carrying a specific risk for them (Príloha č. 2), with employer duties of risk assessment, measures and information, transposing Directive 92/85/EEC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 161 ods. 1 zákona č. 311/2001 Z. z. (Zákonník práce)",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Zoznamy prác a pracovísk zakázaných tehotným ženám, matkám do konca deviateho mesiaca po pôrode a dojčiacim ženám (earlier versions also all women)",
+   "notes": "Covers Príloha č. 1 and the related part of § 1. The provision still exists in the current version."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany pracovníkov na pracovisku",
+   "notes": "Covers the Directive 92/85/EEC elements not within the list delegation: the list of specific-risk work (Príloha č. 2) and the employer duties in §§ 2 to 5."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 92/85/EEC and Act 124/2006 were not supplied. The whole-act references to Acts 207/2002 and 210/2003 are only amending acts named in the formula, not separate powers. Footnote 3 still refers to the list in NV 356/2006, repealed by NV 121/2024, so Príloha č. 1 bod 3 písm. b) now points to an outdated source (a drafting matter, not a gap of authority); footnote 9 likewise refers to the biological-agents classification of NV 83/2013.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A136"
+ }
+}

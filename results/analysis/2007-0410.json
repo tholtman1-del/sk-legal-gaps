@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation government regulation transposing Directive 2006/25/EC: exposure limit values for artificial optical radiation, risk assessment, measures to eliminate or reduce risk, information and training, health surveillance, operating rules for workplaces with non-coherent sources and lasers, and protective and marking requirements (Príloha č. 3).",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany pracovníkov na pracovisku",
+   "notes": "Valid power addressed to the Government; the subject is worker protection and transposition of Directive 2006/25/EC. The limit in § 2 ods. 2 of Act 19/2002 (no limits of fundamental rights, no matters reserved to statute) applies."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 124/2006 and Act 355/2007, to which the footnotes refer (competence certificates, health surveillance, powers of public health authorities), were not supplied. National elements going beyond Directive 2006/25/EC (operating rules in § 9, the laser and UVC requirements in Príloha č. 3, including prior assessment by the public health authority in point 2.5, and the 20-year retention periods) fall within worker protection and appear to implement duties under those Acts (Art. 120(1) of the Constitution); this could not be verified against their text. The limit-value annexes (Prílohy č. 1 and č. 2) were not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A136"
+ }
+}

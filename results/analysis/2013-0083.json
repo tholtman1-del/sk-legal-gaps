@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation government regulation (consolidated as of 24 November 2020) transposing Directives 2000/54/EC and 2010/32/EU: protection of employees against biological agents and sharps injuries, classification of agents, risk assessment, preventive measures, information and training, list of exposed workers, prior approval of use of biological agents, health surveillance, vaccination, containment levels and operating rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany pracovníkov na pracovisku",
+   "notes": "Valid power addressed to the Government; subject matter is worker protection and transposition of EU directives. § 2 ods. 2 of Act 19/2002 excludes limits of fundamental rights and matters reserved to statute. Amendment 333/2020 cites the same power."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 355/2007 and Act 124/2006 were not supplied. The prior approval requirement in § 14 goes further than the notification scheme of Directive 2000/54/EC, but footnote 12 ties it to § 13 ods. 6 of Act 355/2007, which appears to give the public health authority that decision-making power; this and the operating-rules obligation (§ 18, footnote 6 to § 52 of Act 355/2007) could not be checked against the statute's text. Príloha č. 2 (classification list) was not reproduced and one table row in Príloha č. 5 was shortened.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A136"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation government regulation (consolidated as of 15 July 2026) on protection of employees against risks from chemical agents at work: exposure and biological limit values, risk assessment, preventive measures, emergency arrangements, storage of acutely toxic substances, bans on certain agents/uses, information, operating rules and health surveillance; transposes Directive 98/24/EC and related limit-value directives.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany pracovníkov na pracovisku",
+   "notes": "Valid power for the Government in the field of worker protection. § 2 ods. 2 of Act 19/2002 excludes limits of fundamental rights and matters reserved to statute. The bulk of the text transposes Directive 98/24/EC and the listed directives. Amendments 300/2007, 471/2011, 82/2015, 33/2018, 236/2020, 122/2024 and 187/2026 cite the same power."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only Act 19/2002 (version 20060101) was supplied; its current wording was not. Act 124/2006, Act 355/2007 (including § 13 ods. 4 písm. e) and § 16j as inserted by Act 165/2026, referred to in footnotes 9a, 21 and 21a) and the earlier Act 330/1996 were not supplied. Some provisions appear to be national rules going beyond Directive 98/24/EC: the storage and record-keeping rules for acutely toxic substances (§ 8), the competence requirement for self-employed persons (§ 6 ods. 3) and the bans in Príloha č. 3 items 2 to 5. They fit the textual area 'ochrana pracovníkov na pracovisku' and may implement Act 124/2006 or Act 355/2007 under Art. 120(1) of the Constitution, which could not be verified; they were therefore not flagged, but the national bans in Príloha č. 3 would merit a check against those Acts. Prílohy č. 1 and č. 2 (limit values) were not reproduced. Several footnotes refer to repealed acts (e.g. Act 126/2006, Act 330/1996), which is a drafting matter.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A136"
+ }
+}
