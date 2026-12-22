@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A115"
+ },
+ "regulation_summary": "National Security Authority decree on physical and object security of classified information: security standard and point system, categories and classes of protected areas, mechanical and technical means, handling by classification level, meeting rooms, copying and destruction, keys, guarding, regime measures and security documentation (consolidated as amended by 315/2006, 96/2022 and 233/2023).",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 10 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of personnel, administrative, physical and object security, security of technical means and industrial security.",
+   "notes": "Valid, correctly addressed, unchanged."
+  },
+  {
+   "citation": "§ 53 ods. 6 (now ods. 7) zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Security standard of physical and object security and details of protection of objects and protected areas.",
+   "notes": "Valid at issue. Renumbered to ods. 7; the later amendments 96/2022 and 233/2023 cite ods. 7. The renumbering does not affect the basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex (the security standard with its point values and technical requirements) is only a download link and could not be reviewed. §§ 2, 8 and 54 of Act 215/2004 were not supplied in full. The handling, copying and destruction rules (§§ 5 and 7) were treated as covered by administrative and physical security under § 6 ods. 10; the visitor-book data in § 11 ods. 7 as detail of the statutory security documentation; and § 12 ods. 1 to 3 (abroad, field and crisis conditions) as part of the security standard. No conflict with § 53 ods. 5 of the Act was found on the supplied text."
+}

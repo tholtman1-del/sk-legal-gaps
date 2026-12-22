@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A115"
+ },
+ "regulation_summary": "Health Ministry decree fixing the list of pharmaceutical cost groups (PCGs) used in health-insurance risk equalisation for 2015, with ATC and ICD codes, first applied to the monthly redistribution for January 2015.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 10 písm. b) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva (to issue by 31 December of the preceding year)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of pharmaceutical cost groups.",
+   "notes": "Valid at issue (17 December 2014) and effect; issued within the statutory deadline. Later renumbered to § 28 ods. 12 písm. b), which does not affect a one-year list."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 27, 27b of Act 580/2004 were not supplied. § 2 (first use of the list in March 2015 for January 2015) was treated as an application clause consistent with the statutory redistribution calendar. Note (1) under the annex table (aggregating standard doses across several ATC groups to meet the 181-dose condition of § 27b ods. 2) was treated as part of the definition of the groups; it could also be read as a detail of assigning insured persons under the uncited § 28 ods. 14 písm. d), which requires agreement with the Finance Ministry. One table row was omitted from the supplied text."
+}

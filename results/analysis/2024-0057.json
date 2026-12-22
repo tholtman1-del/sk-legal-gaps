@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A115"
+ },
+ "regulation_summary": "Health Ministry decree on limiting exposure of workers and the public to natural ionising radiation: optimisation at workplaces with natural sources and radon, effective dose determination, radiological indicators of building materials, soil-gas radon index, preventive and remedial measures in residential buildings, content of the monitoring plan and radiation protection programme.",
+ "basis_assessment": [
+  {
+   "citation": "§ 162 ods. 4 zákona č. 87/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on radon-area criteria, optimisation methods (dwellings, workplaces), radon measurement method criteria, radiological indicators and preventive measures for building materials, measurement of physical quantities for exposure assessment, requirements for the monitoring plan and programme.",
+   "notes": "Valid, correctly addressed, existed at issue and effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 123, 124 and 138 of Act 87/2018 (the underlying duties on workplace operators and on manufacturers/importers of building materials) were not supplied. It was therefore not possible to verify that the annual determination frequency in Príloha č. 5, the personal-monitoring trigger in § 2 ods. 6 and the list of data notified to the radiation protection authority (Príloha č. 2 and Príloha č. 4 C) track statutory duties; § 162 ods. 4 itself does not mention records or notification. They were treated as technical detail of statutory duties. The soil-gas radon index (§ 5, Príloha č. 6) was treated as covered by points b) and e). Príloha č. 1 (definitions) is only a download link. No radon-area criteria (point a)) appear in the text, which is an omission rather than an excess of authority."
+}

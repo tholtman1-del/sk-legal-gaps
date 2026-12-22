@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A115"
+ },
+ "regulation_summary": "Interior Ministry decree listing the eight district offices referred to in § 23 ods. 3 písm. b) of the Criminal Records Act.",
+ "basis_assessment": [
+  {
+   "citation": "§ 29 ods. 2 zákona č. 192/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of district offices under § 23 ods. 3 písm. b).",
+   "notes": "Valid, correctly addressed, existed at issue and effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 23 ods. 3 písm. b) of Act 192/2023 itself was not supplied, so any statutory criteria the listed offices must meet could not be checked."
+}

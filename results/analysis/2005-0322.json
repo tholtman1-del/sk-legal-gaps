@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A115"
+ },
+ "regulation_summary": "Health Ministry decree setting the focus and scope of psychological examinations of driving-school instructors and applicants: definition, timing, examining psychologist, scope (Príloha č. 1), recording of conclusions and forms.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 2 zákona č. 93/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Focus (zameranie) and scope (rozsah) of psychological examinations of driving-school instructors.",
+   "notes": "Valid, correctly addressed, existed at issue and effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 8 and 11 of Act 93/2005, cited in the footnotes, were not supplied. The timing rules in § 1 ods. 2 and 3 were assumed to track them. The designation of the examining psychologist (§ 2: clinical psychology specialisation with a certificate in traffic psychology) goes beyond 'zameranie a rozsah' on its face; it was not flagged because it may restate § 8 of the Act or follow from the certified-activity regime of Government Regulation 743/2004 cited in footnote 3, neither of which could be checked. The inclusion in Príloha č. 1 of an extract from police accident and offence records was treated as part of the scope of the examination; the legal route for obtaining that data was not supplied. The forms in Prílohy č. 2 and 3 are only download links."
+}

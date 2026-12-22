@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A115"
+ },
+ "regulation_summary": "Interior Ministry decree on service of soldiers (and, by § 4a, armed financial administration members and prison and court guard members) assigned to the Police Corps: subordination, prior training, independent or patrol service and the 'POLÍCIA' armband (consolidated as amended by 274/2021).",
+ "basis_assessment": [
+  {
+   "citation": "§ 70 ods. 2 zákona Národnej rady Slovenskej republiky č. 171/1993 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the appropriate application of the listed provisions of the Police Corps Act to persons assigned under § 70 ods. 1.",
+   "notes": "Valid and correctly addressed, both in the 1993 wording (cited by the decree) and in the current wording (cited by amendment 274/2021), which covers the categories named in § 4a."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 1-67 and 71 of Act 171/1993 to which § 70 ods. 2 refers were not supplied. Training (§ 2), forms of service (§ 3) and the armband (§ 4) were treated as details of applying those provisions and of the statutory subordination to the Police Corps. Footnote 2 refers to Act 410/1991, which appears outdated; this does not affect the delegation."
+}

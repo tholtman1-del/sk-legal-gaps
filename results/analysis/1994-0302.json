@@ -1,0 +1,44 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A115"
+ },
+ "regulation_summary": "Interior Ministry decree on keeping registry books (births, marriages, deaths, special registry), making and correcting entries, the collection of documents, official extracts, exchange of records with foreign states and the registrar examination (consolidated as amended by 159/2006 and 300/2017).",
+ "basis_assessment": [
+  {
+   "citation": "§ 34 zákona Národnej rady Slovenskej republiky č. 154/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount and method of the clothing contribution for registrars at weddings; details on keeping the registry, making entries in the books of births, marriages and deaths, the special registry, official extracts, exchange of records with abroad and the registrar examination.",
+   "notes": "Valid, correctly addressed; unchanged in the supplied versions of 1994, 1995 and 2026."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 28a",
+   "regulation_quote": "matričný úrad oznámi túto skutočnosť príslušnému orgánu sociálnoprávnej ochrany detí a sociálnej kurately",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 34 zákona č. 154/1994 Z. z.",
+   "delegation_quote": "podrobnosti o vedení matriky, vykonávaní zápisov do knihy narodení, knihy manželstiev a knihy úmrtí, vedení osobitnej matriky, vydávaní úradných výpisov, výmene matrík s cudzinou a vykonávaní skúšky matrikára",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 28a obliges the registry office to report to the child-protection authority any parent who has not collected the child's birth certificate within 40 days despite summonses. This is not a detail of keeping the registry, making entries or issuing extracts; it creates a new channel for passing personal data about a family to another authority for a child-protection purpose. Processing of that kind interferes with private life and personal data (Art. 19 ods. 3, Art. 22 Constitution) and needs a statutory footing. None of the clauses supplied gives one. A general notification duty in child-protection legislation might apply where there is an actual suspicion of endangerment, but non-collection of a certificate is not by itself such a suspicion.",
+   "practical_consequence": "Parents reported under this rule could object that the disclosure lacked a legal basis (complaint to the data protection authority or an administrative court action, where a court could refer the matter under Art. 144 ods. 2; petition under Art. 130). The likely outcome would be that the decree provision is held non-conforming unless a statutory notification duty is found. The practical harm is limited and the measure protects children.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 36 ods. 2 tretia veta",
+   "regulation_quote": "Úradný výpis z matriky, ktorý sa týka maloletej osoby mladšej ako 15 rokov, možno vydať len na požiadanie zákonného zástupcu.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 34 zákona č. 154/1994 Z. z.",
+   "delegation_quote": "podrobnosti o ... vydávaní úradných výpisov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence limits who may obtain an extract concerning a child under 15 to the statutory representative. The delegation covers details of issuing extracts (form, procedure, delivery), not the circle of persons entitled to them, which the Act itself governs (the decree refers to § 18 of the Act for persons entitled to inspect the registry). As worded, it would exclude any other person or authority that the Act entitles to an extract. Whether §§ 18 and 19 of the Act already contain the same restriction could not be checked.",
+   "practical_consequence": "A person entitled under the Act but refused an extract about a child (for example a relative or another authorised applicant) could challenge the refusal in an administrative court, which could disapply or refer the decree sentence. Exposure is narrow.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 34 and § 4 ods. 1 of Act 154/1994 were supplied; §§ 8, 16, 18, 19 and 23 of the Act, Act 300/1993 on names and the Family Act were not. Surname, paternity and marriage-procedure rules were treated as restating those statutes. Not flagged for lack of that material: the parents' duty to cooperate when a foreign-language name is entered (§ 22 ods. 3), the summoning of family members (§ 13), the ex officio cancellation of entries based on forged documents (§ 10) and the requirement that a copy of a foreign public document be certified by a notary (§ 35 ods. 3). The text version is consolidated as of 2018, while the Act has a version of 2026; no change to § 34 results from it. The clothing contribution mandated by § 34 does not appear in the text (an omission, not an excess)."
+}

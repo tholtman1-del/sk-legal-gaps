@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A115"
+ },
+ "regulation_summary": "Interior Ministry decree prescribing the model and particulars of the European firearms pass (annex).",
+ "basis_assessment": [
+  {
+   "citation": "§ 46 ods. 1 zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model and particulars of the European firearms pass.",
+   "notes": "Not present in the version of 1 January 2004 but present in the version of 1 May 2004, when both the delegation and the decree took effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex is a graphic template whose content is not reproduced, so it could not be checked whether it contains anything beyond the model and particulars. The decree was issued on 29 March 2004, before § 46 appears in the supplied consolidated wording; this was treated as ordinary advance issue of an implementing regulation under an already promulgated Act with later effect, with both taking effect on 1 May 2004."
+}
