@@ -1,0 +1,11 @@
+{
+ "regulation_summary": "Government regulation 15/2026 Z. z. declares the Katarína nature reserve (17.17 ha, Dechtice), delimits its boundary, sets the fourth level of protection with year-round application of the § 15 prohibitions, and excludes the statutory 100 m buffer zone under § 17 ods. 7.",
+ "basis_assessment": [
+  {"citation": "§ 17 ods. 9 zákona č. 543/2002 Z. z.", "is_valid_delegation": true, "addressee": "Body declaring the protected area (Government for a nature reserve)", "addressee_matches_issuer": true, "delegated_subject_matter": "Providing, in the manner in which the area is declared, that the statutory buffer zone under § 17 ods. 7 or 8 does not apply", "notes": "Covers § 4 ods. 3."},
+  {"citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.", "is_valid_delegation": true, "addressee": "Government", "addressee_matches_issuer": true, "delegated_subject_matter": "Declaration of a nature reserve by government regulation", "notes": "The area has habitats of European and national importance."},
+  {"citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.", "is_valid_delegation": true, "addressee": "Government", "addressee_matches_issuer": true, "delegated_subject_matter": "Protection level, boundaries and details of territorial protection of a nature reserve, including territorial and temporal application of prohibitions", "notes": "Covers §§ 2 and 4; the fourth level is one of those allowed by § 22 ods. 4."}
+ ],
+ "findings": [],
+ "limitations": "The map in annex 1 was not reproduced. Boundaries, parcels and area were not checked against cadastral data. Whether the factual condition in § 17 ods. 9 (no interest of the reserve in having a buffer zone) is met and whether the procedure under § 50 was followed could not be assessed from the material.",
+ "_meta": {"mode": "session", "batch": "A067"}
+}
