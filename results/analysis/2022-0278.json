@@ -1,0 +1,59 @@
+{
+ "regulation_summary": "Government regulation declaring the Muránska planina National Park (18 516.05 ha), its zones A to D with staged transfer of subzones B1 (2031) and B2 (2051) into zone A, and its protective belt (13 002.62 ha, 2nd protection level); it repeals the 1997 regulation on the park and three items of decree No. 83/1993.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 3 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the body that declares the protected area (here Vláda SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a protective belt in the manner in which the protected area is declared.",
+   "notes": "Covers the declaration of the belt (§ 4)."
+  },
+  {
+   "citation": "§ 17 ods. 10 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the body that declares the zones (here Vláda SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Where zoning makes it impossible to determine the belt's level under § 17 ods. 4 to 8, the level is set in the regulation declaring the zones.",
+   "notes": "Supports the 2nd level in the belt (§ 4 ods. 2)."
+  },
+  {
+   "citation": "§ 19 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a national park by government regulation.",
+   "notes": "The area exceeds the usual 10 000 ha threshold."
+  },
+  {
+   "citation": "§ 19 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of territorial protection of the park and belt, and delimitation of boundaries.",
+   "notes": "Covers §§ 2, 3 ods. 8, 4, 5 and the annexes."
+  },
+  {
+   "citation": "§ 30 ods. 5 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "",
+   "notes": "Substantive rule on which areas may be included in national park zones; not itself an empowering clause."
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the body that declares the protected area (here Vláda SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of zones and subzones, details of their protection and their boundaries.",
+   "notes": "Covers § 3, including subzones and their deferred inclusion in zone A. Zone A (41 % at first) and zones A and B together (about 68 %) are below the half and three quarters that § 30 ods. 4 sets only as the general rule ('spravidla'); § 19 ods. 2 states the three-quarters figure as a protection objective."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex No. 1 (boundaries of the park, zones and belt) was not supplied. Act No. 543/2002 was supplied only in the version effective 15.1.2022, so the version effective on 1.10.2022 could not be compared. Footnote 1 lists earlier reserve-declaring acts that cease to apply; a footnote is not an operative repeal clause, and those acts and decree No. 83/1993 were not supplied, so it could not be checked whether all overlapping reserve designations were effectively revoked (compare § 22 ods. 3). Whether the reasons for zoning below the general proportions of § 30 ods. 4 are sufficient is a factual question.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A064"
+ }
+}

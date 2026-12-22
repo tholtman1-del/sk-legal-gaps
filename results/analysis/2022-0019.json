@@ -1,0 +1,56 @@
+{
+ "regulation_summary": "Government regulation declaring the Vydrica nature reserve (483.49 ha) with zone A (5th protection level), zone B (4th level) and a 97.75 ha protective belt (4th level) in the Rača cadastre.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 3 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the body that declares the protected area (here Vláda SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a protective belt in the manner in which the protected area is declared.",
+   "notes": "Covers the declaration of the belt in § 3 ods. 1."
+  },
+  {
+   "citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a site a nature reserve by government regulation.",
+   "notes": "Covers § 1 ods. 1; 483.49 ha is within the usual limit of up to 1000 ha."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection level, boundaries of the reserve and its belt, details of territorial protection.",
+   "notes": "Covers boundaries, purpose and protection levels. The 4th level in the belt is consistent with § 17 ods. 6."
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of zones, details of their protection and their boundaries, by the body authorised to declare the protected area.",
+   "notes": "Covers zones A and B (§ 3)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 4 and Príloha č. 1 (parcel lists of zone A and of the protective belt, k. ú. Rača)",
+   "regulation_quote": "Zóna A ... Katastrálne územie Rača: 6077/2, 6078/1, 6078/3, 6079 – časť, ..., 6094, 6104, ... Ochranné pásmo ... Katastrálne územie Rača: 6077/2, 6078/1 – časť, 6078/3, 6079 – časť, 6080, 6082, 6084, 6094 – časť, 6104.",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "vymedzenie jej hraníc a hraníc jej ochranného pásma a podrobnosti o územnej ochrane ... ustanoví vláda nariadením",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Internal inconsistency, not a missing delegation. Parcels 6077/2, 6078/3 and 6104 are listed without the qualifier 'časť' both in zone A (5th protection level) and in the protective belt (4th level); parcels 6078/1 and 6094 are listed as whole in zone A and partly in the belt. A protective belt lies outside the protected area, so the same land cannot be in both. The government was empowered to delimit the boundaries, but the parcel lists do not do so unambiguously for these parcels. The verbal boundary descriptions indicate that the belt adjoins zone A from outside, so the likely cause is a missing 'časť' in the lists.",
+   "practical_consequence": "Owners, managers and users of the named parcels, and nature protection authorities in consent or offence proceedings, could be unsure whether the 4th or the 5th level applies. A person sanctioned for conduct allowed in the 4th but not the 5th level could rely on the ambiguity; a court would probably resolve it from the map and cadastral records, or refer the matter under Art. 144(2) on legal-certainty grounds. An amendment correcting the lists would remove the problem.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The map annex ('Prevziať prílohu - Mapa hranice...') was not supplied and may show how the listed parcels are divided between zone A and the protective belt. The cadastral register was not checked. Act No. 543/2002 was supplied only in the version effective 15.1.2022.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A064"
+ }
+}
