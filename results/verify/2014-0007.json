@@ -1,0 +1,42 @@
+{
+ "_meta": {"mode": "session", "batch": "V033"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 61 ods. 8 delegates the 'spôsob určenia výšky nájomného' to the Government, which may standardise it by type of land within one ecological-functional area (§ 5 ods. 1 requires a uniform rent there). The cap in § 61 ods. 7 refers to a hypothetical compensation ('ako by bola výška finančnej náhrady') that can be estimated on an averaged basis, and over the whole area the average does not exceed the sum of compensation. Rent is agreed by contract and the statutory cap applies directly, so § 5 ods. 2 can be read as fixing an upper reference value that never displaces the cap for a particular lease. § 61b, not supplied, may itself provide for area-wide lease arrangements. The defence is weakened by the wording of § 5 ods. 2, which treats the average as the maximum rent, and by the absence of anything in § 61 ods. 7 allowing averaging: for a below-average plot the uniform maximum can exceed its own compensation value.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "The statutory cap still binds. A lease priced at the area average above the compensation value of a given owner's plots could be queried in financial control or in a dispute over lease terms; an owner of above-average plots may decline the lease and claim compensation. A court could read § 5 ods. 2 subject to § 61 ods. 7 or decline to apply it; automatic invalidity does not follow.",
+   "human_checks": [
+    "Read § 61b of Act 543/2002 (and the definition of 'ekologicko-funkčný priestor') for any rule on uniform or averaged rent.",
+    "Check whether § 61 ods. 7 as currently in force still contains the same cap.",
+    "Check the explanatory report to reg. 7/2014 for the reason for averaging.",
+    "Establish whether the average in § 5 ods. 2 is computed per unit of area and whether leases are concluded per owner or per whole ecological-functional area."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Under § 61e ods. 2 compensation is the difference between costs and revenues under ordinary and restricted management, and the Government determines the method of calculation. Lost timber revenue from tending felling can only be measured against a binding baseline; where the forest management programme prescribes tending by area only (typically young stands with little saleable timber), there is no volume from which a lost revenue could be computed. The sentence therefore describes when the revenue method can be applied, and it leaves compensation for increased costs under § 3 ods. 2 untouched. It is nevertheless worded as an exclusion of the claim ('možno uplatniť, len ak'), which goes beyond a calculation rule if an area-prescribed stand can show a real revenue loss.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "An owner refused compensation for revenue lost on a stand without a volume prescription could challenge the refusal before an administrative court, which would first try a conforming interpretation and could decline to apply the sentence or refer it under Art. 144(2). The practical effect appears small.",
+   "human_checks": [
+    "Read the rest of § 61e of Act 543/2002 for conditions linking compensation to the prescriptions of the forest management programme.",
+    "Ask a forestry expert whether stands with area-only tending prescriptions can suffer a measurable loss of timber revenue.",
+    "Check case law or ministry practice on refusals under this sentence."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The owner's 'náhrada' under § 61 ods. 1 is meant to make good the burden of the restriction; the cost of the expert report needed to quantify the claim (required by § 1 ods. 2 písm. g) only where the other documents are not submitted) is an accessory cost of the claim, comparable to expert costs borne by the public side in expropriation, and can be treated as part of the method of calculation. Other paragraphs of § 61e, not supplied, may provide for reimbursing it. Against this, § 61e ods. 2 defines the amount as the difference of costs and revenues of the management activities less stated deductions, and an expert fee is not such a cost.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Authorities add expert fees to compensation paid from public funds. Applicants benefit and would not challenge it; the question would arise, if at all, in financial control or in a dispute about the amount. Separately, annex 3 includes Z in both partial formulas, a drafting flaw that could lead to double counting if both are combined.",
+   "human_checks": [
+    "Read all of § 61e of Act 543/2002, in the 2014 and current versions, for any rule on reimbursing expert report costs.",
+    "Check whether the expert's fee is reimbursed under another provision or act.",
+    "Check how annex 3 is applied when both U1 and U2 are claimed."
+   ]
+  }
+ ]
+}
