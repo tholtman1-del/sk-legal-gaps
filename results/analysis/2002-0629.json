@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Industrial Property Office implementing Act 444/2002 on designs (consolidated as of 1 July 2025, amended by 333/2018 and 174/2025): contents of the design application and representations, priority claims and documents, contents of requests (renewal, deferred publication, cancellation, re-registration, continuation and restitution, registration of transfers, licences, pledges, execution and litigation), register and bulletin data, and common rules on copies and person identifiers.",
+ "basis_assessment": [
+  {
+   "citation": "§ 50 písm. a) až g) zákona č. 444/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad priemyselného vlastníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of: filing and contents of applications; claiming and proving priority; contents of renewal and deferral requests; contents of cancellation, re-registration, continuation and restitution requests; form of submissions, number of copies and service; filing requests to register a right, transfer or succession; data entered in the register and published.",
+   "notes": "Valid mandate in force in the current act. §§ 1-5 fall under a), § 6 under b), §§ 7-8 under c), §§ 9 and 11 under d), §§ 12-14b under f), § 15 under g), § 16 ods. 1 under e)."
+  },
+  {
+   "citation": "§ 50 zákona č. 444/2002 Z. z. (cited by amendments 333/2018 and 174/2025)",
+   "is_valid_delegation": true,
+   "addressee": "Úrad priemyselného vlastníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Same as above (whole § 50).",
+   "notes": "Covers the provisions added or reworded by the amendments."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 16 ods. 1, § 49 ods. 5 and § 50 of Act 444/2002 were supplied in substance; the provisions on the register, execution (§ 42 ods. 2), proceedings and the list of requests under the third part of the act were not. Two marginal points were considered and not reported: (1) §§ 14a and 14b set contents and attachments of requests to register an execution or a pending dispute, which § 50 písm. f) ('žiadosti o zápis práva, prevodu alebo prechodu') covers only on a broad reading of 'zápis práva'; (2) § 16 ods. 2 requires a person identifier in 'Každé podanie na úrad podľa tretej časti zákona', which is covered as a náležitosť of the submissions listed in § 50 písm. a), c), d), f) but not obviously for any other submission. Whether the statute itself settles either point could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A131"
+ }
+}

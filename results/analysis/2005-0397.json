@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government regulation (consolidated as of 1 November 2009) declaring international sanctions in the field of financial services, under EU Common Position 2009/468/CFSP, against the persons and groups connected to the EU (ETA members and EU-based terrorist organisations) listed in the annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 písm. b) zákona č. 460/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring by government regulation an international sanction directed against citizens of EU member states or legal persons seated in an EU member state.",
+   "notes": "Covers § 1 and the annex. Act 460/2002 was repealed by 126/2011 as of 1 May 2011; according to the automatic check, 126/2011 keeps the regulation in force by a transitional clause, so the loss of the enabling provision is not treated as a gap."
+  },
+  {
+   "citation": "§ 3 ods. 1 písm. c) zákona č. 460/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a Council common position or joint action which the Council does not implement by an urgent measure.",
+   "notes": "Covers the declaration under the common position."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of 126/2011 (its transitional clause) and of any later act on international sanctions that replaced it was not supplied; whether the preservation of this regulation still operates today therefore could not be verified and should be checked. §§ 2 and 5 of Act 460/2002 (definition and content of financial sanctions) were not supplied. Common Position 2009/468/CFSP was not supplied; from general knowledge, not verified here, it has since been repealed and the EU list of 2001/931/CFSP repeatedly revised. If so, the annex naming individuals with identity numbers is outdated, a point under property and personal-data rights that a specialist should examine; it is not reported as a finding because it cannot be established from the supplied material. It was also not checked that each listed name corresponds to the EU list.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A131"
+ }
+}

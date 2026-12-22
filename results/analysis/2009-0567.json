@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Industrial Property Office implementing Act 506/2009 on trade marks (consolidated as of 1 July 2025, amended by 332/2018, 240/2019 and 173/2025): contents of applications and the representation of signs, requests for amendment and division, observations, oppositions, proof of use, cooling-off, register and bulletin data, certificates and extracts, requests to record changes, representatives, transfers, licences, pledges and execution, renewal, revocation and invalidity proposals, appeals and common rules on submissions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 zákona č. 506/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad priemyselného vlastníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the contents of the listed applications, requests, observations, oppositions, proposals and appeal; register and bulletin data; certificates, extracts and priority documents; and (current wording, letters p-u) submission of evidence, form and number of copies and service, proof-of-use and cooling-off requests, entry of execution and division requests.",
+   "notes": "Valid and in force. §§ 1-1b fall under a), § 2 under b), § 2a under u), § 3 c), § 4 d), §§ 4a and 14a r), § 4b s), § 5 e), § 6 f), § 7 g), § 8 h), § 9 i), § 10 j), § 11 k), § 11a t), § 12 l), § 13 m), § 14 n), § 15 o), § 17 ods. 1 q). Amendments 332/2018, 240/2019 and 173/2025 cite the same section."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 506/2009 (e.g. §§ 19, 24, 27, 34, 46 and the third part) were not supplied. Three marginal points were considered and not reported: (1) § 1 ods. 6 requires an English or French translation of the goods list with a request for international registration under § 46, which is not named in § 53 and presumably follows from the act or the Madrid system; (2) § 2 ods. 3 sets contents of a request to limit the list of goods or services, which § 53 písm. b) ('úpravu označenia') does not name, although it is closely tied to amending an application under § 27; (3) § 17 ods. 2 requires a person identifier in every submission under the third part of the act, covered as a náležitosť of the listed submissions but not obviously for any other. Whether the act itself settles these could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A131"
+ }
+}
