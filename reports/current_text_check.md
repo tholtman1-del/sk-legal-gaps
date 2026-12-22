@@ -4,10 +4,10 @@ The analysis read each regulation as originally published. This compares each ch
 
 | Verdict | unchanged | changed | gone | not located |
 |---|---|---|---|---|
-| CONFIRMED | 68 | 5 | 3 | 0 |
-| WEAKENED | 205 | 36 | 4 | 1 |
-| REBUTTED | 30 | 3 | 1 | 0 |
-| unverified | 0 | 0 | 0 | 0 |
+| CONFIRMED | 73 | 5 | 3 | 0 |
+| WEAKENED | 219 | 36 | 4 | 2 |
+| REBUTTED | 32 | 3 | 1 | 0 |
+| unverified | 5 | 0 | 0 | 0 |
 
 ## gone (8)
 
@@ -71,8 +71,9 @@ The analysis read each regulation as originally published. This compares each ch
 | 353/2025 | Príloha č. 5 body 3 a 5 (in conjunction with § 14 ods. 6) | WEAKENED | 20261201 |
 | 191/2026 | § 3 ods. 2-6 (extent of zones A-D) | WEAKENED | 20260715 |
 
-## not located (1)
+## not located (2)
 
 | Regulation | Provision | Verdict | Compared with |
 |---|---|---|---|
+| 403/1998 | Čl. II | WEAKENED | 19990101 |
 | 423/2002 | Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.) | WEAKENED | 20090101 |
