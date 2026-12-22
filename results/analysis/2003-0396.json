@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Environment on the Biele Karpaty Protected Landscape Area: cadastral areas, size (44 568 ha), boundaries, deposit of maps and repeal of the 1989 decree on the same area.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Designation by a generally binding legal regulation of a larger area (as a rule over 1 000 ha) with the stated qualities as a protected landscape area.",
+   "notes": "Valid delegation; covers the designation of the area."
+  },
+  {
+   "citation": "§ 18 ods. 3 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of territorial protection of the protected landscape area, including territorial and temporal validity, and definition of its boundaries.",
+   "notes": "Valid delegation; covers § 1, the deposit of maps in § 2 and the boundary description in the annex. The protection level follows from § 18 ods. 2 and the decree sets no bans of its own. § 3 repeals the earlier decree on the same area."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the area meets the material criteria of § 18 ods. 1, and whether the cadastral areas, hectarage and boundary description agree with each other and with the maps, cannot be checked from the text. Procedural requirements for declaring a protected area (notification of and consultation with affected owners and municipalities) are in provisions not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A044"
+ }
+}

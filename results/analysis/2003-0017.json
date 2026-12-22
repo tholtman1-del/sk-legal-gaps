@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Environment designating national nature reserves (Annex 1) and publishing the list of nature reserves (Annex 2), with repeal of Decree 112/1999.",
+ "basis_assessment": [
+  {
+   "citation": "§ 22 ods. 2 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Designation of a nature reserve as a national nature reserve by a generally binding legal regulation.",
+   "notes": "Valid delegation; covers § 1 and Annex 1."
+  },
+  {
+   "citation": "§ 104 ods. 20 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Within one year of the Act's effect, determine which nature reserves are designated as national nature reserves and publish the list of nature reserves.",
+   "notes": "Valid delegation; covers §§ 1 and 2 and both annexes. Issued within the one-year period. The repeal of Decree 112/1999 in § 3 goes with the new comprehensive designation (cf. § 22 ods. 3)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Both annexes are heavily shortened in the supplied text (204 and 361 rows omitted), so individual entries could not be checked, including whether the two reserves covered by the repealed Decree 112/1999 (Skalka, Zadná Poľana) reappear in Annex 1 or were dropped for a reason foreseen in § 22 ods. 3, or whether any listed site was previously not a declared nature reserve.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A044"
+ }
+}

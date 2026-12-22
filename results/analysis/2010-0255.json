@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Environment implementing Act 514/2008 on mining waste: inert waste, categorisation of waste facilities, content of the internal emergency plan, waste characterisation, monitoring and control of facilities, cyanide reduction, and calculation of the financial guarantee.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 3 zákona č. 514/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR (v spolupráci s Ministerstvom hospodárstva SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "(a) details of inert waste, (b) details of categorisation of facilities, (c) thresholds under § 4 ods. 12 písm. b) a c), (d) content of the internal emergency plan, (e) description of waste characteristics, (f) measures for regular monitoring and control of a facility, (g) procedure for reducing cyanide concentration incl. methods and limit, (h) details of the calculation of the financial reserve.",
+   "notes": "Valid delegation; addressee and the required cooperation with the Ministry of Economy match the opening formula. §§ 2-13 and both annexes fall under letters a) to h)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 18 of Act 514/2008 was supplied. The substantive provisions it refers to (§§ 2, 4, 5, 6, 10, 12 and 14) were not, so it could not be checked whether (i) the monitoring of excavated voids filled with mining waste in § 9 ods. 4 has its counterpart in the statute (the delegation in letter f) speaks of a 'úložisko'), or (ii) the content rules in §§ 4-7 stay consistent with § 6 of the Act. The decree appears to leave the thresholds under letter c) and the cyanide limit under letter g) to other sources; under-implementation is not a gap type assessed here.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A044"
+ }
+}

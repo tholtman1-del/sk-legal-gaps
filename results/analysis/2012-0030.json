@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Decree of the Nuclear Regulatory Authority on requirements for handling nuclear materials, radioactive waste and spent nuclear fuel: general principles, waste classes, collection, processing, storage, disposal, import and export, documentation, records, spent fuel and nuclear materials.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 ods. 8 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the requirements for handling nuclear materials.",
+   "notes": "Valid delegation; covers § 2 (as regards nuclear materials) and § 19."
+  },
+  {
+   "citation": "§ 21 ods. 13 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements for handling spent fuel (especially storage and disposal) and radioactive waste, including generation, classification into classes, import, documentation, facilities and records.",
+   "notes": "Valid delegation when issued; covers §§ 2-18. The automatic check shows the delegation has since moved to § 21 ods. 18 with practically identical text, so the basis persists. The delegation names import but not export; the references to export in § 1 písm. e) and § 11 ods. 1 were read as data needed for the import permit (including re-export) and not flagged."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 19 písm. c)",
+   "regulation_quote": "držiteľ povolenia zabezpečí, ... c) že jadrový materiál nebude odovzdaný inej fyzickej osobe alebo právnickej osobe bez súhlasu úradu.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 12 ods. 8 zákona č. 541/2004 Z. z.",
+   "delegation_quote": "Podrobnosti o požiadavkách pri nakladaní s jadrovými materiálmi ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision creates a requirement of the Authority's consent for every transfer of nuclear material to another person, which restricts the holder's disposal of the material and amounts to a new authorisation regime. A power to set 'podrobnosti o požiadavkách pri nakladaní' covers how the material is handled, not the introduction of a new consent. Where the statute wanted prior consent in § 12 it said so (§ 12 ods. 7, for consumption, dilution or substantial change of form), and no transfer consent appears in § 12. The finding depends on no other provision of the Act (not supplied) requiring such consent.",
+   "practical_consequence": "A licence holder who transferred material without consent could argue in sanction proceedings before the administrative court that the duty has no statutory basis; the court could disapply it (Art. 144 ods. 1) or refer it to the Constitutional Court. Control over transfers would then rest on the recipient's need for a licence and on nuclear material accounting.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only §§ 12 and 21 and the enabling clauses of Act 541/2004 were supplied. It could not be checked whether another provision (e.g. §§ 4, 5, 9, 10 or 16) requires the Authority's consent for transfers of nuclear material (relevant to the § 19 písm. c) finding), how 'pôvodca rádioaktívnych odpadov' is defined (relevant to § 11 ods. 2, which assigns responsibility for imported waste to the import permit holder while § 21 ods. 1 places it on the originator), or what § 16 and § 2 provide on export and on the meaning of 'nakladanie'.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A044"
+ }
+}
