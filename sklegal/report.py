@@ -22,11 +22,19 @@ def _load_dir(d: Path) -> dict[str, dict]:
     return out
 
 
+def _current_text(path: Path = Path("reports/current_text_check.json")) -> dict:
+    """(regulation, provision) -> status, as written by `python3 -m sklegal.currency`."""
+    if not path.exists():
+        return {}
+    return {(x["id"], x["provision"]): x["status"] for x in json.loads(path.read_text(encoding="utf-8"))}
+
+
 def collect(data: Path) -> list[dict]:
     lint = {x["id"]: x for x in json.loads((data / "lint.json").read_text(encoding="utf-8"))} \
         if (data / "lint.json").exists() else {}
     analyses = _load_dir(data / "analysis") if (data / "analysis").exists() else {}
     verifs = _load_dir(data / "verify") if (data / "verify").exists() else {}
+    current = _current_text()
     rows = []
     for rid, a in analyses.items():
         if "_error" in a:
@@ -42,6 +50,7 @@ def collect(data: Path) -> list[dict]:
                 "lint_score": lint.get(rid, {}).get("score", 0),
                 "finding": f, "verdict": (v or {}).get("verdict"), "verification": v,
                 "gap": gap, "material": gap in MATERIAL,
+                "current": current.get((rid, f.get("provision", ""))),
             })
     rows.sort(key=lambda r: (VERDICT_RANK[r["verdict"]], not r["material"],
                              LEVEL[r["finding"]["confidence"]], -r["lint_score"], r["id"]))
@@ -119,7 +128,8 @@ def write_report(data: Path, out: Path, include_rebutted: bool = False, areas: s
             f"Areas: {', '.join(r['areas'])}  ",
             f"Source: {_url(r['id'])}  ",
             f"In force: {r['in_force']} · Lint score: {r['lint_score']} · Analyst confidence: {f['confidence']} · "
-            f"Harm potential: {f['harm_potential']} · **Verifier: {r['verdict'] or 'not run'}**",
+            f"Harm potential: {f['harm_potential']} · **Verifier: {r['verdict'] or 'not run'}**"
+            + (f" · **Current text: {r['current']}**" if r["current"] not in (None, "unchanged") else ""),
             "",
             f"> {f['regulation_quote']}",
             "",

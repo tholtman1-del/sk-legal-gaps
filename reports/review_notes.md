@@ -69,3 +69,17 @@ Cited sections longer than 12,000 characters were shortened, which could hide po
 statute text and need re-checking at the end:
 
 2003-0059, 2008-0075, 2013-0337, 2014-0127, 2014-0254, 2015-0365, 2015-0366, 2015-0371, 2021-0170, 2021-0538, 2023-0250
+
+## The analysis read original texts, not current ones (found 2026-12-22)
+
+Every regulation was analysed as originally published. `reports/current_text_check.md` compares each
+finding with the latest consolidated version (`python3 -m sklegal.currency`). Of 49 confirmed findings:
+
+- No longer apply (4): 665/2005 (§§ 36, 47, 48 wording removed), 231/2009 § 3 ods. 10 (removed),
+  207/2016 § 3 ods. 5 (removed, version of 2023-11-01), 224/2022 § 32 ods. 1 (the words about school
+  holidays were deleted, version of 2024-10-01).
+- Partly reworded or annex changed, need reading (4): 206/2007 § 7 ods. 1, 418/2010 § 16 ods. 9,
+  371/2015 (annexes), 154/2024 (annexes).
+- Unchanged wording (41).
+
+Coverage gap: provisions added by later amendments have not been analysed.

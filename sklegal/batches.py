@@ -20,6 +20,7 @@ import shutil
 from pathlib import Path
 
 from . import llm
+from .currency import wording_note
 from .parse import _doc, container_paragraf, element_text, find_back_references, find_element
 from .slovlex import SlovLex
 
@@ -204,7 +205,9 @@ def make(stage: str, data: Path, root: Path = Path("."), max_chars: int = 900_00
                     continue
                 findings = "\n\n".join(f"### Finding {i}\n{json.dumps(f, ensure_ascii=False, indent=1)}"
                                        for i, f in enumerate(res["findings"]))
-                text = (llm.render_record(add_back_references(add_full_sections(recs[rid_of(s)], sl), sl)) + f"\n\n<candidate_findings>\n{findings}\n"
+                text = (llm.render_record(add_back_references(add_full_sections(recs[rid_of(s)], sl), sl))
+                        + wording_note(sl, *(int(x) for x in s.split("-")), res["findings"])
+                        + f"\n\n<candidate_findings>\n{findings}\n"
                         "</candidate_findings>\n\nReturn one verdict per finding, using its index.")
                 items.append(((s,), (s, text, "all")))
     items.sort(key=lambda x: x[0])
