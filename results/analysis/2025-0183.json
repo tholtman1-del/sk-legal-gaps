@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Decree of the Ministry of Defence (in agreement with the Ministry of Health) on assessing health and psychological fitness for admission to voluntary military training and inclusion in reserves, and health fitness for performing voluntary military training, extraordinary or alternative service: persons assessed, fitness categories, assessing doctors and commissions, psychodiagnostic examination.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8 ods. 11 zákona č. 378/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo obrany SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Assessment of health fitness for admission to and performance of voluntary military training; method of assessing psychological fitness for admission to it.",
+   "notes": "Covers §§ 1 to 4 as far as they concern voluntary military training."
+  },
+  {
+   "citation": "§ 8 ods. 3 zákona č. 150/2025 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo obrany SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of assessing health fitness of registered citizens and reserve soldiers (inclusion in operational or emergency reserves).",
+   "notes": ""
+  },
+  {
+   "citation": "§ 81 ods. 9 zákona č. 150/2025 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo obrany SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Assessment of health fitness for inclusion in operational, emergency or defence reserves and for extraordinary or alternative service.",
+   "notes": "Covers the health-assessment provisions for reserves and extraordinary or alternative service."
+  },
+  {
+   "citation": "§ 8 ods. 4 zákona č. 150/2025 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo obrany SR po dohode s Ministerstvom zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of assessing psychological fitness of a registered citizen or reserve soldier.",
+   "notes": "The opening formula records the agreement of the Ministry of Health."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 and 2 (list of diseases and criteria for selected specialities) were not supplied. §§ 2, 52 and 54 of Act 150/2025 and the provisions of Act 378/2015 on discharge from voluntary military training were not supplied. Three points could therefore not be decided: (1) whether the psychological-fitness method for a 'občan' applying under § 52 (§ 1 ods. 1 písm. c), § 4), who is distinguished from a 'registrovaný občan', falls within § 8 ods. 4, which names only registered citizens and reserve soldiers; this depends on § 52; (2) whether § 3 ods. 4 (temporary incapacity of more than seven days leads to category D) is consistent with the statute on discharge; (3) whether § 4 ods. 6 (a psychological examination taken for other statutory purposes counts as the required psychodiagnostic examination, with no time limit) has support in Act 150/2025 or the acts in footnotes 2 to 4.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A098"
+ }
+}

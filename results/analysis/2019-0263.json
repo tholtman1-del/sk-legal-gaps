@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health listing the medical devices (by subgroup/class) that may be prescribed on a repeat prescription record marked REPETATUR. Contains the list reference, an entry-into-force clause and the annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 1 písm. n) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of medical devices that may be prescribed on a prescription record with the note REPETATUR.",
+   "notes": "The provision exists in both the 20190101 and 20190901 versions. The decree does nothing beyond setting the list."
+  }
+ ],
+ "findings": [],
+ "limitations": "13 rows of the annex table were omitted from the supplied text and could not be checked; they are presumed to be further device subgroups.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A098"
+ }
+}

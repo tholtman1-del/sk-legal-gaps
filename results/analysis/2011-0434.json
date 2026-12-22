@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health setting the list of active substances intended for supportive or supplementary treatment (consolidated text as of 1.2.2023); medicines containing them cannot be included in the list of categorised medicines.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 5 zákona č. 363/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of active substances intended for supportive or supplementary treatment.",
+   "notes": "Valid when issued. The identical delegation is now in § 7 ods. 6; § 7 ods. 5 currently holds an unrelated rule."
+  },
+  {
+   "citation": "§ 7 ods. 6 zákona č. 363/2011 Z. z. (cited by amending decree 506/2022)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of active substances intended for supportive or supplementary treatment.",
+   "notes": "Covers the list, including its specification by route of administration."
+  }
+ ],
+ "findings": [],
+ "limitations": "107 rows of the annex were omitted from the supplied text and could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A098"
+ }
+}

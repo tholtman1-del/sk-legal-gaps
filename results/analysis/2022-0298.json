@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health setting the multiples of per-capita GDP used to compute the threshold value of an assessed medicine by QALY gain, and (as of 1.12.2026) the reference GDP value, its period of use and transitional rules for earlier applications.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 3 zákona č. 363/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the calculation of the GDP multiple; and, in the version of Act 258/2026, the definition of the reference GDP value, which stays unchanged for 3 years and is then updated by the ministry.",
+   "notes": "§§ 1 and 2 stay within the statutory ceilings of 3 and 10. §§ 2a and 2b set the reference value and its three-year period, which the current wording of § 7 ods. 3 entrusts to the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The transitional provisions of Act 258/2026 were not supplied. It could not be checked whether § 2c ods. 2 (applying the new fixed 2024 reference GDP value to applications filed by 30 November 2026, although § 2c ods. 1 applies the earlier version of the decree to them) matches the statutory transitional regime, under which the earlier § 7 ods. 4 would move the GDP reference year each calendar year. This should be checked against the act. The GDP figure of 24 349,82 eur was not verified against Statistical Office data.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A098"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health on the details of the medico-economic analysis of a medical device: required contents, choice of comparator, 5 % discount rate, types of analysis, price basis, sensitivity analysis, repeal of the earlier decree and entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 32 ods. 5 zákona č. 363/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the medico-economic analysis of a medical device.",
+   "notes": "Every substantive provision of § 1 specifies the content or method of the analysis."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the 20111201 version of Act 363/2011 was supplied, so later renumbering or changes of the delegation and of the statutory application requirements could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A098"
+ }
+}

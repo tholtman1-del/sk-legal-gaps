@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health on how to determine the standard dose of an active substance, determine, reduce and increase the maximum health-insurer reimbursement per standard dose, and determine, change and cancel reimbursement groups.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 9 zákona č. 363/2011 Z. z. v znení zákona č. 266/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of determining the standard dose; of determining the maximum reimbursement per standard dose (unless set under § 6 ods. 8) and of reducing and increasing it under § 20 ods. 8 to 11; and of determining, changing and cancelling a reimbursement group.",
+   "notes": "The decree was issued on 27 July 2022, before this wording took effect (1 August 2022 version), but took effect on 5 August 2022, after it. §§ 2 to 8 follow the three limbs of the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 9, § 16 ods. 4, § 20 ods. 8 to 11 of Act 363/2011 and its provisions on the enforceability of categorisation decisions were not supplied. It could therefore not be checked whether § 4 ods. 2 (indication-specific reimbursement), § 6 ods. 6 (re-evaluation where a medicine is unavailable for more than 30 days) and § 6 ods. 7 (timing of enforceability of the re-evaluation decision when the first generic or biosimilar is listed) match the statute. They were treated as part of the method of determining, reducing and increasing reimbursement. Only the 2022 versions of the cited provision were supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A098"
+ }
+}

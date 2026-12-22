@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health listing human medicines with specific manufacturing conditions to be delivered within 60 days (Annex 1) and individually prepared medicines to be delivered within 30 days (Annex 2).",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 1 písm. o) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of medicines under § 23 ods. 1 písm. g) points four and five.",
+   "notes": "The decree sets two lists, matching the two points referred to. The delivery periods of 60 and 30 days appear only in the titles of the lists and in § 1."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 23 ods. 1 písm. g) points four and five of Act 362/2011 was not supplied, so it could not be verified that the 60-day and 30-day periods and the two categories match the statute; this is presumed from the wording of the delegation and the title.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A098"
+ }
+}
