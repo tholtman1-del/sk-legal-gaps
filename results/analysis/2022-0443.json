@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree setting the conditions and amount (EUR 100 per month) of reimbursement of increased expenses for regional court employees transferred to the new administrative courts.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 11 zákona č. 151/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Conditions and extent of the reimbursement of increased expenses connected with the transfer of legal relations, to which employees are entitled until 31 May 2024",
+   "notes": "Express delegation in the supplied versions of 2022-12-01 and 2023-06-01."
+  }
+ ],
+ "findings": [],
+ "limitations": "The delegation is for 'podmienky a rozsah', which covers the commuting-based eligibility test (§ 1), the flat amount (§ 2) and the payment arrangements including pro-rating (§ 3). The entitlement under the Act ended on 31 May 2024, so the decree has no remaining practical application although formally in force. Whether the Act was later amended regarding the time limit was not examined beyond the supplied versions.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A120"
+ }
+}

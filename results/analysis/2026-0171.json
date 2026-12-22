@@ -1,0 +1,64 @@
+{
+ "regulation_summary": "Ministry of Justice decree on deductions from the net work remuneration, sickness and accident benefits of remand and sentenced prisoners (maintenance, sentence costs, institution and third-party claims), handling of the remaining money, and the amount of increased costs of custody and of serving a sentence; replaces decree 274/2018.",
+ "basis_assessment": [
+  {
+   "citation": "§ 66 ods. 1 písm. l) a o) zákona č. 221/2006 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Deductions from the accused's remuneration and benefits and their order; amount of and deductions for increased costs of custody",
+   "notes": "Present in the supplied versions."
+  },
+  {
+   "citation": "§ 102 ods. 1 písm. n) až r) a t) zákona č. 475/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (Ministry of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Deductions for culpable, increased and ordinary sentence costs; remuneration and deductions from it and from benefits; handling of sums not subject to deductions; deductions from pensions",
+   "notes": "Present in the supplied versions. Letter o) covers 'určení zrážok' only, without the word 'výšky' used in § 66 ods. 1 písm. o) of Act 221/2006."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 7 ods. 3 and § 9 ods. 6",
+   "regulation_quote": "Po uplynutí jedného roka sa peňažné prostriedky prevedú na príjmový účet ústavu. (§ 7 ods. 3); … po jeho uplynutí sa prevedú na príjmový účet ústavu. (§ 9 ods. 6)",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 102 ods. 1 písm. q) a r) zákona č. 475/2005 Z. z. a § 66 ods. 1 písm. l) zákona č. 221/2006 Z. z.",
+   "delegation_quote": "podrobnosti o … q) … zrážkach z čistej pracovnej odmeny, nemocenských dávok a úrazových dávok, r) postupe ústavu s čistou pracovnou odmenou, nemocenskými dávkami a úrazovými dávkami odsúdeného v prípadoch, ak tieto nepodliehajú zrážkam",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Money that could not be delivered is, after one year, moved to the institution's revenue account. Under § 7 ods. 3 this is the released person's own remaining pay; under § 9 ods. 6 it is sums already deducted for creditors, including maintenance for children. The person entitled thereby loses the money to the state. Details of making deductions and of the institution's handling of pay do not include a rule ending a property claim or vesting private money in the state (Art. 13 ods. 1 and Art. 20 of the Constitution). No other supplied enabling clause covers it.",
+   "practical_consequence": "A released prisoner or a creditor (for example a maintenance recipient) refused payment after the year could sue the state in a civil court, which could disregard the decree rule or refer it under Art. 144(2). The claim would very likely survive until time-barred under statute. Sums per person are small, but many people can be affected.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 11 and § 12 (as regards sentenced persons)",
+   "regulation_quote": "Výška zvýšených trov výkonu trestu odsúdeného na úteku podľa § 92 ods. 3 písm. a) zákona o výkone trestu odňatia slobody je dvadsaťnásobok sumy ustanovenej podľa § 54 ods. 2 zákona o výkone väzby",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 102 ods. 1 písm. o) zákona č. 475/2005 Z. z.",
+   "delegation_quote": "podrobnosti o … o) určení zrážok na úhradu zvýšených trov výkonu trestu odsúdených",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§§ 11 and 12 fix how much a sentenced person owes as increased costs (flat multiples of twenty or five times a daily sum for escape or absence, the cost of toxicology tests, transport shares). The delegation for sentenced persons speaks only of determining the deductions made to pay those costs. The parallel delegation for remand prisoners is expressly wider, '§ 66 ods. 1 písm. o) určení výšky a zrážkach na úhradu zvýšených trov', which shows that the legislature distinguishes the amount from the deductions. On that reading the amount for sentenced persons is not delegated. The counter-argument is that § 92 of Act 475/2005 (not supplied) may itself fix the basis of the amount, or that 'určenie zrážok' includes quantifying what is to be deducted.",
+   "practical_consequence": "A sentenced person ordered under § 97a of Act 475/2005 to pay increased costs, such as a flat sum for each day of escape, could contest the amount on review of the director's decision in the administrative courts; the court could refer the question under Art. 144(2) or petition the Constitutional Court. If upheld, the flat amounts could not be imposed on sentenced persons under this decree.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 6 ods. 1 písm. g)",
+   "regulation_quote": "vzniknutej pohľadávky nezaplatenej úhrady za poskytovanú starostlivosť v zariadení sociálnoprávnej ochrany detí a sociálnej kurately podľa osobitného predpisu19), nezaplatenej úhrady za poskytovanú sociálnu službu alebo jej časti",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 102 ods. 1 písm. q) zákona č. 475/2005 Z. z.",
+   "delegation_quote": "podrobnosti o … zrážkach z čistej pracovnej odmeny, nemocenských dávok a úrazových dávok",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Every other category in § 6 ods. 1 requires an enforcement order, a final and enforceable decision or a comparable official act. Letter g) allows deductions from a convicted person's pay on a claim that has merely arisen, for example an unpaid social-service fee claimed by a provider, with no title. Details of deductions cannot create a power to take property without an enforceable title. This holds unless § 45 of Act 475/2005 (not supplied) itself permits deductions for such claims without a title.",
+   "practical_consequence": "A sentenced person whose pay was reduced on an unadjudicated claim could complain to the supervising prosecutor or sue for unjust enrichment or damages; a civil court could disregard letter g) or refer it under Art. 144(2). Deductions would then require a decision or enforcement order.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The substantive provisions of Act 475/2005 (§§ 28, 45, 50, 90, 92, 97a) and of Act 221/2006 (§§ 23, 32, 54, 55, 60a), and the Enforcement Code, were not supplied. Any of them may contain the rules questioned in the findings. Also not checked and not flagged: the equal split of maintenance deductions among dependants (§ 3 ods. 1), which should be compared with § 45 of Act 475/2005 and the Enforcement Code; the restriction of maintenance transfers abroad to SEPA accounts (§ 3 ods. 7); the exemption from deductions of benefits for earlier periods or arriving after release (§ 9 ods. 10 and 11); and the flat escape amount for remand prisoners (§ 10 ods. 2), which § 66 ods. 1 písm. o) covers as to form.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A120"
+ }
+}

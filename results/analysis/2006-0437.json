@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Ministry of Justice decree issuing the Rules of Remand Custody (consolidated 2026-07-01): admission, placement, transfer and production of accused persons, their treatment and rights, money, correspondence, parcels, work and remuneration, differentiated regime, discipline, participation of organisations, juveniles, women, foreigners, release, and annexes on visits, the institution shop and work classes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 66 ods. 1 písm. a) až p) zákona č. 221/2006 Z. z. (cited as § 66 písm. a) až j) originally; a) až k), p), b), c), a) až f), i), k), p), a) až e), g) až i) by amendments)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of admission, placement, transfer and production; treatment; securing rights; money; work, remuneration and its conditions; disciplinary rewards, punishments and powers; differentiated custody; release; juveniles, women, foreigners; participation of organisations; accused's identity card; deductions, costs and damage; proceedings connected with custody",
+   "notes": "Valid express delegation. Letters l) to o) are not used by this decree's subject-matter clause."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 17a",
+   "regulation_quote": "Podrobnosti nosenia preukazu obvineného s ohľadom na osobitosti a špecifiká ústavu upravuje ústavný poriadok.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 66 ods. 1 písm. k) zákona č. 221/2006 Z. z.",
+   "delegation_quote": "Ministerstvo spravodlivosti Slovenskej republiky ustanoví všeobecne záväzným právnym predpisom podrobnosti o … k) nosení preukazu obvineného",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The Act requires the details of wearing the accused person's identity card to be set by a generally binding legal regulation issued by the Ministry. § 17a sets none and passes the whole subject to the institution's internal order (ústavný poriadok), which is not a generally binding regulation. This is an onward delegation that the enabling clause does not permit. It could be defended only if the Act itself (provisions not supplied) entrusts these matters to the institution's order, or if § 17a is read as leaving only local operational particulars to it.",
+   "practical_consequence": "Practical effect is limited: a duty to wear the card in the manner set by each institution rests on an internal act. An accused disciplined for breaching it could object in the disciplinary or ensuing court review, or complain to the supervising prosecutor or the Ombudsman; a court could disregard the internal rule or refer the decree under Art. 144(2). The likely remedy is to move the rules into the decree.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 32 ods. 3 and príloha č. 1a",
+   "regulation_quote": "Kritériá a podmienky prevádzkovania ústavnej predajne podľa osobitného predpisu7a) sú uvedené v prílohe č. 1a.",
+   "gap_type": "MISCITED_BASIS",
+   "closest_delegation": "§ 66 ods. 1 písm. c) zákona č. 221/2006 Z. z.",
+   "delegation_quote": "podrobnosti o … c) zabezpečovaní práv obvinených",
+   "uncited_basis_that_would_cover_it": "§ 67b ods. 3 zákona č. 4/2001 Z. z. (named in footnote 7a; text not supplied, so its content and addressee are unverified)",
+   "explanation": "Annex 1a governs the choice of a private shop operator by public commercial tender, evaluation criteria (rent and mark-up), a maximum contract term of five years, inspection duties of the operator ('Prevádzkovateľ je povinný … umožniť kontrolu') and contractual sanctions. Details of securing the rights of the accused do not extend to the selection of, and obligations on, a commercial operator. The wording and footnote 7a indicate that the real basis is § 67b ods. 3 of Act 4/2001, which no opening formula of the decree or its amendments cites. If that provision does not delegate this to the Ministry, the annex would lack a statutory basis altogether.",
+   "practical_consequence": "A tender participant or the shop operator could challenge a selection or sanction based on the annex in civil proceedings and argue that the decree exceeds the cited basis; the court could refer the question under Art. 144(2). If § 67b ods. 3 of Act 4/2001 covers the annex, the defect is formal and the challenge would probably fail.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 66 (and the clauses of § 32 ods. 3 and § 69) of Act 221/2006 were supplied; §§ 6, 7, 9, 12, 14, 16, 18-30, 32, 46, 60b and 63 of the Act and Act 4/2001 were not. Consistency with them could not be checked for: conditions for placing a juvenile with an adult (§ 9 ods. 4, whose 'alebo' wording looks looser than a cumulative test); restrictions on production (§§ 12, 12a, 13); temporary reduction of accommodation space, extendable by the Director General without a stated limit (§ 14a ods. 5); the orange armband and suspension of the use of own clothing (§ 15 ods. 2, § 16 ods. 1); debiting of costs and withholding of money at release (§ 19 ods. 2, § 21 ods. 5, § 31 ods. 11); the substitute guardian, also for adults (§ 50a); leaving the authorised bodies in proceedings to the institution's order (§ 57a, which may only restate § 60b); and verification of personal data from available sources (§ 58a ods. 1). Requirements placed on court and prosecutor orders (§§ 2, 55) were treated as part of admission and release. § 32 ods. 3 of the Act, as supplied, gives the amount of remuneration to a Government regulation; the current § 66 ods. 1 písm. e) expressly names remuneration, so it was assumed that § 32 ods. 3 was amended. If it was not, § 40a would need re-examination.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A120"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Office for Personal Data Protection on the procedure for data protection impact assessment under § 42 of Act 18/2018: content of the documentation, description of processing, necessity and proportionality, risk assessment, mitigation and monitoring, with an annex listing technical and organisational measures.",
+ "basis_assessment": [
+  {
+   "citation": "§ 108 ods. 2 zákona č. 18/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Office for Personal Data Protection)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Further processing operations subject to impact assessment, and the procedure for impact assessment under the Act",
+   "notes": "Express delegation; the decree uses the procedural limb only."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 42 of Act 18/2018 and the other substantive provisions referred to (§§ 31, 32, 39, 85, 86) were not supplied, so consistency with them could not be checked. § 5 ods. 4 to 6 and the annex go from assessment into the choice of mitigation and monitoring measures. They were not flagged: measures addressing risks are a customary component of an impact assessment, the duties appear to mirror statutory security and accountability duties, and the annex applies only 'v primeranom rozsahu'. The relationship with the directly applicable Regulation (EU) 2016/679 for processing within its scope was not examined.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A120"
+ }
+}

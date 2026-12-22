@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Interior decree setting the purchase-price values of uniform items which make up the value of the Police Force service uniform for 2026 (table totalling EUR 1,431.04), repealing decree 28/2025.",
+ "basis_assessment": [
+  {
+   "citation": "§ 129 ods. 8 zákona č. 73/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Interior for the Police Force)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Values of the uniform items forming the value of the service uniform, set every year according to real purchase prices",
+   "notes": "Delegation present in the supplied 2026 version of the act."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the listed prices correspond to real purchase prices cannot be verified from the material. The arithmetic total of the table was checked and matches. The annex lists item quantities as a component of the valuation, which is treated as inherent in determining the uniform's value.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A120"
+ }
+}
