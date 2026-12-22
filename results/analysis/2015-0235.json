@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation 235/2015 transposing Directive 2014/33/EU on lifts and safety components for lifts (consolidated text as of 30 May 2026, amended by 22/2017 and 98/2026, the latter adding § 24a emergency procedures under Directive (EU) 2024/2749). It sets essential safety requirements, duties of installers, manufacturers, representatives, importers and distributors, conformity assessment procedures and CE marking, authorisation and notification requirements and duties of notified bodies, transitional and repeal clauses and annexes 1-13.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards (technické predpisy a noriem), within the limits of § 2 ods. 2 (no limits on fundamental rights, no state budget matters, nothing reserved to statute, no new state body).",
+   "notes": "Lift product requirements and conformity assessment fall squarely within technical regulations. The amending instruments 22/2017 and 98/2026 rely on the same provision. Under Art. 120(2) with Art. 13(1)(c) of the Constitution, such a government regulation may itself impose obligations. The provision still exists."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 56/2018 Z. z. (authorisation and notification §§ 10-20, market surveillance, and § 4b as amended by 88/2026, relied on in § 24a ods. 2 písm. b) and ods. 8) was not supplied, so it could not be checked whether the authorisation application and eligibility rules in § 20 or the appeal rule in § 22 ods. 2 duplicate or conflict with that Act. The texts of Directives 2014/33/EU and (EU) 2024/2749 were not supplied; correspondence of the provisions with them rests on general knowledge and was not verified article by article. Annex 1 points 1.1 and 5.1 incorporate requirements by reference to Annex I of Directive 2006/42/EC, and point 2.2 presupposes a prior approval 'podľa osobitného predpisu' (footnote 16 only gives an example); these are transposition-technique matters outside the authority question. § 22 ods. 2 refers to a technical standard for the notified body's appeal procedure. § 7 písm. e) appears textually incomplete ('nevyhovujúcich výťahov, ktoré predstavujú,'), a possible drafting or consolidation defect that could not be checked against the published text and is not a question of statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A081"
+ }
+}
