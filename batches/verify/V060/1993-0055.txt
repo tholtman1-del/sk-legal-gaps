@@ -1,0 +1,51 @@
+<regulation>
+id: 55/1993 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 1993-02-09 (z 9. februára 1993,)
+effective from: 1993-03-11
+still in force: True
+title: ktorým sa oslobodzujú od dane z príjmov dotácie poskytované zo štátneho rozpočtu pre podnikateľské subjekty v odvetví pôdohospodárstva
+opening formula: Vláda Slovenskej republiky na vykonanie zákona č. 286/1992 Zb. o dani z príjmov v znení zákona č. 626/1992 Zb. nariaďuje:
+</regulation>
+
+<cited_provisions>
+- whole-act reference to 286/1992: „286/1992 Zb.“
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 286/1992 o daniach z príjmov (version(s): 19930102)
+- [paragraf-4.pismeno-e] Oslobodenie od dane
+  e) príjmy z prevádzky malých vodných elektrární do výkonu 1 MW, veterných elektrární, tepelných čerpadiel, solárnych zariadení, zariadení na výrobu bioplynu, zariadení na výrobu biologicky degradovateľných látok, ktoré ustanovuje všeobecne záväzný právny predpis, zariadení na využitie geotermálnej energie, a to v kalendárnom roku, v ktorom sa uviedli do prevádzky, a v nasledujúcich piatich rokoch;
+- [paragraf-19.pismeno-e] Oslobodenie od dane
+  e) príjmy z prevádzky malých vodných elektrární do výkonu 1 MW, veterných elektrární, tepelných čerpadiel, solárnych zariadení, zariadení na výrobu bioplynu, zariadení na výrobu biologicky degradovateľných látok, ktoré ustanovuje všeobecne záväzný právny predpis, zariadení na využitie geotermálnej energie, a to v kalendárnom roku, v ktorom boli uvedené do prevádzky, a v nasledujúcich piatich rokoch;
+- [paragraf-23.odsek-8] Základ dane
+  (8) U daňovníkov, u ktorých dochádza k zrušeniu s likvidáciou, sa základ dane podľa predchádzajúcich odsekov za zdaňovacie obdobie predchádzajúce dňu začatia likvidácie alebo zrušenia upraví o zostatky vytvorených rezerv, výnosov budúcich období, výdavkov budúcich období, a nákladov budúcich období, a u jednotlivých daňovníkov, ktorí účtujú v sústave jednoduchého účtovníctva, o cenu nespotrebovaných zásob a o výšku pohľadávok a záväzkov.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Od dane z príjmov sú oslobodené a do základu dane sa nezahŕňajú dotácie zo štátneho rozpočtu prijaté fyzickými a právnickými osobami, ktoré podnikajú v poľnohospodárskej výrobe, lesnom a vodnom hospodárstve.
+  § 2
+    Toto nariadenie nadobúda účinnosť dňom vyhlásenia.
+Vladimír Mečiar v. r.
+</regulation_text>
+
+<candidate_findings>
+### Finding 0
+{
+ "provision": "§ 1",
+ "regulation_quote": "Od dane z príjmov sú oslobodené a do základu dane sa nezahŕňajú dotácie zo štátneho rozpočtu prijaté fyzickými a právnickými osobami, ktoré podnikajú v poľnohospodárskej výrobe, lesnom a vodnom hospodárstve.",
+ "gap_type": "NO_STATUTORY_BASIS",
+ "closest_delegation": "None among the supplied clauses of Act 286/1992 Zb. (§ 4 and § 19 refer to another regulation only for listing equipment producing biodegradable substances).",
+ "delegation_quote": "zariadení na výrobu biologicky degradovateľných látok, ktoré ustanovuje všeobecne záväzný právny predpis",
+ "uncited_basis_that_would_cover_it": "",
+ "explanation": "The regulation creates a new exemption from income tax and a new exclusion from the tax base for one group of taxpayers. Which income is exempt is a core element of the tax that the Act itself regulates (§ 4 and § 19 on exemptions). Under Art. 59(2) of the Constitution taxes and fees may be imposed only by statute or on the basis of a statute, and Art. 120(1) lets the Government regulate only to implement a statute and within it; adding to the statutory list of exemptions is not implementation. No delegation to the Government to grant exemptions appears in the supplied material.",
+ "practical_consequence": "Beneficiaries paid less tax than the Act required. The defect could have been raised by a petition under Art. 130 or a court referral under Art. 144(2), but the Act has since been replaced and the relevant tax periods are time-barred, so there is no realistic present-day consequence.",
+ "harm_potential": "low",
+ "confidence": "medium"
+}
+</candidate_findings>
+
+Return one verdict per finding, using its index.
