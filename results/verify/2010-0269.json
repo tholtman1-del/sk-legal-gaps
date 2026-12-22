@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "This is a government regulation, so Art. 120(1) lets it implement the Water Act without a specific delegation. The ecotoxicity value is a limit-type indicator for industrial waste water, within § 81 ods. 1 písm. d) (limit values of pollution of industrial waste water containing harmful substances). The duty to identify the causing substances is the procedural follow-up that makes the indicative value operative: the identified substances then receive admissible values in the water-use permit. It can also be read as detailing a discharger's monitoring duties under §§ 36 and 37 or the permit provisions of act 364/2004, which plainly exist but were not supplied. Arguable against this: an independent investigative duty is not a limit value, and no statutory discharger duty is shown in the material.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A discharger sanctioned for not identifying the substances could argue the duty lacks a statutory footing and a court could refer the point to the Constitutional Court; the outcome is open and depends on the discharger and permit provisions of act 364/2004. Where the permit itself imposes the duty, the challenge would be weaker.",
+   "human_checks": [
+    "Read the discharger duties in act 364/2004 as in force on 1 January 2011 (in particular §§ 21, 36, 37) for a monitoring or investigation duty that § 5 ods. 23 could implement.",
+    "Check whether water-use permits impose the identification duty as a permit condition under the act.",
+    "Check later amendments of § 5 ods. 23 and of § 81 ods. 1."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V025"}
+}

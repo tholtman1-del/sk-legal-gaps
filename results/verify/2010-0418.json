@@ -1,0 +1,29 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 81 ods. 2 písm. a) empowers the ministry to set details on monitoring and assessment of the quantity, quality and regime of groundwater (§ 4 až 4c), which includes § 4c. The split into good and poor status and the conditions of good status transpose Directives 2000/60/EC and 2006/118/EC and may partly restate §§ 2 or 4c of act 364/2004. No Government regulation on groundwater status existed yet in November 2010, and Regulation 416/2011 later relied on § 16 ods. 9 of the decree. The defence does not succeed on the supplied text: § 81 ods. 1 písm. h) and i) reserve exactly the assessment criteria and classification of quantitative and chemical groundwater status (§ 4c ods. 7 and 10) to a Government regulation, which as the specific rule prevails over the ministry's general power over assessment details. The absence of a Government regulation does not move the power to the ministry.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "No automatic nullity; the provisions apply until the Constitutional Court finds non-conformity. A party to a permit or planning-related proceeding that turns on the status of a groundwater body could argue in an administrative action that the criteria were set by the wrong issuer, and the court could refer the question (Art. 144(2)). Practical impact is likely small, since the substance follows EU directives and the Government could re-enact it.",
+   "human_checks": [
+    "Read §§ 2 and 4c of act 364/2004 (version 20100601 and later) to see whether the act itself already contains the good/poor classification and the conditions of good status; if § 16 only restates them, the finding falls.",
+    "Read Government Regulation 416/2011 to see how far it replaced § 16 ods. 4, 5, 8 and 9 and whether the decree provisions still apply.",
+    "Check later amendments of decree 418/2010 and of § 81 ods. 1 písm. h) and i)."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 81 ods. 2 písm. a) covers details of assessing the quality of surface water (§ 4 až 4c). Annexes 10 and 12 are general narrative definitions taken from Annex V of Directive 2000/60/EC that guide assessment, while the operative classification with limit values is in Government Regulation 269/2010 (§ 4, annexes 12 and 13), to which § 10 ods. 4 of the decree refers. The procedure for deriving environmental quality standards is assessment methodology. Against this: the annexes define good ecological status and good potential, the very subject assigned to the Government by § 81 ods. 1 písm. f) and g).",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "No automatic nullity. The point could be raised against a permit decision relying on the decree's definitions, but the Government regulation and Directive 2000/60/EC supply the classification, so a successful challenge would change little.",
+   "human_checks": [
+    "Compare annexes 10 and 12 of the decree with § 4 and annexes 12 and 13 of Regulation 269/2010 for conflicts or additional criteria.",
+    "Read § 4a ods. 6 and 8 of act 364/2004 to see what the classification delegation covers and whether the act already contains these definitions.",
+    "Check whether any authority applies the decree annexes independently of the Government regulation."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V025"}
+}
