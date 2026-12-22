@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation repealing Government Regulation 459/2021 on an economic mobilisation measure for COVID-19. It contains only the repeal and an entry-into-force clause.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8 písm. b) zákona č. 179/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky (on the proposal of the Ministry of Economy)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Government regulations implementing economic mobilisation measures under § 7 ods. 4 to 7 and their financing in a crisis period.",
+   "notes": "The power to issue such regulations includes repealing them."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the Ministry of Economy's proposal preceded adoption and whether the broadcast publication requirement was met cannot be verified from the material; the repealed regulation was not supplied and is not needed to assess a bare repeal.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A126"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree fixing at EUR 2.50 the daily contribution of the monitored person towards the State's costs of electronic monitoring under Act 78/2015 (consolidated text as amended by 89/2025).",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 2 zákona č. 78/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The amount the monitored person pays for each commenced day of monitoring.",
+   "notes": "The duty to contribute is imposed by the Act; the decree only sets the sum, as delegated. The later statutory exemption of juveniles applies by force of the Act and does not conflict with the decree. The same provision supports amendment 89/2025."
+  }
+ ],
+ "findings": [],
+ "limitations": "The content of amendment 89/2025 is not shown separately; only the consolidated § 1 and § 2 were reviewed. The Act sets no explicit criteria or ceiling for the amount; whether that satisfies Art. 13(1)(a) is a question about the statute, not the decree.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A126"
+ }
+}
