@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Labour implementing the Employment Services Act (consolidated as of 1 September 2025): monitoring of job retention, reimbursement of travel costs for job mediation, content of the registers of jobseekers, job applicants and vacancies, forms of proving active job search, adequacy of accommodation charges for third-country nationals, professional counselling, amounts of travel contributions for activation work and commuting, the register of administrative activities, transitional, repeal and entry-into-force clauses.",
+  "basis_assessment": [
+    {
+      "citation": "§ 69 zákona č. 5/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Labour, Social Affairs and Family)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of job-retention monitoring; threshold and amount of travel reimbursement; details of the jobseeker and job applicant registers and forms of personally proving active job search; details of the vacancy register; details of professional counselling; adequacy of accommodation charges; amounts of the activation-travel and commuting contributions and list of documents for the latter; details of the register of administrative activities.",
+      "notes": "The current points a) to j) cover §§ 1 to 11 of the decree one by one. Amendments cite § 69 as amended."
+    }
+  ],
+  "findings": [],
+  "limitations": "The text of §§ 32 to 40, 43, 52, 53 and 65b of act 5/2004 was not supplied. It was therefore not possible to check whether the statute itself authorises the categories of personal data listed in § 3 (including incapacity, invalidity, custody and court disputes), whether the condition in § 9 ods. 1 that the activation work takes place outside the municipality of permanent residence comes from § 52, or whether the distance bands, ceilings ('najviac') and pro-rata reduction in §§ 9 and 10 match §§ 52 and 53. No finding is made on these points.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A139"
+  }
+}
