@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Government Regulation No. 145/2015 Z. z. declares the Záhorské Pomoravie Special Protection Area (bird area), about 33 068 ha in the districts of Bratislava IV, Senica, Malacky and Skalica. It states the protected bird species, lists the cadastral territories, determines the boundary (Annex 1: descriptive boundary, excluded inner areas, parcel lists), lists activities that may harm the object of protection with their seasonal and territorial limits (§ 2, Annexes 2–4), provides for deposit of maps, repeals Ministry of Environment Decree No. 202/2010 and takes effect on 1 July 2015.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z. v znení zákona č. 506/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring habitats of bird species of European significance and of migratory species in the approved list of bird areas as a special protection area, determining its boundary and the list of activities under § 26(5), including the territorial and temporal limits on carrying them out.",
+   "notes": "Covers §§ 1–3 and Annexes 1–4. § 3 (deposit of maps) is ancillary. § 4 (repeal of the earlier ministerial decree No. 202/2010) is a repeal clause accompanying the shift of the declaring power to the Government and is not flagged; the transitional provisions of Act No. 506/2013 were not supplied."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 písm. a)",
+   "regulation_quote": "celoročne vykonávanie lesohospodárskej činnosti v blízkosti hniezda haje červenej, haje tmavej, sokola rároha a bociana čierneho",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the Government to lay down the territorial limit of each listed activity. For year-round forestry the only limit is 'v blízkosti hniezda' (near a nest): no distance or radius, and no mapped zone or way of identifying the nests, in contrast to the parcel-based limits used in Annexes 2–4. The activity so listed is prohibited by § 26(5) of the Act, so its addressees cannot tell from the regulation where the prohibition starts. This is an incomplete exercise of the delegation and a legal-certainty problem (Art. 1(1) of the Constitution; Art. 13(1)(a) for the resulting obligation). The counter-argument is that nest sites move from year to year and an open concept can be applied case by case by the nature protection authority.",
+   "practical_consequence": "Forest owners and managers in the area face a prohibition of uncertain reach. A person sanctioned for forestry work near a nest could argue in administrative court proceedings that the distance is not determined, and the court could refer the provision to the Constitutional Court (Art. 144(2)). Enforcement would be weakened, so work disturbing raptor and black stork nests could go unpunished until a distance is fixed.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  },
+  {
+   "provision": "Príloha č. 1 (oblasť Suchohrad and the parcel list of katastrálne územie Suchohrad)",
+   "regulation_quote": "Z chráneného vtáčieho územia sa vyčleňuje vnútorné územie, ktoré je vymedzené zastaveným územím obce Suchohrad a areálom poľnohospodárskeho podniku na Karlovom dvore, ktorý sa nachádza severovýchodne od obce a je vymedzený parcelami číslo 1920, 1980, 2340, 2011, 1908, 1842, 1972 časť",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Annex 1 removes the Karlov dvor farm, defined by 21 parcel numbers, from the protected area, yet all 21 (1920, 1980, 2340, 2011, 1908, 1842, 1972 časť, 1919/1, 1919/2, 1923/3, 1950/4, 1953/1, 1953/3, 1953/4, 1971/1, 1991/2, 2306/1, 2360/1, 2387/1, 2397/1, 2397/2) also appear in the Annex 1 parcel list for katastrálne územie Suchohrad. For the comparable Jakubov farm the wholly excluded parcels are left out of the parcel list (only partial parcels recur), which indicates that the list contains land inside the area. The boundary of the area is therefore contradictory for these parcels. The list has no introductory sentence in the supplied text, and the two sets of numbers could in theory refer to different cadastral registers, which the regulation does not say.",
+   "practical_consequence": "The operator and owners of the Karlov dvor farm could face differing views on whether the § 2 prohibitions and the area's protection regime apply to these parcels. They could rely on the express exclusion in any sanction or permit proceedings, where the doubt would probably be resolved in their favour; an amendment correcting the list would remove it.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Not supplied: the government-approved national list of bird areas (so the species in § 1(1) and the consistency of the area with that list could not be checked), the transitional provisions of Act No. 506/2013 Z. z. (relevant to the repeal of Decree No. 202/2010), and the maps and geometric plan operat that could resolve parcel questions. Parcel lists were not checked against the cadastre; only the two parcel-defined exclusions (Jakubov, Suchohrad) were cross-checked against the parcel lists. Annex 3 refers to 'úsek 100 metrov severne' without a reference point in the supplied text while naming parcel 3519/1 without the qualifier 'časť'; this may be an extraction defect and was not flagged separately.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A058"
+ }
+}
