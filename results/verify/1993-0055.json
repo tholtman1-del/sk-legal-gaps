@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V060"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "As a government regulation under Art. 120(1) it needs no specific delegation, only a statute to implement, and it cites act 286/1992 as amended by 626/1992. Only the delegating clauses of that act were supplied, not its exemption provisions (§ 4, § 19), its tax-base rules or its transitional provisions, so it cannot be ruled out that the act or the 626/1992 amendment already excluded such subsidies or left their treatment to the Government, and that the delegation was missed by the extraction. On the supplied text, however, no clause allows the Government to add an exemption for one sector, which would go beyond implementing the statute. The material cannot settle which reading is right.",
+   "revised_gap_type": "NO_STATUTORY_BASIS",
+   "revised_practical_consequence": "No automatic nullity. The defect could have been raised by a petition to the Constitutional Court (Art. 125, Art. 130) or a court referral (Art. 144 ods. 2), but it favoured taxpayers, the act has since been replaced and the tax periods are time-barred; no realistic present-day effect.",
+   "human_checks": [
+    "Read the full 1993 wording of act 286/1992 (§ 4, § 19, § 23 and transitional provisions) and act 626/1992 for any rule on state-budget subsidies or a power of the Government to exempt income.",
+    "Check the 1993 state budget act for a provision authorising the exemption.",
+    "Check whether a later statute ratified or absorbed the exemption."
+   ]
+  }
+ ]
+}

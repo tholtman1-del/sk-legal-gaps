@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V060"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "This is a government regulation: under Art. 120 ods. 1 it may add the procedural detail needed to implement a statute, and Art. 13 ods. 1 písm. a) allows duties imposed on the basis of a statute. § 3 leaves the payer a choice of comparison bases, so telling the insurer which method was used is part of the 'spôsob určenia poklesu' in § 293ew ods. 2 písm. a); without it the Social Insurance Agency cannot check entitlement to the later due date. For health insurers, § 38ev ods. 3 of act 580/2004 (supplied) makes the determination of the fall subject to a special regulation, which this decree implements, although it is not cited in the preamble. § 4 carries no sanction. The remaining objection is that § 293ew ods. 2 písm. a) speaks only of how the fall is determined, and no supplied provision mentions notification.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Very limited and historical (pandemic months 2020-2021). No automatic nullity; the point would matter only if an insurer denied the deferral or imposed a sanction solely for failure to notify, which the payer could contest in administrative court (Art. 144 ods. 2 referral possible).",
+   "human_checks": [
+    "Check whether act 461/2003 (e.g. general notification duties) or act 580/2004 already obliges payers to notify this.",
+    "Check the footnote 72 reference in § 38ev ods. 3 of act 580/2004 points to nariadenie 76/2020.",
+    "Check whether any insurer attached consequences to a missing notification."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V060"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 14 ods. 21 is about 'získavanie údajov' and leaves both 'rozsah' and 'spôsob' to the decree; a data package sent through an interface can be read as one technical manner of obtaining server data. More importantly, § 74 ods. 7 of the Act obliges operators under ods. 3 and 4 to send the data on bets and winnings to the Office daily, and ods. 14 empowers the same ministry to set the form, structure, manner and deadline for ods. 7, 8 and 10 to 13. The daily package in § 5 matches that duty closely, so for those operators and data the provisions are covered by an uncited delegation (a formal defect). The defence does not clearly reach data in the package beyond § 74 (e.g. per-game or player-account data, depending on Annex 1), operators outside ods. 7 and 8 such as charity lotteries under ods. 5 (monthly), or the technical duties in § 5 ods. 3 and § 8 to the extent they go beyond form and manner.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. An operator sanctioned for failing to send or correct a data package could argue lack of basis, but for daily bet and winnings data the Office can rely on § 74 ods. 7 and 14; only the excess beyond those would be open to a referral (Art. 144 ods. 2) or petition (Art. 125, Art. 130), with at most loss of effect of the excess.",
+   "human_checks": [
+    "Compare the content of Annex 1 with the data covered by § 74 ods. 7, 8 and 10 to 13 and § 14 ods. 22.",
+    "Check the wording of § 74 ods. 7 and 14 in force on 18 December 2020 (only the 2026 wording was supplied).",
+    "Check which operators listed in § 1 písm. a) are obliged by the Act to send data at all, especially charity lotteries.",
+    "Check the explanatory memorandum on why the decree cites only § 14 ods. 21."
+   ]
+  }
+ ]
+}

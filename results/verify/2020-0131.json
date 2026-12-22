@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V060"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 293ew ods. 2 písm. b) lets the Government set any 'obdobie, za ktoré sa má platiť poistné' at a due date other than under § 143, and its due date; March 2020 is not excluded. The delegation can be read as allowing a further postponement, in favour of payers, of the date that ods. 1 set at the start of the pandemic. Against this, ods. 1 is a special statutory rule fixing 31 July 2020 for March 2020, the delegation names only § 143 as what may be departed from, and ods. 5 to 7 speak of 'odsekov 1 a 2' as separate sets of premiums. A later act or transitional provision moving the March date may also exist but was not supplied. The conflict is real on the supplied text but the reading of the delegation is arguable.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "The later date favours payers, so a challenge by them is unlikely. It could matter for penalties, limitation or return of benefits if the Agency or a court had to choose between 31 July 2020 and 30 September 2021; payers who relied on the decree would have a strong legitimate-expectation argument. No automatic nullity.",
+   "human_checks": [
+    "Check whether any act amended or overrode the 31 July 2020 date in § 293ew ods. 1 or confirmed the Government's power to move it.",
+    "Establish which amending regulation introduced the March 2020 date of 30 September 2021 and its explanatory report, including whether it was adopted after 31 July 2020.",
+    "Check the Social Insurance Agency's practice on March 2020 premiums."
+   ]
+  }
+ ]
+}

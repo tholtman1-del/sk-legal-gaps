@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V060"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 54 ods. 3 delegates the whole 'postup pri uplatnení nároku na odpočet' for a one-off transitional deduction, and a filing date with a form is an ordinary element of a claims procedure; without a cut-off the spreading of the deduction over 1993 tax periods could not be administered. § 3 ods. 5 ties the claim to §§ 21 and 22 of the Act, which were not supplied and may contain time rules for deduction that the decree merely applies. § 3 ods. 3 (twelfths or quarters) can be read as the method of exercising a confirmed claim. Against this, § 54 ods. 1 and 2 as supplied state the conditions of the right and contain no time limit, while § 5 makes late claims unrecoverable, which is a substantive preclusion rather than procedure. The supplied material does not settle the point, so it is arguable rather than established.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Historical only. A payer refused for lateness in 1993 could have contested the refusal in administrative court review, where the court could have declined to apply § 5; nullity was never automatic, and the relevant proceedings and tax periods are long closed. The act 222/1992 was repealed at the end of 1995.",
+   "human_checks": [
+    "Read §§ 21 and 22 and the transitional provisions of act 222/1992 (as amended by 596/1992) for any time limit on claiming deduction that § 2 and § 5 could be restating.",
+    "Check 1993 Slovak doctrine and case law on whether a 'postup' delegation may set a preclusive period, and whether the Czech implementing decree did the same.",
+    "Check whether § 54 ods. 1 or 2 itself provides for claiming in the first return(s) or in instalments."
+   ]
+  }
+ ]
+}

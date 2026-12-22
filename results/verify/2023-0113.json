@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V060"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 15 ods. 1 písm. d) and § 17 ods. 3 písm. d) of act 404/2011 leave it to the Government to decide what is in the interest of the Slovak Republic, so the Government may confine that interest to carriers with a long and purely domestic track record, for example to prevent letterbox firms from using the scheme to post third-country drivers abroad. Nobody has a right to a national visa, and admission of third-country workers is largely a national matter. As a question of statutory authority the criterion therefore stays within Art. 120 ods. 1. The defence is much weaker on equality and EU freedom of establishment: the wording excludes any link to a non-Slovak citizen, EU citizens included, and any security or anti-abuse aim could be served by narrower means. Those standards were not supplied, so the material cannot settle the point.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic nullity. An excluded carrier could challenge the refusal of its list in administrative court, where the court could disapply the criterion as contrary to EU law or refer the regulation (Art. 144 ods. 2); the European Commission could also act. A serious point for human review, but not a clear lack of statutory authority.",
+   "human_checks": [
+    "Assess § 1 ods. 3 písm. b) against Art. 18, 49 and 63 TFEU and Art. 12 and 35 of the Constitution with the actual texts and case law.",
+    "Read the explanatory report for the stated justification of the nationality and foreign-link criterion.",
+    "Check whether the Ministry of Transport's handling of the list is reviewable and by whom."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The Government defines the interest that justifies the visa, and under § 1 ods. 3 and 7 and § 6 that interest is work for one named employer. Applying for temporary residence to work for a different employer can be read as showing that the holder is abandoning that purpose, and § 5 only specifies how the statutory ground 'neplní účel' applies to this scheme; cancellation under the Act is a power ('je oprávnený zrušiť'), not automatic, and reviewable. Against this, filing an application is not in itself failure to perform the purpose while the holder still works for the sponsor, and no supplied clause lets the Government define or extend the statutory cancellation ground. The regulation also cites § 17 ods. 8 písm. c), whereas in the supplied 2026/10 wording the ground is § 17 ods. 10 písm. c).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A holder whose visa is cancelled only because of such an application could challenge the cancellation in administrative court, which could test whether the purpose was actually unfulfilled or refer § 5 písm. b) (Art. 144 ods. 2). No automatic nullity.",
+   "human_checks": [
+    "Check the numbering of § 17 of act 404/2011 on the date relevant to § 5 (ods. 8 vs ods. 10).",
+    "Check whether act 404/2011 itself bars or regulates a change of employer for national visa holders.",
+    "Check police practice on cancelling visas under § 5 písm. b)."
+   ]
+  }
+ ]
+}

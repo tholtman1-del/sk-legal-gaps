@@ -1,0 +1,21 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V060"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 24 ods. 9 and 10 define lektori and inštruktori as employees of the specialised facility, and § 24 ods. 23 lets the Authority regulate the requirements on those persons; external persons are outside that definition, so the decree is not obliged to set their verification conditions. § 12 ods. 3 adds a duty on the facility to write down selection and verification conditions for any external trainers it uses; it does not expressly disapply the qualification requirements of § 12 ods. 2 and 5, and the training runs under a permit, an approved training system (§ 24 ods. 7 and 8) and quality-management documentation supervised by the Authority. The weak point is that if external persons actually give the training described in ods. 9 and 10, the conditions for verifying them are left to the regulated facility although the Act says a decree sets them, and § 12 ods. 1 of the decree itself assumes employees only. Both readings are tenable.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity and no effect on existing permits or licence cards. The question could arise in supervision of a training facility or a dispute over the validity of training; a court could refer it under Art. 144 ods. 2, or an eligible petitioner could bring it under Art. 125 and Art. 130, with at most loss of effect of § 12 ods. 3.",
+   "human_checks": [
+    "Establish whether external lecturers and instructors are in practice engaged under an employment-type contract, and so are 'zamestnanci' within § 24 ods. 9 and 10.",
+    "Check whether the Authority treats § 12 ods. 2, 5 and § 13 as applying to external trainers.",
+    "Check whether act 541/2004 requires the facility's quality-management documentation containing these conditions to be approved by the Authority.",
+    "Check the wording of § 24 ods. 23 (formerly ods. 18) in force when § 12 ods. 3 was inserted."
+   ]
+  }
+ ]
+}

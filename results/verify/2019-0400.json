@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V060"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 8 ods. 4 and 6 matched the delegation and § 14 of the Act when the decree was issued, when the 'rada' was the body named. The 2026 wording of § 14a ods. 1 now names the úrad vlády, but the amending Act was not supplied and may contain a transitional rule reading references to the rada as references to the úrad vlády, or the decree may since have been amended or replaced (the text shown records no amendment and appears to be as published). The right to report to the service office, the ethics adviser or a superior is unaffected. Against this, a transitional rule would not remove the reference in § 8 ods. 6 to supervision under § 14 ods. 1 písm. a) if that function no longer exists. The material cannot settle whether the decree is actually out of step.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "At most an outdated reference: a civil servant might address a body that no longer holds the role. The Act prevails over the decree and other reporting channels remain; the fix is an amendment of the decree. No automatic nullity and no realistic need for constitutional review.",
+   "human_checks": [
+    "Identify the Act that replaced 'rada' with 'úrad vlády' in § 14a, its effective date and transitional provisions.",
+    "Check whether the Rada pre štátnu službu still exists and whether § 14 ods. 1 písm. a) still provides for its supervision.",
+    "Check the current consolidated wording of vyhláška 400/2019 or whether it has been replaced."
+   ]
+  }
+ ]
+}
