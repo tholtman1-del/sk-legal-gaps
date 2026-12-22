@@ -1,0 +1,60 @@
+<regulation>
+id: 403/1998 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 1998-12-16 (zo 16. decembra 1998)
+effective from: 1999-01-01
+still in force: True
+title: o zmene názvu obce Starý Smokovec a o zmene nariadenia vlády Slovenskej republiky č. 258/1996 Z. z., ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy v znení neskorších predpisov
+opening formula: Vláda Slovenskej republiky podľa § 4 ods. 2 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 4 ods. 2 of act 221/1996 (printed as „§ 4 ods. 2 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z.“)
+[version 19960724] cited unit:
+  (2) Názov obce určuje alebo mení vláda nariadením vlády. Rozhodnúť o zmene názvu obce možno iba so súhlasom obce. Názvy častí obcí určuje a mení Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) na návrh obce.
+[version 19960724] enclosing section:
+  § 4
+    (1) Každá obec a jej časť má svoj názov. Názov obce a jej časti sa určuje v štátnom jazyku.7) Označovanie obce v inom jazyku upravuje osobitný zákon.8) Názov obce sa nesmie nahradiť označením obce.
+    (2) Názov obce určuje alebo mení vláda nariadením vlády. Rozhodnúť o zmene názvu obce možno iba so súhlasom obce. Názvy častí obcí určuje a mení Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) na návrh obce.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 221/1996 o územnom a správnom usporiadaní Slovenskej republiky (version(s): 19960724)
+- [paragraf-10.odsek-1] Zoznam obcí
+  Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+- [paragraf-15.odsek-1] Splnomocňovacie ustanovenie
+  Ministerstvo vnútra ustanoví po dohode s Úradom geodézie, kartografie a katastra Slovenskej republiky všeobecne záväzným právnym predpisom podrobnosti o číslovaní stavieb a označovaní ulíc a iných verejných priestranstiev.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+Čl. I
+    Názov obce Starý Smokovec sa mení na názov Vysoké Tatry.
+  Čl. II
+    Nariadenie vlády Slovenskej republiky č. 258/1996 Z. z., ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy v znení nariadenia vlády Slovenskej republiky č. 180/1997 Z. z. a nariadenia vlády Slovenskej republiky č. 71/1998 Z. z. sa v prílohe mení takto:
+    V Prešovskom kraji v okrese Poprad sa vypúšťajú slová „18. Starý Smokovec“; obce pod doterajšími poradovými číslami 19 až 28 sa označujú ako obce pod poradovými číslami 18 až 27. Za poradové číslo 27 sa vkladá nové poradové číslo 28, pod ktoré sa zaraďuje obec Vysoké Tatry.
+  Čl. III
+    Toto nariadenie nadobúda účinnosť 1. januára 1999.
+Mikuláš Dzurinda v.r.
+</regulation_text>
+
+<candidate_findings>
+### Finding 0
+{
+ "provision": "Čl. II",
+ "regulation_quote": "V Prešovskom kraji v okrese Poprad sa vypúšťajú slová „18. Starý Smokovec“",
+ "gap_type": "MISCITED_BASIS",
+ "closest_delegation": "§ 4 ods. 2 zákona č. 221/1996 Z. z.",
+ "delegation_quote": "Názov obce určuje alebo mení vláda nariadením vlády.",
+ "uncited_basis_that_would_cover_it": "§ 10 zákona č. 221/1996 Z. z.",
+ "explanation": "Čl. II amends the annex of Regulation 258/1996 (the list of municipalities by district), which is issued under § 10. The opening formula cites only § 4 ods. 2, which concerns names of municipalities. The same Government holds the § 10 power, and the change only follows the renaming, so this is a formal defect.",
+ "practical_consequence": "No practical effect: the list reflects a renaming made under a valid power. A challenge in the Constitutional Court or a referral would be very unlikely to succeed.",
+ "harm_potential": "low",
+ "confidence": "medium"
+}
+</candidate_findings>
+
+Return one verdict per finding, using its index.
