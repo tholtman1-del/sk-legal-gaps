@@ -1689,6 +1689,15 @@
   "version": "20231101"
  },
  {
+  "id": "448/2013",
+  "index": 0,
+  "provision": "§ 3",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20131231"
+ },
+ {
   "id": "7/2014",
   "index": 0,
   "provision": "§ 5 ods. 2",
@@ -1927,6 +1936,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20180215"
+ },
+ {
+  "id": "159/2018",
+  "index": 0,
+  "provision": "§ 10 ods. 1",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250701"
  },
  {
   "id": "228/2018",
@@ -2278,6 +2296,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20230101"
+ },
+ {
+  "id": "461/2022",
+  "index": 0,
+  "provision": "§ 1 ods. 4 and 5",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20221222"
  },
  {
   "id": "464/2022",

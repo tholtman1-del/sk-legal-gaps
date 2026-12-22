@@ -7,7 +7,7 @@ The analysis read each regulation as originally published. This compares each ch
 | CONFIRMED | 57 | 5 | 3 | 0 |
 | WEAKENED | 155 | 36 | 4 | 1 |
 | REBUTTED | 28 | 3 | 1 | 0 |
-| unverified | 2 | 0 | 0 | 0 |
+| unverified | 5 | 0 | 0 | 0 |
 
 ## gone (8)
 
