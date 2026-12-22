@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A108"},
+ "regulation_summary": "Health Ministry decree setting the health-care cost risk index for 2017 (age/sex tables for both payer categories and an index for each pharmaceutical cost group) for redistribution of public health insurance premiums, with a rule on moving to a higher age group.",
+ "basis_assessment": [
+  {"citation": "§ 28 ods. 10 písm. a) zákona č. 580/2004 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zdravotníctva SR", "addressee_matches_issuer": true, "delegated_subject_matter": "Index of cost risk for the relevant calendar year, to be issued by 31 December of the preceding year.", "notes": "Covers §§ 1 and 2. Issued 14 December 2016, within the deadline. The delegation now sits in § 28 ods. 12 písm. a) (renumbering only)."}
+ ],
+ "findings": [],
+ "limitations": "§ 3 (moving to a higher age group from the first day of the following month) was treated as defining the age categories of the index, although it could also be read as a detail of redistribution belonging to the decree under § 28 ods. 14 písm. a) (issued in agreement with the Finance Ministry). The pharmaceutical cost group list for 2017 (decree 379/2016) was not reproduced, so the groups in § 2 could not be matched against it; whether the values follow the statutory regression method cannot be checked."
+}

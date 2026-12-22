@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A108"},
+ "regulation_summary": "Health Ministry decree setting the health-care cost risk index for 2015 (by sex and age for both payer categories and for each pharmaceutical cost group) used in redistribution of public health insurance premiums, with a rule on when an insured person moves to a higher age group.",
+ "basis_assessment": [
+  {"citation": "§ 28 ods. 10 písm. a) zákona č. 580/2004 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zdravotníctva SR", "addressee_matches_issuer": true, "delegated_subject_matter": "Index of cost risk for the relevant calendar year, to be issued by 31 December of the preceding year.", "notes": "Covers §§ 1 and 2. Issued 17 December 2014, within the deadline. The delegation now sits in § 28 ods. 12 písm. a) (renumbering only)."}
+ ],
+ "findings": [],
+ "limitations": "Annex table with the sex/age index was not reproduced and one row of the § 2 table was cut. § 3 (moving to a higher age group from the first day of the following month) is not a numerical index; it was treated as defining the age categories of the index, although it could also be read as a detail of redistribution belonging to the decree under § 28 ods. 14 písm. a) (issued in agreement with the Finance Ministry)."
+}

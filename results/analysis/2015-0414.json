@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A108"},
+ "regulation_summary": "Health Ministry decree setting the list of pharmaceutical cost groups for 2016 (in an annex) and providing that it is first used in March 2016 for the monthly redistribution of premiums for January 2016.",
+ "basis_assessment": [
+  {"citation": "§ 28 ods. 10 písm. b) zákona č. 580/2004 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zdravotníctva SR", "addressee_matches_issuer": true, "delegated_subject_matter": "List of pharmaceutical cost groups, issued by 31 December of the preceding year.", "notes": "Covers § 1 and the annex. Issued 26 November 2015, within the deadline. The delegation now sits in § 28 ods. 12 písm. b) (renumbering only)."}
+ ],
+ "findings": [],
+ "limitations": "The annex with the list was not reproduced, so it could not be checked whether it contains content beyond a list of groups (e.g. assignment rules). § 2 (first use of the list) was treated as an application clause of the list; the details of monthly redistribution are otherwise delegated to the decree under § 28 ods. 14 písm. a)."
+}
