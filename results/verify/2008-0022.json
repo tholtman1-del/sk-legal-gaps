@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 26 ods. 5 of Act 543/2002 itself prohibits in a bird area every activity that may harm the object of protection; the decree under § 26 ods. 6 only lists such activities. The words 'ak tak určí obvodný úrad životného prostredia' do not let the office create a new ban: they narrow a listed ban to cases where the harm is real, because nest trees and occupied nests of the orol kráľovský, sokol rároh and sova dlhochvostá move from year to year and cannot sensibly be fixed (or published) in a decree. A conditional ban is less intrusive than a blanket one, so proportionality favours it. The decree itself fixes the type of activity, the species, the parts of the area (príloha č. 2) and, for points b) and d) of ods. 2, the period. The district office is a nature-protection authority under the same Act, and its determination is an application of the decree to concrete facts, not rule-making. Residual doubt: § 26 ods. 6 asks the Ministry to set the territorial and temporal limits, no procedure, form or criteria are given for the determination, and ods. 2 písm. a) has neither distance nor period.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; the decree applies until the Constitutional Court finds otherwise (Art. 125). The point could arise in offence proceedings or administrative court review of a sanction or a district-office determination, with a referral under Art. 144 ods. 2, or on a petition by an Art. 130 applicant. A court may well read the condition as a permissible narrowing of the ban; if not, only the conditional points would be affected, and the general statutory prohibition in § 26 ods. 5 would remain.",
+   "human_checks": [
+    "Whether Act 543/2002 (§§ 26, 67, 68 and the procedural provisions in the 2008 wording) gives the district office a power and procedure to make such determinations, and in what legal form they are made and notified to owners",
+    "Slovak case law on decrees that make a prohibition depend on a later administrative determination (sub-delegation, legal certainty under Art. 1 ods. 1)",
+    "Whether other bird-area decrees use the same clause and whether the Constitutional Court or the prosecutor has challenged it",
+    "Whether 22/2008 has since been amended or replaced"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V024"
+ }
+}

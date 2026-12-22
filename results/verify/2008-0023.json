@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 26 ods. 5 of Act 543/2002 already prohibits every activity that may harm the object of protection of a bird area, and the decree under § 26 ods. 6 lists such activities. The condition 'ak tak určí obvodný úrad životného prostredia' creates no new ban; it narrows a listed one to cases where the harm actually arises. Mowing of reed, cattail or sedge and work on sand or loess walls (nesting of the včelárik zlatý) depend on where the birds are in a given year, so a case-by-case determination is more proportionate than a blanket ban. The decree fixes the activities, the parcels (prílohy č. 2 to 4) and, for extraction, the period 5 May to 20 August; the office, a nature-protection authority, only applies the decree to facts. Residual doubt: § 26 ods. 6 charges the Ministry with setting the territorial and temporal limits, the decree gives no criteria, procedure or form for the determination, and ods. 1 písm. b) and ods. 3 písm. b) have no period at all.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; the provisions apply unless the Constitutional Court finds them non-conforming (Art. 125). The issue could be raised in offence or administrative court proceedings over a sanction or a determination, with a referral under Art. 144 ods. 2, or by an Art. 130 petitioner. A court may well treat the condition as a permissible narrowing; if not, only the conditional points would be affected and the general prohibition in § 26 ods. 5 would remain.",
+   "human_checks": [
+    "Whether Act 543/2002 (2008 wording, including §§ 68 and the procedural provisions) gives the district office a power and procedure for such determinations, and how they are made known to owners and users",
+    "Slovak case law on prohibitions in decrees that depend on a later administrative determination (legal certainty, Art. 1 ods. 1; sub-delegation)",
+    "Treat together with the same clause in 22/2008 and other bird-area decrees",
+    "Whether 23/2008 has since been amended or replaced"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V024"
+ }
+}

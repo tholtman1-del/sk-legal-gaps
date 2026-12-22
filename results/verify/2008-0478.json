@@ -1,0 +1,45 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 4 písm. k) of Act 314/2001 requires that in the use of buildings the fire safety requirements set in a generally binding regulation issued by the (interior) ministry be met. Panic and emergency exit hardware on escape-route doors is a core fire safety requirement of a building in use (safe evacuation), so the same ministry had a valid, though uncited, delegation for rules on keeping that hardware working. § 4 písm. i) additionally supports time limits for checking technical equipment, and § 5 písm. a) supports the closely linked rules on the same hardware on fire doors. On this view the defect is mainly one of citation. Residual doubt: § 1 ods. 1 limits the decree to the fire closure, § 5 písm. a) does not reach ordinary doors, and certification, training and replacement rules are only loosely 'requirements of fire safety of buildings'; § 4 is addressed to legal persons and entrepreneurs, while § 12 ods. 14 and 15 bind any owner or tenant.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "No automatic nullity. If § 4 písm. k) is accepted, the defect is formal (basis not cited) and unlikely to affect validity. If a person sanctioned for breaching § 12 ods. 12 to 15 or 21 contested it, an administrative court could refer the question under Art. 144 ods. 2; the outcome would turn on the reach of § 4 písm. k), and only these provisions would be affected.",
+   "human_checks": [
+    "Wording of § 4 písm. k) and the definitions in § 2 of Act 314/2001, in particular whether escape-door hardware counts as požiarnotechnické zariadenie",
+    "Whether vyhláška 94/2004 (made under § 4 písm. k)) already regulates escape-door opening hardware and its upkeep",
+    "Whether § 12 ods. 12 to 15 and 21 were in the original 2008 text in this form and have since been amended",
+    "Whether any other delegation (including in Act 90/1998 on construction products) covers the certificate requirement in § 12 ods. 13 písm. a)"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Act 314/2001 requires the equipment to be kept 'v akcieschopnom stave' but does not define the term; § 5 písm. a) leaves the properties and operating conditions to the Ministry, which includes saying how the duty is met while an unavoidable fault is being remedied. The statute cannot require the impossible. § 10 ods. 2 písm. a) applies only if the cause cannot be removed without undue delay, the fault is logged and the owner or tenant has demonstrably carried out the procedure to restore operability; § 9 ods. 6 písm. c) still requires repair without delay and § 4 písm. i) of the Act still requires defects to be removed. Read this way it is a rule on when a temporary fault is not a breach, not a release from the statutory duty. Residual doubt: it is drafted as a fiction that an inoperable closure is operable, sets no time limit and requires no substitute measures (those are a separate alternative in písm. c)).",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "No automatic nullity. A supervisory authority or court would most likely read the rule narrowly (only while restoration is actually and diligently pursued). If it were challenged, for instance by referral under Art. 144 ods. 2 or by an Art. 130 petitioner, and struck down, only the safe harbour in § 10 ods. 2 písm. a) would lose effect and the statutory duty would remain.",
+   "human_checks": [
+    "Whether Act 314/2001 or vyhláška 121/2002 contains a rule on interim measures for faulty fire equipment",
+    "Whether other decrees on fire equipment (e.g. 726/2002, 169/2006) use the same deeming clause",
+    "How the fire supervision authorities apply § 10 ods. 2 písm. a) in practice, especially the duration allowed"
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 5 písm. a) delegates the 'konkrétne podmienky prevádzkovania a zabezpečenie pravidelnej kontroly' of the equipment; the words 'vlastník (správca) nehnuteľnosti alebo nájomca' can and, under an interpretation conforming to the Constitution, should be read as designating which of the persons already obliged by §§ 4 and 5 (legal persons and entrepreneurs) bears the task for a given building. Where a natural person who is not an entrepreneur is concerned, the Act's own duties of natural persons (§ 14, only partly supplied) may supply a basis, and in residential buildings the operator is typically a legal-person or entrepreneur administrator. Residual doubt: the text is unrestricted, the delegation sits in a section addressed only to legal persons and entrepreneurs, and Art. 13 ods. 1 does not let a decree widen the circle of obliged persons.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A non-entrepreneur owner or tenant sanctioned for failing to keep the log or arrange maintenance could argue that the Act does not bind them; an administrative court would probably first read the decree restrictively and only otherwise refer it under Art. 144 ods. 2. Duties of legal persons and entrepreneurs are unaffected.",
+   "human_checks": [
+    "The full wording of §§ 14 and, where relevant, 6 to 8 of Act 314/2001: whether natural persons have a duty to keep fire equipment or fire closures operable and whether a delegation covers it",
+    "Whether any sanction provision of the Act allows a non-entrepreneur natural person to be fined for breaching these decree provisions",
+    "Whether later amendments of 478/2008 changed the addressees"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V024"
+ }
+}
