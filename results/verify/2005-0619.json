@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 561 ods. 2 of Act 301/2005 delegates details on the \"podmienkach a postupe prokurátora\" in plea-agreement proceedings, so conditions are expressly within the subject matter. § 232 ods. 1 as supplied leaves it to discretion (\"môže prokurátor začať konanie\"), and the decree structures that discretion for prosecutors. Point b) restates the statutory requirement that evidence support the truth of the confession, c) and a) follow from the duty to qualify the act correctly and prosecute the whole crime proven (principle of legality), and d) matches the statutory care for persons not party to the agreement (§ 232 ods. 8 písm. b)). Against this, the text says \"Podmienkou na uzavretie dohody\" and a) and d) do not appear in § 232, which makes them read as additional hard conditions rather than details.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. The conditions mainly bind prosecutors; an accused has no right to an agreement and so little route to challenge a refusal. A court approving an agreement could refer § 4 ods. 2 under Art. 144(2) only if it had to apply it, which is unlikely.",
+   "human_checks": [
+    "Compare § 232 and §§ 233 to 236 of Act 301/2005 in the version effective 1 January 2006 (only the 2026 text of § 232 was supplied).",
+    "Check whether courts or the General Prosecutor treat § 4 ods. 2 as binding conditions or as criteria for discretion.",
+    "Check whether § 2 ods. 5 or another provision of the Code already implies the requirements in points a) and d).",
+    "Check whether the decree has been amended since 2006."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V051"
+ }
+}

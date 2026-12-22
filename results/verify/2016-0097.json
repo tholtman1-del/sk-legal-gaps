@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 11a ods. 10 covers content and scope, not the course of tests and training or the method of assessment, which the Act leaves to those who carry them out: the guides association trains (§ 2f písm. b)), the examination is before a commission of its members (§ 11a ods. 2 and 9) and it issues the certificate. The decree itself fixes content and scope in its annexes and the grading rule in § 3, so § 4 can be read as merely recording that the association organises procedure, which creates no new power. Against this, § 4 gives a private body power to set rules on \"hodnotení žiadateľa\" that no supplied statutory provision confers; the methodology power in § 2c písm. l) is given only to the mountain leaders association and has no counterpart in § 2f.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. An applicant failed, or a guide losing the qualification on the basis of the examination order, could argue that the order does not bind them as law; the court could disregard it and assess the decision for arbitrariness, or refer § 4 (Art. 144(2)).",
+   "human_checks": [
+    "Check whether Act 544/2002 provides elsewhere for a skúšobný poriadok of the guides association or applies § 2c písm. l) to it through § 11a ods. 9.",
+    "Check whether the examination order contains thresholds or conditions that change the statutory or decree requirements.",
+    "Read annexes 3 and 4, which are not reproduced, to see how far content and assessment are already fixed.",
+    "Check the change made to § 4 by 199/2026."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V051"
+ }
+}

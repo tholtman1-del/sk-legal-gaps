@@ -1,0 +1,45 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 18 ods. 4 delegates \"obsahu a priebehu kvalifikačnej skúšky a o činnosti skúšobnej komisie\", and a court could treat the effect of non-attendance as part of how the examination runs, much as exclusion for cheating is. The rule also protects an excused candidate, who gets a substitute date (§ 2 ods. 2). The defence fails because an unexcused no-show is not part of the course of an examination that did not take place, and the fiction uses up an attempt under the statutory limit in § 18 ods. 3 (\"možno opakovať len raz\"). No other supplied delegation covers it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. A candidate refused a further attempt after two counted failures, at least one of them a no-show, could challenge the refusal before an administrative court, which could refer § 2 ods. 3 to the Constitutional Court (Art. 144(2)). Few people are likely to be affected.",
+   "human_checks": [
+    "Check the whole of §§ 17 and 18 of Act 473/2005 and its transitional provisions for any rule on non-attendance.",
+    "Check whether § 2 ods. 3 was in the original decree or added later, and which delegation the amending decree cited.",
+    "Check how the ministry counts a no-show against the one permitted repeat."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A group-size cap can be read as a condition for delivering the statutory content of training properly (§ 19 ods. 12, now ods. 11, \"o obsahu odbornej prípravy\"), and § 83 ods. 2 itself assumes training in groups. The provisions on the forms and delivery of training and on accreditation (§§ 79 to 83, in particular § 80) were not supplied in full and may set the limit or authorise it. On the supplied delegations alone, content, curriculum and register powers do not naturally extend to capping the number of participants.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. An accredited training provider sanctioned for a larger group could challenge the sanction in administrative court and ask for a referral. The finding cannot be confirmed until § 80 has been read.",
+   "human_checks": [
+    "Read §§ 79 to 83 of Act 473/2005, especially § 80, in the current version and the version in force when the cap was introduced.",
+    "Identify which decree inserted the 30-participant sentence and which delegation it relied on.",
+    "Check whether breach of the cap carries an administrative sanction or affects accreditation."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 56 ods. 8 and § 58 ods. 2 expressly delegate \"Podrobnosti o vedení evidencií, zázname o zásahu a inšpekčnej knihe dozoru\", and the statute itself requires a register and a signed record of each intervention. A record of an intervention that does not identify the person affected would defeat supervision and protect nobody, so listing that identity is a natural detail. The general data protection legislation permits use of the birth number where needed for identification, and the Act may contain further data provisions that were not supplied. Against this, the statute lists the data for the guard register itself (§ 56 ods. 1 písm. c)) but not for third persons, and a birth number is more than a detail of record keeping.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic invalidity. An affected person could complain to the Office for Personal Data Protection or a court, which could refer the provision (Art. 144(2)). The likely issue is whether collecting the birth number is necessary and has a statutory basis, not whether the person may be identified at all.",
+   "human_checks": [
+    "Check Act 473/2005 for provisions on processing personal data of third persons, including §§ 48 to 57 and the current text on the record of intervention.",
+    "Check the rules on birth number processing in Act 18/2018 (§ 78) and the GDPR basis for private security operators.",
+    "Check whether operators have any statutory power to obtain the birth number from the person concerned.",
+    "Check whether § 20 ods. 1 písm. e) was amended to allow a date of birth instead."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V051"
+ }
+}

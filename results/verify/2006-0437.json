@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "Act 221/2006 itself, as supplied, entrusts this to the house order: § 31 ods. 1 requires the director to issue an ústavný poriadok regulating \"výkon práv, povinností, zákazov a obmedzení obvinených\", with the General Director approving it. Wearing the card is a statutory duty (\"nosiť preukaz obvineného\"), so how it is carried out in a given institution falls within that power, and § 40 ods. 2 makes breach of the house order a disciplinary offence by statute. § 17a creates no new power; it records that local particulars are governed by the statutory house order. § 66 ods. 1 písm. k) does not require the decree to fix particulars that differ between institutions.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "None expected. The duty to wear the card rests on the Act, and its local mode of performance on the house order issued under § 31. At most § 17a is an empty provision that could be drafted more fully.",
+   "human_checks": [
+    "Confirm that § 31 ods. 1 had the same wording when § 17a was inserted.",
+    "Check whether any house order imposes card-wearing duties beyond the manner of wearing."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 66 ods. 1 písm. c) covers securing the rights of the accused, and annex 1a says the shop serves their right to buy goods (§ 25 of the Act), so price and mark-up rules are linked to that right. The operator takes on the duties and sanctions voluntarily by contract. The minister, who signs the decree, also has power under § 67b ods. 3 of Act 4/2001 to determine details of shop operation. The defence fails for the core of the annex: tender selection, evaluation criteria, contract term, operator inspection duties and contractual sanctions are not details of securing the rights of the accused. § 67b ods. 3 says \"Podrobnosti v súvislosti s prevádzkou predajní určí minister\", which is a power to decide internally, not an express power for the Ministry to issue a generally binding regulation (Art. 123).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. The footnoted § 67b ods. 3 of Act 4/2001 does not cure the defect, so it is more than a miscitation. A tender participant or the operator could raise it in civil proceedings about a selection or contractual sanction, and the court could refer annex 1a under Art. 144(2). Terms repeated in the signed contract would still bind as contract terms.",
+   "human_checks": [
+    "Check which amendment inserted annex 1a (possibly 409/2023, which cited only § 66 ods. 1 písm. c)) and read its explanatory report.",
+    "Check the wording of § 67b ods. 3 of Act 4/2001 at that date.",
+    "Check § 25 of Act 221/2006 on the right to buy goods and whether it supports rules on operator selection.",
+    "Check whether the ministry treats § 67b ods. 3 as a basis for a decree rather than an internal act."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V051"
+ }
+}
