@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Justice decree (consolidated text of 27 November 2021) on which court hearings are held during an emergency situation or state of emergency, and under which organisational and hygiene measures.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 písm. a) zákona č. 62/2020 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "the necessary extent in which courts hold hearings, main hearings and public sessions during an emergency situation or state of emergency",
+   "notes": "Valid delegation to the issuer. It covers the extent of hearings (§ 1 ods. 1 to 3, including spacing between scheduled hearings), not the conditions of hygiene or entry."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 4 písm. a) až e)",
+   "regulation_quote": "(4) Pojednávania, hlavné pojednávania a verejné zasadnutia podľa odsekov 1 a 2 sa v čase mimoriadnej situácie alebo núdzového stavu zároveň vykonávajú pri zabezpečení nasledovných opatrení:",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 3 ods. 1 písm. a) zákona č. 62/2020 Z. z.",
+   "delegation_quote": "súdy vykonávajú pojednávania, hlavné pojednávania a verejné zasadnutia len v nevyhnutnom rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá Ministerstvo spravodlivosti Slovenskej republiky",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation lets the Ministry set only the extent ('rozsah') of hearings. Paragraph 4 instead prescribes how hearings are run: entry and stay only with covered airways, disinfection of rooms, liquid soap and paper towels, hand-disinfection dispensers and 2 m distancing. None of this determines which or how many hearings take place. The mask condition also restricts access of parties and the public to the courtroom; it refers to public-health orders and binds on their basis only so far as they apply. No other clause of Act 62/2020 supplied covers hygiene measures.",
+   "practical_consequence": "A person refused entry to a public hearing solely under this decree could argue that the limit on a public hearing (Art. 48 ods. 2) lacks a statutory basis; a court could disregard the paragraph or refer it under Art. 144(2). Public-health measures and the presiding judge's power to keep order would usually justify the same result, so practical harm is small.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 3 of Act 62/2020 was supplied. It could not be checked which events count as 'mimoriadna situácia' for the purposes of the Act, or what public-health legislation in force independently requires.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A125"
+ }
+}

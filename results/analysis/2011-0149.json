@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Justice decree on the rules for determining the number of judges' posts, court staff posts and vacant judges' posts and for distributing staff posts among courts, with staffing tables in annexes (consolidated text of 15 May 2024).",
+ "basis_assessment": [
+  {
+   "citation": "§ 92 ods. 2 písm. e) zákona č. 757/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the rules for determining the number of judges' posts, other court staff posts and vacant judges' posts and for distributing staff posts among courts",
+   "notes": "Valid delegation to the issuer; covers the definitions, calculation rules, staffing tables and the distribution and reallocation of posts."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 14 ods. 7",
+   "regulation_quote": "Štátny zamestnanec zaradený do súdneho oddelenia sudcu sa stáva nadbytočným spravidla vtedy, ak sudca nevykonáva pracovné činnosti vyplývajúce pre neho z rozvrhu práce",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 92 ods. 2 písm. e) zákona č. 757/2004 Z. z.",
+   "delegation_quote": "e) pravidlách určovania počtu miest sudcov, ostatných zamestnancov súdov, voľných miest sudcov a rozdeľovania zamestnaneckých miest na súdy,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns how many posts there are and how they are distributed among courts. Paragraph 7 goes on to say when a particular civil servant becomes redundant ('nadbytočný'), tying it to events concerning the judge they work for (resignation, interruption of office, retirement, transfer, death). Redundancy affects the civil servant's service relationship, which is governed by the civil service legislation cited in footnote 7. It can be answered that the sentence only describes when a post ceases to be needed, which would belong to the rules on numbers of posts.",
+   "practical_consequence": "A civil servant dismissed or transferred as redundant in reliance on this paragraph could argue in an employment or administrative dispute that the decree cannot define grounds of redundancy; the court would apply the Civil Service Act and could disregard the decree (Art. 144(2)). The practical effect is limited because the post still has to be abolished under that Act.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The Civil Service Act and the Act on judges (385/2000) were not supplied, so the definitions in § 2 (including 'voľné miesto sudcu') and the redundancy rule could not be compared with them. Annex 4a is not reproduced. Several provisions leave numbers to the Ministry's discretion without stating rules (e.g. § 8 ods. 6, § 9 ods. 7 and 9), and some assign tasks to staff (§ 9 ods. 5, § 9a ods. 4, 6 and 7), which is closer to § 92 ods. 1; neither was flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A125"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Justice decree on the selection procedure for the office of court president: announcement, documents, interview, evaluation, remuneration of non-judge committee members and minutes (consolidated text of 1 July 2017).",
+ "basis_assessment": [
+  {
+   "citation": "§ 92 ods. 3 zákona č. 757/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o pohovore s uchádzačom, spôsob vyhodnotenia výsledkov výberového konania, náležitosti zápisnice o priebehu výberového konania a odmeňovanie členov výberovej komisie, ktorí nie sú sudcami",
+   "notes": "Valid delegation to the issuer. The wording in force from 2012 lacked remuneration of committee members; the later wording supplied includes it and covers § 6a. It does not mention confidentiality or publication of committee documents."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 7 ods. 2 druhá veta",
+   "regulation_quote": "Súčasťou zápisnice sú aj hodnotiace hárky členov výberovej komisie; zverejniť ich možno len so súhlasom príslušného člena výberovej komisie.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 92 ods. 3 zákona č. 757/2004 Z. z.",
+   "delegation_quote": "náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o pohovore s uchádzačom, spôsob vyhodnotenia výsledkov výberového konania, náležitosti zápisnice o priebehu výberového konania a odmeňovanie členov výberovej komisie, ktorí nie sú sudcami",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Including the evaluation sheets in the minutes is within 'náležitosti zápisnice'. Making their publication depend on the consent of each committee member is a confidentiality rule, which none of the delegated matters covers. It restricts the right to information, which under Art. 26 ods. 4 of the Constitution may be limited only by statute. It also sits uneasily with § 7 ods. 5, which requires the sheets to be made accessible on request. The finding falls away if Act 757/2004 or another statute already contains the same consent condition.",
+   "practical_consequence": "A journalist, candidate or member of the public who wants to publish the sheets, or is refused publication by the court or Ministry, could argue under Act 211/2000 that a decree cannot restrict access; a court would apply the statute and could disregard the sentence or refer it (Art. 144(2)). The harm is reduced transparency in the selection of court presidents.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The provisions of Act 757/2004 on the selection of court presidents (around §§ 36 to 37) were not supplied, so it could not be checked whether the consent condition or the remuneration of members is also regulated there. The wording of § 92 ods. 3 on the date § 6a took effect (2017) was not supplied; the current wording covers it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A125"
+ }
+}

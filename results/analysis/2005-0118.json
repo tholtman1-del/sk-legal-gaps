@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Justice decree on the requisites of a court's work schedule (rozvrh práce): structure, contents including case-assignment rules, annexes, record-keeping, amendments, delivery and publication (consolidated text of 1 December 2022).",
+ "basis_assessment": [
+  {
+   "citation": "§ 92 ods. 2 písm. b) zákona č. 757/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the requisites of the work schedule",
+   "notes": "Valid delegation to the issuer. It covers the structure and contents of the schedule and of its amendments; record-keeping and delivery rules are close to organisation of court work, which § 92 ods. 1 (not cited) delegates to the Ministry for the court administrative rules."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 9 ods. 6",
+   "regulation_quote": "(6) Zmeny rozvrhu práce týkajúce sa zmeny zákonného sudcu realizuje v aplikácii príslušný zamestnanec ministerstva.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 92 ods. 2 písm. b) zákona č. 757/2004 Z. z.",
+   "delegation_quote": "b) náležitostiach rozvrhu práce,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence does not concern what the work schedule must contain. It assigns to a Ministry employee the task of entering, in the case-assignment software, changes of the lawful judge. That gives the executive a role in the system that determines the judge of a case. A power over 'náležitosti' of the schedule does not reach this, and § 92 ods. 1 (court organisation and court staff) concerns courts and their employees, not Ministry staff. The finding falls away if Act 757/2004 itself gives the Ministry this task, which could not be checked.",
+   "practical_consequence": "A party could argue that its judge was determined through an operation performed by a Ministry employee without statutory authority, raising the right to the lawful judge (Art. 48 ods. 1) on appeal or in a constitutional complaint, or a court could refer the provision. Success would depend on showing that the Ministry's step influenced the assignment.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The parts of Act 757/2004 on the work schedule and on the technical means of random case assignment (§§ 50 to 52 and related) were not supplied, nor were the annexes. § 7 ods. 2 leaves details of the assignment table to be set by the Ministry outside a generally binding regulation; this was treated as internal technical administration and not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A125"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Justice decree on the wearing and appearance of official gowns by judges, lay judges, prosecutors, advocates and trainee advocates in court proceedings (consolidated text of 1 August 2022).",
+ "basis_assessment": [
+  {
+   "citation": "§ 92 ods. 2 písm. c) zákona č. 757/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the use of official gowns by judges, prosecutors and advocates in court proceedings",
+   "notes": "Valid delegation to the issuer; covers when the gown is worn, its appearance (annexes) and its upkeep for judges."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 1 a 2",
+   "regulation_quote": "Úradným odevom advokáta vrátane advokátskeho koncipienta, ak zastupuje advokáta v konaní pred súdom podľa osobitného predpisu,1) je v konaní pred súdom advokátsky talár.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 92 ods. 2 písm. c) zákona č. 757/2004 Z. z.",
+   "delegation_quote": "c) používaní úradného odevu sudcami, prokurátormi a advokátmi v konaní pred súdmi,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation names three groups: judges, prosecutors and advocates. The decree also requires trainee advocates (advokátski koncipienti), a separate category under the advocacy legislation, to wear the gown. It can be answered that a trainee who stands in for an advocate acts in the advocate's place and is covered by 'advokátmi'; the finding also falls away if a statute already imposes the duty on trainees.",
+   "practical_consequence": "A trainee reproached for appearing without a gown could argue that the duty has no statutory basis. The consequences are minimal; no effect on the validity of court proceedings is to be expected.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 586/2003 on advocacy and the Code of Criminal Procedure were not supplied, so it could not be checked whether trainee advocates are subject to a gown duty by statute. Annexes are technical descriptions and were not treated as raising any issue.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A125"
+ }
+}
