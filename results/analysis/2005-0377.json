@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Ministry of Environment decree declaring the Lehnice Special Protection Area (chránené vtáčie územie) for the great bustard, common quail and red-footed falcon: purpose, cadastral areas, size and boundaries (Annex with parcel list), a list of activities regarded as prohibited (§ 2 písm. a) to q), covering vegetation, agriculture, vehicles, construction, fencing, flights, mining, hunting, falconry and light and noise effects), deposit of maps and entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the Slovak Republic (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring biotopes of birds of European importance and of migratory birds listed in the approved list of bird areas as a Special Protection Area; setting its boundaries and the list of activities under § 26 ods. 5, including territorial and temporal limits on carrying them out.",
+   "notes": "Express, mandatory delegation in force when the decree was issued and took effect. § 1 and the Annex fall under the declaration and boundary limbs. § 2 falls under the list-of-activities limb: each item describes an activity that can plausibly harm the protected bird species, some with seasonal or distance limits. The delegation is not limited to particular sectors, so restrictions touching hunting, aviation, mining or construction remain within its wording. § 3 is informational."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Government-approved national list of proposed bird areas, to which § 26 ods. 6 ties the declaration, was not supplied, so conformity of the area, its size and its species list with that list could not be checked. § 4 ods. 2 and § 68 písm. g) of Act 543/2002, cited in footnote 2 for § 2 písm. c) ('ak tak určí štátny orgán ochrany prírody a krajiny'), were not supplied. That clause leaves the concrete application of the 150 m prohibition to the nature protection authority; it was not flagged on the assumption that it narrows the prohibition and relies on the authority's statutory power. The hunting, civil aviation, mining, geological, cadastral and agricultural-land statutes were not supplied, so possible conflicts between the prohibitions in § 2 (notably písm. g), l), m) and n)) and those statutes could not be assessed. The parcel list was not checked for internal accuracy.",
+ "_meta": {"mode": "session", "batch": "A045"}
+}

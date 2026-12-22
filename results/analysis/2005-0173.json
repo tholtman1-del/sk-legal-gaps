@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Ministry of Environment decree declaring the Horná Orava Special Protection Area (chránené vtáčie územie): the protected bird species and purpose, cadastral areas, size and boundaries (Annex 1), a list of activities regarded as prohibited because they may harm the object of protection, with territorial and seasonal limits (§ 2, Annexes 2 to 4), deposit of maps (§ 3) and entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the Slovak Republic (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring biotopes of birds of European importance and of migratory birds listed in the approved list of bird areas as a Special Protection Area; setting its boundaries and the list of activities under § 26 ods. 5 (activities that may harm the object of protection), including territorial and temporal limits on carrying them out.",
+   "notes": "Express, mandatory delegation in force when the decree was issued and took effect. § 1 and Annex 1 fall under the declaration and boundary limbs; § 2 and Annexes 2 to 4 fall under the list-of-activities limb, including its territorial and temporal restrictions. § 3 is informational."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Government-approved national list of proposed bird areas, to which § 26 ods. 6 ties the declaration, was not supplied, so conformity of the area, its size and its species list with that list could not be checked. § 4 ods. 2 and § 68 písm. g) of Act 543/2002, cited in footnote 2 for the clauses in § 2 písm. a), b) and i) that apply only 'ak tak určí orgán ochrany prírody', were not supplied. These clauses leave the concrete application of three prohibitions to the nature protection authority. They were not flagged on the assumption that they narrow the prohibitions and rely on the authority's statutory power; a specialist could examine whether this is compatible with the Ministry's duty to set the territorial and temporal limits itself. The maps and the parcel lists were not checked for internal accuracy.",
+ "_meta": {"mode": "session", "batch": "A045"}
+}
