@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A111"
+ },
+ "regulation_summary": "Ministry of Health decree setting the 2026 health-care cost risk index used in premium redistribution: for age/sex groups, pharmacy cost groups, multi-year cost groups, diagnostic cost groups, medical-device cost groups and the over-insurance group, with two short rules on moving to a higher age group (§ 3) and on eligibility for several multi-year cost groups (§ 5).",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. a) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "index rizika nákladov na príslušný kalendárny rok",
+   "notes": "Valid delegation in both supplied versions (20251201 and 20260101); covers the index values in §§ 1, 2, 4, 6, 7 and 8, including the over-insurance group (§ 28 ods. 1 písm. g) and ods. 3 písm. g)). Issued on 12 December 2025, within the 31 December deadline."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 3 (month from which an insured person moves to a higher age group) and § 5 (assignment to the multi-year cost group with the highest index) are classification rules, not index values. §§ 11, 27 and 27c of Act 580/2004 were not supplied, so it could not be checked whether they merely restate statutory rules. If the statute does not contain them, § 28 ods. 12 písm. a) alone would hardly cover them; the nearest clause, § 28 ods. 16 (details of monthly and annual redistribution), is not cited, requires agreement of the Ministry of Finance, and its písm. d) does not mention age or multi-year cost groups. § 1 refers to § 11 ods. 1 písm. a) až c) a e), whereas § 28 ods. 1 and 3 name only písm. a) až c) and ods. 2; the reference to písm. e) could not be verified. Five rows of the pharmacy cost group table were shortened. Index values cannot be checked against the underlying data."
+}

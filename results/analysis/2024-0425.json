@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A111"
+ },
+ "regulation_summary": "Ministry of Health decree setting, for 2025, the lists of pharmacy cost groups, diagnostic groups, diagnostic cost groups and medical-device cost groups used in health-insurance premium redistribution (Annexes 1-4), with a clause on first use in the monthly redistribution and an entry-into-force clause.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. b) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "zoznam farmaceuticko-nákladových skupín",
+   "notes": "Valid delegation in both supplied versions; covers § 1 and Annex 1. The decree was issued before 31 December 2024 as the lead-in requires."
+  },
+  {
+   "citation": "§ 28 ods. 12 písm. d) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "zoznam diagnostických skupín a zoznam diagnosticko-nákladových skupín",
+   "notes": "Covers §§ 2 and 3 and Annexes 2 and 3."
+  },
+  {
+   "citation": "§ 28 ods. 12 písm. e) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "zoznam nákladových skupín zdravotníckych pomôcok",
+   "notes": "Covers § 4 and Annex 4."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes (the four lists) were not supplied (only the placeholders 'Prevziať prílohu'), so their content could not be checked, e.g. against the criteria in §§ 27b, 27d and 27e or for extra rules hidden in them. § 27 (timing of monthly redistribution) was not supplied; § 5 on first use in March 2025 was treated as an application clause tied to that statutory timing. No list of multi-year cost groups (§ 28 ods. 12 písm. c)) is set here; that is an omission to exercise part of the delegation, not an excess of authority."
+}

@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A111"
+ },
+ "regulation_summary": "Ministry of Health decree setting, for 2026, the lists of pharmacy cost groups (with ATC groups and associated ICD-10 codes), diagnostic groups, diagnostic cost groups and medical-device cost groups (with device subgroups, observation period and minimum number of months) used in premium redistribution, plus a first-use clause and entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. b) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "zoznam farmaceuticko-nákladových skupín",
+   "notes": "Valid in both supplied versions (20251201 and 20260101); covers § 1 and Annex 1. Issued on 12 December 2025, within the deadline."
+  },
+  {
+   "citation": "§ 28 ods. 12 písm. d) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "zoznam diagnostických skupín a zoznam diagnosticko-nákladových skupín",
+   "notes": "Covers §§ 2 and 3 and Annexes 2 and 3."
+  },
+  {
+   "citation": "§ 28 ods. 12 písm. e) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "zoznam nákladových skupín zdravotníckych pomôcok",
+   "notes": "Covers § 4 and Annex 4."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 27, 27b, 27d and 27e of Act 580/2004 were not supplied. The annexes' explanatory notes contain rules on when an insured person falls into a group (Annex 1 note 3: the 181 standard daily doses are counted together across the listed ATC groups; Annex 3 note 3: completed and paid hospitalisation; Annex 4 columns and notes 2 to 4: observation period, minimum number of months, paid devices). It could not be checked whether these only restate the statute or determine what the lists contain. If they go further, the cited § 28 ods. 12 (lists only) may not cover them; the nearest clause, § 28 ods. 16 písm. d) (details of assigning insured persons to groups), is not cited and requires agreement of the Ministry of Finance. A reviewer with §§ 27b to 27e should check this. § 27 (timing of monthly redistribution, relevant to § 5) was not supplied. The tables were shortened (5 rows in Annex 1, 1811 rows in Annex 2), so they were not checked in full. No list of multi-year cost groups (§ 28 ods. 12 písm. c)) is set here."
+}

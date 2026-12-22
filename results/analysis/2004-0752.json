@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A111"
+ },
+ "regulation_summary": "Government regulation (consolidated version of 1 April 2013) issuing quality indicators for evaluating health-care provision: § 1 refers to an annex table giving, for each indicator, the type of provider, area of care, name, description, evaluation period, level and permitted deviation, and data source; § 2 is the entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 7 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "indikátory: druh hodnoteného poskytovateľa, oblasť zdravotnej starostlivosti, názov, popis, úroveň a prípustná odchýlka, časové obdobie, zdroj údajov",
+   "notes": "Valid delegation to the Government; the contents listed in § 1 and the annex columns correspond to písm. a) až g). The provision was not yet found in the version of 1 November 2004 and appears in the version of 1 January 2005: the regulation was adopted on 15 December 2004, after the act was passed but apparently before § 7 took effect, and it took effect on 1 January 2005 together with it. This ordinary anticipatory adoption was not treated as a defect. The later wording (version 20261101) adds 'Ak osobitný zákon neustanovuje inak'."
+  }
+ ],
+ "findings": [],
+ "limitations": "23 rows of the annex were shortened and could not be checked. The current wording of § 7 ods. 7 makes the delegation subject to a special act (footnote 23), which was not supplied; if such an act now regulates quality indicators for some providers (for example institutional care), the corresponding rows may be displaced, which could not be assessed. The texts of amendments 663/2005, 51/2009 and 61/2013 were not supplied separately; all three cite the same delegation in their opening formulas. Outside the scope of statutory authority: indicator 23 is named 'Rehospitalizácia na J45.0 (Pneumónia)' although its description measures pneumonia (J12 až J18) after asthma (J45), an apparent drafting inaccuracy."
+}
