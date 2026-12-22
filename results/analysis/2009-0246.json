@@ -1,0 +1,31 @@
+{
+ "regulation_summary": "NBS decree on valuing assets in pension funds and supplementary pension funds, which also amends MF decree 217/2005. In the consolidated text supplied (version 20120701) only Čl. II (amendment of 217/2005: new § 7 referring to this decree and two rows of an annex form), Čl. III (entry into force), Annexes 1–16 (valuation formulae) and footnotes remain; the substantive Čl. I was removed by NBS measure 180/2012.",
+ "basis_assessment": [
+  {
+   "citation": "§ 72 ods. 1 zákona č. 43/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Methods and procedures for determining the value of assets in a pension fund.",
+   "notes": "Still an enabling clause in the 20260801 version (now to be exercised by opatrenie); the automatic check saying it no longer reads as one appears to be a false positive. It covers the valuation formulae in the annexes as regards pension funds."
+  },
+  {
+   "citation": "§ 33 ods. 6 zákona č. 650/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Own funds of a supplementary pension company, their calculation and proof of adequacy, general operating costs, and the method of determining the value of managed assets of supplementary pension funds.",
+   "notes": "Covers Čl. II (amendment of MF decree 217/2005 on own funds and asset valuation). The power to issue these rules passed to NBS under § 87a ods. 2."
+  },
+  {
+   "citation": "§ 53e ods. 6 zákona č. 650/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of determining the value of assets acquired into a supplementary pension fund.",
+   "notes": "Valid at issue (version 20090101). The provision no longer exists in the version in force (20260110). The substantive rules it supported (Čl. I) are no longer part of the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The wording of repealing § 18 of NBS measure 180/2012 was not supplied. The consolidated text still carries Annexes 1–16, which belonged to the removed Čl. I and refer to sections (e.g. § 4) no longer present; whether they were formally repealed or are a consolidation artefact cannot be decided from the material. They are inert formulae that impose no duties on their own, and § 72 ods. 1 of act 43/2004 still provides for NBS rules on their subject, so no authority gap with practical effect is reported. Parts of the formulae appear as blank images in the supplied text and were not reviewed."
+}

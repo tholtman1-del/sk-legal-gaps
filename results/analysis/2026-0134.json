@@ -1,0 +1,15 @@
+{
+ "regulation_summary": "Government regulation setting, from 1 July 2026, the hourly rate for personal assistance (EUR 6,81) and the monthly caring allowance for caring for one (EUR 729) or two (EUR 969) persons with severe disability, and repealing regulation 171/2025.",
+ "basis_assessment": [
+  {
+   "citation": "§ 42 ods. 7 zákona č. 447/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of the hourly personal assistance rate under § 22 ods. 8 and of the caring allowance under § 40 ods. 7, set as of 1 July.",
+   "notes": "Covers §§ 1 and 2; the effective date matches the statutory date of 1 July."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 22 ods. 8 and § 40 ods. 7 and 8 was not supplied, so it could not be checked whether § 40 ods. 7 distinguishes exactly \"one\" and \"two\" cared-for persons as § 2 does (the transitional § 67n refers, for § 40 ods. 8, to \"dvoch alebo viacerých\"). Any statutory minimum or valorisation constraint on the amounts contained elsewhere was not checked."
+}

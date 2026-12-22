@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation on how employers and self-employed persons determine the fall in net turnover or business income (compared with 2019 or February 2020) for the COVID-19 deferral of insurance contributions, with definitions and a duty to notify the method used to the Social Insurance Agency and the health insurer.",
+ "basis_assessment": [
+  {
+   "citation": "§ 293ew ods. 2 písm. a) zákona č. 461/2003 Z. z. v znení zákona č. 68/2020 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The method of determining the fall in net turnover and in income from business and other self-employment under ods. 1.",
+   "notes": "Covers §§ 1–3 and the transitional § 4a. It does not by its wording cover reporting duties or health insurance, which is governed by act 580/2004."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4",
+   "regulation_quote": "Spôsob určenia poklesu tržieb určený odvádzateľom podľa § 3 sa oznamuje Sociálnej poisťovni a príslušnej zdravotnej poisťovni.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 293ew ods. 2 písm. a) zákona č. 461/2003 Z. z.",
+   "delegation_quote": "ustanoví spôsob určenia poklesu čistého obratu podľa osobitného predpisu134) a príjmov z podnikania a z inej samostatnej zárobkovej činnosti podľa osobitného predpisu6) podľa odseku 1",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation is limited to the method of determining the fall in turnover or income. § 4 imposes on employers and self-employed persons a duty to notify which method they used, to the Social Insurance Agency and also to their health insurer. A notification duty is not a method of calculation, and obligations require a statutory basis (čl. 13 ods. 1 písm. a) Ústavy). Nothing supplied from § 293ew contains such a duty. A general reporting duty in the act, or a provision of act 580/2004 (§ 38ev, cited in a footnote but not in the preamble), might support it.",
+   "practical_consequence": "Practical effect is small: the measure concerned contributions for the 2020–2021 pandemic months. It would matter only if an insurer treated failure to notify as losing the deferral or as a sanctionable breach; the payer could then contest it in administrative court, which could refer the provision (čl. 144 ods. 2).",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 580/2004 (§ 38ev) and the general reporting provisions of act 461/2003 were not supplied; they may already impose or authorise the notification and the use of this method for health insurance advances (§ 2 písm. b). The exclusion of job-retention support from revenue in § 2 písm. a) was treated as part of the method of determination.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A138"
+ }
+}

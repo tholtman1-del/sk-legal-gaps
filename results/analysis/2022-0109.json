@@ -1,0 +1,23 @@
+{
+ "regulation_summary": "Government regulation with emergency derogations from the Social Services Act linked to the mass influx of foreigners from Ukraine (consolidated to 2025): wider circle of service recipients, relaxed conditions for providing and registering services (including child groups), simplified assessment and proof, deadline and jurisdiction rules, caregiver requirements, and derogations from the deadlines for applying for the state financial contribution for 2025 and 2026.",
+ "basis_assessment": [
+  {
+   "citation": "§ 78e zákona č. 448/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "In an emergency: amount and conditions of the financial contribution under § 78a and § 78aa (earlier also § 71 ods. 6 and 7), payment terms and method, use, accounting, repayment.",
+   "notes": "Together with § 104a ods. 1 písm. b) bod 2 (financovanie sociálnej služby) it covers §§ 5a–5d."
+  },
+  {
+   "citation": "§ 104a ods. 1 zákona č. 448/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "For the emergency or the period immediately after it: special rules on the circle of participants, conditions of providing and financing social services and procedures in providing them (2022 wording: a closed list in písm. a) to h)).",
+   "notes": "The current wording (version 20260701) is broad and covers §§ 1–4 and 5–9a, including the deadline, jurisdiction and qualification derogations. Under the narrower 2022 list most provisions also fit a specific letter."
+  }
+ ],
+ "findings": [],
+ "limitations": "(1) The wording of § 104a changed between 2022 and the version in force today; the date of the change and which amendment inserted each provision were not supplied, so validity at the time of insertion (e.g. § 2 ods. 3, raising the child limit, under the 2022 closed list) was not finally assessed; the text was judged against current law. (2) §§ 5a–5d relax application deadlines for new providers generally, with no visible link to the influx from Ukraine. §§ 78e and 104a ods. 1 require only that the measure be made in and for the time of an emergency, with no express causal link, so this is noted rather than reported. (3) § 2a ods. 5 písm. b) refers to \"§ 35a ods. 5\" where § 32a ods. 5 appears to be meant; this looks like a drafting error, not a question of authority. (4) §§ 6–9, 25–40, 61, 64, 78b–78c, 80–84 of the act were not supplied."
+}
