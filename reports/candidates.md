@@ -3,9 +3,9 @@
 **Machine-generated candidates for expert review. None of these is a legal conclusion.** See `docs/LEGAL_BACKGROUND.md` for the legal test and `DISCLOSURE.md` before sharing.
 
 * Regulations screened by lint: 6042; with at least one lint flag (score > 0): 340
-* Regulations analysed by the model: 1079
-* Candidate findings: 341 (CONFIRMED: 74, REBUTTED: 34, WEAKENED: 227, unverified: 6)
-* Shown below: 305; withheld for private disclosure (high harm potential): 2
+* Regulations analysed by the model: 1129
+* Candidate findings: 356 (CONFIRMED: 76, REBUTTED: 34, WEAKENED: 246)
+* Shown below: 320; withheld for private disclosure (high harm potential): 2
 
 ## By area
 
@@ -18,19 +18,19 @@ Primary area per regulation; a regulation may carry several tags (see `sklegal/a
 | Výrobky a ochrana spotrebiteľa (goods, products, consumers) | 748 | 21 | 122 | 24 |
 | Obchodné spoločnosti a podnikanie (companies and business) | 286 | 24 | 57 | 18 |
 | Dane a financie (tax and finance) | 551 | 26 | 9 | 5 |
-| Zdravotníctvo (health) | 658 | 15 | 224 | 46 |
+| Zdravotníctvo (health) | 658 | 15 | 234 | 46 |
 | Pôdohospodárstvo a potraviny (agriculture and food) | 749 | 114 | 154 | 35 |
 | Energetika a sieťové odvetvia (energy and networks) | 309 | 0 | 94 | 43 |
 | Doprava (transport) | 394 | 10 | 3 | 1 |
 | Životné prostredie (environment) | 477 | 23 | 178 | 57 |
 | Stavebníctvo a regionálny rozvoj (construction and regional development) | 93 | 1 | 26 | 5 |
 | Školstvo a veda (education and research) | 274 | 9 | 44 | 19 |
-| Justícia a trestné právo (courts and criminal law) | 275 | 30 | 27 | 16 |
+| Justícia a trestné právo (courts and criminal law) | 275 | 30 | 50 | 29 |
 | Vnútro a verejná správa (interior and public administration) | 207 | 4 | 47 | 21 |
 | Obrana (defence) | 13 | 3 | 6 | 0 |
 | Kultúra a šport (culture and sport) | 25 | 0 | 12 | 1 |
 | Informatizácia a elektronické komunikácie (digital government, telecoms) | 72 | 0 | 33 | 5 |
-| Ostatné (other) | 366 | 40 | 7 | 0 |
+| Ostatné (other) | 366 | 40 | 24 | 2 |
 
 ## Withheld (high harm potential, details in data/ only)
 
@@ -5902,7 +5902,29 @@ In force: True · Lint score: 4 · Analyst confidence: medium · Harm potential:
 
 ### Justícia a trestné právo (courts and criminal law)
 
-#### 263. 437/2006 Z. z.: § 32 ods. 3 and príloha č. 1a (EXCEEDS_DELEGATED_SCOPE, material)
+#### 263. 24/2021 Z. z.: § 1 ods. 4 písm. a) až e) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o vykonávaní pojednávaní, hlavných pojednávaní a verejných zasadnutí v čase mimoriadnej situácie a núdzového stavu*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2021/24/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: CONFIRMED**
+
+> (4) Pojednávania, hlavné pojednávania a verejné zasadnutia podľa odsekov 1 a 2 sa v čase mimoriadnej situácie alebo núdzového stavu zároveň vykonávajú pri zabezpečení nasledovných opatrení:
+
+**Closest delegation:** § 3 ods. 1 písm. a) zákona č. 62/2020 Z. z.: „súdy vykonávajú pojednávania, hlavné pojednávania a verejné zasadnutia len v nevyhnutnom rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá Ministerstvo spravodlivosti Slovenskej republiky“
+
+**Analysis:** The delegation lets the Ministry set only the extent ('rozsah') of hearings. Paragraph 4 instead prescribes how hearings are run: entry and stay only with covered airways, disinfection of rooms, liquid soap and paper towels, hand-disinfection dispensers and 2 m distancing. None of this determines which or how many hearings take place. The mask condition also restricts access of parties and the public to the courtroom; it refers to public-health orders and binds on their basis only so far as they apply. No other clause of Act 62/2020 supplied covers hygiene measures.
+
+**Practical consequence:** The paragraph applies only in an emergency situation or state of emergency. A person refused entry to a public hearing solely under it could invoke Art. 48 ods. 2, and a court could disregard or refer it; in practice public-health measures and the presiding judge's power to keep order would usually give the same result. No automatic nullity and little current harm.
+
+**Strongest defence (verifier):** 'V nevyhnutnom rozsahu' can be read purposively: hearings are to take place only as far as they can be held safely, so the health conditions under which they run are part of the extent. Letter a) on covered airways merely refers to public-health measures that bind on their own basis, and letters b) to e) are largely housekeeping duties of the courts, which the Ministry might also set in the court rules of procedure. The defence is weak on the text: § 3 ods. 1 písm. a) delegates only the scope of hearings, no other enabling clause of Act 62/2020 is supplied, and the opening formula relies on nothing else.
+
+**Human checks before publication:**
+- [ ] Check whether § 92 ods. 1 of Act 757/2004 (court rules of procedure) or public-health legislation gave the Ministry a basis for the hygiene duties.
+- [ ] Check the explanatory report to the decree.
+- [ ] Check whether § 1 ods. 4 was ever relied on to restrict access to a hearing and whether an emergency situation still activates it.
+
+#### 264. 437/2006 Z. z.: § 32 ods. 3 and príloha č. 1a (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa vydáva Poriadok výkonu väzby*  
 Areas: justice  
@@ -5927,7 +5949,29 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check § 25 of Act 221/2006 on the right to buy goods and whether it supports rules on operator selection.
 - [ ] Check whether the ministry treats § 67b ods. 3 as a basis for a decree rather than an internal act.
 
-#### 264. 31/1993 Z. z.: § 19 ods. 2 (with § 9 ods. 1 písm. b) and § 18 ods. 1 písm. b)) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 265. 430/2011 Z. z.: Príloha č. 4, časť I písm. I (Uplatňovanie spätnej väzby); § 3 ods. 7 (OTHER, formal)
+
+*Vyhláška Úradu jadrového dozoru Slovenskej republiky o požiadavkách na jadrovú bezpečnosť*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2011/430/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: CONFIRMED**
+
+> sa primerane použijú ustanovenia § 10 ods. 1 písm. r) a § 23 ods. 2 písm. n) až s) zákona
+
+**Closest delegation:** § 23 ods. 5 písm. d) zákona č. 541/2004 Z. z.: „d) podrobnosti o vyhodnocovaní, dokumentovaní, rozsahu spätnej väzby,“
+
+**Analysis:** The delegation covers feedback, but the decree works by cross-reference to lettered duties of the Act that have since been re-lettered. In the 2011/2012 wording, § 23(2) n) to s) were the operating-experience feedback duties. In the later wording supplied (version 20260701) they are p) to w), while n) and o) concern assessment of changes and emergency procedures. The same applies to § 3(7), which refers to changes under '§ 2 písm. v) a w) zákona', whereas the current § 23(2) refers to those changes as § 2 písm. w) and x). Read literally today, the decree extends the wrong statutory duties to decommissioning and repository closure and leaves out part of the feedback duties (t) to w)).
+
+**Practical consequence:** A drafting defect (outdated cross-references), not a lack of statutory authority and no nullity. The Authority and licence-holders must read the references as historical; an act relying on the literal wording could be contested for lack of legal certainty. The fix is an amendment of the decree.
+
+**Strongest defence (verifier):** The feedback subject matter is expressly delegated (§ 23 ods. 5 písm. d)), so there is no lack of authority. The references were correct for the 2011/2012 wording of the Act (písm. n) to s) were the operating-experience duties), apply only 'primerane', and a court or the Authority would read them purposively as pointing to the same duties under their new letters; those duties bind licence-holders directly from the statute anyway. This lessens the consequence but does not remove the mismatch: in the 20260701 wording supplied, písm. n) and o) concern assessment of changes and emergency procedures, the feedback duties run on to písm. t) and beyond, and § 3 ods. 7 cites '§ 2 písm. v) a w)' where the current Act uses w) and x). § 10 ods. 1 písm. r) was not supplied and could not be checked.
+
+**Human checks before publication:**
+- [ ] Check whether a decree later than 103/2016 amended Príloha č. 4 part I letter I or § 3 ods. 7; the supplied text is the version of 1 March 2016.
+- [ ] Identify the amending Act that re-lettered § 23 ods. 2 and § 2 of Act 541/2004 and whether it contains an interpretive or transitional rule.
+- [ ] Compare § 10 ods. 1 písm. r) of the Act in the 2012 and current versions.
+
+#### 266. 31/1993 Z. z.: § 19 ods. 2 (with § 9 ods. 1 písm. b) and § 18 ods. 1 písm. b)) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmenách a náhradách notárov*  
 Areas: justice  
@@ -5949,7 +5993,7 @@ In force: True · Lint score: 1 · Analyst confidence: medium · Harm potential:
 - [ ] Check the current consolidated text of vyhláška 31/1993 Z. z.: whether § 19 (and § 9, § 18) still exist in this form or were re-enacted after a widened delegation.
 - [ ] Check Slovak case law or commentary on whether 'odmena' in § 95 ods. 3 is read broadly to include náhrady.
 
-#### 265. 423/2002 Z. z.: Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 267. 423/2002 Z. z.: Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmene Notárskej komore Slovenskej republiky a o zmene a doplnení vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 31/1993 Z. z. o odmenách a náhradách notárov v znení vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 209/1994 Z. z.*  
 Areas: justice  
@@ -5971,7 +6015,159 @@ In force: True · Lint score: 1 · Analyst confidence: medium · Harm potential:
 - [ ] Check the current consolidated text of vyhláška 31/1993 Z. z. (§ 19) and whether the rate was later re-enacted under a widened delegation.
 - [ ] Check Slovak case law or commentary on whether 'odmena' in § 95 ods. 3 is read broadly.
 
-#### 266. 171/2026 Z. z.: § 7 ods. 3 and § 9 ods. 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 268. 147/2025 Z. z.: § 2 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa ustanovujú vzory žiadostí o poskytnutie právnej pomoci*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2025/147/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Dokladmi preukazujúcimi skutočnosti uvedené v žiadosti o poskytnutie právnej pomoci v azylovej veci podľa § 24b ods. 1 zákona a v žiadosti o poskytnutie právnej pomoci v konaní o administratívnom vyhostení, v konaní o zaistení štátneho príslušníka tretej krajiny alebo v konaní o zaistení žiadateľa o udelenie azylu podľa § 24c ods. 3 zákona, sú obdobné doklady ako doklady uvedené v odseku 1.
+
+**Closest delegation:** § 26 písm. d) and e) of Act 327/2005: „d) vzor žiadosti o poskytnutie právnej pomoci v azylovej veci podľa § 24b ods. 1, e) vzor žiadosti o poskytnutie právnej pomoci podľa § 24c ods. 3“
+
+**Analysis:** For asylum and for expulsion and detention applications the Act delegates only the form of the application. Where the legislature also wanted the Ministry to set a list of supporting documents it said so (letters a and b: "a zoznam dokladov preukazujúcich skutočnosti uvedené v žiadosti"). The decree nevertheless requires these applicants to prove the stated facts with documents like those for ordinary applications, which adds a burden of proof that letters d) and e) do not cover. The provision could be saved only if §§ 24b or 24c themselves require these documents or apply § 10 to these applications.
+
+**Practical consequence:** No automatic nullity. §§ 24b ods. 3 and 24c ods. 5 require the Centre to take urgent steps even when the application is incomplete, and material need is examined only for some applicants, so harm is narrow. An applicant whose representation lapsed for not supplying a document could challenge this; a court would apply the Act first and could disregard § 2 ods. 4 under Art. 144(2) if it demanded more than the Act does.
+
+**Strongest defence (verifier):** The supplied § 24d of Act 327/2005 says that, unless §§ 24a to 24c provide otherwise, the provisions of the Act apply 'primerane' to asylum, expulsion and detention matters. That carries over the general rules on the application in § 10 (not supplied) and arguably the related document list under § 26 písm. a), which the decree then reproduces in § 2 ods. 4. Material need is a statutory condition for these applicants too (§ 24a ods. 1 písm. d), § 24c ods. 1 písm. d)), so it has to be proved somehow. § 2 ods. 4 imposes no duty of its own to attach anything; it only says which documents count as evidence, and 'obdobné' allows them to be adapted to the applicant's situation. Against this, § 26 písm. d) and e) delegate only the form, unlike písm. a) and b); §§ 24b ods. 2 and 24c ods. 4 list what the application must contain without income or property documents; and the Centre examines material need only for applicants who had permitted residence (§ 24b ods. 4, § 24c ods. 6), a limit the decree does not repeat.
+
+**Human checks before publication:**
+- [ ] Read § 10 of Act 327/2005 to see whether it requires documents to be attached and whether § 24d carries that into asylum and detention applications.
+- [ ] Check the decree's annexes 2 and 3 (not supplied) for a list of attachments and whether they are limited to applicants with permitted residence.
+- [ ] Ask the Centre for Legal Aid whether it requests these documents from asylum seekers and detainees in practice.
+- [ ] Check the explanatory report to decree 147/2025 and the earlier rule in decree 544/2005.
+
+#### 269. 324/2015 Z. z.: § 9 ods. 5 (second sentence) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre notárov*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2015/324/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Poverený zamestnanec, ktorému bola úradná pečiatka zverená, zodpovedá notárovi za jej stratu, zničenie alebo poškodenie.
+
+**Closest delegation:** § 97a of Act 323/1992: „Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok“
+
+**Analysis:** The decree establishes a liability of an employee towards the employer for loss, destruction or damage of the official stamp, stated without any requirement of fault or any limit. Liability for damage between employee and employer is a matter of statute (the Labour Code), and an obligation to compensate may be imposed only by statute or on its basis (Art. 13(1)(a) of the Constitution). A power to regulate the details of office administration covers how the stamp is kept and recorded, not the employee's legal liability.
+
+**Practical consequence:** No automatic nullity. In a dispute between notary and employee the civil court would be expected to decide on the labour-law rules on liability for damage and would read the sentence as subject to them, or disregard it under Art. 144(2). The clause is unlikely to change the outcome of any case; a Constitutional Court challenge is very unlikely.
+
+**Strongest defence (verifier):** The sentence sits inside the rules on keeping the official stamp (§ 9 ods. 3 to 7), which are details of the administration of the notary's office under § 97a. It can be read as a declaratory pointer to the employee's responsibility under labour law: it names the person answerable and the object, but sets no standard of fault, no amount and no procedure, so conditions and limits still come from the statute. The supplied § 40 ods. 2 of Act 323/1992 expressly leaves the employee's liability 'podľa osobitných predpisov' untouched, which shows that such liability exists outside the decree; the Labour Code plainly exists but was not supplied. Read in conformity with it, the decree adds nothing. Against this, § 97a says nothing about liability, the wording is unconditional ('zodpovedá notárovi'), and the sentence does not refer to any statute.
+
+**Human checks before publication:**
+- [ ] Compare the sentence with the Labour Code rules on employee liability for damage and for loss of entrusted items (conditions, written confirmation of handover, exculpation, limits); the Labour Code was not supplied.
+- [ ] Check whether any case law or commentary treats § 9 ods. 5 as an independent ground of liability.
+- [ ] Check that amendment 198/2026 did not change the wording of § 9 ods. 5.
+
+#### 270. 475/2011 Z. z.: § 7 ods. 2 druhá veta (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa ustanovujú podrobnosti o výberovom konaní na funkciu predsedu súdu*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2011/475/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> Súčasťou zápisnice sú aj hodnotiace hárky členov výberovej komisie; zverejniť ich možno len so súhlasom príslušného člena výberovej komisie.
+
+**Closest delegation:** § 92 ods. 3 zákona č. 757/2004 Z. z.: „náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o pohovore s uchádzačom, spôsob vyhodnotenia výsledkov výberového konania, náležitosti zápisnice o priebehu výberového konania a odmeňovanie členov výberovej komisie, ktorí nie sú sudcami“
+
+**Analysis:** Including the evaluation sheets in the minutes is within 'náležitosti zápisnice'. Making their publication depend on the consent of each committee member is a confidentiality rule, which none of the delegated matters covers. It restricts the right to information, which under Art. 26 ods. 4 of the Constitution may be limited only by statute. It also sits uneasily with § 7 ods. 5, which requires the sheets to be made accessible on request. The finding falls away if Act 757/2004 or another statute already contains the same consent condition.
+
+**Practical consequence:** If no statute contains the condition, a person prevented from publishing or obtaining publication of the sheets could argue that Art. 26 ods. 4 requires a statute; a court would apply Act 211/2000 and Act 757/2004 and could disregard the sentence or refer it. No automatic nullity.
+
+**Strongest defence (verifier):** The sentence governs the hodnotiace hárky as a component of the minutes, and how the minutes and their parts are handled belongs to 'náležitosti zápisnice'. It does not bar access: § 7 ods. 5 requires the sheets to be made available on request, so only further publication is tied to the member's consent. The provisions of Act 757/2004 on selection of court presidents and on publishing the minutes were not supplied and may contain the same consent condition, in which case the sentence only restates the statute; the material cannot settle this.
+
+**Human checks before publication:**
+- [ ] Check the provisions of Act 757/2004 on the selection procedure for court presidents (publication of the minutes and evaluation sheets) in the versions in force in 2012, 2017 and today.
+- [ ] Check whether the decree still applies given later changes to the selection procedure for court presidents.
+- [ ] Check case law under Act 211/2000 on evaluation sheets of selection committees.
+
+#### 271. 1/2008 Z. z.: § 20a ods. 4 (NO_STATUTORY_BASIS, material)
+
+*Vyhláška Úradu priemyselného vlastníctva Slovenskej republiky, ktorou sa vykonáva zákon č. 517/2007 Z. z. o úžitkových vzoroch a o zmene a doplnení niektorých zákonov*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2008/1/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Ak došlo k výkonu exekúcie podľa osobitného predpisu,3b) správny poplatok za žiadosť o ukončenie zápisu exekúcie podľa osobitného predpisu3c) žiadateľ neplatí.
+
+**Closest delegation:** § 59 písm. h) zákona č. 517/2007 Z. z.: „h) spôsobe podania a náležitostiach žiadosti o zápis práva, žiadosti o zápis súdneho sporu do registra a žiadosti o zápis prevodu alebo prechodu práv z prihlášky do registra“
+
+**Analysis:** The sentence decides who does not have to pay an administrative fee. No item of § 59 delegates anything about fees; administrative fees and exemptions from them are a matter for statute (Act 145/1995 and its tariff, cited in footnote 3c). Unless the tariff or the Execution Code already contains the same exemption (in which case the sentence only restates it), the Office has no power to grant it by decree.
+
+**Practical consequence:** If the exemption is not in the statute, the Office cannot grant it by decree; in a fee control the Office would have to apply Act 145/1995. The effect is favourable to applicants and the sums are small.
+
+**Strongest defence (verifier):** The sentence is very probably a restatement of a fee exemption already laid down by statute: footnote 3c points to the very tariff item of Act 145/1995 for the application to end an execution entry, and tariff items there may carry their own exemption notes; alternatively the Execution Code may contain it. Neither was supplied, so restatement cannot be confirmed. Nothing in § 59 of Act 517/2007 (in either supplied version) delegates fees or exemptions.
+
+**Human checks before publication:**
+- [ ] Check the notes to item 221 of the tariff in Act 145/1995 and §§ 113 and 113a of Act 233/1995 for the same exemption.
+- [ ] Check which instrument inserted § 20a ods. 4 (the text does not appear to come from any Act, but confirm).
+
+#### 272. 118/2005 Z. z.: § 9 ods. 6 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o náležitostiach rozvrhu práce*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2005/118/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> (6) Zmeny rozvrhu práce týkajúce sa zmeny zákonného sudcu realizuje v aplikácii príslušný zamestnanec ministerstva.
+
+**Closest delegation:** § 92 ods. 2 písm. b) zákona č. 757/2004 Z. z.: „b) náležitostiach rozvrhu práce,“
+
+**Analysis:** The sentence does not concern what the work schedule must contain. It assigns to a Ministry employee the task of entering, in the case-assignment software, changes of the lawful judge. That gives the executive a role in the system that determines the judge of a case. A power over 'náležitosti' of the schedule does not reach this, and § 92 ods. 1 (court organisation and court staff) concerns courts and their employees, not Ministry staff. The finding falls away if Act 757/2004 itself gives the Ministry this task, which could not be checked.
+
+**Practical consequence:** A party could invoke Art. 48 ods. 1 only if the Ministry employee's technical step actually affected which judge got the case; a bare challenge to the delegation would be unlikely to succeed on appeal or in a constitutional complaint.
+
+**Strongest defence (verifier):** 'Náležitosti rozvrhu práce' can be read with the whole § 9 on changes of the schedule: the sentence only says who technically records in the application a change that the court president has already decided by a dodatok (§ 9 ods. 1 to 4), so it confers no discretion over who the lawful judge is. Act 757/2004 itself regulates random case assignment through technical and programme means approved by the Ministry and may give the Ministry the technical administration of the application (§ 50 and following), which would make the sentence a restatement; those provisions were not supplied. The text still imposes a task on Ministry staff, which the letter of § 92 ods. 2 písm. b) does not mention.
+
+**Human checks before publication:**
+- [ ] Read §§ 50 to 53 of Act 757/2004 for the Ministry's role in the case-assignment application and in recording schedule changes.
+- [ ] Check which amending decree inserted § 9 ods. 6 and its explanatory report.
+- [ ] Check whether the Ministry employee's role is purely technical or allows influence on assignment.
+
+#### 273. 120/2005 Z. z.: § 4 ods. 1 a 2 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa ustanovujú podrobnosti o používaní úradného odevu sudcami, prokurátormi a advokátmi v konaní pred súdom*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2005/120/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Úradným odevom advokáta vrátane advokátskeho koncipienta, ak zastupuje advokáta v konaní pred súdom podľa osobitného predpisu,1) je v konaní pred súdom advokátsky talár.
+
+**Closest delegation:** § 92 ods. 2 písm. c) zákona č. 757/2004 Z. z.: „c) používaní úradného odevu sudcami, prokurátormi a advokátmi v konaní pred súdmi,“
+
+**Analysis:** The delegation names three groups: judges, prosecutors and advocates. The decree also requires trainee advocates (advokátski koncipienti), a separate category under the advocacy legislation, to wear the gown. It can be answered that a trainee who stands in for an advocate acts in the advocate's place and is covered by 'advokátmi'; the finding also falls away if a statute already imposes the duty on trainees.
+
+**Practical consequence:** At most a trainee reproached for appearing without a gown could argue that trainees are not named in § 92 ods. 2 písm. c); no effect on the validity of proceedings, and Constitutional Court review is very unlikely.
+
+**Strongest defence (verifier):** The duty applies to a trainee only 'ak zastupuje advokáta v konaní pred súdom', that is, when the trainee stands in the advocate's place and performs the advocate's procedural role. The delegation is about the use of the official dress in court proceedings, so a court would likely read 'advokátmi' functionally to include the person substituting for the advocate. The Act on advocacy or the procedural codes may also extend the advocate's court duties to a substituting trainee, but those provisions were not supplied.
+
+**Human checks before publication:**
+- [ ] Check Act 586/2003 on substitution of an advocate by a trainee and on the trainee's court duties.
+- [ ] Check whether any statute itself requires trainees to wear the gown.
+
+#### 274. 149/2011 Z. z.: § 14 ods. 7 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o pravidlách určovania počtu miest sudcov, zamestnancov súdov, voľných miest sudcov a rozdeľovania zamestnaneckých miest na súdy*  
+Areas: justice, social_labour  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2011/149/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Štátny zamestnanec zaradený do súdneho oddelenia sudcu sa stáva nadbytočným spravidla vtedy, ak sudca nevykonáva pracovné činnosti vyplývajúce pre neho z rozvrhu práce
+
+**Closest delegation:** § 92 ods. 2 písm. e) zákona č. 757/2004 Z. z.: „e) pravidlách určovania počtu miest sudcov, ostatných zamestnancov súdov, voľných miest sudcov a rozdeľovania zamestnaneckých miest na súdy,“
+
+**Analysis:** The delegation concerns how many posts there are and how they are distributed among courts. Paragraph 7 goes on to say when a particular civil servant becomes redundant ('nadbytočný'), tying it to events concerning the judge they work for (resignation, interruption of office, retirement, transfer, death). Redundancy affects the civil servant's service relationship, which is governed by the civil service legislation cited in footnote 7. It can be answered that the sentence only describes when a post ceases to be needed, which would belong to the rules on numbers of posts.
+
+**Practical consequence:** A civil servant affected could argue that the decree cannot define redundancy; the court would test the measure against the civil service legislation and disregard the decree if it went further. Effect limited.
+
+**Strongest defence (verifier):** The delegation covers rules on numbers of court staff posts and on distributing posts to courts; saying when a post attached to a judge's department is as a rule no longer needed is part of those rules. The word 'spravidla' marks it as a planning guideline, and § 14 ods. 8 leaves the consequences for an occupied post to the 'osobitné predpisy' (civil service and labour legislation), which alone govern any change or end of the service relationship. The difficulty is the wording 'Štátny zamestnanec ... sa stáva nadbytočným', which speaks of the person and not the post.
+
+**Human checks before publication:**
+- [ ] Check how the civil service act in force defines redundancy and abolition of a post, and whether § 14 ods. 7 is consistent with it.
+- [ ] Check whether courts or the Ministry have relied on § 14 ods. 7 in individual staffing decisions.
+
+#### 275. 171/2026 Z. z.: § 7 ods. 3 and § 9 ods. 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu trov výkonu trestu odňatia slobody a výšky zvýšených trov výkonu väzby a zvýšených trov výkonu trestu odňatia slobody*  
 Areas: justice  
@@ -5994,7 +6190,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check §§ 32 and 45 of the two Acts and Act 4/2001 for any rule on unclaimed money.
 - [ ] Compare with § 7 and § 9 of the repealed decree 274/2018.
 
-#### 267. 171/2026 Z. z.: § 11 and § 12 (as regards sentenced persons) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 276. 171/2026 Z. z.: § 11 and § 12 (as regards sentenced persons) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu trov výkonu trestu odňatia slobody a výšky zvýšených trov výkonu väzby a zvýšených trov výkonu trestu odňatia slobody*  
 Areas: justice  
@@ -6016,7 +6212,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read § 97a of Act 475/2005 on decisions imposing increased costs.
 - [ ] Check the explanatory report to the Act amendment that shaped § 102 ods. 1 písm. o) and whether earlier wording said "určení výšky".
 
-#### 268. 171/2026 Z. z.: § 6 ods. 1 písm. g) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 277. 171/2026 Z. z.: § 6 ods. 1 písm. g) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu trov výkonu trestu odňatia slobody a výšky zvýšených trov výkonu väzby a zvýšených trov výkonu trestu odňatia slobody*  
 Areas: justice  
@@ -6038,7 +6234,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how the institutions apply letter g) and whether they require a decision or the prisoner consent.
 - [ ] Check whether § 28 ods. 8 or § 45 of Act 475/2005 is applied only to enforceable claims.
 
-#### 269. 275/2022 Z. z.: § 1 písm. q) and r) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 278. 275/2022 Z. z.: § 1 písm. q) and r) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o rozsahu vykonávania rozhodnutí, opatrení a úkonov trestného konania vo vyšetrovaní alebo skrátenom vyšetrovaní*  
 Areas: justice  
@@ -6061,7 +6257,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Search case law on challenges to steps taken under this decree or its predecessor 192/2017.
 - [ ] Check the explanatory report to § 10 ods. 9.
 
-#### 270. 301/2017 Z. z.: § 2 ods. 3 písm. g) (in conjunction with § 1 ods. 4) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 279. 301/2017 Z. z.: § 2 ods. 3 písm. g) (in conjunction with § 1 ods. 4) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zložení, organizácii práce a postupe hodnotiacej komisie*  
 Areas: justice  
@@ -6084,7 +6280,95 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check case law on whether secrecy duties accepted with a voluntary public function need a statutory basis.
 - [ ] Check the wording of § 2 ods. 3 after 471/2021.
 
-#### 271. 619/2005 Z. z.: § 4 ods. 2 (in particular písm. a) and d)) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 280. 322/2016 Z. z.: § 3 ods. 4 písm. g) (in conjunction with § 2 ods. 4) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zložení, rozhodovaní, organizácii práce a postupe komisie pri vyhodnocovaní žiadostí o poskytnutie dotácie a o kritériách pre vyhodnocovanie žiadostí o poskytnutie dotácie*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2016/322/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> zachováva mlčanlivosť o všetkých skutočnostiach, o ktorých sa dozvedel pri výkone funkcie člena komisie alebo v súvislosti s ňou a ktoré v záujme činnosti komisie nemožno oznamovať iným osobám
+
+**Closest delegation:** § 6 ods. 5 of Act 302/2016 Coll.: „Zloženie, rozhodovanie, organizáciu práce a postup komisie pri vyhodnocovaní žiadosti a kritériá pre vyhodnocovanie žiadosti ustanoví všeobecne záväzný právny predpis“
+
+**Analysis:** The decree imposes on commission members, who include outside experts as well as ministry and other public representatives, an open-ended duty of confidentiality and makes its breach a ground for compulsory removal (§ 2 ods. 4). A duty of silence restricts the freedom to impart information (Art. 26 of the Constitution), which may be limited only by statute, and obligations may be imposed only by statute or on its basis (Art. 13). A power to regulate composition, decision-making, organisation of work, procedure and criteria does not clearly extend to a personal secrecy duty, and no supplied provision of the Act establishes one. The counter-argument is that membership is voluntary and the clause is an internal working rule of the commission.
+
+**Practical consequence:** No automatic nullity. Realistically only a removed member could raise the point, and removal from a one-year appointed function by the appointing minister offers little room for judicial review. A Constitutional Court challenge is very unlikely; the finding is mainly of academic interest.
+
+**Strongest defence (verifier):** § 6 ods. 5 of Act 302/2016 covers the commission's composition, decision-making, organisation of work and procedure, and the Act (§ 6 ods. 1) has the ministry establish the commission itself. Keeping deliberations on competing applications confidential until the ministry publishes the results under § 7 is a normal element of procedure and protects the independent and equal assessment required by § 6 ods. 4. The duty binds no member of the public: it attaches only to a person who accepts appointment, is limited to information that 'v záujme činnosti komisie nemožno oznamovať', and carries no sanction beyond removal by the minister who appointed the member. It therefore works as a condition of holding a voluntary function, not as an obligation imposed on persons within Art. 13(1)(a). Against this, the duty is open-ended, has no end date, reaches outside experts who have no statutory duty of secrecy as far as the supplied material shows, and no supplied provision of the Act mentions confidentiality.
+
+**Human checks before publication:**
+- [ ] Read the whole of Act 302/2016 for any confidentiality duty of commission members or a reference to another statute.
+- [ ] Check whether members drawn from ministries are already bound by statutory confidentiality (civil service law, not supplied).
+- [ ] Check whether appointment letters or a commission statute impose the same duty on an accepted, consensual basis.
+
+#### 281. 324/2015 Z. z.: § 21 ods. 3 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre notárov*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2015/324/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Trovy, ktoré vznikli dožiadanému notárovi vykonaním dožiadaných úkonov, hradia účastníci.
+
+**Closest delegation:** § 97a of Act 323/1992: „Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok“
+
+**Analysis:** The provision places a payment duty on private persons (the parties to the notarial act) for the costs of a notary requested by another notary. Who pays costs is not a matter of office administration, document form or files. The other supplied delegation on remuneration, § 95 ods. 4 ("Výšku odmeny notára a spôsob jej určenia"), covers the amount of the fee and how it is determined, is not cited, and does not clearly cover who owes it. Obligations may be imposed only by statute or on its basis (Art. 13(1)(a) of the Constitution). The rule could be saved if the Act itself makes the parties liable for these costs.
+
+**Practical consequence:** No automatic nullity. A party billed for the costs of a requested notary could contest the charge in civil proceedings; the court would look first to the Act and the remuneration decree and could disregard § 21 ods. 3 under Art. 144(2) if it went further than they do. Practical effect is small.
+
+**Strongest defence (verifier):** The supplied § 36 ods. 2 of Act 323/1992 lets the notary refuse an act unless the applicant deposits an advance on the notary's remuneration and cash expenses, so the statute itself assumes that the person asking for the act bears its costs. § 21 ods. 3 can be read as applying that principle to the case where part of the act is carried out by a requested notary. The statutory provision on remuneration (§ 95, of which only the delegation in ods. 4 and a reference in the decree appear in the material) may well settle who pays, but its other paragraphs were not supplied. Against this, 'účastníci' may be wider than the applicant, 'trovy' is not a term used in the supplied provisions, and neither § 97a nor the wording of § 95 ods. 4 (amount of the fee and manner of determining it) authorises a decree to say who owes costs.
+
+**Human checks before publication:**
+- [ ] Read § 95 ods. 1 to 3 of Act 323/1992 to see whether the Act already says who owes the notary's remuneration, expenses and costs; this decides the finding.
+- [ ] Read decree 31/1993 on notaries' remuneration for a rule on the costs of a requested notary.
+- [ ] Check how 'účastníci' is understood where the applicant for the act and the parties to it differ.
+
+#### 282. 492/2004 Z. z.: Príloha č. 7, druhý odsek (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o stanovení všeobecnej hodnoty majetku*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2004/492/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Všeobecnú hodnotu podielových cenných papierov a vkladov v podnikoch s podielom na základnom imaní alebo na riadení spoločnosti vyšším ako 20 % stanovuje znalec právnická osoba.
+
+**Closest delegation:** § 33 písm. d) zákona č. 382/2004 Z. z.: „podrobnosti o ustanovení metód znaleckého určenia hodnoty majetku a postupov“
+
+**Analysis:** The provision is not a method or procedure. It reserves a class of valuations (holdings above 20 %) to legal-person experts and so excludes natural-person experts registered in the relevant field from part of their professional activity. § 33 písm. d) gives no power to decide who may perform expert work. § 33 písm. f) (determination of expert fields) does not concern the natural/legal person distinction, and § 7 ods. 3 of the Act only regulates when an expert organisation entitled to value whole enterprises is entered in the list, without reserving such valuations to it. A limit on the exercise of a profession requires a statutory basis (Art. 13 and Art. 35 ods. 2 of the Constitution).
+
+**Practical consequence:** No automatic nullity. The point could arise where an opinion on such a holding by a natural-person expert is rejected, or where a natural-person expert challenges the restriction; a court could refer the sentence under Art. 144(2). Effects would be confined to who may sign opinions on holdings above 20 %.
+
+**Strongest defence (verifier):** The supplied § 7 ods. 3 of Act 382/2004 shows that the Act itself recognises a separate category, a legal person listed as an expert organisation 'oprávnenú hodnotiť majetok podniku ako celok a časti podniku', with at least three experts. A holding above 20 % carries influence over the whole company and is valued by enterprise methods that draw on several fields, so requiring a legal-person expert can be presented as a detail of the procedure for valuing enterprise property under § 33 písm. d). It does not bar natural persons from the profession; they may work within the expert organisation. Against this, a holding of just over 20 % is not the enterprise as a whole or an organisational part of it, § 7 ods. 3 regulates listing and does not expressly reserve any valuation to organisations, and § 33 písm. d) speaks of methods and procedures, not of who may perform them.
+
+**Human checks before publication:**
+- [ ] Read the provisions of Act 382/2004 (and of its predecessor in force in 2004) on the competence of expert organisations to see whether valuation of enterprises or large holdings is reserved to them by statute (only § 7 ods. 3 and § 33 were supplied).
+- [ ] Check whether the sentence dates from 2004 or was added by an amendment, and which enabling wording applied then.
+- [ ] Read the special laws that require these valuations for any statutory requirement of a legal-person expert.
+- [ ] Check ministry practice and case law on opinions by natural-person experts on holdings above 20 %.
+
+#### 283. 599/2002 Z. z.: § 6 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o náhradách za výkon funkcie prísediaceho*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2002/599/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Náhrada ušlého zárobku a paušálna náhrada za výkon funkcie prísediaceho je funkčným požitkom.
+
+**Closest delegation:** § 146 ods. 5 zákona č. 385/2000 Z. z.: „Náhrady za výkon funkcie prísediaceho ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** The delegation lets the Ministry determine the compensation itself. § 6 instead assigns the payments a legal category ('funkčný požitok') taken from income-tax law, which governs how they are taxed and possibly how contributions are assessed. Tax characterisation is matter for statute (Art. 59(2) Constitution) and lies outside 'náhrady za výkon funkcie'. If the tax statute of the time already placed such payments in that category, the clause is merely declaratory; that statute's definition was not supplied.
+
+**Practical consequence:** At most an inoperative or outdated classification clause: tax and levy authorities and general courts apply the tax statute, not § 6. A Constitutional Court petition is very unlikely given the negligible stakes.
+
+**Strongest defence (verifier):** The delegation in § 146 ods. 5 of Act 385/2000 is broad ('Náhrady za výkon funkcie prísediaceho ustanoví ...') and can be read to include stating the legal nature of the payments. § 6 is most plausibly a declaratory signpost to the income-tax category 'funkčný požitok': if the tax statute itself already places these payments there, the clause creates no rule of its own. The income-tax definition was not supplied (only footnote references to Act 366/1999, and the consolidated text is read in 2017), so the material cannot show whether § 6 restates or extends the statute.
+
+**Human checks before publication:**
+- [ ] Check whether Act 366/1999 (at issue) classified lay judges' compensation as 'funkčné požitky'.
+- [ ] Check whether the income-tax act now in force still uses that category and covers lay judges' compensation, or whether § 6 is obsolete or contradicts it.
+
+#### 284. 619/2005 Z. z.: § 4 ods. 2 (in particular písm. a) and d)) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o podmienkach a postupe prokurátora pri konaní o dohode o uznaní viny a prijatí trestu*  
 Areas: justice  
@@ -6107,7 +6391,92 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether § 2 ods. 5 or another provision of the Code already implies the requirements in points a) and d).
 - [ ] Check whether the decree has been amended since 2006.
 
-#### 272. 135/1994 Z. z.: whole decree (§ 1–8) (BASIS_LATER_REPEALED, formal)
+#### 285. 655/2004 Z. z.: § 18 ods. 1 a 2; § 19 ods. 3 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmenách a náhradách advokátov za poskytovanie právnych služieb*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2004/655/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Advokát upozorní klienta pri rokovaní o zmluvnej odmene na to, že pri určení trov konania, ktorých náhrada sa priznáva proti inej fyzickej osobe alebo právnickej osobe, sa odmena advokáta určí podľa ustanovení tejto vyhlášky o tarifnej odmene.
+
+**Closest delegation:** § 83 zákona č. 586/2003 Z. z.: „Podrobnosti o výške odmeny advokátov a spôsobe jej určenia, o podmienkach na poskytnutie právnych služieb v mimosúdnom konaní za zníženú odmenu alebo bezplatne, o podmienkach na určenie náhrady hotových výdavkov a náhrady za stratu času“
+
+**Analysis:** These sentences impose on advocates a duty to warn the client. The delegation concerns the amount of the fee, the method of determining it and the conditions of reimbursements; it says nothing about advocates' information duties toward clients, which belong to the statutory rules on practising advocacy. It can be argued that the warning is incidental to agreeing a contractual fee.
+
+**Practical consequence:** An advocate disciplined or sued solely for omitting the warning could argue that § 83 does not authorise a decree to create information duties; a court or disciplinary panel would probably rely on the statutory duty of care instead. No automatic nullity.
+
+**Strongest defence (verifier):** The delegation covers the amount of the fee and the 'spôsob jej určenia', which includes agreeing a contractual fee. Telling the client that recoverable costs will be measured by the tariff, not the agreed fee, is an accessory rule on how the fee is agreed and protects the client. The duty of an advocate to inform and protect the client's interests is very likely also contained in Act 586/2003 itself, but those provisions were not supplied, so this cannot be confirmed from the material.
+
+**Human checks before publication:**
+- [ ] Read the duties of advocates in Act 586/2003 (in particular the provisions on acting in the client's interest and informing the client) for a basis for the warning.
+- [ ] Check disciplinary practice relying on § 18 ods. 1 or § 19 ods. 3 of the decree alone.
+
+#### 286. 655/2004 Z. z.: § 13a ods. 1 písm. d) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmenách a náhradách advokátov za poskytovanie právnych služieb*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2004/655/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> d) predžalobná výzva ako súčasť nároku na náhradu trov konania,
+
+**Closest delegation:** § 83 zákona č. 586/2003 Z. z.: „Podrobnosti o výške odmeny advokátov a spôsobe jej určenia, o podmienkach na poskytnutie právnych služieb v mimosúdnom konaní za zníženú odmenu alebo bezplatne, o podmienkach na určenie náhrady hotových výdavkov a náhrady za stratu času“
+
+**Analysis:** Setting the fee for a pre-action notice is within the delegation. The words 'ako súčasť nároku na náhradu trov konania' go further: they say that this fee forms part of the claim for costs of proceedings, that is, part of what the losing party must pay. What counts as recoverable costs of proceedings is a matter of the procedural codes, not of the advocates' fee delegation.
+
+**Practical consequence:** A party ordered to pay the fee for a pre-action notice could argue that recoverability is governed by the Civil Dispute Procedure Code alone; the court would decide under the Code and could disregard the words in the decree (Art. 144). Low individual value but recurring.
+
+**Strongest defence (verifier):** The delegation includes the method of determining the advocate's fee, and the tariff is the instrument courts use to quantify recoverable legal fees; the words can be read as clarifying that a pre-action notice is a tariff act that is to be counted when costs are awarded. The procedural code may itself treat expediently incurred pre-action expenses as trovy konania, in which case the words are declaratory; the Civil Dispute Procedure Code was not supplied. The wording nevertheless speaks of the costs claim against the other party, which is procedural-law subject matter outside the text of § 83.
+
+**Human checks before publication:**
+- [ ] Check the definition of trovy konania in the Civil Dispute Procedure Code and whether it covers pre-action expenses.
+- [ ] Check which amending decree inserted the words and its explanatory report.
+- [ ] Check court practice on awarding the fee for a predžalobná výzva.
+
+#### 287. 666/2005 Z. z.: § 3 prvá veta (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre správcov*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2005/666/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Ak sa má ministerstvu oznámiť určitá skutočnosť alebo urobiť voči nemu iný úkon, urobí sa tak do troch dní, odkedy nastala skutočnosť, ktorá je toho dôvodom, ibaže všeobecne záväzný právny predpis ustanovuje alebo ministerstvo určilo inú lehotu.
+
+**Closest delegation:** § 38 písm. a) and c) zákona č. 8/2005 Z. z.: „ďalšie podrobnosti o údajoch zapisovaných do zoznamu správcov“
+
+**Analysis:** The sentence sets a general three-day time limit for every notification or other act vis-à-vis the Ministry, not only those concerning the office, files, registers or data in the list of administrators, and lets the Ministry set another limit individually. No clause of § 38 delegates general procedural deadlines for administrators' dealings with the Ministry. Applied to list data and office matters (second sentence) it is covered; the residual general rule goes beyond.
+
+**Practical consequence:** An administrator sanctioned for missing the three-day default on a matter unrelated to the office or the list could contest it before the administrative court, which would probably read § 3 narrowly or disregard it (Art. 144).
+
+**Strongest defence (verifier):** § 3 stands in the part headed 'Vedenie kancelárie správcu' and can be read systematically as covering notifications connected with running the office and with the data in the list of administrators (the second sentence), both delegated in § 38 písm. a) and c). The deadline yields to any other generally binding regulation, so it is a residual organisational rule. Act 8/2005 itself may impose notification duties and time limits towards the Ministry, but those provisions were not supplied. The wording of the first sentence is nevertheless unlimited ('určitá skutočnosť ... iný úkon').
+
+**Human checks before publication:**
+- [ ] Check the notification duties and deadlines in Act 8/2005 (in particular the list-of-administrators and supervision provisions).
+- [ ] Check supervisory practice sanctioning breaches of the three-day limit in § 3.
+
+#### 288. 666/2005 Z. z.: § 25 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre správcov*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2005/666/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Správca vydá na požiadanie tomu, kto to potrebuje na uplatnenie alebo bránenie práva, výpis alebo potvrdenie o skutočnostiach známych zo spisu, ak to nepoškodí oprávnené záujmy dlžníka (úpadcu) alebo účastníkov konania, a ak takýto výpis alebo potvrdenie nemožno získať v insolvenčnom registri.
+
+**Closest delegation:** § 38 písm. a) zákona č. 8/2005 Z. z.: „podrobnosti o náležitostiach a vedení spisu, registrov a ďalších evidenčných pomôcok, spisového prehľadu, o vedení kancelárie správcu a o jej označení a technickom vybavení“
+
+**Analysis:** The provision gives any person who needs it to assert or defend a right a claim to an extract or certificate from the administrator's file and imposes a matching duty, with a balancing test against the interests of the debtor and parties. This governs third parties' access to information, not the particulars or keeping of the file or the running of the office.
+
+**Practical consequence:** A person refused a certificate, or a debtor whose data were disclosed, could argue that the decree cannot create the entitlement; a court would first look for a basis in Act 7/2005 or 8/2005. No automatic nullity.
+
+**Strongest defence (verifier):** Issuing extracts and certificates from a file is a traditional part of file keeping in a kancelársky poriadok, alongside inspection of the file, and can be treated as a detail of 'vedenie spisu' and 'vedenie kancelárie'. The right of access or the duty to issue certificates may also be laid down in Act 7/2005 or Act 8/2005, which were not supplied in the relevant parts. The text of § 38 písm. a) does not itself mention third-party entitlements.
+
+**Human checks before publication:**
+- [ ] Check Act 7/2005 and Act 8/2005 for provisions on access to the administrator's file and on issuing extracts or certificates.
+- [ ] Assess § 25 against data protection law.
+
+#### 289. 135/1994 Z. z.: whole decree (§ 1–8) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o vyhosťovaní osôb, ktorým bol súdom uložený trest vyhostenia*  
 Areas: justice  
@@ -6129,87 +6498,12 @@ In force: True · Lint score: 2 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether Act 301/2005 Z. z. (e.g. §§ 441 ff. on execution of expulsion, § 568 and other transitional and final provisions) contains a delegation or a clause keeping earlier implementing decrees in force.
 - [ ] Check in Slov-Lex whether vyhláška 135/1994 Z. z. was expressly repealed after 2006.
 
-#### 273. 147/2025 Z. z.: § 2 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
-
-*Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa ustanovujú vzory žiadostí o poskytnutie právnej pomoci*  
-Areas: justice  
-Source: https://static.slov-lex.sk/static/SK/ZZ/2025/147/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
-
-> Dokladmi preukazujúcimi skutočnosti uvedené v žiadosti o poskytnutie právnej pomoci v azylovej veci podľa § 24b ods. 1 zákona a v žiadosti o poskytnutie právnej pomoci v konaní o administratívnom vyhostení, v konaní o zaistení štátneho príslušníka tretej krajiny alebo v konaní o zaistení žiadateľa o udelenie azylu podľa § 24c ods. 3 zákona, sú obdobné doklady ako doklady uvedené v odseku 1.
-
-**Closest delegation:** § 26 písm. d) and e) of Act 327/2005: „d) vzor žiadosti o poskytnutie právnej pomoci v azylovej veci podľa § 24b ods. 1, e) vzor žiadosti o poskytnutie právnej pomoci podľa § 24c ods. 3“
-
-**Analysis:** For asylum and for expulsion and detention applications the Act delegates only the form of the application. Where the legislature also wanted the Ministry to set a list of supporting documents it said so (letters a and b: "a zoznam dokladov preukazujúcich skutočnosti uvedené v žiadosti"). The decree nevertheless requires these applicants to prove the stated facts with documents like those for ordinary applications, which adds a burden of proof that letters d) and e) do not cover. The provision could be saved only if §§ 24b or 24c themselves require these documents or apply § 10 to these applications.
-
-**Practical consequence:** Asylum seekers and detained or expelled third-country nationals could be asked for income and property documents they can hardly obtain, and legal aid could be refused or delayed. An applicant could challenge such a refusal in the administrative courts, which could disregard the decree provision or refer it under Art. 144(2); those entitled under Art. 130 could also petition the Constitutional Court. The likely result would be that only the requirements of the Act apply.
-
-#### 274. 324/2015 Z. z.: § 9 ods. 5 (second sentence) (EXCEEDS_DELEGATED_SCOPE, material)
-
-*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre notárov*  
-Areas: justice  
-Source: https://static.slov-lex.sk/static/SK/ZZ/2015/324/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
-
-> Poverený zamestnanec, ktorému bola úradná pečiatka zverená, zodpovedá notárovi za jej stratu, zničenie alebo poškodenie.
-
-**Closest delegation:** § 97a of Act 323/1992: „Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok“
-
-**Analysis:** The decree establishes a liability of an employee towards the employer for loss, destruction or damage of the official stamp, stated without any requirement of fault or any limit. Liability for damage between employee and employer is a matter of statute (the Labour Code), and an obligation to compensate may be imposed only by statute or on its basis (Art. 13(1)(a) of the Constitution). A power to regulate the details of office administration covers how the stamp is kept and recorded, not the employee's legal liability.
-
-**Practical consequence:** An employee sued or charged by a notary for a lost or damaged stamp could argue that the decree cannot establish liability beyond the Labour Code. The civil court would most likely apply the Labour Code and, under Art. 144(2), could leave the decree aside or refer the matter. Stakes are small because the direct damage is the cost of a stamp, though consequential loss from misuse could be larger.
-
-#### 275. 322/2016 Z. z.: § 3 ods. 4 písm. g) (in conjunction with § 2 ods. 4) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
-
-*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zložení, rozhodovaní, organizácii práce a postupe komisie pri vyhodnocovaní žiadostí o poskytnutie dotácie a o kritériách pre vyhodnocovanie žiadostí o poskytnutie dotácie*  
-Areas: justice  
-Source: https://static.slov-lex.sk/static/SK/ZZ/2016/322/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
-
-> zachováva mlčanlivosť o všetkých skutočnostiach, o ktorých sa dozvedel pri výkone funkcie člena komisie alebo v súvislosti s ňou a ktoré v záujme činnosti komisie nemožno oznamovať iným osobám
-
-**Closest delegation:** § 6 ods. 5 of Act 302/2016 Coll.: „Zloženie, rozhodovanie, organizáciu práce a postup komisie pri vyhodnocovaní žiadosti a kritériá pre vyhodnocovanie žiadosti ustanoví všeobecne záväzný právny predpis“
-
-**Analysis:** The decree imposes on commission members, who include outside experts as well as ministry and other public representatives, an open-ended duty of confidentiality and makes its breach a ground for compulsory removal (§ 2 ods. 4). A duty of silence restricts the freedom to impart information (Art. 26 of the Constitution), which may be limited only by statute, and obligations may be imposed only by statute or on its basis (Art. 13). A power to regulate composition, decision-making, organisation of work, procedure and criteria does not clearly extend to a personal secrecy duty, and no supplied provision of the Act establishes one. The counter-argument is that membership is voluntary and the clause is an internal working rule of the commission.
-
-**Practical consequence:** Only a commission member could realistically be affected, for example an outside expert removed for disclosing how applications were assessed, who could argue that the ground for removal lacks a statutory basis. A court could refer the question under Art. 144(2), or those entitled under Art. 130 could petition the Constitutional Court. The effect would be limited to this clause and the related removal ground.
-
-#### 276. 324/2015 Z. z.: § 21 ods. 3 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
-
-*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre notárov*  
-Areas: justice  
-Source: https://static.slov-lex.sk/static/SK/ZZ/2015/324/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
-
-> Trovy, ktoré vznikli dožiadanému notárovi vykonaním dožiadaných úkonov, hradia účastníci.
-
-**Closest delegation:** § 97a of Act 323/1992: „Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok“
-
-**Analysis:** The provision places a payment duty on private persons (the parties to the notarial act) for the costs of a notary requested by another notary. Who pays costs is not a matter of office administration, document form or files. The other supplied delegation on remuneration, § 95 ods. 4 ("Výšku odmeny notára a spôsob jej určenia"), covers the amount of the fee and how it is determined, is not cited, and does not clearly cover who owes it. Obligations may be imposed only by statute or on its basis (Art. 13(1)(a) of the Constitution). The rule could be saved if the Act itself makes the parties liable for these costs.
-
-**Practical consequence:** A party billed separately for the costs of a requested notary could dispute the charge; a civil court could disregard the decree clause under Art. 144(2) or refer it. In most cases the party would owe the notary's fee under the Act or the remuneration decree anyway, so the practical effect is small.
-
-#### 277. 492/2004 Z. z.: Príloha č. 7, druhý odsek (EXCEEDS_DELEGATED_SCOPE, material)
+#### 290. 492/2004 Z. z.: Príloha č. 3, časť C (rozpočtový ukazovateľ) a časť D (koeficient polohovej diferenciácie kPD stavieb) (OTHER, formal)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o stanovení všeobecnej hodnoty majetku*  
 Areas: justice  
 Source: https://static.slov-lex.sk/static/SK/ZZ/2004/492/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
-
-> Všeobecnú hodnotu podielových cenných papierov a vkladov v podnikoch s podielom na základnom imaní alebo na riadení spoločnosti vyšším ako 20 % stanovuje znalec právnická osoba.
-
-**Closest delegation:** § 33 písm. d) zákona č. 382/2004 Z. z.: „podrobnosti o ustanovení metód znaleckého určenia hodnoty majetku a postupov“
-
-**Analysis:** The provision is not a method or procedure. It reserves a class of valuations (holdings above 20 %) to legal-person experts and so excludes natural-person experts registered in the relevant field from part of their professional activity. § 33 písm. d) gives no power to decide who may perform expert work. § 33 písm. f) (determination of expert fields) does not concern the natural/legal person distinction, and § 7 ods. 3 of the Act only regulates when an expert organisation entitled to value whole enterprises is entered in the list, without reserving such valuations to it. A limit on the exercise of a profession requires a statutory basis (Art. 13 and Art. 35 ods. 2 of the Constitution).
-
-**Practical consequence:** Natural-person experts are the persons affected; a client or party could also attack or defend an opinion on a holding above 20 % depending on who signed it. The defect could be raised in a dispute over the validity or usability of an opinion, with a court referral under Art. 144(2). A court would most likely disapply or the Constitutional Court annul the reservation; effects are limited to the allocation of work among experts.
-
-#### 278. 492/2004 Z. z.: Príloha č. 3, časť C (rozpočtový ukazovateľ) a časť D (koeficient polohovej diferenciácie kPD stavieb) (OTHER, formal)
-
-*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o stanovení všeobecnej hodnoty majetku*  
-Areas: justice  
-Source: https://static.slov-lex.sk/static/SK/ZZ/2004/492/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: not run**
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
 
 > jednotkovou hodnotou určenou podľa verejne publikovaných katalógov určených ministerstvom [...] kPD – koeficient polohovej diferenciácie vyjadrujúci vplyv polohy a ostatných faktorov vplývajúcich na všeobecnú hodnotu v mieste a čase [–] podľa metodiky určenej ministerstvom.
 
@@ -6217,11 +6511,39 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 
 **Analysis:** Unauthorised sub-delegation. The statute requires the details of valuation methods to be laid down by a generally binding legal regulation of the ministry. For buildings, the decree instead leaves two elements that largely determine the result (the source catalogues of construction cost indicators and the methodology for the position-differentiation coefficient) to whatever the ministry later 'determines' outside a legal regulation. Such a designation is not promulgated in the Zbierka zákonov and can be changed at will, yet the decree makes it mandatory for experts. Nothing in the delegation permits the ministry to move part of the regulated subject matter into an internal act. The counter-argument is that these are technical reference sources, comparable to the Statistical Office price indices used elsewhere in the same annex, which is why confidence is not high.
 
-**Practical consequence:** A party to enforcement, auction, expropriation, tax or civil proceedings whose building was valued under the ministry-designated catalogue or methodology could argue that these are not binding law and that the valuation may depart from them. A general court is not bound by an internal methodology and could accept a differently reasoned expert opinion; it could also refer the wording to the Constitutional Court under Art. 144(2), where the likely target would be only the words referring to the ministry's determination.
+**Practical consequence:** No automatic nullity, and valuations made under the designated sources are not invalid for that reason alone. A party disputing a valuation could argue that the ministry's catalogue or methodology is not binding law and support a differently reasoned expert opinion; a court could accept it or refer the words 'určených ministerstvom' / 'určenej ministerstvom' to the Constitutional Court. A successful challenge would affect those words, not the valuation method as a whole.
+
+**Strongest defence (verifier):** § 33 písm. d) delegates 'podrobnosti' of expert valuation methods, and the decree itself sets the method: the formula for the replacement value with each coefficient defined, and for buildings VŠH = TH . kPD with a list of the factors to be weighted. The catalogues are publicly published price data, comparable to the Statistical Office indices the same annex uses, and the chosen indicator must be identified and verifiable. The expert is not tied to them absolutely: an indicator for an object not in the catalogues may be built from a price calculation or acquisition costs. The kPD factors apply only 'spravidla' and include 'názor znalca' and 'iné faktory', so the ministry's methodology supplements rather than replaces the decree's rule. Against this, the decree makes catalogues and a methodology 'určené ministerstvom' part of the binding procedure although they are not issued as generally binding regulations, can be changed without promulgation and strongly affect the result; nothing in § 33 písm. d) allows that transfer.
+
+**Human checks before publication:**
+- [ ] Identify the instruments by which the ministry designates the catalogues and the kPD methodology, and whether they are published and where.
+- [ ] Check the whole of Act 382/2004 and its successor provisions for any power of the ministry to designate or publish valuation methodologies or catalogues (only § 33 and § 7 ods. 3 were supplied).
+- [ ] Search Constitutional Court and Supreme Court case law on decree 492/2004 and on references from decrees to ministry-determined methodologies.
+- [ ] Verify against the current text of annex 3 that the wording 'určených ministerstvom' and 'určenej ministerstvom' is unchanged and whether it came from the original decree or an amendment.
+
+#### 291. 434/2021 Z. z.: § 3 (MISCITED_BASIS, formal)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa ustanovuje paušálna suma trov disciplinárneho konania*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2021/434/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Paušálna suma trov disciplinárneho konania, ak bol podaný celkom bezvýsledne návrh na obnovu konania, je 200 eur.
+
+**Closest delegation:** § 38 ods. 2 zákona č. 432/2021 Z. z.: „Ak bol disciplinárne obvinený právoplatne uznaný za vinného, je povinný štátu nahradiť paušálnou sumou trovy disciplinárneho konania, ktoré znáša štát. Paušálnu sumu trov disciplinárneho konania, ktoré znáša štát, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.“
+
+**Analysis:** The only duty to pay a lump sum in the supplied costs section arises where the defendant is finally found guilty, and the delegation is to set that sum. § 3 fixes a separate, higher sum for a different event, a wholly unsuccessful motion to reopen, which neither sentence of § 38(2) mentions. A decree cannot create a new ground for charging costs (Art. 13(1)(a) Constitution). The finding falls away if another provision of Act 432/2021, or the Criminal Procedure Code applied subsidiarily, imposes a costs duty on an unsuccessful applicant for reopening and relies on this lump sum.
+
+**Practical consequence:** If § 39 ods. 2 imposes the duty and relies on the lump sum, § 3 is valid and at most the opening formula is incomplete (formal defect). Only if it does not would an applicant ordered to pay 200 EUR have a ground to contest the order.
+
+**Strongest defence (verifier):** § 45 ods. 2 of Act 432/2021, shown in the prompt, names a state claim 'podľa § 38 ods. 2 a § 39 ods. 2', so § 39 ods. 2 creates a second duty to pay the State, very probably the costs of an unsuccessful motion to reopen (the usual place of § 39 after the costs section), to be fixed as a lump sum by the same ministerial regulation. The text of § 39 was not supplied, so this cannot be confirmed; but the finding's premise that no other provision imposes such a duty is not established and is probably wrong.
+
+**Human checks before publication:**
+- [ ] Read § 39 ods. 2 of Act 432/2021: whether it imposes costs for an unsuccessful motion to reopen and whether it refers to the lump sum or contains its own delegation.
 
 ### Vnútro a verejná správa (interior and public administration)
 
-#### 279. 570/2007 Z. z.: § 3a ods. 3, § 4 (a § 2 ods. 6) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 292. 570/2007 Z. z.: § 3a ods. 3, § 4 (a § 2 ods. 6) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovuje minimálny rozsah a požiadavky horských aktivít, obsah tém a rozsah vstupného testu, osobitnej odbornej prípravy, podrobnosti o vykonaní skúšky odbornej spôsobilosti a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti*  
 Areas: interior  
@@ -6244,7 +6566,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the parallel position of the mountain leaders association under § 11a ods. 9.
 - [ ] Check whether decisions on examination results are reviewable by a court.
 
-#### 280. 570/2007 Z. z.: § 2 ods. 2 tretia veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 293. 570/2007 Z. z.: § 2 ods. 2 tretia veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovuje minimálny rozsah a požiadavky horských aktivít, obsah tém a rozsah vstupného testu, osobitnej odbornej prípravy, podrobnosti o vykonaní skúšky odbornej spôsobilosti a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti*  
 Areas: interior  
@@ -6267,7 +6589,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether "minimálny" is read in practice to govern training content as well.
 - [ ] Check which amending decree inserted the 20 per cent clause.
 
-#### 281. 634/2005 Z. z.: § 2 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 294. 634/2005 Z. z.: § 2 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v oblasti súkromnej bezpečnosti a o zmene a doplnení niektorých zákonov (zákon o súkromnej bezpečnosti)*  
 Areas: interior  
@@ -6289,7 +6611,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether § 2 ods. 3 was in the original decree or added later, and which delegation the amending decree cited.
 - [ ] Check how the ministry counts a no-show against the one permitted repeat.
 
-#### 282. 302/1994 Z. z.: § 36 ods. 2 tretia veta (CONTRA_LEGEM, material)
+#### 295. 302/1994 Z. z.: § 36 ods. 2 tretia veta (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona Národnej rady Slovenskej republiky o matrikách*  
 Areas: interior  
@@ -6311,7 +6633,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the current consolidated wording of § 36 ods. 2 and the amendment that inserted the third sentence.
 - [ ] Ask how registry offices apply the sentence to foster parents, relatives and public authorities.
 
-#### 283. 91/2013 Z. z.: the decree as a whole (§ 1 to § 7 and the annex) (BASIS_LATER_REPEALED, formal)
+#### 296. 91/2013 Z. z.: the decree as a whole (§ 1 to § 7 and the annex) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov*  
 Areas: interior  
@@ -6333,7 +6655,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether a later decree or an amendment of Act No. 452/2021 Coll. repealed, replaced or revived Decree No. 91/2013 Coll.
 - [ ] Check which instrument now sets the technical parameters for caller identification and location data.
 
-#### 284. 301/2013 Z. z.: § 2 ods. 8 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 297. 301/2013 Z. z.: § 2 ods. 8 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Národného bezpečnostného úradu o priemyselnej bezpečnosti a o bezpečnostnom projekte podnikateľa*  
 Areas: interior  
@@ -6354,7 +6676,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check Act No. 215/2004 Coll. for a bar on repeated applications and for whether the general Administrative Procedure Code (including its rules on pending proceedings) applies to clearance proceedings.
 - [ ] Check which amendment inserted § 2 ods. 8 and what its explanatory report says.
 
-#### 285. 302/1994 Z. z.: § 28a (EXCEEDS_DELEGATED_SCOPE, material)
+#### 298. 302/1994 Z. z.: § 28a (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona Národnej rady Slovenskej republiky o matrikách*  
 Areas: interior  
@@ -6376,7 +6698,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check Act No. 154/1994 Coll. in full for an express power or duty of the registry office to report to the child-protection authority.
 - [ ] Identify which amending decree inserted § 28a and what legal basis its explanatory report relies on.
 
-#### 286. 339/2004 Z. z.: § 11 ods. 2, druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 299. 339/2004 Z. z.: § 11 ods. 2, druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Národného bezpečnostného úradu o bezpečnosti technických prostriedkov*  
 Areas: interior  
@@ -6397,7 +6719,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the Authority's competences in Act No. 215/2004 Coll. for an express power to approve security projects for technical means.
 - [ ] Check how the Authority handles projects for equipment certified by an authorised person.
 
-#### 287. 699/2004 Z. z.: § 9 ods. 5 a 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 300. 699/2004 Z. z.: § 9 ods. 5 a 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o zabezpečení stavieb vodou na hasenie požiarov*  
 Areas: interior  
@@ -6419,7 +6741,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check which provisions of the decree Act No. 562/2005 Coll. itself amended and whether § 9 ods. 5 or 6 were inserted or worded by that Act.
 - [ ] Check whether fines are in practice imposed for breach of these subsections.
 
-#### 288. 106/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 301. 106/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa predlžuje dočasné obnovenie kontroly hraníc na vnútorných hraniciach Slovenskej republiky s Maďarskom a Rakúskou republikou*  
 Areas: interior  
@@ -6442,7 +6764,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how and where the Ministry published the places and whether any sanction attaches to breach.
 - [ ] Check whether later extension regulations repeat the same wording.
 
-#### 289. 301/2013 Z. z.: § 2 ods. 1 a 2 (also § 5 ods. 1 and 3, application sentences) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 302. 301/2013 Z. z.: § 2 ods. 1 a 2 (also § 5 ods. 1 and 3, application sentences) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Národného bezpečnostného úradu o priemyselnej bezpečnosti a o bezpečnostnom projekte podnikateľa*  
 Areas: interior  
@@ -6463,7 +6785,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the version of Act No. 215/2004 Coll. in force from 2025-08-01 and today for a duty to file through a specialised portal.
 - [ ] Check whether Act No. 305/2013 Coll. or another statute obliges entrepreneurs to file electronically in these proceedings.
 
-#### 290. 337/2004 Z. z.: § 5 písm. c) (in part also písm. b)) (CONTRA_LEGEM, material)
+#### 303. 337/2004 Z. z.: § 5 písm. c) (in part also písm. b)) (CONTRA_LEGEM, material)
 
 *Vyhláška Národného bezpečnostného úradu, ktorou sa upravujú podrobnosti o certifikácii mechanických zábranných prostriedkov a technických zabezpečovacích prostriedkov a o ich používaní*  
 Areas: interior  
@@ -6485,7 +6807,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how the Authority handles a device that no longer meets the parameters: by a formal cancellation or by treating the certificate as lapsed.
 - [ ] Check whether the certificate itself lists the final report parameters among its conditions of use.
 
-#### 291. 339/2004 Z. z.: § 9 ods. 1 (CONTRA_LEGEM, material)
+#### 304. 339/2004 Z. z.: § 9 ods. 1 (CONTRA_LEGEM, material)
 
 *Vyhláška Národného bezpečnostného úradu o bezpečnosti technických prostriedkov*  
 Areas: interior  
@@ -6506,7 +6828,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the current wording of § 58 ods. 3 of Act No. 215/2004 Coll.
 - [ ] Check whether the Authority publishes and applies the list of recommended system means and whether it allows alternatives in certificates.
 
-#### 292. 38/2026 Z. z.: § 64 ods. 3 až 6 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 305. 38/2026 Z. z.: § 64 ods. 3 až 6 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o protipožiarnej bezpečnosti pri používaní horľavých kvapalín*  
 Areas: interior  
@@ -6529,7 +6851,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read the explanatory report to 38/2026 and the legislative-council comments on § 64.
 - [ ] Check whether § 4 písm. i) and § 14 ods. 1 písm. a), j) and k) as in force on 1 April 2026 differ from the supplied 20250401 version.
 
-#### 293. 628/2002 Z. z.: § 14b (EXCEEDS_DELEGATED_SCOPE, material)
+#### 306. 628/2002 Z. z.: § 14b (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona o archívoch a registratúrach a o doplnení niektorých zákonov*  
 Areas: interior  
@@ -6551,7 +6873,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Check whether § 14b applies to privately owned or deposited documents or only to documents the archive holds as state property.
 - [ ] Check the explanatory report of the amending decree that inserted § 14b.
 
-#### 294. 628/2002 Z. z.: § 40 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 307. 628/2002 Z. z.: § 40 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona o archívoch a registratúrach a o doplnení niektorých zákonov*  
 Areas: interior  
@@ -6572,7 +6894,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether Act No. 395/2002 Coll. or crisis legislation authorises founders to restrict access to archives during a declared emergency.
 - [ ] Check whether the founder instructions are meant to cover access by the public or only internal protection and evacuation measures.
 
-#### 295. 634/2005 Z. z.: § 4 ods. 5 prvá a druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 308. 634/2005 Z. z.: § 4 ods. 5 prvá a druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v oblasti súkromnej bezpečnosti a o zmene a doplnení niektorých zákonov (zákon o súkromnej bezpečnosti)*  
 Areas: interior  
@@ -6594,7 +6916,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Identify which decree inserted the 30-participant sentence and which delegation it relied on.
 - [ ] Check whether breach of the cap carries an administrative sanction or affects accreditation.
 
-#### 296. 634/2005 Z. z.: § 20 ods. 1 písm. e) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 309. 634/2005 Z. z.: § 20 ods. 1 písm. e) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v oblasti súkromnej bezpečnosti a o zmene a doplnení niektorých zákonov (zákon o súkromnej bezpečnosti)*  
 Areas: interior  
@@ -6617,7 +6939,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Check whether operators have any statutory power to obtain the birth number from the person concerned.
 - [ ] Check whether § 20 ods. 1 písm. e) was amended to allow a date of birth instead.
 
-#### 297. 67/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 310. 67/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach Slovenskej republiky s Maďarskom a Rakúskou republikou*  
 Areas: interior  
@@ -6640,7 +6962,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how and where the Ministry published the places and whether any sanction attaches to breach.
 - [ ] Check whether later extension regulations repeat the same wording.
 
-#### 298. 97/2016 Z. z.: § 4 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 311. 97/2016 Z. z.: § 4 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej sprievodcovskej činnosti*  
 Areas: interior  
@@ -6663,7 +6985,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read annexes 3 and 4, which are not reproduced, to see how far content and assessment are already fixed.
 - [ ] Check the change made to § 4 by 199/2026.
 
-#### 299. 7/2012 Z. z.: § 4 ods. 8 (OTHER, formal)
+#### 312. 7/2012 Z. z.: § 4 ods. 8 (OTHER, formal)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú podrobnosti o odbornej spôsobilosti na úseku civilnej ochrany obyvateľstva*  
 Areas: interior  
@@ -6687,7 +7009,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 ### Kultúra a šport (culture and sport)
 
-#### 300. 253/2010 Z. z.: § 3 ods. 3 and ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 313. 253/2010 Z. z.: § 3 ods. 3 and ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva kultúry Slovenskej republiky, ktorou sa vykonáva zákon č. 49/2002 Z. z. o ochrane pamiatkového fondu v znení neskorších predpisov*  
 Areas: culture_sport  
@@ -6712,7 +7034,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 
 ### Informatizácia a elektronické komunikácie (digital government, telecoms)
 
-#### 301. 291/2022 Z. z.: § 8 (first sentence) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 314. 291/2022 Z. z.: § 8 (first sentence) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb, ktorou sa ustanovujú prevádzkové podmienky pre amatérske stanice*  
 Areas: digital  
@@ -6734,7 +7056,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether Decree 283/2022 under § 52 ods. 7 repeats the conditions, and on what basis.
 - [ ] Check whether an international instrument binding Slovakia (ITU Radio Regulations Art. 25, CEPT recommendations) requires prior experience; CEPT recommendations alone would not be a statutory basis.
 
-#### 302. 368/2022 Z. z.: § 3 ods. 4 and 5, § 4 ods. 2, § 6 ods. 2 (category-based preferences) (CONTRA_LEGEM, material)
+#### 315. 368/2022 Z. z.: § 3 ods. 4 and 5, § 4 ods. 2, § 6 ods. 2 (category-based preferences) (CONTRA_LEGEM, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o zozname telefónnych čísel na vyjadrenie nesúhlasu s volaním na priamy marketing*  
 Areas: digital  
@@ -6757,7 +7079,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the explanatory memorandum and the Authority's published guidance on whether a partially listed number may be called in non-selected categories.
 - [ ] Check the Authority's sanction practice and any court decision on calls to partially listed numbers.
 
-#### 303. 474/2022 Z. z.: § 2 ods. 1 písm. c) (with § 1 písm. c)) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 316. 474/2022 Z. z.: § 2 ods. 1 písm. c) (with § 1 písm. c)) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb, ktorou sa ustanovuje minimálna rýchlosť prenosu dát v oboch smeroch*  
 Areas: digital  
@@ -6780,7 +7102,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether § 96 ods. 4 or decree 474/2022 has since been amended.
 - [ ] Check Directive (EU) 2018/1972 Art. 84 and its transposition for quality parameters beyond bandwidth.
 
-#### 304. 431/2022 Z. z.: § 7 ods. 3 (CONTRA_LEGEM, material)
+#### 317. 431/2022 Z. z.: § 7 ods. 3 (CONTRA_LEGEM, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o podrobnostiach prenositeľnosti čísla*  
 Areas: digital  
@@ -6803,7 +7125,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the Authority's practice on who must pay where the donor caused the delay.
 - [ ] Check whether decree 431/2022 has been amended.
 
-#### 305. 368/2022 Z. z.: § 5 ods. 2 second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 318. 368/2022 Z. z.: § 5 ods. 2 second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o zozname telefónnych čísel na vyjadrenie nesúhlasu s volaním na priamy marketing*  
 Areas: digital  
@@ -6823,6 +7145,50 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 **Human checks before publication:**
 - [ ] Check § 84 of Act 452/2021 (not supplied), including ods. 10 and 13 and the list of mandatory pre-contractual information, for a duty or delegation covering this.
 - [ ] Check whether the Authority treats the sentence as an enforceable duty of undertakings.
+
+### Ostatné (other)
+
+#### 319. 22/2010 Z. z.: § 5 ods. 3 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu geodézie, kartografie a katastra Slovenskej republiky, ktorou sa vydáva Spravovací poriadok pre katastrálne úrady a správy katastra*  
+Areas: other  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/22/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Tlačová podoba podania podľa odseku 1 doručeného po pracovnom čase, v sobotu, nedeľu alebo v deň pracovného pokoja sa označí odtlačkom prezentačnej pečiatky s dátumom nasledujúceho pracovného dňa.
+
+**Closest delegation:** § 16 ods. 4 zákona č. 162/1995 Z. z.: „Podrobnosti o organizácii práce a o úschove spisov a manipulácii s nimi na katastrálnych úradoch a správach katastra ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“
+
+**Analysis:** The stamp date is the date entered as 'Doručené' in the registers (§ 12 ods. 2). The rule therefore moves the officially recorded date of receipt of a fax submission to the next working day, which can bear on whether a statutory time limit was met and on the order of submissions. Organisation of work and file handling do not include determining when a submission counts as delivered.
+
+**Practical consequence:** A filer treated as late because of the stamp date would rely on the statutory rules on time limits, and the administrative court would disregard the decree where it conflicts. Practical relevance of fax filing is marginal.
+
+**Strongest defence (verifier):** The sentence is a registration rule about the printed copy of a fax made by the registry: how and with which date it is stamped is part of the organisation of work and file handling. Whether a time limit is met is decided by the statute (the Administrative Procedure Code and the Cadastre Act), which a decree cannot and does not purport to change; those rules on fax submissions were not supplied and may already give the same result. The counter-argument is that § 12 ods. 2 records the stamped date as 'Doručené', which may affect the recorded order of receipt.
+
+**Human checks before publication:**
+- [ ] Check the Administrative Procedure Code and the Cadastre Act rules on fax submissions and their date of receipt.
+- [ ] Check whether the decree is still applied after the abolition of katastrálne úrady and správy katastra; the supplied data show § 16 ods. 4 no longer exists in the current Act, a separate point worth screening.
+
+#### 320. 22/2010 Z. z.: § 20 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Úradu geodézie, kartografie a katastra Slovenskej republiky, ktorou sa vydáva Spravovací poriadok pre katastrálne úrady a správy katastra*  
+Areas: other  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/22/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> katastrálny úrad alebo správa katastra vykoná potrebné zistenia na rekonštrukciu obsahu výrokovej časti rozhodnutia; najmä vypočuje svedkov, znalcov, prípadne vykoná iné dôkazy
+
+**Closest delegation:** § 16 ods. 4 zákona č. 162/1995 Z. z.: „Podrobnosti o organizácii práce a o úschove spisov a manipulácii s nimi na katastrálnych úradoch a správach katastra ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“
+
+**Analysis:** Physical reconstruction of a lost file from registers and copies is file handling. Establishing the content of the operative part of a lost decision by hearing witnesses and experts and taking other evidence is an evidentiary procedure capable of affecting parties' property rights, with no provision for their participation or remedy, and goes beyond keeping and handling files.
+
+**Practical consequence:** A party disputing a reconstructed ruling could argue in administrative-court proceedings that the reconstruction does not bind them; the court would apply the statutory procedural guarantees. Cases are very rare.
+
+**Strongest defence (verifier):** Reconstructing a lost or destroyed file is a classic part of 'úschova spisov a manipulácia s nimi', which is delegated expressly. The evidence listed serves only to rebuild the content of a decision already issued, not to decide anew; powers and duties relating to witnesses and experts come from the Administrative Procedure Code, and the decree imposes none of its own. Establishing the operative part of a decision can nevertheless affect rights and the decree gives parties no role or remedy.
+
+**Human checks before publication:**
+- [ ] Check whether the Administrative Procedure Code or the Cadastre Act regulates reconstruction of files or decisions and parties' participation in it.
+- [ ] Check whether the decree is still applied; § 16 ods. 4 of Act 162/1995 no longer exists according to the supplied data.
 
 ## Lint-only flags (not yet analysed by the model)
 

@@ -117,3 +117,7 @@ knowledge: check it against the Code.
 
 213/2011 (text ends after the headings of annexes 1-2) and 114/2019 (annex 4 is only a placeholder). Their
 prohibited activities were not checked: they are likely only in the PDF of the Collection.
+
+## Basis possibly gone (screen at the end)
+
+22/2010: the supplied data show that § 16(4) of Act 162/1995, its basis, no longer exists.
