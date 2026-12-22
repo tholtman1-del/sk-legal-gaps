@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 2 ods. 2 lets the designated person act only 'v spolupráci so zdravotníckym pracovníkom' and on a doctor's or nurse's order, and § 9b ods. 10 of the current Act itself provides for that person to give 'asistenciu a ochranu', which in restraining a violent patient necessarily includes physical contact. Read in conformity with the statute, the decree would only describe that assistance, and the delegation in § 9b ods. 19 covers details of use and of training. The defence fails on the text: § 9b ods. 9 says 'môže vykonať len zdravotnícky pracovník', while the decree uses the same verb 'vykonať' for the designated person, omits the condition 'v nevyhnutnom prípade', and § 1 písm. c) defines physical restraint as performed by a health worker 'alebo' a designated worker, which is an alternative and not mere assistance.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "No automatic nullity. The statute prevails: a provider cannot lawfully rely on the decree to have non-health staff carry out restraint or seclusion as such. A court in a damages or personality-protection case could refer the provision under Art. 144(2) (or read it down to assistance under § 9b ods. 10); an eligible applicant could petition under Art. 125(1)(b) and Art. 130, engaging Art. 16 and Art. 17 of the Constitution. A prosecutor's protest or an ombudsman's petition is also conceivable.",
+   "human_checks": [
+    "Effective dates of the current § 9b ods. 9 and 10 and whether any transitional provision keeps the earlier wording.",
+    "Current consolidated text of § 2 ods. 2 and § 1 písm. c) after 43/2025 and any later amendment.",
+    "§ 2 ods. 40 of Act 576/2004 (types of restraint) and whether it defines physical restraint as something a designated person may perform.",
+    "Separately, § 2 ods. 2 also mentions damage to property as a ground; compare with § 9b ods. 1 and 5 of the Act."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V045"
+ }
+}

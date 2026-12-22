@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 9b ods. 4 empowers the ministry to set minimum requirements for the internal patient-safety assessment system, and the decree places valuables under 'dodržiavanie práv pacientov' (§ 1 ods. 1 písm. l), ods. 2 písm. f)), which one might see as part of a quality system respecting patients' dignity. But § 9b ods. 2 and 3 define patient safety narrowly as preventing adverse events, all four limbs of which concern harm to health or incorrect clinical procedures. Safekeeping of property fits none of them, and footnote 2 (patient rights in Act 576/2004) does not turn it into one. § 9 ods. 3 (quality-system details) is not cited and concerns a different subject on the material supplied. Civil-law liability for deposited items does not empower the ministry to require a procedure.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A provider found in 'nesúlad' solely for lacking a valuables procedure could object in the audit and contest the result; a court could refer § 2 ods. 12 písm. c) and § 3 ods. 6 písm. c) under Art. 144(2), or an eligible applicant petition under Art. 130. Only those points would lose effect. The practical stakes are small. The item does not appear for emergency medical service providers (§ 4 ods. 5).",
+   "human_checks": [
+    "Current consolidated text of the decree and of § 9b ods. 2 and 3.",
+    "Whether § 9 of Act 578/2004 (quality system) or § 79 contains a duty on safekeeping of patients' valuables that the decree only mirrors.",
+    "Explanatory report to the decree and whether any clinical audit has relied on this item."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V045"
+ }
+}

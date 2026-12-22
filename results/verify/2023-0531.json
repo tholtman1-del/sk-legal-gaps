@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 5 ods. 4 reads as an explanatory rule ancillary to the categorisation: § 44 ods. 2 písm. a) requires the decree to set the programme profile of hospital levels, the method of determining a medical service and the list of services with their level, and § 44 ods. 2 písm. c) bod 1 itself presupposes that one-day care providers perform categorised services. Saying that procedures categorised mainly in level I programmes are one-day care procedures connects those items. The second sentence refers to publication on a website 'podľa osobitného predpisu' (§ 67b ods. 3 of Act 581/2004), so the publication appears to rest on a statute that was not supplied, and the list there need not derive its force from the decree. The defence is incomplete: none of the delegated items expressly covers classifying procedures as one-day care, and the word 'najmä' leaves the sentence open-ended.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. The sentence has little independent normative content, so a court in a reimbursement or supervision dispute would most likely rely on the statute and the annexes and give it no decisive weight; referral under Art. 144(2) or a petition under Art. 130 is theoretically possible. The categorisation of medical services would be unaffected.",
+   "human_checks": [
+    "Text of § 67b ods. 3 of Act 581/2004: does it define the list of one-day care procedures or its publication?",
+    "Whether Act 576/2004 or Act 540/2021 defines one-day care procedures or empowers another instrument to list them.",
+    "Current wording of § 5 ods. 4 and whether reimbursement or contracting rules actually depend on it."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V045"
+ }
+}
