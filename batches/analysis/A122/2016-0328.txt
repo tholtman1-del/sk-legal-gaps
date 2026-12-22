@@ -9,6 +9,13 @@ title: ktorou sa ustanovujú vzory podaní do registra partnerov verejného sekt
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 16 ods. 1 zákona č. 315/2016 Z. z. o registri partnerov verejného sektora a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20191101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 295/2019 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 16 ods. 1 zákona č. 315/2016 Z. z. o registri partnerov verejného sektora a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 16 ods. 1 of act 315/2016 (printed as „§ 16 ods. 1 zákona č. 315/2016 Z. z.“)
 [version 20170201] cited unit:
@@ -20,14 +27,27 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 16 o
     (3) Rozhodnutie o výmaze podľa § 12 a o pokute podľa § 13 sa zverejňuje a sprístupňuje podľa osobitného predpisu.13) Zverejnenie verifikačného dokumentu nie je porušením obchodného tajomstva ani bankového tajomstva.
     (4) Na dohodu o plnení povinností oprávnenej osoby pre partnera verejného sektora sa primerane vzťahujú ustanovenia Obchodného zákonníka o zmluve o kontrolnej činnosti.
     (5) Na konanie o námietkach, na konanie podľa § 12 a na konanie o pokute sa primerane použijú ustanovenia Civilného mimosporového poriadku; ustanovenie čl. 6 Civilného mimosporového poriadku sa nepoužije.
+[version 20191101] cited unit:
+  (1) Vzory podaní podľa tohto zákona ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20191101] enclosing section:
+  § 16
+    (1) Vzory podaní podľa tohto zákona ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+    (2) Predseda súdu môže zo závažných prevádzkových dôvodov predĺžiť lehotu podľa § 7 ods. 1 o čas nevyhnutne potrebný na ich odstránenie, najviac však o desať dní. Predseda súdu tak môže urobiť bez zbytočného odkladu po tom, ako sa dozvie o týchto dôvodoch, najneskôr však posledný deň lehoty podľa § 7 ods. 1. Rozhodnutie predsedu súdu sa vyvesí na úradnej tabuli súdu.
+    (3) Rozhodnutie o výmaze podľa § 12 ods. 7, rozhodnutia podľa § 12 ods. 8 a rozhodnutie o pokute podľa § 13 sa zverejňuje a sprístupňuje podľa osobitného predpisu.13) Zverejnenie verifikačného dokumentu nie je porušením obchodného tajomstva ani bankového tajomstva.
+    (4) Na dohodu o plnení povinností oprávnenej osoby pre partnera verejného sektora sa primerane vzťahujú ustanovenia Obchodného zákonníka o zmluve o kontrolnej činnosti.
+    (5) Na konanie o námietkach, na konanie podľa § 12 a na konanie o pokute sa primerane použijú ustanovenia Civilného mimosporového poriadku; ustanovenia čl. 6, § 35 a 36 Civilného mimosporového poriadku sa nepoužijú.
+    (6) Registrujúci orgán môže v konaní podľa § 12 a v konaní o pokute výnimočne vykonať dôkazy, ktoré účastníci konania nenavrhli, ak je to nevyhnutné na zistenie skutkových okolností; najmä môže aj bez nariadenia pojednávania nariadiť vypočutie osoby, ak jej výpoveď môže mať význam pre rozhodnutie alebo postup registrujúceho orgánu v konaní.
+    (7) Ak tento zákon neustanovuje inak, ustanovenia tohto zákona o konečných užívateľoch výhod sa vzťahujú aj na osoby, ktoré sa zapisujú do registra namiesto konečných užívateľov výhod.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 315/2016 o registri partnerov verejného sektora a o zmene a doplnení niektorých zákonov (version(s): 20170201)
+## Act 315/2016 o registri partnerov verejného sektora a o zmene a doplnení niektorých zákonov (version(s): 20170201, 20191101)
 - [paragraf-16.odsek-1] 
   (1) Vzory podaní podľa tohto zákona ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-16.odsek-6] 
+  (6) Registrujúci orgán môže v konaní podľa § 12 a v konaní o pokute výnimočne vykonať dôkazy, ktoré účastníci konania nenavrhli, ak je to nevyhnutné na zistenie skutkových okolností; najmä môže aj bez nariadenia pojednávania nariadiť vypočutie osoby, ak jej výpoveď môže mať význam pre rozhodnutie alebo postup registrujúceho orgánu v konaní.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -35,33 +55,42 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 16 o
 § 1
     (1) Vzor návrhu na zápis fyzickej osoby do registra partnerov verejného sektora je uvedený v prílohe č. 1.
     (2) Vzor návrhu na zápis zmeny údajov o partnerovi verejného sektora, ktorým je fyzická osoba, je uvedený v prílohe č. 2.
-    (3) Vzor návrhu na zápis právnickej osoby do registra partnerov verejného sektora je uvedený v prílohe č. 3.
-    (4) Vzor návrhu na zápis zmeny údajov o partnerovi verejného sektora, ktorým je právnická osoba, je uvedený v prílohe č. 4.
-    (5) Vzor oznámenia o overení identifikácie konečného užívateľa výhod je uvedený v prílohe č. 5.
-    (6) Vzor návrhu na výmaz fyzickej osoby z registra partnerov verejného sektora je uvedený v prílohe č. 6.
-    (7) Vzor návrhu na výmaz právnickej osoby z registra partnerov verejného sektora je uvedený v prílohe č. 7.
-    (8) Vzor námietok proti odmietnutiu vykonania zápisu je uvedený v prílohe č. 8.
+    (3) Vzor návrhu na zápis fyzickej osoby-podnikateľa do registra partnerov verejného sektora je uvedený v prílohe č. 2a.
+    (4) Vzor návrhu na zápis zmeny údajov o partnerovi verejného sektora, ktorým je fyzická osoba-podnikateľ, je uvedený v prílohe č. 2b.
+    (5) Vzor návrhu na zápis právnickej osoby do registra partnerov verejného sektora je uvedený v prílohe č. 3.
+    (6) Vzor návrhu na zápis zmeny údajov o partnerovi verejného sektora, ktorým je právnická osoba, je uvedený v prílohe č. 4.
+    (7) Vzor oznámenia o overení identifikácie konečného užívateľa výhod je uvedený v prílohe č. 5.
+    (8) Vzor návrhu na výmaz fyzickej osoby z registra partnerov verejného sektora je uvedený v prílohe č. 6.
+    (9) Vzor návrhu na výmaz fyzickej osoby-podnikateľa z registra partnerov verejného sektora je uvedený v prílohe č. 6a.
+    (10) Vzor návrhu na výmaz právnickej osoby z registra partnerov verejného sektora je uvedený v prílohe č. 7.
+    (11) Vzor námietok proti odmietnutiu vykonania zápisu je uvedený v prílohe č. 8.
   § 2
     Elektronickou podobou podaní podľa § 1 je elektronický formulár zverejnený na ústrednom portáli verejnej správy, ktorý umožňuje vytvorenie podaní podľa § 1 v elektronickej podobe vo formáte XML.
   § 3
-    (1) Na účely výmazu oprávnenej osoby podľa § 10 ods. 2 zákona sa použijú vzory podľa príloh č. 2 a 4.
+    (1) Na účely výmazu oprávnenej osoby podľa § 10 ods. 2 zákona sa použijú vzory podľa príloh č. 2, 2b a 4.
     (2) Na účely splnenia povinnosti podľa § 23 ods. 1 zákona sa použije vzor podľa
       a) prílohy č. 2, ak je partnerom verejného sektora fyzická osoba,
       b) prílohy č. 4, ak je partnerom verejného sektora právnická osoba.
   § 4
     Táto vyhláška nadobúda účinnosť 1. februára 2017.
   Príloha č. 1k vyhláške č. 328/2016 Z. z.
-  Prevziať prílohu - VZOR
+  Prevziať prílohu - Príloha č. 1 k vyhláške č. 328/2016 Z. z.
   Príloha č. 2k vyhláške č. 328/2016 Z. z.
-  Prevziať prílohu - VZOR
+  Prevziať prílohu - Príloha č. 2 k vyhláške č. 328/2016 Z. z.
+  Príloha č. 2ak vyhláške č. 328/2016 Z. z.
+  Prevziať prílohu - Príloha č. 2a k vyhláške č. 328/2016 Z. z.
+  Príloha č. 2bk vyhláške č. 328/2016 Z. z.
+  Prevziať prílohu - Príloha č. 2b k vyhláške č. 328/2016 Z. z.
   Príloha č. 3k vyhláške č. 328/2016 Z. z.
   Prevziať prílohu - VZOR
   Príloha č. 4k vyhláške č. 328/2016 Z. z.
   Prevziať prílohu - VZOR
   Príloha č. 5k vyhláške č. 328/2016 Z. z.
-  Prevziať prílohu - VZOR
+  Prevziať prílohu - Príloha č. 5 k vyhláške č. 328/2016 Z. z.
   Príloha č. 6k vyhláške č. 328/2016 Z. z.
-  Prevziať prílohu - VZOR
+  Prevziať prílohu - Príloha č. 6 k vyhláške č. 328/2016 Z. z.
+  Príloha č. 6ak vyhláške č. 328/2016 Z. z.
+  Prevziať prílohu - Príloha č. 6a k vyhláške č. 328/2016 Z. z.
   Príloha č. 7k vyhláške č. 328/2016 Z. z.
   Prevziať prílohu - VZOR
   Príloha č. 8k vyhláške č. 328/2016 Z. z.

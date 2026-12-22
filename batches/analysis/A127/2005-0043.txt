@@ -9,6 +9,16 @@ title: ktorým sa ustanovujú podrobnosti o strategických hlukových mapách a 
 opening formula: Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/2005 Z. z. o posudzovaní a kontrole hluku vo vonkajšom prostredí a o zmene zákona Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov nariaďuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20211231, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 258/2008 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/2005 Z. z. o posudzovaní a kontrole hluku vo vonkajšom prostredí a o zmene zákona Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov nariaďuje:
+- 150/2018 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/2005 Z. z. o posudzovaní a kontrole hluku vo vonkajšom prostredí a o zmene zákona Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov nariaďuje:
+- 250/2021 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/2005 Z. z. o posudzovaní a kontrole hluku vo vonkajšom prostredí a o zmene zákona Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov nariaďuje:
+- 398/2021 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/2005 Z. z. o posudzovaní a kontrole hluku vo vonkajšom prostredí a o zmene zákona Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov nariaďuje:
+</text_version>
+
 <cited_provisions>
 ## § 4 ods. 4 of act 2/2005 (printed as „§ 4 ods. 4 zákona č. 2/2005 Z. z.“)
 [version 20050201] cited unit:
@@ -20,18 +30,29 @@ opening formula: Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/20
     (2) Akčné plány sa vypracúvajú pre všetky aglomerácie, väčšie pozemné komunikácie, väčšie železničné dráhy a pre väčšie letiská a sú zamerané na riešenie problémov súvisiacich s hlukom vo vonkajšom prostredí vrátane znižovania hluku a ochrany tichých oblastí.
     (3) Strategické hlukové mapy a akčné plány sa preskúmavajú, a ak je to potrebné, upravujú najmenej raz za päť rokov a vždy, ak dôjde k podstatným zmenám na území z hľadiska hluku.
     (4) Podrobnosti o strategických hlukových mapách a akčných plánoch ustanoví vláda Slovenskej republiky nariadením.
+[version 20240715] cited unit:
+  (4) Podrobnosti o strategických hlukových mapách a akčných plánoch ustanoví vláda Slovenskej republiky nariadením.
+[version 20240715] enclosing section:
+  § 4
+  Strategické hlukové mapy a akčné plány
+    (1) Strategické hlukové mapy sa vypracúvajú pre všetky aglomerácie, väčšie pozemné komunikácie, väčšie železničné dráhy a pre väčšie letiská a využívajú sa ako podklad na vypracovanie akčných plánov, ako zdroj informácií pre verejnosť a na zisťovanie údajov, ktoré sa poskytujú Európskej komisii (ďalej len „Komisia“).
+    (2) Akčné plány sa vypracúvajú pre všetky aglomerácie, väčšie pozemné komunikácie, väčšie železničné dráhy a pre väčšie letiská a sú zamerané na riešenie problémov súvisiacich s hlukom vo vonkajšom prostredí vrátane znižovania hluku a ochrany tichých oblastí.
+    (3) Strategické hlukové mapy a akčné plány sa preskúmavajú, a ak je to potrebné, upravujú najmenej raz za päť rokov a vždy, ak dôjde k podstatným zmenám na území z hľadiska hluku.
+    (4) Podrobnosti o strategických hlukových mapách a akčných plánoch ustanoví vláda Slovenskej republiky nariadením.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 2/2005 o posudzovaní a kontrole hluku vo vonkajšom prostredí a o zmene zákona Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov (version(s): 20050201)
+## Act 2/2005 o posudzovaní a kontrole hluku vo vonkajšom prostredí a o zmene zákona Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov (version(s): 20050201, 20240715)
 - [paragraf-4.odsek-4] Strategické hlukové mapy a akčné plány
   (4) Podrobnosti o strategických hlukových mapách a akčných plánoch ustanoví vláda Slovenskej republiky nariadením.
 - [paragraf-6.odsek-5] 
   (5) Podrobnosti o požadovaných údajoch ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky.
 - [paragraf-7.odsek-3] Úlohy orgánov štátnej správy a orgánov územnej samosprávy
   (3) Orgány samosprávneho kraja určia všeobecne záväzným nariadením na základe stanoviska úradu hranice aglomerácií najneskôr 24 mesiacov pred lehotami ustanovenými v § 5 ods. 2 písm. a) a b) a tri mesiace pred lehotami ustanovenými v § 9 písm. c) a d).
+- [paragraf-7.odsek-3] Úlohy orgánov štátnej správy a orgánov územnej samosprávy
+  (3) Orgány samosprávneho kraja určia všeobecne záväzným nariadením po prerokovaní s obcou s najväčším počtom obyvateľov v aglomerácii a na základe stanoviska úradu hranice aglomerácií najneskôr 24 mesiacov pred lehotami ustanovenými v § 5 ods. 2 písm. b) a tri mesiace pred lehotami ustanovenými v § 9 písm. c) a d).
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -41,15 +62,15 @@ opening formula: Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/20
     a) hlukový indikátor je fyzikálna veličina opisujúca hluk vo vonkajšom prostredí, ktorý súvisí so škodlivým účinkom podľa prvého bodu prílohy č. 1,
     b) stanovenie je akákoľvek metóda použitá na výpočet, predikciu, odhad alebo meranie hodnoty hlukového indikátora alebo škodlivých účinkov hluku,
     c) vzťah dávka - účinok je vzťah medzi hodnotou hlukového indikátora a škodlivým účinkom podľa druhého bodu prílohy č. 1,
-    d) akčná hodnota Ldvn a Lnoc (podľa prvého bodu prílohy č. 1) je hodnota, ktorej prekročenie je dôvodom pre územnú samosprávu, správcov pozemných komunikácií, prevádzkovateľov železničných dráh a pre prevádzkovateľov letiska na prijatie opatrení na zníženie hluku,
+    d) akčná hodnota Ldvn a Lnoc (podľa prvého bodu prílohy č. 1 a podľa prílohy č. 1a) je hodnota, ktorej prekročenie je dôvodom pre územnú samosprávu, správcov pozemných komunikácií, prevádzkovateľov železničných dráh a pre prevádzkovateľov letiska na prijatie opatrení na zníženie hluku,
     e) akustické plánovanie je znižovanie budúceho hluku opatreniami v rámci územného plánovania, technickými opatreniami v dopravných systémoch, plánovaním dopravy, zvukoizolačnými opatreniami a opatreniami na zdrojoch hluku,
     f) obťažovanie je subjektívny pocit nepohody, nespokojnosti alebo podráždenia spôsobený hlukom.
   § 2
     (1) Strategická hluková mapa
       a) opisuje existujúcu, predchádzajúcu alebo predpokladanú hlukovú situáciu vyjadrenú hlukovými indikátormi,
-      b) určuje prekročenie akčných hodnôt,1)
+      b) určuje prekročenie akčných hodnôt,
       c) uvádza počet bytov, škôl a nemocníc v určitej oblasti, ktoré sú vystavené hluku opísanému špecifickými hodnotami hlukových indikátorov,
-      d) uvádza počet ľudí, ktorí sú vystavení hluku v posudzovanej oblasti.
+      d) uvádza počet ľudí, ktorí sú vystavení hluku vyjadrenému špecifickými hodnotami hlukových indikátorov podľa prílohy č. 1 bodu 1.1 v posudzovanej oblasti.
     (2) Strategické hlukové mapy aglomerácií obsahujú údaje podľa tretieho bodu prílohy č. 1.
     (3) Strategické hlukové mapy väčších pozemných komunikácií, strategické hlukové mapy väčších železničných dráh a strategické hlukové mapy väčších letísk obsahujú údaje podľa štvrtého bodu prílohy č. 1.
     (4) Súčasťou strategickej hlukovej mapy aglomerácie je strategická hluková mapa pozemných komunikácií, strategická hluková mapa železničných dráh, strategická hluková mapa letísk a strategická hluková mapa priemyselných zdrojov hluku, ktoré sú na území aglomerácie alebo ktoré svojím hlukovým pôsobením do aglomerácie zasahujú.
@@ -57,17 +78,17 @@ opening formula: Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/20
   § 3
     (1) Na prípravu a revíziu strategického mapovania hluku sa používajú hlukové indikátory Ldvn a Lnoc. V osobitných prípadoch podľa prvého bodu prílohy č. 1 sa použijú ďalšie doplňujúce hlukové indikátory.
     (2) Na akustické plánovanie a na určovanie oblastí so stanovenou akustickou kvalitou prostredia sa môžu použiť aj iné hlukové indikátory ako Ldvn a Lnoc.
-    (3) Hodnoty hlukových indikátorov sa určujú výpočtom alebo meraním.2)
+    (3) Hodnoty hlukových indikátorov sa určujú výpočtom alebo meraním. Metódy posudzovania pre hlukové indikátory sú uvedené v prílohe II smernice Európskeho parlamentu a Rady 2002/49/ES z 25. júna 2002, ktorá sa týka posudzovania a riadenia environmentálneho hluku (Mimoriadne vydanie Ú. v. EÚ, kap. 15/zv. 7; Ú. v. ES L 189, 18. 7. 2002) v znení smernice Komisie (EÚ) 2015/996 z 19. mája 2015 (Ú. v. EÚ L 168, 1. 7. 2015) a delegovanej smernice Komisie (EÚ) 2021/1226 z 21. decembra 2020 (Ú. v. EÚ L 269/65, 28. 7. 2021).
   § 4
-    Týmto nariadením sa preberá právny akt Európskeho spoločenstva a Európskej únie uvedený v prílohe č. 2.
+    Týmto nariadením vlády sa preberajú právne záväzné akty Európskej únie uvedené v prílohe č. 2.
   § 5
     Toto nariadenie vlády nadobúda účinnosť 15. februára 2005.
   Príloha č. 1 k nariadeniu vlády č. 43/2005 Z. z.
       1. Hlukové indikátory vo vonkajšom prostredí
-      1.1 Hladina deň - večer - noc Ldvn (hlukový indikátor pre deň, večer, noc) v decibeloch (dB) je hlukový indikátor pre celkové obťažovanie a je definovaný nasledujúcim vzorcom:
-      a) Ldeň (hlukový indikátor pre deň) je hlukový indikátor obťažovania počas dňa; je to A vážená dlhodobá priemerná hladina hluku určená počas všetkých dní roka,3)
-      b) Lvečer (hlukový indikátor pre večer) je hlukový indikátor obťažovania počas večera; je to A vážená dlhodobá priemerná hladina hluku určená počas všetkých večerov roka,3)
-      c) Lnoc (hlukový indikátor pre noc) je hlukový indikátor rušenia spánku; je to A vážená dlhodobá priemerná hladina hluku určená počas všetkých nocí roka,3)
+      1.1 Hladina deň - večer - noc Ldvn (Lden, hlukový indikátor pre deň, večer, noc) v decibeloch (dB) je hlukový indikátor pre celkové obťažovanie a je definovaný nasledujúcim vzorcom:
+      a) Ldeň (Lday, hlukový indikátor pre deň) je hlukový indikátor obťažovania počas dňa; je to A vážená dlhodobá priemerná hladina hluku určená počas všetkých dní roka,3)
+      b) Lvečer (Levening, hlukový indikátor pre večer) je hlukový indikátor obťažovania počas večera; je to A vážená dlhodobá priemerná hladina hluku určená počas všetkých večerov roka,3)
+      c) Lnoc (Lnight, hlukový indikátor pre noc) je hlukový indikátor rušenia spánku; je to A vážená dlhodobá priemerná hladina hluku určená počas všetkých nocí roka,3)
       d) deň je 12 hodín, večer štyri hodiny a noc osem hodín, deň sa začína o 6.00, večer o 18.00 a noc o 22.00 h,
       e) rok z hľadiska emisie hluku je príslušný kalendárny rok a priemerný meteorologický rok,
       f) dopadajúci hluk je hluk, pri ktorom sa neberie do úvahy hluk odrazený od fasád budov. Pri meraniach hluku sa použije korekcia 3 dB.
@@ -88,8 +109,7 @@ opening formula: Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/20
         j) ak má hluk výrazné tónové zložky,
         k) ak má hluk impulzový charakter.
       1.4 Hodnoty hlukových indikátorov sa určujú výpočtom alebo meraním. Na predikciu je použiteľný iba výpočet.
-      1.5 Akčné hodnoty hlukových indikátorov sú stanovené všeobecne záväzným právnym predpisom.1)
-      2. Metódy posudzovania škodlivých účinkov hluku na obyvateľstvo
+      2. Metódy posudzovania škodlivých účinkov hluku na obyvateľstvo sú uvedené v prílohe č. 1aa.
       2.1 Škodlivé účinky hluku sa posudzujú prostredníctvom vzťahov dávka - účinok. Vzťahy dávka - účinok sa týkajú najmä
         a) vzťahu medzi obťažovaním a Ldvn pre hluk dopravy po pozemných komunikáciách, železničnej dopravy, leteckej dopravy a pre priemyselný hluk,
         b) vzťahu medzi rušením spánku a Lnoc pre hluk dopravy po pozemných komunikáciách, železničnej dopravy, leteckej dopravy a pre priemyselný hluk.
@@ -110,7 +130,7 @@ opening formula: Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/20
       g) odhadovaný počet ľudí, ktorí žijú v bytoch so špeciálnou izoláciou proti vonkajšiemu hluku v pásmach uvedených v písmenách e) a f); za špeciálnu izoláciu sa považuje taká izolácia budovy proti jednému alebo viacerým typom vonkajšieho hluku, ktorá je kombinovaná s ventilačnými alebo klimatizačnými zariadeniami a zabezpečí vyhovujúce hodnoty izolácie proti vonkajšiemu hluku,
       h) odhadovaný počet ľudí, ktorí žijú v bytoch s tichou fasádou; za tichú fasádu sa považuje fasáda bytu, pred ktorou hodnota Ldvn 4 m nad zemou a 2 m pred fasádou pre hluk emitovaný zo špecifického zdroja je viac ako o 20 dB nižší ako pri fasáde, ktorá má najvyššiu hodnotu Ldvn,
       i) informácie o tom, ako k údajom v bodoch e) až h) prispievajú väčšie pozemné komunikácie, väčšie železničné dráhy a väčšie letiská,
-      j) izofóny 60, 65, 70 a 75 dB v grafickom vyhotovení strategických hlukových máp.
+      j) izofóny 60, 65, 70 a 75 dB v grafickom vyhotovení strategických hlukových máp v obrázkovom formáte (JPEG) a v dátovom formáte na ukladanie vektorových priestorových údajov (ESRI Shapefile).
       4. Strategické hlukové mapy väčších pozemných komunikácií, strategické hlukové mapy väčších železničných dráh a väčších letísk
       a) všeobecný opis pozemných komunikácií, železníc alebo letísk, ich miesto, veľkosť a informácie o doprave,
       b) charakteristiku prostredia aglomerácie, obcí, krajiny alebo iné informácie o využívaní územia a hlavných zdrojoch hluku,
@@ -121,7 +141,7 @@ opening formula: Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/20
       g) počet ľudí, ktorí žijú v bytoch so špeciálnou izoláciou proti vonkajšiemu hluku podľa bodu 3 písm. g),
       h) počet ľudí, ktorí žijú v bytoch, ktoré majú tichú fasádu podľa bodu 3 písm. h),
       i) celková plocha v km2 vystavená hodnotám Ldvn vyšším ako 55, 65 a 75 dB. Uvádza sa odhadovaný počet bytov zaokrúhlený na stovky a odhadovaný počet ľudí zaokrúhlený na stovky, ktorí žijú v každej z týchto oblastí,
-      j) informácie o polohe obcí, miest a aglomerácií na jednej alebo viacerých hlukových mapách s izofónami 55 a 65 dB.
+      j) informácie o polohe obcí, miest a aglomerácií na jednej alebo viacerých hlukových mapách s izofónami 55 a 65 dB v obrázkovom formáte (JPEG) a v dátovom formáte na ukladanie vektorových priestorových údajov (ESRI Shapefile).
       5. Obsah akčných plánov ochrany pred hlukom
       5.1 Akčný plán ochrany pred hlukom obsahuje najmenej tieto údaje:
         a) opis aglomerácie, väčších pozemných komunikácií, väčších železničných dráh alebo väčších letísk a iných zohľadnených zdrojov hluku,
@@ -130,24 +150,41 @@ opening formula: Vláda Slovenskej republiky podľa § 4 ods. 4 zákona č. 2/20
         d) akčné hodnoty hlukových indikátorov,
         e) zhrnutie výsledkov mapovania hluku,
         f) hodnotenie odhadovaného počtu ľudí vystavených hluku, identifikáciu problémov a situácií, ktoré treba zlepšiť,
-        g) záznamy z verejných diskusií,
+        g) záznamy z konzultácií s verejnosťou obsahujúce termín a spôsob uskutočnenia týchto konzultácií a zhrnutie pripomienok verejnosti s informáciou o spôsobe ich vyhodnotenia,
         h) všetky vydané opatrenia na zníženie hluku a všetky projekty, ktoré sa pripravujú,
         i) opatrenia, ktoré príslušné orgány prijmú v nasledujúcich piatich rokoch vrátane opatrení na ochranu tichých oblastí,
         j) dlhodobá stratégia znižovania hluku,
-        k) informácie o rozpočte, posúdení cenovej efektívnosti, posúdení nákladov a výnosov,
+        k) informácie o rozpočte, posúdení cenovej efektívnosti, posúdení nákladov a prínosov (ak sú k dispozícii),
         l) kritériá na vyhodnotenie realizácie akčného plánu,
         m) zhrnutie, ktoré neprekračuje rozsah desiatich strán.
-      5.2 Opatrenia, ktoré príslušné orgány prijmú v akčných plánoch ochrany pred hlukom, obsahujú
+      5.2 Opatrenia, ktoré príslušné orgány prijmú v akčných plánoch ochrany pred hlukom, obsahujú napríklad
         a) plánovanie dopravy,
         b) územné plánovanie,
         c) technické opatrenia pri zdrojoch hluku,
         d) výber tichších zdrojov hluku,
         e) zníženie prenosu hluku,
         f) regulačné opatrenia, ekonomické opatrenia alebo podnety na zníženie hluku.
+  Príloha č. 1a k nariadeniu vlády č. 43/2005 Z. z.
+      V tabuľke sa ustanovujú akčné hodnoty hlukových indikátorov Ldvn a Lnoc vo vonkajšom prostredí v súlade s § 1 písm. d).
+      Tabuľka: Akčné hodnoty hlukových indikátorov vo vonkajšom prostredí Ldvn a Lnoc
+    Akčné hodnoty hlukových indikátorov vo vonkajšom prostredí Ldvn a Lnoc 
+      | Zdroje hluku | Akčné hodnoty hlukových indikátorov (dB) |
+      | Vonkajšie prostrediea) | Vonkajšie prostredie s osobitnou ochranou pred hlukomb) |
+      |  | Ldvn | Lnoc | Ldvn | Lnoc |
+      | priemysel | 55 | 50 | 50 | 45 |
+      | letiská | 65 | 55 | 55 | 45 |
+      | pozemné komunikácie | 65 | 55 | 50 | 45 |
+      | železničné dráhy | 65 | 55 | 50 | 45 |
+      Poznámky k tabuľke:
+      a) Vonkajšie prostredie v území s funkciou bývania a území určenom na rekreáciu (mestské a miestne parky, lesoparky, oddychové zóny v okolí bytových a rodinných domov ustanovené v príslušnom územnom pláne ako plochy určené na rekreáciu).
+      b) Tiché oblasti v aglomerácii alebo v otvorenej krajine, vyhlásené kúpeľné miesta.
+  Príloha č. 1aa k nariadeniu vlády č. 43/2005 Z. z.
+  Prevziať prílohu - Príloha č. 1aa k nariadeniu vlády č. 43/2005 Z. z.
   Príloha č. 2 k nariadeniu vlády č. 43/2005 Z. z.
-      Smernica Európskeho parlamentu a Rady 2002/49/EC z 25. júna 2002, ktorá sa týka posudzovania a riadenia environmentálneho hluku (Ú. v. ES L 189, 18. 7. 2002).
+      1. Smernica Európskeho parlamentu a Rady 2002/49/ES z 25. júna 2002, ktorá sa týka posudzovania a riadenia environmentálneho hluku (Mimoriadne vydanie Ú. v. EÚ, kap. 15/zv. 7; Ú. v. ES L 189, 18. 7. 2002).
+      2. Smernica Komisie (EÚ) 2015/996 z 19. mája 2015, ktorou sa ustanovujú spoločné metódy posudzovania hluku podľa smernice Európskeho parlamentu a Rady 2002/49/ES (Ú. v. EÚ L 168, 1. 7. 2015).
+      3. Smernica Komisie (EÚ) 2020/367 zo 4. marca 2020, ktorou sa mení príloha III k smernici Európskeho parlamentu a Rady 2002/49/ES, pokiaľ ide o stanovenie metód posudzovania škodlivých účinkov environmentálneho hluku (Ú. v. EÚ L 67, 5. 3. 2020).
+      4. Delegovaná smernica Komisie (EÚ) 2021/1226 z 21. decembra 2020, ktorou sa na účely prispôsobenia vedeckému a technickému pokroku mení príloha II k smernici Európskeho parlamentu a Rady 2002/49/ES, pokiaľ ide o spoločné metódy posudzovania hluku (Ú. v. EÚ L 269/65, 28. 7. 2021).
 POZNÁMKY POD ČIAROU
-  1) Príloha č. 2 oddiel III časť C nariadenia vlády Slovenskej republiky č. 40/2002 Z. z. o ochrane zdravia pred hlukom a vibráciami.
-  2) § 7 zákona č. 2/2005 Z. z. o posudzovaní a kontrole hluku vo vonkajšom prostredí a o zmene zákona Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov.
-  3) STN ISO 1996-2 Akustika. Popis a meranie hluku prostredia. Časť 2: Získavanie údajov súvisiacich s využitím územia,
+  3) STN ISO 1996-2 Akustika. Opis, meranie a posudzovanie hluku vo vonkajšom prostredí. Časť 2: Určovanie hladín akustického tlaku (01 1621).
 </regulation_text>

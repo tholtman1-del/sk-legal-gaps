@@ -9,6 +9,14 @@ title: o podrobnostiach o služobnej rovnošate Zboru väzenskej a justičnej st
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 19 ods. 5 zákona č. 73/1998 Z. z. o štátnej službe príslušníkov Policajného zboru, Slovenskej informačnej služby, Zboru väzenskej a justičnej stráže Slovenskej republiky a Železničnej polície v znení zákona č. 491/2008 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20241201, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 397/2018 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 19 ods. 5 zákona č. 73/1998 Z. z. o štátnej službe príslušníkov Policajného zboru, Slovenskej informačnej služby, Zboru väzenskej a justičnej stráže Slovenskej republiky a Železničnej polície v znení zákona č. 491/2008 Z. z. ustanovuje:
+- 306/2024 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 19 ods. 5 zákona č. 73/1998 Z. z. o štátnej službe príslušníkov Policajného zboru, Slovenskej informačnej služby, Zboru väzenskej a justičnej stráže Slovenskej republiky a Železničnej polície v znení zákona č. 491/2008 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 19 ods. 5 of act 73/1998 (printed as „§ 19 ods. 5 zákona č. 73/1998 Z. z.“)
 [version 20160701] cited unit:
@@ -22,12 +30,23 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 19 o
     (4) Prezident Policajného zboru alebo generálny riaditeľ Zboru väzenskej a justičnej stráže môže policajtovi alebo bývalému policajtovi, ktorý spĺňa podmienky na výsluhový dôchodok, na jeho písomnú žiadosť povoliť nosenie služobnej rovnošaty po skončení služobného pomeru.
     (5) Podrobnosti o služobnej rovnošate a jej vyobrazenie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
     (6) Ustanovenia odsekov 1 až 5 sa nevzťahujú na Národný bezpečnostný úrad a na Slovenskú informačnú službu.
+[version 20260701] cited unit:
+  (5) Podrobnosti o služobnej rovnošate a jej vyobrazenie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20260701] enclosing section:
+  § 19
+  Služobná rovnošata
+    (1) Služobná rovnošata je služobný odev, ktorý má špecifické znaky vyjadrujúce príslušnosť k Policajnému zboru.
+    (2) Policajt vykonáva štátnu službu spravidla v služobnej rovnošate.
+    (3) Na služobnej rovnošate nosí policajt štátny znak Slovenskej republiky.
+    (4) Prezident Policajného zboru alebo generálny riaditeľ Zboru väzenskej a justičnej stráže môže policajtovi alebo bývalému policajtovi, ktorý spĺňa podmienky na výsluhový dôchodok, na jeho písomnú žiadosť povoliť nosenie služobnej rovnošaty po skončení služobného pomeru.
+    (5) Podrobnosti o služobnej rovnošate a jej vyobrazenie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+    (6) Ustanovenia odsekov 1 až 5 sa nevzťahujú na Národný bezpečnostný úrad a na Slovenskú informačnú službu.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 73/1998 o štátnej službe príslušníkov Policajného zboru, Slovenskej informačnej služby, Zboru väzenskej a justičnej stráže Slovenskej republiky a Železničnej polície (version(s): 20160701)
+## Act 73/1998 o štátnej službe príslušníkov Policajného zboru, Slovenskej informačnej služby, Zboru väzenskej a justičnej stráže Slovenskej republiky a Železničnej polície (version(s): 20160701, 20260701)
 - [paragraf-15.odsek-8] 
   (8) Podrobnosti o prijímacom konaní ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-19.odsek-5] Služobná rovnošata
@@ -62,64 +81,73 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 19 o
     (1) Druhy služobnej rovnošaty sú
       a) služobná rovnošata vzor 2000,
       b) služobná rovnošata vzor 2015,
-      c) služobná rovnošata cvičná vzor 85,
+      c) služobná rovnošata vzor 2020,
       d) služobná rovnošata cvičná vzor 2015,
       e) služobná rovnošata pracovná,
-      f) služobná rovnošata pre psovoda,
-      g) služobná rovnošata pracovná pre psovoda,
-      h) služobná rovnošata pre člena zásahovej skupiny,
-      i) služobná rovnošata pre lektora/inštruktora,
-      j) služobná rovnošata pracovná pre lektora/inštruktora.
+      f) služobná rovnošata pracovná vzor 2020,
+      g) služobná rovnošata pre psovoda,
+      h) služobná rovnošata pracovná pre psovoda,
+      i) služobná rovnošata pre člena zásahovej skupiny,
+      j) služobná rovnošata pre lektora/inštruktora,
+      k) služobná rovnošata pracovná pre lektora/inštruktora,
+      l) služobná rovnošata taktická vzor 2020.
     (2) Služobná rovnošata má špecifické znaky, ktorými sú
-      a) hodnostné označenie
+      a) generálske insígnie,
+      b) hodnostné označenie
         1. kovové na navliekacích náplecníkoch k služobnej rovnošate vzor 2000,
         2. kovové na navliekacích náplecníkoch k služobnej rovnošate vzor 2015,
-        3. s vyšívaným hodnostným označením na navliekacích náplecníkoch k služobnej rovnošate vzor 2015,
-        4. vyšívané na suchý zips k služobnej rovnošate cvičnej vzor 85,
-        5. vyšívané na suchý zips k služobnej rovnošate cvičnej vzor 2015,
-        6. vyšívané na suchý zips k služobnej rovnošate pracovnej,
-        7. vyšívané na suchý zips k služobnej rovnošate pre psovoda,
-        8. vyšívané na suchý zips k služobnej rovnošate pracovnej pre psovoda,
-        9. vyšívané na suchý zips k služobnej rovnošate pre člena zásahovej skupiny,
-        10. vyšívané na suchý zips k služobnej rovnošate pre lektora/inštruktora,
-        11. vyšívané na suchý zips k služobnej rovnošate pracovnej pre lektora/inštruktora,
-      b) náplecníky
+        3. s vyšívaným hodnostným označením na navliekacích náplecníkoch vzor 2015,
+        4. na suchý zips,
+      c) hviezda hodnostná
+        1. zlatistá s priemerom 26 mm (pre hodnosť generál),
+        2. zlatistá s priemerom 21 mm (pre dôstojnícke hodnosti),
+        3. striebristá s priemerom 16 mm (pre práporčícke hodnosti),
+      d) identifikačné číslo na suchý zips,
+      e) náplecníky
         1. navliekacie náplecníky bez lemovania,
         2. navliekacie náplecníky bez lemovania s vyšívaným hodnostným označením,
         3. navliekacie náplecníky so striebristým lemovaním,
         4. navliekacie náplecníky so striebristým lemovaním s vyšívaným hodnostným označením,
         5. navliekacie náplecníky so zlatistým lemovaním,
         6. navliekacie náplecníky so zlatistým lemovaním s vyšívaným hodnostným označením,
-        7. navliekacie náplecníky s kovovým znakom v tvare kríža s medzikrúžkom v žltej farbe pre duchovného Ordinariátu ozbrojených síl a ozbrojených zborov Slovenskej republiky (ďalej len „ordinariát“),
-        8. navliekacie náplecníky s vyšívaným znakom v tvare kríža s medzikrúžkom v žltej farbe pre duchovného ordinariátu,
-      c) odznak morený so štátnym znakom na čiapku,
-      d) odznak ordinariátu,
-      e) odznak príslušníka Zboru väzenskej a justičnej stráže (ďalej len „zbor“) zaradeného na úseku justičnej stráže,
-      f) odznak so štátnym znakom na čiapku,
-      g) odznak Ústredia ekumenickej pastoračnej služby v ozbrojených silách Slovenskej republiky a ozbrojených zboroch Slovenskej republiky,
-      h) odznak v tvare kríža s medzikrúžkom v žltej farbe pre duchovného ordinariátu,
-      i) odznak zboru s identifikačným číslom príslušníka zboru,
-      j) označenie na suchý zips s vyšívaným znakom v tvare kríža s medzikrúžkom v žltej farbe pre duchovného ordinariátu,
-      k) označenie pre generála (lipová ratolesť),
+        7. navliekacie náplecníky s kovovým znakom v tvare kríža s medzikrúžkom v zlatistej farbe pre duchovného Ordinariátu ozbrojených síl a ozbrojených zborov Slovenskej republiky (ďalej len „ordinariát“),
+        8. navliekacie náplecníky s vyšívaným znakom v tvare kríža s medzikrúžkom v zlatistej farbe pre duchovného ordinariátu,
+      f) odznak ordinariátu,
+      g) odznak príslušníka Zboru väzenskej a justičnej stráže (ďalej len „zbor“) zaradeného na úseku justičnej stráže,
+      h) odznak so štátnym znakom,
+      i) odznak so znakom Ústredia ekumenickej pastoračnej služby v Ozbrojených silách Slovenskej republiky a ozbrojených zboroch Slovenskej republiky,
+      j) odznak zboru s identifikačným číslom príslušníka zboru,
+      k) označenie na suchý zips s vyšívaným znakom v tvare kríža s medzikrúžkom v zlatistej farbe pre duchovného ordinariátu,
       l) označenie s nápisom
-        1. „ZVJS“,
+        1. „INŠTRUKTOR“,
         2. „LEKTOR“,
-        3. „INŠTRUKTOR“,
+        3. „POZOROVATEĽ“,
+        4. „VYJEDNÁVAČ“,
+        5. „ZVJS“,
       m) rovnošatové gombíky
         1. kovové zlatisté našívacie malé s priemerom 15 mm,
         2. kovové zlatisté našívacie veľké s priemerom 22 mm a 26 mm,
         3. kovové zlatisté napichovacie s priemerom 15 mm,
-      n) rukávový znak inštruktora referátu výcviku odboru ochrany,
-      o) rukávový znak inštruktora streleckej prípravy,
-      p) rukávový znak služobnej kynológie so štátnym znakom a označením príslušnosti k zboru,
-        1. rukávový znak služobnej kynológie s označením príslušnosti k zboru – detekcia drog,
-        2. rukávový znak služobnej kynológie s označením príslušnosti k zboru – detekcia výbušnín,
-      q) rukávový znak so štátnym znakom a označením príslušnosti k zboru,
-      r) rukávový znak vyjednávača,
-      s) rukávový znak zásahovej skupiny,
-      t) spona na viazanku,
-      u) vyšívaný znak so štátnym znakom a označením príslušnosti k zboru na čiapke,
-      v) vyšívaný znak so štátnym znakom na čiapke.
+      n) rukávové označenie pre vybraných zdravotníckych pracovníkov zboru,
+      o) rukávové označenie s nápisom „VYJEDNÁVAČ“,
+      p) rukávové označenie s nápisom „Zbor väzenskej a justičnej stráže“ alebo „ZVJS“,
+      q) rukávový znak inštruktora výcviku,
+      r) rukávový znak odboru ochrany,
+      s) rukávový znak odboru ochrany – inštruktor,
+      t) rukávový znak príslušníka zboru zaradeného na úseku justičnej stráže,
+      u) rukávový znak služobnej kynológie
+        1. rukávový znak služobnej kynológie so štátnym znakom a označením príslušnosti k zboru,
+        2. rukávový znak služobnej kynológie s označením príslušnosti k zboru – detekcia drog,
+        3. rukávový znak služobnej kynológie s označením príslušnosti k zboru – detekcia výbušnín,
+      v) rukávový znak so štátnym znakom a označením príslušnosti k zboru,
+      w) rukávový znak školiteľa poriadkovej jednotky,
+      x) rukávový znak školiteľa streleckej prípravy,
+      y) rukávový znak vikariátu zboru,
+      z) rukávový znak vyjednávača,
+      aa) rukávový znak zásahovej skupiny,
+      ab) spona na viazanku,
+      ac) znak so štátnym znakom a označením príslušnosti k zboru na čiapke,
+      ad) znak v tvare kríža s medzikrúžkom v zlatistej farbe pre duchovného ordinariátu.
     (3) Zobrazenie druhov služobnej rovnošaty a jej špecifických znakov je uvedené v prílohe.
   § 3
   Služobná rovnošata vzor 2000
@@ -183,12 +211,16 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 19 o
       aa) vetrovka so žltou výpustkou (s odopínateľnou tepelnou vložkou),
       ab) viazanka.
   § 5
-  Služobná rovnošata cvičná vzor 85
-    Služobnú rovnošatu cvičnú vzor 85 tvorí
-      a) blúza vzor 85,
-      b) čiapka vzor 85,
-      c) nohavice vzor 85,
-      d) plášť s kapucňou vzor 85.
+  Služobná rovnošata vzor 2020
+    Služobnú rovnošatu vzor 2020 tvorí
+      a) bunda celoročná,
+      b) bunda ľahká,
+      c) bunda trojštvrťová zimná,
+      d) nohavice k bunde ľahkej,
+      e) nohavice krátke,
+      f) nohavice s odopínateľnou vložkou,
+      g) ochranný návlek na obuv,
+      h) vesta bez rukávov.
   § 6
   Služobná rovnošata cvičná vzor 2015
     Služobnú rovnošatu cvičnú vzor 2015 tvorí
@@ -205,6 +237,12 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 19 o
     Služobnú rovnošatu pracovnú tvorí
       a) blúza pracovná,
       b) nohavice pracovné.
+  § 7a
+  Služobná rovnošata pracovná vzor 2020
+    Služobnú rovnošatu pracovnú vzor 2020 tvorí
+      a) blúza pracovná,
+      b) nohavice pracovné,
+      c) nohavice pracovné krátke.
   § 8
   Služobná rovnošata pre psovoda
     Služobnú rovnošatu pre psovoda tvorí
@@ -230,40 +268,55 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 19 o
   § 12
   Služobná rovnošata pracovná pre lektora/inštruktora
     Služobnú rovnošatu pracovnú pre lektora/inštruktora tvorí kombinéza pre lektora/inštruktora.
+  § 12a
+  Služobná rovnošata taktická vzor 2020
+    Služobnú rovnošatu taktickú vzor 2020 tvorí
+      a) blúza taktická,
+      b) košeľa taktická,
+      c) nohavice taktické.
   § 13
   Výberové rovnošatové doplnky
     Výberové rovnošatové doplnky sú
-      a) čiapka bareta,
+      a) čiapka baret,
       b) čiapka lodička,
       c) funkčné ponožky letné,
-      d) funkčné ponožky zimné,
-      e) kabát zimný dvojradový dámsky,
-      f) kabát zimný jednoradový pánsky, pre ženu kabát zimný jednoradový dámsky,
-      g) kľúčenka,
-      h) nepremokavý odev,
-      i) obal na služobný preukaz (veľký),
-      j) obuv športová (bežecká, halová),
-      k) polokošeľa s dlhými rukávmi,
-      l) polokošeľa s krátkymi rukávmi,
-      m) polotričko s krátkymi rukávmi,
-      n) poltopánky trekové,
-      o) rolák,
-      p) šatka slávnostná,
-      q) taktická výstroj systému MOLLE,
-      r) taktický opasok,
-      s) termobielizeň,
-      t) topánky členkové zimné,
-      u) topánky trekové letné,
-      v) topánky zimné,
-      w) tričko s dlhými rukávmi v čiernej farbe,
-      x) tričko s krátkymi rukávmi v čiernej farbe,
-      y) vesta pod sako,
-      z) vesta taktická pre psovoda,
-      aa) viazanka na gumu,
-      ab) viazanka slávnostná,
-      ac) viazanka so znakom zboru.
+      d) funkčné ponožky letné členkové,
+      e) funkčné ponožky zimné,
+      f) kabát zimný dvojradový dámsky,
+      g) kabát zimný jednoradový pánsky, kabát zimný jednoradový dámsky,
+      h) kľúčenka,
+      i) mikina,
+      j) nepremokavý odev,
+      k) obal na služobný preukaz (veľký),
+      l) obuv športová (bežecká, halová),
+      m) opasok kožený o šírke 35 mm,
+      n) polokošeľa s dlhými rukávmi,
+      o) polokošeľa s krátkymi rukávmi,
+      p) polotričko s dlhými rukávmi,
+      q) polotričko s krátkymi rukávmi,
+      r) poltopánky trekové,
+      s) rolák,
+      t) rukavice pletené,
+      u) rukavice taktické,
+      v) rúško s nápisom „ZVJS“ alebo „ZBOR VÄZENSKEJ A JUSTIČNEJ STRÁŽE“,
+      w) šatka multifunkčná,
+      x) šatka slávnostná,
+      y) taktická výstroj systému MOLLE,
+      z) taktický opasok,
+      aa) termobielizeň,
+      ab) topánky členkové zimné,
+      ac) topánky trekové nízke,
+      ad) topánky trekové polovysoké,
+      ae) topánky trekové vysoké,
+      af) topánky trekové zimné,
+      ag) vesta pod sako,
+      ah) vesta taktická pre psovoda,
+      ai) vesta pre psovoda,
+      aj) viazanka na gumu,
+      ak) viazanka slávnostná,
+      al) viazanka so znakom zboru.
   § 14
   Účinnosť
     Táto vyhláška nadobúda účinnosť 15. decembra 2016.
-  Prevziať prílohu - priloha
+  Prevziať prílohu - Príloha k vyhláške č. 331/2016 Z. z.
 </regulation_text>

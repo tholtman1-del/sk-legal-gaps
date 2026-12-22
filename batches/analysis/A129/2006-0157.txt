@@ -9,9 +9,20 @@ title: o zmene hraníc Vojenského obvodu Lešť a Vojenského obvodu Valaškovc
 opening formula: Vláda Slovenskej republiky podľa § 4 zákona č. 281/1997 Z. z. o vojenských obvodoch a zákon, ktorým sa mení zákon Národnej rady Slovenskej republiky č. 222/1996 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov nariaďuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20150401, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 56/2015 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 4 zákona č. 281/1997 Z. z. o vojenských obvodoch a zákon, ktorým sa mení zákon Národnej rady Slovenskej republiky č. 222/1996 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov nariaďuje:
+</text_version>
+
 <cited_provisions>
 ## § 4 of act 281/1997 (printed as „§ 4 zákona č. 281/1997 Z. z.“)
 [version 20030701] cited unit:
+  § 4
+    (1) Vláda môže na návrh ministerstva nariadením meniť hranice vojenského obvodu. Ustanovenia § 3 platia rovnako.
+    (2) Ak vláda nariadením zruší vojenský obvod alebo zmení jeho hranice, rozhodne, do územia ktorej obce alebo obcí pripadne územie zrušeného vojenského obvodu alebo jeho časti. Ustanovenia § 3 platia rovnako.
+[version 20250401] cited unit:
   § 4
     (1) Vláda môže na návrh ministerstva nariadením meniť hranice vojenského obvodu. Ustanovenia § 3 platia rovnako.
     (2) Ak vláda nariadením zruší vojenský obvod alebo zmení jeho hranice, rozhodne, do územia ktorej obce alebo obcí pripadne územie zrušeného vojenského obvodu alebo jeho časti. Ustanovenia § 3 platia rovnako.
@@ -21,15 +32,19 @@ opening formula: Vláda Slovenskej republiky podľa § 4 zákona č. 281/1997 Z.
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 222/1996 o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov (version(s): 20060101)
+## Act 222/1996 o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov (version(s): 20060101, 20150701)
 - [paragraf-16.odsek-1] 
   Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o organizácii práce a o úschove spisov a manipulácii s nimi na úseku katastra na okresných úradoch a krajských úradoch.“.
 
-## Act 281/1997 o vojenských obvodoch a zákon, ktorým sa mení zákon Národnej rady Slovenskej republiky č. 222/1996 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (version(s): 20030701)
+## Act 281/1997 o vojenských obvodoch a zákon, ktorým sa mení zákon Národnej rady Slovenskej republiky č. 222/1996 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (version(s): 20030701, 20250401)
 - [paragraf-3.odsek-1] 
   (1) Vojenský obvod môže z území obcí alebo z ich častí, ak je takéto územie potrebné na zabezpečenie úloh podľa § 2, zriaďovať vláda Slovenskej republiky (ďalej len „vláda“) na návrh Ministerstva obrany Slovenskej republiky (ďalej len „ministerstvo“) a so súhlasom príslušných obcí nariadením a súčasne ním určiť hranice a názov vojenského obvodu. Územie vojenského obvodu tvorí jeho katastrálne územie alebo súhrn katastrálnych území, ak sa vojenský obvod delí na časti, ktoré majú vlastné katastrálne územie.
 - [paragraf-4.odsek-1] 
   (1) Vláda môže na návrh ministerstva nariadením meniť hranice vojenského obvodu. Ustanovenia § 3 platia rovnako.
+- [paragraf-2.odsek-4] 
+  (4) Územie vojenského obvodu alebo jeho časti sa označujú tabuľami s nápisom v kombinácii s pruhovým označením a piktogramom. Podrobnosti o spôsobe označenia územia vojenského obvodu a jeho častí, nápisoch na tabuliach, vzore tabúľ a o spôsobe ich umiestnenia na území vojenského obvodu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-3.odsek-1] 
+  (1) Vojenský obvod môže z území obcí alebo z ich častí, ak je takéto územie potrebné na zabezpečenie úloh podľa § 2, zriaďovať vláda Slovenskej republiky (ďalej len „vláda“) na návrh ministerstva a so súhlasom príslušných obcí nariadením a súčasne ním určiť hranice a názov vojenského obvodu. Územie vojenského obvodu tvorí jeho katastrálne územie alebo súhrn katastrálnych území, ak sa vojenský obvod delí na časti, ktoré majú vlastné katastrálne územie.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -41,6 +56,9 @@ opening formula: Vláda Slovenskej republiky podľa § 4 zákona č. 281/1997 Z.
       c) z katastrálneho územia Lešť II. sa vyčleňujú pozemky s výmerou 5 250 m2 a začleňujú sa do územia obce Veľký Lom, katastrálne územie Veľký Lom,
       d) z katastrálneho územia Vidov Vrch sa vyčleňujú pozemky s výmerou 13 382 m2 a začleňujú sa do územia obce Horné Strháre, katastrálne územie Horné Strháre.
     (2) Zoznam pozemkov, ktoré sa podľa odseku 1 vyčleňujú z územia Vojenského obvodu Lešť, je podľa katastrálnych území, parcelných čísel, druhov pozemkov a výmer uvedený v prílohe č. 1.
+  § 1a
+    (1) Hranice Vojenského obvodu Lešť sa menia tak, že z katastrálneho územia Lažteky sa vyčleňujú pozemky s výmerou 76 274 m2 a začleňujú sa do územia obce Pliešovce, katastrálne územie Pliešovce.
+    (2) Zoznam pozemkov, ktoré sa podľa odseku 1 vyčleňujú z územia Vojenského obvodu Lešť, je podľa katastrálneho územia, parcelných čísel, druhov pozemkov a výmer uvedený v prílohe č. 1a; tieto pozemky sú vyznačené v kópii z mapy vojenského katastra nehnuteľností, ktorá je v prílohe č. 1b.
   § 2
     (1) Hranice Vojenského obvodu Valaškovce sa menia takto:
       a) z katastrálneho územia Valaškovce-stred sa vyčleňujú pozemky s výmerou 18 294 m2 a začleňujú sa do územia obce Kamienka, katastrálne územie Kamienka,
@@ -67,6 +85,12 @@ opening formula: Vláda Slovenskej republiky podľa § 4 zákona č. 281/1997 Z.
     | 63/1 63/2 63/3 63/4 63/5 63/6 63/7 63/8 63/9 63/10 63/11 63/12 63/13 63/14 63/15 63/16 | zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha zastavaná plocha | 12 456 22 22 22 22 22 22 88 88 88 88 88 88 166 27 73 |
     | Spolu z katastrálneho územia Vidov Vrch do katastrálneho územia Horné Strháre | 13 382 |
   Z Vojenského obvodu Lešť sa vyčleňuje spolu 197 272 m2.
+  Príloha č. 1a k nariadeniu vlády č. 157/2006 Z. z.
+      Katastrálne územie Lažteky
+    ZOZNAM POZEMKOV VYČLENENÝCH Z ÚZEMIA VOJENSKÉHO OBVODU LEŠŤ 
+      | parcela číslo 501/1 501/2 501/3 501/4 501/5 501/6 501/7 501/8 501/9 501/10 501/11 501/12 501/13 501/14 501/24 501/25 501/26 501/27 501/28 501/29 501/30 501/31 501/32 501/33 501/34 501/35 501/36 501/37 501/38 501/39 501/40 501/41 | druh pozemku zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie zastavaná plocha a nádvorie | výmera (m2) 15 364 9 686 426 2 439 419 427 429 433 97 593 316 663 13 882 2 955 333 676 224 33 160 612 6 820 10 1 041 9 411 897 1 270 1 037 724 5 597 4 263 1 031 |
+      | Spolu z katastrálneho územia Lažteky do katastrálneho územia Pliešovce 76 274 |
+  Príloha č. 1b k nariadeniu vlády č. 157/2006 Z. z.
   Príloha č. 2 k nariadeniu vlády č. 157/2006 Z. z.
       1. Katastrálne územie Valaškovce-stred
     ZOZNAM POZEMKOV VYČLENENÝCH Z ÚZEMIA VOJENSKÉHO OBVODU VALAŠKOVCE 

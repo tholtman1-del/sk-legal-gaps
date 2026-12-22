@@ -9,11 +9,26 @@ title: o poskytovaní darov a jednorazového mimoriadneho odškodnenia na úseku
 opening formula: Vláda Slovenskej republiky podľa § 50 ods. 2 a § 52 ods. 3 zákona č. 314/2001 Z. z. o ochrane pred požiarmi nariaďuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20090101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 257/2007 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 50 ods. 2 a § 52 ods. 3 zákona č. 314/2001 Z. z. o ochrane pred požiarmi nariaďuje:
+- 590/2008 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 50 ods. 2 a § 52 ods. 3 zákona č. 314/2001 Z. z. o ochrane pred požiarmi nariaďuje:
+</text_version>
+
 <cited_provisions>
 ## § 50 ods. 2 of act 314/2001 (printed as „§ 50 ods. 2“)
 [version 20020401] cited unit:
   (2) Zásady poskytovania vecných darov a peňažných darov ustanoví vláda Slovenskej republiky nariadením.
 [version 20020401] enclosing section:
+  § 50
+  Ocenenie mimoriadnej odvahy
+    (1) Na ocenenie mimoriadnej odvahy a obetavosti zamestnancov a členov hasičských jednotiek a fyzických osôb pri záchrane života a majetku môže minister vnútra Slovenskej republiky udeliť vyznamenanie, vecný dar alebo peňažný dar.
+    (2) Zásady poskytovania vecných darov a peňažných darov ustanoví vláda Slovenskej republiky nariadením.
+[version 20250401] cited unit:
+  (2) Zásady poskytovania vecných darov a peňažných darov ustanoví vláda Slovenskej republiky nariadením.
+[version 20250401] enclosing section:
   § 50
   Ocenenie mimoriadnej odvahy
     (1) Na ocenenie mimoriadnej odvahy a obetavosti zamestnancov a členov hasičských jednotiek a fyzických osôb pri záchrane života a majetku môže minister vnútra Slovenskej republiky udeliť vyznamenanie, vecný dar alebo peňažný dar.
@@ -29,12 +44,21 @@ opening formula: Vláda Slovenskej republiky podľa § 50 ods. 2 a § 52 ods. 3 
     (1) Jednorazové mimoriadne odškodnenie zamestnancom a členom hasičskej jednotky, ako aj ďalším zamestnancom právnickej osoby a podnikajúcej fyzickej osoby alebo pozostalým po nich poskytuje zriaďovateľ, ak ku škode na zdraví došlo v súvislosti s činnosťou hasičských jednotiek v objektoch zriaďovateľa alebo v zmluvne ochraňovaných objektoch. V ostatných prípadoch poskytuje jednorazové mimoriadne odškodnenie ministerstvo.
     (2) Nárok na odškodnenie sa premlčuje po uplynutí troch rokov odo dňa vzniku škody.
     (3) Vláda Slovenskej republiky ustanoví nariadením, v ktorých prípadoch a v akom rozsahu prislúcha poškodenému alebo pozostalým po poškodenom, okrem nárokov podľa predpisov o odškodňovaní pracovných úrazov, aj jednorazové mimoriadne odškodnenie a kedy možno takéto odškodnenie priznať osobám, ktoré boli na poškodeného odkázané výživou; v tomto nariadení sa upraví tiež jednorazové mimoriadne odškodnenie príslušníkovi, zamestnancovi a členovi hasičskej jednotky a pozostalým po nich.
+[version 20250401] cited unit:
+  (3) Vláda Slovenskej republiky ustanoví nariadením, v ktorých prípadoch a v akom rozsahu prislúcha poškodenému alebo pozostalým po poškodenom, okrem nárokov podľa predpisov o odškodňovaní pracovných úrazov, aj jednorazové mimoriadne odškodnenie a kedy možno takéto odškodnenie priznať osobám, ktoré boli na poškodeného odkázané výživou; v tomto nariadení sa upraví tiež jednorazové mimoriadne odškodnenie príslušníkovi, zamestnancovi a členovi hasičskej jednotky a pozostalým po nich.
+[version 20250401] enclosing section:
+  § 52
+  Jednorazové mimoriadne odškodnenie
+    (1) Jednorazové mimoriadne odškodnenie zamestnancom a členom hasičskej jednotky, ako aj ďalším zamestnancom právnickej osoby a fyzickej osoby-podnikateľa alebo pozostalým po nich poskytuje zriaďovateľ, ak ku škode na zdraví došlo v súvislosti s činnosťou hasičských jednotiek v objektoch zriaďovateľa alebo v zmluvne ochraňovaných objektoch. V ostatných prípadoch poskytuje jednorazové mimoriadne odškodnenie ministerstvo.
+    (2) Nárok na odškodnenie sa premlčuje po uplynutí troch rokov odo dňa vzniku škody.
+    (3) Vláda Slovenskej republiky ustanoví nariadením, v ktorých prípadoch a v akom rozsahu prislúcha poškodenému alebo pozostalým po poškodenom, okrem nárokov podľa predpisov o odškodňovaní pracovných úrazov, aj jednorazové mimoriadne odškodnenie a kedy možno takéto odškodnenie priznať osobám, ktoré boli na poškodeného odkázané výživou; v tomto nariadení sa upraví tiež jednorazové mimoriadne odškodnenie príslušníkovi, zamestnancovi a členovi hasičskej jednotky a pozostalým po nich.
+    (4) Odseky 1 až 3 sa nevzťahujú na príslušníka.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 314/2001 o ochrane pred požiarmi (version(s): 20020401)
+## Act 314/2001 o ochrane pred požiarmi (version(s): 20020401, 20250401)
 - [paragraf-4.pismeno-a] 
   a) zabezpečiť v objektoch a v priestoroch vykonávanie preventívnych protipožiarnych prehliadok a odstraňovať zistené nedostatky; obsah a lehoty preventívnych protipožiarnych prehliadok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
 - [paragraf-4.pismeno-b] 
@@ -101,6 +125,93 @@ opening formula: Vláda Slovenskej republiky podľa § 50 ods. 2 a § 52 ods. 3 
   (2) Zásady poskytovania vecných darov a peňažných darov ustanoví vláda Slovenskej republiky nariadením.
 - [paragraf-52.odsek-3] Jednorazové mimoriadne odškodnenie
   (3) Vláda Slovenskej republiky ustanoví nariadením, v ktorých prípadoch a v akom rozsahu prislúcha poškodenému alebo pozostalým po poškodenom, okrem nárokov podľa predpisov o odškodňovaní pracovných úrazov, aj jednorazové mimoriadne odškodnenie a kedy možno takéto odškodnenie priznať osobám, ktoré boli na poškodeného odkázané výživou; v tomto nariadení sa upraví tiež jednorazové mimoriadne odškodnenie príslušníkovi, zamestnancovi a členovi hasičskej jednotky a pozostalým po nich.
+- [paragraf-4.pismeno-e] 
+  e) zabezpečovať školenie a overovanie vedomostí o ochrane pred požiarmi zamestnancov a osôb, ktoré sa s vedomím právnickej osoby alebo fyzickej osoby-podnikateľa zdržujú v jej objektoch a priestoroch; obsah, rozsah, lehoty školenia o ochrane pred požiarmi, vymedzenie okruhu osôb podliehajúcich školeniu a overovaniu a spôsob overovania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-f] 
+  f) vypracúvať, viesť a udržiavať dokumentáciu ochrany pred požiarmi v súlade so skutočným stavom a potrebou riešenia protipožiarnej bezpečnosti objektov a priestorov; druhy dokumentácie, jej obsah, účel, spôsob a potrebu jej vypracovania a uloženia a lehoty jej kontroly ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-i] 
+  i) prevádzkovať technické zariadenia a technologické zariadenia z hľadiska ich protipožiarnej bezpečnosti podľa podmienok ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo a podľa pokynov výrobcu,3a)
+- [paragraf-4.pismeno-k] 
+  k) zabezpečiť, aby sa pri vypracúvaní projektovej dokumentácie stavieb, pri zhotovovaní stavieb a pri ich užívaní, ako aj pri zmene užívania stavieb riešili a dodržiavali požiadavky protipožiarnej bezpečnosti stavieb; požiadavky na protipožiarnu bezpečnosť stavieb pri projektovaní stavieb, zhotovovaní stavieb, užívaní stavieb a zmene v užívaní stavieb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-m] 
+  m) zabezpečovať pravidelné čistenie a kontrolu komínov; zabezpečiť odborné preskúšanie komínov osobami s odbornou spôsobilosťou5) pred pripojením palivového spotrebiča na komín, zámenou lokálneho palivového spotrebiča na ústredný zdroj tepla alebo etážový zdroj tepla, zmenou druhu paliva a po stavebných úpravách na telese komína; podrobnosti o čistení komínov a vykonávaní ich kontrol, o lehotách ich čistenia a vykonávania kontrol, ako aj o vykonávaní odborného preskúšania komína a vzor potvrdenia o vykonaní čistenia komína a potvrdenia o vykonaní odborného preskúšania komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-n] 
+  n) dodržiavať technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a zabezpečiť označenie komínu štítkom; technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a vzor štítku o vyhotovení komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-4.pismeno-o] 
+  o) dodržiavať pri manipulácii s horľavými látkami a horenie podporujúcimi látkami, s technickými prostriedkami obsahujúcimi horľavé látky alebo horenie podporujúce látky, ako aj pri ich ukladaní a skladovaní požiadavky na protipožiarnu bezpečnosť ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+- [paragraf-5.pismeno-a] 
+  a) obstarávať a inštalovať v objektoch, zariadeniach a priestoroch so zreteľom na nebezpečenstvo vzniku požiaru vhodné druhy požiarnych zariadení, hasiace látky, hasičskú techniku, vecné prostriedky ochrany pred požiarmi, prevádzkovať ich v akcieschopnom stave, zabezpečovať vykonávanie ich kontroly a údržby osobou s odbornou spôsobilosťou, ak tak ustanovuje tento zákon, viesť a uchovávať dokumentáciu o ich prevádzkovaní; vlastnosti, podmienky projektovania, inštalácie, označovania a prevádzkovania požiarnych zariadení a vlastnosti a podmienky prevádzkovania hasičskej techniky, vecných prostriedkov ochrany pred požiarmi vrátane podmienok zabezpečenia ich akcieschopnosti a podmienok, za ktorých je možné dočasne neprevádzkovať uvedené zariadenia, obsah kontroly vrátane lehôt, rozsah údržby, spôsob vedenia dokumentácie o ich prevádzkovaní, vzory dokladov o údržbe a kontrole týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-5.pismeno-e] 
+  e) vykonať najmenej raz za 12 mesiacov cvičný požiarny poplach v objektoch právnickej osoby a fyzickej osoby-podnikateľa, v ktorých nie sú jednoduché podmienky na evakuáciu osôb; zásady posudzovania objektov z hľadiska podmienok evakuácie osôb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-6a.odsek-1] 
+  Vlastník bytového domu, spoločenstvo vlastníkov bytov a nebytových priestorov v bytovom dome a správca bytového domu5a) sú povinní zabezpečiť pri správe bytového domu plnenie úloh ochrany pred požiarmi, ktoré sa týkajú spoločných častí bytového domu a spoločných zariadení bytového domu, podľa § 4 písm. a) až c), g) až i) a k) až p), § 5 písm. a) až c), i) a j) a § 8 písm. f) s tým, že o splnení povinnosti podľa § 4 písm. a) vyhotoví technik požiarnej ochrany záznam; obsah záznamu o vykonaní preventívnej protipožiarnej prehliadky a druhy dokumentácie pre bytové domy ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-6b.odsek-3] 
+  (3) Podrobnosti o spracúvaní a obsahu mapových podkladov, spôsobe a organizácii hliadkovacej činnosti v čase zvýšeného nebezpečenstva vzniku požiaru, rozsahu spracovania osobitných protipožiarnych opatrení pre plochy lesa postihnuté živelnou pohromou,5d) druhoch, počtoch a umiestnení protipožiarneho náradia, požiadavkách na vlastnosti prejazdových ciest, zvážnic, zdrojov vody na hasenie požiarov a rozčleňovacích pásov a priesekov z hľadiska ich využiteľnosti pre zásah hasičskej jednotky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-9.odsek-3.pismeno-a] 
+  a) riešenie protipožiarnej bezpečnosti stavby a umiestnenia technologického zariadenia v projektovej dokumentácii,5e) zdokumentovanie uskutočnených opatrení protipožiarnej bezpečnosti v stavbe v dokumentácii skutočného zhotovenia stavby,5f) zdokumentovanie uskutočnených opatrení protipožiarnej bezpečnosti umiestneného technologického zariadenia v dokumentácii skutočného zhotovenia stavby; podrobnosti o obsahu a rozsahu textovej časti a grafickej časti riešenia protipožiarnej bezpečnosti pre stavbu a pre umiestnenie technologického zariadenia v stavebnom zámere, v projekte stavby, v projekte stavby na ohlásenie, vo vykonávacom projekte a podrobnosti o rozsahu a spôsobe zachytenia uskutočnených opatrení protipožiarnej bezpečnosti v stavbe a pri umiestnení technologického zariadenia v dokumentácii ich skutočného zhotovenia v rozsahu, v akom nemôžu byť tieto podrobnosti ustanovené všeobecne záväzným právnym predpisom vydaným podľa Stavebného zákona, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-11.odsek-16] Odborná spôsobilosť na úseku ochrany pred požiarmi
+  (16) Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví
+    a) obsah a rozsah odbornej prípravy na získanie odbornej spôsobilosti a zachovanie odbornej spôsobilosti na výkon činnosti podľa § 9 ods. 2, 3 a 6,
+    b) náležitosti prihlášky na overenie odbornej spôsobilosti a zoznam dokladov, na základe ktorých je možné absolvovať overenie odbornej spôsobilosti,
+    c) postup, zloženie a vymenovanie členov skúšobnej komisie na overovanie odbornej spôsobilosti,
+    d) rozsah a priebeh skúšky na overovanie odbornej spôsobilosti,
+    e) podrobnosti o osvedčovaní písomností,
+    f) vzor odtlačku pečiatky špecialistu požiarnej ochrany,
+    g) vzor osvedčenia o odbornej spôsobilosti.
+- [paragraf-11a.odsek-5] Uznávanie odbornej kvalifikácie
+  (5) Preskúšanie pozostáva z písomnej časti, ústnej časti a z praktickej časti. Obsahom preskúšania je preverenie vedomostí žiadateľa na získanie odbornej spôsobilosti na úseku ochrany pred požiarmi. Podrobnosti o overovaní odbornej spôsobilosti vrátane podmienok preskúšania a zloženie skúšobnej komisie pri uložení kompenzačného mechanizmu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-11c.odsek-13] Osobitné oprávnenia
+  (13) Vzor osobitného oprávnenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-11d.odsek-7] Povinnosti zhotoviteľa požiarnotechnického zariadenia a registrácia požiarnotechnického zariadenia
+  (7) Podrobnosti o druhoch a typoch požiarnotechnických zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-12.odsek-6.pismeno-c] 
+  c) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa oprávnenie na vykonávanie odbornej prípravy vydáva,
+- [paragraf-12.odsek-13] 
+  (13) Podrobnosti o obsahu projektu odbornej prípravy, učebných textov vrátane vzoru potvrdenia o absolvovaní odbornej prípravy, rozsahu a obsahu odbornej prípravy a o rozsahu materiálno-technického vybavenia pre jednotlivé odborné prípravy ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-13.odsek-3] Protipožiarna hliadka
+  (3) Podrobnosti o zriaďovaní, úlohách a o odbornej príprave protipožiarnych hliadok ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-14.odsek-1.pismeno-a] Povinnosti fyzických osôb
+  a) zabezpečiť, aby sa pri zhotovovaní stavby a pri jej užívaní, ako aj pri zmene v užívaní stavby riešili a dodržiavali požiadavky na protipožiarnu bezpečnosť stavby; požiadavky na protipožiarnu bezpečnosť stavby pri zhotovovaní stavby, užívaní stavby a zmene v užívaní stavby ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-c] Povinnosti fyzických osôb
+  c) obstarávať a inštalovať v objektoch, zariadeniach a priestoroch so zreteľom na nebezpečenstvo vzniku požiaru požiarne zariadenia, ďalšie hasiace látky, vecné prostriedky ochrany pred požiarmi, prevádzkovať ich v akcieschopnom stave, zabezpečovať vykonávanie ich kontroly a údržby osobou s odbornou spôsobilosťou, ak tak ustanovuje tento zákon, viesť a uchovávať o ich prevádzkovaní dokumentáciu; vlastnosti a podmienky prevádzkovania požiarnych zariadení a vecných prostriedkov ochrany pred požiarmi vrátane podmienok akcieschopnosti, obsah kontroly vrátane lehôt, rozsah údržby, spôsob vedenia dokumentácie o ich prevádzkovaní a vzory dokladov o údržbe a kontrole týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-e] Povinnosti fyzických osôb
+  e) dodržiavať zásady protipožiarnej bezpečnosti pri činnostiach spojených so zvýšeným nebezpečenstvom vzniku požiaru alebo v čase zvýšeného nebezpečenstva vzniku požiaru; čas zvýšeného nebezpečenstva vzniku požiaru, činnosti, ktoré sa považujú za činnosti so zvýšeným nebezpečenstvom vzniku požiaru, a zásady protipožiarnej bezpečnosti v čase zvýšeného nebezpečenstva vzniku požiaru alebo pri činnosti so zvýšeným nebezpečenstvom vzniku požiaru ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-h] Povinnosti fyzických osôb
+  h) zabezpečovať pravidelné čistenie a kontrolu komínov; zabezpečiť odborné preskúšanie komínov osobami s odbornou spôsobilosťou5) pred pripojením palivového spotrebiča na komín, zámenou lokálneho palivového spotrebiča na ústredný zdroj tepla alebo etážový zdroj tepla, zmenou druhu paliva a po stavebných úpravách na telese komína; podrobnosti o čistení komínov a vykonávaní ich kontrol, o lehotách ich čistenia a vykonávania kontrol, ako aj o vykonávaní odborného preskúšania komína a vzor potvrdenia o vykonaní čistenia komína a potvrdenia o vykonaní odborného preskúšania komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-i] Povinnosti fyzických osôb
+  i) dodržiavať technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a zabezpečiť označenie komínu štítkom; technické podmienky a požiadavky na protipožiarnu bezpečnosť pri inštalácii a prevádzkovaní palivových spotrebičov, elektrotepelných spotrebičov a zariadení ústredného vykurovania a pri výstavbe a používaní komínov a dymovodov a vzor štítku o vyhotovení komína ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-j] Povinnosti fyzických osôb
+  j) prevádzkovať technické zariadenia a technologické zariadenia z hľadiska ich protipožiarnej bezpečnosti podľa pokynov výrobcu a podmienok prevádzkovania a kontroly ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-k] Povinnosti fyzických osôb
+  k) dodržiavať pri manipulácii s horľavými látkami a horenie podporujúcimi látkami, s technickými prostriedkami obsahujúcimi horľavé látky alebo horenie podporujúce látky, ako aj pri ich ukladaní a skladovaní požiadavky na protipožiarnu bezpečnosť ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-n] Povinnosti fyzických osôb
+  n) zabezpečovať plnenie opatrení v súvislosti s ochranou lesov pred požiarmi, ktoré sú v jej vlastníctve, správe alebo v užívaní podľa § 6b; podrobnosti o opatreniach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,
+- [paragraf-14.odsek-1.pismeno-o] Povinnosti fyzických osôb
+  o) zabezpečovať plnenie opatrení v súvislosti s prevádzkovaním stavieb z hľadiska protipožiarnej bezpečnosti, ktoré sú v jej vlastníctve, pri ich prenájme, ak sa s nájomcom nedohodne na zabezpečení plnenia povinností inak; podrobnosti o opatreniach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-15.odsek-3] Povinnosti obce
+  (3) Podrobnosti o dokumentácii obce na ochranu pred požiarmi, jej druhoch, obsahu a o spôsobe vypracovania a o označovaní nástupných plôch a prístupových komunikácií ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-17.odsek-1.pismeno-m] 
+  m) zabezpečuje v súčinnosti s autorizovanými osobami skúšanie určených vlastností hasičskej techniky a vecných prostriedkov hasičských jednotiek ustanovených vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo,
+- [paragraf-23.odsek-2] 
+  (2) Podrobnosti o obsahu a o lehotách vykonávania preventívnych protipožiarnych kontrol ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-25.odsek-4] Vykonávanie štátneho požiarneho dozoru
+  (4) Štátny požiarny dozor podľa § 25 ods. 1 písm. b), c) a j) sa nevykonáva na drobných stavbách,7n) jednoduchých stavbách7o) a pri stavebných úpravách,7p) okrem jednoduchých stavieb a drobných stavieb, ktorých zoznam ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo, na ktorých sa vykonáva štátny požiarny dozor podľa § 25 ods. 1 písm. b) a c).
+- [paragraf-30.odsek-6] Hasičské jednotky
+  (6) Podrobnosti o organizácii a riadení hasičských jednotiek uvedených v odseku 5 ustanoví všeobecne záväzný právny predpis, ktorý vydá po dohode s ministerstvom príslušný ústredný orgán.
+- [paragraf-31.odsek-5] Hasičská jednotka právnickej osoby a fyzickej osoby-podnikateľa
+  (5) Podrobnosti o spracovaní analýzy nebezpečenstva vzniku požiaru v objektoch právnickej osoby a fyzickej osoby-podnikateľa ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-33.odsek-8] Dobrovoľný hasičský zbor obce
+  (8) Podrobnosti o zriaďovaní dobrovoľného hasičského zboru obce, kategórie dobrovoľných hasičských zborov obce, podrobnosti o zaraďovaní dobrovoľných hasičských zborov obce do kategórií, postupe pri určovaní počtu členov dobrovoľného hasičského zboru obce a o materiálno-technickom vybavení dobrovoľného hasičského zboru obce ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-34.odsek-2] Celoplošné rozmiestnenie síl a prostriedkov
+  (2) Podrobnosti o postupe pri vypracovaní celoplošného rozmiestnenia síl a prostriedkov a o zaraďovaní do celoplošného rozmiestnenia síl a prostriedkov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-35.odsek-2] Úlohy hasičskej jednotky
+  (2) Podrobnosti o úlohách hasičských jednotiek, zabezpečovaní akcieschopnosti, odborných službách a o dokumentácii hasičských jednotiek ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-37.odsek-4] Povinnosti zriaďovateľa hasičskej jednotky
+  (4) Podrobnosti o vnútornej organizácii hasičskej jednotky a o ohlasovni požiarov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-39.odsek-4] Rovnošata a funkčné označenie
+  (4) Podrobnosti o označení príslušnosti a o funkčnom označení rovnošaty člena dobrovoľného hasičského zboru obce ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-40.odsek-8] Odborná príprava a overovanie vedomostí
+  (8) Podrobnosti o vykonávaní odbornej prípravy hasičských jednotiek, jej rozsahu a obsahu, o preverovaní fyzickej zdatnosti a odborných znalostí a o vykonávaní hasičského športu, okruh funkcií, ktoré sa podrobujú overovaniu odbornej spôsobilosti, a postup overovania odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -108,21 +219,21 @@ opening formula: Vláda Slovenskej republiky podľa § 50 ods. 2 a § 52 ods. 3 
 § 1
   Dary
     (1) Na ocenenie mimoriadnej odvahy a obetavosti pri záchrane života alebo majetku, najmä pri požiari, živelnej pohrome alebo inej mimoriadnej udalosti, môže minister vnútra Slovenskej republiky1) (ďalej len „minister") udeliť
-      a) vecný dar v hodnote do 7 500 Sk,
-      b) peňažný dar v hodnote do 15 000 Sk.
+      a) vecný dar v sume do 332 eur,
+      b) peňažný dar v sume do 664 eur.
     (2) Pri určovaní hodnoty vecného daru alebo peňažného daru sa prihliada najmä na stupeň prejavenej odvahy a obetavosti, na stupeň podstúpeného rizika a podiel oceneného na záchrane života, prípadne na hodnotu uchráneného majetku.
-    (3) Návrhy na udelenie vecného daru alebo peňažného daru zamestnancovi závodného hasičského útvaru, zamestnancovi hasičského závodného zboru, zamestnancovi Mestského hasičského a záchranného zboru hlavného mesta Slovenskej republiky Bratislavy, členovi obecného (mestského) hasičského zboru alebo fyzickej osobe predkladá ministrovi riaditeľ krajského riaditeľstva Hasičského a záchranného zboru prostredníctvom prezidenta Hasičského a záchranného zboru.
+    (3) Návrhy na udelenie vecného daru alebo peňažného daru zamestnancovi závodného hasičského útvaru, zamestnancovi hasičského závodného zboru, členovi obecného (mestského) hasičského zboru alebo fyzickej osobe predkladá ministrovi veliteľ Hasičského a záchranného útvaru hlavného mesta Slovenskej republiky Bratislavy alebo riaditeľ krajského riaditeľstva Hasičského a záchranného zboru prostredníctvom prezidenta Hasičského a záchranného zboru.
     § 2
       (1) Jednorazové mimoriadne odškodnenie patrí
-        a) príslušníkovi Hasičského a záchranného zboru, zamestnancovi závodného hasičského útvaru, zamestnancovi závodného hasičského zboru, zamestnancovi Mestského hasičského a záchranného zboru hlavného mesta Slovenskej republiky Bratislavy, členovi obecného (mestského) hasičského zboru alebo členovi protipožiarnej hliadky, ktorý pri hasení požiaru, cvičení v hasičskej jednotke alebo v protipožiarnej hliadke alebo pri záchranných prácach pri živelnej pohrome, alebo pri inej mimoriadnej udalosti,2) alebo v priamej súvislosti s plnením týchto úloh, alebo
+        a) príslušníkovi Hasičského a záchranného zboru, zamestnancovi závodného hasičského útvaru, zamestnancovi závodného hasičského zboru, členovi obecného (mestského) hasičského zboru alebo členovi protipožiarnej hliadky, ktorý pri hasení požiaru, cvičení v hasičskej jednotke alebo v protipožiarnej hliadke alebo pri záchranných prácach pri živelnej pohrome, alebo pri inej mimoriadnej udalosti,2) alebo v priamej súvislosti s plnením týchto úloh, alebo
         b) osobe, ktorá pri osobnej pomoci, ktorú poskytla
           1. v súvislosti s činnosťou bezprostredne súvisiacou s hasením požiaru, záchranou osôb alebo majetku pri požiari,
           2. pri záchranných prácach pri povodniach, ostatných živelných pohromách alebo iných mimoriadnych udalostiach1) hasičskej jednotke na výzvu veliteľa zásahu, veliteľa hasičskej jednotky alebo s ich vedomím alebo na výzvu orgánov obce,
-            utrpeli ujmu na zdraví úrazom alebo chorobou, ktorá sa podľa pracovnoprávnych predpisov považuje za chorobu z povolania, a ktorých následkom sa stali osobami so zmenenou pracovnou schopnosťou, čiastočne invalidnými alebo invalidnými (ďalej len „poškodený").
-      (2) Jednorazové mimoriadne odškodnenie podľa odseku 1 sa poskytuje od 20 000 Sk do 100 000 Sk podľa stupňa ujmy na zdraví, s prihliadnutím najmä na mieru sťaženia spoločenského uplatnenia a podiel poškodeného pri hasení požiaru alebo pri vykonávaní záchranných prác.
+            utrpeli ujmu na zdraví úrazom alebo chorobou, ktorá sa podľa osobitného predpisu2a) považuje za chorobu z povolania, a ktorých následkom sa stali invalidnými (ďalej len „poškodený").
+      (2) Jednorazové mimoriadne odškodnenie podľa odseku 1 sa poskytuje v sume od 1 660 eur do sumy 8 299 eur podľa stupňa ujmy na zdraví, s prihliadnutím najmä na mieru sťaženia spoločenského uplatnenia a podiel poškodeného pri hasení požiaru alebo pri vykonávaní záchranných prác.
     § 3
-      (1) Ak poškodený zomrel následkom úrazu alebo choroby, ktorá sa podľa pracovnoprávnych predpisov považuje za chorobu z povolania za podmienok uvedených v § 2 ods. 1, patrí jeho manželovi a deťom, ktoré majú nárok na sirotský dôchodok, dvojnásobok jednorazového odškodnenia určeného podľa pracovnoprávnych predpisov.3) V odôvodnených prípadoch možno takéto jednorazové odškodnenie2) poskytnúť aj rodičom zomretého.
-      (2) Osobám, ktoré boli odkázané výživou na poškodeného, ktorý zomrel následkom úrazu alebo choroby, ktorá sa podľa pracovnoprávnych predpisov považuje za chorobu z povolania za podmienok uvedených v § 2 ods. 1, možno v odôvodnených prípadoch poskytnúť jednorazové mimoriadne odškodnenie do 20 000 Sk.
+      (1) Ak poškodený zomrel následkom úrazu alebo choroby, ktorá sa podľa osobitného predpisu2a) považuje za chorobu z povolania za podmienok uvedených v § 2 ods. 1, patrí jeho manželovi a deťom, ktoré majú nárok na sirotský dôchodok, dvojnásobok jednorazového odškodnenia určeného podľa osobitného predpisu.3) V odôvodnených prípadoch možno takéto jednorazové odškodnenie2) poskytnúť aj rodičom zomretého.
+      (2) Osobám, ktoré boli odkázané výživou na poškodeného, ktorý zomrel následkom úrazu alebo choroby, ktorá sa podľa osobitného predpisu2a) považuje za chorobu z povolania za podmienok uvedených v § 2 ods. 1, možno v odôvodnených prípadoch poskytnúť jednorazové mimoriadne odškodnenie do sumy 1 660 eur.
   § 4
   Zrušovacie ustanovenie
     Zrušuje sa nariadenie vlády Slovenskej republiky č. 56/1993 Z. z. o jednorazovom mimoriadnom odškodnení za ujmu na zdraví alebo smrť v súvislosti s pomocou poskytnutou pri plnení úloh požiarnej ochrany.
@@ -132,5 +243,6 @@ opening formula: Vláda Slovenskej republiky podľa § 50 ods. 2 a § 52 ods. 3 
 POZNÁMKY POD ČIAROU
   1) § 50 ods. 1 zákona č. 314/2001 Z. z. o ochrane pred požiarmi.
   2) § 71 zákona č. 314/2001 Z. z.
-  3) § 208 Zákonníka práce.
+  2a) Príloha č. 1 k zákonu č. 461/2003 Z. z. o sociálnom poistení.
+  3) § 94 zákona č. 461/2003 Z. z.
 </regulation_text>

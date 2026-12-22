@@ -9,6 +9,13 @@ title: o minimálnych zdravotných a bezpečnostných požiadavkách na ochranu 
 opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky v znení neskorších predpisov nariaďuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20060101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 629/2005 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky v znení neskorších predpisov nariaďuje:
+</text_version>
+
 <cited_provisions>
 ## § 2 ods. 1 písm. e) of act 19/2002 (printed as „§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.“)
 [version 20041201] lead-in of enclosing unit: Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
@@ -31,12 +38,33 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
       k) pôdohospodárstva,
       l) životného prostredia.
     (2) Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony. Aproximačné nariadenie nemožno vydať ani vtedy, ak by sa jeho prijatím mal vytvoriť nový štátny orgán.
+[version 20060101] lead-in of enclosing unit: Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+[version 20060101] cited unit:
+  e) ochrany pracovníkov na pracovisku,
+[version 20060101] enclosing section:
+  § 2
+  Vymedzenie oblastí
+    (1) Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+      a) colného práva,
+      b) bankového práva,
+      c) vedenia účtov a daní obchodných spoločností,
+      d) duševného vlastníctva,
+      e) ochrany pracovníkov na pracovisku,
+      f) finančných služieb,
+      g) ochrany spotrebiteľa,
+      h) technických predpisov a noriem,
+      i) využitia jadrovej energie,
+      j) dopravy,
+      k) pôdohospodárstva,
+      l) životného prostredia,
+      m) voľného pohybu pracovníkov.
+    (2) Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony. Aproximačné nariadenie nemožno vydať ani vtedy, ak by sa jeho prijatím mal vytvoriť nový štátny orgán.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 19/2002 ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky (version(s): 20041201)
+## Act 19/2002 ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky (version(s): 20041201, 20060101)
 - [paragraf-1.odsek-1] Predmet zákona
   Tento zákon ustanovuje oblasti, v ktorých je vláda Slovenskej republiky oprávnená vydávať nariadenia vlády Slovenskej republiky na vykonanie Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej1) a na vykonanie niektorých medzinárodných zmlúv2) (ďalej len „aproximačné nariadenie"). Zákon ustanovuje aj niektoré osobitné podmienky vydávania aproximačných nariadení.
 - [paragraf-2.odsek-1] Vymedzenie oblastí
@@ -55,6 +83,21 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
     l) životného prostredia.
 - [paragraf-3.odsek-2] 
   (2) Podrobnosti o veciach upravených aproximačným nariadením môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo, iný ústredný orgán štátnej správy5) alebo Národná banka Slovenska.
+- [paragraf-2.odsek-1] Vymedzenie oblastí
+  (1) Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+    a) colného práva,
+    b) bankového práva,
+    c) vedenia účtov a daní obchodných spoločností,
+    d) duševného vlastníctva,
+    e) ochrany pracovníkov na pracovisku,
+    f) finančných služieb,
+    g) ochrany spotrebiteľa,
+    h) technických predpisov a noriem,
+    i) využitia jadrovej energie,
+    j) dopravy,
+    k) pôdohospodárstva,
+    l) životného prostredia,
+    m) voľného pohybu pracovníkov.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -72,9 +115,10 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
       b) akčné hodnoty expozície vibráciám.
     (2) Hodnoty podľa odseku 1 písm. a) a b) sú uvedené v prílohe č. 2.
   § 3
-  Posúdenie a hodnotenie rizík z vibrácií
-    (1) Úroveň expozície zamestnancov vibráciám sa určuje posúdením pracovných postupov s využitím údajov o vibráciách používaných zariadení vrátane údajov poskytovaných výrobcom alebo údajov získaných meraním. Ak možno predpokladať prekročenie akčnej hodnoty expozície vibráciám, musí sa vykonať meranie vibrácií podľa § 8.
-    (2) Pri posudzovaní rizík zamestnávateľ berie do úvahy najmä
+  Posúdenie rizík z vibrácií
+    (1) Pri plnení povinností vyplývajúcich z osobitných predpisov2a) zamestnávateľ posúdi úroveň vibrácií, ktorým sú zamestnanci exponovaní, a ak je to potrebné, zmeria túto úroveň vibrácií.
+    (2) Úroveň expozície zamestnancov vibráciám sa určuje posúdením pracovných postupov s využitím údajov o vibráciách používaných zariadení vrátane údajov poskytovaných výrobcom alebo údajov získaných meraním. Ak možno predpokladať prekročenie akčnej hodnoty expozície vibráciám, musí sa vykonať meranie vibrácií podľa § 8.
+    (3) Pri posudzovaní rizík zamestnávateľ berie do úvahy najmä
       a) úroveň, typ a trvanie expozície vibráciám vrátane prerušovaných vibrácií alebo opakovaných otrasov a ich vplyv na prekračovanie hodnôt podľa písmena b),
       b) limitné hodnoty expozície vibráciám a akčné hodnoty expozície vibráciám,
       c) vplyvy na zdravie a bezpečnosť osobitných skupín zamestnancov,3)
@@ -84,12 +128,12 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
       g) prekračovanie expozície zamestnanca vibráciám na celé telo nad rámec riadneho pracovného času,
       h) nízku teplotu a vlhkosť a iné osobitné pracovné podmienky,
       i) informácie získané výkonom zdravotného dohľadu podľa § 7 vrátane publikovaných informácií.
-    (3) Zamestnávateľ vypracuje o posúdení rizík písomný záznam. Ak v dôsledku povahy a rozsahu rizík súvisiacich s vibráciami nie je potrebné ďalšie podrobnejšie posúdenie rizík, zamestnávateľ môže túto skutočnosť uviesť v zázname o posúdení rizík spolu s odôvodnením.
-    (4) Zamestnávateľ je povinný posúdenie rizík pravidelne v potrebnom rozsahu aktualizovať, najmä ak sa na pracovisku alebo v pracovných postupoch uskutočnili významné zmeny alebo ak výsledky lekárskych preventívnych prehliadok ukázali, že je to potrebné.
-    (5) Zamestnávateľ je povinný na základe posúdenia rizík vykonať potrebné opatrenia podľa § 4 a 5.
+    (4) Zamestnávateľ vypracuje o posúdení rizík posudok o riziku a určí opatrenia, ktoré sa vykonajú podľa § 4 a 5. Ak v dôsledku povahy a rozsahu rizika súvisiaceho s vibráciami nie je potrebné ďalšie podrobnejšie posúdenie rizík, zamestnávateľ túto skutočnosť uvedie v posudku o riziku spolu s odôvodnením.
+    (5) Zamestnávateľ je povinný posudok o riziku pravidelne v potrebnom rozsahu aktualizovať, najmä ak sa na pracovisku alebo v pracovných postupoch uskutočnili významné zmeny alebo ak výsledky lekárskych preventívnych prehliadok ukázali, že je to potrebné.
   § 4
   Opatrenia na odstránenie alebo zníženie expozície
-    (1) Ak posúdenie rizík preukáže prekročenie akčných hodnôt expozície vibráciám, zamestnávateľ zostaví a realizuje program technických opatrení alebo organizačných opatrení s cieľom znížiť expozíciu vibráciám a spolupôsobiace riziká na najnižšiu možnú úroveň. Zamestnávateľ pritom berie do úvahy najmä
+    (1) Riziko vyplývajúce z expozície zamestnancov vibráciám musí zamestnávateľ odstrániť alebo znížiť na najnižšiu dosiahnuteľnú úroveň predovšetkým pri zdroji vibrácií. Prihliada pritom na technický pokrok a dostupnosť opatrení na odstránenie alebo zníženie expozície zamestnancov vibráciám. Zníženie rizika vyplývajúceho z expozície zamestnancov vibráciám je založené na všeobecných zásadách prevencie uvedených v osobitných predpisoch.4a)
+    (2) Ak posúdenie rizík preukáže prekročenie akčných hodnôt expozície vibráciám, zamestnávateľ zostaví a realizuje program technických opatrení alebo organizačných opatrení s cieľom znížiť expozíciu vibráciám a spolupôsobiace riziká na najnižšiu možnú úroveň. Zamestnávateľ pritom berie do úvahy najmä
       a) iné metódy práce, ktoré znížia expozíciu vibráciám,
       b) výber vhodného pracovného prostriedku s vhodným ergonomickým dizajnom, pomocou ktorého sa pri výkone práce dosiahne najnižšia možná úroveň vibrácií,
       c) zabezpečenie pomocného zariadenia, ktoré znižuje riziko poškodení spôsobených vibráciami, najmä
@@ -103,11 +147,11 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
       g) obmedzenie trvania a úrovne expozície vibráciám,
         i) vhodný pracovný režim a režim odpočinku,
         i) zabezpečenie ochranného odevu pre zamestnancov vystavených chladu a vlhku.
-    (2) Zamestnanci nemôžu byť exponovaní vibráciám prekračujúcim limitnú hodnotu. Ak je napriek realizovaným opatreniam limitná hodnota expozície vibráciám prekročená, zamestnávateľ bezodkladne vykoná opatrenia na zníženie expozície pod limitnú hodnotu expozície vibráciám, určí príčiny prekročenia limitnej hodnoty expozície vibráciám a na ich základe zmení alebo doplní preventívne opatrenia a ochranné opatrenia tak, aby nedošlo k jej opätovnému prekročeniu.
-    (3) Zamestnávateľ prispôsobí opatrenia podľa odsekov 1 a 2 požiadavkám osobitných skupín zamestnancov.4)
+    (3) Zamestnanci nemôžu byť exponovaní vibráciám prekračujúcim limitnú hodnotu. Ak je napriek realizovaným opatreniam limitná hodnota expozície vibráciám prekročená, zamestnávateľ bezodkladne vykoná opatrenia na zníženie expozície pod limitnú hodnotu expozície vibráciám, určí príčiny prekročenia limitnej hodnoty expozície vibráciám a na ich základe zmení alebo doplní preventívne opatrenia a ochranné opatrenia tak, aby nedošlo k jej opätovnému prekročeniu.
+    (4) Zamestnávateľ prispôsobí opatrenia podľa odsekov 1 a 2 požiadavkám osobitných skupín zamestnancov.4)
   § 5
   Informovanie a výcvik zamestnancov
-    (1) Zamestnávateľ poskytne zamestnancom vystaveným riziku v súvislosti s expozíciou vibráciám a zástupcom zamestnancov pre bezpečnosť a ochranu zdravia pri práci6) (ďalej len „zástupca zamestnancov“) informácie a zabezpečí pre nich výcvik.
+    (1) Zamestnávateľ poskytne zamestnancom vystaveným riziku v súvislosti s expozíciou vibráciám a zástupcom zamestnancov pre bezpečnosť a ochranu zdravia pri práci6) (ďalej len „zástupca zamestnancov pre bezpečnosť“) informácie a zabezpečí pre nich výcvik.
     (2) Informácie a výcvik podľa odseku 1 sa týkajú najmä
       a) opatrení prijatých podľa tohto nariadenia,
       b) limitných hodnôt expozície vibráciám a akčných hodnôt expozície vibráciám,
@@ -117,7 +161,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
       f) bezpečných pracovných postupov znižujúcich expozíciu vibráciám na najnižšiu možnú mieru.
   § 6
   Spolupráca a účasť zamestnancov
-    Spolupráca a účasť zástupcov zamestnancov a zamestnancov pri riešení problematiky bezpečnosti a ochrany zdravia pri práci s vibráciami sa vykonávajú v súlade s príslušnými ustanoveniami osobitného predpisu.7)
+    Spolupráca a účasť zástupcu zamestnancov pre bezpečnosť a zamestnancov pri riešení problematiky bezpečnosti a ochrany zdravia pri práci s vibráciami sa vykonávajú v súlade s príslušnými ustanoveniami osobitného predpisu.7)
   § 7
   Zdravotný dohľad
     (1) Zamestnávateľ zabezpečí primeraný zdravotný dohľad pre zamestnancov, ak na základe posúdenia rizík podľa § 3 zistí riziká pre ich zdravie; súčasťou zdravotného dohľadu sú lekárske preventívne prehliadky.
@@ -138,21 +182,23 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
       d) zabezpečiť zdravotný dohľad u všetkých ďalších zamestnancov, ktorí mali podobnú expozíciu.
   § 8
   Základné požiadavky na meranie vibrácií a vyhodnotenie výsledkov meraní
-    (1) Meranie vibrácií v pravidelných intervaloch vykonáva závodná zdravotná služba11) alebo fyzické osoby a právnické osoby, ktoré majú na danú činnosť povolenie.12)
+    (1) Závodná zdravotná služba11) vo vhodných časových intervaloch plánuje, vykonáva, prípadne zabezpečuje prostredníctvom fyzických osôb alebo právnických osôb, ktoré majú na túto činnosť povolenie,12) posudzovanie a meranie expozície vibráciám.
     (2) Merací reťazec prístrojov musí byť kalibrovaný bezprostredne pred meraním a po meraní.
     (3) Ak sa meranie uskutočňuje počas vhodne zvolených krátkodobých intervalov, výber vzoriek musí byť reprezentatívny, aby výsledok merania charakterizoval expozíciu.
     (4) Výsledky merania sa doplnia údajom o neistote merania určeným v súlade s metrologickou praxou.
     (5) Namerané hodnoty musia umožniť zistenie, či sa neprekročili limitné hodnoty expozície vibráciám a akčné hodnoty expozície vibráciám. Limitná hodnota expozície vibráciám alebo akčná hodnota expozície vibráciám nie je prekročená, ak nameraná hodnota alebo z nameranej hodnoty odvodená určujúca veličina zväčšená o hodnotu neistoty neprekračuje limitnú hodnotu expozície vibráciám alebo akčnú hodnotu expozície vibráciám.
     (6) Pri prenose vibrácií na obidve ruky sa meranie musí urobiť pre každú ruku. Expozícia je určená vyššou hodnotou, pričom sa uvedú hodnoty pre obe ruky.
-    (7) Zástupcovia zamestnancov a zamestnanci sa môžu zúčastniť na meraní, ak svojou prítomnosťou neovplyvnia výsledky merania.
+    (7) Zástupca zamestnancov pre bezpečnosť a zamestnanci sa môžu zúčastniť na meraní, ak svojou prítomnosťou neovplyvnia výsledky merania.
     (8) Ak je podozrenie, že výsledky merania sú nesprávne, alebo ak sa na pracovisku uskutočnili zmeny, ktoré by mohli expozíciu vibráciám ovplyvniť, musí sa vykonať nové meranie.
   § 9
-  Záznamy o posúdení rizika a o výsledkoch merania vibrácií
-  Záznamy o výsledkoch posúdenia rizika alebo o výsledkoch merania vibrácií obsahujú
+  Záznamy o meraní vibrácií
+    (1) Zamestnávateľ vedie záznamy o posúdení a meraní vibrácií u zamestnancov a uchováva ich 20 rokov od skončenia práce zamestnanca vystaveného rizikám z vibrácií; na požiadanie k nim umožní prístup zamestnancovi, zástupcovi zamestnancov pre bezpečnosť, lekárovi vykonávajúcemu zdravotný dohľad a príslušnému orgánu na ochranu zdravia.9)
+    (2) Záznamy o meraní vibrácií obsahujú
     a) meno, priezvisko a dátum narodenia zamestnanca,
     b) pracovisko, profesiu a pracovné zaradenie,
     c) dátum začatia a skončenia výkonu práce, prípadne jej jednotlivých etáp,
     d) výsledky merania vibrácií, ktorým bol zamestnanec vystavený, za každé sledované obdobie.
+      (3) Zamestnávateľ po ukončení svojej činnosti alebo zrušení pracoviska odovzdá záznamy podľa odseku 2 príslušnému orgánu na ochranu zdravia.
   § 10
   Prevádzkový poriadok
   Prevádzkový poriadok zamestnávateľa na účely tohto nariadenia vlády obsahuje najmä
@@ -173,8 +219,8 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
   Príloha č. 1 k nariadeniu vlády č. 416/2005 Z. z.
       1. Vibrácie, mechanické kmitanie, je pohyb mechanickej sústavy alebo jej časti, pri ktorom veličina opisujúca jej pohyb alebo polohu je striedavo väčšia a menšia ako určitá rovnovážna alebo vzťažná hodnota tejto veličiny.
       2. Otras je náhla jednorazová alebo opakovaná zmena veličiny opisujúcej vibrácie.
-      3. Vibrácie prenášané na ruky sú vibrácie, ktoré sa prenášajú na jednu ruku alebo obidve ruky z rukovätí strojov a náradia alebo z povrchu predmetov držaných rukou (STN EN ISO 5349-1 Mechanické kmitanie. Meranie a hodnotenie expozície človeka prenosom kmitania na ruky. Časť 1: Všeobecné požiadavky).
-      4. Vibrácie prenášané na celé telo sú vibrácie, ktoré sa prenášajú na stojacu, sediacu alebo ležiacu osobu ako celok cez oporný povrch (STN ISO 2631-1 Mechanické kmitanie a otrasy. Hodnotenie expozície človeka kmitaniu na celé telo. Časť 1: Všeobecné požiadavky).
+      3. Vibrácie prenášané na ruky sú vibrácie, ktoré sa prenášajú na jednu ruku alebo obidve ruky z rukovätí strojov a náradia alebo z povrchu predmetov držaných rukou (STN EN ISO 5349-1: 2003 Mechanické kmitanie. Meranie a hodnotenie expozície človeka prenosom kmitania na ruky. Časť 1: Všeobecné požiadavky).
+      4. Vibrácie prenášané na celé telo sú vibrácie, ktoré sa prenášajú na stojacu, sediacu alebo ležiacu osobu ako celok cez oporný povrch (STN ISO 2631-1: 1999 Mechanické kmitanie a otrasy. Hodnotenie expozície človeka kmitaniu na celé telo. Časť 1: Všeobecné požiadavky).
       5. Miestne vibrácie sú vibrácie, ktoré sa nemôžu označiť ako vibrácie prenášané na celé telo ani ako vibrácie prenášané na ruky a prenášajú sa na určitú časť tela.
       6. Okamžité zrýchlenie vibrácií je hodnota časovej funkcie okamžitého zrýchlenia vibrácií vo zvolenom čase ti.
     DEFINÍCIE POJMOV Značka: a(ti)
@@ -195,8 +241,8 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
   Príloha č. 2 k nariadeniu vlády č. 416/2005 Z. z.
       1. Určujúce veličiny
       1.1. Určujúcimi veličinami vibrácií, ktoré sú rizikom pre zdravie a bezpečnosť zamestnancov v pracovnom prostredí, sú
-      a) pre vibrácie prenášané na ruky (STN EN ISO 5349-1 Mechanické kmitanie. Meranie a hodnotenie expozície človeka prenosom kmitania na ruky. Časť 1: Všeobecné požiadavky, STN EN ISO 5349-2 Mechanické kmitanie. Meranie a hodnotenie expozície človeka prenosom kmitania na ruky. Časť 2: Praktický pokyn na meranie na pracovnom mieste): výsledné normalizované zrýchlenie vibrácií vo frekvenčnom rozsahu 5,6 Hz až 1 400 Hz (váhový filter na ruky Wh),
-      b) pre vibrácie prenášané na celé telo (STN ISO 2631-1 Mechanické kmitanie a otrasy. Hodnotenie expozície človeka kmitaniu na celé telo. Časť 1: Všeobecné požiadavky): normalizované zrýchlenie vibrácií v smere osi s najvyššou hodnotou veličiny: 1,4awx,8h , 1,4awy,8h , awz,8h ; pri použití doplnkovej metódy určujúcimi veličinami vibrácií sú aj maximálna hodnota priebežného váženého zrýchlenia a ekvivalentné vážené zrýchlenie; frekvenčný rozsah je 0,5 Hz až 80 Hz (váhový filter Wk pre os z a Wd pre osi x, y),
+      a) pre vibrácie prenášané na ruky (STN EN ISO 5349-1: 2003 Mechanické kmitanie. Meranie a hodnotenie expozície človeka prenosom kmitania na ruky. Časť 1: Všeobecné požiadavky, STN EN ISO 5349-2: 2003 Mechanické kmitanie. Meranie a hodnotenie expozície človeka prenosom kmitania na ruky. Časť 2: Praktický pokyn na meranie na pracovnom mieste): výsledné normalizované zrýchlenie vibrácií vo frekvenčnom rozsahu 5,6 Hz až 1 400 Hz (váhový filter na ruky Wh),
+      b) pre vibrácie prenášané na celé telo (STN ISO 2631-1: 1999 Mechanické kmitanie a otrasy. Hodnotenie expozície človeka kmitaniu na celé telo. Časť 1: Všeobecné požiadavky): normalizované zrýchlenie vibrácií v smere osi s najvyššou hodnotou veličiny: 1,4awx,8h , 1,4awy,8h , awz,8h ; pri použití doplnkovej metódy určujúcimi veličinami vibrácií sú aj maximálna hodnota priebežného váženého zrýchlenia a ekvivalentné vážené zrýchlenie; frekvenčný rozsah je 0,5 Hz až 80 Hz (váhový filter Wk pre os z a Wd pre osi x, y),
       c) pre miestne vibrácie: normalizované zrýchlenie v tretinooktávových pásmach v smere osi, v ktorej dosahuje najvyššiu hodnotu, frekvenčný rozsah je 1 Hz až 1 000 Hz.
       1.2. Ekvivalentné vážené zrýchlenie vibrácií pôsobiacich počas pracovného dňa kratší alebo dlhší čas ako 8 hodín sa prepočíta na normalizované hodnoty podľa prílohy č. 1 bodu 10.
       2. Prenos vibrácií na ruky
@@ -228,8 +274,10 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
 POZNÁMKY POD ČIAROU
   1) § 11 ods. 1 Zákonníka práce.
   2) § 2a písm. d) zákona Národnej rady Slovenskej republiky č. 330/1996 Z. z. o bezpečnosti a ochrane zdravia pri práci v znení zákona č. 158/2001 Z. z.
+  2a) § 8 a 8a zákona Národnej rady Slovenskej republiky č. 330/1996 Z. z. v znení neskorších predpisov.§ 6, 11 a 12 zákona Národnej rady Slovenskej republiky č. 272/1994 Z. z. o ochrane zdravia ľudí v znení neskorších predpisov.
   3) § 8a ods. 1 písm c) zákona Národnej rady Slovenskej republiky č. 330/1996 Z. z. v znení zákona č. 158/2001 Z. z.
   4) Napríklad nariadenie vlády Slovenskej republiky č. 310/2004 Z. z., ktorým sa ustanovujú podrobnosti o technických požiadavkách a postupoch posudzovania zhody na strojové zariadenia.
+  4a) § 8 zákona Národnej rady Slovenskej republiky č. 330/1996 Z. z. v znení zákona č. 158/2001 Z. z.§ 6 a 12 zákona Národnej rady Slovenskej republiky č. 272/1994 Z. z. v znení neskorších predpisov.
   5) § 8b zákona Národnej rady Slovenskej republiky č. 330/1996 Z. z. v znení zákona č. 158/2001 Z. z.
   6) § 8b ods. 2 zákona Národnej rady Slovenskej republiky č. 330/1996 Z. z. v znení zákona č. 158/2001 Z. z.
   7) § 8e a § 10 zákona Národnej rady Slovenskej republiky č. 330/1996 Z. z. v znení zákona č. 158/2001 Z. z.

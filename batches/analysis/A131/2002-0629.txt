@@ -9,6 +9,14 @@ title: ktorou sa vykonáva zákon č. 444/2002 Z. z. o dizajnoch
 opening formula: Úrad priemyselného vlastníctva Slovenskej republiky (ďalej len „úrad") podľa § 50 písm. a) až g) zákona č. 444/2002 Z. z. o dizajnoch (ďalej len „zákon") ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250701, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 333/2018 (VYHLÁŠKA): Úrad priemyselného vlastníctva Slovenskej republiky podľa § 50 zákona č. 444/2002 Z. z. o dizajnoch v znení zákona č. 242/2017 Z. z. ustanovuje:
+- 174/2025 (VYHLÁŠKA): Úrad priemyselného vlastníctva Slovenskej republiky podľa § 50 zákona č. 444/2002 Z. z. o dizajnoch v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 50 písm. a) of act 444/2002 (printed as „§ 50 písm. a) až g) zákona č. 444/2002 Z. z.“)
 [version 20021001] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
@@ -23,12 +31,41 @@ opening formula: Úrad priemyselného vlastníctva Slovenskej republiky (ďalej 
     e) forme podania na úrad, doručovaní a o podaní prostredníctvom elektronických prostriedkov,
     f) spôsobe a náležitostiach podania žiadosti o zápis práva, prevodu alebo prechodu prihlášky do registra,
     g) údajoch zapisovaných do registra a zverejňovaných vo vestníku.
+[version 20260901] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti o
+[version 20260901] cited unit:
+  a) spôsobe podania a náležitostiach prihlášky,
+[version 20260901] enclosing section:
+  § 50
+  Splnomocňovacie ustanovenie
+  Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti o
+    a) spôsobe podania a náležitostiach prihlášky,
+    b) spôsobe a náležitostiach uplatnenia a preukázania práva prednosti,
+    c) náležitostiach žiadosti o predĺženie platnosti zapísaného dizajnu, žiadosti o predĺženie platnosti zapísaného dizajnu v dodatočnej lehote, žiadosti o odklad zverejnenia zapísaného dizajnu,
+    d) náležitostiach návrhu na výmaz, žiadosti o prepis, žiadosti o pokračovanie v konaní a žiadosti o uvedenie do predošlého stavu,
+    e) forme podania, počte rovnopisov podania s prílohami a o doručovaní na úrad,
+    f) spôsobe a náležitostiach podania žiadosti o zápis práva, prevodu alebo prechodu prihlášky do registra,
+    g) údajoch zapisovaných do registra a zverejňovaných vo vestníku.
+[current version of the act] provision still exists: True
+
+## § 50 of act 444/2002 (printed as „§ 50 zákona [cited by the amending instrument 333/2018]“)
+[version 20260901] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 20260901] cited unit:
+  § 50
+  Splnomocňovacie ustanovenie
+  Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti o
+    a) spôsobe podania a náležitostiach prihlášky,
+    b) spôsobe a náležitostiach uplatnenia a preukázania práva prednosti,
+    c) náležitostiach žiadosti o predĺženie platnosti zapísaného dizajnu, žiadosti o predĺženie platnosti zapísaného dizajnu v dodatočnej lehote, žiadosti o odklad zverejnenia zapísaného dizajnu,
+    d) náležitostiach návrhu na výmaz, žiadosti o prepis, žiadosti o pokračovanie v konaní a žiadosti o uvedenie do predošlého stavu,
+    e) forme podania, počte rovnopisov podania s prílohami a o doručovaní na úrad,
+    f) spôsobe a náležitostiach podania žiadosti o zápis práva, prevodu alebo prechodu prihlášky do registra,
+    g) údajoch zapisovaných do registra a zverejňovaných vo vestníku.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 444/2002 o dizajnoch (version(s): 20021001)
+## Act 444/2002 o dizajnoch (version(s): 20021001, 20260901)
 - [paragraf-16.odsek-1] Spolumajiteľstvo zapísaného dizajnu
   (1) Ak tento zákon neustanovuje inak, na úpravu vzťahov medzi spolumajiteľmi zapísaného dizajnu sa primerane použijú ustanovenia všeobecne záväzného právneho predpisu.3)
 - [paragraf-49.odsek-5] Spoločné ustanovenie
@@ -44,142 +81,163 @@ opening formula: Úrad priemyselného vlastníctva Slovenskej republiky (ďalej 
     e) forme podania na úrad, doručovaní a o podaní prostredníctvom elektronických prostriedkov,
     f) spôsobe a náležitostiach podania žiadosti o zápis práva, prevodu alebo prechodu prihlášky do registra,
     g) údajoch zapisovaných do registra a zverejňovaných vo vestníku.
+- [paragraf-50] Splnomocňovacie ustanovenie
+  § 50
+  Splnomocňovacie ustanovenie
+  Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti o
+    a) spôsobe podania a náležitostiach prihlášky,
+    b) spôsobe a náležitostiach uplatnenia a preukázania práva prednosti,
+    c) náležitostiach žiadosti o predĺženie platnosti zapísaného dizajnu, žiadosti o predĺženie platnosti zapísaného dizajnu v dodatočnej lehote, žiadosti o odklad zverejnenia zapísaného dizajnu,
+    d) náležitostiach návrhu na výmaz, žiadosti o prepis, žiadosti o pokračovanie v konaní a žiadosti o uvedenie do predošlého stavu,
+    e) forme podania, počte rovnopisov podania s prílohami a o doručovaní na úrad,
+    f) spôsobe a náležitostiach podania žiadosti o zápis práva, prevodu alebo prechodu prihlášky do registra,
+    g) údajoch zapisovaných do registra a zverejňovaných vo vestníku.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
-      (1) Prihláška obsahuje žiadosť o zápis v dvoch vyhotoveniach, určenie výrobku, v ktorom je dizajn stelesnený alebo na ktorom je použitý, a vyobrazenie dizajnu v troch vyhotoveniach, ktoré umožňujú ďalšiu reprodukciu, a ďalšie vyhotovenie za každého prihlasovateľa; hromadná prihláška (§ 31 ods. 5 zákona) obsahuje aj zoznam dizajnov v troch vyhotoveniach a ďalšie vyhotovenie za každého prihlasovateľa.
-      (2) Prihláška môže obsahovať opis vysvetľujúci vyobrazenie dizajnu (ďalej len „opis") alebo zatriedenie podľa medzinárodného triedenia1) v troch vyhotoveniach, ktoré umožňujú ďalšiu reprodukciu, a ďalšie vyhotovenie za každého prihlasovateľa.
+      (1) Prihláška dizajnu (ďalej len „prihláška“) obsahuje žiadosť o zápis, určenie výrobku, v ktorom je dizajn stelesnený alebo na ktorom je použitý, a vyobrazenie dizajnu, ktoré umožňuje ďalšiu reprodukciu; hromadná prihláška (§ 31 ods. 5 zákona) obsahuje aj zoznam dizajnov.
+      (2) Prihláška môže obsahovať opis vysvetľujúci vyobrazenie dizajnu (ďalej len „opis“) alebo zatriedenie podľa medzinárodného triedenia.1)
       (3) Prihláške sa pridelí spisová značka, vyznačí sa deň podania prihlášky, ktorý je údajom o dni, mesiaci a roku podania, a prihlasovateľovi sa vydá potvrdenie o podaní prihlášky.
     § 2
     Žiadosť o zápis obsahuje
-      a) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť prihlasovateľa; ak je prihlasovateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
-      b) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť pôvodcu dizajnu, ak nie je prihlasovateľom a ak sa nevzdal práva byť uvedený v prihláške a zapísaný do registra ako pôvodca dizajnu (§ 11 ods. 3 zákona),
-      c) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo oprávneného zástupcu prihlasovateľa, ako aj plnomocenstvo, ak je prihlasovateľ zastúpený alebo musí byť zastúpený (§ 49 ods. 2 zákona),
+      a) priezvisko, meno, adresu trvalého pobytu prihlasovateľa; ak je prihlasovateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
+      b) priezvisko, meno, adresu trvalého pobytu pôvodcu dizajnu, ak nie je prihlasovateľom a ak sa nevzdal práva byť uvedený v prihláške a zapísaný do registra dizajnov (ďalej len „register“) ako pôvodca dizajnu (§ 11 ods. 3 zákona),
+      c) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu prihlasovateľa, ak je prihlasovateľ zastúpený,
       d) názov dizajnu zodpovedajúci určeniu výrobku, v ktorom je dizajn stelesnený alebo na ktorom je použitý,
       e) výslovný prejav vôle prihlasovateľa, že žiada o zápis dizajnu.
-      f) podpis prihlasovateľa alebo osoby oprávnenej konať v jeho mene.
     § 3
-      (1) Vyobrazenie dizajnu obsahuje všetky jeho charakteristické znaky; dizajn sa zobrazí v toľkých pohľadoch, aby z nich boli zrejmé líniové, obrysové, farebné, tvarové, štruktúrne alebo materiálové osobitosti vonkajšej úpravy výrobku alebo jeho zdobenia.
+      (1) Vyobrazenie dizajnu obsahuje všetky jeho charakteristické znaky; dizajn sa zobrazí v toľkých pohľadoch, aby z nich boli zrejmé líniové, obrysové, farebné, tvarové, štruktúrne alebo materiálové osobitosti vonkajšej úpravy výrobku alebo jeho zdobenia. Vyobrazenie dizajnu musí mať takú kvalitu, že pri zachovaní jednoznačnej rozoznateľnosti podstaty dizajnu je možné jeho zmenšenie na veľkosť najmenej 8 cm na šírku alebo 8 cm na výšku.
       (2) V hromadnej prihláške sa predloží vyobrazenie každého dizajnu. Každý dizajn sa očísluje arabskými číslicami. Pri číslovaní jednotlivých pohľadov sa ako základné číslo použije číslo príslušného dizajnu.
-      (3) Jedno vyhotovenie vyobrazenia dizajnu podpíše prihlasovateľ alebo jeho oprávnený zástupca.
     § 4
       (1) Dizajn sa vyobrazí vo formáte A6 až A4. Ak má byť predmetom ochrany aj farebné usporiadanie vonkajšej úpravy výrobku, predložia sa farebné vyobrazenia.
-      (2) Na vyobrazení dizajnu sa nesmú použiť slovné texty a vysvetlivky.
+      (2) Elektronické vyobrazenie dizajnu sa predkladá vo formáte súboru JPG2) s veľkosťou súboru najviac 2 MB a rozlíšením 300 dpi. Každý pohľad podľa § 3 ods. 1 sa predkladá v samostatnom súbore JPG; to platí aj pre vyobrazenie každého dizajnu v hromadnej prihláške.
+      (3) Na vyobrazení dizajnu sa nesmú použiť slovné texty a vysvetlivky.
     § 5
     Opis
       (1) Opis obsahuje objasnenie vyobrazenia dizajnu vrátane vysvetlenia charakteristických znakov a jednotlivých pohľadov.
       (2) V opise sa použije všeobecne používané odborné názvoslovie.
       (3) V hromadnej prihláške sa opis predloží pre každý dizajn.
-      (4) Jedno vyhotovenie opisu podpíše prihlasovateľ alebo jeho oprávnený zástupca.
     § 6
     Podrobnosti o spôsobe a náležitostiach uplatnenia a preukázania práva prednosti
-      (1) Ak prihlasovateľ uplatňuje právo prednosti podľa medzinárodného dohovoru [§ 32 ods. 2 písm. b) zákona], uvedie v prihláške
+      (1) Ak prihlasovateľ uplatňuje právo prednosti podľa medzinárodného dohovoru [§ 32 ods. 1 písm. b) zákona], uvedie v prihláške
         a) deň podania prihlášky, z ktorej právo prednosti odvodzuje,
         b) číslo tejto prihlášky a
         c) štát, v ktorom bola táto prihláška podaná, prípadne orgán, ktorému bola táto prihláška podaná.
-      (2) Za doklad o práve prednosti (§ 32 ods. 3 zákona) sa pokladá rovnopis prvej prihlášky potvrdený orgánom, ktorému bola táto prihláška podaná.
+      (2) Za doklad o práve prednosti (§ 32 ods. 2 zákona) sa považuje kópia prvej prihlášky potvrdená orgánom, ktorému bola táto prihláška podaná, alebo doklad o práve prednosti registrovaný v elektronickom systéme výmeny prioritných dokladov zriadenom medzinárodnou organizáciou.2a)
     § 7
     Žiadosť o predĺženie platnosti zapísaného dizajnu a žiadosť o predĺženie platnosti zapísaného dizajnu v dodatočnej lehote
     Žiadosť o predĺženie platnosti zapísaného dizajnu a žiadosť o predĺženie platnosti zapísaného dizajnu v dodatočnej lehote obsahujú
-      a) číslo prihlášky alebo číslo zapísaného dizajnu,
-      b) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť majiteľa zapísaného dizajnu alebo spolumajiteľa zapísaného dizajnu; ak je majiteľom zapísaného dizajnu alebo spolumajiteľom zapísaného dizajnu právnická osoba, jej obchodné meno alebo názov a sídlo,
-      c) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo oprávneného zástupcu majiteľa zapísaného dizajnu alebo spolumajiteľa zapísaného dizajnu, ako aj plnomocenstvo, ak je majiteľ zapísaného dizajnu alebo spolumajiteľ zapísaného dizajnu zastúpený alebo musí byť zastúpený (§ 49 ods. 2 zákona),
-      d) podpis majiteľa zapísaného dizajnu alebo spolumajiteľa zapísaného dizajnu alebo osoby oprávnenej konať v jeho mene.
+      a) číslo prihlášky,
+      b) priezvisko, meno, adresu trvalého pobytu majiteľa zapísaného dizajnu alebo spolumajiteľa zapísaného dizajnu; ak je majiteľom zapísaného dizajnu alebo spolumajiteľom zapísaného dizajnu právnická osoba, jej obchodné meno alebo názov a sídlo,
+      c) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu majiteľa zapísaného dizajnu alebo spolumajiteľa zapísaného dizajnu, ak je majiteľ zapísaného dizajnu alebo spolumajiteľ zapísaného dizajnu zastúpený.
     § 8
     Žiadosť o odklad zverejnenia zapísaného dizajnu
     Žiadosť o odklad zverejnenia zapísaného dizajnu obsahuje
-      a) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť prihlasovateľa; ak je prihlasovateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
-      b) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo oprávneného zástupcu prihlasovateľa, ako aj plnomocenstvo, ak je prihlasovateľ zastúpený alebo musí byť zastúpený (§ 49 ods. 2 zákona),
-      c) deň, do ktorého sa požaduje odklad zverejnenia zapísaného dizajnu.
-      d) podpis prihlasovateľa alebo osoby oprávnenej konať v jeho mene.
+      a) číslo prihlášky,
+      b) priezvisko, meno, adresu trvalého pobytu prihlasovateľa; ak je prihlasovateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
+      c) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu prihlasovateľa, ak je prihlasovateľ zastúpený,
+      d) deň, do ktorého sa požaduje odklad zverejnenia zapísaného dizajnu.
     § 9
-    Návrh na výmaz, návrh na odňatie zapísaného dizajnu a prepis
-      (1) Návrh na výmaz alebo návrh na odňatie zapísaného dizajnu a prepis, ktorý sa podáva v počte vyhotovení podľa počtu účastníkov konania, obsahujú
-        a) číslo prihlášky alebo číslo zapísaného dizajnu,
-        b) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť navrhovateľa; ak je navrhovateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
-        c) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo oprávneného zástupcu navrhovateľa, ako aj plnomocenstvo, ak je navrhovateľ zastúpený alebo musí byť zastúpený (§ 49 ods. 2 zákona),
+    Návrh na výmaz a žiadosť o prepis
+      (1) Návrh na výmaz zapísaného dizajnu z registra alebo žiadosť o prepis obsahuje
+        a) číslo prihlášky,
+        b) priezvisko, meno, adresu trvalého pobytu navrhovateľa; ak je navrhovateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
+        c) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu navrhovateľa, ak je navrhovateľ zastúpený,
         d) návrh, ako má byť vo veci rozhodnuté,
-        e) podpis navrhovateľa alebo osoby oprávnenej konať v jeho mene.
-      (2) Návrh na výmaz obsahuje okrem údajov podľa odseku 1 odôvodnenie návrhu na výmaz, označenie dôkazov a listiny odôvodňujúce návrh na výmaz; ak tieto listiny nie sú v štátnom jazyku,2) navrhovateľ predloží ich preklad alebo preklad príslušných častí týchto listín do štátneho jazyka2) s ich vyznačením v pôvodnom texte.
-      (3) Prílohou návrhu na odňatie zapísaného dizajnu a prepisu je rovnopis rozhodnutia súdu opatrený doložkou právoplatnosti [§ 40 ods.1 písm. a) zákona].
-      (4) Ustanovenia odsekov 1 a 3 sa použijú primerane na návrh na odňatie práv z prihlášky a ich prepis.
-    § 10
-    Žiadosť o určenie
-      (1) Žiadosť o určenie, ktorá sa podáva v počte vyhotovení podľa počtu účastníkov konania, obsahuje
-        a) číslo prihlášky alebo číslo zapísaného dizajnu,
-        b) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť žiadateľa; ak je žiadateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
-        c) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo oprávneného zástupcu žiadateľa, ako aj plnomocenstvo, ak je žiadateľ zastúpený alebo musí byť zastúpený (§ 49 ods. 2 zákona),
-        d) porovnanie a rozbor znakov predmetu určenia a zapísaného dizajnu,
-        e) podpis žiadateľa alebo osoby oprávnenej konať v jeho mene.
-      (2) Prílohou žiadosti o určenie je vyobrazenie predmetu určenia v štyroch vyhotoveniach.
+        e) dôkazy, o ktoré sa návrh na výmaz zapísaného dizajnu z registra opiera, vrátane zoznamu dôkazov spolu s krátkym opisom ich obsahu.
+      (2) Prílohou žiadosti o prepis je rovnopis rozhodnutia súdu opatrený doložkou právoplatnosti [§ 40 ods.1 písm. a) zákona].
+      (3) Ustanovenia odsekov 1 a 2 sa použijú primerane na žiadosť o prepis práv z prihlášky.
     § 11
     Žiadosť o pokračovanie v konaní a žiadosť o uvedenie do predošlého stavu
     Žiadosť o pokračovanie v konaní alebo žiadosť o uvedenie do predošlého stavu obsahuje
-      a) číslo prihlášky alebo číslo zapísaného dizajnu,
-      b) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť žiadateľa; ak je žiadateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
-      c) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo oprávneného zástupcu žiadateľa, ako aj plnomocenstvo, ak je žiadateľ zastúpený alebo musí byť zastúpený (§ 49 ods. 2 zákona),
-      d) podpis žiadateľa alebo osoby oprávnenej konať v jeho mene.
+      a) číslo prihlášky,
+      b) priezvisko, meno, adresu trvalého pobytu žiadateľa; ak je žiadateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
+      c) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu žiadateľa, ak je žiadateľ zastúpený,
+      d) výslovný prejav vôle žiadateľa, že žiada o pokračovanie v konaní alebo o uvedenie do predošlého stavu.
     § 12
-      (1) Žiadosť o zápis prevodu alebo prechodu zapísaného dizajnu alebo prevodu alebo prechodu práv z prihlášky do registra, ktorú úradu podáva prevodca alebo nadobúdateľ zapísaného dizajnu alebo práv z prihlášky, obsahuje
-        a) číslo prihlášky alebo číslo zapísaného dizajnu,
-        b) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť prevodcu; ak je prevodcom právnická osoba, jej obchodné meno alebo názov a sídlo,
-        c) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť nadobúdateľa; ak je nadobúdateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
-        d) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo oprávneného zástupcu žiadateľa, ako aj plnomocenstvo, ak je žiadateľ zastúpený alebo musí byť zastúpený (§ 49 ods. 2 zákona),
-        e) podpis žiadateľa alebo osoby oprávnenej konať v jeho mene.
-      (2) Prílohou žiadosti o zápis prevodu alebo prechodu zapísaného dizajnu alebo prevodu alebo prechodu práv z prihlášky do registra je zmluva o prevode alebo rovnopis zmluvy o prevode alebo listiny preukazujúce prechod zapísaného dizajnu alebo prechod práv z prihlášky podľa všeobecne záväzných právnych predpisov3), alebo rovnopis týchto listín.
-      (3) Ak zmluva alebo listiny podľa odseku 2 nie sú v štátnom jazyku,2) úrad môže vyzvať žiadateľa, aby predložil ich preklad do štátneho jazyka.2)
+      (1) Žiadosť o zápis prevodu zapísaného dizajnu alebo prechodu zapísaného dizajnu do registra obsahuje
+        a) číslo prihlášky,
+        b) priezvisko, meno, adresu trvalého pobytu pôvodného majiteľa; ak je pôvodným majiteľom právnická osoba, jej obchodné meno alebo názov a sídlo,
+        c) priezvisko, meno, adresu trvalého pobytu nadobúdateľa alebo nového majiteľa; ak je nadobúdateľom alebo novým majiteľom právnická osoba, jej obchodné meno alebo názov a sídlo,
+        d) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu žiadateľa, ak je žiadateľ zastúpený,
+        e) výslovný prejav vôle žiadateľa, že žiada o zápis prevodu zapísaného dizajnu alebo prechodu zapísaného dizajnu.
+      (2) K žiadosti o zápis prevodu zapísaného dizajnu žiadateľ priloží zmluvu o prevode zapísaného dizajnu, úradne overenú kópiu zmluvy o prevode zapísaného dizajnu, úradne overený výňatok zo zmluvy o prevode zapísaného dizajnu preukazujúci zmenu majiteľa zapísaného dizajnu alebo iný doklad preukazujúci prevod zapísaného dizajnu.
+      (3) K žiadosti o zápis prechodu zapísaného dizajnu žiadateľ priloží doklad preukazujúci prechod zapísaného dizajnu.3)
+      (4) Ustanovenia odsekov 1 až 3 sa primerane použijú aj na žiadosť o zápis prevodu práv z prihlášky alebo žiadosť o zápis prechodu práv z prihlášky.
     § 13
-      (1) Žiadosť o zápis licencie do registra, ktorú podáva úradu majiteľ zapísaného dizajnu alebo nadobúdateľ licencie, obsahuje
-        a) číslo prihlášky alebo číslo zapísaného dizajnu,
-        b) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť majiteľa zapísaného dizajnu; ak je majiteľom zapísaného dizajnu právnická osoba, jej obchodné meno alebo názov a sídlo,
-        c) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť nadobúdateľa licencie; ak je nadobúdateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
-        d) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo oprávneného zástupcu žiadateľa, ako aj plnomocenstvo, ak je žiadateľ zastúpený alebo musí byť zastúpený (§ 49 ods.2 zákona),
+      (1) Žiadosť o zápis oprávnenia na využívanie zapísaného dizajnu (ďalej len „licencia“) do registra obsahuje
+        a) číslo prihlášky,
+        b) priezvisko, meno, adresu trvalého pobytu majiteľa zapísaného dizajnu; ak je majiteľom zapísaného dizajnu právnická osoba, jej obchodné meno alebo názov a sídlo,
+        c) priezvisko, meno, adresu trvalého pobytu nadobúdateľa licencie; ak je nadobúdateľom licencie právnická osoba, jej obchodné meno alebo názov a sídlo,
+        d) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu žiadateľa, ak je žiadateľ zastúpený,
         e) údaj, či ide o licenciu výlučnú alebo nevýlučnú,
-        f) deň uzavretia licenčnej zmluvy a deň zániku licenčnej zmluvy,
-        g) podpis žiadateľa alebo osoby oprávnenej konať v jeho mene.
-      (2) Prílohou žiadosti o zápis licencie do registra je licenčná zmluva alebo rovnopis licenčnej zmluvy.
-      (3) Ak zmluva podľa odseku 2 nie je v štátnom jazyku,2) úrad môže vyzvať žiadateľa, aby predložil jej preklad do štátneho jazyka.2)
+        f) deň uzavretia licenčnej zmluvy a deň zániku licenčnej zmluvy, ak je licenčná zmluva uzatvorená na dobu určitú.
+      (2) K žiadosti o zápis licencie do registra priloží žiadateľ licenčnú zmluvu, úradne overenú kópiu licenčnej zmluvy, úradne overený výňatok z licenčnej zmluvy preukazujúci uzatvorenie licenčnej zmluvy alebo vyhlásenie o existencii licenčnej zmluvy podpísané zmluvnými stranami licenčnej zmluvy.
+      (3) Ustanovenia odsekov 1 a 2 sa použijú primerane aj na žiadosť o zápis licencie, ktorou prihlasovateľ udeľuje oprávnenie na využívanie dizajnu, ktorý je predmetom prihlášky.
+      (4) Ustanovenia odsekov 1 až 3 sa použijú primerane aj na žiadosť o zápis ukončenia licencie.
     § 14
-      (1) Žiadosť o zápis záložného práva do registra, ktorú podáva úradu záložný veriteľ, obsahuje
-        a) číslo prihlášky alebo zapísaného dizajnu,
-        b) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť majiteľa zapísaného dizajnu; ak je majiteľom zapísaného dizajnu právnická osoba, jej obchodné meno alebo názov a sídlo,
-        c) priezvisko, meno, adresu trvalého pobytu a štátnu príslušnosť záložného veriteľa; ak je záložným veriteľom právnická osoba, jej obchodné meno alebo názov a sídlo,
-        d) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo oprávneného zástupcu záložného veriteľa, ako aj plnomocenstvo, ak je záložný veriteľ zastúpený alebo musí byť zastúpený (§ 49 ods. 2 zákona),
-        e) deň uzavretia záložnej zmluvy a deň zániku záložnej zmluvy,
-        f) podpis záložného veriteľa alebo osoby oprávnenej konať v jeho mene.
-      (2) Prílohou žiadosti o zápis záložného práva do registra je zmluva o zriadení záložného práva.
-      (3) Ak zmluva podľa odseku 2 nie je v štátnom jazyku,2) úrad môže vyzvať žiadateľa, aby predložil jej preklad do štátneho jazyka.2)
+      (1) Žiadosť o zápis záložného práva do registra obsahuje
+        a) číslo prihlášky,
+        b) priezvisko, meno, adresu trvalého pobytu majiteľa zapísaného dizajnu; ak je majiteľom zapísaného dizajnu právnická osoba, jej obchodné meno alebo názov a sídlo,
+        c) priezvisko, meno, adresu trvalého pobytu záložného veriteľa; ak je záložným veriteľom právnická osoba, jej obchodné meno alebo názov a sídlo,
+        d) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu žiadateľa, ak je žiadateľ zastúpený,
+        e) deň zriadenia záložného práva.
+      (2) K žiadosti o zápis záložného práva do registra žiadateľ priloží zmluvu o zriadení záložného práva, úradne overenú kópiu zmluvy o zriadení záložného práva, úradne overený výňatok zo zmluvy o zriadení záložného práva, rovnopis rozhodnutia súdu opatrený doložkou právoplatnosti alebo úradne overenú kópiu rozhodnutia súdu opatreného doložkou právoplatnosti, alebo iný doklad preukazujúci zriadenie záložného práva.
+      (3) Ustanovenia odsekov 1 a 2 sa primerane použijú aj na žiadosť o zápis záložného práva k prihláške.
+      (4) Ustanovenia odsekov 1 až 3 sa použijú primerane aj na žiadosť o výmaz záložného práva z registra.
+    § 14a
+      (1) Žiadosť o zápis exekúcie (§ 42 ods. 2 zákona) do registra a žiadosť o ukončenie zápisu exekúcie obsahuje
+        a) priezvisko, meno, adresu trvalého pobytu žiadateľa; ak je žiadateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
+        b) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu žiadateľa, ak je žiadateľ zastúpený,
+        c) číslo prihlášky.
+      (2) K žiadosti o zápis exekúcie žiadateľ priloží exekučný príkaz, upovedomenie o začatí exekúcie a súpis práv podľa osobitného predpisu.4)
+      (3) K žiadosti o ukončenie zápisu exekúcie žiadateľ priloží právoplatné rozhodnutie súdu o zastavení exekúcie, ak ide o zastavenie exekúcie súdom, alebo iný doklad, ktorý preukazuje, že zapísaný dizajn alebo prihláška nie je postihnutý exekúciou.
+    § 14b
+      (1) Žiadosť o zápis súdneho sporu o právo na dizajn vrátane práva podať prihlášku (ďalej len „súdny spor“) do registra a žiadosť o zápis ukončenia súdneho sporu obsahuje
+        a) priezvisko, meno, adresu trvalého pobytu žiadateľa; ak je žiadateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
+        b) priezvisko, meno a adresu miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresu trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu žiadateľa, ak je žiadateľ zastúpený,
+        c) číslo prihlášky.
+      (2) K žiadosti o zápis súdneho sporu do registra žiadateľ priloží rovnopis žaloby potvrdený súdom.
+      (3) K žiadosti o zápis ukončenia súdneho sporu žiadateľ priloží rozhodnutie súdu opatrené doložkou právoplatnosti alebo úradne overenú kópiu rozhodnutia súdu opatreného doložkou právoplatnosti.
     § 15
     Podrobnosti o údajoch zapisovaných do registra a zverejňovaných vo vestníku
-      (1) Do registra prihlášok a zapísaných dizajnov sa zapisuje
+      (1) Do registra sa zapisuje
         a) číslo zapísaného dizajnu,
         b) deň zápisu dizajnu,
-        c) deň oznámenia zápisu dizajnu vo vestníku,
+        c) deň oznámenia zápisu dizajnu vo Vestníku Úradu priemyselného vlastníctva Slovenskej republiky (ďalej len „vestník“),
         d) číslo prihlášky,
         e) deň podania prihlášky,
         f) údaje o uplatnenom práve prednosti podľa medzinárodného dohovoru,
         g) zatriedenie podľa medzinárodného triedenia,1)
         h) názov dizajnu,
-        i) priezvisko, meno, adresa trvalého pobytu a štátna príslušnosť pôvodcu dizajnu,
-        j) priezvisko, meno, adresa trvalého pobytu a štátna príslušnosť prihlasovateľa; ak je prihlasovateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
-        k) priezvisko, meno, adresa trvalého pobytu a štátna príslušnosť majiteľa zapísaného dizajnu; ak je majiteľom zapísaného dizajnu právnická osoba, jej obchodné meno alebo názov a sídlo,
+        i) priezvisko, meno a adresa trvalého pobytu pôvodcu dizajnu alebo údaj o tom, že sa pôvodca dizajnu vzdal práva byť uvedený v prihláške,
+        j) priezvisko, meno a adresa trvalého pobytu prihlasovateľa; ak je prihlasovateľom právnická osoba, jej obchodné meno alebo názov a sídlo,
+        k) priezvisko, meno a adresa trvalého pobytu majiteľa zapísaného dizajnu; ak je majiteľom zapísaného dizajnu právnická osoba, jej obchodné meno alebo názov a sídlo,
         l) licencia,
-        m) prevod a prechod práv z prihlášky, záložné právo, prevod a prechod zapísaného dizajnu, prepis oprávnenej osoby za majiteľa zapísaného dizajnu a existencia súdneho sporu,
+        m) záložné právo, prevod zapísaného dizajnu, prechod zapísaného dizajnu, prepis zapísaného dizajnu, zápis exekúcie na zapísaný dizajn a súdny spor k zapísanému dizajnu; tieto údaje sa zapisujú aj vo vzťahu k prihláške,
         n) výmaz zapísaného dizajnu, čiastočný výmaz zapísaného dizajnu,
-        o) právo predchádzajúceho užívateľa,
-        p) priezvisko, meno a adresa miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresa trvalého pobytu, alebo obchodné meno alebo názov a sídlo oprávneného zástupcu prihlasovateľa alebo majiteľa zapísaného dizajnu,
-        q) zánik zapísaného dizajnu a
-        r) ďalšie rozhodné údaje.
-      (2) Pri oznámení o zápise dizajnu do registra (§ 35 ods.1 zákona) úrad vo vestníku zverejní priezvisko, meno a štátnu príslušnosť pôvodcu dizajnu; priezvisko, meno a štátnu príslušnosť majiteľa zapísaného dizajnu; ak je majiteľom zapísaného dizajnu právnická osoba, jej obchodné meno alebo názov a sídlo; údaje uvedené v odseku 1 písm. a), b) a d) až h) a vyobrazenie dizajnu, ak prihlasovateľ nepožiadal o odklad zverejnenia dizajnu podľa § 35 ods. 2 zákona.
-    § 16
-      Podanie na úrad možno doručiť osobne, poštou alebo prostredníctvom elektronických prostriedkov.
-    § 17
-    Účinnosť
-      Táto vyhláška nadobúda účinnosť 1. decembra 2002.
+        o) priezvisko, meno a adresa miesta podnikania, ak nie je totožná s adresou trvalého pobytu, alebo adresa trvalého pobytu, alebo obchodné meno alebo názov a sídlo zástupcu prihlasovateľa alebo majiteľa zapísaného dizajnu,
+        p) zánik zapísaného dizajnu a
+        q) ďalšie rozhodné údaje.
+      (2) Pri oznámení o zápise dizajnu do registra (§ 35 ods. 1 zákona) úrad vo vestníku zverejní
+        a) priezvisko, meno, obec trvalého pobytu a štát trvalého pobytu pôvodcu dizajnu alebo informáciu o tom, že sa pôvodca dizajnu vzdal práva byť uvedený v prihláške,
+        b) priezvisko, meno a adresu trvalého pobytu majiteľa zapísaného dizajnu alebo, ak je majiteľom zapísaného dizajnu právnická osoba, jej obchodné meno alebo názov a sídlo,
+        c) údaje uvedené v odseku 1 písm. a), b), d) až h) a o) a
+        d) vyobrazenie dizajnu, ak prihlasovateľ nepožiadal o odklad zverejnenia dizajnu podľa § 35 ods. 2 zákona.
+  § 16
+  Spoločné ustanovenia
+    (1) Podanie urobené v listinnej podobe v konaní o návrhu na výmaz zapísaného dizajnu z registra sa predkladá v dvoch rovnopisoch s prílohami.
+    (2) Každé podanie na úrad podľa tretej časti zákona obsahuje identifikátor osoby5) účastníka konania a identifikátor osoby jeho zástupcu, ak je účastník konania zastúpený.
+  § 17
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. decembra 2002.
 POZNÁMKY POD ČIAROU
   1) Vyhláška ministra zahraničných vecí č. 28/1981 Zb. o Locarnskej dohode o zriadení medzinárodného triedenia priemyselných vzorov a modelov podpísanej v Locarne 8. októbra 1968.
-  2) Zákon Národnej rady Slovenskej republiky č. 270/1995 Z. z. o štátnom jazyku Slovenskej republiky v znení neskorších predpisov.
+  2) § 20 vyhlášky Úradu podpredsedu vlády Slovenskej republiky pre investície a informatizáciu č. 78/2020 Z. z. o štandardoch pre informačné technológie verejnej správy.
+  2a) Dohovor o zriadení Svetovej organizácie duševného vlastníctva (vyhláška ministra zahraničných vecí č. 69/1975 Zb. v znení vyhlášky č. 80/1985 Zb.).
   3) Napríklad § 69, 479 a 487 Obchodného zákonníka, § 460 a 469 Občianskeho zákonníka, § 12 až 17 zákona č. 111/1990 Zb. o štátnom podniku v znení neskorších predpisov.
+  4) § 113a ods. 1 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z. o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov v znení zákona č. 32/2002 Z. z.
+  5) § 3 písm. n) zákona č. 305/2013 Z. z. o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente) v znení zákona č. 273/2015 Z. z.
 </regulation_text>

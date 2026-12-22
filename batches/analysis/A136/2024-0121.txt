@@ -9,6 +9,13 @@ title: o ochrane zdravia zamestnancov pred rizikami súvisiacimi s expozíciou k
 opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky nariaďuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20260715, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 186/2026 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky nariaďuje:
+</text_version>
+
 <cited_provisions>
 ## § 2 ods. 1 písm. e) of act 19/2002 (printed as „§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.“)
 [version 20060101] lead-in of enclosing unit: Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
@@ -72,8 +79,10 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
     Na účely tohto nariadenia vlády
       a) karcinogénny faktor je
         1. látka alebo zmes, ktorá spĺňa kritériá klasifikácie ako karcinogén kategórie 1A alebo kategórie 1B podľa osobitného predpisu,3)
-        2. látka, zmes alebo pracovný proces s rizikom chemickej karcinogenity uvedené v prílohe č. 1 alebo látka alebo zmes uvoľňovaná v pracovných procesoch, ktoré sú uvedené v prílohe č. 1,
-      b) mutagénny faktor je látka alebo zmes, ktorá spĺňa kritériá klasifikácie ako mutagén zárodočných buniek kategórie 1A alebo kategórie 1B podľa osobitného predpisu,3)
+        2. látka, zmes alebo pracovný proces uvedené v prílohe č. 1 alebo látka alebo zmes uvoľňovaná v pracovných procesoch, ktoré sú uvedené v prílohe č. 1,
+      b) mutagénny faktor je
+        1. látka alebo zmes, ktorá spĺňa kritériá klasifikácie ako mutagén zárodočných buniek kategórie 1A alebo kategórie 1B podľa osobitného predpisu,3)
+        2. látka, zmes alebo pracovný proces uvedené v prílohe č. 1 alebo látka alebo zmes uvoľňovaná v pracovných procesoch, ktoré sú uvedené v prílohe č. 1,
       c) reprodukčne toxický faktor je látka alebo zmes, ktorá spĺňa kritériá klasifikácie ako reprodukčne toxická látka kategórie 1A alebo kategórie 1B podľa osobitného predpisu,3)
       d) bezprahový reprodukčne toxický faktor je reprodukčne toxický faktor, pre ktorý neexistuje úroveň expozície bezpečná pre zdravie zamestnancov,
       e) prahový reprodukčne toxický faktor je reprodukčne toxický faktor, pre ktorý existuje bezpečná úroveň expozície, pod ktorou nie je riziko pre zdravie zamestnancov,
@@ -118,7 +127,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
       n) zabezpečiť pre zamestnancov prostriedky na bezpečný zber, zhromažďovanie a odstraňovanie odpadu vrátane používania hermetických, zreteľne a viditeľne označených kontajnerov.
   § 6
   Schvaľovanie používania karcinogénnych faktorov, mutagénnych faktorov alebo reprodukčne toxických faktorov
-    (1) Činnosť, ktorá je spojená s výrobou, spracovaním, manipuláciou, skladovaním, prepravou a zneškodňovaním karcinogénnych faktorov, mutagénnych faktorov alebo reprodukčne toxických faktorov na pracovisku, musí rozhodnutím vopred schváliť orgán verejného zdravotníctva12) na základe žiadosti.
+    (1) Činnosť pri výkone práce zaradenej do druhej kategórie, tretej kategórie alebo štvrtej kategórie s expozíciou karcinogénnym faktorom, mutagénnym faktorom alebo reprodukčne toxickým faktorom na základe žiadosti schvaľuje orgán verejného zdravotníctva12) rozhodnutím.
     (2) Žiadosť podľa odseku 1 okrem údajov podľa osobitného predpisu13) obsahuje
       a) druh činnosti alebo výrobného procesu na pracovisku vrátane odôvodnenia použitia karcinogénnych faktorov, mutagénnych faktorov alebo reprodukčne toxických faktorov,
       b) množstvo používaných látok alebo vyrábaných látok alebo zmesí s obsahom karcinogénnych faktorov, mutagénnych faktorov alebo reprodukčne toxických faktorov za mesiac a za rok,
@@ -131,7 +140,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
       i) vymedzenie kontrolovaného pásma,
       j) spôsob likvidácie nepotrebných zásob, obalov, odpadov a nepoužiteľných osobných ochranných pracovných prostriedkov.
     (3) Na pracovisku, na ktorom je činnosť podľa odseku 1 schválená, ale sa podstatne zmenili podmienky, ktoré ovplyvňujú expozíciu zamestnancov karcinogénnym faktorom, mutagénnym faktorom alebo reprodukčne toxickým faktorom, zamestnávateľ zabezpečí nové posúdenie rizika podľa § 3; tieto zmeny sa uvedú v posudkoch o riziku podľa § 3 ods. 1.
-    (4) Schválenie činnosti podľa odseku 1 sa nevyžaduje, ak ide o zdravotnícke zariadenie, ktoré používa cytostatiká na liečebné účely.
+    (4) Schválenie činnosti podľa odseku 1 sa nevyžaduje, ak ide o zdravotnícke zariadenie alebo zariadenie veterinárnej starostlivosti, ktoré používa nebezpečné lieky na liečebné účely.
   § 7
   Nepredvídateľná expozícia
     (1) Zamestnávateľ informuje zamestnancov o vzniku nepredvídateľnej udalosti, nehody alebo havárie, ktorá by mohla viesť k mimoriadnej expozícii zamestnancov karcinogénnym faktorom, mutagénnym faktorom alebo reprodukčne toxickým faktorom.
@@ -248,13 +257,17 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
       8. Práca, pri ktorej dochádza k expozícii cez kožu účinkom minerálnych olejov, ktoré boli predtým použité v motoroch s vnútorným spaľovaním na mazanie a chladenie pohyblivých častí vo vnútri motora.
       9. Práca, pri ktorej dochádza k expozícii výfukovým emisiám zo vznetových naftových motorov.
   Príloha č. 2 k nariadeniu vlády č. 121/2024 Z. z.
-  Prevziať prílohu - NAJVYŠŠIE PRÍPUSTNÉ EXPOZIČNÉ LIMITY PLYNOV, PÁR A AEROSÓLOV S KARCINOGÉNNYMI ÚČINKAMI, MUTAGÉNNYMI ÚČINKAMI ALEBO REPRODUKČNE TOXICKÝMI ÚČINKAMI V PRACOVNOM OVZDUŠÍ
+  Prevziať prílohu - Príloha č. 2 k nariadeniu vlády č. 121/2024 Z. z.
   Príloha č. 3 k nariadeniu vlády č. 121/2024 Z. z.
   Prevziať prílohu - EXPOZIČNÉ EKVIVALENTY NIEKTORÝCH KARCINOGÉNNYCH FAKTOROV ALEBO MUTAGÉNNYCH FAKTOROV
   Príloha č. 4 k nariadeniu vlády č. 121/2024 Z. z.
-      Olovo a jeho iónové zlúčeniny
-        1. Súčasťou biologického monitorovania musí byť meranie hladiny olova v krvi (PbB) absorpčnou spektrometriou alebo metódou s rovnocennými výsledkami. Záväzná biologická medzná hodnota olova v krvi je 70 μg Pb · 100 ml krvi.
-        2. Lekárska preventívna prehliadka vo vzťahu k práci sa vykoná, ak expozícia zamestnancov koncentráciám olova v pracovnom ovzduší je vyššia ako 0,075 mg · m-3 vypočítaná ako časovo vážený priemer za 40-hodinový pracovný týždeň, alebo ak sa u jednotlivých zamestnancov nameria v krvi hladina olova vyššia ako 40 μg Pb · 100 ml krvi.
+      Olovo a jeho anorganické zlúčeniny
+        1. Súčasťou biologického monitorovania musí byť meranie hladiny olova v krvi (PbB) absorpčnou spektrometriou alebo metódou s rovnocennými výsledkami. Záväzná biologická medzná hodnota olova v krvi
+          a) do 31. decembra 2028 je 30 μg Pb · 100 ml krvi,
+          b) od 1. januára 2029 je 15 μg Pb · 100 ml krvi; u žien v reprodukčnom veku sa odporúča, aby hladina olova v krvi neprekračovala biologickú medznú hodnotu 4,5 μg Pb · 100 ml krvi.
+        2. U zamestnancov, u ktorých hladina olova v krvi presahuje biologickú medznú hodnotu uvedenú v prvom bode písm. a) v dôsledku expozície, ku ktorej došlo pred 15. júlom 2026, ale je nižšia ako 70 μg Pb · 100 ml krvi, sa pravidelne vykonáva zdravotný dohľad. Ak sa u týchto zamestnancov zaznamená klesajúci trend smerom k biologickej medznej hodnote 30 μg Pb · 100 ml krvi, môžu ďalej vykonávať prácu, ktorá zahŕňa expozíciu olovu.
+        3. U zamestnancov, u ktorých hladina olova v krvi presahuje biologickú medznú hodnotu uvedenú v prvom bode písm. b) v dôsledku expozície, ku ktorej došlo pred 15. júlom 2026, ale je nižšia ako 30 μg Pb · 100 ml krvi, sa pravidelne vykonáva zdravotný dohľad. Ak sa u týchto zamestnancov zaznamená klesajúci trend smerom k biologickej medznej hodnote 15 μg Pb · 100 ml krvi, môžu ďalej vykonávať prácu, ktorá zahŕňa expozíciu olovu.
+        4. Zdravotný dohľad sa vykoná, ak expozícia zamestnancov koncentráciám olova v pracovnom ovzduší je vyššia ako 0,015 mg · m-3 vypočítaná ako časovo vážený priemer za 40-hodinový pracovný týždeň, alebo ak sa u jednotlivých zamestnancov nameria v krvi hladina olova vyššia ako 9 μg Pb · 100 ml krvi. Zdravotný dohľad sa vykoná aj u zamestnankýň v reprodukčnom veku, ktorých hladina olova v krvi je vyššia ako 4,5 μg Pb · 100 ml krvi.
   Príloha č. 5 k nariadeniu vlády č. 121/2024 Z. z.
       1. Lekár, ktorý vykonáva lekársku preventívnu prehliadku vo vzťahu k práci pre zamestnancov exponovaných karcinogénnym faktorom, mutagénnym faktorom alebo reprodukčne toxickým faktorom, sa musí oboznámiť s podmienkami alebo okolnosťami expozície každého zamestnanca.
       2. Lekár vykonáva lekársku preventívnu prehliadku vo vzťahu k práci v súlade so zásadami a praxou pracovného lekárstva a zahŕňa takýto rozsah:
@@ -266,7 +279,8 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. e) zákon
       3. Záver lekárskej preventívnej prehliadky vo vzťahu k práci je súčasťou zdravotnej dokumentácie a vyjadruje zdravotnú spôsobilosť zamestnanca na výkon posudzovanej práce. Ak je to potrebné, obsahuje aj odporúčania lekára alebo zdravotníckeho pracovníka, ktorý zdravotný dohľad vykonal.
       4. Záver lekárskej preventívnej prehliadky vo vzťahu k práci je súčasťou lekárskeho posudku o zdravotnej spôsobilosti na prácu, ktorý vypracuje lekár podľa osobitného predpisu.27) Lekársky posudok o zdravotnej spôsobilosti na prácu, ktorý neobsahuje údaje o zdravotnom stave zamestnanca, lekár odovzdá zamestnávateľovi a jeho kópie doručí zamestnancovi a lekárovi, s ktorým má zamestnanec uzatvorenú dohodu o poskytovaní zdravotnej starostlivosti.
   Príloha č. 6 k nariadeniu vlády č. 121/2024 Z. z.
-      Smernica Európskeho parlamentu a Rady 2004/37/ES z 29. apríla 2004 o ochrane pracovníkov pred rizikami súvisiacimi s expozíciou karcinogénom, mutagénom alebo reprodukčne toxickým látkam pri práci (šiesta samostatná smernica v zmysle článku 16 ods. 1 smernice Rady 89/391/EHS) (kodifikované znenie) (Ú. v. EÚ L 158, 30. 4. 2004) v znení smernice Európskeho parlamentu a Rady 2014/27/EÚ z 26. februára 2014 (Ú. v. EÚ L 65, 5. 3. 2014), smernice Európskeho parlamentu a Rady (EÚ) 2017/2398 z 12. decembra 2017 (Ú. v. EÚ L 345, 27. 12. 2017), smernice Európskeho parlamentu a Rady (EÚ) 2019/130 zo 16. januára (Ú. v. EÚ L 30, 31. 1. 2019), smernice Európskeho parlamentu a Rady (EÚ) 2019/983 z 5. júna 2019 (Ú. v. EÚ L 164, 20. 6. 2019), nariadenia Európskeho parlamentu a Rady (EÚ) 2019/1243 z 20. júna 2019 (Ú. v. EÚ L 198, 25. 7. 2019) a smernice Európskeho parlamentu a Rady (EÚ) 2022/431 z 9. marca 2022 (Ú. v. EÚ L 88, 16. 3. 2022).
+      1. Smernica Európskeho parlamentu a Rady 2004/37/ES z 29. apríla 2004 o ochrane pracovníkov pred rizikami súvisiacimi s expozíciou karcinogénom, mutagénom alebo reprodukčne toxickým látkam pri práci (šiesta samostatná smernica v zmysle článku 16 ods. 1 smernice Rady 89/391/EHS) (kodifikované znenie) (Ú. v. EÚ L 158, 30. 4. 2004) v znení smernice Európskeho parlamentu a Rady 2014/27/EÚ z 26. februára 2014 (Ú. v. EÚ L 65, 5. 3. 2014), smernice Európskeho parlamentu a Rady (EÚ) 2017/2398 z 12. decembra 2017 (Ú. v. EÚ L 345, 27. 12. 2017), smernice Európskeho parlamentu a Rady (EÚ) 2019/130 zo 16. januára (Ú. v. EÚ L 30, 31. 1. 2019), smernice Európskeho parlamentu a Rady (EÚ) 2019/983 z 5. júna 2019 (Ú. v. EÚ L 164, 20. 6. 2019), nariadenia Európskeho parlamentu a Rady (EÚ) 2019/1243 z 20. júna 2019 (Ú. v. EÚ L 198, 25. 7. 2019) a smernice Európskeho parlamentu a Rady (EÚ) 2022/431 z 9. marca 2022 (Ú. v. EÚ L 88, 16. 3. 2022).
+      2. Smernica Európskeho parlamentu a Rady (EÚ) 2024/869 z 13. marca 2024, ktorou sa mení smernica Európskeho parlamentu a Rady (EÚ) 2004/37/ES a smernica Rady 98/24/ES, pokiaľ ide o limitné hodnoty pre olovo a jeho anorganické zlúčeniny a pre diizokyanáty (Ú. v. EÚ L, 2024/869, 19. 3. 2024).
 POZNÁMKY POD ČIAROU
   1) § 55 až 75 zákona č. 87/2018 Z. z. o radiačnej ochrane a o zmene a doplnení niektorých zákonov.
   2) Nariadenie vlády Slovenskej republiky č. 253/2006 Z. z. o ochrane zamestnancov pred rizikami súvisiacimi s expozíciou azbestu pri práci.
@@ -279,7 +293,7 @@ POZNÁMKY POD ČIAROU
   9) § 3 zákona č. 125/2006 Z. z. o inšpekcii práce a o zmene a doplnení zákona č. 82/2005 Z. z. o nelegálnej práci a nelegálnom zamestnávaní a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
   10) § 7 zákona č. 172/2005 Z. z. o organizácii štátnej podpory výskumu a vývoja a o doplnení zákona č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov.
   11) Nariadenie vlády Slovenskej republiky č. 387/2006 Z. z. o požiadavkách na zaistenie bezpečnostného a zdravotného označenia pri práci v znení nariadenia vlády Slovenskej republiky č. 104/2015 Z. z.
-  12) § 13 ods. 4 písm. i) zákona č. 355/2007 Z. z. v znení neskorších predpisov.
+  12) § 13 ods. 4 písm. f) zákona č. 355/2007 Z. z. v znení neskorších predpisov.
   13) § 13 ods. 5 zákona č. 355/2007 Z. z. v znení neskorších predpisov.
   14) § 11 nariadenia vlády Slovenskej republiky č. 355/2006 Z. z. v znení neskorších predpisov.
   15) Nariadenie vlády Slovenskej republiky č. 395/2006 Z. z. o minimálnych požiadavkách na poskytovanie a používanie osobných ochranných pracovných prostriedkov v znení nariadenia vlády Slovenskej republiky č. 400/2021 Z. z.

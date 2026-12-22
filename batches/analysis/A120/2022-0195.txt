@@ -9,6 +9,13 @@ title: ktorou sa vykonávajú niektoré ustanovenia zákona č. 111/2022 Z. z. o
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len „ministerstvo“) podľa § 62 zákona č. 111/2022 Z. z. o riešení hroziaceho úpadku a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20251001, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 246/2025 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 62 písm. e) a f) zákona č. 111/2022 Z. z. o riešení hroziaceho úpadku a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 62 of act 111/2022 (printed as „§ 62 zákona č. 111/2022 Z. z.“)
 [version 20220501: PROVISION NOT FOUND]
@@ -22,12 +29,46 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
       e) podrobnosti o odmene správcu a náhrade výdavkov, ktoré mu vznikli v súvislosti s výkonom funkcie,
       f) podrobnosti o informatívnej schôdzi a schvaľovacej schôdzi,
       g) podrobnosti o činnosti veriteľského výboru.
+[version 20251001] cited unit:
+  § 62
+    Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+      a) podrobnosti o určení najlepšieho alternatívneho scenára,
+      b) prílohy návrhu a podrobnosti o ich obsahových náležitostiach,
+      c) podrobnosti o zozname veriteľov a jeho obsahových náležitostiach,
+      d) podrobnosti o náležitostiach verejného plánu, jeho prílohách,
+      e) podrobnosti o odmene správcu a náhrade výdavkov, ktoré mu vznikli v súvislosti s výkonom funkcie,
+      f) podrobnosti o informatívnej schôdzi a schvaľovacej schôdzi,
+      g) podrobnosti o činnosti veriteľského výboru.
+[current version of the act] provision still exists: True
+
+## § 62 ods. 1 písm. e) of act 111/2022 (printed as „§ 62 písm. e) [cited by the amending instrument 246/2025]“)
+[version 20251001] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+[version 20251001] cited unit:
+  e) podrobnosti o odmene správcu a náhrade výdavkov, ktoré mu vznikli v súvislosti s výkonom funkcie,
+[version 20251001] enclosing section:
+  § 62
+    Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+      a) podrobnosti o určení najlepšieho alternatívneho scenára,
+      b) prílohy návrhu a podrobnosti o ich obsahových náležitostiach,
+      c) podrobnosti o zozname veriteľov a jeho obsahových náležitostiach,
+      d) podrobnosti o náležitostiach verejného plánu, jeho prílohách,
+      e) podrobnosti o odmene správcu a náhrade výdavkov, ktoré mu vznikli v súvislosti s výkonom funkcie,
+      f) podrobnosti o informatívnej schôdzi a schvaľovacej schôdzi,
+      g) podrobnosti o činnosti veriteľského výboru.
+[current version of the act] provision still exists: True
+
+## § 62 ods. 1 písm. f) of act 111/2022 (printed as „f) [cited by the amending instrument 246/2025]“)
+[version 20251001] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+[version 20251001] cited unit:
+  f) podrobnosti o informatívnej schôdzi a schvaľovacej schôdzi,
+[version 20251001] enclosing section:
+[the same section as shown above for act 111/2022]
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 111/2022 o riešení hroziaceho úpadku a o zmene a doplnení niektorých zákonov (version(s): 20220501, 20220717)
+## Act 111/2022 o riešení hroziaceho úpadku a o zmene a doplnení niektorých zákonov (version(s): 20220501, 20220717, 20251001)
 - [paragraf-58.odsek-5] Dokazovanie
   (5) Súd môže aj bez nariadenia pojednávania nariadiť vypočutie osoby, ak jej vypočutie môže mať význam pre rozhodnutie alebo postup súdu v preventívnom konaní. Vypočutie osoby môže súd uskutočniť prostredníctvom videokonferencie alebo inými prostriedkami komunikačnej technológie.
 - [paragraf-62.odsek-1] 
@@ -87,7 +128,7 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
     (2) Ak ide o malé a stredné podniky, prílohy verejného plánu sa môžu vypracovať v zjednodušenom formáte podľa praktických usmernení Ministerstva hospodárstva Slovenskej republiky, ktoré sú zverejnené na jeho webovom sídle.
   § 6
   Odmena správcu
-    Správcovi patrí paušálna odmena a paušálna náhrada za prácu s registrom úpadcov a paušálna náhrada nákladov za vedenie kancelárie rovnako, ako správcovi za výkon funkcie v reštrukturalizácii.
+    Správcovi patrí paušálna odmena a paušálna náhrada nákladov za vedenie kancelárie rovnako, ako správcovi za výkon funkcie v reštrukturalizácii.
   § 7
   Činnosť veriteľského výboru
     (1) Prvé zasadnutie veriteľského výboru môže zvolať správca alebo veriteľ s najvyšším počtom hlasov počítaných podľa výšky nespriaznených pohľadávok, ak ide o verejnú preventívnu reštrukturalizáciu, v ktorej sa správca neustanovuje, tak, aby sa konalo do troch dní od povolenia verejnej preventívnej reštrukturalizácie. Ďalšie zasadnutie veriteľského výboru môže zvolať podľa potreby člen veriteľského výboru alebo správca, ak bol ustanovený do funkcie.
@@ -95,7 +136,7 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
     (3) O priebehu zasadnutia veriteľského výboru sa spisuje zápisnica.
   § 8
   Informatívna schôdza
-    (1) Informatívna schôdza sa zvoláva prostredníctvom pozvánky na informatívnu schôdzu, ktorá sa doručuje písomne alebo elektronicky veriteľom, správcovi, ak bol ustanovený do funkcie, poradcovi, ak sa zúčastňuje na riešení hroziaceho úpadku dlžníka, a príslušnému súdu, a to najneskôr päť dní pred jej uskutočnením; pozvánka na informatívnu schôdzu sa zverejňuje aj v Obchodnom vestníku.
+    (1) Informatívna schôdza sa zvoláva prostredníctvom pozvánky na informatívnu schôdzu, ktorá sa doručuje písomne alebo elektronicky veriteľom, správcovi, ak bol ustanovený do funkcie, poradcovi, ak sa zúčastňuje na riešení hroziaceho úpadku dlžníka, a príslušnému súdu, a to najneskôr päť dní pred jej uskutočnením; pozvánka na informatívnu schôdzu sa zverejňuje aj v insolvenčnom registri.
     (2) Termín konania informatívnej schôdze sa určí tak, aby sa konala v pracovný deň.
     (3) Pozvánka na informatívnu schôdzu obsahuje najmä dátum a čas konania informatívnej schôdze a označenie miesta, kde sa uskutoční, prípadne uvedenie údajov potrebných na uskutočnenie informatívnej schôdze prostredníctvom videokonferencie alebo iných prostriedkov komunikačnej technológie.
     (4) Ak sa informatívna schôdza uskutočňuje prezenčne, uskutoční sa vo vhodných priestoroch dlžníka alebo iných vhodných priestoroch určených dlžníkom tak, aby neobmedzovali účasť osôb, ktoré majú oprávnenie sa na informatívnej schôdzi zúčastniť.

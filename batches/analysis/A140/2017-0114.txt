@@ -9,6 +9,13 @@ title: ktorým sa ustanovujú štátnozamestnanecké miesta, na ktorých môže 
 opening formula: Vláda Slovenskej republiky podľa § 3 ods. 2 zákona č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov nariaďuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20230115, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 17/2023 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 3 ods. 2 zákona č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov nariaďuje:
+</text_version>
+
 <cited_provisions>
 ## § 3 ods. 2 of act 55/2017 (printed as „§ 3 ods. 2 zákona č. 55/2017“)
 [version 20170601] cited unit:
@@ -17,12 +24,18 @@ opening formula: Vláda Slovenskej republiky podľa § 3 ods. 2 zákona č. 55/2
   § 3
     (1) Ak oprávnené záujmy Slovenskej republiky vyžadujú, aby štátnu službu na štátnozamestnaneckom mieste vykonával štátny občan Slovenskej republiky, má právo uchádzať sa o prijatie do štátnej služby len štátny občan Slovenskej republiky.
     (2) Štátnozamestnanecké miesta, na ktorých môže štátnu službu vykonávať len štátny občan Slovenskej republiky, ustanoví vláda Slovenskej republiky (ďalej len „vláda“) nariadením.
+[version 20260101] cited unit:
+  (2) Štátnozamestnanecké miesta, na ktorých môže štátnu službu vykonávať len štátny občan Slovenskej republiky, ustanoví vláda Slovenskej republiky (ďalej len „vláda“) nariadením.
+[version 20260101] enclosing section:
+  § 3
+    (1) Ak oprávnené záujmy Slovenskej republiky vyžadujú, aby štátnu službu na štátnozamestnaneckom mieste vykonával štátny občan Slovenskej republiky, má právo uchádzať sa o prijatie do štátnej služby len štátny občan Slovenskej republiky.
+    (2) Štátnozamestnanecké miesta, na ktorých môže štátnu službu vykonávať len štátny občan Slovenskej republiky, ustanoví vláda Slovenskej republiky (ďalej len „vláda“) nariadením.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 55/2017 o štátnej službe a o zmene a doplnení niektorých zákonov (version(s): 20170601)
+## Act 55/2017 o štátnej službe a o zmene a doplnení niektorých zákonov (version(s): 20170601, 20260101)
 - [paragraf-3.odsek-2] 
   (2) Štátnozamestnanecké miesta, na ktorých môže štátnu službu vykonávať len štátny občan Slovenskej republiky, ustanoví vláda Slovenskej republiky (ďalej len „vláda“) nariadením.
 - [paragraf-10.odsek-2] Odbor štátnej služby
@@ -70,6 +83,38 @@ opening formula: Vláda Slovenskej republiky podľa § 3 ods. 2 zákona č. 55/2
   (5) Úrad vlády ustanoví vykonávacím právnym predpisom podrobnosti o formách kontinuálneho vzdelávania, obsahu adaptačného vzdelávania, druhoch kompetenčného vzdelávania a systémovom prístupe vo vzdelávaní štátnych zamestnancov.
 - [paragraf-196.bod-5] Zrušovacie ustanovenia
   5. vyhláška Ministerstva spravodlivosti Slovenskej republiky č. 430/2009 Z. z., ktorou sa ustanovujú podrobnosti o obsadzovaní voľných štátnozamestnaneckých miest na súdoch výberovým konaním a výberom v znení vyhlášky č. 150/2011 Z. z., vyhlášky č. 327/2014 Z. z., vyhlášky č. 224/2015 Z. z.,
+- [paragraf-10.odsek-2] Odbor štátnej služby
+  (2) Odbory štátnej služby ustanoví vláda nariadením. Odbory štátnej služby v služobných úradoch uvedených v § 15 ods. 2 písm. a) až d), i) a j) určia služobné predpisy, ktoré vydajú a zverejnia na svojom webovom sídle tieto služobné úrady.
+- [paragraf-14a.odsek-1] Etický kódex štátneho zamestnanca
+  (1) Etický kódex štátneho zamestnanca upravuje zásady etického správania štátneho zamestnanca v súvislosti s vykonávaním štátnej služby a postup štátneho zamestnanca, služobného úradu a Úradu vlády Slovenskej republiky (ďalej len „úrad vlády“) pri ich dodržiavaní a uplatňovaní. Etický kódex štátneho zamestnanca vydáva úrad vlády vykonávacím právnym predpisom.
+- [paragraf-21.odsek-1.pismeno-b] Úrad vlády
+  b) vydáva všeobecne záväzné právne predpisy na vykonanie tohto zákona,
+- [paragraf-23.odsek-6] Systemizácia
+  (6) Podrobnosti o obsahu systemizácie, opise štátnozamestnaneckého miesta, štátnozamestnaneckom mieste vhodnom pre absolventa a o minimálnom počte štátnozamestnaneckých miest v organizačných útvaroch ministerstiev a ostatných ústredných orgánoch štátnej správy ustanoví vykonávací právny predpis, ktorý vydá úrad vlády.
+- [paragraf-46.odsek-1] 
+  (1) Úrad vlády ustanoví vykonávacím právnym predpisom podrobnosti o výberových konaniach, najmä o
+    a) vyhlásení výberového konania vrátane zmeny obsahu vyhláseného výberového konania,
+    b) prihlásení sa do výberového konania, rozsahu údajov vyžadovaných v žiadosti o zaradenie a o zmene údajov žiadosti o zaradenie,
+    c) pozvaní na výberové konanie,
+    d) nezaradení uchádzača do výberového konania,
+    e) spôsobe vykonania výberového konania,
+    f) výberovej komisii,
+    g) písomnej časti výberového konania a ústnej časti výberového konania,
+    h) priebehu výberového konania,
+    i) výsledku výberového konania,
+    j) zrušení výberového konania, zrušení obsadzovaného štátnozamestnaneckého miesta a zániku dôvodu na obsadenie štátnozamestnaneckého miesta.
+- [paragraf-47.odsek-2.pismeno-b] 
+  b) ustanoví vykonávací právny predpis, ktorý vydá Ministerstvo spravodlivosti Slovenskej republiky na obsadzovanie štátnozamestnaneckých miest okrem štátnozamestnaneckých miest odborných justičných stážistov v služobnom úrade, ktorým je Špecializovaný trestný súd, krajský súd, okresný súd, mestský súd a správny súd.
+- [paragraf-123.odsek-10] 
+  (10) Úrad vlády ustanoví vykonávacím právnym predpisom podrobnosti o postupe hodnotiteľa pri služobnom hodnotení za kalendárny rok, pri opakovanom služobnom hodnotení a pri čiastkovom služobnom hodnotení, oblastiach služobného hodnotenia, výsledkoch služobného hodnotenia a administratívnom zabezpečení služobného hodnotenia.
+- [paragraf-149.odsek-4] Platový koeficient
+  (4) Podrobnosti výpočtu platového koeficientu ustanoví vykonávací právny predpis, ktorý vydá ministerstvo zahraničných vecí po dohode s Ministerstvom financií Slovenskej republiky.
+- [paragraf-157.odsek-1.pismeno-a] 
+  a) odo dňa nadobudnutia účinnosti nariadenia vlády, ktorým sa ustanovia zvýšené platové tarify štátnych zamestnancov alebo odo dňa nadobudnutia účinnosti opatrenia, ktorým sa ustanovia zvýšené platové tarify, ak ide o štátneho zamestnanca dočasne vyslaného podľa § 64,
+- [paragraf-159.odsek-1] 
+  (1) Vláda v nadväznosti na kolektívnu zmluvu vyššieho stupňa ustanoví nariadením zvýšené platové tarify štátnych zamestnancov v závislosti od predpokladaného vývoja priemernej mesačnej mzdy zamestnanca v podnikateľskej sfére a od zdrojových možností štátneho rozpočtu na príslušný rok. Zvýšené platové tarify sa zaokrúhľujú na 50 eurocentov nahor. Platové tarify uvedené v prílohe č. 3 strácajú platnosť ustanovením zvýšených platových taríf podľa prvej vety.
+- [paragraf-196.bod-8] Zrušovacie ustanovenia
+  8. vyhláška Úradu vlády Slovenskej republiky č. 128/2017 Z. z., ktorou sa ustanovujú podrobnosti o rozsahu údajov poskytovaných do registra výberových konaní, do registra úspešných absolventov a do registra nadbytočných štátnych zamestnancov v znení vyhlášky č. 506/2019 Z. z.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -83,8 +128,6 @@ opening formula: Vláda Slovenskej republiky podľa § 3 ods. 2 zákona č. 55/2
         4. 2.17 Vnútro,
         5. 2.23 Ochrana utajovaných skutočností,
         6. 2.27 Kybernetická bezpečnosť,
-        7. 2.28 Investície,
-        8. 2.29 Informatizácia,
       b) v služobnom úrade, ktorým je
         1. Ministerstvo zahraničných vecí a európskych záležitostí Slovenskej republiky,
         2. Najvyšší kontrolný úrad Slovenskej republiky,

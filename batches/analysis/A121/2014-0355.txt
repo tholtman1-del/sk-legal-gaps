@@ -9,6 +9,14 @@ title: o centrálnom registri exekúcií
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 211a ods. 3 a § 211b ods. 2 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z. o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov v znení zákona č. 335/2014 Z. z. (ďalej len "zákon") ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20211201, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 421/2021 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 211a ods. 3 a § 211b ods. 2 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z. o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov v znení neskorších predpisov ustanovuje:
+- 322/2026 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 211a ods. 3 a § 211b ods. 2 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z. o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov v znení zákona č. 335/2014 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 211a ods. 3 of act 233/1995 (printed as „§ 211a ods. 3“)
 [version 20140601: PROVISION NOT FOUND]
@@ -35,12 +43,44 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 211a
     (4) Na účely zápisu, zmeny a výmazu údajov používa exekútor pri svojej činnosti technické a programové vybavenie na elektronické ukladanie, spracúvanie, vyhľadávanie a prenos dát určené vnútorným predpisom komory.
     (5) Do registra exekúcií majú bezplatný prístup exekútori a orgány verejnej moci.
     (6) Ak povinný namieta zápis v registri exekúcií, môže podať sťažnosť proti zápisu. Sťažnosť proti zápisu v registri exekúcií komora vybaví do 14 dní od jej doručenia postupom podľa § 218b ods. 1 až 3. Ak komora námietke vyhovie, vymaže údaje z registra exekúcií v lehote na vybavenie sťažnosti.
+[version 20251227] cited unit:
+  (3) Zápis, zmenu a výmaz údajov podľa odsekov 1 a 2 do registra exekúcií vykonáva a za ich správnosť zodpovedá exekútor, ktorý je poverený vykonaním exekúcie, zástupca, náhradník alebo nástupca exekútora. Ak exekútor nesplní povinnosť podľa prechádzajúcej vety, vykoná zápis, zmenu alebo výmaz údajov podľa odsekov 1 a 2 bezodkladne komora, ak má vedomosť o skutočnostiach rozhodujúcich pre zápis, zmenu alebo výmaz údajov. Zápis, zmena a výmaz údajov podľa odsekov 1 a 2 sa vykonáva v lehotách a postupom, ktorý ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20251227] enclosing section:
+  § 211a
+    (1) Komora vedie v elektronickej podobe centrálny register exekúcií (ďalej len "register exekúcií") a zodpovedá za jeho nepretržitú, plynulú a bezpečnú prevádzku. Komora sa zodpovednosti zbaví, len ak preukáže, že sa škode nemohlo zabrániť ani pri vynaložení všetkého úsilia, ktoré možno požadovať. Register exekúcií pozostáva z technického a programového vybavenia slúžiaceho na elektronické zhromažďovanie, spracúvanie, uchovávanie, vyhľadávanie a prenos dát súvisiacich s exekučnou činnosťou. Register exekúcií je verejným zoznamom dostupným na webovom sídle komory, do ktorého sa o každej právoplatne neskončenej exekúcii zapisujú tieto údaje:
+      a) označenie súdu, ktorý udelil poverenie na vykonanie exekúcie,
+      b) spisová značka súdu podľa písmena a),
+      c) označenie exekútora, ktorému súd udelil poverenie na vykonanie exekúcie,
+      d) spisová značka exekučného spisu exekútora,
+      e) deň, mesiac a rok
+        1. udelenia poverenia na vykonanie exekúcie,
+        2. vydania uznesenia o povolení odkladu exekúcie,
+        3. vydania uznesenia o zastavení exekúcie, ak sa exekúcia zastavila v časti,
+      f) označenie vymáhaného nároku, na ktorého vymáhanie poveril exekútora súd, ako aj údaj o aktuálnom stave vymoženia nároku a trov exekútora,
+      g) ak ide o povinného a oprávneného
+        1. fyzickú osobu, meno, priezvisko, dátum narodenia, rodné číslo, adresa bydliska,
+        2. fyzickú osobu - podnikateľa, meno, priezvisko, dátum narodenia, adresa bydliska alebo miesta podnikania, identifikačné číslo, ak bolo pridelené,
+        3. právnickú osobu, názov alebo obchodné meno, sídlo, identifikačné číslo.
+    (2) Ak bola exekúcia právoplatne zastavená alebo skončená inak ako zastavením, exekútor vymaže z registra všetky údaje týkajúce sa vedenej exekúcie.
+    (3) Zápis, zmenu a výmaz údajov podľa odsekov 1 a 2 do registra exekúcií vykonáva a za ich správnosť zodpovedá exekútor, ktorý je poverený vykonaním exekúcie, zástupca, náhradník alebo nástupca exekútora. Ak exekútor nesplní povinnosť podľa prechádzajúcej vety, vykoná zápis, zmenu alebo výmaz údajov podľa odsekov 1 a 2 bezodkladne komora, ak má vedomosť o skutočnostiach rozhodujúcich pre zápis, zmenu alebo výmaz údajov. Zápis, zmena a výmaz údajov podľa odsekov 1 a 2 sa vykonáva v lehotách a postupom, ktorý ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+    (4) Na účely zápisu, zmeny a výmazu údajov používa exekútor pri svojej činnosti technické a programové vybavenie na elektronické ukladanie, spracúvanie, vyhľadávanie a prenos dát určené vnútorným predpisom komory.
+    (5) Do registra exekúcií majú bezplatný prístup exekútori, orgány verejnej moci, Centrum právnej pomoci a právnická osoba so 100 % majetkovou účasťou štátu, ktorej predmetom podnikania je konsolidácia pohľadávok verejného sektora. Oprávnený a povinný majú bezplatný prístup do registra vo svojej veci.
+    (6) Ak povinný namieta zápis v registri exekúcií, môže podať sťažnosť proti zápisu. Sťažnosť proti zápisu v registri exekúcií komora vybaví do 14 dní od jej doručenia postupom podľa § 218b ods. 1 až 3. Ak komora námietke vyhovie, vymaže údaje z registra exekúcií v lehote na vybavenie sťažnosti.
+[current version of the act] provision still exists: True
+
+## § 211b ods. 2 of act 233/1995 (printed as „§ 211b ods. 2 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z. [cited by the amending instrument 421/2021]“)
+[version 20251227] cited unit:
+  (2) Komore za prístup do registra exekúcií a za vydania výpisu alebo potvrdenia podľa odseku 1 patrí odmena, ktorej výšku ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20251227] enclosing section:
+  § 211b
+    (1) Komora vydá na žiadosť výpis z registra exekúcií alebo potvrdenie o tom, že určitý zápis v registri exekúcií nie je. Výpis a potvrdenie podľa predchádzajúcej vety sú verejnými listinami preukazujúcimi stav evidovaný v registri exekúcií ku dňu ich vydania; rodné číslo sa v nich neuvádza. Údajov uvedených vo výpise a potvrdení sa možno dovolávať, ak sa nepreukáže opak.
+    (2) Komore za prístup do registra exekúcií a za vydania výpisu alebo potvrdenia podľa odseku 1 patrí odmena, ktorej výšku ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 233/1995 o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov (version(s): 20140601, 20150101)
+## Act 233/1995 o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov (version(s): 20140601, 20150101, 20251227)
 - [paragraf-10d.odsek-5] 
   (5) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o písomnom teste, prípadovej štúdii, príprave a vypracovaní písomností exekútora, preklade z cudzieho jazyka, psychologickom posúdení a o ústnej časti výberového konania, spôsob vyhodnotenia výsledkov výberového konania, vyhlásenie výsledkov výberového konania a náležitosti zápisnice o priebehu výberového konania.
 - [paragraf-70.odsek-1] 
@@ -59,6 +99,22 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 211a
   (3) Podrobnejšiu úpravu manipulácie so spismi, ich úschovu, vedenie registrov a ďalších evidenčných pomôcok upraví kancelársky poriadok, ktorý vydá ministerstvo všeobecne záväzným právnym predpisom.
 - [paragraf-211a.odsek-3] 
   (3) Zápis, zmenu a výmaz údajov podľa odsekov 1 a 2 do registra exekúcií vykonáva a za ich správnosť zodpovedá exekútor, ktorý je poverený vykonaním exekúcie, zástupca, náhradník alebo nástupca exekútora. Ak exekútor nesplní povinnosť podľa prechádzajúcej vety, vykoná zápis, zmenu alebo výmaz údajov podľa odsekov 1 a 2 bezodkladne komora, ak má vedomosť o skutočnostiach rozhodujúcich pre zápis, zmenu alebo výmaz údajov. Zápis, zmena a výmaz údajov podľa odsekov 1 a 2 sa vykonáva v lehotách a postupom, ktorý ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-12.odsek-8] 
+  (8) Podrobnosti o personálnych, materiálnych a technických podmienkach, ktoré musí exekútor spĺňať na riadny výkon svojej funkcie, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-48.odsek-8] Návrh na vykonanie exekúcie
+  (8) Ak oprávnený alebo jeho zástupca nemá aktivovanú elektronickú schránku alebo mu v možnosti podať návrh elektronickými prostriedkami bránia iné dôvody, možno podať návrh na vykonanie exekúcie prostredníctvom ktoréhokoľvek exekútora. Exekútor je v takom prípade zástupcom oprávneného pre doručovanie písomností do začatia exekúcie; jednotlivé úkony uskutočňuje bezodkladne. Návrh na vykonanie exekúcie podľa prvej vety exekútor zašle súdu do 15 dní. Ak sa návrh na vykonanie exekúcie podáva prostredníctvom exekútora, exekútor prevedie písomnosti v listinnej podobe do elektronickej podoby a takto vzniknuté elektronické dokumenty autorizuje; ustanovenia osobitného predpisu o zaručenej konverzii sa nepoužijú. Za činnosť exekútora súvisiacu s podaním návrhu na vykonanie exekúcie prostredníctvom exekútora patrí exekútorovi odmena a náhrada výdavkov, ktorých výšku a spôsob určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+- [paragraf-59.odsek-5] Vykonanie exekúcie
+  (5) Podrobnosti o zisťovaní majetku povinného a obsahu správ oprávnenému ustanoví všeobecne záväzný právny predpis vydaný ministerstvom.
+- [paragraf-61b.odsek-4] Doručenie upovedomenia o začatí exekúcie
+  (4) Podrobnosti o zisťovaní pobytu povinného exekútorom ustanoví všeobecne záväzný právny predpis vydaný ministerstvom.
+- [paragraf-141.odsek-2] 
+  (2) Exekútor vyvesí dražobnú vyhlášku na svojej úradnej tabuli a požiada obec, v ktorej obvode je nehnuteľnosť, aby podstatný obsah vyhlášky uverejnila spôsobom v mieste obvyklým. Exekútor môže uverejniť dražobnú vyhlášku v tlači a môže požiadať okresný úrad, aby uverejnil vyhlášku na svojej úradnej tabuli. Dražobnú vyhlášku o dražbe zašle exekútor bez zbytočného odkladu ministerstvu na zverejnenie v Obchodnom vestníku.
+- [paragraf-199.odsek-1] 
+  Výšku odmeny exekútora, náhrady výdavkov, preddavku na trovy exekútora a spôsob ich určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+- [paragraf-203.odsek-1] Vypočutie
+  V exekučnom konaní môže súd aj bez nariadenia pojednávania nariadiť vypočutie osoby, ak jej výpoveď môže mať význam pre rozhodnutie alebo postup súdu v konaní.
+- [paragraf-211b.odsek-2] 
+  (2) Komore za prístup do registra exekúcií a za vydania výpisu alebo potvrdenia podľa odseku 1 patrí odmena, ktorej výšku ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -70,12 +126,7 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 211a
     Exekútor vykonáva zápis, zmenu alebo výmaz údajov podľa § 211a ods. 1 a 2 zákona do registra exekúcií v dávke alebo jednotlivo elektronickými prostriedkami prostredníctvom aplikácie určenej Slovenskou komorou exekútorov (ďalej len "komora").
   § 3
     (1) Prístupom do registra exekúcií je prístup založený na individuálnom vyhľadávaní exekúcií alebo nepretržitom sledovaní exekúcii.
-    (2) Komore patrí za každý prístup do registra exekúcií odmena, ktorej výška sa určuje v závislosti od počtu prístupov jedného používateľa v období kalendárneho roka takto:
-      a) do 500 prístupov .....................................2 eurá,
-      b) od 501 do 1 000 prístupov .....................1 euro,
-      c) od 1 001 do 10 000 prístupov ............... 0,50 eura,
-      d) od 10 001 do 500 000 prístupov .......... 0,25 eura,
-      e) od 500 001 prístupov ............................ 0,20 eura.
+    (2) Komore patrí za každý prístup do registra exekúcií odmena vo výške 1,60 eura.
     (3) Prístupom do registra exekúcií podľa odseku 2 je na účely individuálneho vyhľadávania exekúcií zobrazenie
       a) výsledkov vyhľadávania bez ohľadu na to, či je výsledok pozitívny alebo negatívny alebo či obsahuje údaje o viacerých subjektoch alebo o viacerých exekúciách spĺňajúcich kritériá vyhľadávania, alebo
       b) konkrétnych údajov o exekúcii.

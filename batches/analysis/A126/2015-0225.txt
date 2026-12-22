@@ -9,6 +9,13 @@ title: ktorou sa ustanovuje suma náhrady nákladov výkonu kontroly technickým
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 26 ods. 2 zákona č. 78/2015 Z. z. o kontrole výkonu niektorých rozhodnutí technickými prostriedkami a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250501, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 89/2025 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 26 ods. 2 zákona č. 78/2015 Z. z. o kontrole výkonu niektorých rozhodnutí technickými prostriedkami a o zmene a doplnení niektorých zákonov v znení zákona č. 321/2018 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 26 ods. 2 of act 78/2015 (printed as „§ 26 ods. 2 zákona č. 78/2015 Z. z.“)
 [version 20150701] cited unit:
@@ -31,22 +38,37 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 26 o
     (3) Ak sa probačný a mediačný úradník nedohodne s kontrolovanou osobou na mesačnej úhrade sumy podľa odseku 2, kontrolovaná osoba je povinná sumu podľa odseku 2 na základe výzvy probačného a mediačného úradníka
       a) platiť každoročne do 31. januára, ak sa má kontrola technickými prostriedkami vykonávať aspoň v dvoch po sebe nasledujúcich kalendárnych rokoch,
       b) zaplatiť do 30 dní po skončení kontroly technickými prostriedkami v ostatných prípadoch.
+[version 20251201] cited unit:
+  (2) Kontrolovaná osoba je povinná podieľať sa na náhrade nákladov štátu podľa odseku 1 za každý začatý deň výkonu kontroly technickými prostriedkami v sume, ktorú ustanoví ministerstvo všeobecne záväzným právnym predpisom. Správcom pohľadávky štátu podľa predchádzajúcej vety je ministerstvo. Od povinnosti kontrolovanej osoby podieľať sa na náhrade nákladov výkonu kontroly technickými prostriedkami je oslobodený mladistvý do dovŕšenia 18 rokov jeho veku.
+[version 20251201] enclosing section:
+  § 26
+  Náklady výkonu kontroly technickými prostriedkami
+    (1) Náklady výkonu kontroly technickými prostriedkami znáša štát.
+    (2) Kontrolovaná osoba je povinná podieľať sa na náhrade nákladov štátu podľa odseku 1 za každý začatý deň výkonu kontroly technickými prostriedkami v sume, ktorú ustanoví ministerstvo všeobecne záväzným právnym predpisom. Správcom pohľadávky štátu podľa predchádzajúcej vety je ministerstvo. Od povinnosti kontrolovanej osoby podieľať sa na náhrade nákladov výkonu kontroly technickými prostriedkami je oslobodený mladistvý do dovŕšenia 18 rokov jeho veku.
+    (3) Kontrolovaná osoba je povinná sumu podľa odseku 2
+      a) uhradiť každoročne do 31. januára na základe výzvy probačného a mediačného úradníka, ak sa má kontrola technickými prostriedkami vykonávať najmenej v dvoch po sebe nasledujúcich kalendárnych rokoch,
+      b) uhradiť na základe výzvy probačného a mediačného úradníka do 30 dní po skončení kontroly technickými prostriedkami, ak sa kontrola technickými prostriedkami vykonávala len v jednom kalendárnom roku.
+    (4) Kontrolovaná osoba môže sumu podľa odseku 2 uhrádzať vo forme mesačných preddavkov vždy do desiateho dňa kalendárneho mesiaca nasledujúceho po mesiaci, za ktorý sa mesačný preddavok uhrádza, ak o to probačného a mediačného úradníka požiada. Príslušenstvo pohľadávky3a) štátu podľa odseku 2 sa neúčtuje a neuplatňuje.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 78/2015 o kontrole výkonu niektorých rozhodnutí technickými prostriedkami a o zmene a doplnení niektorých zákonov (version(s): 20150701, 20160101)
+## Act 78/2015 o kontrole výkonu niektorých rozhodnutí technickými prostriedkami a o zmene a doplnení niektorých zákonov (version(s): 20150701, 20160101, 20251201)
 - [paragraf-12.odsek-1] 
   (1) Kontrolu technickými prostriedkami možno vykonať, ak sú technické prostriedky k dispozícii a ak sú splnené materiálno-technické podmienky ich použitia. Materiálno-technické podmienky použitia technických prostriedkov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-26.odsek-2] Náklady výkonu kontroly technickými prostriedkami
   (2) Kontrolovaná osoba je povinná podieľať sa na náhrade nákladov štátu podľa odseku 1 za každý začatý deň výkonu kontroly technickými prostriedkami v sume, ktorú ustanoví ministerstvo všeobecne záväzným právnym predpisom. Správcom pohľadávky štátu podľa predchádzajúcej vety je ministerstvo.
+- [paragraf-12.odsek-1] 
+  (1) Kontrolu technickými prostriedkami možno vykonať, ak sú technické prostriedky k dispozícii a ak sú splnené materiálno-technické podmienky ich použitia. Materiálno-technické podmienky použitia technických prostriedkov ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo spravodlivosti Slovenskej republiky (ďalej len „ministerstvo“).
+- [paragraf-26.odsek-2] Náklady výkonu kontroly technickými prostriedkami
+  (2) Kontrolovaná osoba je povinná podieľať sa na náhrade nákladov štátu podľa odseku 1 za každý začatý deň výkonu kontroly technickými prostriedkami v sume, ktorú ustanoví ministerstvo všeobecne záväzným právnym predpisom. Správcom pohľadávky štátu podľa predchádzajúcej vety je ministerstvo. Od povinnosti kontrolovanej osoby podieľať sa na náhrade nákladov výkonu kontroly technickými prostriedkami je oslobodený mladistvý do dovŕšenia 18 rokov jeho veku.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
-    Suma náhrady nákladov podľa § 26 ods. 2 zákona je 1,50 eura.
+    Suma náhrady nákladov podľa § 26 ods. 2 zákona je 2,50 eura.
   § 2
     Táto vyhláška nadobúda účinnosť 1. januára 2016.
 </regulation_text>

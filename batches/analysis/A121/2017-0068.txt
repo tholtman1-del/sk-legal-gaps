@@ -9,6 +9,15 @@ title: ktorou sa vykonávajú niektoré ustanovenia zákona Národnej rady Slove
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 48 ods. 8, § 59 ods. 5, § 61b ods. 4 a § 199 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z. o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov v znení zákona č. 2/2017 Z. z. (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20240101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 85/2023 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 199 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z. o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov v znení zákona č. 2/2017 Z. z. ustanovuje:
+- 417/2023 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 199 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z. o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov v znení zákona č. 2/2017 Z. z. ustanovuje:
+- 528/2023 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 199 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z. o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov v znení zákona č. 2/2017 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 48 ods. 8 of act 233/1995 (printed as „§ 48 ods. 8“)
 [version 20170201: PROVISION NOT FOUND]
@@ -44,6 +53,39 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 48 o
     (7) Návrh na vykonanie exekúcie sa podáva elektronickými prostriedkami do elektronickej schránky súdu prostredníctvom na to určeného elektronického formulára, ktorý sa zverejní na webovom sídle ministerstva. Návrh musí byť autorizovaný, inak sa naň neprihliada. Listiny, ktoré je potrebné pripojiť k návrhu na vykonanie exekúcie, sa podávajú elektronickými prostriedkami do elektronickej schránky súdu spolu s návrhom na vykonanie exekúcie.
     (8) Ak oprávnený alebo jeho zástupca nemá aktivovanú elektronickú schránku, možno podať návrh na vykonanie exekúcie prostredníctvom ktoréhokoľvek exekútora. Exekútor je v takom prípade zástupcom oprávneného pre doručovanie písomností do vydania poverenia na vykonanie exekúcie; jednotlivé úkony uskutočňuje bezodkladne. Návrh na vykonanie exekúcie podľa prvej vety exekútor zašle súdu do 15 dní. Ak sa návrh na vykonanie exekúcie podáva prostredníctvom exekútora, exekútor prevedie písomnosti v listinnej podobe do elektronickej podoby a takto vzniknuté elektronické dokumenty autorizuje; ustanovenia osobitného predpisu o zaručenej konverzii sa nepoužijú. Za činnosť exekútora súvisiacu s podaním návrhu na vykonanie exekúcie prostredníctvom exekútora patrí exekútorovi odmena a náhrada výdavkov, ktorých výšku a spôsob určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.
     (9) Ak návrh na vykonanie exekúcie podávajú viacerí oprávnení, musia mať v exekučnom konaní spoločného zástupcu.
+[version 20251227] cited unit:
+  (8) Ak oprávnený alebo jeho zástupca nemá aktivovanú elektronickú schránku alebo mu v možnosti podať návrh elektronickými prostriedkami bránia iné dôvody, možno podať návrh na vykonanie exekúcie prostredníctvom ktoréhokoľvek exekútora. Exekútor je v takom prípade zástupcom oprávneného pre doručovanie písomností do začatia exekúcie; jednotlivé úkony uskutočňuje bezodkladne. Návrh na vykonanie exekúcie podľa prvej vety exekútor zašle súdu do 15 dní. Ak sa návrh na vykonanie exekúcie podáva prostredníctvom exekútora, exekútor prevedie písomnosti v listinnej podobe do elektronickej podoby a takto vzniknuté elektronické dokumenty autorizuje; ustanovenia osobitného predpisu o zaručenej konverzii sa nepoužijú. Za činnosť exekútora súvisiacu s podaním návrhu na vykonanie exekúcie prostredníctvom exekútora patrí exekútorovi odmena a náhrada výdavkov, ktorých výšku a spôsob určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+[version 20251227] enclosing section:
+  § 48
+  Návrh na vykonanie exekúcie
+    (1) Exekučné konanie sa začína na návrh.
+    (2) Exekúciu možno vykonať na návrh toho, kto je oprávnený požadovať splnenie nároku z exekučného titulu preto, že povinný dobrovoľne nesplnil to, čo mu exekučný titul ukladá. Z dôvodov podľa osobitného predpisu7h) môže návrh podať aj Justičná pokladnica.
+    (3) Návrh na vykonanie exekúcie sa podáva príslušnému súdu a musí obsahovať
+      a) označenie súdu, ktorému je určený,
+      b) označenie oprávneného a povinného; ak je účastníkom konania
+        1. fyzická osoba, označuje sa menom, priezviskom, adresou trvalého pobytu alebo pobytu a dátumom narodenia alebo iným identifikačným údajom,
+        2. právnická osoba, označuje sa názvom alebo obchodným menom, sídlom a identifikačným číslom organizácie alebo iným identifikačným údajom; ak ide o zahraničnú právnickú osobu, tieto údaje sa musia osvedčiť pripojeným výpisom z registra alebo výpisom z inej evidencie, do ktorej je zahraničná osoba zapísaná,
+      c) označenie zástupcu oprávneného, a ak návrh podáva viacero oprávnených, označenie spoločného zástupcu oprávnených,
+      d) označenie exekútora, ak sa návrh na vykonanie podáva prostredníctvom exekútora,
+      e) označenie exekučného titulu, na základe ktorého možno viesť exekúciu, z ktorého vyplýva oprávnenie podať návrh na vykonanie exekúcie voči povinnému; ak ide o právne nástupníctvo, opis skutočností, z ktorých právne nástupníctvo vyplýva,
+      f) opis rozhodujúcich skutočností a označenie dôkazov týkajúcich sa vlastného vzťahu s povinným, ak má byť exekúcia vedená na podklade exekučného titulu, ktorým sa priznal nárok zo zmenky proti povinnému, ktorý je fyzickou osobou; to platí aj v prípade, ak sa preukazuje oprávnenie podať návrh na vykonanie exekúcie nepretržitým radom indosamentov,
+      g) označenie vymáhaného nároku; ak ide o nárok na peňažné plnenie, s rozdelením na istinu, opakujúce sa príslušenstvo pohľadávky, kapitalizované príslušenstvo pohľadávky, zmluvnú pokutu, trovy exekúcie oprávneného,
+      h) označenie účtu oprávneného v banke, na ktorý mu má byť poukázané vymožené plnenie, ak má oprávnený vedený účet v banke,
+      i) uvedenie elektronickej adresy oprávneného na účely elektronickej komunikácie s exekútorom, ak ide o oprávneného, ktorý nemá aktivovanú elektronickú schránku,
+      j) vyhlásenie oprávneného o splnení podmienky alebo vzájomnej povinnosti, ak to, čo exekučný titul ukladá povinnému, sa viaže na splnenie podmienky alebo na splnenie vzájomnej povinnosti, a označenie dôkazov,
+      k) vyhlásenie oprávneného, že povinnosť podľa exekučného titulu nebola dobrovoľne splnená; ak povinnosť nebola splnená čiastočne, vyhlásenie, v akej časti ku dňu podania návrhu na vykonanie exekúcie,
+      l) dátum podania.
+    (4) K návrhu na vykonanie exekúcie sa musí pripojiť
+      a) rovnopis exekučného titulu spolu s potvrdením o jeho vykonateľnosti, ak sa vyžaduje; platobný rozkaz vydaný v upomínacom konaní nie je potrebné pripojiť,
+      b) listina, ktorou sa preukazuje právne nástupníctvo; ak právne nástupníctvo vyplýva zo zákona alebo z obchodného registra, postačí na ne odkázať,
+      c) listina, z ktorej je zjavné, že sa splnila podmienka alebo vzájomná povinnosť, ak vyplývala z exekučného titulu,
+      d) spotrebiteľská zmluva a všetky ďalšie zmluvné dokumenty súvisiace so spotrebiteľskou zmluvou vrátane dokumentov, na ktoré spotrebiteľská zmluva odkazuje, ak ide exekúciu na podklade exekučného titulu priznávajúceho nárok zo spotrebiteľskej zmluvy; to neplatí, ak je exekučným titulom platobný rozkaz vydaný v upomínacom konaní alebo bol návrh na vydanie platobného rozkazu podaný podľa zákona o upomínacom konaní.
+    (5) K návrhu na vykonanie exekúcie na podklade cudzieho exekučného titulu oprávnený pripojí aj listiny uvedené v osobitnom predpise.7i) Ak sa podľa osobitného predpisu vyžaduje na vykonanie exekúcie rozhodnutie o vyhlásení vykonateľnosti,7j) oprávnený pripojí aj rozhodnutie súdu o vyhlásení vykonateľnosti cudzieho exekučného titulu. Ak o uznaní cudzieho exekučného titulu rozhodol súd v osobitnom konaní podľa osobitného predpisu,7k) oprávnený pripojí aj rozhodnutie o uznaní. Ak bol cudzí exekučný titul osvedčený podľa osobitného predpisu7l) a ako podmienka jeho výkonu sa nevyžaduje rozhodnutie súdu o jeho vykonateľnosti, oprávnený pripojí aj osvedčenie.
+    (6) Exekučný titul a verejné listiny sa pripájajú k návrhu na vykonanie exekúcie ako pôvodný elektronický dokument, ktorý je autorizovaný, alebo ako elektronický dokument, ktorý vznikol zaručenou konverziou pôvodného dokumentu v listinnej podobe. Zaručená konverzia sa nevyžaduje, ak návrh na vykonanie exekúcie ako oprávnený podáva ten, kto je pôvodcom exekučného titulu, alebo právnická osoba so 100 % majetkovou účasťou štátu, ktorej predmetom podnikania je konsolidácia pohľadávok verejného sektora podľa osobitného predpisu.7la)
+    (7) Návrh na vykonanie exekúcie sa podáva elektronickými prostriedkami do elektronickej schránky súdu prostredníctvom na to určeného elektronického formulára, ktorý sa zverejní na webovom sídle ministerstva. Návrh musí byť autorizovaný, inak sa naň neprihliada. Listiny, ktoré je potrebné pripojiť k návrhu na vykonanie exekúcie, sa podávajú elektronickými prostriedkami do elektronickej schránky súdu spolu s návrhom na vykonanie exekúcie.
+    (8) Ak oprávnený alebo jeho zástupca nemá aktivovanú elektronickú schránku alebo mu v možnosti podať návrh elektronickými prostriedkami bránia iné dôvody, možno podať návrh na vykonanie exekúcie prostredníctvom ktoréhokoľvek exekútora. Exekútor je v takom prípade zástupcom oprávneného pre doručovanie písomností do začatia exekúcie; jednotlivé úkony uskutočňuje bezodkladne. Návrh na vykonanie exekúcie podľa prvej vety exekútor zašle súdu do 15 dní. Ak sa návrh na vykonanie exekúcie podáva prostredníctvom exekútora, exekútor prevedie písomnosti v listinnej podobe do elektronickej podoby a takto vzniknuté elektronické dokumenty autorizuje; ustanovenia osobitného predpisu o zaručenej konverzii sa nepoužijú. Za činnosť exekútora súvisiacu s podaním návrhu na vykonanie exekúcie prostredníctvom exekútora patrí exekútorovi odmena a náhrada výdavkov, ktorých výšku a spôsob určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+    (9) Ak návrh na vykonanie exekúcie podávajú viacerí oprávnení, musia mať v exekučnom konaní spoločného zástupcu.
+    (10) K návrhu na vykonanie exekúcie možno pripojiť osvedčenie o neplnení nepeňažnej povinnosti a znalecký posudok alebo odborné stanovisko znalca, z ktorého je zrejmá všeobecná hodnota inej povinnosti ako zaplatenie peňažnej sumy v peniazoch, ktorú môžu vykonať aj iné osoby, uložená exekučným titulom, ak hodnota tejto povinnosti nevyplýva z exekučného titulu.
 [current version of the act] provision still exists: True
 
 ## § 59 ods. 5 of act 233/1995 (printed as „§ 59 ods. 5“)
@@ -60,6 +102,20 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 48 o
       b) ďalšie správy podá exekútor oprávnenému po 180 dňoch od uplynutia lehoty na podanie predchádzajúcej správy.
     (4) Ak ide o exekúciu na vymoženie pohľadávky na výživnom pre maloleté dieťa a oprávnený oznámi exekútorovi, že sa mu poskytuje náhradné výživné, exekútor elektronickými prostriedkami zasiela správy podľa odseku 3 aj príslušnému orgánu.7)
     (5) Podrobnosti o zisťovaní majetku povinného a obsahu správ oprávnenému ustanoví všeobecne záväzný právny predpis vydaný ministerstvom.
+[version 20251227] cited unit:
+  (5) Podrobnosti o zisťovaní majetku povinného a obsahu správ oprávnenému ustanoví všeobecne záväzný právny predpis vydaný ministerstvom.
+[version 20251227] enclosing section:
+  § 59
+  Vykonanie exekúcie
+    (1) Po začatí exekúcie exekútor zabezpečí jej vykonanie. Pri exekúcii na uspokojenie práva na peňažné plnenie exekútor bezodkladne vykoná potrebné úkony na zistenie majetku postihnuteľného exekúciou v rozsahu primeranom vymáhanému nároku. Exekútor prednostne zisťuje existenciu majetku povinného podľa údajov v registroch, ktoré sú dostupné prostriedkami elektronickej komunikácie. Pri zisťovaní majetku povinného exekútor prihliadne na pokyny oprávneného, ak sú pre zistenie majetku povinného potrebné a ak si ich uskutočnenie nevyžaduje náklady vo výške neprimeranej k výške vymáhanej povinnosti.
+    (2) Ak postup podľa odseku 1 nepostačuje na ukončenie exekúcie, exekútor vyhotoví zoznam majetku povinného.
+    (3) O svojich zisteniach exekútor informuje oprávneného s uvedením vykonaných úkonov na zistenie majetku povinného, ktorý možno postihnúť alebo ktorý postihol, a to v nasledovných lehotách:
+      a) prvú správu podá exekútor oprávnenému najneskôr do troch mesiacov od začatia exekúcie,
+      b) ďalšie správy podá exekútor oprávnenému po 180 dňoch od uplynutia lehoty na podanie predchádzajúcej správy.
+    (4) Exekútor je povinný bezplatne elektronickými prostriedkami oznámiť príslušnému orgánu štátnej správy vo veciach náhradného výživného
+      a) odklad exekúcie, zastavenie exekúcie alebo ukončenie exekúcie iným spôsobom ako zastavením exekúcie do ôsmich dní od vzniku tejto skutočnosti,
+      b) sumu istiny vymoženej pohľadávky na výžinom pre každého oprávneného osobitne a z toho sumu istiny vymoženého bežného výživného pre každého oprávneného osobitne, do troch pracovných dní od vymoženia istiny.
+    (5) Podrobnosti o zisťovaní majetku povinného a obsahu správ oprávnenému ustanoví všeobecne záväzný právny predpis vydaný ministerstvom.
 [current version of the act] provision still exists: True
 
 ## § 61b ods. 4 of act 233/1995 (printed as „§ 61b ods. 4“)
@@ -73,6 +129,15 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 48 o
     (2) Ak sa upovedomenie o začatí exekúcie nepodarilo doručiť na adresu uvedenú oprávneným, exekútor vykoná šetrenie na zistenie inej adresy povinného. Pri vykonaní šetrenia pobytu povinného vychádza najmä z registrov, ktoré má k dispozícii. Upovedomenie o začatí exekúcie bezodkladne odošle na takto zistenú adresu.
     (3) Ak sa napriek vykonanému šetreniu nepodarí upovedomenie o začatí exekúcie doručiť povinnému do troch mesiacov od začatia exekúcie, doručí sa mu oznámením v Obchodnom vestníku; súčasne sa upovedomenie o začatí exekúcie doručí súdu, ktorý ho zverejní na úradnej tabuli alebo na webovej stránke. Upovedomenie o začatí exekúcie sa v takom prípade považuje za doručené uplynutím 30 dní odo dňa nasledujúceho po zverejnení oznámenia v Obchodnom vestníku.
     (4) Podrobnosti o zisťovaní pobytu povinného exekútorom ustanoví všeobecne záväzný právny predpis vydaný ministerstvom.
+[version 20251227] cited unit:
+  (4) Podrobnosti o zisťovaní pobytu povinného exekútorom ustanoví všeobecne záväzný právny predpis vydaný ministerstvom.
+[version 20251227] enclosing section:
+  § 61b
+  Doručenie upovedomenia o začatí exekúcie
+    (1) Upovedomenie o začatí exekúcie sa doručí oprávnenému a povinnému. Povinnému sa doručí do vlastných rúk; ak je povinným fyzická osoba, ustanovenia § 111 ods. 3 a § 116 ods. 2 Civilného sporového poriadku sa nepoužijú.
+    (2) Ak sa upovedomenie o začatí exekúcie nepodarilo doručiť na adresu uvedenú oprávneným, exekútor vykoná šetrenie na zistenie inej adresy povinného. Pri vykonaní šetrenia pobytu povinného vychádza najmä z registrov, ktoré má k dispozícii. Upovedomenie o začatí exekúcie bezodkladne odošle na takto zistenú adresu.
+    (3) Ak sa napriek vykonanému šetreniu nepodarí upovedomenie o začatí exekúcie doručiť povinnému do troch mesiacov od začatia exekúcie, doručí sa mu oznámením v Obchodnom vestníku; súčasne sa upovedomenie o začatí exekúcie doručí súdu, ktorý ho zverejní na úradnej tabuli alebo na webovej stránke. Upovedomenie o začatí exekúcie sa v takom prípade považuje za doručené uplynutím 30 dní odo dňa nasledujúceho po zverejnení oznámenia v Obchodnom vestníku.
+    (4) Podrobnosti o zisťovaní pobytu povinného exekútorom ustanoví všeobecne záväzný právny predpis vydaný ministerstvom.
 [current version of the act] provision still exists: True
 
 ## § 199 of act 233/1995 (printed as „§ 199 zákona Národnej rady Slovenskej republiky č. 233/1995 Z. z.“)
@@ -82,12 +147,15 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 48 o
 [version 20170401] cited unit:
   § 199
     Výšku odmeny exekútora, náhrady výdavkov, preddavku na trovy exekútora a spôsob ich určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.
+[version 20251227] cited unit:
+  § 199
+    Výšku odmeny exekútora, náhrady výdavkov, preddavku na trovy exekútora a spôsob ich určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 233/1995 o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov (version(s): 20170201, 20170401)
+## Act 233/1995 o súdnych exekútoroch a exekučnej činnosti (Exekučný poriadok) a o zmene a doplnení ďalších zákonov (version(s): 20170201, 20170401, 20251227)
 - [paragraf-10d.odsek-5] 
   (5) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o písomnom teste, prípadovej štúdii, príprave a vypracovaní písomností exekútora, preklade z cudzieho jazyka, psychologickom posúdení a o ústnej časti výberového konania, spôsob vyhodnotenia výsledkov výberového konania, vyhlásenie výsledkov výberového konania a náležitosti zápisnice o priebehu výberového konania.
 - [paragraf-12.odsek-8] 
@@ -118,6 +186,8 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 48 o
   (3) Zápis, zmenu a výmaz údajov podľa odsekov 1 a 2 do registra exekúcií vykonáva a za ich správnosť zodpovedá exekútor, ktorý je poverený vykonaním exekúcie, zástupca, náhradník alebo nástupca exekútora. Ak exekútor nesplní povinnosť podľa prechádzajúcej vety, vykoná zápis, zmenu alebo výmaz údajov podľa odsekov 1 a 2 bezodkladne komora, ak má vedomosť o skutočnostiach rozhodujúcich pre zápis, zmenu alebo výmaz údajov. Zápis, zmena a výmaz údajov podľa odsekov 1 a 2 sa vykonáva v lehotách a postupom, ktorý ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-211b.odsek-2] 
   (2) Komore za prístup do registra exekúcií a za vydania výpisu alebo potvrdenia podľa odseku 1 patrí odmena, ktorej výšku ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-48.odsek-8] Návrh na vykonanie exekúcie
+  (8) Ak oprávnený alebo jeho zástupca nemá aktivovanú elektronickú schránku alebo mu v možnosti podať návrh elektronickými prostriedkami bránia iné dôvody, možno podať návrh na vykonanie exekúcie prostredníctvom ktoréhokoľvek exekútora. Exekútor je v takom prípade zástupcom oprávneného pre doručovanie písomností do začatia exekúcie; jednotlivé úkony uskutočňuje bezodkladne. Návrh na vykonanie exekúcie podľa prvej vety exekútor zašle súdu do 15 dní. Ak sa návrh na vykonanie exekúcie podáva prostredníctvom exekútora, exekútor prevedie písomnosti v listinnej podobe do elektronickej podoby a takto vzniknuté elektronické dokumenty autorizuje; ustanovenia osobitného predpisu o zaručenej konverzii sa nepoužijú. Za činnosť exekútora súvisiacu s podaním návrhu na vykonanie exekúcie prostredníctvom exekútora patrí exekútorovi odmena a náhrada výdavkov, ktorých výšku a spôsob určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -169,11 +239,13 @@ PRVÁ ČASŤ
           a) výkon exekučnej činnosti
             1. pri exekúcii na peňažné plnenie,
             2. pri exekúcii na nepeňažné plnenie,
+            3. pri uložení donucovacieho opatrenia,
           b) ďalšiu činnosť exekútora podľa zákona za
             1. spisovanie návrhov na vykonanie exekúcie do zápisnice na požiadanie oprávneného,
             2. prijímanie peňazí, listín a iných hnuteľných vecí do úschovy v súvislosti s výkonom exekúcie,
             3. doručovanie súdnych písomností a mimosúdnych písomností, ak tak ustanoví osobitný predpis,2)
-            4. vykonávanie inej činnosti na základe poverenia súdu alebo, ak tak ustanoví osobitný predpis.3)
+            4. vydanie osvedčenia o neplnení nepeňažnej povinnosti,
+            5. vykonávanie inej činnosti na základe poverenia súdu alebo, ak tak ustanoví osobitný predpis.3)
     DRUHÁ HLAVA
     ODMENA EXEKÚTORA
       Odmena za výkon exekučnej činnosti pri exekúcii na peňažné plnenie
@@ -192,26 +264,39 @@ PRVÁ ČASŤ
           Celková odmena pri exekúcii na peňažné plnenie nemôže presiahnuť 33 000 eur; ustanovenie§ 197 ods. 1 zákona tým nie je dotknuté.
       Odmena za výkon exekučnej činnosti pri exekúcii na nepeňažné plnenie
         § 10
-        Odmena za vykonanie exekúcievyprataním nehnuteľnosti alebo jej časti
-          Odmena za vykonanie exekúcie vyprataním nehnuteľnosti alebo jej časti je 200 eur za každú vypratanú nehnuteľnosť alebo jej časť vrátane príslušenstva nehnuteľnosti alebo jej časti, najviac však 2 000 eur za všetky vypratané nehnuteľnosti na základe jedného exekučného titulu.
-          § 11
-            (1) Za vykonanie exekúcie odobratím veci patrí exekútorovi odmena 30 eur za každú odobratú vec, najviac však 200 eur za všetky odobraté veci na základe jedného exekučného titulu.
-            (2) Ak v exekučnom titule je určená hodnota odobratej veci, patrí exekútorovi odmena podľa prvého oddielu tejto hlavy.
-          § 12
-            (1) Ak sa exekútorovi nepodarí vec odobrať a oprávnený si zabezpečí vec rovnakého druhu a rovnakej akosti, patrí exekútorovi odmena podľa § 11.
-            (2) Ustanovenie odseku 1 sa použije aj vtedy, ak vec, ktorú treba odobrať, má pri sebe niekto iný. Ak však ten nevydá vec dobrovoľne a exekútor vykoná exekúciu prikázaním pohľadávky, patrí exekútorovi odmena podľa prvého oddielu tejto hlavy.
-          § 13
-          Odmena za vykonanie exekúcierozdelením spoločnej veci predajom
-            Za vykonanie exekúcie rozdelením spoločnej veci predajom patrí exekútorovi odmena podľa prvého oddielu tejto hlavy.
-          § 14
-          Odmena za vykonanie exekúcierozdelením spoločnej veci inak než predajom
-            Za vykonanie exekúcie rozdelením spoločnej veci inak než predajom patrí exekútorovi odmena 100 eur za každú rozdelenú vec.
-          § 15
-          Odmena za vykonanie exekúcieuskutočnením prác a výkonov
-            Za vykonanie exekúcie uskutočnením prác a výkonov patrí exekútorovi odmena 10 % z hodnoty prác a výkonov potrebných na splnenie vymáhanej povinnosti, najmenej 30 eur a najviac 1 000 eur.
-          § 16
-          Spoločné ustanovenie
-            Ak sa vymáhaný nárok splní do uplynutia lehoty na podanie návrhu na zastavenie exekúcie, ktorý má podľa zákona odkladný účinok, patrí exekútorovi odmena vo výške 50 % z odmeny podľa § 11 až 15.
+        Odmena za vykonanie exekúcie vyprataním a vykázaním
+          (1) Za vykonanie exekúcie vyprataním a vykázaním patrí exekútorovi
+            a) paušálna odmena 200 eur za každú vypratanú nehnuteľnosť alebo jej časť vrátane príslušenstva nehnuteľnosti alebo jej časti a
+            b) odmena vo výške 10 % nevyhnutných výdavkov spojených s vedením konania určených podľa § 21 ods. 3.
+          (2) Odmena exekútora za vykonanie exekúcie vyprataním a vykázaním je najviac 5 000 eur.
+          (3) Na účel určenia paušálnej odmeny podľa odseku 1 písm. a) sa nehnuteľnosti na jednom liste vlastníctva evidovanom v katastri nehnuteľností považujú za jednu nehnuteľnosť.
+        § 11
+        Odmena za vykonanie exekúcie odobratím veci
+          (1) Za vykonanie exekúcie odobratím veci patrí exekútorovi
+            a) paušálna odmena 50 eur za každú odobratú vec na základe jedného exekučného titulu a
+            b) odmena vo výške 10 % nevyhnutných výdavkov spojených s vedením konania určených podľa § 21 ods. 3.
+          (2) Odmena exekútora podľa odseku 1 písm. a) za vykonanie exekúcie odobratím veci, ktorá nie je evidovaná v osobitnom registri, nesmie presiahnuť 2 000 eur za všetky odobraté veci na základe jedného exekučného titulu.
+          (3) Odmena exekútora podľa odsekov 1 a 2 je najviac 5 000 eur.
+          (4) Ustanovenia odsekov 1 až 3 platia rovnako aj v prípade exekúcie odobratím cenných papierov.
+        § 13
+        Odmena za vykonanie exekúcie rozdelením spoločnej veci inak než speňažením
+          Za vykonanie exekúcie rozdelením spoločnej veci inak ako speňažením patrí exekútorovi odmena 200 eur za každú rozdelenú vec.
+        § 14
+        Odmena za vykonanie exekúcie odstránením stavby a uskutočnením inej činnosti
+          (1) Za vykonanie exekúcie odstránením stavby a uskutočnením inej činnosti patrí exekútorovi
+            a) paušálna odmena 200 eur a
+            b) odmena vo výške 10 % z hodnoty nevyhnutných výdavkov spojených s vedením konania určených podľa § 21 ods. 3.
+          (2) Odmena exekútora za vykonanie exekúcie odstránením stavby a uskutočnením inej činnosti je najviac 5 000 eur.
+          (3) Ak sú s exekúciou na odstránenie stavby a uskutočnenie inej činnosti spojené aj úkony vypratania a vykázania, patrí exekútorovi odmena aj podľa § 10 ods. 1 písm. b).
+        § 15
+        Odmena za vykonanie exekúcie na splnenie negatórnej a inej povinnosti
+          Za vykonanie exekúcie na splnenie negatórnej a inej povinnosti patrí exekútorovi
+            a) paušálna odmena 200 eur a
+            b) odmena vo výške 10 % z hodnoty nevyhnutných výdavkov spojených s vedením konania určených podľa § 21 ods. 3.
+        § 16
+        Spoločné ustanovenie
+          (1) Ak sa vymáhaný nárok splní do uplynutia lehoty na podanie návrhu na zastavenie exekúcie, ktorý má podľa zákona odkladný účinok, patrí exekútorovi odmena vo výške 50 % z odmeny podľa § 11 až 15.
+          (2) Ak sa exekúcia na nepeňažné plnenie vymáha niektorým zo spôsobov na uspokojenia práva na peňažné plnenie, exekútorovi patrí len odmena podľa prvého oddielu.
       Odmena za ďalšiu činnosť exekútora
         § 17
         Odmena za spísanie návrhuna vykonanie exekúcie do zápisnice
@@ -220,7 +305,7 @@ PRVÁ ČASŤ
             b) prijímania a odosielania písomností za oprávneného,
             c) informovania oprávneného o výzvach doručených súdom, a to až do vydania poverenia na vykonanie exekúcie,
             d) inej činnosti exekútora súvisiacej s podaním návrhu na vykonanie exekúcie prostredníctvom exekútora
-          patrí exekútorovi odmena 16,50 eura.
+          patrí exekútorovi odmena 16,50 eura, ak ide o vymoženie výživného alebo ak je oprávneným fyzická osoba, ktorej súd v konaní, v ktorom vznikol exekučný titul, priznal oslobodenie od súdnych poplatkov, a 30 eur v ostatných prípadoch.
         § 18
         Odmena za prijatie do úschovy
           Za prijatie do úschovy patrí exekútorovi odmena, ak ide o
@@ -233,9 +318,18 @@ PRVÁ ČASŤ
         § 19
         Odmena za doručovanie súdnych písomností
           Ak súd poverí exekútora doručovaním súdnych písomností, patrí exekútorovi odmena 10 eur za každú súdnu písomnosť, ktorú sa adresátovi podarilo doručiť.
+        § 19a
+        Odmena za vydanie osvedčenia o neplnení nepeňažnej povinnosti
+          Za vydanie osvedčenia o neplnení nepeňažnej povinnosti patrí exekútorovi odmena 200 eur a účelne vynaložené hotové výdavky.
         § 20
         Odmena za vykonávanie činnostina základe poverenia súdu
           Výšku odmeny exekútora za vykonávanie činnosti na základe poverenia určí súd s prihliadnutím na povahu činnosti, ktorá sa má vykonať. Ak ide o súpis vecí,3) patrí exekútorovi odmena vo výške 30 eur za každú spísanú vec, najviac 200 eur. Ak sa súpis vecí3) vykonal v priestoroch určených na podnikanie, je odmena exekútora najviac 1 000 eur.
+      Odmena za uloženie donucovacieho opatrenia
+        § 20a
+          (1) Za uloženie donucovacieho opatrenia podľa § 43a ods. 1 písm. a) zákona patrí exekútorovi odmena 50 eur; za vykonanie donucovacieho opatrenia podľa § 43a ods. 1 písm. a) zákona patrí exekútorovi odmena podľa prvého oddielu.
+          (2) Za uloženie donucovacieho opatrenia podľa § 43a ods. 1 písm. b) alebo písm. d) zákona vrátane jeho vykonania patrí exekútorovi odmena 50 eur.
+          (3) Za uloženie donucovacieho opatrenia podľa § 43a ods. 1 písm. c) zákona vrátane jeho vykonania patrí exekútorovi odmena 100 eur.
+          (4) Za opakované uloženie rovnakého donucovacieho opatrenia patrí exekútorovi odmena vo výške 50 % z odmeny podľa odsekov 1 až 3.
     TRETIA HLAVA
     NÁHRADA VÝDAVKOV
       § 21
@@ -250,7 +344,7 @@ PRVÁ ČASŤ
         (3) Nevyhnutné výdavky spojené s vedením konania sú preukázané, odôvodnené a účelne vynaložené výdavky pri exekúcii predajom hnuteľných vecí, predajom nehnuteľností, predajom podniku a pri exekúcii na nepeňažné plnenie, ktoré nie sú kryté paušálnymi výdavkami.
       § 22
       Náhrada paušálnych výdavkov
-        (1) Exekútorovi patrí náhrada paušálnych výdavkov vo výške 60 eur.
+        (1) Exekútorovi patrí náhrada paušálnych výdavkov vo výške 100 eur.
         (2) Ak sa vymáhaný nárok splní do uplynutia lehoty na podanie návrhu na zastavenie exekúcie, ktorý má podľa zákona odkladný účinok, alebo do uplynutia tejto lehoty nastane iný dôvod na ukončenie exekúcie, patrí exekútorovi náhrada paušálnych výdavkov podľa odseku 1 v rozsahu 50 %.
         § 23
         Náhrada nevyhnutných výdavkovpri niektorých spôsoboch vykonávania exekúcie na peňažné plnenie
@@ -274,13 +368,18 @@ PRVÁ ČASŤ
   ŠIESTA ČASŤ
   PREDDAVOK NA NEVYHNUTNÉ VÝDAVKYSPOJENÉ S VEDENÍM KONANIA
     § 28
-      Pri exekúcii na nepeňažné plnenie je exekútor oprávnený požadovať zloženie preddavku na nevyhnutné výdavky spojené s vedením konania v rozsahu 50 % predpokladaných výdavkov podľa § 24.
+      (1) Pri exekúcii na nepeňažné plnenie je exekútor oprávnený požadovať zloženie preddavku na nevyhnutné výdavky spojené s vedením konania vo výške 50 % predpokladaných výdavkov podľa § 21 ods. 3 a paušálnej odmeny podľa § 10 až 16. Ak sa exekúcia na nepeňažné plnenie vymáha niektorým zo spôsobov na uspokojenia práva na peňažné plnenie, preddavok na paušálnu odmenu podľa prvej vety sa započítava voči odmene podľa § 16 ods. 2.
+      (2) Pri exekúcii predajom hnuteľných vecí a predajom nehnuteľnosti alebo predajom podniku je exekútor oprávnený požadovať zloženie preddavku na nevyhnutné výdavky spojené s vedením konania vo výške 50 % predpokladaných výdavkov podľa § 21 ods. 3.
   SIEDMA ČASŤ
   SPOLOČNÉ, PRECHODNÉ A ZÁVEREČNÉ USTANOVENIA
     § 29
       Základ na určenie odmeny podľa tejto vyhlášky sa zaokrúhľuje na celé eurá nahor a vypočítaná odmena na najbližších 50 eurocentov nahor.
     § 30
       V exekučných konaniach začatých do 31. marca 2017 patrí exekútorovi odmena a náhrady podľa predpisov účinných do 31. marca 2017.
+      § 30a
+        V exekučnom konaní, ktoré sa začalo a právoplatne neskončilo do 31. marca 2017, okrem exekučného konania ukončeného podľa zákona č. 233/2019 Z. z. o ukončení niektorých exekučných konaní a o zmene a doplnení niektorých zákonov, patrí exekútorovi odmena a náhrada výdavkov podľa predpisov účinných do 31. marca 2017.
+      § 30b
+        V exekučnom konaní začatom od 1. apríla 2017 do 31. decembra 2023, ktoré sa právoplatne neskončilo do 31. decembra 2023, patrí exekútorovi odmena a náhrada výdavkov podľa predpisov účinných do 31. decembra 2023.
     § 31
       Zrušuje sa vyhláška Ministerstva spravodlivosti Slovenskej republiky č. 288/1995 Z. z. o odmenách a náhradách súdnych exekútorov v znení vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 405/2006 Z. z., vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 141/2008 Z. z. a vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 569/2008 Z. z.
   § 32

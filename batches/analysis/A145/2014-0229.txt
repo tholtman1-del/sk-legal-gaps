@@ -9,6 +9,14 @@ title: ktorou sa ustanovuje rozsah daňových predpisov, ku ktorých uplatneniu 
 opening formula: Ministerstvo financií Slovenskej republiky podľa § 53a ods. 1 zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení zákona č. 435/2013 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250901, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 214/2015 (VYHLÁŠKA): Ministerstvo financií Slovenskej republiky podľa § 53a ods. 1 zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení zákona č. 435/2013 Z. z. ustanovuje:
+- 216/2025 (VYHLÁŠKA): Ministerstvo financií Slovenskej republiky podľa § 53a ods. 1 zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení zákona č. 435/2013 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 53a ods. 1 of act 563/2009 (printed as „§ 53a ods. 1 zákona č. 563/2009 Z. z.“)
 [version 20140801: PROVISION NOT FOUND]
@@ -24,6 +32,18 @@ opening formula: Ministerstvo financií Slovenskej republiky podľa § 53a ods. 
     (6) Ak daňový subjekt oznámi finančnému riaditeľstvu v lehote do ôsmich pracovných dní od doručenia oznámenia podľa odseku 5, že nesúhlasí s predĺžením lehoty na vydanie záväzného stanoviska, alebo ak sa v tejto lehote nevyjadrí, žiadosť sa považuje za späťvzatú.
     (7) Záväzné stanovisko obsahuje stanovisko ku všetkým v žiadosti uvedeným skutočnostiam a časový a vecný rozsah záväznosti.
     (8) Záväzné stanovisko je záväzné pre správcu dane a druhostupňový orgán. Záväzné stanovisko nezaväzuje správcu dane ani druhostupňový orgán, ak daňový subjekt, ktorému bolo vydané záväzné stanovisko, neuplatnil postup uvedený v záväznom stanovisku alebo ak sa preukáže, že rozhodujúce skutočnosti, na základe ktorých bolo záväzné stanovisko vydané, nie sú splnené, alebo ak záväzné stanovisko stratilo účinky podľa § 53b ods. 3.
+[version 20260901] cited unit:
+  (1) Daňový subjekt môže písomne požiadať finančné riaditeľstvo o záväzné stanovisko k uplatneniu daňových predpisov. Rozsah daňových predpisov, ku ktorých uplatneniu možno vydať záväzné stanovisko, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20260901] enclosing section:
+  § 53a
+    (1) Daňový subjekt môže písomne požiadať finančné riaditeľstvo o záväzné stanovisko k uplatneniu daňových predpisov. Rozsah daňových predpisov, ku ktorých uplatneniu možno vydať záväzné stanovisko, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+    (2) Žiadosť o záväzné stanovisko musí obsahovať podrobný popis skutočností, ktoré nastanú alebo sú očakávané a ktoré budú podkladom na vydanie záväzného stanoviska. V žiadosti daňový subjekt uvedie aj návrh na uplatnenie postupu podľa príslušných ustanovení daňových predpisov, právne posúdenie a sumu predpokladaného obchodného prípadu.
+    (3) Ak žiadosť daňového subjektu neobsahuje predpísané náležitosti alebo ak skutočnosti, ku ktorým má byť záväzné stanovisko vydané, nie sú pre posúdenie dostatočné, finančné riaditeľstvo vyzve daňový subjekt v lehote do desiatich pracovných dní od doručenia žiadosti, aby v lehote do desiatich pracovných dní od doručenia výzvy doplnil svoje podanie v požadovanom rozsahu. Ak daňový subjekt výzve finančného riaditeľstva nevyhovie v plnom rozsahu a v určenej lehote, považuje sa táto žiadosť za nepodanú a finančné riaditeľstvo oznámi túto skutočnosť daňovému subjektu.
+    (4) Finančné riaditeľstvo záväzné stanovisko nevydá, ak na vydanie záväzného stanoviska je potrebné uplatniť právny predpis iného štátu alebo ak daňový subjekt žiada o záväzné stanovisko ku skutočnostiam, ktoré nastali v zdaňovacom období, za ktoré bolo podané daňové priznanie; o nevydaní záväzného stanoviska finančné riaditeľstvo informuje daňový subjekt.
+    (5) Finančné riaditeľstvo vydá daňovému subjektu záväzné stanovisko v lehote 60 dní od doručenia žiadosti alebo od jej doplnenia na základe výzvy podľa odseku 3. Ak vzhľadom na zložitosť prípadu nemožno vydať záväzné stanovisko do 60 dní, finančné riaditeľstvo oznámi túto skutočnosť daňovému subjektu a požiada ho o vyjadrenie, či súhlasí s vydaním záväzného stanoviska v ním navrhnutej predĺženej lehote, pričom táto lehota nemôže presiahnuť šesť kalendárnych mesiacov odo dňa doručenia žiadosti, alebo od jej doplnenia na základe výzvy podľa odseku 3.
+    (6) Ak daňový subjekt oznámi finančnému riaditeľstvu v lehote do ôsmich pracovných dní od doručenia oznámenia podľa odseku 5, že nesúhlasí s predĺžením lehoty na vydanie záväzného stanoviska, alebo ak sa v tejto lehote nevyjadrí, žiadosť sa považuje za späťvzatú.
+    (7) Záväzné stanovisko obsahuje stanovisko ku všetkým v žiadosti uvedeným skutočnostiam a časový a vecný rozsah záväznosti.
+    (8) Záväzné stanovisko je záväzné pre správcu dane a druhostupňový orgán. Záväzné stanovisko nezaväzuje správcu dane ani druhostupňový orgán, ak daňový subjekt, ktorému bolo vydané záväzné stanovisko, neuplatnil postup uvedený v záväznom stanovisku alebo ak sa preukáže, že rozhodujúce skutočnosti, na základe ktorých bolo záväzné stanovisko vydané, nie sú splnené, alebo ak záväzné stanovisko stratilo účinky podľa § 53b ods. 3.
 [current version of the act] provision still exists: True
 
 - whole-act reference to 435/2013: „435/2013 Z. z.“
@@ -34,7 +54,7 @@ opening formula: Ministerstvo financií Slovenskej republiky podľa § 53a ods. 
 - [paragraf-53a.odsek-1] 
   (1) Daňový subjekt môže písomne požiadať finančné riaditeľstvo o záväzné stanovisko k uplatneniu daňových predpisov. Rozsah daňových predpisov, ku ktorých uplatneniu možno vydať záväzné stanovisko, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 
-## Act 563/2009 o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov (version(s): 20140801, 20140901)
+## Act 563/2009 o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov (version(s): 20140801, 20140901, 20260901)
 - [paragraf-15.odsek-5] Daňové priznanie
   (5) Vzory tlačív daňových priznaní ustanoví ministerstvo všeobecne záväzným právnym predpisom.
 - [paragraf-53a.odsek-1] 
@@ -49,6 +69,10 @@ opening formula: Ministerstvo financií Slovenskej republiky podľa § 53a ods. 
   (2) Správca dane zašle bezodkladne, najneskôr 30 dní pred uskutočnením dražby, dražobnú vyhlášku Ministerstvu spravodlivosti Slovenskej republiky na zverejnenie v Obchodnom vestníku. Správca dane môže dražobnú vyhlášku zverejniť aj v masovokomunikačných prostriedkoch.
 - [paragraf-160.odsek-3] 
   (3) Vláda Slovenskej republiky nariadením ustanoví podmienky zániku daňového nedoplatku a prípady, v ktorých daňovým subjektom, ktoré do termínu ustanoveného v nariadení majú zaplatenú aspoň daň, zaniká daňový nedoplatok podľa § 84 zodpovedajúci nezaplatenej sankcii prislúchajúcej k tejto dani.
+- [paragraf-53d.odsek-4] Index daňovej spoľahlivosti
+  (4) Kritériá na určenie indexu daňovej spoľahlivosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo. Podrobnosti týkajúce sa nárokov, ekonomických ukazovateľov, zásad a spôsobu určenia indexu daňovej spoľahlivosti daňového subjektu uverejňuje finančné riaditeľstvo na svojom webovom sídle.
+- [paragraf-160.odsek-3] 
+  (3) Vláda Slovenskej republiky môže nariadením ustanoviť podmienky zániku daňového nedoplatku zodpovedajúceho nezaplatenej sankcii alebo podmienky upustenia od uloženia pokuty alebo vyrubenia úroku z omeškania podľa tohto zákona alebo osobitných predpisov.1)
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -56,12 +80,20 @@ opening formula: Ministerstvo financií Slovenskej republiky podľa § 53a ods. 
 § 1
   Záväzné stanovisko sa vydáva k uplatneniu ustanovení zákona č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov (ďalej len „zákon o dani z príjmov“), a to k posúdeniu
     a) zdroja príjmov daňovníka s obmedzenou daňovou povinnosťou podľa § 16 zákona o dani z príjmov,
-    b) predaja a kúpy podniku alebo jeho časti v reálnych hodnotách podľa § 17a zákona o dani z príjmov.
+    b) predaja a kúpy podniku alebo jeho časti v reálnych hodnotách podľa § 17a zákona o dani z príjmov,
+    c) úpravy základu dane o sumu neuhradeného záväzku alebo jeho časti po lehote splatnosti podľa § 17 ods. 27 a 32 zákona o dani z príjmov,
+    d) daňovej uznateľnosti výdavkov (nákladov) podľa § 19 zákona o dani z príjmov v nadväznosti na § 2 písm. i) zákona o dani z príjmov,
+    e) odpočtu daňovej straty podľa § 30 zákona o dani z príjmov,
+    f) správnosti uplatnenia ustanovení § 43 zákona o dani z príjmov pri dani vyberanej zrážkou.
   § 2
   Záväzné stanovisko sa vydáva k uplatneniu ustanovení zákona č. 222/2004 Z. z. o dani z pridanej hodnoty v znení neskorších predpisov (ďalej len „zákon o dani z pridanej hodnoty“), a to k posúdeniu
     a) vzniku daňovej povinnosti podľa § 19 až 21 zákona o dani z pridanej hodnoty,
-    b) sadzby dane za tovar podľa § 27 zákona o dani z pridanej hodnoty,
+    b) sadzby dane za tovary a služby podľa § 27 zákona o dani z pridanej hodnoty,
     c) osoby povinnej platiť daň z pridanej hodnoty podľa § 69 ods. 12 zákona o dani z pridanej hodnoty.
+    d) splnenia podmienok existencie prevádzkarne podľa § 4 ods. 5 zákona o dani z pridanej hodnoty,
+    e) zdaniteľného obchodu podľa § 8, § 9 a 11 zákona o dani z pridanej hodnoty.
+  § 2a
+    Záväzné stanovisko sa vydáva k uplatneniu ustanovení zákona č. 279/2024 Z. z. o dani z finančných transakcií a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
   § 3
     Táto vyhláška nadobúda účinnosť 1. septembra 2014.
 </regulation_text>

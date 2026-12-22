@@ -9,6 +9,14 @@ title: ktorou sa ustanovujú podrobnosti na zaistenie bezpečnosti a ochrany zdr
 opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 30 ods. 1 písm. a) zákona č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20150601, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 46/2014 (VYHLÁŠKA): Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 30 ods. 1 písm. a) zákona č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov ustanovuje:
+- 100/2015 (VYHLÁŠKA): Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 30 ods. 1 písm. a) zákona č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 30 ods. 1 písm. a) of act 124/2006 (printed as „§ 30 ods. 1 písm. a) zákona č. 124/2006 Z. z.“)
 [version 20120101] lead-in of enclosing unit: Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
@@ -42,12 +50,25 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
       a) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
       b) spôsob hlásenia, registrácie a evidencie choroby z povolania a ohrozenia chorobou z povolania,
       c) podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
+[version 20250701] lead-in of enclosing unit: Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+[version 20250701] cited unit:
+  a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+[version 20250701] enclosing section:
+  § 30
+  Splnomocňovacie ustanovenia
+    (1) Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+      a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+      b) podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie, overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti,
+      c) technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia,
+      d) minimálne technické a prístrojové vybavenie na overovanie plnenia požiadaviek bezpečnosti technických zariadení podľa § 14 ods. 1.
+    (2) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky po dohode so Štatistickým úradom Slovenskej republiky, ustanoví vzor záznamu o registrovanom pracovnom úraze, ktorý bude obsahovať klasifikačné prvky podľa osobitného predpisu.31)
+    (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 124/2006 o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov (version(s): 20120101, 20130701)
+## Act 124/2006 o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov (version(s): 20120101, 20130701, 20250701)
 - [paragraf-16.odsek-5.pismeno-c] Preukaz, osvedčenie a doklad
   c) ustanovenie všeobecne záväzného právneho predpisu, podľa ktorého sa vydáva preukaz, osvedčenie alebo doklad podľa odseku 1 písm. b),
 - [paragraf-23.odsek-5.pismeno-d] Bezpečnostný technik
@@ -69,6 +90,10 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
     a) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
     b) spôsob hlásenia, registrácie a evidencie choroby z povolania a ohrozenia chorobou z povolania,
     c) podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
+- [paragraf-23.odsek-8.pismeno-b] Bezpečnostný technik
+  b) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa vydáva osvedčenie bezpečnostného technika,
+- [paragraf-30.odsek-3] Splnomocňovacie ustanovenia
+  (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -111,7 +136,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
       d) pri zemných prácach vo výkope hlbšom ako 1,3 m.
     (2) Obsahom oboznamovania podľa odseku 1 písm. a) až c) je aj výber a používanie vhodného osobného ochranného pracovného prostriedku proti pádu a praktická príprava zamestnanca na jeho správne používanie a obsahom oboznamovania podľa odseku 1 písm. d) je aj spôsob zabezpečenia stability stien výkopov.
     (3) Pri zmene geologických, hydrogeologických, poveternostných a iných podmienok, ktoré môžu nepriaznivo ovplyvniť bezpečnosť a ochranu zdravia pri stavebných prácach, zodpovedná osoba po vykonaní potrebných zmien technologických postupov oboznámi s nimi osoby vykonávajúce tieto stavebné práce.
-    (4) Na začiatku pracovnej zmeny zodpovedná osoba informuje osoby vykonávajúce stavebné práce o bezpečných pracovných postupoch a o nebezpečenstvách a ohrozeniach; záznam o informovaní sa uvedie v stavebnom denníku.
+    (4) Na začiatku pracovnej zmeny zodpovedná osoba informuje osoby vykonávajúce stavebné práce o bezpečných pracovných postupoch a o nebezpečenstvách a ohrozeniach.
   § 4
   Príprava stavebných prác
     (1) Na stavenisku musí byť okrem projektovej dokumentácie potrebnej na uskutočňovanie stavby8) aj zhotoviteľská dokumentácia, návody a pravidlá o bezpečnosti a ochrane zdravia pri práci potrebné na bezpečný výkon práce. Súčasťou zhotoviteľskej dokumentácie je technologický postup stavebných prác vo vzťahu k zaisteniu bezpečnosti a ochrany zdravia pri práci (ďalej len „technologický postup“) v prípadoch ustanovených v prílohe č. 1 bode 6.14., prílohe č. 2 bodoch 7.1., 7.2., 7.10. a 8.1., prílohe č. 3 bodoch 1., 3.1., 4.1. a 6.7., prílohe č. 4 bodoch 2.6. a 3.4., prílohe č. 5 bode 1.1., prílohe č. 6 bodoch 5.7. a 9.1., prílohe č. 7 bode 1.2., prílohe č. 8 bodoch 2.1.2. a 2.9.1. a prílohe č. 9 bodoch 2.1., 2.8. a 10.4.
@@ -226,11 +251,11 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
         4.4. Po rebríku sa nesmie vynášať alebo znášať bremeno ťažšie ako 20 kg. Na rebríkoch sa nesmie pracovať nad sebou. Vystupovať a zostupovať po rebríku nesmie súčasne viac osôb. Pri vystupovaní alebo zostupovaní je osoba vykonávajúca stavebné práce otočená tvárou k rebríku a pridŕža sa ho oboma rukami.
         4.5. Rebrík sa nesmie používať ako prechodový mostík a nesmie sa nadstavovať.
         4.6. Prenosný drevený rebrík používaný pri stavebnej práci môže byť dlhý najviac 8 m.
-        4.7. Rebríky používané na výstup musia presahovať výstupnú plošinu najmenej o 1,1 m; to neplatí, ak sa možno spoľahlivo zachytiť o pevné držadlo alebo inú pevnú časť konštrukcie. Na zabezpečenie stability musí byť rebrík zabezpečený proti posunutiu, bočnému vychýleniu, prevráteniu alebo rozovretiu. Sklon jednoduchého rebríka nesmie byť menší ako 2,5 : 1.
+        4.7. Rebríky používané na výstup musia presahovať výstupnú plošinu najmenej o 1,1 m; to neplatí, ak sa možno spoľahlivo zachytiť o pevné držadlo alebo inú pevnú časť konštrukcie. Na zabezpečenie stability musí byť rebrík zabezpečený proti posunutiu, bočnému vychýleniu, prevráteniu alebo rozovretiu. Sklon jednoduchého rebríka, ktorý je určený pomerom výšky miesta opretia od pätky rebríka a vodorovnej vzdialenosti pätky rebríka od miesta opretia, musí byť od 2,5 : 1 do 4 : 1.
         4.8. Za priečkami rebríka musí byť voľný priestor najmenej 0,18 m; pri päte rebríka zo strany prístupu musí byť voľný priestor najmenej 0,6 m.
         4.9. Na výstup a zostup medzi podlahami lešenia možno výnimočne použiť drevený zbíjaný rebrík s najväčšou dĺžkou 3,5 m s priečkami vsadenými do zdvojených postranníc, ktorý bol vyrobený podľa dokumentácie obsahujúcej výkres a výpočet.
         4.10. Lanový rebrík možno použiť len na výstup a zostup osoby.
-        4.11. Na rebríku možno pracovať len na bezpečnom mieste rebríka; pri jednoduchom rebríku vo vzdialenosti chodidiel najmenej 0,8 m pod miestom horného opretia rebríka a pri dvojitom rebríku vo vzdialenosti chodidiel najmenej 0,5 m od horného konca rebríka. Pri práci na rebríku a pohybe po rebríku, ak sú chodidlá vo výške väčšej ako 5 m, sa musí použiť osobný ochranný pracovný prostriedok proti pádu, ktorý nesmie byť ukotvený o prenosný rebrík.
+        4.11. Na rebríku možno pracovať len na bezpečnom mieste rebríka; pri jednoduchom rebríku vo vzdialenosti chodidiel najmenej 0,8 m pod miestom horného opretia rebríka a pri dvojitom rebríku vo vzdialenosti chodidiel najmenej 0,5 m od horného konca rebríka. Pri práci na rebríku a pohybe po rebríku, ak sú chodidlá vo výške väčšej ako 5 m, sa musí použiť osobný ochranný pracovný prostriedok proti pádu, ktorý nesmie byť ukotvený o prenosný rebrík; to sa nevzťahuje na prenosný rebrík, ktorý podľa určenia výrobcu možno použiť na ukotvenie osobného ochranného pracovného prostriedku proti pádu.13a)
         4.12. Vizuálna prehliadka rebríka sa vykoná pri výdaji zo skladu alebo pri príjme do skladu a pred každým použitím. Skúška rebríka14) sa vykonáva najmenej raz ročne; o vykonanej skúške sa vyhotoví záznam. Poškodené a neúplné rebríky sa nesmú používať.
         4.13. Pojazdné rebríky sa pred použitím musia stabilizovať oporami na dostatočne únosnom podklade.
       5. Skladovanie materiálov
@@ -516,7 +541,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
         3.6. Voľná medzera medzi vnútorným nechráneným okrajom pracovnej podlahy a priľahlým lícom objektu nesmie byť väčšia ako 0,25 m; ak je z akýchkoľvek dôvodov nutná väčšia medzera, musí byť vnútorný okraj pracovnej podlahy zabezpečený proti pádu osôb ochranným zábradlím vysokým najmenej 1 m alebo iným zabezpečením proti pádu.
         3.7. Konštrukčné súčasti lešenia musia byť zaistené proti posunutiu alebo pootočeniu. Ukladajú sa tak, aby pracovná podlaha lešenia bola čo najtesnejšia.
         3.8. Voľné okraje pracovných podláh lešení, pri ktorých je osoba vykonávajúca stavebné práce ohrozená pádom z výšky viac ako 1,5 m, sa musia zabezpečiť zábradlím so zarážkou na podlahe, prípadne inou ochrannou alebo záchytnou konštrukciou na ochranu osôb proti pádu.
-        3.9. Ak je pracovná podlaha lešenia nad priľahlým okolím vyššie ako 2 m, musí byť dvojtyčové alebo jednotyčové zábradlie doplnené ochrannou sieťou.
+        3.9. Ochranné zábradlie lešenia musí byť dvojtyčové.
         3.10. Výstupy na jednotlivé podlažia lešenia nesmú byť umiestnené nad sebou, a to ani priebežné cez dve podlažia alebo cez viac podlaží. Otvor v podlahe lešenia umožňujúci výstup alebo zostup po rebríku musí mať dĺžku najmenej 0,6 m a šírku najmenej 0,5 m.
         3.11. Lešenie musí mať zabezpečenú priestorovú tuhosť a stabilitu, najmä jeho vystužením, kotvením a vzopretím.
       4. Odovzdanie a prevzatie lešenia
@@ -524,20 +549,13 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
         4.2. O odovzdaní a prevzatí lešenia alebo jeho časti na používanie sa vyhotoví osobou na montáž a demontáž lešenia (lešenár) záznam o odovzdaní a prevzatí podľa druhu lešenia, ktorý obsahuje označenie odovzdávajúceho a preberajúceho, identifikáciu odovzdávaného lešenia, podpisy odovzdávajúcej a preberajúcej zodpovednej osoby a dátum.
         4.3. Záznam o odovzdaní a prevzatí lešenia alebo jeho časti na používanie sa nevyžaduje pri normalizovaných alebo typizovaných lešeniach s výškou pracovnej podlahy do 1,5 m.
       5. Osobné ochranné pracovné prostriedky
-        5.1. Osobné ochranné pracovné prostriedky proti pádu sa podľa účelu a spôsobu použitia pri stavebných prácach rozdeľujú na pracovné polohovacie systémy a systémy zachytenia pádu, ktorými sú najmä
-          a) systémy na zachytávanie pádu, samonavíjacie záchytné zariadenia, záchytné zariadenia vedeného typu na tuhom alebo pružnom kotviacom vedení,
-          b) systémy na zabezpečenie pracovnej polohy, sedacie výstroje,
-          c) spojovacie laná,
-          d) tlmiče pádu,
-          e) zlaňovacie zariadenia,
-          f) nosné popruhy,
-          g) konektory.
+        5.1. Osobné ochranné pracovné prostriedky proti pádu sa podľa účelu a spôsobu použitia pri stavebných prácach rozdeľujú na pracovné polohovacie systémy a systémy zachytenia pádu. Pracovné polohovacie systémy sú tvorené najmenej miestom ukotvenia, spojovacími prostriedkami a bezpečnostným pásom. Systémy zachytenia pádu sú tvorené najmenej miestom ukotvenia, spojovacími prostriedkami, zariadením na tlmenie pádu a celotelovým bezpečnostným postrojom.
         5.2. Osobný ochranný pracovný prostriedok proti pádu sa periodicky kontroluje a skúša najmenej raz za 12 mesiacov. Skúška osobného ochranného pracovného prostriedku proti pádu sa musí vykonať aj po každej mimoriadnej udalosti, najmä po zachytení pádu osoby vykonávajúcej stavebné práce a po extrémnom namáhaní v podmienkach, ktoré zhoršujú jeho bezpečný stav.
         5.3. Osobný ochranný pracovný prostriedok proti pádu sa môže použiť len po kontrole jeho kompletnosti, schopnosti prevádzky a bezchybného stavu osobou, ktorá ho použije.
         5.4. Miesta ukotvenia osobného ochranného pracovného prostriedku proti pádu sa určujú pred jeho použitím tak, aby umožňovali jeho bezpečné upevnenie a zaistenie po celý čas činnosti osoby vykonávajúcej stavebné práce. Pri práci s prístupom po lanách s použitím rýchlorezného náradia, najmä píly alebo uhlovej brúsky, alebo otvoreného plameňa alebo vysokotlakového pieskovacieho zariadenia musí byť bezpečnostné lano upevnené na osobný ochranný pracovný prostriedok proti pádu tak, aby sa pri práci bezpečnostné lano nepoškodilo.
-        5.5. Dĺžka pádu, ak výrobca neurčil inak, môže byť pri použití bezpečnostného postroja bez tlmiča pádovej energie najviac 1,5 m a s tlmičom pádovej energie najviac 4 m, pričom bezpečná výška zachytenia padajúcej osoby je najmenej 1 m od úrovne možného dopadu. Bezpečnostný pás sa nesmie použiť na zachytenie voľného pádu osoby.
+        5.5. Výber alebo použitie osobného ochranného pracovného prostriedku proti pádu musí zodpovedať dĺžke možného pádu a podmienkam určeným jeho výrobcom, pričom bezpečná výška zachytenia padajúcej osoby je najmenej 1 m od úrovne možného dopadu. Bezpečnostný pás sa nesmie použiť na zachytenie voľného pádu osoby.
         5.6. Osoba vykonávajúca stavebné práce vo výške a nad voľnou hĺbkou si môže zaistiť osobný ochranný pracovný prostriedok proti pádu na iné miesto určeného ukotvenia, len ak je stále zaistená proti pádu, najmä druhým lanom. Pracovné lano a bezpečnostné lano musia byť farebne odlíšené.
-        5.7. Vhodný osobný ochranný pracovný prostriedok proti pádu a miesto jeho ukotvenia určuje zhotoviteľ v technologickom postupe. Miesto ukotvenia musí odolať v smere pádu statickej sile najmenej 15 kN.
+        5.7. Osobný ochranný pracovný prostriedok proti pádu a miesto jeho ukotvenia určuje zhotoviteľ v technologickom postupe. Miesto ukotvenia musí odolať silám pôsobiacim pri páde. Statická sila v smere pádu, ktorej má odolať miesto ukotvenia, je najmenej 15 kN, ak na základe statického výpočtu vykonaného v rámci posúdenia rizika nebola určená nižšia hodnota tejto sily. Súčasťou technologického postupu musí byť určenie spôsobu evakuácie osoby po zachytení pádu z výšky alebo do hĺbky a prostriedkov potrebných na jej evakuáciu. V blízkosti pracoviska, kde sa vykonávajú práce vo výške a nad voľnou hĺbkou, musia byť k dispozícii prostriedky na evakuáciu osoby zachytenej po páde z výšky alebo do hĺbky.
         5.8. Na zabezpečenie osoby vykonávajúcej stavebné práce vo výške a nad voľnou hĺbkou proti pádu pri výstupe alebo zostupe sa nesmú používať lanové slučky, uzly alebo úväzky na lanách; to neplatí, ak sa použije špeciálna horolezecká alebo speleologická technika alebo technika priemyselného lezenia a pomôcky, prípravky a prostriedky vyrobené a používané na tento účel.
       6. Zabezpečenie proti pádu predmetov a materiálu
         6.1. Materiál, náradie a pomôcky sa musia uložiť alebo skladovať vo výškach tak, aby po celý čas uloženia alebo skladovania boli zabezpečené proti pádu, skĺznutiu alebo zhodeniu počas práce a po jej ukončení, a to aj vetrom.
@@ -547,9 +565,8 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
         7.1. Priestory, nad ktorými sa pracuje, musia sa zabezpečiť tak, aby nedošlo k ohrozeniu osôb vykonávajúcich stavebné práce a iných osôb.
         7.2. Ohrozený priestor sa zabezpečí
           a) vylúčením prevádzky,
-          b) použitím ochrannej konštrukcie, záchytnej konštrukcie alebo lešenia vybaveného záchytnými sieťami, ktoré vymedzujú ohrozený priestor a zachytávajú prípadný pád,
-          c) ohradením dvojtyčovým zábradlím s výškou najmenej 1 m s tyčami upevnenými na nosných stĺpoch s dostatočnou stabilitou; na krátkodobé práce s jednoduchým náradím a pracovnými pomôckami, ak nepresiahnu pracovný rozsah jednej pracovnej zmeny, stačí vymedziť ohrozený priestor jednotyčovým zábradlím, prípadne lanom upevneným vo výške 1 m, alebo
-          d) strážením priestoru počas ohrozenia osobou určenou zhotoviteľom.
+          b) použitím ochrannej konštrukcie, záchytnej konštrukcie alebo lešenia vybaveného záchytnými sieťami, ktoré vymedzujú ohrozený priestor a zachytávajú prípadný pád, alebo
+          c) ohradením dvojtyčovým zábradlím s výškou najmenej 1 m s tyčami upevnenými na nosných stĺpoch s dostatočnou stabilitou; na krátkodobé práce s jednoduchým náradím a pracovnými pomôckami, ak nepresiahnu pracovný rozsah jednej pracovnej zmeny, stačí vymedziť ohrozený priestor jednotyčovým zábradlím, prípadne lanom upevneným vo výške 1 m.
         7.3. Ochranné pásmo, ktorým je ohrozený priestor vymedzený ohradením, musí mať šírku od okraja pracoviska alebo pracovnej podlahy najmenej
           a) 1,5 m pri práci vo výške od 3 m do 10 m vrátane,
           b) 2 m pri práci vo výške nad 10 m do 20 m vrátane,
@@ -580,13 +597,14 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
           b) sa materiál zhadzuje na miesto dopadu uzavretým zariadením.
         11.2. Nesmú sa zhadzovať predmety, materiál a odpad, pri ktorých nemožno bezpečne predpokladať miesto dopadu alebo ktoré by mohli strhnúť osobu vykonávajúcu stavebné práce z výšky a do voľnej hĺbky.
         11.3. Ak pri zhadzovaní predmetov, materiálu a odpadu vzniká prašnosť, hluk alebo iný nežiaduci účinok, vykonajú sa ochranné opatrenia.
-      12. Prerušenie prác vo výške a nad voľnou hĺbkou
-        Práca vo výške a nad voľnou hĺbkou v priestoroch nechránených proti poveternostným vplyvom sa musí prerušiť pri
-        a) búrke, silnom daždi, snežení, tvorení námrazy,
-        b) vetre s rýchlosťou od 8 m.s-1 (5. Bf stupeň), ak ide o práce vykonávané na zavesených konštrukciách, na rebríkoch, ak sú chodidlá vo výške viac ako 5 m a pri použití osobného ochranného pracovného prostriedku proti pádu,
-        c) vetre s rýchlosťou od 10,8 m.s-1 (6. a vyšší Bf stupeň),
-        d) viditeľnosti menej ako 30 m,
-        e) teplote prostredia menej ako -10 °C alebo viac ako + 43 °C.
+        12.1. Prerušenie prác vo výške a nad voľnou hĺbkou
+          Práca vo výške a nad voľnou hĺbkou v priestoroch nechránených proti poveternostným vplyvom sa musí prerušiť pri
+          a) búrke, silnom daždi, snežení, tvorení námrazy,
+          b) vetre s rýchlosťou od 8 m.s-1 (5. Bf stupeň), ak ide o práce vykonávané na zavesených konštrukciách, na rebríkoch, ak sú chodidlá vo výške viac ako 5 m a pri použití osobného ochranného pracovného prostriedku proti pádu,
+          c) vetre s rýchlosťou od 10,8 m.s-1 (6. a vyšší Bf stupeň),
+          d) viditeľnosti menej ako 30 m,
+          e) teplote prostredia menej ako -10 °C alebo viac ako + 43 °C.
+        12.2. Prerušenie práce vo výške a nad voľnou hĺbkou podľa bodu 12.1. sa nevzťahuje na naliehavú prácu na predchádzanie vzniku bezprostrednej škody a odstránenie vzniknutej škody v záujme zabezpečenia bezporuchovej prevádzky stavieb, inžinierskych sietí a technických zariadení; táto naliehavá práca sa vykonáva len v nevyhnutnom rozsahu, počas nevyhnutne potrebného času a po vykonaní dodatočných opatrení na zaistenie bezpečnosti a ochrany zdravia pri práci.
   Príloha č. 7 k vyhláške č. 147/2013 Z. z.
       1. Prieskum stavu stavby a prípravné práce
         1.1. Pred začatím búracích prác alebo rekonštrukčných prác sa musí uskutočniť prieskum stavu stavby a jej okolia, musia sa zistiť inžinierske siete a stav dotknutých vedľajších stavieb. Na prieskum sa musí využiť dokumentácia stavby a dokumentácia dotknutých vedľajších stavieb. O vykonanom prieskume stavieb sa vyhotovuje záznam.
@@ -793,8 +811,8 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
             b) musí mať zariadenie, ktoré zabezpečuje správne ukladanie lana,
             c) nesmie mať ovládanie so samodržnými tlačidlami.
         2.11. Jednoduchá kladka na ručné zdvíhanie bremena
-          2.11.1. Ručne zdvíhať bremeno jednoduchou kladkou možno najviac do výšky 15 m. Hmotnosť takto zdvíhaného bremena nesmie presiahnuť 60 kg.
-          2.11.2. Bremeno s hmotnosťou viac ako 50 kg môžu zdvíhať súčasne najmenej dve osoby.
+          2.11.1. Ručne zdvíhať bremeno jednoduchou kladkou môže jedna osoba do výšky najviac 15 m a dve osoby a viac osôb do výšky najviac 25 m.
+          2.11.2. Najväčšiu hmotnosť zdvíhaného bremena ustanovuje osobitný predpis.39)
           2.11.3. Priemer používaného nosného textilného lana musí byť najmenej 0,01 m. Poškodené lano sa nesmie používať.
           2.11.4. Nosná konštrukcia jednoduchej kladky vrátane závesu sa vyhotoví podľa technickej dokumentácie obsahujúcej aj statický výpočet.
           2.11.5. Pracovisko s jednoduchou kladkou sa skontroluje a do prevádzky uvedie zodpovednou osobou zápisom do stavebného denníka alebo do iného dokladu.
@@ -848,7 +866,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
         2.4. Lepenie v uzavretom priestore sa môže vykonávať len vtedy, keď sú prijaté preventívne a ochranné opatrenia, najmä účinné vetranie, ktoré zaručujú, že sa neprekročí najvyšší prípustný expozičný limit chemických faktorov pri práci.40)
         2.5. Pracovný priestor vrátane priľahlého okolia sa musí pri použití lepidiel, ktorých pary môžu vytvoriť výbušnú atmosféru, vymedziť, zabezpečiť, najmä zábranami a hasiacim prístrojom, a označiť výstražnou značkou podľa osobitného predpisu.41)
         2.6. Pracovný priestor určený zodpovednou osobou je podlažie, kde sa lepí, podlažie pod ním a nad ním, ako aj ďalšie priestory, kde môže dôjsť k vyššej koncentrácii pár horľavých kvapalín alebo iných nebezpečných chemických faktorov, ako je prípustné. Do určeného pracovného priestoru nesmú vstupovať osoby, ktoré tam neplnia pracovné úlohy.
-        2.7. Po celý čas lepenia a najmenej 24 hodín po skončení lepenia musí byť v pracovnom priestore odpojený elektrický prúd, plyn a nesmie sa prerušovať vetranie a manipulovať s otvoreným ohňom, najmä sa nesmie fajčiť, zvárať alebo vykurovať palivovým zariadením. Ak sa práce vykonávajú v pracovnom priestore bez denného osvetlenia, musí sa pracovný priestor vybaviť umelým osvetlením zohľadňujúcim vplyv prostredia.
+        2.7. Ak pri lepení a po skončení lepenia môžu vzniknúť pary vytvárajúce nebezpečné zápalné alebo výbušné koncentrácie, musia sa vykonať opatrenia na ochranu pred požiarom a výbuchom, najmä sa musí vetrať a nesmie sa manipulovať s otvoreným ohňom, fajčiť, zvárať alebo vykurovať palivovým zariadením. Ak sa práce vykonávajú v pracovnom priestore bez denného osvetlenia, musí sa pracovný priestor vybaviť umelým osvetlením zohľadňujúcim vplyv prostredia.
         2.8. Zvyšky horľavín a použitých materiálov sa musia uskladniť a likvidovať vopred určeným spôsobom podľa pracovného postupu alebo technologického postupu, ktorý obsahuje odporúčania výrobcu uvedené v kartách bezpečnostných údajov látok.
       3. Podlaha zo syntetických látok
         3.1. Miešanie zmesi na podlahu zo syntetických látok sa musí vykonávať mimo vlastného pracovného priestoru a na vetranom mieste.40)
@@ -937,6 +955,7 @@ POZNÁMKY POD ČIAROU
   11) Nariadenie vlády Slovenskej republiky č. 387/2006 Z. z. o požiadavkách na zaistenie bezpečnostného a zdravotného označenia pri práci.
   12) STN 73 4130 Schodištia a šikmé rampy. Základné ustanovenia.
   13) STN EN 131-1+ A1 Rebríky. Časť 1: Termíny, typy, funkčné rozmery (Konsolidované znenie) (49 3801).
+  13a) STN EN 795 Osobné ochranné prostriedky proti pádu z výšky. Kotviace zariadenia (83 2629).
   14) STN EN 131-2 + A1 Rebríky. Časť 2: Požiadavky, skúšanie, označovanie (Konsolidované znenie) (49 3801).
   15) Zákon č. 251/2012 Z. z. o energetike a o zmene a doplnení niektorých zákonov.
   16) Zákon č. 67/2010 Z. z. o podmienkach uvedenia chemických látok a chemických zmesí na trh a o zmene a doplnení niektorých zákonov (chemický zákon).
@@ -962,7 +981,7 @@ POZNÁMKY POD ČIAROU
   36) Príloha č. 9 k vyhláške Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 356/2007 Z. z., ktorou sa ustanovujú podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie a overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti.
   37) Napríklad STN 27 0145 Žeriavy. Prostriedky na zavesenie a uchopenie bremien, STN 27 0144 Zdvíhacie zariadenia. Prostriedky na viazanie, zavesenie a uchopenie bremien, STN EN 1492-1+A1 Textilné viazacie prostriedky. Bezpečnosť. Časť 1: Viazacie popruhy z chemických vláken na všeobecné použitie (Konsolidované znenie) (27 0151).
   38) § 17 ods. 3 vyhlášky č. 508/2009 Z. z.
-  39) Príloha č. 2 k nariadeniu vlády Slovenskej republiky č. 281/2006 Z. z. o minimálnych bezpečnostných a zdravotných požiadavkách pri ručnej manipulácii s bremenami.
+  39) Nariadenie vlády Slovenskej republiky č. 281/2006 Z. z. o minimálnych bezpečnostných a zdravotných požiadavkách pri ručnej manipulácii s bremenami.
   40) Nariadenie vlády Slovenskej republiky č. 355/2006 Z. z. o ochrane zamestnancov pred rizikami súvisiacimi s expozíciou chemickým faktorom pri práci v znení neskorších predpisov.
   41) Nariadenie vlády Slovenskej republiky č. 393/2006 Z. z. o minimálnych požiadavkách na zaistenie bezpečnosti a ochrany zdravia pri práci vo výbušnom prostredí.
   42) Napríklad STN 05 0600 Zváranie. Bezpečnostné ustanovenie pre zváranie kovov. Projektovanie a príprava pracovísk, STN 05 0610 Zváranie. Bezpečnostné ustanovenia pre plameňové zváranie kovov a rezanie kovov, STN 05 0630 Zváranie. Bezpečnostné ustanovenia pre oblúkové zváranie kovov.

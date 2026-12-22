@@ -9,9 +9,20 @@ title: ktorou sa ustanovujú podrobnosti o priebehu odbornej skúšky, podrobnos
 opening formula: Úrad priemyselného vlastníctva Slovenskej republiky (ďalej len „úrad“) podľa § 61 zákona č. 344/2004 Z. z. o patentových zástupcoch, o zmene zákona č. 444/2002 Z. z. o dizajnoch a zákona č. 55/1997 Z. z. o ochranných známkach v znení zákona č. 577/2001 Z. z. a zákona č. 14/2004 Z. z. (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20230601, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 169/2023 (VYHLÁŠKA): Úrad priemyselného vlastníctva Slovenskej republiky podľa § 61 zákona č. 344/2004 Z. z. o patentových zástupcoch, o zmene zákona č. 444/2002 Z. z. o dizajnoch a zákona č. 55/1997 Z. z. o ochranných známkach v znení zákona č. 577/2001 Z. z. a zákona č. 14/2004 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 61 of act 344/2004 (printed as „§ 61 zákona č. 344/2004 Z. z.“)
 [version 20040701] cited unit:
+  § 61
+  Splnomocňovacie ustanovenie
+    Podrobnosti o priebehu odbornej skúšky podľa § 6, podrobnosti o priebehu skúšky spôsobilosti podľa § 7, spôsob určenia odmeny patentových zástupcov podľa § 23 ods. 1, podmienky na určenie náhrady hotových výdavkov a náhrady za stratu času podľa § 23 ods. 2 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+[version 20230401] cited unit:
   § 61
   Splnomocňovacie ustanovenie
     Podrobnosti o priebehu odbornej skúšky podľa § 6, podrobnosti o priebehu skúšky spôsobilosti podľa § 7, spôsob určenia odmeny patentových zástupcov podľa § 23 ods. 1, podmienky na určenie náhrady hotových výdavkov a náhrady za stratu času podľa § 23 ods. 2 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
@@ -20,7 +31,7 @@ opening formula: Úrad priemyselného vlastníctva Slovenskej republiky (ďalej 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 344/2004 o patentových zástupcoch, o zmene zákona č. 444/2002 Z. z. o dizajnoch a zákona č. 55/1997 Z. z. o ochranných známkach v znení zákona č. 577/2001 Z. z. a zákona č. 14/2004 Z. z. (version(s): 20040701)
+## Act 344/2004 o patentových zástupcoch, o zmene zákona č. 444/2002 Z. z. o dizajnoch a zákona č. 55/1997 Z. z. o ochranných známkach v znení zákona č. 577/2001 Z. z. a zákona č. 14/2004 Z. z. (version(s): 20040701, 20230401)
 - [paragraf-61.odsek-1] Splnomocňovacie ustanovenie
   Podrobnosti o priebehu odbornej skúšky podľa § 6, podrobnosti o priebehu skúšky spôsobilosti podľa § 7, spôsob určenia odmeny patentových zástupcov podľa § 23 ods. 1, podmienky na určenie náhrady hotových výdavkov a náhrady za stratu času podľa § 23 ods. 2 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
 
@@ -39,14 +50,15 @@ opening formula: Úrad priemyselného vlastníctva Slovenskej republiky (ďalej 
         c) doklad o vykonaní odbornej praxe a údaj o dĺžke a druhu odbornej praxe,
         d) podpis uchádzača.
     § 3
-      Úrad zašle uchádzačovi písomné potvrdenie o prijatí žiadosti o vykonanie odbornej skúšky. Ak uchádzač spĺňa podmienky podľa § 4 ods. 1 písm. c) a d) zákona, úrad mu písomne oznámi miesto a čas konania odbornej skúšky a zašle zoznam odporúčanej literatúry na vykonanie odbornej skúšky.
+      (1) Úrad zašle uchádzačovi písomné potvrdenie o prijatí žiadosti o vykonanie odbornej skúšky. Ak uchádzač spĺňa podmienky podľa § 4 ods. 1 písm. c) a d) zákona, úrad mu písomne oznámi miesto a čas konania odbornej skúšky a zašle zoznam odporúčanej literatúry na vykonanie odbornej skúšky.
+      (2) Ak sa má vykonať odborná skúška podľa § 6 ods. 2 tretej vety zákona, oznámi sa to uchádzačovi najmenej päť pracovných dní pred vyhláseným termínom konania odbornej skúšky; zároveň sa uchádzačovi oznámia všetky potrebné informácie pre vykonanie odbornej skúšky.
     § 4
       (1) Odborná skúška sa skladá z písomnej časti (ďalej len „písomná skúška“) a z ústnej časti (ďalej len „ústna skúška“).
       (2) Písomná skúška pozostáva z písomného testu so zameraním na právne predpisy v oblasti priemyselného vlastníctva a z písomnej práce, ktorou na základe zadania môže byť vypracovanie prihlášky predmetu priemyselného vlastníctva, podania na úrad, vyhodnotenia stavu techniky alebo rozboru o možnosti získať ochranu.
       (3) Písomný test a písomná práca pozostávajú z dvoch častí; prvá časť je zameraná na patentové a dizajnové právo a druhá časť na práva na označenie.
       (4) Písomná skúška sa môže konať za účasti viacerých uchádzačov. Dozor nad jej priebehom vykonáva od začiatku až do odovzdania poslednej práce člen skúšobnej komisie.
       (5) Pred začatím písomnej skúšky uchádzač preukáže svoju totožnosť a zaplatenie správneho poplatku.1)
-      (6) Uchádzač vypracúva písomnú skúšku samostatne. Počas písomnej skúšky sa nesmú používať mobilné telefóny ani iné elektronické nosiče informácií. Ak uchádzač nevypracúva písomnú skúšku samostatne, je to dôvod na jeho vylúčenie zo skúšky.
+      (6) Uchádzač vypracúva písomnú skúšku samostatne. Počas písomnej skúšky sa nesmú používať mobilné telefóny ani iné elektronické nosiče informácií; tým nie je dotknuté použitie technického prostriedku na prenos obrazu a zvuku na účel vykonania odbornej skúšky podľa § 6 ods. 2 tretej vety zákona. Ak uchádzač nevypracúva písomnú skúšku samostatne, je to dôvod na jeho vylúčenie zo skúšky.
       (7) Časový rozsah na vypracovanie písomného testu sú dve hodiny a na vypracovanie písomnej práce je šesť hodín. Po uplynutí tohto času sa uchádzačom práce odoberú.
       (8) Pri písomnej práci môže uchádzač používať len právne predpisy v papierovej forme, ktoré si vopred sám zabezpečí.
     § 5
@@ -61,6 +73,12 @@ opening formula: Úrad priemyselného vlastníctva Slovenskej republiky (ďalej 
       (1) O výsledku odbornej skúšky rozhoduje skúšobná komisia na neverejnom zasadnutí väčšinou hlasov. Predseda skúšobnej komisie hlasuje ako posledný.
       (2) Výsledok odbornej skúšky oznámi uchádzačovi predseda skúšobnej komisie po ústnej skúške ústnym vyhlásením v prítomnosti ostatných členov skúšobnej komisie.
       (3) O odbornej skúške vyhotoví skúšobná komisia protokol, v ktorom samostatne vyhodnotí písomný test, písomnú prácu a odbornú skúšku ako celok. Celkový výsledok odbornej skúšky sa hodnotí výrokom „uspel“ alebo „neuspel“.
+    § 7a
+    Osobitné ustanovenia o priebehu odbornej skúšky podľa § 6 ods. 2 tretej vety zákona
+      (1) Vykonanie odbornej skúšky podľa § 6 ods. 2 tretej vety zákona organizačne a technicky zabezpečuje úrad. Technické prostriedky na strane uchádzača, ktoré sú potrebné na jeho účasť na odbornej skúške podľa § 6 ods. 2 tretej vety zákona, zabezpečuje uchádzač.
+      (2) Ak sa pri vykonávaní odbornej skúšky podľa § 6 ods. 2 tretej vety zákona preruší obrazové spojenie alebo zvukové spojenie, okrem ich prerušenia počas prestávky podľa odseku 3, a nie je možné ich obnoviť, úrad určí náhradný termín konania odbornej skúšky.
+      (3) Skúšobná komisia pri vykonávaní odbornej skúšky podľa § 6 ods. 2 tretej vety zákona určuje podľa potreby prestávky.
+      (4) Z priebehu odbornej skúšky podľa § 6 ods. 2 tretej vety zákona úrad nevyhotovuje záznam.
     § 8
     Žiadosť o vykonanie skúšky spôsobilosti obsahuje
       a) meno a priezvisko uchádzača, dátum narodenia a adresu trvalého pobytu alebo sídla v domovskom štáte,

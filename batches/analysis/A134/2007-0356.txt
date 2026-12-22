@@ -9,6 +9,13 @@ title: ktorou sa ustanovujú podrobnosti o požiadavkách a rozsahu výchovnej a
 opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 30 ods. 1 písm. b) zákona č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov v znení zákona č. 309/2007 Z. z. (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20230301, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 66/2023 (VYHLÁŠKA): Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 30 ods. 1 písm. b) zákona č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov v znení zákona č. 309/2007 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 30 ods. 1 písm. b) of act 124/2006 (printed as „§ 30 ods. 1 písm. b) zákona č. 124/2006 Z. z.“)
 [version 20060701] lead-in of enclosing unit: Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
@@ -39,12 +46,25 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
     (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví
       a) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
       b) spôsob hlásenia, registrácie a evidencie choroby z povolania a ohrozenia chorobou z povolania.
+[version 20250701] lead-in of enclosing unit: Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+[version 20250701] cited unit:
+  b) podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie, overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti,
+[version 20250701] enclosing section:
+  § 30
+  Splnomocňovacie ustanovenia
+    (1) Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+      a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+      b) podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie, overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti,
+      c) technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia,
+      d) minimálne technické a prístrojové vybavenie na overovanie plnenia požiadaviek bezpečnosti technických zariadení podľa § 14 ods. 1.
+    (2) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky po dohode so Štatistickým úradom Slovenskej republiky, ustanoví vzor záznamu o registrovanom pracovnom úraze, ktorý bude obsahovať klasifikačné prvky podľa osobitného predpisu.31)
+    (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 124/2006 o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov (version(s): 20060701, 20070901)
+## Act 124/2006 o bezpečnosti a ochrane zdravia pri práci a o zmene a doplnení niektorých zákonov (version(s): 20060701, 20070901, 20250701)
 - [paragraf-16.odsek-3.pismeno-c] Osvedčenie na vykonávanie činnosti a preukaz na vykonávanie činnosti
   c) ustanovenie všeobecne záväzného právneho predpisu, podľa ktorého sa vydáva osvedčenie alebo preukaz,
 - [paragraf-23.odsek-5.pismeno-d] Bezpečnostný technik
@@ -64,6 +84,18 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
   (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví
     a) podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť,
     b) spôsob hlásenia, registrácie a evidencie choroby z povolania a ohrozenia chorobou z povolania.
+- [paragraf-16.odsek-5.pismeno-c] Preukaz, osvedčenie a doklad
+  c) ustanovenie všeobecne záväzného právneho predpisu, podľa ktorého sa vydáva preukaz, osvedčenie alebo doklad podľa odseku 1 písm. b),
+- [paragraf-23.odsek-8.pismeno-b] Bezpečnostný technik
+  b) ustanovenie všeobecne záväzného právneho predpisu, na základe ktorého sa vydáva osvedčenie bezpečnostného technika,
+- [paragraf-30.odsek-1] Splnomocňovacie ustanovenia
+  (1) Všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, ustanovia
+    a) podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a na obsluhu niektorých technických zariadení,
+    b) podrobnosti o požiadavkách a rozsahu výchovnej a vzdelávacej činnosti, o projekte výchovy a vzdelávania, vedení predpísanej dokumentácie, overovaní vedomostí účastníkov výchovnej a vzdelávacej činnosti,
+    c) technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia,
+    d) minimálne technické a prístrojové vybavenie na overovanie plnenia požiadaviek bezpečnosti technických zariadení podľa § 14 ods. 1.
+- [paragraf-30.odsek-3] Splnomocňovacie ustanovenia
+  (3) Všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky, ustanoví podrobnosti o účele, obsahu a rámcových programoch rekondičného pobytu.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -73,7 +105,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
     (2) Všeobecné požiadavky na obsah výchovnej a vzdelávacej činnosti sú ustanovené v prílohe č. 1 pre každú výchovnú a vzdelávaciu činnosť podľa prílohy č. 2 zákona.
     (3) Osobitné požiadavky na obsah výchovnej a vzdelávacej činnosti pre jednotlivé výchovné a vzdelávacie činnosti podľa prílohy č. 2 zákona, rozsah výchovnej a vzdelávacej činnosti a ďalšie podrobnosti o požiadavkách výchovnej a vzdelávacej činnosti (ďalej len „osobitné požiadavky na výchovnú a vzdelávaciu činnosť“) sú ustanovené v prílohách č. 2 až 11.
   § 2
-    (1) Výchova a vzdelávanie pozostáva z teoretickej časti, a ak je potrebné, aby účastníci výchovy a vzdelávania nadobudli praktické zručnosti, aj z praktickej časti. Teoretickej časti a praktickej časti výchovy a vzdelávania sa súčasne môže zúčastniť najviac 35 účastníkov.
+    (1) Výchova a vzdelávanie pozostáva z teoretickej časti, a ak je potrebné, aby účastníci výchovy a vzdelávania nadobudli praktické zručnosti, aj z praktickej časti. Teoretickej časti a praktickej časti výchovy a vzdelávania sa súčasne môže zúčastniť najviac 35 účastníkov. Aktualizačnej odbornej prípravy sa súčasne môže zúčastniť najviac 45 účastníkov.
     (2) Výchova a vzdelávanie sa uskutočňuje formami a metódami primeranými druhu výchovnej a vzdelávacej činnosti, najmä prednáškou, výkladom, názornou ukážkou alebo príkladmi z praxe.
   § 3
     (1) Záverečné overovanie vedomostí účastníkov výchovnej a vzdelávacej činnosti (ďalej len „záverečné overovanie vedomostí“) sa vykonáva
@@ -94,7 +126,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
       c) dátum začatia a dátum skončenia teoretickej časti výchovnej a vzdelávacej aktivity,
       d) meno a priezvisko zástupcu s odbornou spôsobilosťou na činnosť, na ktorú sa vydalo oprávnenie na výchovu a vzdelávanie (ďalej len „odborný zástupca“) fyzickej osoby a právnickej osoby oprávnenej na výchovu a vzdelávanie,
       e) témy rozdelené podľa učebnej osnovy s uvedením počtu hodín a mena, priezviska a podpisu školiteľa podľa § 27 ods. 4 zákona pre teoretickú časť výchovnej a vzdelávacej aktivity,
-      f) záznamy o dennej účasti účastníka na teoretickej časti výchovnej a vzdelávacej aktivity vrátane jeho podpisu.
+      f) záznamy o dennej účasti účastníka na teoretickej časti výchovnej a vzdelávacej aktivity vrátane jeho podpisu alebo vrátane elektronického záznamu dennej účasti účastníka na teoretickej časti výchovnej a vzdelávacej aktivity, ak sa záznamová kniha vedie v elektronickej podobe.
     (3) V záznamovej knihe o priebehu praktickej časti výchovnej a vzdelávacej aktivity sa vedú najmä
       a) identifikačné údaje podľa odseku 2 písm. a),
       b) druh a rozsah praktickej časti výchovnej a vzdelávacej aktivity, a ak je to možné, názov a výrobné číslo technického zariadenia, ktoré sa použilo pri praktickej časti výchovnej a vzdelávacej aktivity,
@@ -123,7 +155,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
             2. bezpečnosť a ochranu zdravia pri práci podľa charakteru vykonávanej práce, nové právne predpisy a ostatné predpisy na zaistenie bezpečnosti a ochrany zdravia pri práci, poznatky o pracovnej úrazovosti a chorobách z povolania a iné poznatky podľa charakteru vykonávanej práce.
           Spôsob záverečného overovania vedomostí: podľa § 3.
           Forma skončenia: písomný doklad „Záznam o oboznámení zamestnanca“.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik.
         01.2 Výchova a vzdelávanie bezpečnostných technikov
           Výchova a vzdelávanie bezpečnostných technikov v rozsahu najmenej 176 hodín, z toho 12 hodín na overovanie znalostí a konzultácie, obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 a všeobecné predpisy o správnom konaní týkajúce sa vykonávania úloh bezpečnostnotechnickej služby v rozsahu najmenej 30 hodín.
@@ -141,36 +173,36 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
           Spôsob záverečného overovania vedomostí:
             a) písomná skúška z I. časti a II. časti s minimálnym počtom 40 otázok,
             b) ústna skúška, pri ktorej sú otázky zostavené z I. časti a II. časti.
-          Forma skončenia: písomný doklad „Osvedčenie bezpečnostného technika“.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Forma skončenia: písomný doklad o absolvovaní odbornej prípravy bezpečnostného technika v oblasti bezpečnosti a ochrany zdravia pri práci.
+          Odborný zástupca: bezpečnostný technik.
           Aktualizačná odborná príprava bezpečnostných technikov v rozsahu najmenej 16 hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti a II. časti,
             2. stav a vývoj pracovnej úrazovosti,
             3. aktuálne poznatky z bezpečnosti a ochrany zdravia pri práci.
           Forma skončenia: potvrdenie o absolvovaní aktualizačnej odbornej prípravy s uvedením dátumu jej vykonania.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
-        01.3 Výchova a vzdelávanie zamestnávateľov, ktorí budú osobne vykonávať úlohy bezpečnostných technikov a autorizovaných bezpečnostných technikov
-          Špecifická odborná príprava zamestnávateľov, ktorí budú osobne vykonávať odborné úlohy bezpečnostných technikov a autorizovaných bezpečnostných technikov, v rozsahu najmenej 16 hodín obsahuje najmä
-            I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa vykonávania odborných úloh bezpečnostných technikov a autorizovaných bezpečnostných technikov.
+          Odborný zástupca: bezpečnostný technik.
+        01.3 Výchova a vzdelávanie zamestnávateľov, ktorí budú osobne vykonávať úlohy bezpečnostných technikov
+          Špecifická odborná príprava zamestnávateľov, ktorí budú osobne vykonávať odborné úlohy bezpečnostných technikov, v rozsahu najmenej 16 hodín obsahuje najmä
+            I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa vykonávania odborných úloh bezpečnostných technikov.
             II. časť: Osobitné požiadavky
               1. vybraná problematika bezpečnosti a ochrany zdravia pri práci upravená právnymi predpismi a ostatnými predpismi na zaistenie bezpečnosti a ochrany zdravia pri práci,
               2. bezpečnosť a ochrana zdravia pri práci podľa ekonomickej činnosti zamestnávateľa.
           Forma skončenia: písomný doklad „Potvrdenie o absolvovaní špecifickej odbornej prípravy“.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik.
   Príloha č. 3 k vyhláške č. 356/2007 Z. z.
       Skupina 02 Bezpečnosť a ochrana zdravia pri práci na vyhradených technických zariadeniach tlakových
         02.1 Výchova a vzdelávanie revíznych technikov
           Výchova a vzdelávanie revíznych technikov vyhradených technických zariadení tlakových obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti revíznych technikov v rozsahu najmenej štyroch hodín.
             II. časť: Osobitné požiadavky
-              1. v rozsahu najmenej ôsmich hodín so zameraním na
+              1. v rozsahu najmenej šiestich hodín so zameraním na
                 a) vlastnosti materiálov a zváranie a na skúšanie materiálov a zvarov,
                 b) navrhovanie a konštrukciu tlakových zariadení vrátane výstroja tlakových zariadení,
                 c) posudzovanie rizík (postup analyzovania rizík a hodnotenia rizík),
-              2. skúšky, odborné prehliadky a odborné skúšky tlakových zariadení v rozsahu najmenej ôsmich hodín so zameraním na
+              2. skúšky, odborné prehliadky a odborné skúšky tlakových zariadení v rozsahu najmenej šiestich hodín so zameraním na
                 a) druhy, rozsah a termíny skúšok, odborných prehliadok a odborných skúšok tlakových zariadení,
                 b) prípravu tlakového zariadenia a bezpečnostných opatrení na odbornú prehliadku a odbornú skúšku, vykonanie odbornej prehliadky a odbornej skúšky a vypracovanie písomného dokladu,
-              3. stavebná skúška a prvá tlaková skúška tlakového zariadenia v rozsahu najmenej štyroch hodín so zameraním na
+              3. stavebná skúška a prvá tlaková skúška tlakového zariadenia v rozsahu najmenej troch hodín so zameraním na
                 a) prípravu a vykonanie stavebnej skúšky a prvej tlakovej skúšky vrátane bezpečnostných opatrení a potvrdenie o ich výsledku,
                 b) konštrukčnú a sprievodnú dokumentáciu,
                 c) povinnosti výrobcu,
@@ -186,7 +218,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
               b) osobitné požiadavky podľa II. časti prvého bodu až tretieho bodu a
                 ba. vlastnosti, príprava a spaľovanie paliva a odvod zvyškov po spaľovaní v rozsahu najmenej dvoch hodín,
                 bb. úprava vody a zariadenie na úpravu vody v rozsahu najmenej dvoch hodín,
-                bc. vlastnosti a meranie oxidu uhoľnatého a oxidu uhličitého a ich účinky na zdravie v rozsahu najmenej dvoch hodín.
+                bc. vlastnosti a meranie oxidu uhoľnatého a oxidu uhličitého a ich účinky na zdravie v rozsahu najmenej jednej hodiny.
             C. Kovové tlakové nádoby na dopravu plynov a tlakové nádoby hasiacich prístrojov
               a) všeobecné požiadavky podľa I. časti,
               b) osobitné požiadavky podľa II. časti prvého bodu, druhého bodu a štvrtého bodu a
@@ -208,7 +240,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Osvedčenie revízneho technika“.
           Odborný zástupca: revízny technik vyhradených technických zariadení tlakových s príslušným rozsahom osvedčenia.
         02.2 Výchova a vzdelávanie osôb na obsluhu
-          Výchova a vzdelávanie osôb na obsluhu kotlov I. až V. triedy v rozsahu najmenej 12 hodín obsahuje najmä
+          Výchova a vzdelávanie osôb na obsluhu kotlov I. až V. triedy v rozsahu najmenej desiatich hodín obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti osôb na obsluhu kotlov I. až V. triedy.
             II. časť: Osobitné požiadavky so zameraním na
               a) konštrukciu a výstroj kotla,
@@ -222,7 +254,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Preukaz“.
           Odborný zástupca: revízny technik vyhradených technických zariadení tlakových s príslušným rozsahom osvedčenia.
         02.3 Výchova a vzdelávanie osôb na opravy
-          Výchova a vzdelávanie osôb na opravy kotlov I. až V. triedy a na opravy potrubných vedení s médiom para, horúca voda alebo vzduch v rozsahu najmenej 12 hodín obsahuje najmä
+          Výchova a vzdelávanie osôb na opravy kotlov I. až V. triedy a na opravy potrubných vedení s médiom para, horúca voda alebo vzduch v rozsahu najmenej desiatich hodín obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti osôb na opravy kotlov I. až V. triedy alebo na opravy potrubných vedení s médiom para, horúca voda alebo vzduch.
             II. časť: Osobitné požiadavky so zameraním na
               a) vlastnosti materiálov a zváranie a skúšanie materiálov a zvarov,
@@ -251,61 +283,73 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
           Výchova a vzdelávanie revíznych technikov podľa skupín vyhradených technických zariadení zdvíhacích obsahuje najmä
             A. Žeriavy a zdvíhadlá s motorovým pohonom nad 1000 kg a s ručným pohonom nad 5000 kg vrátane trvalých dráh žeriavov
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 40 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 36 hodín.
             B. Pohyblivé pracovné plošiny s motorovým pohonom s výškou zdvihu nad 1,5 m
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 36 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 32 hodín.
             C. Výťahy, ktoré sú trvalou súčasťou budov a objektov
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 36 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 32 hodín.
             D. Stavebné výťahy, ktorými sa dopravujú aj osoby
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 20 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 18 hodín.
             E. Regálové zakladače so stanovišťom obsluhy (riadené obsluhou)
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 20 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 18 hodín.
             F. Pohyblivé schody a chodníky
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 20 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 18 hodín.
             G. Lyžiarske vleky a vodnolyžiarske vleky
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 20 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 18 hodín.
             H. Výsuvné rebríky s motorovým pohonom
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 20 hodín.
-            I. Zariadenia technickej zábavnej činnosti, ktorými sa zdvíhajú osoby do výšky nad 1,5 m
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 18 hodín.
+            I. Zariadenia technickej zábavnej činnosti, ktorými sa zdvíhajú osoby do výšky nad 1,5 m, a horské dráhy s prevýšením viac ako 3 m
               a) všeobecné požiadavky podľa I. časti,
-              b) požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 20 hodín.
+              b) požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 18 hodín.
             J. Technické zariadenia zdvíhacie javiskovej techniky
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 20 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 18 hodín.
             K. Žeriavy a zdvíhadlá s motorovým pohonom do 1000 kg vrátane
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 20 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 18 hodín.
             L. Žeriavy a zdvíhadlá s ručným pohonom od 1000 kg do 5000 kg vrátane
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 20 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 18 hodín.
             M. Zdvíhacie ústrojenstvá dopravných vozíkov a nakladačov s motorovým pohonom určené na zdvíhanie a prepravu bremien pomocou prostriedkov na viazanie, zavesenie alebo na uchopenie
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 16 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 12 hodín.
             N. Zdvíhacie ústrojenstvá na manipuláciu s kontajnermi radu ISO
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 12 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 10 hodín.
             O. Zdvíhacie rampy, zdvíhacie plošiny, stojanové zdviháky a zdvíhacie čelá nákladných automobilov s motorovým pohonom, ktorými sa zdvíhajú bremená
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 20 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 18 hodín.
             P. Vrátky s motorovým pohonom používané na zdvíhanie bremien
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 16 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 12 hodín.
             R. Stavebné výťahy nákladné so zakázanou dopravou osôb
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 16 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 12 hodín.
             S. Zvislé posuvné brány s motorovým pohonom
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 16 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 12 hodín.
             T. Zariadenia na zavesenie alebo na uchopenie bremien, ktoré sú trvalou súčasťou vyhradených technických zariadení zdvíhacích
               a) všeobecné požiadavky podľa I. časti,
-              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 12 hodín.
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej 10 hodín.
+            U. Zdvíhacie čelá určené na zdvíhanie osôb pri nastupovaní a vystupovaní z vozidla
+              a) všeobecné požiadavky podľa I. časti,
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej ôsmich hodín.
+            V. Regálové zakladače bez stanovišťa obsluhy a ich presuvne okrem zariadení, ktoré sú súčasťou automatizovaných systémov na manipuláciu a skladovanie
+              a) všeobecné požiadavky podľa I. časti,
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej ôsmich hodín.
+            W. Javiskové zariadenia s ľudským pohonom
+              a) všeobecné požiadavky podľa I. časti,
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej ôsmich hodín.
+            X. Schodiskové výťahy a zvislé zdvíhacie plošiny určené na používanie osobou s obmedzenou schopnosťou pohybu
+              a) všeobecné požiadavky podľa I. časti,
+              b) osobitné požiadavky podľa II. časti týkajúce sa tohto druhu vyhradených technických zariadení zdvíhacích v rozsahu najmenej ôsmich hodín.
           Forma skončenia: písomný doklad o absolvovaní výchovy a vzdelávania podľa skupiny vyhradených technických zariadení zdvíhacích.
           Odborný zástupca: revízny technik vyhradených technických zariadení zdvíhacích s príslušným rozsahom osvedčenia.
           Aktualizačná odborná príprava revíznych technikov vyhradených technických zariadení zdvíhacích v rozsahu najmenej ôsmich hodín obsahuje najmä
@@ -315,7 +359,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Osvedčenie revízneho technika“.
           Odborný zástupca: revízny technik vyhradených technických zariadení zdvíhacích s príslušným rozsahom osvedčenia.
         03.2 Výchova a vzdelávanie osôb na obsluhu
-          Výchova a vzdelávanie osôb na obsluhu mobilného žeriava výložníkového typu a vežového žeriava výložníkového typu a na obsluhu pohyblivej pracovnej plošiny na podvozku s motorovým pohonom s výškou zdvihu nad 1,5 m v rozsahu najmenej 12 hodín obsahuje najmä
+          Výchova a vzdelávanie osôb na obsluhu mobilného žeriava výložníkového typu a vežového žeriava výložníkového typu a na obsluhu pohyblivej pracovnej plošiny na podvozku s motorovým pohonom s výškou zdvihu nad 1,5 m v rozsahu najmenej desiatich hodín obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti osôb na obsluhu mobilného žeriava výložníkového typu, vežového žeriava výložníkového typu alebo na obsluhu pohyblivej pracovnej plošiny na podvozku s motorovým pohonom s výškou zdvihu nad 1,5 m.
             II. časť: Osobitné požiadavky so zameraním na
               a) konštrukciu a funkciu bezpečnostných zariadení,
@@ -323,14 +367,14 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
               c) poskytovanie prvej pomoci pri úraze elektrickým prúdom.
           Forma skončenia: písomný doklad o absolvovaní výchovy a vzdelávania na obsluhu príslušného vyhradeného technického zariadenia.
           Odborný zástupca: revízny technik vyhradených technických zariadení zdvíhacích s príslušným rozsahom osvedčenia.
-          Aktualizačná odborná príprava osôb na obsluhu mobilného žeriava výložníkového typu a vežového žeriava výložníkového typu a na obsluhu pohyblivej pracovnej plošiny na podvozku s motorovým pohonom s výškou zdvihu nad 1,5 m v rozsahu najmenej šiestich hodín obsahuje najmä
+          Aktualizačná odborná príprava osôb na obsluhu mobilného žeriava výložníkového typu a vežového žeriava výložníkového typu a na obsluhu pohyblivej pracovnej plošiny na podvozku s motorovým pohonom s výškou zdvihu nad 1,5 m v rozsahu najmenej štyroch hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti,
             2. zmeny právnych predpisov a ostatných predpisov na zaistenie bezpečnosti a ochrany zdravia pri práci týkajúce sa jednotlivých skupín vyhradených technických zariadení zdvíhacích,
             3. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri obsluhe mobilného žeriava výložníkového typu, vežového žeriava výložníkového typu alebo na obsluhu pohyblivej pracovnej plošiny na podvozku s motorovým pohonom s výškou zdvihu nad 1,5 m.
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Preukaz“.
           Odborný zástupca: revízny technik vyhradených technických zariadení zdvíhacích s príslušným rozsahom osvedčenia.
         03.3 Výchova a vzdelávanie osôb na opravy
-          Výchova a vzdelávanie osôb na opravy osobných výťahov a nákladných výťahov s povolenou dopravou osôb v rozsahu najmenej 16 hodín obsahuje najmä
+          Výchova a vzdelávanie osôb na opravy osobných výťahov a nákladných výťahov s povolenou dopravou osôb v rozsahu najmenej 12 hodín obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti osôb na opravy osobných výťahov a nákladných výťahov s povolenou dopravou osôb.
             II. časť: Osobitné požiadavky so zameraním na
               a) konštrukciu a funkciu bezpečnostných zariadení,
@@ -344,17 +388,17 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Osvedčenie“.
           Odborný zástupca: revízny technik vyhradených technických zariadení zdvíhacích s príslušným rozsahom osvedčenia.
         03.4 Výchova a vzdelávanie viazačov bremien
-          Výchova a vzdelávanie viazačov bremien v rozsahu najmenej 20 hodín obsahuje najmä
+          Výchova a vzdelávanie viazačov bremien v rozsahu najmenej 18 hodín obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti viazačov bremien.
             II. časť: Osobitné požiadavky
               1. so zameraním na
                 a) prevádzku a obsluhu zdvíhacieho zariadenia týkajúce sa výkonu činnosti viazačov bremien,
                 b) viazanie, zavesovanie a uchopenie bremien vrátane zásad komunikácie s obsluhou zdvíhacieho zariadenia,
-              2. praktická časť v rozsahu najmenej desiatich hodín.
+              2. praktická časť v rozsahu najmenej šiestich hodín.
           Spôsob záverečného overovania vedomostí: podľa § 3 vrátane vykonania skúšky z praktickej časti podľa II. časti druhého bodu.
           Forma skončenia: písomný doklad „Preukaz viazača bremien“.
           Odborný zástupca: revízny technik vyhradených technických zariadení zdvíhacích s príslušným rozsahom osvedčenia.
-          Aktualizačná odborná príprava viazačov bremien v rozsahu najmenej ôsmich hodín obsahuje najmä
+          Aktualizačná odborná príprava viazačov bremien v rozsahu najmenej šiestich hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti,
             2. zmeny právnych predpisov a ostatných predpisov na zaistenie bezpečnosti a ochrany zdravia pri práci týkajúce sa problematiky vyhradených technických zariadení zdvíhacích podľa II. časti prvého bodu,
             3. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri činnosti viazačov bremien.
@@ -366,16 +410,16 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
           Výchova a vzdelávanie revíznych technikov vyhradených technických zariadení plynových obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti revíznych technikov v rozsahu najmenej štyroch hodín.
             II. časť: Osobitné požiadavky
-              1. v rozsahu najmenej ôsmich hodín so zameraním na
+              1. v rozsahu najmenej šiestich hodín so zameraním na
                 a) rozdelenie plynov, fyzikálne a chemické vlastnosti plynov a zisťovanie prítomnosti plynov,
                 b) spaľovanie plynných palív, medze výbušnosti pre zmesi plynov pri zmesiach plynov a ťahové pomery v spaľovacích priestoroch,
                 c) vlastnosti materiálov a zváranie, skúšanie materiálov a zvarov,
                 d) posudzovanie rizík (postup analyzovania rizík a hodnotenia rizík),
                 e) základy poskytovania prvej pomoci,
-              2. skúšky, odborné prehliadky a odborné skúšky plynových zariadení v rozsahu najmenej ôsmich hodín so zameraním na
+              2. skúšky, odborné prehliadky a odborné skúšky plynových zariadení v rozsahu najmenej šiestich hodín so zameraním na
                 a) druhy, rozsah a termíny skúšok a odborných prehliadok a odborných skúšok plynových zariadení,
                 b) prípravu plynového zariadenia na skúšku, odbornú prehliadku a odbornú skúšku, jej vykonanie a vypracovanie písomného dokladu,
-              3. stavebná skúška a prvá tlaková skúška plynových zariadení v rozsahu najmenej štyroch hodín so zameraním na
+              3. stavebná skúška a prvá tlaková skúška plynových zariadení v rozsahu najmenej dvoch hodín so zameraním na
                 a) vykonanie stavebnej skúšky a prípravu a vykonanie tlakovej skúšky plynových zariadení,
                 b) konštrukčnú a sprievodnú dokumentáciu.
           Výchova a vzdelávanie revíznych technikov podľa skupín vyhradených technických zariadení plynových obsahuje najmä
@@ -414,7 +458,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
             G. Zariadenia určené na rozvod plynov
               a) všeobecné požiadavky podľa I. časti,
               b) osobitné požiadavky podľa II. časti prvého bodu až tretieho bodu a
-                ba. rozdelenie plynov podľa médií a tlaku v rozsahu najmenej dvoch hodín,
+                ba. rozdelenie plynov podľa médií a tlaku v rozsahu najmenej jednej hodiny,
                 bb. ochranné pásma plynovodov, zabezpečovacie a meracie zariadenia v rozsahu najmenej dvoch hodín,
                 bc. zváranie, kontrola a montáž potrubia v rozsahu najmenej dvoch hodín.
             H. Zariadenia určené na spotrebu plynu spaľovaním
@@ -437,21 +481,21 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Osvedčenie revízneho technika“.
           Odborný zástupca: revízny technik vyhradených technických zariadení plynových s príslušným rozsahom osvedčenia.
         04.2 Výchova a vzdelávanie osôb na obsluhu
-          Výchova a vzdelávanie osôb na obsluhu vyhradených technických zariadení plynových uvedených v skupine 04.1 Výchova a vzdelávanie revíznych technikov okrem zariadení určených na zásobovanie plynom z kovových tlakových nádob stabilných alebo z kovových tlakových nádob na dopravu plynov (tlakové stanice) a zariadení určených na rozvod plynov v rozsahu najmenej 16 hodín obsahuje najmä
+          Výchova a vzdelávanie osôb na obsluhu vyhradených technických zariadení plynových uvedených v skupine 04.1 Výchova a vzdelávanie revíznych technikov okrem zariadení určených na zásobovanie plynom z kovových tlakových nádob stabilných alebo z kovových tlakových nádob na dopravu plynov (tlakové stanice) a zariadení určených na rozvod plynov v rozsahu najmenej 12 hodín obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti osôb na obsluhu vyhradených technických zariadení plynových.
             II. časť: Osobitné požiadavky so zameraním na
               a) II. časť prvý bod skupiny 04.1 Výchova a vzdelávanie revíznych technikov,
               b) prevádzku, obsluhu a údržbu vyhradených technických zariadení plynových.
           Forma skončenia: písomný doklad o absolvovaní výchovy a vzdelávania na obsluhu príslušného vyhradeného technického zariadenia plynového.
           Odborný zástupca: revízny technik vyhradených technických zariadení plynových s príslušným rozsahom osvedčenia.
-          Aktualizačná odborná príprava osôb na obsluhu vyhradených technických zariadení plynových uvedených v skupine 04.1 Výchova a vzdelávanie revíznych technikov okrem zariadení určených na zásobovanie plynom z kovových tlakových nádob stabilných alebo z kovových tlakových nádob na dopravu plynov (tlakové stanice) a zariadení určených na rozvod plynov v rozsahu najmenej šiestich hodín obsahuje najmä
+          Aktualizačná odborná príprava osôb na obsluhu vyhradených technických zariadení plynových uvedených v skupine 04.1 Výchova a vzdelávanie revíznych technikov okrem zariadení určených na zásobovanie plynom z kovových tlakových nádob stabilných alebo z kovových tlakových nádob na dopravu plynov (tlakové stanice) a zariadení určených na rozvod plynov v rozsahu najmenej štyroch hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti,
             2. zmeny právnych predpisov a ostatných predpisov na zaistenie bezpečnosti a ochrany zdravia pri práci týkajúce sa jednotlivých skupín vyhradených technických zariadení plynových,
             3. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri obsluhe vyhradených technických zariadení plynových.
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Preukaz“.
           Odborný zástupca: revízny technik vyhradených technických zariadení plynových s príslušným rozsahom osvedčenia.
         04.3 Výchova a vzdelávanie osôb na opravy
-          Výchova a vzdelávanie osôb na opravy vyhradených technických zariadení plynových uvedených v skupine 04.1 Výchova a vzdelávanie revíznych technikov v rozsahu najmenej 16 hodín obsahuje najmä
+          Výchova a vzdelávanie osôb na opravy vyhradených technických zariadení plynových uvedených v skupine 04.1 Výchova a vzdelávanie revíznych technikov v rozsahu najmenej 12 hodín obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti osôb na opravy vyhradených technických zariadení plynových.
             II. časť: Osobitné požiadavky so zameraním na
               a) II. časť prvý bod skupiny 04.1 Výchova a vzdelávanie revíznych technikov,
@@ -480,7 +524,7 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
                 g) elektrické zariadenie v osobitných podmienkach,
                 h) odborné prehliadky a odborné skúšky vyhradených technických zariadení elektrických,
               2. so zameraním na špecifické podmienky pri práci na elektrických zariadeniach.
-          Výchova a vzdelávanie elektrotechnikov, samostatných elektrotechnikov a elektrotechnikov na riadenie činností alebo na riadenie prevádzky elektrických zariadení podľa napätia a triedy objektu obsahuje najmä
+          Výchova a vzdelávanie elektrotechnikov, samostatných elektrotechnikov a elektrotechnikov na riadenie činností alebo na riadenie prevádzky vyhradených technických zariadení elektrických podľa skupiny vyhradených technických zariadení elektrických a triedy objektu obsahuje najmä
             A. Elektrické zariadenia do 1000 V, trieda objektu A – bez nebezpečenstva výbuchu
               A. 1 Elektrotechnik
                 a) všeobecné požiadavky podľa I. časti,
@@ -545,21 +589,39 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
           Výchova a vzdelávanie revíznych technikov vyhradených technických zariadení elektrických obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti revíznych technikov v rozsahu najmenej štyroch hodín.
             II. časť: Osobitné požiadavky
-              1. v rozsahu najmenej 28 hodín so zameraním na
+              1. so zameraním na
                 a) technickú dokumentáciu, názvoslovie, značky a výkresy v elektrotechnike, bezpečnostné tabuľky a nápisy,
                 b) základné rozdelenie a pripájanie elektrických zariadení, dimenzovanie a istenie vodičov, menovité napätia a menovité prúdy, spôsoby označovania a kryty,
                 c) ochranu pred úrazom elektrickým prúdom a ochranu pred účinkami atmosférickej a statickej elektriny a uzemňovanie,
                 d) posudzovanie rizík (postup analyzovania rizík a hodnotenia rizík),
                 e) druhy prostredia, vonkajšie vplyvy a protokol o určení vonkajších vplyvov,
-                f) bezpečnostné požiadavky pri práci na elektrických zariadeniach, prvú pomoc pri úrazoch elektrickým prúdom,
+                f) bezpečnostné požiadavky pri práci na elektrických zariadeniach a prvú pomoc pri úrazoch elektrickým prúdom,
                 g) kladenie elektrických vedení,
                 h) elektrické zariadenia v osobitných podmienkach, elektrické stanice a ochranu pracovných strojov,
                 i) odborné prehliadky a odborné skúšky vyhradených technických zariadení elektrických,
                 j) metódy meraní,
                 k) vypracovanie cvičnej správy o odbornej prehliadke a odbornej skúške,
-              2. v rozsahu najmenej štyroch hodín so zameraním na špecifické podmienky pri práci na elektrických zariadeniach.
-          Výchova a vzdelávanie revíznych technikov sa vzťahuje na revíznych technikov vykonávajúcich činnosť na vyhradených technických zariadeniach elektrických podľa napätia a triedy objektu uvedených v skupine 05.1 Výchova a vzdelávanie elektrotechnikov, samostatných elektrotechnikov a elektrotechnikov na riadenie činností alebo na riadenie prevádzky.
-          Forma skončenia výchovy a vzdelávania: písomný doklad o absolvovaní výchovy a vzdelávania na vyhradených technických zariadeniach elektrických podľa napätia a triedy objektu uvedených v skupine 05.1 Výchova a vzdelávanie elektrotechnikov, samostatných elektrotechnikov a elektrotechnikov na riadenie činností alebo na riadenie prevádzky.
+              2. so zameraním na špecifické podmienky pri práci na elektrických zariadeniach.
+          Výchova a vzdelávanie revíznych technikov vyhradených technických zariadení elektrických podľa skupiny vyhradených technických zariadení elektrických a triedy objektu obsahuje najmä:
+            A. Elektrické zariadenia do 1 000 V vrátane bleskozvodu, trieda objektu A – bez nebezpečenstva výbuchu
+              a) všeobecné požiadavky podľa I. časti,
+              b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 28 hodín.
+            B. Elektrické zariadenia nad 1 000 V vrátane bleskozvodu, trieda objektu A – bez nebezpečenstva výbuchu
+              a) všeobecné požiadavky podľa I. časti,
+              b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 28 hodín,
+              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 4 hodín.
+            C. Elektrický stroj, prístroj, rozvádzač, trieda objektu A – bez nebezpečenstva výbuchu
+              a) všeobecné požiadavky podľa I. časti,
+              b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 16 hodín,
+              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 2 hodín.
+            D. Elektrické prípojky nízkeho napätia, trieda objektu A – bez nebezpečenstva výbuchu
+              a) všeobecné požiadavky podľa I. časti,
+              b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 16 hodín,
+              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 2 hodín.
+            E. Elektrické zariadenia, trieda objektu B a B1 – s nebezpečenstvom výbuchu
+              a) všeobecné požiadavky a osobitné požiadavky podľa skupiny vyhradených technických zariadení elektrických uvedených v písm. A až D,
+              b) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 4 hodín.
+          Forma skončenia výchovy a vzdelávania: písomný doklad o absolvovaní výchovy a vzdelávania na vyhradených technických zariadeniach elektrických podľa skupiny vyhradeného technického zariadenia elektrického a triedy objektu.
           Odborný zástupca: revízny technik vyhradených technických zariadení elektrických s príslušným rozsahom osvedčenia.
           Aktualizačná odborná príprava revíznych technikov vyhradených technických zariadení elektrických v rozsahu najmenej ôsmich hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti,
@@ -590,54 +652,54 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
             B. Elektrické vozíky a vozíky so spaľovacím motorom plošinové, nízkozdvíhacie, vlečné a tlačné – s pákovým riadením (druh B)
               a) všeobecné požiadavky podľa I. časti,
               b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 13 hodín a pravidlá cestnej premávky v rozsahu najmenej šiestich hodín,
-              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej ôsmich hodín.
+              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej šiestich hodín.
             C. Elektrické vozíky a vozíky so spaľovacím motorom plošinové, nízkozdvíhacie, vlečné a tlačné – s volantovým riadením (druh C)
               C. 1 s vodičským oprávnením B, C, D alebo T
                 a) všeobecné požiadavky podľa I. časti,
                 b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 11 hodín,
-                c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej šiestich hodín.
+                c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej piatich hodín.
               C. 2 bez vodičského oprávnenia
                 a) všeobecné požiadavky podľa I. časti,
                 b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 13 hodín a pravidlá cestnej premávky v rozsahu najmenej šiestich hodín,
-                c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 15 hodín.
+                c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 12 hodín.
             D. Elektrické vozíky a vozíky so spaľovacím motorom vysokozdvíhacie – ručne vedené (druh D)
               a) všeobecné požiadavky podľa I. časti,
               b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 17 hodín,
-              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej desiatich hodín.
+              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej ôsmich hodín.
             E. Elektrické vozíky a vozíky so spaľovacím motorom vysokozdvíhacie – s pákovým riadením (druh E)
               a) všeobecné požiadavky podľa I. časti,
               b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 17 hodín,
-              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej desiatich hodín.
+              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej ôsmich hodín.
             F. Elektrické vozíky a vozíky so spaľovacím motorom vysokozdvíhacie s nosnosťou do 5 ton – s volantovým riadením (druh W1)
               F. 1 s vodičským oprávnením B, C, D alebo T
                 a) všeobecné požiadavky podľa I. časti,
                 b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 16 hodín,
-                c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 16 hodín.
+                c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 12 hodín.
               F. 2 bez vodičského oprávnenia
                 a) všeobecné požiadavky podľa I. časti,
                 b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 19 hodín a pravidlá cestnej premávky v rozsahu najmenej šiestich hodín,
-                c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 24 hodín.
+                c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 22 hodín.
             G. Elektrické vozíky a vozíky so spaľovacím motorom vysokozdvíhacie s nosnosťou nad 5 ton – s volantovým riadením a vodičským oprávnením B, C, D alebo T (druh W2)
               a) všeobecné požiadavky podľa I. časti,
               b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 16 hodín,
-              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 16 hodín.
+              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 12 hodín.
             H. Elektrické vozíky a vozíky so spaľovacím motorom vysokozdvíhacie riadené zo zdvíhacej plošiny (druh G)
               a) všeobecné požiadavky podľa I. časti,
               b) osobitné požiadavky podľa II. časti prvého bodu v rozsahu najmenej 21 hodín,
-              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 16 hodín.
+              c) osobitné požiadavky podľa II. časti druhého bodu v rozsahu najmenej 12 hodín.
             I. Špeciálne motorové vozíky (druh Z) podľa podmienok ustanovených výrobcom alebo dovozcom motorových vozíkov.
           Spôsob záverečného overovania vedomostí:
             a) písomná skúška s minimálnym počtom 25 otázok,
             b) ústna skúška s minimálnym počtom troch otázok,
             c) skúška z praktickej časti zameraná na činnosti podľa II. časti druhého bodu.
           Forma skončenia: písomný doklad „Preukaz obsluhy motorového vozíka“.
-          Odborný zástupca: inštruktor motorových vozíkov podľa triedy, druhu a spôsobu riadenia motorového vozíka.
+          Odborný zástupca: bezpečnostný technik.
           Aktualizačná odborná príprava osôb na obsluhu motorových vozíkov v rozsahu najmenej ôsmich hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti,
             2. zmeny právnych predpisov a ostatných predpisov na zaistenie bezpečnosti a ochrany zdravia pri práci týkajúce sa jednotlivých tried a druhov motorových vozíkov,
             3. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri obsluhe motorových vozíkov.
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Preukaz obsluhy motorového vozíka“.
-          Odborný zástupca: inštruktor motorových vozíkov podľa triedy, druhu a spôsobu riadenia motorového vozíka.
+          Odborný zástupca: bezpečnostný technik.
   Príloha č. 8 k vyhláške č. 356/2007 Z. z.
       Skupina 07 Bezpečnosť a ochrana zdravia pri práci vo výške
         07.1 Výchova a vzdelávanie zamestnancov pracujúcich vo výške
@@ -654,13 +716,13 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
                 b) ústna skúška, pri ktorej sú otázky zostavené z oblastí podľa I. časti a II. časti prvého bodu,
                 c) skúška z praktickej časti podľa II. časti druhého bodu.
           Forma skončenia výchovy a vzdelávania: písomný doklad „Preukaz“ na prácu vo výške vykonávanú podľa druhu špeciálnej techniky.
-          Odborný zástupca: inštruktor na prácu vo výške so špeciálnou technikou.
+          Odborný zástupca: bezpečnostný technik v stavebníctve.
           Aktualizačná odborná príprava zamestnancov pracujúcich vo výške pomocou špeciálnej horolezeckej a speleologickej techniky v rozsahu najmenej ôsmich hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti,
             2. zmeny právnych predpisov a ostatných predpisov na zaistenie bezpečnosti a ochrany zdravia pri práci vo výške a právnych predpisov upravujúcich používanie osobných ochranných pracovných prostriedkov proti pádu,
             3. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri práci vo výške pomocou špeciálnej horolezeckej a speleologickej techniky.
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Preukaz“ na prácu vo výške vykonávanú podľa druhu špeciálnej techniky.
-          Odborný zástupca: inštruktor na prácu vo výške so špeciálnou technikou.
+          Odborný zástupca: bezpečnostný technik v stavebníctve.
         07.2 Výchova a vzdelávanie osôb na montáž a demontáž lešenia (lešenári)
           Výchova a vzdelávanie osôb na montáž a demontáž lešenia (lešenári) obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa výkonu činnosti osôb na montáž a demontáž lešenia (lešenári) v rozsahu najmenej jednej hodiny.
@@ -680,12 +742,12 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
               3. praktická časť v rozsahu najmenej 16 hodín.
           Spôsob záverečného overovania vedomostí: podľa § 3 vrátane vykonania skúšky z praktickej časti podľa II. časti tretieho bodu.
           Forma skončenia: písomný doklad „Preukaz lešenára“ podľa druhu lešenia.
-          Odborný zástupca: inštruktor lešenárskej techniky podľa druhu lešenia.
+          Odborný zástupca: bezpečnostný technik v stavebníctve.
           Aktualizačná odborná príprava osôb na montáž a demontáž lešenia (lešenárov) v rozsahu najmenej štyroch hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti a II. časti prvého bodu a druhého bodu,
             2. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri montáži a demontáži lešení.
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Preukaz lešenára“.
-          Odborný zástupca: inštruktor lešenárskej techniky podľa druhu lešenia.
+          Odborný zástupca: bezpečnostný technik v stavebníctve.
   Príloha č. 9 k vyhláške č. 356/2007 Z. z.
       Skupina 08 Bezpečnosť a ochrana zdravia pri práci so stavebnými strojmi a zariadeniami
         08.1 Výchova a vzdelávanie zamestnancov na obsluhu vybraných stavebných strojov a zariadení
@@ -700,12 +762,12 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
             2. stroje a zariadenia na výrobu, spracovávanie a presun betónových zmesí (betonárka),
             3. ostatné stroje a zariadenia (špeciálny motorový snehový stroj, kompresor).
           Forma skončenia: písomný doklad o absolvovaní výchovy a vzdelávania na obsluhu vybraných stavebných strojov a zariadení so zameraním na bezpečnosť a ochranu zdravia pri práci.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik v stavebníctve.
           Aktualizačná odborná príprava zamestnancov na obsluhu vybraných stavebných strojov a zariadení v rozsahu najmenej šiestich hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti a II. časti,
             2. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri obsluhe vybraných stavebných strojov a zariadení.
           Forma skončenia: potvrdenie o absolvovaní aktualizačnej odbornej prípravy na obsluhu vybraných stavebných strojov a zariadení so zameraním na bezpečnosť a ochranu zdravia pri práci s uvedením dátumu jej vykonania.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik v stavebníctve.
   Príloha č. 10 k vyhláške č. 356/2007 Z. z.
       Skupina 09 Bezpečnosť a ochrana zdravia pri práci s poľnohospodárskymi strojmi a zariadeniami
         09.1 Výchova a vzdelávanie zamestnancov na obsluhu vybraných poľnohospodárskych strojov a zariadení
@@ -720,12 +782,12 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
             2. obilné kombajny,
             3. špeciálne stroje na zber poľnohospodárskych plodín.
           Forma skončenia: písomný doklad o absolvovaní výchovy a vzdelávania na obsluhu vybraných poľnohospodárskych strojov a zariadení so zameraním na bezpečnosť a ochranu zdravia pri práci.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik v poľnohospodárstve.
           Aktualizačná odborná príprava zamestnancov na obsluhu vybraných poľnohospodárskych strojov a zariadení v rozsahu najmenej šiestich hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených I. časti a II. časti,
             2. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri obsluhe vybraných poľnohospodárskych strojov a zariadení.
           Forma skončenia: potvrdenie o absolvovaní aktualizačnej odbornej prípravy na obsluhu vybraných poľnohospodárskych strojov a zariadení so zameraním na bezpečnosť a ochranu zdravia pri práci s uvedením dátumu jej vykonania.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik v poľnohospodárstve.
   Príloha č. 11 k vyhláške č. 356/2007 Z. z.
       Skupina 10 Bezpečnosť a ochrana zdravia pri práci s lesníckymi strojmi a zariadeniami
         10.1 Výchova a vzdelávanie osôb na obsluhu vybraných lesníckych strojov a zariadení
@@ -742,34 +804,34 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
             4. stabilné lanové dopravné zariadenia v lesníctve,
             5. jednoúčelové a viacúčelové zariadenia na ťažbu, odvetvovanie, krátenie a odkôrňovanie stromov a drevných sortimentov.
           Forma skončenia: písomný doklad o absolvovaní výchovy a vzdelávania na obsluhu vybraných lesníckych strojov a zariadení so zameraním na bezpečnosť a ochranu zdravia pri práci.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik v lesníctve.
           Aktualizačná odborná príprava osôb na obsluhu vybraných lesníckych strojov a zariadení v rozsahu najmenej šiestich hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti a II. časti,
             2. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri obsluhe vybraných lesníckych strojov a zariadení.
           Forma skončenia: potvrdenie o absolvovaní aktualizačnej odbornej prípravy na obsluhu vybraných lesníckych strojov a zariadení so zameraním na bezpečnosť a ochranu zdravia pri práci s uvedením dátumu jej vykonania.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik v lesníctve.
         10.2 Výchova a vzdelávanie osôb na obsluhu ručnej motorovej reťazovej píly pri ťažbe dreva
           Výchova a vzdelávanie osôb na obsluhu ručnej motorovej reťazovej píly s elektrickým motorom alebo spaľovacím motorom (ďalej len „motorová píla“) pri ťažbe dreva obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa obsluhy motorovej píly v rozsahu najmenej jednej hodiny.
             II. časť: Osobitné požiadavky
-              1. v rozsahu najmenej 23 hodín so zameraním na
+              1. v rozsahu najmenej 20 hodín so zameraním na
                 a) problematiku bezpečnosti a ochrany zdravia pri ťažbe a manipulácii dreva upravenú právnymi predpismi a ostatnými predpismi na zaistenie bezpečnosti a ochrany zdravia pri práci,
                 b) technologické postupy pri ťažbe a manipulácii dreva,
                 c) kontrolu a údržbu motorovej píly vrátane údržby rezacej časti,
                 d) zásady poskytovania prvej pomoci,
-              2. praktická časť v rozsahu najmenej 40 hodín so zameraním na
+              2. praktická časť v rozsahu najmenej 36 hodín so zameraním na
                 a) zvislé a kombinované rezy,
                 b) odvetvovanie,
                 c) ťažbu dreva v poraste,
                 d) manipuláciu s drevnou hmotou.
           Spôsob záverečného overovania vedomostí: podľa § 3 vrátane vykonania skúšky z praktickej časti podľa II. časti druhého bodu.
           Forma skončenia: písomný doklad „Preukaz“ na obsluhu motorovej píly pri ťažbe dreva v rozsahu podľa druhu jej pohonu.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik v lesníctve.
           Aktualizačná odborná príprava osôb na obsluhu motorovej píly pri ťažbe dreva v rozsahu najmenej ôsmich hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti a II. časti prvého bodu,
             2. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri práci s motorovou pílou pri ťažbe dreva.
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Preukaz“.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik v lesníctve.
         10.3 Výchova a vzdelávanie osôb na obsluhu ručnej motorovej reťazovej píly pri inej činnosti
           Výchova a vzdelávanie osôb na obsluhu motorovej píly pri inej činnosti obsahuje najmä
             I. časť: Všeobecné požiadavky podľa prílohy č. 1 týkajúce sa obsluhy motorovej píly v rozsahu najmenej jednej hodiny.
@@ -782,10 +844,10 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
               2. praktická časť v rozsahu najmenej ôsmich hodín.
           Spôsob záverečného overovania vedomostí: podľa § 3 vrátane vykonania skúšky z praktickej časti podľa II. časti druhého bodu.
           Forma skončenia: písomný doklad „Preukaz“ na obsluhu motorovej píly pri inej činnosti v rozsahu podľa druhu jej pohonu.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik v lesníctve.
           Aktualizačná odborná príprava osôb na obsluhu motorovej píly pri inej činnosti v rozsahu najmenej šiestich hodín obsahuje najmä
             1. zmeny v požiadavkách uvedených v I. časti a II. časti prvého bodu,
             2. aktuálne poznatky súvisiace s bezpečnosťou a ochranou zdravia pri práci s motorovou pílou pri inej činnosti.
           Forma skončenia: uvedenie dátumu absolvovania aktualizačnej odbornej prípravy v písomnom doklade „Preukaz“.
-          Odborný zástupca: autorizovaný bezpečnostný technik.
+          Odborný zástupca: bezpečnostný technik v lesníctve.
 </regulation_text>

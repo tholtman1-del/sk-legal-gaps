@@ -9,6 +9,17 @@ title: ktorou sa vykonáva zákon Národnej rady Slovenskej republiky č. 215/19
 opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (ďalej len „úrad“) podľa § 28 ods. 1 zákona Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250801, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 75/2011 (VYHLÁŠKA): Úrad geodézie, kartografie a katastra Slovenskej republiky (ďalej len „úrad“) podľa § 28 ods. 1 zákona Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
+- 26/2014 (VYHLÁŠKA): Úrad geodézie, kartografie a katastra Slovenskej republiky podľa § 28 ods. 1 zákona Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii v znení neskorších predpisov ustanovuje:
+- 276/2019 (VYHLÁŠKA): Úrad geodézie, kartografie a katastra Slovenskej republiky podľa § 28 ods. 1 písm. h) a i) zákona Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii v znení zákona č. 212/2018 Z. z. ustanovuje:
+- 50/2024 (VYHLÁŠKA): Úrad geodézie, kartografie a katastra Slovenskej republiky podľa § 28 ods. 1 písm. a), b), f) a i) zákona Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii v znení neskorších predpisov ustanovuje:
+- 210/2025 (VYHLÁŠKA): Úrad geodézie, kartografie a katastra Slovenskej republiky podľa § 28 ods. 1 písm. a), b), f), h) a i) zákona Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 28 ods. 1 of act 215/1995 (printed as „§ 28 ods. 1 zákona Národnej rady Slovenskej republiky č. 215/1995 Z. z.“)
 [version 20090201] cited unit:
@@ -38,12 +49,85 @@ opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (�
         3. vykonávanie kartografických činností a tvorbu kartografických diel,
         4. zloženie geografického informačného systému,
       b) náležitosti žiadosti o vydanie súhlasu na vykonávanie leteckého meračského snímkovania a leteckého diaľkového prieskumu Zeme a postup pri odovzdaní a archivovaní prvotných materiálov leteckého diaľkového prieskumu Zeme a leteckých meračských snímok.
+[version 20250401] cited unit:
+  (1) Úrad všeobecne záväzným právnym predpisom podrobnejšie upraví
+    a) záväzné geodetické systémy a lokalizačné štandardy na základné štátne mapové diela a na vedenie základnej bázy údajov pre geografický informačný systém mimo potrieb obrany štátu a potrieb správy štátnych hraníc,
+    b) správu geodetických základov, zriaďovanie a aktualizáciu bodov geodetických základov, bodov podrobného polohového bodového poľa, geodetických bodov štátnych hraníc a hraničných znakov,
+    c) vykonávanie geodetických činností,
+    d) vykonávanie kartografických činností,
+    e) postup pri štandardizácii geografického názvoslovia,
+    f) spravovanie informačného systému geodézie, kartografie a katastra a poskytovanie informácií z neho,
+    g) postup pri vydávaní osvedčenia o osobitnej odbornej spôsobilosti a spôsob autorizačného a úradného overenia vybraných geodetických a kartografických činností,
+    h) popis údajov spravovaných v informačnom systéme geodézie, kartografie a katastra metaúdajmi,
+    i) postup pri vydávaní preukazu geodeta,
+    j) evidovanie údajov o rodinnom dome, bytovom dome a byte v bytovom dome, ktoré sa zapisujú do informačného systému geodézie, kartografie a katastra.
+[version 20250401] enclosing section:
+  § 28
+  Splnomocňovacie ustanovenie
+    (1) Úrad všeobecne záväzným právnym predpisom podrobnejšie upraví
+      a) záväzné geodetické systémy a lokalizačné štandardy na základné štátne mapové diela a na vedenie základnej bázy údajov pre geografický informačný systém mimo potrieb obrany štátu a potrieb správy štátnych hraníc,
+      b) správu geodetických základov, zriaďovanie a aktualizáciu bodov geodetických základov, bodov podrobného polohového bodového poľa, geodetických bodov štátnych hraníc a hraničných znakov,
+      c) vykonávanie geodetických činností,
+      d) vykonávanie kartografických činností,
+      e) postup pri štandardizácii geografického názvoslovia,
+      f) spravovanie informačného systému geodézie, kartografie a katastra a poskytovanie informácií z neho,
+      g) postup pri vydávaní osvedčenia o osobitnej odbornej spôsobilosti a spôsob autorizačného a úradného overenia vybraných geodetických a kartografických činností,
+      h) popis údajov spravovaných v informačnom systéme geodézie, kartografie a katastra metaúdajmi,
+      i) postup pri vydávaní preukazu geodeta,
+      j) evidovanie údajov o rodinnom dome, bytovom dome a byte v bytovom dome, ktoré sa zapisujú do informačného systému geodézie, kartografie a katastra.
+    (2) Ministerstvo obrany Slovenskej republiky všeobecne záväzným právnym predpisom podrobnejšie upraví
+      a) pre potreby obrany štátu
+        1. záväzné geodetické systémy a lokalizačné štandardy,
+        2. vykonávanie geodetických činností,
+        3. vykonávanie kartografických činností a tvorbu kartografických diel,
+        4. zloženie geografického informačného systému,
+      b) náležitosti žiadosti o vydanie súhlasu na vykonávanie leteckého meračského snímkovania a leteckého diaľkového prieskumu Zeme a postup pri odovzdaní a archivovaní prvotných materiálov leteckého diaľkového prieskumu Zeme a leteckých meračských snímok.
+[current version of the act] provision still exists: True
+
+## § 28 ods. 1 písm. h) of act 215/1995 (printed as „§ 28 ods. 1 písm. h) a i) [cited by the amending instrument 276/2019]“)
+[version 20250401] lead-in of enclosing unit: Úrad všeobecne záväzným právnym predpisom podrobnejšie upraví
+[version 20250401] cited unit:
+  h) popis údajov spravovaných v informačnom systéme geodézie, kartografie a katastra metaúdajmi,
+[version 20250401] enclosing section:
+[the same section as shown above for act 215/1995]
+[current version of the act] provision still exists: True
+
+## § 28 ods. 1 písm. a) of act 215/1995 (printed as „§ 28 ods. 1 písm. a) [cited by the amending instrument 50/2024]“)
+[version 20250401] lead-in of enclosing unit: Úrad všeobecne záväzným právnym predpisom podrobnejšie upraví
+[version 20250401] cited unit:
+  a) záväzné geodetické systémy a lokalizačné štandardy na základné štátne mapové diela a na vedenie základnej bázy údajov pre geografický informačný systém mimo potrieb obrany štátu a potrieb správy štátnych hraníc,
+[version 20250401] enclosing section:
+[the same section as shown above for act 215/1995]
+[current version of the act] provision still exists: True
+
+## § 28 ods. 1 písm. b) of act 215/1995 (printed as „b) [cited by the amending instrument 50/2024]“)
+[version 20250401] lead-in of enclosing unit: Úrad všeobecne záväzným právnym predpisom podrobnejšie upraví
+[version 20250401] cited unit:
+  b) správu geodetických základov, zriaďovanie a aktualizáciu bodov geodetických základov, bodov podrobného polohového bodového poľa, geodetických bodov štátnych hraníc a hraničných znakov,
+[version 20250401] enclosing section:
+[the same section as shown above for act 215/1995]
+[current version of the act] provision still exists: True
+
+## § 28 ods. 1 písm. f) of act 215/1995 (printed as „f) [cited by the amending instrument 50/2024]“)
+[version 20250401] lead-in of enclosing unit: Úrad všeobecne záväzným právnym predpisom podrobnejšie upraví
+[version 20250401] cited unit:
+  f) spravovanie informačného systému geodézie, kartografie a katastra a poskytovanie informácií z neho,
+[version 20250401] enclosing section:
+[the same section as shown above for act 215/1995]
+[current version of the act] provision still exists: True
+
+## § 28 ods. 1 písm. i) of act 215/1995 (printed as „i) zákona Národnej rady Slovenskej republiky č. 215/1995 Z. z. [cited by the amending instrument 50/2024]“)
+[version 20250401] lead-in of enclosing unit: Úrad všeobecne záväzným právnym predpisom podrobnejšie upraví
+[version 20250401] cited unit:
+  i) postup pri vydávaní preukazu geodeta,
+[version 20250401] enclosing section:
+[the same section as shown above for act 215/1995]
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 215/1995 o geodézii a kartografii (version(s): 20090201)
+## Act 215/1995 o geodézii a kartografii (version(s): 20090201, 20250401)
 - [paragraf-13.odsek-1] Kvalitatívne podmienky
   Záväzné kvalitatívne podmienky na vykonávanie vybraných geodetických a kartografických činností uvedených v § 6 ustanoví úrad všeobecne záväzným právnym predpisom.
 - [paragraf-28.odsek-1] Splnomocňovacie ustanovenie
@@ -63,6 +147,18 @@ opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (�
       3. vykonávanie kartografických činností a tvorbu kartografických diel,
       4. zloženie geografického informačného systému,
     b) náležitosti žiadosti o vydanie súhlasu na vykonávanie leteckého meračského snímkovania a leteckého diaľkového prieskumu Zeme a postup pri odovzdaní a archivovaní prvotných materiálov leteckého diaľkového prieskumu Zeme a leteckých meračských snímok.
+- [paragraf-28.odsek-1] Splnomocňovacie ustanovenie
+  (1) Úrad všeobecne záväzným právnym predpisom podrobnejšie upraví
+    a) záväzné geodetické systémy a lokalizačné štandardy na základné štátne mapové diela a na vedenie základnej bázy údajov pre geografický informačný systém mimo potrieb obrany štátu a potrieb správy štátnych hraníc,
+    b) správu geodetických základov, zriaďovanie a aktualizáciu bodov geodetických základov, bodov podrobného polohového bodového poľa, geodetických bodov štátnych hraníc a hraničných znakov,
+    c) vykonávanie geodetických činností,
+    d) vykonávanie kartografických činností,
+    e) postup pri štandardizácii geografického názvoslovia,
+    f) spravovanie informačného systému geodézie, kartografie a katastra a poskytovanie informácií z neho,
+    g) postup pri vydávaní osvedčenia o osobitnej odbornej spôsobilosti a spôsob autorizačného a úradného overenia vybraných geodetických a kartografických činností,
+    h) popis údajov spravovaných v informačnom systéme geodézie, kartografie a katastra metaúdajmi,
+    i) postup pri vydávaní preukazu geodeta,
+    j) evidovanie údajov o rodinnom dome, bytovom dome a byte v bytovom dome, ktoré sa zapisujú do informačného systému geodézie, kartografie a katastra.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -71,77 +167,104 @@ opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (�
   Predmet úpravy
   Táto vyhláška podrobnejšie upravuje
     a) záväzné geodetické systémy,
-    b) spravovanie informačného systému geodézie, kartografie a katastra (ďalej len „informačný systém“) a spôsob poskytovania údajov z informačného systému,
-    c) popis údajov spravovaných v informačnom systéme metaúdajmi,
-    d) postup pri štandardizácii geografického názvoslovia,
-    e) postup pri vykonávaní kartografických činností,
-    f) postup pri vykonávaní geodetických činností,
-    g) postup pri vydávaní osvedčenia o osobitnej odbornej spôsobilosti,
-    h) spôsob autorizačného a úradného overovania vybraných geodetických a kartografických činností.
+    b) správu geodetických základov, zriaďovanie a aktualizáciu bodov geodetických základov, bodov podrobného polohového bodového poľa, geodetických bodov štátnych hraníc a hraničných znakov,
+    c) spravovanie informačného systému geodézie, kartografie a katastra (ďalej len „informačný systém“) a spôsob poskytovania údajov z informačného systému,
+    d) popis údajov spravovaných v informačnom systéme metaúdajmi,
+    e) postup pri štandardizácii geografického názvoslovia,
+    f) postup pri vykonávaní kartografických činností,
+    g) postup pri vykonávaní geodetických činností,
+    h) postup pri vydávaní osvedčenia o osobitnej odbornej spôsobilosti,
+    i) spôsob autorizačného a úradného overovania vybraných geodetických a kartografických činností,
+    j) postup pri vydávaní preukazu geodeta,
+    k) evidovanie údajov o rodinnom dome, bytovom dome a byte v bytovom dome, ktoré sa zapisujú do informačného systému.
   PRVÁ ČASŤ
-  ZÁVÄZNÉ GEODETICKÉ SYSTÉMY
+  ZÁVÄZNÉ GEODETICKÉ REFERENČNÉ SYSTÉMY A ICH PLATNÉ REALIZÁCIE
     § 2
-      (1) Názvy a kódy záväzných geodetických systémov sú:
-        a) Európsky terestrický referenčný systém s alfanumerickým kódom ETRS89,
-        b) Súradnicový systém Jednotnej trigonometrickej siete katastrálnej s alfabetickým kódom S-JTSK,
-        c) Baltský výškový systém po vyrovnaní s alfabetickým kódom Bpv,
+      (1) Názvy a kódy záväzných geodetických referenčných systémov sú:
+        a) Európsky terestrický referenčný systém 1989 s alfanumerickým kódom ETRS89, kódom EPSG::4937 pre 3D – φ, λ, h, kódom EPSG::4936 pre 3D – X, Y, Z a kódom EPSG::4258 pre 2D – φ, λ,
+        b) Súradnicový systém Jednotnej trigonometrickej siete katastrálnej s alfabetickým kódom S-JTSK a kódom EPSG::2065,
+        c) Baltský výškový systém po vyrovnaní s alfabetickým kódom Bpv a kódom EPSG::8357,
         d) Európsky vertikálny referenčný systém s alfabetickým kódom EVRS,
         e) Gravimetrický systém s alfabetickým kódom S-Gr.
-      (2) Parametre záväzných geodetických systémov sú:
-        a) Európsky terestrický referenčný systém 1989 definovaný
-          1. súborom geocentrických súradníc európskych bodov Medzinárodného terestrického referenčného rámca situovaných na stabilnej časti Euroázijskej tektonickej platni, vztiahnutých na epochu 1989.0,
-          2. súborom parametrov, ktoré umožňujú transformáciu súradníc bodov v aktuálnej verzii Medzinárodného terestrického referenčného rámca do zodpovedajúceho rámca v Európskom terestrickom referenčnom systéme,
-          3. elipsoidom Geodetického referenčného systému 1980 s konštantami a=6 378 137 m, GM=3 986 005 × 108 m3.s-2, J2=108 263 × 10-8 a ů=7 292 115 × 10-11 rad.s-1, kde „a“ je dĺžka hlavnej polosi ekvipotenciálneho elipsoidu, „GM“ je geocentrická gravitačná konštanta, „J2“ je zonálny geopotenciálny koeficient druhého stupňa a „ω – omega“ je uhlová rýchlosť rotácie Zeme.
-        b) Súradnicový systém Jednotnej trigonometrickej siete katastrálnej definovaný
-          1. Besselovým elipsoidom s parametrami a=6 377 397,155 08 m, b=6 356 078,962 90 m a f=1: 299,152 812 853, kde „a“ je dĺžka hlavnej polosi, „b“ je dĺžka vedľajšej polosi a „f“ je sploštenie,
-          2. Křovákovým konformným kužeľovým zobrazením vo všeobecnej polohe,
-          3. súborom rovinných súradníc bodov Štátnej trigonometrickej siete.
-        c) Baltský výškový systém po vyrovnaní definovaný referenčným bodom, ktorým je stredná hodnota morského vodočtu v Kronštadte, a súborom normálnych výšok bodov z medzinárodného vyrovnania nivelačných sietí východoeurópskych štátov.
-        d) Európsky výškový referenčný systém je kinematický systém rotujúci spolu so Zemou. Definícia Európskeho výškového referenčného systému je založená na štyroch konvenciách:
-          1. vzťažná výšková hladina je definovaná ako ekvipotenciálna plocha, na ktorej je potenciál tiažového poľa Zeme konštantný W0=W0E=konšt. a ktorý je vo výške vodočtu v Amsterdame – Normaal Amsterdams Peil,
-          2. jednotka dĺžky je meter, jednotka času je sekunda, mierka je konzistentná s geocentrickým koordinovaným časom v súlade s rezolúciami Medzinárodnej astronomickej únie a Medzinárodnej únie geodézie a geofyziky, čo je zabezpečené vhodným relativistickým modelovaním,
-          3. výšková zložka je rozdiel ΔWP medzi potenciálom WP tiažového poľa Zeme prechádzajúceho bodom P a potenciálom W0E konvenčnej nulovej hladiny Európskeho výškového referenčného systému, kde rozdiel potenciálu WP je označovaný ako geopotenciálna kóta Cp, Wp = cP = W0E - WP,
-          4. normálne výšky sú ekvivalentné geopotenciálnym kótam za predpokladu, že sa špecifikuje referenčné tiažové pole; Európsky výškový referenčný systém je nulový slapový systém.
-        e) Gravimetrický referenčný systém definovaný
-          1. geometrickými a fyzikálnymi parametrami, kde geometrické parametre definujú polohu bodov a fyzikálne parametre definujú tiažové pole Zeme podľa konvencionálne prijatých štandardov,
-          2. súborom vyrovnaných tiažových zrýchlení bodov Štátnej gravimetrickej siete.
-      (3) Realizácia geodetického systému sa odlíši pripojením dvoch číslic ku kódu, ktoré znamenajú rok zavedenia realizácie geodetického systému.
-      (4) Národná realizácia Európskeho terestrického referenčného systému je súbor geocentrických priestorových súradníc, ročných zmien súradníc a charakteristík presnosti vybraných bodov Štátnej priestorovej siete, spracovaných k určitému dátumu. Jej názov je Slovenský terestrický referenčný rámec s alfanumerickým kódom SKTRFyy.
-      (5) Národná realizácia súradnicového systému Jednotnej trigonometrickej siete katastrálnej je súbor rovinných súradníc bodov Štátnej trigonometrickej siete s alfanumerickým kódom JTSKyy, spracovaných k určitému dátumu. Používa Křovákovo konformné kužeľové zobrazenie bodov z Besselovho elipsoidu do roviny.
-      (6) Národná realizácia Baltského výškového systému po vyrovnaní je súbor normálnych výšok bodov a charakteristík presnosti bodov Štátnej nivelačnej siete určených vzhľadom na základný nivelačný bod Pitelová s alfanumerickým kódom Bpvyy, spracovaných k určitému dátumu. Normálna výška základného nivelačného bodu Pitelová je určená vo väzbe na medzinárodné vyrovnanie európskych nivelačných sietí k strednej hodnote morského vodočtu v Kronštadte.
-      (7) Národná realizácia Európskeho výškového referenčného systému je súbor geopotenciálnych kót, normálnych výšok a charakteristík presnosti bodov Štátnej nivelačnej siete určených vzhľadom na základný nivelačný bod Pitelová s alfanumerickým kódom Amsyy k určitému dátumu. Normálna výška a hodnota geopotenciálnej kóty základného nivelačného bodu Pitelová sú určené z medzinárodného vyrovnania európskych nivelačných sietí.
-      (8) Národná realizácia Gravimetrického systému je súbor tiažových zrýchlení na bodoch geodetických základov určených z národného vyrovnania absolútnych a relatívnych gravimetrických meraní v Štátnej gravimetrickej sieti s alfanumerickým kódom S-Gryy k určitému dátumu.
-      (9) Na transformovanie súradníc bodov medzi národnými realizáciami záväzných geodetických systémov z národnej realizácie Európskeho terestrického referenčného systému do národnej realizácie súradnicového systému Jednotnej trigonometrickej siete katastrálnej a naopak sa používa globálny transformačný kľúč. Na prevod normálnych a elipsoidických výšok sa používa digitálny výškový referenčný model s alfabetickým kódom DVRM.
-        a) Globálny transformačný vzťah medzi národnou realizáciou Európskeho terestrického referenčného systému a aktuálnou národnou realizáciou súradnicového systému Jednotnej trigonometrickej siete katastrálnej je platný pre celé územie Slovenskej republiky. Na výpočet priestorových súradníc bodov vychádzajúcich z aktuálnej realizácie rovinných súradníc súradnicového systému Jednotnej trigonometrickej siete katastrálnej sa používajú normálne výšky v Baltskom výškovom systéme po vyrovnaní a digitálny výškový referenčný model. Sedem transformačných parametrov je vypočítaných priestorovou podobnostnou transformáciou Burša – Wolfovým modelom. Globálne transformačné parametre pre Slovensko z národnej realizácie Európskeho terestrického referenčného systému do národnej realizácie súradnicového systému Jednotnej trigonometrickej siete katastrálnej, model Burša – Wolf; verzia 1/2007 sú: translačné prvky dX = - 485,021 m, dY = - 169,465 m, dZ = - 483,839 m, rotačné prvky ωX = 7,786342", ωY = 4,397554", ωZ = 4,102655", zmena mierky ds = 0,000000 ppm.
-        b) Pri využívaní Slovenskej priestorovej observačnej služby s alfabetickým kódom SKPOS, resp. Štátnej priestorovej siete s alfabetickým kódom ŠPS na prevod elipsoidických výšok na normálne výšky sa používa digitálny výškový referenčný model.
+      (2) Definície a parametre záväzných geodetických referenčných systémov sú:
+        a) Európsky terestrický referenčný systém 1989 je definovaný na základe rezolúcie č. 1 Technicko-riadiacej skupiny subkomisie Európskeho referenčného rámca (EUREF TWG) prijatej na mítingu konanom v roku 1990 vo Florencii. Rezolúcia definuje ETRS89 ako systém, ktorý je stotožnený s Medzinárodným terestrickým referenčným systémom (ITRS) v epoche 1989.0 a ktorý je fixovaný na stabilnú časť Eurázijskej tektonickej platne. Týmto ETRS89 nesie všetky vlastnosti a charakteristiky ITRS:
+          1. geocentricita – počiatok systému sa nachádza v ťažisku hmôt celej Zeme vrátane oceánov a atmosféry,
+          2. jednotkou dĺžky je meter (sústava SI) a mierka je konzistentná s geocentrickým koordinovaným časom v súlade s rezolúciami Medzinárodnej astronomickej únie a Medzinárodnej únie geodézie a geofyziky (Viedeň 1991), čo je zabezpečené vhodným relativistickým modelovaním,
+          3. orientácia systému je definovaná orientáciou BIH(*) v epoche 1984.0,
+          4. vývoj orientácie v čase je zabezpečený použitím podmienky „sieť bez rotácie“ (NNR – z anglického no net rotation) s ohľadom na horizontálne pohyby tektonických platní celej Zeme.
+          Súradnice Európskeho terestrického referenčného systému 1989 sa vyjadrujú buď v pravouhlých karteziánskych súradniciach XYZ, alebo v elipsoidických (geodetických) súradniciach φλh, kde „φ“ je elipsoidická (geodetická) šírka, „λ“ elipsoidická (geodetická) dĺžka a „h“ elipsoidická (geodetická) výška. Elipsoidické (geodetické) súradnice ETRS89 sú vztiahnuté na elipsoid Geodetického referenčného systému 1980 so základným poludníkom Greenwich a s konštantami a=6 378 137 m a f=298,257222101, kde „a“ je dĺžka hlavnej polosi a „f“ sploštenie, ktoré je vypočítané z konštánt GM = 3 986 005 × 108 m3.s-2, J2 = 108 263 × 10-8 a ů = 7 292 115 × 10-11 rad.s-1, kde „GM“ je geocentrická gravitačná konštanta, „J2“ je zonálny geopotenciálny koeficient druhého stupňa a „ω – omega“ je uhlová rýchlosť rotácie Zeme.
+        b) Súradnicový systém Jednotnej trigonometrickej siete katastrálnej je definovaný
+          1. Besselovým elipsoidom 1841 so základným poludníkom Ferro nachádzajúcim sa 17o40` západne od poludníka Greenwich a s parametrami a = 6 377 397,155m a f = 1: 299,152 8128, kde „a“ je dĺžka hlavnej polosi a „f“ je sploštenie,
+          2. Křovákovým zobrazením popisujúcim výpočet pravouhlých rovinných súradníc konformného kužeľového zobrazenia vo všeobecnej polohe z daných zemepisných súradníc na Besselovom elipsoide 1841. Křovákove zobrazenie pozostáva zo štyroch na seba nadväzujúcich krokov: zo zobrazenia Besselovho elipsoidu na guľovú plochu, z transformácie zemepisných sférických súradníc na sférické kartografické súradnice na guľovej ploche, zo zmenšenia guľovej plochy a jej konformného zobrazenia na dotykový kužeľ vo všeobecnej polohe a z rozvinutia plochy dotykového kužeľa do roviny, pričom os x pravouhlého rovinného súradnicového systému smeruje na juh a os y na západ. Konštanty vystupujúce v zobrazovacích rovniciach Křovákovho zobrazenia sú φ0 = 49o30`, λ = 42o30`, α = 1,000 597 498 372, k = 1,003 419 164, a = 30o17`17,30311``, k1 = 0,9999 a Š0=78o30`, kde „φ0“ je hodnota zemepisnej šírky základnej neskreslenej rovnobežky na Besselovom elipsoide, „λ“ je zemepisná dĺžka kartografického pólu na Besselovom elipsoide definovaná od základného poludníka Ferro, „α“ a „k“ predstavujú parametre charakterizujúce konformné zobrazenie Besselovho elipsoidu na guľovú plochu, „a“ je pólová vzdialenosť kartografického pólu na guľovej ploche, „k1“ je koeficient zmenšenia guľovej plochy a „Š0“ je základná kartografická šírka na guľovej ploche,
+        c) Baltský výškový systém po vyrovnaní je kinematický výškový referenčný systém vztiahnutý na strednú hladinu Baltského mora prostredníctvom referenčného bodu, ktorým je nula morského vodočtu v Kronštadte. Baltský výškový systém po vyrovnaní používa normálne výšky, t. j. pri výpočte výšok bodov vyrovnaním sa uplatňujú normálne korekcie v zmysle Molodenského teórie na namerané prevýšenia získané meraniami v nivelačných sieťach,
+        d) Európsky vertikálny referenčný systém je kinematický vertikálny referenčný systém. Definícia Európskeho vertikálneho referenčného systému je založená na štyroch konvenciách:
+          1. vzťažná výšková hladina je definovaná ako ekvipotenciálna plocha, na ktorej je potenciál tiažového poľa Zeme konštantný W0 = W0E = konšt. a ktorý je vo výške vodočtu v Amsterdame – Normaal Amsterdams Peil,
+          2. jednotka dĺžky je meter (sústava SI), jednotka času je sekunda (sústava SI), mierka je konzistentná s geocentrickým koordinovaným časom v súlade s rezolúciami Medzinárodnej astronomickej únie a Medzinárodnej únie geodézie a geofyziky (Viedeň 1991), čo je zabezpečené vhodným relativistickým modelovaním,
+          3. výškové zložky predstavujú rozdiely ΔWP medzi potenciálmi WP tiažového poľa Zeme prechádzajúcimi bodmi P a potenciálom W0E konvenčnej nulovej hladiny Európskeho vertikálneho referenčného systému. Rozdiel potenciálu – ΔWP je označovaný aj ako geopotenciálna kóta cP, takže platí – ΔWP = cP= W0E – WP. Normálne výšky sú ekvivalentné s geopotenciálnymi kótami za predpokladu, že je špecifikované referenčné tiažové pole,
+          4. Európsky vertikálny referenčný systém je nulový slapový systém, čo je v súlade s IAG rezolúciami č. 9 a 16 prijatými v Hamburgu v roku 1983,
+        e) Gravimetrický systém je kinematický referenčný systém definovaný geometrickými a fyzikálnymi parametrami, kde geometrické parametre definujú polohy bodov a fyzikálne parametre definujú charakteristiky tiažového poľa Zeme vztiahnuté k týmto bodom.
+      (3) Realizácia ľubovoľného geodetického systému predstavuje určenie požadovaných parametrov, ako sú súradnice, výšky alebo tiažové zrýchlenia v zmysle definície systému, ktoré sa vzťahujú na fyzické body stabilizované na zemskom povrchu pre konkrétny (definovaný) okamih. Takáto výsledná množina bodov s určenými parametrami predstavuje referenčný rámec geodetického systému a označuje sa často názvom totožným s názvom geodetického systému, pričom sa niekedy písmeno S znamenajúce systém v kóde názvu systému nahradzuje písmenom F znamenajúcim rámec (z anglického frame = rámec). Na odlíšenie jednotlivých realizácií geodetických systémov, resp. jednotlivých referenčných rámcov sa používa pripojenie dvojčísla alebo štvorčíslia k názvu referenčného rámca geodetického systému, pričom tento číselný údaj predstavuje rok výpočtu parametrov alebo rok zavedenia realizácie geodetického systému. V prípade, že dochádza k zmenám určovaných parametrov v jednotlivých realizáciách geodetických systémov, resp. v referenčných rámcoch, ktoré je možné matematicky vyjadriť napríklad pohybovými rovnicami v prípade polohových súradníc, označujeme jednotlivé realizácie, resp. referenčné rámce aj epochou. Epocha realizácie reprezentuje presný dátum, na ktorý sa vzťahuje vypočítaná realizácia, resp. referenčný rámec a vyjadruje sa v jednotkách kalendárneho roka na tri desatinné miesta.
+      (4) Realizácia Európskeho terestrického referenčného systému 1989 predstavuje súbor geocentrických priestorových súradníc, ročných zmien súradníc a charakteristík presností vybraných bodov Štátnej priestorovej siete s alfabetickým kódom ŠPS, spracovaných k určitému dátumu pomocou množiny staníc EUREF permanentnej siete postupom definovaným v EUREF smerniciach, na ktoré sú naviazané ostatné body ŠPS. Jej názov je Slovenský terestrický referenčný rámec s alfanumerickým kódom SKTRFyyyy a ten zodpovedá a reprezentuje národné zhustenie konkrétne zvolenej epochy Európskeho terestrického referenčného rámca s alfanumerickým kódom ETRFyyyy a epochou yyyy.yyy. Súradnice a charakteristiky presností ostatných bodov ŠPS sú určené vo väzbe na realizáciu SKTRFyyyy, a tým preberajú jej charakteristiky z pohľadu ETRFyyyy a epochy yyyy.yyy. Národnou realizáciou ETRS89 je realizácia SKTRF2022, ktorá zodpovedá ETRF2000 a epoche 2008.5. Kód EPSG národnej realizácie ETRS89 pre 3D φ, λ, h je EPSG::4937, pre 2D φ, λ je EPSG::4258 a pre 3D X, Y, Z je EPSG::4936.
+      (5) Realizácia súradnicového systému Jednotnej trigonometrickej siete katastrálnej predstavuje
+      a) súbor rovinných súradníc bodov Štátnej priestorovej siete s jednoznačne definovaným vzťahom k národnej realizácii ETRS89; označuje sa JTSK03 a má kód EPSG::8352 (základný poludník je Greenwich, os x smeruje na juh a os y na západ) alebo kód EPSG::8353 (základný poludník je Greenwich, os x smeruje na východ a os y na sever a súradnice sú záporné),
+      b) súbor rovinných súradníc bodov Štátnej trigonometrickej siete; označuje sa JTSK a má kód EPSG::2065 (pre základný poludník Ferro, os x smeruje na juh a os y na západ), EPSG::5513 (pre základný poludník Greenwich, os x smeruje na juh a os y na západ) alebo EPSG::5514 (pre základný poludník Greenwich, os x smeruje na východ a os y na sever a súradnice sú záporné).
+      (6) Realizácia Baltského výškového systému po vyrovnaní predstavuje súbor normálnych výšok a charakteristík presností bodov Štátnej nivelačnej siete určených vyrovnaním opakovaných nivelačných meraní vzhľadom na jeden základný alebo množinu viacerých základných nivelačných bodov a označuje sa alfanumerickým kódom Bpvyy. Normálna výška základného nivelačného bodu alebo základných nivelačných bodov je určená vo väzbe na medzinárodné vyrovnanie európskych nivelačných sietí k strednej hodnote reprezentujúcej nulu morského vodočtu v Kronštadte. Realizáciou Baltského výškového systému po vyrovnaní je Bpv z roku 1957 a má kód EPSG::8357.
+      (7) Realizácia Európskeho vertikálneho referenčného systému predstavuje súbor geopotenciálnych kót, normálnych výšok a charakteristík presností bodov Štátnej nivelačnej siete určených vyrovnaním vzhľadom na jeden základný alebo množinu viacerých základných nivelačných bodov určených v rámci medzinárodného vyrovnania vyšších rádov nivelačných sietí európskych štátov. Národnú realizáciu EVRS nazývame Slovenský vertikálny referenčný rámec a označujeme ju alfanumerickým kódom SKVRFyyyy, pričom SKVRFyyyy zodpovedá a reprezentuje národné zhustenie konkrétnej realizácie Európskeho vertikálneho referenčného rámca označeného alfanumerickým kódom EVRFyyyy. Realizáciou EVRS je SKVRF2024, ktorý zodpovedá EVRF2019 s kódom EPSG::9390.
+      (8) Realizácia Gravimetrického systému predstavuje súbor tiažových zrýchlení a charakteristík presností vybraných bodov geodetických základov určených z národného vyrovnania absolútnych a relatívnych gravimetrických meraní vykonaných v Štátnej gravimetrickej sieti. Realizácia Gravimetrického systému sa označuje alfanumerickým kódom S-Gryy. Realizáciou Gravimetrického systému je S-Gr95.
+      (9) Na transformovanie súradníc bodov medzi realizáciou Európskeho terestrického referenčného systému 1989 a realizáciou súradnicového systému Jednotnej trigonometrickej siete katastrálnej sa používa globálny transformačný kľúč vyjadrujúci vzťah medzi elipsoidom Geodetického referenčného systému 1980 a Besselovým elipsoidom 1841 a zobrazovacie rovnice Křovákovho konformného kužeľového zobrazenia bodov z Besselovho elipsoidu 1841 do roviny. Globálny transformačný kľúč je platný pre celé územie Slovenska. Globálny transformačný kľúč reprezentujúci vzťah medzi realizáciou ETRF2000 a JTSK03 predstavuje sedem transformačných parametrov vypočítaných priestorovou podobnostnou transformáciou Burša-Wolfovým modelom. Parametre tohto globálneho transformačného kľúča sú
+        Smer transformácie S-JTSK (JTSK03) → ETRS89 (ETRF2000) s kódom EPSG::8367
+        Translácia v smere osi X: tx = 485,021 m,
+        Translácia v smere osi Y: ty = 169,465 m,
+        Translácia v smere osi Z: tz = 483,839 m,
+        Rotácia osi X: rx = −7,786342",
+        Rotácia osi Y: ry = −4,397554",
+        Rotácia osi Z: rz = −4,102655",
+        Parameter zmeny mierky: m = 0,000000 ppm.
+        Smer transformácie ETRS89 (ETRF2000) → S-JTSK (JTSK03) s kódom EPSG::8365
+        Translácia v smere osi X: tx = –485,014055 m,
+        Translácia v smere osi Y: ty = –169,473618 m,
+        Translácia v smere osi Z: tz = –483,842943 m,
+        Rotácia osi X: rx = 7,78625453",
+        Rotácia osi Y: ry = 4,39770887",
+        Rotácia osi Z: rz = 4,10248899",
+        Parameter zmeny mierky: m = 0,000000 ppm.
+      (10) Rezortná transformačná služba medzi realizáciami záväzných geodetických systémov ETRS89 a S-JTSK je záväzná pre vybrané geodetické a kartografické činnosti podľa § 6 zákona, ktorých výsledky sa preberajú do informačného systému katastra nehnuteľností, a je dostupná na webovom sídle úradu.
+      (11) Na prevod normálnych výšok určených v realizácii Baltského výškového systému po vyrovnaní a elipsoidických výšok určených v realizácii Európskeho terestrického referenčného systému 1989, definovaných nad elipsoidom Geodetického referenčného systému 1980 sa používa digitálny výškový referenčný model s alfanumerickým kódom DVRM05.
+      (12) Na prevod normálnych výšok určených v národnej realizácii EVRF2019 a elipsoidických výšok určených v realizácii Európskeho terestrického referenčného systému 1989, definovaných nad elipsoidom Geodetického referenčného systému 1980 sa používa fitovaný digitálny model kvázigeoidu Slovenska s alfanumerickým kódom DMQSK2024-E.
       § 3
-        (1) Pasívne geodetické základy tvoria geodetické body, ktorých parametre sú určené aspoň v jednom záväznom geodetickom systéme. Parametre geodetických bodov sa určujú v týchto špecializovaných sieťach:
-          a) Štátna priestorová sieť pre národnú realizáciu Európskeho terestrického referenčného systému,
-          b) Štátna trigonometrická sieť s alfabetickým kódom ŠTS pre národnú realizáciu súradnicového systému Jednotnej trigonometrickej siete katastrálnej,
-          c) Štátna nivelačná sieť s alfabetickým kódom ŠNS pre národnú realizáciu Baltského výškového systému po vyrovnaní a Európskeho výškového referenčného systému,
-          d) Štátna gravimetrická sieť s alfabetickým kódom ŠGS pre národnú realizáciu Gravimetrického systému.
-        (2) Aktívne geodetické základy tvorí permanentná lokalizačná služba označená ako Slovenská priestorová observačná služba. Stanice Slovenskej priestorovej observačnej služby sú prevádzkované na vybraných bodoch Štátnej priestorovej siete.
+        (1) Pasívne geodetické základy tvoria geodetické body, ktorých parametre sú určené aspoň v jednom záväznom geodetickom systéme. Parametre geodetických bodov geodetických základov sa určujú v týchto špecializovaných sieťach:
+          a) Štátna priestorová sieť s alfabetickým kódom ŠPS,
+          b) Štátna trigonometrická sieť s alfabetickým kódom ŠTS,
+          c) Štátna nivelačná sieť s alfabetickým kódom ŠNS,
+          d) Štátna gravimetrická sieť s alfabetickým kódom ŠGS.
+        (2) Aktívne geodetické základy tvoria služby, ktoré umožňujú získavať výsledky v záväzných geodetických systémoch alebo údaje medzi nimi transformovať, medzi ktoré patria
+          a) permanentná lokalizačná služba označená ako Slovenská priestorová observačná služba s alfabetickým kódom SKPOS; stanice SKPOS sú prevádzkované na vybraných bodoch Štátnej priestorovej siete a
+          b) rezortná transformačná služba s alfabetickým kódom RTS.
+        (3) SKPOS je referenčná služba na presné určovanie polohy objektov a javov pomocou globálnych navigačných satelitných systémov, umožňujúca korektne pracovať v záväzných geodetických referenčných systémoch ETRS89 a S-JTSK v realizácii JTSK03.
+        (4) Súčasťou geodetických základov sú aj referenčné modely, ktoré vyjadrujú vzťah medzi realizáciami geodetických systémov.
       § 4
         (1) Geodetické základy zriaďuje a spravuje právnická osoba zriadená úradom (ďalej len „správca“).
         (2) Správou geodetických základov je
-          a) výkon geodetických činností pri budovaní, obnove a údržbe geodetických bodov,
-          b) zabezpečenie geodetického určenia a kontroly geodetických bodov, národných realizácií záväzných geodetických systémov,
-          c) zabezpečenie, správa a prevádzkovanie Slovenskej priestorovej observačnej služby,
-          d) rozhodovanie o zriadení, odstránení a premiestnení geodetického bodu,
-          e) evidencia hlásení a žiadostí týkajúcich sa geodetických bodov,
-          f) predkladanie zoznamov geodetických bodov príslušným správam katastra na zápis formy ochrany do katastra nehnuteľností,
-          g) navrhovanie lokality chránených území geodetického bodu úradu,
-          h) zabezpečenie a správa informačného systému geodetických základov,
-          i) poskytovanie údajov a informácií o geodetických bodoch a službách Slovenskej priestorovej observačnej služby prostredníctvom webových služieb.
+          a) výkon geodetických činností pri budovaní, obnove a údržbe geodetických bodov geodetických základov, geodetických bodov štátnych hraníc a hraničných znakov,
+          b) zabezpečenie geodetického určenia a kontroly geodetických bodov geodetických základov, realizácií záväzných geodetických systémov,
+          c) zabezpečenie a prevádzkovanie SKPOS,
+          d) rozhodovanie o zriadení, odstránení a premiestnení geodetického bodu geodetických základov,
+          e) evidencia hlásení a žiadostí týkajúcich sa geodetických bodov geodetických základov,
+          f) predkladanie zoznamov geodetických bodov geodetických základov okresným úradom na zápis formy ochrany do katastra nehnuteľností,
+          g) navrhovanie lokality chránených území geodetického bodu geodetických základov úradu,
+          h) zabezpečenie a prevádzkovanie informačného systému geodetických základov,
+          i) vedenie dokumentácie a poskytovanie údajov a informácií o bodoch geodetických základov a službách SKPOS,
+          j) tvorba a poskytovanie referenčných modelov,
+          k) zabezpečenie a prevádzka rezortnej transformačnej služby.
       § 5
-        (1) Nedostatky zistené na bodoch geodetických základov oznamujú osoby vykonávajúce geodetické a kartografické činnosti v papierovej forme alebo elektronickej forme. Oznámenie podľa úvahy predkladateľ zasiela správcovi alebo správe katastra, ktorá údaje o bode geodetických základov poskytla. Správa katastra oznámenie bezodkladne postúpi správcovi.
+        (1) Nedostatky zistené na bodoch geodetických základov alebo ohrozenie bodov geodetických základov oznamuje osoba vykonávajúca geodetické a kartografické činnosti, vlastník nehnuteľnosti, na ktorej je bod umiestnený, alebo iná oprávnená osoba správcovi geodetických základov v listinnej podobe alebo elektronickej podobe.
         (2) Oznámenie podľa odseku 1 obsahuje
           a) označenie geodetického bodu, okres, katastrálne územie, prípadne číslo parcely, na ktorej je geodetický bod umiestnený, alebo iné bližšie určenie umiestnenia geodetického bodu,
           b) opis zisteného nedostatku, ako je nesúlad s geodetickým údajom, zničenie, poškodenie alebo ohrozenie geodetického bodu alebo jeho ochranného zariadenia, prípadne fotodokumentáciu,
           c) meno, priezvisko, trvalý pobyt oznamovateľa alebo názov a sídlo oznamovateľa.
       § 6
         (1) Žiadosť o premiestnenie, odstránenie alebo vykonanie opatrenia na ochranu bodu geodetických základov predkladá osoba správcovi.
-        (2) Žiadosť podľa odseku 1 sa predkladá v papierovej forme a obsahuje
+        (2) Žiadosť podľa odseku 1 sa predkladá v listinnej podobe alebo elektronickej podobe a obsahuje
           a) označenie geodetického bodu, okres, katastrálne územie, prípadne číslo parcely, na ktorej je geodetický bod umiestnený, alebo iné bližšie určenie umiestnenia geodetického bodu,
           b) odôvodnenie,
           c) návrh termínu, do ktorého treba opatrenie vykonať,
@@ -153,50 +276,73 @@ opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (�
       (1) Spravovanie informačného systému spočíva v tvorbe, aktualizácii a poskytovaní údajov a informácií.
       (2) Informačný systém geodetických základov s alfabetickým kódom ISGZ a základná báza údajov pre geografický informačný systém s alfabetickým kódom ZBGIS sú aktualizované na centrálnej úrovni priebežne.
       (3) Informačný systém katastra nehnuteľností s alfabetickým kódom ISKN je spravovaný
-        a) na miestnej úrovni správou katastra a aktualizovaný priebežne,
+        a) na miestnej úrovni okresným úradom a aktualizovaný priebežne,
         b) na centrálnej úrovni právnickou osobou zriadenou úradom a aktualizovaný prenosom vybraných súborov a ich kontrolným spracovaním.
       (4) Podkladom na aktualizáciu údajov tvoriacich informačný systém sú výsledky geodetických a kartografických činností, úkony súvisiace s právami k nehnuteľnostiam a údaje poskytované inými subjektmi podľa § 20a písm. b) a c) zákona.
-      (5) Údaje na aktualizáciu základnej bázy údajov pre geografický informačný systém sa považujú za poskytnuté podľa § 20a písm. b) a c) zákona, ak sú akceptované procesom kontroly kvality.
+      (5) Údaje na aktualizáciu základnej bázy údajov pre geografický informačný systém sa poskytujú podľa § 20a písm. b) a c) zákona.
     § 8
-      (1) Informačný systém geodetických základov tvoria súbory textových, číselných a grafických údajov o pasívnych a aktívnych geodetických základoch vrátane metaúdajov.
+      (1) Informačný systém geodetických základov tvoria súbory textových, číselných a grafických údajov o bodoch geodetických základov vrátane metaúdajov. Súčasťou informačného systému geodetických základov je aj SKPOS.
       (2) Informačný systém katastra nehnuteľností tvorí
         a) súbor geodetických informácií katastra nehnuteľností s alfabetickým kódom SGI KN,
         b) súbor popisných informácií katastra nehnuteľností s alfabetickým kódom SPI KN,
         c) súbor registrov katastrálnych konaní s alfabetickým kódom SRKK.
-      (3) Základnú bázu údajov pre geografický informačný systém tvoria údaje a metaúdaje o priestorových objektoch krajiny, ich priestorových a tematických atribútoch a vzájomných väzbách. Rozsah údajov o objektoch spravovaných v rámci základnej bázy údajov pre geografický informačný systém určuje katalóg tried objektov základnej bázy údajov pre geografický informačný systém (ďalej len „katalóg tried objektov“). Základná báza údajov pre geografický informačný systém je záväzná na tvorbu štátnych mapových diel, je podkladom na tvorbu informačného systému verejnej správy a je všeobecne využiteľná na tvorbu tematických máp.
-      (4) Súčasťou informačného systému sú aj štandardizované geografické názvy, digitálny model reliéfu, rastrové ekvivalenty mapového diela a ortofotosnímky územia.
+      (3) Základnú bázu údajov pre geografický informačný systém tvoria
+        a) referenčné priestorové údaje ZBGIS, definované KTO ZBGIS, vrátane geografického názvoslovia administratívneho členenia a bodov geodetických základov,
+        b) ortofotosnímky,
+        c) digitálny výškový model územia,
+        d) ostatné priestorové údaje,
+        e) generalizované údaje, definované KTO ZBGIS, vrátane geografického názvoslovia a administratívneho členenia,
+        f) základné štátne mapové dielo podľa § 12 ods. 4,
+        g) kartografické diela tvorené právnickou osobou zriadenou úradom.
+      (4) Súčasťou informačného systému sú aj, digitálny model reliéfu, rastrové ekvivalenty mapového diela a ortofotosnímky územia.
       (5) Informačný systém je vedený v záväzných geodetických systémoch.
     § 9
       (1) Geodetické činnosti pri budovaní a aktualizácii základnej bázy údajov pre geografický informačný systém sú získanie alebo vytvorenie podkladov, ktoré sú zdrojom priestorových údajov o objektoch základnej bázy údajov pre geografický informačný systém.
       (2) Výsledný operát geodetických činností budovania a aktualizácie základnej bázy údajov pre geografický informačný systém obsahuje
         a) technickú správu,
         b) sprievodný záznam tvorby alebo aktualizácie,
-        c) súbory priestorových údajov,
+        c) súbory priestorových údajov, ak tieto neboli aktualizované webovou službou (transakčnou službou),
         d) metaúdaje.
-      (3) Výsledný operát geodetických činností sa odovzdá právnickej osobe zriadenej úradom (ďalej len „prevádzkovateľ“) alebo správe katastra, v obvode územnej pôsobnosti ktorej sa činnosti vykonali.
-      (4) Prevádzkovateľ alebo správa katastra potvrdí prevzatie výsledného operátu. Správa katastra bezodkladne odovzdá výsledný operát prevádzkovateľovi.
-      (5) Prevádzkovateľ posúdi technickú spôsobilosť priestorových informácií do 30 dní od prevzatia výsledného operátu.
+      (3) Výsledný operát geodetických činností sa odovzdá právnickej osobe zriadenej úradom (ďalej len „prevádzkovateľ“).
+      (4) Prevádzkovateľ potvrdí prevzatie výsledného operátu.
+      (5) Prevádzkovateľ posúdi technickú a kvalitatívnu spôsobilosť priestorových informácií do 30 dní od prevzatia výsledného operátu.
       (6) Prevádzkovateľ po posúdení technickej spôsobilosti priestorových údajov vyhotoví sprievodný záznam o kontrole technickej spôsobilosti.
       (7) Prevádzkovateľ výsledok posúdenia technickej spôsobilosti priestorových údajov oznámi elektronickou formou spracovateľovi.
+    § 9a
+      (1) O stavbe, byte a nebytovom priestore sa na základe dokladu o kolaudácii a jeho príloh zapisujú údaje o
+        a) výmere zastavanej plochy stavby, podlahovej ploche stavby, podlahovej ploche bytu alebo nebytového priestoru;1) uvádza sa v m2 na dve desatinné miesta bez zaokrúhľovania,
+        b) počte nadzemných podlaží a podzemných podlaží vrátane prízemia;1a) uvádza sa celým číslom od 1, ak odsek 5 neustanovuje inak,
+        c) počte obytných miestností a neobytných miestností; uvádza sa celým číslom od 1,
+        d) tom, či je v bytovom dome alebo ostatnej budove výťah,
+        e) stave nehnuteľnosti,
+        f) materiálnej konštrukcii stavby; uvádza sa numerickým kódom podľa prílohy č. 2,
+        g) dátume právoplatnosti dokladu o kolaudácii; uvádza sa v tvare „dd.mm.rrrr“, kde „dd“ je deň, „mm“ je mesiac a „rrrr“ je rok.
+      (2) Zastavaná plocha stavby je pôdorys stavby na úrovni najrozsiahlejšej nadzemnej časti stavby, pričom sa do zastavanej plochy nezapočítava prečnievajúca časť strešnej konštrukcie stavby.
+      (3) Podlahová plocha stavby je tvorená vnútorným priestorom stavby okrem zvislých konštrukcií, ktorého svetlá výška medzi úrovňou podlahy a stropom alebo strešnou konštrukciou dosahuje najmenej 1,3 m. Do výmery podlahovej plochy stavby sa započítava plocha arkierov a výklenkov, ak sú súčasne najmenej 1,2 m široké, 0,3 m hlboké a 2 m vysoké od podlahy. Do výmery podlahovej plochy stavby sa započítava plocha zabratá vykurovacími telesami, inštalačnými predmetmi, technickým zariadením, strojovým vybavením alebo kuchynskou linkou. Za podlahovú plochu stavby sa po splnení parametrov uvedených v prvej až tretej vete považuje aj podlahová plocha podkrovia ako vnútorný priestor stavby prístupný z posledného nadzemného podlažia vymedzený podlahou a konštrukciou krovu alebo ďalšími stavebnými konštrukciami. Do výmery podlahovej plochy stavby sa nezapočítava podlahová plocha výťahovej šachty, schodiska vrátane plochy medziposchodia, balkónu, lodžie, terasy bez presklenia a šachty s rozvodmi.
+      (4) Obytná miestnosť je miestnosť, ktorá svojím stavebnotechnickým riešením a vybavením spĺňa podmienky na trvalé bývanie.
+      (5) Viacpodlažný byt v bytovom dome sa označí slovom mezonet. Ak ide o podlažie, ktoré má aspoň jednu tretinu podlahovej plochy šikmú konštrukciu krovu a ktorého zvislé obvodové steny nadväzujú na šikmú strešnú konštrukciu alebo stropnú konštrukciu, označí sa slovom podkrovie. Byt na medziposchodí sa označí slovom mezanín.
+      (6) Novostavbou je stavba, od kolaudácie ktorej neuplynulo viac ako 10 rokov.
+      (7) Informácia o tom, či ide o kompletnú rekonštrukciu, čiastočnú rekonštrukciu alebo pôvodný stav stavby, bytu alebo nebytového priestoru vychádza z dokladu o kolaudácii a jeho príloh.
+      (8) Údaje o stavbách, bytoch a nebytových priestoroch pre bezpečnosť štátu, údaje o stavbách, bytoch a nebytových priestoroch pre obranu štátu a údaje o inžinierskych stavbách sa nezapisujú.
+      (9) Údaje podľa odseku 1 sa aktualizujú na základe ďalšieho dokladu o kolaudácii. Údaje a ich zmena sa zapíšu v deň ich vzniku alebo v deň, kedy zmena nastala.
     § 10
-      (1) Údaje z informačného systému geodetických základov poskytuje prevádzkovateľ alebo správa katastra vo forme
-        a) geodetických údajov,
-        b) zoznamov súradníc a výšok geodetických bodov,
-        c) digitálneho výškového referenčného modelu,
-        d) transformačných parametrov,
-        e) Slovenskej priestorovej observačnej služby.
-      (2) Údaje zo základnej bázy údajov pre geografický informačný systém poskytuje prevádzkovateľ.
+      (1) Údaje z informačného systému geodetických základov poskytuje prevádzkovateľ
+        a) prostredníctvom internetového portálu,
+        b) prostredníctvom webových služieb,
+        c) vo forme geodetických údajov,
+        d) vo forme parametrov bodov geodetických základov napríklad súradníc, výšok a tiažového zrýchlenia.
+      (2) Správca poskytuje údajové súbory z SKPOS elektronickou formou prostredníctvom internetového portálu a štandardizované korekcie z SKPOS v reálnom čase prostredníctvom internetu.
       (3) Údaje z informačného systému sa poskytujú
-        a) prostredníctvom webových služieb internetového portálu,
+        a) prostredníctvom webových služieb a internetového portálu,
         b) ako údajové súbory,
         c) ako tlačové výstupy.
       (4) Údajové súbory v digitálnej forme sa poskytujú vo výmenných formátoch ako
-        a) vektorové alebo rastrové súbory priestorových údajov alebo vo forme digitálneho modelu reliéfu územia Slovenskej republiky,
+        a) vektorové alebo rastrové súbory priestorových údajov,
         b) textové súbory.
     § 11
     Metaúdaje
       (1) Informačný systém obsahuje metaúdaje určené zoznamom metaúdajov.
-      (2) Zoznam metaúdajov je vytváraný v súlade s osobitným predpisom.1)
+      (2) Zoznam metaúdajov je vytváraný v súlade s osobitným predpisom.1ab)
       (3) Metaúdaje obsahujú informácie o
         a) identifikácii údajov,
         b) geografickej polohe objektov,
@@ -211,8 +357,8 @@ opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (�
     Základné štátne mapové dielo
       (1) Základné štátne mapové dielo sa tvorí z aktuálnych údajov informačného systému.
       (2) Základné štátne mapové dielo sa poskytuje v obsahovej úrovni objektov zodpovedajúcich mierke príslušného štátneho mapového diela.
-      (3) Základné štátne mapové dielo vytvorené v mierke 1: 5 000 a väčšej je základné štátne mapové dielo s veľkou mierkou.
-      (4) Obsah základného štátneho mapového diela v mierke menšej ako 1: 5 000 je daný rozsahom objektov katalógu tried objektov pre príslušnú mierku.
+      (3) Základné štátne mapové dielo vytvorené v mierke väčšej ako 1: 5 000 je základné štátne mapové dielo s veľkou mierkou.
+      (4) Obsah základného štátneho mapového diela v mierke 1: 5 000 a menšej je daný rozsahom objektov katalógu tried objektov kartografického modelu pre príslušnú mierku.
       (5) Údaje základnej bázy údajov pre geografický informačný systém sú záväzné pre tvorbu štátnych mapových diel v mierke menšej ako 1: 5 000.
     § 13
       (1) Tematické štátne mapové dielo sa tvorí z aktuálnych údajov informačného systému pridaním tematického obsahu.
@@ -222,15 +368,16 @@ opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (�
   ŠTANDARDIZÁCIA GEOGRAFICKÉHO NÁZVOSLOVIA
     § 14
     Názvy geografických objektov
-      (1) Názvy nesídelných geografických objektov a špecifických sídelných geografických objektov z územia Slovenskej republiky, ktoré štandardizuje úrad podľa § 18 ods. 1 zákona a ktoré nemajú charakter územnej správnej jednotky, sú
-        a) názvy vôd a vodných stavieb, ktorými sú názvy gejzírov, hatí, hrádzí, jazier, kanálov, minerálnych prameňov, močiarov, mokradí, mŕtvych ramien, náhonov, plies, potokov, prameňov, priehrad, riečnych ramien, rybníkov, vodných nádrží, vodných tokov, vodopádov, vyvieračiek,
-        b) názvy chránených území, ktorými sú názvy podľa osobitného predpisu,2)
-        c) názvy jednotlivých útvarov vertikálneho členenia zemského povrchu, ktorými sú názvy brán, brázd, dolín, hrebeňov, chrbtov, kopcov, kotlín, krasových území, nížin, pahorkatín, planín, pohorí, priepastí, priesmykov, roklí, rovín, sediel, skál, skalných útvarov, stien, strží, svahov, tiesňav, vrchov,
-        d) názvy špecifických sídelných objektov, ktorými sú názvy horární, horských chát, hospodárskych dvorov, katastrálnych území, kopaníc, lazov, majerov, miestnych častí, osád, poľovníckych chát, samôt, sídlisk,
-        e) názvy historických, kultúrnych, účelových objektov, ktorými sú názvy arborét, historických múrov, hradov, kalvárií, kaplniek, kaštieľov, kláštorov, kostolov, krížov, kúpeľov, liečebných ústavov, pamätníkov, skanzenov, zámkov, zrúcanín, zvoníc,
-        f) ostatné názvy, ktorými sú názvy kameňolomov, lesov, lúk, pasienkov, polí, sadov, viníc, výškových kót.
+      (1) Názvy nesídelných geografických objektov a špecifických sídelných geografických objektov z územia Slovenskej republiky, ktoré štandardizuje úrad podľa § 18 ods. 1 zákona a ktoré nemajú charakter územnej správnej jednotky, sú názvy skupín kategórií objektov v rozsahu katalógu tried objektov
+        a) vôd a vodných stavieb,
+        b) chránených území,
+        c) útvarov vertikálneho členenia zemského povrchu,
+        d) špecifických sídelných objektov,
+        e) historických, kultúrnych, účelových objektov,
+        f) geomorfologických jednotiek,
+        g) jednotlivých typov vegetácie.
       (2) Vžité podoby slovenských názvov sídelných a nesídelných geografických objektov z územia mimo Slovenskej republiky, ktoré štandardizuje úrad podľa § 18 ods. 1 zákona, sú názvy
-        a) štátov, závislých území, oceánov a morí, ktoré nepatria pod suverenitu žiadneho štátu,
+        a) štátov, závislých území, oceánov, morí, podmorských útvarov a antarktických útvarov, ktoré nepatria pod suverenitu žiadneho štátu,
         b) chránených objektov, jaskýň, jazier, miest, močiarov, morí, mysov, oblastí, ostrovov, paniev, plošín, pobreží, pohorí, polostrovov, preliačin, prielivov, prieplavov, púští, riek, sediel, úžin, vodných nádrží, vodopádov, vrchov, zálivov.
     § 15
     Postup pri štandardizácii geografického názvoslovia
@@ -238,10 +385,10 @@ opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (�
         a) podobu názvu geografického objektu, ktorá je navrhovaná na štandardizáciu, doterajšiu podobu názvu, zdôvodnenie návrhu,
         b) stručný opis geografického objektu a jeho lokalizáciu na mape vhodnej mierky,
         c) meno, priezvisko, trvalý pobyt a podpis fyzickej osoby alebo názov a sídlo právnickej osoby, meno, priezvisko a podpis jej štatutárneho zástupcu.
-      (2) Návrhy názvov geografických objektov z územia Slovenskej republiky posudzuje názvoslovná komisia úradu na základe stanoviska názvoslovného zboru príslušnej správy katastra.
+      (2) Návrhy názvov geografických objektov z územia Slovenskej republiky posudzuje názvoslovná komisia úradu na základe stanoviska názvoslovného zboru okresného úradu.
       (3) Návrhy názvov geografických objektov z územia mimo Slovenskej republiky posudzuje názvoslovná komisia úradu.
       (4) Názvoslovná komisia úradu pri posudzovaní návrhov názvov geografických objektov dbá na to, aby názov zodpovedal skutočnosti, aby bol vecne a jazykovo správny, spoločensky vhodný a prakticky použiteľný.
-      (5) Správa katastra po prerokovaní navrhovaných názvov v názvoslovnom zbore zasiela úradu podľa § 4 ods. 4 písm. b) zákona písomné stanovisko v lehote 30 dní od doručenia žiadosti.
+      (5) Okresný úrad po prerokovaní navrhovaných názvov v názvoslovnom zbore zasiela úradu podľa § 4 ods. 4 písm. b) zákona písomné stanovisko v lehote 30 dní od doručenia žiadosti.
       (6) Zmeniť štandardizovaný názov geografického objektu možno na základe odôvodnenia a postupom podľa odsekov 1 a 5.
     § 16
       Súbory štandardizovaných názvov nesídelných geografických objektov zverejňuje úrad prostredníctvom webových služieb internetového portálu.
@@ -252,61 +399,80 @@ opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (�
   PIATA ČASŤ
   VYBRANÉ GEODETICKÉ A KARTOGRAFICKÉ ČINNOSTI
     § 18
-      (1) Výsledky vybraných geodetických a kartografických činností preberané do štátnej dokumentácie sa odovzdávajú v záväzných geodetických systémoch v nadväznosti na aktívne alebo pasívne geodetické základy.
+      (1) Výsledky vybraných geodetických a kartografických činností, ktoré sa preberajú do štátnej dokumentácie, sa odovzdávajú v záväzných geodetických systémoch v nadväznosti na aktívne geodetické základy alebo pasívne geodetické základy. Ak ide o výsledky vybraných geodetických a kartografických činností podľa § 6 zákona, ktoré sa preberajú do informačného systému katastra nehnuteľností, odovzdávajú sa v záväzných geodetických systémoch v nadväznosti na aktívne geodetické základy v realizácii JTSK s kódom EPSG::5513.
       (2) Výsledný operát geodetických a kartografických činností sa označuje názvom použitého geodetického systému a jeho realizácie.
       § 19
       Geodetické činnosti na vyhotovenie a vykonanie projektu pozemkových úprav sú:
         a) určenie hranice obvodu projektu pozemkových úprav,
-        b) účelové mapovanie polohopisu pre projekt pozemkových úprav,
-        c) účelové mapovanie výškopisu pre projekt pozemkových úprav,
-        d) spracovanie tej časti projektu pozemkových úprav, ktorá je využiteľná na aktualizáciu základnej bázy údajov pre geografický informačný systém,
-        e) aktualizácia bonitovaných pôdno-ekologických jednotiek a mapa hodnoty pozemkov,
-        f) vyhotovenie registra pôvodného stavu,
-        g) vyhotovenie rozdeľovacieho plánu vo forme umiestňovacieho a vytyčovacieho plánu,
-        h) vytýčenie a označenie lomových bodov hraníc nových pozemkov v teréne v obvode projektu pozemkových úprav,
-        i) vyhotovenie rozdeľovacieho plánu vo forme geometrického plánu alebo vo forme obnovy katastrálneho operátu novým mapovaním,
-        j) vyhotovenie mapy projektu pozemkových úprav,
-        k) zriaďovanie podrobných geodetických bodov.
+        b) účelové mapovanie polohopisu a výškopisu pre projekt pozemkových úprav,
+        c) aktualizácia bonitovaných pôdno-ekologických jednotiek a mapa hodnoty pozemkov,
+        d) vyhotovenie registra pôvodného stavu,
+        e) vyhotovenie rozdeľovacieho plánu vo forme umiestňovacieho a vytyčovacieho plánu,
+        f) vytýčenie a označenie lomových bodov hraníc nových pozemkov v teréne v obvode projektu pozemkových úprav,
+        g) vyhotovenie rozdeľovacieho plánu vo forme geometrického plánu alebo vo forme obnovy katastrálneho operátu novým mapovaním.
       § 20
         (1) Priebeh hranice obvodu projektu pozemkových úprav3) sa určí meraním, prípadne vytýčením a následne jej trvalou stabilizáciou, ak je v teréne nezreteľná. Hranica obvodu projektu pozemkových úprav sa zobrazí do máp katastra nehnuteľností.
-        (2) Účelové mapovanie polohopisu pre projekt pozemkových úprav predstavuje zameranie skutočného stavu v teréne a zistenie zmien medzi skutočným a evidovaným stavom v katastri nehnuteľností.
-        (3) Účelové mapovanie výškopisu pre projekt pozemkových úprav predstavuje zameranie aktuálneho výškopisu.
-        (4) Účelové mapovanie polohopisu a výškopisu pre projekt pozemkových úprav je podkladom na aktualizáciu máp bonitovaných pôdno-ekologických jednotiek, projektovanie spoločných zariadení a opatrení, návrh nových pozemkov a aktualizáciu základnej bázy údajov pre geografický informačný systém.
-        (5) Aktualizácia bonitovaných pôdno-ekologických jednotiek je podkladom na spracovanie mapy hodnoty pozemkov, ktorá slúži ako podklad na stanovenie hodnoty pôvodných pozemkov v registri pôvodného stavu a hodnoty nových pozemkov v registri nového stavu.
-        (6) Vytýčenie a označenie lomových bodov hraníc nových pozemkov v teréne sa vykoná pre
-          a) význačné lomové body hraníc obvodu projektu pozemkových úprav, verejných a spoločných zariadení a opatrení a rozhraničenie poľnohospodárskej pôdy a lesných pozemkov,
-          b) podrobné lomové body hraníc nových pozemkov.
-        (7) Rozdeľovací plán vo forme geometrického plánu alebo vo forme obnovy katastrálneho operátu novým mapovaním je technickým podkladom na vykonanie zmien v katastri nehnuteľností.3) Formu spracovania rozdeľovacieho plánu určuje správa katastra.
-        (8) Mapa projektu pozemkových úprav predstavuje grafické zobrazenie nového usporiadania územia. Po zápise údajov projektu do katastra nehnuteľností je katastrálnou mapou.
+        (2) Účelové mapovanie polohopisu a výškopisu pre projekt pozemkových úprav predstavuje zameranie skutočného stavu prvkov polohopisu a druhov pozemkov v teréne so zistením zmien druhov pozemkov medzi skutočným a evidovaným stavom v katastri nehnuteľností a zameranie aktuálneho výškopisu.
+        (3) Účelové mapovanie polohopisu a výškopisu pre projekt pozemkových úprav je podkladom na aktualizáciu máp bonitovaných pôdno-ekologických jednotiek, projektovanie spoločných zariadení a opatrení a návrh nových pozemkov.
+        (4) Aktualizácia bonitovaných pôdno-ekologických jednotiek je podkladom na spracovanie mapy hodnoty pozemkov, ktorá slúži ako podklad na stanovenie hodnoty pôvodných pozemkov v registri pôvodného stavu a hodnoty nových pozemkov v registri nového stavu.
+        (5) Vytýčenie a označenie lomových bodov hraníc nových pozemkov v teréne sa vykoná pre vybrané lomové body hraníc nových pozemkov.
+        (6) Rozdeľovací plán vo forme geometrického plánu alebo vo forme obnovy katastrálneho operátu novým mapovaním je technickým podkladom na vykonanie zmien v katastri nehnuteľností.3) Formu spracovania rozdeľovacieho plánu určuje okresný úrad.
       § 21
-      Dokumentácia projektu pozemkových úprav sa odovzdá správe katastra na zápis údajov projektu do katastra nehnuteľností. Dokumentáciu projektu pozemkových úprav tvorí
-        a) rozhodnutie o schválení projektu,
-        b) nariadenie vykonania projektu,
-        c) rozhodnutie o schválení vykonania projektu,
-        d) výsledný elaborát určenia hranice obvodu projektu,
-        e) operát registra pôvodného stavu,3)
-        f) operát registra nového stavu,
-        g) výsledný elaborát rozdeľovacieho plánu3) vo forme geometrického plánu alebo vo forme obnovy katastrálneho operátu novým mapovaním,
-        h) elektronická časť projektu, ktorej súčasťou je aj porovnávacie zostavenie údajov registra pôvodného stavu a registra nového stavu,
-        i) výsledný elaborát podrobných geodetických bodov.
+        Dokumentácia projektu pozemkových úprav sa odovzdá okresnému úradu na zápis údajov projektu do katastra nehnuteľností. Dokumentáciu projektu pozemkových úprav tvorí
+        a) rozhodnutie o schválení vykonania projektu,
+        b) výsledný elaborát určenia hranice obvodu projektu,
+        c) výsledný operát registra pôvodného stavu,3)
+        d) výsledný operát registra nového stavu,
+        e) výsledný elaborát rozdeľovacieho plánu3) vo forme geometrického plánu alebo vo forme obnovy katastrálneho operátu novým mapovaním,
+        f) elektronická časť projektu, ktorej súčasťou je aj porovnávacie zostavenie údajov registra pôvodného stavu a registra nového stavu.
       § 22
-        (1) Odstránenie chybných a doplnenie chýbajúcich údajov v operáte katastra nehnuteľností zabezpečí správa katastra na základe žiadosti zhotoviteľa projektu pozemkových úprav alebo správneho orgánu.4)
-        (2) Čísla záznamov podrobného merania zmien, parcelné čísla novovytváraných parciel a čísla pre novozriadené podrobné geodetické body prideľuje na požiadanie správa katastra zhotoviteľovi projektu pozemkových úprav.
+        (1) Odstránenie chybných a doplnenie chýbajúcich údajov v operáte katastra nehnuteľností zabezpečí okresný úrad na základe žiadosti zhotoviteľa projektu pozemkových úprav alebo správneho orgánu.4)
+        (2) Čísla záznamov podrobného merania zmien a parcelné čísla novovytváraných parciel prideľuje na požiadanie okresný úrad zhotoviteľovi projektu pozemkových úprav.
       § 23
-        (1) Zriaďovaním a aktualizáciou geodetických bodov sa rozumie zriaďovanie a aktualizácia podrobných geodetických bodov.
-        (2) Čísla pre novozriadené geodetické body prideľuje na požiadanie správa katastra.
-        (3) Podrobné geodetické body sa zriaďujú vo väzbe na body geodetických základov alebo vo väzbe na Slovenskú priestorovú observačnú službu na účely ich doplnenia na hustotu potrebnú pre výkon geodetických činností.
-        (4) Podrobné geodetické body sú predmetom evidencie a dokumentácie na príslušnej správe katastra.
+      Zriaďovanie a aktualizácia bodov geodetických základov
+        (1) Geodetické body tvoriace geodetické základy zriaďuje správca podľa § 15 zákona a aktualizuje správca podľa § 4 až 6.
+        (2) Výsledný operát zo zriaďovania bodov geodetických základov obsahuje
+          a) technickú správu,
+          b) výpočtový protokol,
+          c) zoznam parametrov bodov geodetických základov.
+        (3) Referenčné modely ako súčasť geodetických základov vyjadrujú vzťah medzi realizáciami geodetických referenčných systémov a sú určené konvenčne alebo prostredníctvom identických bodov geodetických základov v dvoch geodetických referenčných systémoch.
+        (4) Výsledný operát k tvorbe referenčných modelov obsahuje
+          a) technickú správu,
+          b) výpočtový protokol,
+          c) popis a parametre referenčných modelov.
+        (5) Výsledky geodetických a kartografických činností podľa § 6 písm. d) zákona pri zriaďovaní a aktualizácii geodetických bodov geodetických základov sa preberajú do informačného systému geodetických základov.
       § 24
-      Výsledný operát zo zriaďovania a aktualizácie podrobných geodetických bodov, ktorý sa odovzdá príslušnej správe katastra, obsahuje a) technickú správu, b) geodetické údaje použitých bodov geodetických základov alebo harmonogram využitia Slovenskej priestorovej observačnej služby, c) zoznam súradníc, prípadne výšok podrobných geodetických bodov.
+      Zriaďovanie a aktualizácia bodov podrobného polohového bodového poľa
+        (1) Podrobné polohové bodové pole eviduje okresný úrad.
+        (2) Bod podrobného polohového bodového poľa je bod, ktorý má určené súradnice v realizácii systému Jednotnej trigonometrickej siete katastrálnej podľa § 2 ods. 5 transformované Rezortnou transformačnou službou do JTSK a zároveň môže mať určenú výšku v Baltskom výškovom systéme po vyrovnaní. Ak sa poloha bodu určuje technológiou globálnych navigačných satelitných systémov, určia sa zároveň priestorové súradnice v realizácii Európskeho terestrického referenčného systému 1989. Zariadenie bodu podrobného polohového bodového poľa tvorí meračská značka.
+        (3) Charakteristikou presnosti určenia súradníc bodov podrobného polohového bodového poľa je základná stredná súradnicová chyba σxy. Bod podrobného polohového bodového poľa sa určí tak, aby charakteristika presnosti určenia súradníc v realizácii systému Jednotnej trigonometrickej siete katastrálnej neprekročila hodnotu σxy = 0,04 m. Uvedená hodnota vyjadruje presnosť určenia súradníc k bodom Štátnej trigonometrickej siete. Krajná odchýlka sa stanovuje na dvojnásobok hodnoty σxy.
+        (4) Charakteristikou presnosti určenia výšok bodov podrobného polohového bodového poľa je základná stredná výšková chyba σH.Bod podrobného polohového bodového poľa sa určí tak, aby charakteristika presnosti určenia výšky neprekročila hodnotu σH = 0,06 m. Uvedená hodnota vyjadruje presnosť určenia výšky k bodom Štátnej nivelačnej siete. Krajná odchýlka sa stanovuje na dvojnásobok hodnoty σH.
+        (5) Osoby zriaďujúce geodetické body podrobného polohového bodového poľa vypracujú dokumentáciu o ich zriadení vo forme „Výsledného operátu zriadenia bodov podrobného polohového bodového poľa“ (ďalej len „výsledný operát“). Výsledný operát sa odovzdá okresnému úradu a obsahuje:
+          a) zoznam súradníc a prípadne výšok bodov podrobného polohového bodového poľa, ak boli určené,
+          b) geodetické údaje o bodoch podrobného polohového bodového poľa,
+          c) technickú správu.
+          Podrobnosti o vyhotovení a obsahu výsledného operátu sú uvedené v prílohe.
+      § 24a
+      Zriaďovanie a aktualizácia geodetických bodov štátnych hraníc a hraničných znakov
+        (1) Zriaďovanie a aktualizáciu geodetických bodov štátnych hraníc a hraničných znakov vykonáva právnická osoba zriadená úradom so súhlasom správcu štátnych hraníc.4b)
+        (2) Výsledky geodetických a kartografických činností uvedených v odseku 1 sa preberajú do hraničného dokumentárneho diela, ktoré spravuje správca štátnych hraníc.
+      § 24b
+      Umiestňovanie meračskej značky bodu geodetických základov na nehnuteľnosti
+        (1) Meračská značka bodu geodetických základov (ďalej len „meračská značka“) sa umiestňuje
+          a) na pozemku tak, aby boli dodržané technické požiadavky na geodetické body; na umiestnenie meračskej značky na poľnohospodárskom pozemku sa nevzťahuje ochrana poľnohospodárskej pôdy,
+          b) na plochách komunikácií a iných stavbách slúžiacich na prevádzku vozidiel alebo na chôdzu v úrovni povrchu alebo v šachte pod povrchom s krytom v úrovni povrchu, po predchádzajúcom prerokovaní podľa § 15 ods. 2 zákona,
+          c) do zvislej alebo vodorovnej konštrukcie stavby tak, aby nevyčnievala z konštrukcie viac ako 70 mm,
+          d) do zvislej stavebnej konštrukcie nehnuteľnej kultúrnej pamiatky4c) tak, aby nevyčnievala z konštrukcie o viac ako 50 mm; tvar, farba ani spôsob umiestnenia meračskej značky nesmie narušiť vzhľad nehnuteľnej kultúrnej pamiatky, ak nie je dohodnuté inak.
+        (2) Meračská značka sa umiestňuje tak, aby neohrozila stabilitu stavby, neobmedzovala užívanie stavby a aby boli rešpektované povinnosti podľa osobitného predpisu.4d)
+        (3) Používajú sa druhy meračských značiek v rozsahu najmenej podľa technickej normy4e) alebo inej obdobnej technickej špecifikácie s porovnateľnými požiadavkami alebo prísnejšími požiadavkami.
       § 25
       Meranie a zobrazenie objektov
-        (1) Meranie a zobrazenie objektov merania preberaných do základných štátnych mapových diel s veľkou mierkou sa vykonáva v rozsahu najmenej podľa technických noriem.5)
+        (1) Meranie a zobrazenie objektov merania preberaných do základných štátnych mapových diel s veľkou mierkou sa vykonáva v rozsahu najmenej podľa technických noriem5) alebo inej obdobnej technickej špecifikácie s porovnateľnými požiadavkami alebo prísnejšími požiadavkami.
         (2) Výsledný operát merania a zobrazenia objektov preberaných do základných štátnych mapových diel s veľkou mierkou obsahuje
           a) technickú správu,
           b) meračské náčrty, záznamy z merania, prehľad kladu meračských náčrtov a zoznamy súradníc podrobných bodov,
           c) súbor údajov obsahujúci polohopis a popis, prípadne výškopis, ak sa vyhotovil.
-        (3) Výsledný operát merania a zobrazenia objektov preberaných do základných štátnych mapových diel s veľkou mierkou v rozsahu nad 0,025 km2 sa odovzdá príslušnej správe katastra okrem výsledkov merania a zobrazenia objektov pred začatím výstavby, ktoré sa touto výstavbou zmenia.
+        (3) Výsledný operát merania a zobrazenia objektov preberaných do základných štátnych mapových diel s veľkou mierkou v rozsahu nad 0,025 km2 sa odovzdá okresnému úradu okrem výsledkov merania a zobrazenia objektov pred začatím výstavby, ktoré sa touto výstavbou zmenia.
         (4) Výsledky geodetických a kartografických činností podľa § 6 písm. e) zákona sa preberajú do základného štátneho mapového diela s veľkou mierkou formou aktualizácie údajov informačného systému.
       § 26
       Digitalizácia a zobrazenie objektov
@@ -321,126 +487,32 @@ opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (�
           b) kópiu protokolu z posúdenia vhodnosti skenera,
           c) georeferencovaný obraz mapy v rastrovej forme,
           d) údaje o transformácii.
-        (5) Výsledný operát digitalizácie a zobrazenia objektov preberaných do základných štátnych mapových diel s veľkou mierkou v rozsahu nad 0,025 km2 sa odovzdá príslušnej správe katastra okrem výsledkov digitalizácie a zobrazenia objektov pre projektovú dokumentáciu stavieb, ktoré sa touto výstavbou zmenia.
+        (5) Výsledný operát digitalizácie a zobrazenia objektov preberaných do základných štátnych mapových diel s veľkou mierkou v rozsahu nad 0,025 km2 sa odovzdá okresnému úradu okrem výsledkov digitalizácie a zobrazenia objektov pre projektovú dokumentáciu stavieb, ktoré sa touto výstavbou zmenia.
       § 27
-        (1) Tematické mapové dielo s veľkou mierkou je technická mapa mesta, základná mapa letiska, základná mapa diaľnice, jednotná železničná mapa, základná mapa závodu, základná mapa rýchlodráhy a mapa podzemných inžinierskych sietí.
-        (2) Výsledný operát merania alebo digitalizácie a zobrazenia objektov podľa § 25 a 26, ktoré sú obsahom tematických mapových diel s veľkou mierkou a sú súčasne aj obsahom základných štátnych mapových diel s veľkou mierkou v rozsahu nad 0,025 km2, sa odovzdá príslušnej správe katastra okrem výsledného operátu merania alebo digitalizácie a zobrazenia objektov tematického obsahu tematických mapových diel s veľkou mierkou vyhotovených na podkladoch získaných zo štátnej dokumentácie.
+        (1) Tematické mapové dielo s veľkou mierkou je technická mapa mesta, základná mapa závodu, technické mapy pre dopravnú infraštruktúru (základná mapa diaľnice, jednotná železničná mapa, základná mapa letiska). Za tematické mapové dielo sa považuje aj geodetická dokumentácia územia s tematickým obsahom, najmä geodetická dokumentácia vodných tokov, pasporty komunikácií, chodníkov, parkovísk, stromov, zelene, inžinierskych sietí, vektorové priestorové modely budov a iných objektov vzťahujúcich sa k povrchu, výškopisné priestorové modely terénu alebo povrchu, ortofotomozaika a geodetické podklady na prípravu projektovej dokumentácie stavby.
+        (2) Výsledný operát tematických máp veľkých mierok obsahuje
+          a) technickú správu,
+          b) protokol o kontrole kvality údajov,
+          c) súbory priestorových údajov,
+          d) metaúdaje.
+        (3) Výsledný operát geodetických a kartografických činností pri tvorbe tematických mapových diel sa odovzdáva objednávateľovi.
       § 28
       Poskytovanie podkladov
         (1) Podklady zo štátnej dokumentácie na zobrazenie objektov tematických štátnych mapových diel s veľkou mierkou v analógovej alebo digitálnej forme sa poskytujú na základe písomnej zmluvy.
         (2) Podklady zo štátnej dokumentácie na účely zobrazenia objektov tematických mapových diel s veľkou mierkou poskytuje
-          a) príslušná správa katastra,
+          a) okresný úrad,
           b) právnická osoba zriadená úradom v rozsahu svojej pôsobnosti.
-        (3) Podklady podľa odseku 2 sa potvrdzujú na každej poskytnutej kópii.
       § 29
-        (1) Geodetické činnosti pri budovaní a aktualizácii geografických informačných systémov sú získanie alebo tvorba a aktualizácia technických podkladov, ktoré sú zdrojom priestorových informácií.
-        (2) Výsledný operát geodetických činností pri tvorbe a aktualizácii geografických informačných systémov obsahuje
+        (1) Geodetickými a kartografickými činnosťami pri budovaní a aktualizácii informačných systémov o území sa rozumie meranie, digitalizácia, modelovanie, zobrazovanie územia a objektov (priestorové údaje o území) vrátane tvorby popisných atribútov k nim. Súčasťou činností je aj transformovanie priestorových údajov medzi rôznymi geodetickými referenčnými systémami a hodnotenie kvality priestorových údajov.
+        (2) Výsledný operát geodetických činností pri tvorbe a aktualizácii informačných systémov o území obsahuje
           a) technickú správu,
-          b) sprievodný záznam tvorby alebo aktualizácie,
+          b) protokol o kontrole kvality údajov,
           c) súbory priestorových údajov,
           d) metaúdaje.
-        (3) Informačné, matematické, programové, technické a organizačné prostriedky na zabezpečenie zberu, technológie spracovania a využitia údajov geografického informačného systému určuje jeho autor.
-        (4) Výsledný operát geodetických činností pri tvorbe a aktualizácii geografických informačných systémov sa odovzdá príslušnej správe katastra.
+        (3) Výsledný operát geodetických činností pri tvorbe a aktualizácii informačných systémov o území sa odovzdá objednávateľovi.
       § 30
-        (1) Geodetické a kartografické činnosti v jednotlivých fázach výstavby inžinierskych stavieb6) sú zabezpečované prostredníctvom autorizovaných geodetov a kartografov.
-        (2) Pri spracovaní projektovej dokumentácie stavieb autorizovaný geodet a kartograf zabezpečuje
-          a) prípravu mapových podkladov,
-          b) vyhotovenie geodetických podkladov na úpravu majetkovoprávnych vzťahov, na vyňatie pozemkov z poľnohospodárskej pôdy a lesných pozemkov,
-          c) geodetické údaje bodov geodetických základov a podrobných geodetických bodov,
-          d) vypracovanie projektu vytyčovacej siete,
-          e) spoluprácu s projektantom,
-          f) kontrolu vytyčovacích výkresov na vytýčenie priestorovej polohy objektov,
-          g) kontrolu vytyčovacích výkresov na podrobné vytýčenie,
-          h) vypracovanie návrhu celkového rozpočtu na geodetické a kartografické práce.
-        (3) Pri realizácii stavieb autorizovaný geodet a kartograf zabezpečuje
-          a) protokolárne odovzdanie geodetických a kartografických podkladov súvisiacich so stavbou zhotoviteľovi,
-          b) vybudovanie vytyčovacej siete a určenie jej parametrov, jej ochranu pred poškodením a jej odovzdanie zhotoviteľovi,
-          c) vyznačenie existujúcich podzemných vedení inžinierskych sietí na povrchu v areáli staveniska,
-          d) kontrolné meranie terénu v priestore staveniska pred začatím zemných prác,
-          e) vytýčenie priestorovej polohy stavby, ako je vytýčenie hlavných polohových čiar alebo hlavných osí a hlavných polohových bodov trás, hlavných výškových bodov, v súlade s územným rozhodnutím a protokolárne odovzdanie zhotoviteľovi,
-          f) tvorbu informačného systému výstavby z projektovej dokumentácie pri líniových stavbách,
-          g) kontrolu geodetických a kartografických činností zhotoviteľa v priebehu výstavby,
-          h) kontrolu správnosti geodeticky meraných položiek predkladaných zhotoviteľom na fakturáciu.
-          i) protokolárne prevzatie geodetických podkladov súvisiacich so stavbou, vytyčovacej siete od autorizovaného geodeta a kartografa stavebníka vrátane kontrolného merania terénu pred začatím zemných prác,
-          j) realizáciu podrobného vytýčenia jednotlivých objektov a technologických zariadení stavby podľa projektovej dokumentácie vrátane kontroly podkladov a výkresov podrobného vytýčenia,
-          k) realizáciu merania skutočného vyhotovenia stavebných objektov a ich častí, ako aj terénnych úprav a priebehu podzemných inžinierskych sietí pred ich zakrytím, vyhotovenie geodetickej časti dokumentácie skutočného vyhotovenia stavieb a technologických zariadení,
-          l) vypracovanie projektu na meranie posunov a deformácií stavieb, ak si to vyžaduje charakter stavby alebo to ukladá projektová dokumentácia,
-          m) meranie posunov a deformácií stavieb počas výstavby, ako aj základné meranie posunov a deformácií pred kolaudáciou stavby,
-          n) meranie a kvantifikáciu geodeticky merateľných položiek vykonaných stavebných prác, ktoré sa predkladajú na fakturáciu stavebníkovi,
-          o) archivovanie meračských dokumentov, vytyčovacích výkresov, vytyčovacích protokolov a záznamov v stavebnom denníku,
-          p) kontrolné merania vybraných parametrov stavby v rámci autorského dozoru projektanta.
-        (4) Pri kolaudácii stavieb a následnej prevádzke stavieb autorizovaný geodet a kartograf zabezpečuje
-          a) súborné spracovanie vrátane tvorby informačného systému a archivovanie geodetickej časti dokumentácie skutočného vyhotovenia stavby podľa reálne vykonaných stavebných prác,
-          b) porealizačnú dokumentáciu na majetkovoprávne vyporiadanie pozemkov podľa skutočného vyhotovenia stavby a vyhotovenie geometrických plánov,
-          c) meranie posunov a deformácií objektov a zariadení, ak si to vyžaduje charakter stavby alebo to ukladá projektová dokumentácia.
-      § 31
-      Budovanie vytyčovacích sietí
-        (1) Projekt vytyčovacej siete stavby alebo komplexu stavieb obsahuje
-          a) geodetický systém a jeho realizáciu pre meračské a výpočtové práce,
-          b) situáciu rozmiestnenia jednotlivých priestorových, polohových a výškových bodov,
-          c) číslovanie bodov, spôsob stabilizácie bodov a spôsob ich ochrany pred poškodením,
-          d) vyžadovanú priestorovú presnosť určenia bodov vzhľadom na body geodetických základov,
-          e) vyžadovanú relatívnu alebo lokálnu priestorovú presnosť určenia bodov potrebnú na realizáciu stavby,
-          f) návrh metódy merania, výpočtu a určenia parametrov siete a ich charakteristík presnosti,
-          g) predbežný rozpočet na stabilizáciu a meranie bodov vytyčovacej siete,
-          h) technickú správu.
-        (2) Konfiguráciu a štruktúru vytyčovacej siete navrhne autorizovaný geodet a kartograf v súlade s tvarom a charakterom stavby alebo súboru stavieb tak, aby bola zabezpečená vyžadovaná presnosť a využiteľnosť siete.
-        (3) Vytyčovacia sieť, ktorá je z hľadiska charakteru a potrieb stavby budovaná v miestnom súradnicovom a výškovom systéme, sa pripojí na geodetické základy.
-        (4) Výsledný elaborát z budovania a merania vytyčovacej siete obsahuje
-          a) technickú správu,
-          b) situáciu rozmiestnenia jednotlivých bodov siete,
-          c) observačný plán a spôsob observácie,
-          d) zoznam súradníc a výšok bodov v národnej realizácii geodetického systému a ich geodetické údaje,
-          e) absolútne charakteristiky presnosti bodov vzhľadom na body geodetických základov,
-          f) relatívne charakteristiky presnosti, stredné súradnicové chyby, v prípade viacetapových sietí kovariačnú maticu bodov.
-      § 32
-      Vytyčovanie priestorovej polohy stavieb
-        (1) Jednoznačnú priestorovú polohu projektovanej stavby stanovuje koordinačný výkres, na základe ktorého sa vyhotovujú vytyčovacie výkresy jednotlivých objektov.
-        (2) Vytyčovací výkres priestorovej polohy obsahuje súradnice a vytyčovacie prvky umožňujúce vytýčenie priestorovej polohy objektu v súradnicovom systéme stavby.
-        (3) Vytýčenie priestorovej polohy objektu alebo stavby zahŕňa vytýčenie
-          a) hlavnej polohovej čiary,
-          b) hlavnej osi, hlavných bodov trasy, charakteristických bodov,
-          c) hlavných výškových bodov.
-        (4) Podrobné vytýčenie jednotlivých objektov a technologických zariadení stavby realizuje autorizovaný geodet a kartograf zhotoviteľa na základe vytyčovacieho výkresu na podrobné vytýčenie.
-        (5) Vytyčovací výkres na podrobné vytýčenie obsahuje
-          a) situovanie jednotlivých stavieb a ich častí,
-          b) súradnice a výšky vytyčovaných bodov alebo
-          c) číselné hodnoty vytyčovacích prvkov, ktoré sa vzťahujú na body vytyčovacej siete alebo na hlavné osi vytyčovaného objektu.
-        (6) Podrobné vytyčovanie objektu je
-          a) vytyčovanie rozmeru a tvaru objektu vo vodorovnom a zvislom smere,
-          b) vytyčovanie jednotlivých častí a konštrukčných prvkov vnútri objektu na základe vytýčenia priestorovej polohy objektu.
-        (7) Z vytyčovania sa vyhotovuje a odovzdáva protokol o vytýčení. Protokol o vytýčení objektu môže byť aj súčasťou záznamu do stavebného denníka.
-        (8) Protokol o vytýčení priestorovej polohy a protokol z podrobného vytyčovania obsahuje
-          a) technickú správu,
-          b) zoznam súradníc a výšok vytýčených bodov,
-          c) záznam o kontrolnom meraní alebo nadbytočnom vytýčení,
-          d) grafické zobrazenie vytýčených bodov a vytyčovacích prvkov,
-          e) podpisy odovzdávajúcich a preberajúcich osôb.
-        (9) Protokol o vytýčení stavby alebo technologického zariadenia sa odovzdáva spolu s vytyčovacím výkresom ako záväzný dokument pri kolaudácii objektu.
-      § 33
-      Kontrolné meranie geometrických parametrov
-        (1) Kontrola geometrických parametrov priemyselných objektov a zariadení je kontrola geometrických podmienok, ako je priamočiarosť, rovnobežnosť, rovinnosť, kolmosť, zvislosť a konštantný sklon. Táto kontrola sa vykonáva na stavbách, na súboroch stavieb, v priemyselných závodoch, v priemyselných parkoch, vo výrobných halách, v ktorých treba kontrolovať technologické zariadenia ako žeriavové dráhy a žeriavy, rotačné pece, valcovacie stolice, turbogenerátory a rozsiahle oceľové konštrukcie.
-        (2) Výsledkom kontrolného merania geometrických parametrov je
-          a) grafické znázornenie meraných parametrov,
-          b) porovnanie nameraných údajov s krajnými hodnotami príslušných noriem,
-          c) technická správa s konštatovaním, že príslušné technologické zariadenie spĺňa alebo nespĺňa kritériá normy.
-      § 34
-      Meranie posunov a deformácií stavieb a technologických zariadení
-        (1) Posun a deformácia stavby alebo technologického zariadenia sú zmeny v priestorovej polohe a tvare objektu vplyvom zaťaženia základovej škáry, vplyvom dynamických prevádzkových účinkov a ďalších faktorov pôsobiacich na objekt v danom priestore a čase. Zmeny sa určujú priamym geodetickým meraním vzhľadom na základnú etapu merania alebo predchádzajúce etapy merania.
-        (2) Meranie posunov a deformácií sa vykonáva na inžinierskych stavbách6) a technologických zariadeniach, ktoré sú dôležité z hľadiska bezpečnosti, bezporuchovej výstavby a prevádzky, a na objektoch zakladaných na nepriaznivých geologických podmienkach alebo v poddolovanom území. Meranie posunov a deformácií sa vykonáva aj pri okolitých objektoch v blízkosti novej výstavby, ktorých stabilita môže byť výstavbou ohrozená.
-        (3) Osobitnou skupinou merania posunov a deformácií sú merania posunov počas zaťažovacej skúšky stavieb a mostov. Tieto merania majú kontrolný charakter a slúžia na overenie statickej a dynamickej funkcie a kvality zaťažovanej konštrukcie. Predmetom merania sú
-          a) zvislé posuny základových konštrukcií,
-          b) vodorovné a zvislé posuny stavby,
-          c) naklonenie nosných konštrukcií.
-        (4) Podrobné usmernenia o projekte merania posunov a deformácií, realizácii merania a vyhodnocovania zaťažovacích skúšok uvádzajú technické normy.7)
-        (5) Elaborát z merania a vyhodnotenia posunov a deformácií stavieb a technologických zariadení sa odovzdáva správcovi a prevádzkovateľovi stavby alebo zariadenia.
-      § 35
-      Dokumentácia skutočného vyhotovenia stavby
-        (1) Geodetická časť dokumentácie skutočného vyhotovenia stavby obsahuje číselné a grafické spracovanie výsledkov merania skutočnej polohy a výšok pozemných, podzemných a nadzemných objektov a zariadení v záväznom geodetickom systéme. Priestorové zameranie všetkých podzemných vedení a zariadení sa realizuje pred ich zakrytím.
-        (2) Dokumentácia skutočného vyhotovenia stavby je podkladom na
-          a) kolaudáciu stavby,
-          b) projektovú činnosť a zmenu stavby,
-          c) spracovanie údajov pre tvorbu geografických informačných systémov.
+      Geodetické a kartografické činnosti súvisiace s prípravou, zhotovením a užívaním priemyselných objektov a technologických zariadení
+        Na výkon geodetických a kartografických činností súvisiacich s prípravou, zhotovením a užívaním priemyselných objektov a technologických zariadení (napríklad montážne a výrobné linky, kolónie, reaktory, rotačné pece, výťahy, žeriavy alebo žeriavové dráhy, generátory, turbíny, komíny, chladiace veže, signalizačné a zabezpečovacie zariadenia) sa primerane použijú ustanovenia osobitného predpisu.6)
   ŠIESTA ČASŤ
   VYKONÁVANIE KARTOGRAFICKÝCH ČINNOSTÍ
     § 36
@@ -465,66 +537,83 @@ opening formula: Úrad geodézie, kartografie a katastra Slovenskej republiky (�
   ÔSMA ČASŤ
   AUTORIZAČNÉ A ÚRADNÉ OVERENIE VÝSLEDKOV VYBRANÝCH GEODETICKÝCH A KARTOGRAFICKÝCH ČINNOSTÍ
     § 40
-      (1) Autorizačné overenie výsledkov vybraných geodetických a kartografických činností vykonáva autorizovaný geodet a kartograf.8) Autorizovaný geodet a kartograf pred autorizačným overením výsledkov vybraných geodetických a kartografických činností preskúma ich náležitosti a presnosť.
-      (2) Autorizovaný geodet a kartograf vykoná autorizačné overenie na všetkých prvopisoch výsledného operátu doložkou. Doložka obsahuje údaj o tom, že náležitosťami a presnosťou zodpovedá predpisom, meno, priezvisko, podpis, dátum a odtlačok okrúhlej pečiatky autorizovaného geodeta a kartografa.
-      (3) Pečiatka autorizovaného geodeta a kartografa má priemer 36 mm. Na vonkajšom kruhopise sa uvedie titul, meno, priezvisko a text „Autorizovaný geodet a kartograf“. Na vnútornom kruhopise sa uvedie medzi dva spojovníky číslo položky zoznamu Komory geodetov a kartografov a text „Rozsah podľa § 6 písm. a) až e) zákona NR SR č. 215/1995 Z. z.“ alebo „Rozsah podľa § 6 písm. d) až j) zákona NR SR č. 215/1995 Z. z.“, alebo „Rozsah podľa § 6 zákona NR SR č. 215/1995 Z. z.“. V strede pečiatky je umiestnený štátny znak Slovenskej republiky.
-      (4) Zamestnanec rozpočtovej organizácie alebo príspevkovej organizácie, ktorý má osobitnú odbornú spôsobilosť, vykoná autorizačné overenie na všetkých prvopisoch výsledného operátu doložkou. Doložka obsahuje údaj o tom, že náležitosťami a presnosťou zodpovedá predpisom, meno, priezvisko, podpis, číslo osvedčenia o osobitnej odbornej spôsobilosti vydaného úradom, dátum a odtlačok riadkovej pečiatky organizácie, ktorej je zamestnancom.
-      (5) Znalec v odbore geodézie a kartografie podľa osobitného predpisu9) pri vykonávaní znaleckej činnosti vykoná autorizačné overenie na všetkých prvopisoch výsledného operátu vybraných geodetických a kartografických činností doložkou. Doložka obsahuje údaj o tom, že náležitosťami a presnosťou zodpovedá predpisom, meno, priezvisko, podpis, číslo osvedčenia o osobitnej odbornej spôsobilosti vydaného úradom, dátum a odtlačok pečiatky znalca.
+      (1) Autorizačné overenie výsledkov vybraných geodetických a kartografických činností vykonáva autorizovaný geodet a kartograf.8) Autorizovaný geodet a kartograf pred autorizačným overením výsledkov vybraných geodetických a kartografických činností preskúma ich náležitosti, presnosť meračských, výpočtových a zobrazovacích prác a dodržanie kvalitatívnych podmienok určených všeobecne záväznými právnymi predpismi.
+      (2) Autorizovaný geodet a kartograf vykoná autorizačné overenie na všetkých prvopisoch výsledného operátu, ak spĺňajú náležitosti podľa odseku 1, doložkou. Doložka obsahuje údaj o tom, že náležitosťami a presnosťou zodpovedá predpisom, meno, priezvisko, podpis, dátum a odtlačok okrúhlej pečiatky autorizovaného geodeta a kartografa. Ak je výsledný operát vyhotovený v elektronickej podobe, je autorizovaný kvalifikovaným elektronickým podpisom vyhotoveným s použitím mandátneho certifikátu autorizovaného geodeta a kartografa.
+      (3) Zamestnanec rozpočtovej organizácie alebo príspevkovej organizácie, ktorý má osobitnú odbornú spôsobilosť, autorizačne overí výsledný operát na všetkých prvopisoch doložkou. Doložka obsahuje údaj o tom, že náležitosťami a presnosťou zodpovedá predpisom, meno, priezvisko a podpis zamestnanca, číslo osvedčenia o osobitnej odbornej spôsobilosti vydaného úradom, rozsah oprávnenia podľa § 6 zákona, na ktoré je osvedčenie o odbornej spôsobilosti vydané úradom, dátum a odtlačok riadkovej pečiatky. Riadková pečiatka obsahuje názov rozpočtovej alebo príspevkovej organizácie a poradové číslo vydanej riadkovej pečiatky. Ak je výsledný operát vyhotovený v elektronickej podobe, je autorizovaný kvalifikovaným elektronickým podpisom vyhotoveným s použitím mandátneho certifikátu zamestnanca s osobitnou odbornou spôsobilosťou.
+      (4) Pri výkone znaleckej činnosti9) sa vykoná autorizačné overenie na všetkých prvopisoch výsledného operátu vybraných geodetických a kartografických činností uvedených v § 6 písm. b) až j) zákona doložkou. Doložka obsahuje údaj o tom, že náležitosťami a presnosťou zodpovedá predpisom, meno, priezvisko, číslo osvedčenia o osobitnej odbornej spôsobilosti vydaného úradom, podpis, dátum a odtlačok pečiatky znalca. Ak je výsledný operát vyhotovený v elektronickej podobe, je autorizovaný kvalifikovaným elektronickým podpisom vyhotoveným s použitím mandátneho certifikátu znalca.
     § 41
       Predmetom autorizačného overenia výsledkov geodetických činností podľa § 6 písm. a), c), d), e), f), j) zákona je výsledný operát, záznamy podrobného merania zmien, meračské náčrty a protokoly o vytýčení hraníc pozemkov.
     § 42
-      Predmetom autorizačného overenia výsledkov geodetických činností podľa § 6 písm. b) zákona sú výsledné elaboráty a operáty geodetických činností podľa § 19 písm. a) až j), záznamy merania, meračské náčrty a protokoly o vytýčení hraníc nových pozemkov.
-    § 43
-      (1) Pri projektovaní stavieb podliehajú autorizačnému overeniu tieto výsledky geodetických a kartografických činností:
-        a) geodetické podklady na projektovanie stavieb vyhotovené pôvodným meraním alebo doplnením existujúcich geodetických podkladov,
-        b) projekt vytyčovacej siete,
-        c) geodetické podklady na územné konanie,10)
-        d) výsledný operát zo zriadenia geodetických bodov, ktoré boli zriadené na vyhotovenie geodetických podkladov,
-        e) vytyčovacie výkresy stavieb,
-        f) projekt merania posunov.
-      (2) Pri uskutočňovaní stavieb podliehajú autorizačnému overeniu tieto výsledky geodetických a kartografických činností:
-        a) výsledný operát z vytýčenia obvodu staveniska s osobitným právom využitia pozemku podľa osobitných predpisov,10)
-        b) výsledný operát zo zriadenia geodetických bodov vytyčovacej siete a kontroly vytyčovacej siete počas realizácie stavby,
-        c) výsledný operát z vytýčenia stavby v súlade s územným rozhodnutím a so stavebným povolením,
-        d) výsledný operát z vytýčenia existujúcich podzemných vedení na povrchu, ktoré majú byť dotknuté výstavbou,
-        e) výsledný operát z vytýčenia tvaru a rozmerov objektu s výnimkou drobných stavieb, ak netvoria vlastnícku hranicu,
-        f) výsledný operát z kontrolných meraní a meraní posunov objektov a zariadení.
-      (3) Výsledky vybraných geodetických a kartografických činností vo výstavbe overuje autorizovaný geodet a kartograf podľa § 6 písm. d) až j) zákona.
-      (4) Pri vyhotovení geodetickej časti dokumentácie skutočného vyhotovenia stavby podlieha autorizačnému overeniu výsledný operát merania a zobrazenia skutočného realizovania stavieb; výsledný operát sa v rozsahu nad 0,025 km2 odovzdáva do štátnej dokumentácie.
-      (5) Pri vyhotovovaní geodetických meraní geometrických parametrov stavieb výsledný operát podlieha autorizačnému overeniu.
-      (6) Pri vyhotovení geodetických meraní posunov pri prevádzke stavieb výsledný operát podlieha autorizačnému overeniu.
+      Predmetom autorizačného overenia výsledkov geodetických činností podľa § 6 písm. b) zákona sú výsledné elaboráty a operáty geodetických činností podľa § 19 písm. a) až g), záznamy merania, meračské náčrty a protokoly o vytýčení hraníc nových pozemkov.
       § 44
-        (1) Geometrický plán sa predkladá na úradné overenie príslušnej správe katastra, a to najmenej v štyroch vyhotoveniach; jedno vyhotovenie geometrického plánu sa stáva súčasťou katastrálneho operátu. Ak je súčasťou geometrického plánu aj záznam podrobného merania zmien, na úradné overenie sa odovzdáva v jednom vyhotovení.
-        (2) Výsledné elaboráty a operáty geodetických činností na vyhotovenie a vykonanie projektu pozemkových úprav podľa § 22 písm. d) až h) sa predkladajú na úradné overenie príslušnej správe katastra, a to najmenej v dvoch vyhotoveniach; jeden exemplár výsledných elaborátov a operátov zostáva v dokumentácii správy katastra.
-        (3) Výsledný operát zriaďovania a aktualizácie podrobných geodetických bodov sa predkladá na úradné overenie príslušnej správe katastra, a to najmenej v dvoch vyhotoveniach; jeden exemplár výsledného operátu zostáva v dokumentácii správy katastra.
-        (4) Výsledný operát merania a zobrazenia objektov, ktoré sa preberajú do základných štátnych mapových diel s veľkou mierkou, sa predkladá na úradné overenie príslušnej správe katastra, a to najmenej v dvoch vyhotoveniach; jeden exemplár výsledného operátu zostáva v dokumentácii správy katastra.
+        (1) Výsledný elaborát geometrického plánu sa predkladá na úradné overenie okresnému úradu.
+        (2) Výsledné elaboráty a operáty geodetických činností na vyhotovenie a vykonanie projektu pozemkových úprav podľa § 21 písm. b), d) až f) sa predkladajú na úradné overenie okresnému úradu, a to najmenej v dvoch vyhotoveniach; jeden exemplár výsledných elaborátov a operátov zostáva v dokumentácii okresného úradu.
+        (3) Výsledný operát zriaďovania a aktualizácie geodetických bodov podrobného polohového bodového poľa sa predkladá na úradné overenie okresnému úradu, a to najmenej v dvoch vyhotoveniach; jeden exemplár výsledného operátu zostáva v dokumentácii okresného úradu.
+        (4) Výsledný operát merania a zobrazenia objektov, ktoré sa preberajú do základných štátnych mapových diel s veľkou mierkou, sa predkladá na úradné overenie okresnému úradu, a to najmenej v dvoch vyhotoveniach; jeden exemplár výsledného operátu zostáva v dokumentácii okresného úradu.
       § 45
-        (1) Správa katastra pred úradným overením výsledkov vybraných geodetických a kartografických činností preskúma súlad východiskových údajov s platnými údajmi katastra nehnuteľností a informačného systému geodetických základov ku dňu overenia.
-        (2) Správa katastra preskúma súlad označenia nových parciel s pridelenými parcelnými číslami, súlad čísel novourčených podrobných geodetických bodov s pridelenými číslami, súlad označenia záznamov podrobného merania zmien s pridelenými číslami.
-        (3) Kontrolu podkladov na aktualizáciu údajov katastra nehnuteľností vo výmenných formátoch vykoná správa katastra automatizovaným spôsobom.
-        (4) Pri zistení nesúladov správa katastra vyhotoví protokol o kontrole a vráti výsledný elaborát bez úradného overenia tomu, kto ho predložil.
+        (1) Okresný úrad pred úradným overením výsledkov vybraných geodetických a kartografických činností podľa § 6 písm. a), b), d) a e) zákona preskúma súlad východiskových údajov s platnými údajmi katastra nehnuteľností a informačného systému geodetických základov ku dňu overenia. Okresný úrad preskúma súlad označenia nových parciel s pridelenými parcelnými číslami, súlad čísel novourčených bodov podrobného polohového bodového poľa s pridelenými číslami, súlad označenia záznamov podrobného merania zmien s pridelenými číslami a dodržanie kvalitatívnych podmienok určených technickými predpismi vydanými úradom.
+        (2) Okresný úrad pred úradným overením geometrického plánu preskúma najmä:
+          a) či predložený operát geometrického plánu obsahuje súčasti podľa osobitného predpisu,11)
+          b) vzájomný súlad údajov jednotlivých súčastí operátu geometrického plánu,
+          c) súlad východiskových údajov s platnými údajmi katastra,
+          d) súlad označenia nových parciel s pridelenými parcelnými číslami,
+          e) súlad označenia záznamov podrobného merania zmien s pridelenými číslami,
+          f) súlad čísel novourčených bodov podrobného polohového bodového poľa s pridelenými číslami,
+          g) či podklady na aktualizáciu údajov katastra nehnuteľností vo výmenných formátoch sú použiteľné na aktualizáciu údajov,
+          h) či meranie bolo pripojené na aktívne geodetické základy alebo spôsobom podľa osobitného predpisu.12)
+        (3) Kontrolu podkladov na aktualizáciu údajov katastra nehnuteľností vo výmenných formátoch vykoná okresný úrad automatizovaným spôsobom.
+        (4) Pri zistení nesúladov okresný úrad vyhotoví protokol o kontrole.
       § 46
-        (1) Úradné overenie vykoná osoba poverená katastrálnym úradom doložkou „Úradne overené podľa § 9 zákona o geodézii a kartografii“, doplnenou menom, priezviskom, podpisom osoby oprávnenej na úradné overovanie, dátumom a odtlačkom okrúhlej pečiatky správy katastra so štátnym znakom.
-        (2) Geometrický plán úradne overí správa katastra do siedmich pracovných dní odo dňa predloženia; geometrický plán s počtom parciel nového stavu alebo dielov parciel väčším ako 25 a výsledky podľa § 45 ods. 3 a 4, ktoré podliehajú úradnému overeniu, overí správa katastra do dvadsiatich pracovných dní odo dňa predloženia.
-        (3) Výsledné elaboráty a operáty geodetických činností na vyhotovenie a vykonanie projektu pozemkových úprav overí správa katastra do dvadsiatich pracovných dní odo dňa predloženia. Predmetom úradného overenia je výsledný elaborát určenia hranice obvodu projektu pozemkových úprav, výsledný operát registra pôvodného stavu, výsledný elaborát rozdeľovacieho plánu vo forme geometrického plánu alebo vo forme obnovy katastrálneho operátu novým mapovaním, mapa projektu pozemkových úprav a záznamy merania.
-        (4) Ak výsledný operát vybraných geodetických a kartografických činností uvedených v § 45 nie je spôsobilý na úradné overenie, správa katastra ho vráti navrhovateľovi spolu s protokolom o zistených nedostatkoch v lehotách uvedených v odsekoch 2 a 3.
+        (1) Úradné overenie vykoná osoba poverená katastrálnym úradom doložkou „Úradne overené podľa § 9 zákona o geodézii a kartografii“, doplnenou menom, priezviskom, podpisom osoby oprávnenej na úradné overovanie, dátumom a odtlačkom okrúhlej pečiatky okresného úradu so štátnym znakom. Ak je výsledný operát vyhotovený v elektronickej podobe, je autorizovaný kvalifikovaným elektronickým podpisom vyhotoveným s použitím mandátneho certifikátu osoby oprávnenej na úradné overovanie.
+        (2) Geometrický plán úradne overí okresný úrad do siedmich pracovných dní odo dňa predloženia; geometrický plán s počtom parciel nového stavu alebo dielov parciel väčším ako 25 a výsledky podľa § 44 ods. 3 a 4, ktoré podliehajú úradnému overeniu, overí okresný úrad do štrnástich pracovných dní odo dňa predloženia.
+        (3) Výsledné elaboráty a operáty geodetických činností na vyhotovenie a vykonanie projektu pozemkových úprav overí okresný úrad do dvadsiatich pracovných dní odo dňa predloženia. Predmetom úradného overenia je výsledný elaborát určenia hranice obvodu projektu pozemkových úprav, výsledný elaborát rozdeľovacieho plánu vo forme geometrického plánu alebo vo forme obnovy katastrálneho operátu novým mapovaním a záznamy merania.
+        (4) Ak výsledný operát vybraných geodetických a kartografických činností uvedených v § 44 nie je spôsobilý na úradné overenie, okresný úrad ho bez úradného overenia vráti navrhovateľovi spolu s protokolom o zistených nedostatkoch v lehotách uvedených v odsekoch 2 a 3.
+      § 46a
+      Preukaz geodeta
+        (1) Preukaz geodeta sa vydá na základe žiadosti a po zaplatení správneho poplatku. Žiadosť o vydanie preukazu geodeta sa zasiela úradu. Vzor žiadosti o vydanie preukazu geodeta je uvedený v prílohe č. 3.
+        (2) Pred vydaním preukazu geodeta sa vykoná kontrola náležitostí žiadosti a preukázanie spôsobilosti žiadateľa vykonávať geodetické a kartografické činnosti podľa § 5 zákona. Ak je žiadateľ už zapísaný v Centrálnom registri geodetov, nie je potrebné preukazovať spôsobilosť vykonávať geodetické a kartografické činnosti.
+        (3) Ak nie je preukázaná spôsobilosť žiadateľa vykonávať geodetické a kartografické činnosti, preukaz geodeta sa nevydá.
+        (4) Po vydaní preukazu geodeta sa osoba zapíše do Centrálneho registra geodetov.
+        (5) Po skončení platnosti preukazu geodeta sa osoba vyčiarkne z Centrálneho registra geodetov.
   DEVIATA ČASŤ
-  ZÁVEREČNÉ USTANOVENIA
+  PRECHODNÉ A ZÁVEREČNÉ USTANOVENIA
     § 47
     Zrušovacie ustanovenie
       Zrušuje sa vyhláška Úradu geodézie, kartografie a katastra Slovenskej republiky č. 178/1996 Z. z., ktorou sa vykonáva zákon Národnej rady Slovenskej republiky o geodézii a kartografii.
+    § 47a
+    Prechodné ustanovenie k úprave účinnej od 15. februára 2014
+      Na body podrobného polohového bodového poľa zriadené a evidované do 14. februára 2014 sa pri využívaní uplatňujú podmienky ako na body podrobného polohového bodového poľa po 15. februári 2014.
     § 48
     Účinnosť
       Táto vyhláška nadobúda účinnosť 1. augusta 2009.
+  Príloha č. 1 k vyhláške č. 300/2009 Z. z.
+  Prevziať prílohu - príloha
+  Príloha č. 2 k vyhláške č. 300/2009 Z. z.
+      1 Iná konštrukcia
+      2 Betónová konštrukcia
+      3 Oceľová konštrukcia
+      4 Spriahnutá oceľobetónová konštrukcia
+      5 Drevená konštrukcia
+      6 Murovaná konštrukcia
+      7 Geotechnická konštrukcia
+      8 Konštrukcia odolná proti zemetraseniu
+      9 Hliníková konštrukcia
+  Príloha č. 3 k vyhláške č. 300/2009 Z. z.
+  Prevziať prílohu - Príloha č. 3 k vyhláške č. 300/2009 Z. z.
 POZNÁMKY POD ČIAROU
-  1) Nariadenie Komisie (ES) č. 1205/2008 z 3. decembra, ktorým sa vykonáva smernica Európskeho parlamentu a Rady 2007/2/ES, pokiaľ ide o metaúdaje (Ú. v. EÚ L 326, 4. decembra 2008).
-  2) § 22 až 24, § 27 až 33 zákona č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov.
+  1) § 2 ods. 1 písm. f) zákona Národnej rady Slovenskej republiky č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov v znení zákona č. 205/2023 Z. z.
+  1a) § 12 ods. 4 a 5 zákona č. 582/2004 Z. z. o miestnych daniach a miestnom poplatku za komunálne odpady a drobné stavebné odpady.
+  1ab) Nariadenie Komisie (ES) č. 1205/2008 z 3. decembra, ktorým sa vykonáva smernica Európskeho parlamentu a Rady 2007/2/ES, pokiaľ ide o metaúdaje (Ú. v. EÚ L 326, 4. decembra 2008).
   3) Zákon Slovenskej národnej rady č. 330/1991 Zb. o pozemkových úpravách, usporiadaní pozemkového vlastníctva, pozemkových úradoch, pozemkovom fonde a o pozemkových spoločenstvách v znení neskorších predpisov.
   4) § 5 ods. 5 zákona Slovenskej národnej rady č. 330/1991 Zb. v znení neskorších predpisov.
-  5) STN 01 3410 Mapy veľkých mierok. Základné a účelové mapy. 1990. STN 01 3411 Mapy veľkých mierok. Kreslenie a značky. 1989.
-  6) § 43a zákona Slovenskej národnej rady č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku (stavebný zákon).
-  7) STN 73 2030 Zaťažovacie skúšky stavebných konštrukcií. Spoločné ustanovenia. 1977. STN 73 6209 Zaťažovacie skúšky mostov. 1979. STN 73 0405 Meranie posunov stavebných objektov, 1986.
-  8) § 5 zákona Národnej rady Slovenskej republiky č. 216/1995 Z. z. o Komore geodetov a kartografov v znení neskorších predpisov.
+  4b) § 4 zákona Národnej rady Slovenskej republiky č. 298/1999 Z. z. o správe štátnych hraníc v znení neskorších predpisov.
+  4c) § 2 ods. 3 zákona č. 49/2002 Z. z. o ochrane pamiatkového fondu v znení neskorších predpisov.
+  4d) § 4 až 6 zákona č. 513/2009 Z. z. o dráhach a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  4e) Napríklad STN ISO 4463-2. Metódy merania v stavebníctve. Vytyčovanie a meranie. Časť 2: Meračské značky (73 0423).
+  5) Napríklad STN 01 3410 Mapy veľkých mierok. Účelové mapy. Kreslenie a značky (01 3410).
+  6) Vyhláška Úradu pre územné plánovanie a výstavbu Slovenskej republiky č. 209/2025 Z. z., ktorou sa ustanovujú podrobnosti o postavení a činnosti geodeta pri príprave, zhotovovaní stavby a užívaní stavby a o výkone geodetických a kartografických činností vo výstavbe.
+  8) § 6 ods. 14 a 15 a § 7 ods. 5 a 6 zákona č. 487/2021 Z. z. o Komore geodetov a kartografov.
   9) Zákon č. 382/2004 Z. z. o znalcoch, tlmočníkoch a prekladateľoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
-  10) Zákon Slovenskej národnej rady č. 50/1976 Zb. v znení neskorších predpisov.
+  11) § 50 vyhlášky č. 461/2009 Z. z.
+  12) § 57 vyhlášky č. 461/2009 Z. z.
 </regulation_text>

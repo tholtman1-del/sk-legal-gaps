@@ -9,6 +9,15 @@ title: ktorou sa vykonáva zákon č. 5/2004 Z. z. o službách zamestnanosti a 
 opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 69 zákona č. 5/2004 Z. z. o službách zamestnanosti a o zmene a doplnení niektorých zákonov v znení zákona č. 96/2013 Z. z. (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250901, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 145/2018 (VYHLÁŠKA): Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 69 zákona č. 5/2004 Z. z. o službách zamestnanosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ustanovuje:
+- 512/2022 (VYHLÁŠKA): Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 69 zákona č. 5/2004 Z. z. o službách zamestnanosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ustanovuje:
+- 212/2025 (VYHLÁŠKA): Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky podľa § 69 zákona č. 5/2004 Z. z. o službách zamestnanosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 69 of act 5/2004 (printed as „§ 69 zákona č. 5/2004 Z. z.“)
 [version 20130101] cited unit:
@@ -43,12 +52,25 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
     h) podrobnosti o dôvodoch prerušenia odborných poradenských služieb alebo vzdelávania a prípravy pre trh práce uchádzača o zamestnanie alebo jeho odstúpenia od dohody podľa § 43 ods. 11 a § 46 ods. 14,
     i) výšku príspevku na dochádzku za prácou v závislosti od vzdialenosti miesta výkonu zamestnania od miesta trvalého pobytu alebo prechodného pobytu a zoznam dokladov, ktoré sú súčasťou žiadosti o poskytnutie príspevku na dochádzku za prácou podľa § 53,
     j) podrobnosti o vedení evidencie administratívnych činností podľa § 65b.
+[version 20260801] cited unit:
+  § 69
+  Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+    a) podrobnosti o primeranosti úhrady za ubytovanie štátneho príslušníka tretej krajiny zabezpečované alebo sprostredkúvané zamestnávateľom podľa § 22 ods. 3 písm. c),
+    b) podrobnosti sledovania dĺžky obdobia zotrvania zamestnanca v zamestnaní podľa § 32 ods. 2 písm. g),
+    c) sumu cestovných výdavkov, od ktorej sa poskytuje náhrada cestovných výdavkov, a výšku náhrady cestovných výdavkov podľa § 32 ods. 11 písm. d),
+    d) podrobnosti o evidencii uchádzačov o zamestnanie a formy osobného preukazovania aktívneho hľadania zamestnania uchádzačom o zamestnanie podľa § 33 až 35 a § 36,
+    e) podrobnosti o evidencii záujemcov o zamestnanie podľa § 37 až 39,
+    f) podrobnosti o vedení evidencie voľných pracovných miest podľa § 40,
+    g) podrobnosti zabezpečenia odborných poradenských služieb podľa § 43,
+    h) výšku príspevku na cestovné výdavky na dopravu dlhodobo nezamestnaného občana v hmotnej núdzi do miesta vykonávania aktivačnej činnosti podľa § 52 ods. 11 písm. c),
+    i) výšku príspevku na dochádzku za prácou a zoznam dokladov, ktoré sú súčasťou žiadosti o poskytnutie príspevku na dochádzku za prácou podľa § 53,
+    j) podrobnosti o vedení evidencie administratívnych činností podľa § 65b.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 5/2004 o službách zamestnanosti a o zmene a doplnení niektorých zákonov (version(s): 20130101, 20130501)
+## Act 5/2004 o službách zamestnanosti a o zmene a doplnení niektorých zákonov (version(s): 20130101, 20130501, 20260801)
 - [paragraf-24.odsek-1] Splnomocnenie na prijatie národných opatrení v oblasti zamestnávania
   (1) Ak členský štát Európskej únie uplatní voči občanom Slovenskej republiky a ich rodinným príslušníkom za podmienok ustanovených zmluvou o pristúpení Slovenskej republiky k Európskej únii národné opatrenie alebo úplne alebo čiastočne pozastaví uplatňovanie článkov 1 a 6 nariadenia rady (EHS) o slobodnom pohybe pracovníkov v rámci spoločenstva, môže vláda Slovenskej republiky nariadením ustanoviť uplatňovanie rovnakých (rovnocenných) opatrení a ich rozsah voči tomuto členskému štátu.
 - [paragraf-24.odsek-2] Splnomocnenie na prijatie národných opatrení v oblasti zamestnávania
@@ -68,6 +90,35 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
     h) podrobnosti o dôvodoch prerušenia odborných poradenských služieb alebo vzdelávania a prípravy pre trh práce uchádzača o zamestnanie alebo jeho odstúpenia od dohody podľa § 43 ods. 11 a § 46 ods. 14,
     i) výšku príspevku na dochádzku za prácou v závislosti od vzdialenosti miesta výkonu zamestnania od miesta trvalého pobytu alebo prechodného pobytu a zoznam dokladov, ktoré sú súčasťou žiadosti o poskytnutie príspevku na dochádzku za prácou podľa § 53,
     j) podrobnosti o vedení evidencie administratívnych činností podľa § 65b.
+- [paragraf-21.odsek-5] Zamestnávanie štátnych príslušníkov tretej krajiny s miestom výkonu práce na území Slovenskej republiky
+  (5) Sezónne zamestnanie na účely tohto zákona je činnosť, ktorej vykonávanie nepresahuje 240 dní počas 12 po sebe nasledujúcich mesiacov a je viazané na určité obdobie roka opakujúcou sa udalosťou alebo opakujúcim sa sledom udalostí spojených so sezónnymi podmienkami, počas ktorých sa vyžaduje podstatne vyšší objem práce. Sezónne zamestnanie sa vykonáva v pracovnom pomere uzatvorenom na určitú dobu. Zoznam odvetví sezónnych zamestnaní ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-23.odsek-3] Platnosť povolenia na zamestnanie
+  (3) Úrad, ktorý povolenie na zamestnanie udelil, môže odňať povolenie na zamestnanie, ak bolo kontrolnou činnosťou podľa § 68 zistené porušenie všeobecne záväzných právnych predpisov, pričom prihliada na závažnosť zistených nedostatkov a závažnosť ich následkov a opakované zistenie toho istého nedostatku, alebo ak štátny príslušník tretej krajiny nenastúpil do zamestnania do siedmich pracovných dní odo dňa dohodnutého ako deň nástupu do práce.
+- [paragraf-24.odsek-1] Splnomocnenie na prijatie národných opatrení v oblasti zamestnávania
+  (1) Ak členský štát Európskej únie uplatní voči občanom Slovenskej republiky a ich rodinným príslušníkom za podmienok ustanovených zmluvou o pristúpení Slovenskej republiky k Európskej únii národné opatrenie alebo úplne alebo čiastočne pozastaví uplatňovanie osobitného predpisu,30a) môže vláda Slovenskej republiky nariadením ustanoviť uplatňovanie rovnakých (rovnocenných) opatrení a ich rozsah voči tomuto členskému štátu.
+- [paragraf-24.odsek-2] Splnomocnenie na prijatie národných opatrení v oblasti zamestnávania
+  (2) Ak v súvislosti so slobodným pohybom osôb na základe žiadosti Slovenskej republiky oznámi Európska komisia za podmienok ustanovených zmluvou o pristúpení Slovenskej republiky k Európskej únii úplné alebo čiastočné pozastavenie uplatňovania osobitného predpisu30a) Slovenskou republikou z dôvodu obnovenia bežného stavu na trhu práce, môže vláda Slovenskej republiky nariadením ustanoviť, voči ktorému členskému štátu a v akom rozsahu Slovenská republika pozastaví uplatňovanie osobitného predpisu.30a)
+- [paragraf-31.odsek-3] Povinnosti agentúry dočasného zamestnávania
+  (3) Ústredie môže agentúre dočasného zamestnávania pozastaviť povolenie na vykonávanie činnosti agentúry dočasného zamestnávania do odstránenia nedostatkov alebo zrušiť povolenie na vykonávanie činnosti agentúry dočasného zamestnávania, ak kontrolnou činnosťou podľa § 68 zistí porušenie všeobecne záväzných právnych predpisov, ak odsek 2 neustanovuje inak, alebo na základe podnetu
+    a) príslušného úradu, ktorý zistil porušenie právnych predpisov v oblasti služieb zamestnanosti,
+    b) príslušného inšpektorátu práce, ktorý zistil porušenie pracovnoprávnych predpisov alebo predpisov v oblasti bezpečnosti a ochrany zdravia pri práci,22ki)
+    c) zástupcu zamestnancov, ak bolo kontrolou podľa osobitného predpisu33a) zistené porušenie pracovnoprávnych predpisov,
+    d) fyzickej osoby, ktorá bola činnosťou agentúry dočasného zamestnávania poškodená.
+- [paragraf-32.odsek-11.pismeno-d] Sprostredkovanie zamestnania
+  d) poskytuje uchádzačovi o zamestnanie a osobe v hmotnej núdzi náhradu časti cestovných výdavkov, ktoré súvisia s absolvovaním vstupného pohovoru alebo výberového konania u zamestnávateľa alebo s účasťou na skupinovom sprostredkovaní zamestnania, ktoré organizuje ústredie alebo úrad na území Slovenskej republiky pre zamestnávateľa alebo pre zamestnávateľa z členského štátu Európskej únie, ak sú cestovné výdavky vyššie ako suma ustanovená všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo.
+- [paragraf-69] 
+  § 69
+  Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+    a) podrobnosti o primeranosti úhrady za ubytovanie štátneho príslušníka tretej krajiny zabezpečované alebo sprostredkúvané zamestnávateľom podľa § 22 ods. 3 písm. c),
+    b) podrobnosti sledovania dĺžky obdobia zotrvania zamestnanca v zamestnaní podľa § 32 ods. 2 písm. g),
+    c) sumu cestovných výdavkov, od ktorej sa poskytuje náhrada cestovných výdavkov, a výšku náhrady cestovných výdavkov podľa § 32 ods. 11 písm. d),
+    d) podrobnosti o evidencii uchádzačov o zamestnanie a formy osobného preukazovania aktívneho hľadania zamestnania uchádzačom o zamestnanie podľa § 33 až 35 a § 36,
+    e) podrobnosti o evidencii záujemcov o zamestnanie podľa § 37 až 39,
+    f) podrobnosti o vedení evidencie voľných pracovných miest podľa § 40,
+    g) podrobnosti zabezpečenia odborných poradenských služieb podľa § 43,
+    h) výšku príspevku na cestovné výdavky na dopravu dlhodobo nezamestnaného občana v hmotnej núdzi do miesta vykonávania aktivačnej činnosti podľa § 52 ods. 11 písm. c),
+    i) výšku príspevku na dochádzku za prácou a zoznam dokladov, ktoré sú súčasťou žiadosti o poskytnutie príspevku na dochádzku za prácou podľa § 53,
+    j) podrobnosti o vedení evidencie administratívnych činností podľa § 65b.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -79,11 +130,11 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
     b) informáciu o spôsobe získania zamestnania a o aktívnom opatrení na trhu práce, ktoré malo vplyv na jeho získanie,
     c) druh pracovného pomeru alebo obdobného pracovného vzťahu,
     d) trvanie pracovného pomeru alebo obdobného pracovného vzťahu,
-    e) číslo a názov zamestnania podľa klasifikácie zamestnaní a číslo a názov vykonávaných činností podľa štatistickej klasifikácie ekonomických činností,
+    e) číslo a názov zamestnania podľa štatistickej klasifikácie zamestnaní a číslo a názov vykonávaných činností podľa štatistickej klasifikácie ekonomických činností,
     f) dôvod skončenia pracovného pomeru alebo obdobného pracovného vzťahu pred uplynutím šiestich mesiacov od nástupu do zamestnania.
   § 2
   Suma cestovných výdavkov, od ktorej sa poskytuje náhrada cestovných výdavkov, a výška náhrady cestovných výdavkov pri sprostredkovaní zamestnania
-    Náhrada časti cestovných výdavkov podľa § 32 ods. 12 písm. d) zákona sa poskytuje, ak sú cestovné výdavky vyššie ako štyri eurá, a to vo výške 70 % z preukázaných cestovných výdavkov, najviac v sume 35 eur v úhrne za všetky cesty uskutočnené v kalendárnom mesiaci.
+    Náhrada časti cestovných výdavkov podľa § 32 ods. 11 písm. d) zákona sa poskytuje, ak sú cestovné výdavky vyššie ako štyri eurá, a to vo výške 70 % z preukázaných cestovných výdavkov, najviac v sume 35 eur v úhrne za všetky cesty uskutočnené v kalendárnom mesiaci.
   § 3
   Podrobnosti o evidencii uchádzačov o zamestnanie
   Evidencia uchádzačov o zamestnanie podľa § 33 zákona obsahuje
@@ -101,22 +152,19 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
       10. vykonávania zárobkovej činnosti v členskom štáte Európskej únie alebo v cudzine,
     c) informácie o predchádzajúcom vedení v evidencii uchádzačov o zamestnanie a informácie o celkovej dĺžke vedenia v evidencii uchádzačov o zamestnanie,
     d) informácie o ochote dochádzať do zamestnania a na akú vzdialenosť,
-    e) informácie o ochote pracovať na kratší pracovný čas a o ochote pracovať na zmeny,
-    f) mzdové požiadavky alebo platové požiadavky v novom zamestnaní,
-    g) obdobie, počas ktorého uchádzač o zamestnanie nemôže nastúpiť do zamestnania z dôvodu vzdelávania a prípravy pre trh práce, z dôvodu dočasnej pracovnej neschopnosti alebo z dôvodu vzniku nároku na materské,
-    h) termíny plnenia povinností uchádzača o zamestnanie podľa § 34 ods. 6 a 8 zákona,
-    i) druh a dátum ponúknutého vhodného zamestnania úradom práce, sociálnych vecí a rodiny alebo agentom pre pracovné miesta v členení podľa § 32 ods. 5 zákona,
-    j) informácie o nástupe, účasti a skončení účasti uchádzača o zamestnanie na aktivitách podľa § 43, 46 alebo § 51 zákona v členení podľa zabezpečovateľa týchto aktivít,
-    k) informácie o poskytnutej náhrade časti cestovných výdavkov podľa § 32 ods. 12 písm. d) zákona a o poskytnutej náhrade cestovných výdavkov, výdavkov na ubytovanie a stravné podľa § 43 ods. 8 a § 46 ods. 5 zákona v členení podľa poskytovateľa týchto náhrad,
-    l) informácie o poskytnutých príspevkoch na služby pre rodinu s deťmi podľa § 43 ods. 9 a § 46 ods. 10 zákona v členení podľa poskytovateľa týchto príspevkov,
-    m) informácie o poskytnutom paušálnom príspevku podľa § 51 ods. 4 alebo § 52a ods. 3 zákona,
-    n) informácie o podpore zamestnania uchádzača o zamestnanie podľa § 50, 50j alebo § 56 zákona, o podpore prevádzkovania samostatnej zárobkovej činnosti uchádzača o zamestnanie podľa § 49 alebo § 57 zákona alebo o podpore udržania zamestnanca v zamestnaní podľa § 50k, 56a, 59 alebo § 60 zákona,
-    o) informácie o vykonávaní aktivačnej činnosti formou menších obecných služieb pre obec alebo formou menších služieb pre samosprávny kraj podľa § 52 zákona alebo o vykonávaní aktivačnej činnosti formou dobrovoľníckej služby podľa § 52a zákona vrátane počtu vykonávaní a dĺžky ich trvania,
-    p) informácie o nástupe, účasti a skončení účasti uchádzača o zamestnanie na projektoch a programoch podľa § 54 zákona a na projektoch a programoch realizovaných mimo územia Slovenskej republiky,
-    r) dátum a dôvod vyradenia z evidencie uchádzačov o zamestnanie.
+    e) obdobie, počas ktorého uchádzač o zamestnanie nemôže nastúpiť do zamestnania z dôvodu vzdelávania a prípravy pre trh práce, z dôvodu rekvalifikácie, z dôvodu dočasnej pracovnej neschopnosti, z dôvodu osobnej starostlivosti o blízku osobu alebo jej ošetrovania, ktoré si vyžaduje jej zdravotný stav, alebo z dôvodu vzniku nároku na materské,
+    f) termíny plnenia povinností uchádzača o zamestnanie podľa § 34 ods. 6 a 8 zákona,
+    g) druh a dátum ponúknutého vhodného zamestnania úradom práce, sociálnych vecí a rodiny alebo agentom pre pracovné miesta v členení podľa § 32 ods. 5 zákona,
+    h) informácie o nástupe, účasti a skončení účasti uchádzača o zamestnanie na aktivitách podľa § 43, § 46, § 46a alebo § 51 zákona v členení podľa zabezpečovateľa týchto aktivít,
+    i) informácie o poskytnutej náhrade časti cestovných výdavkov podľa § 32 ods. 11 písm. d) zákona a o poskytnutej náhrade cestovných výdavkov, výdavkov na ubytovanie a stravné podľa § 43 ods. 8, § 46 ods. 5 a § 46a ods. 5 zákona v členení podľa poskytovateľa týchto náhrad,
+    j) informácie o poskytnutom paušálnom príspevku podľa § 51 ods. 5 zákona,
+    k) informácie o podpore zamestnania uchádzača o zamestnanie podľa § 50 alebo § 56 zákona, o podpore prevádzkovania samostatnej zárobkovej činnosti uchádzača o zamestnanie podľa § 49 alebo § 57 zákona alebo o podpore udržania zamestnanca v zamestnaní podľa § 59 alebo § 60 zákona,
+    l) informácie o vykonávaní aktivačnej činnosti podľa § 52 zákona vrátane počtu vykonávaní a dĺžky jej trvania,
+    m) informácie o nástupe, účasti a skončení účasti uchádzača o zamestnanie na projektoch a programoch podľa § 54 zákona a na projektoch a programoch realizovaných mimo územia Slovenskej republiky,
+    n) dátum a dôvod vyradenia z evidencie uchádzačov o zamestnanie.
   § 4
-  Formy osobného preukazovania aktívneho hľadania zamestnania uchádzačom o zamestnanie
-    (1) Formy osobného preukazovania aktívneho hľadania zamestnania uchádzačom o zamestnanie podľa § 34 ods. 6 zákona sú:
+  Formy preukazovania aktívneho hľadania zamestnania uchádzačom o zamestnanie
+    (1) Formy preukazovania aktívneho hľadania zamestnania uchádzačom o zamestnanie podľa § 34 ods. 6 zákona sú:
       a) žiadosť o prijatie do pracovného pomeru alebo do obdobného pracovného vzťahu predložená alebo zaslaná zamestnávateľovi,
       b) doklad o preukázaní osobného hľadania zamestnania u zamestnávateľa,
       c) potvrdenie príslušného orgánu o prevzatí žiadosti o vydanie oprávnenia na prevádzkovanie alebo vykonávanie samostatnej zárobkovej činnosti s uvedením dátumu jej prevzatia,
@@ -124,7 +172,10 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
       e) preukázateľné začatie konania vo veci poskytovania pracovnej asistencie podľa § 59 zákona,
       f) žiadosť o sprostredkovanie zamestnania predložená alebo zaslaná právnickej osobe alebo fyzickej osobe, ktorá vykonáva sprostredkovanie zamestnania za úhradu, alebo
       g) žiadosť o prijatie do zamestnania predložená alebo zaslaná agentúre dočasného zamestnávania.
-    (2) Žiadosť podľa odseku 1 písm. a), f) a g) sa považuje za formu osobného preukazovania aktívneho hľadania zamestnania len vtedy, ak je v nej uvedený dátum prevzatia a podpis osoby oprávnenej na prevzatie žiadosti alebo ak je doložená poštovým podacím lístkom o jej zaslaní, alebo ak je doložená preukázaním jej odoslania elektronickou poštou.
+    (2) Žiadosť podľa odseku 1 písm. a), f) a g) sa považuje za formu preukazovania aktívneho hľadania zamestnania len vtedy, ak je
+      a) v nej uvedený dátum prevzatia a podpis osoby oprávnenej na prevzatie žiadosti,
+      b) doložená poštovým podacím lístkom o jej zaslaní alebo
+      c) doložená preukázaním jej odoslania elektronickou poštou alebo prostredníctvom verejne dostupného informačného pracovného portálu.
   § 5
   Podrobnosti o evidencii záujemcov o zamestnanie
   Evidencia záujemcov o zamestnanie podľa § 37 zákona obsahuje
@@ -140,48 +191,48 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
     (1) Údaje o voľných pracovných miestach vrátane ich odvetvového členenia a pracovných podmienok na účely vedenia evidencie voľných pracovných miest sa získavajú
       a) vyhľadávaním u zamestnávateľa prostredníctvom agenta pre pracovné miesta,
       b) na základe spolupráce s právnickou osobou alebo fyzickou osobou podľa § 2 ods. 1 písm. m) zákona,
-      c) dobrovoľným nahlasovaním voľných pracovných miest zamestnávateľom osobne, písomne, telefonicky, faxom, elektronickou poštou alebo prostredníctvom internetu.
-    (2) Údaje z evidencie o voľných pracovných miestach v rozsahu dohodnutom so zamestnávateľom sa uchádzačom o zamestnanie, záujemcom o zamestnanie, iným fyzickým osobám a právnickým osobám na účely služieb zamestnanosti sprístupňujú
+      c) oznamovaním zamestnávateľom osobne, písomne, telefonicky, elektronickou poštou alebo prostredníctvom určeného verejne dostupného informačného pracovného portálu.
+    (2) Údaje z evidencie voľných pracovných miest v rozsahu dohodnutom so zamestnávateľom sa uchádzačom o zamestnanie, záujemcom o zamestnanie, iným fyzickým osobám a právnickým osobám na účely služieb zamestnanosti sprístupňujú
       a) výveskou na úradnej tabuli,
       b) samoobslužnou informačnou stanicou,
       c) na webovom sídle Ústredia práce, sociálnych vecí a rodiny a úradu práce, sociálnych vecí a rodiny,
       d) masovokomunikačnými prostriedkami.
   § 7
-  Výška príspevku na služby pre rodinu s deťmi a zoznam dokladov, ktoré sú súčasťou žiadosti o poskytnutie príspevku na služby pre rodinu s deťmi
-    (1) Výška príspevku na služby pre rodinu s deťmi uchádzačovi o zamestnanie podľa § 43 ods. 9 a § 46 ods. 10 zákona je najviac 54 eur mesačne na jedno dieťa a najviac 42 eur mesačne na každé ďalšie dieťa.
-    (2) Súčasťou písomnej žiadosti o poskytnutie príspevku podľa odseku 1 je
-      a) kópia rodného listu dieťaťa,
-      b) potvrdenie, že dieťa navštevuje predškolské zariadenie, alebo doklad potvrdzujúci starostlivosť o dieťa fyzickou osobou, ktorá má oprávnenie na vykonávanie takejto starostlivosti,
-      c) záväzok uchádzača o zamestnanie nahlásiť úradu práce, sociálnych vecí a rodiny zmenu v návšteve dieťaťa v predškolskom zariadení alebo zmenu v starostlivosti o dieťa poskytovanej fyzickou osobou, ktorá má oprávnenie na vykonávanie takej činnosti, najneskôr do 15 kalendárnych dní od uskutočnenia tejto zmeny.
+  Podrobnosti o primeranosti úhrady za ubytovanie štátneho príslušníka tretej krajiny zabezpečované alebo sprostredkúvané zamestnávateľom
+    Na účely splnenia podmienky podľa § 22 ods. 3 písm. c) zákona mesačná úhrada za ubytovanie zabezpečované alebo sprostredkúvané zamestnávateľom nie je neprimerane vysoká, ak
+      a) nepresahuje sumu, ktorou je 40 % mesačnej čistej mzdy štátneho príslušníka tretej krajiny a
+      b) suma, ktorou je rozdiel medzi sumou mesačnej čistej mzdy štátneho príslušníka tretej krajiny a mesačnou úhradou za ubytovanie zabezpečované alebo sprostredkúvané zamestnávateľom, dosahuje najmenej sumu životného minima pre jednu plnoletú fyzickú osobu.
   § 8
   Podrobnosti zabezpečenia odborných poradenských služieb
-    (1) Odborné poradenské služby zabezpečené v rámci individuálneho poradenstva sa uskutočňujú formou individuálneho rozhovoru uchádzača o zamestnanie s poradcom podľa § 43 ods. 3 zákona a obsahujú
-      a) komplexné zhodnotenie osobnostných predpokladov a odborných predpokladov uchádzača o zamestnanie,
+    (1) Odborné poradenské služby zabezpečené v rámci individuálneho poradenstva sa uskutočňujú formou individuálneho rozhovoru s poradcom podľa § 43 ods. 3 zákona a obsahujú
+      a) komplexné zhodnotenie osobnostných predpokladov a odborných predpokladov,
       b) určenie cieľov potrebných na návrat na trh práce,
       c) určenie možných prekážok pri dosahovaní určených cieľov,
       d) vypracovanie návrhu na prekonanie možných prekážok pracovného uplatnenia.
-    (2) Odborné poradenské služby zabezpečené v rámci skupinového poradenstva sa poskytujú uchádzačovi o zamestnanie v skupine osôb na prekonanie prekážok pracovného uplatnenia spoločných pre túto skupinu.
+    (2) Odborné poradenské služby zabezpečené v rámci skupinového poradenstva sa poskytujú v skupine osôb na prekonanie prekážok pracovného uplatnenia spoločných pre túto skupinu.
   § 9
-  Podrobnosti o dôvodoch prerušenia odborných poradenských služieb alebo vzdelávania a prípravy pre trh práce uchádzača o zamestnanie alebo jeho odstúpenia od dohody
-    (1) Za vážny zdravotný dôvod podľa § 43 ods. 11 a § 46 ods. 14 zákona sa považuje taký zdravotný stav uchádzača o zamestnanie, ktorý je posúdený podľa § 19 ods. 1 písm. b) zákona ako nevyhovujúci na ďalšiu účasť na aktivitách v rámci odborných poradenských služieb alebo na vzdelávaní a príprave pre trh práce.
-    (2) Za vážny rodinný dôvod podľa § 43 ods. 11 a § 46 ods. 14 zákona sa považuje, ak miesto výkonu zamestnania a povaha zamestnania manžela alebo ak miesto vzdelávania a prípravy pre trh práce neumožňujú zabezpečiť sprevádzanie dieťaťa do desiatich rokov veku do predškolského zariadenia alebo do školy.
-    (3) Za vážny osobný dôvod podľa § 43 ods. 11 a § 46 ods. 14 zákona sa považuje zdravotný stav blízkej osoby, ktorý vyžaduje osobnú celodennú opateru uchádzačom o zamestnanie.
+  Výška príspevku na cestovné výdavky na dopravu dlhodobo nezamestnaného občana, ktorý je členom domácnosti, ktorej sa poskytuje pomoc v hmotnej núdzi do miesta vykonávania aktivačnej činnosti
+    (1) Mesačná výška príspevku na aktivačnú činnosť podľa § 52 ods. 11 písm. c) zákona určeného na úhradu časti cestovných výdavkov na dopravu dlhodobo nezamestnaného občana, ktorý je členom domácnosti, ktorej sa poskytuje pomoc v hmotnej núdzi vykonávajúceho aktivačnú činnosť mimo územia obce, v ktorej má trvalý pobyt, v závislosti od vzdialenosti miesta vykonávania aktivačnej činnosti od miesta trvalého pobytu tohto dlhodobo nezamestnaného občana
+      a) nad 1 km do 4 km je najviac 15 eur,
+      b) nad 4 km do 10 km je najviac 30 eur,
+      c) nad 10 km je najviac 40 eur.
+    (2) Výška príspevku podľa odseku 1 sa pomerne kráti, ak počet dní, v ktorých občan podľa odseku 1 vykonával aktivačnú činnosť, je nižší ako počet pracovných dní v kalendárnom mesiaci.
   § 10
-  Výška príspevku na dochádzku za prácou v závislosti od vzdialenosti miesta výkonu zamestnania od miesta trvalého pobytu alebo prechodného pobytu a zoznam dokladov, ktoré sú súčasťou žiadosti o poskytnutie príspevku na dochádzku za prácou
-    (1) Výška príspevku na dochádzku za prácou podľa § 53 ods. 3 zákona za kalendárny mesiac v závislosti od vzdialenosti miesta výkonu zamestnania od miesta trvalého pobytu alebo od miesta prechodného pobytu zamestnanca pri vzdialenosti
-      a) od 5 km do 10 km je najviac 19 eur,
-      b) od 11 km do 20 km je najviac 33 eur,
-      c) od 21 km do 30 km je najviac 51 eur,
-      d) od 31 km do 40 km je najviac 68 eur,
-      e) od 41 km do 50 km je najviac 72 eur,
-      f) od 51 km do 60 km je najviac 88 eur,
-      g) od 61 km do 80 km je najviac 96 eur,
-      h) od 81 km do 100 km je najviac 116 eur,
-      i) od 101 km do 200 km je najviac 130 eur,
-      j) nad 200 km je najviac 135 eur.
-    (2) Prílohou k žiadosti o poskytnutie príspevku podľa odseku 1 je
-      a) pracovná zmluva uzatvorená so zamestnávateľom,
-      b) potvrdenie zamestnávateľa preukazujúce miesto výkonu zamestnania, ak toto miesto nie je rovnaké ako miesto výkonu zamestnania uvedené v pracovnej zmluve.
+  Výška príspevku na dochádzku za prácou a zoznam dokladov, ktoré sú súčasťou žiadosti o poskytnutie príspevku na dochádzku za prácou
+    (1) Mesačná výška príspevku na dochádzku za prácou podľa § 53 ods. 3 zákona určeného na úhradu časti cestovných výdavkov na dochádzku v závislosti od vzdialenosti miesta výkonu zamestnania od miesta trvalého pobytu alebo od miesta prechodného pobytu zamestnanca
+      a) nad 4 km do 10 km je najviac 30 eur,
+      b) nad 10 km do 20 km je najviac 40 eur,
+      c) nad 20 km do 30 km je najviac 60 eur,
+      d) nad 30 km do 40 km je najviac 75 eur,
+      e) nad 40 km do 50 km je najviac 80 eur,
+      f) nad 50 km do 60 km je najviac 95 eur,
+      g) nad 60 km do 80 km je najviac 105 eur,
+      h) nad 80 km do 100 km je najviac 125 eur,
+      i) nad 100 km je najviac 150 eur.
+    (2) Výška príspevku podľa odseku 1 sa pomerne kráti, ak počet odpracovaných dní zamestnancom v kalendárnom mesiaci je nižší ako počet pracovných dní v kalendárnom mesiaci.
+    (3) Súčasťou žiadosti o poskytnutie príspevku podľa odseku 1 je
+      a) pracovná zmluva a
+      b) potvrdenie zamestnávateľa preukazujúce miesto výkonu zamestnania, ak miesto výkonu zamestnania uvedené v pracovnej zmluve nie je vymedzené adresou.
   § 11
   Podrobnosti o vedení evidencie administratívnych činností
   Evidencia administratívnych činností podľa § 65b zákona obsahuje
@@ -190,6 +241,12 @@ opening formula: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej repu
     c) dátum začatia a dátum skončenia vykonávania administratívnych činností vrátane dôvodov skončenia vykonávania administratívnych činností právnickou osobou alebo fyzickou osobou podľa § 65b zákona,
     d) informácie o druhu, rozsahu a podmienkach vykonávania administratívnych činností právnickou osobou alebo fyzickou osobou podľa § 65b zákona,
     e) informácie o sume dohodnutej odmeny pre právnickú osobu alebo fyzickú osobu podľa § 65b zákona.
+  § 11a
+  Prechodné ustanovenie k úprave účinnej od 1. januára 2023
+    Pri poskytovaní príspevku na dochádzku za prácou podľa § 53 ods. 3 zákona na základe žiadosti podanej do 31. decembra 2022 sa postupuje podľa § 10 v znení účinnom do 31. decembra 2022.
+  § 11b
+  Prechodné ustanovenie k úprave účinnej od 1. septembra 2025
+    Pri poskytovaní príspevku na dochádzku za prácou podľa § 53 ods. 3 zákona na základe žiadosti podanej do 31. augusta 2025 sa postupuje podľa § 10 v znení účinnom do 31. augusta 2025.
   § 12
   Zrušovacie ustanovenia
     Zrušujú sa:

@@ -9,9 +9,19 @@ title: ktorou sa ustanovujú podrobnosti o šifrovej ochrane informácií
 opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa § 69 zákona č. 215/2004 Z. z. o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20160401, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 136/2016 (VYHLÁŠKA): Národný bezpečnostný úrad podľa § 69 zákona č. 215/2004 Z. z. o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 69 of act 215/2004 (printed as „§ 69 zákona č. 215/2004 Z. z.“)
 [version 20040501] cited unit:
+  § 69
+    Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanoví podrobnosti o certifikácii a schvaľovaní do prevádzky systémov a prostriedkov šifrovej ochrany informácií, ich použití, nasadení, preprave a evidencii, používaní šifrových materiálov, vedení evidencií zamestnancov na úseku šifrovej ochrany informácií a overovaní ich odbornej spôsobilosti a podrobnosti o zriaďovaní rezortného šifrového orgánu alebo jemu na roveň postaveného šifrového orgánu.
+[version 20250501] cited unit:
   § 69
     Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanoví podrobnosti o certifikácii a schvaľovaní do prevádzky systémov a prostriedkov šifrovej ochrany informácií, ich použití, nasadení, preprave a evidencii, používaní šifrových materiálov, vedení evidencií zamestnancov na úseku šifrovej ochrany informácií a overovaní ich odbornej spôsobilosti a podrobnosti o zriaďovaní rezortného šifrového orgánu alebo jemu na roveň postaveného šifrového orgánu.
 [current version of the act] provision still exists: True
@@ -19,7 +29,7 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 215/2004 o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov (version(s): 20040501)
+## Act 215/2004 o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov (version(s): 20040501, 20250501)
 - [paragraf-2.pismeno-a] Základné pojmy
   a) utajovanou skutočnosťou informácia alebo vec určená pôvodcom utajovanej skutočnosti, ktorú vzhľadom na záujem Slovenskej republiky treba chrániť pred vyzradením, zneužitím, poškodením, neoprávneným rozmnožením, zničením, stratou alebo odcudzením (ďalej len „neoprávnená manipulácia“) a ktorá môže vznikať len v oblastiach, ktoré ustanoví vláda Slovenskej republiky svojím nariadením,
 - [paragraf-6.odsek-10] Ochrana utajovaných skutočností
@@ -40,6 +50,10 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
   (4) Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanoví podrobnosti o spracúvaní bezpečnostného projektu na technické prostriedky a o vydávaní a používaní bezpečnostných štandardov.
 - [paragraf-69.odsek-1] 
   Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanoví podrobnosti o certifikácii a schvaľovaní do prevádzky systémov a prostriedkov šifrovej ochrany informácií, ich použití, nasadení, preprave a evidencii, používaní šifrových materiálov, vedení evidencií zamestnancov na úseku šifrovej ochrany informácií a overovaní ich odbornej spôsobilosti a podrobnosti o zriaďovaní rezortného šifrového orgánu alebo jemu na roveň postaveného šifrového orgánu.
+- [paragraf-45.odsek-12] Bezpečnostná previerka podnikateľa
+  (12) Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanoví podrobnosti o bezpečnostnom projekte podnikateľa.
+- [paragraf-53.odsek-7] Ochrana objektov a chránených priestorov
+  (7) Úrad sa splnomocňuje na vydanie všeobecne záväzného právneho predpisu, ktorým ustanoví bezpečnostný štandard fyzickej bezpečnosti a objektovej bezpečnosti a podrobnosti o ochrane objektov a chránených priestorov.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -147,7 +161,7 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
       j) dobu platnosti certifikátu,
       k) dátum vydania certifikátu,
       l) identifikačné údaje a podpis vedúceho schvaľujúceho vydanie certifikátu.
-    (18) Úrad alebo vedúci vydáva certifikát prostriedku spolu s návodom na obsluhu a pravidlami na používanie prostriedku podľa prílohy č. 1.
+    (18) Úrad alebo vedúci vydáva certifikát prostriedku spolu s návodom na obsluhu a pravidlami na používanie. Vzor certifikátu prostriedku zverejní úrad na svojom webovom sídle.
     (19) Ústredný šifrový orgán môže v odôvodnených prípadoch vydať certifikát prostriedku na základe certifikátu vydaného cudzou mocou, s ktorou má Slovenská republika uzatvorenú zmluvu o ochrane utajovaných skutočností a dohodnutých garancií bezpečnostnej úrovne prostriedku. Prevádzková dokumentácia prostriedku podľa certifikátu cudzej moci nie je záväzná pre používanie prostriedku na ochranu utajovaných informácií Slovenskej republiky.
     (20) Certifikované prostriedky možno poskytnúť cudzej moci v súlade so zákonom2) iba na základe medzinárodnej zmluvy, ktorou je Slovenská republika viazaná. Uvedené sa nevzťahuje na prostriedky, ktoré sú určené na spoluprácu Slovenskej informačnej služby so spravodajskými službami iných štátov uskutočňovanú podľa osobitného predpisu.3)
     (21) Ak ide o prostriedky získané Slovenskou informačnou službou od spravodajských služieb iných štátov v rámci spolupráce uskutočňovanej podľa osobitného predpisu,3) môže príslušný vedúci vydať certifikát prostriedku na základe certifikátu vydaného cudzou mocou.
@@ -159,7 +173,7 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
   Schvaľovanie prostriedkov do prevádzky
     (1) Prostriedky možno schvaľovať do prevádzky len na základe certifikátu vydaného úradom alebo vedúcim; schvaľovať prostriedky do prevádzky vedúci môže aj na základe certifikátov prevzatých z iných ústredných orgánov štátnej správy. O prevzatých certifikátoch rezortné šifrové orgány informujú úrad.
     (2) Prostriedok môže byť schválený do prevádzky len v chránenom priestore,4) ak nie je ďalej ustanovené inak, a v priestore zodpovedajúcom bezpečnostnému štandardu na ochranu pred nežiaducim elektromagnetickým vyžarovaním.
-    (3) Prostriedok do prevádzky schvaľuje vo svojej pôsobnosti vedúci na základe písomného návrhu rezortného šifrového orgánu podľa prílohy č. 2.
+    (3) Prostriedok do prevádzky schvaľuje vedúci na základe písomného návrhu rezortného šifrového orgánu. Vzor rozhodnutia o schválení prostriedku šifrovej ochrany informácií do prevádzky zverejní úrad na svojom webovom sídle.
     (4) Návrh na schválenie prostriedku do prevádzky podľa odseku 3 obsahuje
       a) názov prostriedku,
       b) navrhovaný dátum schválenia prostriedku do prevádzky,
@@ -201,15 +215,9 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
     (2) Správu prostriedkov a výrobu šifrových materiálov vykonáva len úrad a rezortný šifrový orgán vo svojej pôsobnosti.
     (3) Šifrové materiály, ktoré už boli použité, ktoré sú poškodené alebo podozrivé z neoprávnenej manipulácie, nemožno ďalej používať na šifrovú ochranu informácií. Na šifrovú ochranu informácií nemožno ďalej používať ani šifrové materiály po skončení doby ich platnosti.
   § 7
-  Overovanie odbornej spôsobilosti zamestnanca na úseku šifrovej ochrany informácií
-    (1) Zamestnanec na úseku šifrovej ochrany informácií preukazuje odbornú spôsobilosť znalosťou všeobecne záväzných právnych predpisov a interných predpisov o ochrane utajovaných skutočností a v prípade práce s prostriedkom aj znalosťou návodu na jeho obsluhu, pravidiel na jeho používanie a praktickej obsluhy prostriedku.
-    (2) Odbornú prípravu na získanie odbornej spôsobilosti na úseku šifrovej ochrany informácií vykonáva len úrad a rezortný šifrový orgán vo svojej pôsobnosti, ktoré určujú aj rozsah a spôsob overovania odbornej spôsobilosti zamestnanca na úseku šifrovej ochrany informácií.
-    (3) Odbornú spôsobilosť zamestnanca na úseku šifrovej ochrany informácií na stupeň utajenia Vyhradené, Dôverné a Tajné overuje a potvrdzuje rezortný šifrový orgán vo svojej pôsobnosti.
-    (4) Odbornú spôsobilosť zamestnanca na úseku šifrovej ochrany informácií na stupeň utajenia Prísne tajné overuje úrad. Na základe poverenia úradu môže odbornú spôsobilosť zamestnanca na úseku šifrovej ochrany informácií na stupeň utajenia Prísne tajné overovať a potvrdzovať aj rezortný šifrový orgán vo svojej pôsobnosti.
-    (5) O overení odbornej spôsobilosti zamestnanca na úseku šifrovej ochrany informácií sa vyhotovuje protokol.
-    (6) Úrad a rezortný šifrový orgán vo svojej pôsobnosti potvrdzujú odbornú spôsobilosť zamestnanca na úseku šifrovej ochrany informácií vydaním osvedčenia o odbornej spôsobilosti na úseku šifrovej ochrany informácií podľa prílohy č. 3.
-    (7) Zamestnancovi, ktorý spĺňa podmienky, vydá vedúci osvedčenie na prácu na určenom úseku šifrovej ochrany informácií podľa prílohy č. 4.
-    (8) Rezortný šifrový orgán vedie evidenciu o vydaných osvedčeniach.
+  Overovanie odbornej spôsobilosti
+    (1) Odborná spôsobilosť podľa § 68 ods. 1 zákona sa preukazuje potvrdením o absolvovaní skúšky bezpečnostného zamestnanca pre oblasť šifrovej ochrany informácií podľa osobitného predpisu.8a)
+    (2) Osvedčenie na prácu na určenom úseku šifrovej ochrany informácií podľa § 68 ods. 2 zákona sa vydá po splnení podmienok, ktoré určí vedúci. Vzor osvedčenia na prácu na určenom úseku šifrovej ochrany informácií zverejní úrad na svojom webovom sídle.
   § 8
   Vedenie evidencie zamestnancov na úseku šifrovej ochrany informácií
     (1) Rezortný šifrový orgán vedie evidenciu zamestnancov na úseku šifrovej ochrany informácií vo svojej pôsobnosti. Úrad vedie evidenciu zamestnancov na úseku šifrovej ochrany informácií rezortných šifrových orgánov.
@@ -237,7 +245,7 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
       b) odôvodnenie zriadenia,
       c) navrhovaný termín zriadenia,
       d) začlenenie rezortného šifrového orgánu v organizačnej štruktúre ústredného orgánu štátnej správy.
-    (2) Na základe súhlasu ústredného šifrového orgánu vydá vedúci rozhodnutie o zriadení rezortného šifrového orgánu ako osobitného pracoviska10) podľa prílohy č. 5.
+    (2) Na základe súhlasu ústredného šifrového orgánu vydá vedúci rozhodnutie o zriadení rezortného šifrového orgánu ako osobitného pracoviska podľa § 9 ods. 1 a § 66 ods. 1 zákona. Vzor rozhodnutia o zriadení rezortného šifrového orgánu zverejní úrad na svojom webovom sídle.
     (3) Zamestnancom na úseku šifrovej ochrany informácií rezortného šifrového orgánu môže byť iba osoba oprávnená oboznamovať sa s utajovanými skutočnosťami. Ak rezortný šifrový orgán plní úlohy podľa § 6 ods. 2, musí byť najmenej jeden zamestnanec osobou oprávnenou oboznamovať sa s utajovanými skutočnosťami stupňa utajenia Prísne tajné.
     (4) Odbornú spôsobilosť zamestnanca na úseku šifrovej ochrany informácií určeného na riadenie činnosti rezortného šifrového orgánu overuje a osvedčuje ústredný šifrový orgán.
     (5) Utajované písomnosti a dokumentácia na úseku šifrovej ochrany informácií sa evidujú v samostatných protokoloch utajovaných písomností a evidenčných pomôckach. Protokol utajovaných písomností a evidenciu dokumentácie na úseku šifrovej ochrany informácií vedie určená osoba, ktorá je evidovaná ako zamestnanec na úseku šifrovej ochrany informácií. Na evidenciu a manipuláciu s utajovanými písomnosťami a dokumentáciou na úseku šifrovej ochrany informácií sa vzťahuje osobitný predpis.7)
@@ -252,16 +260,6 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
   § 11
   Účinnosť
     Táto vyhláška nadobúda účinnosť 1. júna 2004.
-  Príloha č. 1k vyhláške č. 340/2004 Z. z.
-  Prevziať prílohu - Príloha 01
-  Príloha č. 2k vyhláške č. 340/2004 Z. z.
-  Prevziať prílohu - Príloha 02
-  Príloha č. 3k vyhláške č. 340/2004 Z. z.
-  Prevziať prílohu - Príloha 03
-  Príloha č. 4k vyhláške č. 340/2004 Z. z.
-  Prevziať prílohu - Príloha 04
-  Príloha č. 5k vyhláške č. 340/2004 Z. z.
-  Prevziať prílohu - Príloha 05
 POZNÁMKY POD ČIAROU
   1) Vyhláška Národného bezpečnostného úradu č. 325/2004 Z. z. o priemyselnej bezpečnosti.
   2) § 60 ods. 2 zákona č. 215/2004 Z. z. o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov.
@@ -271,6 +269,7 @@ POZNÁMKY POD ČIAROU
   6) § 6 ods. 3 zákona č. 215/2004 Z. z.
   7) Vyhláška Národného bezpečnostného úradu č. 338/2004 Z. z. o administratívnej bezpečnosti.
   8) § 2 písm. p) zákona č. 215/2004 Z. z.
+  8a) § 1 ods. 2 písm. e) vyhlášky Národného bezpečnostného úradu č. 135 /2016 Z. z. o skúške bezpečnostného zamestnanca.
   9) § 2 ods. 2 písm. c) zákona č. 428/2002 Z. z. o ochrane osobných údajov.
   10) § 66 ods. 1 a § 9 ods.1 zákona č. 215/2004 Z. z.
 </regulation_text>

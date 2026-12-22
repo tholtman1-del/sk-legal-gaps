@@ -9,9 +9,19 @@ title: ktorou sa ustanovujú podrobnosti o výberovom konaní na funkciu sudcu
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len „ministerstvo“) podľa § 28f zákona č. 385/2000 Z. z. o sudcoch a prísediacich a o zmene a doplnení niektorých zákonov v znení zákona č. 152/2017 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20260515, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 87/2026 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 28f zákona č. 385/2000 Z. z. o sudcoch a prísediacich a o zmene a doplnení niektorých zákonov v znení zákona č. 152/2017 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 28f of act 385/2000 (printed as „§ 28f zákona č. 385/2000 Z. z.“)
 [version 20220601] cited unit:
+  § 28f
+    Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, odmeňovanie členov výberovej komisie, ktorí nie sú sudcami, podrobnosti o písomnom teste, prípadovej štúdii, vypracovaní súdnych rozhodnutí, preklade z cudzieho jazyka, psychologickom posúdení a o ústnej časti výberového konania, podrobnosti o vytváraní databáz podľa § 28c ods. 1, spôsob vyhodnotenia výsledkov výberového konania a náležitosti zápisnice o priebehu výberového konania.
+[version 20261009] cited unit:
   § 28f
     Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, odmeňovanie členov výberovej komisie, ktorí nie sú sudcami, podrobnosti o písomnom teste, prípadovej štúdii, vypracovaní súdnych rozhodnutí, preklade z cudzieho jazyka, psychologickom posúdení a o ústnej časti výberového konania, podrobnosti o vytváraní databáz podľa § 28c ods. 1, spôsob vyhodnotenia výsledkov výberového konania a náležitosti zápisnice o priebehu výberového konania.
 [current version of the act] provision still exists: True
@@ -19,7 +29,7 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 385/2000 o sudcoch a prísediacich a o zmene a doplnení niektorých zákonov (version(s): 20220601)
+## Act 385/2000 o sudcoch a prísediacich a o zmene a doplnení niektorých zákonov (version(s): 20220601, 20261009)
 - [paragraf-28f.odsek-1] 
   Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, odmeňovanie členov výberovej komisie, ktorí nie sú sudcami, podrobnosti o písomnom teste, prípadovej štúdii, vypracovaní súdnych rozhodnutí, preklade z cudzieho jazyka, psychologickom posúdení a o ústnej časti výberového konania, podrobnosti o vytváraní databáz podľa § 28c ods. 1, spôsob vyhodnotenia výsledkov výberového konania a náležitosti zápisnice o priebehu výberového konania.
 - [paragraf-43a.odsek-1] Náhrada výdavkov hosťujúceho sudcu
@@ -80,7 +90,7 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
       k) potvrdenie lekára so špecializáciou v špecializačnom odbore všeobecné lekárstvo o zdravotnej spôsobilosti vykonávať funkciu sudcu nie staršie ako jeden rok,
       l) čestné vyhlásenie o spôsobilosti na právne úkony,
       m) majetkové priznanie k akémukoľvek dňu odo dňa vyhlásenia výberového konania do dňa podania žiadosti.
-    (3) K žiadosti o zaradenie do samostatného výberového konania uchádzač priloží aj potvrdenie o dĺžke výkonu právnickej praxe. Uchádzač, ktorý je sudcom, k žiadosti prikladá len doklady podľa odseku 2 písm. a) až c) a h).
+    (3) K žiadosti o zaradenie do samostatného výberového konania uchádzač priloží aj potvrdenie o dĺžke výkonu právnickej praxe. Uchádzač, ktorý je sudcom, k žiadosti prikladá len doklady podľa predchádzajúcej vety a podľa odseku 2 písm. a) až c) a h) a potvrdenie osobného úradu o dĺžke sudcovskej a právnickej praxe.
   § 4
   Zaradenie uchádzača do výberového konania
     (1) Predseda súdu, ktorý administratívne a organizačne zabezpečuje výberové konanie (ďalej len „príslušný predseda súdu“), bezodkladne po uplynutí lehoty na podanie žiadostí
@@ -181,13 +191,15 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
     (4) Výberová komisia vždy po vyhodnotení príslušnej časti výberového konania podľa § 5 až 8 verejne oznámi prítomným uchádzačom, ktorí uchádzači boli neúspešní a ktorí uchádzači pokračujú vo výberovom konaní.
   § 10
   Prideľovanie bodov sudcovi v osobitnom prípade
-    (1) Sudcovi, ktorý sa v samostatnom výberovom konaní zúčastňuje len prekladu z cudzieho jazyka, sa na účely hodnotenia vo výberovom konaní prideľuje za
-      a) prípadovú štúdiu najvyšší počet bodov, ktoré získal v tom istom výberovom konaní iný uchádzač za prípadovú štúdiu, ak tento uchádzač získal aspoň 16 bodov, a
-      b) vypracované súdne rozhodnutie najvyšší počet bodov, ktoré získal v tom istom výberovom konaní iný uchádzač za vypracované súdne rozhodnutie z určenej oblasti práva, ak tento uchádzač získal aspoň 26 bodov.
-    (2) Ak žiaden z uchádzačov nezíska za prípadovú štúdiu počet bodov podľa odseku 1 písm. a), sudcovi uvedenému v odseku 1 sa pridelí za prípadovú štúdiu počet bodov podľa odseku 3 písm. a). Ak žiaden z uchádzačov nezískal za vypracované súdne rozhodnutie z tej istej určenej oblasti práva počet bodov podľa odseku 1 písm. b), sudcovi uvedenému v odseku 1 sa prideľuje za každé vypracované súdne rozhodnutie počet bodov podľa odseku 3 písm. b).
+    (1) Sudcovi, ktorý sa v samostatnom výberovom konaní zúčastňuje len ústnej časti, sa na účely hodnotenia vo výberovom konaní prideľuje za
+      a) prípadovú štúdiu najvyšší počet bodov, ktoré získal v tom istom výberovom konaní iný uchádzač za prípadovú štúdiu, ak tento uchádzač získal aspoň 16 bodov,
+      b) písomný preklad z cudzieho jazyka najvyšší počet bodov, ktoré získal v tom istom výberovom konaní iný uchádzač za písomný preklad z cudzieho jazyka, ak tento uchádzač získal aspoň 16 bodov,
+      c) vypracované súdne rozhodnutie najvyšší počet bodov, ktoré získal v tom istom výberovom konaní iný uchádzač za vypracované súdne rozhodnutie z určenej oblasti práva, ak tento uchádzač získal aspoň 26 bodov.
+    (2) Ak žiaden z uchádzačov nezíska za prípadovú štúdiu počet bodov podľa odseku 1 písm. a), sudcovi uvedenému v odseku 1 sa pridelí za prípadovú štúdiu počet bodov podľa odseku 3 písm. a). Ak žiaden z uchádzačov nezíska za písomný preklad z cudzieho jazyka počet bodov podľa odseku 1 písm. b), sudcovi podľa odseku 1 sa zaň pridelí počet bodov podľa odseku 3 písm. b). Ak žiaden z uchádzačov nezískal za vypracované súdne rozhodnutie z tej istej určenej oblasti práva počet bodov podľa odseku 1 písm. c), sudcovi uvedenému v odseku 1 sa prideľuje za každé vypracované súdne rozhodnutie počet bodov podľa odseku 3 písm. c).
     (3) Ak boli všetci ostatní uchádzači v prípadovej štúdii alebo pri vypracovaní súdneho rozhodnutia neúspešní alebo ak sa samostatného výberového konania zúčastňuje len sudca podľa odseku 1, sudcovi podľa odseku 1 sa prideľuje za
       a) prípadovú štúdiu 16 bodov,
-      b) vypracované súdne rozhodnutie 26 bodov.
+      b) písomný preklad z cudzieho jazyka 16 bodov,
+      c) vypracované súdne rozhodnutie 26 bodov.
   § 11
   Dohľad výberovej komisie
     (1) Výberová komisia prostredníctvom svojho predsedu alebo ním povereného člena dohliada nad priebehom jednotlivých častí výberového konania podľa § 5 až 8.
@@ -201,7 +213,7 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
     (1) Účelom psychologického posúdenia je overiť osobnostné predpoklady uchádzača na výkon funkcie sudcu, o ktorú sa uchádza. Psychologické posúdenie vykonáva psychológ Zboru väzenskej a justičnej stráže (ďalej len „psychológ“).
     (2) Požiadavky na osobnostné predpoklady uchádzača zadáva ministerstvo v spolupráci so súdmi a psychológmi. Psychologické posúdenie vykonávajú psychológovia v iný deň výberového konania. Miesto a čas vykonania psychologického posúdenia sa určí po dohode príslušného predsedu súdu s príslušným psychológom.
     (3) V záveroch psychologického posúdenia pre hromadné výberové konanie sa psychológ vyjadrí, či uchádzača z hľadiska jeho osobnostných predpokladov na funkciu sudcu odporúča alebo neodporúča a z akých dôvodov.
-    (4) V záveroch psychologického posúdenia pre samostatné výberové konanie sa psychológ vyjadrí, či uchádzača z hľadiska jeho osobnostných predpokladov odporúča alebo neodporúča na výkon funkcie sudcu, ktorá sa samostatným výberovým konaním obsadzuje, a z akých dôvodov.
+    (4) V záveroch psychologického posúdenia pre samostatné výberové konanie sa psychológ vyjadrí, či uchádzača, ktorý nie je sudcom, z hľadiska jeho osobnostných predpokladov odporúča alebo neodporúča na výkon funkcie sudcu, ktorá sa samostatným výberovým konaním obsadzuje, a z akých dôvodov.
     (5) Závery psychologického posúdenia predloží psychológ v listinnej podobe výberovej komisii. Výberová komisia závery psychologického posúdenia oznámi a odovzdá uchádzačovi pred začatím ústnej časti.
     (6) Závery psychologického posúdenia sa považujú za platné, ak v deň vyhlásenia výberového konania neuplynul viac ako jeden rok od dátumu vykonania psychologického posúdenia podľa tejto vyhlášky. Počas platnosti záverov psychologického posúdenia sa ďalšie psychologické posúdenie na účely tejto vyhlášky nevykonáva; uchádzač predloží výberovej komisii platné závery psychologického posúdenia.
     (7) Ak o to uchádzač písomne požiada, poskytne mu psychológ, ktorý ho psychologicky posúdil na účely tejto vyhlášky, konzultáciu spojenú s interpretáciou záverov psychologického posúdenia.
@@ -292,5 +304,5 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
   § 22
     Táto vyhláška nadobúda účinnosť 15. septembra 2022.
   Príloha k vyhláške č. 307/2022 Z. z.
-  Prevziať prílohu - Hodnotiaci hárok ústnej časti výberového konania
+  Prevziať prílohu - Príloha k vyhláške č. 307/2022 Z. z.
 </regulation_text>

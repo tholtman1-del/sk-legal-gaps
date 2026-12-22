@@ -9,6 +9,13 @@ title: o skúške bezpečnostného zamestnanca
 opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa § 9 ods. 2 zákona č. 215/2004 Z. z. o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250701, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 127/2025 (VYHLÁŠKA): Národný bezpečnostný úrad podľa § 9 ods. 2 zákona č. 215/2004 Z. z. o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 9 ods. 2 of act 215/2004 (printed as „§ 9 ods. 2 zákona č. 215/2004 Z. z.“)
 [version 20160101] cited unit:
@@ -18,12 +25,19 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
   Osobitné pracovisko
     (1) Vedúci môže na plnenie úloh vyplývajúcich z tohto zákona a z predpisov vydaných na jeho vykonanie zriadiť osobitné pracovisko alebo písomne poveriť zamestnanca (ďalej len „bezpečnostný zamestnanec“) vykonávaním týchto úloh v rozsahu, ktorý vymedzí. Ak si to množstvo plnených úloh alebo zložitosť organizačnej štruktúry vyžadujú, vedúci zriadi niekoľko osobitných pracovísk alebo písomne poverí viacerých bezpečnostných zamestnancov. Predpokladom na vykonávanie funkcie bezpečnostného zamestnanca a zamestnanca osobitného pracoviska je platné osvedčenie úradu na oboznamovanie sa s utajovanými skutočnosťami (ďalej len „osvedčenie“) a potvrdenie úradu o absolvovaní skúšky bezpečnostného zamestnanca.
     (2) Úrad ustanoví všeobecne záväzným právnym predpisom podrobnosti o skúške bezpečnostného zamestnanca.
+[version 20250501] cited unit:
+  (2) Úrad ustanoví všeobecne záväzným právnym predpisom podrobnosti o skúške bezpečnostného zamestnanca.
+[version 20250501] enclosing section:
+  § 9
+  Osobitné pracovisko
+    (1) Vedúci môže na plnenie úloh vyplývajúcich z tohto zákona a z predpisov vydaných na jeho vykonanie zriadiť osobitné pracovisko alebo písomne poveriť zamestnanca (ďalej len „bezpečnostný zamestnanec“) vykonávaním týchto úloh v rozsahu, ktorý vymedzí. Ak si to množstvo plnených úloh alebo zložitosť organizačnej štruktúry vyžadujú, vedúci zriadi niekoľko osobitných pracovísk alebo písomne poverí viacerých bezpečnostných zamestnancov. Predpokladom na vykonávanie funkcie bezpečnostného zamestnanca a zamestnanca osobitného pracoviska je platné osvedčenie úradu na oboznamovanie sa s utajovanými skutočnosťami (ďalej len „osvedčenie“) a potvrdenie úradu o absolvovaní skúšky bezpečnostného zamestnanca.
+    (2) Úrad ustanoví všeobecne záväzným právnym predpisom podrobnosti o skúške bezpečnostného zamestnanca.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 215/2004 o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov (version(s): 20160101)
+## Act 215/2004 o ochrane utajovaných skutočností a o zmene a doplnení niektorých zákonov (version(s): 20160101, 20250501)
 - [paragraf-2.pismeno-a] Základné pojmy
   a) utajovanou skutočnosťou informácia alebo vec určená pôvodcom utajovanej skutočnosti, ktorú vzhľadom na záujem Slovenskej republiky treba chrániť pred vyzradením, zneužitím, poškodením, neoprávneným rozmnožením, zničením, stratou alebo odcudzením (ďalej len „neoprávnená manipulácia“) a ktorá môže vznikať len v oblastiach, ktoré ustanoví vláda Slovenskej republiky svojím nariadením,
 - [paragraf-6.odsek-10] Ochrana utajovaných skutočností
@@ -55,37 +69,40 @@ opening formula: Národný bezpečnostný úrad (ďalej len „úrad“) podľa 
       b) administratívna bezpečnosť,
       c) fyzická bezpečnosť a objektová bezpečnosť,
       d) bezpečnosť technických prostriedkov,
-      e) šifrová ochrana informácií.
-    (3) Žiadosť o vykonanie skúšky zasiela úradu, ak ide o štátny orgán štatutárny orgán, obec starosta, vyšší územný celok predseda a inú právnickú osobu štatutárny orgán (ďalej len „vedúci“); ak je štatutárnym orgánom kolektívny orgán, je vedúcim na účely tejto vyhlášky ním písomne poverený člen kolektívneho orgánu.
+      e) priemyselná bezpečnosť,
+      f) šifrová ochrana informácií.
+    (3) Žiadosť o vykonanie skúšky zasiela úradu prostredníctvom špecializovaného portálu, ak ide o štátny orgán štatutárny orgán, obec starosta, vyšší územný celok predseda a inú právnickú osobu štatutárny orgán (ďalej len „vedúci“); ak je štatutárnym orgánom kolektívny orgán, je vedúcim na účely tejto vyhlášky ním písomne poverený člen kolektívneho orgánu.
     (4) Na webovom sídle úradu sa zverejňuje
-      a) vzor žiadosti o vykonanie skúšky,
-      b) informácie a pravidlá o priebehu skúšky,
-      c) príklady otázok skúšky,
-      d) vzor potvrdenia o absolvovaní skúšky bezpečnostného zamestnanca (ďalej len „potvrdenie“).
-    (5) Pozvánka na skúšku sa doručuje uchádzačovi elektronickou formou spravidla 15 dní pred termínom konania skúšky; ak nie je v žiadosti o vykonanie skúšky uvedená e-mailová adresa uchádzača, pozvánka na skúšku sa doručuje písomne.
+      a) informácie a pravidlá o priebehu skúšky,
+      b) príklady otázok skúšky,
+      c) vzor potvrdenia o absolvovaní skúšky bezpečnostného zamestnanca (ďalej len „potvrdenie“).
+    (5) Pozvánka na skúšku sa doručuje uchádzačovi elektronickou formou.
   § 2
-    (1) Skúška sa vykonáva formou písomného testu.
+    (1) Skúška sa vykonáva prostredníctvom špecializovaného portálu formou testu samostatne pre oblasť podľa § 1 ods. 2 písm. a) až e) a samostatne pre oblasť podľa § 1 ods. 2 písm. f). Priebeh skúšky sa monitoruje použitím videokonferenčných zariadení.
     (2) Pred začatím skúšky uchádzač preukáže úradu svoju totožnosť dokladom totožnosti1) a úrad ho poučí o pravidlách o priebehu skúšky. Namiesto dokladu totožnosti možno predložiť služobný preukaz príslušníka podľa osobitného predpisu.2)
     (3) Ak sa uchádzač pred začatím skúšky nepreukáže podľa odseku 2 alebo sa počas skúšky správa v rozpore s pravidlami o priebehu skúšky, vylúči sa zo skúšky a hľadí sa na neho akoby skúšku vykonal neúspešne.
-    (4) Ak uchádzač v skúšobnom teste dosiahne 80 % a viac správnych odpovedí, vykonal skúšku úspešne a úrad mu vydá potvrdenie.
-    (5) Ak uchádzač v skúšobnom teste dosiahne menej ako 80 % správnych odpovedí, vykonal skúšku neúspešne a úrad mu zašle oznámenie o neúspešnom vykonaní skúšky (ďalej len „oznámenie“).
-    (6) Ak uchádzač vykonal skúšku neúspešne, môže skúšku opakovať najskôr po uplynutí jedného mesiaca odo dňa neúspešného vykonania skúšky. V tomto prípade sa postupuje podľa § 1 ods. 3.
-    (7) Potvrdenie alebo oznámenie sa zasiela uchádzačovi najneskôr do siedmich dní odo dňa konania skúšky. Vedúcemu, ktorý o vykonanie skúšky požiadal, sa informácia o výsledku skúšky zasiela písomne alebo elektronickou formou najneskôr do siedmich dní odo dňa konania skúšky.
-    (8) Zoznam vydaných potvrdení s uvedením ich čísla sa zverejňuje na webovom sídle úradu.
-    (9) Pri strate, krádeži, poškodení potvrdenia alebo zmene údajov v potvrdení vydá úrad na žiadosť držiteľa potvrdenia nové potvrdenie, ktoré nahrádza pôvodné potvrdenie.
-    (10) Ak držiteľ potvrdenia úspešne vykoná skúšku v ďalšej oblasti podľa § 1 ods. 2, úrad mu vydá nové potvrdenie, ktoré nahrádza pôvodné potvrdenie.
-    (11) Vedúci oznamuje úradu najneskôr do siedmich dní písomné poverenie zamestnanca na plnenie úloh vyplývajúcich zo zákona a z predpisov vydaných na jeho vykonanie podľa § 9 ods. 1 zákona a jeho zánik.
+    (4) Ak uchádzač v skúšobnom teste dosiahne 80 % a viac správnych odpovedí, vykonal skúšku úspešne a úrad vydá potvrdenie, ktorého platnosť je päť rokov.
+    (5) Ak uchádzač v skúšobnom teste dosiahne menej ako 80 % správnych odpovedí, vykonal skúšku neúspešne a úrad vydá oznámenie o neúspešnom vykonaní skúšky (ďalej len „oznámenie“).
+    (6) Ak uchádzač vykonal skúšku neúspešne, môže skúšku opakovať po podaní žiadosti podľa § 1 ods. 3.
+    (7) Potvrdenie alebo oznámenie sa vydá vedúcemu prostredníctvom špecializovaného portálu najneskôr do siedmich dní odo dňa konania skúšky.
+    (8) Vedúci oznamuje úradu prostredníctvom špecializovaného portálu najneskôr do siedmich dní písomné poverenie zamestnanca na plnenie úloh vyplývajúcich zo zákona a z predpisov vydaných na jeho vykonanie podľa § 9 ods. 1 zákona a jeho zmenu alebo zánik.
   § 3
-    (1) Bezpečnostný zamestnanec každých päť rokov absolvuje preškolenie z oblasti podľa § 1 ods. 2, na ktoré mu bolo vydané potvrdenie. Preškolenie vykonáva úrad.
-    (2) Na podanie žiadosti o preškolenie sa primerane použijú ustanovenia § 1.
-    (3) O absolvovaní preškolenia podľa odseku 1 sa vyhotoví záznam na potvrdení.
+    (1) Platnosť potvrdenia možno predĺžiť na základe žiadosti o ďalších päť rokov, ak bezpečnostný zamestnanec je poverený podľa § 9 ods. 1 zákona alebo § 68 ods. 2 zákona a každé dva roky absolvuje školenie, ktoré vykonáva úrad v oblasti podľa § 1 ods. 2 písm. a) až e) alebo § 1 ods. 2 písm. f).
+    (2) Na podanie žiadosti podľa odseku 1 sa primerane použijú ustanovenia § 1.
+    (3) Splnenie podmienok podľa odseku 1 sa oznamuje prostredníctvom špecializovaného portálu najneskôr do 30 dní pred uplynutím platnosti potvrdenia; nové potvrdenie sa nevydáva.
   § 4
-    (1) Ak sa v tejto vyhláške uvádza úrad, rozumie sa tým Slovenská informačná služba, Vojenské spravodajstvo a Policajný zbor vo vzťahu k osobám, u ktorých sa vykonáva bezpečnostná previerka podľa § 18 ods. 1 až 4 zákona a majú vykonať skúšku.
-    (2) Ustanovenie § 2 ods. 8 a 11 sa nevzťahuje na Slovenskú informačnú službu, Vojenské spravodajstvo a Policajný zbor v súvislosti s plnením úloh kriminálneho spravodajstva.
+    (1) Ustanovenia § 1 ods. 1, 2 a 4, § 2 ods. 2 až 6 a § 3 ods. 1 a 2 sa vzťahujú na skúšku a školenie osôb, ktorým vykonáva bezpečnostnú previerku podľa § 18 ods. 1 až 4 zákona Slovenská informačná služba, Vojenské spravodajstvo a Policajný zbor.
+    (2) Ustanovenia § 1 ods. 3 a 5, § 2 ods. 1, 7 a 8 a § 3 ods. 3 sa nevzťahujú na skúšku a školenie osôb, ktorým vykonáva bezpečnostnú previerku podľa § 18 ods. 1 až 4 zákona Slovenská informačná služba, Vojenské spravodajstvo a Policajný zbor.
+    (3) Ak ide o Slovenskú informačnú službu, Vojenské spravodajstvo a Policajný zbor vo vzťahu k osobám, u ktorých sa vykonáva bezpečnostná previerka podľa § 18 ods. 1 až 4 zákona, žiadosť o vykonanie skúšky podľa § 1 ods. 3 sa zasiela v písomnej forme, pozvánka na skúšku podľa § 1 ods. 5 sa doručuje v písomnej forme, skúška podľa § 2 ods. 1 sa vykonáva formou písomného testu v rozsahu podľa § 2 ods. 1 a potvrdenie alebo oznámenie podľa § 2 ods. 7 sa zasiela uchádzačovi v písomnej forme. Pri strate, krádeži, poškodení potvrdenia alebo zmene údajov v potvrdení sa vydá na žiadosť držiteľa potvrdenia nové potvrdenie, ktoré nahrádza pôvodné potvrdenie.
+    (4) Poverenie podľa § 2 ods. 8, jeho zmena alebo zánik sa vo vzťahu k osobám, ktorým vykonáva bezpečnostnú previerku podľa § 18 ods. 1 až 4 zákona Slovenská informačná služba, Vojenské spravodajstvo a Policajný zbor, zasiela v písomnej forme.
+    (5) O splnení podmienok podľa § 3 ods. 1 sa vo vzťahu k osobám, ktorým vykonáva bezpečnostnú previerku podľa § 18 ods. 1 až 4 zákona Slovenská informačná služba, Vojenské spravodajstvo a Policajný zbor, vyhotoví záznam na pôvodnom potvrdení.
   § 5
     (1) Potvrdenie vydané do 31. marca 2016 je potvrdením podľa tejto vyhlášky pre oblasť podľa § 1 ods. 2 písm. a) až d).
     (2) Osvedčenie o odbornej spôsobilosti na úseku šifrovej ochrany informácií vydané do 31. marca 2016 je potvrdením podľa tejto vyhlášky pre oblasť podľa § 1 ods. 2 písm. e).
     (3) Bezpečnostný zamestnanec, ktorému bolo vydané potvrdenie do 31. marca 2016, sa musí preškoliť podľa § 3 ods. 1 najneskôr do 31. marca 2021.
+  § 5a
+  Prechodné ustanovenie účinné k 1. júlu 2025
+    Bezpečnostný zamestnanec, ktorému bolo vydané potvrdenie do 30. júna 2025, vykoná skúšku podľa § 1 v znení účinnom od 1. júla 2025 najneskôr do 31. decembra 2026.
   § 6
     Táto vyhláška nadobúda účinnosť 1. apríla 2016.
 POZNÁMKY POD ČIAROU

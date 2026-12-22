@@ -9,6 +9,14 @@ title: ktorou sa vydáva Štatistický číselník krajín
 opening formula: Štatistický úrad Slovenskej republiky podľa § 19 ods. 2 zákona č. 540/2001 Z. z. o štátnej štatistike ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20191201, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 108/2014 (VYHLÁŠKA): Štatistický úrad Slovenskej republiky podľa § 19 ods. 2 zákona č. 540/2001 Z. z. o štátnej štatistike ustanovuje:
+- 402/2019 (VYHLÁŠKA): Štatistický úrad Slovenskej republiky podľa § 19 ods. 2 zákona č. 540/2001 Z. z. o štátnej štatistike v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 19 ods. 2 of act 540/2001 (printed as „§ 19 ods. 2 zákona č. 540/2001 Z. z.“)
 [version 20120201] cited unit:
@@ -19,18 +27,34 @@ opening formula: Štatistický úrad Slovenskej republiky podľa § 19 ods. 2 z�
     (1) Úrad v spolupráci s ministerstvami a štátnymi organizáciami vytvára štatistické klasifikácie (ďalej len „klasifikácie“) a štatistické číselníky (ďalej len „číselníky“) a poskytuje o nich informácie.
     (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
     (3) Klasifikácie a číselníky sú záväzné pre orgány vykonávajúce štátnu štatistiku a pre spravodajské jednotky pri poskytovaní údajov na štatistické zisťovanie, pri ich spracúvaní a v tých prípadoch, keď to ustanovuje osobitný predpis.6)
+[version 20240201] cited unit:
+  (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+[version 20240201] enclosing section:
+  § 19
+  Klasifikácie a číselníky
+    (1) Úrad v spolupráci s inými orgánmi vykonávajúcimi štátnu štatistiku vytvára klasifikácie a číselníky, zabezpečuje ich súlad s právne záväznými aktmi Európskej únie, európskymi a medzinárodnými štandardmi a zverejňuje ich na svojom webovom sídle.
+    (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+    (3) Klasifikácie a číselníky sú záväzné pre orgány vykonávajúce štátnu štatistiku a pre spravodajské jednotky pri poskytovaní údajov na štátne štatistické zisťovanie, pri ich spracúvaní a v tých prípadoch, keď to ustanovuje osobitný predpis.6)
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 540/2001 o štátnej štatistike (version(s): 20120201)
+## Act 540/2001 o štátnej štatistike (version(s): 20120201, 20240201)
 - [paragraf-12.odsek-1] Program štátnych štatistických zisťovaní
   (1) Štatistické zisťovanie sa riadi programom štátnych štatistických zisťovaní, ktorý zostavuje úrad v súčinnosti s ministerstvami a štátnymi organizáciami na trojročné obdobie. Úrad vydáva program štátnych štatistických zisťovaní vyhláškou najneskôr 60 dní pred jeho účinnosťou.
 - [paragraf-12.odsek-4] Program štátnych štatistických zisťovaní
   (4) V rokoch, keď sa nový program štátnych štatistických zisťovaní nezostavuje, môže úrad na základe vlastného rozhodnutia alebo na základe požiadaviek ministerstiev alebo štátnych organizácií vydať vyhláškou zmeny a doplnenia programu štátnych štatistických zisťovaní.
 - [paragraf-19.odsek-2] Štatistické klasifikácie a štatistické číselníky
   (2) Klasifikácie a číselníky vydáva úrad vyhláškou.
+- [paragraf-8.odsek-2] 
+  (2) Podrobnosti o obsahu, štruktúre a periodicite aktualizácie správ o kvalite vydaných podľa § 11 ods. 1 písm. c) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-12.odsek-1] Program štátnych štatistických zisťovaní
+  (1) Štátne štatistické zisťovanie sa riadi programom štátnych štatistických zisťovaní, ktorý zostavuje úrad v súčinnosti s inými orgánmi vykonávajúcimi štátnu štatistiku na trojročné obdobie. Úrad vydáva program štátnych štatistických zisťovaní vyhláškou najneskôr 60 dní pred jeho účinnosťou.
+- [paragraf-12.odsek-4] Program štátnych štatistických zisťovaní
+  (4) V rokoch, keď sa nový program štátnych štatistických zisťovaní nezostavuje, môže úrad na základe vlastného rozhodnutia alebo na základe požiadaviek iného orgánu vykonávajúceho štátnu štatistiku vydať vyhláškou zmeny a doplnenia programu štátnych štatistických zisťovaní.
+- [paragraf-18.odsek-6] Spravodajské jednotky
+  (6) Podrobnosti o spôsobe poskytovania údajov spravodajskými jednotkami ustanoví úrad vyhláškou.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -72,5 +96,4 @@ opening formula: Štatistický úrad Slovenskej republiky podľa § 19 ods. 2 z�
 POZNÁMKY POD ČIAROU
   1) Na výslovnú žiadosť nemeckej strany sa v medzinárodných dohodách, zmluvách a podobných dokumentoch medzi Nemeckou republikou a Slovenskou republikou používa podoba „Spolková republika Nemecko“, v ostatných prípadoch „Nemecká spolková republika“.
   2) Na výslovnú žiadosť gréckej strany sa v medzinárodných dohodách, zmluvách a podobných dokumentoch medzi Gréckou republikou a Slovenskou republikou používa podoba „Helénska republika“, v ostatných prípadoch „Grécka republika“.
-  3) Do OSN bolo Macedónsko prijaté pod názvom „The former Yugoslav republic of Macedonia“, slovensky „Bývalá republika Macedónsko“.
 </regulation_text>

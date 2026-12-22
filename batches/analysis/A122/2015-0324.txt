@@ -9,10 +9,20 @@ title: o Kancelárskom poriadku pre notárov
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 97a zákona Slovenskej národnej rady č. 323/1992 Zb. o notároch a notárskej činnosti (Notársky poriadok) v znení zákona č. 267/2015 Z. z. (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20260817, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 198/2026 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 97a zákona Slovenskej národnej rady č. 323/1992 Zb. o notároch a notárskej činnosti (Notársky poriadok) v znení zákona č. 267/2015 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 97a of act 323/1992 (printed as „§ 97a zákona Slovenskej národnej rady č. 323/1992 Zb.“)
 [version 20150101: PROVISION NOT FOUND]
 [version 20151201] cited unit:
+  § 97a
+    Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok, ktorý vydá ministerstvo všeobecne záväzným právnym predpisom.
+[version 20260817] cited unit:
   § 97a
     Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok, ktorý vydá ministerstvo všeobecne záväzným právnym predpisom.
 [current version of the act] provision still exists: True
@@ -20,7 +30,7 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 97a 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 323/1992 o notároch a notárskej činnosti (Notársky poriadok) (version(s): 20150101, 20151201)
+## Act 323/1992 o notároch a notárskej činnosti (Notársky poriadok) (version(s): 20150101, 20151201, 20260817)
 - [paragraf-29.odsek-4] Notárska komora Slovenskej republiky
   (4) Komora vedie Centrálny informačný systém a zodpovedá za jeho plynulú a bezpečnú prevádzku. Centrálny informačný systém pozostáva z technického vybavenia a programového vybavenia slúžiaceho na elektronické zhromažďovanie, spracovávanie, uchovávanie, vyhľadávanie a prenos dát súvisiacich s notárskou činnosťou. Súčasťou Centrálneho informačného systému sú notárske centrálne registre, ktorých vedenie je komore zverené týmto zákonom alebo osobitným predpisom,2d) a iné notárske registre. Do Centrálneho informačného systému má prístup každý notár a iné osoby, ak to ustanoví osobitný predpis. Komore za prístup do Centrálneho informačného systému patrí odmena a náhrada hotových výdavkov. Maximálnu výšku odmeny ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-73i.odsek-2] 
@@ -29,6 +39,10 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 97a 
   (4) Výšku odmeny notára a spôsob jej určenia ustanoví ministerstvo všeobecne záväzným právnym predpisom.
 - [paragraf-97a.odsek-1] 
   Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok, ktorý vydá ministerstvo všeobecne záväzným právnym predpisom.
+- [paragraf-29.odsek-4] Notárska komora Slovenskej republiky
+  (4) Komora vedie Centrálny informačný systém a zodpovedá za jeho plynulú a bezpečnú prevádzku. Centrálny informačný systém pozostáva z technického vybavenia a programového vybavenia slúžiaceho na elektronické zhromažďovanie, spracovávanie, uchovávanie, vyhľadávanie a prenos dát súvisiacich s notárskou činnosťou. Súčasťou Centrálneho informačného systému sú notárske centrálne registre, ktorých vedenie je komore zverené týmto zákonom alebo osobitným predpisom,2d) a iné notárske registre zriadené so súhlasom ministerstva interným predpisom komory. Do Centrálneho informačného systému má prístup každý notár a iné osoby, ak to ustanoví osobitný predpis. Komore za prístup do Centrálneho informačného systému patrí odmena a náhrada hotových výdavkov. Maximálnu výšku odmeny ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-29.odsek-12] Notárska komora Slovenskej republiky
+  (12) Komora je povinná refundovať ministerstvu časť výdavkov spojených s prevádzkou informačného systému obchodného registra, a to podľa počtu registrácií vykonaných v predchádzajúcom roku. Výšku a spôsob refundácie nákladov podľa predchádzajúcej vety ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -81,10 +95,11 @@ PRVÁ ČASŤ
       (4) Notársky koncipient môže byť na základe písomného poverenia okrem výkonu činnosti podľa odseku 3 notárom poverený aj
         a) vykonávať úkony vo veciach Notárskeho centrálneho registra záložných práv (NCRzp) vrátane vydania a podpísania potvrdenia a výpisu z NCRzp,
         b) vykonávať úkony vo veciach Notárskeho centrálneho registra dražieb (NCRdr) vrátane vydania a podpísania potvrdenia a výpisu z NCRdr,
-        c) vykonávať úkony vo veciach notárskych úschov vrátane spísania a podpísania zápisnice o notárskej úschove,
-        d) vykonávať prípravné a čiastkové úkony pri spisovaní notárskych listín o právnych úkonoch a pri osvedčovaní právne významných skutočností bez možnosti samostatne spisovať a podpisovať notársku zápisnicu,
-        e) poskytovať právne rady fyzickým osobám a právnickým osobám, spisovať iné listiny, vykonávať správu ich majetku a zastupovať ich v súvislosti so správou ich majetku podľa § 5 zákona,
-        f) viesť samostatne pojednávanie v dedičskom konaní bez možnosti vydania a podpísania rozhodnutí v konaní o dedičstve.
+        c) vykonávať úkony registrátora vo veciach obchodného registra vrátane vydania a podpísania potvrdenia o vykonaní registrácie do obchodného registra, výpisu z obchodného registra a oznámenia o odmietnutí vykonania registrácie,
+        d) vykonávať úkony vo veciach notárskych úschov vrátane spísania a podpísania zápisnice o notárskej úschove,
+        e) vykonávať prípravné a čiastkové úkony pri spisovaní notárskych listín o právnych úkonoch a pri osvedčovaní právne významných skutočností bez možnosti samostatne spisovať a podpisovať notársku zápisnicu,
+        f) poskytovať právne rady fyzickým osobám a právnickým osobám, spisovať iné listiny, vykonávať správu ich majetku a zastupovať ich v súvislosti so správou ich majetku podľa § 5 zákona,
+        g) viesť samostatne pojednávanie v dedičskom konaní bez možnosti vydania a podpísania rozhodnutí v konaní o dedičstve.
       (5) Notársky kandidát môže byť na základe písomného poverenia notárom poverený vykonávať všetky úkony notárskej činnosti a ďalšej činnosti notára podľa § 3 a 5 zákona v rozsahu poverenia notárom.
   TRETIA ČASŤ
   PODPISOVÝ VZOR A PEČIATKY NOTÁRA
@@ -156,7 +171,7 @@ PRVÁ ČASŤ
       (2) Oprava chýb v osvedčovacej doložke sa vykoná opravnou doložkou pod skončený text osvedčovacej doložky, v ktorej sa uvedie nesprávne znenie, správne znenie a dátum vykonania opravy. K opravnej doložke sa pripojí odtlačok úradnej pečiatky notára, opravnú doložku podpisuje notár alebo zamestnanec poverený osvedčovaním pravosti podpisov a osvedčovaním správnosti odpisov alebo fotokópií listín.
     § 19
     Úprava písomnosti
-      (1) Každá písomnosť je upravená podľa slovenskej technickej normy,6) je čitateľná, neobsahuje chyby a skratky, ktoré nie sú všeobecne známe. Text a iný obsah písomnosti nemožno prepisovať, dopĺňať alebo inak upravovať. Údaje o mieste a dátume vyhotovenia písomnosti, podpis a odtlačok pečiatky sa neuvádzajú na samostatnej strane, ale vždy na strane s textom.
+      (1) Každá písomnosť je čitateľná, neobsahuje chyby a skratky, ktoré nie sú všeobecne známe a pri úprave písomnosti sa dbá na to, aby bola upravená podľa slovenskej technickej normy.6) Text a iný obsah písomnosti nemožno prepisovať, dopĺňať alebo inak upravovať. Údaje o mieste a dátume vyhotovenia písomnosti, podpis a odtlačok pečiatky sa neuvádzajú na samostatnej strane, ale vždy na strane s textom.
       (2) Písomnosť sa vyhotovuje použitím programového a technického vybavenia na elektronické ukladanie, spracúvanie, vyhľadávanie a prenos dát na pevnom, čistom, nepoškodenom bielom papieri obvyklého formátu.
       (3) V každej písomnosti okrem notárskej listiny sa uvedie meno, priezvisko a akademický titul notára, jeho sídlo, adresa kancelárie notára, identifikačné číslo organizácie, daňové identifikačné číslo a identifikačné číslo pre daň podľa osobitného predpisu,5) ak sú pridelené. V písomnosti podľa prvej vety možno tiež uviesť telefónne číslo, e-mailovú adresu a číslo účtu notárskeho úradu v banke alebo iné vhodné údaje. Text písomnosti je zrozumiteľný, stručný a výstižný.
     § 20
@@ -249,7 +264,7 @@ POZNÁMKY POD ČIAROU
   3) § 7 a 9 zákona č. 275/2006 Z. z. o informačných systémoch verejnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
   4) § 175c až 175d Občianskeho súdneho poriadku.
   5) § 4 ods. 3 zákona č. 222/2004 Z. z. o dani z pridanej hodnoty v znení neskorších predpisov.
-  6) STN 01 6910 Pravidlá písania a úpravy písomností.
+  6) STN 01 6910 Pravidlá písania a úpravy písomností (01 6910).
   7) Vyhláška Ministerstva spravodlivosti Slovenskej republiky č. 543/2005 Z. z. o Spravovacom a kancelárskom poriadku pre okresné súdy, krajské súdy, Špeciálny súd a vojenské súdy v znení neskorších predpisov.
   8) Zákon č. 215/2002 Z. z. o elektronickom podpise a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
 </regulation_text>

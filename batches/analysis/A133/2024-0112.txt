@@ -9,9 +9,20 @@ title: o údajoch poskytovaných do centrálneho informačného systému štátn
 opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády“) podľa § 22 zákona č. 99/2024 Z. z. o centrálnom informačnom systéme štátnej služby a o zmene a doplnení zákona č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20250701, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 164/2025 (VYHLÁŠKA): Úrad vlády Slovenskej republiky podľa § 22 zákona č. 99/2024 Z. z. o centrálnom informačnom systéme štátnej služby a o zmene a doplnení zákona č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 22 of act 99/2024 (printed as „§ 22 zákona č. 99/2024 Z. z.“)
 [version 20240601] cited unit:
+  § 22
+  Splnomocňovacie ustanovenie
+    Podrobnosti o rozsahu osobných údajov poskytovaných do centrálneho informačného systému, rozsah iných údajov poskytovaných do centrálneho informačného systému, podrobnosti o používateľskom účte, použitie, správu a obsah používateľského účtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad vlády.
+[version 20260101] cited unit:
   § 22
   Splnomocňovacie ustanovenie
     Podrobnosti o rozsahu osobných údajov poskytovaných do centrálneho informačného systému, rozsah iných údajov poskytovaných do centrálneho informačného systému, podrobnosti o používateľskom účte, použitie, správu a obsah používateľského účtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad vlády.
@@ -20,9 +31,11 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 99/2024 o centrálnom informačnom systéme štátnej služby a o zmene a doplnení zákona č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (version(s): 20240601)
+## Act 99/2024 o centrálnom informačnom systéme štátnej služby a o zmene a doplnení zákona č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (version(s): 20240601, 20260101)
 - [paragraf-22.odsek-1] Splnomocňovacie ustanovenie
   Podrobnosti o rozsahu osobných údajov poskytovaných do centrálneho informačného systému, rozsah iných údajov poskytovaných do centrálneho informačného systému, podrobnosti o používateľskom účte, použitie, správu a obsah používateľského účtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad vlády.
+- [paragraf-23~1.odsek-6] Systemizácia
+  (6) Podrobnosti o obsahu systemizácie, opise štátnozamestnaneckého miesta, štátnozamestnaneckom mieste vhodnom pre absolventa a o minimálnom počte štátnozamestnaneckých miest v organizačných útvaroch ministerstiev a ostatných ústredných orgánoch štátnej správy ustanoví vykonávací právny predpis, ktorý vydá úrad vlády.“.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -39,7 +52,7 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
     Uchádzač o štátnu službu (ďalej len „uchádzač“), štátny zamestnanec, bývalý štátny zamestnanec,1) absolvent2) a verejnosť (ďalej len „používateľ verejného portálu“) môže poskytovať údaje do verejného portálu podľa prílohy č. 1.
   § 3
   Modul služobných úradov
-    Úrad vlády poskytuje údaje do modulu služobných úradov podľa prílohy č. 2 štrnásteho bodu. Služobný úrad poskytuje údaje do modulu služobných úradov podľa prílohy č. 2 prvého až tretieho bodu a piateho až trinásteho bodu; služobný úrad s charakteristikou platových tried podľa osobitného predpisu3) poskytuje údaje aj podľa prílohy č. 2 štvrtého bodu.
+    Úrad vlády poskytuje údaje do modulu služobných úradov podľa prílohy č. 2 prvého bodu. Služobný úrad poskytuje údaje do modulu služobných úradov podľa prílohy č. 2 druhého až desiateho bodu.
   § 4
   Modul obsadzovania miest
     (1) Služobný úrad poskytuje údaje do registra výberových konaní podľa prílohy č. 3 časti A prvého bodu a tretieho až piateho bodu; to sa nevzťahuje na služobný úrad, ktorým je Generálna prokuratúra Slovenskej republiky, krajská prokuratúra, Kancelária Najvyššieho súdu Slovenskej republiky, Kancelária Najvyššieho správneho súdu Slovenskej republiky, Špecializovaný trestný súd, krajský súd, okresný súd, mestský súd, správny súd a Ministerstvo zahraničných vecí a európskych záležitostí Slovenskej republiky, ak ide o údaje týkajúce sa zastupiteľských úradov. Uchádzač môže poskytovať údaje do registra výberových konaní podľa prílohy č. 3 časti A druhého bodu.
@@ -52,7 +65,7 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
   § 6
   Modul štátnych zamestnancov
     (1) Úrad vlády poskytuje údaje do modulu štátnych zamestnancov podľa prílohy č. 5 prvého bodu.
-    (2) Služobný úrad poskytuje údaje do modulu štátnych zamestnancov podľa prílohy č. 5 druhého až piateho bodu.
+    (2) Služobný úrad poskytuje údaje do modulu štátnych zamestnancov podľa prílohy č. 5 druhého až štvrtého bodu.
     (3) Štátny zamestnanec môže ako účastník vzdelávacej aktivity organizovanej prostredníctvom modulu vzdelávania poskytovať údaje do modulu štátnych zamestnancov vo forme odpovedí na hodnotiaci dotazník.4)
   § 7
   Modul vzdelávania
@@ -97,20 +110,26 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
         i) schopnosti a osobnostné vlastnosti,
         j) typ vodičského oprávnenia.
   Príloha č. 2 k vyhláške č. 112/2024 Z. z.
-      1. K vytvoreniu služobného úradu v centrálnom informačnom systéme sa poskytujú tieto údaje:
-        a) názov služobného úradu,
-        b) identifikačné číslo organizácie,
-        c) dátum vzniku služobného úradu,
-        d) typ služobného úradu,
-        e) zaužívaná skratka služobného úradu,
-        f) názov nadriadeného služobného úradu, ak má služobný úrad nadriadený služobný úrad,
-        g) informácia, či je služobný úrad správcom rozpočtovej kapitoly; ak ním nie je, informácia, kto je správcom rozpočtovej kapitoly, do ktorej patrí tento služobný úrad,
-        h) informácia, či sú charakteristiky platových tried pre služobný úrad upravené osobitným predpisom; ak áno, uvádza sa aj názov príslušného osobitného predpisu,
-        i) informácia, že služobný úrad nemá ani jedno štátnozamestnanecké miesto,
-        j) adresa webového sídla služobného úradu,
-        k) názov štatutárneho orgánu služobného úradu,
-        l) meno a priezvisko, e-mailová adresa a telefónne číslo kontaktnej osoby,
-        m) údaje, ktoré obsahuje pripojená príloha, a informácia, či príloha obsahuje alebo neobsahuje osobné údaje.
+      1. K vedeniu a správe evidencie služobných úradov v centrálnom informačnom systéme sa poskytujú
+        a) k zaevidovaniu a správe služobného úradu v centrálnom informačnom systéme tieto údaje:
+          1. názov služobného úradu,
+          2. identifikačné číslo organizácie,
+          3. dátum vzniku služobného úradu,
+          4. typ služobného úradu,
+          5. zaužívaná skratka služobného úradu,
+          6. názov nadriadeného služobného úradu, ak má služobný úrad nadriadený služobný úrad,
+          7. informácia, či je služobný úrad správcom rozpočtovej kapitoly; ak ním nie je, informácia, kto je správcom rozpočtovej kapitoly, do ktorej patrí tento služobný úrad,
+          8. informácia, či sú charakteristiky platových tried pre služobný úrad upravené osobitným predpisom; ak áno, uvádza sa aj názov príslušného osobitného predpisu,
+          9. informácia, že služobný úrad nemá ani jedno štátnozamestnanecké miesto,
+          10. adresa webového sídla služobného úradu,
+          11. názov štatutárneho orgánu služobného úradu,
+          12. sídlo služobného úradu,
+          13. právna forma služobného úradu,
+          14. informácia, či má služobný úrad povinnosť určovať v systemizácii štátnozamestnaneckých miest absolventské miesta,4a)
+          15. informácia o spracúvaní osobných údajov pri výberovom konaní služobného úradu alebo pri vzdelávacích aktivitách služobného úradu organizovaných prostredníctvom modulu vzdelávania, ak je to potrebné,
+        b) k zaevidovaniu zrušenia služobného úradu v centrálnom informačnom systéme, ktorým je pri poskytovaní údajov do centrálneho informačného systému aj zánik služobného úradu zlúčením, splynutím alebo rozdelením, tieto údaje:
+          1. dátum zrušenia služobného úradu,
+          2. dôvod zrušenia služobného úradu.
       2. K vytvoreniu a správe pracoviska služobného úradu v centrálnom informačnom systéme sa poskytujú tieto údaje:
         a) názov a adresa pracoviska služobného úradu,
         b) dátum vzniku pracoviska služobného úradu,
@@ -121,13 +140,15 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
         c) pozícia,
         d) pracovisko služobného úradu,
         e) e-mailová adresa, telefónne číslo a mobilné telefónne číslo, ak má kontaktná osoba služobný mobilný telefón,
-        f) úroveň prístupu,
-        g) oblasť prístupu v centrálnom informačnom systéme,
-        h) iné údaje, ak je to potrebné na dosiahnutie účelu podľa zákona alebo osobitných predpisov,5) a ak ide o iné osobné údaje, len v rozsahu a na účely, ktoré ustanovuje zákon alebo osobitné predpisy.6)
-      4. K nastaveniu a správe platových tried a platových taríf sa poskytujú tieto údaje:
-        a) platová trieda a zodpovedajúca funkcia, vzdelanie, najnáročnejšie činnosti a dátum, odkedy sa uplatňuje príslušná platová trieda,
-        b) platová tarifa pre zodpovedajúcu platovú triedu a dátum, odkedy sa uplatňuje príslušná platová tarifa,
-        c) iné údaje, ak je to potrebné na dosiahnutie účelu podľa zákona alebo osobitných predpisov.5)
+        f) účel,
+        g) iné údaje, ak je to potrebné na dosiahnutie účelu podľa zákona alebo osobitných predpisov,5) a ak ide o iné osobné údaje, len v rozsahu a na účely, ktoré ustanovuje zákon alebo osobitné predpisy.6)
+      4. K nastaveniu a správe limitu počtu zamestnancov a počtu miest v centrálnom informačnom systéme sa poskytujú tieto údaje:
+        a) zdroj údajov,
+        b) limit počtu zamestnancov schválený na daný rozpočtový rok,
+        c) počet plánovaných miest,
+        d) určený počet štátnozamestnaneckých miest,
+        e) plánovaný počet iných miest podľa osobitného predpisu,12)
+        f) dátum, odkedy sú poskytnuté údaje platné.
       5. K vytvoreniu a správe organizačného útvaru v centrálnom informačnom systéme sa poskytujú tieto údaje:
         a) názov, typ, skratka, kód a zaradenie organizačného útvaru v organizačnej štruktúre,
         b) informácia, či má organizačný útvar špecifické postavenie; ak má organizačný útvar špecifické postavenie, uvedie sa aj osobitný predpis, v ktorom sa ustanovuje takéto postavenie,
@@ -184,39 +205,7 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
         a) šiesteho bodu, ak ide o štátnozamestnanecké miesto s opisom štátnozamestnaneckého miesta,
         b) siedmeho bodu, ak ide o štátnozamestnanecké miesto bez opisu štátnozamestnaneckého miesta,
         c) ôsmeho bodu, ak ide o iné miesto podľa osobitného predpisu.12)
-      10. K zmene základných údajov služobného úradu v centrálnom informačnom systéme sa poskytujú tieto údaje:
-        a) požadovaný dátum zmeny,
-        b) popis požadovanej zmeny,
-        c) meno a priezvisko, e-mailová adresa a telefónne číslo kontaktnej osoby,
-        d) údaje, ktoré obsahuje pripojená príloha, a informácia, či príloha obsahuje alebo neobsahuje osobné údaje.
-      11. K zmene údajov organizačnej štruktúry služobného úradu v centrálnom informačnom systéme sa poskytujú tieto údaje:
-        a) názov služobného úradu,
-        b) typ zmeny,
-        c) dôvod požadovanej zmeny,
-        d) dôležitosť,
-        e) údaje podľa desiateho bodu.
-      12. K zrušeniu služobného úradu v centrálnom informačnom systéme, ktorým je pri poskytovaní údajov do centrálneho informačného systému aj zánik služobného úradu zlúčením, splynutím alebo rozdelením, sa poskytujú tieto údaje:
-        a) názov služobného úradu,
-        b) dôvod zrušenia služobného úradu,
-        c) dátum zrušenia služobného úradu,
-        d) údaje podľa desiateho bodu písm. c) a d).
-      13. K nastaveniu a správe limitu počtu zamestnancov a počtu miest v centrálnom informačnom systéme sa poskytujú tieto údaje:
-        a) zdroj údajov,
-        b) limit počtu zamestnancov schválený na daný rozpočtový rok,
-        c) počet plánovaných miest,
-        d) určený počet štátnozamestnaneckých miest,
-        e) plánovaný počet iných miest podľa osobitného predpisu,12)
-        f) dátum, odkedy sú poskytnuté údaje platné.
-      14. K vedeniu a správe evidencie služobných úradov v centrálnom informačnom systéme sa poskytujú
-        a) k zaevidovaniu a správe služobného úradu v centrálnom informačnom systéme tieto údaje:
-          1. údaje podľa prvého bodu písm. a) až k),
-          2. sídlo služobného úradu,
-          3. právna forma služobného úradu,
-          4. informácia, či má služobný úrad povinnosť určovať v systemizácii štátnozamestnaneckých miest absolventské miesta,13)
-          5. informácia o spracúvaní osobných údajov pri výberovom konaní služobného úradu alebo pri vzdelávacích aktivitách služobného úradu organizovaných prostredníctvom modulu vzdelávania, ak je to potrebné,
-        b) k zaevidovaniu zrušenia služobného úradu v centrálnom informačnom systéme, ktorým je pri poskytovaní údajov do centrálneho informačného systému aj zánik služobného úradu zlúčením, splynutím alebo rozdelením, tieto údaje:
-          1. dátum zrušenia služobného úradu,
-          2. dôvod zrušenia služobného úradu.
+      10. K plneniu povinnosti podľa zákona v súvislosti so spracúvaním osobných údajov v centrálnom informačnom systéme sa poskytuje e-mailová adresa zodpovednej osoby.13)
   Príloha č. 3 k vyhláške č. 112/2024 Z. z.
       A. Register výberových konaní
         1. K správe vyhlásenia výberového konania sa poskytujú tieto údaje:
@@ -296,9 +285,9 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
             1. aký počet obsadzovaných štátnozamestnaneckých miest sa má zrušiť,
             2. informácia, ktorému uchádzačovi sa má doručovať oznámenie o vyhlásení zrušenia obsadzovaného štátnozamestnaneckého miesta,
             3. iná informácia, ak je to potrebné,
-          i) zaevidovaniu stavu obsadenosti štátnozamestnaneckého miesta údaj, či uchádzač
-            1. neobsadil štátnozamestnanecké miesto a dôvod neobsadenia štátnozamestnaneckého miesta,
-            2. skončil štátnozamestnanecký pomer v skúšobnej dobe.
+          i) zaevidovaniu stavu obsadenosti štátnozamestnaneckého miesta údaj, či
+            1. uchádzač neobsadil štátnozamestnanecké miesto a dôvod neobsadenia štátnozamestnaneckého miesta,
+            2. sa štátnozamestnanecké miesto stalo do troch mesiacov od obsadenia opäť voľným štátnozamestnaneckým miestom.
       B. Register žiadostí o prijatie na štátnozamestnanecké miesto
         1. Občan, ktorý sa uchádza o prijatie do štátnej služby, alebo štátny zamestnanec v žiadosti o prijatie podanej prostredníctvom verejného portálu poskytuje tieto údaje:
           a) názov služobného úradu,
@@ -382,7 +371,7 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
           1. spôsob obsadenia štátnozamestnaneckého miesta a upresnenie spôsobu obsadenia štátnozamestnaneckého miesta,
           2. založenie štátnozamestnaneckého pomeru,
           3. dátum vzniku štátnozamestnaneckého pomeru,
-          4. dátum nástupu na služobný úrad,
+          4. dátum začiatku počítania služobnej praxe v služobnom úrade,
           5. dĺžka týždenného služobného času,
           6. druh štátnej služby štátneho zamestnanca; ak ide o dočasnú štátnu službu, aj jej typ,
           7. štátnozamestnanecké miesto štátneho zamestnanca a jeho zaradenie v organizačnej štruktúre,
@@ -410,7 +399,9 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
           3. informácia, či je v zozname mentorov,
           4. údaje o plánovaných vzdelávacích aktivitách, a to kalendárny rok, kód vzdelávacej aktivity, informácia, či ide o adaptačné vzdelávanie alebo kompetenčné vzdelávanie,23) názov vzdelávacej aktivity, forma vzdelávania a druh kompetenčného vzdelávania,
           5. údaje o absolvovaných vzdelávacích aktivitách, a to informácia, či ide o adaptačné vzdelávanie alebo kompetenčné vzdelávanie,23) kód vzdelávacej aktivity, názov vzdelávacej aktivity, forma kontinuálneho vzdelávania, forma vzdelávania, druh kompetenčného vzdelávania, poskytovateľ vzdelávania, názov organizačného útvaru poskytujúceho vzdelávanie, termín konania vzdelávacej aktivity, rozsah vzdelávacej aktivity v hodinách, výška priamych nákladov na zabezpečenie vzdelávacej aktivity z finančných prostriedkov služobného úradu alebo z finančných prostriedkov Európskej únie a kontakt na poskytovateľa vzdelávania,
-        t) údaje o služobnej praxi, a to predchádzajúca služobná prax ku dňu nástupu na služobný úrad alebo ku dňu skončenia dočasného preloženia na inom služobnom úrade a údaj o odpočte dní podľa osobitného predpisu,24)
+        t) údaje o služobnej praxi
+          1. dĺžka započítanej služobnej praxe ku dňu vzniku štátnozamestnaneckého pomeru v služobnom úrade, ku dňu preloženia z iného služobného úradu alebo ku dňu skončenia dočasného preloženia v inom služobnom úrade,
+          2. počet dní nezapočítavaných do dĺžky služobnej praxe podľa osobitného predpisu,24)
         u) údaje o praxi v štátnej službe, a to názov služobného úradu, obdobie danej praxe, funkcia alebo názov štátnozamestnaneckého miesta a popis činností,
         v) údaje o praxi mimo štátnej služby, a to názov zamestnávateľa, obdobie danej praxe, pozícia, pracovná oblasť a popis činností,
         w) údaje o služobnom hodnotení
@@ -431,9 +422,10 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
           5. platová trieda alebo funkcia a výška osobného platu, ak mu patrí osobný plat,26)
           6. platová trieda alebo funkcia a výška mimoriadneho platu, ak mu patrí mimoriadny plat,27)
           7. výška platu a výška paušálnych náhrad, ak mu patrí funkčný plat vo výške platu poslanca Národnej rady Slovenskej republiky,28)
-          8. údaje o odmenách, a to typ odmeny,29) jej výška a kedy bola vyplatená,
-          9. údaje o nepravidelných zložkách platu, a to typ nepravidelnej zložky platu, kedy bola vyplatená a jej výška,
-          10. názov osobitného predpisu, výška platu a dátum, odkedy mu patrí plat podľa osobitného predpisu,30)
+          8. platová trieda alebo funkcia a výška zahraničného funkčného platu, ak mu patrí zahraničný funkčný plat,28a)
+          9. údaje o odmenách, a to typ odmeny,29) jej výška a kedy bola vyplatená,
+          10. údaje o nepravidelných zložkách platu a náhradách, a to typ nepravidelnej zložky platu alebo náhrady, kedy bola vyplatená a jej výška,
+          11. názov osobitného predpisu, výška platu a dátum, odkedy mu patrí plat podľa osobitného predpisu,30)
         y) údaje o skončení alebo zániku štátnozamestnaneckého pomeru,31) a to dátum, spôsob a dôvod skončenia alebo zániku štátnozamestnaneckého pomeru a informácia, či bolo skončenie štátnozamestnaneckého pomeru iniciované zo strany služobného úradu alebo štátneho zamestnanca, ak nejde o skončenie štátnozamestnaneckého pomeru na základe zákona,32)
         z) údaje o odstupnom, a to, či
           1. má nárok na odstupné; ak áno, aj údaj o výške vyplateného odstupného,
@@ -444,20 +436,13 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
           3. bolo vyplatené znížené odchodné; ak áno, aj údaj o výške vyplateného zníženého odchodného,
         ab) dátum platnosti údajov štátneho zamestnanca alebo bývalého štátneho zamestnanca,
         ac) iné údaje, ak je to potrebné na dosiahnutie účelu podľa zákona alebo osobitných predpisov,5) a ak ide o iné osobné údaje, len v rozsahu a na účely, ktoré ustanovuje zákon alebo osobitné predpisy.6)
-      3. K zmene údajov štátneho zamestnanca v module štátnych zamestnancov sa poskytujú tieto údaje:
-        a) názov služobného úradu štátneho zamestnanca,
-        b) dôležitosť,
-        c) dátum zmeny,
-        d) popis a dôvod požadovanej zmeny,
-        e) meno a priezvisko, e-mailová adresa a telefónne číslo kontaktnej osoby,
-        f) údaje, ktoré sú obsahom pripojenej prílohy, a informácia, či príloha obsahuje alebo neobsahuje osobné údaje.
-      4. K zaradeniu bývalého štátneho zamestnanca do registra bývalých štátnych zamestnancov sa poskytujú tieto údaje:
+      3. K zaradeniu bývalého štátneho zamestnanca do registra bývalých štátnych zamestnancov sa poskytujú tieto údaje:
         a) dátum prijatia žiadosti o zaradenie do registra bývalých štátnych zamestnancov,
         b) spôsob podania žiadosti o zaradenie do registra bývalých štátnych zamestnancov,
         c) dátum zaradenia bývalého štátneho zamestnanca do registra bývalých štátnych zamestnancov,
         d) e-mailová adresa a telefónne číslo bývalého štátneho zamestnanca,
         e) údaje, ktoré obsahuje príloha k žiadosti o zaradenie do registra bývalých štátnych zamestnancov, a informácia, či príloha obsahuje alebo neobsahuje osobné údaje.
-      5. K nahláseniu účasti štátneho zamestnanca na vzdelávaciu aktivitu organizovanú prostredníctvom modulu vzdelávania sa poskytuje informácia, ktorý štátny zamestnanec je
+      4. K nahláseniu účasti štátneho zamestnanca na vzdelávaciu aktivitu organizovanú prostredníctvom modulu vzdelávania sa poskytuje informácia, ktorý štátny zamestnanec je
         a) účastníkom vzdelávacej aktivity,
         b) náhradníkom na vzdelávacej aktivite, ak je to potrebné.
   Príloha č. 6 k vyhláške č. 112/2024 Z. z.
@@ -537,8 +522,8 @@ opening formula: Úrad vlády Slovenskej republiky (ďalej len „úrad vlády�
 POZNÁMKY POD ČIAROU
   1) § 8 zákona č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov v znení zákona č. 99/2024 Z. z.
   2) § 9 zákona č. 55/2017 Z. z. v znení neskorších predpisov.
-  3) Zákon Národnej rady Slovenskej republiky č. 16/1993 Z. z. o Kancelárii prezidenta Slovenskej republiky v znení neskorších predpisov. Zákon Národnej rady Slovenskej republiky č. 39/1993 Z. z. o Najvyššom kontrolnom úrade Slovenskej republiky v znení neskorších predpisov. Zákon Národnej rady Slovenskej republiky č. 350/1996 Z. z. o rokovacom poriadku Národnej rady Slovenskej republiky v znení neskorších predpisov. Zákon č. 564/2001 Z. z. o verejnom ochrancovi práv v znení neskorších predpisov. Zákon č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
   4) Vyhláška Úradu vlády Slovenskej republiky č. 126/2017 Z. z., ktorou sa ustanovujú podrobnosti o vzdelávaní štátnych zamestnancov.
+  4a) § 23 ods. 3 zákona č. 55/2017 Z. z. v znení neskorších predpisov.
   5) Napríklad zákon č. 55/2017 Z. z. v znení neskorších predpisov, vyhláška Úradu vlády Slovenskej republiky č. 127/2017 Z. z., ktorou sa ustanovujú podrobnosti o výberových konaniach v znení neskorších predpisov, vyhláška Úradu vlády Slovenskej republiky č. 110/2024 Z. z. o systemizácii štátnozamestnaneckých miest.
   6) Nariadenie Európskeho parlamentu a Rady (EÚ) 2016/679 z 27. apríla 2016 o ochrane fyzických osôb pri spracúvaní osobných údajov a o voľnom pohybe takýchto údajov, ktorým sa zrušuje smernica 95/46/ES (všeobecné nariadenie o ochrane údajov) (Ú. v. EÚ L 119, 4. 5. 2016). Zákon č. 55/2017 Z. z. v znení neskorších predpisov. Zákon č. 18/2018 Z. z. o ochrane osobných údajov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
   7) Vyhláška Štatistického úradu Slovenskej republiky č. 449/2020 Z. z., ktorou sa vydáva štatistická klasifikácia zamestnaní.
@@ -547,7 +532,7 @@ POZNÁMKY POD ČIAROU
   10) § 38 ods. 8 zákona č. 55/2017 Z. z.
   11) Napríklad zákon č. 55/2017 Z. z. v znení neskorších predpisov.
   12) Napríklad zákon č. 552/2003 Z. z. o výkone práce vo verejnom záujme v znení neskorších predpisov.
-  13) § 23 ods. 3 zákona č. 55/2017 Z. z. v znení neskorších predpisov.
+  13) Čl. 37 nariadenia (EÚ) 2016/679.§ 44 zákona č. 18/2018 Z. z.
   14) § 38 ods. 1 písm. d) zákona č. 55/2017 Z. z.
   15) § 41 ods. 11 zákona č. 55/2017 Z. z. v znení zákona č. 470/2019 Z. z.
   16) Napríklad zákon č. 131/2002 Z. z. o vysokých školách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
@@ -563,6 +548,7 @@ POZNÁMKY POD ČIAROU
   26) § 126 ods. 3 zákona č. 55/2017 Z. z.
   27) § 126 ods. 2 zákona č. 55/2017 Z. z.
   28) § 126 ods. 4 zákona č. 55/2017 Z. z.
+  28a) § 148 ods. 1 zákona č. 55/2017 Z. z.
   29) § 142 zákona č. 55/2017 Z. z. v znení neskorších predpisov.
   30) Napríklad § 14 ods. 9 zákona č. 54/2019 Z. z. o ochrane oznamovateľov protispoločenskej činnosti a o zmene a doplnení niektorých zákonov v znení zákona č. 189/2023 Z. z.
   31) § 72, § 75, § 78 a 79 zákona č. 55/2017 Z. z. v znení neskorších predpisov.

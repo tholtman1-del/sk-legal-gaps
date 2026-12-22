@@ -9,6 +9,16 @@ title: o vykonávaní pojednávaní, hlavných pojednávaní a verejných zasadn
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 3 ods. 1 písm. a) zákona č. 62/2020 Z. z. o niektorých mimoriadnych opatreniach v súvislosti so šírením nebezpečnej nákazlivej ľudskej choroby COVID-19 a v justícii a ktorým sa menia a dopĺňajú niektoré zákony v znení zákona č. 9/2021 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20211127, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 91/2021 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 3 ods. 1 písm. a) zákona č. 62/2020 Z. z. o niektorých mimoriadnych opatreniach v súvislosti so šírením nebezpečnej nákazlivej ľudskej choroby COVID-19 a v justícii a ktorým sa menia a dopĺňajú niektoré zákony v znení zákona č. 9/2021 Z. z. ustanovuje:
+- 108/2021 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 3 ods. 1 písm. a) zákona č. 62/2020 Z. z. o niektorých mimoriadnych opatreniach v súvislosti so šírením nebezpečnej nákazlivej ľudskej choroby COVID-19 a v justícii a ktorým sa menia a dopĺňajú niektoré zákony v znení zákona č. 9/2021 Z. z. ustanovuje:
+- 159/2021 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 3 ods. 1 písm. a) zákona č. 62/2020 Z. z. o niektorých mimoriadnych opatreniach v súvislosti so šírením nebezpečnej nákazlivej ľudskej choroby COVID-19 a v justícii a ktorým sa menia a dopĺňajú niektoré zákony v znení zákona č. 9/2021 Z. z. ustanovuje:
+- 437/2021 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 3 ods. 1 písm. a) zákona č. 62/2020 Z. z. o niektorých mimoriadnych opatreniach v súvislosti so šírením nebezpečnej nákazlivej ľudskej choroby COVID-19 a v justícii a ktorým sa menia a dopĺňajú niektoré zákony v znení zákona č. 9/2021 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 3 ods. 1 písm. a) of act 62/2020 (printed as „§ 3 ods. 1 písm. a) zákona č. 62/2020 Z. z.“)
 [version 20210119] lead-in of enclosing unit: V čase mimoriadnej situácie1) alebo núdzového stavu2)
@@ -20,12 +30,21 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 3 od
       a) súdy vykonávajú pojednávania, hlavné pojednávania a verejné zasadnutia len v nevyhnutnom rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá Ministerstvo spravodlivosti Slovenskej republiky,
       b) je ochrana zdravia dôvodom na vylúčenie verejnosti z pojednávania, hlavného pojednávania a verejného zasadnutia.
     (2) Ak súd vylúči verejnosť podľa odseku 1 písm. b), vyhotoví zvukový záznam z celého pojednávania, hlavného pojednávania alebo verejného zasadnutia, ktorý komukoľvek a bezodkladne sprístupní po skončení pojednávania, hlavného pojednávania alebo verejného zasadnutia. Takto vyhotovený zvukový záznam nahrádza povinnosť vyhotoviť zvukový záznam z pojednávania, hlavného pojednávania a verejného zasadnutia podľa predpisov o konaní pred súdmi.
+[version 20210521] lead-in of enclosing unit: V čase mimoriadnej situácie1) alebo núdzového stavu2)
+[version 20210521] cited unit:
+  a) súdy vykonávajú pojednávania, hlavné pojednávania a verejné zasadnutia len v nevyhnutnom rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá Ministerstvo spravodlivosti Slovenskej republiky,
+[version 20210521] enclosing section:
+  § 3
+    (1) V čase mimoriadnej situácie1) alebo núdzového stavu2)
+      a) súdy vykonávajú pojednávania, hlavné pojednávania a verejné zasadnutia len v nevyhnutnom rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá Ministerstvo spravodlivosti Slovenskej republiky,
+      b) je ochrana zdravia dôvodom na vylúčenie verejnosti z pojednávania, hlavného pojednávania a verejného zasadnutia.
+    (2) Ak súd vylúči verejnosť podľa odseku 1 písm. b), vyhotoví zvukový záznam z celého pojednávania, hlavného pojednávania alebo verejného zasadnutia, ktorý komukoľvek a bezodkladne sprístupní po skončení pojednávania, hlavného pojednávania alebo verejného zasadnutia. Takto vyhotovený zvukový záznam nahrádza povinnosť vyhotoviť zvukový záznam z pojednávania, hlavného pojednávania a verejného zasadnutia podľa predpisov o konaní pred súdmi.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 62/2020 o niektorých mimoriadnych opatreniach v súvislosti so šírením nebezpečnej nákazlivej ľudskej choroby COVID-19 a v justícii a ktorým sa menia a dopĺňajú niektoré zákony (version(s): 20210119)
+## Act 62/2020 o niektorých mimoriadnych opatreniach v súvislosti so šírením nebezpečnej nákazlivej ľudskej choroby COVID-19 a v justícii a ktorým sa menia a dopĺňajú niektoré zákony (version(s): 20210119, 20210521)
 - [paragraf-3.odsek-1.pismeno-a] 
   a) súdy vykonávajú pojednávania, hlavné pojednávania a verejné zasadnutia len v nevyhnutnom rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá Ministerstvo spravodlivosti Slovenskej republiky,
 
@@ -50,7 +69,14 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky podľa § 3 od
       n) konanie o ustanovení opatrovníka,
       o) veci azylu, zaistenia a administratívneho vyhostenia,
       p) konanie v civilnom sporovom konaní a v civilnom mimosporovom konaní, ak strany sporu alebo účastníci konania súhlasili s pojednávaním v ich neprítomnosti.
-    (2) Okrem vecí podľa odseku 1 možno v čase mimoriadnej situácie alebo núdzového stavu vykonať pojednávanie, hlavné pojednávanie a verejné zasadnutie aj vtedy, ak ide o vec, ktorá neznesie odklad; túto skutočnosť konajúci súd v predvolaní zdôrazní.
+    (2) Okrem vecí podľa odseku 1 sa v čase mimoriadnej situácie alebo núdzového stavu vykonávajú pojednávania, hlavné pojednávania a verejné zasadnutia vo všetkých agendách s výnimkou vecí, ktoré znesú odklad.
+    (3) Pojednávania, hlavné pojednávania a verejné zasadnutia podľa odsekov 1 a 2 sa v čase mimoriadnej situácie alebo núdzového stavu vykonávajú len v takom rozsahu, aby bol zabezpečený dostatočný časový odstup medzi nariadenými pojednávaniami, hlavnými pojednávania a verejnými zasadnutiami, aby bolo možné zabezpečiť vetranie pojednávacej miestnosti a aby sa predišlo zhromažďovaniu osôb pred pojednávacou miestnosťou.
+    (4) Pojednávania, hlavné pojednávania a verejné zasadnutia podľa odsekov 1 a 2 sa v čase mimoriadnej situácie alebo núdzového stavu zároveň vykonávajú pri zabezpečení nasledovných opatrení:
+      a) vstup a pobyt v pojednávacej miestnosti umožniť len s náležite prekrytými hornými dýchacími cestami v zmysle príslušného opatrenia na predchádzanie vzniku a šíreniu prenosných ochorení alebo opatrenia pri ohrození verejného zdravia nariadených príslušným orgánom verejného zdravotníctva vydaných na základe osobitného predpisu,
+      b) vykonávať častú dezinfekciu priestorov, hlavne dotykových plôch, kľučiek, podláh v interiéri a predmetov,
+      c) hygienické zariadenia musia byť vybavené tekutým mydlom a papierovými utierkami,
+      d) zaistiť pri vstupe do pojednávacej miestnosti dávkovače na alkoholovú dezinfekciu rúk a dezinfikovať si ruky, alebo zabezpečiť iný adekvátny spôsob dezinfekcie rúk,
+      e) ak to umožňujú priestorové kapacity zabezpečiť v pojednávacej miestnosti dodržiavanie rozostupov 2m medzi osobami a miestami na sedenie; to neplatí pre osoby žijúce v spoločnej domácnosti a pre účastníkov konania a ich právnych zástupcov.
   § 2
-    Táto vyhláška nadobúda účinnosť dňom vyhlásenia a stráca účinnosť uplynutím 28. februára 2021.
+    Táto vyhláška nadobúda účinnosť dňom vyhlásenia.
 </regulation_text>

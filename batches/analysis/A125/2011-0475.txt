@@ -9,6 +9,13 @@ title: ktorou sa ustanovujú podrobnosti o výberovom konaní na funkciu predsed
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len „ministerstvo“) podľa § 92 ods. 3 zákona č. 757/2004 Z. z. o súdoch a o zmene a doplnení niektorých zákonov v znení zákona č. 467/2011 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20170701, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 161/2017 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 92 ods. 3 zákona č. 757/2004 Z. z. o súdoch a o zmene a doplnení niektorých zákonov v znení zákona č. 467/2011 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 92 ods. 3 of act 757/2004 (printed as „§ 92 ods. 3 zákona č. 757/2004 Z. z.“)
 [version 20110801: PROVISION NOT FOUND]
@@ -26,12 +33,26 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
       e) pravidlách určovania počtu miest sudcov, ostatných zamestnancov súdov, voľných miest sudcov a rozdeľovania zamestnaneckých miest na súdy,
       f) kategóriách údajov, ktoré sa zo súdnych rozhodnutí vylúčia a postup pri zverejňovaní súdnych rozhodnutí.
     (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o pohovore s uchádzačom, spôsob vyhodnotenia výsledkov výberového konania a náležitosti zápisnice o priebehu výberového konania.
+[version 20260817] cited unit:
+  (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o pohovore s uchádzačom, spôsob vyhodnotenia výsledkov výberového konania, náležitosti zápisnice o priebehu výberového konania a odmeňovanie členov výberovej komisie, ktorí nie sú sudcami.
+[version 20260817] enclosing section:
+  § 92
+  Splnomocňovacie ustanovenie
+    (1) Ministerstvo vydá všeobecne záväzným právnym predpisom správny a kancelársky poriadok pre okresné súdy, krajské súdy, správne súdy a Špecializovaný trestný súd, ktorý podrobnejšie upraví najmä organizáciu súdu, organizáciu práce, štruktúru a úlohy zamestnancov súdu a súdnych oddelení alebo iných organizačných útvarov súdu pri výkone súdnictva a kancelárske práce na súdoch.
+    (2) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví podrobnosti o
+      a) vnútornej revízii súdu,
+      b) náležitostiach rozvrhu práce,
+      c) používaní úradného odevu sudcami, prokurátormi a advokátmi v konaní pred súdmi,
+      d) spôsobe spracovania, poskytovania, sprístupňovania a zverejňovania údajov v centrálnom informačnom systéme,
+      e) pravidlách určovania počtu miest sudcov, ostatných zamestnancov súdov, voľných miest sudcov a rozdeľovania zamestnaneckých miest na súdy,
+      f) kategóriách údajov, ktoré sa zo súdnych rozhodnutí vylúčia a postup pri zverejňovaní súdnych rozhodnutí.
+    (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o pohovore s uchádzačom, spôsob vyhodnotenia výsledkov výberového konania, náležitosti zápisnice o priebehu výberového konania a odmeňovanie členov výberovej komisie, ktorí nie sú sudcami.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 757/2004 o súdoch a o zmene a doplnení niektorých zákonov (version(s): 20110801, 20120101)
+## Act 757/2004 o súdoch a o zmene a doplnení niektorých zákonov (version(s): 20110801, 20120101, 20260817)
 - [paragraf-23.odsek-1] 
   (1) Najvyšší súd v záujme jednotného výkladu a jednotného používania zákonov a iných všeobecne záväzných právnych predpisov vydáva v občianskoprávnych, trestnoprávnych, obchodnoprávnych a správnych veciach Zbierku stanovísk najvyššieho súdu a rozhodnutí súdov Slovenskej republiky, v ktorej zverejňuje
     a) stanoviská najvyššieho súdu k zjednocovaniu výkladu zákonov a iných všeobecne záväzných právnych predpisov, ktoré zaujalo plénum najvyššieho súdu alebo kolégium najvyššieho súdu,
@@ -48,6 +69,10 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
     f) kategóriách údajov, ktoré sa zo súdnych rozhodnutí vylúčia a postup pri zverejňovaní súdnych rozhodnutí.
 - [paragraf-92.odsek-3] Splnomocňovacie ustanovenie
   (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o pohovore s uchádzačom, spôsob vyhodnotenia výsledkov výberového konania a náležitosti zápisnice o priebehu výberového konania.
+- [paragraf-92.odsek-1] Splnomocňovacie ustanovenie
+  (1) Ministerstvo vydá všeobecne záväzným právnym predpisom správny a kancelársky poriadok pre okresné súdy, krajské súdy, správne súdy a Špecializovaný trestný súd, ktorý podrobnejšie upraví najmä organizáciu súdu, organizáciu práce, štruktúru a úlohy zamestnancov súdu a súdnych oddelení alebo iných organizačných útvarov súdu pri výkone súdnictva a kancelárske práce na súdoch.
+- [paragraf-92.odsek-3] Splnomocňovacie ustanovenie
+  (3) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví náležitosti vyhlásenia výberového konania, zoznam dokladov, ktoré má uchádzač predložiť, spôsob vykonania výberového konania, podrobnosti o pohovore s uchádzačom, spôsob vyhodnotenia výsledkov výberového konania, náležitosti zápisnice o priebehu výberového konania a odmeňovanie členov výberovej komisie, ktorí nie sú sudcami.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -60,7 +85,8 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
     c) spôsob vykonania výberového konania,
     d) podrobnosti o pohovore s uchádzačom,
     e) spôsob vyhodnotenia výsledkov výberového konania,
-    f) náležitosti zápisnice o priebehu výberového konania (ďalej len „zápisnica“).
+    f) odmeňovanie členov výberovej komisie, ktorí nie sú sudcami,
+    g) náležitosti zápisnice o priebehu výberového konania (ďalej len „zápisnica“).
   § 2
   Náležitosti vyhlásenia výberového konania
   Vyhlásenie výberového konania na funkciu predsedu súdu obsahuje
@@ -93,6 +119,10 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
       (1) Výberová komisia po zohľadnení predložených dokladov a pohovoru hlasovaním určí úspešných a neúspešných uchádzačov; o každom uchádzačovi sa hlasuje samostatne. Za neúspešného uchádzača sa považuje ten uchádzač, ktorého nadpolovičná väčšina všetkých členov výberovej komisie neurčila ako úspešného. Za úspešného uchádzača sa považuje ten uchádzač, ktorého nadpolovičná väčšina všetkých členov výberovej komisie určila ako úspešného.
       (2) Z úspešných uchádzačov každý člen výberovej komisie na hodnotiacom hárku určí vlastné poradie úspešných uchádzačov vrátane stručného odôvodnenia a odovzdá ho predsedovi výberovej komisie. Predseda výberovej komisie vykoná pred ostatnými členmi výberovej komisie záverečný súčet umiestnení úspešných uchádzačov. V prípade rovnosti poradia dvoch alebo viacerých uchádzačov sa o ich poradí rozhodne osobitným hlasovaním.
       (3) Výsledky výberového konania a poradie úspešných uchádzačov, ako aj zoznam neúspešných uchádzačov výberová komisia verejne vyhlási a oznámi uchádzačom bezprostredne po skončení výberového konania.
+    § 6a
+    Odmeňovanie členov výberovej komisie, ktorí nie sú sudcami
+      (1) Členovi výberovej komisie, ktorý nie je sudcom, patrí náhrada za členstvo vo výberovej komisii v sume 30 eur.
+      (2) Náhradu podľa odseku 1 vypláca ministerstvo do 15 dní od skončenia výberového konania.
     § 7
     Náležitosti zápisnice
       (1) Zápisnica obsahuje

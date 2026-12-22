@@ -9,6 +9,13 @@ title: o zložení, organizácii práce a postupe hodnotiacej komisie
 opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len „ministerstvo“) podľa § 34 ods. 3 zákona č. 274/2017 Z. z. o obetiach trestných činov a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20211215, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 471/2021 (VYHLÁŠKA): Ministerstvo spravodlivosti Slovenskej republiky podľa § 34 ods. 3 zákona č. 274/2017 Z. z. o obetiach trestných činov a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 34 ods. 3 of act 274/2017 (printed as „§ 34 ods. 3 zákona č. 274/2017 Z. z.“)
 [version 20180101] cited unit:
@@ -18,12 +25,19 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
     (1) Na konanie podľa tohto zákona sa nevzťahuje všeobecný predpis o správnom konaní okrem konania podľa štvrtej časti.19)
     (2) Subjekty poskytujúce pomoc obetiam spracúvajú osobné údaje obetí v rozsahu nevyhnutnom na plnenie úloh podľa tohto zákona.
     (3) Zloženie, organizáciu práce a postup hodnotiacej komisie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.
+[version 20260601] cited unit:
+  (3) Zloženie, organizáciu práce a postup hodnotiacej komisie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.
+[version 20260601] enclosing section:
+  § 34
+    (1) Na konanie podľa tohto zákona sa nevzťahuje všeobecný predpis o správnom konaní okrem konania podľa štvrtej časti.19)
+    (2) Subjekty poskytujúce pomoc obetiam spracúvajú osobné údaje obetí a rodinných príslušníkov obetí v rozsahu nevyhnutnom na plnenie úloh podľa tohto zákona.
+    (3) Zloženie, organizáciu práce a postup hodnotiacej komisie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 274/2017 o obetiach trestných činov a o zmene a doplnení niektorých zákonov (version(s): 20180101)
+## Act 274/2017 o obetiach trestných činov a o zmene a doplnení niektorých zákonov (version(s): 20180101, 20260601)
 - [paragraf-34.odsek-3] 
   (3) Zloženie, organizáciu práce a postup hodnotiacej komisie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.
 
@@ -63,7 +77,7 @@ opening formula: Ministerstvo spravodlivosti Slovenskej republiky (ďalej len �
         d) podieľa sa na výkone kontroly na základe poverenia ministerstvom.
     § 3
     Organizácia práce a postup komisie
-      (1) Komisia rokuje o žiadosti o udelenie akreditácie programu podpory obetí trestných činov (ďalej len „akreditácia“), o žiadosti o predĺženie platnosti akreditácie a o zrušení akreditácie na základe návrhu predloženého ministerstvom. Komisia vykonáva kontrolu podľa § 30 ods. 2 zákona na základe poverenia ministerstva.
+      (1) Komisia rokuje o žiadosti o udelenie akreditácie programu podpory obetí trestných činov (ďalej len „akreditácia“), o žiadosti o predĺženie platnosti akreditácie, o zrušení akreditácie, o udelení označenia „intervenčné centrum“ a o odporúčaní financovania aspoň jedného intervenčného centra v každom kraji na základe podkladov predložených tajomníkom komisie.
       (2) Termín rokovania komisie určuje predseda. O mieste, termíne a programe rokovania komisie tajomník informuje členov komisie najmenej päť pracovných dní vopred.
       (3) Rokovanie komisie je neverejné. Na rokovaní komisie sa zúčastňujú členovia komisie, tajomník a podľa uváženia predsedu aj odborníci, ktorí sa môžu kvalifikovane vyjadriť k predmetu rokovania (ďalej len „prizvaná osoba“); prizvaná osoba má na rokovaní komisie poradný hlas.
       (4) Členovia komisie sú pri výkone funkcie člena komisie nezávislí.

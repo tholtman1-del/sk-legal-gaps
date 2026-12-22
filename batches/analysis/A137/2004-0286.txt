@@ -9,6 +9,14 @@ title: ktorým sa ustanovuje zoznam prác a pracovísk, ktoré sú zakázané ml
 opening formula: Vláda Slovenskej republiky podľa § 175 ods. 3 zákona č. 311/2001 Z. z. Zákonník práce v znení zákona č. 210/2003 Z. z. (ďalej len „zákon“) a podľa § 2 ods. 1 písm. e) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky v znení zákona č. 207/2002 Z. z. nariaďuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20150601, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 309/2010 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 175 ods. 3 zákona č. 311/2001 Z. z. Zákonník práce v znení zákona č. 210/2003 Z. z. a podľa § 2 ods. 1 písm. e) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky nariaďuje:
+- 105/2015 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 175 ods. 3 zákona č. 311/2001 Z. z. Zákonník práce v znení zákona č. 210/2003 Z. z. a podľa § 2 ods. 1 písm. e) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky nariaďuje:
+</text_version>
+
 <cited_provisions>
 ## § 175 ods. 3 of act 311/2001 (printed as „§ 175 ods. 3 zákona č. 311/2001 Z. z.“)
 [version 20040201] cited unit:
@@ -23,6 +31,15 @@ opening formula: Vláda Slovenskej republiky podľa § 175 ods. 3 zákona č. 31
 [version 20040501] cited unit:
   (3) Zoznamy prác a pracovísk, ktoré sú zakázané mladistvým zamestnancom, ustanoví nariadenie vlády.
 [version 20040501] enclosing section:
+  § 175
+  Práce zakázané mladistvým zamestnancom
+    (1) Mladistvý zamestnanec nesmie byť zamestnávaný prácami pod zemou pri ťažbe nerastov alebo pri razení tunelov a štôlní.
+    (2) Mladistvý zamestnanec nesmie byť zamestnávaný prácami, ktoré so zreteľom na anatomické, fyziologické a psychické zvláštnosti v tomto veku sú pre neho neprimerané, nebezpečné alebo jeho zdraviu škodlivé.
+    (3) Zoznamy prác a pracovísk, ktoré sú zakázané mladistvým zamestnancom, ustanoví nariadenie vlády.
+    (4) Zamestnávateľ nesmie zamestnávať mladistvých zamestnancov ani prácami, pri ktorých sú vystavení zvýšenému nebezpečenstvu úrazu alebo pri ktorých výkone by mohli vážne ohroziť bezpečnosť a zdravie spoluzamestnancov alebo iných osôb.
+[version 20261202] cited unit:
+  (3) Zoznamy prác a pracovísk, ktoré sú zakázané mladistvým zamestnancom, ustanoví nariadenie vlády.
+[version 20261202] enclosing section:
   § 175
   Práce zakázané mladistvým zamestnancom
     (1) Mladistvý zamestnanec nesmie byť zamestnávaný prácami pod zemou pri ťažbe nerastov alebo pri razení tunelov a štôlní.
@@ -51,12 +68,33 @@ opening formula: Vláda Slovenskej republiky podľa § 175 ods. 3 zákona č. 31
       j) dopravy,
       k) pôdohospodárstva.
     (2) Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony. Aproximačné nariadenie nemožno vydať ani vtedy, ak by sa jeho prijatím mal vytvoriť nový štátny orgán.
+[version 20060101] lead-in of enclosing unit: Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+[version 20060101] cited unit:
+  e) ochrany pracovníkov na pracovisku,
+[version 20060101] enclosing section:
+  § 2
+  Vymedzenie oblastí
+    (1) Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+      a) colného práva,
+      b) bankového práva,
+      c) vedenia účtov a daní obchodných spoločností,
+      d) duševného vlastníctva,
+      e) ochrany pracovníkov na pracovisku,
+      f) finančných služieb,
+      g) ochrany spotrebiteľa,
+      h) technických predpisov a noriem,
+      i) využitia jadrovej energie,
+      j) dopravy,
+      k) pôdohospodárstva,
+      l) životného prostredia,
+      m) voľného pohybu pracovníkov.
+    (2) Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony. Aproximačné nariadenie nemožno vydať ani vtedy, ak by sa jeho prijatím mal vytvoriť nový štátny orgán.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 19/2002 ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky (version(s): 20020423)
+## Act 19/2002 ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky (version(s): 20020423, 20060101)
 - [paragraf-1.odsek-1] Predmet zákona
   Tento zákon ustanovuje oblasti, v ktorých je vláda Slovenskej republiky oprávnená vydávať nariadenia vlády Slovenskej republiky na vykonanie Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej1) a na vykonanie niektorých medzinárodných zmlúv2) (ďalej len „aproximačné nariadenie"). Zákon ustanovuje aj niektoré osobitné podmienky vydávania aproximačných nariadení.
 - [paragraf-2.odsek-1] Vymedzenie oblastí
@@ -74,14 +112,33 @@ opening formula: Vláda Slovenskej republiky podľa § 175 ods. 3 zákona č. 31
     k) pôdohospodárstva.
 - [paragraf-3.odsek-2] 
   (2) Podrobnosti o veciach upravených aproximačným nariadením môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo, iný ústredný orgán štátnej správy5) alebo Národná banka Slovenska.
+- [paragraf-2.odsek-1] Vymedzenie oblastí
+  (1) Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+    a) colného práva,
+    b) bankového práva,
+    c) vedenia účtov a daní obchodných spoločností,
+    d) duševného vlastníctva,
+    e) ochrany pracovníkov na pracovisku,
+    f) finančných služieb,
+    g) ochrany spotrebiteľa,
+    h) technických predpisov a noriem,
+    i) využitia jadrovej energie,
+    j) dopravy,
+    k) pôdohospodárstva,
+    l) životného prostredia,
+    m) voľného pohybu pracovníkov.
 
-## Act 311/2001 ZÁKONNÍK PRÁCE (version(s): 20040201, 20040501)
+## Act 311/2001 ZÁKONNÍK PRÁCE (version(s): 20040201, 20040501, 20261202)
 - [paragraf-106.odsek-3] 
   (3) Druhy prác zvlášť ťažkých alebo zdraviu škodlivých, pracoviská a oblasti, kde sa také práce vykonávajú, ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky po dohode s Ministerstvom zdravotníctva Slovenskej republiky.
 - [paragraf-161.odsek-1] 
   (1) Ženy nesmú byť zamestnávané prácami, ktoré sú pre ne fyzicky neprimerané alebo škodia ich organizmu, najmä prácami, ktoré ohrozujú ich materské poslanie. Zoznamy prác a pracovísk, ktoré sú zakázané všetkým ženám, tehotným ženám, matkám do konca deviateho mesiaca po pôrode a dojčiacim ženám, ustanoví nariadenie vlády Slovenskej republiky (ďalej len „nariadenie vlády").
 - [paragraf-175.odsek-3] Práce zakázané mladistvým zamestnancom
   (3) Zoznamy prác a pracovísk, ktoré sú zakázané mladistvým zamestnancom, ustanoví nariadenie vlády.
+- [paragraf-106.odsek-3] 
+  (3) Druhy prác zvlášť ťažkých alebo zdraviu škodlivých, pracoviská a oblasti, kde sa také práce vykonávajú, ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky (ďalej len „ministerstvo práce“) po dohode s Ministerstvom zdravotníctva Slovenskej republiky a Ministerstvom zahraničných vecí a európskych záležitostí Slovenskej republiky.
+- [paragraf-161.odsek-1] 
+  (1) Tehotné ženy, matky do konca deviateho mesiaca po pôrode a dojčiace ženy nesmú byť zamestnávané prácami, ktoré sú pre ne fyzicky neprimerané alebo škodia ich organizmu. Zoznamy prác a pracovísk, ktoré sú zakázané tehotným ženám, matkám do konca deviateho mesiaca po pôrode a dojčiacim ženám, ustanoví nariadenie vlády Slovenskej republiky (ďalej len „nariadenie vlády").
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -100,7 +157,7 @@ opening formula: Vláda Slovenskej republiky podľa § 175 ods. 3 zákona č. 31
       e) úroveň jeho odbornej prípravy a výučby.
     (3) Zamestnávateľ nesmie prideľovať mladistvému zamestnancovi prácu, ak by
       a) objektívne presahovala jeho fyzické a psychické schopnosti,
-      b) bol vystavený škodlivému pôsobeniu nebezpečných chemických látok a nebezpečných chemických prípravkov, napríklad jedovatých, karcinogénnych, mutagénnych, ktoré môžu spôsobiť genetické poškodenie, poškodenie nenarodeného dieťaťa, ohrozenie jeho budúceho reprodukčného vývoja alebo ktoré môžu mať iný chronický vplyv na jeho zdravie,
+      b) bol vystavený škodlivému pôsobeniu nebezpečných chemických látok a nebezpečných chemických zmesí, najmä toxických, karcinogénnych, mutagénnych, ktoré môžu spôsobiť genetické poškodenie, poškodenie nenarodeného dieťaťa, ohrozenie jeho budúceho reprodukčného vývoja alebo ktoré môžu mať iný chronický vplyv na jeho zdravie,
       c) bol vystavený škodlivému žiareniu,
       d) existovalo riziko, o ktorom možno predpokladať, že ho mladistvý zamestnanec nedokáže rozpoznať alebo sa mu vyhnúť, pretože nevenuje dostatočnú pozornosť bezpečnosti pri práci alebo nemá dostatočné skúsenosti alebo odbornú prípravu,
       e) bol vystavený nadmernej záťaži chladom alebo teplom,
@@ -113,7 +170,7 @@ opening formula: Vláda Slovenskej republiky podľa § 175 ods. 3 zákona č. 31
   § 4
     Zamestnávateľ informuje mladistvého zamestnanca a zástupcov zamestnancov o výsledkoch posúdenia rizika a o všetkých opatreniach, ktoré prijme na zaistenie bezpečnosti a ochrany zdravia pri práci.
   § 5
-    Týmto nariadením sa preberá právny akt Európskych spoločenstiev a Európskej únie uvedený v prílohe č. 2.
+    Týmto nariadením vlády sa preberajú právne záväzné akty Európskej únie uvedené v prílohe č. 2.
   § 6
     Toto nariadenie nadobúda účinnosť 1. mája 2004.
   Príloha č. 1 k nariadeniu vlády č. 286/2004 Z. z.
@@ -134,35 +191,36 @@ opening formula: Vláda Slovenskej republiky podľa § 175 ods. 3 zákona č. 31
           5. v prostredí s relatívnou vlhkosťou vzduchu prekračujúcou 80 %,
         h) s koncentráciou kyslíka v ovzduší nižšou ako 20 % objemových,
         i) na pracoviskách s hlukom,
-          kde sú prekračované najvyššie prípustné hodnoty hluku na pracovných miestach ustanovené osobitným predpisom.2) Pri zabezpečení náhradných ochranných opatrení, napríklad používaní účinných osobných ochranných pracovných prostriedkov, nesmie práca v takomto prostredí prekračovať 4 hodiny za zmenu a musí byť prerušovaná nevyhnutnými prestávkami,
-        j) pri ktorých sú prekračované najvyššie prípustné hodnoty vibrácií prenášaných na ruky, celé telo a miestne ustanovené osobitným predpisom.2) Ak je vykonávanie takýchto prác nevyhnutné z dôvodu odbornej výučby a prípravy na povolanie, musí byť vystavenie vibráciám obmedzené časovo na najnižšiu možnú mieru a súčasne musia byť vykonané opatrenia na zníženie vplyvu faktorov zvyšujúcich negatívny účinok vibrácií, napríklad chladu, vlhkosti alebo statickej záťaže,
+          kde sú prekračované horné akčné hodnoty expozície hluku na pracovných miestach ustanovené osobitným predpisom.2) Pri zabezpečení náhradných ochranných opatrení, napríklad používaní účinných osobných ochranných pracovných prostriedkov, nesmie práca v takomto prostredí prekračovať 4 hodiny za zmenu a musí byť prerušovaná nevyhnutnými prestávkami,
+        j) pri ktorých sú prekračované akčné hodnoty expozície vibráciám prenášaných na ruky, celé telo a miestne ustanovené osobitným predpisom.2) Ak je vykonávanie takýchto prác nevyhnutné z dôvodu odbornej výučby a prípravy na povolanie, musí byť vystavenie vibráciám obmedzené časovo na najnižšiu možnú mieru a súčasne musia byť vykonané opatrenia na zníženie vplyvu faktorov zvyšujúcich negatívny účinok vibrácií, napríklad chladu, vlhkosti alebo statickej záťaže,
         k) s neionizujúcim žiarením,
-          keď sú prekročené najvyššie prípustné hodnoty elektromagnetického žiarenia a elektromagnetických polí s frekvenciami 3 000 GHz a nižšími ustanovené osobitným predpisom3) pre obyvateľstvo,
+          keď sú prekročené akčné hodnoty expozície elektromagnetickému poľu s frekvenciou 3 000 GHz a nižšou ustanovené osobitným predpisom3) pre obyvateľstvo,
       1.2 so škodlivými biologickými faktormi a ich vplyvmi klasifikovanými v skupinách 3 a 4 uvedených v osobitnom predpise,4)
       1.3 so škodlivými chemickými faktormi a ich vplyvmi, najmä práce
-        a) s nebezpečnými chemickými látkami a nebezpečnými chemickými prípravkami klasifikovanými ako jedovaté látky a prípravky (T), veľmi jedovaté látky a prípravky (Tx), žieravé látky a prípravky (C) a výbušné látky a prípravky(E) uvedené v osobitnom predpise,5)
-        b) s nebezpečnými chemickými látkami a nebezpečnými chemickými prípravkami klasifikovanými ako škodlivé látky a prípravky (Xn) uvedené v osobitnom predpise5) a označené jedným alebo viacerými ďalej uvedenými označeniami špecifického rizika upozorňujúcimi na ich nebezpečné vlastnosti:
-          1. nebezpečenstvo veľmi vážnych ireverzibilných účinkov, označené ako R 39,
-          2. možnosť karcinogénneho účinku, označené ako R 40,
-          3. môže spôsobiť senzibilizáciu pri vdýchnutí, označené ako R 42,
-          4. môže spôsobiť senzibilizáciu pri kontakte s pokožkou, označené ako R 43,
-          5. môže spôsobiť rakovinu, označené ako R 45,
-          6. môže spôsobiť genetické poškodenie, označené ako R 46,
-          7. nebezpečenstvo vážneho poškodenia zdravia v dôsledku dlhodobej expozície, označené ako R 48,
-          8. môže poškodiť plodnosť, označené ako R 60,
-          9. môže ohroziť poškodenie nenarodeného dieťa, označené ako R 61,
-        c) s chemickými látkami a chemickými prípravkami klasifikovanými ako dráždivé látky a prípravky (Xi) uvedené v osobitnom predpise5) a označené jedným alebo viacerými ďalej uvedenými označeniami špecifického rizika upozorňujúcimi na ich nebezpečné vlastnosti:
-          1. mimoriadne horľavé, označené ako R 12,
-          2. môžu spôsobiť senzibilizáciu pri vdýchnutí, označené ako R 42,
-          3. môžu spôsobiť senzibilizáciu pri kontakte s pokožkou, označené ako R 43,
-        d) s chemickými látkami a chemickými prípravkami klasifikovanými ako karcinogény kategórií 1 a 2 uvedené v osobitnom predpise,6)
-        e) s olovom a jeho zlúčeninami, ktoré sú absorbovateľné ľudským organizmom,
-        f) s azbestom,
-        g) pri výrobe humánnych a veterinárnych liečiv a prípravkov, ak nie je vylúčená možnosť preniknutia v nich obsiahnutých biologických účinných látok vo významnej miere do organizmu, ako aj práce, pri ktorých je možné vystavenie chemickým faktorom s omamnými a psychotropnými účinkami,
+        a) s látkami a zmesami, ktoré sú klasifikované podľa osobitného predpisu5) v týchto triedach nebezpečnosti a kategóriách nebezpečnosti s týmito výstražnými upozorneniami:
+          1. akútna toxicita kategórie nebezpečnosti 1, 2 alebo 3 (H 300, H 301, H 310, H 311, H 330, H 331),
+          2. žieravosť/dráždivosť pre kožu kategórie nebezpečnosti 1A, 1B alebo 1C (H 314),
+          3. horľavé plyny kategórie nebezpečnosti 1 alebo 2 (H 220, H 221),
+          4. horľavé aerosóly kategórie nebezpečnosti 1 (H 222),
+          5. horľavé kvapaliny kategórie nebezpečnosti 1 alebo 2 (H 224, H 225),
+          6. výbušniny kategórie nebezpečnosti nestabilné výbušniny alebo výbušniny podtried 1.1 až 1.5 (H 200, H 201, H 202, H 203, H 204, H 205),
+          7. samovoľne reagujúce látky a zmesi kategórie nebezpečnosti typu A, B, C alebo typu D (H 240, H 241, H 242),
+          8. organické peroxidy kategórie nebezpečnosti typu A alebo typu B (H 240, H 241),
+          9. toxicita pre špecifický cieľový orgán po jednorazovej expozícii kategórie nebezpečnosti 1 alebo 2 (H 370, H 371),
+          10. toxicita pre špecifický cieľový orgán po opakovanej expozícii kategórie nebezpečnosti 1 alebo 2 (H 372, H 373),
+          11. respiračná senzibilizácia kategórie nebezpečnosti 1 (H 334),
+          12. kožná senzibilizácia kategórie nebezpečnosti 1 (H 317),
+          13. karcinogenita kategórie nebezpečnosti 1A, 1B alebo 2 (H 350, H 350i, H 351),
+          14. mutagenita zárodočných buniek kategórie nebezpečnosti 1A, 1B alebo 2 (H 340, H 341),
+          15. reprodukčná toxicita kategórie nebezpečnosti 1A alebo 1B (H 360, H 360F, H 360D, H 360FD, H 360Fd, H 360Df),
+        b) s látkami a zmesami s rizikom chemickej karcinogenity uvedené v osobitnom predpise,6)
+        c) s olovom a jeho zlúčeninami, ktoré sú absorbovateľné ľudským organizmom,
+        d) s azbestom,
+        e) pri výrobe humánnych a veterinárnych liečiv a prípravkov, ak nie je vylúčená možnosť preniknutia v nich obsiahnutých biologických účinných látok vo významnej miere do organizmu, ako aj práce, pri ktorých je možné vystavenie chemickým faktorom s omamnými a psychotropnými účinkami,
       1.4 pri procesoch
         a) s rizikom karcinogenity uvedeným v osobitnom predpise,6)
         b) pri výrobe a spracovaní výbušnín a výbušných predmetov a zaobchádzaní s nimi,
-        c) pri chove zvierat podľa osobitného predpisu,
+        c) pri starostlivosti o plemenného býka, plemenného kanca, plemenného barana, plemenného capa, iného divokého živočícha alebo jedovatého živočícha, pri ktorej dochádza k bezprostrednému kontaktu s ním,
         d) pri zabíjaní zvierat na bitúnku,
         e) pri manipulácii so zariadeniami na výrobu, skladovanie alebo používanie stlačených skvapalnených alebo rozpustných plynov,
         f) v nedostatočne prevetrávaných nádržiach, cisternách, kadiach a rezervoároch,
@@ -171,18 +229,19 @@ opening formula: Vláda Slovenskej republiky podľa § 175 ods. 3 zákona č. 31
         i) s nebezpečenstvom vysokého napätia,
         j) pri ktorých nemožno individuálne prispôsobovať pracovné tempo dané strojovým zariadením a pri ktorých sa používa odmeňovanie podľa výsledkov,
       1.5 ďalej práce
-        a) určené ako rizikové v kategóriách 3 a 4 podľa osobitného predpisu,
+        a) zaradené orgánom štátnej správy na úseku verejného zdravotníctva do tretej kategórie alebo do štvrtej kategórie podľa osobitného predpisu,7)
         b) spojené so zvýšeným rizikom úrazov,
         c) pri dezinfekcii a deratizácii priestorov plynmi,
         d) vo výškach presahujúcich 1,5 m a nad voľnými hĺbkami.
   Príloha č. 2 k nariadeniu vlády č. 286/2004 Z. z.
-      Smernica Rady 94/33/ES z 22. júna 1994 o ochrane mladých ľudí pri práci (Úradný vestník Európskych spoločenstiev L 216, 20. 08. 1994).
-      Preklad preberanej smernice je v Centrálnej prekladateľskej jednotke sekcie Inštitút pre aproximáciu práva Úradu vlády Slovenskej republiky.
+      1. Smernica Rady 94/33/ES z 22. júna 1994 o ochrane mladých ľudí pri práci (Mimoriadne vydanie Ú. v. EÚ, kap. 05/zv. 2).
+      2. Smernica Európskeho parlamentu a Rady 2014/27/EÚ z 26. februára 2014, ktorou sa menia smernice Rady 92/58/EHS, 92/85/EHS, 94/33/ES, 98/24/ES a smernica Európskeho parlamentu a Rady 2004/37/ES s cieľom zosúladiť ich s nariadením (ES) č. 1272/2008 o klasifikácii, označovaní a balení látok a zmesí (Ú. v. EÚ L 65, 5. 3. 2014).
 POZNÁMKY POD ČIAROU
-  1) Nariadenie vlády Slovenskej republiky č. 204/2001 Z. z. o minimálnych bezpečnostných a zdravotných požiadavkách pri práci s bremenami.
-  2) Nariadenie vlády Slovenskej republiky č. 40/2002 Z. z. o ochrane zdravia pred hlukom a vibráciami.
-  3) Vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 271/2004 Z. z. o ochrane zdravia pred neionizujúcim žiarením.
-  4) Nariadenie vlády Slovenskej republiky č. 47/2002 Z. z. o ochrane zdravia pri práci s biologickými faktormi.
-  5) Zákon č. 163/2001 Z. z. o chemických látkach a chemických prípravkoch v znení neskorších predpisov.
-  6) Nariadenie vlády Slovenskej republiky č. 46/2002 Z. z. o ochrane zdravia pri práci s karcinogénnymi a mutagénnymi faktormi.
+  1) Príloha č. 2 k nariadeniu vlády Slovenskej republiky č. 281/2006 Z. z. o minimálnych bezpečnostných a zdravotných požiadavkách pri ručnej manipulácii s bremenami.
+  2) Príloha č. 2 k nariadeniu vlády Slovenskej republiky č. 416/2005 Z. z. o minimálnych zdravotných a bezpečnostných požiadavkách na ochranu zamestnancov pred rizikami súvisiacimi s expozíciou vibráciám v znení nariadenia vlády č. 629/2005 Z. z.Príloha č. 2 k nariadeniu vlády Slovenskej republiky č. 115/2006 Z. z. o minimálnych zdravotných a bezpečnostných požiadavkách na ochranu zamestnancov pred rizikami súvisiacimi s expozíciou hluku v znení nariadenia vlády č. 555/2006 Z. z.
+  3) Príloha k vyhláške Ministerstva zdravotníctva Slovenskej republiky č. 534/2007 Z. z. o podrobnostiach o požiadavkách na zdroje elektromagnetického žiarenia a na limity expozície obyvateľov elektromagnetickému žiareniu v životnom prostredí.
+  4) § 3 ods. 1 písm. c) a d) nariadenia vlády Slovenskej republiky č. 83/2013 Z. z. o ochrane zdravia zamestnancov pred rizikami súvisiacimi s expozíciou biologickým faktorom pri práci.
+  5) Nariadenie Európskeho parlamentu a Rady (ES) č. 1272/2008 z 16. decembra 2008 o klasifikácii, označovaní a balení látok a zmesí, o zmene, doplnení a zrušení smerníc 67/548/EHS a 1999/45/ES a o zmene a doplnení nariadenia (ES) č. 1907/2006 (Ú. v. EÚ L 353, 31. 12. 2008) v platnom znení.
+  6) § 2 písm. a) druhý bod nariadenia vlády Slovenskej republiky č. 356/2006 Z. z. o ochrane zdravia zamestnancov pred rizikami súvisiacimi s expozíciou karcinogénnym a mutagénnym faktorom pri práci.
+  7) § 31 zákona č. 355/2007 Z. z. o ochrane, podpore a rozvoji verejného zdravia a o zmene a doplnení niektorých zákonov v znení zákona č. 204/2014.
 </regulation_text>

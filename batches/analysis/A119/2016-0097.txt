@@ -9,6 +9,13 @@ title: ktorou sa ustanovujú minimálny rozsah horských aktivít, obsaha rozsah
 opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 11a ods. 10 zákona č. 544/2002 Z. z. o Horskej záchrannej službe v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20260801, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 199/2026 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 11a ods. 10 zákona č. 544/2002 Z. z. o Horskej záchrannej službe v znení zákona č. 274/2015 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 11a ods. 10 of act 544/2002 (printed as „§ 11a ods. 10 zákona č. 544/2002 Z. z.“)
 [version 20151115] cited unit:
@@ -26,18 +33,35 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 11a ods. 10
     (8) Osobitná odborná príprava sa vykonáva za úhradu, ktorá zodpovedá nevyhnutným nákladom. Úhradu určuje asociácia a je jej príjmom.
     (9) Ustanovenia odsekov 1 až 8 sa vzťahujú aj na odbornú spôsobilosť na výkon horskej sprievodcovskej činnosti, kde pôsobnosť vykonáva asociácia sprievodcov.
     (10) Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20260101] cited unit:
+  (10) Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20260101] enclosing section:
+  § 11a
+  Odborná spôsobilosť na výkon horskej vodcovskej činnosti a odborná spôsobilosť na výkon horskej sprievodcovskej činnosti
+    (1) Odborná spôsobilosť je súhrn teoretických vedomostí, praktických schopností a získaných návykov, ktoré sú potrebné na výkon horskej vodcovskej činnosti.
+    (2) Odborná spôsobilosť sa získava úspešným vykonaním vstupného testu, osobitnou odbornou prípravou a úspešným vykonaním skúšky pred skúšobnou komisiou zloženou z členov asociácie, ktorých určí asociácia.
+    (3) Ak žiadateľ nevyhovie na vstupnom teste, nemôže absolvovať osobitnú odbornú prípravu.
+    (4) Žiadateľovi, ktorý splnil podmienky zdravotnej spôsobilosti podľa § 12 ods. 15 a úspešne vykonal skúšku, vydá asociácia osvedčenie o odbornej spôsobilosti na výkon horskej vodcovskej činnosti.
+    (5) Žiadosť o vykonanie vstupného testu, osobitnej odbornej prípravy a skúšky obsahuje meno a priezvisko, dátum narodenia a adresu trvalého pobytu žiadateľa. K žiadosti sa prikladá potvrdenie o zdravotnej spôsobilosti, ktoré nesmie byť staršie ako tri mesiace, a zoznam horských aktivít absolvovaných žiadateľom za posledné tri roky.
+    (6) Žiadateľ o vykonanie vstupného testu, osobitnej odbornej prípravy a skúšky môže opakovať skúšku iba raz na opravnej skúške; ak nevyhovie na opravnej skúške, môže vykonať novú skúšku až po opakovanom absolvovaní osobitnej odbornej prípravy.
+    (7) Odborne spôsobilá osoba je povinná opakovane najmenej raz za tri roky od absolvovania osobitnej odbornej prípravy zúčastniť sa ďalšej osobitnej odbornej prípravy a po jej skončení absolvovať preskúšanie; pri preskúšaní musí predložiť platné osvedčenie o odbornej spôsobilosti. Ak sa ďalšej osobitnej odbornej prípravy nezúčastní alebo nevyhovie na preskúšaní, stratí odbornú spôsobilosť. Osoba, ktorá stratí odbornú spôsobilosť, je povinná bezodkladne odovzdať asociácii osvedčenie o odbornej spôsobilosti na výkon horskej vodcovskej činnosti.
+    (8) Osobitná odborná príprava podľa tohto zákona a uznanie odbornej spôsobilosti podľa osobitného predpisu4a) sa vykonáva za úhradu, ktorá zodpovedá nevyhnutným nákladom. Výšku úhrady určuje asociácia a je príjmom asociácie.
+    (9) Ustanovenia odsekov 1 až 8 sa vzťahujú aj na odbornú spôsobilosť na výkon horskej sprievodcovskej činnosti, kde pôsobnosť vykonáva asociácia sprievodcov.
+    (10) Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 544/2002 o Horskej záchrannej službe (version(s): 20151115)
+## Act 544/2002 o Horskej záchrannej službe (version(s): 20151115, 20260101)
 - [paragraf-3.odsek-2] Horské oblasti
   (2) Hranice horských oblastí podľa odseku 1 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-11a.odsek-10] Odborná spôsobilosť na výkon horskej vodcovskej činnosti a odborná spôsobilosť na výkon horskej sprievodcovskej činnosti
   (10) Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-12.odsek-15] Odborná spôsobilosť a zdravotná spôsobilosť na výkon záchrannej činnosti
   (15) Druhy záchranných činností a odborných činností, obsah a rozsah špecializovanej prípravy, skúšky, školenia a preskúšania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-12.odsek-16] Odborná spôsobilosť a zdravotná spôsobilosť na výkon záchrannej činnosti a odbornej činnosti
+  (16) Druhy záchranných činností a odborných činností, obsah a rozsah vstupného testu, špecializovanej prípravy, skúšky, školenia a preskúšania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -75,12 +99,13 @@ opening formula: Ministerstvo vnútra Slovenskej republiky podľa § 11a ods. 10
         a) 10 výstupov v letnom období,
         b) 10 výstupov v teréne pokrytom snehom.
         Absolvovanie 5 dní skialpinizmu v horskom prostredí nad 1 000 m nadmorskej výšky, z toho
-        a) 2 zjazdy na lyžiach z turistických chát po značkovanom chodníku určenom na skialpinizmus pre verejnosť v neupravenom teréne,
+        a) 2 zjazdy na lyžiach z turistických chát po značkovanom chodníku určenom na skialpinizmus pre verejnosť,
         b) 2 výstupy na lyžiach s prevýšením aspoň 1 000 m po značkovanom chodníku alebo v teréne určenom na skialpinizmus pre verejnosť,
         c) 1 prechod pohorím, ktorý trval aspoň 2 dni.
   Príloha č. 2k vyhláške č. 97/2016 Z. z.
-  Prevziať prílohu -
+  Prevziať prílohu - Príloha č. 2 k vyhláške č. 97/2016 Z. z.
+  Príloha č. 3k vyhláške č. 97/2016 Z. z.
   Prevziať prílohu - Príloha č. 3 k vyhláške č. 97/2016 Z. z.
   Príloha č. 4k vyhláške č. 97/2016 Z. z.
-  Prevziať prílohu -
+  Prevziať prílohu - Príloha č. 4 k vyhláške č. 97/2016 Z. z.
 </regulation_text>

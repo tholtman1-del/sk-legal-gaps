@@ -9,6 +9,20 @@ title: ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotli
 opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20020413, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 180/1997 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 3 ods. 1, § 4 ods. 2 a § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+- 71/1998 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 3 ods. 1, § 4 ods. 2 a § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+- 403/1998 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 4 ods. 2 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+- 167/1999 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 3 ods. 1 a § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+- 197/2000 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 3 ods. 1, § 4 ods. 2 a § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+- 74/2001 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 4 ods. 2 a § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+- 388/2001 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+- 583/2001 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 3 ods. 1, § 4 ods. 2 a § 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z. o územnom a správnom usporiadaní Slovenskej republiky nariaďuje:
+</text_version>
+
 <cited_provisions>
 ## § 10 of act 221/1996 (printed as „§ 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z.“)
 [version 19960724] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
@@ -16,12 +30,25 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
   § 10
   Zoznam obcí
     Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
+[version 20020101] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 20020101] cited unit:
+  § 10
+  Zoznam obcí
+    Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
 [current version of the act] provision still exists: True
+
+## § 3 ods. 1 of act 221/1996 (printed as „§ 3 ods. 1 [cited by the amending instrument 180/1997]“)
+[version 20020101: PROVISION NOT FOUND]
+[current version of the act] provision still exists: False
+
+## § 4 ods. 2 of act 221/1996 (printed as „§ 4 ods. 2 [cited by the amending instrument 180/1997]“)
+[version 20020101: PROVISION NOT FOUND]
+[current version of the act] provision still exists: False
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 221/1996 o územnom a správnom usporiadaní Slovenskej republiky (version(s): 19960724)
+## Act 221/1996 o územnom a správnom usporiadaní Slovenskej republiky (version(s): 19960724, 20020101)
 - [paragraf-10.odsek-1] Zoznam obcí
   Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy ustanoví vláda nariadením vlády.
 - [paragraf-15.odsek-1] Splnomocňovacie ustanovenie
@@ -126,13 +153,14 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       19. Miloslavov
       20. Most pri Bratislave
       21. Nová Dedinka
-      22. Reca
-      23. Rovinka
-      24. Tomášov
-      25. Tureň
-      26. Veľký Biel
-      27. Vlky
-      28. Zálesie
+      22. Nový Svet
+      23. Reca
+      24. Rovinka
+      25. Tomášov
+      26. Tureň
+      27. Veľký Biel
+      28. Vlky
+      29. Zálesie
       TRNAVSKÝ KRAJ
       1. Okres Trnava
       1. Trnava
@@ -229,24 +257,25 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       46. Orechová Potôň
       47. Padáň
       48. Pataš
-      49. Povoda
-      50. Rohovce
-      51. Sap
-      52. Šamorín
-      53. Štvrtok na Ostrove
-      54. Topoľníky
-      55. Trhová Hradská
-      56. Trnávka
-      57. Trstená na Ostrove
-      58. Veľká Paka
-      59. Veľké Blahovo
-      60. Veľké Dvorníky
-      61. Veľký Meder
-      62. Vieska
-      63. Vojka nad Dunajom
-      64. Vrakúň
-      65. Vydrany
-      66. Zlaté Klasy
+      49. Potônske Lúky
+      50. Povoda
+      51. Rohovce
+      52. Sap
+      53. Šamorín
+      54. Štvrtok na Ostrove
+      55. Topoľníky
+      56. Trhová Hradská
+      57. Trnávka
+      58. Trstená na Ostrove
+      59. Veľká Paka
+      60. Veľké Blahovo
+      61. Veľké Dvorníky
+      62. Veľký Meder
+      63. Vieska
+      64. Vojka nad Dunajom
+      65. Vrakúň
+      66. Vydrany
+      67. Zlaté Klasy
       3. Okres Galanta
       1. Galanta
       2. Abrahám
@@ -263,26 +292,27 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       13. Kajal
       14. Košúty
       15. Kráľov Brod
-      16. Matúškovo
-      17. Mostová
-      18. Pata
-      19. Pusté Sady
-      20. Pusté Úľany
-      21. Sereď
-      22. Sládkovičovo
-      23. Šalgočka
-      24. Šintava
-      25. Šoporňa
-      26. Tomášikovo
-      27. Topoľnica
-      28. Trstice
-      29. Váhovce
-      30. Veľká Mača
-      31. Veľké Úľany
-      32. Veľký Grob
-      33. Vinohrady nad Váhom
-      34. Vozokany
-      35. Zemianske Sady
+      16. Malá Mača
+      17. Matúškovo
+      18. Mostová
+      19. Pata
+      20. Pusté Sady
+      21. Pusté Úľany
+      22. Sereď
+      23. Sládkovičovo
+      24. Šalgočka
+      25. Šintava
+      26. Šoporňa
+      27. Tomášikovo
+      28. Topoľnica
+      29. Trstice
+      30. Váhovce
+      31. Veľká Mača
+      32. Veľké Úľany
+      33. Veľký Grob
+      34. Vinohrady nad Váhom
+      35. Vozokany
+      36. Zemianske Sady
       4. Okres Hlohovec
       1. Hlohovec
       2. Bojničky
@@ -475,25 +505,26 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       43. Žitná-Radiša
       3. Okres Ilava
       1. Ilava
-      2. Bolešov
-      3. Borčice
-      4. Červený Kameň
-      5. Dubnica nad Váhom
-      6. Dulov
-      7. Horná Poruba
-      8. Kameničany
-      9. Košeca
-      10. Košecké Podhradie
-      11. Krivoklát
-      12. Ladce
-      13. Mikušovce
-      14. Nová Dubnica
-      15. Pruské
-      16. Sedmerovec
-      17. Slavnica
-      18. Tuchyňa
-      19. Vršatské Podhradie
-      20. Zliechov
+      2. Bohunice
+      3. Bolešov
+      4. Borčice
+      5. Červený Kameň
+      6. Dubnica nad Váhom
+      7. Dulov
+      8. Horná Poruba
+      9. Kameničany
+      10. Košeca
+      11. Košecké Podhradie
+      12. Krivoklát
+      13. Ladce
+      14. Mikušovce
+      15. Nová Dubnica
+      16. Pruské
+      17. Sedmerovec
+      18. Slavnica
+      19. Tuchyňa
+      20. Vršatské Podhradie
+      21. Zliechov
       4. Okres Myjava
       1. Myjava
       2. Brestovec
@@ -526,7 +557,7 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       11. Hôrka nad Váhom
       12. Hrádok
       13. Hrachovište
-      14. Kalnica
+      14. Kálnica
       15. Kočovce
       16. Lubina
       17. Lúka
@@ -647,7 +678,7 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       44. Rudnianska Lehota
       45. Sebedražie
       46. Seč
-      47. Šutovce
+      47. Šútovce
       48. Temeš
       49. Tužina
       50. Valaská Belá
@@ -681,59 +712,64 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       2. Alekšince
       3. Báb
       4. Babindol
-      5. Branč
-      6. Cabaj-Čápor
-      7. Čakajovce
-      8. Čechynce
-      9. Čeľadice
-      10. Čifáre
-      11. Dolné Obdokovce
-      12. Golianovo
-      13. Hosťová
-      14. Hruboňovo
-      15. Ivanka pri Nitre
-      16. Jarok
-      17. Jelenec
-      18. Jelšovce
-      19. Kapince
-      20. Klasov
-      21. Kolíňany
-      22. Lefantovce
-      23. Lehota
-      24. Lúčnica nad Žitavou
-      25. Ľudovítová
-      26. Lukáčovce
-      27. Lužianky
-      28. Malé Chyndice
-      29. Malé Zálužie
-      30. Malý Cetín
-      31. Malý Lapáš
-      32. Melek
-      33. Mojmírovce
-      34. Nitrianske Hrnčiarovce
-      35. Nová Ves nad Žitavou
-      36. Nové Sady
-      37. Paňa
-      38. Podhorany
-      39. Pohranice
-      40. Poľný Kesov
-      41. Rišňovce
-      42. Rumanová
-      43. Svätoplukovo
-      44. Šurianky
-      45. Tajná
-      46. Telince
-      47. Veľká Dolina
-      48. Veľké Chyndice
-      49. Veľké Zálužie
-      50. Veľký Cetín
-      51. Veľký Lapáš
-      52. Vinodol
-      53. Vráble
-      54. Výčapy-Opatovce
-      55. Zbehy
-      56. Žirany
-      57. Žitavce
+      5. Bádice
+      6. Branč
+      7. Cabaj-Čápor
+      8. Čab
+      9. Čakajovce
+      10. Čechynce
+      11. Čeľadice
+      12. Čifáre
+      13. Dolné Lefantovce
+      14. Dolné Obdokovce
+      15. Golianovo
+      16. Horné Lefantovce
+      17. Hosťová
+      18. Hruboňovo
+      19. Ivanka pri Nitre
+      20. Jarok
+      21. Jelenec
+      22. Jelšovce
+      23. Kapince
+      24. Klasov
+      25. Kolíňany
+      26. Lehota
+      27. Lúčnica nad Žitavou
+      28. Ľudovítová
+      29. Lukáčovce
+      30. Lužianky
+      31. Malé Chyndice
+      32. Malé Zálužie
+      33. Malý Cetín
+      34. Malý Lapáš
+      35. Melek
+      36. Mojmírovce
+      37. Nitrianske Hrnčiarovce
+      38. Nová Ves nad Žitavou
+      39. Nové Sady
+      40. Paňa
+      41. Podhorany
+      42. Pohranice
+      43. Poľný Kesov
+      44. Rišňovce
+      45. Rumanová
+      46. Svätoplukovo
+      47. Štefanovičová
+      48. Štitáre
+      49. Šurianky
+      50. Tajná
+      51. Telince
+      52. Veľká Dolina
+      53. Veľké Chyndice
+      54. Veľké Zálužie
+      55. Veľký Cetín
+      56. Veľký Lapáš
+      57. Vinodol
+      58. Vráble
+      59. Výčapy-Opatovce
+      60. Zbehy
+      61. Žirany
+      62. Žitavce
       2. Okres Komárno
       1. Komárno
       2. Bajč
@@ -803,68 +839,69 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       24. Horné Semerovce
       25. Horné Turovce
       26. Horný Pial
-      27. Hronovce
-      28. Hronské Kľačany
-      29. Hronské Kosihy
-      30. Iňa
-      31. Ipeľské Úľany
-      32. Ipeľský Sokolec
-      33. Jabloňovce
-      34. Jesenské
-      35. Jur nad Hronom
-      36. Kalná nad Hronom
-      37. Keť
-      38. Kozárovce
-      39. Krškany
-      40. Kubáňovo
-      41. Kukučínov
-      42. Kuraľany
-      43. Lok
-      44. Lontov
-      45. Lula
-      46. Málaš
-      47. Malé Kozmálovce
-      48. Malé Ludince
-      49. Mýtne Ludany
-      50. Nová Dedina
-      51. Nový Tekov
-      52. Nýrovce
-      53. Ondrejovce
-      54. Pastovce
-      55. Pečenice
-      56. Plášťovce
-      57. Plavé Vozokany
-      58. Podlužany
-      59. Pohronský Ruskov
-      60. Pukanec
-      61. Rybník
-      62. Santovka
-      63. Sazdice
-      64. Sikenica
-      65. Slatina
-      66. Starý Hrádok
-      67. Starý Tekov
-      68. Šahy
-      69. Šalov
-      70. Šarovce
-      71. Tehla
-      72. Tekovské Lužany
-      73. Tekovský Hrádok
-      74. Tlmače
-      75. Tupá
-      76. Turá
-      77. Uhliská
-      78. Veľké Kozmálovce
-      79. Veľké Ludince
-      80. Veľké Turovce
-      81. Veľký Ďur
-      82. Vyškovce nad Ipľom
-      83. Vyšné nad Hronom
-      84. Zalaba
-      85. Zbrojníky
-      86. Želiezovce
-      87. Žemberovce
-      88. Žemliare
+      27. Hrkovce
+      28. Hronovce
+      29. Hronské Kľačany
+      30. Hronské Kosihy
+      31. Iňa
+      32. Ipeľské Úľany
+      33. Ipeľský Sokolec
+      34. Jabloňovce
+      35. Jesenské
+      36. Jur nad Hronom
+      37. Kalná nad Hronom
+      38. Keť
+      39. Kozárovce
+      40. Krškany
+      41. Kubáňovo
+      42. Kukučínov
+      43. Kuraľany
+      44. Lok
+      45. Lontov
+      46. Lula
+      47. Málaš
+      48. Malé Kozmálovce
+      49. Malé Ludince
+      50. Mýtne Ludany
+      51. Nová Dedina
+      52. Nový Tekov
+      53. Nýrovce
+      54. Ondrejovce
+      55. Pastovce
+      56. Pečenice
+      57. Plášťovce
+      58. Plavé Vozokany
+      59. Podlužany
+      60. Pohronský Ruskov
+      61. Pukanec
+      62. Rybník
+      63. Santovka
+      64. Sazdice
+      65. Sikenica
+      66. Slatina
+      67. Starý Hrádok
+      68. Starý Tekov
+      69. Šahy
+      70. Šalov
+      71. Šarovce
+      72. Tehla
+      73. Tekovské Lužany
+      74. Tekovský Hrádok
+      75. Tlmače
+      76. Tupá
+      77. Turá
+      78. Uhliská
+      79. Veľké Kozmálovce
+      80. Veľké Ludince
+      81. Veľké Turovce
+      82. Veľký Ďur
+      83. Vyškovce nad Ipľom
+      84. Vyšné nad Hronom
+      85. Zalaba
+      86. Zbrojníky
+      87. Želiezovce
+      88. Žemberovce
+      89. Žemliare
       4. Okres Nové Zámky
       1. Nové Zámky
       2. Andovce
@@ -905,28 +942,29 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       37. Mužla
       38. Nána
       39. Nová Vieska
-      40. Palárikovo
-      41. Pavlová
-      42. Podhájska
-      43. Pozba
-      44. Radava
-      45. Rastislavice
-      46. Rúbaň
-      47. Salka
-      48. Semerovo
-      49. Sikenička
-      50. Strekov
-      51. Svodín
-      52. Šarkan
-      53. Štúrovo
-      54. Šurany
-      55. Trávnica
-      56. Tvrdošovce
-      57. Úľany nad Žitavou
-      58. Veľké Lovce
-      59. Veľký Kýr
-      60. Vlkas
-      61. Zemné
+      40. Obid
+      41. Palárikovo
+      42. Pavlová
+      43. Podhájska
+      44. Pozba
+      45. Radava
+      46. Rastislavice
+      47. Rúbaň
+      48. Salka
+      49. Semerovo
+      50. Sikenička
+      51. Strekov
+      52. Svodín
+      53. Šarkan
+      54. Štúrovo
+      55. Šurany
+      56. Trávnica
+      57. Tvrdošovce
+      58. Úľany nad Žitavou
+      59. Veľké Lovce
+      60. Veľký Kýr
+      61. Vlkas
+      62. Zemné
       5. Okres Šaľa
       1. Šaľa
       2. Diakovce
@@ -964,37 +1002,38 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       20. Krnča
       21. Krtovce
       22. Krušovce
-      23. Lipovník
-      24. Ludanice
-      25. Lužany
-      26. Malé Ripňany
-      27. Nemčice
-      28. Nemečky
-      29. Nitrianska Blatnica
-      30. Nitrianska Streda
-      31. Norovce
-      32. Oponice
-      33. Orešany
-      34. Podhradie
-      35. Prašice
-      36. Práznovce
-      37. Preseľany
-      38. Radošina
-      39. Rajčany
-      40. Solčany
-      41. Solčianky
-      42. Súlovce
-      43. Svrbice
-      44. Šalgovce
-      45. Tesáre
-      46. Tovarníky
-      47. Tvrdomestice
-      48. Urmince
-      49. Veľké Dvorany
-      50. Veľké Ripňany
-      51. Velušovce
-      52. Vozokany
-      53. Závada
+      23. Kuzmice
+      24. Lipovník
+      25. Ludanice
+      26. Lužany
+      27. Malé Ripňany
+      28. Nemčice
+      29. Nemečky
+      30. Nitrianska Blatnica
+      31. Nitrianska Streda
+      32. Norovce
+      33. Oponice
+      34. Orešany
+      35. Podhradie
+      36. Prašice
+      37. Práznovce
+      38. Preseľany
+      39. Radošina
+      40. Rajčany
+      41. Solčany
+      42. Solčianky
+      43. Súlovce
+      44. Svrbice
+      45. Šalgovce
+      46. Tesáre
+      47. Tovarníky
+      48. Tvrdomestice
+      49. Urmince
+      50. Veľké Dvorany
+      51. Veľké Ripňany
+      52. Velušovce
+      53. Vozokany
+      54. Závada
       7. Okres Zlaté Moravce
       1. Zlaté Moravce
       2. Beladice
@@ -1028,6 +1067,7 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       30. Volkovce
       31. Zlatno
       32. Žikava
+      33. Žitavany
       ŽILINSKÝ KRAJ
       1. Okres Žilina
       1. Žilina
@@ -1075,25 +1115,27 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       43. Stráža
       44. Strečno
       45. Svederník
-      46. Teplička nad Váhom
-      47. Terchová
-      48. Turie
-      49. Varín
-      50. Veľká Čierna
-      51. Višňové
-      52. Zbyňov
+      46. Šuja
+      47. Teplička nad Váhom
+      48. Terchová
+      49. Turie
+      50. Varín
+      51. Veľká Čierna
+      52. Višňové
+      53. Zbyňov
       2. Okres Bytča
       1. Bytča
-      2. Hvozdnica
-      3. Jablonové
-      4. Kolárovice
-      5. Kotešová
-      6. Maršová
-      7. Petrovice
-      8. Predmier
-      9. Súľov-Hradná
-      10. Štiavnik
-      11. Veľké Rovné
+      2. Hlboké nad Váhom
+      3. Hvozdnica
+      4. Jablonové
+      5. Kolárovice
+      6. Kotešová
+      7. Maršová-Rašov
+      8. Petrovice
+      9. Predmier
+      10. Súľov-Hradná
+      11. Štiavnik
+      12. Veľké Rovné
       3. Okres Čadca
       1. Čadca
       2. Čierne
@@ -1297,14 +1339,14 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       10. Liptovská Štiavnica
       11. Liptovská Teplá
       12. Liptovské Revúce
-      13. Liptovský Michal
-      14. Lisková
-      15. Ľubochňa
-      16. Lúčky
-      17. Ludrová
-      18. Martinček
-      19. Potok
-      20. Sliače
+      13. Liptovské Sliače
+      14. Liptovský Michal
+      15. Lisková
+      16. Ľubochňa
+      17. Lúčky
+      18. Ludrová
+      19. Martinček
+      20. Potok
       21. Stankovany
       22. Štiavnička
       23. Švošov
@@ -1529,30 +1571,32 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       29. Mučín
       30. Mýtna
       31. Nitra nad Ipľom
-      32. Panické Dravce
-      33. Píla
-      34. Pleš
-      35. Podrečany
-      36. Polichno
-      37. Praha
-      38. Prša
-      39. Radzovce
-      40. Rapovce
-      41. Ratka
-      42. Ružiná
-      43. Stará Halič
-      44. Šávoľ
-      45. Šiatorská Bukovinka
-      46. Šíd
-      47. Šurice
-      48. Točnica
-      49. Tomášovce
-      50. Trebeľovce
-      51. Trenč
-      52. Tuhár
-      53. Veľká nad Ipľom
-      54. Veľké Dravce
-      55. Vidiná
+      32. Nové Hony
+      33. Panické Dravce
+      34. Pinciná
+      35. Píla
+      36. Pleš
+      37. Podrečany
+      38. Polichno
+      39. Praha
+      40. Prša
+      41. Radzovce
+      42. Rapovce
+      43. Ratka
+      44. Ružiná
+      45. Stará Halič
+      46. Šávoľ
+      47. Šiatorská Bukovinka
+      48. Šíd
+      49. Šurice
+      50. Točnica
+      51. Tomášovce
+      52. Trebeľovce
+      53. Trenč
+      54. Tuhár
+      55. Veľká nad Ipľom
+      56. Veľké Dravce
+      57. Vidiná
       7. Okres Poltár
       1. Poltár
       2. Breznička
@@ -1567,16 +1611,15 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       11. Krná
       12. Málinec
       13. Mládzovo
-      14. Nové Hony
-      15. Ozdín
-      16. Pinciná
-      17. Rovňany
-      18. Selce
-      19. Sušany
-      20. Šoltýska
-      21. Uhorské
-      22. Utekáč
-      23. Veľká Ves
+      14. Ozdín
+      15. Rovňany
+      16. Selce
+      17. Sušany
+      18. Šoltýska
+      19. Uhorské
+      20. Utekáč
+      21. Veľká Ves
+      22. Zlatno
       8. Okres Revúca
       1. Revúca
       2. Držkovce
@@ -1854,33 +1897,34 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       5. Dolná Ves
       6. Dolná Ždaňa
       7. Hliník nad Hronom
-      8. Horná Ždaňa
-      9. Hronská Dúbrava
-      10. Ihráč
-      11. Janova Lehota
-      12. Jastrabá
-      13. Kopernica
-      14. Kosorín
-      15. Krahule
-      16. Kremnica
-      17. Kremnické Bane
-      18. Kunešov
-      19. Ladomerská Vieska
-      20. Lehôtka pod Brehmi
-      21. Lovča
-      22. Lovčica-Trubín
-      23. Lúčky
-      24. Lutila
-      25. Nevoľné
-      26. Pitelová
-      27. Prestavlky
-      28. Prochot
-      29. Repište
-      30. Sklené Teplice
-      31. Slaská
-      32. Stará Kremnička
-      33. Trnavá Hora
-      34. Vyhne
+      8. Horná Ves
+      9. Horná Ždaňa
+      10. Hronská Dúbrava
+      11. Ihráč
+      12. Janova Lehota
+      13. Jastrabá
+      14. Kopernica
+      15. Kosorín
+      16. Krahule
+      17. Kremnica
+      18. Kremnické Bane
+      19. Kunešov
+      20. Ladomerská Vieska
+      21. Lehôtka pod Brehmi
+      22. Lovča
+      23. Lovčica-Trubín
+      24. Lúčky
+      25. Lutila
+      26. Nevoľné
+      27. Pitelová
+      28. Prestavlky
+      29. Prochot
+      30. Repište
+      31. Sklené Teplice
+      32. Slaská
+      33. Stará Kremnička
+      34. Trnavá Hora
+      35. Vyhne
       PREŠOVSKÝ KRAJ
       1. Okres Prešov
       1. Prešov
@@ -2085,44 +2129,45 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       21. Kochanovce
       22. Košarovce
       23. Koškovce
-      24. Lieskovec
-      25. Ľubiša
-      26. Lukačovce
-      27. Maškovce
-      28. Modra nad Cirochou
-      29. Myslina
-      30. Nechválova Polianka
-      31. Nižná Jablonka
-      32. Nižná Sitnica
-      33. Nižné Ladičkovce
-      34. Ohradzany
-      35. Pakostov
-      36. Papín
-      37. Porúbka
-      38. Prituľany
-      39. Ptičie
-      40. Rohožník
-      41. Rokytov pri Humennom
-      42. Rovné
-      43. Ruská Kajňa
-      44. Ruská Poruba
-      45. Slovenská Volová
-      46. Slovenské Krivé
-      47. Sopkovce
-      48. Topoľovka
-      49. Turcovce
-      50. Udavské
-      51. Valaškovce (vojenský obvod)
-      52. Veľopolie
-      53. Víťazovce
-      54. Vyšná Jablonka
-      55. Vyšná Sitnica
-      56. Vyšné Ladičkovce
-      57. Vyšný Hrušov
-      58. Závada
-      59. Závadka
-      60. Zbudské Dlhé
-      61. Zubné
+      24. Lackovce
+      25. Lieskovec
+      26. Ľubiša
+      27. Lukačovce
+      28. Maškovce
+      29. Modra nad Cirochou
+      30. Myslina
+      31. Nechválova Polianka
+      32. Nižná Jablonka
+      33. Nižná Sitnica
+      34. Nižné Ladičkovce
+      35. Ohradzany
+      36. Pakostov
+      37. Papín
+      38. Porúbka
+      39. Prituľany
+      40. Ptičie
+      41. Rohožník
+      42. Rokytov pri Humennom
+      43. Rovné
+      44. Ruská Kajňa
+      45. Ruská Poruba
+      46. Slovenská Volová
+      47. Slovenské Krivé
+      48. Sopkovce
+      49. Topoľovka
+      50. Turcovce
+      51. Udavské
+      52. Valaškovce (vojenský obvod)
+      53. Veľopolie
+      54. Víťazovce
+      55. Vyšná Jablonka
+      56. Vyšná Sitnica
+      57. Vyšné Ladičkovce
+      58. Vyšný Hrušov
+      59. Závada
+      60. Závadka
+      61. Zbudské Dlhé
+      62. Zubné
       4. Okres Kežmarok
       1. Kežmarok
       2. Abrahámovce
@@ -2242,17 +2287,17 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       15. Spišská Teplica
       16. Spišské Bystré
       17. Spišský Štiavnik
-      18. Starý Smokovec
-      19. Svit
-      20. Štôla
-      21. Štrba
-      22. Šuňava
-      23. Švábovce
-      24. Tatranská Javorina
-      25. Veľký Slavkov
-      26. Vernár
-      27. Vikartovce
-      28. Vydrník
+      18. Svit
+      19. Štôla
+      20. Štrba
+      21. Šuňava
+      22. Švábovce
+      23. Tatranská Javorina
+      24. Veľký Slavkov
+      25. Vernár
+      26. Vikartovce
+      27. Vydrník
+      28. Vysoké Tatry
       29. Ždiar
       8. Okres Sabinov
       1. Sabinov
@@ -2633,74 +2678,76 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       42. Kechnec
       43. Kokšov-Bakša
       44. Komárovce
-      45. Košická Belá
-      46. Košická Polianka
-      47. Košické Oľšany
-      48. Košický Klečenov
-      49. Kráľovce
-      50. Kysak
-      51. Malá Ida
-      52. Malá Lodina
-      53. Medzev
-      54. Milhosť
-      55. Mokrance
-      56. Moldava nad Bodvou
-      57. Mudrovce
-      58. Nižná Hutka
-      59. Nižná Kamenica
-      60. Nižná Myšľa
-      61. Nižný Čaj
-      62. Nižný Klátov
-      63. Nižný Lánec
-      64. Nová Polhora
-      65. Nováčany
-      66. Nový Salaš
-      67. Obišovce
-      68. Olšovany
-      69. Opátka
-      70. Opiná
-      71. Paňovce
-      72. Peder
-      73. Perín-Chym
-      74. Ploské
-      75. Poproč
-      76. Rákoš
-      77. Rankovce
-      78. Rešica
-      79. Rozhanovce
-      80. Rudník
-      81. Ruskov
-      82. Sady nad Torysou
-      83. Seňa
-      84. Skároš
-      85. Slančík
-      86. Slanec
-      87. Slanská Huta
-      88. Slanské Nové Mesto
-      89. Sokoľ
-      90. Sokoľany
-      91. Svinica
-      92. Šemša
-      93. Štós
-      94. Trebejov
-      95. Trsťany
-      96. Trstené pri Hornáde
-      97. Turňa nad Bodvou
-      98. Turnianska Nová Ves
-      99. Vajkovce
-      100. Valaliky
-      101. Veľká Ida
-      102. Veľká Lodina
-      103. Vtáčkovce
-      104. Vyšná Hutka
-      105. Vyšná Kamenica
-      106. Vyšná Myšľa
-      107. Vyšný Čaj
-      108. Vyšný Klátov
-      109. Zádiel
-      110. Zlatá Idka
-      111. Žarnov
-      112. Ždaňa
+      45. Kostoľany nad Hornádom
+      46. Košická Belá
+      47. Košická Polianka
+      48. Košické Oľšany
+      49. Košický Klečenov
+      50. Kráľovce
+      51. Kysak
+      52. Malá Ida
+      53. Malá Lodina
+      54. Medzev
+      55. Milhosť
+      56. Mokrance
+      57. Moldava nad Bodvou
+      58. Mudrovce
+      59. Nižná Hutka
+      60. Nižná Kamenica
+      61. Nižná Myšľa
+      62. Nižný Čaj
+      63. Nižný Klátov
+      64. Nižný Lánec
+      65. Nová Polhora
+      66. Nováčany
+      67. Nový Salaš
+      68. Obišovce
+      69. Olšovany
+      70. Opátka
+      71. Opiná
+      72. Paňovce
+      73. Peder
+      74. Perín-Chym
+      75. Ploské
+      76. Poproč
+      77. Rákoš
+      78. Rankovce
+      79. Rešica
+      80. Rozhanovce
+      81. Rudník
+      82. Ruskov
+      83. Sady nad Torysou
+      84. Seňa
+      85. Skároš
+      86. Slančík
+      87. Slanec
+      88. Slanská Huta
+      89. Slanské Nové Mesto
+      90. Sokoľ
+      91. Sokoľany
+      92. Svinica
+      93. Šemša
+      94. Štós
+      95. Trebejov
+      96. Trsťany
+      97. Trstené pri Hornáde
+      98. Turňa nad Bodvou
+      99. Turnianska Nová Ves
+      100. Vajkovce
+      101. Valaliky
+      102. Veľká Ida
+      103. Veľká Lodina
+      104. Vtáčkovce
+      105. Vyšná Hutka
+      106. Vyšná Kamenica
+      107. Vyšná Myšľa
+      108. Vyšný Čaj
+      109. Vyšný Klátov
+      110. Vyšný Medzev
+      111. Zádiel
+      112. Zlatá Idka
+      113. Žarnov
+      114. Ždaňa
       6. Okres Gelnica
       1. Gelnica
       2. Helcmanovce
@@ -2932,7 +2979,7 @@ opening formula: Vláda Slovenskej republiky podľa § 10 zákona Národnej rady
       17. Letanovce
       18. Lieskovany
       19. Markušovce
-      20. Matejovce
+      20. Matejovce nad Hornádom
       21. Mlynky
       22. Odorín
       23. Olcnava

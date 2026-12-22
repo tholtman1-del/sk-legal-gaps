@@ -9,6 +9,13 @@ title: o podrobnostiach úhrady nákladov za sprístupnenie informácií
 opening formula: Ministerstvo financií Slovenskej republiky podľa § 21 ods. 3 zákona č. 211/2000 Z. z. o slobodnom prístupe k informáciám a o zmene a doplnení niektorých zákonov (zákon o slobode informácií) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20010101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- (not listed)
+</text_version>
+
 <cited_provisions>
 ## § 21 ods. 3 of act 211/2000 (printed as „§ 21 ods. 3 zákona č. 211/2000 Z. z.“)
 [version 20010101] cited unit:
@@ -20,14 +27,25 @@ opening formula: Ministerstvo financií Slovenskej republiky podľa § 21 ods. 3
     (2) Povinná osoba môže zaplatenie úhrady odpustiť.
     (3) Podrobnosti o úhrade nákladov za sprístupnenie ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo financií Slovenskej republiky.
     (4) Úhrady sú príjmami povinnej osoby.
+[version 20260204] cited unit:
+  (3) Podrobnosti o úhrade nákladov za sprístupnenie ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo financií Slovenskej republiky.
+[version 20260204] enclosing section:
+  § 21
+  Úhrada nákladov
+    (1) Informácie sa sprístupňujú bezplatne s výnimkou úhrady vo výške, ktorá nesmie prekročiť výšku materiálnych nákladov spojených so zhotovením kópií, so zadovážením technických nosičov a s odoslaním informácie žiadateľovi. Náklady na sprístupnenie informácie prístupnou formou osobe so zmyslovým postihnutím znáša povinná osoba.
+    (2) Povinná osoba môže zaplatenie úhrady odpustiť.
+    (3) Podrobnosti o úhrade nákladov za sprístupnenie ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo financií Slovenskej republiky.
+    (4) Úhrady sú príjmami povinnej osoby.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 211/2000 o slobodnom prístupe k informáciám a o zmene a doplnení niektorých zákonov (zákon o slobode informácií) (version(s): 20010101)
+## Act 211/2000 o slobodnom prístupe k informáciám a o zmene a doplnení niektorých zákonov (zákon o slobode informácií) (version(s): 20010101, 20260204)
 - [paragraf-21.odsek-3] Úhrada nákladov
   (3) Podrobnosti o úhrade nákladov za sprístupnenie ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo financií Slovenskej republiky.
+- [paragraf-5a.odsek-15] Povinne zverejňovaná zmluva
+  (15) Podrobnosti o zverejňovaní zmlúv v registri a náležitosti informácie podľa § 5a ods. 3 ustanoví nariadenie vlády Slovenskej republiky.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -39,7 +57,7 @@ opening formula: Ministerstvo financií Slovenskej republiky podľa § 21 ods. 3
     c) obstaranie obalu, a to najmä obálok,
     d) odoslanie infomácií, a to najmä na poštovné.
   § 2
-    Úhrada nákladov podľa § 2 sa určí ako súčet týchto nákladov.
+    Úhrada nákladov podľa § 1 sa určí ako súčet týchto nákladov.
   § 3
   Žiadateľ1) môže uhradiť náklady podľa § 2 povinnej osobe2) takto:
     a) poštovou poukážkou,
