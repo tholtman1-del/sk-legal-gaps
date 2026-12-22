@@ -1,0 +1,67 @@
+{
+ "regulation_summary": "ÚNMS decree on measuring instruments and metrological control (consolidated text as amended by 346/2022): supervision of national standards, certification of reference materials, types of legally controlled instruments, type approval and verification procedures, marks, verification validity periods, statistical control, inspector's card and annexes with technical requirements.",
+ "basis_assessment": [
+  {
+   "citation": "§ 59 písm. b) zákona č. 157/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ÚNMS",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of development, maintenance and use of the national standard and of supervision over it",
+   "notes": "Covers § 2."
+  },
+  {
+   "citation": "§ 59 písm. c) zákona č. 157/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ÚNMS",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of certification and recognition of reference material",
+   "notes": "Covers § 3."
+  },
+  {
+   "citation": "§ 59 písm. d), e), f) zákona č. 157/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ÚNMS",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Types of legally controlled instruments and their use; method of metrological control; technical and metrological requirements, test methods, type approval and verification procedure",
+   "notes": "Covers §§ 4, 5 and the annexes."
+  },
+  {
+   "citation": "§ 59 písm. g), h), k), l) zákona č. 157/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ÚNMS",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Type approval mark and special mark; verification validity; verification mark; maximum permissible error in use",
+   "notes": "Covers § 4(5), §§ 6-8."
+  },
+  {
+   "citation": "§ 59 písm. i), j) zákona č. 157/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ÚNMS",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Manner of initial verification under § 26(13); details of the period under § 26(14)",
+   "notes": "Cited; no separate issue."
+  },
+  {
+   "citation": "§ 59 písm. n) zákona č. 157/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ÚNMS",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model of the inspector's card",
+   "notes": "Covers § 9."
+  },
+  {
+   "citation": "§ 59 písm. o) zákona č. 157/2018 Z. z. (cited by amending decree 346/2022)",
+   "is_valid_delegation": true,
+   "addressee": "ÚNMS",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of statistical control: instruments, application contents, sampling, handling, completeness check, sample test, records, extension document and refusal letter",
+   "notes": "Covers §§ 4a-4i; the enumerated matters correspond closely to the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 157/2018 (notably §§ 9-12, 19-27 and 56) were not supplied. Two points could not be decided for that reason and are not reported as findings: (1) § 2(2) sets grounds on which the declaration of a national standard is revoked, which goes beyond the wording 'vykonávaní dohľadu' unless § 9 of the Act provides for revocation; its last limb ('alebo ak ide o národný etalón, ktorý realizuje a uchováva Slovenský metrologický ústav') also appears garbled; (2) § 4(4) applies technical standards where the annexes set no requirements, which is unobjectionable only if the Act itself provides for this. Most annexes are not reproduced, so their content was not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A078"
+ }
+}

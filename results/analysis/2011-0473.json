@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy on the sale of vital goods under extraordinary regulatory measures (rationing) and on purchase authorisations: types of measures, price stability, purchase cards and ration tickets, issuing offices, identity checks, institutions, duties of shops and municipalities (consolidated text as amended by 172/2016).",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 1 písm. b) zákona č. 179/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the sale of vital goods using extraordinary regulatory measures and of purchase authorisations",
+   "notes": "Still exists; the current wording drops 'výrobkov' and refers to 'tovarov' only. It covers the rationing and authorisation rules."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 6 ods. 1 to 3",
+   "regulation_quote": "Predajňa na postihnutom území vykoná do 24 hodín od vyhlásenia mimoriadneho regulačného opatrenia inventúru určených životne dôležitých tovarov [...] a výsledky inventúry, vrátane inventúrnych súpisov, bezodkladne predloží obci.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 40 ods. 1 písm. b) zákona č. 179/2011 Z. z.",
+   "delegation_quote": "podrobnosti o predaji životne dôležitých tovarov s využitím mimoriadnych regulačných opatrení a o odberných oprávneniach",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 6 ods. 1 imposes a stock-taking and reporting duty on any shop in the affected area, not only on a 'určená predajňa' designated as a subject of economic mobilisation, and ods. 2 imposes a 10-hour analysis and reporting duty on municipalities. A power to set details of rationed sale is a doubtful basis for new duties on undesignated traders and on self-government (Art. 13(1) and Art. 71(1) of the Constitution). It is arguably a preparatory detail of rationed sale, and the Act may itself impose these duties; its substantive provisions were not supplied.",
+   "practical_consequence": "Relevant only once extraordinary regulatory measures are declared. A trader penalised for not submitting an inventory could challenge the sanction, and the court could refer the question under Art. 144(2); the likely risk is that the duty cannot be enforced against non-designated shops.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 40 of Act 179/2011 was supplied. It could not be checked whether the Act itself defines the extraordinary regulatory measures, including the price freeze in § 1 ods. 1 písm. d) and ods. 4 (holding the price at the average of the previous 30 days); if it does not, that price regulation would need separate review against the delegation and the price legislation. The Act's rules on the duties of municipalities, district offices and traders were also not available. Annexes are not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A078"
+ }
+}

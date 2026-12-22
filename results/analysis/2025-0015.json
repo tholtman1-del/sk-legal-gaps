@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance on reporting price information on selected goods: NACE codes, share and level of revenue triggering the duty, list of goods, data structure and daily reporting deadline (consolidated text as amended by 143/2026).",
+ "basis_assessment": [
+  {
+   "citation": "§ 14a ods. 5 zákona č. 18/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "NACE codes, share of revenue, revenue threshold, selected goods, data structure, periodicity and deadline of reporting",
+   "notes": "Valid and specific; §§ 1-4 and the annex map one to one onto the enumerated matters."
+  }
+ ],
+ "findings": [],
+ "limitations": "The statutory meaning of 'cenové informácie' was not supplied (only § 14a). If the Act limits it to price data, mandatory fields in the annex such as the product image, producer or distributor and country of origin would merit a check; they are treated here as identifying data that belong to the delegated 'dátovú štruktúru'.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A078"
+ }
+}

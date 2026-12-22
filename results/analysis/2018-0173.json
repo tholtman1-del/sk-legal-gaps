@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Office for Standards, Metrology and Testing (ÚNMS) on legal units of measurement: definitions of the SI base units, Celsius temperature, derived units, multiples, other permitted units, composite units and their symbols (consolidated text as amended by 432/2019).",
+ "basis_assessment": [
+  {
+   "citation": "§ 59 písm. a) zákona č. 157/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ÚNMS",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Definition of base unit; formation of derived units, multiples, other permitted units and composite units; unit symbols",
+   "notes": "Valid; covers §§ 1-6 and the annexes on units. The act numbers the clause as § 59(1)(a) in the supplied extraction; the citation is adequate."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (derived units with special names) is only referenced, not reproduced, in the supplied text. The text of § 7 of Act 157/2018 and Directive 80/181/EEC were not supplied, so conformity of individual unit values with them was not verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A078"
+ }
+}

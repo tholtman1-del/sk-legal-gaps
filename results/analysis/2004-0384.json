@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government approximation regulation on consumer information on fuel consumption and CO2 emissions of new passenger cars (Directive 1999/94/EC): labels, guide, posters, promotional literature, truthfulness, supervision and annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of consumer protection",
+   "notes": "An area-based power to issue approximation regulations, limited by § 2 ods. 2 (no limits of fundamental rights, no matters reserved to statute). The consumer-information duties on dealers, makers and importers fall within the area."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 2 and 3",
+   "regulation_quote": "Slovenská obchodná inšpekcia je povinná zabezpečiť vypracovanie príručky [...] Predajca je povinný obstarať príručku od Slovenskej obchodnej inšpekcie na vlastné náklady a zabezpečiť jej bezplatnú dostupnosť zákazníkom v mieste predaja.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 2 ods. 1 písm. g) a ods. 2 zákona č. 19/2002 Z. z.",
+   "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd [...] a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The regulation gives the Slovak Trade Inspection a new non-supervisory task (producing an annually updated national guide) and obliges every dealer to acquire it from the Inspection at the dealer's own expense. The tasks of state bodies are a matter for statute (Art. 2 ods. 2 of the Constitution), which § 2 ods. 2 of Act 19/2002 excludes from approximation regulations, and a compulsory paid acquisition from a public authority is close to a charge without a statutory basis. The counter-argument is that the duties implement a consumer-protection directive and that the Inspection's statute (not supplied) may cover such tasks.",
+   "practical_consequence": "Affects car dealers. A dealer fined by the Inspection for not holding the guide could challenge the fine in the administrative courts, which could refer § 4 under Art. 144(2). At most the duty to acquire the guide from the Inspection at own cost would fall; the information duties under the directive would remain.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 128/2002 on internal market inspection and Directive 1999/94/EC were not supplied. Separately from statutory authority, Annexes 3 to 5 (and Annex 2, '1/km') express fuel consumption in litres per kilometre while § 2 písm. g) and Annex 2 refer to litres per 100 km; this looks like a drafting or transposition error that should be corrected. The Act 19/2002 text ties § 2 ods. 1 to the Europe Agreement; the effect of Slovakia's EU accession on 1 May 2004 (before this regulation was issued) on that power is a systemic question affecting all approximation regulations of this period and was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A078"
+ }
+}
