@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Slovak Office of Standards, Metrology and Testing (consolidated as of 1 June 2016, amended by 187/2016) on the technical procedure for deactivating, destroying and producing cutaway sections of firearms and ammunition and the marking of deactivated or cut weapons.",
+ "basis_assessment": [
+  {
+   "citation": "§ 35 ods. 5 zákona č. 190/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Technical procedure for deactivating, destroying and cutting weapons or ammunition and the method of marking deactivated or cut weapons",
+   "notes": "Express delegation, unchanged in the versions supplied (2004 and 2026). §§ 1 to 6 fall within its subject matter."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 ods. 1 písm. f) (cross-reference to § 2 ods. 1 písm. c))",
+   "regulation_quote": "nábojová komora, na ktorej sa nevyhotovuje rez, zaslepí sa podľa § 2 ods. 1 písm. c)",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 35 ods. 5 zákona č. 190/2003 Z. z.",
+   "delegation_quote": "Technický postup pri znehodnocovaní, ničení a výrobe rezov zbrane alebo streliva a spôsob označovania znehodnotenej zbrane alebo zbrane, na ktorej bol vyrobený rez, ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Not a lack of authority but a broken internal reference. In the consolidated text § 2 ods. 1 reads only 'Znehodnotenie zbrane sa vykonáva podľa technických špecifikácií podľa osobitného predpisu' and has no písm. c). The reference evidently pointed to the national deactivation rules replaced in 2016 by the reference to Regulation (EU) 2015/2403. The procedure for plugging the chambers of a cutaway revolver that are not cut is therefore no longer laid down, although the statute requires the procedure to be set by a generally binding regulation and holders of a group B licence must observe it (§ 35 ods. 3 písm. a)).",
+   "practical_consequence": "Licensed gunsmiths producing cutaway revolvers have no defined method for plugging the remaining chambers; supervisory or police authorities could not reliably sanction a deviation, given the requirement of legal certainty for offences. The Office can cure this by amending the decree. A Constitutional Court challenge is unlikely to be worthwhile.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Regulation (EU) 2015/2403 (as amended), Act 264/1999, Act 56/2018, Government Regulation 397/1999 and Decree 78/1993 were not supplied, and the pre-2016 wording of § 2 was not available to confirm the history of the cross-reference. §§ 2 ods. 2, 3 ods. 3 and 5 ods. 3 leave the procedure for unusual weapons or special ammunition to a case-by-case determination by an authorised person; this could be argued to be an impermissible sub-delegation but was not flagged as it is a plausible expert determination for atypical items. The footnotes on authorised persons cite legislation that appears to have been replaced, so it should be checked whether any such authorised person still exists. Whether § 2 ods. 2 is compatible with the directly applicable Regulation (EU) 2015/2403 could not be assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A084"
+ }
+}

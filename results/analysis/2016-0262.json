@@ -1,0 +1,24 @@
+{
+ "regulation_summary": "Government approximation regulation (consolidated as of 31 January 2022, amended by 327/2019 and 483/2021) transposing Directive 2014/90/EU on marine equipment: requirements, conformity marking and electronic tag, duties of manufacturers, authorised representatives, importers and distributors, tasks of classification societies (inspection on reflagging, exemptions for innovation, testing and replacement outside the EU), conformity assessment modules B, D, E, F, G, notified bodies and market surveillance by reference to Act 56/2018.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of consumer protection",
+   "notes": "Area-based authorisation to transpose EU law, limited by § 2 ods. 2 (no limits on fundamental rights, no state budget, no matters reserved to statute, no new state body)."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of technical regulations and standards",
+   "notes": "Covers technical requirements and conformity assessment for marine equipment under Directive 2014/90/EU. The general duties of economic operators rest on Act 56/2018, which the regulation supplements where that Act expressly provides for it (§ 5 ods. 1 písm. r), § 6 ods. 5, § 7 ods. 2 písm. l), § 8 ods. 2 písm. g))."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 56/2018, Act 435/2000 on maritime navigation (status and powers of classification societies, on which §§ 4, 6 and 16 to 18 build) and Directive 2014/90/EU were not supplied; the fit of the classification-society powers and operator duties with those instruments could not be verified. Annex 1 (mark) is not reproduced. The lead-in of § 2 ods. 1 of Act 19/2002 still refers to the Association Agreement; this affects all approximation regulations alike and was not treated as a gap specific to this one.",
+ "_meta": {"mode": "session", "batch": "A084"}
+}
