@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 18 ods. 6 delegates details on the manner of providing data and § 12 ods. 6 písm. b) requires the programme to state the procedures of each survey. The annex describing surveys 1.1, 3.1, 4.1, 5.1, 7.1 and 48.1 is not supplied: if they are surveys of households or natural persons collected on paper questionnaires or diaries (possibly outside the ordinary spravodajská povinnosť), § 18 ods. 5 may not govern them or may already allow paper for those respondents. Against this, the decree's wording is mandatory for every spravodajská jednotka in those surveys, while § 18 ods. 5 prescribes the electronic form and makes paper only an option for two narrow groups; a power to set details cannot reverse that rule.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "If the surveys cover units obliged to report electronically, such a unit could contest a sanction or cost recovery under § 18 ods. 7 based on failure to file on paper; the court could disregard the decree provision under Art. 144 ods. 1 or a petition could go to the Constitutional Court. The effect is limited to the listed surveys.",
+   "human_checks": [
+    "Open annex 1, points 1.1, 3.1, 4.1, 5.1, 7.1 and 48.1: who the respondents are, whether participation is compulsory, and how data are collected.",
+    "Check whether Act 540/2001 or another act (e.g. on household surveys) provides a separate collection method for those surveys.",
+    "Check later amendments of § 1 ods. 7 and of § 18 ods. 5."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V026"}
+}

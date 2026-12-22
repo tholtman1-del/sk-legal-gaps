@@ -1,0 +1,29 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 9 gives effect to § 6 ods. 1 of Act 44/1988, under which the ministry issues the certificate; listing what the application and the certificate contain is a technical specification of that act, partly follows from the general rules on submissions in the Administrative Procedure Act, and the certificate data (categories, usability conditions) reflect the classification and calculation of reserves delegated by § 14 ods. 4. This does not supply a delegation: none of the five cited provisions concerns the certificate, § 14 ods. 4 is limited to classification and calculation, no enabling clause for § 6 appears in the supplied list, and Art. 123 requires express empowerment. The detailed application contents (e.g. map in five copies) go beyond restating any supplied statutory text.",
+   "revised_gap_type": "NO_STATUTORY_BASIS",
+   "revised_practical_consequence": "§ 9 is not automatically void. An applicant whose certificate request was stayed or refused for not meeting § 9 ods. 1 could raise it in administrative court proceedings, where the court could refer it under Art. 144 ods. 2; a petition by an Art. 130 entitled person is also possible. Practical harm is small.",
+   "human_checks": [
+    "Read the full text of § 6 of Act 44/1988 as in force on 1 March 2015 for any delegation or statutory content requirements for the certificate.",
+    "Check whether Act 569/2007 (geological act) or another statute empowers the Ministry of Environment to regulate the certificate or the application.",
+    "Check whether any later amendment of Act 44/1988 added a delegation."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 14 ods. 4 lets the ministry regulate the calculation of reserves in detail, which can include how it is documented and submitted, including an expert review; an opponent's opinion is customary for reserve calculations and may be required by the Geological Act (not supplied). The 15 % threshold can be read as defining when a recalculation made during design or construction amounts to a new calculation that has to be submitted, not as restricting the ministry's power of approval. The threshold remains open to attack because § 14 ods. 3 of the act provides for approval of the calculation without exception and the cited § 14 ods. 4 does not cover assessment and approval.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "At most relevant where a mining organisation contests a refusal to approve a calculation lacking the opinion, or where unsubmitted changes of 15 % or less matter for supervision; the question could reach the Constitutional Court by referral. No automatic invalidity.",
+   "human_checks": [
+    "Check whether Act 569/2007 or Decree 51/2008 requires an opponent's opinion for reserve calculations.",
+    "Check whether any statutory rule limits re-approval to material changes of reserves.",
+    "Check how § 7 ods. 1 recalculations relate to approval under § 14 ods. 3 of the act in practice."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V026"}
+}
