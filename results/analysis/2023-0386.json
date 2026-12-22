@@ -1,0 +1,59 @@
+{
+ "regulation_summary": "Government Regulation 386/2023 Z. z. re-declares the Slovak Karst National Park (35 522.52 ha) with zones A-D and a buffer zone (5 715.98 ha) from 1 January 2024: boundaries (parcel annex), cadastral marking, zone areas and protection degrees (5th to 2nd), year-round application of the statutory prohibitions, protection degrees in the buffer zone, purpose and objects of protection, and repeal of Regulation 101/2002.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 3 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Authority competent to declare the protected area (for a national park, the Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a buffer zone of a national park in the same manner as the park itself.",
+   "notes": "Covers § 1 and § 4 as regards the buffer zone."
+  },
+  {
+   "citation": "§ 17 ods. 10 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Issuer of the regulation establishing the zones",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Setting the protection degree in the buffer zone where zoning means it cannot be derived from § 17 ods. 4-8.",
+   "notes": "Worded as a rule of application, but it presupposes that the zoning regulation sets the degree. Covers § 4 ods. 2."
+  },
+  {
+   "citation": "§ 19 ods. 1 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a qualifying territory a national park.",
+   "notes": "Covers § 1 and § 2; the area exceeds the usual 10 000 ha."
+  },
+  {
+   "citation": "§ 19 ods. 6 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of territorial protection of the national park and its buffer zone, including territorial and temporal scope of the § 13 and 14 prohibitions, and delimitation of boundaries.",
+   "notes": "Covers boundaries (annex 1) and § 3 ods. 6."
+  },
+  {
+   "citation": "§ 30 ods. 5 of act 543/2002",
+   "is_valid_delegation": false,
+   "addressee": "Not addressed to an issuer",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Substantive rule on which areas may also be included in national park zones.",
+   "notes": "Not an empowering clause in itself; a rule the zoning must observe. Its citation is harmless because § 30 ods. 7 supplies the delegation."
+  },
+  {
+   "citation": "§ 30 ods. 7 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Body empowered by the act to declare the protected area (for a national park, the Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring zones and subzones, details of their territorial protection and delimitation of their boundaries.",
+   "notes": "Covers § 3. The degrees in § 3 ods. 2-5 match the mapping of zones to degrees in § 30 ods. 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "(1) Zoning proportions: zones A and B together are about 27.5 % of the park (8 591.35 + 1 187.29 of 35 522.52 ha). § 30 ods. 4 písm. a) and b) say zone A is 'spravidla' at least half and A+B at least three quarters, and § 19 ods. 2 states a goal of undisturbed natural processes on at least three quarters. Not flagged: the wording 'spravidla' and 'postupná obnova' permits departure, and the material supplied does not show the ecosystem composition of the territory or any transitional rule. A specialist could examine whether the departure is justified. (2) Footnote 3, attached to § 7, states that a number of earlier acts declaring nature reserves and other protected sites (including points of ministry decrees 83/1993 and 17/2003 and of regional office decree 7/2004) lose validity on the effective date, while § 6 repeals only Regulation 101/2002. A footnote has no normative force; the lapse presumably follows from a provision of act 543/2002 that was not supplied (the transitional provisions were supplied only in part). If no such provision exists, the formal status of those reserves would be unclear, although the zone degrees would still apply under § 30 ods. 6. (3) The acts setting the fourth degree for the Zemné hradisko and Pod Fabiánkou reserves (§ 4 ods. 2) were not supplied; § 17 ods. 10 would in any case support setting the degree. (4) Cadastral rules relevant to § 2 ods. 3 were not supplied; the provision was treated as technical. (5) Procedural requirements of declaration (notification and consultation of owners) and the parcel lists and maps in annex 1 were not checked for accuracy; the long parcel lists were reviewed only for their structure.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A066"
+ }
+}
