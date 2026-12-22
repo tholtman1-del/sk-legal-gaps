@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V036"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 392 covers 'podrobnosti o výkone rozhodnutia vo veciach maloletých'. It could be argued that an obliged person who cannot comply for excusable reasons has not failed to comply voluntarily within § 376 ods. 1, so enforcement would be premature; that the summons, fine and benefit stop (§ 379, § 382, § 383) are largely discretionary ('môže'); and that enforcing against the child's interest is excluded by the best-interests principle and ECtHR case law. None of this reaches the decree's mandatory wording: § 384 ods. 1 says the court 'výkon rozhodnutia uskutoční' once voluntary-performance measures fail, § 389 allows postponement only on listed grounds (serious threat to the minor, foreign decisions under appeal, a special regulation) and § 390 lists the grounds for discontinuance. No 'ospravedlniteľné dôvody' ground appears in §§ 370 to 391 as supplied.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "The provision is not void automatically. A court is bound by the statute and may disapply § 3 ods. 5 (Art. 144(1)) and enforce; an entitled parent whose decision is not enforced in reliance on it could raise the point by appeal or complaint about the inaction, ultimately a constitutional complaint (delay, family life). The Constitutional Court could be asked to find the provision non-conforming by a person or body with standing.",
+   "human_checks": [
+    "Check whether any provision of Act 161/2015 outside §§ 370 to 391, the Family Act or a directly applicable EU or international instrument makes non-enforcement depend on excusable reasons.",
+    "Check the wording of §§ 384, 389 and 390 in force on 2016-07-01 (the supplied text is the 2026-08-17 version).",
+    "Check court practice: whether courts read § 3 ods. 5 as a mandatory bar or only as a reason to postpone under § 389 ods. 1.",
+    "Check whether the decree has been amended since issue."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Recording is a detail of how the removal of a child, a statutory judicial act (§ 386, § 387), is carried out and documented; it protects the child and the parties and controls the exercise of coercive powers. § 373 makes the general provisions of the Civil Non-contentious Procedure applicable (and through them the general civil procedure rules on records, which may include rules on recording court acts that were not supplied). The duty falls mainly on the court itself, not on private persons.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Arguable privacy issue (Art. 13(2), Art. 19 of the Constitution), not automatic invalidity or inadmissibility of recordings. A recorded person could object, seek data or personality protection or bring a constitutional complaint; a court could refer the rule. Whether the challenge succeeds depends on whether a statute, read with the data protection rules, already permits recording the act.",
+   "human_checks": [
+    "Check the Civil Dispute Procedure, Act 757/2004 on courts and data protection law (including GDPR Art. 6(3) and Art. 9) for a statutory basis for audio-visual recording of enforcement acts outside hearings.",
+    "Check the wording of the predecessor decree 474/2011 and of the explanatory report on recording.",
+    "Check rules on access to, retention and deletion of the recording in the court file."
+   ]
+  }
+ ]
+}

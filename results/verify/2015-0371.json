@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V036"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The formula cites § 105 ods. 3 písm. s), 'podrobnosti o obsahu žiadostí o vydanie rozhodnutia a vyjadrenia orgánu štátnej správy odpadového hospodárstva', which can carry the content of the application under § 41 ods. 1, 3 and 4 and arguably its form (§ 41 ods. 2, príloha č. 20). It does not reach the amount of the contribution to the Environmental Fund (§ 41 ods. 5), which only the uncited písm. n) delegates expressly ('podrobnosti o výške príspevku do Environmentálneho fondu pri žiadosti o vydanie rozhodnutia o neexistencii vozidla'). The delegation exists, is addressed to the same ministry and was in force when the decree was issued, so the substance is covered.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Formal defect only, confined in substance to the 500 EUR contribution (§ 41 ods. 5). A person charged it could point to the missing citation, but a court or the Constitutional Court would very probably treat the provision as covered by § 105 ods. 3 písm. n); no change in the obligation is likely.",
+   "human_checks": [
+    "Check the Collection of Laws text of the opening formula to confirm that písm. n) is not cited, including in later amendments.",
+    "Check § 68 ods. 1 and 2 of Act 79/2015 (which authority decides, and the statutory duty to pay the contribution).",
+    "Check the current lettering of § 105 ods. 3 and whether the delegation for the amount of the contribution still exists."
+   ]
+  }
+ ]
+}

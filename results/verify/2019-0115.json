@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V036"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 23 ods. 9 zákona č. 112/2018 Z. z. authorises the ministry to set 'podrobnosti o spôsobe ich použitia a podrobnosti o spôsobe nakladania s nimi', and § 23 ods. 7 sets up redemption by written request without fixing its timing. A quarterly filing timetable is an ordinary detail of handling vouchers, needed for payment (§ 4 ods. 2) and for passing redeemed vouchers to the ministry by the end of the quarter. The decree attaches no express lapse, so the five days can be read as an administrative (directory) period that does not extinguish the claim under § 22 ods. 4.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic nullity. The point matters only if redemption is refused as late: the enterprise could sue, and the court could read the period as non-preclusive, disapply it (Art. 144(1)) or refer it to the Constitutional Court. Read as directory, there is no gap.",
+   "human_checks": [
+    "Check whether the ministry or the authorised bodies treat a late request as forfeiting redemption.",
+    "Check later versions of § 22 and § 23 of Act 112/2018 and of the decree for a time limit or an express basis for one (only the 2019-01-01 version of the act was supplied).",
+    "Check the validity period of vouchers (§ 23 ods. 5) and whether a request filed after the five days can still be made for a later quarter."
+   ]
+  }
+ ]
+}

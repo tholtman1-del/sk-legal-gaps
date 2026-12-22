@@ -1,0 +1,21 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V037"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 19 ods. 2 states an aim that may be reached by 'postupná obnova', and § 30 ods. 4 says only that zone A and zones A plus B are 'spravidla' set on one half and three quarters of the park, so the thresholds are a rule admitting justified exceptions. § 30 ods. 4 písm. c) lets zone C restore near-natural ecosystems and § 30 ods. 5 and § 30 ods. 2 tie zoning to the actual state of the ecosystems, so large areas of human-altered forest may properly fall in zone C. The Government is the body empowered to declare the park and its zones (§ 19 ods. 1 and 6, § 30 ods. 7). Against this, A plus B is only about 24 % of the park (zone A about 19 %, about 23 % from 2056), far from three quarters, and the text shows no further path to the target.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Arguable inconsistency with § 19 ods. 2 and § 30 ods. 4, not automatic nullity. An entitled applicant under Art. 130 or a referring court could raise it; the Constitutional Court would probably give the Government considerable latitude given 'spravidla' and the gradual nature of the aim. Unless it did otherwise, the zonation stays in force.",
+   "human_checks": [
+    "Obtain the explanatory report and the programme of care: the stated reasons for departing from the one-half and three-quarters rule and any plan for gradual restoration in zone C.",
+    "Check the transitional provisions of Act 543/2002 (and later amendments) on zonation of national parks, including any phasing or exceptions.",
+    "Verify the zone areas (the sum of zones A, B, C and D against the total area) and the actual state of the ecosystems in zone C with a nature-conservation expert.",
+    "Check the effect of § 3 ods. 4 and § 7 (subzone B1 moving into zone A only from 2056)."
+   ]
+  }
+ ]
+}
