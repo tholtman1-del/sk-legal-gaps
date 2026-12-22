@@ -1,0 +1,17 @@
+{
+  "verdicts": [
+    {
+      "finding_index": 0,
+      "verdict": "REBUTTED",
+      "strongest_defence": "The statute itself now gives the district office exactly the role the decree assigns to it: § 68 písm. i) of act 543/2002 provides that the Okresný úrad 'určuje územné a časové obmedzenie výkonu činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26 ods. 6'. The Ministry lists the harmful activities and the office fixes where and when the restriction applies, so the condition 'ak tak určí obvodný úrad životného prostredia' is not a transfer of the delegated power without statutory basis. It also explains why § 2 písm. a) and c) say only 'v blízkosti hniezda' and give no time limit. This basis was added after the decree was issued on 2010-04-16: act 145/2010 inserted the power with effect from 2010-05-01. It was already in force when the decree took effect on 2010-05-15, so the conditional prohibitions never operated without it. The finding's statement that neither the delegation nor any other rule provides for a district office determination overlooks § 68.",
+      "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "revised_practical_consequence": "No realistic consequence. A district office determination under § 2 písm. a) to c) rests on § 68 písm. i) of act 543/2002. A person affected could challenge a particular determination or fine for how it was made or how far it reaches, but not for lack of a statutory power to make it.",
+      "human_checks": [
+        "Confirm the wording of § 68 písm. i) inserted by act 145/2010 as in force on 2010-05-01 and on 2010-05-15, including the name of the authority (then obvodný úrad životného prostredia).",
+        "Confirm that the power has not been moved or narrowed in later amendments and that the decree has not since been amended.",
+        "Optionally check how district offices adopt and publish these determinations, which is a question of application and not of the decree's statutory basis."
+      ]
+    }
+  ],
+  "_meta": {"mode": "session", "batch": "V032"}
+}
