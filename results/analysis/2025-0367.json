@@ -1,0 +1,12 @@
+{
+ "regulation_summary": "Government regulation 367/2025 Z. z. declares the Oravské hradné bralo protected area (2.94 ha, third level of protection) and its buffer zone (0.82 ha, second level), delimits their boundaries, states the purpose of protection and makes the prohibitions and restrictions of §§ 13 and 14 apply all year.",
+ "basis_assessment": [
+  {"citation": "§ 17 ods. 3 zákona č. 543/2002 Z. z.", "is_valid_delegation": true, "addressee": "Body empowered to declare the protected area (Government for a protected area under § 21)", "addressee_matches_issuer": true, "delegated_subject_matter": "Declaration of a buffer zone in the same manner as the protected area", "notes": "Covers the buffer zone."},
+  {"citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.", "is_valid_delegation": true, "addressee": "Government", "addressee_matches_issuer": true, "delegated_subject_matter": "Declaration of a protected area (chránený areál) by government regulation", "notes": "The site has habitats of European importance and habitats of species of European importance."},
+  {"citation": "§ 21 ods. 2 zákona č. 543/2002 Z. z.", "is_valid_delegation": true, "addressee": "Government", "addressee_matches_issuer": true, "delegated_subject_matter": "Further types of territory that may be declared a protected area", "notes": "Extends the objects of the power in § 21 ods. 1."},
+  {"citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.", "is_valid_delegation": true, "addressee": "Government", "addressee_matches_issuer": true, "delegated_subject_matter": "Protection level, boundaries of the area and buffer zone, details of territorial protection including territorial and temporal application of prohibitions", "notes": "Covers §§ 2 and 4; the third level and the second level in the buffer zone agree with § 21 ods. 3 and § 17 ods. 4."}
+ ],
+ "findings": [],
+ "limitations": "The map in annex 1 was not reproduced. The boundaries, areas and parcel list were not checked against cadastral data, and the factual conditions for declaring the area (including whether the favourable state of the habitats depends on human management, § 21 ods. 1) and the procedure under § 50 could not be assessed from the material.",
+ "_meta": {"mode": "session", "batch": "A067"}
+}

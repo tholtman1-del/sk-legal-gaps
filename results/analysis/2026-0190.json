@@ -1,0 +1,51 @@
+{
+ "regulation_summary": "Government regulation 190/2026 Z. z. declares the Malá Fatra National Park (20 835.30 ha), zones A-D and a buffer zone (20 781.02 ha), sets protection levels and their year-round application with a seasonal rule (1 December to 31 August) for two § 16 prohibitions in connection with individual hunting in a defined territory, states the purpose of protection and repeals regulation 24/1988 Zb. on the park.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 3 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Body empowered to declare the protected area (Government for a national park)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of a buffer zone of a national park in the same manner as the park",
+   "notes": "Covers the buffer zone in §§ 1 and 4."
+  },
+  {
+   "citation": "§ 17 ods. 10 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Issuer of the regulation establishing zones",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection level of the buffer zone where it cannot be derived from § 17 ods. 4-8 because of zoning",
+   "notes": "Supports the levels in § 4 ods. 2."
+  },
+  {
+   "citation": "§ 19 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of a national park by government regulation",
+   "notes": ""
+  },
+  {
+   "citation": "§ 19 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of territorial protection of the park and buffer zone, including territorial and temporal application of prohibitions under §§ 13 and 14, and delimitation of boundaries",
+   "notes": ""
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Body empowered to declare the protected area (Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of zones and subzones, details of their territorial protection including territorial and temporal application of prohibitions under the applied protection level, and delimitation of boundaries",
+   "notes": "Covers § 3, including the seasonal rule on § 16 prohibitions in § 3 ods. 6."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1-3 (boundaries, the territory to which the hunting-related seasonal rule applies, objects of protection) were not reproduced. The text of § 16 ods. 1 písm. f) and g) and of Act 274/2009 Z. z. was not supplied. The second sentence of § 3 ods. 6 was treated as covered because § 30 ods. 7 expressly lets the regulation determine the territorial and temporal application of the prohibitions of the applied protection level; because the rule is tied to one activity (individual hunting of listed game), it could be checked against the full wording of § 16. § 1 ods. 2 (reference to a methodology on old forests published on a ministry website) was read as a non-normative statement imposing no duties. The acts declaring the smaller protected areas listed in § 4 ods. 2 were not supplied. Zone A covers about 34 % of the park and zones A and B together about 38 %, well below the half and three quarters mentioned in § 30 ods. 4 and the three quarters in § 19 ods. 2. Because § 30 ods. 4 uses 'spravidla' and justification depends on ecological facts and the legislative materials, which were not supplied, this was not treated as a gap in authority, but it is the point most open to a conformity challenge. The period in § 3 ods. 6 ('od 1. decembra do 31. augusta príslušného kalendárneho roka') is drafted awkwardly because it crosses the turn of the year; it was read as leaving only September to November outside the two prohibitions.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A067"
+ }
+}

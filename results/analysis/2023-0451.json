@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Government regulation 451/2023 Z. z. sets the national list of sites of Community importance (in an annex), provides for marking their boundaries in the cadastre, refers to management documents, makes the prohibitions and restrictions of §§ 13-16 apply all year, and repeals the Environment Ministry's 2004 decree (výnos) that previously contained the list.",
+ "basis_assessment": [
+  {"citation": "§ 27 ods. 5 zákona č. 543/2002 Z. z.", "is_valid_delegation": true, "addressee": "Government", "addressee_matches_issuer": true, "delegated_subject_matter": "National list of sites of Community importance: name, cadastral area, area, map of boundaries, protected area category, protection level, details of territorial protection (including territorial and temporal application of prohibitions) and justification", "notes": "§ 1 ods. 1, 2 and 5 follow the content of the delegation. § 104g ods. 9 set a deadline of 31 December 2021 for an updated list; the later issue does not remove the standing power in § 27 ods. 5."}
+ ],
+ "findings": [],
+ "limitations": "The annex (the list itself, with maps, protection levels, justifications and any site-specific details of protection) was not reproduced, so its individual entries could not be checked against the delegation. Compliance with the procedural requirements of § 27 ods. 2-4 and § 50 could not be assessed from the material. The repealed výnos č. 3/2004-5.1 was not supplied; its repeal by a government regulation was treated as following from the statutory transfer of the competence to the Government (§ 27 ods. 5, § 104g ods. 9).",
+ "_meta": {"mode": "session", "batch": "A067"}
+}
