@@ -234,7 +234,7 @@
   "id": "221/2001",
   "index": 0,
   "provision": "§ 11 ods. 6",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20010701"
@@ -430,6 +430,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20040601"
+ },
+ {
+  "id": "384/2004",
+  "index": 0,
+  "provision": "§ 4 ods. 2 and 3",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20041001"
  },
  {
   "id": "534/2004",
@@ -1215,6 +1224,15 @@
   "version": "20120701"
  },
  {
+  "id": "360/2011",
+  "index": 0,
+  "provision": "§ 7a (ods. 1 to 4), processed products of plant origin",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260701"
+ },
+ {
   "id": "373/2011",
   "index": 0,
   "provision": "§ 8 ods. 6",
@@ -1224,6 +1242,33 @@
    "paragraf-8.odsek-6"
   ],
   "version": "20230101"
+ },
+ {
+  "id": "385/2011",
+  "index": 0,
+  "provision": "§ 9 ods. 1, 2, 4 and § 10 (deadlines for preparing and updating the crisis plan)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20111115"
+ },
+ {
+  "id": "385/2011",
+  "index": 1,
+  "provision": "§ 9 ods. 6 and 7",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20111115"
+ },
+ {
+  "id": "473/2011",
+  "index": 0,
+  "provision": "§ 6 ods. 1 to 3",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20160601"
  },
  {
   "id": "13/2012",
@@ -1291,6 +1336,15 @@
   "version": "20120925"
  },
  {
+  "id": "298/2012",
+  "index": 0,
+  "provision": "Príloha č. 1, table „Označenie členských štátov Európskej únie“, rows Litva and Lotyšsko",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20150405"
+ },
+ {
   "id": "364/2012",
   "index": 0,
   "provision": "§ 6 ods. 2",
@@ -1298,6 +1352,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20200310"
+ },
+ {
+  "id": "425/2012",
+  "index": 0,
+  "provision": "Príloha, poznámka k tabuľke (*)",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20130101"
  },
  {
   "id": "432/2012",
@@ -1356,6 +1419,15 @@
   "version": "20140415"
  },
  {
+  "id": "164/2014",
+  "index": 0,
+  "provision": "§ 1 and § 3 ods. 1 and 3, as far as they regulate advertising, marketing and promotion",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20140701"
+ },
+ {
   "id": "33/2015",
   "index": 0,
   "provision": "§ 9 ods. 1 and 2",
@@ -1399,6 +1471,24 @@
   "status": "unchanged",
   "differing": [],
   "version": "20150901"
+ },
+ {
+  "id": "243/2015",
+  "index": 0,
+  "provision": "Opening formula; affects §§ 1 to 4 as originally issued",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20180331"
+ },
+ {
+  "id": "309/2015",
+  "index": 0,
+  "provision": "§ 16 ods. 2, § 17 ods. 3 and 5 (iodisation and fluoridation of edible salt)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20151201"
  },
  {
   "id": "371/2015",
@@ -1457,6 +1547,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20160301"
+ },
+ {
+  "id": "180/2016",
+  "index": 0,
+  "provision": "Príloha č. 1 I. b) and II. b), Príloha č. 2 b) (maximum lead content), in conjunction with § 3 ods. 1",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20171201"
  },
  {
   "id": "207/2016",
@@ -1624,7 +1723,7 @@
   "id": "103/2020",
   "index": 0,
   "provision": "§ 3 ods. 2 druhá veta and § 5",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "changed",
   "differing": [
    "paragraf-3.odsek-2"
@@ -1635,7 +1734,7 @@
   "id": "103/2020",
   "index": 1,
   "provision": "§ 6 and § 7",
-  "verdict": "unverified",
+  "verdict": "REBUTTED",
   "status": "changed",
   "differing": [
    "paragraf-6",
@@ -2132,6 +2231,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20260701"
+ },
+ {
+  "id": "281/2024",
+  "index": 0,
+  "provision": "§ 1 ods. 1 (first limb)",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250101"
  },
  {
   "id": "382/2024",
