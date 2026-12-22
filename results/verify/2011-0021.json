@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 7 ods. 2 of act 524/2010 itself says the commission evaluates 'podľa kritérií uvedených vo výzve na predkladanie žiadostí', so the legislature expected the criteria to appear in each call, and criteria differ between grant purposes. § 7 ods. 1 of the decree only mirrors this and can be read as the decree's rule on where the criteria are found. The defence does not fully answer the point: ods. 2 says where the criteria are stated, while ods. 3 says a generally binding regulation lays them down. The decree sets out no criterion, principle or framework, although § 1 announces that it does.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "The criteria are set by a methodology attached to each call, not by regulation as § 7 ods. 3 requires. This could be raised by a petition under Art. 125(1)(b) by an entitled applicant, by the prosecutor, or in a referral. Past grant decisions are unlikely to be undone, since the act itself refers to the criteria in the call and there is generally no entitlement to a grant.",
+   "human_checks": [
+    "Check whether § 7 ods. 2 and 3 of act 524/2010 were worded differently on 2011-01-29 or after amendments, and read the explanatory report on the relationship between the two.",
+    "Check whether the decree as amended (281/2012 and any later amendment) contains criteria elsewhere, for example in an annex not reproduced.",
+    "Check whether other provisions of act 524/2010 (not supplied) already lay down substantive evaluation criteria.",
+    "Check case law on delegations to set criteria that are passed on to a call."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 7 ods. 3 covers the 'organizáciu práce' and 'postup' of the commission, and confidentiality of its deliberations is an ordinary organisational rule, consistent with the act's independent and (in the earlier version) anonymised evaluation. Membership is voluntary, so the person accepts the condition with the appointment. The duty covers only facts that 'v záujme činnosti komisie nemožno oznamovať', and the only sanction in the decree is loss of membership, which the head of the Office may impose anyway (§ 3 ods. 4 písm. e)). The counter-point remains that a duty of silence on private persons touches Art. 26 and normally needs a statutory basis.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Very limited: at most a removed or external member could contest the duty. No penalty follows from the decree, and statutory secrecy and data protection duties apply independently.",
+   "human_checks": [
+    "Check whether act 524/2010 or another statute imposes confidentiality on commission members.",
+    "Check how external members are engaged (appointment with a signed confidentiality undertaking or contract)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V057"
+ }
+}

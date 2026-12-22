@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "This is a government regulation, so under Art. 120(1) no specific delegation is needed; it implements act 221/1996. The cited § 4 ods. 2 lets the Government change a municipality's name by regulation, and replacing the old name in the official list is the necessary consequence of that change. § 10 ods. 1 gives the same Government the power over the list, so a valid power exists whichever is cited. The title also states openly that regulation 258/1996 is amended. The point that § 10 is not named in the opening formula remains accurate, but it is purely formal.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "At most a drafting imperfection with no effect on validity or on anyone's rights. No realistic route to a successful Constitutional Court challenge or referral.",
+   "human_checks": [
+    "Check the wording of § 10 ods. 1 of act 221/1996 as in force on 1998-12-16 (only the 19960724 version was supplied).",
+    "Check whether the municipality's consent under § 4 ods. 2 was given (a question of fact, outside this finding).",
+    "The data show that § 4 ods. 2 no longer exists in the current version of act 221/1996; check separately whether this matters for a one-off renaming (it should not)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V057"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 61 delegates the 'spôsob určenia odmeny patentových zástupcov podľa § 23 ods. 1'. § 16 písm. b) can be read as part of that method: it settles which hourly fee is payable when the agreed estimate is exceeded, namely the excess only after prior written warning. § 16 písm. a) is an ancillary condition of agreeing an hourly fee, and the rule applies only if the parties choose that fee type. The duties may also restate professional duties or contract terms in act 344/2004, but § 23 and the other substantive provisions of the act were not supplied. The opposite reading is still tenable, because loss of a contractual claim and an information duty go beyond calculating a fee.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Could arise only in a fee dispute, where an agent asks the court to disapply § 16 or to refer it under Art. 144(2). The provision applies until then, and success is uncertain.",
+   "human_checks": [
+    "Read § 23 of act 344/2004, and the act's provisions on patent agents' duties towards clients, to see whether information or warning duties have a statutory anchor.",
+    "Check whether amending decree 169/2023 touched § 16.",
+    "Check case law on whether a delegation to set the method of determining remuneration covers conditions for entitlement to it."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V057"
+ }
+}

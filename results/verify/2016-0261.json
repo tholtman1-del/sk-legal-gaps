@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A government regulation may implement a statute under Art. 120(1), and formulas 21 to 23 may only restate limits that act 440/2015 already contains, in annex 3 (to which the regulation itself refers for P) or in transitional provisions for the 2017 allocation. Neither was supplied. If the statute contains the annual change limits, the 25 % ceiling and the 5 000 EUR floor, the formulas are a permissible technical restatement. If it does not, the defence largely fails: § 68 ods. 4 covers only how values and parameters for the percentage share are determined, and § 68 ods. 2 makes the contribution directly proportional to added value, so Art. 120(1) could not support corrections that depart from that rule.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Largely historical: the regulation concerns only the 2017 allocation. A federation that received less could in theory have asked a court to disapply the limits or refer them; reopening paid allocations now is very unlikely.",
+   "human_checks": [
+    "Read annex 3 and the transitional provisions of act 440/2015 as in force on 2016-09-30, including any amendment in force by then, for the 125 %/90 % limits, the 25 % ceiling and the 5 000 EUR floor (this decides the finding).",
+    "Check the wording of § 68 ods. 4 after act 354/2016, which the finding cites but which was not supplied here.",
+    "Check the explanatory report to the regulation."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V057"
+ }
+}
