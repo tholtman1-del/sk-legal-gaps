@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health, as amended by 345/2023, listing which human medicines (active substances and forms) and vaccines wholesalers may supply directly to outpatient healthcare facilities.",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 1 písm. k) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of direct supply of human medicines and medical devices to outpatient healthcare facilities by holders of wholesale authorisations.",
+   "notes": "Also cited by amending decree 345/2023. The provision still exists. The decree regulates medicines only, which stays within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provision of Act 362/2011 on wholesalers' supply obligations and the footnoted § 7 ods. 3 of Act 578/2004 were not supplied, so the categories of facilities referred to and the consistency of the lists with rules on narcotic substances could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A097"
+ }
+}

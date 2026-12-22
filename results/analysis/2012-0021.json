@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health (in agreement with the Ministry of Agriculture) on internet dispensing of medicines and medical devices: activities included, pharmacy duties, contents of published information and of the order form, packaging and transport, and return/complaint of delivered goods.",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 2 písm. c) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health in agreement with the Ministry of Agriculture",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of internet dispensing of medicines or medical devices, the manner of publishing information on it, the manner of packing and transporting the consignment and the manner of complaint.",
+   "notes": "The opening formula records the required agreement."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 6 ods. 1 až 3",
+   "regulation_quote": "Liek možno vrátiť do siedmich dní odo dňa prevzatia zásielky, ak zásielka obsahuje",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 141 ods. 2 písm. c) zákona č. 362/2011 Z. z.",
+   "delegation_quote": "a o spôsobe reklamácie",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers the manner (procedure) of making a complaint. § 6 ods. 1 and 2 go further: they fix the substantive grounds on which a medicine or device may be returned (closed lists of defects), a seven-day period from receipt, and in § 6 ods. 3 the remedy (refund of the price including delivery costs). These are conditions of the seller's liability for defects, which are governed by statute (Civil Code and consumer-protection legislation, with a general warranty period far longer than seven days). If § 6 is read as exhaustive, a sub-statutory rule narrows consumers' statutory rights, for example for a damaged or non-conforming medical device noticed after seven days. Against this: the verb 'možno' can be read as granting an additional right of return that leaves statutory claims untouched, and special rules on returning medicines are defensible for public-health reasons.",
+   "practical_consequence": "A pharmacy could refuse a later complaint by relying on § 6; a consumer could invoke the Civil Code before a general court, which could disapply § 6 or refer it under Art. 144(2). The likely result is that statutory warranty rights prevail.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The Civil Code, the consumer-protection acts and §§ 22 to 25 of Act 362/2011 were not supplied; whether the Act itself restricts returns of dispensed medicines or sets return conditions for internet dispensing could not be checked. The reference in § 2 ods. 4 písm. h) to Decree 312/2010 on public-administration IT standards was treated as a technical detail; that decree was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A097"
+ }
+}

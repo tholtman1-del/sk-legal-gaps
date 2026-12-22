@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health (in agreement with the Ministry of Agriculture), as amended by 147/2018, setting the requirements of good manufacturing practice for medicines and good wholesale distribution practice (quality control, staff, premises, equipment, documentation, complaints, recall, storage and transport).",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 2 písm. b) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health in agreement with the Ministry of Agriculture",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements of good manufacturing practice and of good wholesale distribution practice.",
+   "notes": "Also cited by amending decree 147/2018; both opening formulas record the agreement. A broad 'požiadavky' delegation covering premises, staff, documentation and procedures."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 362/2011 on manufacturing and wholesale authorisations, Directive 2001/83/EC and the EU guidelines referred to were not supplied. Two points not reported as authority gaps: § 12 ods. 1 defines good distribution practice by a footnote reference to Commission guidelines (non-binding instruments, covering human medicines and active substances only), which may raise a legal-certainty question; and § 13 ods. 5 refers to 'odseku 3 písm. b) a c)' although ods. 3 has no letters (apparently ods. 4 is meant), a drafting error affecting the calibration duty. The fixed minimum floor areas in § 13 ods. 1 were treated as covered by the premises requirements of distribution practice.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A097"
+ }
+}

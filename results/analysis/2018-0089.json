@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health, as amended by 176/2020, listing the medical devices that a nurse or midwife is authorised to prescribe.",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 1 písm. m) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of medical devices that a nurse or midwife is authorised to prescribe.",
+   "notes": "Also cited by amending decree 176/2020. The provision still exists in the current version of the Act."
+  }
+ ],
+ "findings": [],
+ "limitations": "Part of the annex table is truncated in the supplied text. The substantive provision of Act 362/2011 on prescribing by nurses and midwives and the categorisation list referred to in the annex were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A097"
+ }
+}
