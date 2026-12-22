@@ -20,7 +20,7 @@ import shutil
 from pathlib import Path
 
 from . import llm
-from .currency import wording_note
+from .currency import current_record, current_text_stems, wording_note
 from .parse import _doc, container_paragraf, element_text, find_back_references, find_element
 from .slovlex import SlovLex
 
@@ -185,7 +185,7 @@ def make(stage: str, data: Path, root: Path = Path("."), max_chars: int = 900_00
                 continue
             lx = lint.get(rid, {})
             flags = [f for f in lx.get("flags", [])]
-            text = llm.render_record(add_full_sections(r, sl), flags)
+            text = llm.render_record(current_record(r, sl) or add_full_sections(r, sl), flags)
             group = "flagged" if lx.get("score", 0) > 0 else "rest"
             first_act = r["citations"][0]["target"] if r["citations"] else ""
             key = (group != "flagged", -lx.get("score", 0) if group == "flagged" else 0,
@@ -194,6 +194,7 @@ def make(stage: str, data: Path, root: Path = Path("."), max_chars: int = 900_00
     else:  # verify: analyses with findings and no verdicts yet
         ana_dirs = [root / "results" / "analysis", data / "analysis"]
         seen = set()
+        on_current = current_text_stems(root)
         for d in ana_dirs:
             for p in sorted(d.glob("*.json")) if d.exists() else []:
                 s = p.stem
@@ -205,8 +206,13 @@ def make(stage: str, data: Path, root: Path = Path("."), max_chars: int = 900_00
                     continue
                 findings = "\n\n".join(f"### Finding {i}\n{json.dumps(f, ensure_ascii=False, indent=1)}"
                                        for i, f in enumerate(res["findings"]))
-                text = (llm.render_record(add_back_references(add_full_sections(recs[rid_of(s)], sl), sl))
-                        + wording_note(sl, *(int(x) for x in s.split("-")), res["findings"])
+                rec, note = recs[rid_of(s)], ""
+                if s in on_current:  # analysed on the current text: verify on the same
+                    rec = current_record(rec, sl) or add_full_sections(rec, sl)
+                else:
+                    rec = add_full_sections(rec, sl)
+                    note = wording_note(sl, *(int(x) for x in s.split("-")), res["findings"])
+                text = (llm.render_record(add_back_references(rec, sl)) + note
                         + f"\n\n<candidate_findings>\n{findings}\n"
                         "</candidate_findings>\n\nReturn one verdict per finding, using its index.")
                 items.append(((s,), (s, text, "all")))

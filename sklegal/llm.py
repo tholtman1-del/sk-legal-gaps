@@ -195,8 +195,19 @@ def render_record(r: dict, lint_flags: list[dict] | None = None) -> str:
         f"opening formula: {reg['preamble']}",
         "</regulation>",
         "",
-        "<cited_provisions>",
     ]
+    tv = r.get("text_version")
+    if tv:
+        out += ["<text_version>",
+                f"The regulation text below is the consolidated version in force on {tv['version']}, not the text "
+                "as published. Judge that text and the law in force today.",
+                "Provisions added or changed by an amendment may rest on powers named in the amending instrument's "
+                "opening formula; those powers are included under cited_provisions. A provision inserted or worded "
+                "by an Act (zákon) itself needs no delegation and must not be reported.",
+                "Amended by:"]
+        out += [f"- {a['id']} ({a['kind']}): {a['preamble']}" for a in tv["amendments"]] or ["- (not listed)"]
+        out += ["</text_version>", ""]
+    out.append("<cited_provisions>")
     for c in r["citations"]:
         if not c.get("anchor"):
             out.append(f"- whole-act reference to {c['target']}: „{c['text']}“")

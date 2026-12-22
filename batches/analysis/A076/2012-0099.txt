@@ -9,6 +9,13 @@ title: o hlbokozmrazených potravinách
 opening formula: Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky podľa § 3 ods. 1 zákona Národnej rady Slovenskej republiky č. 152/1995 Z. z. o potravinách v znení zákona č. 349/2011 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20170101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 385/2016 (VYHLÁŠKA): Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky podľa § 3 ods. 1 zákona Národnej rady Slovenskej republiky č. 152/1995 Z. z. o potravinách v znení zákona č. 30/2015 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 3 ods. 1 of act 152/1995 (printed as „§ 3 ods. 1 zákona Národnej rady Slovenskej republiky č. 152/1995 Z. z.“)
 [version 20111101] cited unit:
@@ -19,12 +26,54 @@ opening formula: Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej re
     (2) Požiadavky na bezpečnosť, zloženie, technologické postupy, balenie, označovanie, skladovanie, prepravu, manipulovanie a vyšetrovanie potravín určených na osobitné výživové účely vrátane potravín pre dojčatá a malé deti, výživových doplnkov, potravín na osobitné medicínske použitie, nových potravín okrem geneticky modifikovaných potravín,1c) potravín ošetrených ionizujúcim žiarením, materiálov a predmetov určených na styk s potravinami, požiadavky na prídavné látky, arómy a enzýmy do potravín a všeobecné postupy na ich posúdenie a schválenie, mikrobiologické požiadavky na potraviny, kontaminanty v potravinách, minerálne vody, pramenité vody a pitnú vodu, všeobecné požiadavky na hygienu potravín a epidemiologicky rizikové činnosti výroby potravín, ako aj požiadavky na výživové tvrdenie1d) a zdravotné tvrdenie o potravinách a fortifikáciu potravín ustanovujú osobitné predpisy.1e)
     (3) Podrobnosti o požiadavkách podľa odseku 2 ustanovia všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo zdravotníctva“).
     (4) Požiadavky a postupy podľa odsekov 1 až 3 je povinný dodržiavať každý, kto potraviny vyrába, manipuluje s nimi a umiestňuje ich na trh.
+[version 20261201] cited unit:
+  (1) Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky (ďalej len "ministerstvo") upraví všeobecne záväzným právnym predpisom požiadavky na
+    a) potraviny živočíšneho pôvodu,
+    b) potraviny rastlinného pôvodu vrátane čerstvého ovocia, čerstvej zeleniny, zemiakov a ostatných poľnohospodárskych produktov, zmiešané potraviny vrátane nápojov okrem spotrebiteľsky balených minerálnych vôd a pramenitých vôd,
+    c) geneticky modifikované potraviny,1ada)
+    d) označovanie potravín,
+    e) poľnohospodárske produkty a potraviny predávané priamo konečnému spotrebiteľovi,
+    f) označovanie poľnohospodárskych produktov určených na priamu ľudskú spotrebu a potravín označených dobrovoľnými údajmi a ich používanie na účely propagácie a marketingu,
+    g) zásady odberu vzoriek a metódy ich skúšania,
+    h) označovanie hotových pokrmov a jedál obsahujúcich mäso údajom o krajine pôvodu1ae) mäsa.
+[version 20261201] enclosing section:
+  § 3
+    (1) Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky (ďalej len "ministerstvo") upraví všeobecne záväzným právnym predpisom požiadavky na
+      a) potraviny živočíšneho pôvodu,
+      b) potraviny rastlinného pôvodu vrátane čerstvého ovocia, čerstvej zeleniny, zemiakov a ostatných poľnohospodárskych produktov, zmiešané potraviny vrátane nápojov okrem spotrebiteľsky balených minerálnych vôd a pramenitých vôd,
+      c) geneticky modifikované potraviny,1ada)
+      d) označovanie potravín,
+      e) poľnohospodárske produkty a potraviny predávané priamo konečnému spotrebiteľovi,
+      f) označovanie poľnohospodárskych produktov určených na priamu ľudskú spotrebu a potravín označených dobrovoľnými údajmi a ich používanie na účely propagácie a marketingu,
+      g) zásady odberu vzoriek a metódy ich skúšania,
+      h) označovanie hotových pokrmov a jedál obsahujúcich mäso údajom o krajine pôvodu1ae) mäsa.
+    (2) Ministerstvo zdravotníctva Slovenskej republiky (ďalej len "ministerstvo zdravotníctva") upraví všeobecne záväzným právnym predpisom
+      a) hygienické požiadavky na konštrukciu, usporiadanie a vybavenie potravinárskych prevádzkarní,
+      b) mikrobiologické požiadavky na potraviny a na obaly určené na ich balenie, ktoré neupravujú osobitné predpisy,1f)
+      c) požiadavky na materiály a predmety určené na styk s potravinami,1fa)
+      d) požiadavky na potraviny a potravinové prísady ošetrené ionizujúcim žiarením,
+      e) požiadavky na
+        1. počiatočnú dojčenskú výživu,1g)
+        2. následnú dojčenskú výživu,1h)
+        3. potraviny spracované na báze obilnín,1i)
+        4. detské potraviny,1j)
+        5. potraviny na osobitné lekárske účely,1k)
+        6. potraviny ako celková náhrada stravy na účely regulácie hmotnosti,1l)
+        7. výživové doplnky,
+      f) požiadavky na kontaminanty v potravinách,
+      g) požiadavky na rezíduá prípravkov na ochranu rastlín,
+      h) požiadavky na extrakčné rozpúšťadlá,
+      i) požiadavky na osobitné prísady do potravín,
+      j) požiadavky na prírodnú minerálnu vodu, pramenitú vodu a balenú pitnú vodu,
+      k) požiadavky na používanie aromatických látok v potravinách pre dojčatá a malé deti,
+      l) požiadavky na pridávanie vitamínov a minerálnych látok do potravín a obmedzenie používania niektorých iných látok pri výrobe potravín.
+    (3) Požiadavky na bezpečnosť potravín a ich kvalitu, hygienu, požiadavky na zloženie potravín, zložky, ako aj technologické postupy používané pri ich výrobe a požiadavky na balenie jednotlivých potravín, ich skupín alebo všetkých potravín, rozsah a spôsob ich označovania, ich skladovanie, prepravu a inú manipuláciu s nimi, ich umiestňovanie na trh, ako aj zásady na odber vzoriek a metódy ich skúšania a postupy ustanovené všeobecne záväznými právnymi predpismi vydanými podľa odsekov 1 a 2 je povinný dodržiavať každý, kto potraviny vyrába, manipuluje s nimi a umiestňuje ich na trh.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 152/1995 o potravinách (version(s): 20111101)
+## Act 152/1995 o potravinách (version(s): 20111101, 20261201)
 - [paragraf-3.odsek-1] 
   (1) Podrobnosti o požiadavkách na bezpečnosť, hygienu, požiadavky na zloženie a kvalitu potravín, zložky, ako aj technologické postupy používané pri ich výrobe a požiadavky na balenie jednotlivých potravín, ich skupín alebo všetkých potravín, rozsah a spôsob ich označovania, ich skladovanie, prepravu, manipulovanie s nimi a ich obeh, ako aj zásady na odber vzoriek a ich vyšetrovanie a kritériá na posudzovanie malej prevádzky, strednej prevádzky a veľkej prevádzky ustanovia všeobecne záväzné právne predpisy, ktoré vydá Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky (ďalej len „ministerstvo“).
 - [paragraf-3.odsek-3] 
@@ -37,6 +86,53 @@ opening formula: Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej re
   (1) Podrobnosti o niektorých požadovaných charakteristikách alebo postupoch z technickej špecifikácie výrobku27) ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-31b.bod-3] 
   3. vyhláška Ministerstva pôdohospodárstva Slovenskej republiky č. 112/1997 Z. z., ktorou sa ustanovujú sídla a územná pôsobnosť krajských inšpektorátov Slovenskej poľnohospodárskej a potravinárskej inšpekcie a ktorou sa mení vyhláška Ministerstva pôdohospodárstva Slovenskej republiky č. 36/1997 Z. z. o ohlasovaní výroby potravín, tabakových výrobkov a kozmetických prostriedkov a o podmienkach ich uvádzania do obehu.
+- [paragraf-3.odsek-1] 
+  (1) Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky (ďalej len "ministerstvo") upraví všeobecne záväzným právnym predpisom požiadavky na
+    a) potraviny živočíšneho pôvodu,
+    b) potraviny rastlinného pôvodu vrátane čerstvého ovocia, čerstvej zeleniny, zemiakov a ostatných poľnohospodárskych produktov, zmiešané potraviny vrátane nápojov okrem spotrebiteľsky balených minerálnych vôd a pramenitých vôd,
+    c) geneticky modifikované potraviny,1ada)
+    d) označovanie potravín,
+    e) poľnohospodárske produkty a potraviny predávané priamo konečnému spotrebiteľovi,
+    f) označovanie poľnohospodárskych produktov určených na priamu ľudskú spotrebu a potravín označených dobrovoľnými údajmi a ich používanie na účely propagácie a marketingu,
+    g) zásady odberu vzoriek a metódy ich skúšania,
+    h) označovanie hotových pokrmov a jedál obsahujúcich mäso údajom o krajine pôvodu1ae) mäsa.
+- [paragraf-3.odsek-2] 
+  (2) Ministerstvo zdravotníctva Slovenskej republiky (ďalej len "ministerstvo zdravotníctva") upraví všeobecne záväzným právnym predpisom
+    a) hygienické požiadavky na konštrukciu, usporiadanie a vybavenie potravinárskych prevádzkarní,
+    b) mikrobiologické požiadavky na potraviny a na obaly určené na ich balenie, ktoré neupravujú osobitné predpisy,1f)
+    c) požiadavky na materiály a predmety určené na styk s potravinami,1fa)
+    d) požiadavky na potraviny a potravinové prísady ošetrené ionizujúcim žiarením,
+    e) požiadavky na
+      1. počiatočnú dojčenskú výživu,1g)
+      2. následnú dojčenskú výživu,1h)
+      3. potraviny spracované na báze obilnín,1i)
+      4. detské potraviny,1j)
+      5. potraviny na osobitné lekárske účely,1k)
+      6. potraviny ako celková náhrada stravy na účely regulácie hmotnosti,1l)
+      7. výživové doplnky,
+    f) požiadavky na kontaminanty v potravinách,
+    g) požiadavky na rezíduá prípravkov na ochranu rastlín,
+    h) požiadavky na extrakčné rozpúšťadlá,
+    i) požiadavky na osobitné prísady do potravín,
+    j) požiadavky na prírodnú minerálnu vodu, pramenitú vodu a balenú pitnú vodu,
+    k) požiadavky na používanie aromatických látok v potravinách pre dojčatá a malé deti,
+    l) požiadavky na pridávanie vitamínov a minerálnych látok do potravín a obmedzenie používania niektorých iných látok pri výrobe potravín.
+- [paragraf-6a.odsek-1] Register potravín pre potravinový semafor na účely poskytnutia informácií a podpory predaja vyrábaných potravín
+  (1) Zriaďuje sa register potravín pre potravinový semafor. Potravinový semafor je jednoduchý, všeobecne zrozumiteľný a transparentný systém registrácie potravín, ktorý zohľadňuje požiadavky spotrebiteľov. Register potravín pre potravinový semafor je informačný systém, ktorý obsahuje informácie o potravine a prevádzkovateľovi, registrácia je dobrovoľná. Registrujúcim orgánom, správcom a prevádzkovateľom registra potravín je ministerstvo, ktoré zverejní tento register na svojom webovom sídle. Podrobnosti o registrácii, odmietnutí registrácie, rozsahu údajov, spôsobe ich využitia a sprístupnení údajov konečnému spotrebiteľovi ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-6a.odsek-3] Register potravín pre potravinový semafor na účely poskytnutia informácií a podpory predaja vyrábaných potravín
+  (3) Prevádzkovateľ môže potravinu registrovať v registri potravín pre potravinový semafor za účelom poskytnutia informácií pre konečného spotrebiteľa o nadštandardných vlastnostiach potraviny, podpory jej predaja a zvýšenia potravinovej sebestačnosti. Podrobnosti o kritériách a spôsobe hodnotenia a prezentácií potraviny ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-7a.odsek-2] 
+  (2) Obmedzenia voľného pohybu potravín8ba) môže ustanoviť vláda Slovenskej republiky nariadením.
+- [paragraf-9.odsek-5] Označovanie potravín
+  (5) Zariadenie spoločného stravovania9abca) je pri hotovom pokrme alebo jedle z mäsa povinné zabezpečiť pre spotrebiteľa v písomnej forme na dobre viditeľnom mieste údaj o krajine pôvodu mäsa. Údaj o krajine pôvodu mäsa podľa prvej vety je zariadenie spoločného stravovania povinné získať od subjektu, od ktorého mäso kúpi, a v rovnakom rozsahu tento údaj poskytnúť spotrebiteľovi. Povinnosť podľa tohto odseku sa vzťahuje na bravčové mäso, hovädzie mäso, mäso z oviec, kôz a hydiny. Povinnosť podľa tohto odseku nevzniká pri polotovaroch. Podrobnosti o označovaní hotových pokrmov a jedál obsahujúcich mäso údajom o krajine pôvodu mäsa ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-9b.odsek-1] Označovanie potravín a poľnohospodárskych produktov dobrovoľnými údajmi a ich používanie na účely propagácie a marketingu
+  (1) Potraviny a poľnohospodárske produkty možno označovať aj dobrovoľnými údajmi, ktoré sú v súlade s údajmi uvedenými v § 9 a s osobitným predpisom.9abea) Podrobnosti o označovaní potravín a poľnohospodárskych produktov dobrovoľnými údajmi a o ich používaní na účely propagácie a marketingu ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-9b.odsek-3] Označovanie potravín a poľnohospodárskych produktov dobrovoľnými údajmi a ich používanie na účely propagácie a marketingu
+  (3) Ministerstvo na svojom webovom sídle zverejňuje zoznam potravín a poľnohospodárskych produktov označených podľa odseku 1; rozsah údajov o potravinách a poľnohospodárskych produktoch označených podľa odseku 1, ktoré sa v zozname zverejňujú, upraví všeobecne záväzný právny predpis podľa odseku 1.
+- [paragraf-12.odsek-3] Predaj potravín
+  (3) Podrobnosti o propagácii a marketingu poľnohospodárskych výrobkov a potravín ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-23.odsek-11] 
+  (11) Regionálne veterinárne a potravinové správy vydávajú stanovisko k návrhu všeobecne záväzného nariadenia obce, ak ide o predaj potravín podľa § 23 ods. 1 na trhových miestach podľa osobitného predpisu.17fa) Regionálne úrady verejného zdravotníctva vydávajú stanovisko k návrhu všeobecne záväzného nariadenia obce, ak ide o predaj potravín podľa § 23 ods. 2 písm. a) až d) na trhových miestach podľa osobitného predpisu.17fa)
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -48,12 +144,12 @@ opening formula: Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej re
     (1) Suroviny na výrobu hlbokozmrazenej potraviny musia byť zdravotne neškodné, v požadovanej kvalite a čerstvosti.
     (2) Príprava a hlboké zmrazenie sa musia realizovať okamžite za použitia vhodného technického zariadenia, aby sa chemické, biochemické a mikrobiologické zmeny obmedzili na minimum.
   § 3
-    (1) Na priame zmrazovanie možno používať v čistote vhodnej na priamy styk s potravinami len tieto zmrazovacie kvapalné látky:
+    (1) Na priame zmrazovanie možno používať v čistote1) vhodnej na priamy styk s potravinami len tieto zmrazovacie kvapalné látky:
       a) vzduch,
       b) dusík,
       c) oxid uhličitý.
-    (2) Teplota hlbokozmrazenej potraviny musí byť stála v každom bode a udržiavaná na hodnote – 18 °C alebo nižšej; krátke zvýšenie teploty nie viac ako o 3 °C je možné počas prepravy.
-    (3) Počas uchovávania hlbokozmrazenej potraviny v mraziacom zariadení v prevádzkarni sa pri zachovaní správnej skladovacej praxe môže teplota potraviny zvýšiť najviac o 3 °C za predpokladu, že nebude ohrozená teplota – 18 °C.
+    (2) Teplota hlbokozmrazenej potraviny musí byť v každom bode na hodnote -18 °C alebo nižšej.
+    (3) Počas skladovania, uchovávania alebo prepravy hlbokozmrazenej potraviny sa pri zachovaní správnej skladovacej a prepravnej praxe2) môže teplota potraviny prechodne zvýšiť najviac na -15 °C.
   § 4
     Hlbokozmrazená potravina, ktorá je určená na uvedenie na trh konečnému spotrebiteľovi, musí byť balená do vhodného obalu, ktorý ju chráni pred vysušením, znečistením, mikrobiálnou a inou vonkajšou kontamináciou.
   § 5
@@ -75,7 +171,7 @@ opening formula: Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej re
   § 8
     Touto vyhláškou sa preberajú právne záväzné akty Európskej únie uvedené v prílohe č. 3.
   § 9
-    Táto vyhláška bola prijatá v súlade s právne záväzným aktom Európskej únie v oblasti technických noriem a technických predpisov.1)
+    Táto vyhláška bola prijatá v súlade s právne záväzným aktom Európskej únie v oblasti technických noriem a technických predpisov.1a)
   § 10
     Zrušuje sa výnos Ministerstva pôdohospodárstva Slovenskej republiky a Ministerstva zdravotníctva Slovenskej republiky z 27. októbra 2003 č. 2986/2003-100, ktorým sa vydáva hlava Potravinového kódexu Slovenskej republiky upravujúca hlbokozmrazené potraviny a mrazené potraviny (oznámenie č. 480/2003 Z. z.).
   § 11
@@ -125,5 +221,7 @@ opening formula: Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej re
       1. Smernica Rady 89/108/EHS z 21. decembra 1988 o aproximácii právnych predpisov členských štátov týkajúcich sa rýchlozmrazených potravín určených na ľudskú spotrebu (Mimoriadne vydanie Ú. v. EÚ, kap. 13/zv. 9).
       2. Smernica Komisie 92/2/EHS z 13. januára 1992, ktorá stanovuje postup pri odoberaní vzoriek a analytickú metódu Spoločenstva pre úradnú kontrolu teplôt rýchlo zmrazených potravín určených na ľudskú spotrebu (Mimoriadne vydanie Ú. v. EÚ, kap. 13/zv. 11).
 POZNÁMKY POD ČIAROU
-  1) Smernica Európskeho parlamentu a Rady 98/34/ES z 22. júna 1998, ktorou sa ustanovuje postup pri poskytovaní informácií v oblasti technických noriem a predpisov, ako aj pravidiel vzťahujúcich sa na služby informačnej spoločnosti (Mimoriadne vydanie Ú. v. EÚ, kap. 13/zv. 20) v platnom znení.
+  1) Čl. 1 nariadenia Komisie (EÚ) č. 231/2012 z 9. marca 2012, ktorým sa ustanovujú špecifikácie prídavných látok uvedených v prílohách II a III k nariadeniu Európskeho parlamentu a Rady (ES) č. 1333/2008 (Ú. v. EÚ L 83, 22. 3. 2012).
+  1a) Smernica Európskeho parlamentu a Rady 98/34/ES z 22. júna 1998, ktorou sa ustanovuje postup pri poskytovaní informácií v oblasti technických noriem a predpisov, ako aj pravidiel vzťahujúcich sa na služby informačnej spoločnosti (Mimoriadne vydanie Ú. v. EÚ, kap. 13/zv. 20) v platnom znení.
+  2) Príloha II nariadenia Európskeho parlamentu a Rady (ES) č. 852/2004 z 29. apríla 2004 o hygiene potravín (Ú. v. EÚ L 139, 30. 4. 2004) v platnom znení.
 </regulation_text>

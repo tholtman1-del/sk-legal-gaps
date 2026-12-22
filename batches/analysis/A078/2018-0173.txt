@@ -9,6 +9,13 @@ title: o zákonných meracích jednotkách
 opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky podľa § 59 písm. a) zákona č. 157/2018 Z. z. o metrológii a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20200613, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 432/2019 (VYHLÁŠKA): Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky podľa § 59 písm. a) zákona č. 157/2018 Z. z. o metrológii a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 59 ods. 1 písm. a) of act 157/2018 (printed as „§ 59 písm. a) zákona č. 157/2018 Z. z.“)
 [version 20180607: PROVISION NOT FOUND]
@@ -33,12 +40,34 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
       l) najväčšiu dovolenú chybu v používaní pre jednotlivé druhy určených meradiel,
       m) podrobnosti o spotrebiteľskom balení, požiadavky na určité výrobky v spotrebiteľskom balení a pre ne ustanovené hodnoty menovitého množstva, požiadavky na kontrolu množstva výrobku v spotrebiteľskom balení a referenčnú metódu štatistickej kontroly skutočného obsahu, tvar značky „e“, podrobnosti o fľaši ako odmernej nádobe, požiadavky na kontrolu skutočného objemu fľaše ako odmernej nádoby a referenčné metódy kontroly skutočného objemu fľaše ako odmernej nádoby a
       n) vzor preukazu inšpektora.
+[version 20250101] lead-in of enclosing unit: Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví
+[version 20250101] cited unit:
+  a) definíciu základnej jednotky, spôsob tvorby odvodenej jednotky od základnej jednotky, násobku základnej jednotky, násobku odvodenej jednotky od základnej jednotky, inej povolenej jednotky, ako je uvedená v § 7 písm. a) až c), ako aj zloženej jednotky a symbol jednotky,
+[version 20250101] enclosing section:
+  § 59
+  Splnomocňovacie ustanovenie
+    Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví
+      a) definíciu základnej jednotky, spôsob tvorby odvodenej jednotky od základnej jednotky, násobku základnej jednotky, násobku odvodenej jednotky od základnej jednotky, inej povolenej jednotky, ako je uvedená v § 7 písm. a) až c), ako aj zloženej jednotky a symbol jednotky,
+      b) podrobnosti o rozvoji, uchovávaní a používaní národného etalónu a vykonávaní dohľadu nad národným etalónom,
+      c) podrobnosti o certifikácii referenčného materiálu a uznávaní referenčného materiálu certifikovanom v inom štáte,
+      d) druhy určených meradiel a oblasť ich použitia,
+      e) podrobnosti o spôsobe metrologickej kontroly,
+      f) podrobnosti o technických požiadavkách a metrologických požiadavkách na jednotlivé druhy určených meradiel vrátane metód ich technických skúšok a podrobnosti o postupe pri schvaľovaní typu a postupe pri overovaní určených meradiel,
+      g) značku schváleného typu a osobitnú značku podľa § 12 a spôsob ich umiestnenia,
+      h) čas platnosti overenia jednotlivých druhov určených meradiel a spôsob počítania času platnosti overenia,
+      i) spôsob vykonania prvotného overenia podľa § 26 ods. 13,
+      j) podrobnosti o lehote podľa § 26 ods. 14,
+      k) overovaciu značku a spôsob jej umiestnenia,
+      l) najväčšiu dovolenú chybu v používaní pre jednotlivé druhy určených meradiel,
+      m) podrobnosti o spotrebiteľskom balení, požiadavky na určité výrobky v spotrebiteľskom balení a pre ne ustanovené hodnoty menovitého množstva, požiadavky na kontrolu množstva výrobku v spotrebiteľskom balení a referenčnú metódu štatistickej kontroly skutočného obsahu, tvar značky „e“, podrobnosti o fľaši ako odmernej nádobe, požiadavky na kontrolu skutočného objemu fľaše ako odmernej nádoby a referenčné metódy kontroly skutočného objemu fľaše ako odmernej nádoby,
+      n) vzor preukazu inšpektora a
+      o) podrobnosti o štatistickej kontrole, druhy určených meradiel na štatistickú kontrolu, náležitosti žiadosti o vykonanie štatistickej kontroly, kritériá určenia základného súboru, rozsahu výberu a náhradného výberu, požiadavky na manipuláciu, skladovanie a prepravu určených meradiel, podrobnosti o kontrole úplnosti a stavu výberu, požiadavky na štatistickú výberovú skúšku a vyhodnotenie, náležitosti záznamu výsledkov štatistickej výberovej skúšky, podrobnosti o štatistickej výberovej skúške, náležitosti dokladu o predĺžení platnosti overenia, čas predĺženia času platnosti overenia a náležitosti zamietacieho listu.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 157/2018 o metrológii a o zmene a doplnení niektorých zákonov (version(s): 20180607, 20180701)
+## Act 157/2018 o metrológii a o zmene a doplnení niektorých zákonov (version(s): 20180607, 20180701, 20250101)
 - [paragraf-59.odsek-1] Splnomocňovacie ustanovenie
   Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví
     a) definíciu základnej jednotky, spôsob tvorby odvodenej jednotky od základnej jednotky, násobku základnej jednotky, násobku odvodenej jednotky od základnej jednotky, inej povolenej jednotky, ako je uvedená v § 7 písm. a) až c), ako aj zloženej jednotky a symbol jednotky,
@@ -55,6 +84,23 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
     l) najväčšiu dovolenú chybu v používaní pre jednotlivé druhy určených meradiel,
     m) podrobnosti o spotrebiteľskom balení, požiadavky na určité výrobky v spotrebiteľskom balení a pre ne ustanovené hodnoty menovitého množstva, požiadavky na kontrolu množstva výrobku v spotrebiteľskom balení a referenčnú metódu štatistickej kontroly skutočného obsahu, tvar značky „e“, podrobnosti o fľaši ako odmernej nádobe, požiadavky na kontrolu skutočného objemu fľaše ako odmernej nádoby a referenčné metódy kontroly skutočného objemu fľaše ako odmernej nádoby a
     n) vzor preukazu inšpektora.
+- [paragraf-59.odsek-1] Splnomocňovacie ustanovenie
+  Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví
+    a) definíciu základnej jednotky, spôsob tvorby odvodenej jednotky od základnej jednotky, násobku základnej jednotky, násobku odvodenej jednotky od základnej jednotky, inej povolenej jednotky, ako je uvedená v § 7 písm. a) až c), ako aj zloženej jednotky a symbol jednotky,
+    b) podrobnosti o rozvoji, uchovávaní a používaní národného etalónu a vykonávaní dohľadu nad národným etalónom,
+    c) podrobnosti o certifikácii referenčného materiálu a uznávaní referenčného materiálu certifikovanom v inom štáte,
+    d) druhy určených meradiel a oblasť ich použitia,
+    e) podrobnosti o spôsobe metrologickej kontroly,
+    f) podrobnosti o technických požiadavkách a metrologických požiadavkách na jednotlivé druhy určených meradiel vrátane metód ich technických skúšok a podrobnosti o postupe pri schvaľovaní typu a postupe pri overovaní určených meradiel,
+    g) značku schváleného typu a osobitnú značku podľa § 12 a spôsob ich umiestnenia,
+    h) čas platnosti overenia jednotlivých druhov určených meradiel a spôsob počítania času platnosti overenia,
+    i) spôsob vykonania prvotného overenia podľa § 26 ods. 13,
+    j) podrobnosti o lehote podľa § 26 ods. 14,
+    k) overovaciu značku a spôsob jej umiestnenia,
+    l) najväčšiu dovolenú chybu v používaní pre jednotlivé druhy určených meradiel,
+    m) podrobnosti o spotrebiteľskom balení, požiadavky na určité výrobky v spotrebiteľskom balení a pre ne ustanovené hodnoty menovitého množstva, požiadavky na kontrolu množstva výrobku v spotrebiteľskom balení a referenčnú metódu štatistickej kontroly skutočného obsahu, tvar značky „e“, podrobnosti o fľaši ako odmernej nádobe, požiadavky na kontrolu skutočného objemu fľaše ako odmernej nádoby a referenčné metódy kontroly skutočného objemu fľaše ako odmernej nádoby,
+    n) vzor preukazu inšpektora a
+    o) podrobnosti o štatistickej kontrole, druhy určených meradiel na štatistickú kontrolu, náležitosti žiadosti o vykonanie štatistickej kontroly, kritériá určenia základného súboru, rozsahu výberu a náhradného výberu, požiadavky na manipuláciu, skladovanie a prepravu určených meradiel, podrobnosti o kontrole úplnosti a stavu výberu, požiadavky na štatistickú výberovú skúšku a vyhodnotenie, náležitosti záznamu výsledkov štatistickej výberovej skúšky, podrobnosti o štatistickej výberovej skúške, náležitosti dokladu o predĺžení platnosti overenia, čas predĺženia času platnosti overenia a náležitosti zamietacieho listu.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -62,13 +108,13 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
 § 1
   Definície základných jednotiek sústavy meracích jednotiek
     Definícia základnej jednotky sústavy meracích jednotiek (ďalej len „základná jednotka“):
-      a) meter podľa § 7 písm. a) prvého bodu zákona je dĺžka dráhy, ktorú prejde svetlo vo vákuu za 1/299 792 458 sekundy,
-      b) kilogram podľa § 7 písm. a) druhého bodu zákona je hmotnosť, ktorá sa rovná hmotnosti medzinárodného prototypu kilogramu uloženého v Medzinárodnom úrade pre váhy a miery,
-      c) sekunda podľa § 7 písm. a) tretieho bodu zákona je čas, ktorý sa rovná 9 192 631 770 periódam žiarenia, ktoré zodpovedá prechodu medzi dvoma hladinami veľmi jemnej štruktúry základného stavu atómu cézia 133,
-      d) ampér podľa § 7 písm. a) štvrtého bodu zákona je stály elektrický prúd, ktorý pri prietoku dvoma priamymi rovnobežnými a nekonečne dlhými vodičmi zanedbateľného kruhového prierezu umiestnenými vo vákuu vo vzájomnej vzdialenosti 1 m vyvolá medzi nimi silu 2 × 10-7 newtonu na jeden meter dĺžky vodičov,
-      e) kelvin podľa § 7 písm. a) piateho bodu zákona je 1/273,16 časti termodynamickej teploty trojného bodu vody, pričom táto definícia sa vzťahuje na vodu, ktorá má izotopické zloženie vymedzené týmito pomermi látkového množstva: 0,00015576 molu 2H na mol 1H; 0,0003799 molu 17O na mol 16O a 0,0020052 molu 18O na mol 16O,
-      f) mól podľa § 7 písm. a) šiesteho bodu zákona je látkové množstvo sústavy, ktorá obsahuje práve toľko elementárnych entít, koľko je atómov v 0,012 kilogramu uhlíka 12; pri používaní základnej jednotky mól sa špecifikujú elementárne entity, ktorými môžu byť atómy, molekuly, ióny, elektróny, iné častice alebo špecifikované skupiny týchto častíc,
-      g) kandela podľa § 7 písm. a) siedmeho bodu zákona je svietivosť zdroja, ktorý v danom smere vysiela monochromatické žiarenie s frekvenciou 540 × 1012 hertzov a ktorého žiarivosť v tomto smere je 1/683 wattu na steradián.
+      a) sekunda podľa § 7 písm. a) tretieho bodu zákona sa definuje ako pevne určená číselná hodnota frekvencie žiarenia, ktoré zodpovedá prechodu medzi dvoma hladinami hyperjemnej štruktúry základného stavu atómu cézia 133, ΔνCs, rovná 9 192 631 770, ak je vyjadrená v jednotke Hz, ktorá sa rovná s-1,
+      b) meter podľa § 7 písm. a) prvého bodu zákona sa definuje ako pevne určená číselná hodnota rýchlosti svetla vo vákuu c rovná 299 792 458, ak je vyjadrená v jednotke m · s-1 a sekunda je definovaná prostredníctvom ΔνCs,
+      c) kilogram podľa § 7 písm. a) druhého bodu zákona sa definuje ako pevne určená číselná hodnota Planckovej konštanty h rovná 6,626 070 15 × 10-34, ak je vyjadrená v jednotke J · s, ktorá sa rovná súčinu kg · m2 · s-1, ak meter a sekunda sú definované prostredníctvom c a ΔνCs,
+      d) ampér podľa § 7 písm. a) štvrtého bodu zákona sa definuje ako pevne určená číselná hodnota elementárneho náboja e rovná 1,602 176 634 × 10-19, ak je vyjadrená v jednotke C, ktorá sa rovná súčinu A · s, ak sekunda je definovaná prostredníctvom ΔνCs,
+      e) kelvin podľa § 7 písm. a) piateho bodu zákona sa definuje ako pevne určená číselná hodnota Boltzmannovej konštanty k rovná 1,380 649 × 10-23, ak je vyjadrená v jednotke J · K-1, ktorá sa rovná súčinu kg · m2 · s-2 · K-1, ak kilogram, meter a sekunda sú definované prostredníctvom h, c a ΔνCs,
+      f) mól podľa § 7 písm. a) šiesteho bodu zákona sa definuje tak, že jeden mól obsahuje presne 6,022 140 76 × 1023 elementárnych entít, pričom toto číslo je pevne určená číselná hodnota Avogadrovej konštanty, NA, ak je vyjadrená v jednotke mol-1 a nazýva sa Avogadrovo číslo; látkové množstvo, symbol n, systému je mierou počtu špecifikovaných elementárnych entít, pričom týmito entitami môžu byť atómy, molekuly, ióny, elektróny, iné častice alebo špecifikované skupiny častíc,
+      g) kandela podľa § 7 písm. a) siedmeho bodu zákona sa definuje ako pevne určená číselná hodnota svetelnej účinnosti monochromatického žiarenia s frekvenciou 540 × 1012 Hz, Kcd, rovná 683, ak je vyjadrená v jednotke lm · W-1, ktorá sa rovná súčinu cd · sr · W-1 alebo súčinu cd · sr · kg-1 · m-2 · s3, ak kilogram, meter a sekunda sú definované prostredníctvom h, c a ΔνCs.
   § 2
   Iný spôsob vyjadrenia základnej jednotky termodynamickej teploty
     Okrem termodynamickej teploty, ktorej symbolom je T, sa používa aj Celziova teplota, ktorej symbolom je t. Jednotkou Celziovej teploty je stupeň Celzia, ktorého symbol je °C. Celziova teplota je definovaná ako rozdiel t = T – T0 medzi dvoma termodynamickými teplotami T a T0, kde T0 = 273,15 K. Teplotný interval alebo rozdiel teplôt môže byť vyjadrený v kelvinoch alebo v stupňoch Celzia. Jednotka stupeň Celzia sa rovná jednotke kelvin.
@@ -166,5 +212,6 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
       | dĺžková hmotnosť textilnej priadze a vláken | tex | tex | 1 tex = 10-6 kg · m-1 |
       | tlak krvi a iných telesných tekutín | milimeter ortuťového stĺpca | mm Hg | 1 mm Hg = 133,322 Pa |
   Príloha č. 7k vyhláške č. 173/2018 Z. z.
-      Smernica Rady 80/181/EHS z 20. decembra 1979 o aproximácii právnych predpisov členských štátov, týkajúcich sa meracích jednotiek a rušiaca smernicu 71/354/EHS (Mimoriadne vydanie Ú. v. ES, kap. 13/zv. 6; Ú. v. ES L 39, 15. 2. 1980) v znení smernice Rady 85/1/EHS z 18. decembra 1984 (Mimoriadne vydanie Ú. v. ES, kap. 11/zv. 56; Ú. V. ES L 2, 3. 1. 1985), smernice Rady 89/617/EHS z 27. novembra 1989 (Mimoriadne vydanie Ú. v. ES, kap. 13/zv. 10; Ú. v. ES L 357, 7. 12. 1989), smernice Európskeho parlamentu a Rady 1999/103/ES z 24. januára 2000 (Mimoriadne vydanie Ú. v. ES, kap. 13/zv. 24; Ú. v. ES L 34, 9. 2. 2000) a smernice Európskeho parlamentu a Rady 2009/3/ES z 11. marca 2009 (Ú. v. EÚ L 114, 7. 5. 2009).
+      1. Smernica Rady 80/181/EHS z 20. decembra 1979 o aproximácii právnych predpisov členských štátov, týkajúcich sa meracích jednotiek a rušiaca smernicu 71/354/EHS (Mimoriadne vydanie Ú. v. ES, kap. 13/zv. 6; Ú. v. ES L 39, 15. 2. 1980) v znení smernice Rady 85/1/EHS z 18. decembra 1984 (Mimoriadne vydanie Ú. v. ES, kap. 11/zv. 56; Ú. v. ES L 2, 3. 1. 1985), smernice Rady 89/617/EHS z 27. novembra 1989 (Mimoriadne vydanie Ú. v. ES, kap. 13/zv. 10; Ú. v. ES L 357, 7. 12. 1989), smernice Európskeho parlamentu a Rady 1999/103/ES z 24. januára 2000 (Mimoriadne vydanie Ú. v. ES, kap. 13/zv. 24; Ú. v. ES L 34, 9. 2. 2000) a smernice Európskeho parlamentu a Rady 2009/3/ES z 11. marca 2009 (Ú. v. EÚ L 114, 7. 5. 2009).
+      2. Smernica Komisie (EÚ) 2019/1258 z 23. júla 2019, ktorou sa na účely prispôsobenia technickému pokroku mení príloha k smernici Rady 80/181/EHS, pokiaľ ide o definície základných jednotiek SI (Ú. v. EÚ L 196, 24. 7. 2019).
 </regulation_text>

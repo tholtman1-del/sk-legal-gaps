@@ -13,6 +13,7 @@ from pathlib import Path
 
 from lxml import html
 
+from . import parse as P
 from .slovlex import SlovLex
 
 UNCHANGED, CHANGED, GONE, UNKNOWN = "unchanged", "changed", "gone", "not located"
@@ -136,8 +137,128 @@ def wording_note(sl, year: int, num: int, findings: list[dict]) -> str:
             + "\n</current_wording>")
 
 
+FULL_CHARS = 150_000
+
+
+def _squash(text: str) -> str:
+    return " ".join(text.split())
+
+
+class _Acts:
+    """Current text of the cited statutes, parsed once per run."""
+
+    def __init__(self, sl, today: str | None):
+        self.sl, self.today, self.seen = sl, today, {}
+
+    def get(self, target: str):
+        if target not in self.seen:
+            num, year = (int(x) for x in target.split("/"))
+            version, _, current = versions(self.sl, year, num, self.today)
+            self.seen[target] = (version, current, P._doc(current) if current else None)
+        return self.seen[target]
+
+
+def _unit_check(acts: _Acts, target: str, anchor: str, is_range: bool, shown: set) -> dict | None:
+    """The cited unit and its section in the current version of the statute."""
+    version, _, doc = acts.get(target)
+    if doc is None:
+        return None
+    el = P.find_element(doc, anchor)
+    if el is None and ".pismeno-" in anchor and ".odsek-" not in anchor:
+        el = P.find_element(doc, anchor.replace(".pismeno-", ".odsek-1.pismeno-"))
+    if el is None:
+        return {"version": version, "found": False}
+    unit = el.getparent() if is_range and el.getparent() is not None else el
+    par = P.container_paragraf(el)
+    check = {"version": version, "found": True, "unit_text": P.element_text(unit, FULL_CHARS),
+             "lead_texts": P.lead_texts(unit), "paragraf_text": ""}
+    if par is not unit:
+        key = (target, par.get("id"))
+        check["paragraf_text"] = (f"[the same section as shown above for act {target}]" if key in shown
+                                  else P.element_text(par, FULL_CHARS))
+        shown.add(key)
+    return check
+
+
+def current_record(r: dict, sl, today: str | None = None) -> dict | None:
+    """The record rebuilt on the current consolidated text of an amended regulation, with the powers
+    cited by the amending regulations. None when the text has not changed since publication."""
+    year, num = r["year"], r["num"]
+    version, original, current = versions(sl, year, num, today)
+    if not original or not current or version == "as published":
+        return None
+    old, new = P.parse_regulation(original, r["id"]), P.parse_regulation(current, r["id"])
+    if _squash(old.body) == _squash(new.body):
+        return None
+
+    acts, shown = _Acts(sl, today), set()
+    out = json.loads(json.dumps(r))
+    out["regulation"]["body"] = new.body
+    out["regulation"]["title"] = new.title or out["regulation"]["title"]
+
+    known = set()
+    for c in out["citations"]:
+        if not c.get("anchor"):
+            continue
+        known.add((c["target"], c["anchor"]))
+        check = _unit_check(acts, c["target"], c["anchor"], c.get("is_range", False), shown)
+        if check:
+            c["checks"] = [k for k in c.get("checks", []) if k["version"] != check["version"]] + [check]
+            c["current_found"] = check["found"]
+
+    amending = list(dict.fromkeys(old.relations.get("Predpis je menený", [])
+                                  + new.relations.get("Predpis je menený", [])))
+    amendments = []
+    for aid in amending:
+        a_num, a_year = (int(x) for x in aid.split("/"))
+        text = sl.version(a_year, a_num)
+        try:
+            amend = P.parse_regulation(text, aid) if text else None
+        except ValueError:
+            amend = None
+        if amend is None:
+            amendments.append({"id": aid, "kind": "", "preamble": "(text not available)"})
+            continue
+        amendments.append({"id": aid, "kind": amend.kind_label, "preamble": amend.preamble})
+        for cite in amend.citations:
+            if not cite.anchor or (cite.target, cite.anchor) in known:
+                continue
+            check = _unit_check(acts, cite.target, cite.anchor, cite.is_range, shown)
+            if not check:
+                continue
+            known.add((cite.target, cite.anchor))
+            out["citations"].append({"target": cite.target, "anchor": cite.anchor,
+                                     "text": f"{cite.text} [cited by the amending instrument {aid}]",
+                                     "label": P.anchor_label(cite.anchor), "is_range": cite.is_range,
+                                     "checks": [check], "current_found": check["found"]})
+
+    # delegations of the current statute versions that were not in the versions checked at issue
+    for target in dict.fromkeys(c["target"] for c in out["citations"]):
+        act_version, act_html, _ = acts.get(target)
+        if not act_html:
+            continue
+        act = out["acts"].setdefault(target, {"versions_checked": [], "delegations": [],
+                                              "current_version": act_version})
+        if all(v["version"] != act_version for v in act["versions_checked"]):
+            act["versions_checked"].append({"version": act_version})
+        have = {_squash(d["text"]) for d in act["delegations"]}
+        for d in P.find_delegations(act_html):
+            if _squash(d.text) not in have:
+                act["delegations"].append({"anchor": d.anchor, "heading": d.heading, "text": d.text})
+
+    out["text_version"] = {"version": version, "amendments": amendments}
+    return out
+
+
+def current_text_stems(root: Path = Path(".")) -> set[str]:
+    """Regulations whose analysis prompt already carries the current text."""
+    return {p.stem for p in (root / "batches" / "analysis").glob("*/*.txt")
+            if "\n<text_version>" in p.read_text(encoding="utf-8")}
+
+
 def check(data: Path = Path("data"), root: Path = Path("."), today: str | None = None) -> list[dict]:
     sl = SlovLex(data / "cache")
+    on_current = current_text_stems(root)
     rows = []
     for path in sorted((root / "results" / "analysis").glob("*.json")):
         res = json.loads(path.read_text(encoding="utf-8"))
@@ -145,6 +266,8 @@ def check(data: Path = Path("data"), root: Path = Path("."), today: str | None =
             continue
         year, num = (int(x) for x in path.stem.split("-"))
         version, original, current = versions(sl, year, num, today)
+        if path.stem in on_current:
+            original = current
         verdicts = {}
         vpath = root / "results" / "verify" / path.name
         if vpath.exists():
