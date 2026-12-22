@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A093"
+ },
+ "regulation_summary": "Ministry of Health decree recognising borehole LH-1 in Legnava as a natural mineral water source (total mineralisation 2085 mg/l, CO2 3265 mg/l) and declaring protective zones I and II, with boundary and hydrogeological descriptions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 65 ods. 14 zákona č. 277/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Recognition of a natural source as a natural healing source or natural mineral water source, declaration of its protective zone, and revocation of both.",
+   "notes": "In force when the decree was issued and took effect. Act 277/1994 was repealed by 538/2005 from 2006-01-01, which keeps the measure alive by a transitional clause."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the source meets all statutory suitability criteria depends on expert documents not supplied; the figures stated (mineralisation below 5 g/l, CO2 above 1 g/l) are consistent with § 65 ods. 5. The map annexes are images that were not supplied, so the mapped zones could not be compared with the written description. Act 277/1994 was repealed by 538/2005; continued validity rests on the latter's § 50, seen only as an excerpt in the automatic check."
+}

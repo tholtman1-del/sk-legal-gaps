@@ -1,0 +1,40 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A093"
+ },
+ "regulation_summary": "Ministry of Defence decree on assessing the health and psychological fitness and physical preparedness of citizens applying to serve as professional soldiers, and the health fitness of serving soldiers; it also introduces a five-yearly psychological assessment of serving soldiers (§ 4). Repeals decree 426/2015.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 9 zákona č. 281/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministerstvo obrany)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Assessment of the health fitness of a citizen for admission to state service; method of assessing psychological fitness and physical preparedness of a citizen for admission.",
+   "notes": "Inserted with effect from 2023-01-01 (amendment 420/2022); not in the 2022-11-01 version. The decree was issued before that date but took effect on the same day, which is acceptable. Covers citizens only, not serving soldiers."
+  },
+  {
+   "citation": "§ 101 ods. 6 zákona č. 281/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministerstvo obrany)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Assessment of the health fitness of a professional soldier to perform state service or a function.",
+   "notes": "Says nothing about psychological fitness."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 (with príloha č. 4 as applied to serving soldiers)",
+   "regulation_quote": "Posúdenie psychickej spôsobilosti profesionálneho vojaka počas výkonu štátnej služby na vylúčenie klinicko-psychologickej symptomatológie a identifikáciu príznakov ochorení vykoná psychológ s odbornou spôsobilosťou na výkon špecializovaných pracovných činností v špecializačnom odbore klinická psychológia každých päť rokov psychodiagnostickým vyšetrením podľa prílohy č. 4.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 101 ods. 6 zákona č. 281/2015 Z. z.; § 18 ods. 9 písm. b)",
+   "delegation_quote": "Posudzovanie zdravotnej spôsobilosti profesionálneho vojaka na výkon štátnej služby alebo na výkon funkcie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 18 ods. 9 písm. b) delegates the method of assessing psychological fitness only for a citizen seeking admission ('občana na prijatie do štátnej služby'). § 101 ods. 6 delegates only the assessment of the health fitness of serving soldiers. The Act treats health fitness and psychological fitness as distinct (§ 18 ods. 4 písm. a) and b)). § 4 introduces a separate periodic psychological assessment of serving soldiers, with its own verdicts and a five-year interval, which also goes beyond the decree's own title. No other enabling clause supplied covers it. The counter-argument is that mental health is part of 'zdravotná spôsobilosť', which the reference to identifying symptoms of illness supports.",
+   "practical_consequence": "Serving professional soldiers are subjected every five years to a psychological examination whose outcome (e.g. 'psychický stav nekompenzovaný') may feed into fitness decisions and end of service. A soldier challenging a resulting fitness or discharge decision before an administrative court could raise it (referral under Art. 144(2)), and an entitled applicant under Art. 130 could petition the Constitutional Court; § 4 could be found non-conforming with Art. 123 and, as it burdens privacy, Art. 13. Removing it would leave periodic psychological screening of armed personnel without a rule.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annexes č. 1, 2 and 5 (list of diseases, specialisation criteria, physical norms) are only download references and were not reviewed. The whole Act 281/2015 was not supplied: a provision elsewhere in it imposing a duty on serving soldiers to undergo psychological examination, which would affect the assessment of § 4, could not be checked."
+}

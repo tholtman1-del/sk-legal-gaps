@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A093"
+ },
+ "regulation_summary": "Ministry of Health decree recognising borehole ŠB-12 in Tornaľa (cadastre Gemer) as a natural mineral water source and stating its composition (total mineralisation 2500 mg/l, CO2 978.8 mg/l). No protective zone is declared.",
+ "basis_assessment": [
+  {
+   "citation": "§ 65 ods. 14 zákona č. 277/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Recognition of a natural source as a natural healing source or natural mineral water source, declaration of its protective zone, and revocation of both.",
+   "notes": "In force when the decree was issued and took effect. Act 277/1994 was repealed by 538/2005 from 2006-01-01, which keeps the measure alive by a transitional clause."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 1 a 2",
+   "regulation_quote": "slabo kyslá, studená, hypotonická, so zvýšeným obsahom fluóru, s celkovou mineralizáciou 2 500 mg . l-1, s teplotou 17,5 oC, s obsahom plynu CO2 978,8 mg . l-1",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 65 ods. 14 zákona č. 277/1994 Z. z. (to be read with § 65 ods. 5 písm. a))",
+   "delegation_quote": "Prírodné zdroje vôd, ktoré sú vhodné na uznanie za zdroje prírodných minerálnych vôd, sú podzemné vody, ktoré sa od iných podzemných vôd odlišujú tým, že spĺňajú tieto vlastnosti: a) obsah v nich rozpustených tuhých látok nepresahuje päť gramov v jednom litri a obsah rozpusteného oxidu uhličitého je vyšší ako jeden gram v jednom litri vody",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 65 ods. 5 písm. a) makes a CO2 content above one gram per litre a condition of suitability for recognition as a natural mineral water source. The decree itself records 978,8 mg per litre, below that threshold, yet recognises the source. The delegation in ods. 14 permits recognition only of sources that are capable of recognition under the Act. Counter-arguments: the shortfall is small; the decree speaks of 'plyn CO2' rather than dissolved CO2; § 65 ods. 3 does not repeat the threshold; and an EU-conform reading (natural mineral waters need not be carbonated) might be advanced.",
+   "practical_consequence": "Affects the operator bottling or using the source and owners of affected land. A competitor or affected owner could raise the conflict incidentally before an administrative court (referral under Art. 144(2)), or an entitled applicant under Art. 130 could petition the Constitutional Court (Art. 125(1)(b)); the recognition provision could lose effect. No direct health risk follows from the low CO2 content; the issue is the lawfulness of the status as recognised natural mineral water. The later regime of act 538/2005, which deems earlier recognitions valid, may have different criteria and would reduce the practical effect.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only the 2005-01-01 consolidated text of § 65 was supplied; an intervening amendment of ods. 5 or a special exception could not be checked. The expert analyses behind the recognition were not supplied, so how the CO2 figure was measured is unknown. § 65 ods. 14 also speaks of declaring the source's protective zone together with recognition; no zone is declared here, which is an omission rather than an excess of authority (it may have been intended for a separate decree) and is not reported as a finding. Act 277/1994 was repealed by 538/2005; continued validity rests on the latter's § 50, seen only as an excerpt in the automatic check."
+}

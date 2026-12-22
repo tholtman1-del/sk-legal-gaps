@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A093"
+ },
+ "regulation_summary": "Ministry of Health decree declaring protective zones I and II of natural healing sources in Korytnica, referring to annexes and map deposit places, and repealing § 2 of decree 113/2002 and decree 116/2002.",
+ "basis_assessment": [
+  {
+   "citation": "§ 65 ods. 14 zákona č. 277/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Recognition of a natural source as a natural healing source or natural mineral water source, declaration of its protective zone, and revocation of both.",
+   "notes": "In force when the decree was issued and took effect. Act 277/1994 was repealed by 538/2005 from 2006-01-01, which keeps the measure alive by a transitional clause."
+  }
+ ],
+ "findings": [],
+ "limitations": "The repealed decrees were not supplied. The supplied text contains only the headings of the map annexes; the boundary and hydrogeological annexes referred to in § 1 are not reproduced and could not be reviewed. Act 277/1994 was repealed by 538/2005; continued validity rests on the latter's § 50, seen only as an excerpt in the automatic check."
+}
