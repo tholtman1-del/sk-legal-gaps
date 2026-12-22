@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation transposing the product part of Directive (EU) 2019/882 (accessibility requirements for computer systems, self-service terminals, consumer terminal equipment and e-readers): requirements, duties of manufacturers, authorised representatives, importers and distributors, presumption of conformity, internal production control, CE marking, fundamental alteration and disproportionate burden, and a transitional rule for self-service terminals. Repeals Government Regulation 282/2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of consumer protection",
+   "notes": "Area-based authorisation limited by § 2 ods. 2."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of technical regulations and standards",
+   "notes": "Covers accessibility requirements, conformity assessment and marking of products. Operator duties are expressly tied to Act 56/2018, including the clauses that let technical regulations set further duties (§ 5 ods. 1 písm. r), § 6 ods. 5, § 7 ods. 2 písm. l), § 8 ods. 2 písm. g)). The transitional rule in § 16 is permissive and corresponds to the option in the Directive."
+  }
+ ],
+ "findings": [],
+ "limitations": "Acts 56/2018 and 351/2022 and Directive (EU) 2019/882 were not supplied; Annex 2 (examples of solutions) is not reproduced. Some duties of distributors (§ 8 písm. d) and e): keeping the declaration of conformity, providing technical documentation, keeping a register of complaints) may go beyond the Directive; they were not flagged because the regulation bases them on § 8 ods. 2 písm. g) of Act 56/2018, whose wording should be checked. § 16 addresses use of terminals by service providers, a matter linked to Act 351/2022; possible overlap with that Act could not be checked. The lead-in of § 2 ods. 1 of Act 19/2002 (version of 2006) still refers to the Association Agreement; not treated as a gap specific to this regulation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A084"
+ }
+}

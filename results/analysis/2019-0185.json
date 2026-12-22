@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Repeals Government Regulation 65/2006 on the electrical connection fitted to agricultural and forestry wheeled tractors for lighting and light-signalling devices on implements and trailers, following Regulation (EU) No 167/2013.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of transport",
+   "notes": "Technical requirements for tractor equipment fall within transport; the Government may repeal its own regulation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 19/2002 was supplied only in the version of 1 January 2006; its lead-in still refers to the Association Agreement, which affects all approximation regulations alike and was not treated as a gap here. The repealed regulation and Regulation (EU) No 167/2013 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A084"
+ }
+}

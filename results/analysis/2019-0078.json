@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government approximation regulation (consolidated as of 30 May 2026, amended by 113/2025 and 92/2026) transposing Directive 2000/14/EC on noise emission by equipment used outdoors: scope and definitions, free movement, duties of manufacturers and authorised representatives, conformity assessment, CE and guaranteed sound power marking, lists of equipment subject to limits or marking only, internal market emergency procedures and market surveillance by reference to Act 56/2018.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of consumer protection",
+   "notes": "Area-based authorisation limited by § 2 ods. 2."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of technical regulations and standards",
+   "notes": "Covers noise-related technical requirements, marking and conformity assessment of outdoor equipment. Additional economic-operator duties are tied to Act 56/2018 (§ 5 ods. 1 písm. r), § 6 ods. 5), and the emergency procedures in § 13a to § 4b of that Act. § 4 ods. 2 písm. a), shifting duties to the person placing equipment on the market where neither manufacturer nor representative is established in the EEA, implements the Directive within the authorisation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 56/2018 (including § 4b and § 5 ods. 1 písm. r)), Directive 2000/14/EC and its amending acts, and Regulation (EU) 2024/2747 were not supplied. Annexes 4, 9 (limit values table) and 10 are not reproduced, so the limit values could not be checked. Annex 3 incorporates measurement methods by referring directly to Commission delegated act (EU) 2024/1208, described as a delegated regulation although it amends a directive; its legal form could not be verified and, if it is a directive, incorporation by mere reference would be a question of transposition quality, not of statutory authority. The lead-in of § 2 ods. 1 of Act 19/2002 (version of 2006) still refers to the Association Agreement; not treated as a gap specific to this regulation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A084"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Repeals Government Regulation 35/2008 on technical requirements and conformity assessment of personal protective equipment, superseded by directly applicable Regulation (EU) 2016/425.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace",
+   "notes": "Personal protective equipment is connected with worker protection; point h (technical regulations) would fit a product-requirements regulation at least as well. The Government may in any event repeal its own regulation, so the choice of area raises no defensible gap."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 19/2002 was supplied only in the version of 1 January 2006; its lead-in still refers to the Association Agreement, which affects all approximation regulations alike and was not treated as a gap here. The repealed regulation, its original enabling provision and Regulation (EU) 2016/425 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A084"
+ }
+}
