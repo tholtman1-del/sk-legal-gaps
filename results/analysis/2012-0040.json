@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on cocoa and chocolate products (transposing Directive 2000/36/EC): product names and definitions, composition, permitted vegetable fats and added foods, labelling rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 zákona NR SR č. 152/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on food composition and quality, ingredients, technology, packaging, scope and manner of labelling, storage, transport, handling and circulation, sampling and examination.",
+   "notes": "§ 1–3 and Annexes 1–2 concern composition, ingredients and labelling and fall within the delegation. § 2 ods. 7 (use of sweeteners) is read as an ingredient rule that leaves the separate rules on food additives (§ 3 ods. 2 zákona) unaffected."
+  }
+ ],
+ "findings": [],
+ "limitations": "One row of the table in Annex 1 was shortened. The separate rules on food additives referred to by § 3 ods. 2 of the Act (which govern which sweeteners may be used) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A075"
+ }
+}

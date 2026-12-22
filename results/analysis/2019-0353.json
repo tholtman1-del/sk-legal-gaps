@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance prescribing the specimen form with information on consumer-credit intermediation that a financial agent must give the consumer; the specimen is in the annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 22 ods. 2 zákona č. 129/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií SR (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Specimen of the form with information on the intermediation of consumer credit.",
+   "notes": "§ 22(2), last sentence: „Vzor formulára s informáciami k sprostredkovaniu spotrebiteľského úveru ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“ The automatic resolution showing § 22 ods. 3 (not found in version 20190101) appears to be a numbering artefact: the delegation is in § 22 ods. 2. It appears to have been inserted with effect from 2020-01-01, the same day the decree took effect. Act 129/2010 was repealed by 312/2025; according to the automatic check the decree is kept in force by a transitional clause."
+  }
+ ],
+ "findings": [],
+ "limitations": "The specimen form in the annex was not supplied, so it could not be checked whether its fields require anything beyond information on intermediation. The amending act that inserted § 22(2) and the transitional clause of Act 312/2025 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A075"
+ }
+}

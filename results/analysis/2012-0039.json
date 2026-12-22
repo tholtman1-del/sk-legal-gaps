@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on coffee extracts and chicory extracts (transposing Directive 1999/4/EC): definitions, minimum dry matter and permitted sugar content, reserved names and labelling.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 zákona NR SR č. 152/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on food composition and quality, ingredients, technology, packaging, scope and manner of labelling, storage, transport, handling and circulation, sampling and examination.",
+   "notes": "§ 1–4 concern composition, quality and labelling of these foods and fall within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex listing the transposed EU act appears cut off after „v znení“; this does not affect the assessment of statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A075"
+ }
+}

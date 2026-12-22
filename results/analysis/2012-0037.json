@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on certain sugars for human consumption (transposing Directive 2001/111/EC and Directive 79/796/EEC): sales names, compositional and quality requirements, labelling rules and analytical test methods.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 zákona NR SR č. 152/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on food composition and quality, ingredients, technology, packaging, scope and manner of labelling, storage, transport, handling and circulation, principles of sampling and examination of samples.",
+   "notes": "§ 1–3 (names, quality requirements, labelling) and Annexes 1–2 (test methods, covered by the examination of samples) fall within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Part of the refractive index table in Annex 2 was shortened (326 rows) and formulas/tables not reproduced in text were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A075"
+ }
+}
