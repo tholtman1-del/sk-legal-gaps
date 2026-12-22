@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 14b regulates removal done as part of making archival documents accessible (archival processing): duplicates with identical content and form, and documents whose permanent value is reassessed. That can be read as a detail of evaluating records and their permanent documentary value (§ 33 ods. 1 písm. a)), of protecting and recording the archival heritage (písm. b) and c)) and of access to archival documents (písm. c)). What has permanent value defines what is an archival document, so reassessing it is the reverse of evaluation. The Act as a whole may also provide for such removal or for archival processing; only § 33 and short extracts were supplied, so this cannot be ruled out. Against this, the wording of písm. a) limits disposal expressly to registry records, and the decree leaves the grounds open with „najmä“.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The provision applies unless set aside. An owner or depositor affected by a removal decision could challenge it and a court could refer § 14b under Art. 144(2) or disregard it; destroyed documents could not be restored. Whether the challenge succeeds turns on what the Act says about removing archival documents.",
+   "human_checks": [
+    "Search the full current text of Act No. 395/2002 Coll. for provisions on removal (vyradenie) or destruction of archival documents and on their processing or making accessible.",
+    "Check whether § 14b applies to privately owned or deposited documents or only to documents the archive holds as state property.",
+    "Check the explanatory report of the amending decree that inserted § 14b."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The written instructions are internal management acts of the founder towards its own archive, not generally binding rules; a founder may instruct its archive on operations in a crisis without any delegation, and crisis legislation (not supplied) allows the organisation of public bodies to be adjusted. The instructions cannot override the access rights and limits set by the Act, so the sentence adds no restriction of its own. The difficulty is that it tells the archive to follow instructions instead of the decree's access rules, without criteria, in a matter the Ministry was told to regulate itself.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A researcher restricted under a founder's instruction could bring an administrative action; the court would test the restriction against the Act and give no effect to an instruction that goes beyond it. The decree sentence itself is unlikely to be the decisive issue.",
+   "human_checks": [
+    "Check whether Act No. 395/2002 Coll. or crisis legislation authorises founders to restrict access to archives during a declared emergency.",
+    "Check whether the founder instructions are meant to cover access by the public or only internal protection and evacuation measures."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V048"
+ }
+}

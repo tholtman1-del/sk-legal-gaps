@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 15 ods. 8 písm. f) of Act 581/2004 delegates the manner, scope ('rozsah') and dates of notifications of expenditure by type of care, and písm. h) has the decree set a maximum sum for special-case drug reimbursement, which belongs to the drug type of care. Amounts already approved and the expected cost of continuing approved treatment are committed expenditure needed to watch that maximum, so they can be read as part of the scope of the expenditure notification. Footnotes 6 and 7 tie 'odsúhlasená suma' to § 88 of Act 363/2011, which may itself provide for approvals and their reporting (not supplied). The defence is weaker for the forecast, which is an estimate rather than expenditure. § 11 ods. 9 (further data, decree in agreement with the Ministry of Finance) is not cited, and the decree does not show that agreement.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Only health insurers are affected. At most the reporting of approved sums and forecasts in § 4 ods. 3 could be questioned if an insurer were sanctioned for not filing it; a dispute is unlikely and the substantive spending limits are unaffected.",
+   "human_checks": [
+    "Read § 88 ods. 7 to 9 of Act 363/2011 Z. z. for any duty of insurers concerning approved sums and their reporting.",
+    "Check whether § 11 ods. 9 of Act 581/2004 and a decree under it (e.g. 522/2023 Z. z.) already require the same data, and whether the Ministry of Finance agreed to 64/2025.",
+    "Check the meaning of 'typ zdravotnej starostlivosti' for special-case drug reimbursement and the table in príloha č. 2 (not supplied)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V050"
+ }
+}

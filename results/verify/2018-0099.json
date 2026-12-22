@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The sentence clarifies the reach of the statutory monitoring duty and does not cut into it. § 64 ods. 1 of Act 87/2018, now supplied, defines personal monitoring as determining the worker's doses from external and internal exposure, and ods. 7 ties the controlled-zone duty to operation of the radiation sources („počas prevádzky zdrojov žiarenia“). A generator that is not in operation emits no ionising radiation, so there is no dose to determine in that zone. Stating this is a detail of personal monitoring and of protection at generator workplaces under § 162 ods. 1 písm. b), c) and g). No duty is added and no protection is lost.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No realistic legal or practical consequence: an operator relying on § 4 ods. 7 acts consistently with § 64 of the Act.",
+   "human_checks": [
+    "Confirm with a radiation protection expert that no generator covered by the provision causes residual exposure or activation while switched off (particle accelerators are the case to check, since § 7 applies § 4 to them by analogy)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V049"
+ }
+}

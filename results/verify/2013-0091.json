@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "An implementing decree does not necessarily lose effect when its enabling Act is repealed: a transitional provision of Act 452/2021 may keep it, and a new delegation on emergency calls in that Act could support successor rules. The supplied material shows only that § 133 repeals Act 351/2011, including § 57 ods. 13; it does not show the transitional provision. The finding reports that the decree was kept only until 2022-07-31, which would end the defence after that date. A carry-over without a time limit, or a new delegation that expressly preserves this decree, is not shown.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "The technical parameters of the decree can no longer be relied on against undertakings if the time-limited carry-over has expired; an undertaking pressed for non-compliance could say the decree has lapsed. Duties to provide caller identification and location data rest on Act 452/2021 itself and on any rules issued under it. The register should show the decree as no longer effective or it should be formally repealed.",
+   "human_checks": [
+    "Read the transitional provisions of Act No. 452/2021 Coll. and confirm the end date of the carry-over of decrees under Act No. 351/2011 Coll.",
+    "Check whether a later decree or an amendment of Act No. 452/2021 Coll. repealed, replaced or revived Decree No. 91/2013 Coll.",
+    "Check which instrument now sets the technical parameters for caller identification and location data."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V048"
+ }
+}

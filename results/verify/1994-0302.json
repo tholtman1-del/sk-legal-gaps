@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The duty binds the registry office, a public authority, not the parent. It is closely connected with issuing extracts (the birth certificate was never collected), which § 34 of Act 154/1994 lets the Ministry regulate in detail. Legislation on social-legal protection of children (Act No. 305/2005 Coll., not supplied) plainly exists and, as generally understood, lays a duty on persons and authorities to alert the child-protection authority to breaches of a child's rights; § 28a can be read as applying that duty to one typical warning sign, which would also give the data processing a statutory footing. The weakness of the defence is that non-collection of a certificate is not as such a breach of the child's rights, and § 34 says nothing about passing data to other authorities.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The sentence stays in force unless the Constitutional Court finds it non-conforming. A reported parent could complain to the data protection authority or bring an administrative action in which the court could refer the provision under Art. 144(2). Success depends on whether a statutory notification or information duty covers the case; practical harm is small.",
+   "human_checks": [
+    "Check Act No. 305/2005 Coll. (notification duties and information duties of municipalities and state bodies) for a provision covering non-collection of a birth certificate.",
+    "Check Act No. 154/1994 Coll. in full for an express power or duty of the registry office to report to the child-protection authority.",
+    "Identify which amending decree inserted § 28a and what legal basis its explanatory report relies on."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The sentence can be read as a capacity rule: a child under 15 cannot apply for an extract alone and the legal representative acts for the child, which is a detail of issuing extracts under § 34. A court would try to read it in conformity with § 18 of the Act. The wording does not allow that: it covers every extract concerning a child under 15, whoever applies. § 18(1) of the Act, now supplied, obliges the registry office to issue an extract also to family members, to persons with custody or foster care of the child, to court-appointed custodians who need not be legal representatives, and for official needs of state authorities, with no age limit.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "A person entitled under § 18(1) of the Act (for example a foster parent or a relative) who is refused an extract about a child under 15 could bring an administrative action; the court would apply the Act and could refer the decree sentence under Art. 144(2). The sentence is not automatically void.",
+   "human_checks": [
+    "Check whether any other provision of Act No. 154/1994 Coll. or of family legislation restricts extracts concerning children under 15 to the legal representative.",
+    "Check the current consolidated wording of § 36 ods. 2 and the amendment that inserted the third sentence.",
+    "Ask how registry offices apply the sentence to foster parents, relatives and public authorities."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V048"
+ }
+}

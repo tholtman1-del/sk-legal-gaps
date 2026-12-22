@@ -1,0 +1,42 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 55 ods. 9 allows the Authority to set details of approval for operation and of use, and § 6 ods. 10 details of the security of technical means generally. § 2 ods. 12 is exceptional, requires the Authority's consent and requires the security level for the higher classification to be preserved by other measures, so it can be read as regulating use rather than certification. This does not overcome the Act: § 56 ods. 3 grants a certificate for a specific level and ods. 4 extends it only downwards, § 55 ods. 2 allows use only under the certificate's conditions, and no supplied provision allows an exception by consent.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "A consent under § 2 ods. 12 would give doubtful cover: in a sanction or liability case about processing higher-classified information on lower-approved equipment, a court could apply §§ 55 and 56 directly or refer the decree provision under Art. 144(2). The provision is not automatically void.",
+   "human_checks": [
+    "Check later versions of §§ 55 and 56 of Act No. 215/2004 Coll. and its transitional or emergency provisions for an exception allowing such use.",
+    "Check whether the certificate conditions themselves may permit processing of a higher level with compensatory measures.",
+    "Check whether international or EU security rules binding on Slovakia provide for such an emergency use and whether the decree was later amended or replaced."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 56 ods. 2 makes assessment of the security project by the certifying body a condition of certification, and § 56 ods. 7, § 58 ods. 4 and § 6 ods. 10 let the Authority regulate the certification procedure, the processing of the project and the security of technical means. „Schvaľovacie konanie úradu“ can be read as that statutory assessment, repeated when an amendment changes what was assessed. The Act's list of the Authority's competences, not supplied, may also provide for approval of security projects. Against this, the sentence applies to every project and amendment, independently of certification and also where an authorised person certifies.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An operator refused or delayed approval could argue that the Act requires only assessment within certification; the court would probably read the sentence in that way if possible, and otherwise could refer it under Art. 144(2).",
+   "human_checks": [
+    "Check the Authority's competences in Act No. 215/2004 Coll. for an express power to approve security projects for technical means.",
+    "Check how the Authority handles projects for equipment certified by an authorised person."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 55 ods. 9 expressly authorises details of the requirements placed on technical means processing classified information, which can include limiting system software to recommended products with recommended settings for a given level, under the certificate's conditions. § 58 ods. 3 concerns protection measures and offers „metódy a prostriedky ochrany“ under security standards as an alternative way of protection, not necessarily a right to use unrecommended system software. Publishing the list on the website is a technical specification that changes often. The difficulty is that the decree says „len“ and drops both the alternative and the qualification „ak to umožňuje ich charakter“.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "An operator using system software secured according to security standards but not listed could invoke § 58 ods. 3 in certification or supervision proceedings; the outcome depends on how the two provisions are read together. The binding effect of a website list is an additional point of challenge.",
+   "human_checks": [
+    "Check the current wording of § 58 ods. 3 of Act No. 215/2004 Coll.",
+    "Check whether the Authority publishes and applies the list of recommended system means and whether it allows alternatives in certificates."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V048"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 15 ods. 8 of Act 581/2004 gives the Ministry the structure of expenditure, the percentage per type of care and 'spôsob určenia percentuálnych podielov ... pre jednotlivé zdravotné poisťovne s prihliadnutím na odlišné zloženie poistného kmeňa'. A tolerance could be read as part of how the percentage is defined, so that spending within the corridor counts as use 'vo výške určenej' and no positive difference arises. This does not hold up well: the Act speaks of one 'percento' and requires the sum of all positive differences between budgeted and actual expenditure for each type to go to the solidarity fund. The margin is the same for all three insurers, so it does not reflect portfolio composition. Being 5 % of total expenditure, it exceeds the whole allocation for several types (0,28 %, 0,39 %, 0,70 %, 0,83 %, 2,97 %, 3,40 %, 1,75 %), which empties the statutory duty for them.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "An insurer could rely on the margin to avoid paying 2022 underspending into the solidarity fund; in a supervisory or court dispute the Authority or a provider could argue that the margin conflicts with § 15 ods. 8 and a court could disapply it or refer it under Art. 144 ods. 2. The effect is limited to the 2022 budget year and its two-year fund cycle.",
+   "human_checks": [
+    "Check whether any provision of Act 581/2004 in force for 2022, including transitional or COVID-19 rules, suspended or modified the solidarity fund or allowed a tolerance.",
+    "Check how § 15 ods. 8 was amended after 2022 and whether the legislature later referred to a permitted deviation.",
+    "Check how the Health Care Surveillance Authority evaluated insurers' 2022 compliance (§ 18 ods. 1 písm. y) and whether any disputes or sanctions remain open or time-barred.",
+    "Confirm that 'z celkovej sumy skutočných výdavkov' is the published wording and not a consolidation error."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V049"
+ }
+}

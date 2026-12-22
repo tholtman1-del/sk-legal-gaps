@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 64 ods. 3 to 6 are transitional bridging rules needed because the new decree replaces vyhláška 96/2004 and classifies flammable liquids by CLP categories (§ 3), while other fire-safety rules still use the old classes. Most such rules are the Ministry of the Interior's own decrees under Act 314/2001, which the Ministry may amend or supplement under § 4 písm. k) and o) and § 14 ods. 1 písm. a) and k). Read in conformity with the delegation, 'v právnych predpisoch' means rules on fire protection, where the mapping is a permissible part of the fire-safety requirements. The wording itself is not so limited: it purports to govern any legal regulation, including Acts and government regulations, and no cited delegation reaches that.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Within the Ministry's own fire-safety decrees the mapping is likely to be applied without difficulty. A dispute could arise only where an Act, government regulation or another ministry's decree still uses the old hazard classes and someone relies on § 64 to interpret it; the mapping would then not bind that higher or unrelated rule. The substantive fire-safety requirements are unaffected.",
+   "human_checks": [
+    "Search the legal order for rules still using the old hazard classes or 'nízky bod varu', and identify whether any are Acts, government regulations or other ministries' decrees.",
+    "Check whether vyhláška 96/2004 or a later amendment contained a comparable mapping and how it was applied.",
+    "Read the explanatory report to 38/2026 and the legislative-council comments on § 64.",
+    "Check whether § 4 písm. i) and § 14 ods. 1 písm. a), j) and k) as in force on 1 April 2026 differ from the supplied 20250401 version."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V050"
+ }
+}
