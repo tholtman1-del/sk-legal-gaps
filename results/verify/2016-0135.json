@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The Office could argue that \"podrobnosti o skúške bezpečnostného zamestnanca\" (§ 9 ods. 2) include how long the result of a test of legal knowledge stays current, since the law tested changes; § 69, supplied but not cited, expressly covers \"overovaní ich odbornej spôsobilosti\" for staff in cipher protection. But § 9 ods. 1 makes only a confirmation of having passed the examination a precondition of the function, with no expiry or training condition. A five-year validity, extension conditional on training every two years, and compulsory retraining or re-examination of holders (§ 5 ods. 3, § 5a) are conditions for keeping eligibility, not details of the examination. § 69 could at most cover the cipher area (§ 1 ods. 2 písm. f); § 6 ods. 10 concerns details of the security areas, not the officer's eligibility. No other supplied provision fills the gap, though only parts of Act 215/2004 were supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Not void automatically. A security officer who loses the post because a confirmation lapsed under the decree could challenge the step in a labour or service dispute, where the court could refer the rules on validity and re-examination to the Constitutional Court. Loss of effect of those rules is a plausible outcome; until then they apply.",
+   "human_checks": [
+    "Read the whole of Act 215/2004 as amended up to and after 1 July 2025 for any provision on the validity of the confirmation or on training of security officers.",
+    "Check the transitional provisions of the Act and the reasons for amendment 127/2025.",
+    "Check whether § 68 or § 69 covers the validity of confirmations in the cipher area."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The notification of a security officer's appointment is an ordinary duty of the head of a body in personnel security, and it could rest on a provision of Act 215/2004 that was not supplied (the sections listing the duties of the \"vedúci\"), in which case § 2 ods. 8 merely adds the channel and time limit. § 6 ods. 10, uncited, lets the same Office regulate details of \"personálnej bezpečnosti\". Against this, § 9 ods. 1 and 2 as supplied contain no notification duty, the rule does not concern the examination, and a delegation of details does not by itself create a new duty with a deadline. The supplied material cannot show whether the Act imposes the duty.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "If the Act contains the notification duty, the provision is at most a detail or a miscited rule. If it does not, the head of a body sanctioned for failing to notify could contest the duty under Art. 13 ods. 1 písm. a), and a court could refer the provision to the Constitutional Court.",
+   "human_checks": [
+    "Read the sections of Act 215/2004 on the duties of the head of a body (vedúci) and on administrative offences for a duty to notify the Office of the appointment of a security officer.",
+    "Check whether breach of § 2 ods. 8 is sanctionable."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V059"
+ }
+}

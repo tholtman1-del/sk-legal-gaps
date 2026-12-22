@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 7 ods. 5 of Act 545/2010 delegates \"organizácii práce, postupe komisie pri vyhodnocovaní žiadostí\". Keeping deliberations confidential is an ordinary detail of how an evaluation commission works, and it serves the statutory independence of the commission and the anonymity of applications (§ 7 ods. 3 and 4). The duty is narrow: only matters that \"v záujme činnosti komisie nemožno oznamovať\". It falls only on persons who accept appointment by the minister, carries no sanction, and leaves access-to-information law intact (§ 7 ods. 7). Ministry employees also owe confidentiality under employment legislation that plainly exists. It is an internal rule of the commission rather than a new obligation on the public.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No realistic gap. At most an external member could argue that the výnos alone cannot support a sanction for disclosure; none is provided.",
+   "human_checks": [
+    "Check whether appointment letters or a statute of the commission take an express confidentiality undertaking from external experts.",
+    "Check whether § 7 or the act was amended after 2012."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V059"
+ }
+}
