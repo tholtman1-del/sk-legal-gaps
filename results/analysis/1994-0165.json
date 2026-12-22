@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Government regulation 165/1994 Z. z. sets the rules for wage regulation of enterprises for 1994: the qualitative indicator, assessed periods, calculation of the regulatory levy, its filing and payment, penalty increase for late payment, tax treatment and relief.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 4 (later ods. 6) zákona NR SR č. 325/1993 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of regulating the wage intensity of production, qualitative indicators and the amount of the regulatory levy",
+   "notes": "Valid at issue; the same delegation was later renumbered to ods. 6. Covers §§ 1 to 4, the filing and payment mechanics and the annex."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 ods. 4",
+   "regulation_quote": "sa regulačný odvod určuje vo výške vypočítanej podľa § 4 zvýšený o 1 % za každý deň omeškania, najviac však o 100 %",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 10 ods. 4 zákona č. 325/1993 Z. z.",
+   "delegation_quote": "Podrobnosti o usmerňovaní mzdovej náročnosti produkcie, kvalitatívne ukazovatele a výšku regulačného odvodu upraví vláda nariadením.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute imposes the levy only for breach of the wage-growth duty (§ 10 ods. 3) and delegates its amount. The regulation adds a late-payment sanction of 1 % per day, up to double the levy. This is a separate penalty for a different breach (late payment), not the amount of the levy, and no supplied provision authorises the Government to create it.",
+   "practical_consequence": "An enterprise assessed the increase could have contested it in tax proceedings and administrative court, which could refer the provision or disapply it. The regime concerned 1994 only, so live disputes are practically excluded.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 5 ods. 5, last sentence",
+   "regulation_quote": "Na účely výpočtu základu dane z príjmov nemožno sumu regulačného odvodu zahŕňať medzi výdavky (náklady) vynaložené na dosiahnutie, zabezpečenie a udržanie príjmov.",
+   "gap_type": "NO_STATUTORY_BASIS",
+   "closest_delegation": "§ 10 ods. 4 zákona č. 325/1993 Z. z.",
+   "delegation_quote": "Podrobnosti o usmerňovaní mzdovej náročnosti produkcie, kvalitatívne ukazovatele a výšku regulačného odvodu upraví vláda nariadením.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence determines the income-tax base, a tax matter that must be governed by statute. A delegation on wage regulation and the amount of the levy does not cover it. If the Income Tax Act (286/1992 Zb.) already excluded the levy, the sentence merely restates it; that act was not supplied.",
+   "practical_consequence": "A taxpayer whose deduction was refused could have relied on the Income Tax Act alone in tax and court proceedings. Only of historical relevance.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The Income Tax Act 286/1992 Zb., Act 511/1992 Zb. on tax administration and the amending act to 325/1993 were not supplied. § 7 (relief) and the control competence in § 6 had no express basis in the 19940401 text of § 10, but the later consolidated text (ods. 4 and 5) covers them, so they are not reported. The annex form was not reproduced. The regulation is spent in practice.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A137"
+ }
+}

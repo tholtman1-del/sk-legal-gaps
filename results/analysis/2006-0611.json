@@ -1,0 +1,55 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Interior 611/2006 Z. z. on fire units (consolidated as of 2025): fire-risk analysis, criteria for establishing company fire units, nationwide deployment of forces, categories and financial support of municipal volunteer fire brigades, organisation and intervention rules, professional services, training, fitness and competence testing, documentation, uniforms and refreshments, with annexes.",
+ "basis_assessment": [
+  {"citation": "§ 31 ods. 5 zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of the Interior", "addressee_matches_issuer": true, "delegated_subject_matter": "Details on drawing up the fire-risk analysis of premises of legal persons and entrepreneurs", "notes": "Covers § 1 and Annex 1; does not on its face cover the conditions under which a company fire unit must be established."},
+  {"citation": "§ 33 ods. 8 zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of the Interior", "addressee_matches_issuer": true, "delegated_subject_matter": "Establishment, categories, categorisation, member numbers and equipment of municipal volunteer fire brigades", "notes": "Covers § 4 and Annexes 1b, 1c."},
+  {"citation": "§ 34 ods. 2 zákona č. 314/2001 Z. z. (cited by amendments)", "is_valid_delegation": true, "addressee": "Ministry of the Interior", "addressee_matches_issuer": true, "delegated_subject_matter": "Procedure for drawing up the nationwide deployment of forces and for inclusion in it", "notes": "Covers §§ 3 and 4a and Annexes 1a, 1d."},
+  {"citation": "§ 35 ods. 2 zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of the Interior", "addressee_matches_issuer": true, "delegated_subject_matter": "Tasks of fire units, operational readiness, professional services and documentation", "notes": "Covers §§ 6 to 12, 30 to 36 and 38 and Annexes 2 to 7."},
+  {"citation": "§ 37 ods. 5 (now ods. 4) zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of the Interior", "addressee_matches_issuer": true, "delegated_subject_matter": "Internal organisation of the fire unit and fire reporting points", "notes": "Renumbered, delegation survives. Covers § 5."},
+  {"citation": "§ 39 ods. 4 zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of the Interior", "addressee_matches_issuer": true, "delegated_subject_matter": "Insignia of affiliation and function on uniforms (now of volunteer brigade members)", "notes": "Covers §§ 39 and 40."},
+  {"citation": "§ 40 ods. 8 zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of the Interior", "addressee_matches_issuer": true, "delegated_subject_matter": "Training, testing of fitness and knowledge, fire sport, functions requiring competence testing and the testing procedure", "notes": "Covers §§ 15 to 26 and 28 to 29 and Annexes 10 to 14; does not expressly cover withdrawal of competence certificates."},
+  {"citation": "§ 41 ods. 11 zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of the Interior", "addressee_matches_issuer": true, "delegated_subject_matter": "Organisation of the unit's activity at the scene and principles of the command staff", "notes": "Covers §§ 13 and 14."},
+  {"citation": "§ 49 ods. 3 zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of the Interior", "addressee_matches_issuer": true, "delegated_subject_matter": "Details on providing protective drinks and meals", "notes": "Covers § 41 within the limits of § 49 ods. 1 and 2."},
+  {"citation": "§ 3a ods. 5 zákona č. 37/2014 Z. z. (cited by amendment 201/2015)", "is_valid_delegation": true, "addressee": "Ministry of the Interior", "addressee_matches_issuer": true, "delegated_subject_matter": "Details on financial support for volunteer brigades and the amount of the flat-rate component", "notes": "Covers § 4b."}
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 1 až 3",
+   "regulation_quote": "Závodný hasičský útvar zriaďuje právnická osoba alebo fyzická osoba-podnikateľ na základe rozhodnutia krajského riaditeľstva vtedy, ak",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 31 ods. 5 zákona č. 314/2001 Z. z.",
+   "delegation_quote": "Podrobnosti o spracovaní analýzy nebezpečenstva vzniku požiaru v objektoch právnickej osoby a fyzickej osoby-podnikateľa ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 2 sets the substantive criteria (response time, extinguishing-agent flow, complexity of evacuation, need for protective equipment) that determine when a business must establish a company fire department or brigade, and how the regional directorate sets staffing and equipment. The statute leaves this to the directorate's decision on the basis of the analysis (§ 31 ods. 1 and 2) and delegates only details of how the analysis is drawn up. No cited or other supplied delegation covers conditions for imposing the duty to establish a unit. A counter-argument is that the criteria merely structure the evaluation of the analysis.",
+   "practical_consequence": "A company ordered to set up and finance its own fire unit could challenge the regional directorate's decision in administrative court, which could disapply § 2 or refer it under Art. 144 ods. 2; the directorate would then have to justify the duty directly under § 31. Affects safety arrangements at high-risk premises and substantial costs for businesses.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 27 ods. 3 až 5",
+   "regulation_quote": "môže mu orgán príslušný na overenie odbornej spôsobilosti toto osvedčenie zadržať do vykonania nového overenia podľa odseku 4",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 40 ods. 8 zákona č. 314/2001 Z. z.",
+   "delegation_quote": "okruh funkcií, ktoré sa podrobujú overovaniu odbornej spôsobilosti, a postup overovania odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree empowers a state body to seize a competence certificate for repeated shortcomings in performing the function and to revoke it after a failed re-examination. Because certain functions may only be held by competent persons (§ 40 ods. 5), this removes a person's ability to perform their job. A delegation on the circle of functions and the testing procedure does not extend to a power to suspend or withdraw certificates for conduct in service.",
+   "practical_consequence": "A commander or technician whose certificate is seized or revoked (and who may lose the post) could bring an administrative action; the court could refer the provision to the Constitutional Court or disapply it, restoring the certificate.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 41 ods. 1",
+   "regulation_quote": "pre každého, kto sa bezprostredne podieľa osobnou pomocou na zdolávaní požiaru a pri vykonávaní záchranných prác, bezplatné poskytnutie ochranných nápojov a stravovania",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 49 ods. 3 zákona č. 314/2001 Z. z.",
+   "delegation_quote": "Každý, kto sa bezprostredne podieľa v rámci poskytnutej osobnej pomoci pri zdolávaní požiaru, má nárok na bezplatné poskytnutie ochranných nápojov a stravovania, ak jeho osobná pomoc trvala viac ako päť hodín. (§ 49 ods. 1)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute grants the entitlement only to persons giving personal help in fighting a fire; the decree adds 'and in carrying out rescue work'. Read as covering rescue work outside fires, this widens the entitlement and with it the payment duty under § 49 ods. 2, which a delegation for 'details' cannot do. It can also be read narrowly as rescue work connected with a fire.",
+   "practical_consequence": "A business or municipality billed for meals and drinks for helpers at a non-fire rescue operation could refuse payment, relying on § 49 ods. 1; the sums are small.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only selected sections of Act 314/2001 were supplied, so statutory bases elsewhere in the Act could not be checked for: the duty to update the analysis and submit it for approval (§ 1 ods. 4), and the duty of municipalities and businesses to provide data for fire-fighting documentation (§ 33 ods. 2). Annex 1a, Annex 1c tables and the forms were not reproduced. Not raised as findings but worth a look: § 21 ods. 14 attaches an employment-law consequence to failed fitness tests; § 27 ods. 1 uses different ages for men and women; § 4b ods. 1 describes the components of financial support differently from § 3a ods. 2 to 4 of Act 37/2014 (only the 2015 version of that Act was supplied).",
+ "_meta": {"mode": "session", "batch": "A137"}
+}

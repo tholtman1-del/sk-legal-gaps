@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation 327/2023 Z. z. raises the basic wage component of a professional foster parent to EUR 1,034 per month from 1 September 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 23 ods. 3 písm. b) zákona č. 376/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Setting a higher basic wage component matching the increase of the public-service basic pay scale, rounded up to whole euros",
+   "notes": "Valid; later renumbered to § 23 ods. 4 písm. b). Letter a) would also permit a higher amount."
+  }
+ ],
+ "findings": [],
+ "limitations": "The act raising the public-service pay scale was not supplied, so the correspondence of the increase (940 to 1,034 EUR, i.e. 10 %) with that scale could not be verified from the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A137"
+ }
+}
