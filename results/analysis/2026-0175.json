@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A143"
+ },
+ "regulation_summary": "Ministry of Finance decree determining the content of the annual report on performed internal audits (data listed in the annex) and repealing decree 204/2019.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 2 zákona č. 357/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo financií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Obsah ročnej správy o vykonaných vnútorných auditoch.",
+   "notes": "§ 1 with the annex is squarely within the delegation; § 2 repeals the predecessor decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the actual content of the report was not reproduced, so it could not be checked whether any item in it goes beyond the report's content (for example imposing separate duties)."
+}

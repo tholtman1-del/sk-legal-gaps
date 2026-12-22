@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A143"
+ },
+ "regulation_summary": "Government regulation (consolidated as of 1 July 2022) fixing items and rates of waste deposit fees (municipal, industrial, tailings), the host municipality's share, contents of municipalities' contribution applications, redistribution of the Environmental Fund's fee income, the required sorting level and payment identification data.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 zákona č. 329/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Položky a sadzby (písm. a-c), sadzby pre príjmy obce (d), spôsob prerozdeľovania príjmov Environmentálneho fondu (e), podrobnosti o obsahu žiadostí podľa § 7 ods. 1 písm. b) a c), úroveň vytriedenia a údaje vo variabilnom symbole.",
+   "notes": "§ 1 and Annexes 1-3 fall under a)-c), § 2 and Annex 4 under d), §§ 3 ods. 1 and 3a under the application-content letters (letter for § 3a added by the version of 15 March 2021), § 3 ods. 2 with Annex 5, § 4 and § 5 with Annex 6 under the remaining letters."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 7 and the annexes of Act 329/2018 were not supplied. So it could not be checked whether the submission deadlines named in §§ 3 and 3a (31 March, 30 June) and the sworn statement that no sanction was imposed in the last three years (§ 3 ods. 1 písm. e), § 3a písm. e)) correspond to conditions set by § 7 of the Act. If the Act does not contain the no-sanction condition, a declaration used as an eligibility filter would merit a second look. Not flagged without that text."
+}

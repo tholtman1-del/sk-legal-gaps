@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A143"
+ },
+ "regulation_summary": "Ministry of Finance decree repealing decree č. 197/1997 Z. z. on the import surcharge, with a transitional rule keeping the earlier rules for goods declared to customs before the repeal takes effect.",
+ "basis_assessment": [
+  {
+   "citation": "§ 56 zákona č. 42/1980 Zb. v znení zákonov č. 102/1988 Zb. a č. 113/1990 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Federálne ministerstvo zahraničného obchodu (podľa textu zákona)",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "Obmedzenie, zákaz alebo podmienenie zahraničnohospodárskych činností a prevozu tovaru všeobecne záväzným právnym predpisom.",
+   "notes": "The wording addresses the former federal ministry. Which Slovak body succeeded to the power after federal competences passed to the Republic cannot be determined from the supplied material. The regulation only repeals an earlier decree and adds an ancillary transitional rule, so no finding is raised."
+  }
+ ],
+ "findings": [],
+ "limitations": "The competence statutes governing succession to the federal ministry's power were not supplied. Whether § 56 could support an import surcharge at all concerns the repealed decree (197/1997), not this repealing instrument, and was not assessed. The repeal and its transitional clause have no meaningful harm potential today."
+}

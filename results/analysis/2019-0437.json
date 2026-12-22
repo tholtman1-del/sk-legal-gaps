@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A143"
+ },
+ "regulation_summary": "Ministry of Finance decree laying down the required particulars and annexes of applications for expert assessment (odborné posudzovanie) of gambling equipment, software and systems, with transitional and repeal provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 86 ods. 9 zákona č. 30/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo financií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Náležitosti žiadosti o odborné posudzovanie technických zariadení a systémov využívaných pri prevádzkovaní hazardných hier.",
+   "notes": "Software is one of the 'technické zariadenia a systémy' listed in § 86 ods. 2 (lit. h), so §§ 1-6 are within the delegation. Annexes to an application are part of its particulars."
+  }
+ ],
+ "findings": [],
+ "limitations": "The assessment rests on the supplied § 86 and the other enabling clauses of Act 30/2019; § 87 (authorisation of testing laboratories) and the referenced decrees 142/2019 and 17/2009 were not supplied. Point-by-point consistency of each annex with the Act beyond the delegation could not be checked against provisions not supplied."
+}

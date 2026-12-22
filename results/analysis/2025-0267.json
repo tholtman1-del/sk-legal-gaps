@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A143"
+ },
+ "regulation_summary": "Government regulation fixing from 1 January 2026 the annual per-device state-budget levy for player-operated devices (4 700 eur), gaming machines (4 400 eur), video game terminals (6 000 eur) and other technical devices (6 000 eur) in gaming halls and casinos.",
+ "basis_assessment": [
+  {
+   "citation": "§ 71 ods. 1 písm. n) až q) zákona č. 30/2019 Z. z. v znení zákona č. 261/2025 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Výška ročného odvodu do štátneho rozpočtu za každé zariadenie pri hazardných hrách podľa písm. n) až q).",
+   "notes": "Issued before the amending wording took effect, but the regulation takes effect on the same day (1 January 2026). The delegation sets no minimum or maximum for the state-budget part; that concerns the constitutionality of the Act (Art. 59 ods. 2 Constitution) and not the regulation's coverage, so it is not listed as a finding."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 261/2025 itself was not supplied; its effect is taken from the consolidated version of 1 January 2026. The regulation stays within the four items delegated and does not touch the municipal share."
+}
