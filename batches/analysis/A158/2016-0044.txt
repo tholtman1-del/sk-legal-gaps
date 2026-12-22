@@ -9,6 +9,13 @@ title: ktorou sa vykonáva zákon č. 280/2006 Z. z. o povinnej základnej kvali
 opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovenskej republiky (ďalej len „ministerstvo“) podľa § 11h zákona č. 280/2006 Z. z. o povinnej základnej kvalifikácii a pravidelnom výcviku niektorých vodičov v znení zákona č. 387/2015 Z. z. (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20200523, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 130/2020 (VYHLÁŠKA): Ministerstvo dopravy a výstavby Slovenskej republiky podľa § 11h zákona č. 280/2006 Z. z. o povinnej základnej kvalifikácii a pravidelnom výcviku niektorých vodičov v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 11h of act 280/2006 (printed as „§ 11h zákona č. 280/2006 Z. z.“)
 [version 20140401: PROVISION NOT FOUND]
@@ -30,12 +37,31 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
       k) vzor žiadosti o vydanie osvedčenia o základnej kvalifikácii alebo pravidelného výcviku,
       l) vzor žiadosti o vydanie kvalifikačnej karty vodiča,
       m) vzor osvedčenia o základnej kvalifikácii a pravidelnom výcviku.
+[version 20210413] lead-in of enclosing unit: Národná rada Slovenskej republiky sa uzniesla na tomto zákone:
+[version 20210413] cited unit:
+  § 11h
+  Splnomocňovacie ustanovenie
+    Ministerstvo ustanoví všeobecne záväzným právnym predpisom
+      a) podrobnosti o obsahu dokumentácie kurzov základnej kvalifikácie a pravidelného výcviku,
+      b) podrobnosti o priebehu kurzov základnej kvalifikácie a pravidelného výcviku,
+      c) podrobnosti o skúškach,
+      d) vzor protokolu o vykonaní skúšky a vzor protokolu o skúške,
+      e) podrobnosti o zostavení skúšobnej komisie,
+      f) podrobnosti o učebniach pre kurzy základnej kvalifikácie a pravidelného výcviku,
+      g) podrobnosti o výcvikových vozidlách používaných v kurzoch základnej kvalifikácie a pravidelného výcviku,
+      h) podrobnosti o náležitostiach preukazu kontrolóra,
+      i) vzor preukazu kontrolóra,
+      j) vzor potvrdenia o ukončení kurzu základnej kvalifikácie alebo kurzu pravidelného výcviku,
+      k) vzor žiadosti o vydanie osvedčenia o základnej kvalifikácii alebo pravidelného výcviku,
+      l) vzor žiadosti o vydanie kvalifikačnej karty vodiča,
+      m) vzor osvedčenia o základnej kvalifikácii a pravidelnom výcviku,
+      n) podrobnosti o uznaní celého rozsahu odborných tém a praktického výcviku v rámci študijných odborov alebo učebných odborov na stredných školách.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 280/2006 o povinnej základnej kvalifikácii a pravidelnom výcviku niektorých vodičov (version(s): 20140401, 20160101)
+## Act 280/2006 o povinnej základnej kvalifikácii a pravidelnom výcviku niektorých vodičov (version(s): 20140401, 20160101, 20210413)
 - [paragraf-11h.odsek-1] Splnomocňovacie ustanovenie
   Ministerstvo ustanoví všeobecne záväzným právnym predpisom
     a) podrobnosti o obsahu dokumentácie kurzov základnej kvalifikácie a pravidelného výcviku,
@@ -51,80 +77,81 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
     k) vzor žiadosti o vydanie osvedčenia o základnej kvalifikácii alebo pravidelného výcviku,
     l) vzor žiadosti o vydanie kvalifikačnej karty vodiča,
     m) vzor osvedčenia o základnej kvalifikácii a pravidelnom výcviku.
+- [paragraf-11h.odsek-1] Splnomocňovacie ustanovenie
+  Ministerstvo ustanoví všeobecne záväzným právnym predpisom
+    a) podrobnosti o obsahu dokumentácie kurzov základnej kvalifikácie a pravidelného výcviku,
+    b) podrobnosti o priebehu kurzov základnej kvalifikácie a pravidelného výcviku,
+    c) podrobnosti o skúškach,
+    d) vzor protokolu o vykonaní skúšky a vzor protokolu o skúške,
+    e) podrobnosti o zostavení skúšobnej komisie,
+    f) podrobnosti o učebniach pre kurzy základnej kvalifikácie a pravidelného výcviku,
+    g) podrobnosti o výcvikových vozidlách používaných v kurzoch základnej kvalifikácie a pravidelného výcviku,
+    h) podrobnosti o náležitostiach preukazu kontrolóra,
+    i) vzor preukazu kontrolóra,
+    j) vzor potvrdenia o ukončení kurzu základnej kvalifikácie alebo kurzu pravidelného výcviku,
+    k) vzor žiadosti o vydanie osvedčenia o základnej kvalifikácii alebo pravidelného výcviku,
+    l) vzor žiadosti o vydanie kvalifikačnej karty vodiča,
+    m) vzor osvedčenia o základnej kvalifikácii a pravidelnom výcviku,
+    n) podrobnosti o uznaní celého rozsahu odborných tém a praktického výcviku v rámci študijných odborov alebo učebných odborov na stredných školách.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
   Obsah dokumentácie kurzov základnej kvalifikácie a pravidelného výcviku [k § 11h písm. a) zákona]
-    Dokumentmi zaznamenávajúcimi priebeh kurzov základnej kvalifikácie a pravidelného výcviku (ďalej len „kurzy“) sú
+    (1) Dokumentmi zaznamenávajúcimi priebeh kurzov základnej kvalifikácie a pravidelného výcviku (ďalej len „kurzy“) sú
       a) kniha účastníkov kurzu,
       b) triedna kniha,
       c) výkaz o prevádzke výcvikového vozidla (ďalej len „výkaz“),
       d) výkaz o prevádzke výkonného trenažéra (ďalej len „trenažérová kniha“).
+    (2) Dokumentácia podľa odseku 1 sa vedie v elektronickej podobe prostredníctvom jednotného informačného systému v cestnej doprave1) (ďalej len „cestný informačný systém“).
   § 2
   Kniha účastníkov kurzu [k § 11h písm. a) zákona]
-    (1) O účastníkoch kurzov sa vedie kniha účastníkov kurzu prostredníctvom jednotného informačného systému vydávania kvalifikačných kariet vodiča.
-    (2) Kniha účastníkov kurzu obsahuje tieto údaje:
-      a) poradové číslo, priezvisko a meno účastníka kurzu,
-      b) dátum a miesto narodenia účastníka kurzu,
-      c) adresa bydliska účastníka kurzu,
-      d) číslo kurzu s uvedením dátumu začatia a ukončenia kurzu,
+    O účastníkoch kurzu sa vedie kniha účastníkov kurzu, do ktorej sa zapisujú tieto údaje:
+      a) poradové číslo, meno, priezvisko, dátum a miesto narodenia, adresa bydliska a e-mailová adresa účastníka kurzu,
+      b) druh a číslo kurzu,
+      c) trvanie a obsah kurzu s uvedením dátumu začatia a ukončenia kurzu,
+      d) cena kurzu a dátum jej zaplatenia,
       e) dátum vydania potvrdenia o ukončení kurzu základnej kvalifikácie alebo pravidelného výcviku.
   § 3
   Triedna kniha [k § 11h písm. a) zákona]
-    (1) O každom kurze sa vedie triedna kniha, do ktorej lektori školiaceho strediska pred začatím a po ukončení výučby zapisujú údaje o priebehu kurzu a o účasti jednotlivých účastníkov kurzu.
-    (2) Triedna kniha musí
-      a) obsahovať dátum založenia a celkový počet listov,
-      b) mať očíslované strany vzostupne číselným radom,
-      c) obsahovať údaj o čísle kurzu,
-      d) obsahovať meno a priezvisko vedúceho kurzu,
-      e) obsahovať vlastnoručný podpis prevádzkovateľa školiaceho strediska.
-    (3) Do triednej knihy sa zapisujú tieto údaje:
-      a) dátum začatia a ukončenia kurzu,
-      b) dátum začatia a ukončenia výučby,
-      c) mená a priezviská lektorov podieľajúcich sa na výučbe,
-      d) meno a priezvisko účastníka kurzu,
-      e) poradové číslo účastníka kurzu z knihy účastníkov kurzu,
-      f) záznamy o účasti účastníka v kurze,
-      g) záznamy o obsahu výučby.
-    (4) Triedna kniha sa uchováva päť rokov od ukončenia kurzu.
+    (1) O každom kurze sa vedie triedna kniha, do ktorej lektori a inštruktori školiaceho strediska pred začatím a po ukončení výučby teórie a praktického výcviku zapisujú údaje o priebehu kurzu a o účasti účastníkov kurzu.
+    (2) Do triednej knihy sa zapisujú tieto údaje:
+      a) druh a číslo kurzu,
+      b) meno a priezvisko zodpovedného zástupcu školiaceho strediska podľa § 4a ods. 2 písm. g) zákona,
+      c) dátum začatia a ukončenia kurzu,
+      d) dátum začatia a ukončenia výučby teórie,
+      e) meno a priezvisko inštruktorov a lektorov školiaceho strediska vykonávajúcich výučbu teórie, praktického výcviku a praktickej zručnosti,
+      f) poradové číslo účastníka kurzu z knihy účastníkov kurzu,
+      g) meno a priezvisko účastníka kurzu,
+      h) záznamy o účasti účastníka v kurze,
+      i) záznamy o obsahu výučby teórie,
+      j) záznamy o praktickom výcviku a praktickej zručnosti.
   § 4
   Výkaz [k § 11h písm. a) zákona]
-    (1) O prevádzke každého výcvikového vozidla a o praktickom výcviku sa vedie výkaz, do ktorého inštruktor školiaceho strediska pred začatím a po ukončení jazdy alebo vykonávaní praktickej zručnosti na výcvikovom vozidle zaznamenáva údaje o prevádzke výcvikového vozidla a o účasti jednotlivých účastníkov kurzu na praktickom výcviku.
-    (2) Výkaz musí
-      a) obsahovať vlastnoručný podpis prevádzkovateľa školiaceho strediska,
-      b) obsahovať dátum založenia,
-      c) mať očíslované strany vzostupne číselným radom,
-      d) obsahovať evidenčné číslo výcvikového vozidla.
-    (3) Do výkazu sa zapisujú tieto údaje:
-      a) meno a priezvisko inštruktora školiaceho strediska, ktorý vykonáva praktický výcvik na výcvikovom vozidle,
-      b) dátum a čas použitia výcvikového vozidla,
-      c) cieľ jazdy alebo praktické zručnosti vykonané na výcvikovom vozidle,
-      d) stav počítadla prejdenej vzdialenosti výcvikového vozidla pred začatím praktického výcviku a po ukončení praktického výcviku,
-      e) údaje o stave a spotrebe pohonných látok a o ich dopĺňaní,
-      f) počet vyučovacích hodín, v ktorých bolo výcvikové vozidlo použité v cestnej premávke, na autocvičisku alebo na špeciálnom autocvičisku,
-      g) číslo kurzu,
-      h) meno a priezvisko účastníka kurzu,
-      i) poradové číslo účastníka kurzu z knihy účastníkov kurzu,
-      j) vlastnoručné podpisy inštruktora školiaceho strediska a účastníka kurzu.
-    (4) Výkaz sa uchováva päť rokov od ukončenia kurzu.
+    (1) O prevádzke výcvikového vozidla sa vedie výkaz, do ktorého inštruktor školiaceho strediska pred začatím a po ukončení jazdy, praktického výcviku a vykonaní praktickej zručnosti na výcvikovom vozidle zaznamenáva údaje o prevádzke výcvikového vozidla a o účasti účastníkov kurzu.
+    (2) Do výkazu sa zapisujú tieto údaje:
+      a) identifikačné číslo výcvikového vozidla VIN,
+      b) evidenčné číslo výcvikového vozidla,
+      c) meno a priezvisko inštruktora školiaceho strediska vykonávajúceho praktický výcvik a praktickú zručnosť,
+      d) dátum a čas použitia výcvikového vozidla,
+      e) cieľ praktickej jazdy; pri vykonávaní praktickej zručnosti v kurze pravidelného výcviku aj oblasť zamerania podľa prílohy č. 1,
+      f) stav počítadla prejdenej vzdialenosti výcvikového vozidla pred začatím a po ukončení praktického výcviku,
+      g) údaje o stave a spotrebe pohonných látok a o ich dopĺňaní,
+      h) počet vyučovacích hodín, v ktorých bolo výcvikové vozidlo použité na autocvičisku a v cestnej premávke,
+      i) druh a číslo kurzu,
+      j) meno a priezvisko účastníka kurzu a jeho poradové číslo z knihy účastníkov kurzu.
   § 5
   Trenažérová kniha [k § 11h písm. a) zákona]
     (1) O prevádzke výkonného trenažéra počas kurzu sa vedie trenažérová kniha, do ktorej inštruktor školiaceho strediska zaznamenáva údaje o praktickom výcviku účastníka kurzu na výkonnom trenažéri.
-    (2) Trenažérová kniha musí obsahovať
-      a) dátum založenia,
-      b) vlastnoručný podpis prevádzkovateľa školiaceho strediska,
-      c) očíslované strany vzostupne číselným radom.
-    (3) Do trenažérovej knihy sa zapisujú tieto údaje:
-      a) meno a priezvisko inštruktora školiaceho strediska, ktorý vykonáva praktický výcvik na výkonnom trenažéri,
-      b) dátum a čas použitia výkonného trenažéra,
-      c) poradové číslo vyučovacej hodiny,
-      d) číslo kurzu,
-      e) meno a priezvisko účastníka a jeho poradové číslo z knihy účastníkov kurzu,
-      f) celkový počet vyučovacích hodín na výkonnom trenažéri,
-      g) vlastnoručné podpisy inštruktora školiaceho strediska a účastníka kurzu.
-    (4) Trenažérová kniha sa uchováva päť rokov od ukončenia kurzu.
+    (2) Do trenažérovej knihy sa zapisujú tieto údaje:
+      a) typ a výrobné číslo výkonného trenažéra,
+      b) meno a priezvisko inštruktora školiaceho strediska, ktorý vykonáva praktický výcvik na výkonnom trenažéri,
+      c) dátum a čas použitia výkonného trenažéra,
+      d) poradové číslo vyučovacej hodiny,
+      e) druh a číslo kurzu,
+      f) meno a priezvisko účastníka kurzu a jeho poradové číslo z knihy účastníkov kurzu,
+      g) celkový počet vyučovacích hodín na výkonnom trenažéri.
   § 6
   Priebeh kurzov[k § 11h písm. b) a j) zákona]
     (1) Maximálny počet účastníkov na jedného lektora v kurze základnej kvalifikácie je 20 osôb a v kurze pravidelného výcviku je 30 osôb.
@@ -132,16 +159,20 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
     (3) Po absolvovaní kurzu pravidelného výcviku prevádzkovateľ školiaceho strediska oboznámi uchádzačov s postupom získania osvedčenia o pravidelnom výcviku a kvalifikačnej karty vodiča.
     (4) Vzor potvrdenia o ukončení kurzu základnej kvalifikácie je uvedený v prílohe č. 2 a vzor potvrdenia o ukončení kurzu pravidelného výcviku je uvedený v prílohe č. 3.
   § 7
-  Skúšobná komisia [k § 11h písm. e) zákona]
+  Skúšobná komisia [k § 11h písm. e) a n) zákona]
     (1) Zostavenie skúšobnej komisie sa oznamuje písomne všetkým členom skúšobnej komisie a ministerstvu.
     (2) Člen skúšobnej komisie sa preukazuje menovacím dekrétom vydaným príslušným okresným úradom v sídle kraja.
+    (3) Skúšobná komisia sa schádza minimálne raz za tri mesiace. Skúšobnú komisiu zvoláva a jej rokovanie vedie jej predseda alebo iný člen skúšobnej komisie, ktorý ho zastupuje. Rokovanie skúšobnej komisie je neverejné.
+    (4) Skúšobná komisia oslobodí podľa § 7 ods. 4 zákona v kurze základnej kvalifikácie
+      a) od výučby teórie toho, kto ku dňu konania skúšky preukáže, že je absolventom učebného odboru alebo študijného odboru podľa prílohy č. 11,
+      b) od praktických jázd v kurze základnej kvalifikácie toho, kto je oslobodený od výučby teórie podľa písmena a) a ku dňu konania skúšky preukáže, že je držiteľom tej skupiny vodičského oprávnenia, na ktorú žiada o vydanie kvalifikačnej karty vodiča.
     § 8
-      (1) Po ukončení kurzu základnej kvalifikácie sa vykonáva pred skúšobnou komisiou skúška na overenie úrovne vedomostí uchádzača.
+      (1) Po ukončení kurzu základnej kvalifikácie sa vykonáva pred skúšobnou komisiou skúška na overenie úrovne vedomostí uchádzača. Uchádzača na skúšku prihlasuje školiace stredisko, ktoré mu vydalo potvrdenie o absolvovaní kurzu základnej kvalifikácie podaním prihlášky na okresný úrad v sídle kraja, v ktorého územnom obvode uchádzač absolvoval kurz základnej kvalifikácie.
       (2) Skúška sa vykonáva písomným testom v trvaní najviac 240 minút. Test obsahuje otázky z každej z odborných tém teoretickej časti podľa prílohy č. 1 oddielu 1 zákona.
       (3) Test sa skladá z 80 otázok rozdelených do 4 skupín podľa tematických okruhov. Každá skupina sa skladá z 20 otázok. Na každú otázku sú možné štyri odpovede, z ktorých iba jedna je správna.
       (4) Na hodnotenie stupňom „prospel“ je potrebné odpovedať správne na 14 otázok z celkového počtu 20 otázok v rámci každej skupiny otázok.
     § 9
-      (1) Termín a miesto konania skúšky sa určí najneskôr do 30 dní odo dňa zaslania hlásenia o ukončení kurzu.
+      (1) Termín a miesto konania skúšky sa určí do 30 dní odo dňa zaslania hlásenia o ukončení kurzu a v prípade opakovanej skúšky do 30 dní odo dňa neúspešne vykonanej skúšky.
       (2) Prevádzkovateľ školiaceho strediska oznámi uchádzačom bezodkladne termín, miesto konania skúšky a potrebné podklady ku skúške.
       (3) Uchádzačovi, ktorý sa na skúšku nedostavil alebo sa nemôže dostaviť zo závažných dôvodov a tieto dôvody riadne a včas preukáže a svoju neúčasť ospravedlní, sa určí náhradný termín.
       (4) Na uchádzača, ktorý sa na skúšku nedostaví ani v náhradnom termíne bez riadneho a včasného písomného ospravedlnenia, sa hľadí ako na uchádzača, ktorý na skúške neprospel; dôvod sa uvedie v dodatku k protokolu o vykonaní skúšky.
@@ -192,14 +223,15 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
     § 13
     Učebňa pre kurzy [k § 11h písm. f) zákona]
       (1) Učebňa pre kurzy musí
-        a) zodpovedať všeobecným stavebnotechnickým požiadavkám na pobytové miestnosti,1)
+        a) zodpovedať všeobecným stavebnotechnickým požiadavkám na pobytové miestnosti,1a)
         b) byť povolené jej užívanie ako učebne,
         c) byť vo vlastníctve, spoluvlastníctve alebo nájme školiaceho strediska.
       (2) Príslušenstvom učebne sú sociálne zariadenia a priestor na odloženie vrchného ošatenia účastníkov kurzov.
       (3) Učebňa musí umožňovať výučbu teoretickej časti a musí mať taký rozmer, aby na každého účastníka kurzu pripadla plocha najmenej 1 m2 a najmenej 8 m2 na lektora a na učebné pomôcky pri výučbe.
       (4) Na zabezpečenie výučby učebňa musí byť vybavená
         a) stolmi a stoličkami alebo lavicami s podložkou na písanie v počte postačujúcom pre všetkých súčasne prítomných účastníkov kurzu,
-        b) učebnými pomôckami.
+        b) učebnými pomôckami,
+        c) schváleným typom identifikačného zariadenia učebne na zabezpečenie odosielania záznamu1b) z priebehu výučby teórie teoretickej časti kurzu podľa § 6 ods. 2, ktoré nie je možné premiestniť mimo schválenej učebne a umožňuje bezpečnú komunikáciu s cestným informačným systémom.
       (5) Učebnými pomôckami sú
         a) texty právnych predpisov, ktorých obsah je predmetom kurzov,
         b) tabuľa určená na písanie alebo výpočtová technika slúžiaca na zabezpečenie výučby.
@@ -208,14 +240,15 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
       (1) Výcvikové vozidlo používané v kurzoch musí
         a) spĺňať minimálne požiadavky výcvikového vozidla pri skúškach z odbornej spôsobilosti pre príslušnú skupinu, 2)
         b) byť označené počas vykonávania praktických jázd alebo praktickej zručnosti na autocvičisku alebo špeciálnom autocvičisku ustanoveným spôsobom 3) tak, že nadpis AUTOŠKOLA v odnímateľnej fólii je nahradený nadpisom VÝCVIKOVÉ VOZIDLO; odnímateľný transparent s nadpisom VÝCVIKOVÉ VOZIDLO nie je požadovaný,
-        c) byť vo vlastníctve, nájme alebo finančnom lízingu školiaceho strediska.
+        c) byť vo vlastníctve, nájme alebo finančnom lízingu školiaceho strediska,
+        d) byť vybavené schváleným typom identifikačného zariadenia výcvikového vozidla na zabezpečenie odosielania záznamu4) z priebehu praktickej časti kurzu podľa § 6 ods. 2, ktoré umožňuje bezpečnú komunikáciu s cestným informačným systémom.
       (2) Dokladom preukazujúcim požiadavku podľa odseku 1 písm. c) je osvedčenie o evidencii časť II.
     § 15
     Náležitosti a vzor preukazu kontrolóra [k § 11h písm. h) a i) zákona]
       (1) Preukaz kontrolóra je doklad tmavočervenej farby s rozmermi 101 mm x 70 mm vyhotovený z ofsetového papiera potlačeného jemným rastrom bledočervenej farby, zaliaty do plastovej fólie.
       (2) Na prednej strane preukazu kontrolóra v ľavom hornom rohu je vyznačený priestor na prilepenie farebnej fotografie s podobou držiteľa preukazu kontrolóra s rozmermi 30 mm x 35 mm, v pravej hornej časti obsahuje holografickú nálepku zasahujúcu aj na tlačivo preukazu. Holografická nálepka obsahuje zobrazenie štátneho znaku Slovenskej republiky.
       (3) Pod fotografiou je uvedený text „Preukaz č." a evidenčné číslo tvoriace štvorčíslie, je vyznačený kruh na umiestnenie odtlačku pečiatky vydávajúceho orgánu a vyznačené miesto na podpis oprávnenej osoby.
-      (4) Vedľa fotografie je veľkými písmenami uvedený nadpis v čiernej farbe „SLOVENSKÁ REPUBLIKA, MINISTERSTVO DOPRAVY, VÝSTAVBY A REGIONÁLNEHO ROZVOJA SR", štátny znak Slovenskej republiky, nadpis „PREUKAZ KONTROLÓRA", pod ktorým sú vyznačené riadky na uvedenie údajov o držiteľovi: priezvisko, titul, meno, orgán štátneho odborného dozoru, dátum vydania a platnosť preukazu kontrolóra.
+      (4) Vedľa fotografie je veľkými písmenami uvedený nadpis v čiernej farbe „SLOVENSKÁ REPUBLIKA, MINISTERSTVO DOPRAVY A VÝSTAVBY SR", štátny znak Slovenskej republiky, nadpis „PREUKAZ KONTROLÓRA", pod ktorým sú vyznačené riadky na uvedenie údajov o držiteľovi: priezvisko, titul, meno, orgán štátneho odborného dozoru, dátum vydania a platnosť preukazu kontrolóra.
       (5) Bledočervený nadpis „PREUKAZ KONTROLÓRA" tvorí pozadie oboch strán preukazu kontrolóra. V dolnej časti je uvedený čiernymi písmenami text: „POVERENÉHO VYKONÁVAŤ ŠTÁTNY ODBORNÝ DOZOR NAD ZÁKLADNOU KVALIFIKÁCIOU A PRAVIDELNÝM VÝCVIKOM v súlade so zákonom č. 280/2006 Z. z. o základnej kvalifikácii a pravidelnom výcviku v znení neskorších predpisov na území ............................" (vyplní sa podľa správy územia, ktorá prislúcha príslušnému orgánu štátneho odborného dozoru).
       (6) Na zadnej strane preukazu kontrolóra je čiernymi písmenami uvedený text, ktorý vymedzuje oprávnenia poverenej osoby pri výkone štátneho odborného dozoru podľa § 11d zákona.
       (7) Vzor preukazu kontrolóra je uvedený v prílohe č. 6.
@@ -226,6 +259,10 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
     § 17
     Prechodné ustanovenie
       Tlačivá osvedčenia o základnej kvalifikácii alebo pravidelnom výcviku podľa predpisov účinných do 31. decembra 2015 možno vydávať najdlhšie do 31. decembra 2017.
+    § 17a
+    Prechodné ustanovenia k úpravám účinným od 23. mája 2020
+      (1) Dokumentácia o priebehu kurzu začatého po zmene registrácie podľa § 13d ods. 1 zákona sa vedie podľa tejto vyhlášky v znení účinnom od 23. mája 2020.
+      (2) Dokumentácia o priebehu kurzu začatého a neukončeného pred zmenou registrácie podľa § 13d ods. 1 zákona sa vedie podľa tejto vyhlášky v znení účinnom do 22. mája 2020.
     § 18
     Zrušovacie ustanovenie
       Zrušuje sa výnos Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky z 2. júla 2009 č. 8935/2009/SCDPK/z.26933-M o obsahu dokumentácie o priebehu kurzov základnej kvalifikácie a skúšky (oznámenie č. 280/2009 Z. z.).
@@ -239,11 +276,11 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
   Príloha č. 3 k vyhláške č. 44/2016 Z. z.
   Prevziať prílohu - Príloha č. 3 k vyhláške č. 44/2016 Z. z.
   Príloha č. 4 k vyhláške č. 44/2016 Z. z.
-  Prevziať prílohu - Príloha č. 4 k vyhláške č. 44/2016 Z. z.
+    Prevziať prílohu - Príloha č. 4 k vyhláške č. 44/2016 Z. z.
   Príloha č. 5 k vyhláške č. 44/2016 Z. z.
   Prevziať prílohu - Príloha č. 5 k vyhláške č. 44/2016 Z. z.
   Príloha č. 6 k vyhláške č. 44/2016 Z. z.
-  Prevziať prílohu - Príloha č. 6 k vyhláške č. 44/2016 Z. z.
+    Prevziať prílohu - Príloha č. 6 k vyhláške č. 44/2016 Z. z.
   Príloha č. 7 k vyhláške č. 44/2016 Z. z.
   Prevziať prílohu - Príloha č. 7 k vyhláške č. 44/2016 Z. z.
   Príloha č. 8 k vyhláške č. 44/2016 Z. z.
@@ -252,8 +289,13 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
   Prevziať prílohu - Príloha č. 9 k vyhláške č. 44/2016 Z. z.
   Príloha č. 10 k vyhláške č. 44/2016 Z. z.
   Prevziať prílohu - Príloha č. 10 k vyhláške č. 44/2016 Z. z.
+  Príloha č. 11 k vyhláške č. 44/2016 Z. z.
+  Prevziať prílohu - Príloha č. 11 k vyhláške č. 44/2016 Z. z.
 POZNÁMKY POD ČIAROU
-  1) § 47 písm. c) až h) zákona č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku (stavebný zákon) v znení neskorších predpisov. Vyhláška Ministerstva životného prostredia Slovenskej republiky č. 532/2002 Z. z., ktorou sa ustanovujú podrobnosti o všeobecných technických požiadavkách na výstavbu a o všeobecných technických požiadavkách na stavby užívané osobami s obmedzenou schopnosťou pohybu a orientácie.
-  2) § 22 vyhlášky Ministerstva vnútra Slovenskej republiky č. 9/2009 Z. z., ktorou sa vykonáva zákon o cestnej premávke a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. § 5 vyhlášky Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky č. 45/2015 Z. z., ktorou sa vykonáva zákon č. 93/2005 Z. z. o autoškolách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
-  3) § 6 vyhlášky Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky č. 45/2015 Z. z.
+  1) § 9 ods. 6 a § 10 ods. 7 zákona č. 387/2015 Z. z. o jednotnom informačnom systéme v cestnej doprave a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  1a) § 47 písm. c) až h) zákona č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku (stavebný zákon) v znení neskorších predpisov. Vyhláška Ministerstva životného prostredia Slovenskej republiky č. 532/2002 Z. z., ktorou sa ustanovujú podrobnosti o všeobecných technických požiadavkách na výstavbu a o všeobecných technických požiadavkách na stavby užívané osobami s obmedzenou schopnosťou pohybu a orientácie.
+  1b) § 27, § 29, § 30, § 32 a 33 vyhlášky Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky č. 45/2016 Z. z., ktorou sa vykonáva zákon č. 93/2005 Z. z. o autoškolách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  2) § 22 vyhlášky Ministerstva vnútra Slovenskej republiky č. 9/2009 Z. z., ktorou sa vykonáva zákon o cestnej premávke a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.§ 5 vyhlášky č. 45/2016 Z. z.
+  3) § 6 vyhlášky č. 45/2016 Z. z.
+  4) § 26, § 28, § 30, § 31 a 33 vyhlášky č. 45/2016 Z. z.
 </regulation_text>

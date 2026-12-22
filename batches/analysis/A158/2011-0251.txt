@@ -9,6 +9,13 @@ title: ktorou sa ustanovujú podrobnosti riadenia bezpečnosti pozemných komuni
 opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovenskej republiky podľa § 14 písm. a) zákona č. 249/2011 Z. z. o riadení bezpečnosti pozemných komunikácií a o zmene a doplnení niektorých zákonov ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20220801, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 254/2022 (VYHLÁŠKA): Ministerstvo dopravy a výstavby Slovenskej republiky podľa § 14 písm. a) zákona č. 249/2011 Z. z. o riadení bezpečnosti pozemných komunikácií a o zmene a doplnení niektorých zákonov v znení zákona č. 181/2022 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 14 písm. a) of act 249/2011 (printed as „§ 14 písm. a) zákona č. 249/2011 Z. z.“)
 [version 20110801] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
@@ -20,12 +27,21 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
   Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
     a) podrobnosti riadenia bezpečnosti pozemných komunikácií, postup posudzovania vplyvu na bezpečnosť, prvky posudzovania vplyvu na bezpečnosť, prvky bezpečnostného auditu, kritériá klasifikácie kritických nehodových úsekov a postup vykonávania inšpekcie, súbor nápravných opatrení na zlepšenie bezpečnosti pozemnej komunikácie a premávky na nej, náležitosti a obsah správy o posudzovaní vplyvu, správy o bezpečnostnom audite a správy o vykonanej inšpekcii,
     b) obsah a prílohy žiadosti o zápis do zoznamu bezpečnostných audítorov a o zápis do zoznamu vzdelávacích inštitúcií, podrobnosti o spôsobe preukazovania splnenia podmienok na zápis do zoznamu bezpečnostných audítorov, obsah, rozsah a spôsob odbornej prípravy a skúšky bezpečnostného audítora, obsah a vzor osvedčenia o odbornej spôsobilosti, vzor úradnej pečiatky bezpečnostného audítora a podrobnosti o vedení evidencie o výkone činnosti bezpečnostného audítora.
+[version 20220701] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+[version 20220701] cited unit:
+  a) podrobnosti riadenia bezpečnosti pozemných komunikácií, postup posudzovania vplyvu na bezpečnosť, prvky posudzovania vplyvu na bezpečnosť, prvky bezpečnostného auditu, postup klasifikácie bezpečnosti cestnej siete, klasifikáciu bezpečnostných deficitov pozemnej komunikácie, postup vykonávania inšpekcie, prvky cielenej prehliadky pozemnej komunikácie, súbor nápravných opatrení na zvýšenie bezpečnosti a zníženie dopravnej nehodovosti na pozemnej komunikácii, náležitosti a obsah správy o posudzovaní vplyvu, správy o bezpečnostnom audite, správy o vykonanej inšpekcii a správy o výsledku cielenej prehliadky pozemnej komunikácie,
+[version 20220701] enclosing section:
+  § 14
+  Splnomocňovacie ustanovenia
+  Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+    a) podrobnosti riadenia bezpečnosti pozemných komunikácií, postup posudzovania vplyvu na bezpečnosť, prvky posudzovania vplyvu na bezpečnosť, prvky bezpečnostného auditu, postup klasifikácie bezpečnosti cestnej siete, klasifikáciu bezpečnostných deficitov pozemnej komunikácie, postup vykonávania inšpekcie, prvky cielenej prehliadky pozemnej komunikácie, súbor nápravných opatrení na zvýšenie bezpečnosti a zníženie dopravnej nehodovosti na pozemnej komunikácii, náležitosti a obsah správy o posudzovaní vplyvu, správy o bezpečnostnom audite, správy o vykonanej inšpekcii a správy o výsledku cielenej prehliadky pozemnej komunikácie,
+    b) obsah a prílohy žiadosti o zápis do zoznamu bezpečnostných audítorov a o zápis do zoznamu vzdelávacích inštitúcií, podrobnosti o spôsobe preukazovania splnenia podmienok na zápis do zoznamu bezpečnostných audítorov, obsah, rozsah a spôsob odbornej prípravy a skúšky bezpečnostného audítora, obsah a vzor osvedčenia o odbornej spôsobilosti, vzor úradnej pečiatky bezpečnostného audítora a podrobnosti o vedení evidencie o výkone činnosti bezpečnostného audítora.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 249/2011 o riadení bezpečnosti pozemných komunikácií a o zmene a doplnení niektorých zákonov (version(s): 20110801)
+## Act 249/2011 o riadení bezpečnosti pozemných komunikácií a o zmene a doplnení niektorých zákonov (version(s): 20110801, 20220701)
 - [paragraf-14] Splnomocňovacie ustanovenia
   § 14
   Splnomocňovacie ustanovenia
@@ -34,6 +50,12 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
     b) obsah a prílohy žiadosti o zápis do zoznamu bezpečnostných audítorov a o zápis do zoznamu vzdelávacích inštitúcií, podrobnosti o spôsobe preukazovania splnenia podmienok na zápis do zoznamu bezpečnostných audítorov, obsah, rozsah a spôsob odbornej prípravy a skúšky bezpečnostného audítora, obsah a vzor osvedčenia o odbornej spôsobilosti, vzor úradnej pečiatky bezpečnostného audítora a podrobnosti o vedení evidencie o výkone činnosti bezpečnostného audítora.
 - [paragraf-6a.odsek-1] 
   (1) Na účely organizovania dopravy na území obce môže obec ustanoviť všeobecne záväzným nariadením úseky miestnych komunikácií na dočasné parkovanie motorových vozidiel, ak sa tým neohrozí bezpečnosť a plynulosť cestnej premávky alebo iný verejný záujem. Takto vymedzené úseky miestnych komunikácií musia byť označené zvislými a vodorovnými dopravnými značkami. Vo všeobecne záväznom nariadení obec ustanoví aj výšku úhrady za dočasné parkovanie motorových vozidiel podľa osobitného predpisu,2r) spôsob jej platenia a spôsob preukázania jej zaplatenia.
+- [paragraf-14] Splnomocňovacie ustanovenia
+  § 14
+  Splnomocňovacie ustanovenia
+  Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví
+    a) podrobnosti riadenia bezpečnosti pozemných komunikácií, postup posudzovania vplyvu na bezpečnosť, prvky posudzovania vplyvu na bezpečnosť, prvky bezpečnostného auditu, postup klasifikácie bezpečnosti cestnej siete, klasifikáciu bezpečnostných deficitov pozemnej komunikácie, postup vykonávania inšpekcie, prvky cielenej prehliadky pozemnej komunikácie, súbor nápravných opatrení na zvýšenie bezpečnosti a zníženie dopravnej nehodovosti na pozemnej komunikácii, náležitosti a obsah správy o posudzovaní vplyvu, správy o bezpečnostnom audite, správy o vykonanej inšpekcii a správy o výsledku cielenej prehliadky pozemnej komunikácie,
+    b) obsah a prílohy žiadosti o zápis do zoznamu bezpečnostných audítorov a o zápis do zoznamu vzdelávacích inštitúcií, podrobnosti o spôsobe preukazovania splnenia podmienok na zápis do zoznamu bezpečnostných audítorov, obsah, rozsah a spôsob odbornej prípravy a skúšky bezpečnostného audítora, obsah a vzor osvedčenia o odbornej spôsobilosti, vzor úradnej pečiatky bezpečnostného audítora a podrobnosti o vedení evidencie o výkone činnosti bezpečnostného audítora.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -44,22 +66,24 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
     a) postup posudzovania vplyvu bezpečnosti pozemnej komunikácie (ďalej len „postup posudzovania vplyvu na bezpečnosť“),
     b) prvky posudzovania vplyvu bezpečnosti pozemnej komunikácie na bezpečnosť cestnej siete (ďalej len „prvky posudzovania vplyvu na bezpečnosť“),
     c) prvky auditu bezpečnosti pozemnej komunikácie (ďalej len „prvky bezpečnostného auditu“),
-    d) kritériá klasifikácie kritických nehodových úsekov,
-    e) postup vykonávania inšpekcie na mieste (ďalej len „inšpekcia“),
-    f) súbor nápravných opatrení na zlepšenie bezpečnosti pozemných komunikácií (ďalej len „nápravné opatrenia“).
+    d) postup klasifikácie bezpečnosti cestnej siete,
+    e) klasifikáciu bezpečnostných deficitov pozemnej komunikácie,
+    f) postup vykonávania inšpekcie na mieste (ďalej len „inšpekcia“),
+    g) prvky cielenej prehliadky pozemnej komunikácie,
+    h) nápravné opatrenia na zvýšenie bezpečnosti pozemných komunikácií a zníženie dopravnej nehodovosti (ďalej len „nápravné opatrenia“).
   § 2
   Postup posudzovania vplyvu na bezpečnosť
   Pri posudzovaní vplyvu na bezpečnosť sa postupuje takto:
-    a) analyzuje sa súčasný stav a stav nulového riešenia,
-    b) definujú sa ciele zvýšenia bezpečnosti, ktoré by sa mali dosiahnuť realizáciou výstavby novej pozemnej komunikácie alebo podstatnej zmeny existujúcej pozemnej komunikácie (ďalej len „pozemná komunikácia“),
+    a) analyzuje sa súčasný stav a stav prvotného návrhu riešenia a vykoná sa ich porovnanie,
+    b) definujú sa ciele zvýšenia bezpečnosti, ktoré by sa mali dosiahnuť realizáciou bezpečnostných opatrení, podstatnou zmenou existujúcej pozemnej komunikácie alebo zhotovením novej pozemnej komunikácie,
     c) vyhodnotia sa a porovnajú alternatívne riešenia z pohľadu vplyvu na bezpečnosť pozemnej komunikácie vrátane analýzy nákladov a prínosov,
-    d) identifikujú sa nevyhovujúce parametre, ktoré majú vplyv na bezpečnosť pozemnej komunikácie,
+    d) identifikujú sa nevyhovujúce prvky a bezpečnostné deficity, ktoré majú vplyv na bezpečnosť pozemnej komunikácie,
     e) predložia sa návrhy, ktorými možno zvýšiť bezpečnosť cestnej premávky a zmierniť riziko vzniku nehôd.
   § 3
   Prvky posudzovania vplyvu na bezpečnosť
   Pri posudzovaní vplyvu na bezpečnosť sa posudzujú najmä tieto prvky:
-    a) výskyt dopravných nehôd s následkom smrti,
-    b) ciele zníženia počtu dopravných nehôd a počtu usmrtení v prípade realizácie navrhovanej pozemnej komunikácie,
+    a) výskyt dopravných nehôd s následkom ľahkého zranenia, s následkom ťažkého zranenia alebo s následkom smrti,
+    b) ciele zníženia počtu dopravných nehôd v prípade realizácie navrhovanej pozemnej komunikácie,
     c) výber trasy, jej smerové a výškové vedenie, smerovanie dopravy a zmeny v dopravnom prúde po realizácii navrhovanej pozemnej komunikácie,
     d) vplyv navrhovanej pozemnej komunikácie na bezpečnosť existujúcej cestnej siete (napr. umiestnenie výjazdov, križovatiek a úrovňových krížení so železničnou dráhou),
     e) vplyv navrhovanej pozemnej komunikácie na bezpečnosť všetkých účastníkov cestnej premávky,
@@ -71,7 +95,8 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
     k) spôsob zabezpečenia dodržiavania najvyššej dovolenej rýchlosti na navrhovanej pozemnej komunikácii,
     l) bezpečnosť cestnej premávky v miestach vyhradených pre pohyb vozidiel verejnej dopravy,
     m) bezpečnosť cestných prejazdov, podjazdov a nadjazdov vrátane železničných úrovňových a mimoúrovňových priecestí,
-    n) bezpečnosť pozemnej komunikácie s ohľadom na zaradenie a funkciu v cestnej sieti.
+    n) bezpečnosť pozemnej komunikácie s ohľadom na zaradenie a funkciu v cestnej sieti,
+    o) bezpečnosť pohybu zraniteľných účastníkov cestnej premávky; zraniteľným účastníkom cestnej premávky je vodič dvojkolesového motorového vozidla a nemotorizovaný účastník cestnej premávky, najmä chodec a cyklista.
   § 4
   Prvky bezpečnostného auditu
     (1) Pri bezpečnostnom audite dokumentácie na stavebné povolenie sa posudzujú najmä tieto prvky:
@@ -83,7 +108,8 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
       f) bezpečnosť navrhovanej pozemnej komunikácie z pohľadu účastníkov cestnej premávky,
       g) bezpečnosť cestnej premávky v miestach vyhradených pre pohyb vozidiel verejnej dopravy,
       h) bezpečnosť cestných prejazdov, podjazdov a nadjazdov vrátane železničných úrovňových a mimoúrovňových priecestí,
-      i) bezpečnosť pozemnej komunikácie s ohľadom na zaradenie a funkciu v cestnej sieti.
+      i) bezpečnosť pozemnej komunikácie s ohľadom na zaradenie a funkciu v cestnej sieti,
+      j) opatrenia pre zraniteľných účastníkov cestnej premávky.
     (2) Pri bezpečnostnom audite dokumentácie skutočného realizovania stavby sa posudzujú najmä tieto prvky:
       a) dispozičné riešenie všetkých súčastí a zariadení pozemnej komunikácie,
       b) dopravné značenie so zameraním na jednoduchosť, jednoznačnosť, spôsob vyhotovenia dopravného značenia a jeho vplyv na bezpečnosť a prípadné obmedzenie rozhľadových pomerov,
@@ -103,22 +129,62 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
       g) pevné prekážky v blízkosti navrhovanej pozemnej komunikácie,
       h) dispozičné riešenie parkovacích plôch a odstavných plôch.
   § 5
-  Kritériá klasifikácie kritických nehodových úsekov
-    (1) Pri klasifikácii kritických nehodových úsekov sa zohľadňuje počet všetkých nehôd za predchádzajúce tri roky. Klasifikácia kritických nehodových úsekov sa vzťahuje na úsek pozemnej komunikácie alebo miesto kríženia sa s inou pozemnou komunikáciou alebo železničnou dráhou.
-    (2) Kritické nehodové úseky sa klasifikujú podľa
-      a) výpočtu spoločenských nákladov a potenciálne ušetrených nákladov spojených s nehodami,
-      b) závažnosti dopravných nehôd,
-      c) funkčnej triedy a kategórie pozemnej komunikácie,
-      d) kapacity pozemnej komunikácie a intenzity dopravy,
-      e) výsledkov analýzy nákladov a prínosov vykonania nápravných opatrení.
+  Postup klasifikácie bezpečnosti cestnej siete
+    (1) Pri klasifikácii bezpečnosti cestnej siete sa posudzujú najmä tieto prvky:
+      a) kategória pozemnej komunikácie,
+      b) práce na pozemnej komunikácii,
+      c) parkoviská a odstavné plochy,
+      d) intenzita cestnej premávky vrátane intenzity zraniteľných účastníkov cestnej premávky,
+      e) odhad prúdov chodcov a cyklistov,
+      f) spôsob zabezpečenia dodržiavania najvyššej dovolenej rýchlosti na navrhovanej pozemnej komunikácii,
+      g) zariadenia inteligentných dopravných systémov riadenia cestnej premávky,
+      h) organizácia dopravy v okolí škôl a školských zariadení z pohľadu zachovania bezpečnosti pozemnej komunikácie,
+      i) návrhové prvky pozemnej komunikácie,
+      j) pevné prekážky v blízkosti pozemnej komunikácie a ich hustota,
+      k) záchytné bezpečnostné zariadenia,
+      l) mosty a tunely,
+      m) usporiadanie križovatiek,
+      n) intenzita a smerovanie cestnej premávky na križovatkách,
+      o) stav a vybavenie pozemnej komunikácie,
+      p) chodníky, priechody pre chodcov a ich označenie z hľadiska bezpečnosti cestnej premávky,
+      q) infraštruktúra a priechody pre cyklistov,
+      r) alternatívne trasy pre chodcov a cyklistov,
+      s) informačné a riadiace systémy cestnej siete.
+    (2) Pri klasifikácii bezpečnosti cestnej siete sa posudzujú najmä tieto kritériá dopravnej nehodovosti:
+      a) počet, miesto a príčina dopravných nehôd s následkom smrti v členení podľa skupín účastníkov cestnej premávky za posledných päť rokov,
+      b) počet, miesto a príčina ťažkých dopravných nehôd v členení podľa skupín účastníkov cestnej premávky za posledných päť rokov.
+    (3) Pri klasifikácii bezpečnosti cestnej siete sa posudzovaný úsek pozemnej komunikácie hodnotí podľa objektívne meranej integrovanej bezpečnosti na
+      a) úsek s nízkou úrovňou bezpečnosti,
+      b) úsek so strednou úrovňou bezpečnosti,
+      c) úsek s vysokou úrovňou bezpečnosti.
+  § 5a
+  Klasifikácia bezpečnostných deficitov pozemnej komunikácie
+    (1) Pri posudzovaní vplyvu bezpečnosti pozemnej komunikácie sa určia nevyhovujúce prvky pozemnej komunikácie a jej bezpečnostné deficity s určením miery ich rizika.
+    (2) Bezpečnostné deficity pozemnej komunikácie sa klasifikujú podľa miery rizika na
+      a) bezpečnostný deficit s nízkou mierou rizika,
+      b) bezpečnostný deficit so strednou mierou rizika,
+      c) bezpečnostný deficit s vysokou mierou rizika.
+    (3) Bezpečnostný deficit s nízkou mierou rizika môže mať vplyv na vznik kolíznych až nehodových situácií alebo môže zvýšiť subjektívny pocit rizika účastníkov cestnej premávky. Bezpečnostný deficit s nízkou mierou rizika môže vyvolať kolíznu situáciu alebo dopravnú nehodu. V prípade vzniku dopravnej nehody môžu byť jej dôsledky závažnejšie ako v prípade použitia správneho technického riešenia.
+    (4) Bezpečnostný deficit so strednou mierou rizika má vplyv na vznik kolíznych situácií alebo dopravných nehôd a obmedzuje bezpečné užívanie pozemnej komunikácie. V prípade vzniku dopravnej nehody sú jej dôsledky s vysokou pravdepodobnosťou závažnejšie ako v prípade použitia správneho technického riešenia.
+    (5) Bezpečnostný deficit s vysokou mierou rizika má zásadný vplyv na vznik kolíznych situácií a dopravných nehôd a bráni bezpečnému užívaniu pozemnej komunikácie. V prípade vzniku dopravnej nehody sú jej dôsledky výrazne závažnejšie ako v prípade použitia správneho technického riešenia.
   § 6
   Postup vykonávania inšpekcie
   Pri vykonávaní inšpekcie sa postupuje takto:
     a) opíše sa hodnotený úsek pozemnej komunikácie,
-    b) analyzuje sa vývoj a príčiny dopravnej nehodovosti hodnoteného úseku pozemnej komunikácie; prípadne sa analyzujú správy o nehodách,
-    c) zohľadnia sa počty dopravných nehôd, smrteľných zranení a ťažkých zranení počas posledných troch rokov; prípadne sa analyzujú správy o nehodách,
+    b) analyzuje sa vývoj a príčiny dopravnej nehodovosti hodnoteného úseku pozemnej komunikácie a analyzujú sa správy o nehodách,
+    c) zohľadnia sa počty dopravných nehôd, smrteľných zranení a ťažkých zranení za posledných päť rokov,
     d) analyzujú sa plnenia odporúčaní z predchádzajúcich správ o vykonanej inšpekcii,
     e) predložia sa návrhy a odporúčania nápravných opatrení.
+  § 6a
+  Prvky cielenej prehliadky pozemnej komunikácie
+    Pri vykonávaní cielenej prehliadky pozemnej komunikácie sa posudzujú najmä tieto prvky:
+      a) návrhové prvky pozemných komunikácií,
+      b) návrhové prvky križovatiek,
+      c) opatrenia pre zraniteľných účastníkov cestnej premávky,
+      d) osvetlenie a vybavenie pozemných komunikácií,
+      e) záchytné bezpečnostné zariadenia a oplotenie,
+      f) vozovky,
+      g) mosty a tunely.
   § 7
   Nápravné opatrenia
   Na zvýšenie bezpečnosti pozemnej komunikácie a zníženie dopravnej nehodovosti možno navrhnúť a odporúčať najmä tieto nápravné opatrenia:
@@ -141,5 +207,6 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
   § 9
     Táto vyhláška nadobúda účinnosť 1. augusta 2011.
   Príloha k vyhláške č. 251/2011 Z. z.
-      Smernica Európskeho parlamentu a Rady 2008/96/ES z 19. novembra 2008 o riadení bezpečnosti cestnej infraštruktúry (Ú. v. EÚ L 319, 29. 11. 2008).
+      1. Smernica Európskeho parlamentu a Rady 2008/96/ES z 19. novembra 2008 o riadení bezpečnosti cestnej infraštruktúry (Ú. v. EÚ L 319, 29. 11. 2008).
+      2. Smernica Európskeho parlamentu a Rady (EÚ) 2019/1936 z 23. októbra 2019, ktorou sa mení smernica 2008/96/ES o riadení bezpečnosti cestnej infraštruktúry (Ú. v. EÚ L 305, 26. 11. 2019).
 </regulation_text>

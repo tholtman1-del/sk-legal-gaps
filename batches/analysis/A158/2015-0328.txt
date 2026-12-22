@@ -9,9 +9,22 @@ title: o minimálnom obsahu ďalšieho odborného vzdelávania správcov bytový
 opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovenskej republiky podľa § 21 zákona č. 246/2015 Z. z. o správcoch bytových domov a o zmene a doplnení zákona Národnej rady Slovenskej republiky č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20190115, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 12/2019 (VYHLÁŠKA): Ministerstvo dopravy a výstavby Slovenskej republiky podľa § 21 zákona č. 246/2015 Z. z. o správcoch bytových domov a o zmene a doplnení zákona Národnej rady Slovenskej republiky č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov v znení neskorších predpisov v znení zákona č. 177/2018 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 21 of act 246/2015 (printed as „§ 21 zákona č. 246/2015 Z. z.“)
 [version 20160101] cited unit:
+  § 21
+  Splnomocňovacie ustanovenia
+    Ministerstvo ustanoví všeobecne záväzným právnym predpisom
+      a) minimálny obsah a podrobnosti ďalšieho odborného vzdelávania,
+      b) vzory žiadostí o zápis do zoznamu.
+[version 20180901] cited unit:
   § 21
   Splnomocňovacie ustanovenia
     Ministerstvo ustanoví všeobecne záväzným právnym predpisom
@@ -22,7 +35,7 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 246/2015 o správcoch bytových domov a o zmene a doplnení zákona Národnej rady Slovenskej republiky č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov v znení neskorších predpisov (version(s): 20160101)
+## Act 246/2015 o správcoch bytových domov a o zmene a doplnení zákona Národnej rady Slovenskej republiky č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov v znení neskorších predpisov (version(s): 20160101, 20180901)
 - [paragraf-21.odsek-1] Splnomocňovacie ustanovenia
   Ministerstvo ustanoví všeobecne záväzným právnym predpisom
     a) minimálny obsah a podrobnosti ďalšieho odborného vzdelávania,
@@ -67,9 +80,9 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
       | 2. Slovenské technické normy1) |
       [TABUĽKA SKRÁTENÁ: vynechaných 52 riadkov]
   Príloha č. 2 k vyhláške č. 328/2015 Z. z.
-    Žiadosť o zápis fyzickej osoby podnikateľa do zoznamu správcov bytových domov Prevziať prílohu - VZOR
+    Žiadosť o zápis fyzickej osoby podnikateľa do zoznamu správcov bytových domov Prevziať prílohu - Príloha č. 2 k vyhláške č. 328/2015 Z. z.
   Príloha č. 3 k vyhláške č. 328/2015 Z. z.
-    Žiadosť o zápis právnickej osoby do zoznamu správcov bytových domov Prevziať prílohu - VZOR
+    Žiadosť o zápis právnickej osoby do zoznamu správcov bytových domov Prevziať prílohu - Príloha č. 3 k vyhláške č. 328/2015 Z. z.
 POZNÁMKY POD ČIAROU
   1) súbor STN EN 15221 Facility management (96 2001).
 </regulation_text>

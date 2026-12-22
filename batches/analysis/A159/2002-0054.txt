@@ -9,6 +9,13 @@ title: ktorou sa ustanovujú podrobnosti o technickej spôsobilosti rekreačnéh
 opening formula: Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej republiky (ďalej len „ministerstvo") podľa § 56 ods. 9 zákona č. 435/2000 Z. z. o námornej plavbe ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20081101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 407/2008 (VYHLÁŠKA): Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej republiky podľa § 56 ods. 8 zákona č. 435/2000 Z. z. o námornej plavbe v znení zákona č. 581/2003 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 56 ods. 9 of act 435/2000 (printed as „§ 56 ods. 9 zákona č. 435/2000 Z. z.“)
 [version 20010101] cited unit:
@@ -30,12 +37,34 @@ opening formula: Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej rep
     (7) Všetky osoby prítomné na rekreačnom plavidle sú povinné riadiť sa príkazmi veliteľa rekreačného plavidla.
     (8) Ministerstvo môže overovaním odbornej spôsobilosti veliteľov rekreačných plavidiel a vedením evidencie a vydávaním preukazov odbornej spôsobilosti veliteľov rekreačných plavidiel poveriť právnickú osobu so sídlom v Slovenskej republike s celoslovenskou pôsobnosťou uznanú Ministerstvom školstva Slovenskej republiky a Medzinárodnou jachtárskou federáciou.
     (9) Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20260101: PROVISION NOT FOUND]
 [current version of the act] provision still exists: False
+
+## § 56 ods. 8 of act 435/2000 (printed as „§ 56 ods. 8 zákona č. 435/2000 Z. z. [cited by the amending instrument 407/2008]“)
+[version 20260101] cited unit:
+  (8) Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[version 20260101] enclosing section:
+  § 56
+  Odborná spôsobilosť na vedenie rekreačného plavidla
+    (1) Rekreačné plavidlo môže viesť len fyzická osoba, ktorá je držiteľom preukazu odbornej spôsobilosti veliteľa rekreačného plavidla pre určenú oblasť plavby. Preukaz odbornej spôsobilosti veliteľa rekreačného plavidla sa vydáva na základe žiadosti, ktorá obsahuje meno, priezvisko, adresu trvalého pobytu, dátum a miesto narodenia, štátnu príslušnosť a číslo občianskeho preukazu alebo obdobného dokladu. Osobné údaje uvedené v žiadosti možno poskytnúť prístavným orgánom na základe ich písomnej žiadosti.
+    (2) Preukaz odbornej spôsobilosti veliteľa rekreačného plavidla vydáva ministerstvo žiadateľovi, ktorý
+      a) dosiahol vek najmenej 18 rokov,
+      b) preukáže plavebnú prax pre danú oblasť plavby,
+      c) má zdravotnú spôsobilosť,
+      d) vykonal teoretickú a praktickú skúšku odbornej spôsobilosti pre danú oblasť plavby pred komisiou určenou alebo uznanou ministerstvom,
+      e) je držiteľom osvedčenia rádiotelefonistu pre danú oblasť plavby.
+    (3) Platnosť preukazu spôsobilosti veliteľa rekreačného plavidla nie je obmedzená.
+    (4) Na rekreačnom plavidle môžu byť okrem veliteľa rekreačného plavidla prítomní členovia posádky rekreačného plavidla a ďalšie osoby; členom posádky rekreačného plavidla môže byť fyzická osoba, ktorá je staršia ako 15 rokov, je zdravotne spôsobilá a schopná podľa pokynov veliteľa rekreačného plavidla pomáhať pri jeho vedení.
+    (5) Ďalšou osobou sa rozumie fyzická osoba, ktorá nie je veliteľom rekreačného plavidla ani členom posádky rekreačného plavidla.
+    (6) Počas plavby na mori sa všetky osoby prítomné na rekreačnom plavidle zapisujú do lodného denníka.
+    (7) Všetky osoby prítomné na rekreačnom plavidle sú povinné riadiť sa príkazmi veliteľa rekreačného plavidla.
+    (8) Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+[current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 435/2000 o námornej plavbe (version(s): 20010101)
+## Act 435/2000 o námornej plavbe (version(s): 20010101, 20260101)
 - [paragraf-7.odsek-8] Používanie vlajok a štandardy prezidenta
   (8) Podrobnosti o používaní štátnej vlajky Slovenskej republiky a iných vlajok na námornej lodi ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-12.odsek-8] Zápisy v námornom registri
@@ -52,6 +81,20 @@ opening formula: Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej rep
   (9) Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 - [paragraf-58.odsek-3] Listiny a iné doklady rekreačného plavidla
   (3) Podrobnosti o vedení listín a o iných dokladoch rekreačného plavidla podľa odseku 1 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-13.odsek-18] Zápis námornej lode do námorného registra
+  (18) Podrobnosti o technickej spôsobilosti námornej jachty a odbornej spôsobilosti členov posádky námornej jachty ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-20.odsek-5] Lodné listiny, denníky a iné lodné doklady
+  (5) Podrobnosti o vedení lodných listín, denníkov a iných lodných dokladov ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-28a.odsek-7] Opatrenia proti vypúšťaniu znečisťujúcich látok do mora
+  (7) Pravidlá vypúšťania znečisťujúcich látok z námorných lodí do mora ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-31.odsek-6] Opatrenia pri narodení a úmrtí na námornej lodi a pri chorobe alebo zranení člena lodnej posádky
+  (6) Podrobnosti o opatreniach, ktoré sa majú vykonať pri narodení dieťaťa, úmrtí, nezvestnosti a spadnutí osoby cez palubu na námornej lodi, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo po dohode s Ministerstvom vnútra Slovenskej republiky.
+- [paragraf-41.odsek-22] 
+  (22) Podrobnosti o získaní odbornej spôsobilosti a podrobnosti o požadovanej zdravotnej spôsobilosti člena lodnej posádky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-56.odsek-8] Odborná spôsobilosť na vedenie rekreačného plavidla
+  (8) Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
+- [paragraf-58.odsek-2] Listiny a iné doklady rekreačného plavidla
+  (2) Podrobnosti o vedení listín a o iných dokladoch rekreačného plavidla podľa odseku 1 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -90,9 +133,10 @@ opening formula: Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej rep
       c) úspešne vykonal teoretickú skúšku na stupeň B pred komisiou určenou alebo uznanou ministerstvom,
       d) je držiteľom obmedzeného osvedčenia rádiotelefonistu.
     (3) O vydanie preukazu odbornej spôsobilosti veliteľa rekreačného plavidla pobrežnej plavby (stupeň C) môže požiadať žiadateľ, ktorý
-      a) úspešne vykonal praktickú skúšku odbornej spôsobilosti (ďalej len „praktická skúška") pod vedením inštruktora povereného ministerstvom alebo ktorý je držiteľom preukazu odbornej spôsobilosti na vedenie plavidla vnútrozemskej plavby určeného na rekreačné účely; praktická skúška sa vykonáva spravidla na mori,
-      b) preukáže plavebnú prax na rekreačnom plavidle na mori najmenej 200 námorných míľ alebo 150 hodín plavby, z toho najmenej jednu pätinu plavebnej praxe v noci,
-      c) úspešne vykonal teoretickú skúšku na stupeň C pred komisiou určenou alebo uznanou ministerstvom.
+      a) úspešne vykonal praktickú skúšku odbornej spôsobilosti (ďalej len „praktická skúška") pod vedením inštruktora povereného ministerstvom; praktická skúška sa vykonáva spravidla na mori,
+      b) preukáže plavebnú prax na mori na rekreačnom plavidle poháňanom plachtami najmenej 200 námorných míľ alebo 100 hodín plavby na rekreačnom plavidle poháňanom motorom,
+      c) úspešne vykonal teoretickú skúšku na stupeň C pred komisiou určenou alebo uznanou ministerstvom,
+      d) je držiteľom obmedzeného osvedčenia rádiotelefonistu.
     (4) Plavebná prax sa preukazuje predložením jachtárskej knižky, potvrdeným zoznamom členov posádky, kópiou časti lodného denníka so zoznamom členov posádky potvrdenou veliteľom rekreačného plavidla alebo potvrdeným prehľadom plavebnej praxe. Ak podľa týchto údajov nemožno plavebnú prax preukázať, uchádzač predloží ďalšie doklady o plavbe v danej oblasti a o osobách prítomných na rekreačnom plavidle. Po predložení týchto dokladov možno uznať plavebnú prax vykonanú aj na rekreačnom plavidle plávajúcom pod štátnou vlajkou iného štátu.
     (5) O teoretickej skúške a praktickej skúške sa vyhotovuje protokol.
     (6) O vydanie preukazu odbornej spôsobilosti veliteľa rekreačného plavidla môže žiadateľ požiadať v lehote do 18 mesiacov odo dňa vykonania teoretickej skúšky. Ak žiadateľ v tejto lehote o vydanie preukazu odbornej spôsobilosti veliteľa rekreačného plavidla nepožiada, po jej uplynutí musí vykonať novú teoretickú skúšku.
@@ -103,8 +147,8 @@ opening formula: Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej rep
     (9) Vzor preukazu odbornej spôsobilosti veliteľa rekreačného plavidla je uvedený v prílohe č. 1.
   § 5
   Teoretická skúška
-    (1) Teoretická skúška organizovaná právnickou osobou poverenou ministerstvom sa vykonáva pred skúšobnou komisiou určenou ministerstvom. Pred teoretickou skúškou na stupeň B a stupeň A musí uchádzač preukázať plavebnú prax v rozsahu vyžadovanom na daný stupeň.
-    (2) Skúšobná komisia je zložená z predsedu a najmenej z piatich ďalších členov.
+    (1) Teoretická skúška organizovaná právnickou osobou alebo fyzickou osobou poverenou ministerstvom sa vykonáva pred skúšobnou komisiou určenou ministerstvom. Pred teoretickou skúškou na stupeň B a stupeň A musí uchádzač preukázať plavebnú prax v rozsahu vyžadovanom na daný stupeň.
+    (2) Skúšobnú komisiu na stupeň C tvorí predseda a najmenej piati ďalší členovia, skúšobnú komisiu na stupeň B a na stupeň A tvorí predseda a najmenej traja ďalší členovia.
     (3) Členom skúšobnej komisie (ďalej len „skúšajúci") môže byť fyzická osoba, ktorá preukáže odbornú kvalifikáciu na daný predmet a preukáže odbornú spôsobilosť na vedenie rekreačného plavidla na stupeň B alebo najmenej na stupeň C. Skúšajúci môže skúšať spravidla len jeden predmet. Overovanie vedomostí z predmetu zdravoveda môže vykonávať lekár najmenej s päťročnou praxou.
     (4) Termín teoretickej skúšky určuje ministerstvo; v jednom termíne sa na teoretickej skúške môže zúčastniť najviac 15 osôb.
     (5) Skúšobné otázky teoretickej skúšky zodpovedajú rozsahu vedomostí vyžadovaných pre danú oblasť plavby.
@@ -508,14 +552,16 @@ opening formula: Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej rep
   § 10
   Kvalifikačný kurz
     (1) Uchádzač o vydanie preukazu odbornej spôsobilosti veliteľa rekreačného plavidla na stupeň C musí pred teoretickou skúškou a praktickou skúškou absolvovať kvalifikačný kurz.
-    (2) Vykonávaním kvalifikačného kurzu možno poveriť právnickú osobu, ktorá
+    (2) Vykonávaním kvalifikačného kurzu možno poveriť právnickú osobu alebo fyzickú osobu, ktorá
       a) požiada o poverenie na vykonávanie kvalifikačného kurzu,
       b) preukáže, že predmetom jej činnosti je vykonávanie činností súvisiacich so získaním odbornej spôsobilosti na vedenie rekreačného plavidla,
       c) predloží učebnú osnovu kvalifikačného kurzu,
       d) predloží zoznam školiteľov s uvedením ich odbornej kvalifikácie a stupňa odbornej spôsobilosti na vedenie rekreačných plavidiel,
       e) predloží návrh odbornej literatúry na prípravu uchádzačov.
-    (3) Kvalifikačný kurz sa vykonáva v rozsahu najmenej 36 hodín.
-    (4) Školiteľom môže byť fyzická osoba, ktorá preukáže odbornú kvalifikáciu z predmetu a odbornú spôsobilosť veliteľa rekreačného plavidla najmenej na stupeň C; školiteľom z predmetu zdravoveda môže byť lekár s praxou najmenej päť rokov.
+    (3) V rámci zabezpečenia výkonu dohľadu nad priebehom kvalifikačného kurzu termíny konania kvalifikačných kurzov oznámi právnická osoba alebo fyzická osoba poverená vykonávaním kvalifikačného kurzu ministerstvu každoročne do 30. novembra na prvý polrok nasledujúceho roka a každoročne do 31. mája na druhý polrok; zmenu alebo zrušenie už určeného termínu oznámi ministerstvu najneskôr 14 dní pred jeho konaním.
+    (4) V jednom termíne sa na kvalifikačnom kurze môže zúčastniť najviac 15 osôb.
+    (5) Kvalifikačný kurz sa vykonáva v rozsahu najmenej 36 vyučovacích hodín.
+    (6) Školiteľom môže byť fyzická osoba, ktorá preukáže odbornú kvalifikáciu z predmetu a odbornú spôsobilosť veliteľa rekreačného plavidla najmenej na stupeň C; školiteľom z predmetu zdravoveda môže byť lekár s praxou najmenej päť rokov.
   § 11
   Schvaľovanie technickej spôsobilosti rekreačného plavidla
     (1) Schvaľovaním technickej spôsobilosti rekreačného plavidla (ďalej len „technická spôsobilosť") možno poveriť inú právnickú osobu ako klasifikačnú spoločnosť, ak
@@ -576,9 +622,9 @@ opening formula: Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej rep
         2. malá sada vlajok medzinárodného signálového kódu; vlajky písmen C, D, F, H, M, N, O, Q, V, W,
         3. signalizačné zrkadielko,
         4. záchranné koleso alebo záchranná podkova; najmenej dva kusy štandardného typu s plávajúcim lankom, z toho jedno vybavené svetelnou bójou.
-    (4) Rekreačné plavidlo musí mať pre oblasť plavby III toto základné vybavenie:
+    (4) Rekreačné plavidlo musí mať pre oblasť plavby III základné vybavenie v rozsahu vyžadovanom pre oblasť plavby IV rozšírené o
       a) navigačné vybavenie
-        1. zameriavací kompas,
+        1. zameriavací kompas a kormidlový kompas,
         2. mapy a plavebné príručky (zoznam svetiel a hmlových signálov, súpis rádiových signálov, tabuľky prílivov) podľa plavebnej oblasti rekreačného plavidla,
         3. dva navigačné trojuholníky,
         4. kružidlo,
@@ -642,7 +688,8 @@ opening formula: Ministerstvo dopravy, pôšt a telekomunikácií Slovenskej rep
       i) vodotesná signalizačná baterka,
       j) hasiaci prístroj; ak to konštrukcia rekreačného plavidla umožňuje,
       k) ručná pumpa,
-      l) záchranné vesty; na rekreačnom plavidle sa vyžaduje počet záchranných viest podľa počtu povolených osôb na ňom.
+      l) záchranné vesty; na rekreačnom plavidle sa vyžaduje počet záchranných viest podľa počtu povolených osôb na ňom,
+      m) kotva s kotvovou reťazou alebo kotvovým lanom primeranej dĺžky.
   § 15
   Výmena preukazu odbornej spôsobilosti veliteľa rekreačného plavidla
     (1) Preukaz odbornej spôsobilosti veliteľa rekreačného plavidla vydaného ministerstvom sa vymieňa na základe písomnej žiadosti, ku ktorej žiadateľ prikladá

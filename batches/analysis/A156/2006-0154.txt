@@ -9,6 +9,13 @@ title: o používaní zariadení obmedzujúcich rýchlosť určitých kategóri�
 opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. j) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky v znení neskorších predpisov, nariaďuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20180520, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 129/2018 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 2 ods. 1 písm. j) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky nariaďuje:
+</text_version>
+
 <cited_provisions>
 ## § 2 ods. 1 písm. j) of act 19/2002 (printed as „§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.“)
 [version 20060101] lead-in of enclosing unit: Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
@@ -63,20 +70,23 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. j) zákon
 <regulation_text>
 § 1
     (1) Toto nariadenie vlády ustanovuje povinnosť používania zariadení obmedzujúcich rýchlosť vozidiel (ďalej len „zariadenie obmedzujúce rýchlosť“) uvedených v § 2.
-    (2) Toto nariadenie vlády sa nevzťahuje na
-      a) vozidlá Ministerstva obrany Slovenskej republiky a rozpočtových organizácií a príspevkových organizácií v jeho pôsobnosti, ozbrojených síl Slovenskej republiky, Ministerstva vnútra Slovenskej republiky vrátane ním určených rozpočtových organizácií a príspevkových organizácií, Policajného zboru, Zboru väzenskej a justičnej stráže, Železničnej polície, Slovenskej informačnej služby, Hasičského a záchranného zboru, colnej správy a na vozidlá záchrannej služby, vozidlá používané pre verejné služby v mestskej oblasti, vozidlá podrobujúce sa skúšobným jazdám na pozemných komunikáciách na účely technického pokroku a vozidlá tvoriace mobilizačné rezervy, ktoré nie sú prihlásené do evidencie vozidiel,1)
-      b) vozidlá kategórie M2 a M3, ktorých konštrukčná rýchlosť neprevyšuje 100 km.h-1,
-      c) vozidlá kategórie N2 a N3, ktorých konštrukčná rýchlosť neprevyšuje 90 km.h-1.
+    (2) Toto nariadenie vlády sa nevzťahuje na vozidlá
+      a) s právom prednostnej jazdy,1)
+      b) na ktoré sa nevzťahuje osobitný predpis1a) a ktoré nie sú prihlásené do evidencie vozidiel,1b)
+      c) používané pre verejné služby v mestskej oblasti,
+      d) v skúšobnej prevádzke podrobujúce sa skúšobným jazdám v cestnej premávke,1c)
+      e) kategórie M2 a M3, ktorých konštrukčná rýchlosť neprevyšuje 100 km · h-1,
+      f) kategórie N2 a N3, ktorých konštrukčná rýchlosť neprevyšuje 90 km · h-1.
   § 2
-    Na účely tohto nariadenia vlády sa vozidlom rozumie vozidlo kategórie M2, M3, N2 a N3 uvedené v osobitnom predpise,2) určené na prevádzku v premávke na pozemných komunikáciách, s konštrukčnou rýchlosťou prevyšujúcou 25 km.h-1.
+    Na účely tohto nariadenia vlády sa vozidlom rozumie vozidlo kategórie M2, M3, N2 a N3 uvedené v osobitnom predpise,2) určené na prevádzku v cestnej premávke, s konštrukčnou rýchlosťou prevyšujúcou 25 km · h-1.
   § 3
-    Zariadenie obmedzujúce rýchlosť musí spĺňať technické požiadavky ustanovené osobitným predpisom.3)
+    Zariadenie obmedzujúce rýchlosť musí spĺňať technické požiadavky ustanovené predpisom Európskej hospodárskej komisie Organizácie Spojených národov č. 89.3)
   § 4
     (1) Vozidlá kategórie M2, M3, N2 a N3 uvedené v § 5 musia byť vybavené zariadením obmedzujúcim rýchlosť.
     (2) Zariadenie obmedzujúce rýchlosť musí obmedziť rýchlosť vozidla tak, aby neprevýšila
-      a) 100 km.h-1 pri vozidlách kategórie M2 a M3,
-      b) 90 km.h-1 pri vozidlách kategórie N2 a N3.
-    (3) Vozidlá určené na prepravu nebezpečného tovaru musia byť vybavené zariadením obmedzujúcim rýchlosť tak, aby rýchlosť vozidla neprevýšila 90 km.h-1.
+      a) 100 km · h-1 pri vozidlách kategórie M2 a M3,
+      b) 90 km · h-1 pri vozidlách kategórie N2 a N3.
+    (3) Vozidlá určené na prepravu nebezpečného tovaru musia byť vybavené zariadením obmedzujúcim rýchlosť tak, aby rýchlosť vozidla neprevýšila 90 km · h-1.
   § 5
   Ustanovenia § 4 ods. 1 a 2 sa vzťahujú na vozidlá
     a) kategórie N3 a M3 s najvyššou povolenou hmotnosťou nad 10 t, ktoré boli uvedené do evidencie vozidiel od 1. januára 1988,
@@ -92,8 +102,11 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. j) zákon
   Príloha k nariadeniu vlády č. 154/2006 Z. z.
       Smernica Rady 92/6/EHS z 10. februára 1992 o montáži a používaní zariadení obmedzujúcich rýchlosť pre určité kategórie motorových vozidiel v spoločenstve (Ú. v. ES L 057, 2. 3. 1992) v znení smernice Európskeho parlamentu a Rady 2002/85/ES (Ú. v. ES L 327, 4. 12. 2002).
 POZNÁMKY POD ČIAROU
-  1) § 88 zákona Národnej rady Slovenskej republiky č. 315/1996 Z. z. o premávke na pozemných komunikáciách v znení neskorších predpisov.
-  2) Príloha č. 1 k zákonu č. 725/2004 Z. z. o podmienkach prevádzky vozidiel v premávke na pozemných komunikáciách a o zmene a doplnení niektorých zákonov.
-  3) Nariadenie vlády Slovenskej republiky č. 153/2006 Z. z. o technických požiadavkách na zariadenia obmedzujúce rýchlosť určitých motorových vozidiel.
-  4) § 4 zákona č. 725/2004 Z. z.
+  1) § 40 zákona č. 8/2009 Z. z. o cestnej premávke a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  1a) § 1 ods. 5 zákona č. 106/2018 Z. z. o prevádzke vozidiel v cestnej premávke a o zmene a doplnení niektorých zákonov.
+  1b) § 114 a 115 zákona č. 8/2009 Z. z. v znení neskorších predpisov.
+  1c) § 49 ods. 1 písm. a) zákona č. 106/2018 Z. z.
+  2) Príloha č. 1 k nariadeniu vlády Slovenskej republiky č. 140/2009 Z. z., ktorým sa ustanovujú podrobnosti o typovom schvaľovaní motorových vozidiel a ich prípojných vozidiel, systémov, komponentov a samostatných technických jednotiek určených pre tieto vozidlá v znení nariadenia vlády Slovenskej republiky č. 278/2013 Z. z.
+  3) Dohoda o prijatí jednotných podmienok pre homologáciu (overovanie zhodnosti) a o vzájomnom uznávaní homologácie výstroja a súčastí motorových vozidiel (vyhláška č. 176/1960 Zb.).
+  4) § 7 zákona č. 106/2018 Z. z.
 </regulation_text>

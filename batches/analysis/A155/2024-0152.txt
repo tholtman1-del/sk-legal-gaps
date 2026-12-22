@@ -9,6 +9,13 @@ title: ktorým sa vykonáva zákon č. 142/2024 Z. z. o mimoriadnych opatreniach
 opening formula: Vláda Slovenskej republiky podľa § 29 zákona č. 142/2024 Z. z. o mimoriadnych opatreniach pre strategické investície a pre výstavbu transeurópskej dopravnej siete a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20241228, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 409/2024 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 29 zákona č. 142/2024 Z. z. o mimoriadnych opatreniach pre strategické investície a pre výstavbu transeurópskej dopravnej siete a o zmene a doplnení niektorých zákonov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 29 of act 142/2024 (printed as „§ 29 zákona č. 142/2024 Z. z.“)
 [version 20240627] cited unit:
@@ -17,22 +24,30 @@ opening formula: Vláda Slovenskej republiky podľa § 29 zákona č. 142/2024 Z
     Vláda nariadením ustanoví
       a) kritériá, na základe ktorých bude príslušné ministerstvo vyhodnocovať, či predložený investičný projekt spĺňa podmienky podľa § 3 na určenie ako strategickej investície, a
       b) podmienky, na základe ktorých môže rozhodnutím určiť, že hodnotenie štúdie uskutočniteľnosti nevykoná Ministerstvo financií Slovenskej republiky.
+[version 20260630] cited unit:
+  § 29
+  Splnomocňovacie ustanovenie
+    Vláda nariadením ustanoví kritériá, na základe ktorých bude príslušné ministerstvo vyhodnocovať, či predložený investičný projekt spĺňa podmienky podľa § 3 na určenie ako strategickej investície.
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 142/2024 o mimoriadnych opatreniach pre strategické investície a pre výstavbu transeurópskej dopravnej siete a o zmene a doplnení niektorých zákonov (version(s): 20240627)
+## Act 142/2024 o mimoriadnych opatreniach pre strategické investície a pre výstavbu transeurópskej dopravnej siete a o zmene a doplnení niektorých zákonov (version(s): 20240627, 20260630)
 - [paragraf-29.odsek-1] Splnomocňovacie ustanovenie
   Vláda nariadením ustanoví
     a) kritériá, na základe ktorých bude príslušné ministerstvo vyhodnocovať, či predložený investičný projekt spĺňa podmienky podľa § 3 na určenie ako strategickej investície, a
     b) podmienky, na základe ktorých môže rozhodnutím určiť, že hodnotenie štúdie uskutočniteľnosti nevykoná Ministerstvo financií Slovenskej republiky.
+- [paragraf-29.odsek-1] Splnomocňovacie ustanovenie
+  Vláda nariadením ustanoví kritériá, na základe ktorých bude príslušné ministerstvo vyhodnocovať, či predložený investičný projekt spĺňa podmienky podľa § 3 na určenie ako strategickej investície.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
-    (1) Kritériom, či predložený investičný projekt spĺňa podmienku podľa § 3 ods. 4 písm. b) zákona na určenie ako strategickú investíciu, je odstránenie závažných nepriaznivých účinkov environmentálnej škody na chránených druhoch rastlín a živočíchov a chránených biotopoch európskeho významu, vode a pôde prijatím a vykonaním nápravných opatrení, ktorých účelom je obnova, regenerácia alebo nahradenie poškodených prírodných zdrojov alebo ich zhoršených funkcií alebo zabezpečenie rovnocennej náhrady za tieto zdroje alebo funkcie.
+    (1) Kritériom, či predložený investičný projekt spĺňa podmienku podľa § 3 ods. 4 písm. b) zákona na určenie ako strategickú investíciu, je
+      a) odstránenie, zníženie alebo obmedzenie kontaminácie environmentálnej záťaže na úroveň akceptovateľného rizika s ohľadom na súčasné a budúce využitie územia a závažného rizika pre ľudské zdravie, horninové prostredie, podzemnú vodu alebo pôdu, alebo
+      b) odstránenie závažných nepriaznivých účinkov environmentálnej škody na chránených druhoch rastlín a živočíchov, chránených biotopoch európskeho významu, vode alebo pôde prijatím a vykonaním nápravných opatrení, ktorých účelom je obnova, regenerácia alebo nahradenie poškodených prírodných zdrojov alebo ich zhoršených funkcií alebo zabezpečenie rovnocennej náhrady za tieto zdroje alebo funkcie.
     (2) Kritériom, či predložený investičný projekt spĺňa podmienku podľa § 3 ods. 4 písm. c) zákona na určenie ako strategickú investíciu, ak ide o
       a) stavby obrannej infraštruktúry je, že ide o
         1. výstavbu, rekonštrukciu alebo o modernizáciu stavby vo vojenských výcvikových priestoroch a uzavretých areáloch stavieb pre obranu štátu, ktoré slúžia na plnenie úloh a na výcvik ozbrojených síl Slovenskej republiky,

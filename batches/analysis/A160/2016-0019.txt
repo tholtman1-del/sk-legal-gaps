@@ -9,6 +9,14 @@ title: ktorou sa vykonávajú niektoré ustanovenia zákona č. 488/2013 Z. z. o
 opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovenskej republiky (ďalej len „ministerstvo“) podľa § 2 ods. 7 a § 9 ods. 3 zákona č. 488/2013 Z. z. o diaľničnej známke a o zmene niektorých zákonov v znení zákona č. 387/2015 Z. z. ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20240801, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 266/2019 (VYHLÁŠKA): Ministerstvo dopravy a výstavby Slovenskej republiky podľa § 9 ods. 3 zákona č. 488/2013 Z. z. o diaľničnej známke a o zmene niektorých zákonov v znení zákona č. 149/2019 Z. z. ustanovuje:
+- 165/2024 (VYHLÁŠKA): Ministerstvo dopravy Slovenskej republiky podľa § 2 ods. 8 zákona č. 488/2013 Z. z. o diaľničnej známke a o zmene niektorých zákonov v znení neskorších predpisov ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 2 ods. 7 of act 488/2013 (printed as „§ 2 ods. 7“)
 [version 20150101: PROVISION NOT FOUND]
@@ -26,6 +34,24 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
     (5) Finančné prostriedky získané z výberu úhrady diaľničnej známky sú príjmom Národnej diaľničnej spoločnosti, a.s., ktorá je povinná použiť tieto finančné prostriedky na plnenie úloh podľa osobitného predpisu.6)
     (6) Vláda Slovenskej republiky ustanoví nariadením výšku úhrady diaľničnej známky za užívanie vymedzených úsekov ciest.
     (7) Spôsob označenia vymedzených úsekov ciest, ktorých užívanie podlieha úhrade diaľničnej známky dopravnými značkami ustanoví všeobecne záväzný predpis, ktorý vydá Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovenskej republiky (ďalej len „ministerstvo“).
+[version 20250101] cited unit:
+  (7) Vláda Slovenskej republiky ustanoví nariadením výšku úhrady diaľničnej známky za užívanie vymedzených úsekov diaľnic.
+[version 20250101] enclosing section:
+  § 2
+  Základné ustanovenia
+    (1) Diaľničná známka je časový poplatok za užívanie vymedzených úsekov diaľnic.
+    (2) Vymedzené úseky diaľnic označené dopravnými značkami možno užívať po zaplatení úhrady diaľničnej známky za ich užívanie
+      a) dvojstopovými motorovými vozidlami alebo jazdnými súpravami do 3,5 t a dvojstopovými motorovými vozidlami kategórie M12) bez ohľadu na ich najväčšiu technicky prípustnú celkovú hmotnosť (ďalej len „vozidlo“),
+      b) dvojstopovými jazdnými súpravami tvorenými motorovým vozidlom kategórie M1,2) N12) a prípojným vozidlom kategórie O12) a O2,2) ak súčet najväčšej technicky prípustnej celkovej hmotnosti motorového vozidla a najväčšej technicky prípustnej celkovej hmotnosti prípojného vozidla je nad 3,5 t (ďalej len „jazdná súprava“).
+    (3) Pri jazdnej súprave sa výška úhrady diaľničnej známky určí z najväčšej technicky prípustnej celkovej hmotnosti motorového vozidla a najväčšej technicky prípustnej celkovej hmotnosti prípojného vozidla.
+    (4) Úhrada diaľničnej známky sa platí na 365 dní, na 30 dní, na 10 dní alebo na jeden deň bez ohľadu na počet vykonaných jázd. Diaľničná známka má elektronickú podobu.
+    (5) Prevádzkovateľom vozidla je na účely tohto zákona prevádzkovateľ vozidla alebo prevádzkovateľ jazdnej súpravy, ktorý je zapísaný v osvedčení o evidencii motorového vozidla časť I a časť II ako držiteľ osvedčenia alebo takáto osoba zapísaná v osvedčení o evidencii motorového vozidla vydanom v cudzine, ak tento zákon neustanovuje inak.
+    (6) Finančné prostriedky získané z výberu úhrady diaľničnej známky sú príjmom Národnej diaľničnej spoločnosti, a.s., ktorá je povinná použiť tieto finančné prostriedky na plnenie úloh podľa osobitného predpisu.6)
+    (7) Vláda Slovenskej republiky ustanoví nariadením výšku úhrady diaľničnej známky za užívanie vymedzených úsekov diaľnic.
+    (8) Ministerstvo dopravy Slovenskej republiky (ďalej len „ministerstvo“) vydá všeobecne záväzný predpis, ktorým ustanoví
+      a) spôsob označenia vymedzených úsekov diaľnic, ktorých užívanie podlieha úhrade diaľničnej známky dopravnými značkami,
+      b) spôsob označenia vymedzených úsekov diaľnic, ktorých užívanie nepodlieha úhrade diaľničnej známky dopravnými značkami, a
+      c) zoznam vymedzených úsekov diaľnic, ktoré možno užívať bez úhrady diaľničnej známky.
 [current version of the act] provision still exists: True
 
 ## § 9 ods. 3 of act 488/2013 (printed as „§ 9 ods. 3“)
@@ -86,14 +112,53 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
       a) získavať a zaznamenávať údaje podľa § 8 ods. 3 stacionárnym elektronickým zariadením alebo mobilným elektronickým zariadením,
       b) zabezpečovať dôkazy o nesplnení povinností vyplývajúcich z tohto zákona a poskytovať ich okresným úradom.
     (12) Dôkaz o porušení povinnosti získaný a zaznamenaný spôsobom ustanoveným v odseku 10 možno použiť aj pri rozhodovaní v konaní o priestupku podľa § 10.
+[version 20250101] cited unit:
+  (3) Osoba poverená výkonom kontroly sa preukazuje na mieste výkonu kontroly preukazom vydaným ministerstvom. Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o preukaze osoby poverenej výkonom kontroly a vzor preukazu osoby poverenej výkonom kontroly.
+[version 20250101] enclosing section:
+  § 9
+  Kontrola
+    (1) Kontrolu dodržiavania povinností prevádzkovateľa vozidla a vodiča podľa tohto zákona vykonávajú osoby poverené výkonom kontroly v súčinnosti s orgánmi Policajného zboru v rámci vykonávania dohľadu nad bezpečnosťou a plynulosťou cestnej premávky.
+    (2) Osobami poverenými výkonom kontroly sú
+      a) zamestnanci správcu výberu úhrady diaľničnej známky,
+      b) zamestnanci osoby poverenej správcom výberu úhrady diaľničnej známky podľa § 8 ods. 1.
+    (3) Osoba poverená výkonom kontroly sa preukazuje na mieste výkonu kontroly preukazom vydaným ministerstvom. Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o preukaze osoby poverenej výkonom kontroly a vzor preukazu osoby poverenej výkonom kontroly.
+    (4) Evidenciu preukazov osôb poverených výkonom kontroly vedie ministerstvo. Na účely vedenia evidencie preukazov osôb poverených výkonom kontroly je ministerstvo oprávnené spracúvať podľa osobitného predpisu17) osobné údaje v rozsahu meno, priezvisko, dátum narodenia, adresa trvalého bydliska a číslo občianskeho preukazu.
+    (5) Osoba poverená výkonom kontroly je oprávnená na účel kontroly dodržiavania tohto zákona
+      a) získavať a zaznamenávať údaje podľa § 8 ods. 3 stacionárnym elektronickým zariadením alebo mobilným elektronickým zariadením,
+      b) zabezpečovať dôkazy o nesplnení povinností vyplývajúcich z tohto zákona a poskytovať ich okresným úradom a orgánom Policajného zboru na účely konaní podľa § 10 až 13,
+      c) požadovať od vodiča vysvetlenie, ktoré môže prispieť k objasneniu skutočností dôležitých pre odhalenie priestupku alebo správneho deliktu.
+    (6) Ak vodič pri plnení služobných úloh alebo v súvislosti s nimi preukáže svoju príslušnosť podľa osobitného predpisu20), osoba poverená výkonom kontroly je oprávnená od vodiča vyžadovať len evidenčné číslo služobného preukazu.
+    (7) Príslušník Policajného zboru pri výkone kontroly je oprávnený
+      a) usmerňovať vozidlá a jazdné súpravy na kontrolné miesta,
+      b) zakázať vodičovi pokračovať v jazde alebo prikázať smer jazdy, ak nie je za kontrolované vozidlo alebo jazdnú súpravu zaplatená úhrada diaľničnej známky,
+      c) prikázať vodičovi jazdu na určené miesto a prikázať, aby na nevyhnutne potrebný čas zotrval s vozidlom alebo jazdnou súpravou na určenom mieste,
+      d) použiť technické prostriedky na zabránenie odjazdu dopravného prostriedku,
+      e) požadovať predloženie osvedčenia o evidencii vozidla alebo prípojného vozidla, technický preukaz alebo iný obdobný doklad preukazujúci kategóriu vozidla a najväčšiu technicky prípustnú celkovú hmotnosť vozidla a najväčšiu technicky prípustnú celkovú hmotnosť prípojného vozidla.
+    (8) Oprávnenia príslušníka Policajného zboru podľa odseku 7 sa nevzťahujú na vodiča, ktorý plní úlohy na úseku ochrany ústavného zriadenia, vnútorného poriadku, obrany a bezpečnosti štátu.21)
+    (9) Osoba poverená výkonom kontroly je povinná vyhotoviť doklad o kontrole.
+    (10) Na účely rozkazného konania podľa § 11 až 13 môže správca výberu úhrady diaľničnej známky alebo osoba poverená podľa § 8 ods. 1 alebo osoba poverená výkonom kontroly vykonávať kontrolu dodržiavania povinností prevádzkovateľa vozidla a vodiča podľa tohto zákona stacionárnymi elektronickými zariadeniami a mobilnými elektronickými zariadeniami správcu výberu úhrady diaľničnej známky alebo osoby poverenej podľa § 8 ods. 1 bez zastavenia vozidla a jazdnej súpravy aj bez súčinnosti orgánov Policajného zboru.
+    (11) Na účely rozkazného konania podľa § 11 až 13 správca výberu úhrady diaľničnej známky alebo osoba poverená podľa § 8 ods. 1 je oprávnená
+      a) získavať a zaznamenávať údaje podľa § 8 ods. 3 stacionárnym elektronickým zariadením alebo mobilným elektronickým zariadením,
+      b) zabezpečovať dôkazy o nesplnení povinností vyplývajúcich z tohto zákona a poskytovať ich okresným úradom.
+    (12) Dôkaz o porušení povinnosti získaný a zaznamenaný spôsobom ustanoveným v odseku 10 možno použiť aj pri rozhodovaní v konaní o priestupku podľa § 10 alebo v konaní o správnom delikte podľa § 10a.
 [current version of the act] provision still exists: True
 
 - whole-act reference to 488/2013: „488/2013 Z. z.“
 - whole-act reference to 387/2015: „387/2015 Z. z.“
+## § 2 ods. 8 of act 488/2013 (printed as „§ 2 ods. 8 zákona č. 488/2013 Z. z. [cited by the amending instrument 165/2024]“)
+[version 20250101] cited unit:
+  (8) Ministerstvo dopravy Slovenskej republiky (ďalej len „ministerstvo“) vydá všeobecne záväzný predpis, ktorým ustanoví
+    a) spôsob označenia vymedzených úsekov diaľnic, ktorých užívanie podlieha úhrade diaľničnej známky dopravnými značkami,
+    b) spôsob označenia vymedzených úsekov diaľnic, ktorých užívanie nepodlieha úhrade diaľničnej známky dopravnými značkami, a
+    c) zoznam vymedzených úsekov diaľnic, ktoré možno užívať bez úhrady diaľničnej známky.
+[version 20250101] enclosing section:
+[the same section as shown above for act 488/2013]
+[current version of the act] provision still exists: True
+
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 387/2015 o jednotnom informačnom systéme v cestnej doprave a o zmene a doplnení niektorých zákonov (version(s): 20160101)
+## Act 387/2015 o jednotnom informačnom systéme v cestnej doprave a o zmene a doplnení niektorých zákonov (version(s): 20160101, 20211231)
 - [paragraf-11h.odsek-1] Splnomocňovacie ustanovenie
   Ministerstvo ustanoví všeobecne záväzným právnym predpisom
     a) podrobnosti o obsahu dokumentácie kurzov základnej kvalifikácie a pravidelného výcviku,
@@ -110,7 +175,7 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
     l) vzor žiadosti o vydanie kvalifikačnej karty vodiča,
     m) vzor osvedčenia o základnej kvalifikácii a pravidelnom výcviku.“.
 
-## Act 488/2013 o diaľničnej známke a o zmene niektorých zákonov (version(s): 20150101, 20160101)
+## Act 488/2013 o diaľničnej známke a o zmene niektorých zákonov (version(s): 20150101, 20160101, 20250101)
 - [paragraf-2.odsek-6] Základné ustanovenia
   (6) Vláda Slovenskej republiky ustanoví nariadením výšku úhrady diaľničnej známky za užívanie vymedzených úsekov ciest.
 - [paragraf-2.odsek-7] Základné ustanovenia
@@ -123,23 +188,60 @@ opening formula: Ministerstvo dopravy, výstavby a regionálneho rozvoja Slovens
   1. Nariadenie vlády Slovenskej republiky č. 444/2010 Z. z., ktorým sa ustanovuje výška úhrady za užívanie vymedzených úsekov diaľnic a rýchlostných ciest pre motorové vozidlá a jazdné súpravy v znení nariadenia vlády Slovenskej republiky č. 417/2011 Z. z.
 - [paragraf-18.bod-2] Zrušovacie ustanovenia
   2. Vyhláška Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky č. 410/2011 Z. z., ktorou sa ustanovuje spôsob označenia úsekov diaľnic a rýchlostných ciest, ktorých užívanie podlieha úhrade, vzor nálepky a spôsob jej umiestnenia na motorovom vozidle v znení vyhlášky č. 358/2012 Z. z.
+- [paragraf-2.odsek-7] Základné ustanovenia
+  (7) Vláda Slovenskej republiky ustanoví nariadením výšku úhrady diaľničnej známky za užívanie vymedzených úsekov diaľnic.
+- [paragraf-2.odsek-8] Základné ustanovenia
+  (8) Ministerstvo dopravy Slovenskej republiky (ďalej len „ministerstvo“) vydá všeobecne záväzný predpis, ktorým ustanoví
+    a) spôsob označenia vymedzených úsekov diaľnic, ktorých užívanie podlieha úhrade diaľničnej známky dopravnými značkami,
+    b) spôsob označenia vymedzených úsekov diaľnic, ktorých užívanie nepodlieha úhrade diaľničnej známky dopravnými značkami, a
+    c) zoznam vymedzených úsekov diaľnic, ktoré možno užívať bez úhrady diaľničnej známky.
+- [paragraf-9.odsek-3] Kontrola
+  (3) Osoba poverená výkonom kontroly sa preukazuje na mieste výkonu kontroly preukazom vydaným ministerstvom. Ministerstvo vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o preukaze osoby poverenej výkonom kontroly a vzor preukazu osoby poverenej výkonom kontroly.
 
 </other_enabling_clauses_in_cited_acts>
 
 <regulation_text>
 § 1
-    (1) Vymedzené úseky diaľnic, ktoré možno užívať len po zaplatení úhrady diaľničnej známky, sa označujú dopravnou značkou „Diaľnica" (IP 23a) a dopravnou značkou „Koniec diaľnice" (IP 23b), ak v odseku 3 nie je ustanovené inak.
-    (2) Vymedzené úseky rýchlostných ciest, ktoré možno užívať len po zaplatení úhrady diaľničnej známky, sa označujú dopravnou značkou „Rýchlostná cesta" (IP 22a) a dopravnou značkou „Koniec rýchlostnej cesty" (IP 22b), ak v odseku 3 nie je ustanovené inak.
-    (3) Začiatok vymedzených úsekov diaľnic alebo rýchlostných ciest, ktoré možno užívať bez úhrady, sa označuje dopravnou značkou „Koniec úhrady diaľničnou známkou" (II 22b). Koniec vymedzených úsekov diaľnic alebo rýchlostných ciest, ktoré možno užívať bez úhrady, sa označuje dopravnou značkou „Úhrada diaľničnou známkou" (II 22a).
+    (1) Vymedzený úsek diaľnice, ktorý možno užívať len po úhrade diaľničnej známky, sa označuje dopravnou značkou „Diaľnica“ (309) a dopravnou značkou „Koniec diaľnice“ (310), ak odsek 2 neustanovuje inak.
+    (2) Začiatok vymedzeného úseku diaľnice, ktorý možno užívať bez úhrady diaľničnej známky, sa označuje dopravnou značkou „Úsek diaľnice nespoplatnený diaľničnou známkou“ (314). Koniec vymedzeného úseku diaľnice, ktorý možno užívať bez úhrady diaľničnej známky, sa označuje dopravnou značkou „Úsek diaľnice spoplatnený diaľničnou známkou“ (313).
+    (3) Zoznam vymedzených úsekov diaľnic, ktoré možno užívať bez úhrady diaľničnej známky, je uvedený v prílohe č. 1.
   § 2
     (1) Preukaz osoby poverenej výkonom kontroly úhrady diaľničnej známky (ďalej len „preukaz“) je doklad žltooranžovej farby s rozmermi 101 mm × 70 mm vyhotovený z ofsetového papiera potlačeného jemným rastrom žltooranžovej farby, zaliaty do plastovej fólie.
-    (2) Vzor preukazu je uvedený v prílohe.
+    (2) Vzor preukazu je uvedený v prílohe č. 2.
   § 3
     Preukazy vydané do 31. januára 2016 možno používať do doby platnosti v nich uvedenej.
   § 4
     Zrušuje sa vyhláška Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky č. 339/2014 Z. z., ktorou sa vykonávajú ustanovenia zákona o diaľničnej známke a o zmene niektorých zákonov.
   § 5
     Táto vyhláška nadobúda účinnosť 1. januára 2016 okrem § 2 až 4, ktoré nadobúdajú účinnosť 1. februára 2016.
-  Príloha k vyhláške č. 19/2016 Z. z.
-  Prevziať prílohu - Vzor preukazu osoby poverenej výkonom kontroly úhrady diaľničnej známky
+  Príloha č. 1 k vyhláške č. 19/2016 Z. z.
+    ZOZNAM VYMEDZENÝCH ÚSEKOV DIAĽNIC, KTORÉ MOŽNO UŽÍVAŤ BEZ ÚHRADY DIAĽNIČNEJ ZNÁMKY 
+      | Začiatok úseku | Križovanie | Koniec úseku | Križovanie |
+      | Zoznam úsekov na diaľnici D1 |
+      | Bratislava-Pečňa | D1, D2, I/61 | Bratislava-Východ | D1, D4 |
+      | Žilina | D1, D3 | Žilina-Juh | D1 |
+      | Poprad-Západ | D1, III/3082 | Poprad-Východ | D1, I/66 |
+      | Prešov-Západ | D1, R4, I/18, II/546, MC | Prešov-Juh | D1, I/68, III/3445 |
+      | Košice-Sever | D1, I/20, III/3339 | Rozhanovce | D1, R4 |
+      | Zoznam úsekov na diaľnici D2 |
+      | Stupava | D2, D4 | Bratislava-Jarovce | D2, D4 |
+      | Zoznam úsekov na diaľnici D3 |
+      | Žilina | D1, D3 | Žilina-Sever | D3, I/11 |
+      | Zoznam úsekov na diaľnici D4 |
+      | Bratislava-Záhorská Bystrica | D4, I/2 | Bratislava-Devínska Nová Ves | D4, II/505, MC |
+      | Bratislava-Jarovce | D2, D4 | Bratislava-Rača | D4, II/502 |
+      | Zoznam úsekov na diaľnici R1 |
+      | Nitra-Západ | R1, R1A, III/1674 | Nitra-Východ | R1, I/51 |
+      | Hronská Breznica | R1, I/51, III/2461 | Hronská Dúbrava | R1, III/2492 |
+      | Banská Bystrica-Kremnička | R1, I/69 | Banská Bystrica-Východ | R1, I/66 |
+      | Zoznam úsekov na diaľnici R1A |
+      | Nitra-Západ | R1, R1A, III/1674 | Nitra-Dražovce | R1A, I/51, I/64 |
+      | Zoznam úsekov na diaľnici R2 |
+      | Bánovce nad Bebravou-Západ | R2, I/9, II/516 | Brezolupy | R2, I/9 |
+      | Ožďany-Západ | R2, I/16 | Ožďany-Babin Most-Východ | R2, I/16 |
+      | Figa-Západ | R2, I/16 | Tornaľa-Východ | R2, I/16 |
+      | Zoznam úsekov na diaľnici R3 |
+      [TABUĽKA SKRÁTENÁ: vynechaných 9 riadkov]
+  Príloha č. 2 k vyhláške č. 19/2016 Z. z.
+  Prevziať prílohu - Príloha k vyhláške č. 19/2016 Z. z.
 </regulation_text>
