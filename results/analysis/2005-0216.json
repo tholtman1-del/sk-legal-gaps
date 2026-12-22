@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Ministry of Environment decree declaring the Malé Karpaty Special Protection Area (chránené vtáčie územie): protected bird species and purpose, cadastral areas, size and boundaries (Annex 1 with parcel lists), activities regarded as prohibited in the parts listed in Annex 2 (§ 2 ods. 1) and on the remaining land (§ 2 ods. 2), deposit of maps and entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the Slovak Republic (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring biotopes of birds of European importance and of migratory birds listed in the approved list of bird areas as a Special Protection Area; setting its boundaries and the list of activities under § 26 ods. 5, including territorial and temporal limits on carrying them out.",
+   "notes": "Express, mandatory delegation in force when the decree was issued and took effect. § 1 and Annex 1 fall under the declaration and boundary limbs. § 2 and Annex 2 fall under the list-of-activities limb: the forestry, construction, trail-building and grassland-ploughing prohibitions are activities with territorial and, where stated, seasonal limits. § 3 is informational."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Government-approved national list of proposed bird areas, to which § 26 ods. 6 ties the declaration, was not supplied, so conformity of the area, its size and its species list with that list could not be checked. § 4 ods. 2 and § 68 písm. g) of Act 543/2002, cited in footnote 7 for the clauses in § 2 ods. 1 písm. d) and § 2 ods. 2 písm. a) and b) that apply only 'ak tak určí orgán ochrany prírody', were not supplied. These clauses leave the concrete application of those prohibitions (including what counts as 'v blízkosti hniezda') to the nature protection authority. They were not flagged on the assumption that they narrow the prohibitions and rely on the authority's statutory power; a specialist could examine whether this is compatible with the Ministry's duty to set the territorial and temporal limits itself. The relationship of the forestry restrictions to the forest-management legislation was not assessed because those acts were not supplied. The long parcel and forest-unit lists were reviewed in abbreviated form and not checked for internal accuracy.",
+ "_meta": {"mode": "session", "batch": "A045"}
+}
