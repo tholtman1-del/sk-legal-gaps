@@ -3881,5 +3881,25 @@
   "chars": 66914,
   "approx_tokens": 22304,
   "group": "all"
+ },
+ "V053": {
+  "stage": "verify",
+  "items": [
+   "2004-0492"
+  ],
+  "chars": 375500,
+  "approx_tokens": 125166,
+  "group": "all"
+ },
+ "V054": {
+  "stage": "verify",
+  "items": [
+   "2015-0324",
+   "2016-0322",
+   "2025-0147"
+  ],
+  "chars": 76831,
+  "approx_tokens": 25610,
+  "group": "all"
  }
 }
