@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Environment declaring the Muránska planina – Stolica Protected Bird Area (25 796,46 ha): protected species, location, area and boundaries (annex), a list of activities regarded as harmful and therefore prohibited under § 26 ods. 5 (§ 2), and places where maps are kept.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR („ministerstvo“)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring listed bird habitats a protected bird area by generally binding regulation; defining its boundaries and the list of activities under § 26 ods. 5 including their territorial and temporal limitation.",
+   "notes": "Valid delegation in the version(s) supplied, addressed to the issuing ministry; the supplied material shows it still exists."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 písm. a) and b)",
+   "regulation_quote": "a) odstraňovanie alebo poškodzovanie stromov s hniezdnymi dutinami ďatľa čierneho, ďatľa trojprstého, kuvika vrabčieho alebo žlny sivej, ak tak určí obvodný úrad životného prostredia, b) vykonávanie lesohospodárskej činnosti v blízkosti hniezda bociana čierneho, orla skalného a včelára lesného, ak tak určí obvodný úrad životného prostredia,",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z. (with § 26 ods. 5)",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the ministry itself to fix, by generally binding regulation, the prohibited activities including their territorial and temporal limitation. These two prohibitions apply only 'ak tak určí obvodný úrad životného prostredia'. The vicinity of a nest ('v blízkosti hniezda') has no distance and neither point has a time limit. So the district office, not the decree, decides whether, where and when the prohibition binds anyone. Neither § 26 ods. 5 nor ods. 6 provides for such a determination by a district office, and the decree lays down no criteria, form of decision, procedure or publication. Counter-argument: a conditional ban restricts less than a blanket one and lets protection follow actual nest sites, which a court could accept as a permissible limitation.",
+   "practical_consequence": "Forest owners and managers restricted by a district office determination, or sanctioned for ignoring it, could contest its competence basis and the indeterminacy of the rule in offence or administrative court proceedings, where the court could refer the question to the Constitutional Court (Art. 144(2)); a petition under Art. 130 is also possible. At most points a) and b) would lose effect or the individual measure would be annulled; the designation and point c) would stand. The main risk is weaker enforcement of nest protection.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The annex headed 'Vymedzenie hraníc chráneného vtáčieho územia' is empty in the supplied text (no boundary description, coordinates or parcel list). This is presumably an omission in the source text (e.g. non-text content), so it was not treated as a defect; the official Zbierka zákonov version should be checked to confirm that the boundaries are defined in the decree as § 26 ods. 6 requires. The government-approved list of bird areas and the maps were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A052"
+ }
+}

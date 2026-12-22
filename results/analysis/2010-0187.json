@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Environment declaring the Veľkoblahovské rybníky Protected Bird Area (91,34 ha): protected species, location, area and boundaries (annex with description and parcel list), three time-limited activities regarded as harmful and therefore prohibited (§ 2), and places where maps are kept.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR („ministerstvo“)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring listed bird habitats a protected bird area by generally binding regulation; defining its boundaries and the list of activities under § 26 ods. 5 including their territorial and temporal limitation.",
+   "notes": "Valid delegation in the version(s) supplied, addressed to the issuing ministry; the supplied material shows it still exists. The wording of ods. 6 is identical in the versions of 1.1.2009 and 1.5.2010."
+  }
+ ],
+ "findings": [],
+ "limitations": "The government-approved list of bird areas and the maps were not supplied, so correspondence of the site and species with the list could not be checked. Parcel numbers were not checked against the cadastre. § 48 of Act 364/2004, referred to in the exception in § 2 písm. a), was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A052"
+ }
+}

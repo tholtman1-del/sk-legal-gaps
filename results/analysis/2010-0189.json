@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Environment declaring the Nízke Tatry Protected Bird Area (98 168,52 ha): protected species, location, area and boundaries (annex with verbal description and parcel lists), two activities regarded as harmful and therefore prohibited under § 26 ods. 5 (§ 2), and places where maps are kept.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR („ministerstvo“)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring listed bird habitats a protected bird area by generally binding regulation; defining its boundaries and the list of activities under § 26 ods. 5 including their territorial and temporal limitation.",
+   "notes": "Valid delegation in the version(s) supplied, addressed to the issuing ministry; the supplied material shows it still exists. The wording of ods. 6 is identical in the versions of 1.1.2009 and 1.5.2010."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 písm. a)",
+   "regulation_quote": "a) odstraňovanie alebo poškodzovanie hniezdnych alebo dutinových stromov orla skalného, orla krikľavého, včelára lesného, bociana čierneho, ďatľa čierneho, ďatľa trojprstého, ďatľa bielochrbtého, kuvika vrabčieho, kuvika kapcavého, muchárika červenohrdlého, muchárika bielokrkého, žltochvosta lesného a žlny sivej, ak tak určí obvodný úrad životného prostredia,",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z. (with § 26 ods. 5)",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the ministry itself to fix, by generally binding regulation, the prohibited activities including their territorial and temporal limitation. This prohibition applies only 'ak tak určí obvodný úrad životného prostredia' and has no time limit. So the district office, not the decree, decides which trees are covered and when removing or damaging them is forbidden anywhere in an area of about 98 000 ha. Neither § 26 ods. 5 nor ods. 6 provides for such a determination by a district office, and the decree lays down no criteria, form of decision, procedure or publication. Counter-argument: a conditional ban restricts less than a blanket one and lets protection follow the actual nest and cavity trees, which a court could accept as a permissible limitation.",
+   "practical_consequence": "Forest owners and managers restricted by a district office determination, or sanctioned for ignoring it, could contest its competence basis and the indeterminacy of the rule in offence or administrative court proceedings, where the court could refer the question to the Constitutional Court (Art. 144(2)); a petition under Art. 130 is also possible. At most point a) would lose effect or the individual measure would be annulled; the designation and point b) would stand. The main risk is weaker enforcement of nest-tree protection.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The government-approved list of bird areas and the maps were not supplied, so correspondence of the area and species with the list could not be checked. Parcel numbers and the verbal boundary description were not checked against the cadastre or the stated area. The cadastral area Liptovské Kľačany is named in § 1 ods. 2 and in the boundary description, but the supplied annex gives no parcel list for it; this may be a drafting or source-text omission and was not treated as a lack of authority, but should be checked against the Zbierka zákonov version. The annex uses the footnote number 1 twice for different references.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A052"
+ }
+}
