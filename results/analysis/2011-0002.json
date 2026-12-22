@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree 2/2011 of the Ministry of Environment declares the Malá Fatra Special Protection Area (66 228.06 ha): purpose and protected bird species, cadastral areas and boundaries (§ 1 and annex), a list of potentially harmful activities with territorial and seasonal limits, most of them applying only if the district environment office so determines (§ 2), deposit of maps and entry in the cadastre (§ 3), and entry into force (§ 4).",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky („ministerstvo“)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring bird habitats from the approved list as a protected bird area, defining its boundaries, and listing the activities under § 26 ods. 5 including territorial and temporal limits on carrying them out.",
+   "notes": "Covers § 1 (declaration, purpose, location, boundaries and annex) and § 2 ods. 1 (list of activities with their limits). The conditional form „ak tak určí obvodný úrad životného prostredia“ rests on the district office's power in § 68 of Act 543/2002 (added by act 145/2010, in force from 1 May 2010), so it is not treated as a gap. § 2 ods. 2 (annual deadline and criteria for the office's determination) is a detail of the temporal limitation. § 3 is administrative and imposes no duty on private persons."
+  }
+ ],
+ "findings": [],
+ "limitations": "The government-approved list of bird areas (resolution) was not supplied, so it could not be checked that the site, its area and the species in § 1 ods. 1 match it. The coordinate table in the annex is shortened (2006 rows omitted); the parcel lists were checked only for embedded non-numeric text, not against the cadastre or the stated area; the boundary therefore was not verified geometrically. § 68 of Act 543/2002 is relied on as stated in the batch instructions, not as text in the prompt. The cadastral act was not supplied, so the rule on entry in the cadastre (§ 3 ods. 2) was not checked against it. The term „v blízkosti hniezda“ in § 2 ods. 1 písm. a) and c) has no stated distance; it is left to the district office's determination and was not treated as an authority gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A055"
+ }
+}
