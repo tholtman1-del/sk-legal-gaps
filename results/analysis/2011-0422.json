@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health on the details of the pharmaco-economic analysis of a medicine (consolidated text as of 1.12.2026): required contents, choice of relevant and expected comparators, data sources, types of analysis, sensitivity and scenario analyses, model requirements, a transitional rule for earlier applications, repeal and entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 5 zákona č. 363/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "At issue: details of the pharmaco-economic analysis of a medicine.",
+   "notes": "The delegation has since been moved to § 10 ods. 6; § 10 ods. 5 now holds an unrelated rule. The original citation was correct when the decree was issued."
+  },
+  {
+   "citation": "§ 10 ods. 6 zákona č. 363/2011 Z. z. (cited by amending decree 294/2026)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the pharmaco-economic analysis, the methodology for preparing and evaluating it, details of determining the relevant comparator, and data sources concerning the comparator.",
+   "notes": "Covers the current text of § 1, including the comparator rules, scenario analysis and model requirements. § 2 písm. ac) also delegates details of determining the relevant comparator."
+  }
+ ],
+ "findings": [],
+ "limitations": "The consolidated text of §§ 2 písm. ac), 7, 7a and 93 of Act 363/2011 in the version applicable to the current decree was only partly supplied. In particular, it could not be checked whether § 1 ods. 6 (conditions under which a medicine categorised under § 7 ods. 5 may be used as comparator), § 1 ods. 7 (the lowest reimbursement result is decisive among several comparators) and § 1 ods. 3 (expected comparator in scenario analysis, measured against the statutory definition of standard clinical practice) are consistent with those provisions. They were treated as methodology and comparator details within § 10 ods. 6. The automatic note that the delegation moved to § 60 ods. 5 appears to be wrong; § 10 ods. 6 now holds it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A098"
+ }
+}

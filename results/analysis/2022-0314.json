@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture and Rural Development on the form of veterinary prescription forms and special blue-stripe forms (size, numbering, specimens, copies), the register of special forms, a transitional period for old forms and repeal of the earlier decrees.",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 3 písm. b) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva (rozvoja vidieka) SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the production of veterinary prescription forms and special blue-stripe forms, their graphic elements and data, and the record-keeping of special forms.",
+   "notes": "The delegation matches the decree's title and content, including the register of special forms in § 4."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes (specimen forms and specimen register book) were not supplied. The substantive provisions of Act 362/2011 on veterinary prescriptions and the register of special forms (including who keeps the register) were not supplied; § 3 (purpose of the copies) and § 4 (register rules, 10-year retention, restricted access) were assessed as details of 'vyhotovenie tlačív' and 'evidencia osobitných tlačív'.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A098"
+ }
+}
