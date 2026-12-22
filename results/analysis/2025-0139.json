@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A101"
+ },
+ "regulation_summary": "Ministry of Health decree laying down details on the conditions for creating the network of categorised hospitals and on the hospital categorisation procedure: how geographic availability and catchment-area population are determined, what is evaluated in categorisation, and how programmes and levels are assigned to specialised hospitals.",
+ "basis_assessment": [
+  {
+   "citation": "§ 44 ods. 1 zákona č. 540/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "a) network evaluation methodology; b) details of the conditions for creating the network and details of the procedure for categorising hospitals",
+   "notes": "Valid express delegation to the issuing ministry; point b) matches the decree's title and content and the provision still exists."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 2 ods. 12, § 4 ods. 3, § 10 and §§ 12-14 and the other substantive provisions of Act 540/2021 on network conditions and specialised hospitals were not supplied, so consistency with them (contra legem) could not be checked. In particular, § 3 ods. 2 contains substantive-looking rules on specialised hospitals (a programme level is assigned only if the hospital has provided inpatient care; the hospital level follows the most frequent programme level; only assigned programmes are considered). These were treated as details of the categorisation procedure and network conditions, but should be compared with the Act's own rules on specialised hospitals."
+}

@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A101"
+ },
+ "regulation_summary": "Ministry of Health decree (consolidated 2023-05-01, amended by 142/2023) delimiting the I. and II. degree protection zones of the natural healing and mineral water sources in Rajecké Teplice, with maps, boundary description and coordinates, listing prohibited activities per zone and repealing decree 481/2001 Z. z.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností",
+   "notes": "Express delegation to the issuing ministry, identical in the 20220101 and 20250401 versions and still existing; it also supports the amending decree 142/2023."
+  }
+ ],
+ "findings": [],
+ "limitations": "Map annexes 1 and 2 were not supplied. § 26 ods. 1-4 of Act 538/2005 was not supplied. The conditional prohibitions requiring an assessment by an authorised person (annex 4) were treated as delimiting which activity is prohibited, hence within 'druhy zakázaných činností'. The consolidated text does not show which points were changed by 142/2023."
+}

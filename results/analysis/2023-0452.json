@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A101"
+ },
+ "regulation_summary": "Ministry of Health decree delimiting the I. and II. degree protection zones of the natural healing source in Čilistov, prohibiting in the I. degree zone all activities not directly connected with use, control or maintenance of the source and listing prohibited activities in the II. degree zone; repeals decree 552/2005 Z. z.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností",
+   "notes": "Express delegation to the issuing ministry covering zones and types of prohibited activities; still existing."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1-3 (maps and boundary description) and § 26 ods. 1-4 of Act 538/2005 were not supplied. § 2 ods. 1 defines the prohibition in the I. degree zone by a general clause (all activities not directly connected with the source) instead of enumerating 'druhy zakázaných činností'; it was not flagged because the I. degree zone conventionally protects the immediate spring area and the clause delimits a determinable category, but its compatibility with any narrower framing in § 26 and the effect on owners' property rights could not be assessed. § 1 ods. 4 (geometric-plan file as technical basis for cadastre entry) was treated as ancillary."
+}

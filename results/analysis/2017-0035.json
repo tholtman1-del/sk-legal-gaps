@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A101"
+ },
+ "regulation_summary": "Agriculture Ministry decree on a one-off support for the milk and pigmeat sectors: EU exceptional aid under Delegated Regulation (EU) 2016/1613 plus an equal top-up from the state budget, for dairy cows and sows registered on 30 September 2016 in herds with performance recording; rules on the applicant, the application, its contents and attachments.",
+ "basis_assessment": [
+  {
+   "citation": "§ 1 ods. 2 zákona č. 543/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "scope, conditions and method of providing support under § 1 ods. 1 písm. a) (support in agriculture from the state budget and under special EU/support regulations)",
+   "notes": "Valid express delegation to the ministry. 'Rozsah, podmienky a spôsob poskytovania podpory' covers eligibility criteria, allocation between cows and sows, the matching state top-up, application deadline, content and attachments. Provision still exists."
+  }
+ ],
+ "findings": [],
+ "limitations": "Delegated Regulation (EU) 2016/1613 was not supplied, so consistency of the eligibility criteria and allocation with it was not checked. Act 543/2007 was supplied only as to § 1; its provisions on applications and procedure were not available to compare with § 2. § 2 ods. 4 písm. b) refers to 'odseku 3 písm. b)', which gives the number of animals claimed; this is a drafting matter, not a question of authority."
+}

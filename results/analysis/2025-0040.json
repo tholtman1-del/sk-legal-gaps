@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A101"
+ },
+ "regulation_summary": "One-operative-provision Ministry of Health decree repealing decree 35/2025 Z. z. (protection zones of the natural healing sources in Dudince and natural mineral sources in Santovka and Slatina and prohibited activities there), effective 28 February 2025.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností",
+   "notes": "Valid delegation to the issuing ministry; the power to set the zones by decree includes the power to repeal that decree."
+  },
+  {
+   "citation": "§ 26 ods. 5 zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "ochranné pásma a druhy zakázaných činností; zones may be adjusted, changed or cancelled if the reasons for setting them changed or ceased",
+   "notes": "Valid delegation and obligation addressed to the ministry. The second sentence conditions cancellation of zones on a change or cessation of the reasons for them."
+  }
+ ],
+ "findings": [],
+ "limitations": "Decree 35/2025 Z. z. was not supplied, so its effective date, whether it had already taken effect (and displaced an earlier zone decree) and the reasons for the repeal are unknown. The repeal is formally within the delegation. If 35/2025 was withdrawn before taking effect, no zones in force were cancelled and the condition in § 26 ods. 5 second sentence ('ak sa zmenili alebo zanikli dôvody na ich určenie') is not engaged; if it had removed zones actually in force without replacement, compliance with that condition and with § 9 ods. 6 would need to be checked."
+}
