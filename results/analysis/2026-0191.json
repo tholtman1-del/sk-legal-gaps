@@ -1,0 +1,64 @@
+{
+ "regulation_summary": "Government regulation declaring the Poloniny National Park, its zones A-D (with subzones B1/B2) and its protective zone, setting boundaries, protection levels, year-round application of prohibitions, the purpose of protection, and repealing the earlier park regulation and three nature reserve regulations.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 3 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "the authority competent to declare the protected area (here the Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "declaration of a protective zone in the manner in which the protected area itself is declared",
+   "notes": "Covers § 4."
+  },
+  {
+   "citation": "§ 17 ods. 10 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "the authority issuing the zoning regulation",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "protection level in the protective zone where it cannot be derived from § 17 ods. 4-8 because of zoning",
+   "notes": "Covers the second protection level in § 4 ods. 2."
+  },
+  {
+   "citation": "§ 19 ods. 1 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "declaration of a national park by government regulation",
+   "notes": ""
+  },
+  {
+   "citation": "§ 19 ods. 6 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of territorial protection of the park and its protective zone and delimitation of boundaries",
+   "notes": ""
+  },
+  {
+   "citation": "§ 30 ods. 7 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "authority competent to declare the protected area",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "declaration of zones and subzones, details of their territorial protection and delimitation of boundaries, including territorial and temporal application of prohibitions",
+   "notes": ""
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 2-6 (extent of zones A-D)",
+   "regulation_quote": "Zóna A má výmeru 6 293,43 ha a platí v nej piaty stupeň ochrany … Zóna C má výmeru 22 422,42 ha a platí v nej tretí stupeň ochrany",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 30 ods. 7 read with § 19 ods. 2 and § 30 ods. 4 of act 543/2002",
+   "delegation_quote": "Cieľom ochrany národného parku je zachovanie alebo postupná obnova prirodzených ekosystémov vrátane zabezpečenia nerušeného priebehu prírodných procesov najmenej na troch štvrtinách územia národného parku. Tento cieľ sa zabezpečuje zonáciou národného parku",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Zones A and B together cover 8 012,40 ha of 32 809,87 ha (about 24 %); zone A covers about 19 % now and 23 % from 2056. The statute requires the zonation to secure undisturbed natural processes on at least three quarters of the park and says zone A is as a rule at least one half, and A plus B at least three quarters (§ 30 ods. 4 písm. a) and b)). The words 'spravidla' and 'postupná obnova' leave room for departure and phasing, and zone C may aim at restoring near-natural ecosystems, but the regulation itself shows no path to the three-quarters target except the move of subzone B1 into zone A in 2056, which does not enlarge A plus B. Whether the departure is justified depends on the actual state of the ecosystems in zone C, which cannot be checked from the text.",
+   "practical_consequence": "Could be raised by the Public Defender of Rights, a group of deputies or the Prosecutor General under Art. 130, or by a court referring under Art. 144(2) in a dispute over forestry or other measures in zone C. The Constitutional Court would likely give the Government considerable latitude because of 'spravidla' and the gradual nature of the goal; if it did not, the zonation provisions would lose effect and would have to be redrawn. Meanwhile forest management continues under the third protection level on about two thirds of the park.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Annexes 1 (boundaries) and 2 (objects of protection) were not supplied. Transitional provisions of act 543/2002 that might phase or modify the three-quarters target for existing national parks were not supplied. The factual state of ecosystems in each zone and the government's reasoning (dôvodová správa, programme of care) are unknown. Procedure under § 50 was not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A068"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Environment decree establishing the Waste Catalogue: list of wastes (annex 1) and criteria for assessing hazardous properties (annex 2), hazardous/other categories, six-digit type and eight-digit subtype codes, and repeal of decree 284/2001.",
+ "basis_assessment": [
+  {
+   "citation": "§ 105 ods. 3 písm. b) of act 79/2015",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "list of wastes, lists of hazardous properties and harmful substances under the Basel Convention, list of waste groups and list of criteria for assessing hazardous properties, together forming the Waste Catalogue",
+   "notes": "Covers §§ 1 and annexes 1 and 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (list of wastes) was not supplied, and part of the enclosing section of the act was shortened. The delegation also names lists of hazardous properties and harmful substances under the Basel Convention and a list of waste groups; § 1 ods. 1 names only the list of wastes and the assessment criteria, and it could not be verified whether the other lists are contained in annex 1, in the act itself or elsewhere (this would be incomplete implementation, not a provision exceeding the delegation). The EU regulations referred to in annex 2 were not supplied, and some footnote numbers in annex 2 are garbled or missing.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A068"
+ }
+}

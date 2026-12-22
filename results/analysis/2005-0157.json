@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Environment decree implementing the Environmental Fund Act: conditions for granting and using environmental support as grants and loans (eligible applicants and activities, 5 % co-financing for grants, security for loans) and the required attachments to applications.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 of act 587/2004",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the conditions for providing and using support (písm. a)) and requirements of the attachments to applications under § 9 ods. 1 písm. n) (písm. b))",
+   "notes": "Both letters correspond to §§ 2 and 3-4 of the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 13 of act 587/2004 was supplied. Its provisions on purposes, forms of support, eligible recipients and application contents (§§ 4-9) could not be compared with § 2, so it could not be verified that the narrowing of eligible applicant categories per form of support and the co-financing and security conditions are consistent with the act.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A068"
+ }
+}

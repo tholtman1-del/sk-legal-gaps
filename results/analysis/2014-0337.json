@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Environment decree on details of the financing of geological works: sources (state budget and other public funds, defined as EU funds and the Environmental Fund), the kinds of geological works that may be financed from them, and repeal of the 1993 Ministry of Finance decree on the same subject.",
+ "basis_assessment": [
+  {
+   "citation": "§ 36 ods. 3 of act 569/2007",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the manner and scope of financing geological works",
+   "notes": ""
+  }
+ ],
+ "findings": [],
+ "limitations": "The budgetary rules acts, the Environmental Fund act and the original enabling provision of decree 305/1993 were not supplied. The repeal of a Ministry of Finance decree by the Ministry of Environment was treated as a repeal clause resting on the current delegation for the same subject matter.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A068"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Environment decree (agreed with the Interior Ministry) on the content of flood plans (securing works and rescue works) and the procedure and annual deadlines for preparing, reviewing, approving, amending and forwarding them, with content annexes and a transitional provision.",
+ "basis_assessment": [
+  {
+   "citation": "§ 50 ods. 1 písm. a) of act 7/2010",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR (po dohode s Ministerstvom vnútra SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the content of flood plans and the procedure for their approval under § 10",
+   "notes": "The deadlines for drawing up, updating and submitting plans can be read as part of the approval procedure."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of §§ 10 and 33 of act 7/2010 was not supplied. It could not be checked that the duties and yearly deadlines placed on individual subjects match the act, in particular § 3 ods. 3 and § 4 ods. 2 on the regional road administration's list of road sections and patrol service plan (linked to § 33 rather than § 10) and their approval by the higher territorial unit. The content of annex 2 (a downloadable form) was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A068"
+ }
+}
