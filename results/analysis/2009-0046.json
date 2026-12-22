@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation on aerosol dispensers, transposing Directive 75/324/EEC as amended: scope, duties of the person placing dispensers on the market, the reversed-epsilon mark, labelling, flammability classification, pressure and volume limits and test methods.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z. (cited by the regulation and by amendments 300/2013 and 217/2017)",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards.",
+   "notes": "Product requirements, labelling and testing of aerosol dispensers are technical regulations transposing EU directives. Duties on persons placing products on the market may be imposed by an approximation regulation under Art. 13(1) and Art. 120(2) of the Constitution. § 7 repeals an earlier ministry decree on the same subject, which was not examined further."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 75/324/EEC and its amendments were not supplied, so fidelity of transposition (e.g. the Slovak-language requirement in § 3 ods. 3 písm. b) and the role of the accredited person in Annex 1 point 6.1.4.3) was not verified. Some formulae in the annex are missing from the supplied text and were not assessed. The power under which § 7 repeals decree No. 330/2001 Coll. was not examined.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A079"
+ }
+}

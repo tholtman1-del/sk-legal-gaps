@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directives 2004/9/EC and 2004/10/EC on good laboratory practice (GLP): organisation, roles and duties in test facilities, inspections and study audits by the accrediting body and its inspectors, consequences of deviations, and annexes with GLP principles and inspection checklists.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of consumer protection.",
+   "notes": "Cited also by amendment 92/2012."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards.",
+   "notes": "Main basis for the GLP principles and inspection procedures. Related statutory framework is Act No. 67/2010 Coll. (chemical act), referred to in the footnotes."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. l) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of the environment.",
+   "notes": "GLP testing of chemicals for health and environmental safety falls within this area."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directives 2004/9/EC and 2004/10/EC and Act No. 67/2010 Coll. were not supplied. It was therefore not verified (a) whether the measures in § 12 ods. 4 (including exclusion of a test facility from the national programme) and the use of contracted inspectors under § 9 ods. 1 písm. c) have a counterpart in the statute, or (b) whether the duty of staff in § 6 ods. 1 písm. h) to report health problems, which touches privacy, is confined to what the directive and statute require. § 5 ods. 1, on who performs legal acts for a test facility, is not GLP subject matter but appears largely to mirror the general civil-law rule on acting for legal persons and was not treated as a finding. The annex forms (Prílohy 1 and 2) were not supplied in text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A079"
+ }
+}

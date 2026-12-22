@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 2008/43/EC (as amended by 2012/4/EU): unique identification and traceability of explosives for civil uses and detonators, site codes assigned by the Main Mining Office, and data-collection and retention duties of manufacturers, importers, distributors and end users.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards.",
+   "notes": "Marking and traceability rules transposing an EU directive fall within this area. Duties of businesses and end users may be imposed by an approximation regulation under Art. 13(1) and Art. 120(2) of the Constitution. The tasks given to the Main Mining Office attach to an existing authority acting under Act No. 51/1988 Zb. and Act No. 292/2009 Coll.; no new state body is created."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha č. 1, table „Označenie členských štátov Európskej únie“, rows Litva and Lotyšsko",
+   "regulation_quote": "| Litva | LV |\n| Lotyšsko | LT |",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "delegation_quote": "technických predpisov a noriem",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "This is not a lack of authority but an apparent error in the transposed annex: the country letters for Lithuania (Litva) and Latvia (Lotyšsko) are swapped. The usual codes are LT for Lithuania and LV for Latvia. The annex defines the two letters as part of the mandatory identification code, so as written it prescribes the wrong letters for explosives produced in or imported through these two states. The directive itself was not supplied; the conclusion rests on the standard country codes.",
+   "practical_consequence": "Limited: explosives from these states are normally marked there under their own national rules, and Slovak producers use SK. A Slovak business or inspector relying on the table could misidentify the state of origin during tracing. It should be corrected by amending the annex; litigation is unlikely.",
+   "harm_potential": "low",
+   "confidence": "high"
+  }
+ ],
+ "limitations": "Directives 2008/43/EC and 2012/4/EU, Act No. 51/1988 Zb. and Act No. 292/2009 Coll. were not supplied; fidelity of transposition and the consent mechanism referred to in § 2 ods. 6 and 7 were not verified. Two rows of the country table were omitted from the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A079"
+ }
+}

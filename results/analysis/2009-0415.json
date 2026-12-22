@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation repealing government regulation No. 517/2006 Coll. (as amended by 167/2007) on frontal protection systems of motor vehicles, in connection with Regulation (EC) No 78/2009.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of transport (doprava).",
+   "notes": "The regulation only repeals an earlier approximation regulation of the Government in the transport field, whose subject is now governed by a directly applicable EU regulation. No duties or rights limits are introduced."
+  }
+ ],
+ "findings": [],
+ "limitations": "Regulation (EC) No 78/2009 and regulation No. 517/2006 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A079"
+ }
+}

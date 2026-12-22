@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 2006/40/EC: technical requirements for type approval of M1 and light N1 vehicles regarding emissions from mobile air-conditioning systems, leakage limits, phase-out of fluorinated gases with GWP above 150, and restrictions on retrofitting and refilling.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of transport (doprava).",
+   "notes": "Vehicle type approval and in-use rules fall within transport. Obligations and prohibitions may be imposed by an approximation regulation under Art. 13(1) and Art. 120(2) of the Constitution, within the limits of § 2 ods. 2 of Act 19/2002."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 2006/40/EC, Regulation (EC) No 706/2007 and Act No. 725/2004 Coll. were not supplied, so the fidelity of the transposition (in particular the dates and scope in §§ 4 and 5) and any overlap or conflict with the national vehicle statute were not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A079"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation on technical requirements and conformity assessment for machinery, transposing Directive 2006/42/EC as amended, including emergency procedures (§ 12a) added in line with Directive (EU) 2024/2749.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z. (cited by the regulation and by amendments 140/2011 and 96/2026)",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards.",
+   "notes": "Machinery requirements, conformity assessment, CE marking and the emergency procedures are technical regulations transposing EU directives. Duties on manufacturers may be imposed by an approximation regulation under Art. 13(1) and Art. 120(2) of the Constitution, subject to § 2 ods. 2 of Act 19/2002."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Directives, Regulation (EU) 2024/2747, Act No. 56/2018 Coll. and Act No. 270/1995 Coll. were not supplied; fidelity of transposition (including the Slovak-language requirement for technical documentation in § 4 ods. 1 písm. b) and § 9 ods. 1 písm. a)) and the statutory footing of the decision referred to in § 12a ods. 2 písm. b) were not verified. Several footnotes still refer to Act No. 264/1999 Coll., which appears to have been replaced by Act No. 56/2018 Coll.; this is a drafting matter not assessed as an authority gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A079"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 2005/64/EC (as amended by 2009/1/EC): reusability, recyclability and recoverability requirements for type approval of M1 and N1 vehicles, preliminary assessment of the manufacturer by a category C technical service, ban on reuse of listed components, and transitional dates.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of transport (doprava).",
+   "notes": "Vehicle type-approval requirements fall within transport; they also touch the environment (písm. l). Duties on manufacturers may be imposed by an approximation regulation under Art. 13(1) and Art. 120(2) of the Constitution. The 'príslušný orgán' in § 2 písm. q) is an existing category of technical service, not a new state body."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 2005/64/EC, Directive 2009/1/EC, Act No. 725/2004 Coll. and government regulation No. 140/2009 Coll. were not supplied; fidelity of the transitional dates in § 8 and the powers of the category C technical service were not verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A079"
+ }
+}
