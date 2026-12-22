@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence carries footnote 6 to § 6 ods. 3 of Act 215/2004, a provision that plainly exists but was not supplied. If that subsection requires cipher protection only for transmission by technical means outside a protected area, § 4 ods. 4 merely restates or explains the statute. It can also be read as a detail of the \"použitie\" of cipher devices, which § 69 expressly delegates: it says when a device need not be used. The other supplied delegations (e.g. § 55 ods. 9 on technical means, § 53 on protected areas) are addressed to the same Authority, so some of the subject matter could at most be miscited. Without the wording of § 6 ods. 3 the material cannot show whether the decree narrows a statutory concept.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "If § 6 ods. 3 already contains the carve-out, the sentence has no independent effect. If it does not, the Act prevails: a body could not rely on the decree to send classified information unprotected where the Act requires cipher protection, and a court could refer the sentence under Art. 144(2). No automatic nullity.",
+   "human_checks": [
+    "Read § 6 ods. 3 and § 2 of Act 215/2004 (versions from 1 June 2004 and current) on transmission by technical means and protected areas.",
+    "Check whether vyhláška 336/2004, 337/2004 or the technical-means decree contains the same rule and on which delegation."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V058"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 31 of Act 314/2001 itself creates the duty: a závodný útvar may be required where the character of the objects needs it, a závodný zbor where a fire watch does not suffice, in each case by decision of the regional directorate \"na základe analýzy nebezpečenstva vzniku požiaru\". § 2 of the decree applies only \"na základe rozhodnutia krajského riaditeľstva\" and can be read as fixing how the delegated analysis (§ 31 ods. 5) is evaluated and as structuring the directorate's discretion, which favours legal certainty. Against this, ods. 5 covers only how the analysis is drawn up, not thresholds (five or ten minutes, 600 or 400 l per minute, equipment) for when a business must set up and pay for a unit. No other supplied delegation covers that: § 35 ods. 2 and § 37 ods. 5 concern tasks and internal organisation of units already established.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A company could challenge a directorate decision in administrative court; the decision can still rest on § 31 of the Act and the analysis, and the court could treat § 2 as non-binding criteria or refer it under Art. 144(2). Loss of effect of § 2 is possible but uncertain.",
+   "human_checks": [
+    "Read the full current § 31 and § 17 of Act 314/2001 for any delegation or criteria on when a company unit must be established.",
+    "Check whether administrative courts have treated § 2 of the decree as binding criteria.",
+    "Check the wording of § 31 ods. 1 and 2 when the decree was issued against the text of § 2."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 40 ods. 8 delegates the circle of functions, the testing of knowledge and fitness and \"postup overovania odbornej spôsobilosti\", and it could be argued that keeping a certificate valid and re-verifying it is part of that procedure. But § 27 ods. 3 to 5 let an authority seize and then withdraw a certificate because of repeated shortcomings in service, which is a sanction on the ability to hold a post (§ 40 ods. 5), not a testing step. Neither the supplied sections of Act 314/2001 nor any other supplied delegation provides for seizure or withdrawal, and Art. 123 limits a ministry to the delegated subject.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Not void automatically. A commander or technician whose certificate is seized or withdrawn could challenge the measure in administrative court, which could refer § 27 ods. 3 to 5 to the Constitutional Court; loss of effect of those paragraphs would be a likely outcome.",
+   "human_checks": [
+    "Search the whole of Act 314/2001 (and Act 37/2014) for a power to seize or withdraw certificates of members of fire units.",
+    "Check whether the current consolidated § 27 still contains ods. 3 to 5.",
+    "Check how the measure is taken in practice (administrative decision, appeal)."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence is cumulative: \"na zdolávaní požiaru a pri vykonávaní záchranných prác\". It can be read as rescue work done in the course of fighting the fire, which stays within § 49 ods. 1, and § 41 ods. 2 sends payment to the subjects liable under § 49 ods. 2 of the Act, which only concerns assistance given for firefighting. A statute-conforming reading therefore removes any excess. The decree elsewhere distinguishes firefighting from rescue work at other adverse events, so the added words are not clearly redundant and the wider reading cannot be excluded.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A statute-conforming reading limits § 41 ods. 1 to fires. A business or municipality billed for helpers at a non-fire rescue could refuse on the basis of § 49 ods. 1 and 2 of the Act. The sums are small.",
+   "human_checks": [
+    "Check whether another provision of Act 314/2001 or of the integrated rescue legislation grants drinks and meals to helpers at non-fire rescue work.",
+    "Check the history of the wording of § 41 ods. 1 and its explanatory report."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V058"
+ }
+}

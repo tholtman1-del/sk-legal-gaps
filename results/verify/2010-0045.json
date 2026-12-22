@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 30 ods. 1 písm. a) of Act 124/2006 delegates \"podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci\". A rule that the specific risk of work with male breeding animals, in particular to fertility, be assessed before women perform it is a safety detail of that kind. It bans nothing and works through the employer's general duty under the same Act to assess risks and protect particular groups (a statute that plainly exists, though only its delegating section is supplied). Art. 38 ods. 1 of the Constitution provides for increased health protection of women at work, so a protective assessment implements a statutory and constitutional aim and is not an independent limit on the right to work. Whether singling out all women is proportionate is a question of equality that the delegation argument does not settle, but it does not show that the Ministry went beyond the subject matter.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No practical gap on delegation: an employer must assess the risk and may then assign the work. A woman refused assignment without a real assessment could rely on the decree itself and on anti-discrimination law.",
+   "human_checks": [
+    "Check that Act 124/2006 (general duties on risk assessment and particular groups) supports a sex-specific assessment.",
+    "If desired, assess § 3 separately under Art. 12 ods. 2 and the anti-discrimination act."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V058"
+ }
+}
