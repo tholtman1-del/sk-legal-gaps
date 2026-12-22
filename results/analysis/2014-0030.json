@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A076"
+ },
+ "regulation_summary": "Decree of the Ministry of Agriculture (amended by 158/2016) on beverages: beer composition, production, labelling and draught dispensing; fruit wine, cider, perry, malt wine, mead and mixed drinks; physical and chemical requirements annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 of Act 152/1995 (at issue; currently § 3 ods. 1 písm. b) and d))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "At issue: Details of requirements on safety, hygiene, composition, quality, technology, packaging, labelling, storage, transport, handling and circulation of foods. Now: requirements on foods of plant origin and mixed foods including beverages, and on food labelling.",
+   "notes": "Covers composition, technology, labelling and the hygiene and handling rules for dispensing draught beer (§ 5)."
+  },
+  {
+   "citation": "§ 30 ods. 1 of Act 152/1995",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of certain required characteristics or procedures from a product's technical specification.",
+   "notes": "Valid delegation but no provision of the decree appears to depend on it; surplus citation only."
+  },
+  {
+   "citation": "§ 30 of Act 152/1995 (cited by 158/2016)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Section containing the technical-specification delegation and personal-data rules.",
+   "notes": "Only § 30 ods. 1 contains a delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the consolidated text of 1 June 2016 was supplied. § 3 ods. 7 allows phosphoric acid (up to 600 mg/kg), kieselguhr and perlite in brewing in addition to additives and processing aids under the special rules; requirements on food additives are reserved by the Act to special rules (and, nationally, to the Ministry of Health). It was not reported because these substances can be read as processing aids within the delegation on technology, and Regulation 1333/2008 was not supplied to check this. Food-hygiene and additive legislation was not supplied."
+}

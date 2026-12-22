@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A076"
+ },
+ "regulation_summary": "Decree of the Ministry of Agriculture on meat of slaughter animals and rabbits: quality requirements, states of marketing (chilled/frozen), storage temperatures, packaging, labelling, a ban on certain stall and vehicle sales, bans on marketing meat of mature boars, cryptorchids, sows and older billy goats, and cutting specifications (annex).",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 of Act 152/1995 (as amended by 349/2011)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on safety, hygiene, composition, quality, technology, packaging, labelling, storage, transport, handling and circulation of foods.",
+   "notes": "Covers the provisions: quality, storage, labelling and circulation requirements. The market-sales ban (§ 3 ods. 7) is a hygiene/circulation condition; the marketing bans in § 5 ods. 2 and § 8 ods. 2 are defensible as quality and circulation requirements, although they are the most restrictive provisions and rest on a general 'podrobnosti' clause."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 23 of Act 152/1995 (sales at market places) was not supplied, so the relationship of the sales ban in § 3 ods. 7 to it could not be checked. The marketing bans for sow, mature boar and billy-goat meat were considered under Art. 13(1) and (2) of the Constitution and not reported because the delegation on quality and circulation can reasonably carry them; their compatibility with EU law was not assessed. The annex cross-refers to § 7-11 where the matching sections appear to be § 6-10 (drafting error, not an authority problem)."
+}

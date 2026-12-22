@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A076"
+ },
+ "regulation_summary": "Decree of the Ministry of Agriculture on edible vegetable fats and oils and products from them: definitions, organoleptic, physical and chemical requirements, permitted flavour restoration, naming and labelling, product categories.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 of Act 152/1995 (as amended by 349/2011)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on safety, hygiene, composition, quality, technology, packaging, labelling, storage, transport, handling and circulation of foods.",
+   "notes": "Covers composition, quality and labelling rules. The flavouring allowance in § 3 is a composition rule for these products."
+  }
+ ],
+ "findings": [],
+ "limitations": "EU rules on flavourings, vitamins and spreadable fats (footnotes 2 and 3, Regulation 1334/2008) were not supplied, so the consistency of § 3 and § 5 with them was not checked. The Ministry of Health's separate power over aroma and additive requirements was considered for § 3 and not treated as displacing a composition rule."
+}

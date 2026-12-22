@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A076"
+ },
+ "regulation_summary": "Decree of the Ministry of Agriculture (amended by 8/2026) on fruit juices and similar products: definitions, permitted ingredients and processes, naming and labelling, nectar minimum contents and Brix values; transposes Directive 2001/112/EC as amended, including Directive (EU) 2024/1438.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 of Act 152/1995 (at issue; currently § 3 ods. 1 písm. b) and d))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "At issue: details of composition, quality, ingredients, technology, labelling and circulation requirements for foods. Now: requirements on foods of plant origin including beverages, and on food labelling.",
+   "notes": "Covers the definitions, composition, processing and labelling rules. Additive, flavouring, vitamin and claim references largely point to directly applicable EU law or reproduce the Directive."
+  }
+ ],
+ "findings": [],
+ "limitations": "24 rows of the annex No. 1 table were truncated. Only the consolidated text of 14 June 2026 was supplied, so the changes made by 8/2026 could not be isolated. The EU directives and regulations referred to were not supplied, so accuracy of transposition was not checked."
+}
