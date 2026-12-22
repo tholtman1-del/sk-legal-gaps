@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A140"
+ },
+ "regulation_summary": "Decree of the Government Office on civil servants' education (consolidated as of July 2025): forms of continuous education, content of adaptation education, types of competence education and the systematic approach to education, with model plans and questionnaires in annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 161 ods. 5 zákona č. 55/2017 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad vlády Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of forms of continuous education, content of adaptation education, types of competence education and the systematic approach to education",
+   "notes": "The four heads of the delegation correspond to §§ 2 to 5. The evaluation steps in § 5 ods. 7 and 10 refer to duties in § 111 ods. 1 písm. k) and § 162 ods. 3 of the Act."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 4 (model plans and questionnaires) were not supplied, so their data fields could not be checked. §§ 111 and 162 of Act 55/2017, to which § 5 refers, were not supplied."
+}

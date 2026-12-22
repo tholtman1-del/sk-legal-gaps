@@ -1,0 +1,40 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A140"
+ },
+ "regulation_summary": "Decree of the Government Office issuing the Civil Servant's Code of Ethics: political neutrality, impartiality, public interest and conflicts of interest, respect, professionalism, gifts, and the procedure for observing and enforcing the code, including a role for the Civil Service Council.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 písm. h) zákona č. 55/2017 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad vlády Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Issuing the Civil Servant's Code of Ethics by implementing regulation",
+   "notes": "Existed when the decree was issued (version of 1 July 2019). From 1 January 2020, the decree's effective date, it is no longer found under this number; the delegation is carried on by § 14a ods. 1, which the Government Office is likewise empowered under. Treated as renumbering, not as a gap."
+  },
+  {
+   "citation": "§ 14a ods. 1 zákona č. 55/2017 Z. z. (uncited, in force from 1 January 2020)",
+   "is_valid_delegation": true,
+   "addressee": "Úrad vlády Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Principles of ethical conduct in connection with performing civil service and the procedure of the civil servant, service office and council (later: Government Office) in observing and applying them",
+   "notes": "Covers the content of the whole code, including off-duty conduct in so far as it bears on the performance of civil service."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 8 ods. 4 and 6",
+   "regulation_quote": "štátny zamestnanec môže písomne požiadať o stanovisko radu … Štátny zamestnanec môže podozrenie podľa odseku 5 písomne oznámiť aj rade. Ak je písomné oznámenie predložené rade, rada vykoná dohľad",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 14a ods. 1 zákona č. 55/2017 Z. z. (version of 1 January 2026)",
+   "delegation_quote": "postup štátneho zamestnanca, služobného úradu a Úradu vlády Slovenskej republiky (ďalej len „úrad vlády“) pri ich dodržiavaní a uplatňovaní",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The later wording of the delegation replaces the Civil Service Council (\"rada\", named in the 2020 wording) with the Government Office. The decree, still in force with no recorded amendment, continues to send requests for opinions and reports of ethics breaches to the council and says the council will carry out supervision. These provisions appear to be out of step with the current Act: they point civil servants to a body whose role under the code has apparently passed elsewhere. The version of the Act quoted here comes from the material for other regulations in this batch; the amending Act and any transitional rule on references to the council were not supplied.",
+   "practical_consequence": "A civil servant wishing to report unethical conduct or seek an authoritative opinion may address a body that no longer exists or no longer has the power, with a risk of delay or an unprotected report. Other channels (service office, ethics adviser, whistleblower legislation) remain. The remedy is an amendment of the decree; a constitutional challenge is unlikely to be needed.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§§ 111 and 118 of Act 55/2017 (civil servants' duties, including on gifts and political neutrality, and disciplinary consequences) were not supplied, so the code's duties could not be compared with them. The amendment that removed the Civil Service Council from § 14a and its transitional provisions were not supplied."
+}

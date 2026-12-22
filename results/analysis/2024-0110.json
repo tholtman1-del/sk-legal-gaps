@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A140"
+ },
+ "regulation_summary": "Decree of the Government Office on the systemisation of civil service posts: content of the systemisation, job descriptions (form in the annex), posts suitable for graduates and minimum numbers of posts in organisational units of ministries and other central authorities; repeals Decree 505/2019.",
+ "basis_assessment": [
+  {
+   "citation": "§ 23 ods. 6 zákona č. 55/2017 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad vlády Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the content of the systemisation, the job description, graduate posts and the minimum number of civil service posts in organisational units of central state administration bodies",
+   "notes": "Inserted by Act 99/2024 with effect from 1 June 2024, the same day as the decree. The decree was issued on 14 May 2024, after the amending Act but before its effect, which is ordinary practice where the implementing regulation takes effect no earlier than the delegation. §§ 1 to 4 follow the four subject heads. § 4 ods. 1 counts posts of other employees towards the minimum; treated as a counting rule within the delegation, not as regulation of those posts."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex (job description form) was not supplied, so the data it requires could not be checked. Act 99/2024 was not supplied; its promulgation before 14 May 2024 is inferred from the opening formula, which cites it."
+}

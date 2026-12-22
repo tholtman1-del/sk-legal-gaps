@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A140"
+ },
+ "regulation_summary": "Government regulation setting increased salary tariffs for civil servants from 1 January 2023 and from 1 September 2023, repealing Regulation 221/2022.",
+ "basis_assessment": [
+  {
+   "citation": "§ 159 ods. 1 zákona č. 55/2017 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Increased salary tariffs of civil servants, following the higher-level collective agreement, rounded up to 50 eurocents",
+   "notes": "§§ 1 and 2 with the annexes set exactly such tariffs; all amounts supplied are multiples of 0.50 EUR. A second, later increase within the same year is within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The higher-level collective agreement and the State Budget Act for 2023 were not supplied, so it was not checked that the amounts and effective dates match what was agreed."
+}

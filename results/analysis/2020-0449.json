@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A140"
+ },
+ "regulation_summary": "Decree of the Statistical Office issuing the statistical classification of occupations (based on ISCO-08) as an annex, repealing Decree 384/2015 and taking effect on 1 January 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 2 zákona č. 540/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Štatistický úrad Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Issuing classifications and code lists by decree (\"Klasifikácie a číselníky vydáva úrad vyhláškou.\")",
+   "notes": "The provision exists and covers the issuing of an occupational classification. The binding effect of classifications comes from § 19 ods. 3 of the Act, not from the decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the classification itself was not supplied (only a download placeholder), so its content, including any notes that might impose duties, could not be checked. Commission Recommendation 2009/824/EC was not supplied."
+}
