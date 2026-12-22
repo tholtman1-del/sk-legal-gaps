@@ -9,6 +9,13 @@ title: o sprístupňovaní pyrotechnických výrobkov na trhu
 opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky nariaďuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20191101, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 326/2019 (NARIADENIE VLÁDY): Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky nariaďuje:
+</text_version>
+
 <cited_provisions>
 ## § 2 ods. 1 písm. g) of act 19/2002 (printed as „§ 2 ods. 1 písm. g) a h) zákona č. 19/2002 Z. z.“)
 [version 20060101] lead-in of enclosing unit: Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
@@ -64,7 +71,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
 § 1
   Predmet úpravy
     (1) Toto nariadenie vlády upravuje
-      a) technické požiadavky1) na pyrotechnický výrobok, ktorý je určeným výrobkom podľa osobitného predpisu,2)
+      a) základné bezpečnostné požiadavky1) (ďalej len „základné požiadavky“) na pyrotechnický výrobok, ktorý je určeným výrobkom podľa § 4 zákona č. 56/2018 Z. z. o posudzovaní zhody výrobku, sprístupňovaní určeného výrobku na trhu a o zmene a doplnení niektorých zákonov (ďalej len „zákon“),
       b) postup posudzovania zhody3) pyrotechnického výrobku,
       c) práva a povinnosti výrobcu,4) dovozcu5) a distribútora6) pyrotechnického výrobku,
       d) autorizáciu a notifikáciu orgánu posudzovania zhody,7)
@@ -86,7 +93,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
       c) pyrotechnické výrobky určené na používanie v leteckom priemysle alebo v kozmickom priemysle,
       d) výbušné kapsle osobitne určené do hračiek, na ktoré sa vzťahuje osobitný predpis,11)
       e) výbušniny, na ktoré sa vzťahuje osobitný predpis,12)
-      f) strely, hnacie náplne a nábojky, ktoré sa používajú v ručných strelných zbraniach, iných zbraniach a delostrelectve, na ktoré sa vzťahuje osobitný predpis,13)
+      f) strelivo, ktorým sú strely, hnacie náplne a nábojky, ktoré sa používajú v ručných strelných zbraniach, iných zbraniach a delostrelectve, na ktoré sa vzťahuje osobitný predpis,13)
       g) zábavnú pyrotechniku, ktorú výrobca vyrobil na vlastné použitie a ktorú členský štát Európskej únie alebo štát, ktorý je zmluvnou stranou Dohody o Európskom hospodárskom priestore (ďalej len „členský štát“) schválil na vlastné použitie výrobcu výlučne na svojom území, v ktorom má výrobca sídlo a ktorá zostáva na území tohto členského štátu.
   § 2
   Základné ustanovenia
@@ -98,10 +105,10 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
       e) odborne spôsobilou osobou fyzická osoba, ktorá je oprávnená podľa osobitného predpisu14) zaobchádzať so zábavnou pyrotechnikou kategórie F4, so scénickou pyrotechnikou kategórie T2 alebo s inými pyrotechnickými výrobkami kategórie P2 podľa § 3 alebo ich používať.
   § 3
   Voľný pohyb
-    (1) Ak pyrotechnický výrobok spĺňa technické požiadavky podľa tohto nariadenia vlády
+    (1) Ak pyrotechnický výrobok spĺňa základné požiadavky podľa tohto nariadenia vlády
       a) môže byť uvedený na trh,15)
       b) nesmie sa brániť jeho sprístupňovaniu na trhu.
-    (2) Na účel obchodovania s pyrotechnickými výrobkami na obchodných veľtrhoch, výstavách a prezentáciách je možné vystavovať a používať pyrotechnické výrobky, ktoré nie sú v súlade s ustanoveniami tohto nariadenia vlády, len ak použité pyrotechnické výrobky majú viditeľné označenie, ktoré obsahuje názov a dátum konania obchodného veľtrhu, výstavy alebo prezentácie, a informáciu, že pyrotechnické výrobky nie sú v súlade s týmto nariadením vlády a nie sú dostupné na účely predaja, ak nebudú v súlade s ustanoveniami tohto nariadenia vlády. Počas podujatí podľa prvej vety sú vystavovatelia povinní prijať bezpečnostné opatrenia v súlade s požiadavkami určenými orgánom dohľadu.16)
+    (2) Na účel obchodovania s pyrotechnickými výrobkami na obchodných veľtrhoch, výstavách a prezentáciách je možné vystavovať a používať pyrotechnické výrobky, ktoré nie sú v súlade s ustanoveniami tohto nariadenia vlády, len ak použité pyrotechnické výrobky majú viditeľné označenie, ktoré obsahuje názov a dátum konania obchodného veľtrhu, výstavy alebo prezentácie, a informáciu, že pyrotechnické výrobky nie sú v súlade s týmto nariadením vlády a nie sú dostupné na účely predaja, ak nebudú v súlade s ustanoveniami tohto nariadenia vlády. Počas podujatí podľa prvej vety sú vystavovatelia povinní prijať bezpečnostné opatrenia v súlade s požiadavkami určenými orgánom dohľadu.
     (3) Pyrotechnické výrobky vyrobené na účely výskumu, vývoja a skúšania, ktoré nie sú v súlade s ustanoveniami tohto nariadenia vlády, je možné na účely výskumu, vývoja a skúšania používať, ak viditeľné označenie uvádza, že nie sú v súlade s týmto nariadením vlády a nie sú dostupné na iné účely ako výskum, vývoj a skúšanie.
   § 4
   Kategórie pyrotechnických výrobkov
@@ -131,26 +138,18 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
     (3) Iné pyrotechnické výrobky kategórie P1 na použitie v motorových vozidlách vrátane airbagov a napínačov bezpečnostných pásov sa nesprístupňujú na trhu spotrebiteľom, ak neboli zabudované do motorového vozidla alebo oddeliteľnej časti motorového vozidla.
   § 6
   Povinnosti výrobcu
-    Výrobca je povinný
-      a) zabezpečiť pri uvedení pyrotechnického výrobku na trh, aby bol pyrotechnický výrobok navrhnutý a vyrobený v súlade so základnými bezpečnostnými požiadavkami ustanovenými v prílohe č. 1,
-      b) vypracovať technickú dokumentáciu ustanovenú v prílohe č. 2,
-      c) zabezpečiť posúdenie zhody podľa § 14,
-      d) vydať EÚ vyhlásenie o zhode podľa § 15,
-      e) umiestniť označenie CE17) podľa § 16,
-      f) uchovávať počas desiatich rokov od uvedenia pyrotechnického výrobku na trh EÚ vyhlásenie o zhode a technickú dokumentáciu pyrotechnického výrobku,
-      g) zaviesť postupy na zachovanie zhody sériovej výroby pyrotechnického výrobku s požiadavkami ustanovenými týmto nariadením vlády a zohľadniť zmeny návrhu pyrotechnického výrobku alebo vlastností pyrotechnického výrobku, alebo zmeny v harmonizovanej technickej norme,18) alebo v iných technických špecifikáciách,19) na základe ktorých sa vyhlasuje zhoda pyrotechnického výrobku,
-      h) vykonať alebo zabezpečiť vykonanie skúšky vzorky pyrotechnického výrobku na základe riadne odôvodnenej žiadosti orgánu dohľadu, ak je to potrebné vzhľadom na riziko, ktoré pyrotechnický výrobok predstavuje,
-      i) prešetriť podnety týkajúce sa nesúladu pyrotechnických výrobkov s týmto nariadením vlády, viesť register týchto podnetov a pyrotechnických výrobkov, ktoré boli spätne prevzaté,20) ak je to potrebné vzhľadom na riziko, ktoré pyrotechnické výrobky predstavujú, a informovať o tom distribútora,
-      j) označiť pyrotechnické výrobky podľa § 8 alebo § 9,
-      k) uviesť na pyrotechnickom výrobku v štátnom jazyku svoje obchodné meno alebo ochrannú známku a sídlo, miesto podnikania alebo adresu, na ktorej je ho možné zastihnúť, ak nie je zhodná so sídlom alebo s miestom podnikania a ak to nie je možné, požadované údaje uviesť na obale alebo v sprievodnej dokumentácii pyrotechnického výrobku; sprievodnou dokumentáciou pyrotechnického výrobku sú doklady, ktoré sú nevyhnutné na prevzatie a používanie pyrotechnického výrobku,
-      l) dodať k pyrotechnickému výrobku návod na použitie a bezpečnostné pokyny v štátnom jazyku, ktoré sú jasné a zrozumiteľné pre používateľa oprávneného manipulovať s pyrotechnickým výrobkom,
-      m) bezodkladne prijať nevyhnutné nápravné opatrenie s cieľom dosiahnuť zhodu pyrotechnického výrobku s požiadavkami ustanovenými týmto nariadením vlády, a ak je to potrebné, pyrotechnický výrobok stiahnuť z trhu21) alebo prevziať späť, ak sa dôvodne domnieva, že pyrotechnický výrobok nie je v súlade s požiadavkami ustanovenými týmto nariadením vlády alebo ak mu orgán dohľadu uložil ochranné opatrenie,
-      n) bezodkladne informovať orgán dohľadu a orgány dohľadu členských štátov, v ktorých bol pyrotechnický výrobok sprístupnený na trhu o tom, že pyrotechnický výrobok predstavuje riziko a uviesť podrobnosti najmä o nesúlade pyrotechnického výrobku s týmto nariadením vlády a prijaté nápravné opatrenie podľa písmena m),
-      o) bezodkladne poskytnúť na základe odôvodnenej žiadosti orgánu dohľadu všetky informácie a dokumentáciu v listinnej podobe alebo v elektronickej podobe v štátnom jazyku potrebnú na preukázanie zhody pyrotechnického výrobku a poskytnúť súčinnosť orgánu dohľadu pri každom prijatom ochrannom opatrení s cieľom odstrániť riziká, ktoré pyrotechnický výrobok, ktorý uviedol na trh, predstavuje,
-      p) uchovávať identifikačné údaje dovozcu alebo distribútora, ktorému pyrotechnický výrobok dodal, najmenej počas desiatich rokov odo dňa dodania pyrotechnického výrobku a bezodkladne ich sprístupniť na žiadosť orgánu dohľadu,
-      q) viesť záznamy o všetkých registračných číslach pyrotechnických výrobkov, ktoré vyrobil, vrátane ich obchodného názvu, všeobecného typu a podtypu a o mieste výroby, a to najmenej počas desiatich rokov odo dňa, keď bol pyrotechnický výrobok uvedený na trh,
-      r) pri ukončení svojej činnosti zaslať záznamy podľa písmena q) miestne príslušnému obvodnému banskému úradu do desiatich dní odo dňa prijatia rozhodnutia o ukončení svojej činnosti a
-      s) poskytnúť miestne príslušnému obvodnému banskému úradu a orgánom dohľadu nad trhom všetkých členských štátov na základe ich odôvodnenej žiadosti informácie ustanovené v písmene q) do desiatich dní odo dňa doručenia žiadosti.
+    (1) Výrobca je okrem povinností podľa § 5 ods. 1 písm. a) až i) a k) až o) zákona povinný pred uvedením pyrotechnického výrobku na trh
+      a) vypracovať technickú dokumentáciu ustanovenú v prílohe č. 2,
+      b) zabezpečiť posudzovanie zhody podľa § 14,
+      c) vydať EÚ vyhlásenie o zhode podľa § 15,
+      d) umiestniť označenie CE17) podľa § 16.
+    (2) V súlade s § 5 ods. 1 písm. r) zákona je výrobca povinný
+      a) označiť pyrotechnické výrobky podľa § 8 alebo podľa § 9,
+      b) viesť záznamy o všetkých registračných číslach pyrotechnických výrobkov, ktoré vyrobil, vrátane ich obchodného názvu, všeobecného typu a podtypu a o mieste výroby, a to najmenej počas desiatich rokov odo dňa, keď bol pyrotechnický výrobok uvedený na trh,
+      c) zaslať záznamy podľa písmena b) miestne príslušnému obvodnému banskému úradu po ukončení svojej činnosti,
+      d) poskytnúť miestne príslušnému obvodnému banskému úradu a orgánom dohľadu nad trhom všetkých členských štátov na základe ich odôvodnenej žiadosti informácie ustanovené v písmene b) do desiatich dní odo dňa doručenia žiadosti,
+      e) uchovávať identifikačné údaje hospodárskeho subjektu, ktorý výrobcovi pyrotechnický výrobok dodal, a hospodárskeho subjektu, ktorému pyrotechnický výrobok dodal, počas desiatich rokov odo dňa dodania pyrotechnického výrobku a bezodkladne ich sprístupniť na žiadosť orgánu dohľadu,
+      f) uchovávať počas desiatich rokov od uvedenia pyrotechnického výrobku na trh EÚ vyhlásenie o zhode a na požiadanie ho sprístupniť orgánu dohľadu.
   § 7
   Vysledovateľnosť
     (1) Výrobca je povinný označiť pyrotechnické výrobky registračným číslom, ktoré mu pridelí notifikovaná osoba vykonávajúca posudzovanie zhody podľa § 14 na účel vysledovateľnosti pyrotechnických výrobkov. Pridelenie registračného čísla sa vykonáva podľa jednotného systému určeného Európskou komisiou podľa odseku 3.
@@ -167,7 +166,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
     (1) Výrobca zabezpečí, aby pyrotechnický výrobok, okrem pyrotechnického výrobku určeného na použitie v motorových vozidlách, bol viditeľne, čitateľne a nezmazateľne označený v štátnom jazyku.
     (2) Označenie podľa odseku 1 musí byť jasné a zrozumiteľné pre používateľa oprávneného manipulovať s pyrotechnickým výrobkom.
     (3) Označenie pyrotechnického výrobku podľa odseku 1 obsahuje
-      a) údaje o výrobcovi podľa § 6 písm. k), a ak výrobca nemá sídlo v členskom štáte, údaje o výrobcovi podľa § 6 písm. k) a údaje o dovozcovi podľa § 10 ods. 2 písm. a),
+      a) údaje o výrobcovi podľa § 5 ods. 1 písm. k) zákona, a ak výrobca pyrotechnického výrobku nemá sídlo v členskom štáte, aj údaje o dovozcovi podľa § 7 ods. 2 písm. a) zákona,
       b) názov a druh pyrotechnického výrobku, jeho registračné číslo a jeho výrobné číslo, šaržu alebo sériové číslo,
       c) vekové obmedzenia ustanovené v § 5,
       d) kategóriu pyrotechnického výrobku ustanovenú v § 4 ods. 2,
@@ -187,55 +186,27 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
   § 9
   Označenie pyrotechnického výrobku určeného na použitie v motorových vozidlách
     (1) Označenie pyrotechnického výrobku určeného na použitie v motorových vozidlách obsahuje
-      a) údaje o výrobcovi podľa § 6 písm. k),
+      a) údaje o výrobcovi podľa § 5 ods. 1 písm. k) zákona,
       b) názov a druh pyrotechnického výrobku, jeho registračné číslo a jeho výrobné číslo, šaržu alebo sériové číslo a
       c) podľa potreby bezpečnostné pokyny.
     (2) Ak na pyrotechnickom výrobku určenom na použitie v motorových vozidlách nie je dostatok miesta na označenie podľa odseku 1, informácie sa uvádzajú na obale pyrotechnického výrobku.
     (3) Karta bezpečnostných údajov pre pyrotechnický výrobok určený na použitie v motorových vozidlách vypracovaná podľa osobitného predpisu,22) v ktorej sa berú do úvahy osobitné potreby profesionálnych užívateľov, sa poskytne profesionálnym užívateľom v jazyku, ktorý si vybrali. Karta bezpečnostných údajov sa poskytuje v listinnej podobe alebo v elektronickej podobe podľa požiadavky profesionálneho užívateľa.
   § 10
   Povinnosti dovozcu
-    (1) Dovozca nesmie uviesť na trh pyrotechnický výrobok, ak
-      a) nespĺňa požiadavky ustanovené týmto nariadením vlády,
-      b) vie alebo by mal vedieť, že pyrotechnický výrobok nespĺňa základné bezpečnostné požiadavky podľa prílohy č. 1,
-      c) výrobca nesplnil svoje povinnosti podľa § 6 písm. b) až e), j) a k) alebo
-      d) výrobca nedodal k pyrotechnickému výrobku sprievodnú dokumentáciu.
-    (2) Dovozca je povinný
-      a) uviesť na pyrotechnickom výrobku v štátnom jazyku svoje obchodné meno alebo ochrannú známku a sídlo, miesto podnikania alebo adresu, na ktorej je ho možné zastihnúť, ak nie je zhodná so sídlom alebo s miestom podnikania; ak to nie je možné, požadované údaje je povinný uviesť na obale alebo v sprievodnej dokumentácii pyrotechnického výrobku,
-      b) zabezpečiť, aby bol spolu s pyrotechnickým výrobkom dodaný návod na použitie a bezpečnostné pokyny v štátnom jazyku, ktoré sú jasné a zrozumiteľné pre používateľa oprávneného manipulovať s pyrotechnickým výrobkom,
-      c) zabezpečiť, aby podmienky uskladnenia pyrotechnického výrobku a jeho prepravy neovplyvňovali súlad so základnými bezpečnostnými požiadavkami podľa prílohy č. 1 v čase, keď uskladnenie a prepravu zabezpečuje,
-      d) vykonať skúšku vzorky pyrotechnického výrobku na základe riadne odôvodnenej žiadosti orgánov dohľadu, ak je to potrebné vzhľadom na riziko, ktoré pyrotechnický výrobok predstavuje, alebo zabezpečiť jej vykonanie,
-      e) prešetriť podnety týkajúce sa nesúladu pyrotechnických výrobkov s týmto nariadením vlády, viesť register týchto podnetov a pyrotechnických výrobkov, ktoré boli spätne prevzaté, ak je to potrebné vzhľadom na riziko, ktoré pyrotechnické výrobky predstavujú, a informovať o tom distribútora,
-      f) bezodkladne prijať nevyhnutné nápravné opatrenie s cieľom dosiahnuť zhodu pyrotechnického výrobku s požiadavkami ustanovenými týmto nariadením vlády, a ak je to potrebné, pyrotechnický výrobok stiahnuť z trhu alebo prevziať späť, ak sa dôvodne domnieva, že pyrotechnický výrobok nie je v súlade s požiadavkami ustanovenými týmto nariadením vlády alebo ak mu orgán dohľadu uložil ochranné opatrenie,
-      g) bezodkladne informovať výrobcu, orgán dohľadu a orgány dohľadu členských štátov, v ktorých bol pyrotechnický výrobok sprístupnený na trhu, o tom, že pyrotechnický výrobok predstavuje riziko a uviesť podrobnosti najmä o nesúlade pyrotechnického výrobku s týmto nariadením vlády a prijaté nápravné opatrenie podľa písmena f),
-      h) uchovávať kópiu EÚ vyhlásenia o zhode počas desiatich rokov od uvedenia pyrotechnického výrobku na trh a na žiadosť orgánu dohľadu sprístupniť technickú dokumentáciu k pyrotechnickému výrobku,
-      i) bezodkladne poskytnúť na základe odôvodnenej žiadosti orgánu dohľadu všetky informácie a dokumentáciu v listinnej podobe alebo v elektronickej podobe v štátnom jazyku potrebné na preukázanie zhody pyrotechnického výrobku a poskytnúť súčinnosť orgánu dohľadu pri každom prijatom ochrannom opatrení s cieľom odstrániť riziká, ktoré pyrotechnický výrobok, ktorý uviedol na trh, predstavuje,
-      j) uchovávať najmenej počas desiatich rokov odo dňa dodania pyrotechnického výrobku a bezodkladne sprístupniť na žiadosť orgánu dohľadu identifikačné údaje
-        1. výrobcu, ktorý mu pyrotechnický výrobok dodal,
-        2. distribútora, ktorému pyrotechnický výrobok dodal.
-      k) viesť záznamy o všetkých registračných číslach pyrotechnických výrobkov, ktoré doviezol, vrátane ich obchodného názvu, všeobecného typu a podtypu a o mieste výroby, a to najmenej počas desiatich rokov odo dňa, keď bol pyrotechnický výrobok uvedený na trh,
-      l) pri ukončení svojej činnosti zaslať záznamy podľa písmena k) Hlavnému banskému úradu do desiatich dní odo dňa prijatia rozhodnutia o ukončení svojej činnosti a
-      m) poskytnúť Hlavnému banskému úradu a orgánom dohľadu nad trhom všetkých členských štátov na základe ich odôvodnenej žiadosti informácie ustanovené v písmene k) do desiatich dní odo dňa doručenia žiadosti.
+    Dovozca okrem povinností podľa § 7 ods. 1 a ods. 2 písm. a) až k) zákona v súlade s § 7 ods. 2 písm. l) zákona
+      a) nesmie uviesť na trh pyrotechnický výrobok, ak výrobca nesplnil svoje povinnosti podľa § 6 ods. 1 písm. a), b), c) alebo písm. d) alebo ods. 2 písm. a),
+      b) vedie záznamy o všetkých registračných číslach pyrotechnických výrobkov, ktoré doviezol, vrátane ich obchodného názvu, všeobecného typu a podtypu a o mieste výroby, a to najmenej počas desiatich rokov odo dňa, keď bol pyrotechnický výrobok uvedený na trh,
+      c) zašle záznamy podľa písmena b) Hlavnému banskému úradu po ukončení svojej činnosti,
+      d) poskytne Hlavnému banskému úradu a orgánom dohľadu nad trhom všetkých členských štátov na základe ich odôvodnenej žiadosti informácie ustanovené v písmene b) do desiatich dní odo dňa doručenia žiadosti.
   § 11
-  Povinnosti distribútora
-    (1) Distribútor nesmie sprístupniť pyrotechnický výrobok na trhu, ak
-      a) nespĺňa požiadavky ustanovené týmto nariadením vlády,
-      b) vie alebo by mal vedieť, že pyrotechnický výrobok nespĺňa základné bezpečnostné požiadavky podľa prílohy č. 1,
-      c) výrobca nesplnil svoje povinnosti podľa § 6 písm. d), e), j) až l) a dovozca nesplnil svoje povinnosti podľa § 10 ods. 2 písm. a) alebo
-      d) výrobca nedodal k pyrotechnickému výrobku sprievodnú dokumentáciu.
-    (2) Distribútor je povinný
-      a) zabezpečiť, aby podmienky uskladnenia pyrotechnického výrobku a jeho prepravy neovplyvňovali súlad so základnými bezpečnostnými požiadavkami podľa prílohy č. 1 v čase, keď uskladnenie a prepravu zabezpečuje,
-      b) bezodkladne prijať nevyhnutné nápravné opatrenie s cieľom dosiahnuť zhodu pyrotechnického výrobku s požiadavkami ustanovenými týmto nariadením vlády, a ak je to potrebné, pyrotechnický výrobok stiahnuť z trhu alebo prevziať späť, ak sa dôvodne domnieva, že pyrotechnický výrobok nie je v súlade s požiadavkami ustanovenými týmto nariadením vlády alebo ak mu orgán dohľadu uložil ochranné opatrenie,
-      c) bezodkladne informovať výrobcu alebo dovozcu, orgán dohľadu a orgány dohľadu členských štátov, v ktorých bol pyrotechnický výrobok sprístupnený na trhu, o tom, že pyrotechnický výrobok predstavuje riziko a uviesť podrobnosti najmä o nesúlade pyrotechnického výrobku s týmto nariadením vlády a prijaté nápravné opatrenie podľa písmena b),
-      d) bezodkladne poskytnúť na základe odôvodnenej žiadosti orgánu dohľadu všetky informácie a dokumentáciu v listinnej podobe alebo v elektronickej podobe v štátnom jazyku potrebné na preukázanie zhody pyrotechnického výrobku a poskytnúť súčinnosť orgánu dohľadu pri každom prijatom ochrannom opatrení s cieľom odstrániť riziká, ktoré pyrotechnický výrobok, ktorý uviedol na trh, predstavuje,
-      e) uchovávať najmenej počas desiatich rokov odo dňa dodania pyrotechnického výrobku a bezodkladne sprístupniť na žiadosť orgánu dohľadu identifikačné údaje
-        1. výrobcu alebo dovozcu, ktorý mu pyrotechnický výrobok dodal,
-        2. distribútora, ktorému pyrotechnický výrobok dodal.
+  Povinnosť distribútora
+    Distribútor okrem povinností podľa § 8 ods. 1 a ods. 2 písm. a) až f) zákona v súlade s § 8 ods. 2 písm. g) zákona nesmie sprístupniť pyrotechnický výrobok na trhu, ak výrobca nesplnil svoje povinnosti podľa § 6 ods. 1 písm. c) alebo písm. d) alebo ods. 2 písm. a).
   § 12
   Rozšírenie povinností výrobcu na dovozcu alebo na distribútora
-    Ak dovozca alebo distribútor uvedie pyrotechnický výrobok na trh pod svojím obchodným menom alebo pod svojou ochrannou známkou alebo pyrotechnický výrobok už uvedený na trh upraví spôsobom, ktorý môže ovplyvniť jeho zhodu s technickými požiadavkami ustanovenými týmto nariadením vlády, vzťahujú sa na neho povinnosti výrobcu podľa § 6.
+    Ak dovozca alebo distribútor uvedie pyrotechnický výrobok na trh pod svojím obchodným menom alebo pod svojou ochrannou známkou alebo pyrotechnický výrobok už uvedený na trh upraví spôsobom, ktorý môže ovplyvniť jeho zhodu s základnými požiadavkami ustanovenými týmto nariadením vlády, vzťahujú sa na neho povinnosti výrobcu podľa § 6.
   § 13
   Predpoklad zhody
-    Ak pyrotechnický výrobok spĺňa požiadavky harmonizovanej technickej normy alebo jej časti, považuje sa za pyrotechnický výrobok, ktorý spĺňa základné bezpečnostné požiadavky podľa prílohy č. 1, na ktoré sa harmonizovaná technická norma alebo jej časť vzťahuje.
+    Ak pyrotechnický výrobok spĺňa požiadavky harmonizovanej technickej normy alebo jej časti, považuje sa za pyrotechnický výrobok, ktorý spĺňa základné požiadavky podľa prílohy č. 1, na ktoré sa harmonizovaná technická norma alebo jej časť vzťahuje.
   § 14
   Postupy posudzovania zhody
     Na posúdenie zhody pyrotechnického výrobku s týmto nariadením vlády použije výrobca jeden z týchto postupov posudzovania zhody
@@ -247,85 +218,28 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
       c) zhodu založenú na úplnom zabezpečení kvality – modul H podľa prílohy č. 2 časti VI., ak ide o zábavnú pyrotechniku kategórie F4.
   § 15
   EÚ vyhlásenie o zhode
-    (1) EÚ vyhlásenie o zhode potvrdzuje, že bolo preukázané splnenie základných bezpečnostných požiadaviek ustanovených v prílohe č. 1.
-    (2) Rozsah EÚ vyhlásenia o zhode je ustanovený v prílohe č. 3. EÚ vyhlásenie o zhode obsahuje náležitosti uvedené v postupoch posudzovania zhody ustanovených v prílohe č. 2 a je pravidelne aktualizované. EÚ vyhlásenie o zhode pre pyrotechnický výrobok, ktorý bol uvedený na trh alebo sprístupnený na trhu v Slovenskej republike, sa vyhotovuje v štátnom jazyku alebo sa do štátneho jazyka preloží.
-    (3) Ak sa na pyrotechnický výrobok vzťahuje viac všeobecne záväzných právnych predpisov požadujúcich vypracovanie EÚ vyhlásenia o zhode, vypracuje sa jediné EÚ vyhlásenie o zhode, v ktorom sa uvedú právne záväzné akty Európskej únie a príslušné všeobecne záväzné právne predpisy Slovenskej republiky, ktorými sa právne záväzné akty Európskej únie do slovenského právneho poriadku prebrali.
-    (4) Vydaním EÚ vyhlásenia o zhode výrobca preberá zodpovednosť za súlad pyrotechnického výrobku s požiadavkami ustanovenými v tomto nariadení vlády.
+    (1) Výrobca vydá EÚ vyhlásenie o zhode podľa § 23 zákona.
+    (2) EÚ vyhlásenie o zhode pre pyrotechnický výrobok, ktorý je uvedený na trh alebo sprístupnený na trhu v Slovenskej republike, obsahuje náležitosti uvedené v postupoch posudzovania zhody ustanovených v prílohe č. 2. Rozsah EÚ vyhlásenia o zhode je ustanovený v prílohe č. 3.
+    (3) V súlade s § 23 ods. 5 zákona sa v EÚ vyhlásení o zhode pre pyrotechnický výrobok uvedú aj odkazy na uverejnenie harmonizačných právnych predpisov Európskej únie22a) v Úradnom vestníku Európskej únie, ktoré sa na pyrotechnický výrobok vzťahujú.
   § 16
   Označenie CE
-    (1) Označenie CE sa na pyrotechnický výrobok umiestni podľa všeobecných zásad ustanovených osobitným predpisom,23) a to viditeľne, čitateľne a nezmazateľne pred uvedením pyrotechnického výrobku na trh. Ak to nie je možné, označenie CE sa umiestni na obale a v sprievodnej dokumentácii.
-    (2) Za označením CE nasleduje identifikačné číslo notifikovanej osoby, ak je zapojená do fázy kontroly výroby. Identifikačné číslo notifikovanej osoby umiestňuje na pyrotechnický výrobok notifikovaná osoba alebo na základe jej pokynov výrobca.
-    (3) Za označením CE a identifikačným číslom notifikovanej osoby, ak je zapojená do fázy kontroly výroby, môže nasledovať akákoľvek iná značka označujúca osobitné riziko alebo použitie pyrotechnického výrobku.
-  § 17
-  Autorizácia
-    (1) Posudzovanie zhody podľa tohto nariadenia vlády môže vykonávať len orgán posudzovania zhody, ktorý bol autorizovaný Úradom pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky (ďalej len „úrad“) podľa osobitného predpisu24) na vykonávanie úloh posudzovania zhody podľa tohto nariadenia vlády a notifikovaný Európskej komisii a ostatným členským štátom podľa § 18.
-    (2) Orgán posudzovania zhody predloží úradu žiadosť o autorizáciu a notifikáciu spolu s opisom činností posudzovania zhody, modulu alebo modulov posudzovania zhody a pyrotechnického výrobku alebo pyrotechnických výrobkov, o ktorých orgán posudzovania zhody tvrdí, že je odborne spôsobilý na vykonávanie úloh posudzovania zhody podľa tohto nariadenia vlády.
-    (3) Prílohou k žiadosti o autorizáciu a notifikáciu je
-      a) osvedčenie o akreditácii,25) ktoré osvedčuje, že orgán posudzovania zhody spĺňa všetky požiadavky podľa odseku 4,
-      b) osvedčenie o akreditácii, ktoré osvedčuje, že orgán posudzovania zhody spĺňa niektoré požiadavky podľa odseku 4 a písomné doklady, ktoré sú potrebné na overenie, uznanie a pravidelné sledovanie plnenia požiadaviek podľa odseku 4, ak orgán posudzovania zhody nemôže predložiť osvedčenie o akreditácii podľa písmena a), alebo
-      c) písomné doklady, ktoré sú potrebné na overenie, uznanie a pravidelné sledovanie plnenia všetkých požiadaviek podľa odseku 4, ak orgán posudzovania zhody nevie preukázať ich splnenie predložením osvedčenia o akreditácii podľa písmena a) alebo písmena b).
-    (4) Orgán posudzovania zhody je povinný preukázať v konaní podľa osobitného predpisu24) aj plnenie požiadaviek, či
-      a) orgán posudzovania zhody je právnickou osobou,
-      b) orgán posudzovania zhody je treťou stranou, nezávislou od organizácie alebo od pyrotechnického výrobku, ktorý posudzuje,
-      c) orgán posudzovania zhody, členovia jeho riadiaceho orgánu a zamestnanci zodpovední za vykonávanie úloh posudzovania zhody nie sú dizajnéri, výrobcovia, dodávatelia, subjekty vykonávajúce inštaláciu, nákupcovia, vlastníci, používatelia ani subjekty vykonávajúce údržbu pyrotechnických výrobkov alebo výbušných látok, ani zástupcovia ktorejkoľvek z týchto strán, čo však nevylučuje možnosť použitia pyrotechnických výrobkov alebo výbušných látok, ktoré sú potrebné na výkon činností orgánu posudzovania zhody alebo použitie pyrotechnických výrobkov na osobné účely,
-      d) orgán posudzovania zhody, členovia jeho riadiaceho orgánu a zamestnanci zodpovední za vykonávanie úloh posudzovania zhody nie sú priamo zapojení do navrhovania, výroby alebo konštrukcie, uvedenia na trh, inštalácie, používania alebo údržby pyrotechnických výrobkov alebo výbušných látok ani nezastupujú osoby zapojené do týchto činností,
-      e) orgán posudzovania zhody, členovia jeho riadiaceho orgánu a zamestnanci zodpovední za vykonávanie úloh posudzovania zhody sa nepodieľajú na žiadnych činnostiach, ktoré by mohli ovplyvniť ich nezávislý posudok alebo bezúhonnosť vo vzťahu k činnostiam posudzovania zhody, pre ktoré chcú byť notifikované, najmä ak ide o poradenské služby,
-      f) orgán posudzovania zhody zabezpečil, aby činnosti tretích osôb, s ktorými uzavrel zmluvu o výkone činností spojených s posudzovaním zhody (ďalej len „subdodávateľ“) alebo jeho organizačných zložiek neovplyvňovali dôvernosť, objektivitu alebo nestrannosť jeho činností posudzovania zhody,
-      g) orgán posudzovania zhody a jeho zamestnanci vykonávajú činnosti posudzovania zhody na najvyššej odbornej úrovni a nevyhnutnej technickej odbornej spôsobilosti v danej oblasti a nepodliehajú žiadnym tlakom ani stimulom, najmä finančným, ktoré by mohli ovplyvniť ich rozhodnutie alebo výsledky ich činností posudzovania zhody, najmä zo strany osôb alebo skupín osôb, ktoré majú záujem na výsledku týchto činností,
-      h) orgán posudzovania zhody je schopný vykonávať všetky úlohy posudzovania zhody podľa prílohy č. 2, v súvislosti s ktorými chce byť notifikovaný, či už ide o úlohy vykonávané samotným orgánom posudzovania zhody, alebo v jeho mene a na jeho zodpovednosť,
-      i) orgán posudzovania zhody má vždy a pre každý postup posudzovania zhody a pre každý typ alebo kategóriu pyrotechnických výrobkov, v súvislosti s ktorou chce byť notifikovaný, k dispozícii
-        1. personál s technickými znalosťami a skúsenosťami na vykonanie úloh posudzovania zhody,
-        2. potrebný opis postupov, podľa ktorých sa vykonáva posudzovanie zhody s cieľom zabezpečiť transparentnosť a schopnosť reprodukovateľnosti týchto postupov; musí mať zavedené príslušné politiky a postupy, ktoré rozlišujú medzi úlohami, ktoré bude vykonávať ako notifikovaná osoba a inými činnosťami,
-        3. potrebné postupy na vykonávanie svojej činnosti zohľadňujúce veľkosť podniku, odvetvie, v ktorom podniká, jeho štruktúru, stupeň zložitosti príslušnej technológie používanej pri pyrotechnickom výrobku a hromadný či sériový charakter výrobného procesu,
-      j) orgán posudzovania zhody má prostriedky potrebné na plnenie technických úloh a administratívnych úloh spojených s činnosťami náležitého posudzovania zhody a prístup k všetkým potrebným zariadeniam alebo k potrebnému vybaveniu,
-      k) zamestnanec zodpovedný za vykonávanie úloh týkajúcich sa posudzovania zhody má
-        1. technické vzdelanie a iné odborné vzdelanie vzťahujúce sa na všetky činnosti posudzovania zhody, v súvislosti s ktorými chce byť orgán posudzovania zhody notifikovaný,
-        2. znalosti o požiadavkách posudzovania zhody, ktoré chce vykonávať, a oprávnenie vykonávať toto posudzovanie zhody,
-        3. znalosti a pochopenie základných bezpečnostných požiadaviek ustanovených v prílohe č. 1, uplatniteľných harmonizovaných technických noriem a príslušných ustanovení harmonizačných právnych predpisov Európskej únie26) a osobitných predpisov,27)
-        4. schopnosti potrebné na vydanie certifikátov, záznamov a protokolov podľa tohto nariadenia vlády preukazujúcich, že sa vykonalo posudzovanie zhody,
-      l) je zabezpečená nestrannosť orgánu posudzovania zhody, členov jeho riadiaceho orgánu a zamestnancov zodpovedných za vykonávanie úloh týkajúcich sa posudzovania zhody,
-      m) odmeňovanie členov riadiaceho orgánu orgánu posudzovania zhody a jeho zamestnancov zodpovedných za vykonávanie úloh týkajúcich sa posudzovania zhody nezávisí od počtu vykonaných posúdení zhody ani výsledkov týchto posúdení,
-      n) orgán posudzovania zhody uzavrel poistnú zmluvu pre poistenie zodpovednosti za škodu,
-      o) zamestnanci orgánu posudzovania zhody dodržiavajú mlčanlivosť o skutočnostiach, o ktorých sa dozvedeli pri vykonávaní svojich úloh podľa prílohy č. 2 alebo o obchodnom tajomstve podľa všeobecne záväzných právnych predpisov; to sa nevzťahuje na poskytnutie informácií o obchodnom tajomstve počas kontroly notifikovanej osoby úradom,
-      p) sa orgán posudzovania zhody bude zúčastňovať na príslušných normalizačných činnostiach a činnostiach koordinačnej skupiny notifikovaných osôb zriadených podľa príslušných harmonizačných právnych predpisov Európskej únie alebo zabezpečí, aby jeho zamestnanci zodpovední za vykonávanie úloh týkajúcich sa posudzovania zhody boli o nich informovaní a uplatňovali administratívne rozhodnutia a dokumenty, ktoré sú výsledkom práce tejto skupiny.
-    (5) Ak orgán posudzovania zhody preukáže svoju zhodu s kritériami ustanovenými v príslušných harmonizovaných technických normách alebo v ich častiach, predpokladá sa, že spĺňa požiadavky ustanovené v odseku 4 v takom rozsahu, v akom uvedené harmonizované technické normy tieto požiadavky pokrývajú.
+    Označenie CE sa na výrobok umiestni v súlade s § 25 ods. 1, 3, 4 a 6 zákona a za označením CE nasleduje identifikačné číslo notifikovanej osoby, ak je zapojená do fázy kontroly výroby. Identifikačné číslo notifikovanej osoby umiestňuje na pyrotechnický výrobok notifikovaná osoba alebo na základe jej pokynov výrobca.
   § 18
-  Notifikácia
-    (1) Notifikácia je oznámenie úradu Európskej komisii a členským štátom podľa osobitného predpisu,28) že autorizovaná osoba29) spĺňa požiadavky podľa tohto nariadenia vlády.
-    (2) Autorizovaná osoba sa považuje za notifikovanú osobu a môže vykonávať činnosť notifikovanej osoby, keď ju Európska komisia zapíše do zoznamu notifikovaných osôb a pridelí jej identifikačné číslo.
+  Autorizácia a notifikácia
+    Na autorizáciu a notifikáciu orgánu posudzovania zhody sa vzťahujú § 10 až 20 zákona.
   § 19
   Práva a povinnosti notifikovanej osoby
-    (1) Notifikovaná osoba vykonáva posudzovanie zhody podľa postupov posudzovania zhody uvedených v prílohe č. 2.
-    (2) Posudzovanie zhody sa vykonáva primeraným spôsobom tak, aby sa vyhlo zbytočnej záťaži výrobcu, dovozcu alebo distribútora. Notifikovaná osoba pri vykonávaní tejto činnosti zohľadňuje veľkosť podniku, odvetvie, v ktorom podnik podniká, jeho štruktúru, stupeň zložitosti príslušnej technológie používanej pri pyrotechnickom výrobku, hromadný či sériový charakter výrobného procesu a dodržiava pritom mieru prísnosti a úroveň ochrany vyžadovanú na súlad pyrotechnického výrobku s požiadavkami tohto nariadenia vlády.
-    (3) Notifikovaná osoba vykonávajúca posudzovanie zhody pridelí registračné číslo identifikujúce pyrotechnický výrobok, na ktorom bolo vykonané posudzovanie zhody, a jeho výrobcu a vedie zoznam registračných čísiel pyrotechnických výrobkov, ktorým vystavila certifikát podľa tohto nariadenia vlády.
-    (4) Ak notifikovaná osoba zistí, že výrobca nespĺňa základné bezpečnostné požiadavky ustanovené v prílohe č. 1 alebo neuplatňuje zodpovedajúce harmonizované technické normy alebo iné technické špecifikácie, vyzve výrobcu, aby prijal primerané nápravné opatrenie a nevydá certifikát podľa tohto nariadenia vlády.
-    (5) Ak po vydaní certifikátu podľa tohto nariadenia vlády notifikovaná osoba v rámci monitorovania zhody zistí, že pyrotechnický výrobok nespĺňa požiadavky tohto nariadenia vlády, vyzve výrobcu, aby prijal primerané nápravné opatrenie a ak je to potrebné, pozastaví platnosť alebo zruší certifikát podľa tohto nariadenia vlády.
-    (6) Notifikovaná osoba obmedzí rozsah, pozastaví platnosť alebo zruší všetky ňou vydané certifikáty podľa tohto nariadenia vlády, pri ktorých výrobca neprijal nápravné opatrenie podľa odseku 5, alebo ak prijaté nápravné opatrenie nemá požadovaný účinok.
-    (7) Notifikovaná osoba môže so súhlasom žiadateľa o vykonanie posúdenia zhody zabezpečiť výkon niektorých činností spojených s posudzovaním zhody prostredníctvom svojej organizačnej zložky alebo subdodávateľa; notifikovaná osoba pritom zodpovedá za to, že organizačná zložka alebo subdodávateľ spĺňa požiadavky podľa § 17 ods. 4 a informuje o tom úrad.
-    (8) Za činnosť, ktorá je predmetom zmluvy podľa odseku 7 voči žiadateľovi o vykonanie posúdenia zhody a voči orgánu dohľadu, zodpovedá notifikovaná osoba.
-    (9) Ak o to úrad požiada, notifikovaná osoba predloží
-      a) dokumentáciu preukazujúcu, že subdodávateľ spĺňa požiadavky podľa § 17 ods. 4,
-      b) zmluvu o výkone činností spojených s posudzovaním zhody,
-      c) informácie, dokumentáciu a vysvetlenia týkajúce sa vykonaných činností spojených s posudzovaním zhody podľa prílohy č. 2.
-    (10) Notifikovaná osoba upraví vnútorným predpisom postup na prijímanie, prešetrovanie a rozhodovanie o odvolaniach proti svojim rozhodnutiam v súlade s technickou normou.30)
-    (11) Notifikovaná osoba informuje úrad
-      a) o zamietnutí žiadosti o vydanie certifikátu podľa tohto nariadenia vlády,
-      b) o obmedzení, pozastavení platnosti alebo zrušení certifikátu podľa tohto nariadenia vlády,
-      c) o akýchkoľvek okolnostiach, ktoré majú vplyv na rozsah alebo podmienky notifikácie,
-      d) o každej žiadosti o informácie o činnostiach posudzovania zhody, ktorú notifikovaná osoba dostala od orgánu dohľadu,
-      e) ak o to požiada, o činnostiach posudzovania zhody vykonaných v rozsahu jej notifikácie a o akejkoľvek inej vykonanej činnosti vrátane cezhraničnej činnosti a uzatvárania subdodávateľských zmlúv podľa odseku 7.
-    (12) Notifikovaná osoba poskytne iným notifikovaným osobám, ktoré vykonávajú činnosti posudzovania zhody vzťahujúce sa na rovnaké pyrotechnické výrobky, informácie o tom, že pyrotechnický výrobok nespĺňa požiadavky podľa tohto nariadenia vlády alebo ich spĺňa len čiastočne, a ak o to iná notifikovaná osoba požiada aj o tom, že pyrotechnický výrobok spĺňa požiadavky podľa tohto nariadenia vlády.
-    (13) Notifikovaná osoba je povinná zúčastňovať sa na príslušných normalizačných činnostiach a činnostiach koordinačnej skupiny notifikovaných osôb zriadených Európskou komisiou priamo alebo prostredníctvom určeného zástupcu.
-    (14) Notifikovaná osoba, ktorá vykonáva postupy posudzovania zhody podľa § 14, je povinná viesť register pyrotechnických výrobkov, pre ktoré vydala certifikáty o EÚ skúške typu – modul B podľa postupu posudzovania zhody ustanoveného v § 14 písm. a), certifikáty o zhode – modul G podľa postupu posudzovania zhody ustanoveného v § 14 písm. b) alebo certifikáty o schválení systému kvality – modul H podľa postupu posudzovania zhody ustanoveného v § 14 písm. c) vo formáte ustanovenom v prílohe č. 4.
-    (15) Register pyrotechnických výrobkov obsahuje najmä informácie o položkách ustanovených v prílohe č. 4. Tieto informácie notifikovaná osoba uchováva aspoň desať rokov odo dňa, keď notifikovaná osoba vydala certifikáty ustanovené v odseku 14.
-    (16) Notifikovaná osoba je povinná aktualizovať register pyrotechnických výrobkov bezodkladne po vydaní certifikátu podľa tohto nariadenia vlády a zverejniť ho na svojom webovom sídle.
-    (17) Ak bola notifikácia notifikovanej osoby zrušená, notifikovaná osoba bezodkladne postúpi register pyrotechnických výrobkov na inú notifikovanú osobu alebo na úrad.
+    Notifikovaná osoba okrem povinností podľa § 21 zákona je povinná
+      a) vykonávať posudzovanie zhody podľa postupov posudzovania zhody uvedených v prílohe č. 2,
+      b) dodržiavať mieru prísnosti a úroveň ochrany vyžadované na zhodu pyrotechnického výrobku s požiadavkami tohto nariadenia vlády pri posudzovaní zhody pyrotechnického výrobku,
+      c) mať finančné prostriedky potrebné na plnenie technických úloh a administratívnych úloh spojených s činnosťami náležitého posudzovania zhody,
+      d) prideľovať registračné číslo, ktoré identifikuje výrobcu a pyrotechnický výrobok, na ktorom je vykonané posudzovanie zhody,
+      e) viesť zoznam registračných čísiel pyrotechnických výrobkov, ktorým vydala výstupný dokument posudzovania zhody30) podľa tohto nariadenia vlády,
+      f) viesť a zverejňovať na svojom webovom sídle register pyrotechnických výrobkov, ktorým vydala certifikáty o EÚ skúške typu – modul B podľa postupu posudzovania zhody ustanoveného v § 14 písm. a), certifikáty o zhode – modul G podľa postupu posudzovania zhody ustanoveného v § 14 písm. b) alebo certifikáty o schválení systému kvality – modul H podľa postupu posudzovania zhody ustanoveného v § 14 písm. c), vo formáte ustanovenom v prílohe č. 4, ktorý obsahuje najmä informácie o položkách ustanovených v prílohe č. 4, ktoré notifikovaná osoba uchováva aspoň desať rokov odo dňa, keď notifikovaná osoba vydala certifikáty; register pyrotechnických výrobkov aktualizuje bezodkladne po vydaní certifikátu,
+      g) bezodkladne postúpiť register pyrotechnických výrobkov inej notifikovanej osobe alebo Úradu pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky (ďalej len „úrad“), ak je zrušená jej notifikácia.
   § 20
   Dohľad nad trhom
-    Dohľad nad dodržiavaním povinností výrobcu, dovozcu a distribútora ustanovených týmto nariadením vlády pre kategórie pyrotechnických výrobkov podľa § 4 ods. 2 písm. a) prvého až tretieho bodu, písm. b) prvého bodu a písm. c) prvého bodu vykonáva orgán dohľadu podľa osobitného predpisu.31) Dohľad nad dodržiavaním povinností výrobcu, dovozcu a distribútora ustanovených týmto nariadením vlády pre kategórie pyrotechnických výrobkov podľa § 4 ods. 2 písm. a) štvrtého bodu, písm. b) druhého bodu a písm. c) druhého bodu vykonáva orgán dohľadu podľa osobitného predpisu.32)
-  § 21
-  Spoločné ustanovenie
-    Orgán dohľadu uloží výrobcovi, dovozcovi alebo distribútorovi pokutu za porušenie povinností ustanovených v tomto nariadení vlády podľa osobitných predpisov.33)
+    Dohľad nad dodržiavaním povinností výrobcu, dovozcu a distribútora ustanovených týmto nariadením vlády sa vykonáva podľa § 27 až 29 zákona pre kategórie pyrotechnických výrobkov podľa § 4 ods. 2 písm. a) prvého až tretieho bodu, písm. b) prvého bodu a písm. c) prvého bodu vykonáva orgán dohľadu podľa osobitného predpisu.31) Dohľad nad dodržiavaním povinností výrobcu, dovozcu a distribútora ustanovených týmto nariadením vlády sa vykonáva podľa § 27 až 29 zákona pre kategórie pyrotechnických výrobkov podľa § 4 ods. 2 písm. a) štvrtého bodu, písm. b) druhého bodu a písm. c) druhého bodu vykonáva orgán dohľadu podľa osobitného predpisu.32)
   § 22
   Prechodné ustanovenia
     (1) Pyrotechnické výrobky, ktoré boli uvedené na trh do 30. júna 2015 a ktoré spĺňajú požiadavky predpisov účinných do 30. júna 2015, môžu byť naďalej sprístupňované na trhu aj po nadobudnutí účinnosti tohto nariadenia.
@@ -403,7 +317,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
             1. všeobecný opis pyrotechnického výrobku,
             2. nákresy koncepčného riešenia a výrobné výkresy a náčrty súčiastok, podzostáv, okruhov a obdobných prvkov,
             3. opisy a vysvetlenia potrebné na pochopenie uvedených výkresov a náčrtov a používania pyrotechnického výrobku,
-            4. zoznam harmonizovaných technických noriem uplatnených v plnom rozsahu alebo čiastočne, na ktoré boli uverejnené odkazy v Úradnom vestníku Európskej únie a ak sa tieto harmonizované technické normy neuplatnili, opisy riešení prijatých na splnenie základných bezpečnostných požiadaviek tohto nariadenia vlády vrátane zoznamu iných príslušných technických špecifikácií, ktoré sa uplatnili; pri čiastočne uplatnených harmonizovaných technických normách špecifikuje technická dokumentácia časti, ktoré boli uplatnené,
+            4. zoznam harmonizovaných technických noriem uplatnených v plnom rozsahu alebo čiastočne, na ktoré boli uverejnené odkazy v Úradnom vestníku Európskej únie a ak sa tieto harmonizované technické normy neuplatnili, opisy riešení prijatých na splnenie základných požiadaviek tohto nariadenia vlády vrátane zoznamu iných príslušných technických špecifikácií, ktoré sa uplatnili; pri čiastočne uplatnených harmonizovaných technických normách špecifikuje technická dokumentácia časti, ktoré boli uplatnené,
             5. výsledky vykonaných konštrukčných výpočtov, vykonaných skúšok a obdobné záznamy,
             6. protokoly o skúškach,
           d) reprezentatívne vzorky plánovanej výroby; notifikovaná osoba môže požadovať ďalšie vzorky, ak sú potrebné na vykonanie skúšobného programu,
@@ -412,14 +326,14 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
           a) preskúma technickú dokumentáciu a podporné dôkazy na posúdenie primeranosti technického návrhu pyrotechnického výrobku,
           b) overuje, či vzorka bola vyrobená v súlade s technickou dokumentáciou a určí náležitosti navrhnuté v súlade s uplatniteľnými ustanoveniami príslušných harmonizovaných technických noriem, ako aj náležitosti, ktoré boli navrhnuté v súlade s inými príslušnými technickými špecifikáciami,
           c) vykonáva potrebné preskúmania a skúšky alebo ich necháva vykonať s cieľom skontrolovať, či boli uplatnené správne riešenia ustanovené v príslušných harmonizovaných technických normách, ak sa ich výrobca rozhodol uplatniť,
-          d) vykonáva potrebné preskúmania a skúšky alebo ich necháva vykonať s cieľom skontrolovať, či riešenia prijaté výrobcom vrátane tých, ktoré sú ustanovené v uplatnených iných príslušných technických špecifikáciách, spĺňajú zodpovedajúce základné bezpečnostné požiadavky tohto nariadenia vlády, ak riešenia ustanovené v príslušných harmonizovaných technických normách neboli uplatnené,
+          d) vykonáva potrebné preskúmania a skúšky alebo ich necháva vykonať s cieľom skontrolovať, či riešenia prijaté výrobcom vrátane tých, ktoré sú ustanovené v uplatnených iných príslušných technických špecifikáciách, spĺňajú zodpovedajúce základné požiadavky tohto nariadenia vlády, ak riešenia ustanovené v príslušných harmonizovaných technických normách neboli uplatnené,
           e) sa s výrobcom dohodne na mieste, na ktorom sa vykoná preskúmanie a skúšky.
         5. Notifikovaná osoba vypracuje hodnotiacu správu, ktorá zaznamená činnosti vykonané podľa štvrtého bodu a ich výsledky. Bez toho, aby boli dotknuté jej povinnosti voči notifikujúcim orgánom, notifikovaná osoba sprístupní obsah tejto správy v plnom rozsahu alebo čiastočne len so súhlasom výrobcu.
         6. Ak typ spĺňa požiadavky tohto nariadenia vlády, ktoré sa uplatňujú na príslušný pyrotechnický výrobok, notifikovaná osoba vydá výrobcovi certifikát EÚ skúšky typu. Tento certifikát obsahuje obchodné meno a sídlo alebo miesto podnikania výrobcu, závery preskúmania, podmienky jeho platnosti, ak existujú, a potrebné údaje na určenie schváleného typu. K certifikátu EÚ skúšky typu sa môže priložiť jedna príloha alebo viac príloh.
         Certifikát EÚ skúšky typu a jeho prílohy obsahujú všetky príslušné informácie, ktoré umožňujú hodnotenie zhody vyrobených pyrotechnických výrobkov so skúšaným typom a kontrolu pri použití.
         Ak typ nespĺňa uplatniteľné požiadavky tohto nariadenia vlády, notifikovaná osoba odmietne vydať certifikát EÚ skúšky typu a zodpovedajúcim spôsobom o tom informuje žiadateľa o posúdenie zhody, pričom uvedie podrobné dôvody svojho odmietnutia.
         7. Notifikovaná osoba je informovaná o všetkých zmenách v súvislosti so všeobecne uznávaným stavom, ktoré naznačujú, že schválený typ už naďalej nespĺňa uplatniteľné požiadavky tohto nariadenia vlády a určí, či si také zmeny vyžadujú ďalšie prešetrenie. Ak áno, notifikovaná osoba zodpovedajúcim spôsobom informuje výrobcu.
-        Výrobca informuje notifikovanú osobu, ktorá má technickú dokumentáciu týkajúcu sa certifikátu EÚ skúšky typu, o všetkých zmenách schváleného typu, ktoré môžu ovplyvniť zhodu pyrotechnického výrobku so základnými bezpečnostnými požiadavkami tohto nariadenia vlády alebo s podmienkami platnosti tohto certifikátu. Také zmeny si vyžadujú dodatočné schválenie vo forme dodatku k pôvodnému certifikátu EÚ skúšky typu.
+        Výrobca informuje notifikovanú osobu, ktorá má technickú dokumentáciu týkajúcu sa certifikátu EÚ skúšky typu, o všetkých zmenách schváleného typu, ktoré môžu ovplyvniť zhodu pyrotechnického výrobku so základnými požiadavkami tohto nariadenia vlády alebo s podmienkami platnosti tohto certifikátu. Také zmeny si vyžadujú dodatočné schválenie vo forme dodatku k pôvodnému certifikátu EÚ skúšky typu.
         8. Každá notifikovaná osoba informuje úrad o certifikátoch EÚ skúšky typu a ich dodatkoch, ktoré vydala alebo odňala, a pravidelne alebo na požiadanie poskytuje úradu zoznam takých certifikátov a ich dodatkov, ktoré boli zamietnuté, pozastavené alebo inak obmedzené.
         Každá notifikovaná osoba informuje ostatné notifikované osoby o certifikátoch EÚ skúšky typu a ich dodatkoch, ktoré zamietla, odňala, pozastavila alebo inak obmedzila, a na požiadanie ich informuje o takých certifikátoch a ich dodatkoch, ktoré vydala.
         Komisia, členské štáty a ostatné notifikované osoby môžu na požiadanie získať kópiu certifikátov EÚ skúšky typu a ich dodatkov. Na požiadanie môže Komisia a členské štáty získať kópiu technickej dokumentácie a výsledkov skúšok, ktoré vykonala notifikovaná osoba. Notifikovaná osoba uchováva kópiu certifikátu EÚ skúšky typu, jeho príloh a dodatkov, ako aj technické podklady vrátane dokumentácie predloženej výrobcom do skončenia platnosti tohto certifikátu.
@@ -524,7 +438,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
           a) všeobecný opis pyrotechnického výrobku,
           b) nákresy koncepčného riešenia, výrobné výkresy a náčrty súčiastok, podzostáv, okruhov a obdobné záznamy,
           c) opisy a vysvetlenia potrebné na pochopenie uvedených výkresov a náčrtov a používania pyrotechnického výrobku,
-          d) zoznam harmonizovaných technických noriem uplatnených v plnom rozsahu alebo čiastočne, na ktoré boli uverejnené odkazy v Úradnom vestníku Európskej únie, a ak sa tieto harmonizované technické normy neuplatnili, opisy riešení prijatých na splnenie základných bezpečnostných požiadaviek tohto nariadenia vlády vrátane zoznamu iných uplatnených príslušných technických špecifikácií; pri čiastočne uplatnených harmonizovaných technických normách špecifikuje technická dokumentácia časti, ktoré boli uplatnené,
+          d) zoznam harmonizovaných technických noriem uplatnených v plnom rozsahu alebo čiastočne, na ktoré boli uverejnené odkazy v Úradnom vestníku Európskej únie, a ak sa tieto harmonizované technické normy neuplatnili, opisy riešení prijatých na splnenie základných požiadaviek tohto nariadenia vlády vrátane zoznamu iných uplatnených príslušných technických špecifikácií; pri čiastočne uplatnených harmonizovaných technických normách špecifikuje technická dokumentácia časti, ktoré boli uplatnené,
           e) výsledky vykonaných konštrukčných výpočtov, vykonaných preskúmaní a obdobné záznamy,
           f) protokoly o skúškach.
         3 . Výroba
@@ -547,7 +461,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
           2a. všeobecný opis pyrotechnického výrobku,
           2b. nákresy koncepčného riešenia, výrobné výkresy a náčrty súčiastok, podzostáv, okruhov a obdobné záznamy,
           2c. opisy a vysvetlenia potrebné na pochopenie uvedených výkresov a náčrtov a používania pyrotechnického výrobku,
-          2d. zoznam harmonizovaných technických noriem uplatnených v plnom rozsahu alebo čiastočne, na ktoré boli uverejnené odkazy v Úradnom vestníku Európskej únie, a ak sa tieto harmonizované technické normy neuplatnili, opisy riešení prijatých na splnenie základných bezpečnostných požiadaviek tohto nariadenia vlády vrátane zoznamu iných príslušných technických špecifikácií, ktoré sa uplatnili; pri čiastočne uplatnených harmonizovaných technických normách sa v technickej dokumentácii špecifikujú časti, ktoré boli uplatnené,
+          2d. zoznam harmonizovaných technických noriem uplatnených v plnom rozsahu alebo čiastočne, na ktoré boli uverejnené odkazy v Úradnom vestníku Európskej únie, a ak sa tieto harmonizované technické normy neuplatnili, opisy riešení prijatých na splnenie základných požiadaviek tohto nariadenia vlády vrátane zoznamu iných príslušných technických špecifikácií, ktoré sa uplatnili; pri čiastočne uplatnených harmonizovaných technických normách sa v technickej dokumentácii špecifikujú časti, ktoré boli uplatnené,
           2e. výsledky vykonaných konštrukčných výpočtov, vykonaných preskúmaní a obdobné záznamy,
           2f. protokoly o skúškach,
           3. dokumentáciu týkajúcu sa systému kvality,
@@ -555,7 +469,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
           b) Systémom kvality sa zabezpečuje zhoda pyrotechnických výrobkov s uplatniteľnými požiadavkami tohto nariadenia vlády.
             Všetky náležitosti, požiadavky a ustanovenia prijaté výrobcom sa zdokumentujú systematickým a usporiadaným spôsobom vo forme písomne vypracovaných zásad, postupov a pokynov. Táto dokumentácia systému kvality umožňuje jednotný výklad programov, plánov, manuálov a záznamov kvality.
             1. kvalitatívnych cieľov a organizačnej štruktúry, povinností a právomocí manažmentu vzhľadom na kvalitu návrhu a pyrotechnického výrobku,
-            2. špecifikácií týkajúcich sa technického návrhu vrátane noriem, ktoré sa budú uplatňovať, a ak sa príslušné harmonizované technické normy nebudú uplatňovať v plnom rozsahu, prostriedkov, ktoré sa použijú na zabezpečenie splnenia základných bezpečnostných požiadaviek tohto nariadenia vlády,
+            2. špecifikácií týkajúcich sa technického návrhu vrátane noriem, ktoré sa budú uplatňovať, a ak sa príslušné harmonizované technické normy nebudú uplatňovať v plnom rozsahu, prostriedkov, ktoré sa použijú na zabezpečenie splnenia základných požiadaviek tohto nariadenia vlády,
             3. metód, postupov a systematických činností kontroly návrhu a overovania návrhu, ktoré sa použijú pri navrhovaní pyrotechnických výrobkov, ktoré patria do príslušnej kategórie pyrotechnických výrobkov,
             4. zodpovedajúcich spôsobov, postupov a systematických činností, ktoré sa použijú pri výrobe, kontrole kvality a zabezpečovaní kvality,
             5. preskúmaní a skúšok, ktoré sa budú vykonávať pred výrobou, počas výroby a po nej vrátane časových intervalov, v ktorých sa budú vykonávať,
@@ -602,7 +516,7 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
       10. meno a priezvisko, funkcia a podpis výrobcu,
       11. doplňujúce informácie, ak sú potrebné.
   Príloha č. 4 k nariadeniu vlády č. 70/2015 Z. z.
-    FORMÁT REGISTRÁCIE USTANOVENÝ V § 19 ODS. 14 
+    FORMÁT REGISTRÁCIE USTANOVENÝ V § 19 písm. f) 
       | Registračné číslo | Dátum vydania certifikátu o EÚ skúške typu – modul B, certifikátu o zhode – modul G alebo certifikátu o schválení systému kvality – modul H a dátum ukončenia platnosti (ak existuje) | Výrobca | Typ pyrotechnického výrobku (všeobecný) a prípadný podtyp | Modul zhody výrobnej fázy | Notifikovaná osoba, ktorá vykonáva posudzovanie zhody vo výrobnej fáze | Doplňujúce informácie |
       Modul zhody výrobnej fázy sa vyplní vždy, ak patrí pod notifikovanú osobu, ktorá vykonáva postup posudzovania zhody ustanovený v § 14 písm. a). Nevyžaduje sa pre postupy posudzovania zhody ustanovené v § 14 písm. b) a c). Uvádzajú sa informácie (ak sú známe), ak sa týkajú inej notifikovanej osoby.
   Príloha č. 5 k nariadeniu vlády č. 70/2015 Z. z.
@@ -610,37 +524,24 @@ opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. g) a h) z
       2. Smernica Európskeho parlamentu a Rady 2013/29/EÚ z 12. júna 2013 o harmonizácii zákonov členských štátov týkajúcich sa sprístupňovania pyrotechnických výrobkov na trhu (prepracované znenie) (Ú. v. EÚ L 178, 28. 6. 2013).
       3. Vykonávacia smernica Komisie 2014/58/EÚ zo 16. apríla 2014, ktorou sa v súlade so smernicou Európskeho parlamentu a Rady 2007/23/ES zriadi systém identifikácie pyrotechnických výrobkov (Ú. v. EÚ L 115, 17. 4. 2014).
 POZNÁMKY POD ČIAROU
-  1) § 2 ods. 1 písm. i) zákona č. 264/1999 Z. z. o technických požiadavkách na výrobky a o posudzovaní zhody a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
-  2) § 9 ods. 1 zákona č. 264/1999 Z. z. v znení neskorších predpisov.
+  1) § 2 písm. d) zákona č. 56/2018 Z. z. o posudzovaní zhody výrobku, sprístupňovaní určeného výrobku na trhu a o zmene a doplnení niektorých zákonov.
   3) Čl. 2 ods. 12 nariadenia Európskeho parlamentu a Rady (ES) č. 765/2008 z 9. júla 2008, ktorým sa stanovujú požiadavky akreditácie a dohľadu nad trhom v súvislosti s uvádzaním výrobkov na trh a ktorým sa zrušuje nariadenie (EHS) č. 339/93 (Ú. v. EÚ L 218, 13. 8. 2008).
   4) Čl. 2 ods. 3 nariadenia (ES) č. 765/2008.
   5) Čl. 2 ods. 5 nariadenia (ES) č. 765/2008.
   6) Čl. 2 ods. 6 nariadenia (ES) č. 765/2008.
   7) Čl. 2 ods. 13 nariadenia (ES) č. 765/2008.
-  8) § 11 ods. 16 zákona č. 264/1999 Z. z. v znení neskorších predpisov.
+  8) § 20 ods. 2 zákona č. 56/2018 Z. z.
   9) Čl. 2 ods. 1 nariadenia (ES) č. 765/2008.
-  10) § 2 ods. 2 písm. a) a b) nariadenia vlády Slovenskej republiky č. 243/2001 Z. z., ktorým sa ustanovujú podrobnosti o technických požiadavkách a postupoch posudzovania zhody na námorné vybavenie.
+  10) § 2 písm. a) nariadenia vlády Slovenskej republiky č. 262/2016 Z. z. o vybavení námorných lodí.
   11) § 2 písm. a) zákona č. 78/2012 Z. z. o bezpečnosti hračiek a o zmene a doplnení zákona č. 128/2002 Z. z. o štátnej kontrole vnútorného trhu vo veciach ochrany spotrebiteľa a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
-  12) Nariadenie vlády Slovenskej republiky č. 179/2001 Z. z., ktorým sa ustanovujú podrobnosti o technických požiadavkách a postupoch posudzovania zhody na výbušniny na civilné použitie v znení neskorších predpisov.
-  13) § 1 ods. 1 písm. e) až k) nariadenia vlády Slovenskej republiky č. 397/1999 Z. z., ktorým sa ustanovujú podrobnosti o technických požiadavkách a postupoch posudzovania zhody na strelné zbrane a strelivo v znení neskorších predpisov.
+  12) Nariadenie vlády Slovenskej republiky č. 131/2016 Z. z. o sprístupňovaní výbušnín na civilné použitie na trhu.
+  13) § 4 ods. 2 zákona č. 64/2019 Z. z. o sprístupňovaní strelných zbraní a streliva na civilné použitie na trhu.
   14) § 25 až 37 zákona č. 58/2014 Z. z. o výbušninách, výbušných predmetoch a munícii a o zmene a doplnení niektorých zákonov.
   15) Čl. 2 ods. 2 nariadenia (ES) č. 765/2008.
-  16) § 30 ods. 1 zákona č. 264/1999 Z. z.
   17) Čl. 2 ods. 20 nariadenia (ES) č. 765/2008.
-  18) Čl. 2 ods. 1 písm. c) nariadenia Európskeho parlamentu a Rady (EÚ) č. 1025/2012 z 25. októbra 2012 o európskej normalizácii, ktorým sa menia a dopĺňajú smernice Rady 89/686/EHS a 93/15/EHS a smernice Európskeho parlamentu a Rady 94/9/ES, 94/25/ES, 95/16/ES, 97/23/ES, 98/34/ES, 2004/22/ES, 2007/23/ES, 2009/23/ES a 2009/105/ES a ktorým sa zrušuje rozhodnutie Rady 87/95/EHS a rozhodnutie Európskeho parlamentu a Rady č. 1673/2006/ES (Ú. v. EÚ L 316, 14. 11. 2012) v platnom znení.
-  19) Čl. 2 ods. 8 nariadenia (ES) č. 765/2008.
-  20) Čl. 2 ods. 14 nariadenia (ES) č. 765/2008.
-  21) Čl. 2 ods. 15 nariadenia (ES) č. 765/2008.
   22) Čl. 31 nariadenia Európskeho parlamentu a Rady (ES) č. 1907/2006 z 18. decembra 2006 o registrácii, hodnotení, autorizácii a obmedzovaní chemických látok (REACH) a o zriadení Európskej chemickej agentúry, o zmene a doplnení smernice 1999/45/ES a o zrušení nariadenia Rady (EHS) č. 793/93 a nariadenia Komisie (ES) č. 1488/94, smernice Rady 76/769/EHS a smerníc Komisie 91/155/EHS, 93/67/EHS, 93/105/ES a 2000/21/ES (Ú. v. EÚ L 396, 30. 12. 2006) v platnom znení.
-  23) Čl. 30 nariadenia (ES) č. 765/2008.
-  24) § 11 zákona č. 264/1999 Z. z. v znení neskorších predpisov.
-  25) § 2 písm. d) zákona č. 505/2009 Z. z. o akreditácii orgánov posudzovania zhody a o zmene a doplnení niektorých zákonov.
-  26) Čl. 2 ods. 21 nariadenia (ES) č. 765/2008.
-  27) Napríklad zákon č. 264/1999 Z. z. v znení neskorších predpisov, zákon č. 58/2014 Z. z.
-  28) § 8 ods. 3 zákona č. 264/1999 Z. z. v znení zákona č. 254/2003 Z. z.
-  29) § 11 ods. 1 zákona č. 264/1999 Z. z. v znení zákona č. 254/2003 Z. z.
-  30) Článok 7.13 STN EN ISO/IEC 17065 Posudzovanie zhody. Požiadavky na orgány vykonávajúce certifikáciu výrobkov, procesov a služieb (ISO/IEC 17065: 2012) (01 5256).
-  31) § 3 zákona č. 128/2002 Z. z. o štátnej kontrole vnútorného trhu vo veciach ochrany spotrebiteľa a o zmene a doplnení niektorých zákonov v znení zákona č. 451/2004 Z. z.
-  32) § 69 zákona č. 58/2014 Z. z.
-  33) § 32 zákona č. 264/1999 Z. z.§ 24 zákona č. 250/2007 Z. z. o ochrane spotrebiteľa a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov v znení neskorších predpisov.
+  22a) Čl. 2 ods. 21 nariadenia (ES) č. 765/2008.
+  30) § 2 písm. f) zákona č. 56/2018 Z. z.
+  31) § 26 písm. a) zákona č. 56/2018 Z. z.
+  32) § 69 zákona č. 58/2014 Z. z.§ 26 písm. f) zákona č. 56/2018 Z. z.
 </regulation_text>
