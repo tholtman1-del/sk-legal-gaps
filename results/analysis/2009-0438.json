@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Environment declaring the Laborecká vrchovina Protected Bird Area (102 813,91 ha): protected species, location, boundaries (annex), a list of harmful and therefore prohibited activities (§ 2), and places where maps are kept.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR („Ministerstvo“)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring listed bird habitats a protected bird area by generally binding regulation; defining its boundaries and the list of activities under § 26 ods. 5 including their territorial and temporal limitation.",
+   "notes": "Valid delegation in the 1.1.2009 version, addressed to the issuing ministry; the supplied material shows it still exists."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 písm. a), b), c) and e)",
+   "regulation_quote": "a) uskutočňovanie lesohospodárskej činnosti v blízkosti hniezda orla krikľavého, haje červenej, bociana čierneho a včelára lesného, ak tak určí obvodný úrad životného prostredia, b) budovanie alebo údržba poľovného zariadenia v blízkosti hniezda alebo v čase hniezdenia [...], ak tak určí obvodný úrad životného prostredia, [...] e) upravovanie vodných tokov a ich brehov na lokalitách s výskytom rybárika riečneho a brehule hnedej, ak tak určí obvodný úrad životného prostredia.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z. (with § 26 ods. 5)",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the ministry itself to fix, by generally binding regulation, the prohibited activities including their territorial and temporal limitation. Points a), b), c) (removal of trees with nesting cavities) and e) apply only 'ak tak určí obvodný úrad životného prostredia'. The vicinity of a nest is given no distance, points a), c) and e) have no time limit, and the nesting period in point b) is not defined. So the district office, not the decree, decides whether, where and when four of the five prohibitions bind anyone. Neither § 26 ods. 5 nor ods. 6 provides for such a determination by a district office, and the decree lays down no criteria, form of decision, procedure or publication. Counter-argument: a conditional ban restricts less than a blanket one and lets protection follow actual nest sites or habitats, which a court could accept as a permissible limitation.",
+   "practical_consequence": "Owners, forest or land users and other operators restricted by a district office determination, or sanctioned for ignoring it, could contest its competence basis and the indeterminacy of the rule in offence or administrative court proceedings, where the court could refer the question to the Constitutional Court (Art. 144(2)); a petition under Art. 130 is also possible. At most the conditional points would lose effect or the individual measure would be annulled; the designation and the other prohibitions would stand. The main risk is weaker enforcement of nest and habitat protection.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The supplied annex headed 'VYMEDZENIE hraníc' contains only a table of map sheets, with no boundary description, coordinates or parcel list. This is presumably an omission in the source text (e.g. non-text content), so it was not treated as a defect; the official Zbierka zákonov version should be checked to confirm that the boundaries are defined in the decree as § 26 ods. 6 requires. The government-approved list of bird areas and the maps were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A051"
+ }
+}
