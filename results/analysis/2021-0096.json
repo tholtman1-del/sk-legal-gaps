@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree (consolidated as of 21 December 2021) setting the criteria that determine the order of COVID-19 vaccination: successive phases defined by occupation, dose schedule, organised group vaccination, age bands and illness groups, with the central booking system as the channel for most criteria. It repeals decree 93/2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 79 ods. 1 písm. bi) zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health (ministerstvo zdravotníctva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Criteria for determining the order of COVID-19 vaccination of persons, which licensed providers are obliged to observe.",
+   "notes": "Delegation exists in the version of 19 January 2021 (in force at issue and effect) and still in the current version. The amending decrees 161/2021, 232/2021, 362/2021 and 509/2021 cite the same provision."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the consolidated text of 21 December 2021 was assessed; the wording of the individual amendments was not supplied separately. The versions of § 79 ods. 1 písm. bi) in force when each amendment was issued were not all shown (the supplied material is truncated between versions). Compatibility of the criteria with constitutional equality and the right to health protection, and the sufficiency of the statutory delegation itself, are outside the scope of this review.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A105"
+ }
+}

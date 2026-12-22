@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Health decree setting the scope of nursing practice and midwifery practice: activities performed independently, on a doctor's indication and in cooperation, for nurses and midwives at basic, specialised, certified, advanced-practice and management levels, with a transitional clause, EU transposition and repeal of decree 95/2018.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 1 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health (ministerstvo zdravotníctva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of nursing practice and of midwifery practice performed independently, on a doctor's indication and in cooperation with a doctor.",
+   "notes": "Valid delegation in the version of 1 July 2024, addressed to the issuer. It covers the lists of activities in § 1 to § 10."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 2 and § 9 ods. 2 (and the parallel conditions in the introductory parts of § 5 and § 10)",
+   "regulation_quote": "Sestrou s pokročilou praxou je sestra, ktorá získala vysokoškolské vzdelanie druhého stupňa v magisterskom študijnom programe v študijnom odbore ošetrovateľstvo, ak vysokoškolské vzdelanie prvého stupňa získala v bakalárskom študijnom programe v študijnom odbore ošetrovateľstvo a špecializáciu v príslušnom špecializačnom odbore a ktorá nadobudla najmenej päťročnú odbornú prax v príslušnom špecializačnom odbore.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 28 ods. 1 zákona č. 578/2004 Z. z.; § 33 ods. 8 of the same act assigns professional qualification to a government regulation",
+   "delegation_quote": "Rozsah ošetrovateľskej praxe poskytovanej sestrou samostatne, samostatne na základe indikácie lekára a v spolupráci s lekárom a rozsah praxe pôrodnej asistencie poskytovanej pôrodnou asistentkou samostatne, samostatne na základe indikácie lekára a v spolupráci s lekárom ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers the scope of practice (which activities a nurse or midwife performs, alone, on a doctor's indication or in cooperation). The decree goes further and itself sets who counts as a nurse or midwife with advanced practice or one managing practice: required university degrees, a specialisation and minimum years of experience. These conditions decide who may perform the additional activities, including indicating and administering treatment and suturing minor wounds. Setting qualification conditions is a different subject, which § 33 ods. 8 gives to the Government ('Odbornú spôsobilosť na výkon zdravotníckeho povolania podľa odseku 1 ustanoví nariadenie vlády Slovenskej republiky.'). Unlike § 2, § 3, § 7 and § 8, which rely on Government regulation 296/2010 for specialised and certified competence, these categories are defined by the decree alone. The counter-argument is that the ministry must identify the nurses whose scope it is describing; this is why confidence is low.",
+   "practical_consequence": "A nurse or midwife who does not meet the decree's degree or experience thresholds and is refused the advanced-practice activities (or an employer in such a dispute) could argue that the conditions lack statutory authority. A court hearing the case could disapply the decree or refer the matter to the Constitutional Court under Art. 144(2). The likely effect is limited to the personnel eligibility rules; patient safety would be affected only if the thresholds fell away without replacement.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Government regulation 296/2010 Z. z. and § 33 of Act 578/2004 other than ods. 8 were not supplied, so it could not be checked whether advanced or managerial practice is already defined there or in the Act; if it is, the finding falls away. § 119a of Act 362/2011 Z. z. (prescribing of medical devices by nurses) was also not supplied, so whether § 4 ods. 1 písm. c) matches it was not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A105"
+ }
+}

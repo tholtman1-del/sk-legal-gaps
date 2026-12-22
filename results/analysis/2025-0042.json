@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree (consolidated as of 1 April 2026) on the public optimal network of general, primary gynaecological and specialised outpatient care providers: which care and ambulance types the network covers, territories, travel-time limits, normative patient numbers and capacity indices, calculation methods, data to be made available, evaluation and publication of results, and rounding rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5b ods. 3 zákona č. 578/2004 Z. z. (v znení zákona č. 360/2024 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health (ministerstvo zdravotníctva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "(a) method of setting the optimal network; (b) list of specialised ambulances; (c) territory; (d) way of expressing local accessibility; (e) calculation of optimal capacity; (f) details on obliged entities, data made available and evaluation results; (g) expression of time demands; (h) domestic migration; (i) number of ambulances in the public network.",
+   "notes": "Valid and addressed to the issuer; the amendment 46/2026 cites the same provision. § 1 and § 2 and annexes 1 to 11 map onto points (a) to (i). The 25 and 35 minute travel-time limits in § 1 ods. 5 are read as part of the method of setting the network and of expressing local accessibility (points a and d); the delegation does not name a maximum travel time separately, unlike the earlier government delegation, but the limits are the criterion without which accessibility cannot be expressed."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 5 to 9 and the tables in annex 11 were not supplied, and annexes 2 and 4 are shortened, so their content could not be checked. § 5c of Act 578/2004 (obliged entities, data and evaluation) was not supplied, so whether the data list in annex 10, which includes identifiers and years of birth of health workers, stays within the entities and purposes set by the Act was not verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A105"
+ }
+}

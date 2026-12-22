@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree setting the templates of specialisation diplomas (annexes 1 to 4) and of the certificate (annex 5), the paper and watermark used, the continued validity of documents issued under earlier rules, and repeal of decree 269/2011.",
+ "basis_assessment": [
+  {
+   "citation": "§ 41 ods. 2 zákona č. 578/2004 Z. z. v znení zákona č. 67/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health (ministerstvo zdravotníctva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Templates of specialisation diplomas and certificates ('Vzory diplomov o špecializácii a certifikátov').",
+   "notes": "Delegation exists in the version of 1 April 2022 and matches the issuer. § 2 (paper format and watermark) is part of the template. § 3 is a declaratory transitional clause; its mention of certificates of preparation for work in health care only preserves documents already issued."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes with the actual templates were not supplied (only 'Prevziať prílohu' placeholders), so their content, for example whether they require personal data or contain anything beyond a template, could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A105"
+ }
+}

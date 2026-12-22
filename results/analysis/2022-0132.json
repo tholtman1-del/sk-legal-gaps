@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree on the course and grading of the state-language examination for foreign health professionals: identity check by the chair of the examination commission, written and oral parts, point thresholds, the pass/fail rule and oral announcement of the overall result.",
+ "basis_assessment": [
+  {
+   "citation": "§ 34b ods. 10 zákona č. 578/2004 Z. z. v znení zákona č. 67/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health (ministerstvo zdravotníctva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the course of the verification of command of the state language and of its grading ('Podrobnosti o priebehu overenia ovládania štátneho jazyka a hodnotení ovládania štátneho jazyka').",
+   "notes": "Valid in the version of 1 April 2022. The automatic check reports that the delegation was later renumbered to § 34b ods. 13 with identical wording, so the basis has not ceased to exist and only the citation is outdated."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 55 ods. 5 of Act 422/2015 Z. z., cited in the footnote for the composition of the examination commission, was not supplied. The regulation's provisions on parts, duration, scoring and announcement of the result fall within the delegation regardless of it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A105"
+ }
+}

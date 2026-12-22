@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree setting minimum staffing and material-technical equipment requirements for the detention institution and the detention institution for juveniles: building and room standards (including security and seclusion rooms, visiting and therapy rooms, exercise yards), equipment lists and patient-to-staff ratios.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8 ods. 2 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health (ministerstvo zdravotníctva)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum staffing and material-technical requirements for the individual types of health facilities listed in § 7 ods. 3 and 4; from 1 December 2022 the list includes § 7 ods. 4 písm. g) až i).",
+   "notes": "At the date of issue (28 November 2022) the version in force listed § 7 ods. 4 písm. a) až d) a g). The version effective 1 December 2022 extended the list to h) and i), which from the context of the later wording and § 79 are the two kinds of detention institution. The decree took effect on 2 December 2022, after the extended delegation, so issuing it between publication of the amending act and its effect is regular."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 7 ods. 4 was not supplied, so the assignment of písm. h) and i) to the two detention institutions is inferred. Act 231/2019 Z. z. on the execution of detention (as amended by 390/2022) was not supplied; the statutory basis for visual monitoring of patients in security rooms and rooms (items 15 and 16 of the common provisions), for seclusion and fixation, and for contactless visits is assumed to lie there and was not checked. The decree itself only describes how those rooms must be equipped.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A105"
+ }
+}
