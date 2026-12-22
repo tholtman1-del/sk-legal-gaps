@@ -1,0 +1,26 @@
+{
+ "regulation_summary": "Ministry of Interior decree on fire safety in the construction and use of premises where flammable liquids are used, stored, filled or decanted: workshops, warehouses, filling and decanting areas, fuel stations (including mobile ones), spirit production and storage, combustion-engine generator rooms and small-quantity storage, with transitional and repeal provisions.",
+ "basis_assessment": [
+  {"citation": "§ 4 písm. i) zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "ministry (Ministry of Interior)", "addressee_matches_issuer": true, "delegated_subject_matter": "Conditions under which legal persons and entrepreneurs operate technical and technological equipment from the fire-safety point of view.", "notes": "Covers the equipment-related requirements (tanks, pipelines, dispensers, ventilation and similar)."},
+  {"citation": "§ 4 písm. k) zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "ministry", "addressee_matches_issuer": true, "delegated_subject_matter": "Fire-safety requirements for buildings in design, construction, use and change of use.", "notes": "Covers the fire compartments, structures, escape routes, separation distances and fire equipment."},
+  {"citation": "§ 4 písm. o) zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "ministry", "addressee_matches_issuer": true, "delegated_subject_matter": "Fire-safety requirements for handling flammable and combustion-supporting substances and equipment containing them, and for their placing and storage.", "notes": "Covers the handling and storage rules, quantity limits and prohibitions; wide enough for the provisions on LPG cylinder cages at fuel stations."},
+  {"citation": "§ 14 ods. 1 písm. a) zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "ministry", "addressee_matches_issuer": true, "delegated_subject_matter": "Fire-safety requirements that natural persons must meet in construction, use and change of use of a building.", "notes": ""},
+  {"citation": "§ 14 ods. 1 písm. j) zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "ministry", "addressee_matches_issuer": true, "delegated_subject_matter": "Conditions of operation and inspection of technical equipment by natural persons.", "notes": ""},
+  {"citation": "§ 14 ods. 1 písm. k) zákona č. 314/2001 Z. z.", "is_valid_delegation": true, "addressee": "ministry", "addressee_matches_issuer": true, "delegated_subject_matter": "Fire-safety requirements for natural persons when handling, placing and storing flammable substances.", "notes": "Covers the storage limits in garages and residential buildings (§ 60, § 61) and the storage prohibitions in § 58 ods. 5."}
+ ],
+ "findings": [
+  {
+   "provision": "§ 64 ods. 3 až 6",
+   "regulation_quote": "Kde sa v právnych predpisoch používa pojem horľavá kvapalina I. triedy nebezpečnosti alebo horľavá kvapalina s nízkym bodom varu, rozumie sa tým horľavá kvapalina, ktorej bod vzplanutia je najviac 21 °C. […] Horľavá kvapalina IV. triedy nebezpečnosti podľa doterajších predpisov sa nepovažuje za horľavú kvapalinu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 4 písm. o) and § 14 ods. 1 písm. k) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "požiadavky na protipožiarnu bezpečnosť ustanovené vo všeobecne záväznom právnom predpise, ktorý vydá ministerstvo",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "These subsections are not limited to the decree or to fire-safety rules. They fix how terms are to be understood wherever they appear 'v právnych predpisoch', which on its wording includes statutes, government regulations and other ministries' decrees, and ods. 6 removes former class IV liquids from the concept of flammable liquid. The delegations allow the ministry to set fire-safety requirements for handling and storing flammable substances and for buildings; they do not allow it to determine the meaning of terms in other, partly higher-ranking, legislation. A narrower, conforming reading (only rules made under Act 314/2001) is possible, which lowers the confidence.",
+   "practical_consequence": "Operators or authorities applying another regulation that still uses the old hazard classes could dispute whether this mapping binds them. A court hearing such a dispute (for example on a fine) could disregard the mapping for acts of higher rank or refer the question to the Constitutional Court under Art. 144 ods. 2; the fire-safety requirements themselves would be unaffected.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Other legal regulations that use the former hazard classes were not supplied, so the actual effect of § 64 ods. 3 to 6 on them could not be checked. The incorporated technical standards, the repealed decree 96/2004 and decree 94/2004 were not supplied. Drafting slips (for example the self-reference in § 12 ods. 2 and footnote numbering) were not treated as gaps in statutory authority."
+}

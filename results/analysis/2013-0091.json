@@ -1,0 +1,21 @@
+{
+ "regulation_summary": "Ministry of Interior decree, agreed with the transport ministry, on how telecom undertakings provide caller identification and location data to emergency call centres: data formats, protocols, response times, availability levels, request periods and routing through the ministry.",
+ "basis_assessment": [
+  {"citation": "§ 57 ods. 13 zákona č. 351/2011 Z. z.", "is_valid_delegation": true, "addressee": "Ministry of Interior, in agreement with the transport ministry", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of the provision of caller identification and location data under § 57 ods. 10 (emergency calls).", "notes": "Valid when the decree was issued and took effect. Act 351/2011 was repealed by 452/2021 (last day in force 2022-01-31); according to the automatic check the decree was carried over only until 2022-07-31."}
+ ],
+ "findings": [
+  {
+   "provision": "the decree as a whole (§ 1 to § 7 and the annex)",
+   "regulation_quote": "Táto vyhláška ustanovuje podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov pri tiesňovom volaní na koordinačné stredisko integrovaného záchranného systému alebo na operačné stredisko tiesňového volania",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 57 ods. 13 zákona č. 351/2011 Z. z. (repealed by zákon č. 452/2021 Z. z.)",
+   "delegation_quote": "Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 10 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The enabling act ceased to be in force on 2022-02-01. The automatic check reports that 452/2021 kept this decree in force only until 2022-07-31, so it has lapsed by statute, yet it is still recorded as in force because no end date is shown. Either way it has no surviving delegation: its response times (15 and 30 seconds), availability levels (98 % and 99,5 %), 48-hour request window and data formats cannot bind undertakings after the carry-over period.",
+   "practical_consequence": "An undertaking sanctioned or pressed for missing one of these technical parameters could argue that the decree no longer applies, and a court would likely agree. Emergency call centres and undertakings relying on the official register could be misled about which parameters bind them; any duty to provide location data would rest only on the new act and on whatever implementing rules were issued under it.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The transitional provisions of Act 452/2021 and any successor delegation or implementing decree under it were not supplied; the finding relies on the automatic check for the limited carry-over until 2022-07-31. It was therefore not possible to assess whether the new act itself or a later rule now regulates these parameters."
+}

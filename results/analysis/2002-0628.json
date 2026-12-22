@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Ministry of Interior decree (consolidated as amended up to 403/2023) implementing Act 395/2002 on archives and registries: appraisal of records, disposal of registry records, takeover into archives (including electronic), disposal of archival documents during processing, physical and electronic protection, records of the archival heritage, access to archival documents, copies and certification, and transitional provisions.",
+ "basis_assessment": [
+  {"citation": "§ 33 zákona č. 395/2002 Z. z.", "is_valid_delegation": true, "addressee": "ministry (Ministry of Interior)", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of: a) appraisal of records, disposal of registry records and takeover of archival documents into an archive; b) protection of registry records and archival documents; c) records of the archival heritage and access to archival documents (in the later wording also registry management and standards for electronic registry systems).", "notes": "Now § 33 ods. 1 and ods. 2."},
+  {"citation": "§ 33 ods. 1 písm. a) zákona č. 395/2002 Z. z.", "is_valid_delegation": true, "addressee": "ministry", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of appraisal of records, disposal of registry records and takeover of archival documents.", "notes": "Cited by amending decrees. It speaks of disposal of registry records only, not of archival documents."},
+  {"citation": "§ 33 ods. 2 zákona č. 395/2002 Z. z.", "is_valid_delegation": true, "addressee": "ministry", "addressee_matches_issuer": true, "delegated_subject_matter": "Standards for electronic registry management information systems, including formats of electronic archival documents and how they are handed over.", "notes": "Cited by amending decree 76/2017."}
+ ],
+ "findings": [
+  {
+   "provision": "§ 14b",
+   "regulation_quote": "Dôvodom vyradenia archívnych dokumentov je najmä […] prehodnotenie trvalej dokumentárnej hodnoty archívnych dokumentov. […] Vyradené archívne dokumenty archív zničí.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 33 (now § 33 ods. 1 písm. a) and b)) zákona č. 395/2002 Z. z.",
+   "delegation_quote": "hodnotení záznamov, vyraďovaní registratúrnych záznamov a preberaní archívnych dokumentov do archívu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation on disposal is limited to registry records ('vyraďovaní registratúrnych záznamov'); for archival documents it covers only their takeover into an archive, their protection, records of the archival heritage and access. § 14b creates grounds, left open by 'najmä', for removing and destroying documents that already are archival documents, including after a re-assessment of their permanent value (ods. 2 expressly orders destruction of duplicates). Destroying archival documents is neither a detail of protecting them nor of keeping records about them. The finding would fall away if the act itself provides for such disposal; no such provision was supplied.",
+   "practical_consequence": "Archives could destroy documents of the archival heritage on a decree-only ground. An owner, depositor or researcher affected could contest the destruction or a decision relying on § 14b, and a court could disapply it or refer it to the Constitutional Court; destroyed originals could not be restored.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 40 ods. 5",
+   "regulation_quote": "Počas vyhlásenej mimoriadnej situácie, vojnového stavu, výnimočného stavu, núdzového stavu alebo počas vojny archív postupuje podľa písomných pokynov svojho zriaďovateľa.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 33 (now § 33 ods. 1 písm. c)) zákona č. 395/2002 Z. z.",
+   "delegation_quote": "Ministerstvo vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o […] evidencii archívneho dedičstva Slovenskej republiky a prístupe k archívnym dokumentom",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The ministry must itself set the details of access to archival documents in a generally binding regulation. § 40 ods. 5 instead lets each archive's founder determine by written instructions, without criteria or limits, how documents are provided for study during an extraordinary situation or other crisis. This passes the delegated rule-making on to another body and permits restrictions of access that are neither in the act nor in the decree.",
+   "practical_consequence": "A researcher refused or restricted on the basis of a founder's internal instruction could challenge the refusal in the administrative courts, which would likely require a statutory ground and could disregard the instruction.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only the delegating section of Act 395/2002 was supplied. Its substantive provisions (disposal of records and archival documents, duties of owners of archival documents, access restrictions, crisis regime) could not be checked; this affects both findings and also § 31 ods. 5 (owners without an archive must submit an inventory to the state archive) and the procedural rules in § 12. Crisis legislation that might support founders' instructions under § 40 ods. 5 was not supplied. The referenced výnos 525/2011 was not reviewed."
+}

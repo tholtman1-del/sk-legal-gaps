@@ -1,0 +1,8 @@
+{
+ "regulation_summary": "Ministry of Interior decree setting the catalogue of state-service activities in the Mountain Rescue Service: for salary classes 1 to 9 it lists the functions and the activities assigned to each class.",
+ "basis_assessment": [
+  {"citation": "§ 104 ods. 3 zákona č. 315/2001 Z. z.", "is_valid_delegation": true, "addressee": "ministry (Ministry of Interior)", "addressee_matches_issuer": true, "delegated_subject_matter": "Catalogue of state-service activities by complexity, responsibility and strain, for members of the Mountain Rescue Service in line with annex 1a to the act and the competence of service offices.", "notes": "The wording in the supplied versions expressly refers to members of the Mountain Rescue Service."}
+ ],
+ "findings": [],
+ "limitations": "Annex 1a to Act 315/2001 (salary-class characteristics for the Mountain Rescue Service) was not supplied, so the consistency of the functions and activities with it could not be checked."
+}
