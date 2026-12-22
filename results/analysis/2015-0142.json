@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A115"
+ },
+ "regulation_summary": "Interior Ministry decree (agreed with the Geodesy, Cartography and Cadastre Authority) implementing the Address Register Act: how address points are surveyed and expressed, the survey record and its paper template, and how address points and street axes are marked in the geographic part of the register.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 zákona č. 125/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (of the Interior), in agreement with ÚGKK SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Template of the address-point survey; details of expressing the address point and of marking its position and the geographic axis of the street.",
+   "notes": "Valid, correctly addressed; the opening formula records the required agreement."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 3 and 5 of Act 125/2015 were not supplied. § 2 ods. 5 leaves the template of the electronic survey form to the Interior Ministry's website, although § 12 requires the template to be set by a generally binding regulation. It was not flagged because § 2 ods. 2 and 3 already fix the content in the decree, so the website form governs layout only. The graphic template in the annex is not reproduced in the text."
+}

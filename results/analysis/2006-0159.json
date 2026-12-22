@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A115"
+ },
+ "regulation_summary": "Interior Ministry amendment to decree 302/1994 on registries: district offices, identity documents on oral notification, place names and parents' surnames, late entries, foreign-law surnames, marginal entries, marriage procedure and marriage-book entries, special registry documents, extracts, exchange of records with abroad and the registrar examination.",
+ "basis_assessment": [
+  {
+   "citation": "§ 34 zákona Národnej rady Slovenskej republiky č. 154/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o vedení matriky, vykonávaní zápisov do knihy narodení, knihy manželstiev a knihy úmrtí, vedení osobitnej matriky, vydávaní úradných výpisov, výmene matrík s cudzinou a vykonávaní skúšky matrikára",
+   "notes": "Valid and correctly addressed at issue and effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 154/1994 beyond §§ 4 ods. 1 and 34, Act 300/1993 and Act 253/1998 were not supplied; points 9 (§ 23 ods. 5), 19 (§ 35 ods. 2, legalisation of foreign documents) and 24 (§ 40 ods. 5, recording in the population register) were treated as restating them. § 41 ods. 12 inserted by point 25 ('Členstvo v komisii je čestné') regulates remuneration of examination commission members, which fits poorly with details of holding the examination; it was not flagged because it is minor and does not appear in the later consolidated text of § 41. Several amended provisions have since been reworded."
+}
