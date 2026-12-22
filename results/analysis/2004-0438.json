@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A132"},
+ "regulation_summary": "Decree of the Statistical Office establishing the classification of statistical territorial units (NUTS/LAU levels, four NUTS 2 areas), repealing the earlier 1998 measure on the code list of territorial units.",
+ "basis_assessment": [
+  {"citation": "§ 19 ods. 2 zákona č. 540/2001 Z. z.", "is_valid_delegation": true, "addressee": "Štatistický úrad Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Issuing statistical classifications and code lists by decree", "notes": "The classification of statistical territorial units is a statistical classification within § 19 ods. 1 and 2; its binding effect follows from § 19 ods. 3 of the act, not from the decree."}
+ ],
+ "findings": [],
+ "limitations": "The annex containing the classification itself is not supplied (only a download placeholder), so its content could not be checked. EU Regulation (EC) No 1059/2003 on NUTS was not supplied."
+}

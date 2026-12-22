@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A132"},
+ "regulation_summary": "Decree of the Statistical Office on the quality report for compiled statistics: content and structure (annex), definitions, and frequency and deadlines for updating the reports of the bodies under § 4 ods. 1 písm. b) of the act.",
+ "basis_assessment": [
+  {"citation": "§ 8 ods. 2 zákona č. 540/2001 Z. z. v znení zákona č. 144/2021 Z. z.", "is_valid_delegation": true, "addressee": "Štatistický úrad Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of the content, structure and periodicity of updating quality reports issued under § 11 ods. 1 písm. c)", "notes": "The provision is not found in the 20210501 version but is in the 20240101 version, which coincides with the decree's effective date. It apparently took effect on 1 January 2024; issuing the decree beforehand with simultaneous effect is unobjectionable."}
+ ],
+ "findings": [],
+ "limitations": "The annex (content and structure of the report) is not supplied, so it could not be checked. § 11 ods. 1 písm. c) and § 4 ods. 1 písm. b) of the act were not supplied; the assumption is that they cover the bodies addressed, joint reports for statistics in one domain and publication through the unified information system referred to in § 2 písm. b) and § 1."
+}

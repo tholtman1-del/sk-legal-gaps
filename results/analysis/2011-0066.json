@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A132"},
+ "regulation_summary": "Výnos of the Ministry of Foreign Affairs on the composition, decision-making and work of the commission evaluating subsidy applications under act 545/2010, with scoring criteria for the two subsidy purposes.",
+ "basis_assessment": [
+  {"citation": "§ 7 ods. 5 zákona č. 545/2010 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zahraničných vecí Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of the commission's composition, decision-making, work organisation and procedure for evaluating applications, and the evaluation criteria", "notes": "§§ 2 to 4 and both annexes fall within this subject matter. The registration, cure and exclusion rules in § 4 ods. 1 are at its edge and depend on § 4 of the act, which was not supplied."}
+ ],
+ "findings": [],
+ "limitations": "§ 2, § 4 and § 6 of act 545/2010 were not supplied. § 4 ods. 1 of the výnos (a five-working-day period to complete an application, after which an incomplete or late application is not assessed) could go beyond § 7 ods. 5 if the act does not itself provide for it; this could not be decided on the supplied material, so it is not flagged. It should be checked against § 4 and § 6 of the act."
+}

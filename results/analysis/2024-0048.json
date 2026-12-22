@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A132"},
+ "regulation_summary": "Decree of the Statistical Office issuing the statistical code list of central state administration bodies (numeric codes and names), repealing decree 337/2021.",
+ "basis_assessment": [
+  {"citation": "§ 19 ods. 2 zákona č. 540/2001 Z. z.", "is_valid_delegation": true, "addressee": "Štatistický úrad Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Issuing classifications and code lists by decree", "notes": "A code list of central state administration bodies is a code list within § 19; it serves statistical coding and does not establish or alter any body's status or competence."}
+ ],
+ "findings": [],
+ "limitations": "Four rows of the annex are omitted. The act on the organisation of central state administration was not supplied, so the completeness and accuracy of the listed bodies (e.g. inclusion of the Slovenská informačná služba for coding purposes) was not verified; this would not affect the statutory basis of the decree."
+}

@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A132"},
+ "regulation_summary": "Decree of the Statistical Office issuing the Statistical Classification of Constructions (annex with codes for types of buildings and structures) and repealing the 2000 measure on the classification of constructions.",
+ "basis_assessment": [
+  {"citation": "§ 19 ods. 2 zákona č. 540/2001 Z. z.", "is_valid_delegation": true, "addressee": "Štatistický úrad Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Issuing statistical classifications and code lists by decree", "notes": "The classification of constructions is a statistical classification; use outside statistics (\"keď to ustanovuje osobitný predpis\") derives from § 19 ods. 3 and other statutes."}
+ ],
+ "findings": [],
+ "limitations": "The annex is partly shortened (51 rows omitted); the omitted classification codes were not reviewed. Nothing visible suggests normative content beyond the classification."
+}
