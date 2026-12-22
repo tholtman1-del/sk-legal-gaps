@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A060"
+ },
+ "regulation_summary": "Government regulation declaring the protected area (chránený areál) Marcelovské piesky (42.049 ha, three parts, district Komárno), which includes SKUEV0065. It defines the boundary (Annex 1), the purpose and protected habitats/species (§ 2, Annex 2), applies the third level of protection (§ 3) and takes effect on 15 September 2020.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring as a protected area, by regulation, a locality (as a rule up to 500 ha) with habitats of European or national importance, or habitat of such species, whose favourable state depends on human management.",
+   "notes": "42.049 ha with habitats 6120*, 6260* and a habitat of a nationally important plant falls within the description."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Level of protection, boundaries of the area and of its protective zone, and details of its territorial protection.",
+   "notes": "Covers § 1 and § 3; level three is one of the levels permitted by § 21 ods. 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "The maps, the parcel data and the national list of sites of European importance (výnos č. 3/2004-5.1 as amended) were not supplied, so consistency of the boundary and protection level with them could not be checked. Footnote 2 states that items 24 and 26 of Annex 2 to the decree of the Regional Environment Office in Nitra č. 1/2004 cease to be valid on the effective date; it is an informative footnote rather than a repeal clause in the operative text, and the decree and any statutory rule producing that effect were not supplied."
+}

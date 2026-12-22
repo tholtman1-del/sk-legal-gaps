@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A060"
+ },
+ "regulation_summary": "Government regulation declaring the protected area (chránený areál) Čenkov (254.87 ha, three separate plots, districts Komárno and Nové Zámky), including SKUEV0067 and SKUEV2067. It defines the boundary (Annex 1), purpose and protected forest and sand-grassland habitats and species habitats (§ 2, Annex 2), applies the third level of protection (§ 3) and takes effect on 15 September 2020.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring as a protected area a locality (as a rule up to 500 ha) with habitats of European or national importance, or habitat of such species, whose favourable state depends on human management.",
+   "notes": "254.87 ha with priority forest and grassland habitats and species habitats. Whether their favourable state depends on management is an ecological question that the material does not allow to dispute; no defect identified."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Level of protection, boundaries of the area and its protective zone, details of territorial protection.",
+   "notes": "Covers § 1 and § 3; the third level is permitted by § 21 ods. 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "The maps, the map attachment and the national list of sites of European importance (výnos č. 3/2004-5.1 as amended) were not supplied, so consistency of the boundary and protection level with them could not be checked. No protective zone is declared, and none is mentioned in the title or operative text."
+}

@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A060"
+ },
+ "regulation_summary": "Government regulation declaring the nature reserve (prírodná rezervácia) Oborínsky luh (154.85 ha, three parts, cadastral areas Oborín and Zatín), partly within SKUEV0006 Latorica. It defines the boundary (Annex 1), refers to the statutory protective zone, states purpose and protected floodplain forest habitats (§ 2, Annex 2), applies the fifth level of protection (§ 3) and takes effect on 1 February 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "None: the provision itself sets a 100 m protective zone with the third level of protection where none has been declared.",
+   "notes": "Not an enabling clause; cited because § 1 ods. 5 refers to the statutory protective zone. Citing it alongside the real delegation is harmless."
+  },
+  {
+   "citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring as a nature reserve, by regulation, a locality (as a rule up to 1 000 ha) representing original or little-altered habitats of European or national importance or habitats of such species.",
+   "notes": "154.85 ha of floodplain forest habitats 91E0* and 91F0 fits the description."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government of the Slovak Republic)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Level of protection, boundaries of the reserve and its protective zone, and details of territorial protection.",
+   "notes": "Covers § 1 and § 3; the fifth level is permitted by § 22 ods. 4. § 1 ods. 5 only restates that the protective zone follows from § 17 ods. 7."
+  }
+ ],
+ "findings": [],
+ "limitations": "The maps, the parcel attachment and the national list of sites of European importance (výnos č. 3/2004-5.1 as amended) were not supplied, so consistency of the boundary and protection level with them could not be checked."
+}
