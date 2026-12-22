@@ -1,0 +1,28 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice No. 301/2017 (consolidated text of 15 December 2021) on the composition, organisation of work and procedure of the evaluation commission under Act No. 274/2017 on victims of crime: membership and its termination, roles of chair, members and secretary, meetings, quorum, voting and minutes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 34 ods. 3 of Act No. 274/2017 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo spravodlivosti\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Composition, organisation of work and procedure of the evaluation commission.",
+   "notes": "Covers composition, appointment and removal, internal roles and meeting procedure. It does not mention duties of confidentiality for members."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 3 písm. g) (in conjunction with § 1 ods. 4)",
+   "regulation_quote": "zachováva mlčanlivosť o všetkých skutočnostiach, o ktorých sa dozvedel pri výkone funkcie člena komisie alebo v súvislosti s ňou a ktoré v záujme činnosti komisie nemožno oznamovať iným osobám",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 34 ods. 3 of Act No. 274/2017 Coll.",
+   "delegation_quote": "Zloženie, organizáciu práce a postup hodnotiacej komisie ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree imposes on commission members, at least half of whom must be representatives of civil society who are not civil servants, an open-ended duty of confidentiality and makes its breach a ground for compulsory removal (§ 1 ods. 4). A duty of silence restricts the freedom to impart information (Art. 26 of the Constitution), which may be limited only by statute, and obligations may be imposed only by statute or on its basis (Art. 13). A power to regulate the composition, organisation of work and procedure of a commission does not clearly extend to a personal secrecy duty, and no supplied provision of the Act establishes one. The counter-argument is that membership is voluntary and the clause is an internal rule inherent in the commission's procedure.",
+   "practical_consequence": "Only a commission member could realistically be affected, for example a member removed for disclosing information about accreditation decisions, who could argue that the ground for removal lacks a statutory basis. An ordinary court could refer the question under Art. 144(2), or those entitled under Art. 130 could petition the Constitutional Court. The likely effect would be limited to this clause and the related removal ground; personal data of victims remains protected by statute.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 34 of Act No. 274/2017 was supplied. §§ 27 to 33 on the commission, accreditation and supervision were not supplied; they may contain a confidentiality duty (which would remove the finding), and may or may not support the participation of members and the secretary in inspections (§ 2 ods. 3 písm. h), § 2 ods. 4 písm. d)) and the list of matters the commission deals with (§ 3 ods. 1). The latter two points were not treated as findings for that reason."
+}

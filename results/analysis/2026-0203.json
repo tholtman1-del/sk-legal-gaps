@@ -1,0 +1,15 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice No. 203/2026 listing the documents to be attached to applications for registration in the Commercial Register: general documents, documents for first registration by legal form, changes of entries, deletion, mergers, divisions, changes of legal form, cross-border operations and transfers of seat.",
+ "basis_assessment": [
+  {
+   "citation": "§ 125 písm. a) of Act No. 29/2026 Coll. on the Commercial Register",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo spravodlivosti\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of registration documents attached to an application for registration.",
+   "notes": "The decree was issued on 24 July 2026, before the delegation appears in the supplied consolidated versions (17 August 2026), and takes effect on that same day; this is ordinary implementing practice. The decree consists of lists of documents to be attached; the form requirements it states (certified signatures, content of declarations) describe the documents listed."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 125 and § 128 of Act No. 29/2026 were supplied, not the Act's definition of registration documents and their form, the conditions of registration, or the relevant parts of the Commercial Code and Act No. 309/2023. It could not be verified that every document corresponds to a statutory condition, in particular the residence-permit document for foreign persons from states outside the EU, EEA and OECD (§ 1 ods. 3) and the officially certified consent of the owner or majority co-owners for a registered seat (§ 1 ods. 1 písm. b)). These were not treated as findings because the underlying statutory rules could not be checked."
+}

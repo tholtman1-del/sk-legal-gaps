@@ -1,0 +1,28 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice No. 619/2005 on the conditions and procedure for the prosecutor in proceedings on an agreement on guilt and punishment: initiating the proceedings, criteria for assessing suitability, conditions for concluding an agreement, negotiating the sentence, record of the negotiation and follow-up steps.",
+ "basis_assessment": [
+  {
+   "citation": "§ 561 ods. 2 of Act No. 301/2005 Coll. (Code of Criminal Procedure)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo spravodlivosti\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the conditions and of the prosecutor's procedure in proceedings on an agreement on guilt and punishment.",
+   "notes": "The delegation extends to details of conditions, not to the creation of new ones."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 2 (in particular písm. a) and d))",
+   "regulation_quote": "Podmienkou na uzavretie dohody o vine a treste je, aby sa obvinený priznal a uznal vinu zo spáchania skutku, ktorý a) je najzávažnejší z tých, ktoré sú doteraz získanými dôkazmi už preukázateľné, [...] d) nemá nepriaznivý vplyv na trestné stíhanie iných osôb.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 561 ods. 2 of Act No. 301/2005 Coll.",
+   "delegation_quote": "Podrobnosti o podmienkach a postupe prokurátora pri konaní o dohode o vine a treste",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree states mandatory preconditions for concluding a plea agreement, among them that the admitted act be the most serious one provable and that the agreement have no adverse effect on the prosecution of other persons. A power to set out details of the statutory conditions does not clearly allow a ministry to add independent conditions that narrow when a criminal case may be resolved by agreement; criminal procedure is to be laid down by statute (Art. 17 ods. 2 of the Constitution). The statutory conditions (§ 232 of the Code) were not supplied, so it rests on the understanding that they do not contain these two requirements. The counter-argument is that the prosecutor has discretion whether to conclude an agreement and these are guidance on exercising it.",
+   "practical_consequence": "An accused refused an agreement because of one of these conditions has no enforceable right to an agreement, so a challenge is unlikely. It could arise in a complaint to a superior prosecutor or in proceedings before a court, which under Art. 144(2) could refer the question; the realistic effect would be that prosecutors treat the conditions as discretionary criteria.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 232 and § 233 of the Code of Criminal Procedure and § 39 of the Criminal Code, in their original or current wording, were not supplied. It could therefore not be verified which conditions are already statutory, or whether the sentence reduction described in § 5 ods. 2 (up to one third below the lower limit) still matches the Criminal Code after later amendments."
+}

@@ -1,0 +1,28 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Interior No. 275/2022 determining which decisions, measures and acts of criminal proceedings may be performed by members of the Police Force who are neither investigators nor authorised officers, by police service and level of unit.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 9 of Act No. 301/2005 Coll. (Code of Criminal Procedure)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope in which other members of the Police Force are regarded as \"policajt\" for performing decisions, measures and acts of criminal proceedings in investigation or summary investigation.",
+   "notes": "Valid delegation; its wording refers to acts \"vo vyšetrovaní alebo v skrátenom vyšetrovaní\"."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 písm. q) and r)",
+   "regulation_quote": "q) prijať trestné oznámenie podľa § 196 ods. 1 Trestného poriadku, r) vykonať výsluch osoby podľa § 196 ods. 2 Trestného poriadku",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 10 ods. 9 of Act No. 301/2005 Coll.",
+   "delegation_quote": "v rozsahu určenom všeobecne záväzným právnym predpisom, ktorý vydá Ministerstvo vnútra Slovenskej republiky na vykonávanie rozhodnutí, opatrení a úkonov trestného konania vo vyšetrovaní alebo v skrátenom vyšetrovaní",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns acts performed in investigation or summary investigation. Receiving a criminal complaint and hearing a person under § 196 belong to the procedure before criminal prosecution is commenced, that is, before any investigation exists; § 10 ods. 14 places the start of pre-trial proceedings at the commencement of prosecution. The counter-argument, which may well prevail, is that the phrase is meant to cover all pre-trial police activity leading to and including investigation, and that receiving a complaint is a basic police task.",
+   "practical_consequence": "A suspect or accused could argue that a statement or other step was taken by a person who was not a \"policajt\" for that purpose, seeking exclusion of the material or challenging the lawfulness of the commencement of prosecution. A court could refer the question under Art. 144(2). Courts would probably be reluctant to invalidate proceedings on this ground, especially as a complaint can be passed on to a competent authority.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§§ 196 to 204 of the Code of Criminal Procedure were not supplied; the placement of § 196 before commencement of prosecution rests on general knowledge of the Code. Only the 2021 wording of § 10 ods. 9 was supplied, and the Police Force Act, which may independently authorise officers to receive reports, was not supplied."
+}

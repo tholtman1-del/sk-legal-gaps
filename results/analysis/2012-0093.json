@@ -1,0 +1,31 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice No. 93/2012 (consolidated text of 1 May 2025) setting the lump-sum costs of criminal proceedings payable by convicted persons and by those who unsuccessfully file an extraordinary appeal or motion to reopen, and the amount and manner of payment of increased costs caused by unjustified absence.",
+ "basis_assessment": [
+  {
+   "citation": "§ 554 ods. 3 of Act No. 301/2005 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo spravodlivosti\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount and manner of payment of increased costs of criminal proceedings under § 554 ods. 1.",
+   "notes": "Covers § 4 and § 5."
+  },
+  {
+   "citation": "§ 555 ods. 3 of Act No. 301/2005 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo spravodlivosti\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Lump sum for other costs borne by the State, payable by a convicted defendant.",
+   "notes": "Covers §§ 1, 2 and 3a, including graduation by type of proceedings, expert evidence and the halving for juveniles."
+  },
+  {
+   "citation": "§ 556 ods. 1 of Act No. 301/2005 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo spravodlivosti\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Lump sum for the costs of a completely unsuccessful extraordinary appeal or motion to reopen proceedings.",
+   "notes": "Covers § 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 3 sets the lump sum only where the convicted person filed the unsuccessful remedy, whereas § 556 ods. 1 applies to anyone who did so (other than the persons in ods. 2). This narrows the amount's scope rather than imposing anything without a basis, so it was not reported as a finding."
+}

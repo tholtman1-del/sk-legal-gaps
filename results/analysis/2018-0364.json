@@ -1,0 +1,15 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice No. 364/2018 setting the remuneration of a psychologist engaged in criminal proceedings under § 30a of the Code of Criminal Procedure at 20 euros for each commenced hour of the act.",
+ "basis_assessment": [
+  {
+   "citation": "§ 30a of Act No. 301/2005 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvom spravodlivosti\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of the remuneration of a psychologist engaged at a time for which they are not entitled to wage compensation or other provable income.",
+   "notes": "The delegation is in the version effective 1 January 2019, the same day as the decree; the decree was signed on 13 December 2018, which is ordinary implementing practice. The decree refers to the remuneration \"podľa § 30a\", so the statutory condition of entitlement applies."
+  }
+ ],
+ "findings": [],
+ "limitations": ""
+}

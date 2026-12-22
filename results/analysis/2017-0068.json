@@ -1,0 +1,39 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice No. 68/2017 implementing the Execution Code (consolidated text of 1 January 2024): details of tracing the debtor's assets and residence, content of the executor's reports to the creditor, the executor's remuneration and expense reimbursements, advances on necessary expenses, rounding and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 48 ods. 8 of Act No. 233/1995 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount and method of determining the executor's fee and expense reimbursement for filing a motion for execution through the executor.",
+   "notes": "Covers § 17 and § 25. Introduced by the amendment effective 1 April 2017, the same day as the decree."
+  },
+  {
+   "citation": "§ 59 ods. 5 of Act No. 233/1995 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvom\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of tracing the debtor's assets and of the content of reports to the creditor.",
+   "notes": "Covers § 2 and § 4."
+  },
+  {
+   "citation": "§ 61b ods. 4 of Act No. 233/1995 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvom\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the executor's tracing of the debtor's residence.",
+   "notes": "Covers § 3."
+  },
+  {
+   "citation": "§ 199 of Act No. 233/1995 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of the executor's remuneration, expense reimbursements and advance on the executor's costs, and the method of determining them.",
+   "notes": "Covers §§ 5 to 30b, including the amending decrees 85/2023, 417/2023 and 528/2023, which cite this provision. § 20 leaves the fee for activities entrusted by a court to the court's assessment (with fixed amounts and ceilings for inventories); this was treated as a method of determination rather than an impermissible sub-delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 26 sets a reimbursement (by agreement, at most 100 euros) for cooperation given to a bankruptcy trustee under Act No. 7/2005 Coll.; § 75 of that Act was not supplied, so it could not be checked how it relates to the power in § 199. It was not treated as a gap. §§ 43a, 196, 197 and the other substantive provisions on execution costs were not supplied in full."
+}

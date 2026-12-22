@@ -1,0 +1,23 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice No. 355/2014 on the central register of executions (consolidated text of 1 December 2021): deadlines and method for entering, changing and deleting data, definition of an \"access\" to the register, and the amount of the fee payable to the Chamber of Executors for access and for extracts or certificates.",
+ "basis_assessment": [
+  {
+   "citation": "§ 211a ods. 3 of Act No. 233/1995 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Time limits and procedure for entering, changing and deleting data under § 211a ods. 1 and 2 in the register of executions.",
+   "notes": "Covers § 1 and § 2 of the decree."
+  },
+  {
+   "citation": "§ 211b ods. 2 of Act No. 233/1995 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of the Chamber's fee for access to the register and for issuing an extract or certificate.",
+   "notes": "Covers the fee amounts in § 3. The definition of what counts as one access (§ 3 ods. 1, 3 and 4) fixes the unit to which the rate applies and is treated as inseparable from setting its amount."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text judged is the consolidated version of 1 December 2021. Amending decree 322/2026 is listed but its content and effect on this text were not supplied separately. § 3 ods. 2 does not restate the free access granted by § 211a ods. 5 of the Act; the statute prevails, so this was not treated as a conflict."
+}
