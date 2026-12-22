@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree on water quality, monitoring, operation, layout and equipment of natural and artificial bathing facilities (incl. bio-pools and baby pools).",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. e) zákona č. 355/2007 Z. z. (v znení zákona č. 306/2012 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "požiadavky na kvalitu vody, kontrolu kvality vody a požiadavky na prevádzku, vybavenie prevádzkových plôch, priestorov a zariadení na prírodnom kúpalisku a na umelom kúpalisku",
+   "notes": "Wording in force from 15.10.2012, the same day the decree took effect; it is a full 'požiadavky' delegation, not limited to 'podrobnosti'. The decree was issued on 1.10.2012, before the cited wording took effect, which is the usual practice for implementing rules taking effect together with the amendment."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 19 and § 2 of Act 355/2007 (operator duties, definitions of umelé/prírodné kúpalisko) were not supplied. Two points could not be fully checked and were not raised as findings: (1) § 3(4), which extends the artificial-pool water requirements 'primerane' to pools in service establishments, depends on whether such pools fall within the statutory notion of umelé kúpalisko (otherwise § 62 písm. b), h), i), f) would cover most but perhaps not all of them); (2) the entry bans and conditions for bathers in § 9(7)-(8) and § 10(1) are addressed to members of the public; they were treated as hygiene operating requirements within 'požiadavky na prevádzku', but a stricter Art. 13 reading could ask for an express statutory rule.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A096"
+ }
+}

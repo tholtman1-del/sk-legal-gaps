@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree on details of requirements for facilities for children and youth: outdoor and indoor spaces, equipment, water, heating and ventilation, daily regime, catering and buffet assortment, educational activity and operating rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 ods. 1 písm. i) zákona č. 355/2007 Z. z. (cited as § 62 písm. i))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o požiadavkách na zariadenia pre deti a mládež",
+   "notes": "Valid and still in force. Cited without 'ods. 1'; this is immaterial."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 24 of Act 355/2007 (statutory requirements on facilities for children and youth and operators' duties) was not supplied, and a 'podrobnosti' delegation can only be measured against it. Three provisions should be checked against that section; they were not raised as findings because this could not be done: § 7 ods. 3 písm. a) and c) (ban on selling listed goods, e.g. caffeine drinks or food supplements, in buffets and vending machines, and a compulsory information board), which restricts business and under čl. 13 ods. 2 and čl. 35 ods. 2 Ústavy needs a statutory footing; § 7 ods. 3 písm. b) (ban on bringing individual food into facilities for children under six and school catering); and § 6 ods. 2 and § 8 ods. 3 (limits on outdoor physical education and on shift teaching), which reach into school organisation governed by Act 245/2008 (not supplied). The building-regulation and heating norms referred to were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A096"
+ }
+}
