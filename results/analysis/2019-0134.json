@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Ministry of Finance decree (consolidated, amended by 446/2020) on the data about gaming devices submitted by licence applicants and operators, templates of levy and monthly contribution statements, structure, manner and deadlines of notifications under § 74 of the Gambling Act, electronic form of submission and a 2019 transitional regime.",
+ "basis_assessment": [
+  {
+   "citation": "§ 48 ods. 2 zákona č. 30/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Data on the type of technical devices, form and structure of the submitted data and manner of submission.",
+   "notes": "Covers § 1, § 4 and § 5 as regards device data."
+  },
+  {
+   "citation": "§ 70 ods. 2 zákona č. 30/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Template of the levy statement to the state budget and municipal budgets.",
+   "notes": "Covers § 2(1)-(9)."
+  },
+  {
+   "citation": "§ 74 ods. 14 zákona č. 30/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Form, structure, manner and deadline of submitting data under § 74(7), (8) and (10) to (13).",
+   "notes": "Covers §§ 3-5. The daily deadline (second working day) is an express 'termín'. § 3(7) lets the opening of a betting office be notified 'najneskôr v deň začatia', while § 74(12) says 'pred začatím'; the decree can be read consistently with the Act (on that day but before opening), so it is not reported. The participation fee required by § 3(3)(b) goes beyond stakes and winnings in § 74(8) but matches the records under § 74(6) and can rest on supervisory data under § 74(13)."
+  },
+  {
+   "citation": "§ 78 ods. 7 zákona č. 30/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Template of the monthly contribution statement.",
+   "notes": "Covers § 2(10)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexed statement templates (annexes 1-10) were not supplied, so it could not be checked whether they require data or declarations going beyond a template. § 77(9)(h) and § 38(3) of the Act were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A142"
+ }
+}

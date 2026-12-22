@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree setting the data entered in the list of foreign representations of gambling operators and the particulars and annexes of applications for entry, change and deletion, including certified translation of documents not in the state language.",
+ "basis_assessment": [
+  {
+   "citation": "§ 49 ods. 2 zákona č. 30/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content and scope of data entered in the list of representations; particulars of applications for entry, deletion and change of data, including their annexes.",
+   "notes": "§§ 1-4 track the delegation. § 5 (certified translation of applications and annexes) is a formal requisite of the applications and annexes."
+  }
+ ],
+ "findings": [],
+ "limitations": "The general language and translation rules (State Language Act, administrative procedure) were not supplied; § 5 was assessed only against the delegation of requisites of applications 'vrátane príloh' and § 49(3) of Act 30/2019, which requires communication with the authority in the state language.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A142"
+ }
+}

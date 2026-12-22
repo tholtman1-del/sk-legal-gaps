@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Economy decree (consolidated, amended by 152/2021) itemising state-budget expenditure on economic mobilisation in peacetime and crisis, the budget chapters that pay certain items, and a detailed specification of expenditure categories in an annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 40 ods. 1 písm. a) zákona č. 179/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Economy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of expenditure on economic mobilisation from state budget funds.",
+   "notes": "Valid at issue and still present in the current version. The list of expenditure items, VAT treatment, computation and ceiling for reimbursable salary costs (annex point 12) and the allocation of certain items to budget chapters all concern details of that expenditure."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the delegation provisions of Act 179/2011 were supplied. It was not possible to check § 1(4)-(6) and the annex (in particular the allocation of costs to particular budget chapters and the salary ceiling in point 12) against the Act's substantive financing rules or the list of measures in § 5 of the Act.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A142"
+ }
+}

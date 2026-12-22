@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree defining the material costs that may be charged for providing information under the Freedom of Information Act, how the charge is calculated and how it may be paid.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 3 zákona č. 211/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the reimbursement of costs of providing information.",
+   "notes": "Read with § 21(1), which limits the charge to material costs of copies, technical carriers and sending."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 1 uses 'najmä' and lists packaging (envelopes) separately; this was read as part of the cost of sending within the limit of § 21(1), not as a new cost category. The later sentence of § 21(1) on accessible formats for persons with sensory disabilities is a statutory rule that prevails over the decree and creates no defect in it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A142"
+ }
+}

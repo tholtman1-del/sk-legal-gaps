@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation exempting from income tax, and excluding from the tax base, state-budget subsidies received by persons doing business in agriculture, forestry and water management.",
+ "basis_assessment": [
+  {
+   "citation": "286/1992 Zb. (whole-act reference, in the wording of 626/1992 Zb.)",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "",
+   "notes": "A reference to the whole act. A government regulation may implement a statute under Art. 120(1) without a specific delegation, but none of the supplied enabling clauses of the Act empowers the Government to add tax exemptions."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1",
+   "regulation_quote": "Od dane z príjmov sú oslobodené a do základu dane sa nezahŕňajú dotácie zo štátneho rozpočtu prijaté fyzickými a právnickými osobami, ktoré podnikajú v poľnohospodárskej výrobe, lesnom a vodnom hospodárstve.",
+   "gap_type": "NO_STATUTORY_BASIS",
+   "closest_delegation": "None among the supplied clauses of Act 286/1992 Zb. (§ 4 and § 19 refer to another regulation only for listing equipment producing biodegradable substances).",
+   "delegation_quote": "zariadení na výrobu biologicky degradovateľných látok, ktoré ustanovuje všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The regulation creates a new exemption from income tax and a new exclusion from the tax base for one group of taxpayers. Which income is exempt is a core element of the tax that the Act itself regulates (§ 4 and § 19 on exemptions). Under Art. 59(2) of the Constitution taxes and fees may be imposed only by statute or on the basis of a statute, and Art. 120(1) lets the Government regulate only to implement a statute and within it; adding to the statutory list of exemptions is not implementation. No delegation to the Government to grant exemptions appears in the supplied material.",
+   "practical_consequence": "Beneficiaries paid less tax than the Act required. The defect could have been raised by a petition under Art. 130 or a court referral under Art. 144(2), but the Act has since been replaced and the relevant tax periods are time-barred, so there is no realistic present-day consequence.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only the automatically extracted enabling clauses of Act 286/1992 were supplied, not its full text or Act 626/1992. If the Act in that wording contained a power for the Government of a republic to exempt subsidies, or itself provided for such an exemption, the finding would fall away. The Act's later repeal is not reported separately.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A142"
+ }
+}
