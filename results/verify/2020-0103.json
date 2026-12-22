@@ -1,0 +1,29 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Current wording (version 20230101): § 3 ods. 2 now has the labour office (úrad) verify the conditions and also deems fulfilled the condition that no enforcement proceedings are pending; the fiction of fulfilment itself remains, and § 5 is not shown as changed. Defence: § 15a of Act 544/2010 lets the Government set how the subsidy is provided ('spôsob jej poskytnutia') and deviate from the Act's provisions on it. Which proof or clearance is required before payment can be read as part of that method, especially for urgent crisis aid to people without income, and the legislature plainly meant § 15a to allow fast, simplified provision. The conditions in § 8a ods. 4 of Act 523/2004 may also apply only unless another provision says otherwise, may be taken over by Act 544/2010 itself (which would make this a permitted deviation from 'zákon'), or may have been relaxed by a COVID-19 statute; none of these texts was supplied. Against it: the decree itself says the conditions are set by the 'osobitný predpis' (Act 523/2004), § 15a allows deviations only from provisions of Act 544/2010, and neither eligibility conditions nor other acts appear in its list.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The provisions favour applicants, are not void automatically and concern a crisis period, so a challenge from recipients is unlikely. The exposure is mainly audit or prosecutorial review of payments to applicants who did not meet the statutory conditions, or a dispute over repayment under § 5, where a court could refer the provision to the Constitutional Court (Art. 144(2)).",
+   "human_checks": [
+    "Read § 8a ods. 4 of Act 523/2004 in the version in force in April 2020: whether it applies 'ak osobitný predpis neustanovuje inak' or has any exception for humanitarian aid or natural persons.",
+    "Check whether Act 544/2010 (e.g. § 9, § 10, § 12, § 13) itself incorporates these eligibility conditions, so that a deviation would be from the Act.",
+    "Check whether a COVID-19 statute (e.g. Act 67/2020 or amendments to Act 523/2004) waived these conditions.",
+    "Read the explanatory reports to Act 89/2020 (which inserted § 15a) and to Regulation 103/2020.",
+    "Establish whether § 3 and § 5 can still be applied today, given that they are tied to a declared crisis situation and the period immediately following it."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 15a of Act 544/2010 empowers the Government to set 'spôsob jej poskytnutia' of the subsidy and says the Act's provisions governing those matters apply with the deviations the regulation lays down. How applications are evaluated, assessed and approved is the method of providing the subsidy, governed by § 12 of the Act, including the matters that § 12 ods. 4 and 7 leave to a ministry decree. A government regulation made under this special crisis-time delegation may therefore depart from those rules, and as the higher-ranking instrument it may modify how the ministry decree applies (§ 6 ods. 8). Current wording (version 20230101): § 6 adds that applications under § 4 ods. 3 and 7 receive only formal evaluation, and § 7 now has the labour office (úrad) assess and approve subsidies under § 3 and 3a. This stays within the method of provision, and the úrad already has a role under the Act (§ 12 is headed 'Pôsobnosť ministerstva a úradu'). There is no legal entitlement to the subsidy and no obligation is imposed on applicants by these procedural rules.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No practical consequence expected: the evaluation and approval rules are covered by the crisis-time delegation in § 15a.",
+   "human_checks": [
+    "Optionally check § 12 of Act 544/2010 in the current version to confirm what competence the úrad has in approving humanitarian aid subsidies."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V038"}
+}
