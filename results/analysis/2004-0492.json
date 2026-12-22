@@ -1,0 +1,52 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A123"
+ },
+ "regulation_summary": "Ministry of Justice decree laying down methods and procedures by which experts determine the general (market) value of property: enterprises and parts of enterprises, buildings, land and forest stands, machinery, electrical equipment, road vehicles (including damage calculation), securities, inventories, receivables, liabilities, and share values for takeover bids and mergers (consolidated version as amended up to 213/2017).",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 písm. d) zákona č. 382/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on methods of expert determination of property value and on procedures where special regulations require the value of property, including an enterprise, part of it or its components, to be determined.",
+   "notes": "Valid and still in force. Covers the bulk of §§ 2–5 and Annexes 1–16. Cited by the original decree and all amendments."
+  },
+  {
+   "citation": "§ 771b zákona č. 513/1991 Zb. (cited by amending instrument 47/2009)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Methods for determining the value of shares of companies taking part in a merger or consolidation and the manner of preparing the expert report under § 218i.",
+   "notes": "Valid and still in force. Covers Annex 17."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha č. 3, časť C (rozpočtový ukazovateľ) a časť D (koeficient polohovej diferenciácie kPD stavieb)",
+   "regulation_quote": "jednotkovou hodnotou určenou podľa verejne publikovaných katalógov určených ministerstvom [...] kPD – koeficient polohovej diferenciácie vyjadrujúci vplyv polohy a ostatných faktorov vplývajúcich na všeobecnú hodnotu v mieste a čase [–] podľa metodiky určenej ministerstvom.",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 33 písm. d) zákona č. 382/2004 Z. z.",
+   "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví [...] podrobnosti o ustanovení metód znaleckého určenia hodnoty majetku a postupov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Unauthorised sub-delegation. The statute requires the details of valuation methods to be laid down by a generally binding legal regulation of the ministry. For buildings, the decree instead leaves two elements that largely determine the result (the source catalogues of construction cost indicators and the methodology for the position-differentiation coefficient) to whatever the ministry later 'determines' outside a legal regulation. Such a designation is not promulgated in the Zbierka zákonov and can be changed at will, yet the decree makes it mandatory for experts. Nothing in the delegation permits the ministry to move part of the regulated subject matter into an internal act. The counter-argument is that these are technical reference sources, comparable to the Statistical Office price indices used elsewhere in the same annex, which is why confidence is not high.",
+   "practical_consequence": "A party to enforcement, auction, expropriation, tax or civil proceedings whose building was valued under the ministry-designated catalogue or methodology could argue that these are not binding law and that the valuation may depart from them. A general court is not bound by an internal methodology and could accept a differently reasoned expert opinion; it could also refer the wording to the Constitutional Court under Art. 144(2), where the likely target would be only the words referring to the ministry's determination.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "Príloha č. 7, druhý odsek",
+   "regulation_quote": "Všeobecnú hodnotu podielových cenných papierov a vkladov v podnikoch s podielom na základnom imaní alebo na riadení spoločnosti vyšším ako 20 % stanovuje znalec právnická osoba.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 33 písm. d) zákona č. 382/2004 Z. z.",
+   "delegation_quote": "podrobnosti o ustanovení metód znaleckého určenia hodnoty majetku a postupov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision is not a method or procedure. It reserves a class of valuations (holdings above 20 %) to legal-person experts and so excludes natural-person experts registered in the relevant field from part of their professional activity. § 33 písm. d) gives no power to decide who may perform expert work. § 33 písm. f) (determination of expert fields) does not concern the natural/legal person distinction, and § 7 ods. 3 of the Act only regulates when an expert organisation entitled to value whole enterprises is entered in the list, without reserving such valuations to it. A limit on the exercise of a profession requires a statutory basis (Art. 13 and Art. 35 ods. 2 of the Constitution).",
+   "practical_consequence": "Natural-person experts are the persons affected; a client or party could also attack or defend an opinion on a holding above 20 % depending on who signed it. The defect could be raised in a dispute over the validity or usability of an opinion, with a court referral under Art. 144(2). A court would most likely disapply or the Constitutional Court annul the reservation; effects are limited to the allocation of work among experts.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 33 and § 7 ods. 3 of Act 382/2004 and § 771b (with other enabling clauses) of the Commercial Code were supplied. The rest of Act 382/2004 (e.g. rules on expert organisations and on the scope of an expert's authorisation), Act 566/2001 (§§ 118g, 118i), §§ 218a–218jb of the Commercial Code and tax legislation were not supplied. Several table rows in the decree are truncated and formulas shown as images are missing, so they were not checked. Not reported as findings but worth noting: § 4 ods. 2 and the annex rules reserving machinery, aircraft and vessel valuations to particular expert branches would be better anchored in § 33 písm. f) of Act 382/2004 (not cited); Annex 6 part C and the damage formulas in Annexes 4 and 5 reach into quantification of damage, treated here as within valuation procedures; Annex 16 assumes documents supplied by the takeover offeror, whose duty to supply them must come from Act 566/2001 (not verified); Annex 4 B.5.3 still equates the result with a concept of Act 366/1999, which appears to have been replaced."
+}
