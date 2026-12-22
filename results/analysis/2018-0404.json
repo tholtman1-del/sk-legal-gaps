@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Sets the list of multi-year cost groups with the condition for placing an insured person in each, first applied in March 2019 to the monthly redistribution of January 2019 premiums.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. c) zákona č. 580/2004 Z. z. v znení zákona č. 351/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The list of multi-year cost groups.",
+   "notes": "The provision was added by act 351/2018, published before the decree was issued (19 December 2018); the decree took effect on 15 January 2019, after the delegation was in force."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 27c or other provisions of the act defining multi-year cost groups were not supplied, so the group conditions in the annex could not be compared with them; defining each group's entry condition was treated as inherent in drawing up the list.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A109"
+ }
+}

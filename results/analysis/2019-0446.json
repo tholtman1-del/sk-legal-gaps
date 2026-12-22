@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Sets the list of pharmaceutical cost groups for 2020 (in the annex), first applied in March 2020 to the monthly redistribution of January 2020 premiums.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. b) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The list of pharmaceutical cost groups.",
+   "notes": "In force when the decree was issued and took effect; issued within the statutory deadline of 31 December. § 1 and the annex fall within it; § 2 is an application-timing clause tied to the list."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 27 to 27b of the act were not supplied. Explanatory note 2 in the annex (the 181 standard daily doses under § 27b ods. 2 may be reached in aggregate across all ATC groups listed for a cost group) reads as a rule on assigning insured persons, which would belong to § 28 ods. 16 písm. d) rather than to the list; without the wording of § 27b ods. 2 it was treated as part of the definition of each group and not reported.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A109"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Sets the list of pharmaceutical cost groups for 2021 (in the annex), first applied in March 2021 to the monthly redistribution of January 2021 premiums.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. b) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The list of pharmaceutical cost groups.",
+   "notes": "In force when the decree was issued and took effect; issued within the statutory deadline of 31 December. § 1 and the annex fall within it; § 2 is an application-timing clause tied to the list."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the list was not supplied, so it could not be checked whether it contains anything beyond a list of groups. §§ 27 to 27b of the act were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A109"
+ }
+}
