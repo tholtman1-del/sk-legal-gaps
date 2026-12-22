@@ -1,0 +1,52 @@
+{
+ "regulation_summary": "Health Ministry decree (issued in agreement with the Finance Ministry), consolidated text of 1 July 2025: reporting of public health insurance premium advances, corrective and additive returns, estimated advances, payment identifiers, computation of the annual premium settlement, content of settlement notices and arrears statements, dividend income notices, the settlement of state-paid premiums and rules on which data to use.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 ods. 23 zákona č. 580/2004 Z. z. (delegation now in § 19 ods. 31)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR po dohode s Ministerstvom financií SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure for computing the annual settlement, its model form, details on payment of advances, overpayments and arrears, on the annual settlement and on duties in it.",
+   "notes": "Valid when the decree was issued. The paragraph was later renumbered; the current ods. 23 concerns the state-premium settlement. Amending decrees cited the delegation under its number at the time (ods. 29, ods. 25)."
+  },
+  {
+   "citation": "§ 20 ods. 6 zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR po dohode s Ministerstvom financií SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on reporting of premium advances.",
+   "notes": "Covers §§ 1 to 3 (reporting data, returns, estimated advances read with § 20 ods. 3 and 4)."
+  },
+  {
+   "citation": "§ 19 ods. 29 zákona č. 580/2004 Z. z. (cited by amendments 156/2022 and 184/2025)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR po dohode s Ministerstvom financií SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Annual settlement delegation under an intermediate numbering of § 19.",
+   "notes": "In the 1 July 2026 version supplied, ods. 29 concerns the competent insurer and the delegation is in ods. 31. The historic wording of ods. 29 at the time of each amendment was not supplied."
+  },
+  {
+   "citation": "§ 19 ods. 25 zákona č. 580/2004 Z. z. (cited by amendment 496/2023)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR po dohode s Ministerstvom financií SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Annual settlement delegation under the numbering after act 518/2022.",
+   "notes": "The version of the act in force in 2023 was not supplied; the citation is assumed to reflect the numbering then in force."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 10 ods. 1",
+   "regulation_quote": "Ak sa údaje nahlásené poistencom líšia od údajov, ktoré zdravotná poisťovňa získala od subjektov verejnej správy podľa § 29b ods. 6 až 19 zákona, údaje nahlásené poistencom sa pri ročnom zúčtovaní poistného použijú, iba ak sú preukázané dokladmi predloženými poistencom.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 19 ods. 23 (now ods. 31) zákona č. 580/2004 Z. z.",
+   "delegation_quote": "podrobnosti o platení preddavkov na poistné, preplatkov a nedoplatkov, ročnom zúčtovaní poistného a povinnostiach pri ročnom zúčtovaní poistného",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 19 ods. 6 of the act settles conflicts between data: where data reported under § 20, notified under §§ 22 to 24 or notified under § 29b differ on the same fact, the insurer 'vychádza prednostne z údajov, ktoré jej boli vykázané alebo určené podľa § 20 a oznámené podľa § 22 až 24', that is, the statute prefers them over § 29b data without any further condition. The decree provides that data reported by the insured person yield to § 29b public-authority data unless the person proves them by documents. To the extent the insured's data are those notified under §§ 22 to 24, this reverses the statutory order of preference and adds a burden of proof. A delegation for 'podrobnosti' cannot do that.",
+   "practical_consequence": "An insured person whose notified data differ from state registers may have the annual settlement computed from the register data, leading to arrears or a smaller overpayment. The person could object under § 19 ods. 12 (nesúhlasné stanovisko or námietky) relying on § 19 ods. 6; in later administrative court review the court would apply the act over the decree or could refer the question under Art. 144(2). The likely outcome is that the statutory preference prevails in the individual case.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "§§ 13, 16, 17a, 22 to 24, 29b and 38b of act 580/2004 were not supplied, so the rules on minimum assessment bases (§ 5 ods. 3), on counting only paid advances for self-employed persons (§ 9 ods. 4) and the three-day deadline for the employer's return (§ 2 ods. 2, treated here as a detail of reporting unless the act sets a different one) could not be checked against them. Several internal references appear outdated against the 1 July 2026 numbering of § 19 (§ 5 ods. 1, § 8), and § 8 still refers to a state assessment base although § 19 ods. 23 and 24 now work with a total state payment under § 12a; this looks like a drafting lag rather than a lack of authority and was not reported."
+}

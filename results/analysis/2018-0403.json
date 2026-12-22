@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Sets the health care cost risk indices for 2019 by sex, age and payer category, for pharmaceutical cost groups and for multi-year cost groups, with rules on moving to a higher age group and on insured persons who qualify for several multi-year groups.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. a) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The risk index of costs for the calendar year.",
+   "notes": "In force; the version of 30 December 2018 adds multi-year cost groups (§ 28 ods. 3 písm. d)), in force before the decree took effect on 31 December 2018. §§ 1, 2 and 4 fall squarely within it."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 27, 27a and 27c of the act were not supplied. §§ 3 and 5 are rules on assigning insured persons to age groups and multi-year groups rather than index values; they appear to be ancillary to applying the indices and may restate those sections, or fall under § 28 ods. 16 (details of redistribution, with Finance Ministry agreement, not cited). Without the text of §§ 27 to 27c no finding was made.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A109"
+ }
+}
