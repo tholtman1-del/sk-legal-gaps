@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "2007 government regulation raising, as of 1 September 2007, the childbirth allowance to 4 560 Sk (§ 1) and the allowance to parents of triplets or repeated twins to 2 470 / 3 050 / 3 240 Sk by the child's age (§ 2); repeals Government Regulation 383/2005 (§ 3).",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 4 zákona č. 235/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Increase of the amounts in § 4 ods. 1 (allowance) and ods. 3 (supplement) as of 1 September of a calendar year by government regulation.",
+   "notes": "§ 1 raises only the § 4 ods. 1 amount, which the permissive wording (\"môže\") allows; effective date 1 September 2007 matches."
+  },
+  {
+   "citation": "§ 7 ods. 2 zákona č. 235/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Increase of the amounts in § 7 ods. 1 as of 1 September of a calendar year by government regulation.",
+   "notes": "§ 2 sets the increased amounts for the same categories as § 7 ods. 1; effective date matches."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 235/1998 was repealed by Act 383/2013 with effect from 1 January 2014. The regulation is a one-off adjustment of amounts, spent once applied and superseded by later rules, so its formal survival is not reported as BASIS_LATER_REPEALED. The repealing act's transitional provisions were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A073"
+ }
+}

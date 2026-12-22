@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation establishing the system of specialised fields of social work (social assessment activity; social guardianship), the corresponding specialisation training programmes and their standards (annex: content, hours, form, target group, completion), effective 1 January 2016.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 ods. 5 zákona č. 219/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Sústavu špecializovaných odborov sociálnej práce, špecializačné vzdelávacie programy podľa týchto odborov a štandardy špecializačných vzdelávacích programov.",
+   "notes": "§ 1 and § 2 mirror the three delegated items; the annex contains the standards. The provision is absent from the 1 October 2015 version and present in the 1 January 2016 version, the date the regulation took effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "The supplied 1 October 2015 version of Act 219/2014 does not contain § 5 ods. 5, so on 9 December 2015 (date of issue) the delegation was apparently not yet in effect. The regulation took effect on 1 January 2016, the same day the provision appears, which is consistent with a delayed effective date of an already promulgated provision (accepted legislative practice); it is therefore not reported as CITED_BASIS_NONEXISTENT. The commencement clause of Act 219/2014 was not supplied, so this could not be confirmed. Annex details (hours, attendance limit, examination form) were treated as ordinary content of training standards.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A073"
+ }
+}
