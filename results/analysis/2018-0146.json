@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health listing the human medicines that may not be prescribed on a repeat ('REPETETUR') prescription: antibacterials of ATC group J01 and narcotic and psychotropic substances of groups II and III.",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 1 písm. l) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of human medicines that cannot be prescribed on a prescription marked 'REPETETUR'.",
+   "notes": "The decree only defines the list by ATC group and narcotic-law groups, which is within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 120 of Act 362/2011 (rules on repeat prescriptions) and Act 139/1998 with its annex were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A097"
+ }
+}

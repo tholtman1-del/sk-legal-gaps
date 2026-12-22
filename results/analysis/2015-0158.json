@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health, as amended by 334/2015 and 108/2026, on good practice in preparing transfusion medicines: quality system, premises and equipment, donor interview, eligibility and testing, collection, quality and safety requirements, storage, transport, labelling, traceability and donor data protection.",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 1 písm. b) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements of good practice in the preparation of transfusion medicines.",
+   "notes": "Also cited by the amending decrees 334/2015 and 108/2026. Donor selection, testing, documentation and traceability fall within it. § 141 ods. 1 písm. f) (monitoring of blood, notification of serious adverse reactions and events, quality-system standards) is not cited but overlaps with the traceability and notification provisions; these are also covered by písm. b)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 6, 7, 13 and 69 of Act 362/2011, Act 355/2007 and Directives 2002/98/EC and 2004/33/EC were not supplied; parts of Annexes 4 and 6 are truncated. Not reported as authority gaps: § 3 ods. 1 with Annex 1 (information to be submitted for the premises opinion and the authorisation), which touches licensing procedure but consists of quality-system documentation; the reporting duties to the public health authority in Annexes 5 and 9a, taken to rest on public-health legislation; and donor deferral criteria in Annex 4 (including deferral of men who have had sex with men), which may raise equal-treatment questions outside the scope of statutory authority. Annex 7 point 4.2 refers to labels under Annex 9, which in the supplied text contains the annual report (apparent drafting error).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A097"
+ }
+}

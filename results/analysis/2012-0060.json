@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health, as amended by 42/2015, on the design, graphic elements and data of prescription, voucher and order forms (including cross-border ones), secure storage at sales points and the records of forms issued.",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 1 písm. h) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the design of forms used to prescribe medicines and medical devices, their graphic elements and data, their sales points and records of their issue.",
+   "notes": "Also cited by amending decree 42/2015. The provision still exists in the current version of the Act."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 120 and § 120a of Act 362/2011, referred to in the footnotes, were not supplied, so it was not verified that every listed form (in particular the order forms) is one the Act provides for, or that the form contents match it. Form images in the annexes are not reproduced. The open-ended item 'iné údaje, ak treba' in § 1 ods. 2 and 3 is indeterminate from a data-protection view but falls within the delegation on records of issue.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A097"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Agriculture on veterinary clinical trials: content and keeping of the protocol, good clinical practice duties of the investigator, labelling and handling of investigational products and medicines, multicentre trials, final report and documentation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 3 písm. a) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Agriculture",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the content and keeping of the veterinary clinical trial protocol, requirements for veterinary clinical trials and good clinical practice, scope and structure of the results report and labelling of investigational products and medicines.",
+   "notes": "The delegation expressly includes 'požiadavky na veterinárne klinické skúšanie a správnu klinickú prax', which covers the investigator, sponsor and documentation duties."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 77 to 82 of Act 362/2011 (veterinary clinical trials, including the permit application, definitions and retention period) and § 22 of Act 39/2007 were not supplied, so consistency of the definitions in § 3 ods. 1 and the single application for multicentre trials in § 4 ods. 2 with the Act could not be checked. The effect of Regulation (EU) 2019/6 on this decree was not assessed from the supplied material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A097"
+ }
+}
