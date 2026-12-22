@@ -1,0 +1,87 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 22 ods. 9 only relaxes the attachments to the application and does not say that the consent may be issued without the owner; § 47 ods. 3 still binds the authority. For some linear or strategic constructions the special acts cited in footnote 10 may themselves authorise felling on others' land. The defence fails on the supplied text: § 22 ods. 9 drops both the owner's consent and proof of title for every construction for which the land merely could be expropriated; footnote 10 is attached to 'vyvlastniť' and identifies expropriation titles, not exemptions from § 47 ods. 3; and § 47 ods. 13 delegates only details of the conditions, not the removal of one. No other delegation or referring provision supplied covers an exception. No basis added after issue was found in the supplied material.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Not void automatically. An owner of the land could attack a felling consent issued without their consent (administrative appeal where they have standing, then administrative action; the court may refer under Art. 144(2) or disapply the decree sentence, relying directly on § 47 ods. 3). A special statute that itself dispenses with the owner's consent would still apply to its own projects.",
+   "human_checks": [
+    "Read current § 47 ods. 3 of Act 543/2002 for any exception for expropriable constructions.",
+    "Check the special acts in footnote 10 (and e.g. motorway and significant-investment legislation) for a statutory right to fell without the owner's consent, and how far it overlaps with § 22 ods. 9.",
+    "Check later amendments of § 22 ods. 9 of the decree and administrative court practice."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Annex 6 and huntable birds may by statute be held and traded (§ 35 ods. 4 and 5), so a certificate serves little purpose; § 42 ods. 15 covers the procedure for obtaining the certificate, which may include when it is obtained (short rescue stays of under 12 months); § 33 ods. 5 lets the listing decree set the extent of protection. The defence fails for the birds: § 42 ods. 2 expressly applies to holders not subject to a possession ban, § 42 ods. 4 requires a certificate for all live reptiles, birds and mammals without exception, and § 33 ods. 5 reaches only species listed under § 33 ods. 1 and 2, not birds protected directly by § 33 ods. 3. The only statutory carve-out (§ 42 ods. 14) concerns specimens under a separate act. The rescue-facility part of the sentence is more defensible as procedure; the bird part is not. No later-added basis appears in the material.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Holders of the listed birds relying on the decree keep no certificate although § 42 ods. 4 requires one. A court would apply the statute (Art. 144(2)); a holder sanctioned for lacking a certificate could plausibly plead good-faith reliance on the decree. The rescue-facility exemption is arguable.",
+   "human_checks": [
+    "Read current § 42 ods. 2, 4 and 14 for any exception added for annex 6 or game birds.",
+    "Check which annex 6 species fall under the separate regime referred to in footnote 68b (Act 15/2005), which would bring them within § 42 ods. 14.",
+    "Check what hunting legislation requires as proof of origin and whether any statute displaces § 42 for game."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 41 ods. 6 contemplates protected animals for which no record under ods. 5 is kept, so the decree may identify them; annex 6 birds may be freely held if lawfully acquired (§ 35 ods. 5) and game is documented under hunting law; § 41 ods. 1 yields to records under a separate act. The defence fails: § 41 ods. 7 states that the species card is kept by holders of live reptiles, birds and mammals, ods. 6 is most naturally read as covering non-living specimens and animals outside ods. 5, and 'podrobnosti o vedení evidencie' gives no power to exempt species. § 33 ods. 5 does not reach birds protected by § 33 ods. 3. No later-added basis appears in the material.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Holders following the decree keep no species card and file no annual changes under § 41 ods. 8. The point would arise in inspections or offence proceedings; a court would apply § 41 ods. 7, though a holder could plausibly plead reliance on the decree against a sanction.",
+   "human_checks": [
+    "Read current § 41 ods. 1, 6 and 7 for any exception for annex 6 or game birds.",
+    "Check whether the species referred to in the hunting decree are recorded under a separate act within the meaning of § 41 ods. 1 (footnote 68b)."
+   ]
+  },
+  {
+   "finding_index": 3,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The consent is discretionary (§ 24 ods. 15 'možno vydať') and § 24 ods. 22 delegates details on 'sprístupňovanie jaskyne', which can include criteria for suitable purposes. 'Náučná prezentácia jej prírodných hodnôt' can be read widely enough to take in most public access, matching 'kultúrno-výchovné účely'. Against this, § 24 ods. 5 písm. b) names a third category, 'iné verejné sprístupnenie', which § 18 ods. 4 písm. a) leaves out. No later-added basis appears in the material.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Only an applicant refused consent for a non-educational, non-therapeutic public use would be affected; they could bring an administrative action and the court could disapply the condition or refer it (Art. 144(2)). A conforming reading of 'náučná prezentácia' may avoid the conflict.",
+   "human_checks": [
+    "Check how the ministry applies 'náučná prezentácia' and whether any application was refused on this ground.",
+    "Check the history of § 24 ods. 5 písm. b) and ods. 15 of the act."
+   ]
+  },
+  {
+   "finding_index": 4,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The payment is optional ('môžu byť vykonané ... aj formou'), tied to the consent decision, and only a way of performing the statutory compensatory measures, which the state nature protection organisation then carries out (its care tasks are in § 65a); § 6 ods. 4 delegates details of those measures. Against this, § 6 ods. 3 speaks of imposing the carrying out of measures, not payment, and the act provides expressly for money where intended (e.g. § 48 for trees). No statutory basis added later appears in the material.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A developer choosing to pay is unlikely to complain; the issue would arise if payment were imposed, or if an environmental association taking part in the proceedings challenged a consent replacing restoration with money. A court could disapply or refer (Art. 144(2)).",
+   "human_checks": [
+    "Read current § 6 ods. 3 and check whether the act now provides for monetary compensation.",
+    "Check decision practice: whether payment is only on the applicant's proposal, how the sum is set and how the organisation accounts for it (budgetary rules)."
+   ]
+  },
+  {
+   "finding_index": 5,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 35 ods. 9 delegates details of species protection, and the sentence operationalises the statutory bans on destroying nests and breeding or resting places (§ 35 ods. 2) for the typical risk of works on high buildings. It names no addressee, sets no sanction and the report is prepared by the public organisation, so it can be read as guidance or as a task of that organisation (§ 65a). Still, it is phrased mandatorily and § 35 ods. 8 refers construction-related finds to special legislation; no statutory survey duty is shown.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No sanction attaches to the paragraph itself. It could matter if a building authority or contractor treated the report as a precondition of works; the affected person could contest that in administrative court proceedings. The statutory bans apply regardless.",
+   "human_checks": [
+    "Check whether building or nature protection authorities require the report as a condition and on what legal footing.",
+    "Check whether the fee for the organisation's opinion is borne by the builder."
+   ]
+  },
+  {
+   "finding_index": 6,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "A 'vzor' may include the format of the document, so an electronic template filled in within the organisation's system is part of the template; § 56 ods. 3 fixes no form for the report, leaving room for detail, and the organisation keeps the register of reports (§ 65a ods. 2 písm. o)). The defence is thin: a template fixes content and layout, not a mandatory submission channel; the legislator gave a choice of electronic or paper form for the notification in the same subsection; and no other supplied delegation covers the channel. No later-added basis appears in the material.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A researcher delivering the report on paper meets § 56 ods. 3 and could not validly be sanctioned on this sentence alone; a court would disregard it (Art. 144(2) route). Limited practical weight.",
+   "human_checks": [
+    "Read current § 56 ods. 3 and 7 to see whether electronic submission of the report has since been prescribed by statute.",
+    "Check e-government legislation for any duty of electronic submission to the organisation."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V035"
+ }
+}

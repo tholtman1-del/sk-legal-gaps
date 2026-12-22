@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 21 ods. 4, which is cited, empowers the Government to set the protection level and the details of territorial protection of the protected area in the declaring regulation, which could be read to allow differentiation by zones; and a government regulation implementing the act also rests on Art. 120(1), with no constitutional duty to cite. On the law in force at issue, § 30 ods. 7 gave the declaring body (the Government) a specific power to declare zones, so the zones have a valid basis. What survives is only the formal point that this specific delegation is not cited: § 21 ods. 4 does not mention zones. No basis added after issue is relied on.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Formal defect only. The zones have a statutory basis in § 30 ods. 7, so a petition (Art. 130) or referral (Art. 144(2)) based on the omitted citation would very likely not lead to § 3 or príloha č. 3 losing effect.",
+   "human_checks": [
+    "Read current § 30 ods. 1 and 7 of Act 543/2002 to confirm the Government's power to declare zones of a protected area.",
+    "Check whether the zoning procedure required by the act (§ 30 and § 50) was followed.",
+    "Decide whether uncited-delegation points are worth publishing at all."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V034"
+ }
+}
