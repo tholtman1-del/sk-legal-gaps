@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of the Environment decree 32/2008 declaring the Sĺňava Special Protection Area (509,27 ha) for rybár riečny, čajka čiernohlavá and čajka sivá: purpose and location (§ 1), six prohibited activities (§ 2: access near two localities, fishing restrictions, hunting of feathered game and falconry, flying or sailing models), deposit of maps (§ 3), effect from 1 February 2008, boundary description and parcel list.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the biotopes of bird species in the approved list as a Special Protection Area, delimiting its boundaries, and listing the activities under § 26 ods. 5 (those that may negatively affect the object of protection), including territorial and temporal limits on performing them.",
+   "notes": "In the version of 1 December 2007, in force at issue (7 January 2008) and on the effective date (1 February 2008). § 2 písm. a) to f) are activities capable of disturbing the protected gulls and terns, stated with places and, where relevant, times, so they fall within the delegated list and its territorial and temporal limits."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Government-approved national list of bird areas, to which § 26 ods. 6 ties the declaration, was not supplied, so the area, size and species could not be checked against it. Príloha č. 2, to which § 2 písm. d) refers for the places exempt from the ban on fishing from vessels, has a heading but no content in the supplied text (possibly a map or table lost in extraction), so it could not be assessed. The fishing, hunting, water-navigation and civil-aviation statutes were not supplied, so possible conflicts of § 2 with them could not be checked. The parcel list was not checked for accuracy.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A050"
+ }
+}

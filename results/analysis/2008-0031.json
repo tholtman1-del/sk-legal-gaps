@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of the Environment decree 31/2008 declaring the Žitavský luh Special Protection Area (155,40 ha) for three bird species: purpose and location (§ 1), prohibited activities for the whole area and for the parts in Annexes 2 and 3 (§ 2), deposit of maps (§ 3), effect from 1 February 2008, boundary description and parcel lists.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the biotopes of bird species in the approved list as a Special Protection Area, delimiting its boundaries, and listing the activities under § 26 ods. 5 (those that may negatively affect the object of protection), including territorial and temporal limits on performing them.",
+   "notes": "In the version of 1 December 2007, in force at issue (7 January 2008) and on the effective date (1 February 2008). It covers the declaration, the boundaries and the list of prohibited activities with their territorial and temporal limits."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 1 písm. f), § 2 ods. 2 písm. a) až c), § 2 ods. 3 písm. a) a d)",
+   "regulation_quote": "a) manipulovanie s výškou vodnej hladiny od 1. apríla do 31. júla, ak tak určí obvodný úrad životného prostredia, b) chytanie, usmrcovanie alebo lov zveri od 1. marca do 31. júla, ak tak určí obvodný úrad životného prostredia,",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "Ministerstvo všeobecne záväzným právnym predpisom vyhlási [...] za chránené vtáčie územie a ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the Ministry itself to set, by generally binding regulation, the prohibited activities and their territorial and temporal limits. In these points (filling in wet depressions, changing the water level, hunting, recreational fishing, ploughing permanent grassland, spraying wet depressions) the ban applies only \"ak tak určí obvodný úrad životného prostredia\". Whether it binds anyone is left to a district office, and the decree sets no criteria, form of decision, procedure or publication. Neither § 26 ods. 5 nor ods. 6 provides for such a determination, and the decree names no other statutory power for it. Counter-argument: a conditional ban is less restrictive than an outright one, the area concerned is already fixed by the decree, and a court could treat the office's determination as a permissible way of targeting protection, possibly resting on the authority's general powers under the Act.",
+   "practical_consequence": "Farmers, water managers, hunters and anglers bound by a district office determination, or sanctioned for breaching it, could challenge the act or sanction in administrative proceedings and by administrative action; the court could refer the decree to the Constitutional Court (Art. 144(2)), and eligible petitioners could petition (Art. 130). The likely result would be loss of effect of the conditional wording or the affected points, leaving those activities without a decree-based ban until amendment.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The Government-approved national list of bird areas, to which § 26 ods. 6 ties the declaration, was not supplied, so the area, size and species could not be checked against it. Only listed enabling clauses of Act 543/2002 were supplied: a provision elsewhere in the Act (for example § 4 or § 68) giving district environment offices power to make such determinations could not be checked, and this affects the finding. The hunting, fishing, water and agricultural-land statutes were not supplied. Maps and parcel lists were not checked for accuracy.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A050"
+ }
+}
