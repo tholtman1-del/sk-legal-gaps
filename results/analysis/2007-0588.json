@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree No. 588/2007 of the Ministry of Health declaring level I and II protection zones of natural mineral sources in Budiš (territory, maps, boundary description, hydrogeological structure), listing prohibited activities and repealing Decree 115/2002.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection zones of natural medicinal sources, natural mineral sources and therapeutic climatic conditions, and the types of prohibited activities.",
+   "notes": "Same subject matter is delegated a second time in § 26 ods. 5 of the Act (not cited). The annex contains only prohibitions, some conditional, including limits on permitting and abstracting groundwater."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provisions of Act 538/2005 on the regime of protection zones (exemptions, approvals) were not supplied. The maps (annexes 1 and 2) were not supplied. The supplied text of annex 5 lacks the heading introducing the second list; it was read as the level II list.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A099"
+ }
+}

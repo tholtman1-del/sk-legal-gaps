@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree No. 100/2006 of the Ministry of Health (consolidated text in force on 1 September 2020, amended by 175/2013 and 227/2020) on requirements for natural medicinal and natural mineral water, recognition of natural mineral water, classification of waters, scope and frequency of monitoring, content of basic and extended analyses, requirements for listing accredited laboratories and details of the balneological assessment; transposes Directive 80/777/EEC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. a) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements for natural medicinal and mineral water; details of the balneological assessment; classification, scope of monitoring and content of analyses of such waters and their products; requirements for listing an accredited laboratory in the list kept by the State Spa Commission.",
+   "notes": "Still exists in the version effective 1 April 2025. §§ 2 to 13 each correspond to one of the delegated items; monitoring intervals are also contemplated by § 14 ods. 1 písm. b) of the Act."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 12 ods. 1 písm. d)",
+   "regulation_quote": "preukázanie vykonávania fyzikálno-chemických, chemických, mikrobiologických a biologických analýz prírodných liečivých vôd a prírodných minerálnych vôd za posledných dvadsať rokov.",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 53 písm. a) zákona č. 538/2005 Z. z.",
+   "delegation_quote": "požiadavky pre zápis akreditovaného laboratória do zoznamu vedeného Štátnou kúpeľnou komisiou",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers requirements for listing, so the subject matter is formally within it. The requirement, however, is not a measure of technical competence that can be acquired: an accredited laboratory without twenty years of analysing these particular waters cannot be listed, whatever its accreditation and proficiency-test results (letters a) to c)). It works as a closure of the market to new entrants. A restriction of that intensity on the right to conduct business (Art. 35 ods. 1 and 2, Art. 13 ods. 2 and 4 of the Constitution) is arguably beyond what an open delegation to set 'požiadavky' lets a ministry impose.",
+   "practical_consequence": "An accredited laboratory refused entry in the list could challenge the refusal before an administrative court and ask it to refer the decree provision under Art. 144(2); the ordinary courts or a qualified petitioner could also raise EU free-movement and proportionality arguments. If § 12 ods. 1 písm. d) lost effect, listing would depend on accreditation and proficiency testing. Public-health risk from the defect itself is negligible.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 46 of Act 538/2005 (who may perform analyses and the effect of listing) was supplied only for ods. 3, which refers to a list kept by the Ministry while § 53 písm. a) refers to the State Spa Commission; the legal effect of not being listed could therefore not be verified. The statutory definitions of natural medicinal and mineral water and the text of Directive 80/777/EEC and its successor 2009/54/EC were not supplied, so the microbiological and other transposed requirements were not checked against them. The finding rests on proportionality, on which no case law was supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A099"
+ }
+}

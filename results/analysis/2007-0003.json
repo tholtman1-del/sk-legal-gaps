@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree No. 3/2007 of the Ministry of Health declaring level I and II protection zones of natural mineral sources in Nová Ľubovňa (territory, maps, boundary description, hydrogeological structure) and listing activities prohibited in them, some of them only unless a stated condition is met.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection zones of natural medicinal sources, natural mineral sources and therapeutic climatic conditions, and the types of prohibited activities.",
+   "notes": "Same subject matter is delegated a second time in § 26 ods. 5 of the Act (not cited); § 9 ods. 6 also provides for protection zones to be set by decree."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha č. 5, ochranné pásmo II. stupňa, bod 10",
+   "regulation_quote": "vykonávať ťažbu dreva bez písomného súhlasu odborného lesného hospodára2) a schváleného projektu ťažby Ministerstvom zdravotníctva Slovenskej republiky.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "delegation_quote": "ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "A ban on logging, or a ban conditional on requirements that already exist in law, is a type of prohibited activity. Requiring a logging project approved by the Ministry of Health goes further: it creates a new approval procedure and a new competence of the ministry, with no rules on the application, criteria or remedy. The delegation covers only the zones and the types of prohibited activities, and under Art. 2 ods. 2 of the Constitution a state body's competence must rest on a statute. The forest manager's consent is referred to the forest legislation (footnote 2); no such reference supports the ministry's approval.",
+   "practical_consequence": "Forest owners and users in the level II zone are affected. A person sanctioned for logging without the ministry-approved project could argue that the decree cannot impose that requirement and ask the court to refer the point under Art. 144(2). The likely result is that the approval requirement is set aside, leaving general forest and water protection rules. Logging could then proceed without the ministry's check of its effect on the mineral source.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The provisions of Act 538/2005 on protection zones beyond the delegations (in particular any power of the Ministry of Health to give binding opinions, approvals or exemptions for activities in the zones) were not supplied; such a provision would remove the finding and would also explain the 'stanovisko' of the ministry in level I point 9. The supplied text of annex 5 lacks the heading introducing the second list; it was read as the level II list. The maps (annexes 1 and 2) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A099"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree No. 27/2006 of the Ministry of Health (consolidated text as in force on 1 July 2013, amended by 541/2008 and 177/2013) on the method of paying for abstraction of water from natural medicinal and natural mineral sources (cashless payment to the ministry's account, separate payment per use permit, variable symbol) and the rates per cubic metre by type of use.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. c) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of paying for abstraction of water from a natural medicinal or mineral source and the payment rates.",
+   "notes": "Still exists in the version effective 1 April 2025; § 25 ods. 5 of the Act contains a parallel delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 25 ods. 1 to 4 of Act 538/2005 (who pays, for which uses, exemptions and due dates) was not supplied, so consistency of the rate categories with the Act could not be checked. The annex with the variable-symbol example was not reproduced. § 1 ods. 3 and ods. 4 overlap for mineral sources; this is a drafting inconsistency, not a question of statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A099"
+ }
+}

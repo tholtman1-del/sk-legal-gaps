@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government Regulation No. 446/2006 (consolidated text in force on 1 March 2012, amended by 58/2012) issuing the statute of the Vysoké Tatry spa town: extent of the spa town and of eight spa territories with boundary descriptions, and measures protecting the spa town (limits on buildings, forest management, prohibitions in spa territories, maintenance of buildings and undeveloped land).",
+ "basis_assessment": [
+  {
+   "citation": "§ 35 ods. 10 zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky (nariadením)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Recognition of a spa town and issue of its statute by government regulation.",
+   "notes": "§ 35 ods. 3 provides that the extent of the spa territory is set in the statute, ods. 6 that the statute must respect the prohibitions of ods. 5, and ods. 9 that municipalities must implement and observe the 'opatrenia ním určené', so the Act presupposes protective measures in the statute."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 35 of Act 538/2005 was supplied; the provisions setting out the mandatory content of a spa-town statute (if any, e.g. in the following section) were not. The protective measures, in particular the duty to keep undeveloped land in spa territories 'ako park' (ods. 5) and the open-ended prohibition of any other activity that may negatively affect climate and air quality (ods. 4 písm. d)), go beyond the list in § 35 ods. 5 of the Act and would need to be checked against such a provision for statutory coverage (Art. 13 ods. 1, Art. 20 of the Constitution) and legal certainty. They are not flagged because § 35 ods. 9 expressly contemplates measures set by the statute. The boundary figures (obrázky 1 to 9) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A099"
+ }
+}

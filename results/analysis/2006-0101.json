@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree No. 101/2006 of the Ministry of Health (consolidated text in force on 1 December 2022, amended by 342/2010, 176/2013, 337/2018 and 320/2022) on the minimum material, technical and personnel equipment of natural medicinal spas and spa sanatoria (annexes 1 and 2) and indications by natural medicinal water and therapeutic climatic conditions (annex 3).",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. b) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum material, technical and personnel equipment of natural medicinal spas and spa sanatoria, and indications by natural medicinal waters and therapeutic climatic conditions.",
+   "notes": "Still exists in the version effective 1 April 2025; the body of the decree repeats the delegated items. § 34 ods. 1 písm. a) of the Act refers to equipment under such a decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 (material and technical equipment) and 2 (personnel equipment) were not reproduced in the supplied text, and 23 rows of the annex 3 table were omitted, so their content could not be checked for provisions going beyond equipment and indications (for example operating duties or qualification rules belonging to health-care legislation).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A099"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree No. 51/2016 of the Ministry of Education, Science, Research and Sport lists, in an annex, the medical procedures forming part of the medical examination of a top-level athlete (part A) and of a talented athlete (part B); § 2 sets entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 100 ods. 2 zákona č. 440/2015 Z. z. o športe",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo školstva, po dohode s Ministerstvom zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The medical procedures that form part of the medical examination of a top-level athlete and of a talented athlete.",
+   "notes": "Existed in the version effective 1 January 2016; the opening formula records the agreement with the Ministry of Health."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 440/2015 on who must undergo the examination, how often and who pays were not supplied; they do not affect the assessment, since the decree only lists procedures.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A099"
+ }
+}
