@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation (consolidated, as amended by 397/2012 and 312/2014) on animal health requirements for aquaculture animals and products and on prevention and control of certain aquatic animal diseases, transposing Directive 2006/88/EC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture (pôdohospodárstvo), within the limits of § 2 ods. 2.",
+   "notes": "Aquaculture animal health falls within agriculture; Art. 13(1)(c) with Art. 120(2) of the Constitution allows the duties imposed on operators, carriers and others. The control measures are linked by footnotes to powers in Act No. 39/2007 Z. z."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 39/2007 Z. z. and Directive 2006/88/EC were not supplied, so the powers of the veterinary authorities referred to in footnotes and transposition fidelity could not be checked. From general knowledge, not the supplied material: Directive 2006/88/EC was repealed by Regulation (EU) 2016/429 with effect from April 2021, so much of this regulation may now be superseded by directly applicable EU law; this is a matter of EU-law conformity rather than of statutory authority. Internal cross-references (e.g. to § 37/38 vs. § 42/43) look inconsistent, and Annex 3 renders a crustacean disease as 'ichtyoftirióza (choroba bielych škvŕn)', which looks like a mistranslation; these are drafting defects. Parts of Annexes 1, 4 and 5 are not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A090"
+ }
+}

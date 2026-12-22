@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Regulation setting conditions for a one-off support payment to milk producers under Commission Regulation (EU) No 1233/2009: applicant, application and deadline, annex to application, publication of the per-cow rate and of amounts paid.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture, including implementation of certain international treaties.",
+   "notes": "Implements a directly applicable EU market-support regulation in agriculture; the conditions concern eligibility and procedure for an EU benefit."
+  }
+ ],
+ "findings": [],
+ "limitations": "Commission Regulation (EU) No 1233/2009, Council Regulation (EC) No 1290/2005 and Act No. 543/2007 Z. z. were not supplied. § 3 ods. 2 requires publication of amounts paid to individual applicants, who may be natural persons; a limit on privacy could not be introduced by an approximation regulation itself (§ 2 ods. 2 of Act 19/2002), but EU rules on publication of CAP beneficiaries in force at the time or Act 543/2007 may have provided the basis, so it was not reported. According to § 5 the regulation ceased to have effect on 31 August 2010, although the metadata mark it as still in force. Footnote 6 appears to misnumber Regulation (EC) No 1234/2007. The application form annex was not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A090"
+ }
+}

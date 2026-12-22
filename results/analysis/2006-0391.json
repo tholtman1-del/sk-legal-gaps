@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation (consolidated, as amended by 525/2022) setting minimum safety and health requirements for workplaces, transposing Directive 89/654/EEC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace (within the limits of § 2 ods. 2).",
+   "notes": "Art. 13(1)(c) with Art. 120(2) of the Constitution allows the duties imposed on employers."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 89/654/EEC and Act No. 124/2006 Z. z. were not supplied. Some numerical standards in Annex 1 (room heights, air volume, numbers of sanitary fittings) appear more detailed than a minimum-requirements directive; they concern worker protection and were not treated as gaps, but the extent of any national additions could not be verified. Parts of Annex 2 are shortened or omitted in the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A090"
+ }
+}

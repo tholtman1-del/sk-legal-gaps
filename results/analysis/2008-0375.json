@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation repealing Government Regulation No. 524/2004 Z. z. on approval requirements for electro-medical veterinary devices, following Directive 2008/13/EC which repealed Directive 84/539/EEC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture (pôdohospodárstvo).",
+   "notes": "A Government regulation repealing an earlier Government regulation to implement a repealing directive; veterinary equipment falls reasonably within agriculture."
+  }
+ ],
+ "findings": [],
+ "limitations": "Regulation No. 524/2004 Z. z. and Directive 2008/13/EC were not supplied; the regulation contains only repeal, transposition and entry-into-force clauses.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A090"
+ }
+}

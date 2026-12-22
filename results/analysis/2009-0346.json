@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation on the chemical, pharmaceutical and analytical procedures and safety and residue tests for the dossier for marketing authorisation of veterinary medicines, transposing Annex I to Directive 2001/82/EC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of technical regulations and standards.",
+   "notes": "Dossier requirements for veterinary medicines are technical requirements; duties on applicants are allowed by Art. 13(1)(c) of the Constitution."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 2001/82/EC and Acts No. 140/1998 Z. z. and No. 163/2001 Z. z. were not supplied. The annex listing transposed acts is empty in the supplied text. As with the parallel regulation for human medicines, the directive annex and EU scientific guidance are incorporated by dynamic reference. From general knowledge, Directive 2001/82/EC was repealed by Regulation (EU) 2019/6 with effect from January 2022, so the regulation may be superseded by directly applicable EU law.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A090"
+ }
+}
