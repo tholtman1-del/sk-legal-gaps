@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A076"
+ },
+ "regulation_summary": "Decree of the Ministry of Agriculture (amended by 385/2016) on quick-frozen foods: definition, raw materials, permitted cryogenic media, temperature regime, packaging, labelling, sampling and temperature-measurement methods; transposes Directives 89/108/EEC and 92/2/EEC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 of Act 152/1995 (as amended by 349/2011; currently § 3 ods. 1 písm. a), b), d), g))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements on safety, hygiene, composition, quality, technology, packaging, labelling, storage, transport, handling and circulation of foods; principles of sampling and testing.",
+   "notes": "Covers all normative provisions at the time of issue; the current wording (requirements on foods of animal and plant origin, labelling, sampling principles and test methods) still covers them."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the consolidated text in force on 2017-01-01 was supplied, so the changes made by 385/2016 could not be isolated. The repeal clause (§ 10) repeals a measure issued jointly with the Ministry of Health; repeal clauses were not assessed. The EU directives and the additives regulation cited in footnote 1 were not supplied."
+}

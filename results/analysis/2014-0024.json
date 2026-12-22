@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A076"
+ },
+ "regulation_summary": "Decree of the Ministry of Agriculture (amended by 66/2015 and 237/2018) on bakery products, confectionery and pasta: definitions, naming and labelling, quality, placing on the market and storage, permitted negative errors for unpackaged products, mutual-recognition clause.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 of Act 152/1995 (at issue; currently § 3 ods. 1 písm. b) and d))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "At issue: Details of requirements on safety, hygiene, composition, quality, technology, packaging, labelling, storage, transport, handling and circulation of foods. Now: requirements on foods of plant origin and mixed foods, and on food labelling.",
+   "notes": "Covers the definitions, labelling, quality, hygiene, storage and marketing rules."
+  },
+  {
+   "citation": "§ 30 ods. 1 of Act 152/1995",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of certain required characteristics or procedures from a product's technical specification.",
+   "notes": "Valid delegation but no provision of the decree appears to depend on it; surplus citation only."
+  },
+  {
+   "citation": "§ 3 ods. 1 písm. b) of Act 152/1995 (cited by 66/2015)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements on foods of plant origin and mixed foods.",
+   "notes": "The provision exists in the supplied current version."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the consolidated text of 1 September 2018 was supplied, so the changes made by 66/2015 and 237/2018 could not be isolated. The permitted negative errors for unpackaged bakery and confectionery products (§ 10, annex 2) border on metrology; they were not reported because the delegation on quality and circulation can carry them, but metrology legislation was not supplied. The mutual-recognition clause in § 12 ods. 1 was treated as a scope rule."
+}

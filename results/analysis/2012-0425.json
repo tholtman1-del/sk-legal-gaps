@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A076"
+ },
+ "regulation_summary": "Decree of the Ministry of Agriculture on fishery products: naming and labelling, live freshwater market fish, harvesting and holding of fish, storage and refreezing, fish fingers and similar products, and an annex of minimum weights and yields.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 of Act 152/1995 (as amended by 349/2011)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on safety, hygiene, composition, quality, technology, packaging, labelling, storage, transport, handling and circulation of foods.",
+   "notes": "Covers the labelling, quality, hygiene and handling rules in §§ 2-5 and the weight and yield values in the annex. It does not extend to prohibiting imports."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha, poznámka k tabuľke (*)",
+   "regulation_quote": "* Označené sladkovodné trhové ryby nemožno dovážať v živom stave.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 3 ods. 1 zákona č. 152/1995 Z. z.",
+   "delegation_quote": "Podrobnosti o požiadavkách na bezpečnosť, hygienu, požiadavky na zloženie a kvalitu potravín, zložky [...] ich skladovanie, prepravu, manipulovanie s nimi a ich obeh",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The note under the annex table bans the import in live state of the marked species (among them bufalo čierny, bufalo veľkoústy, ostračka veľkoústa, sumček škvrnitý). § 3 ods. 1 allows the Ministry to set details of food requirements, including circulation; an outright import ban by species is a trade restriction, not a detail of a food requirement. The same act (§ 7a ods. 3 in the supplied versions) provides that restrictions on the free movement of foods to protect legitimate national interests may be laid down by a Government regulation, which points against a ministerial decree doing it. No body paragraph of the decree supports the ban, and the decree states no food-safety ground for it.",
+   "practical_consequence": "An importer of live fish of these species who is refused or sanctioned could argue before an administrative court that the ban lacks statutory authority (Art. 13 and Art. 123 Constitution); the court could refer the question to the Constitutional Court (Art. 144 ods. 2), or an entitled applicant under Art. 130 could petition. The likely result would be loss of effect of the note only. Other law (veterinary, fisheries or invasive-species rules) may independently restrict such imports.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Six rows of the annex table were truncated. Legislation on fisheries, veterinary checks and nature protection, which might independently restrict live imports of these species, was not supplied. Compatibility with EU free-movement rules was not assessed."
+}

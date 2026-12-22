@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A076"
+ },
+ "regulation_summary": "Decree of the Ministry of Agriculture on edible cereals and milled cereal products: permitted negative quantity errors, definitions, quality requirements, naming and labelling, classification.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 of Act 152/1995",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on safety, hygiene, composition, quality, technology, packaging, labelling, storage, transport, handling and circulation of foods.",
+   "notes": "Covers the quality, composition, labelling and classification rules, including the annexes. The permitted negative errors in § 2 can be read as packaging requirements."
+  },
+  {
+   "citation": "§ 30 ods. 1 of Act 152/1995",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of certain required characteristics or procedures from a product's technical specification (quality-scheme context).",
+   "notes": "Valid delegation but no provision of the decree appears to need it; surplus citation only."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 21 of the Metrology Act 142/2000 and Decree 207/2000 (footnotes 1 and 2) were not supplied. The permitted negative quantity errors for packages without the „e“ mark (§ 2, annex 1) border on metrology; they were not reported because § 3 ods. 1 covers packaging requirements, but this could not be checked against the metrology rules. Part of the annex No. 10 table (28 rows) was truncated."
+}

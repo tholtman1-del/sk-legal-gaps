@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A076"
+ },
+ "regulation_summary": "Decree of the Ministry of Agriculture on processed fruit and vegetables, edible mushrooms, oilseeds, nuts and potatoes: definitions, quality and composition limits, marketable mushroom species, storage, transport and labelling rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 of Act 152/1995",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of requirements on safety, hygiene, composition, quality, technology, packaging, labelling, storage, transport, handling and circulation of foods.",
+   "notes": "Covers the quality, composition, labelling, storage, transport and marketing rules, including the positive list of marketable mushrooms (safety and circulation)."
+  },
+  {
+   "citation": "§ 30 ods. 1 of Act 152/1995",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of certain required characteristics or procedures from a product's technical specification.",
+   "notes": "Valid delegation but no provision of the decree appears to depend on it; surplus citation only."
+  }
+ ],
+ "findings": [],
+ "limitations": "EU marketing standards (Regulation 543/2011), additive and contaminant rules were not supplied, so consistency with them was not checked. The mutual-recognition clause in § 14 ods. 1 was treated as a scope rule."
+}
