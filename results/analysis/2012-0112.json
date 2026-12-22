@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A132"},
+ "regulation_summary": "Decree of the Statistical Office issuing the Statistical Code List of Countries (consolidated as of 1 December 2019, amended by 108/2014 and 402/2019), repealing decree 377/2010.",
+ "basis_assessment": [
+  {"citation": "§ 19 ods. 2 zákona č. 540/2001 Z. z.", "is_valid_delegation": true, "addressee": "Štatistický úrad Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Issuing classifications and code lists by decree", "notes": "The same delegation is cited by both amending decrees and still exists in the current act. A country code list is a code list within its meaning."}
+ ],
+ "findings": [],
+ "limitations": "The annex is heavily shortened (228 rows omitted), so individual entries were not reviewed. The amending decrees' own texts were not supplied separately; only the consolidated text was assessed."
+}

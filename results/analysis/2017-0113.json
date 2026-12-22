@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A132"},
+ "regulation_summary": "Government regulation defining the fields of state service: nine general fields and the special fields, with numeric codes.",
+ "basis_assessment": [
+  {"citation": "§ 10 ods. 2 zákona č. 55/2017 Z. z.", "is_valid_delegation": true, "addressee": "Vláda Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Establishing the fields of state service (offices listed in § 15 ods. 2 písm. a) to d), h) and i) set their own fields by service regulations)", "notes": "The regulation only lists fields of state service and matches the delegation."}
+ ],
+ "findings": [],
+ "limitations": "The supplied text carries no consolidation or amendment note, although some listed fields may have been added by later amendments; their amending instruments were not supplied."
+}

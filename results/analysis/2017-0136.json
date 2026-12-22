@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A132"},
+ "regulation_summary": "Decree of the Government Office on details of civil service appraisal (consolidated as of 1 July 2025): the evaluator's procedure, appraisal areas, descriptions of the five result grades, administrative arrangements and a model form.",
+ "basis_assessment": [
+  {"citation": "§ 123 ods. 10 zákona č. 55/2017 Z. z.", "is_valid_delegation": true, "addressee": "Úrad vlády Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of the evaluator's procedure in annual, repeated and partial appraisal, appraisal areas, appraisal results and administrative arrangements (the version in force from 2025/2026 no longer mentions the appraisal commission or the general secretary)", "notes": "§ 1 of the decree tracks the current wording of the delegation. §§ 2, 3, 4 and 7 each fall under one of the delegated matters."}
+ ],
+ "findings": [],
+ "limitations": "The annex (model appraisal form) is not supplied. §§ 75 and 122 of the act were not supplied, so the definition of the evaluator as the direct superior (§ 1 písm. a)) was not checked against them. The closing sentence of § 4 ods. 5 (no improvement can be expected after an unsatisfactory repeated appraisal) is descriptive text under the delegation on appraisal results; its interaction with the discretion to dismiss under § 75 ods. 1 písm. e) could not be assessed."
+}

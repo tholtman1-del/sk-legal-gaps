@@ -1,0 +1,9 @@
+{
+ "_meta": {"mode": "session", "batch": "A132"},
+ "regulation_summary": "Decree of the Statistical Office issuing the statistical classification of general government expenditure (SK COFOG), providing that it is first applied to the 2015-2017 general government budget proposal and repealing decree 195/2003.",
+ "basis_assessment": [
+  {"citation": "§ 19 ods. 2 zákona č. 540/2001 Z. z.", "is_valid_delegation": true, "addressee": "Štatistický úrad Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Issuing classifications and code lists by decree", "notes": "SK COFOG is a statistical classification. § 19 ods. 3 itself provides that classifications also bind where a special regulation so provides, which covers use in budgeting."}
+ ],
+ "findings": [],
+ "limitations": "§ 2 (first application to the 2015-2017 budget proposal) is a temporal application rule; it relies on a special act (presumably the budgetary rules legislation) requiring use of the classification in budgeting, which was not supplied. It was not treated as an independent obligation."
+}
