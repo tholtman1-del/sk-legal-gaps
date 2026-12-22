@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Measure (výnos) 328/2010 of the Ministry of Labour, Social Affairs and Family repealing its own measure 316/2010 on the extension of a higher-level collective agreement.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 1 zákona č. 2/1991 Zb. o kolektívnom vyjednávaní v znení zákona č. 564/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (práce, sociálnych vecí a rodiny)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Extension, on a proposal of the contracting parties, of a higher-level collective agreement to all employers in a sector by a generally binding legal regulation.",
+   "notes": "The provision does not mention repeal. The power to issue the extension is ordinarily read to include the issuer's power to repeal its own regulation, so the measure is covered. Its only content is the repeal, which was spent on taking effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "Measure 316/2010 and the reasons for its repeal were not supplied, so it could not be assessed whether the repeal affected entitlements already acquired or was meant to correct an unlawful extension.",
+ "_meta": {"mode": "session", "batch": "A072"}
+}

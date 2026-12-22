@@ -1,0 +1,41 @@
+{
+ "regulation_summary": "Decree 207/2016 of the Ministry of Justice on details of enforcement of decisions concerning minors under the Civil Non-Contentious Procedure Code (161/2015): foreign titles, the court's procedure and excusable reasons for non-compliance, reports, warnings, stopping of family benefits, removal of the child, cooperation of police, schools, health providers and child-protection bodies, transport, minutes and audio-video recording.",
+ "basis_assessment": [
+  {
+   "citation": "§ 392 zákona č. 161/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR po dohode s MPSVR SR, MŠVVaŠ SR a MV SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the enforcement of decisions in matters of minors.",
+   "notes": "The opening formula records agreement with all three ministries. Covers the practical organisation of enforcement, content of warnings, reports and minutes, cooperation and transport. A 'details' delegation does not allow new obstacles to enforcement, disapplication of statutory provisions or new interferences with fundamental rights."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 5",
+   "regulation_quote": "Ak súd zistí až po vydaní uznesenia o nariadení výkonu rozhodnutia, že existujú ospravedlniteľné dôvody podľa odseku 1, súd nepostupuje podľa § 379, 382 a 383 zákona a neuskutoční sa výkon rozhodnutia.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 392 zákona č. 161/2015 Z. z.",
+   "delegation_quote": "ustanoví podrobnosti o výkone rozhodnutia vo veciach maloletých",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree orders the court not to apply three named provisions of the statute and not to carry out an ordered enforcement whenever excusable reasons for non-compliance are found. Deciding when statutory enforcement steps (summons, fine, stopping of benefits) are suspended and when an ordered enforcement is not carried out is a primary rule, not a detail of enforcement. Unless §§ 379 to 390 of the act themselves make these steps conditional on the absence of excusable reasons, the decree creates an obstacle to enforcement additional to the statutory grounds for postponing or discontinuing it. Those sections were not supplied, so this needs checking against them.",
+   "practical_consequence": "A parent or other entitled person whose contact or custody decision is not enforced because of this rule could challenge the inaction, including by a constitutional complaint about delay and family life; the court is bound by the statute and not by a conflicting decree (Art. 144(1)) and could disregard the provision or refer it. In practice it may delay or block enforcement of decisions protecting the child's contact with a parent.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 17 ods. 1 to 3",
+   "regulation_quote": "Súd zabezpečí zaznamenávanie priebehu odňatia dieťaťa pomocou technických zariadení a prostriedkov určených na zaznamenávanie zvuku a obrazu.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 392 zákona č. 161/2015 Z. z.",
+   "delegation_quote": "ustanoví podrobnosti o výkone rozhodnutia vo veciach maloletých",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree requires every removal of a child to be recorded in sound and image, showing the behaviour of the parties and the behaviour and views of the minor, and to be kept with the court file. This is a serious interference with the privacy and personal data of the child, the parents and bystanders, possibly inside a dwelling. Limits on fundamental rights may be set only by statute (Art. 13(2), Art. 19 of the Constitution). Nothing in the supplied material shows a statutory rule on recording; a delegation for details of enforcement does not itself authorise one. The counter-argument is that the recording documents a judicial act in the interest of the child and may rest on general rules on court records or on a provision of the act not supplied.",
+   "practical_consequence": "A parent, the child's guardian or a recorded third person could object to the recording or its use, seek protection of personal data or personality rights, or raise the point in a constitutional complaint; a court could refer the rule. A successful challenge would remove the legal basis for routine recording and put in question the use of recordings as evidence.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 392 of Act 161/2015 was supplied. §§ 370 to 391 of the act (conditions of enforcement, cooperation duties under § 388, postponement and discontinuance), the general rules of the Civil Contentious Procedure Code on urgent measures and court recordings, and Act 97/1963 were not checked. The ordering of counselling by urgent measure in § 3 ods. 3 and § 4, and the cooperation duties of schools, employers and health providers in §§ 12 and 13, were not flagged on the assumption that the statutes provide the underlying powers and duties. § 2, especially the second sentence of ods. 3 on enforcing a foreign title not previously recognised, concerns recognition and enforceability rather than details of enforcement; it was not flagged because it appears to summarise Act 97/1963, international treaties and Regulation 2201/2003, whose texts were not available to confirm this.",
+ "_meta": {"mode": "session", "batch": "A072"}
+}
