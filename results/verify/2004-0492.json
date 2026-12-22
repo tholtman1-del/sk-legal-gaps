@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 33 písm. d) delegates 'podrobnosti' of expert valuation methods, and the decree itself sets the method: the formula for the replacement value with each coefficient defined, and for buildings VŠH = TH . kPD with a list of the factors to be weighted. The catalogues are publicly published price data, comparable to the Statistical Office indices the same annex uses, and the chosen indicator must be identified and verifiable. The expert is not tied to them absolutely: an indicator for an object not in the catalogues may be built from a price calculation or acquisition costs. The kPD factors apply only 'spravidla' and include 'názor znalca' and 'iné faktory', so the ministry's methodology supplements rather than replaces the decree's rule. Against this, the decree makes catalogues and a methodology 'určené ministerstvom' part of the binding procedure although they are not issued as generally binding regulations, can be changed without promulgation and strongly affect the result; nothing in § 33 písm. d) allows that transfer.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic nullity, and valuations made under the designated sources are not invalid for that reason alone. A party disputing a valuation could argue that the ministry's catalogue or methodology is not binding law and support a differently reasoned expert opinion; a court could accept it or refer the words 'určených ministerstvom' / 'určenej ministerstvom' to the Constitutional Court. A successful challenge would affect those words, not the valuation method as a whole.",
+   "human_checks": [
+    "Identify the instruments by which the ministry designates the catalogues and the kPD methodology, and whether they are published and where.",
+    "Check the whole of Act 382/2004 and its successor provisions for any power of the ministry to designate or publish valuation methodologies or catalogues (only § 33 and § 7 ods. 3 were supplied).",
+    "Search Constitutional Court and Supreme Court case law on decree 492/2004 and on references from decrees to ministry-determined methodologies.",
+    "Verify against the current text of annex 3 that the wording 'určených ministerstvom' and 'určenej ministerstvom' is unchanged and whether it came from the original decree or an amendment."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The supplied § 7 ods. 3 of Act 382/2004 shows that the Act itself recognises a separate category, a legal person listed as an expert organisation 'oprávnenú hodnotiť majetok podniku ako celok a časti podniku', with at least three experts. A holding above 20 % carries influence over the whole company and is valued by enterprise methods that draw on several fields, so requiring a legal-person expert can be presented as a detail of the procedure for valuing enterprise property under § 33 písm. d). It does not bar natural persons from the profession; they may work within the expert organisation. Against this, a holding of just over 20 % is not the enterprise as a whole or an organisational part of it, § 7 ods. 3 regulates listing and does not expressly reserve any valuation to organisations, and § 33 písm. d) speaks of methods and procedures, not of who may perform them.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. The point could arise where an opinion on such a holding by a natural-person expert is rejected, or where a natural-person expert challenges the restriction; a court could refer the sentence under Art. 144(2). Effects would be confined to who may sign opinions on holdings above 20 %.",
+   "human_checks": [
+    "Read the provisions of Act 382/2004 (and of its predecessor in force in 2004) on the competence of expert organisations to see whether valuation of enterprises or large holdings is reserved to them by statute (only § 7 ods. 3 and § 33 were supplied).",
+    "Check whether the sentence dates from 2004 or was added by an amendment, and which enabling wording applied then.",
+    "Read the special laws that require these valuations for any statutory requirement of a legal-person expert.",
+    "Check ministry practice and case law on opinions by natural-person experts on holdings above 20 %."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V053"}
+}
