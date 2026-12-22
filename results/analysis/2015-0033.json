@@ -1,0 +1,76 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment (in agreement with the Ministry of Economy) under the Mining Act 44/1988: procedure for geological exploration of exclusive deposits, classification and calculation of reserves and their submission for approval, certificate of an exclusive deposit, records and balance of reserves, identification and register of old mine workings, and geological documentation in mining.",
+ "basis_assessment": [
+  {
+   "citation": "§ 11 ods. 4 zákona č. 44/1988 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure for geological exploration of exclusive deposits with regard to protection and rational use of mineral wealth.",
+   "notes": "Covers § 1."
+  },
+  {
+   "citation": "§ 14 ods. 4 zákona č. 44/1988 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Classification and calculation of reserves of exclusive deposits.",
+   "notes": "Covers §§ 2-7 and Annex 1; does not extend to the certificate of an exclusive deposit (§ 9) and only doubtfully to the submission and approval rules in § 8."
+  },
+  {
+   "citation": "§ 29 ods. 6 zákona č. 44/1988 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Keeping of records of reserves of exclusive deposits.",
+   "notes": "Covers §§ 10-12 and Annexes 2-4."
+  },
+  {
+   "citation": "§ 35 ods. 5 zákona č. 44/1988 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Identification of old mine workings and keeping of their register.",
+   "notes": "Covers §§ 13-14."
+  },
+  {
+   "citation": "§ 39 ods. 3 druhá veta zákona č. 44/1988 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky po dohode s Ministerstvom hospodárstva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on geological documentation.",
+   "notes": "Covers § 15; the required agreement is recited in the opening formula."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 9 ods. 1 and 2",
+   "regulation_quote": "Návrh na vydanie osvedčenia o výhradnom ložisku obsahuje",
+   "gap_type": "NO_STATUTORY_BASIS",
+   "closest_delegation": "§ 14 ods. 4 zákona č. 44/1988 Zb.",
+   "delegation_quote": "Klasifikáciu a výpočet zásob výhradných ložísk podrobnejšie ustanoví Ministerstvo životného prostredia Slovenskej republiky všeobecne záväzným právnym predpisom.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 9 (headed 'k § 6 ods. 1 zákona') prescribes the contents of the application for a certificate of an exclusive deposit, including a map in five copies, and the contents of the certificate itself. None of the five cited delegations concerns this certificate: they cover exploration procedure, classification and calculation of reserves, records of reserves, old mine workings and geological documentation. No other enabling clause supplied covers it either; § 5 ods. 6 concerns a different certificate (suitability of rock structures) and is addressed to the Government. Art. 123 of the Constitution requires express empowerment.",
+   "practical_consequence": "Applicants for a certificate (holders of exploration areas) are bound by content requirements with no delegation behind them. An applicant whose request was refused or stayed for not meeting § 9 ods. 1 could challenge the decision in the administrative courts, which could refer § 9 to the Constitutional Court under Art. 144 ods. 2; a petition under Art. 130 is also possible. Loss of effect of § 9 would leave the certificate governed by § 6 of the act alone. Realistic harm is small.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 8 ods. 1 and 2",
+   "regulation_quote": "Výpočet zásob vypracovaný podľa § 7 ods. 1 odovzdá organizácia ministerstvu, ak sa schválené zásoby výhradného ložiska, zmenšené o vydobyté zásoby, zmenia o viac ako 15 %.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 14 ods. 4 zákona č. 44/1988 Zb.",
+   "delegation_quote": "Klasifikáciu a výpočet zásob výhradných ložísk podrobnejšie ustanoví Ministerstvo životného prostredia Slovenskej republiky",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 8 regulates assessment and approval ('k § 14 ods. 3 zákona'), whereas § 14 ods. 4 delegates only classification and calculation. § 14 ods. 3 states that the ministry 'posudzuje a schvaľuje' the calculation of reserves without exception. The decree (1) requires the organisation to supply an opponent's expert opinion by a qualified person ('spolu s oponentským posudkom') and (2) confines submission of recalculations under § 7 ods. 1 to changes of more than 15 %, so that smaller changes are not assessed or approved, which narrows the statutory rule.",
+   "practical_consequence": "Affects mining organisations, which bear the cost of the opponent's opinion, and the state's control over reported reserves (relevant to protection of deposits and to write-offs). An organisation could contest a refusal to approve a calculation for lack of the opinion before an administrative court, which could refer the provision under Art. 144 ods. 2. The finding would fall away if the Geological Act or another statute itself required the opinion or limited approval to material changes.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§§ 6, 23 and 31 of Act 44/1988 and the Geological Act 569/2007 were not supplied; either could contain a delegation or a duty relevant to §§ 8 and 9. Annex 2 is only a heading in the supplied text. § 14 ods. 4 of the decree lists who is given data from the collection of documents of the register; read as exhaustive it would limit access to information without statutory basis, but it can be read consistently with the Freedom of Information Act 211/2000 and was not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A043"
+ }
+}

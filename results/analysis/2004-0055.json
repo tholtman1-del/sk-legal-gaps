@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment on the required contents of operating rules of public water mains and public sewers, including trial-operation rules, content annexes and recommended concentration limits for industrial wastewater discharged to sewers.",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 ods. 4 zákona č. 442/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (životného prostredia SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Required elements (náležitosti) of operating rules of public water mains and public sewers.",
+   "notes": "Valid delegation. § 33 ods. 1 and 2 of the act already list core contents, including the maximum permissible pollution level of industrial wastewater, which supports § 3 ods. 10 and Annex 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 15, 16 and 23 of Act 442/2002 were not supplied, so it could not be checked whether they impose the duty to operate according to the operating rules (§ 1 ods. 1 last sentence) or govern pollution limits (Annex 3). Annex 3 states limit values expressly as recommended values that may be raised, lowered or extended, so it was treated as guidance on the content of the rules rather than as binding limits outside the delegation. Annexes 1 and 2 require date and place of birth and residence address of natural persons (investors, decisive customers and producers); whether another statute authorises processing that data could not be checked and it was not flagged, the document being an internal operating record.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A043"
+ }
+}
