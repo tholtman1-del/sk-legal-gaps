@@ -1,0 +1,368 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment 170/2021 implementing Act 543/2002 on nature and landscape protection: habitat and species lists, consent conditions, species protection, records, certificates of origin and marking, caves, Natura 2000 assessment, felling of woody plants, marking of protected areas, documentation, qualified persons, nature guard, uniforms, social values and state compensation for damage caused by animals.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 4",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of habitats of European and national importance; details of conditions for consent and of the compensatory measures under § 6(3).",
+   "notes": "Covers § 1 and Annex 1; the payment option in § 1(4) is questioned."
+  },
+  {
+   "citation": "§ 7 ods. 7",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of conditions for consent under § 7(3); list of non-native species needing no consent.",
+   "notes": "Covers § 2, Annexes 2-3 and the time- and area-limited exemption in § 47(1)."
+  },
+  {
+   "citation": "§ 17 ods. 2",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of species of European and national importance for which protected areas are declared.",
+   "notes": "Covers § 9."
+  },
+  {
+   "citation": "§ 24 ods. 22",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the application for consent to open a cave to the public and of the opening itself.",
+   "notes": "Covers § 18, except that § 18(4)(a) narrows the permitted purposes."
+  },
+  {
+   "citation": "§ 28 ods. 16",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of appropriate assessment and compensatory measures.",
+   "notes": "Covers §§ 19-20 and Annexes 16-17."
+  },
+  {
+   "citation": "§ 28a ods. 9",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Not determinable: text not supplied.",
+   "notes": "§ 28a is not among the supplied provisions; § 21 takes effect on 1 September 2021."
+  },
+  {
+   "citation": "§ 33 ods. 1",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Power to declare species of European/national importance protected.",
+   "notes": "Covers § 3."
+  },
+  {
+   "citation": "§ 33 ods. 2",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Power to declare protected minerals and fossils.",
+   "notes": "Covers the lists in § 10 and Annexes 8-9."
+  },
+  {
+   "citation": "§ 33 ods. 5",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Extent of protection of species declared under § 33(1) and (2).",
+   "notes": "Also capable of supporting the transitional relief in § 47(2) for newly listed species."
+  },
+  {
+   "citation": "§ 34 ods. 4",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of species protection of protected plants.",
+   "notes": "Covers § 4."
+  },
+  {
+   "citation": "§ 35 ods. 5",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of bird species to which the ban in § 35(1)(e) does not apply.",
+   "notes": "Covers § 6 and Annex 6. It does not delegate exemptions from the record or origin-certificate duties."
+  },
+  {
+   "citation": "§ 35 ods. 9",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of species protection of protected animals; list of species whose death must be proved.",
+   "notes": "Covers § 5; § 5(3) is questioned."
+  },
+  {
+   "citation": "§ 36 ods. 2",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of prohibited capture and killing methods.",
+   "notes": "Covers § 7."
+  },
+  {
+   "citation": "§ 37",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of selected species, selected conditions of species protection and details, after consultation with the Ministry of Agriculture.",
+   "notes": "Covers § 8 and Annex 7."
+  },
+  {
+   "citation": "§ 38 ods. 10",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of protection, collection and social valuation of protected minerals and fossils.",
+   "notes": "Covers § 10 and § 41."
+  },
+  {
+   "citation": "§ 41 ods. 15",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of record keeping; content and templates of the plant list, species card and breeding book.",
+   "notes": "Covers §§ 11-13, but not exemptions from the duty to keep records."
+  },
+  {
+   "citation": "§ 42 ods. 15",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content and template of the certificate of origin and the procedure for obtaining and filling it in.",
+   "notes": "Covers § 14, but not exemptions from the certificate duty."
+  },
+  {
+   "citation": "§ 43 ods. 5",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Methods, deadlines, species, cases of no marking and other details of unambiguous marking.",
+   "notes": "Covers § 17, including the exceptions in § 17(5)."
+  },
+  {
+   "citation": "§ 47 ods. 13",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of protection and care of woody plants, conditions of felling consent, content of the notification and marking of felling.",
+   "notes": "Covers § 22 except § 22(9). The automatic check reports that the delegation later moved to ods. 14."
+  },
+  {
+   "citation": "§ 51 ods. 10",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of keeping the state list (presumed).",
+   "notes": "The supplied version of § 51 places this delegation in ods. 8; ods. 10 was not supplied. The subject matter of § 23 is covered by the delegation shown in ods. 8."
+  },
+  {
+   "citation": "§ 52 ods. 5",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of marking specially protected parts of nature.",
+   "notes": "Covers § 24 and Annex 19."
+  },
+  {
+   "citation": "§ 54 ods. 27",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of nature and landscape protection documentation.",
+   "notes": "Covers §§ 25-30 and Annexes 20-30."
+  },
+  {
+   "citation": "§ 55 ods. 9",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of entry into, and keeping of, the list of professionally qualified persons.",
+   "notes": "Covers § 31."
+  },
+  {
+   "citation": "§ 56 ods. 7",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Template of the notification and of the report under § 56(3).",
+   "notes": "Covers templates only; § 32(2) second sentence goes further."
+  },
+  {
+   "citation": "§ 61 ods. 8",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Ministry: conditions of land exchange and buy-out (in cooperation with other bodies) and of lease and contractual care.",
+   "notes": "Covers § 33. The other matters in ods. 8 belong to the Government."
+  },
+  {
+   "citation": "§ 65a ods. 2 písm. c)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the records of found, injured or dead protected animals.",
+   "notes": "Covers § 16."
+  },
+  {
+   "citation": "§ 65a ods. 3",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Further details of the content of the register of protected animals and plants held.",
+   "notes": "Covers § 15."
+  },
+  {
+   "citation": "§ 72 ods. 9",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of entry into the list of nature guard members.",
+   "notes": "Covers § 34(1)-(2)."
+  },
+  {
+   "citation": "§ 74 ods. 3",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Templates of the nature guard card and badge.",
+   "notes": "Covers § 35 and Annexes 33-34."
+  },
+  {
+   "citation": "§ 80 ods. 2",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of uniforms and identification of nature protection staff and the value of the uniform.",
+   "notes": "Covers §§ 36-37."
+  },
+  {
+   "citation": "§ 95 ods. 4",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Social value of protected species, woody plants, minerals, fossils and habitats.",
+   "notes": "Covers §§ 38-43 and the related annexes."
+  },
+  {
+   "citation": "§ 97 ods. 1",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of animals for whose damage the State is liable.",
+   "notes": "Covers § 44 and Annex 39."
+  },
+  {
+   "citation": "§ 98 ods. 1",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of adequate preventive measures.",
+   "notes": "Covers § 45."
+  },
+  {
+   "citation": "§ 100 ods. 5",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements of the damage compensation application and supporting documents.",
+   "notes": "Covers § 46."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 22 ods. 9",
+   "regulation_quote": "Doklady podľa odseku 8 písm. c) sa nevyžadujú, ak ide o žiadosť o vydanie súhlasu na výrub dreviny z dôvodu umiestnenia stavby, pre ktorú možno pozemok, na ktorom drevina rastie, vyvlastniť.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 47 ods. 13 (with § 47 ods. 3) of Act 543/2002",
+   "delegation_quote": "Súhlas na výrub dreviny sa môže v odôvodnených prípadoch vydať len po posúdení ekologických a estetických funkcií dreviny a vplyvov na zdravie človeka a so súhlasom vlastníka alebo správcu, prípadne nájomcu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 47(3) makes the consent of the landowner (administrator or tenant) a condition of a felling consent where the applicant is someone else. § 22(8)(c) lists that consent and proof of title as part of the application; § 22(9) then dispenses with both wherever the land could be expropriated for the planned structure, even though no expropriation need have taken place. The delegation covers details of the conditions for consent, not the removal of a statutory condition. Special acts given as examples in footnote 10 may authorise felling on others' land in particular projects, but the decree states a general exception.",
+   "practical_consequence": "A felling consent for a road, line or other expropriable structure could be issued without the owner's knowledge or consent, and felled trees cannot be restored. The owner could challenge the consent in administrative proceedings and the administrative court, which may disapply the decree or refer it under Art. 144(2); persons with standing under Art. 130 could petition the Constitutional Court (property, Art. 20; Art. 123).",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 14 ods. 1 druhá veta",
+   "regulation_quote": "Preukaz o pôvode sa nevydá pre chránené živočíchy, ktoré sú umiestnené v zariadeniach na záchranu chránených živočíchov uvedených v § 45 ods. 1 písm. c) a d) zákona na dobu kratšiu ako 12 mesiacov a pre druhy vtákov uvedené v prílohe č. 6 a v osobitnom predpise.3)",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 42 ods. 15 of Act 543/2002",
+   "delegation_quote": "Obsah a vzor preukazu o pôvode a postup pri zabezpečovaní a vypĺňaní preukazu o pôvode ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 42(4) states without exception 'Držiteľ živých plazov, vtákov a cicavcov je povinný zabezpečiť a vyplniť preukaz o ich pôvode', and § 42(2) requires holders whose possession is not banned to prove origin, by certificate among other means, with § 42(3) excluding other documents where a certificate is required. The delegation concerns content, template and procedure only. § 35(5) delegates only a list of birds exempt from the possession ban, not from proof of origin. § 33(5) governs only species declared protected under § 33(1)-(2), not birds protected directly by § 33(3). The only statutory carve-out supplied (§ 42(14)) concerns specimens covered by a separate act.",
+   "practical_consequence": "Holders of the listed bird species (including game birds) and rescue facilities are told they need no certificate although the statute requires one. This weakens traceability of wild-taken birds and makes enforcement of § 42 uncertain: an offender could rely on the decree. A court could disapply it or refer it under Art. 144(2).",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 12 ods. 1 druhá veta",
+   "regulation_quote": "Druhová karta sa nevedie pre druhy vtákov uvedené v prílohe č. 6 a v osobitnom predpise.3)",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 41 ods. 15 of Act 543/2002",
+   "delegation_quote": "Podrobnosti o vedení evidencie a obsah a vzory evidenčného zoznamu, druhovej karty a knihy chovu ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 41(7) provides 'Evidenciu podľa odseku 5 písm. a) vedú o živých plazoch, vtákoch a cicavcoch ich držitelia', i.e. a species card for every live protected bird. Details of record keeping do not include power to exempt species from the statutory duty. The legislator delegated exceptions expressly where it wanted them (marking, § 43(5)), but not for records.",
+   "practical_consequence": "Holders of the listed birds keep no species card and file no annual changes under § 41(8), so lawfully and unlawfully acquired birds are harder to distinguish. The defect would arise in offence proceedings or inspections; a court could disapply the sentence or refer it under Art. 144(2).",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 18 ods. 4 písm. a)",
+   "regulation_quote": "Jaskyňu možno sprístupniť, ak a) zámerom sprístupnenia jaskyne je náučná prezentácia jej prírodných hodnôt alebo pobyt na liečebné účely",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 24 ods. 22 of Act 543/2002",
+   "delegation_quote": "Podrobnosti o žiadosti na vydanie súhlasu na sprístupnenie jaskyne a o sprístupňovaní jaskyne ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 24(5)(b) defines the consent as covering opening 'na kultúrno-výchovné účely, liečebné účely a na iné verejné sprístupnenie', and § 24(15) sets the substantive conditions (prior research, no damage). § 18(4)(a) allows opening only for educational presentation or therapeutic stays, excluding the statutory category of other public access. A delegation of details cannot narrow the purposes the statute admits.",
+   "practical_consequence": "An applicant wishing to open a cave for another public purpose (for example recreational or adventure visits) would be refused on the decree alone. The applicant could challenge the refusal in the administrative courts, which may disapply the condition or refer it under Art. 144(2).",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 1 ods. 4",
+   "regulation_quote": "môžu byť vykonané v súlade s rozhodnutím o vydaní súhlasu podľa § 6 ods. 2 zákona aj formou vyplatenia finančných prostriedkov v sume primeranej k hodnote realizácie určených primeraných opatrení štátnej organizácii ochrany prírody a krajiny",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 6 ods. 4 of Act 543/2002",
+   "delegation_quote": "podrobnosti o podmienkach vydávania súhlasu a opatreniach podľa odseku 3 ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 6(3) has the authority impose the carrying out of compensatory measures ('uloží vykonanie primeraných opatrení'). The decree adds a different form of performance: a money payment to a state organisation, which then carries out the measures. Details of measures do not extend to creating a payment channel to a public body, which the supplied statute does not provide for (Art. 13(1)(a), Art. 123). The counter-argument is that the option is permissive and tied to the consent decision.",
+   "practical_consequence": "Developers may pay instead of restoring habitat, and the decision may set a sum with no statutory rules on amount, deadline, site or enforcement. An applicant could contest an imposed payment in the administrative courts; environmental associations taking part could contest a consent that replaces restoration with money. Court referral under Art. 144(2) is possible.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 5 ods. 3",
+   "regulation_quote": "sa zisťuje výskyt chránených živočíchov a navrhujú sa opatrenia na ich ochranu a starostlivosť o ne a ich biotopy na základe odborného posudku, ktorý vyhotovuje organizácia ochrany prírody alebo ňou poverená osoba",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 35 ods. 9 of Act 543/2002",
+   "delegation_quote": "Podrobnosti o druhovej ochrane chránených živočíchov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The paragraph requires, for construction and maintenance works on buildings of three or more storeys, a survey of protected animals and an expert report with proposed measures, in practice a precondition borne by builders and owners. § 35 contains prohibitions and a notification duty but no prior survey or report duty, and § 35(8) refers finds of protected animals connected with construction to special legislation. A delegation of details of species protection is a weak basis for a new procedural duty (Art. 13(1)(a)). The counter-argument is that it only operationalises the ban on destroying breeding and resting places in § 35(2); the text also names no addressee.",
+   "practical_consequence": "Building owners and contractors doing roof or facade works (e.g. insulation of apartment blocks) may be asked to obtain a report. A person sanctioned or held up for lack of one could argue there is no statutory duty; the court could disapply the paragraph or refer it under Art. 144(2). The statutory bans would still apply.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 32 ods. 2 druhá veta",
+   "regulation_quote": "Správa sa odovzdáva v elektronickej podobe v informačnom systéme organizácie ochrany prírody.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 56 ods. 7 of Act 543/2002",
+   "delegation_quote": "Vzor oznámenia a správy podľa odseku 3 ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers only the template of the notification and report. The sentence prescribes the mandatory channel of submission (electronically, in a particular information system), an additional duty for researchers. § 56(3) allows electronic or paper form expressly for the notification and prescribes no form for the report.",
+   "practical_consequence": "A qualified researcher submitting the report on paper could not validly be sanctioned on the decree alone. The issue would arise only in offence proceedings, where the court could disregard the sentence.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "§ 28a (including ods. 9) and § 51 ods. 10, both cited, were not supplied, so § 21 cannot be checked against its delegation and § 23 was checked only against the delegation shown in § 51 ods. 8; both decree sections take effect on 1 September 2021, presumably with a later wording of the Act. Many annexes (1, 4, 5, 7-11, 13, 14, 19, 31-38) are not reproduced, so the species lists, selected protection conditions, values and forms were not checked. § 68 písm. t), relevant to the sending deadline in § 15, and the special acts cited in footnotes (e.g. footnote 10 for § 22 ods. 9) were not supplied. Whether the consultations or cooperation required by § 37 and § 61 ods. 8 took place cannot be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A062"
+ }
+}
