@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Decree of the Ministry of Labour 51/2025 Z. z. implementing Act 376/2024 on integrated assessment and § 22 ods. 4 of Act 447/2008: social and medical assessment, forms, scope and method of determining personal assistance, degrees of dependency, the expert council and a transitional rule.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 zákona č. 376/2024 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Labour in agreement with the Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of social and medical assessment, forms, extent of dependency by degree, activities for personal assistance, method of determining its extent and the maximum yearly extent, composition and work of the expert council",
+   "notes": "Act effective from 1 September 2025, the same day as the decree. Covers §§ 1 to 13 subject to the finding on § 10."
+  },
+  {
+   "citation": "§ 22 ods. 4 zákona č. 447/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Labour",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Activities for which certain family members may perform personal assistance",
+   "notes": "Covers § 10 ods. 8."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 10 ods. 6 (and the exclusions and limits in § 10 ods. 3 and 4)",
+   "regulation_quote": "Do rozsahu hodín osobnej asistencie sa nezapočítavajú hodiny osobnej asistencie, počas ktorých účastník konania vykonáva zamestnanie.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 21 písm. e) zákona č. 376/2024 Z. z.",
+   "delegation_quote": "spôsob určovania rozsahu osobnej asistencie a maximálny ročný rozsah osobnej asistencie",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The amount of the personal-assistance benefit follows the yearly number of hours in the integrated assessment (§ 22 ods. 6 of Act 447/2008). The decree excludes whole categories of time (during employment, during ambulatory or weekly residential social services) and limits what may be counted for some children in care facilities. These are substantive limits on a statutory benefit rather than a method of determining how many hours are needed; the supplied provisions of the statute contain no such exclusions. A counter-argument is that the method of determination legitimately covers which time is counted, particularly to avoid duplicating other support.",
+   "practical_consequence": "A person with a severe disability who is employed and needs assistance at work could receive fewer hours and a lower benefit. They could appeal and bring an administrative action; the court could disapply the provision or refer it under Art. 144 ods. 2, with recalculation of the hours as the likely result.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 21 of Act 376/2024 and § 22 of Act 447/2008 (plus enabling clauses) were supplied. Other provisions of either act may already contain the exclusions in § 10 ods. 3, 4 and 6 or regulate assistance at work, in which case the finding falls. All annexes, including the list of assistance activities (Annex 7) and the dependency tables (Annex 8), were not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A137"
+ }
+}

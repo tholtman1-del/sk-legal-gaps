@@ -1,0 +1,37 @@
+{
+ "regulation_summary": "Government regulation 286/2004 Z. z. (consolidated as of 2015) lists works and workplaces prohibited to juvenile employees (Annex 1) and imposes on employers duties of risk assessment, non-assignment of certain work and information, with a derogation for vocational training; it transposes Directive 94/33/EC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 175 ods. 3 zákona č. 311/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Lists of works and workplaces prohibited to juvenile employees",
+   "notes": "Covers § 1 and Annex 1. It does not itself cover employer procedural duties (§§ 3, 4) or permit exceptions from the statutory prohibitions in § 175 ods. 2 and 4."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government (approximation regulation)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace",
+   "notes": "Supports the employer duties transposing Directive 94/33/EC (§§ 2 to 4). § 2 ods. 2 excludes matters reserved to statute; it gives no visible power to depart from the Labour Code."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 4 (in conjunction with § 3 ods. 3)",
+   "regulation_quote": "Mladistvý zamestnanec môže vykonávať práce podľa odseku 3 s výnimkou prác s karcinogénnymi a mutagénnymi faktormi, ak ide o práce, ktoré sú nevyhnutné z hľadiska jeho odbornej prípravy, a ak je zabezpečená dostatočná ochrana jeho zdravia",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 175 ods. 3 zákona č. 311/2001 Z. z.; § 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "delegation_quote": "Mladistvý zamestnanec nesmie byť zamestnávaný prácami, ktoré so zreteľom na anatomické, fyziologické a psychické zvláštnosti v tomto veku sú pre neho neprimerané, nebezpečné alebo jeho zdraviu škodlivé. (§ 175 ods. 2 Zákonníka práce)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 3 ods. 3 describes work that exceeds the juvenile's physical and psychological abilities or exposes them to toxic substances, harmful radiation, heat, cold, noise or vibration, or to risks they may not recognise. § 3 ods. 4 expressly permits such work where necessary for vocational training (except carcinogens and mutagens). The Labour Code prohibits unsuitable, dangerous or harmful work (§ 175 ods. 2) and work with increased risk of injury (§ 175 ods. 4) without any vocational-training exception in the text supplied. § 175 ods. 3 only delegates lists of prohibited works, and an approximation regulation may implement the derogation allowed by the Directive only within the limits of statute. The counter-argument is that the derogation lifts only the regulation's own prohibition in § 3 ods. 3, leaving Annex 1 and the statutory bans untouched; on that reading it is largely empty and misleading.",
+   "practical_consequence": "Employers and vocational schools providing practical training could rely on § 3 ods. 4 to assign juvenile employees to harmful work. A court hearing a labour inspection fine or an injury claim could refer the question to the Constitutional Court (Art. 144 ods. 2) or apply the statutory prohibition directly; persons entitled under Art. 130 could petition. The likely outcome is a restrictive, statute-conforming reading or loss of effect of the derogation.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 175 of the Labour Code was supplied in full; any vocational-training exception elsewhere in the Labour Code or in another statute (e.g. on occupational safety, Act 124/2006, or vocational education) could not be checked. The text of Directive 94/33/EC and of the full Act 19/2002 was not supplied.",
+ "_meta": {"mode": "session", "batch": "A137"}
+}

@@ -1,0 +1,37 @@
+{
+ "regulation_summary": "Government regulation 325/2002 Z. z. (consolidated as of 2009) sets the rules for in-kind and monetary gifts for exceptional courage in saving life or property, and the cases and amounts of one-off extraordinary compensation for persons injured or killed in connection with fire-fighting and rescue work.",
+ "basis_assessment": [
+  {
+   "citation": "§ 50 ods. 2 zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Principles for granting in-kind and monetary gifts",
+   "notes": "Covers § 1 (amounts, criteria, submission of proposals)."
+  },
+  {
+   "citation": "§ 52 ods. 3 zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Cases and extent of one-off extraordinary compensation for the injured person, survivors and dependants, including members of the Corps, employees and members of fire units",
+   "notes": "Covers §§ 2 and 3. In the later version (20250401) § 52 ods. 4 excludes members of the Fire and Rescue Corps (príslušník) from ods. 1 to 3."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 1 písm. a) (and § 3 in so far as it relates to it), as regards members of the Fire and Rescue Corps",
+   "regulation_quote": "Jednorazové mimoriadne odškodnenie patrí a) príslušníkovi Hasičského a záchranného zboru, zamestnancovi závodného hasičského útvaru",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 52 ods. 3 zákona č. 314/2001 Z. z.",
+   "delegation_quote": "(4) Odseky 1 až 3 sa nevzťahujú na príslušníka.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The original delegation expressly covered compensation for a 'príslušník'. The later consolidated version of § 52 adds ods. 4, under which ods. 1 to 3, including the delegation in ods. 3, do not apply to a príslušník, although the words 'príslušníkovi' remain in ods. 3. The regulation still grants the entitlement to members of the Fire and Rescue Corps, so to that extent it has lost its statutory basis and conflicts with the statutory exclusion. Such claims are presumably governed by the service-relationship legislation.",
+   "practical_consequence": "A member of the Corps or their survivors could claim compensation under the regulation while the paying body invokes § 52 ods. 4; a court deciding the claim could disapply the regulation or refer it under Art. 144 ods. 2. Risk of unclear or duplicate payments of limited size.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The amending act that inserted § 52 ods. 4 and the legislation on the service relationship of members of the Corps (e.g. Act 315/2001 Z. z.) were not supplied, so their transitional provisions and any separate entitlement could not be checked. The regulation text is the version consolidated as of 2009; later amendments, if any, are assumed not to exist.",
+ "_meta": {"mode": "session", "batch": "A137"}
+}
