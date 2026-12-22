@@ -1,0 +1,64 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment implementing Waste Act No. 79/2015: structure of waste management and waste prevention programmes; analytical control, labelling, collection yards, storage, acceptance and operating documentation of waste facilities; biodegradable waste and incineration; separate collection of municipal waste and usual costs; titanium dioxide waste, PCBs, bear-area waste securing; contents of applications for consents, authorisations, examinations and expert opinions; end-of-life vehicle non-existence decisions and the related contribution.",
+ "basis_assessment": [
+  {
+   "citation": "§ 105 ods. 3 písm. a) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the content of programmes and the method of drawing up regional, municipal and PCB-holder programmes; content of the waste prevention programme.",
+   "notes": "Covers §§ 1 to 4 and Annexes 1 to 5."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. d) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of waste handling, requirements on waste facilities and their operation, labelling, gathering and storage, energy efficiency formula, monitoring of titanium dioxide waste, toxicity limits, list of wastes not to be landfilled without pre-treatment.",
+   "notes": "Covers §§ 5 to 13, Annex 9 and largely § 16 with Annex 14. It is broad enough to carry the operating documentation of the temporary mercury store in § 10(12) to (14), although § 105 ods. 3 písm. g), not cited, addresses that subject more specifically."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. o) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "PCB decontamination, reference methods, labelling, technical requirements for disposal, content of the notification of possession, model confirmation of receipt.",
+   "notes": "Covers § 9(6), § 17 and Annexes 8 and 15 to 18."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. q) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Delimitation of brown bear localities where waste must be secured and details of how it is secured.",
+   "notes": "Covers § 18 and Annex 19."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. r), s), t), u), v), w) a x) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Not known: the wording of these letters is not reproduced in the supplied material.",
+   "notes": "Validity, addressee and match with the issuer are presumed from the lead-in of § 105 ods. 3 (\"Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví\"), not verified letter by letter. Provisions on separate collection, usual costs, registers, consent applications, authorisation, examinations and expert opinions may rest on these letters and could not be tested against them."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 41 (ods. 1 to 5) and Príloha č. 20",
+   "regulation_quote": "Príspevok, ktorý do Environmentálneho fondu platí žiadateľ podľa § 68 ods. 2 zákona, je 500 eur za jedno vozidlo.",
+   "gap_type": "MISCITED_BASIS",
+   "closest_delegation": "§ 105 ods. 3 písm. n) zákona č. 79/2015 Z. z. (not cited)",
+   "delegation_quote": "podrobnosti o žiadosti o vydanie rozhodnutia o neexistencii vozidla, podrobnosti o výške príspevku do Environment[álneho fondu]",
+   "uncited_basis_that_would_cover_it": "§ 105 ods. 3 písm. n) zákona č. 79/2015 Z. z.",
+   "explanation": "§ 41 sets the content, form and attachments of the application for a decision that a vehicle no longer exists and fixes the contribution to the Environmental Fund at 500 EUR per vehicle. The statute delegates exactly these matters in § 105 ods. 3 písm. n), but the opening formula cites only letters a), d), o) and q) to x). None of the cited letters whose text is supplied (a, d, o, q) reaches this subject, while letter n) names it expressly. The defect is therefore one of citation only.",
+   "practical_consequence": "A vehicle owner or keeper charged the 500 EUR contribution could point to the missing citation, but a court or the Constitutional Court would very probably find the provision covered by the existing delegation, since the Slovak Constitution has no express duty to cite. No change in the obligation is likely; the formula can be corrected by amendment.",
+   "harm_potential": "low",
+   "confidence": "high"
+  }
+ ],
+ "limitations": "The wording of § 105 ods. 3 písm. r) to x), cited in the opening formula, is not in the supplied material (the section text is truncated and only letter q) is shown), and the list of other enabling clauses is truncated after letter n). No conclusion was therefore reached on whether § 14 to § 15, § 19 to § 40, § 42 to § 58 and Annexes 10 to 13 and 21 to 23 are within delegated subject matter. The substantive sections of the Act (for example § 13, § 14, § 81, § 95, § 97, § 100 and § 102) are not supplied either, so it could not be checked whether the following restate the statute or add to it: the absolute landfill ban for acidic titanium dioxide waste in § 16(1) (letter d) speaks only of a ban without prior treatment); the restriction of the bear-protection duty to two waste types in § 18(2); the limit of one exam resit in § 46(5) and § 53(5) and the two-year bar on sitting the exam in § 53(1); the duty of municipalities in § 58(4) to keep 2015 collection capacity. These merit a follow-up check against the full Act. Annexes 6 to 8, 14 to 18 and 20 are not reproduced (only \"Prevziať prílohu\"), so their content was not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A070"
+ }
+}
