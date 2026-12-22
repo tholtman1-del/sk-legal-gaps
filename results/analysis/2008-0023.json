@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A047"
+ },
+ "regulation_summary": "Declares the Parížske močiare protected bird area (376.58 ha) with its target species, delimits boundaries and parcels, and lists activities prohibited in the parts of the area set out in annexes 2 to 4.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR (\"Ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring habitats in the approved list of bird areas as a protected bird area; delimiting its boundaries; listing the activities under § 26 ods. 5 including territorial and temporal limits on performing them.",
+   "notes": "Cited provision existed in the version supplied (20071201) and still exists. It covers the declaration, boundaries, annexes and the list of prohibited activities with their limits. It does not cover making prohibitions conditional on a district office determination (see finding)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 1 písm. b), § 2 ods. 2 písm. a) (v časti odkazujúcej na ods. 1 písm. b)) a § 2 ods. 3 písm. b) a c)",
+   "regulation_quote": "c) ťažba piesku, hliny alebo iné poškodenie pôdneho krytu od 5. mája do 20. augusta, ak tak určí obvodný úrad životného prostredia.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "Ministerstvo všeobecne záväzným právnym predpisom vyhlási ... a ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the Ministry to decide, in a generally binding regulation, which activities are prohibited and where and when. Mowing reed, cattail or sedge stands (§ 2 ods. 1 písm. b)), recultivating extraction walls (§ 2 ods. 3 písm. b)) and extracting sand or clay or otherwise damaging the soil cover (písm. c)) are banned only \"ak tak určí obvodný úrad životného prostredia\". The decision whether a ban exists is passed to a district office, with no criteria, form or procedure. Nothing in § 26 permits this.",
+   "practical_consequence": "Landowners, users of reed stands and persons extracting sand or clay in the listed parts cannot tell from the decree whether the ban applies. A person sanctioned for breaching a district-office determination could contest it in the offence proceedings and in administrative court review, where the court could refer the decree to the Constitutional Court under Art. 144 ods. 2; petitioners under Art. 130 could also challenge it. The likely result would be loss of effect of the conditional points only.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The government-approved list of bird areas was not supplied. It could not be verified whether another provision of Act 543/2002 or of other legislation, not supplied, empowers the district environment office to make such determinations; if it does, the finding would weaken. Maps and parcel accuracy were not checked. Footnoted acts were not supplied."
+}

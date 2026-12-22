@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A047"
+ },
+ "regulation_summary": "Declares the Poiplie protected bird area (8 062.9 ha) with its protection target species, cadastral territories, boundary description and parcel list, and lists the activities treated as prohibited, with time limits and exceptions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR (\"Ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring habitats in the approved list of bird areas as a protected bird area; delimiting its boundaries; listing the activities under § 26 ods. 5 including territorial and temporal limits on performing them.",
+   "notes": "Cited provision existed in the version supplied (20071201), which also covers the issue and effective dates, and still exists. All normative content (§ 1 declaration and boundaries, § 2 list of activities with temporal and territorial limits and exceptions, § 3 deposit of maps, annex) falls within it. The prohibition itself rests on § 26 ods. 5; the decree only specifies the listed activities."
+  }
+ ],
+ "findings": [],
+ "limitations": "The government-approved national list of bird areas was not supplied, so it could not be checked that the area, its species and its extent correspond to the list. The maps and the accuracy of the boundary and parcel description could not be checked. § 2 ods. 2 (\"zakázaná, ak je súčasťou lesného hospodárskeho plánu\") is oddly drafted and could be read as narrowing the ban in § 2 ods. 1 písm. b); this is a question of clarity, not of statutory authority. Act 326/2005 and Act 220/2004, referred to in footnotes, were not supplied."
+}
