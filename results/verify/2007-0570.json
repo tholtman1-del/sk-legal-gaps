@@ -1,0 +1,34 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The Act makes the association the body that carries out training (§ 2c písm. b)) and empowers it to issue a methodology for obtaining the qualification (§ 2c písm. l)), which largely covers § 2 ods. 6. The decree itself fixes the three-day duration and general aim of further training (§ 3a ods. 1 and 2) and applies § 3 to re-examination, so only particulars are left to the association. The defence does not save § 3a ods. 3 or § 4: § 11a ods. 10 requires the ministry to lay down the content of the entrance test, training, examination, further training and re-examination by a generally binding regulation. The decree instead leaves the topics of further training, and details of content and assessment, to the association website and examination order. A methodology power is not a power to set what the statute reserves to the decree.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. A guide who loses the qualification after re-examination, or a failed applicant, could challenge the outcome in court and argue that the content and criteria lack a lawful normative basis; the court could refer § 3a ods. 3 and § 4 (Art. 144(2)). The likely remedy is to put the topics and assessment rules into the decree. The methodology under § 2 ods. 6 has its own basis in § 2c písm. l).",
+   "human_checks": [
+    "Check whether § 2c or another provision of Act 544/2002 provides for an examination order (skúšobný poriadok) of the association.",
+    "Check the versions of §§ 2c and 11a in force when § 3a and § 4 were inserted (205/2019, 197/2026).",
+    "Check the parallel position of the mountain leaders association under § 11a ods. 9.",
+    "Check whether decisions on examination results are reviewable by a court."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree itself fixes the content and hours in annex 3 and caps any addition at 20 per cent, so the essential scope is set by the ministry. The margin lets the training centre keep up with practice and the international standard (§ 5 ods. 2), and the association carries out training under § 2c písm. b) and issues the methodology under § 2c písm. l). The defence is weak: in § 11a ods. 10 the word \"Minimálny\" attaches to mountain activities, while the content and scope of special training are to be laid down by the ministry. The decree therefore lets a private body raise the requirements for entry to the profession, at the applicant cost under § 11a ods. 8.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. An applicant required to complete or pay for added content, or failed on it, could challenge this in court, which could refer the sentence under Art. 144(2). The effect is limited to the added share.",
+   "human_checks": [
+    "Check whether the training centre has in fact set added content and whether it is compulsory and assessed.",
+    "Read annex 3, which is not reproduced, to see how hours and topics are fixed.",
+    "Check whether \"minimálny\" is read in practice to govern training content as well.",
+    "Check which amending decree inserted the 20 per cent clause."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V051"
+ }
+}

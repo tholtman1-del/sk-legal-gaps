@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 18a ods. 9 delegates only \"Podrobnosti o odbornej spôsobilosti\", which leaves the ministry latitude on how far to go. The decree itself fixes the content and minimum hours of training, the two parts of the examination, the pass or fail grades, the requirement to pass both and the re-sit intervals. A skúšobný poriadok can be read as organising expert assessment within that frame, as examination bodies commonly do. Against this, § 4 ods. 8 expressly leaves the assessment criteria to an internal act that is not a generally binding regulation, and the decree states no criterion of its own, although the result decides whether a person gains or loses the qualification.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic invalidity. A failed applicant could argue before an administrative court that unpublished criteria cannot justify the refusal of a certificate; the court could disregard the internal order as not binding on the applicant and assess the decision for arbitrariness, or refer § 4 ods. 8 (Art. 144(2)).",
+   "human_checks": [
+    "Check whether the examination order exists, is published and contains thresholds that affect outcomes.",
+    "Check whether § 18a of Act 42/1994 or another provision refers to a skúšobný poriadok.",
+    "Check whether courts review the examination result or only procedure."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V051"
+ }
+}

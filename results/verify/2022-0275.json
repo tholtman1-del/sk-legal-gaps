@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 10 ods. 9 defines who is a \"policajt\" for the purposes of the whole Code, and the steps in § 196 are the entry to investigation and summary investigation: they exist to decide whether to commence prosecution, which opens that stage. \"Úkony trestného konania vo vyšetrovaní alebo v skrátenom vyšetrovaní\" can therefore be read functionally as police work of the investigating bodies, including the steps leading to it, especially as trestné konanie covers all proceedings under the Code (§ 10 ods. 14). Receiving complaints is also a basic police task. Against this, § 10 ods. 14 places pre-trial proceedings from the commencement of prosecution, and the delegation names only the investigation stages, not the procedure before prosecution.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. A defendant could argue that a complaint was received or a person heard by someone who was not a \"policajt\" for that step. Courts would be unlikely to exclude evidence or invalidate the start of prosecution on this ground alone, though a court could refer § 1 písm. q) and r) under Art. 144(2).",
+   "human_checks": [
+    "Read §§ 196 to 199 of the Code and check whether they or § 10 treat steps before commencement as part of investigation or summary investigation.",
+    "Check whether the Police Corps Act (171/1993) independently obliges any officer to receive criminal complaints.",
+    "Search case law on challenges to steps taken under this decree or its predecessor 192/2017.",
+    "Check the explanatory report to § 10 ods. 9."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V051"
+ }
+}

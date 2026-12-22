@@ -1,0 +1,45 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 7 ods. 3 and § 9 ods. 6 only say the money is transferred to the institution revenue account after a year. They do not say the claim lapses, and where lapse is meant the Acts use other words (\"stanú nenávratnými\"). The rule can be read as accounting treatment of undeliverable money, part of the institution handling of pay (§ 102 ods. 1 písm. q) and r), § 66 ods. 1 písm. l)), with the claim surviving until statute-barred and perhaps resting on general budget rules. Against this, the decree gives no route to payment after the year, it moves private and creditor money into state revenue, and no supplied provision authorises that transfer.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic invalidity, and the claim is not expressly extinguished. A released person or creditor refused payment after a year could sue the state; the court would likely treat the claim as subsisting until limitation and could disregard any contrary reading of the decree or refer it (Art. 144(2)).",
+   "human_checks": [
+    "Check budget and state property rules (Acts 523/2004 and 278/1993) on unclaimed money held for private persons.",
+    "Check how the prison service treats requests made after the year.",
+    "Check §§ 32 and 45 of the two Acts and Act 4/2001 for any rule on unclaimed money.",
+    "Compare with § 7 and § 9 of the repealed decree 274/2018."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "\"Určenie zrážok na úhradu zvýšených trov\" (§ 102 ods. 1 písm. o)) can be read to include working out the sum to be deducted, which is impossible without an amount. § 92 of Act 475/2005, which was not supplied, may itself fix the method or ceiling, or contain its own delegation. Against this, the parallel clause for remand prisoners expressly says \"určení výšky a zrážkach\", and for culpably caused costs the Act fixes the amount itself (§ 91 ods. 3) while § 102 ods. 1 písm. n) speaks only of deductions. That strongly suggests the amount is not delegated here, but it cannot be settled without § 92.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. A sentenced person ordered to pay increased costs could contest the amount on judicial review of the decision, and the court could refer §§ 11 and 12 as applied to sentenced persons (Art. 144(2)). Amounts fixed by § 92 itself, if any, would be unaffected.",
+   "human_checks": [
+    "Read § 92 of Act 475/2005 in the current version and see whether it fixes the amount, its method or a delegation.",
+    "Read § 97a of Act 475/2005 on decisions imposing increased costs.",
+    "Check the explanatory report to the Act amendment that shaped § 102 ods. 1 písm. o) and whether earlier wording said \"určení výšky\"."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 45 ods. 2 písm. d) of Act 475/2005 covers \"pohľadávok ostatných oprávnených vedených voči odsúdenému\" without requiring an enforceable title, so letter g) can be read as naming which claims the institution keeps on record. The claims in letter g) come from social legislation that may itself permit deductions or require a prior decision, notably for benefit overpayments. Against this, every other letter of § 6 ods. 1 requires an official title, § 45 ods. 5 ranks these claims by delivery of an enforcement order, and a decree on details of deductions cannot by itself allow property to be taken on an unadjudicated claim.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic invalidity. A sentenced person whose pay was reduced without a title could complain to the supervising prosecutor or sue for unjust enrichment; a civil court could read § 6 ods. 1 písm. g) as requiring a title, disregard it, or refer it (Art. 144(2)).",
+   "human_checks": [
+    "Check Act 448/2008, Act 305/2005 § 45 and the social assistance and disability contribution Acts for any power to make deductions without a title.",
+    "Check how the institutions apply letter g) and whether they require a decision or the prisoner consent.",
+    "Check whether § 28 ods. 8 or § 45 of Act 475/2005 is applied only to enforceable claims."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V052"
+ }
+}
