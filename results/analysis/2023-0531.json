@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A101"
+ },
+ "regulation_summary": "Ministry of Health decree (consolidated 2026-01-01, amended by 210/2024, 435/2024, 100/2025, 363/2025) on the categorisation of inpatient care: programme profiles, list of medical services with levels, time availability and minimum volumes, special staffing and equipment and other conditions, quality indicators, the algorithm for assigning a medical service to a hospitalisation case, and a rule on one-day care procedures.",
+ "basis_assessment": [
+  {
+   "citation": "§ 44 ods. 2 zákona č. 540/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "a) programme profile per hospital level, method of determining the medical service, list of medical services, quality indicators, time availability; b) per programme special staffing, equipment, co-required programmes/services; c) per medical service minimum volumes, indication, treatment, discharge and transport conditions, quality indicators, staffing, equipment, co-required services; d) time limit for meeting the categorisation conditions",
+   "notes": "Valid express delegation to the issuing ministry. The wording in force until 2025 required annual issue by 30 November with effect from 1 January; the 20250701 version drops that requirement. The decree was issued on 27 December 2023, after the then 30 November date, which was treated as a directory deadline not removing the power."
+  }
+ ],
+ "findings": [
+  {
+   "uncited_basis_that_would_cover_it": "",
+   "provision": "§ 5 ods. 4",
+   "regulation_quote": "Zdravotné výkony, ktoré sú kategorizované najmä v programoch I. úrovne, sú zdravotné výkony jednodňovej zdravotnej starostlivosti. Kompletný zoznam podľa prvej vety je uverejňovaný na webovom sídle podľa osobitného predpisu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 44 ods. 2 písm. a) druhý a tretí bod zákona č. 540/2021 Z. z.",
+   "delegation_quote": "ustanoví ... 2. spôsob určenia medicínskej služby, 3. zoznam medicínskych služieb v rozsahu kód, názov medicínskej služby, zaradenie medicínskej služby do programu, úroveň medicínskej služby a označenie či je medicínska služba povinná, nepovinná alebo doplnková",
+   "explanation": "The delegation concerns medical services, programmes and the conditions for providing them. § 5 ods. 4 instead declares which health procedures (zdravotné výkony) count as one-day care procedures, a legal classification that none of the listed items of § 44 ods. 2 names. It does so by an open criterion ('kategorizované najmä v programoch I. úrovne') and leaves the complete list to publication on a website, i.e. outside any generally binding legal regulation. It could be read as a merely explanatory sentence ancillary to the determination of medical services, or rest on a provision of Act 540/2021 or the health care acts not supplied, hence low confidence.",
+   "practical_consequence": "Providers of one-day and inpatient care and health insurers could dispute whether a procedure must be provided and reimbursed as one-day care on the strength of this sentence or of the website list. A court deciding a reimbursement or supervision dispute could decline to apply it (Art. 144 ods. 1 Constitution) or the matter could reach the Constitutional Court through referral or a petition under Art. 125 and 130; the categorisation of medical services itself would be unaffected.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "All annexes (programme profiles, list of medical services, staffing and equipment, quality indicators, assignment tables) are only referenced and were not supplied, so their content was not reviewed against § 44 ods. 2. §§ 2-4 and other sections of Act 540/2021 and § 67b of Act 581/2004 were not supplied; a statutory anchor for § 5 ods. 4 there cannot be excluded. The consolidated text does not show which amendment introduced § 5 ods. 4."
+}

@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A101"
+ },
+ "regulation_summary": "Ministry of Health decree delimiting the I. and II. degree protection zones of the natural healing sources in Piešťany by cadastral territory, with maps, boundary description and the list of prohibited activities placed in annexes 1-4.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností",
+   "notes": "Express delegation to the issuing ministry covering both the delimitation of zones and the types of prohibited activities; still existing. § 26 ods. 5 (uncited) is the parallel instruction."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1-4 are only referenced ('Prevziať prílohu') and their content was not supplied. In particular the list of prohibited activities (annex 4) and the boundary description (annex 3) could not be reviewed, so a provision there going beyond 'ochranné pásma ... a druhy zakázaných činností' (e.g. a positive permit or reporting duty) cannot be ruled out. The body (§§ 1-3) is within the delegation."
+}

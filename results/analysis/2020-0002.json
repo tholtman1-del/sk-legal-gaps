@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A101"
+ },
+ "regulation_summary": "Ministry of Health decree delimiting the I. and II. degree protection zones of the natural healing sources in Bardejov, referring to maps and a boundary description (annexes 1-3), listing activities prohibited in each zone (annex 4) and repealing decree 16/2000 Z. z.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností",
+   "notes": "Express delegation to the issuing ministry, present in the 2019 consolidated version and still existing. § 26 ods. 5 of the same act (uncited) contains the parallel instruction to set protection zones and types of prohibited activities."
+  }
+ ],
+ "findings": [],
+ "limitations": "The maps (annexes 1 and 2) are not reproduced in the text, so their consistency with the verbal boundary description and coordinates could not be checked. § 26 ods. 1-4 of Act 538/2005 (which presumably frames the content of the zones) was not supplied; the conditional prohibitions in annex 4 (e.g. 'bez kladného posúdenia vplyvu ... oprávnenou osobou') were treated as delimiting the prohibited activity under 'druhy zakázaných činností', not as independent new duties. Drafting note outside the statutory-authority question: in annex 3, point 7 of the II. degree zone has Y = '211 188,00' between neighbours 260 558 and 261 540, apparently a typo for 261 188 that should be checked against the official text and map."
+}

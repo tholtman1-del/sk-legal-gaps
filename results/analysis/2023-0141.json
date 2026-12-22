@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A101"
+ },
+ "regulation_summary": "Ministry of Health decree delimiting the I. and II. degree protection zones of the natural mineral water sources in Lipovce, listing prohibited activities in each zone (§ 2), repealing decree 479/2001 Z. z., with maps and boundary description annexed.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností",
+   "notes": "Express delegation to the issuing ministry covering zones for natural mineral sources and types of prohibited activities; still existing."
+  }
+ ],
+ "findings": [],
+ "limitations": "Map annexes 1 and 2 and § 26 ods. 1-4 of Act 538/2005 were not supplied. § 1 ods. 4 (technical basis for recording the zone boundary in the cadastre is a simplified geometric-plan survey file) goes slightly beyond zones and prohibited activities; it was treated as an ancillary technical statement, but its consistency with the cadastre legislation (not supplied) was not checked. Conditional prohibitions requiring a hydrogeological assessment by an authorised person, and the exception for earlier water permits in § 2 ods. 1 písm. f), were treated as delimiting the prohibited activity."
+}
