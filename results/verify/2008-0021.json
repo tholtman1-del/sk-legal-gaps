@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The ministry itself names the prohibited conduct (catching, killing and hunting game and, in § 2 ods. 1 písm. c), fishing), the place (the islands; the part of the area in príloha č. 2) and the season (1 April to 15 August). § 26 ods. 5 of Act 543/2002 already bans activities that may harm the object of protection, and ods. 6 has the ministry list them with territorial and temporal limits, so an unconditional ban would plainly be allowed; making it depend on the district environment office, a nature protection authority, is less restrictive and lets the ban follow whether the black-crowned night heron is in fact breeding there in a given year, which can be read as application of the ministry's rule. The practical reach is also narrow, because § 2 ods. 1 písm. b) and ods. 2 písm. b) already bar entry to the islands and, for non-owners, to the príloha č. 2 land in the same months. The doubt is stronger than for bans tied to individual nests: here place and time are already fixed, so 'ak tak určí' leaves the office to decide only whether the ban binds at all, with no criteria, form, procedure or publication, and the supplied provisions give it no such competence.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; the decree binds until the Constitutional Court finds non-conformity. A holder of hunting or fishing rights or an angler sanctioned on the basis of a district office determination could challenge it in the offence proceedings and administrative court review, and the court could refer the two points under Art. 144(2). The likely worst outcome is annulment of the individual measure or loss of effect of the two conditional points; the protected area, the entry bans and the other prohibitions would stand. A court may well accept the arrangement as concretisation of a permissible ban.",
+   "human_checks": [
+    "Check whether another provision of Act 543/2002 (for example the district office competences in § 68) or the Act on administrative procedure gives the office power and a procedure to make and notify this determination.",
+    "Check the consolidated versions of the Act and decree in force from 1 February 2008 and any later amendments to § 2.",
+    "Check how the district office in Galanta or Šaľa has made such determinations (individual decision, notice to hunting and fishing right holders) and whether any has been challenged.",
+    "Check how hunting and fishing legislation applies on the islands and in the príloha č. 2 area, to measure what the conditional ban adds to the entry bans.",
+    "Assess this together with the same formula in other bird-area decrees, so that the points are treated consistently."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V023"
+ }
+}
