@@ -1,0 +1,15 @@
+{
+ "regulation_summary": "Labour ministry decree on the written agreement under which an employer remits an employee's voluntary old-age pension contributions and on the breakdown of those contributions sent to the pension management company: content needed to identify payments, electronic transmission formats (XML or ODS per the annex), an alternative via separate payments with payment symbols, and the employee's consent in the agreement.",
+ "basis_assessment": [
+  {
+   "citation": "§ 65 ods. 5 zákona č. 43/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo práce, sociálnych vecí a rodiny SR (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the employer's duties under ods. 5: the written agreement on remitting voluntary contributions and the breakdown of contributions sent with each payment in a structure allowing the payment to be identified.",
+   "notes": "Optional delegation (\"podrobnosti môže ustanoviť\"). It covers §§ 1–2 and the annex: the content, structure and manner of transmission of the breakdown and the content of the agreement."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the 20130101 version of act 43/2004 was supplied, so later changes to § 65 ods. 5 or to the institution of voluntary contributions were not checked. Two points were considered and not reported: the requirement in § 2 ods. 2 to send the breakdown electronically in set formats (treated as a detail of how the statutory breakdown is sent, with the separate-payment route as an alternative), and the employee's consent and contact data of the preparer required by § 2 ods. 3 and the annex (a data-protection drafting question rather than a lack of delegation). The XML interface description on the ministry website was not supplied."
+}

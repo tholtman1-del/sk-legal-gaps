@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Government regulation declaring it in the interest of the Slovak Republic to grant, in 2026, up to 5 000 national visas to nationals of listed third countries to work as bus or international lorry drivers, with conditions for employers and holders, a list procedure through the Ministry of Transport and rules on non-fulfilment of the visa purpose.",
+ "basis_assessment": [
+  {
+   "citation": "čl. 120 ods. 1 Ústavy SR (na vykonanie zákonov č. 5/2004 Z. z. a č. 404/2011 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "General power to implement a statute, within its limits; no specific delegation is cited or appears among the enabling clauses supplied for the national visa.",
+   "notes": "The regulation implements § 15 ods. 1 písm. d) of act 404/2011 (national visa where in the interest of the Slovak Republic). It may specify that interest but may not extend the statute or impose duties beyond it."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 3 písm. b)",
+   "regulation_quote": "ktorý v období desiatich rokov pred predložením návrhu zoznamu podľa § 2 ods. 1 nemal personálne alebo majetkové prepojenie na fyzickú osobu, ktorá nie je občanom Slovenskej republiky, alebo personálne alebo majetkové prepojenie na právnickú osobu usadenú mimo územia Slovenskej republiky",
+   "gap_type": "OTHER",
+   "closest_delegation": "čl. 120 ods. 1 Ústavy SR",
+   "delegation_quote": "Na vykonanie zákona a v jeho medziach môže vláda vydávať nariadenia.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "A government regulation excludes from the scheme every carrier with any personal or ownership link in the last ten years to a non-Slovak citizen (EU citizens included) or to a legal person established abroad. Nothing in the supplied statutes anchors a distinction by the nationality of owners or managers. It bears on equality (čl. 12) and the freedom to conduct business (čl. 35), and appears to be direct nationality discrimination against EU persons contrary to the freedom of establishment (Art. 49 TFEU). Whether it is also outside the Government's authority depends on how much the statute leaves to the Government in defining the interest of the Republic.",
+   "practical_consequence": "Carriers with any foreign link cannot recruit drivers through this scheme. An excluded carrier whose list is refused by the Ministry of Transport could challenge the refusal in administrative court, which could disapply the criterion for conflict with EU law or refer the regulation to the Constitutional Court (čl. 144 ods. 2); the European Commission could also pursue it.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 5 písm. b)",
+   "regulation_quote": "podanie žiadosti o udelenie prechodného pobytu na účel zamestnania k inému zamestnávateľovi, ako k tomu, u ktorého štátny príslušník tretej krajiny vykonáva zamestnanie na základe udeleného národného víza",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "čl. 120 ods. 1 Ústavy SR in conjunction with § 17 ods. 8 písm. c) zákona č. 404/2011 Z. z. (the provision the regulation says it applies)",
+   "delegation_quote": "Na vykonanie zákona a v jeho medziach môže vláda vydávať nariadenia.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "By a legal fiction the Government deems the mere filing of an application for temporary residence for employment with a different employer to be non-fulfilment of the visa purpose under § 17 ods. 8 písm. c) of the Aliens Act. A holder who keeps working for the sponsoring employer in the approved job is still fulfilling that purpose in fact; filing an application the statute allows is not non-performance. The regulation therefore widens a statutory ground for ending a residence title, without any delegation to define that term. The counter-argument, that the Government may define the purpose and conditions of the interest it declares, is substantial.",
+   "practical_consequence": "A driver holding the visa who applies for temporary residence with another employer risks cancellation of the visa. The driver could raise the defect in a court action against the cancellation; the court could refer the provision to the Constitutional Court (čl. 144 ods. 2).",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The text of §§ 15 and 17 of act 404/2011 and of § 23a of act 5/2004 was not supplied, so it could not be checked whether the statute itself lets the Government set conditions of the national visa or defines non-fulfilment of purpose; the findings depend on this. The procedural roles given to a ministry or office and the duties on employers to file lists electronically are treated as conditions of the discretionary visa scheme and are not reported.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A138"
+ }
+}

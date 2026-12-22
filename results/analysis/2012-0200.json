@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation setting how to calculate the actuarial equivalent of old-age pension rights acquired in the Slovak system for transfer to the pension scheme of the EU or its institutions, including the formula and interest up to the day of transfer.",
+ "basis_assessment": [
+  {
+   "citation": "zákon č. 461/2003 Z. z. (whole-act reference; na vykonanie zákona, čl. 120 ods. 1 Ústavy SR)",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "General implementation of the Social Insurance Act within its limits (no specific delegation cited).",
+   "notes": "None of the enabling clauses supplied concerns transfer of pension rights to the EU scheme, so the regulation can rest only on the Government's general implementing power, to the extent the act (and directly applicable Staff Regulations) provide for the transfer. It uses the act's concepts (old-age pension amount under § 66, pension point, pension value)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of act 461/2003 were not supplied apart from delegations, so it could not be checked whether the act provides for the transfer of pension rights to the EU pension scheme (and for the Social Insurance Agency's payment, including the interest in § 2 ods. 4). If it contains nothing on the matter, the regulation would be implementing EU law (the Staff Regulations) rather than a statute, without an approximation-regulation basis, and should be re-examined. The formula is an image not reproduced in the material; the amendment 251/2014 was judged only through the consolidated text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A138"
+ }
+}

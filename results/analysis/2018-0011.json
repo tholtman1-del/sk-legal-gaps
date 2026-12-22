@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Finance ministry decree listing the set of questions about a consumer's income that the Social Insurance Agency answers electronically for creditors and banks without the consumer's consent, with explanatory definitions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 170 ods. 20 zákona č. 461/2003 Z. z. v znení zákona č. 279/2017 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií SR po dohode s Ministerstvom práce, sociálnych vecí a rodiny SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The set of questions related to the consumer's income (used under § 170 ods. 19).",
+   "notes": "Not present in the 20171030 version but present in the version at effect (20180501); the decree was issued in the interval and takes effect together with it. The required agreement is recited."
+  }
+ ],
+ "findings": [],
+ "limitations": "The dates of promulgation of act 279/2017 and of effect of § 170 ods. 20 were not supplied beyond the version checks. Question 9 (receipt of an invalidity pension) reveals information touching on health without consent; it was treated as related to income (source and stability) and within the delegation, but is the most exposed item from a data-protection point of view.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A138"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation declaring it in the interest of the Slovak Republic to grant up to 1 000 national visas a year to Chinese nationals employed by Slovak companies in Chinese-parented groups that have applied for or received investment aid or a significant-investment certificate, with a list procedure through the Ministry of Economy and rules on non-fulfilment of the visa purpose.",
+ "basis_assessment": [
+  {
+   "citation": "čl. 120 ods. 1 Ústavy SR (na vykonanie zákonov č. 5/2004 Z. z. a č. 404/2011 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "General power to implement a statute, within its limits; no specific delegation is cited or appears among the enabling clauses supplied for the national visa.",
+   "notes": "The regulation implements § 15 ods. 1 písm. d) of act 404/2011 (national visa where in the interest of the Slovak Republic). It may specify that interest but may not extend the statute or impose duties beyond it."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 písm. a) druhý bod",
+   "regulation_quote": "podal žiadosť o udelenie prechodného pobytu na účel zamestnania k inému zamestnávateľovi, ako k tomu, u ktorého štátny príslušník tretej krajiny vykonáva zamestnanie na základe udeleného národného víza",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "čl. 120 ods. 1 Ústavy SR in conjunction with § 17 ods. 8 písm. c) zákona č. 404/2011 Z. z. (the provision the regulation says it applies)",
+   "delegation_quote": "Na vykonanie zákona a v jeho medziach môže vláda vydávať nariadenia.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "By a legal fiction the Government deems the mere filing of an application for temporary residence for employment with a different employer to be non-fulfilment of the visa purpose under § 17 ods. 8 písm. c) of the Aliens Act. A holder who keeps working for the sponsoring employer in the approved job is still fulfilling that purpose in fact; filing an application the statute allows is not non-performance. The regulation therefore widens a statutory ground for ending a residence title, without any delegation to define that term. The counter-argument, that the Government may define the purpose and conditions of the interest it declares, is substantial.",
+   "practical_consequence": "A visa holder who applies for temporary residence with another employer risks cancellation of the visa. The holder could raise the defect in a court action against the cancellation; the court could refer the provision to the Constitutional Court (čl. 144 ods. 2).",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The text of §§ 15 and 17 of act 404/2011 and of § 23a of act 5/2004 was not supplied, so it could not be checked whether the statute itself lets the Government set conditions of the national visa or defines non-fulfilment of purpose; the findings depend on this. The procedural roles given to a ministry or office and the duties on employers to file lists electronically are treated as conditions of the discretionary visa scheme and are not reported. § 5 písm. b) also treats the refusal or cancellation of the employer's investment aid or certificate as non-fulfilment; this was not reported because it removes the very condition on which the interest is declared.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A138"
+ }
+}

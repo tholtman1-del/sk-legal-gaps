@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation declaring it in the interest of the Slovak Republic to grant up to 10 000 national visas a year to nationals of listed third countries for listed industrial, construction, agricultural and service occupations, with employer conditions, a list procedure through the Central Office of Labour and rules on non-fulfilment of the visa purpose. Under § 6a the declaration applied until 31 December 2024.",
+ "basis_assessment": [
+  {
+   "citation": "čl. 120 ods. 1 Ústavy SR (na vykonanie zákonov č. 5/2004 Z. z. a č. 404/2011 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "General power to implement a statute, within its limits; no specific delegation is cited or appears among the enabling clauses supplied for the national visa.",
+   "notes": "The regulation implements § 15 ods. 1 písm. d) of act 404/2011 (national visa where in the interest of the Slovak Republic). It may specify that interest but may not extend the statute or impose duties beyond it. Per § 6a, no new visas rest on the regulation after 31 December 2024 (in the consolidated version supplied)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 písm. b)",
+   "regulation_quote": "podal žiadosť o udelenie prechodného pobytu na účel zamestnania k inému zamestnávateľovi, ako k tomu, u ktorého štátny príslušník tretej krajiny vykonáva zamestnanie na základe udeleného národného víza",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "čl. 120 ods. 1 Ústavy SR in conjunction with § 17 ods. 8 písm. c) zákona č. 404/2011 Z. z. (the provision the regulation says it applies)",
+   "delegation_quote": "Na vykonanie zákona a v jeho medziach môže vláda vydávať nariadenia.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "By a legal fiction the Government deems the mere filing of an application for temporary residence for employment with a different employer to be non-fulfilment of the visa purpose under § 17 ods. 8 písm. c) of the Aliens Act. A holder who keeps working for the sponsoring employer in the approved job is still fulfilling that purpose in fact; filing an application the statute allows is not non-performance. The regulation therefore widens a statutory ground for ending a residence title, without any delegation to define that term. The counter-argument, that the Government may define the purpose and conditions of the interest it declares, is substantial.",
+   "practical_consequence": "Practical effect is now largely spent: visas last at most one year and the declaration of interest ran only to 31 December 2024. The defect matters only in pending or later proceedings about a visa cancelled on this ground, where a court could refer the provision (čl. 144 ods. 2).",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The text of §§ 15 and 17 of act 404/2011 and of § 23a of act 5/2004 was not supplied, so it could not be checked whether the statute itself lets the Government set conditions of the national visa or defines non-fulfilment of purpose; the findings depend on this. The procedural roles given to a ministry or office and the duties on employers to file lists electronically are treated as conditions of the discretionary visa scheme and are not reported. § 6 refers to § 23a ods. 1 písm. ag) of act 5/2004, while the sister regulations refer to písm. af); the correctness of the letter could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A138"
+ }
+}
