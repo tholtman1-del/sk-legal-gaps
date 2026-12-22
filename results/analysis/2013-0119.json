@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy (119/2013, consolidated as of 15 December 2024) implementing the Hallmarking Act: description of hallmarks and marks, hallmark control and marking, jewellery alloys, solder fineness, very low weight goods, exempt old goods, sampling and assay of coins and marking of bullion.",
+ "basis_assessment": [
+  {
+   "citation": "§ 50 zákona č. 94/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Description and depiction of hallmarks and marks; details of hallmark control and testing; composition of jewellery alloys; solder fineness; very low weight goods; old goods not subject to control; method of sampling coins; details of bullion marking.",
+   "notes": "§§ 2–9 fall under písm. a), §§ 10 and 16 under b), § 11 under c), § 12 under d), §§ 13 and 18 under e), § 14 under f), § 15 under g) and § 17 under h)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 94/2013 apart from the enabling clauses was not supplied (§§ 2, 27, 29 and the marking provisions). It could not be checked whether the marking of very low weight goods with a fineness number (§ 13 ods. 2) and the content of the fineness certificate (§ 10 ods. 4) restate or extend statutory duties. The annex with graphic depictions was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A088"
+ }
+}

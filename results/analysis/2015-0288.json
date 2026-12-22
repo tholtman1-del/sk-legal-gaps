@@ -1,0 +1,67 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy (288/2015) on occupational safety and operational safety in work with explosives, explosive articles and ammunition: siting, construction and fire safety of objects and stores, shooting ranges, laboratories, storage, operating documentation, re-testing, destruction, records and safety at UXO search.",
+ "basis_assessment": [
+  {
+   "citation": "§ 87 ods. 1 písm. a) zákona č. 58/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR po dohode s Ministerstvom obrany SR a Ministerstvom vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of occupational safety and operational safety from research to destruction of explosives and ammunition, and at UXO search.",
+   "notes": "Carries §§ 11, 19–21, 38, 43–48, 50 and 52."
+  },
+  {
+   "citation": "§ 87 ods. 1 písm. c) zákona č. 58/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR po dohode s Ministerstvom obrany SR a Ministerstvom vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of records of explosives, explosive articles and ammunition.",
+   "notes": "Carries § 51 and annex 5."
+  },
+  {
+   "citation": "§ 87 ods. 1 písm. d) zákona č. 58/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR po dohode s Ministerstvom obrany SR a Ministerstvom vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Conditions and time limits of re-testing and particulars of re-testing protocols.",
+   "notes": "§ 49(1)–(2) leaves the conditions and time limits to the operator's operating documentation instead of setting them; this is incomplete use of the delegation, not an excess of authority."
+  },
+  {
+   "citation": "§ 87 ods. 1 písm. i) zákona č. 58/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR po dohode s Ministerstvom obrany SR a Ministerstvom vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of siting, construction, operation and technical requirements of objects, their operating documentation and safety zones.",
+   "notes": "Carries §§ 3–10, 12–18, 22–34, 39–42."
+  },
+  {
+   "citation": "§ 87 ods. 1 písm. j) zákona č. 58/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR po dohode s Ministerstvom obrany SR a Ministerstvom vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Storage conditions and minimum storage data.",
+   "notes": "Carries §§ 31, 35–37 and annex 4."
+  },
+  {
+   "citation": "§ 87 ods. 1 písm. k) zákona č. 58/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR po dohode s Ministerstvom obrany SR a Ministerstvom vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of securing the objects.",
+   "notes": "Carries § 9 and related provisions."
+  },
+  {
+   "citation": "§ 87 ods. 1 písm. l) zákona č. 58/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR po dohode s Ministerstvom obrany SR a Ministerstvom vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope, procedure and conditions of rendering harmless and destruction.",
+   "notes": "Carries § 42(4) and § 50."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 58/2014 was supplied only for § 87 and isolated provisions, so consistency of the substantive rules (e.g. the duties of the chief pyrotechnician in § 52, re-testing) with the act's own provisions could not be checked. Table rows in annexes 1 and 4 were truncated and annex 5 was not supplied. The agreement of the co-acting ministries and any technical-regulation notification were not verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A088"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy (225/2013, consolidated text of 29 August 2026) implementing act 78/2012 on toy safety: chemical requirements (allergenic fragrances, element migration limits, permitted CMR uses, specific limit values) and mandatory warnings for toy categories, transposing Directive 2009/48/EC and its amendments.",
+ "basis_assessment": [
+  {
+   "citation": "§ 27a zákona č. 78/2012 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of special safety requirements for chemical substances and mixtures in toys and chemical properties of toys; special warnings and measures to be observed when using certain categories of toys.",
+   "notes": "§ 1 with annex 1 falls under písm. a), § 2 with annex 2 under písm. b); § 3 and annex 3 are transposition clauses. The age restriction for olfactory, cosmetic and gustative games in annex 1(c) reproduces the directive and is a measure to be observed in using a category of toys."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 2 of act 78/2012 (the basic chemical requirements on which annex 1 builds) and § 10 of the act were not supplied, so the relation of the bans, limits and derogations to the statute could not be checked. Part of the allergen tables was truncated and the warning graphic was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A088"
+ }
+}
