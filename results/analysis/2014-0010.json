@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health (consolidated on 1 January 2025) setting the list of statistical reports in health care and, in an annex, their characteristics, method, reporting units and deadlines (13 quarterly, annual, monthly and half-yearly reports), with first-reporting transitional rules.",
+ "basis_assessment": [
+  {"citation": "§ 14 ods. 1 písm. d) zákona č. 153/2013 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zdravotníctva SR", "addressee_matches_issuer": true, "delegated_subject_matter": "List of statistical reports in health care; details of procedure, methods, reporting units and deadlines of statistical inquiry in health care and their characteristics.", "notes": "Present with identical wording in the versions effective 1 January 2014 and 1 August 2026; matches the decree and its amendments (same basis)."}
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 153/2013 on statistical inquiry (the duty of reporting units to provide data, the definition of a reporting unit and any limits on personal or identifiable data) were not supplied. It could therefore not be checked whether the transaction-level accounting data in the monthly report under point 11 (including 'meno alebo názov účtovného partnera', which may identify natural persons) stays within the statutory concept of statistical inquiry, or whether each category of reporting unit (e.g. Ministerstvo dopravy a výstavby SR) falls within the statutory circle. The special rules referred to in the footnotes were not supplied.",
+ "_meta": {"mode": "session", "batch": "A089"}
+}

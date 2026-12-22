@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health (consolidated on 1 January 2025) on procedure, methods, reporting units, deadlines and characteristics of reporting to the National Register of Health Professionals: practice of the profession (annex 1), further education (annex 2) and accredited educational institutions (annex 3); repeals decree 9/2014.",
+ "basis_assessment": [
+  {"citation": "§ 14 ods. 1 písm. a) zákona č. 153/2013 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zdravotníctva SR", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of procedure, methods, reporting units and deadlines for reporting data to the National Register of Health Professionals, and its characteristics.", "notes": "Identical wording in the versions effective 1 April 2022, 1 June 2022 and 1 August 2026; same basis cited by amendment 429/2024."}
+ ],
+ "findings": [],
+ "limitations": "Annex 1 part B of Act 153/2013, which fixes the content of the register and to which §§ 1 to 3 refer, was not supplied. It could therefore not be verified that every data item required to be reported (e.g. rodné číslo, place of birth, residence, copies of qualification documents, annex 2 points 1.1 to 6.6) falls within the statutory data set, nor whether the statute itself imposes the reporting duty on each listed reporting unit, including the annual confirmation of data in annex 1.",
+ "_meta": {"mode": "session", "batch": "A089"}
+}

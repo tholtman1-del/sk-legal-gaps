@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health on procedure, methods, reporting units, deadlines and characteristics of reporting data to the National Register of Health Sector Workers with access to the electronic health record.",
+ "basis_assessment": [
+  {"citation": "§ 14 ods. 1 písm. f) zákona č. 153/2013 Z. z. v znení zákona č. 361/2024 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zdravotníctva SR", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of procedure, methods, reporting units and deadlines for reporting data to the register of health sector workers with access to the electronic health record, and its characteristics.", "notes": "Not found in the version of 1 January 2024; present in the version effective 1 January 2025, the same day the decree takes effect. The decree was signed on 20 December 2024, before the delegation took effect, which is not a defect where the amending act was already promulgated and the decree does not take effect earlier than the delegation."}
+ ],
+ "findings": [],
+ "limitations": "Annex 1 part E, § 2 ods. 15 and § 8a of Act 153/2013, which define the register's data set and the persons covered, were not supplied; consistency of the data items and reporting units (including the annual confirmation duty) with them could not be verified. The promulgation date of Act 361/2024 was not supplied; it is assumed to precede the signature of the decree.",
+ "_meta": {"mode": "session", "batch": "A089"}
+}

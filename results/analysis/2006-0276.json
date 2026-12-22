@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Government regulation transposing Directive 90/270/EEC on minimum safety and health requirements for work with display screen equipment: scope, definitions, employer duties (analysis, information, training, breaks, health fitness assessments, corrective appliances) and workplace requirements in annex 1.",
+ "basis_assessment": [
+  {"citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.", "is_valid_delegation": true, "addressee": "Vláda Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace, within the limits of § 2 ods. 2.", "notes": "The content is worker health and safety transposing an EU directive; employer duties may be imposed by an approximation regulation (Art. 13 ods. 1 and Art. 120 ods. 2 of the Constitution)."}
+ ],
+ "findings": [],
+ "limitations": "Acts 124/2006 Z. z. and 126/2006 Z. z., referred to for the definition of employee, information duties, the frequency of health assessments and the reporting to the Commission (§ 8), were not supplied. Some requirements (general health fitness assessments under § 7 ods. 1, fixed furniture dimensions in annex 1) are more detailed than the minimum in the directive as generally known; this was not treated as exceeding the authorisation because the directive sets minimum standards and the matter stays within worker protection. Conformity with EU law is outside the scope of this review.",
+ "_meta": {"mode": "session", "batch": "A089"}
+}

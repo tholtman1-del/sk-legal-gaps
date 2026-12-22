@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Government regulation (consolidated on 20 November 2021) transposing Directive 92/29/EEC, as technically amended by Directive (EU) 2019/1834, on medical care on board seagoing ships under the Slovak flag: medical equipment and antidotes, duties of owner, operator and master, crew training, radio medical consultations and annual inspection.",
+ "basis_assessment": [
+  {"citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.", "is_valid_delegation": true, "addressee": "Vláda Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace, within the limits of § 2 ods. 2 (no limits of fundamental rights, state budget, matters reserved to statute, or new state bodies).", "notes": "Medical care for crews on board is worker health and safety. Duties on shipowners, operators, masters and crew may be imposed by an approximation regulation (Art. 13 ods. 1 and Art. 120 ods. 2 of the Constitution). No new state body is created; § 8 adds a check within existing state supervision of maritime navigation."}
+ ],
+ "findings": [],
+ "limitations": "Annexes 2 and 4 are not reproduced in the supplied text. Act 435/2000 Z. z. on maritime navigation (scope of state supervision, crew training) was not supplied, so consistency of §§ 2, 6 and 8 with it could not be checked. The version of Act 19/2002 in force in August 2004 was not separately supplied (only those of 23 April 2002 and 1 January 2006). § 9 ods. 1 refers to 'Týmto zákonom' instead of the regulation, a drafting error without effect on statutory authority.",
+ "_meta": {"mode": "session", "batch": "A089"}
+}

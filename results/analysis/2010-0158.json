@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health laying down the particulars of the register book of narcotic substances (two model books in annexes) and the records of documents evidencing receipt and issue of narcotic and psychotropic substances and medicines containing them, with a transitional rule for old books.",
+ "basis_assessment": [
+  {"citation": "§ 30 ods. 4 zákona č. 139/1998 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zdravotníctva SR (ministerstvo)", "addressee_matches_issuer": true, "delegated_subject_matter": "Particulars of the narcotics register book and the records of documents evidencing receipt and issue of narcotic and psychotropic substances.", "notes": "In force at issue and effect in the supplied version; covers the whole decree."}
+ ],
+ "findings": [],
+ "limitations": "The model register books in annexes 1 and 2 are not reproduced in the supplied text, so their columns could not be checked. §§ 9 of Act 139/1998 and the prescription rules referred to in § 3 ods. 3 were not supplied. § 3 contains apparent drafting errors (lettering gaps, 'prijatej' in the context of issue) which do not affect statutory authority.",
+ "_meta": {"mode": "session", "batch": "A089"}
+}

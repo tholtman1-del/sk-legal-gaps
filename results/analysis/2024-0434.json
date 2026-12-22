@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health on the characteristics and content of the national health registers and on the procedure, methods, reporting units and deadlines for reporting data into them (electronic health record, screening, mental illness and 11 disease or procedure registers with annexes); repeals decree 74/2014.",
+ "basis_assessment": [
+  {"citation": "§ 14 ods. 1 písm. b) zákona č. 153/2013 Z. z. v znení zákona č. 361/2024 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zdravotníctva SR", "addressee_matches_issuer": true, "delegated_subject_matter": "Characteristics and details of the content of national health registers, and of the procedure, methods, reporting units and deadlines for reporting data into them.", "notes": "The wording effective 1 January 2025 (the decree's effective date) no longer mentions 'zoznam hlásení'; naming the individual reports in the annexes remains part of the characteristics, content and procedure of reporting. Signed on 20 December 2024, when an earlier wording of písm. b) was in force; the decree takes effect together with the new wording."}
+ ],
+ "findings": [],
+ "limitations": "§§ 3 and 4 of Act 153/2013 and its annex on the content of the national health registers, which would fix the purpose, data items, covered persons and reporting duty of each register, were not supplied. It could therefore not be verified that the diagnosis ranges and data categories in annexes 1 to 11 (including the sensitive registers in annexes 10 and 11) stay within the statutory scope.",
+ "_meta": {"mode": "session", "batch": "A089"}
+}
