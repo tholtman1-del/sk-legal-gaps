@@ -1,0 +1,31 @@
+{
+ "_meta": {"mode": "session", "batch": "V033"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 2 písm. a) does set both limits required by § 26 ods. 6: time (all year) and place (near a nest of four named species). Raptor and black stork nests move, so a fixed distance or mapped zone would be unworkable, and an open legal concept applied case by case is ordinarily constitutional. The current version of Act 543/2002 also provides in § 68 písm. i) that the district office 'určuje územné a časové obmedzenie výkonu činností' listed in a regulation issued under § 26 ods. 6, so the statute itself contemplates that the reach near a particular nest is fixed by an authority. The supplied material does not show whether § 68 písm. i) already existed when the regulation was issued in 2015 or was added later. It also does not relieve the Government of its own duty under § 26 ods. 6 to state a territorial limit, and until the office has acted the addressee cannot tell how near is 'near'.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "The provision stays applicable. A person sanctioned for forestry work could argue that the distance was not determined, particularly if no determination under § 68 písm. i) had been made or the nest's location was not known to them; an administrative court would most likely interpret 'v blízkosti' in the light of the species' protection needs, with a referral to the Constitutional Court unlikely.",
+   "human_checks": [
+    "Establish when § 68 písm. i) (or an equivalent competence) was introduced and what form the district office's determination takes and whom it binds.",
+    "Check whether district offices have actually determined distances around nests in this bird area.",
+    "Check other bird-area regulations, ministry methodology and case law on the meaning of 'v blízkosti hniezda'.",
+    "Check the programme of care for the area for recommended buffer distances."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The exclusion of the Karlov dvor farm is express and specific, so it would prevail over a general parcel list, and the boundary technical basis is a geometric plan operat that can resolve doubts. The parcel list has no introductory sentence in the supplied text, so its function is inferred, and the two sets of numbers could in theory belong to different cadastral registers. This does not remove the defect: all 21 farm parcels were found in the Suchohrad list (20 as whole parcels and 1972 časť), whereas the wholly excluded parcels of the comparable Jakubov farm are absent from the Jakubov list and only the partial ones (4192, 4197) recur, which indicates that the list enumerates land inside the area. An exact match of all 21 numbers is hard to explain by different registers.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "An internal drafting contradiction on the boundary, not a lack of statutory authority. In a sanction or permit case concerning these parcels the express exclusion would probably be applied, given the doubt about an obligation; a corrective amendment would remove the problem. No automatic invalidity follows.",
+   "human_checks": [
+    "Compare with the Collection of Laws text, including any heading or introductory sentence before the parcel list in Annex 1.",
+    "Check for a correction notice or a later amendment of Annex 1.",
+    "Overlay the parcels on the official boundary (geometric plan operat, state nature conservancy GIS) to see whether the farm lies inside or outside.",
+    "Check which cadastral register (C or E) the two sets of parcel numbers refer to."
+   ]
+  }
+ ]
+}
