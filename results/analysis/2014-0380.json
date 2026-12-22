@@ -1,0 +1,24 @@
+{
+ "regulation_summary": "Decree 380/2014 of the Ministry of Justice on the professional examination of consumer arbitrators (announcement, application and documents, written and oral parts, evaluation, minutes, results) and on their further education (annual seminar, report) and re-examination.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 6 zákona č. 335/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the conditions and requisites of the exam announcement, list of documents to be submitted, manner of holding the exam, details of the written and oral parts, evaluation of results, requisites of the minutes and details of the certificate.",
+   "notes": "Covers §§ 2-10. The late-application rule, the seven-day period to supplement documents and striking from the list (§ 3) were read as details of the conditions of the exam, linked to § 6 ods. 5, which already provides for striking applicants who do not meet the conditions."
+  },
+  {
+   "citation": "§ 7 ods. 4 zákona č. 335/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the further education of arbitrators and of their re-examination by the ministry.",
+   "notes": "Covers §§ 11-14, including the organisational duties and reporting by the entrusted person."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only §§ 6 and 7 of act 335/2014 were supplied, not the full act (e.g. §§ 5 and 8 referred to in § 3). § 3 ods. 4 (striking an applicant who does not attend) goes slightly beyond the striking ground in § 6 ods. 5 of the act, but it has no practical effect beyond the applicant not taking the exam and was not flagged.",
+ "_meta": {"mode": "session", "batch": "A087"}
+}

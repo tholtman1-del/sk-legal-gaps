@@ -1,0 +1,24 @@
+{
+ "regulation_summary": "Decree 131/2025 of the Ministry of Finance setting the model forms for switching a payment account (the switching request, the notices to the direct debit payee and to the payer, and the information on the consumer's account), applying them mutatis mutandis to information on foreign-currency transfers and direct debits, listing the transposed directive and repealing decree 120/2016.",
+ "basis_assessment": [
+  {
+   "citation": "§ 44d ods. 7 zákona č. 492/2009 Z. z. v znení zákona č. 334/2024 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model of the forms used to submit and carry out the account switching request, and details of the switching procedure and the related provision of information.",
+   "notes": "Covers § 1 (including the account information form, used in carrying out the request) and § 2."
+  },
+  {
+   "citation": "§ 44d ods. 21 písm. d) a e) zákona č. 492/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Models of the notice for the payer (d) and of the notice for the direct debit payee (e).",
+   "notes": "In force from 2025-07-01, the same day as the decree. Covers § 1 písm. b) and c) and annexes 2-3."
+  }
+ ],
+ "findings": [],
+ "limitations": "The model forms in annexes 1-4 were not supplied, so it could not be checked whether their fields or printed instructions require data, consents or conditions beyond § 44d of the act. The decree does not set out the 'podrobnosti o postupe' also mentioned in § 44d ods. 7; an omission of this kind was not treated as a gap.",
+ "_meta": {"mode": "session", "batch": "A087"}
+}

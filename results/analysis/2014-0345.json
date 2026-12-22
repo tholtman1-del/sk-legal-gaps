@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree 345/2014 of the Ministry of Economy on fireworks works: rules for handling pyrotechnic products, content of the technological procedure, safety perimeter and handling area, protective equipment, firing devices, firing the display and the steps after it, including destruction of misfires.",
+ "basis_assessment": [
+  {
+   "citation": "§ 87 ods. 1 písm. g) zákona č. 58/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Economy) in agreement with the Ministry of Defence and the Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Conditions for carrying out fireworks works and details of the use of pyrotechnic products of categories P2 and T2.",
+   "notes": "The opening formula records the required agreement of both ministries. §§ 2-8 are conditions of carrying out fireworks works."
+  }
+ ],
+ "findings": [],
+ "limitations": "The statutory definition of 'ohňostrojné práce' and the rest of act 58/2014 were not supplied. § 2 ods. 1 also mentions storage and sale of pyrotechnic products and § 2 ods. 2 bans smoking in rooms where they are stored; read with § 1 these were treated as applying in connection with fireworks works. Read as general rules for storage or retail sale they would go beyond písm. g) (storage might fall under the uncited písm. j)). § 4 ods. 7 (supervisory authorities enter the perimeter only with the knowledge of the lead operator) was treated as safety coordination that requires no consent and so does not limit statutory inspection powers.",
+ "_meta": {"mode": "session", "batch": "A087"}
+}

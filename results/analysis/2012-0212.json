@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree 212/2012 of the Ministry of Agriculture and Rural Development on tobacco products: permitted raw materials and ingredients (annex 1) and prohibited ingredients (annex 2), standards for measuring tar, nicotine and carbon monoxide, labelling details, storage requirements, a mutual recognition clause and a registration notification form (annex 3).",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 zákona č. 335/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (the ministry competent under act 335/2011)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "a) permitted ingredients, raw materials and their quantities; b) prohibited ingredients; c) quality requirements for tobacco products; d) requirements for premises where tobacco products and ingredients are made and stored; e) details of labelling; f) model of the registration notification.",
+   "notes": "§§ 2-3 and annexes 1-2 fall under a) and b); § 4 is a measurement method tied to quality requirements and to the yields printed on packs (c, e); §§ 5-9 fall under e); § 10 under d); § 11 and annex 3 under f)."
+  }
+ ],
+ "findings": [],
+ "limitations": "The full text of act 335/2011 was not supplied, so it could not be checked whether §§ 4-9 and the mutual recognition clause in § 12(1) match or restate the statute (the statute presumably contains the labelling duties that § 7(2) refers to). § 12(1), which disapplies the decree's requirements to products from other EU states, Turkey and EEA-EFTA states, was treated as the usual mutual recognition clause and not flagged. The material states that § 15 still exists; from general knowledge, act 335/2011 may have been replaced by act 89/2016 Z. z., which should be verified outside this analysis. Truncated table rows in annex 1 and the form in annex 3 were not reviewed.",
+ "_meta": {"mode": "session", "batch": "A087"}
+}
