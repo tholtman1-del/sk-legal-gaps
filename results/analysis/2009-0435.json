@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Environment declaring the Dubnické štrkovisko Protected Bird Area (40,77 ha) to protect the common tern: purpose, location, boundaries by coordinates (annex), a list of harmful and therefore prohibited activities with time limits, and places where maps are kept.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR („Ministerstvo“)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring listed bird habitats a protected bird area by generally binding regulation; defining its boundaries and the list of activities under § 26 ods. 5 including their territorial and temporal limitation.",
+   "notes": "Valid delegation in the 1.1.2009 version, addressed to the issuing ministry; the supplied material shows it still exists."
+  }
+ ],
+ "findings": [],
+ "limitations": "20 rows of the coordinate table in the annex were omitted from the supplied text. The government-approved list of bird areas and the maps were not supplied, so correspondence of the area and species with the list could not be checked. § 1 states the purpose of the declaration but the supplied text has no separate 'Vyhlasuje sa' sentence (the title declares the area); this was not treated as an authority gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A051"
+ }
+}
