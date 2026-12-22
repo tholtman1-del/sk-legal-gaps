@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation setting at 22 % the last-year increase of comparable earnings used to assess a substantial drop in earnings for partial disability pensions from 1 July 1996 to 30 June 1997.",
+ "basis_assessment": [
+  {
+   "citation": "§ 37 ods. 7 zákona č. 100/1988 Zb. (v znení zákona NR SR č. 308/1995 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "the Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "the percentage by which comparable earnings are increased for the last year of pension payment, set by regulation as of 1 July of the current year",
+   "notes": "The supplied materials label the cited unit as ods. 6, but the delegation is in ods. 7 of the enclosing section, exactly as the opening formula cites it. The regulation only supplies the percentage and repeats the statutory conditions on the invalidity pension period, and takes effect on 1 July as the act requires."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 100/1988 was repealed by Act 461/2003 (last day in force 31 December 2003) and the regulation is still formally listed as in force. It was not flagged as a later repeal of the basis because it is limited by its own terms to 1 July 1996 to 30 June 1997 and is spent. The transitional provisions of Act 461/2003 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A133"
+ }
+}

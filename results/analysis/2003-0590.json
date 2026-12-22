@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government regulation on the professional-competence examination and professional training of municipal police officers: examining commissions of the Police Force, organisation and grading of the examination and resit, certificate template, form, scope and content of training, and the training application template.",
+ "basis_assessment": [
+  {
+   "citation": "§ 25 ods. 7 zákona SNR č. 564/1991 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "the Government of the Slovak Republic (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "establishment and composition of Police Force examining commissions, details of organisation and grading of the examination, certificate template",
+   "notes": "Covers §§ 2 to 6 and Annex 1."
+  },
+  {
+   "citation": "§ 26 ods. 6 zákona SNR č. 564/1991 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "the Government of the Slovak Republic (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "form and scope of professional training, template of the application for training and examination, details of organisation and delivery of the training",
+   "notes": "Covers §§ 7 to 9 and Annex 2; the 340 + 80 hours in § 8 match the statutory 420 hours of § 26 ods. 5."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 and 2 (certificate and application templates) were not included in the supplied text, so it was not checked whether the application template asks for data beyond § 26 ods. 2. The exam-conduct rules (§ 3 ods. 3 to 5, § 4 ods. 4 písm. c)) and the fail grade for unexcused absence (§ 4 ods. 7) affect the statutory limit of one resit (§ 25 ods. 2) but were treated as ordinary rules on organisation and grading of the examination.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A133"
+ }
+}

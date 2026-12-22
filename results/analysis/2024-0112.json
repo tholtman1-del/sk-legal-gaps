@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government Office decree (consolidated with amendment 164/2025) listing the personal and other data supplied to the central information system of the civil service, module by module, and regulating the user account on the public portal.",
+ "basis_assessment": [
+  {
+   "citation": "§ 22 zákona č. 99/2024 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government Office (úrad vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the scope of personal data and the scope of other data supplied to the central information system; details of the user account and its use, management and content",
+   "notes": "Delegation is addressed to the issuer and covers both the data lists in the annexes and § 9 on the user account. It is cited by both the decree and amendment 164/2025."
+  }
+ ],
+ "findings": [],
+ "limitations": "Apart from § 22, the text of Act 99/2024 was not supplied (nor the data provisions of Act 55/2017). It could therefore not be checked (a) whether the categories of personal data in the annexes, including health fitness and work-risk category data (Annex 5 point 2 k), are each within the categories and purposes the act itself sets, as 'podrobnosti o rozsahu osobných údajov' requires; (b) whether the act provides for the exemptions of courts, prosecutor's offices, the Supreme Courts' offices and the foreign ministry's missions from supplying data in § 4 ods. 1 and 3 and § 5 ods. 1; (c) whether the split between mandatory and optional supply of data in §§ 2 to 8 matches the act. Several open items ('iné údaje, ak je to potrebné') carry no express restriction for personal data (Annex 3 A point 1 am, Annex 6 points 2 w and 3 k, Annex 7 point 1 n); this was not treated as a gap because each is tied to a purpose set by statute.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A133"
+ }
+}

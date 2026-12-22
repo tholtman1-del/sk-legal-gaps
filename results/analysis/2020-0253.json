@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation extending the COVID-19 temporary protection of entrepreneurs until 31 December 2020.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 5 zákona č. 62/2020 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "extension of the duration of temporary protection before it lapses, at the latest to 31 December 2020",
+   "notes": "An express power to extend by government regulation, despite the automatic check finding no typical enabling wording. The regulation uses it up to the statutory maximum and took effect on publication, before the 1 October 2020 lapse date."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 18 ods. 5 no longer exists in the current version of Act 62/2020 and the regulation has not been formally repealed. It was not flagged as a later repeal of the basis because its whole effect ended on 31 December 2020, so nothing remains to be applied. The act that removed the provision and its transitional rules were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A133"
+ }
+}
