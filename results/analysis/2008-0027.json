@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree 27/2008 of the Ministry of Environment declares the Dolné Pohronie Special Protection Area (229,32 ha, districts Komárno, Levice and Nové Zámky) to protect the European bee-eater, defines its boundaries (parcel list and coordinates), lists six prohibited activities (two of them only where the district environmental office so determines) and states where the maps are deposited.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR (\"Ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring habitats of birds on the approved list as a Special Protection Area, defining its boundaries, and setting the list of prohibited activities under § 26 ods. 5 including territorial and temporal limits on their performance.",
+   "notes": "Express delegation in force both at issue and at effect. It covers § 1, § 2 in substance and annexes 1 and 2."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 písm. a) a b)",
+   "regulation_quote": "ťažba piesku, hliny alebo iné narušenie pôdneho krytu od 5. mája do 20. augusta, ak tak určí obvodný úrad životného prostredia",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the Ministry itself to set the prohibited activities and their territorial and temporal limits by generally binding regulation. Under letter a) (sand and clay extraction or other disturbance of the soil cover) and letter b) (reclamation of extraction walls) the prohibition applies only if the district environmental office so determines. The decree sets no form, procedure, criteria or publication for that determination, and no supplied provision of Act 543/2002 authorises it, so the decision whether and where the ban applies is passed on from the delegated issuer to another body. The counter-argument is that the condition only narrows a ban the Ministry could have imposed outright.",
+   "practical_consequence": "An owner or operator of a sand or clay pit sanctioned for extraction or wall reclamation could argue that the ban rests on an informal act of the district office without statutory basis; an administrative court could refer the provision to the Constitutional Court (Art. 144 ods. 2). If it succeeded, the two conditional prohibitions protecting bee-eater nesting walls would be unenforceable; where no determination was issued they have no effect in any case.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 543/2002 provisions on the general competence of the district environmental office (e.g. the rest of § 68) were not supplied, so a separate statutory basis for the determination under \"ak tak určí\" cannot be fully excluded. The coordinate table in annex 2 is not reproduced in the supplied text, and the government-approved list of special protection areas was not supplied, so the boundaries could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A049"
+ }
+}
