@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 26 ods. 5 of Act 543/2002 already bans every activity that may harm the object of protection, and ods. 6 has the ministry list such activities with territorial and temporal limits. The ministry itself names the conduct (damaging nest and cavity trees of the species for which the area is declared, forestry and hunting near nests of four species that are all listed in § 1 ods. 1, mowing on corncrake and quail breeding sites), so an unconditional ban would plainly be allowed. 'Ak tak určí obvodný úrad životného prostredia' creates no new ban; it narrows a listed one to where the harm is real, because nests and breeding sites change from year to year. A nature protection authority identifying them is applying the rule. Residual doubt: the office decides whether the ban binds at all, 'v blízkosti' and 'v čase hniezdenia' are not quantified, points a), b) and g) have no period, and the decree gives no criteria, form, procedure or publication; point c) also limits the exercise of hunting rights on that basis.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; the decree applies until the Constitutional Court finds non-conformity. A forest user, farmer or holder of hunting rights restricted or sanctioned on the basis of a district office determination could challenge that measure in administrative and court proceedings, and the court could refer the points under Art. 144(2). A court may well accept a permissible narrowing of the ban; otherwise only the conditional wording or points would be affected, and the designation, the unconditional bans and the general prohibition in § 26 ods. 5 would remain.",
+   "human_checks": [
+    "Whether Act 543/2002 (2008 wording, including § 68 and the procedural provisions) gives the district office a power and procedure to make and notify such determinations.",
+    "Whether hunting legislation separately restricts hunting near occupied nests, and how that relates to point c).",
+    "How the district office (Humenné, Snina branch) has made these determinations and whether any has been challenged.",
+    "Assess together with the same clause in other bird-area decrees, and check later amendments to 25/2008."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V027"
+ }
+}
