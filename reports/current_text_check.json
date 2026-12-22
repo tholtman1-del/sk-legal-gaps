@@ -231,6 +231,15 @@
   "version": "20250301"
  },
  {
+  "id": "221/2001",
+  "index": 0,
+  "provision": "§ 11 ods. 6",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20010701"
+ },
+ {
   "id": "316/2001",
   "index": 0,
   "provision": "whole regulation (§ 1-11)",
@@ -1610,6 +1619,29 @@
    "prilohy"
   ],
   "version": "20231201"
+ },
+ {
+  "id": "103/2020",
+  "index": 0,
+  "provision": "§ 3 ods. 2 druhá veta and § 5",
+  "verdict": "unverified",
+  "status": "changed",
+  "differing": [
+   "paragraf-3.odsek-2"
+  ],
+  "version": "20230101"
+ },
+ {
+  "id": "103/2020",
+  "index": 1,
+  "provision": "§ 6 and § 7",
+  "verdict": "unverified",
+  "status": "changed",
+  "differing": [
+   "paragraf-6",
+   "paragraf-7"
+  ],
+  "version": "20230101"
  },
  {
   "id": "159/2020",

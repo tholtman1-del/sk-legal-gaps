@@ -7,7 +7,7 @@ The analysis read each regulation as originally published. This compares each ch
 | CONFIRMED | 41 | 5 | 3 | 0 |
 | WEAKENED | 119 | 35 | 4 | 1 |
 | REBUTTED | 24 | 2 | 1 | 0 |
-| unverified | 0 | 0 | 0 | 0 |
+| unverified | 1 | 2 | 0 | 0 |
 
 ## gone (8)
 
@@ -22,7 +22,7 @@ The analysis read each regulation as originally published. This compares each ch
 | 373/2015 | § 8 ods. 5 | WEAKENED | 20230705 |
 | 207/2016 | § 3 ods. 5 | CONFIRMED | 20231101 |
 
-## changed (42)
+## changed (44)
 
 | Regulation | Provision | Verdict | Compared with |
 |---|---|---|---|
@@ -55,6 +55,8 @@ The analysis read each regulation as originally published. This compares each ch
 | 383/2018 | § 8 ods. 1 písm. b), ods. 2 a 4, § 9 ods. 1 (dozor stavby, nápravné opatrenia, povinnosti prevádzkovateľa) | WEAKENED | 20260101 |
 | 21/2019 | § 2 ods. 2 až 7 (with § 3 and the annex) | WEAKENED | 20260429 |
 | 449/2019 | Príloha č. 1, položka „Fallopia sp. (syn. Reynoutria)“ | WEAKENED | 20231201 |
+| 103/2020 | § 3 ods. 2 druhá veta and § 5 | unverified | 20230101 |
+| 103/2020 | § 6 and § 7 | unverified | 20230101 |
 | 223/2022 | § 6 ods. 6 (the accident insurance requirement) | WEAKENED | 20250901 |
 | 224/2022 | § 32 ods. 1 (social scholarship during school holidays) | CONFIRMED | 20241001 |
 | 327/2022 | § 3 ods. 4 | WEAKENED | 20260401 |
