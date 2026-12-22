@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment declaring the Ostrovné lúky Protected Bird Area (districts Dunajská Streda and Komárno) for lesser grey shrike, tawny pipit and red-footed falcon. It defines area and boundaries (annex) and lists prohibited activities; three apply only if the district environmental office so determines.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the bird habitats listed in the government-approved national list as a protected bird area (CHVÚ), defining its boundaries and the list of activities under § 26 ods. 5 (activities that may harm the object of protection), including territorial and temporal limitation of their performance.",
+   "notes": "Valid and specific delegation to the issuing ministry; wording identical in the version supplied for the dates of issue and effect. Version of 1 December 2007 supplied, covering both issue and effect."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 1 písm. a), d) and h)",
+   "regulation_quote": "a) likvidácia, zmenšovanie rozlohy alebo aplikovanie insekticídov alebo herbicídov na zamokrených terénnych depresiách, ak tak určí obvodný úrad životného prostredia, [...] d) vykonávanie hospodárskej činnosti okrem obhospodarovania poľnohospodárskej pôdy v blízkosti hniezda sokola červenonohého od 1. apríla do 15. augusta, ak tak určí obvodný úrad životného prostredia,",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z. (with § 26 ods. 5)",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the ministry itself to fix, by generally binding regulation, the list of prohibited activities and their territorial and temporal limitation. Points a), d) and h) apply only 'ak tak určí obvodný úrad životného prostredia'; point d) is spatially described only as the vicinity of a falcon nest with no distance, and point a) does not say which wet depressions are covered. So the district office, not the decree, decides whether and where the prohibition binds anyone, and the decree lays down no criteria, form of decision, procedure or publication. Neither § 26 ods. 5 nor ods. 6 of the Act provides for such a determination. Counter-argument: a conditional ban is less intrusive than a blanket one and lets protection follow actual nest sites or habitats, which a court could accept as a permissible limitation.",
+   "practical_consequence": "Owners, forest or farm users and hunting-ground users restricted by a district office 'determination', or sanctioned for ignoring it, could contest its competence basis and the indeterminacy of the rule in administrative court proceedings, which could lead to a referral under Art. 144(2). At most the conditional points would lose effect or the individual measure would be annulled; the designation and other prohibitions would stand. Until then enforcement of these protections is fragile.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The government-approved national list of bird areas (uznesenie vlády) was not supplied, so it could not be checked that the site and the species named are those approved. The competence provisions on the district environmental office (§ 68 of Act 543/2002 in full) were not supplied; only its general power to issue decrees in nature protection appears. Cadastral parcel lists and boundary descriptions were not verified against the cadastre or the stated area. Compatibility with EU Directive 79/409/EEC was not assessed. Not treated as a finding (drafting point): § 2 ods. 2 says the activities in ods. 1 písm. c) and d) are prohibited 'ak sú súčasťou lesného hospodárskeho plánu', which read literally would not reach unplanned activities.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A046"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment declaring the Sysľovské polia Protected Bird Area (Bratislava V) to protect great bustard, two goose species and red-footed falcon. It sets the area and boundaries (annex 1) and the list of prohibited activities, some limited to sub-areas (annexes 2 and 3) or periods; two apply only if the district environmental office so determines.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the bird habitats listed in the government-approved national list as a protected bird area (CHVÚ), defining its boundaries and the list of activities under § 26 ods. 5 (activities that may harm the object of protection), including territorial and temporal limitation of their performance.",
+   "notes": "Valid and specific delegation to the issuing ministry; wording identical in the version supplied for the dates of issue and effect."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 3 písm. a) and b)",
+   "regulation_quote": "a) odstraňovanie a poškodzovanie hniezdnych stromov sokola červenonohého, ak tak určí obvodný úrad životného prostredia, b) vykonávanie akejkoľvek hospodárskej činnosti v okruhu 150 metrov od hniezda dropa fúzatého, ak tak určí obvodný úrad životného prostredia,",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z. (with § 26 ods. 5)",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the ministry itself to set the list of prohibited activities and their territorial and temporal limitation by generally binding regulation. In these two points the decree does not decide whether the prohibition applies: it arises only 'ak tak určí obvodný úrad životného prostredia'. This passes part of the delegated rule-making to a district authority and gives it a power to impose a restriction on owners and users in individual cases, with no criteria, form of decision, procedure or publication laid down. Neither § 26 ods. 5 nor ods. 6 provides for such a determination. Counter-argument: the conditional form restricts less than an outright ban and allows the prohibition to be targeted at actual nesting sites, which a court could accept as a permissible territorial limitation.",
+   "practical_consequence": "An owner or farmer sanctioned for breaching § 2 ods. 3 písm. a) or b) after a district office 'determination' could object that the office had no statutory competence and that the determination has no defined legal form; the administrative court could refer the question to the Constitutional Court under Art. 144(2). The likely result would at most be loss of effect of the conditional clause or annulment of the individual measure; the rest of the designation would stand. The practical risk is weaker protection of nest trees and bustard nests.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The government-approved national list of bird areas (uznesenie vlády) was not supplied, so it could not be checked that the site and the species named are those approved. The competence provisions on the district environmental office (§ 68 of Act 543/2002 in full) were not supplied; only its general power to issue decrees in nature protection appears. Cadastral parcel lists and boundary descriptions were not verified against the cadastre or the stated area. Compatibility with EU Directive 79/409/EEC was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A046"
+ }
+}

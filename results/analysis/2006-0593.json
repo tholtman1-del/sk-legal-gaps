@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment declaring the Dolné Považie Protected Bird Area (districts Komárno and Nové Zámky) for eleven bird species. It defines area and boundaries (annex) and lists prohibited activities, several with time limits or exceptions; three apply only if the district environmental office so determines.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the bird habitats listed in the government-approved national list as a protected bird area (CHVÚ), defining its boundaries and the list of activities under § 26 ods. 5 (activities that may harm the object of protection), including territorial and temporal limitation of their performance.",
+   "notes": "Valid and specific delegation to the issuing ministry; wording identical in the version supplied for the dates of issue and effect. Effective 15 November 2006; only the version valid on 1 February 2006 was supplied."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 písm. b), c) and g)",
+   "regulation_quote": "b) vykonávanie obnovnej alebo výchovnej ťažby2) od 1. apríla do 31. júla, ak tak určí obvodný úrad životného prostredia, c) vykonávanie hospodárskej činnosti okrem obhospodarovania poľnohospodárskej pôdy v blízkosti hniezda sokola červenonohého od 1. apríla do 15. augusta, ak tak určí obvodný úrad životného prostredia,",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z. (with § 26 ods. 5)",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The ministry must itself set the prohibited activities including their territorial limitation. In points b), c) and g) the prohibition applies only 'ak tak určí obvodný úrad životného prostredia', so the district office decides whether and where it binds anyone. Point b) contains no territorial criterion at all, and point c) refers only to an undefined vicinity ('v blízkosti hniezda') with no distance, so the territorial limitation the statute entrusts to the ministry is effectively left to an individual determination for which no criteria, form, procedure or publication are laid down. Neither § 26 ods. 5 nor ods. 6 gives the district office that power. Counter-argument: a conditional ban is less intrusive than a blanket one and may be seen as a permissible way of targeting it.",
+   "practical_consequence": "Forest users and businesses restricted by a district office 'determination' under these points, or sanctioned for ignoring it, could challenge its competence basis and the indeterminacy of the rule in administrative court proceedings, which could lead to a referral under Art. 144(2). At most the affected points would lose effect or the individual measure would be annulled; the designation and other prohibitions would remain. Meanwhile enforcement of the nest and logging protection is fragile.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The government-approved national list of bird areas (uznesenie vlády) was not supplied, so it could not be checked that the site and the species named are those approved. The competence provisions on the district environmental office (§ 68 of Act 543/2002 in full) were not supplied; only its general power to issue decrees in nature protection appears. Cadastral parcel lists and boundary descriptions were not verified against the cadastre or the stated area. Compatibility with EU Directive 79/409/EEC was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A046"
+ }
+}
