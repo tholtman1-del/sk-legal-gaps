@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 6 ods. 5 of Act 302/2016 covers the commission's composition, decision-making, organisation of work and procedure, and the Act (§ 6 ods. 1) has the ministry establish the commission itself. Keeping deliberations on competing applications confidential until the ministry publishes the results under § 7 is a normal element of procedure and protects the independent and equal assessment required by § 6 ods. 4. The duty binds no member of the public: it attaches only to a person who accepts appointment, is limited to information that 'v záujme činnosti komisie nemožno oznamovať', and carries no sanction beyond removal by the minister who appointed the member. It therefore works as a condition of holding a voluntary function, not as an obligation imposed on persons within Art. 13(1)(a). Against this, the duty is open-ended, has no end date, reaches outside experts who have no statutory duty of secrecy as far as the supplied material shows, and no supplied provision of the Act mentions confidentiality.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic nullity. Realistically only a removed member could raise the point, and removal from a one-year appointed function by the appointing minister offers little room for judicial review. A Constitutional Court challenge is very unlikely; the finding is mainly of academic interest.",
+   "human_checks": [
+    "Read the whole of Act 302/2016 for any confidentiality duty of commission members or a reference to another statute.",
+    "Check whether members drawn from ministries are already bound by statutory confidentiality (civil service law, not supplied).",
+    "Check whether appointment letters or a commission statute impose the same duty on an accepted, consensual basis."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V054"}
+}

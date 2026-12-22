@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The supplied § 24d of Act 327/2005 says that, unless §§ 24a to 24c provide otherwise, the provisions of the Act apply 'primerane' to asylum, expulsion and detention matters. That carries over the general rules on the application in § 10 (not supplied) and arguably the related document list under § 26 písm. a), which the decree then reproduces in § 2 ods. 4. Material need is a statutory condition for these applicants too (§ 24a ods. 1 písm. d), § 24c ods. 1 písm. d)), so it has to be proved somehow. § 2 ods. 4 imposes no duty of its own to attach anything; it only says which documents count as evidence, and 'obdobné' allows them to be adapted to the applicant's situation. Against this, § 26 písm. d) and e) delegate only the form, unlike písm. a) and b); §§ 24b ods. 2 and 24c ods. 4 list what the application must contain without income or property documents; and the Centre examines material need only for applicants who had permitted residence (§ 24b ods. 4, § 24c ods. 6), a limit the decree does not repeat.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. §§ 24b ods. 3 and 24c ods. 5 require the Centre to take urgent steps even when the application is incomplete, and material need is examined only for some applicants, so harm is narrow. An applicant whose representation lapsed for not supplying a document could challenge this; a court would apply the Act first and could disregard § 2 ods. 4 under Art. 144(2) if it demanded more than the Act does.",
+   "human_checks": [
+    "Read § 10 of Act 327/2005 to see whether it requires documents to be attached and whether § 24d carries that into asylum and detention applications.",
+    "Check the decree's annexes 2 and 3 (not supplied) for a list of attachments and whether they are limited to applicants with permitted residence.",
+    "Ask the Centre for Legal Aid whether it requests these documents from asylum seekers and detainees in practice.",
+    "Check the explanatory report to decree 147/2025 and the earlier rule in decree 544/2005."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V054"}
+}

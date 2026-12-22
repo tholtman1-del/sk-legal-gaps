@@ -1,0 +1,29 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence sits inside the rules on keeping the official stamp (§ 9 ods. 3 to 7), which are details of the administration of the notary's office under § 97a. It can be read as a declaratory pointer to the employee's responsibility under labour law: it names the person answerable and the object, but sets no standard of fault, no amount and no procedure, so conditions and limits still come from the statute. The supplied § 40 ods. 2 of Act 323/1992 expressly leaves the employee's liability 'podľa osobitných predpisov' untouched, which shows that such liability exists outside the decree; the Labour Code plainly exists but was not supplied. Read in conformity with it, the decree adds nothing. Against this, § 97a says nothing about liability, the wording is unconditional ('zodpovedá notárovi'), and the sentence does not refer to any statute.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. In a dispute between notary and employee the civil court would be expected to decide on the labour-law rules on liability for damage and would read the sentence as subject to them, or disregard it under Art. 144(2). The clause is unlikely to change the outcome of any case; a Constitutional Court challenge is very unlikely.",
+   "human_checks": [
+    "Compare the sentence with the Labour Code rules on employee liability for damage and for loss of entrusted items (conditions, written confirmation of handover, exculpation, limits); the Labour Code was not supplied.",
+    "Check whether any case law or commentary treats § 9 ods. 5 as an independent ground of liability.",
+    "Check that amendment 198/2026 did not change the wording of § 9 ods. 5."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The supplied § 36 ods. 2 of Act 323/1992 lets the notary refuse an act unless the applicant deposits an advance on the notary's remuneration and cash expenses, so the statute itself assumes that the person asking for the act bears its costs. § 21 ods. 3 can be read as applying that principle to the case where part of the act is carried out by a requested notary. The statutory provision on remuneration (§ 95, of which only the delegation in ods. 4 and a reference in the decree appear in the material) may well settle who pays, but its other paragraphs were not supplied. Against this, 'účastníci' may be wider than the applicant, 'trovy' is not a term used in the supplied provisions, and neither § 97a nor the wording of § 95 ods. 4 (amount of the fee and manner of determining it) authorises a decree to say who owes costs.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic nullity. A party billed for the costs of a requested notary could contest the charge in civil proceedings; the court would look first to the Act and the remuneration decree and could disregard § 21 ods. 3 under Art. 144(2) if it went further than they do. Practical effect is small.",
+   "human_checks": [
+    "Read § 95 ods. 1 to 3 of Act 323/1992 to see whether the Act already says who owes the notary's remuneration, expenses and costs; this decides the finding.",
+    "Read decree 31/1993 on notaries' remuneration for a rule on the costs of a requested notary.",
+    "Check how 'účastníci' is understood where the applicant for the act and the parties to it differ."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V054"}
+}
