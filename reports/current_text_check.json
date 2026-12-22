@@ -498,7 +498,7 @@
   "id": "591/2004",
   "index": 0,
   "provision": "§ 1 ods. 1 a 2",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20041115"
@@ -544,6 +544,15 @@
   "version": "20240309"
  },
  {
+  "id": "776/2004",
+  "index": 0,
+  "provision": "§ 1 and the annex (Katalóg zdravotných výkonov) as a whole",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20180901"
+ },
+ {
   "id": "110/2005",
   "index": 0,
   "provision": "§ 11 ods. 3",
@@ -567,7 +576,7 @@
   "id": "162/2005",
   "index": 0,
   "provision": "§ 1 ods. 1 a 2",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20050501"
@@ -585,7 +594,7 @@
   "id": "239/2005",
   "index": 0,
   "provision": "§ 1 ods. 1 a 2",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20050615"
@@ -598,6 +607,33 @@
   "status": "unchanged",
   "differing": [],
   "version": "20251001"
+ },
+ {
+  "id": "321/2005",
+  "index": 0,
+  "provision": "§ 4 (with § 1 ods. 1 písm. a) as regards the nurse)",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260101"
+ },
+ {
+  "id": "321/2005",
+  "index": 1,
+  "provision": "§ 4d and § 4e",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260101"
+ },
+ {
+  "id": "321/2005",
+  "index": 2,
+  "provision": "§ 4cl ods. 5",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260101"
  },
  {
   "id": "457/2005",
@@ -647,6 +683,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20251001"
+ },
+ {
+  "id": "33/2006",
+  "index": 0,
+  "provision": "§ 3 ods. 3",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20060215"
  },
  {
   "id": "51/2006",
@@ -706,6 +751,15 @@
   "version": "20220515"
  },
  {
+  "id": "100/2006",
+  "index": 0,
+  "provision": "§ 12 ods. 1 písm. d)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20200901"
+ },
+ {
   "id": "169/2006",
   "index": 0,
   "provision": "§ 16 ods. 8",
@@ -733,6 +787,15 @@
   "version": "20060501"
  },
  {
+  "id": "447/2006",
+  "index": 0,
+  "provision": "§ 5 ods. 2",
+  "verdict": "REBUTTED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20060901"
+ },
+ {
   "id": "487/2006",
   "index": 0,
   "provision": "celá vyhláška (§ 1 až § 3)",
@@ -758,6 +821,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20070101"
+ },
+ {
+  "id": "3/2007",
+  "index": 0,
+  "provision": "Príloha č. 5, ochranné pásmo II. stupňa, bod 10",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20070115"
  },
  {
   "id": "52/2007",
@@ -841,7 +913,7 @@
   "id": "525/2007",
   "index": 0,
   "provision": "§ 3 ods. 3 (staffing of the medical room)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20190501"
@@ -850,7 +922,7 @@
   "id": "533/2007",
   "index": 0,
   "provision": "Opening formula; provisions of the decree as originally issued (§§ 1 to 13 and annexes)",
-  "verdict": "unverified",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20230401"
@@ -859,7 +931,7 @@
   "id": "539/2007",
   "index": 0,
   "provision": "§ 3 ods. 2",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20071201"
@@ -868,7 +940,7 @@
   "id": "542/2007",
   "index": 0,
   "provision": "§ 1 písm. i) a j), § 2 ods. 2, § 8, § 9 a príloha č. 6 (senzorická záťaž pri práci)",
-  "verdict": "unverified",
+  "verdict": "REBUTTED",
   "status": "unchanged",
   "differing": [],
   "version": "20071201"
@@ -877,7 +949,7 @@
   "id": "549/2007",
   "index": 0,
   "provision": "§ 4 ods. 2",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20090701"
@@ -886,7 +958,7 @@
   "id": "549/2007",
   "index": 1,
   "provision": "Príloha bod 1.6, druhá veta",
-  "verdict": "unverified",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20090701"
@@ -895,7 +967,7 @@
   "id": "553/2007",
   "index": 0,
   "provision": "§ 12 ods. 3 a 4",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20150901"
@@ -1030,7 +1102,7 @@
   "id": "259/2008",
   "index": 0,
   "provision": "§ 5 ods. 4",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250904"
@@ -1138,7 +1210,7 @@
   "id": "585/2008",
   "index": 0,
   "provision": "§ 20 ods. 2",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250601"
@@ -1147,10 +1219,28 @@
   "id": "585/2008",
   "index": 1,
   "provision": "Príloha č. 2, bod 9 (povinné a odporúčané očkovanie osôb vystavených zvýšenému nebezpečenstvu)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250601"
+ },
+ {
+  "id": "640/2008",
+  "index": 0,
+  "provision": "§ 7 and príloha č. 7 (and the words 'koncovú sieť poskytovateľov' in § 1 ods. 1)",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250101"
+ },
+ {
+  "id": "640/2008",
+  "index": 1,
+  "provision": "§ 6 ods. 2 (with ods. 4)",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250101"
  },
  {
   "id": "231/2009",
@@ -1487,6 +1577,15 @@
   "version": "20120201"
  },
  {
+  "id": "21/2012",
+  "index": 0,
+  "provision": "§ 6 ods. 1 až 3",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20120201"
+ },
+ {
   "id": "30/2012",
   "index": 0,
   "provision": "§ 19 písm. c)",
@@ -1747,6 +1846,15 @@
   "version": "20160101"
  },
  {
+  "id": "84/2016",
+  "index": 0,
+  "provision": "§ 17 ods. 1 and § 17 ods. 2 second sentence",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260201"
+ },
+ {
   "id": "110/2016",
   "index": 0,
   "provision": "§ 5 ods. 4",
@@ -1801,6 +1909,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20170101"
+ },
+ {
+  "id": "225/2017",
+  "index": 0,
+  "provision": "Príloha č. 3, Všeobecné ustanovenia, bod 12 (last sentence)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20180101"
  },
  {
   "id": "30/2018",
@@ -1916,6 +2033,15 @@
   "version": "20190915"
  },
  {
+  "id": "444/2019",
+  "index": 0,
+  "provision": "§ 2 ods. 12 písm. c) and § 3 ods. 6 písm. c)",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20200101"
+ },
+ {
   "id": "449/2019",
   "index": 0,
   "provision": "Príloha č. 1, položka „Fallopia sp. (syn. Reynoutria)“",
@@ -1925,6 +2051,15 @@
    "prilohy"
   ],
   "version": "20231201"
+ },
+ {
+  "id": "42/2020",
+  "index": 0,
+  "provision": "§ 3 ods. 1",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20200401"
  },
  {
   "id": "103/2020",
@@ -2139,7 +2274,7 @@
   "id": "446/2022",
   "index": 0,
   "provision": "§ 4 (with príloha č. 4 as applied to serving soldiers)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20230101"
@@ -2362,6 +2497,15 @@
   "version": "20230701"
  },
  {
+  "id": "358/2023",
+  "index": 0,
+  "provision": "§ 2 ods. 2 (with § 1 písm. c))",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250301"
+ },
+ {
   "id": "364/2023",
   "index": 0,
   "provision": "§ 1 písm. b)",
@@ -2388,6 +2532,15 @@
   "differing": [
    "paragraf-1.odsek-7"
   ],
+  "version": "20260101"
+ },
+ {
+  "id": "531/2023",
+  "index": 0,
+  "provision": "§ 5 ods. 4",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
   "version": "20260101"
  },
  {
@@ -2458,6 +2611,15 @@
   "version": "20260701"
  },
  {
+  "id": "208/2024",
+  "index": 0,
+  "provision": "§ 4 ods. 2 and § 9 ods. 2 (and the parallel conditions in the introductory parts of § 5 and § 10)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20240801"
+ },
+ {
   "id": "281/2024",
   "index": 0,
   "provision": "§ 1 ods. 1 (first limb)",
@@ -2501,6 +2663,24 @@
   "status": "unchanged",
   "differing": [],
   "version": "20250401"
+ },
+ {
+  "id": "236/2025",
+  "index": 0,
+  "provision": "Príloha, odsek (6) of the paediatric ambulance part (staffing 'pediater alebo neonatológ'), and odsek (3) of the part on the ambulance of vascular and non-vascular interventional radiology",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250922"
+ },
+ {
+  "id": "236/2025",
+  "index": 1,
+  "provision": "Príloha, parts on the clinical psychology day facilities (odsek (4) for preschool children and for children and adolescents, odsek (5) for adults) and on the Centre of clinical psychology and mental health support (odsek (2))",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250922"
  },
  {
   "id": "352/2025",
