@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Environment No. 4/2011 declaring the Tatry Special Protection Area for birds: purpose and protected species, cadastral areas and size (§ 1, annex 1), activities regarded as capable of harming the protected species (§ 2): mechanised forestry work and land recultivation near certain nests, removal or damage of nesting trees, building hunting facilities and hunting near golden eagle nests (all three only if the district environment office so determines), and fixed seasonal bans on intentional felling (part in annex 2) and on organising rescue-operation drills (part in annex 3); yearly determination of the conditional limits, deposit of maps, land register entry, effect.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 of act 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the habitats of bird species in the approved list of bird areas a protected bird area, defining its boundaries, and the list of activities under § 26 ods. 5 including the territorial and temporal limitation of their performance.",
+   "notes": "In force in the version of 1 May 2010. § 1 and annex 1 carry out the declaration and boundaries; § 2 and annexes 2 and 3 carry out the list of activities with territorial and temporal limits."
+  }
+ ],
+ "findings": [],
+ "limitations": "The government-approved list of bird areas (§ 26 ods. 2) was not supplied, so species and extent could not be compared with it. The annex 1 coordinate table is shortened (621 rows omitted). Annex 3, which should delimit the part of the area where the ban in § 2 ods. 1 písm. e) applies, shows only its heading and the area (3 528,3 ha) in the supplied text, with no parcel list or map; this may be a gap in the text conversion and should be checked against the official Zbierka zákonov version. The conditional wording 'ak tak určí obvodný úrad životného prostredia' in § 2 ods. 1 písm. a) to c) is not reported: per the additional material, § 68 of act 543/2002 expressly empowers the district office to determine territorial and temporal limits of activities listed in a regulation issued under § 26 ods. 6.",
+ "_meta": {"mode": "session", "batch": "A056"}
+}
