@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Economy defining the territorial districts of the five district mining offices, with a transitional allocation for proceedings and main supervision pending on 14 June 2020.",
+ "basis_assessment": [
+  {
+   "citation": "§ 38 ods. 2 zákona č. 51/1988 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Territorial districts of the district mining offices.",
+   "notes": "Valid delegation covering § 1 and, as a transitional allocation of territorial competence, § 2. § 1 leaves the offices in Prievidza and Spišská Nová Ves with one district each (Čadca, Rimavská Sobota); all five offices named in § 38 ods. 1 písm. c) remain and every district is assigned, so this stays within the subject matter. All 79 districts are assigned once in both § 1 and § 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "",
+ "_meta": {
+  "mode": "session",
+  "batch": "A044"
+ }
+}

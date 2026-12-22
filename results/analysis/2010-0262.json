@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Environment on the content of renewal plans for public water supply and public sewerage and the procedure for drawing them up (assessment steps, plan contents, objects covered, technical indicators and wear classes).",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 8 zákona č. 442/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure for drawing up and content of the public water supply renewal plan.",
+   "notes": "Valid delegation; covers §§ 1, 2, 4 and annexes as regards water supply."
+  },
+  {
+   "citation": "§ 16 ods. 9 zákona č. 442/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure for drawing up and content of the public sewerage renewal plan.",
+   "notes": "Valid delegation; covers §§ 1, 3, 4 and annexes as regards sewerage. The duty in § 1 ods. 3 to update the plan at least every five years was considered: the statute (§ 15 ods. 1 písm. g), § 16 ods. 1 písm. f)) requires a plan for at least 10 years and does not mention updating, but periodic revision of such a plan can reasonably be read as part of the 'postup pri vypracovaní a obsah', so it is not flagged."
+  }
+ ],
+ "findings": [],
+ "limitations": "The model forms in Annex 1 (the 'vzor' of the renewal plan) were not included in the text supplied ('Prevziať prílohu - Vzor') and could not be reviewed; a form could in principle require data beyond the plan's statutory content.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A044"
+ }
+}

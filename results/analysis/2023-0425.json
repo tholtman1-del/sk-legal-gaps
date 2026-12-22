@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Decree of the Statistical Office issuing the Programme of State Statistical Surveys for 2024-2026: surveys of the Office and of other bodies, administrative data sources, definitions, and rules on how respondents submit data.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 ods. 1 zákona č. 540/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Štatistický úrad SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Issuing the three-year programme of state statistical surveys; its content is set by § 12 ods. 6 and 7.",
+   "notes": "Valid delegation; covers § 1 ods. 1-6 and annexes 1-3. Issued on 25 October 2023, more than 60 days before effect."
+  },
+  {
+   "citation": "§ 18 ods. 6 zákona č. 540/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Štatistický úrad SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the manner in which respondents provide data.",
+   "notes": "Valid delegation; covers details of submission (§ 1 ods. 8 and 9) but not departures from the manner fixed in § 18 ods. 5."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 7",
+   "regulation_quote": "Spravodajská jednotka, od ktorej sa požaduje poskytnutie údajov pre štátne štatistické zisťovania podľa prílohy č. 1 bodov 1.1, 3.1, 4.1, 5.1, 7.1 a 48.1, odovzdá štatistickému úradu vyplnené štatistické formuláre v listinnej podobe.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 18 ods. 6 zákona č. 540/2001 Z. z.",
+   "delegation_quote": "Podrobnosti o spôsobe poskytovania údajov spravodajskými jednotkami ustanoví úrad vyhláškou.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 18 ods. 5 of the Act fixes the manner of reporting: the respondent provides data 'vyplnením a odoslaním štatistického formulára v elektronickej podobe'; paper is only an option ('môže ... splniť aj') for natural persons without employees and units seated in municipalities without internet or signal. § 18 ods. 3 ties the duty to 'ustanoveným spôsobom podľa odseku 5'. § 1 ods. 7 requires every respondent in the listed surveys to submit on paper, whatever its status. A power to set 'podrobnosti' cannot replace the statutory electronic form with a mandatory paper one, and § 12 ods. 6 písm. b) (procedures of the survey) does not authorise derogating from § 18 ods. 5.",
+   "practical_consequence": "A respondent entitled and obliged under the Act to report electronically (for example a legal person) could refuse to use paper or contest a sanction or cost recovery (§ 18 ods. 7) based on failure to submit the paper form; a court could disapply the decree (Art. 144 ods. 1) or refer the question to the Constitutional Court. The practical effect is limited to administrative burden and the handling of those surveys.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annexes 1-3 were not included in the supplied text ('Prevziať prílohu'), so the surveys numbered 1.1, 3.1, 4.1, 5.1, 7.1 and 48.1, their respondents, and the reporting deadlines could not be reviewed; if electronic submission is impossible for those surveys by their nature (e.g. special serially numbered forms), this would not cure the conflict with § 18 ods. 5 but would reduce its practical weight. §§ 13 and 21 of Act 540/2001 were not supplied, so § 1 ods. 10 (deadlines for administrative data sources) was not checked against them.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A044"
+ }
+}
