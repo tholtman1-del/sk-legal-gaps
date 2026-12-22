@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A141"
+ },
+ "regulation_summary": "Government regulation adjusting from 1 September 2008 the amounts of the material-need benefit, the amount referred to in § 10 ods. 3 and 5 of the act and the housing allowance under the act on assistance in material need.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 4 zákona č. 599/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Adjustment, by Government regulation as of 1 September of a calendar year, of the amounts stated in §§ 10 to 14 of the act (material-need benefit and allowances).",
+   "notes": "Covers the amount-setting provisions, all within the range §§ 10 to 14 as far as the material shows; effective on 1 September 2008 as the delegation requires."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of §§ 10 to 14 of Act 599/2003 was not supplied, so it could not be checked that each amount and household category set by the regulation corresponds to an amount stated in those sections (including § 10 ods. 3 and 5). Act 599/2003 was repealed by Act 417/2013 with effect from 1 January 2014; the regulation is a one-off adjustment of amounts, superseded and treated as spent, so the later loss of its basis was not flagged as a finding."
+}

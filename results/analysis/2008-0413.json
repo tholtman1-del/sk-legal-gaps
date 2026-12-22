@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A141"
+ },
+ "regulation_summary": "Government regulation setting, for the 2008 Christmas contribution to pensioners, the percentages of the preceding year's average monthly wage (3 bands), the corresponding pension thresholds and the contribution amounts.",
+ "basis_assessment": [
+  {
+   "citation": "§ 1 ods. 8 zákona č. 592/2006 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The percentage of the average monthly wage for the preceding year, the pension amounts determined by that percentage, and the amounts of the Christmas contribution, to be set by Government regulation by 31 October.",
+   "notes": "Covers every operative provision. Issued on 22 October and effective on 31 October 2008, within the 31 October time limit."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 592/2006 is marked as no longer in force (last day 31 March 2020; the 'repealed by 461/2003' attribution could not be checked). The regulation was limited to one calendar year and is treated as spent, so the later loss of its basis was not flagged as a finding. The wage figure of the Statistical Office was not supplied, so the arithmetic of the threshold amounts could not be verified against it."
+}
