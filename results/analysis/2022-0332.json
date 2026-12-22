@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A086"
+ },
+ "regulation_summary": "Ministry of Culture decree setting technical requirements for digital copies of legal-deposit copies of periodicals and printed non-periodical publications delivered to depositaries (PDF/A format, print resolution, uncompressed, no crop or printer marks, no encryption or password protection).",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 5 zákona č. 265/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo kultúry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the technical requirements for the digital copy of the deposit of periodical press and of printed non-periodical publications delivered to depositaries.",
+   "notes": "Matches the decree's subject matter and issuer; in force at issue and effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provisions of Act 265/2022 on the duty to deliver digital copies (§ 18 and § 19) and Decree 78/2020 on IT standards, to which a footnote refers, were not supplied. The requirements that the file permit page extraction, printing and copying, and be free of protection measures, were treated as technical features of the file; they do not themselves grant use rights, which follow from § 17 ods. 3 of the act and copyright law."
+}

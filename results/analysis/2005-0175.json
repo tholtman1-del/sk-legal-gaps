@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A086"
+ },
+ "regulation_summary": "Ministry of Health decree whose only content is the repeal of its Decree No. 156/2004 Z. z. on requirements for cosmetic products, with effect from 1 May 2005.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16 ods. 8 zákona NR SR č. 272/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Lists of products and substances, restrictions, application contents, labelling details and related matters for cosmetic products (letters a to l).",
+   "notes": "In the version in force at issue and effect. The power to issue the decree on these matters includes the power to repeal it."
+  }
+ ],
+ "findings": [],
+ "limitations": "The repealed Decree 156/2004 and whatever instrument replaced it were not supplied. Because § 16 ods. 8 is worded as a mandate (\"ustanoví\"), a repeal without a replacement would leave that mandate unfulfilled; the material does not show whether a replacement took effect on 1 May 2005, so this is not flagged. The act was later repealed by 126/2006; the repeal had already been executed."
+}

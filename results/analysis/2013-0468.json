@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A086"
+ },
+ "regulation_summary": "Ministry of Culture decree setting technical requirements for the sound component of a broadcaster's programme service: loudness normalisation to -23 LUFS with tolerances and short-term and momentary limits for short items on television, a general no-unjustified-differences rule for radio and local television, definitions and a measurement annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16 ods. 3 písm. n) zákona č. 308/2000 Z. z. v znení zákona č. 373/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo kultúry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Technical requirements with which the sound component of the programme service broadcast by a broadcaster must comply.",
+   "notes": "The provision appears only in the version effective 1 January 2014. The decree was issued on 18 December 2013, after the amending act was adopted and published but before it took effect, and takes effect on the same day as the enabling provision, which is accepted practice. § 16 ods. 5 excludes internet broadcasting from letter n)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 220/2007 (definitions of broadcasting types referred to in footnotes) was not supplied. The formulas and the K-filter curve in the annex are missing from the text supplied (apparently images), so they were not reviewed. The definition of 'vysielateľ' in § 1 does not repeat the internet-broadcasting exclusion in § 16 ods. 5 of the act; the statute prevails and § 3 ods. 1 ties the duty to § 16 ods. 3 písm. n), so this was not flagged. The act was repealed by 264/2022; the decree continues under a transitional clause, the content of which was not supplied."
+}

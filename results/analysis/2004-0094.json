@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A086"
+ },
+ "regulation_summary": "Ministry of the Interior decree (consolidated, as amended in 2007, 2012 and 2018) on technical fire-safety requirements for the design, construction, use and change of use of buildings: fire compartments, fire load and risk, structures, escape routes, separation distances, firefighting access and equipment, rules for particular building types, derogations and transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 písm. k) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Fire-safety requirements for buildings in design, construction, use and change of use, to be observed by legal persons and natural-person entrepreneurs.",
+   "notes": "Valid in 2004 and today; the current wording expressly covers change of use. It is broad and covers the bulk of the decree."
+  },
+  {
+   "citation": "§ 14 ods. 1 písm. a) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Fire-safety requirements for construction, use and change of use of a building, to be observed by natural persons.",
+   "notes": "Cited by amendments 225/2012 and 334/2018 (in 225/2012 as § 14 písm. a))."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 99",
+   "regulation_quote": "So súhlasom Ministerstva vnútra Slovenskej republiky možno v odôvodnených prípadoch … b) rozhodnúť o vybavení požiarneho úseku požiarnotechnickými zariadeniami odchylne od ustanovení § 40, § 87 a 88",
+   "gap_type": "NO_STATUTORY_BASIS",
+   "closest_delegation": "§ 4 písm. k) a § 14 ods. 1 písm. a) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "§ 4 písm. k): „požiadavky na protipožiarnu bezpečnosť stavieb pri projektovaní stavieb, zhotovovaní stavieb, užívaní stavieb a zmene v užívaní stavieb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo“",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegations allow the ministry to lay down fire-safety requirements in a generally binding rule. They do not allow it to reserve to itself a power to consent, case by case, to departures from those requirements, including the mandatory sprinkler and fire-alarm equipment of §§ 87 and 88. The only condition is „v odôvodnených prípadoch“; there are no substantive criteria, no procedure and no statement of who takes the decision. A dispensing competence of a state body needs a statutory basis (čl. 2 ods. 2 Ústavy), and none appears among the supplied clauses of Act 314/2001.",
+   "practical_consequence": "Investors, designers and building authorities rely on the consent to omit fire compartmentation or active protection. A refusal could be challenged, or a consent attacked by neighbours or users, on the ground that the power has no statutory basis; a court hearing such a case could decline to apply § 99 (čl. 144 ods. 1) and the provision could be taken to the Constitutional Court by those entitled under čl. 130. The likely result would be that the strict requirements apply without derogation.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 100",
+   "regulation_quote": "Príslušný orgán štátneho požiarneho dozoru26) môže požadovať vybavenie požiarnotechnickým zariadením a vykonanie opatrení na zníženie požiarneho rizika v požiarnych úsekoch",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 4 písm. k) a § 14 ods. 1 písm. a) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "§ 4 písm. k): „požiadavky na protipožiarnu bezpečnosť stavieb pri projektovaní stavieb, zhotovovaní stavieb, užívaní stavieb a zmene v užívaní stavieb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo“",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Instead of laying down a requirement, § 100 gives the fire-supervision authority a discretionary power to demand additional fire-protection equipment and measures once the random fire load exceeds set values. This creates an individual decision-making competence to impose costly duties, which a delegation to set building requirements does not include (čl. 2 ods. 2, čl. 13 ods. 1 písm. a) Ústavy). The powers in §§ 25 to 28 of the act, referred to in footnote 26, were not supplied and may support such a demand, hence low confidence.",
+   "practical_consequence": "A building owner ordered to install equipment solely on the basis of § 100 could contest the measure in administrative proceedings and before the administrative court, arguing that the decree cannot confer the power; the demand could fall if the act itself gives no corresponding authority.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 1a, § 4 ods. 1, § 47b, § 79 ods. 4, § 80 ods. 1 (and similar references to technical standards)",
+   "regulation_quote": "Požiadavky na kolektory a technické chodby určuje technická norma.3b)",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 4 písm. k) a § 14 ods. 1 písm. a) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "§ 4 písm. k): „požiadavky na protipožiarnu bezpečnosť stavieb pri projektovaní stavieb, zhotovovaní stavieb, užívaní stavieb a zmene v užívaní stavieb ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo“",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The act requires the requirements to be laid down by a generally binding legal regulation of the ministry. In several places the decree sets no requirement itself and leaves the whole content, including the permitted size of fire compartments and the separation distances, to technical standards (STN), which are not published in the Zbierka zákonov and can be revised without a ministerial act. This amounts to passing on the delegated rule-making to a standard-setting body. The practice is widespread and may be accepted where another statute gives referenced standards binding effect; that statute was not supplied.",
+   "practical_consequence": "A builder or owner sanctioned for departing from a value found only in an STN could argue that no binding rule was validly enacted or properly published, raising it in the administrative action against the sanction, with a possible court referral under čl. 144 ods. 2. If accepted, the referenced values would not be enforceable as law.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Annexes 2 and 8 appear only as placeholders and the figures or tables of annexes 6, 10 and 13 are missing, so they were not reviewed. Sections of Act 314/2001 other than the supplied enabling clauses (in particular § 17 on the ministry's competences and §§ 25 to 28 on state fire supervision) were not supplied; they could affect the findings on §§ 99 and 100. The legislation governing the binding effect of technical standards was not supplied. Transitional clauses in §§ 101, 102ba and 102bb ods. 1 set deadlines for issuing or applying for building permits, a matter of the Building Act rather than of fire-safety requirements; they are spent and were not flagged."
+}

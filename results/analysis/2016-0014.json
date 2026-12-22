@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A086"
+ },
+ "regulation_summary": "Ministry of Economy decree setting the minimum thickness of thermal insulation of heat and hot-water distribution pipes in buildings, with a table for steel pipes, a calculation rule for other materials and reductions at manifolds, crossings, joints and wall or ceiling penetrations.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 1 písm. e) zákona č. 321/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva („ministerstvo“)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Technical requirements for thermal insulation of heat and hot-water distribution systems under § 11 ods. 1 písm. d).",
+   "notes": "In force at issue and effect. All provisions concern insulation thickness, which is within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 11 of Act 321/2014, which defines the underlying duty and the buildings concerned, was not supplied. The equations in Annex 2 are missing from the text (apparently images) and were not reviewed."
+}

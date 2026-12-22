@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A086"
+ },
+ "regulation_summary": "Ministry of the Interior decree on fire safety in the construction and use of coating shops, paint stores and places of occasional paint application: building arrangement, production and transport equipment, ventilation, dryer heating, spray booths, fire and explosion protection, operating rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 písm. f) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Types, content, purpose, preparation and keeping of fire-protection documentation.",
+   "notes": "Covers the operating rule and the documents to be kept in the workshop (§ 10 ods. 1 and 2)."
+  },
+  {
+   "citation": "§ 4 písm. k) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Fire-safety requirements for buildings in project documentation, construction and use.",
+   "notes": "Covers § 3 and, with letter n), the requirements on installations and use of the premises."
+  },
+  {
+   "citation": "§ 4 písm. n) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Fire-safety requirements for storing, depositing and handling flammable substances.",
+   "notes": "Applying and drying flammable coatings is handling of flammable substances; this covers §§ 4 to 11 on equipment and working conditions."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the 2003 wording of § 4 was supplied. The decree does not name its addressees; § 4 binds legal persons and natural-person entrepreneurs, so it is read as not imposing duties on other natural persons (relevant to § 11 ods. 5). The equipment construction requirements in §§ 4 to 9 may overlap with directly harmonised product rules (machinery, ATEX; NV 391/1999 and 117/2001), which were not supplied and were not assessed, as that is a question of conflict with other law rather than of statutory authority. The requirements were treated as addressed to operators of the premises."
+}
