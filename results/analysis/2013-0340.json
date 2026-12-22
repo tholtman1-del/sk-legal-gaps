@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A086"
+ },
+ "regulation_summary": "Government regulation setting the subject, particulars and rates of fees for expert services of the Centre for Chemical Substances and Preparations and of annual payments for biocidal products made available on the market: list of fee-bearing services with surcharges and reductions, list of annual payments, payment identifiers and accounts, rates in the annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14 ods. 10 zákona č. 319/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Subject, particulars and rate of fees for expert services performed by the Centre and of annual payments for biocidal products made available on the Slovak market.",
+   "notes": "In force at issue date of effect (1 November 2013). Covers the list of services and payments (subject), variable symbol and account (particulars) and the annex (rates). According to the automatic check the delegation is now found in § 14 ods. 18, so it continues to exist."
+  }
+ ],
+ "findings": [],
+ "limitations": "Thirteen rows of the annex were omitted from the material, so not every rate was checked against its item. § 4 and § 20 of Act 319/2013, referred to for the accounts and one category of annual payment, and the current wording of § 14 were not supplied. § 1 ods. 2 písm. m) prvý bod ends with an unfinished exception („s výnimkou prípadov,“); this is a drafting defect affecting certainty of the fee reduction, not a question of statutory authority, so it is not listed as a finding."
+}

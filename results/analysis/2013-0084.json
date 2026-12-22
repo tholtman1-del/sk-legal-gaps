@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A086"
+ },
+ "regulation_summary": "Government regulation repealing GR 193/2002 (energy labelling of household electric tumble dryers), with a declaratory reference to Commission Delegated Regulation (EU) No 392/2012, and an entry-into-force clause.",
+ "basis_assessment": [
+  {
+   "citation": "§ 9 ods. 3 zákona č. 264/1999 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of technical requirements for specified products (groups, risk reduction, marking, proof of conformity and documentation).",
+   "notes": "In force at issue and effect (act repealed only by 56/2018). The power to issue rules includes the power to repeal them."
+  },
+  {
+   "citation": "§ 12 ods. 8 zákona č. 264/1999 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of placing specified products on the market, conformity assessment procedures, documentation and declaration of conformity.",
+   "notes": "Valid Government delegation at the relevant time."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of technical regulations and standards.",
+   "notes": "Supports removing a national transposition measure superseded by a directly applicable EU delegated regulation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of the repealed GR 193/2002 and its own enabling basis were not supplied, nor was any later energy-labelling statute that may have been in force in 2013; neither affects the Government's competence to repeal its own regulation on the material supplied. The automatic check notes that any carry-over after the repeal of Act 264/1999 has lapsed; this has no practical effect for a one-off repeal that was already executed on 29 May 2013."
+}
