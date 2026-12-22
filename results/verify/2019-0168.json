@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 93 ods. 6 delegates details on the uniform and on wearing it ('a jej nosení'). A short, justified, case-by-case permission to wear civilian clothes for the necessary time can be read as a rule on wearing for situations where the uniform cannot reasonably be worn (health, pregnancy, damaged or not yet issued uniform, particular operational need), not as a new category of posts outside § 93 ods. 2; § 7 ods. 11 similarly handles a member who has no uniform issued. The difficulty is that § 93 ods. 2 states the duty with a closed list of exceptions (ods. 4 and 5), and the decree's exception is open-ended and names no one who may grant it.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Essentially an internal service matter, possibly raised in a disciplinary dispute. A court would most likely interpret the permission narrowly, in conformity with § 93, and it would hardly ever decide a case. No automatic invalidity.",
+   "human_checks": [
+    "Check whether another provision of Act 35/2019 (e.g. on covert or operational activities) permits civilian clothes in justified cases.",
+    "Check the current wording of § 93 ods. 2 to 5 for later added exceptions.",
+    "Check the explanatory note to Decree 168/2019 and the predecessor rule for customs officers."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V026"}
+}

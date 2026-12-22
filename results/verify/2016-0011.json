@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 31 ods. 3 písm. c) expressly delegates the content of the information system and the making available of information in it, so deciding which data a register of authorised persons holds is within the subject matter. The decree only defines register content; it does not itself order publication of home addresses, and § 5 ods. 4 singles out name, telephone and e-mail as contact data. § 38 of the act (the section § 5 implements, not supplied) may list the registers and their public or restricted status. Doubt remains because a general delegation on content is a thin basis for keeping, and possibly publishing via the ministry website, the residence address of natural persons, for which data protection law expects a statutory basis.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Relevant only if the address is actually disclosed. A certified consultant could complain to the Office for Personal Data Protection or go to the administrative court, which could refer the provision under Art. 144 ods. 2; the likely outcome is restriction of access to the address, not loss of the register.",
+   "human_checks": [
+    "Read § 38 (and § 5) of Act 39/2013 for the list of data in the register of authorised persons and any restriction on public access.",
+    "Check whether the published register on the ministry or agency website actually shows home addresses.",
+    "Assess the basis under Act 122/2013 (at adoption) and under GDPR and Act 18/2018 (now)."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V026"}
+}
