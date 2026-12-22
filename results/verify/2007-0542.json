@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 63s ods. 12 of act 355/2007 (current version) expressly provides that until the implementing regulations under § 62 ods. 1 písm. s) and x), as worded from 15 July 2026, are issued, decree 542/2007 'zostáva v platnosti a účinnosti'. The statute itself therefore keeps the whole decree, including the sensory-load rules (§ 8, § 9, príloha č. 6), in force; no lapse of the enabling basis can arise in the interim. In any case § 2 and príloha č. 6 treat sensory load as part of psychological work load, which letter x) covers.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No present gap. The point to watch is only whether the successor decrees under § 62 ods. 1 písm. s) and x) deal with sensory load.",
+   "human_checks": [
+    "Content of any successor decree under § 62 ods. 1 písm. s) or x) once issued, and whether it repeals 542/2007."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V042"
+ }
+}

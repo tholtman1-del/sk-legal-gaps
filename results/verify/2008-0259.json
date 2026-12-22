@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The rule protects insolation of a facility whose indoor environment § 62 písm. f) does cover, and insolation is expressly part of that subject (§ 20 ods. 1 of act 355/2007). The outdoor play area is functionally part of a preschool, so § 62 písm. i) (requirements for facilities for children and youth, existing in 2008 and today) together with § 24 ods. 2 (healthy environment protected from harmful external factors) can carry it, although the formula does not cite it. It operates as a siting criterion applied by health and building authorities, not a free-standing duty. Against this: letter f) plainly concerns indoor environment only, and neither letter clearly authorises limiting what neighbouring owners may build.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Arguable. A developer refused or conditioned because of the 50 % rule could dispute it in an administrative action (Art. 144(2)); a court may well uphold it through § 62 písm. i) and building-law rules on mutual shading. No automatic nullity.",
+   "human_checks": [
+    "Whether decree 527/2007 Z. z. (facilities for children and youth) or building-law technical requirements contain the same or a related shading rule.",
+    "Current wording of § 5 ods. 4 and whether the health authority's opinion on building projects (§ 13 of act 355/2007) applies it as binding."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V043"
+ }
+}

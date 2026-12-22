@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A maximum laser class for consumer products is in substance a limit value on emitted optical radiation that protects the population in the living environment (§ 62 písm. o)); the warning is an accessory of that limit and repeats what STN EN 60825-1 and product-safety law (EU general product safety rules, Commission Decision 2014/59/EU on consumer laser products) already require. Against this: § 29 of the Act addresses only those who use or operate artificial sources and speaks of exposure limits and objectivisation; unlike písm. d), písm. o) gives no power to set requirements for products or their labelling, and no section of the Act supplied does so.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Mainly the labelling and product-class duty as addressed to makers and sellers of laser pointers. It could be raised against a sanction, with referral under Art. 144(2); § 57 ods. 21 sanctions only breaches of § 29 by operators, and general product-safety law would still cover dangerous lasers. No automatic nullity.",
+   "human_checks": [
+    "Whether product-safety legislation in force (Regulation (EU) 2023/988 and the national act on general product safety) independently imposes the class restriction and warning.",
+    "Whether any sanction practice relies on § 3 ods. 2 against traders.",
+    "Whether STN EN 60825-1 class 1M requirement was notified as a technical regulation (Directive 98/34/EC, now 2015/1535)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V042"
+ }
+}
