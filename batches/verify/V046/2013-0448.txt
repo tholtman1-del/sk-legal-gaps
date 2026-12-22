@@ -1,0 +1,349 @@
+<regulation>
+id: 448/2013 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva zdravotníctva Slovenskej republiky
+issued: 2013-12-16 (zo 16. decembra 2013,)
+effective from: 2013-12-31
+still in force: True
+title: ktorou sa ustanovuje index rizika nákladov na zdravotnú starostlivosť na rok 2014
+opening formula: Ministerstvo zdravotníctva Slovenskej republiky podľa § 28 ods. 10 písm. a) zákona č. 580/2004 Z. z. o zdravotnom poistení a o zmene a doplnení zákona č. 95/2002 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov v znení zákona č. 185/2012 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 28 ods. 10 písm. a) of act 580/2004 (printed as „§ 28 ods. 10 písm. a) zákona č. 580/2004 Z. z.“)
+[version 20131101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+[version 20131101] cited unit:
+  a) index rizika nákladov na príslušný kalendárny rok,
+[version 20131101] enclosing section:
+  § 28
+    (1) Počet prepočítaných poistencov zdravotnej poisťovne sa vypočíta ako súčet súčinov
+      a) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2] a príslušného indexu rizika nákladov podľa odseku 10 písm. a),
+      b) počtu poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7) a príslušného indexu rizika nákladov podľa odseku 10 písm. a),
+      c) počtu poistencov zaradených v jednotlivých farmaceuticko-nákladových skupinách a príslušného indexu nákladov podľa odseku 10 písm. a).
+    (2) Index rizika nákladov sa vypočítava v každom kalendárnom roku na nasledujúci kalendárny rok z údajov podľa odseku 4.
+    (3) Index rizika nákladov sa vypočíta lineárnou regresnou analýzou
+      a) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2],
+      b) pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát (§ 11 ods. 7),
+      c) pre jednotlivé farmaceuticko-nákladové skupiny,
+    (4) Zdravotná poisťovňa je povinná do 30. júna kalendárneho roka predložiť ministerstvu zdravotníctva v elektronickej podobe
+      a) údaje o spotrebe kategorizovaných liekov za každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý tri roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. kód kategorizovaného lieku,
+        3. počet balení kategorizovaného lieku,
+        4. kód choroby, ktorý je uvedený na lekárskom predpise,
+        5. dátum výdaja alebo podania kategorizovaného lieku,
+      b) údaje o nákladoch zdravotnej poisťovne na zdravotnú starostlivosť na každého poistenca v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. pohlavie,
+        3. náklady na zdravotnú starostlivosť na poistenca,
+        4. paušálne náklady na poistenca určené ako podiel celkových paušálnych nákladov zdravotnej poisťovne na zdravotnú starostlivosť a počtu poistencov zdravotnej poisťovne; paušálne náklady sú náklady, ktoré sa nedajú priradiť k jednotlivým poistencom,57c)
+      c) údaje o platiteľovi poistného v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. kalendárny mesiac a informácia o tom, či k prvému dňu kalendárneho mesiaca bol poistencom, za ktorého platí poistné štát (§ 11 ods. 7),
+      d) údaje z registra poistencov v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, ktoré obsahujú
+        1. rodné číslo a dátum narodenia poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+        2. pohlavie,
+        3. dátum začatia poistného vzťahu a dátum ukončenia poistného vzťahu,
+    (5) Na účely výpočtu indexu rizika nákladov poistenec, ktorý bol v období od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov, poistencom, za ktorého platiteľom poistného je štát (§ 11 ods. 7), k prvému dňu kalendárneho mesiaca, sa považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého takéhoto kalendárneho mesiaca.
+    (6) Ak poistenec bol poistencom, za ktorého platiteľom poistného je štát podľa odseku 5, jeden alebo viac kalendárnych mesiacov a ich počet predstavuje aspoň polovicu počtu kalendárnych mesiacov trvania poistného vzťahu v období podľa odseku 5, poistenec sa na účely výpočtu indexu rizika nákladov považuje za poistenca, za ktorého platiteľom poistného je štát (§ 11 ods. 7), počas celého trvania poistného vzťahu. Do počtu kalendárnych mesiacov trvania poistného vzťahu podľa prvej vety sa započítava aj kalendárny mesiac, v ktorom došlo k ukončeniu poistného vzťahu. Celým trvaním poistného vzťahu podľa prvej vety sa rozumie počet kalendárnych mesiacov trvania poistného vzťahu vrátane kalendárneho mesiaca, v ktorom došlo k ukončeniu poistného vzťahu.
+    (7) Ministerstvo zdravotníctva pri spracúvaní údajov podľa odseku 4 zdokumentuje v chybovom protokole chybné údaje, ktorými sú najmä údaje súvisiace s prihlásením poistencov vo viacerých zdravotných poisťovniach, údaje zaslané v nesprávnom formáte, údaje o spotrebe liekov, ktoré nie sú v zozname kategorizovaných liekov,57aa) a prekročené počty balení liekov, vyradí ich zo spracovania a chybový protokol zašle zdravotnej poisťovni. Ak chybné údaje tvoria viac ako 5 % z celkového objemu údajov predložených zdravotnou poisťovňou, zdravotná poisťovňa je povinná údaje uvedené v chybovom protokole opraviť a opravené údaje zaslať ministerstvu zdravotníctva do 15 dní od doručenia chybového protokolu.
+    (8) Úrad je povinný na účely výpočtu indexu rizika nákladov do 30. júna kalendárneho roka predložiť v elektronickej podobe ministerstvu zdravotníctva z centrálneho registra poistencov za každého poistenca za obdobie od 1. januára do 31. decembra kalendárneho roka, ktorý dva roky predchádza kalendárnemu roku, na ktorý sa vypočítava index rizika nákladov,
+      a) rodné číslo a dátum narodenia poistenca; ak ide o cudzinca, ktorý nemá pridelené rodné číslo, meno, priezvisko a dátum narodenia,
+      b) pohlavie,
+      c) dátum vzniku a zániku verejného zdravotného poistenia,
+      d) kód príslušnej zdravotnej poisťovne,
+      e) označenie platiteľa poistného s uvedením dátumu začatia a dátumu skončenia povinnosti platiť poistné.
+    (9) Ministerstvo zdravotníctva každoročne pri výpočte indexu rizika nákladov, na základe údajov potrebných na ich výpočet preverí, či každá farmaceuticko-nákladová skupina, pre ktorú má byť vypočítaný index rizika nákladov, spĺňa kritériá podľa § 27b ods. 4.
+    (10) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+      a) index rizika nákladov na príslušný kalendárny rok,
+      b) zoznam farmaceuticko-nákladových skupín,
+    (11) Index rizika nákladov sa neustanovuje pre farmaceuticko-nákladovú skupinu, ktorá nespĺňa kritériá podľa § 27b ods. 4. Zoznam farmaceuticko-nákladových skupín možno meniť len k 1. januáru kalendárneho roka.
+    (12) Odvolanie proti rozhodnutiu podľa § 27 ods. 8 alebo § 27a ods. 9 nemá odkladný účinok. Na toto konanie sa vzťahuje všeobecný predpis o správnom konaní, ak tento zákon neustanovuje inak.56)
+    (13) Ak je zdravotná poisťovňa v omeškaní s plnením záväzku podľa § 27 alebo § 27a, je povinná zaplatiť zdravotnej poisťovni, voči ktorej má záväzok, poplatok vo výške 0,2 % z dlžnej sumy za každý kalendárny deň omeškania.
+    (14) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky, ustanoví
+      a) podrobnosti o mesačnom prerozdeľovaní a ročnom prerozdeľovaní,
+      b) podrobnosti o výpočte indexu rizika nákladov,
+      c) podrobnosti o kritériách na zaradenie farmaceuticko-nákladovej skupiny do zoznamu farmaceuticko-nákladových skupín a na jej vyradenie z tohto zoznamu,
+      d) podrobnosti o zaraďovaní poistencov do farmaceuticko-nákladových skupín,
+      e) dátové rozhranie na zasielanie údajov uvedených v odsekoch 4, 7 a 8.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 580/2004 o zdravotnom poistení a o zmene a doplnení zákona č. 95/2002 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov (version(s): 20131101)
+- [paragraf-9d.odsek-2] Preplatenie nákladov cezhraničnej zdravotnej starostlivosti poskytnutej poistencovi v inom členskom štáte Európskej únie
+  (2) Poistenec má právo na preplatenie nákladov cezhraničnej zdravotnej starostlivosti poskytnutej v inom členskom štáte Európskej únie u poskytovateľa zdravotnej starostlivosti iného členského štátu Európskej únie bez ohľadu na to, či je financovaný z verejného systému, ak patrí do rozsahu zdravotnej starostlivosti uhrádzanej na základe verejného zdravotného poistenia v Slovenskej republike,1) vo výške úhrady v Slovenskej republike; predchádzajúci súhlas príslušnej zdravotnej poisťovne sa vyžaduje, ak to ustanovuje všeobecne záväzný právny predpis podľa odseku 3.
+- [paragraf-9d.odsek-3] Preplatenie nákladov cezhraničnej zdravotnej starostlivosti poskytnutej poistencovi v inom členskom štáte Európskej únie
+  (3) Cezhraničnú zdravotnú starostlivosť, ktorá podlieha predchádzajúcemu súhlasu príslušnej zdravotnej poisťovne na účely jej preplatenia, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-10.odsek-1] Žiadosť o preplatenie nákladov
+  (1) Poistenec môže požiadať príslušnú zdravotnú poisťovňu o preplatenie nákladov zdravotnej starostlivosti podľa § 9a, 9b a 9d na tlačive „Žiadosť o preplatenie nákladov zdravotnej starostlivosti“ (ďalej len „žiadosť o preplatenie“). Vzor žiadosti o preplatenie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.
+- [paragraf-10.odsek-7] Žiadosť o preplatenie nákladov
+  (7) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva, ustanoví
+    a) vzory nárokových dokladov,
+    b) zoznam klinických pracovísk,
+    c) vzor žiadosti o preplatenie nákladov,
+    d) okruh poistencov, ktorí majú nárok na úhradu zdravotnej starostlivosti v inom členskom štáte podľa osobitných predpisov,3a)
+    e) okruh poistencov iných členských štátov, ktorí majú nárok na úhradu zdravotnej starostlivosti v Slovenskej republike podľa osobitných predpisov,3a)
+    f) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri
+      1. potrebnej zdravotnej starostlivosti poskytovanej v inom členskom štáte,
+      2. zdravotnej starostlivosti v plnom rozsahu, ak má poistenec bydlisko v inom členskom štáte, poskytovanej v inom členskom štáte,
+      3. zdravotnej starostlivosti so súhlasom príslušnej zdravotnej poisťovne poskytovanej v inom členskom štáte,
+    g) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri
+      1. potrebnej zdravotnej starostlivosti poskytovanej v Slovenskej republike,
+      2. zdravotnej starostlivosti v plnom rozsahu, ak má poistenec iného členského štátu bydlisko v Slovenskej republike, poskytovanej v Slovenskej republike,
+      3. zdravotnej starostlivosti so súhlasom príslušnej inštitúcie iného členského štátu poskytovanej v Slovenskej republike,
+    h) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri poskytovaní zdravotnej starostlivosti na základe medzinárodných zmlúv,
+    i) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri poskytovaní cezhraničnej zdravotnej starostlivosti v inom členskom štáte Európskej únie,
+    j) postup poskytovateľa zdravotnej starostlivosti, zdravotnej poisťovne a úradu pri poskytovaní cezhraničnej zdravotnej starostlivosti v Slovenskej republike.
+- [paragraf-19.odsek-23] Ročné zúčtovanie poistného
+  (23) Vzor ročného zúčtovania poistného, podrobnosti o platení preddavkov na poistné, preplatkov a nedoplatkov, ročnom zúčtovaní poistného a povinnostiach pri ročnom zúčtovaní poistného ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky.
+- [paragraf-20.odsek-7] Vykazovanie poistného
+  (7) Podrobnosti o vykazovaní preddavkov na poistné ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky. Formu, vzory a štruktúru listinných výkazov preddavkov na poistné a výkazov platiteľa dividend a dátové rozhranie výkazov preddavkov na poistné a výkazov platiteľa dividend v elektronickej podobe zverejňuje ministerstvo zdravotníctva na svojom webovom sídle. Ministerstvo zdravotníctva každú zmenu v údajoch podľa predchádzajúcej vety vopred prerokuje so zástupcami zdravotných poisťovní a úradu; zmeny nemôžu nadobudnúť účinnosť skôr ako dva mesiace od takého prerokovania alebo skôr, ak sa na tom zúčastnené strany na prerokovaní dohodnú.
+- [paragraf-28.odsek-10] 
+  (10) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva do 31. decembra kalendárneho roka predchádzajúceho kalendárnemu roku, na ktorý sa ustanovuje index rizika nákladov, ustanoví
+    a) index rizika nákladov na príslušný kalendárny rok,
+    b) zoznam farmaceuticko-nákladových skupín,
+- [paragraf-28.odsek-14] 
+  (14) Všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom financií Slovenskej republiky, ustanoví
+    a) podrobnosti o mesačnom prerozdeľovaní a ročnom prerozdeľovaní,
+    b) podrobnosti o výpočte indexu rizika nákladov,
+    c) podrobnosti o kritériách na zaradenie farmaceuticko-nákladovej skupiny do zoznamu farmaceuticko-nákladových skupín a na jej vyradenie z tohto zoznamu,
+    d) podrobnosti o zaraďovaní poistencov do farmaceuticko-nákladových skupín,
+    e) dátové rozhranie na zasielanie údajov uvedených v odsekoch 4, 7 a 8.
+- [paragraf-29b.odsek-2] 
+  (2) Plnenie oznamovacích povinností podľa § 23 ods. 1 za fyzickú osobu vo väzbe alebo fyzickú osobu vo výkone trestu odňatia slobody a ďalšie podrobnosti o povinnostiach, ktoré vyplývajú z § 20 a § 22 až 24, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva po dohode s Ministerstvom spravodlivosti Slovenskej republiky.
+- [paragraf-38a.odsek-5] Prechodné ustanovenia k úpravám účinným od 1. júla 2012
+  (5) Ministerstvo zdravotníctva vydá do 10. septembra 2012 na obdobie od 1. júla 2012 do 31. decembra 2012 všeobecne záväzný právny predpis, ktorý ustanoví index rizika nákladov, a všeobecne záväzný právny predpis, ktorý ustanoví zoznam farmaceuticko-nákladových skupín.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Index rizika nákladov na zdravotnú starostlivosť na rok 2014 pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát podľa § 11 ods. 1 písm. a) až c) a písm. e) a ods. 2 zákona, a pre poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát podľa § 11 ods. 7 zákona, sa na účely prerozdeľovania poistného ustanovuje takto:
+    | Poradové číslo vekovej skupiny | Veková skupina poistencov | Poistenci, za ktorých platiteľom poistného nie je štát | Poistenci, za ktorých platiteľom poistného je štát |
+    | x | x | IRŽ(i) * | IRM(i) * | IRŽ(i) ** | IRM(i) ** |
+    | 1. | od 0 do 4 rokov |  |  | 0,7783 | 0,8621 |
+    | 2. | od 5 do 9 rokov |  |  | 0,3806 | 0,4604 |
+    | 3. | od 10 do 14 rokov |  |  | 0,4089 | 0,4075 |
+    | 4. | od 15 do 19 rokov | 0,5175 | 0,1966 | 0,4908 | 0,4217 |
+    | 5. | od 20 do 24 rokov | 0,3857 | 0,2508 | 0,4624 | 0,3238 |
+    | 6. | od 25 do 29 rokov | 0,4624 | 0,2522 | 0,7087 | 0,4023 |
+    | 7. | od 30 do 34 rokov | 0,4982 | 0,2670 | 0,8026 | 0,6110 |
+    | 8. | od 35 do 39 rokov | 0,4521 | 0,2872 | 0,7619 | 0,7022 |
+    | 9. | od 40 do 44 rokov | 0,4264 | 0,3138 | 0,8428 | 0,8224 |
+    | 10. | od 45 do 49 rokov | 0,4708 | 0,3496 | 1,0282 | 1,0180 |
+    | 11. | od 50 do 54 rokov | 0,5213 | 0,3966 | 1,2351 | 1,3657 |
+    | 12. | od 55 do 59 rokov | 0,5584 | 0,5064 | 1,1167 | 1,6481 |
+    | 13. | od 60 do 64 rokov | 0,5888 | 0,6062 | 0,9723 | 1,3684 |
+    | 14. | od 65 do 69 rokov | 0,2102 | 0,3492 | 1,1325 | 1,5102 |
+    | 15. | od 70 do 74 rokov | 0,3551 | 0,1686 | 1,2499 | 1,7454 |
+    | 16. | od 75 do 79 rokov | 0,1766 | 0,1267 | 1,3792 | 1,8166 |
+    | 17. | od 80 rokov | 0,2172 | 0,1242 | 1,3624 | 1,6197 |
+    * IRŽ (i) – index rizika ženy i-tej vekovej skupiny a IRM (i) – index rizika muža i-tej vekovej skupiny, za ktorých platiteľom poistného nie je štát.
+    ** IRŽ (i) – index rizika ženy i-tej vekovej skupiny a IRM (i) – index rizika muža i-tej vekovej skupiny, za ktorých platiteľom poistného je štát.
+  § 2
+    Index rizika nákladov na zdravotnú starostlivosť na rok 2014 sa pre jednotlivé farmaceuticko-nákladové skupiny na účely prerozdeľovania poistného ustanovuje takto:
+    | Číslo | Kód | Názov | Index rizika nákladov |
+    | 1. | AST | Astma | 0,9896 |
+    | 2. | CFP | Cystická fibróza alebo ochorenie exokrinnej funkcie pankreasu | 21,6139 |
+    | 3. | CNS | Ochorenie mozgu a miechy | 8,7043 |
+    | 4. | COP | Chronická obštrukčná choroba pľúc a ťažká astma | 2,6119 |
+    | 5. | CRO | Crohnova choroba, ulcerózna kolitída | 1,9861 |
+    | 6. | DEP | Liečba antidepresívami | 0,6843 |
+    | 7. | DM1 | Diabetes typu I | 3,3019 |
+    | 8. | DM2 | Diabetes typu II | 0,6717 |
+    | 9. | DMH | Diabetes s hypertenziou | 0,9690 |
+    | 10. | EPI | Epilepsia | 1,4935 |
+    | 11. | HIV | HIV/AIDS | 14,4261 |
+    | 12. | CHO | Hypercholesterolémia | 0,3992 |
+    | 13. | KVS | Srdcové choroby | 1,6395 |
+    | 14. | ONK | Malignity | 17,0774 |
+    | 15. | PAR | Parkinsonova choroba | 2,9231 |
+    | 16. | PSY | Liečba s použitím antipsychotík, Alzheimerova choroba, liečba závislostí | 1,8919 |
+    | 17. | RAS | Liečba rastovým hormónom | 8,4017 |
+    | 18. | REN | Renálne zlyhanie | 37,5668 |
+    | 19. | REU | Reumatické choroby liečené inak ako inhibítormi tumor nekrotizujúcimi faktormi | 1,9276 |
+    | 20. | TNF | Reumatické choroby liečené inhibítormi tumor nekrotizujúcimi faktormi | 18,3377 |
+    | 21. | TRA | Transplantácie | 5,8522 |
+    | 22. | HOR | Hormonálna onkoliečba | 3,4038 |
+    | 23. | NPP | Neuropatická bolesť | 2,7039 |
+    | 24. | HEM | Hemofília | 126,7377 |
+  § 3
+    Poistenec sa zaradí do vyššej vekovej skupiny podľa § 1 prvým dňom kalendárneho mesiaca, ktorý nasleduje po kalendárnom mesiaci, v ktorom dosiahol vek rozhodujúci pre zaradenie do vyššej vekovej skupiny.
+  § 4
+    Táto vyhláška nadobúda účinnosť 31. decembra 2013.
+Zuzana Zvolenská v. r.
+</regulation_text>
+
+<additional_statute_text>
+Act 580/2004, current version 20260701. Sections that bear on the findings, supplied in case the analyst did not have them (long sections are cut).
+
+  § 11
+  Platitelia poistného
+    (1) Na účely tohto zákona je povinný platiť poistné
+      a) zamestnanec,
+      b) samostatne zárobkovo činná osoba,
+      c) zamestnávateľ,
+      d) štát,
+      e) platiteľ dividend.
+    (2) Poistné je povinná platiť aj osoba, ktorá je verejne zdravotne poistená podľa tohto zákona a nie je
+      a) zamestnancom,
+      b) samostatne zárobkovo činnou osobou alebo
+      c) osobou podľa odseku 7.
+    (3) Zamestnancom je na účely tohto zákona fyzická osoba, ktorá vykonáva zárobkovú činnosť uvedenú v § 10b ods. 1 písm. a) a ods. 2 a 3. Fyzická osoba sa na účely tohto zákona nepovažuje za zamestnanca v dňoch, v ktorých nepoberá príjem zo zárobkovej činnosti podľa § 10b ods. 1 písm. a) a ods. 2 a 3 a v ktorých nie je fyzickou osobou podľa odseku 7 písm. m) a s).
+    (4) Samostatne zárobkovo činná osoba podľa tohto zákona je fyzická osoba, ktorá dovŕšila 18 rokov veku a ktorá je oprávnená na výkon alebo na prevádzkovanie zárobkovej činnosti podľa § 10b ods. 1 písm. b) a ods. 2 a 3, alebo má príjem z tejto činnosti.
+    (5) Zamestnávateľom je na účely tohto zákona
+      a) fyzická osoba, ktorá je povinná poskytovať zamestnancovi plnenie za vykonávanie zárobkovej činnosti podľa § 10b ods. 1 písm. a), ak má na území Slovenskej republiky trvalý pobyt,3) povolenie na prechodný pobyt27) alebo povolenie na trvalý pobyt,28)
+      b) právnická osoba, ktorá je povinná poskytovať zamestnancovi plnenie za vykonávanie zárobkovej činnosti podľa § 10b ods. 1 písm. a), ak jej sídlo alebo sídlo jej organizačnej zložky je na území Slovenskej republiky,
+      c) pre fyzickú osobu vykonávajúcu zárobkovú činnosť podľa § 10b ods. 3
+        1. fyzická osoba podľa písmena a), ktorá má bydlisko v inom členskom štáte alebo v štáte, s ktorým má Slovenská republika uzatvorenú medzinárodnú zmluvu, ktorá má prednosť pred zákonmi Slovenskej republiky, alebo
+        2. právnická osoba podľa písmena b) so sídlom alebo so sídlom jej organizačnej zložky v inom členskom štáte alebo v štáte, s ktorým má Slovenská republika uzatvorenú medzinárodnú zmluvu, ktorá má prednosť pred zákonmi Slovenskej republiky.
+    (6) Ak zamestnávateľom zamestnanca nie je fyzická osoba alebo právnická osoba podľa odseku 5, je ním platiteľ príjmov zo závislej činnosti fyzických osôb podľa osobitného predpisu.18)
+    (7) Štát je platiteľom poistného, ak v odseku 8 nie je ustanovené inak, za
+      a) nezaopatrené dieťa;29) za nezaopatrené dieťa sa na účely tohto zákona považuje aj fyzická osoba do dovŕšenia 30 roku veku, ktorá študuje na vysokej škole najdlhšie do získania prvého vysokoškolského vzdelania druhého stupňa, okrem externej formy štúdia,30) poistencom štátu je aj v období prázdnin až do vykonania štátnych záverečných skúšok alebo do zápisu na vysokoškolské štúdium druhého stupňa alebo tretieho stupňa v dennej forme štúdia, ak zápis na vysokoškolské štúdium druhého stupňa alebo tretieho stupňa bol vykonaný do konca kalendárneho roka, v ktorom bolo získané vysokoškolské vzdelanie prvého stupňa alebo druhého stupňa v dennej forme štúdia,
+      b) fyzickú osobu, ktorá poberá
+        1. dôchodok podľa osobitného predpisu,31) okrem poberateľa vdovského dôchodku, vdoveckého dôchodku, sirotského dôchodku a poberateľa 13. dôchodku poskytovaného podľa osobitného predpisu,31a)
+        2. dôchodok z výsluhového zabezpečenia policajtov a vojakov podľa osobitného predpisu,32)
+        3. dôchodok z cudziny, alebo
+        4. dôchodok z iného členského štátu a nie je zdravotne poistená v tomto členskom štáte,
+      c) fyzickú osobu, ktorá poberá rodičovský príspevok33) a rodičovský príspevok z iného členského štátu, ak tam nie je zdravotne poistená,
+      d) fyzickú osobu, ktorá dosiahla dôchodkový vek a ktorej nevznikol nárok na dôchodok,
+      e) fyzickú osobu, ktorá je invalidná34) a nevznikol jej nárok na invalidný dôchodok,35)
+      f) obvineného vo väzbe,7) odsúdeného vo výkone trestu odňatia slobody,8) osobu vo výkone detencie,6a) obvineného vo väzbe alebo odsúdeného vo výkone trestu odňatia slobody v inom členskom štáte, ak tam nie je zdravotne poistený,
+      g) fyzickú osobu, ktorej sa poskytuje starostlivosť v zariadení, v ktorom je umiestnená na základe rozhodnutia súdu, alebo v zariadení sociálnych služieb5) celoročne,
+      h) študenta z iného členského štátu, zahraničného študenta, ktorý študuje na základe medzištátnej zmluvy, ktorou je Slovenská republika viazaná, alebo medzinárodnej zmluvy, ktorou je Slovenská republika viazaná, alebo za žiaka alebo študenta, ktorý je Slovákom žijúcim v zahraničí4a) a zároveň študuje na škole v Slovenskej republike,
+      i) fyzickú osobu, ktorá poberá peňažný príspevok za opatrovanie,36)
+      j) fyzickú osobu, ktorá sa osobne celodenne a riadne stará o dieťa vo veku do šiestich rokov, ak za inú osobu nie je platiteľom štát podľa písmena c) alebo písmena m) prvého bodu na totožné dieťa a za inú osobu nie je platiteľom štát z dôvodu celodennej a riadnej starostlivosti o to isté dieťa,
+      k) fyzickú osobu, ktorá opatruje fyzickú osobu s ťažkým zdravotným postihnutím odkázanú podľa posudku vydaného podľa osobitného predpisu37) alebo opatruje blízku osobu,38) ktorá je staršia ako 80 rokov a nie je umiestnená v zariadení sociálnych služieb39) alebo v zdravotníckom zariadení;40) ak za inú osobu nie je platiteľom štát z dôvodu opatrovania tej istej osoby,
+      l) manželku alebo manžela zamestnanca, ktorý vykonáva štátnu službu v cudzine, alebo zamestnanca, ktorý podľa pracovnej zmluvy vykonáva práce vo verejnom záujme v zahraničí,
+      m) fyzickú osobu,
+        1. ktorá poberá náhradu príjmu, nemocenské, ošetrovné alebo materské podľa osobitného predpisu,41)
+        2. ktorej zanikol nárok na nemocenské po uplynutí podporného obdobia podľa osobitného predpisu42) a ktorej trvá dočasná pracovná neschopnosť,
+        3. ktorej zanikol nárok na ošetrovné po uplynutí 14. dňa ošetrovania alebo starostlivosti podľa osobitného predpisu43) a ktorá vykonáva ošetrovanie alebo starostlivosť aj po tomto dni,
+        4. ktorej zanikol nárok na ošetrovné po uplynutí 90. dňa osobnej starostlivosti podľa osobitného predpisu44) a ktorá vykonáva domácu starostlivosť aj po tomto dni,
+        5. ktorej trvá dočasná pracovná neschopnosť, má vystavené potvrdenie o dočasnej pracovnej neschopnosti a bola vyradená z evidencie uchádzačov o zamestnanie podľa osobitného predpisu,44c)
+      n) fyzickú osobu, ktorá poberá pomoc v hmotnej núdzi, a fyzickú osobu, ktorá je členom domácnosti, ktorej sa poskytuje pomoc v hmotnej núdzi podľa osobitného predpisu,45)
+      o) fyzickú osobu, ktorá je vedená v evidencii uchádzačov o zamestnanie,46)
+      p) cudzinca zaisteného na území Slovenskej republiky,6)
+      q) azylanta alebo cudzinca s udelenou doplnkovou ochranou v období šesť po sebe nasledujúcich kalendárnych mesiacov od dátumu udelenia azylu alebo udelenia doplnkovej ochrany,
+      r) fyzickú osobu, ktorá je členom komunity, rehole, spoločnosti alebo obdobného spoločenstva založeného cirkvou alebo náboženskou spoločnosťou46a) a vykonáva pre nich alebo pre charitatívnu organizáciu nimi zriadenú, pracovnú činnosť bez nároku na príjem,
+      s) fyzickú osobu, ktorá je nemocensky zabezpečená a poberá náhradu služobného platu policajta počas dočasnej neschopnosti na výkon štátnej služby a náhradu služobného príjmu profesionálneho vojaka, ktorý nemôže vykonávať vojenskú službu pre chorobu alebo úraz, nemocenské alebo materské podľa osobitného predpisu,47)
+      t) študenta doktorandského študijného programu v dennej forme štúdia, ak celková dĺžka jeho doktorandského štúdia neprekročila štandardnú dĺžku štúdia pre doktorandský študijný program v dennej forme a nezískal už vysokoškolské vzdelanie tretieho stupňa alebo nedovŕšil vek 30 rokov,
+      u) fyzickú osobu, ktorá vykonáva osobnú asistenciu fyzickej osobe s ťažkým zdravotným postihnutím podľa osobitného predpisu,21)
+      v) fyzickú osobu vykonávajúcu dobrovoľnú vojenskú prípravu podľa osobitného predpisu,47ab)
+      w
+[TEXT SKRÁTENÝ: vynechaných 2228 znakov]
+
+  § 27
+  Mesačné prerozdeľovanie preddavkov na poistné
+    (1) Mesačné prerozdeľovanie preddavkov na poistné sa vykonáva v každom kalendárnom mesiaci za kalendárny mesiac, ktorý dva mesiace predchádza tomuto kalendárnemu mesiacu (ďalej len „mesačné prerozdeľovanie”).
+    (2) Zdravotná poisťovňa je povinná do 20. dňa v kalendárnom mesiaci oznámiť úradu
+      a) celkovú sumu, ktorú získala zaplatením preddavkov na poistné (§ 16) v každom kalendárnom mesiaci za rozhodujúce obdobie podľa odseku 3 vrátane preplatkov z ročného zúčtovania poistného použitých na úhradu preddavkov na poistné a preddavkov na poistné zaplatených zápočtami a preddavkov na poistné získaných z mandátnej správy pohľadávky57aaa) (ďalej len „celková suma zaplatených preddavkov“); celková suma zaplatených preddavkov musí byť zdravotnou poisťovňou preukázateľne evidovaná podľa platiteľov poistného podľa § 11 ods. 1 písm. a) až e) a ods. 2 a podľa rozhodujúceho obdobia, ku ktorému sa vzťahuje,
+      b) počet poistencov podľa pohlavia a veku od 5 do 79 rokov veku v skupinách po piatich rokoch, osobitne v skupine od 0 do dovŕšenia 1 roku veku a osobitne v skupine od 1 roku veku do 4 rokov veku a osobitne v skupine od 80 rokov veku (ďalej len „počet poistencov podľa pohlavia a veku“), za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a ods. 2] za kalendárny mesiac, za ktorý sa mesačné prerozdeľovanie vykonáva,
+      c) počet poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát [§ 11 ods. 1 písm. d)] okrem poistencov podľa § 11 ods. 7 písm. a) až l), n) až r), t) a u), ktorí sú platiteľmi poistného podľa § 11 ods. 1 písm. a) až c) a ods. 2; počet poistencov sa oznamuje za kalendárny mesiac, za ktorý sa mesačné prerozdeľovanie vykonáva,
+      d) počet poistencov zaradených do jednotlivých farmaceuticko-nákladových skupín podľa § 27b ods. 2, 3 a 10 za kalendárny mesiac, za ktorý sa mesačné prerozdeľovanie vykonáva,
+      e) zoznam poistencov podľa písmena d), ktorý obsahuje
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód lieku uvedeného v zozname kategorizovaných liekov57aa) (ďalej len „kategorizovaný liek“), na ktorého základe bol poistenec zaradený do farmaceuticko-nákladovej skupiny podľa § 27b ods. 2, 3 alebo 10,
+        4. počet balení lieku podľa druhého bodu,
+        5. dátum výdaja alebo podania lieku podľa druhého bodu,
+      f) zoznam poistencov podľa písmena b) a zoznam poistencov podľa písmena c), ktorý obsahuje
+        1. rodné číslo poistenca, ak ho má poistenec pridelené, alebo bezvýznamové identifikačné číslo, a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. pohlavie poistenca,
+        4. vek poistenca,
+        5. počet dní evidencie v zozname poistencov podľa písmena b) a v zozname poistencov podľa písmena c),
+        6. číslo viacročnej nákladovej skupiny poistenca podľa odseku 11 a § 27c ods. 4 písm. a),
+      g) počet poistencov zaradených do jednotlivých diagnosticko-nákladových skupín podľa § 27d ods. 4 a 5 za kalendárny mesiac, za ktorý sa mesačné prerozdeľovanie vykonáva,
+      h) zoznam poistencov podľa písmena g), ktorý obsahuje
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. kód diagnózy podľa Medzinárodnej klasifikácie chorôb pri prepustení z ústavnej zdravotnej starostlivosti po poskytnutí ústavnej zdravotnej starostlivosti v zdravotníckom zariadení ústavnej zdravotnej starostlivosti,57ab) ktorej trvanie je najmenej dva po sebe nasledujúce dni, pričom prvý deň a posledný deň sa v súčte považuje za jeden deň (ďalej len „hospitalizácia“), ktorá bola zaevidovaná v účtovnej evidencii, na základe ktorej bol poistenec zaradený do diagnosticko-nákladovej skupiny podľa § 27d ods. 4 alebo ods. 5,
+        4. dátum prijatia na hospitalizáciu podľa druhého bodu,
+        5. dátum prepustenia z hospitalizácie podľa druhého bodu,
+        6. údaje o ďalších hospitalizáciách v kalendárnom mesiaci v rozsahu bodov 1 až 4, ak mal poistenec v kalendárnom mesiaci viacero hospitalizácií,
+      i) počet poistencov zaradených do jednotlivých nákladových skupín zdravotníckych pomôcok podľa § 27e ods. 4 a 5 za kalendárny mesiac, za ktorý sa mesačné prerozdeľovanie vykonáva,
+      j) zoznam poistencov podľa písmena i), ktorý obsahuje
+        1. rodné číslo poistenca, ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov,
+        3. označenie podskupiny zdravotníckej pomôcky plne alebo čiastočne uhrádzanej na základe verejného zdravotného poistenia57ac) (ďalej len „uhrádzaná zdravotnícka pomôcka“) s kódom a názvom poskytnutej uhrádzanej zdravotníckej pomôcky, na ktorej základe bol poistenec zaradený do nákladovej skupiny zdravotníckych pomôcok podľa § 27e ods. 4 alebo ods. 5,
+        4. počet poskytnutých uhrádzaných zdravotníckych pomôcok podľa druhého bodu,
+        5. dátum výdaja uhrádzanej zdravotníckej pomôcky podľa druhého bodu,
+      k) počet poistencov zaradených v skupine nadmerného prepoistenia podľa § 27f za kalendárny mesiac, za ktorý sa mesačné prerozdeľovanie vykonáva,
+      l) zoznam poistencov podľa písmena k), ktorý obsahuje:
+        1. rodné číslo poistenca zaradeného v skupine nadmerného prepoistenia; ak ide o cudzinca, ktorý nemá pridelené rodné číslo, bezvýznamové identifikačné číslo a dátum narodenia,
+        2. identifikačné číslo poistenca v centrálnom registri poistencov.
+    (3) Základom mesačného prerozdeľovania je 96 % z celkovej sumy zaplatených preddavkov na poistné po odpočítaní súčtu preddavkov na nadlimitnú sumu podľa odseku 12 za všetky zdravotné poisťovne; zaplatenými preddavkami na poistné sa rozumejú preddavky na poistné, ktoré
+      a) platitelia poistného podľa § 11 ods. 1 písm. a) až c) a e) a ods. 2 zaplatili zdravotnej poisťovni za rozhodujúce obdobie v kalendárnom mesiaci nasledujúcom po mesiaci, za ktorý sa mesačné prerozdeľovanie vykonáva; rozhodujúce obdobie je obdobie kalendárneho roka, do ktorého patrí aj kalendárny mesiac, za ktorý sa mesačné prerozdeľovanie vykonáva,
+      b) platiteľ poistného podľa § 11 ods. 1 písm. d) zaplatil zdravotnej poisťovni v kalendárnom mesiaci, za ktorý sa mesačné prerozdeľovanie vykonáva (ďalej len „základ mesačného prerozdeľovania“).
+    (4) Štandardizovaný príjem na účely mesačného prerozdeľovania na jedného prepočítaného poistenca (§ 28 ods. 1) je podiel celkového základu mesačného prerozdeľovania a celkového počtu prepočítaných poistencov. Celkový základ mesačného prerozdeľovania je súčet základov mesačného prerozdeľovania za všetky zdravotné poisťovne. Celkový počet prepočítaných poistencov je súčet prepočítaných poistencov všetkých zdravotných poisťovní.
+    (5) Celková suma z mesačného prerozdeľovania pre zdravotnú poisťovňu sa vypočíta vynásobením počtu prepočítaných poistencov zdravotnej poisťovne štandardizovaným príjmom podľa odseku 4 na jedného prepočítaného poistenca.
+    (6) Výsledkom mesačného prerozdeľovania pre zdravotnú poisťovňu je rozdiel celkovej sumy z mesačného prerozdeľovania podľa odseku 5 pre zdravotnú poisťovňu a základu mesačného prerozdeľovania pre zdravotnú poisťovňu.
+    (7) Ak je výsledok mesačného prerozdeľovania pre zdravotnú poisťovňu
+      a) kladný, zdravotná poisťovňa má pohľadávky voči iným zdravotným poisťovniam (ďalej len „oprávnená poisťovňa”),
+      b) záporný, zdravotná poisťovňa má záväzky voči iným zdravotným poisťovniam (ďalej len „povinná poisťovňa”).
+    (8) Úrad odošle každej zdravotnej poisťovni do konca kalendárneho mesiaca rozhodnutie o mesačnom prerozdeľovaní, v ktorom
+      a) uvedie za 
+[TEXT SKRÁTENÝ: vynechaných 3795 znakov]
+
+  § 27a
+  Ročné prerozdeľovanie poistného
+    (1) Ročné prerozdeľovanie poistného sa vykonáva v každom kalendárnom roku za predchádzajúci kalendárny rok (ďalej len „ročné prerozdeľovanie”).
+    (2) Zdravotná poisťovňa je povinná do 30. novembra kalendárneho roka nasledujúceho po rozhodujúcom období, za ktoré sa uskutočnilo ročné zúčtovanie poistného, oznámiť úradu
+      a) celkovú sumu poistného, ktoré je platiteľ poistného podľa § 11 ods. 1 písm. a) až e) a ods. 2 povinný odviesť zdravotnej poisťovni podľa § 15 za rozhodujúce obdobie, vrátane preddavkov na poistné a poistného vyčíslených zdravotnou poisťovňou podľa § 20 ods. 3 a 4 za rozhodujúce obdobie (ďalej len „povinné poistné“), upravenú o sumu výsledku ročného zúčtovania poistného za rozhodujúce obdobie kalendárneho roka podľa evidencie zdravotnej poisťovne k 20. novembru kalendárneho roka nasledujúceho po rozhodujúcom období, ktorým je obdobie kalendárneho roka, za ktorý sa ročné prerozdeľovanie vykonáva; povinné poistné musí byť v evidencii zdravotnej poisťovne rozčlenené na preddavky na poistné a ročné zúčtovanie poistného a evidované podľa platiteľa poistného uvedeného v § 11 ods. 1 písm. a) až e) a ods. 2 a podľa rozhodujúceho obdobia, na ktoré sa vzťahuje,
+      b) počet poistencov zaradených do jednotlivých farmaceuticko-nákladových skupín podľa § 27b ods. 2 a 3 za rozhodujúce obdobie,
+      c) počet poistencov zaradených do jednotlivých diagnosticko-nákladových skupín podľa § 27d ods. 4 a 5 za rozhodujúce obdobie,
+      d) počet poistencov zaradených do jednotlivých nákladových skupín zdravotníckych pomôcok podľa § 27e ods. 4 a 5 za rozhodujúce obdobie.
+    (3) Základom ročného prerozdeľovania je 96 % povinného poistného podľa odseku 2 písm. a) po odpočítaní nadlimitnej sumy podľa § 27aa ods. 1 za všetkých poistencov zdravotnej poisťovne (ďalej len „základ ročného prerozdeľovania”).
+    (4) Štandardizovaný príjem na účely ročného prerozdeľovania na jedného prepočítaného poistenca (§ 28 ods. 1) je podiel celkového základu ročného prerozdeľovania a celkového počtu prepočítaných poistencov. Celkový základ ročného prerozdeľovania je súčet základov ročného prerozdeľovania za všetky zdravotné poisťovne. Celkový počet prepočítaných poistencov je súčet prepočítaných poistencov všetkých zdravotných poisťovní.
+    (5) Celková suma z ročného prerozdeľovania pre zdravotnú poisťovňu sa vypočíta vynásobením počtu prepočítaných poistencov zdravotnej poisťovne štandardizovaným príjmom podľa odseku 4 na jedného prepočítaného poistenca.
+    (6) Výsledkom ročného prerozdeľovania pre zdravotnú poisťovňu je rozdiel celkovej sumy z ročného prerozdeľovania podľa odseku 5 pre zdravotnú poisťovňu a základu ročného prerozdeľovania pre zdravotnú poisťovňu.
+    (7) Upraveným výsledkom ročného prerozdeľovania pre zdravotnú poisťovňu je rozdiel výsledku ročného prerozdeľovania pre zdravotnú poisťovňu podľa odseku 6 a súčtu výsledkov mesačných prerozdeľovaní pre zdravotnú poisťovňu podľa § 27 ods. 6.
+    (8) Ak je upravený výsledok ročného prerozdeľovania pre zdravotnú poisťovňu
+      a) kladný, zdravotná poisťovňa má pohľadávky voči iným zdravotným poisťovniam,
+      b) záporný, zdravotná poisťovňa má záväzky voči iným zdravotným poisťovniam.
+    (9) Úrad odošle každej zdravotnej poisťovni do 20. decembra kalendárneho roka nasledujúceho po rozhodujúcom období rozhodnutie o ročnom prerozdeľovaní, v ktorom
+      a) uvedie za každú zdravotnú poisťovňu
+        1. celkovú sumu povinného poistného podľa odseku 2 písm. a),
+        2. počet poistencov podľa odseku 2 písm. b) a počet poistencov podľa pohlavia a veku podľa odseku 12,
+        3. počet poistencov podľa odseku 2 písm. c),
+        4. počet poistencov podľa odseku 2 písm. d),
+        5. počet poistencov podľa § 27f,
+        6. počet prepočítaných poistencov podľa § 28 ods. 1,
+        7. počet poistencov s nenulovou nadlimitnou sumou podľa § 27aa ods. 1,
+        8. celkovú sumu, ktorá predstavuje súčet nadlimitných súm za všetkých poistencov podľa siedmeho bodu,
+      b) rozhodne o
+        1. výške štandardizovaného príjmu na jedného prepočítaného poistenca podľa odseku 4,
+        2. celkovej sume z ročného prerozdeľovania podľa odseku 5 pre každú zdravotnú poisťovňu,
+        3. výsledku ročného prerozdeľovania podľa odseku 6 pre každú zdravotnú poisťovňu,
+        4. upravenom výsledku ročného prerozdeľovania podľa odseku 7 pre každú zdravotnú poisťovňu,
+        5. spôsobe vysporiadania pohľadávok a záväzkov z ročného prerozdeľovania podľa odseku 10,
+        6. povinnosti zaplatiť poplatok z omeškania podľa § 28 ods. 15,
+        7. podiele na nadlimitnej sume podľa § 27aa ods. 4 za každú zdravotnú poisťovňu,
+        8. upravenom podiele na nadlimitnej sume podľa § 27aa ods. 5 za každú zdravotnú poisťovňu.
+    (10) V rozhodnutí podľa odseku 9 úrad určí každej zdravotnej poisťovni podľa odseku 8 písm. b) výšku jej záväzku voči každej zdravotnej poisťovni podľa odseku 8 písm. a) upraveného o upravený podiel na nadlimitnej sume podľa § 27aa ods. 5. Výška záväzku sa vypočíta ako súčin koeficientu zdravotnej poisťovne podľa odseku 8 písm. a) a upraveného výsledku ročného prerozdeľovania pre zdravotnú poisťovňu podľa odseku 8 písm. b). Koeficient zdravotnej poisťovne podľa odseku 8 písm. a) sa vypočíta ako podiel upraveného výsledku ročného prerozdeľovania pre zdravotnú poisťovňu podľa odseku 8 písm. a) a súčtu upravených výsledkov ročného prerozdeľovania pre všetky zdravotné poisťovne podľa odseku 8 písm. a). Zdravotná poisťovňa podľa odseku 8 písm. b) je povinná uhradiť záväzky voči zdravotným poisťovniam podľa odseku 8 písm. a) do 31. decembra kalendárneho roka.
+    (11) Príslušnosť zdravotnej poisťovne na ročné prerozdeľovanie pri prevode poistného kmeňa upravuje osobitný predpis.57b)
+    (12) Údaje za rozhodujúce obdobie o počte poistencov podľa pohlavia a veku, za ktorých platiteľom poistného nie je štát [§ 11 ods. 1 písm. a) až c) a § 11 ods. 2], počte poistencov podľa pohlavia a veku, za ktorých platiteľom poistného je štát [§ 11 ods. 1 písm. d)], a o počte poistencov zaradených do skupiny nadmerného prepoistenia (§ 27f) úrad získava z údajov z centrálneho registra poistencov. Údaj o počte poistencov na účely zaradenia do jednotlivých viacročných nákladových skupín podľa § 27c ods. 1 až 4 za rozhodujúce obdobie za každú zdravotnú poisťovňu úrad získava z údajov z centrálneho registra poistencov; zaradenie poistencov do príslušnej viacročnej nákladovej skupiny úrad vykoná na základe údajov oznámených úradu podľa § 28a ods. 6.
+    (13) Zmena údajov o poistencoch v centrálnom registri poistencov, ktorá bola vykonaná po vykonaní ročného prerozdeľovania, nezakladá dôvod na zmenu v už vykonanom ročnom prerozdeľovaní.
+    (14) Ak z dôvodu zmeny právoplatného rozhodnutia podľa odseku 9, ktorá nebola vykonaná na základe § 19 ods. 26 až 28, dochádza k zmene už určenej výšky príspevkov zdravotnej poisťovne podľa osobitného predpisu,52aa) táto zmena sa zohľadní pri najbližšej úhrade týchto príspevkov.
+</additional_statute_text>
+
+<candidate_findings>
+### Finding 0
+{
+ "provision": "§ 3",
+ "regulation_quote": "Poistenec sa zaradí do vyššej vekovej skupiny podľa § 1 prvým dňom kalendárneho mesiaca, ktorý nasleduje po kalendárnom mesiaci, v ktorom dosiahol vek rozhodujúci pre zaradenie do vyššej vekovej skupiny.",
+ "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+ "closest_delegation": "§ 28 ods. 10 písm. a) zákona č. 580/2004 Z. z.",
+ "delegation_quote": "ustanoví a) index rizika nákladov na príslušný kalendárny rok",
+ "uncited_basis_that_would_cover_it": "§ 28 ods. 14 písm. a) zákona č. 580/2004 Z. z. (podrobnosti o mesačnom prerozdeľovaní a ročnom prerozdeľovaní) would cover the subject, but only in a decree issued after agreement with the Ministry of Finance, which this decree does not record.",
+ "explanation": "The cited power is to set the risk index, that is, the coefficients. § 3 is a rule on when an insured person moves between age bands, which governs how persons are counted in premium redistribution. That is a detail of the redistribution procedure, which the Act assigns to a separate regulation issued by the Health Ministry 'po dohode s Ministerstvom financií Slovenskej republiky'. The counter-argument is that the rule is ancillary to applying the age table in § 1.",
+ "practical_consequence": "Affects only the monthly allocation of premium between health insurers for persons changing age band. An insurer could in theory contest a redistribution decision of the supervisory authority (Úrad pre dohľad nad zdravotnou starostlivosťou) and ask the reviewing court to refer the provision under Art. 144(2). The financial effect is marginal and the rule applies to 2014 only, so a challenge is very unlikely.",
+ "harm_potential": "low",
+ "confidence": "low"
+}
+</candidate_findings>
+
+Return one verdict per finding, using its index.

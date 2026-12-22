@@ -3796,5 +3796,25 @@
   "chars": 341823,
   "approx_tokens": 113941,
   "group": "all"
+ },
+ "V046": {
+  "stage": "verify",
+  "items": [
+   "2013-0448",
+   "2018-0159",
+   "2022-0461"
+  ],
+  "chars": 177551,
+  "approx_tokens": 59183,
+  "group": "all"
+ },
+ "V047": {
+  "stage": "verify",
+  "items": [
+   "2025-0236"
+  ],
+  "chars": 384901,
+  "approx_tokens": 128300,
+  "group": "all"
  }
 }
