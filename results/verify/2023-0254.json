@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "V021"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "'Utajovaná skutočnosť' is a statutory term of art (classified information under Act 215/2004 Z. z. o ochrane utajovaných skutočností, not supplied but plainly existing), not an open label for whatever the operator wishes to keep secret. Classified information may not be published by force of that statute, and freedom-of-information law (Act 211/2000, mentioned in the finding itself) equally excludes it from disclosure. The sentence 'predmetná časť programu sa nezverejní' therefore only restates an existing statutory limit and creates no new ground for withholding; the operator's assertion does not classify anything. Telling the permitting authority why part of the programme is missing is a procedural detail of the 'obsah údajov a spôsob informovania verejnosti' delegated by § 62 písm. k), and it lets the authority check the omission.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No realistic defect. The provision can be read in conformity with statute: only information that is classified under the statute may be left out. An operator could not rely on § 8 ods. 3 to withhold a mere trade secret or emission data, and a refused member of the public would have the ordinary remedies under the information statutes.",
+   "human_checks": [
+    "Check whether Act 146/2023 (in particular the provisions on the emission reduction programme, § 34 ods. 2 písm. i)) itself contains an exception to publication.",
+    "Confirm that 'utajovaná skutočnosť' is used here in the sense of Act 215/2004 and that administrative practice does not apply § 8 ods. 3 to trade secrets."
+   ]
+  }
+ ]
+}

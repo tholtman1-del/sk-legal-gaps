@@ -1,0 +1,18 @@
+{
+ "_meta": {"mode": "session", "batch": "V021"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 64b is loosely drafted and can be read as letting the decree merely designate the methodology ('ktorým sa určí metodika'): the statute already names it by its full title, which suggests the legislature had a separate technical document in mind, and § 1 identifies exactly that document. The substantive 'podrobnosti a kritériá' are in the decree itself (§ 2 to § 4 and the annex), so the website document would be only an explanatory working procedure addressed to the authorities that prepare acceleration zones, not to private persons. This does not overcome the text: the delegation asks a generally binding regulation to determine the methodology, while § 1 makes identification, delimitation and assessment of zones mandatorily follow a document that is not reproduced or annexed, is not promulgated in the Collection of Laws, carries no version or date and can be changed by the Ministry at any time. Naming the methodology in the statute does not authorise giving a website text binding force.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The decree is not automatically void and its own criteria in the annex remain applicable. The website methodology cannot by itself bind private persons; developers, municipalities or members of the public could object, in the zone preparation process or before an administrative court, to a result that rests on rules found only in that document, and a court could disregard it or refer § 1 to the Constitutional Court under Art. 144(2). A prosecutor or another Art. 130 applicant could also challenge § 1. The likely practical effect is legal uncertainty about designated zones rather than their automatic invalidity.",
+   "human_checks": [
+    "Obtain the website methodology and check whether it contains binding rules or criteria beyond the decree's annex, and whether it has been changed since 9 December 2025.",
+    "Read Act 269/2025 and the provisions of Act 24/2006 on acceleration zones (not supplied) for any statutory reference to a methodology published on the website or any other basis for it.",
+    "Check the explanatory report to § 64b and to the decree to see whether the legislature intended the methodology to be a separate document.",
+    "Establish who is bound by § 1 in practice (only authorities preparing zones, or also developers and other persons)."
+   ]
+  }
+ ]
+}
