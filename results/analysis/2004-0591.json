@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Ministry of Health decree declaring borehole ST-1 (Grácia) in Hrnčiarska Ves, Maštinec, a source of natural mineral table water, by reference to the conditions of Government Regulation No. 263/2004. No protection zone is established. The declaration is of the kind delegated by § 65 ods. 14, but the stated CO2 content is below the statutory minimum of § 65 ods. 5 písm. a).",
+  "basis_assessment": [
+    {
+      "citation": "§ 65 ods. 14 zákona č. 277/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring a natural source a natural medicinal source or a source of natural mineral table water, together with the protection zone of that source, and cancelling such declarations.",
+      "notes": "Present in the supplied version(s) from issue/effect. The act was repealed by 538/2005; the automatic check reports that its § 50 keeps acts under the old rules in effect. The delegation covers the declaration, but only of sources meeting § 65 ods. 3 and 5; see the finding."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 1 ods. 1 a 2",
+      "regulation_quote": "Za prírodný zdroj minerálnej stolovej vody sa vyhlasuje podľa podmienok ustanovených osobitným predpisom1) prírodný zdroj podzemnej vody s označením vrt ST-1 … s obsahom plynu CO2 770,36 mg.l-1",
+      "gap_type": "CONTRA_LEGEM",
+      "closest_delegation": "§ 65 ods. 14 v spojení s § 65 ods. 3 a ods. 5 písm. a) zákona č. 277/1994 Z. z.",
+      "delegation_quote": "Prírodné zdroje vôd, ktoré sú vhodné na vyhlásenie za prírodné zdroje minerálnych stolových vôd, sú podzemné vody, ktoré … spĺňajú tieto vlastnosti: a) obsah v nich rozpustených tuhých látok nepresahuje päť gramov v jednom litri a obsah rozpusteného oxidu uhličitého je vyšší ako jeden gram v jednom litri vody",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "§ 65 ods. 14 empowers the ministry to declare a source a source of natural mineral table water, but only a source that has the statutory properties. § 65 ods. 5 písm. a) requires dissolved carbon dioxide above one gram per litre. The decree itself states 770,36 mg/l, i.e. about 0.77 g/l, so on its own figures the source does not qualify. § 1 ods. 1 instead refers to the conditions of 'osobitný predpis', footnoted as Government Regulation No. 263/2004 on the conditions for recognising natural mineral waters. A government regulation cannot replace or relax conditions fixed by the statute, and the statutory wording of § 65 ods. 5 is unchanged in the version supplied for the date of issue and effect. The counter-argument is that after EU accession the Directive-based regime for natural mineral waters (transposed by NV 263/2004, which the decree invokes) has no such CO2 threshold, so the statutory threshold would have to be disapplied or read in conformity with EU law; the statute itself had not yet been amended.",
+      "practical_consequence": "The recognition is individual in content (one borehole). The bottler or applicant benefits from it, so a challenge is unlikely; a competitor, a prosecutor or a court in a dispute over the use of the source could question § 1, and a court could refer it to the Constitutional Court under Art. 144(2), or a petition under Art. 130 could be filed, alleging conflict with the statute. A finding of non-conformity would remove the basis for marketing the water as recognised from this source, unless EU law primacy is held to justify it. No health risk follows from the lower CO2 content as such; the source also continues through the transitional clause of 538/2005.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "Government Regulation No. 263/2004 and the underlying EU directive were not supplied, so their conditions and any EU-law justification for departing from the statutory CO2 threshold could not be verified. The text of § 50 of 538/2005 was supplied only as a truncated excerpt. Whether the CO2 figure in § 1 ods. 2 is a misprint cannot be checked from the material.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A092"
+  }
+}

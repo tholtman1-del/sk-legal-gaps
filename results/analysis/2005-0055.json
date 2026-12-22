@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Health decree establishing protection zones of degrees I and II for the natural medicinal sources in Sulín (borehole MS-1 Johanus). The footnote records that the 1998 temporary protective measures cease to apply. Within the protection-zone part of § 65 ods. 14 as worded from 1 January 2005.",
+  "basis_assessment": [
+    {
+      "citation": "§ 65 ods. 14 zákona č. 277/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Recognising a natural source as a natural medicinal source or a source of natural mineral water and declaring its protection zone, and cancelling these (wording from 1 January 2005).",
+      "notes": "Present in the supplied version(s) from issue/effect. The act was repealed by 538/2005; the automatic check reports that its § 50 keeps acts under the old rules in effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "The recognition of source MS-1 as a natural medicinal source and the 1998 temporary measures were not supplied. The text of § 50 of 538/2005 was supplied only as a truncated excerpt, so whether it expressly preserves protection zones could not be checked. Map annexes were not reproduced, so the zone boundaries could not be checked against the maps. The provisions that attach restrictions to protection zones were not supplied; the decree itself imposes none.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A092"
+  }
+}

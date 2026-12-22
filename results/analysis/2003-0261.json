@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Health decree declaring borehole PM-1 in Piešťany a natural medicinal source. No protection zone is established. The declaration is within § 65 ods. 14; dissolved solids of 1457 mg/l meet the criterion of § 65 ods. 4 písm. a).",
+  "basis_assessment": [
+    {
+      "citation": "§ 65 ods. 14 zákona č. 277/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring a natural source a natural medicinal source or a source of natural mineral table water, together with the protection zone of that source, and cancelling such declarations.",
+      "notes": "Present in the supplied version(s) from issue/effect. The act was repealed by 538/2005; the automatic check reports that its § 50 keeps acts under the old rules in effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "Whether a protection zone for this source exists under another measure is unknown; declaring the source without one does not exceed the delegation. The text of § 50 of 538/2005 was supplied only as a truncated excerpt. The scientific evidence of medicinal effects required by § 65 ods. 2 could not be checked.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A092"
+  }
+}
