@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Justice Ministry decree on the composition, decision-making, organisation of work and procedure of the commission for assessing terms in consumer contracts and unfair commercial practices (consolidated as amended by 234/2010 and 110/2017).",
+ "basis_assessment": [
+  {
+   "citation": "§ 26a ods. 3 zákona č. 250/2007 Z. z. v znení zákona č. 397/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the composition, decision-making, organisation of work and procedure of the commission.",
+   "notes": "The delegation covers composition and internal procedure; it does not extend to new powers or services of the commission. Act 250/2007 was repealed by 108/2024; per the automatic check the decree is kept in force by a transitional clause."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 3, tretia a štvrtá veta",
+   "regulation_quote": "Komisia môže poskytnúť spotrebiteľovi usmernenie na účel ochrany jeho práv, najmä ho informovať o združeniach, poskytnúť mu bezplatnú právnu pomoc pri podaniach na príslušné štátne orgány. Komisia spolupracuje so združeniami a môže im poskytnúť právnu pomoc na účely kolektívnej ochrany práv spotrebiteľov pri príprave podaní na príslušné štátne orgány.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26a ods. 3 zákona č. 250/2007 Z. z.",
+   "delegation_quote": "Podrobnosti o zložení, rozhodovaní komisie, organizácii práce a postupe komisie ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 26a ods. 1-2 of the Act give the commission a right to request general terms from sellers and, on finding a breach, to address a consumer association (later also state authorities). Giving free legal aid to individual consumers and legal aid to associations is a new task and service of a state body, not a detail of its composition, decision-making, organisation or procedure. Under Art. 2 ods. 2 of the Constitution the scope of a state body's activity is set by law, and Art. 123 limits the ministry to the delegation. The provision is permissive and imposes no duty on private persons.",
+   "practical_consequence": "Little practical harm: consumers and associations only benefit, and there is no enforceable entitlement. In theory the use of public resources for such legal aid lacks a statutory anchor; a challenge (e.g. a petition under Art. 130 by the prosecutor general or ombudsperson) is unlikely.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 108/2024, which repealed Act 250/2007 and reportedly keeps the decree in force, was not supplied; it may regulate the commission's tasks (including assistance to consumers) and could change the assessment as of today. Other statutes on legal aid were not examined.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A085"
+ }
+}
