@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A143"
+ },
+ "regulation_summary": "Ministry of Finance decree setting three model information forms on the components of insurance premiums (unit-linked, other policies with surrender value, non-life and life without surrender value).",
+ "basis_assessment": [
+  {
+   "citation": "§ 70 ods. 14 zákona č. 39/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo financií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Vzor informačného formulára o jednotlivých zložkách poistného.",
+   "notes": "§ 1 with Annexes 1-3 only sets model forms; three variants by type of insurance are within the power to set the model. The duty to use the form is in the Act itself."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1-3 (the forms) are not reproduced, so it could not be checked whether any form requires information beyond the components of the premium."
+}

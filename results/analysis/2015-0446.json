@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A143"
+ },
+ "regulation_summary": "Ministry of Finance decree (consolidated as of 1 January 2026) on due diligence and reporting procedures that reporting financial institutions apply to financial accounts, and, since 287/2025, that crypto-asset service providers apply to crypto-asset users, including validity of self-certifications.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 2 zákona č. 359/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo financií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o požiadavkách oznamovania a preverovania, postupy preverovania existujúcich a nových účtov fyzických osôb a subjektov a osobitné pravidlá preverovania.",
+   "notes": "Broad delegation covering §§ 2-18a, 20 and 20a: thresholds, look-back procedures, special rules and completion deadlines are due-diligence procedure matters."
+  },
+  {
+   "citation": "§ 15f ods. 2 zákona č. 359/2015 Z. z. (cited by amending decree 287/2025)",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo financií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o požiadavkách oznamovania informácií o kryptoaktívach a preverovania, postupy preverovania používateľov kryptoaktív a požiadavky na platnosť čestných vyhlásení.",
+   "notes": "Covers §§ 18b-18e."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only §§ 7 and 15f of Act 359/2015 were supplied, not its definitions (e.g. reporting financial institution, reportable account, excluded accounts). So it could not be checked whether § 14 (which institutions and trusts the procedures apply to, including non-resident institutions) and the exclusions or presumptions in § 6 ods. 1 písm. a), § 9 and § 10 are consistent with, or merely restate, the Act; § 14 in particular concerns personal scope more than procedure and would merit a check against the Act. Cross-references such as '§ 3 ods. 1 písm. f)' (although § 3 is not divided into paragraphs) look like drafting errors, not gaps in authority. Consistency with Directive 2011/16/EU as amended was not examined."
+}

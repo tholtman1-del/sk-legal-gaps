@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A143"
+ },
+ "regulation_summary": "Government regulation on the details of the breakdown of state-budget funds for schools and school facilities from 2026: school categories and coefficients, normatives, supplements, guaranteed minimum, one condition in the negotiation procedure, educational vouchers, transitional and repeal provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 43 zákona č. 322/2025 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti rozpisu normatívnych príspevkov a určovania normatívov (§ 6, 10, 11), garantovaného minima, využitia vzdelávacích poukazov a podmienok úpravy normatívneho príspevku podľa § 14 ods. 13 a príspevku na špecifiká.",
+   "notes": "§§ 1-11, 13 and 14 fall under letters a) to c). The regulation appears not to implement letter d), which is an omission rather than an excess of authority."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 43 and two other clauses of Act 322/2025 were supplied; §§ 6, 9-14 and 19 of the Act were not. So it could not be checked (1) whether the 95 % rate and the cap 'do výšky určenej ministerstvom školstva' in § 11 písm. b) rest on the Act or leave an essential parameter to the Ministry without authority; (2) whether § 12, which allows funds in the negotiation procedure under § 12 ods. 1 písm. a) of the Act to be made conditional on a school development or rationalisation plan, has support in § 12 of the Act (§ 43 písm. d) mentions conditions of adjustment only for § 14 ods. 13); (3) whether the coefficients and percentages are consistent with the Act. Annexes 1-11 are not reproduced. These points were not flagged."
+}

@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A143"
+ },
+ "regulation_summary": "Ministry of Finance decree on the scope and manner in which the Gambling Regulatory Office obtains data from gambling operators' servers: free online access (§ 3) and a parallel regime in which operators register, and then every 24 hours send an encrypted, sealed data package through their own communication interface (§§ 4-9, annexes).",
+ "basis_assessment": [
+  {
+   "citation": "§ 14 ods. 21 zákona č. 30/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo financií",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Rozsah a spôsob získavania údajov o hazardných hrách prostredníctvom bezplatného online prístupu úradu na server prevádzkovateľa.",
+   "notes": "The statutory duty is framed as creating free online access for the Office to the operator's server; the Ministry determines the scope and manner of obtaining data."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 písm. b) in part, § 4, § 5, § 8 (operator's duty to transmit data packages)",
+   "regulation_quote": "rozsah údajov o hazardných hrách podľa písmena a) získavaných úradom bezplatným online prístupom na server prevádzkovateľa hazardnej hry alebo zasielaných prevádzkovateľom hazardnej hry prenosom údajov o hazardných hrách",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 14 ods. 21 zákona č. 30/2019 Z. z.",
+   "delegation_quote": "je povinný vytvoriť úradu bezplatný online prístup na server prevádzkovateľa hazardnej hry alebo ním povereného subjektu na účely získavania údajov o hazardných hrách v rozsahu a spôsobom, ktorý ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute obliges the operator to give the Office online access to the server, so that the Office obtains data there. The decree adds a second, separate channel that it itself distinguishes from online access ('alebo zasielaných prevádzkovateľom'): the operator must register with certificate keys 30 days in advance, run a permanently reachable communication interface (outage at most 24 hours, § 5 ods. 3), send an encrypted data package sealed with a qualified electronic seal or signature every 24 hours, resend it until receipt is confirmed, and correct errors within five working days. These are active reporting duties. 'Spôsobom' can reasonably govern how the online access works, but it is doubtful that it authorises a distinct push-reporting obligation (Art. 123 and Art. 13 ods. 1 písm. a) Constitution). A counter-argument is that transmission is only one technical manner of 'získavanie údajov', and § 74 of the Act (not supplied) contains separate data-submission duties with their own delegation in § 74 ods. 14, which the decree does not cite.",
+   "practical_consequence": "An operator sanctioned or facing licence measures for not sending, sending late or not correcting data packages could argue that the duty lacks a statutory basis. In administrative court review the court could suspend the case and refer the decree to the Constitutional Court (Art. 144 ods. 2, Art. 125 ods. 1 písm. b)); a group entitled under Art. 130 could also petition. If upheld, the push-reporting provisions would lose effect, while the duty to provide online access would remain. This could weaken supervision of levy bases.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annex 1 (content of the data package) and Annex 2 are not reproduced, so it could not be checked whether the data exceed 'údaje o hazardných hrách' (e.g. player personal data). § 74 of Act 30/2019, referred to in § 74 ods. 14, was not supplied; if it already imposes daily transmission of game data, the finding would become a miscitation. Decree 142/2019 was not supplied. § 1 písm. a) bod 3 names 'stávkové hry' generally although § 14 ods. 21 excludes horse-race bets; it can be read consistently with the Act and was not flagged."
+}
