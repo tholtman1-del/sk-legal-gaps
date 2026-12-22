@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "1997 decree of the Ministry of Economy (in agreement with four other ministries) setting out details of the content of an enterprise revitalisation project under Act 211/1997: applicant characteristics (§ 1), economic and production data (§ 2), employment data (§ 3), proposed forms of revitalisation (§ 4), production, sales and financial plans (§ 5), electronic submission of certain data (§ 6) and entry into force (§ 7).",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 3 zákona č. 211/1997 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo hospodárstva SR po dohode s ministerstvami pôdohospodárstva, výstavby a verejných prác, dopravy, pôšt a telekomunikácií a práce, sociálnych vecí a rodiny",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o obsahu revitalizačného projektu (details of the content of the revitalisation project).",
+   "notes": "The opening formula records the agreement of all four co-ministries. § 1 to § 5 follow the content items of § 6 ods. 1 písm. a) to f), which is an open list (\"najmä\")."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes (tables nos. 1 to 5) are not reproduced in the material, so they were not reviewed. Only § 6 of Act 211/1997 was supplied. Two points were considered and not reported: § 6 of the decree requires some data also in electronic form on 3.5\" diskettes, which concerns the form of submission more than the content but is a minor technical detail of how the project's data are presented; § 1 asks for further documents and for the birth numbers of statutory representatives, which were treated as details of the applicant's characteristics under a voluntary aid application (§ 6 ods. 2 of the act lists two annexes, one of which the decree repeats). The automatic triage notes the scheme ended in 2000 and the enabling provision no longer exists, so the decree is spent; it was not formally repealed, which has no practical effect and is not reported.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A073"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Výnos extending the construction-sector collective agreement 2012-2015, as amended by supplements Nos. 1 to 3, to employers in NACE group 23.6 and divisions 41, 42 and 43; effective 1 October 2015.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 11 zákona č. 2/1991 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo práce, sociálnych vecí a rodiny SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Extension of the binding force of a higher-level collective agreement (and its supplements) to employers in a sector or part of a sector, by generally binding legal regulation, under the conditions of § 7 ods. 1 to 10.",
+   "notes": "The regulation's only operative provision (§ 1) is exactly the act delegated; § 2 is the entry-into-force clause."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the listed group and divisions lie within the sector for which the agreement was concluded depends on the agreement's own scope. The footnotes to the supplements were not checked against the notices they cite. The collective agreement itself, the proposal for extension, the advisory commission's opinion and the employee-count data were not supplied, so the conditions of § 7 ods. 1 to 9 (sector match, representativeness, six-month filing deadline) cannot be verified. § 7 ods. 11 no longer exists in the current text of Act 2/1991 (according to the automatic check); the extension is tied to the term of the agreement and is treated as time-limited rather than as a standing rule lacking a basis, although the výnos was not formally repealed. The amending text that removed § 7 ods. 11 and any transitional rules were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A073"
+ }
+}
