@@ -20,7 +20,7 @@ import shutil
 from pathlib import Path
 
 from . import llm
-from .parse import find_back_references
+from .parse import _doc, container_paragraf, element_text, find_back_references, find_element
 from .slovlex import SlovLex
 
 STAGES = {"analysis": ("A", "ANALYST.md"), "verify": ("V", "VERIFIER.md")}
@@ -113,6 +113,36 @@ def _pack(items: list[tuple[str, str, str]], max_chars: int, max_items: int) -> 
     return batches
 
 
+FULL_SECTION_CHARS = 150_000
+_CUT = "[TEXT SKRÁTENÝ"
+
+
+def add_full_sections(r: dict, sl) -> dict:
+    """The record with shortened cited units and enclosing sections replaced by their full text,
+    so that powers listed late in a long section are not lost. A repeated section is shown once."""
+    citations, shown = [], set()
+    for c in r["citations"]:
+        checks = []
+        for k in c.get("checks", []):
+            if k.get("found") and (_CUT in k.get("unit_text", "") or _CUT in k.get("paragraf_text", "")):
+                num, year = c["target"].split("/")
+                html_text = sl.version(int(year), int(num), k["version"])
+                el = find_element(_doc(html_text), k.get("found_as") or c["anchor"]) if html_text else None
+                if el is not None:
+                    unit = el.getparent() if c.get("is_range") and el.getparent() is not None else el
+                    par = container_paragraf(el)
+                    k = k | {"unit_text": element_text(unit, FULL_SECTION_CHARS),
+                             "paragraf_text": element_text(par, FULL_SECTION_CHARS) if par is not unit else ""}
+                    if k["paragraf_text"]:
+                        key = (c["target"], k["version"], par.get("id"))
+                        if key in shown:
+                            k["paragraf_text"] = f"[the same section as shown above for act {c['target']}]"
+                        shown.add(key)
+            checks.append(k)
+        citations.append(c | {"checks": checks} if "checks" in c else c)
+    return r | {"citations": citations}
+
+
 def add_back_references(r: dict, sl) -> dict:
     """The record with units of each cited act's current version that refer to a cited provision."""
     refs = []
@@ -154,7 +184,7 @@ def make(stage: str, data: Path, root: Path = Path("."), max_chars: int = 900_00
                 continue
             lx = lint.get(rid, {})
             flags = [f for f in lx.get("flags", [])]
-            text = llm.render_record(r, flags)
+            text = llm.render_record(add_full_sections(r, sl), flags)
             group = "flagged" if lx.get("score", 0) > 0 else "rest"
             first_act = r["citations"][0]["target"] if r["citations"] else ""
             key = (group != "flagged", -lx.get("score", 0) if group == "flagged" else 0,
@@ -174,7 +204,7 @@ def make(stage: str, data: Path, root: Path = Path("."), max_chars: int = 900_00
                     continue
                 findings = "\n\n".join(f"### Finding {i}\n{json.dumps(f, ensure_ascii=False, indent=1)}"
                                        for i, f in enumerate(res["findings"]))
-                text = (llm.render_record(add_back_references(recs[rid_of(s)], sl)) + f"\n\n<candidate_findings>\n{findings}\n"
+                text = (llm.render_record(add_back_references(add_full_sections(recs[rid_of(s)], sl), sl)) + f"\n\n<candidate_findings>\n{findings}\n"
                         "</candidate_findings>\n\nReturn one verdict per finding, using its index.")
                 items.append(((s,), (s, text, "all")))
     items.sort(key=lambda x: x[0])

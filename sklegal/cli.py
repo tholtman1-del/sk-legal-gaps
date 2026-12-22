@@ -165,7 +165,7 @@ def cmd_verify(a):
     from . import llm
     import anthropic
     recs = {r["id"]: r for r in load_records(a.data / "records")}
-    from .batches import add_back_references
+    from .batches import add_back_references, add_full_sections
     from .slovlex import SlovLex
     sl = SlovLex(a.data / "cache")
     todo = []
@@ -177,7 +177,7 @@ def cmd_verify(a):
             continue
         if not a.redo and _path(a.data, rid, "verify").exists():
             continue
-        todo.append((rid, llm.verify_params(add_back_references(recs[rid], sl), res, a.model, a.effort)))
+        todo.append((rid, llm.verify_params(add_back_references(add_full_sections(recs[rid], sl), sl), res, a.model, a.effort)))
     print(f"{len(todo)} regulations with findings to verify", file=sys.stderr)
     client = anthropic.Anthropic()
     if a.batch == "submit":

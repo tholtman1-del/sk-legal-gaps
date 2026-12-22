@@ -495,3 +495,21 @@ def test_back_references_find_powers_granted_elsewhere_in_the_act():
             + "</div>")
     found = find_back_references(html, "paragraf-26.odsek-6")
     assert [label for label, _ in found] == ["§ 68 písm. j)"]
+
+
+def test_full_sections_restore_powers_listed_late_in_a_long_section():
+    from sklegal.batches import add_full_sections
+    items = "".join(f'<div class="pismeno" id="paragraf-9.odsek-2.pismeno-{c}"><div class="text">{c * 9000}</div></div>' for c in "ab")
+    html_text = ('<div id="predpis"><div class="paragraf" id="paragraf-9">'
+                 f'<div class="odsek" id="paragraf-9.odsek-2"><div class="text">Ministerstvo ustanoví</div>{items}</div></div></div>')
+
+    class Stub:
+        def version(self, year, num, version):
+            return html_text
+
+    cut = "[TEXT SKRÁTENÝ: vynechaných 1 znakov]"
+    cite = {"target": "1/2000", "anchor": "paragraf-9.odsek-2.pismeno-a", "is_range": False,
+            "checks": [{"version": "20000101", "found": True, "unit_text": "a)", "paragraf_text": cut}]}
+    out = add_full_sections({"citations": [cite, cite]}, Stub())["citations"]
+    assert "b" * 9000 in out[0]["checks"][0]["paragraf_text"]
+    assert "same section" in out[1]["checks"][0]["paragraf_text"]

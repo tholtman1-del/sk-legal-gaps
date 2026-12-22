@@ -61,3 +61,11 @@ Act 543/2002 § 19(2) and § 30(4) set a goal of natural processes on three quar
 | 189/2026 Nízke Tatry | about 64 % | no |
 
 At the final re-check, judge these together. The act's transitional provisions were not supplied to the analyst of 191/2026.
+
+## Long statute sections were cut off (fixed 2026-12-22)
+
+Cited sections longer than 12,000 characters were shortened, which could hide powers listed late in them.
+43 unfinished prompts were rebuilt with the full text. These 11 analyses were made with shortened
+statute text and need re-checking at the end:
+
+2003-0059, 2008-0075, 2013-0337, 2014-0127, 2014-0254, 2015-0365, 2015-0366, 2015-0371, 2021-0170, 2021-0538, 2023-0250
