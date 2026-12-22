@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A140"
+ },
+ "regulation_summary": "Government regulation setting increased salary tariff scales for employees performing work in the public interest (basic scale, pedagogical and professional staff, university teachers and researchers) from 1 January and 1 September 2023, repealing Regulation 220/2022.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 1 zákona č. 553/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Increased salary tariff scales and their effective date, following the higher-level collective agreement",
+   "notes": "§§ 1 and 2 set the scales and dates for the three groups; this is the whole content of the regulation apart from repeal and entry into force."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 6 with the amounts were not supplied, so the rounding rule of § 28 ods. 2 could not be checked. The higher-level collective agreement was not supplied."
+}

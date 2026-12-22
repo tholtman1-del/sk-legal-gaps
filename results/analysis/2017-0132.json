@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A140"
+ },
+ "regulation_summary": "Decree of the Ministry of Justice on filling vacant civil service posts at courts by selection procedure (consolidated as of May 2023): types of competition, announcement, documents, selection committee, written and oral parts with scoring, ranking, minutes, notification, cancellation and new competitions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 47 ods. 2 písm. b) zákona č. 55/2017 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Manner of announcing and conducting the selection procedure, evaluating results, creating the committee and its decision-making, list of documents applicants must submit, and further requirements for performing civil service given the nature of the work, for posts (other than judicial trainees) at the courts listed",
+   "notes": "The delegation replaces §§ 40 to 46 of the Act for these courts and matches § 1 of the decree point by point. The internal/external competition types, committee composition, tests and thresholds and the binding ranking fall within it. § 19 (cancellation or non-admission where the post is abolished or the reason for substitution lapses) and the Ministry's prior consent in § 3 ods. 1 are at the edge of the delegation but were not flagged: the first only draws the consequence of the post no longer existing, the second is connected with the Ministry's allocation of court posts."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 36, 38, 39 and the provisions of Act 55/2017 on admission to civil service were not supplied, so consistency of the competition types in § 2 and of § 19 with them could not be checked. Acts 757/2004 (courts) and 385/2000, decree 149/2011 (basis of the Ministry's consent to filling posts) and Act 305/2013 (relevant to the paper re-delivery of electronic applications in § 6 ods. 4) were not supplied."
+}

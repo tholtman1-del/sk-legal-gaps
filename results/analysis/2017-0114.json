@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A140"
+ },
+ "regulation_summary": "Government regulation listing civil service posts that only Slovak citizens may hold (consolidated as of 2023): posts in certain civil service fields, in certain service offices, posts of extraordinary significance and posts requiring clearance for classified information.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 2 zákona č. 55/2017 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Designation of civil service posts that only a Slovak citizen may hold",
+   "notes": "Express delegation; § 3 ods. 1 ties the restriction to legitimate interests of the Slovak Republic. § 1 stays within designating posts, by category."
+  }
+ ],
+ "findings": [],
+ "limitations": "The compatibility of blanket designations (whole fields or offices) with the public-service exception in Art. 45(4) TFEU was not assessed, as it is not a question of domestic statutory authority and no EU material was supplied. The Act's definition of 'štátnozamestnanecké miesto mimoriadnej významnosti' and the list of civil service fields were not supplied."
+}

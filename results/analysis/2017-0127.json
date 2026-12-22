@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A140"
+ },
+ "regulation_summary": "Decree of the Government Office on civil service selection procedures (consolidated as of July 2025): announcement, applications, invitations, non-inclusion, selection committee, written tests and their scoring, assessment methods, interview, course of the procedure, minutes, results and cancellation.",
+ "basis_assessment": [
+  {
+   "citation": "§ 46 ods. 1 zákona č. 55/2017 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad vlády Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of selection procedures, in particular announcement and its change, applications and the data required, invitation, non-inclusion, manner and course of the procedure, committee, written and oral parts, result and cancellation",
+   "notes": "Broad delegation with an illustrative list (\"najmä o\"). Each part of the decree falls under one of its heads, including the minutes (course and result of the procedure) and the scoring and pass thresholds (manner of conducting the written and oral parts). The Government Office's amendments cite the same provision. § 46 ods. 2 carves out the National Council Chancellery, which sets its own service regulation."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 38 to 44 of Act 55/2017, which contain the substantive rules on applicants and selection that the decree refers to, were not supplied, so consistency of individual rules (e.g. required documents, offering the post to the next successful candidate, changes of announcement data) with those sections could not be checked. Act 99/2024 was not supplied."
+}

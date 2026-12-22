@@ -1,0 +1,56 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A140"
+ },
+ "regulation_summary": "Decree of the Nuclear Regulatory Authority on professional competence of staff of nuclear licence holders (consolidated as of 2024): reserved work functions, training system and phases, expert and examination commissions, verification of competence and special competence, licence cards and their validity, authorisation of staff, permit documentation for training facilities, and lecturers and instructors.",
+ "basis_assessment": [
+  {
+   "citation": "§ 24 ods. 9 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of and conditions for verifying the professional competence of lecturers",
+   "notes": "Covers §§ 6, 13 and 14 as far as lecturers are concerned."
+  },
+  {
+   "citation": "§ 24 ods. 10 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Qualification requirements for instructors",
+   "notes": "Covers § 12 as far as instructors are concerned."
+  },
+  {
+   "citation": "§ 24 ods. 18 zákona č. 541/2004 Z. z. (now § 24 ods. 23)",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Training; activities and authorisation of qualified and selected staff; conditions of competence verification incl. licence cards; commissions; documentation for the training permit; requirements on and verification of lecturers and instructors",
+   "notes": "The delegation moved unchanged in substance to § 24 ods. 23 after renumbering; cited so by amendment 355/2023. § 24 ods. 19 and 21 of the Act themselves presuppose extension of licence-card validity and repeat attempts, which supports the validity and retake rules in §§ 7, 8 and 14."
+  },
+  {
+   "citation": "§ 24 ods. 23 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "As above, extended to sending the application in special or exceptional cases",
+   "notes": "Main basis for the decree in its current wording. § 7 ods. 7 and § 13 ods. 2 leave exam details to commission statutes; these were treated as procedural rules of the commissions and not flagged."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 12 ods. 3",
+   "regulation_quote": "podmienky výberu a overovania odbornej spôsobilosti externých lektorov a inštruktorov, ak ich využíva na odbornú prípravu vybraných zamestnancov alebo odborne spôsobilých zamestnancov",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 24 ods. 23 (formerly ods. 18) zákona č. 541/2004 Z. z., with § 24 ods. 9 and 10",
+   "delegation_quote": "o požiadavkách na lektorov odbornej prípravy a inštruktorov odbornej prípravy, o podmienkach overovania ich odbornej spôsobilosti",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation requires the Authority to set, in a generally binding regulation, the requirements on lecturers and instructors and the conditions for verifying their competence. For external lecturers and instructors the decree sets neither: it lets the training facility lay down the selection and verification conditions in its own quality-management documentation. This passes the delegated rule-making to the regulated entity. It also sits uneasily with § 24 ods. 9 and 10, which describe lecturers and instructors as employees of the training facility and require a licence card or prescribed qualifications, and with § 12 ods. 1 of the decree itself. A counter-argument is that external persons fall outside the statutory definitions, so the facility's documentation (supervised by the Authority through the training permit) is enough.",
+   "practical_consequence": "A training facility using external trainers for selected (control-room) staff could apply lower standards than for its own lecturers without breaching the decree. The point could surface in supervision or enforcement by the Authority or in a dispute over the validity of training; a court could refer the question under Art. 144(2), and a petition under Art. 130 is possible. The likely result would be loss of effect of § 12 ods. 3, not invalidation of past licences.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Judged on the consolidated text of 1 January 2024 against § 24 of Act 541/2004 in the versions supplied; other parts of the Act (notably the Annex No. 1 documentation items referred to in § 17, any rules on withdrawal of licence cards, and provisions on approval of quality-management documentation) were not supplied. § 2 ods. 3 lets a non-employee act in one selected function although § 24 ods. 3 and 4 of the Act speak of employees; not flagged because the same verification applies and the Act may treat this elsewhere. Decrees 430/2011 and 431/2011 referred to in footnotes were not supplied."
+}
