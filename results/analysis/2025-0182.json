@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation setting, per Slovak embassy, the maximum number of applications for temporary residence for business purposes that may be accepted in a calendar year.",
+ "basis_assessment": [
+  {
+   "citation": "§ 129a ods. 1 zákona č. 404/2011 Z. z. v znení zákona č. 178/2025 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Set the maximum number of applications for temporary residence under § 22 that each embassy may accept in a calendar year, and optionally name embassies that may not accept them.",
+   "notes": "In force from 1 July 2025, the same day the regulation takes effect. The regulation was adopted on 25 June 2025, before the delegation's effect, which is ordinary practice for implementing rules taking effect together with the act."
+  }
+ ],
+ "findings": [],
+ "limitations": "31 rows of the annex table were shortened and not reviewed. The publication date of Act 178/2025 was not supplied; it is assumed to precede 25 June 2025. Compatibility with EU law and the choice of quota figures were not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A118"
+ }
+}

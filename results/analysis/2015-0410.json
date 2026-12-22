@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Interior (consolidated as of 1 September 2023) on the performance of registry (records) management by public authorities and on file creation: mail room, receipt, marking, registration, circulation, file creation and handling, stamps, signing, dispatch, filing plan, file reconstruction, storage, registry centre, access, registry separation, emergencies and transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 ods. 1 písm. d) zákona č. 395/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (vnútra SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the performance of registry management by public authorities, in particular of file creation (\"podrobnosti o výkone správy registratúry orgánov verejnej moci, najmä podrobnosti o tvorbe spisu\").",
+   "notes": "A broad 'details' delegation covering the whole records life cycle inside public authorities. Present in the 2015 and 2025 versions and in force. The amending decrees 49/2019 and 336/2023 cite the same clause."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 395/2002 was supplied only as to § 33, so the substantive provisions on registry management that the decree details could not be checked. Act 305/2013 (e-Government, especially authorisation under § 23 and delivery), Act 71/1967, Act 63/1993 (official stamps with the state emblem) and Decree 628/2002 were not supplied; consistency of § 12(7) (finality and enforceability clause), § 13 (stamps), § 14(2) (other forms of authorisation set in the registry order) and § 15 with them was not verified. These provisions were treated as records-handling detail within the delegation. Annex forms were not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A118"
+ }
+}

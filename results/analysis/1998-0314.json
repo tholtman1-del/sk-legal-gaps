@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Interior Ministry decree (consolidated as of 1 October 2007) on the management of civil protection material: procurement and administration, lending, records and inventory, storage conditions, use and issue, testing and repair, storage inspections, liability for damage, and annexes listing the material and its storage and maintenance.",
+ "basis_assessment": [
+  {
+   "citation": "§ 36 ods. 3 písm. f) zákona NR SR č. 42/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details for ensuring the management of civil protection material (\"podrobnosti na zabezpečenie ... hospodárenia s materiálom civilnej ochrany\").",
+   "notes": "Exists in both the 1998 and 2025 versions. Also cited by amendments 203/2002, 414/2004 and 441/2007."
+  }
+ ],
+ "findings": [],
+ "limitations": "Substantive provisions of Act 42/1994 (procurement competences, issue of personal protective equipment, inspection), the Labour Code, budgetary rules and Act 278/1993 were not supplied. Not flagged, but not fully verifiable: § 2 (the Ministry procures and administers the annex 1 material); § 5(2) (free issue of protective equipment to all inhabitants); § 8(1) (mandatory material-liability agreement with the employee who looks after the material, a matter governed by the Labour Code); § 8(2) (damages income to a separate Ministry account). The text also uses obsolete terms (obvodný úrad, branná pohotovosť štátu, amounts in Sk), which is not in itself a gap in statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A118"
+ }
+}

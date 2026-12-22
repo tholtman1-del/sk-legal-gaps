@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation prolonging the temporary control at the internal border with Hungary from 24 December 2023 to 22 January 2024.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 ods. 1 zákona č. 404/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Government may, in accordance with the special regulation (Schengen Borders Code), provide by government regulation that internal border control is temporarily reintroduced, \"v rozsahu a spôsobom, ktorý zodpovedá danej situácii\".",
+   "notes": "Prolongation is within the power to provide that control is temporarily reintroduced for a period matching the situation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Schengen Borders Code (conditions and maximum duration of prolongation) was not supplied; compliance with it was not assessed. The regulation's period has expired.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A118"
+ }
+}

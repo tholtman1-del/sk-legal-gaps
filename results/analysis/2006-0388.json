@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Interior Ministry decree (consolidated as of 1 February 2013) on the technical and operating conditions of the civil protection information system: warning and notification network and sirens, autonomous warning systems, warning signals and testing, the information service with reporting content and deadlines, transmission order, transitional rules and an annex on signal parameters.",
+ "basis_assessment": [
+  {
+   "citation": "§ 36 ods. 3 písm. g) zákona NR SR č. 42/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details for ensuring the technical and operating conditions of the (civil protection) information system (\"podrobnosti na zabezpečenie ... technických a prevádzkových podmienok informačného systému\").",
+   "notes": "Exists in both the 2006 and 2025 versions. Also cited by amendments 442/2007 and 15/2013."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 42/1994 (definition of the information system, warning and information service, and especially the duties of water-structure operators, legal persons and entrepreneurs to set up autonomous warning systems and report information, § 16) were not supplied. It could therefore not be checked whether § 3(1) (including the FOB > 270 threshold and the exclusion of flood-protection structures), § 3(3)(a) and the reporting duties in §§ 6 and 7 match the statutory duties. § 3(6) presupposes that the duty to set up autonomous systems lies elsewhere, so these provisions were treated as technical and operating detail.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A118"
+ }
+}

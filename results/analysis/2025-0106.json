@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation prolonging control at the internal borders with Hungary and Austria from 8 May to 7 July 2025, keeping the ban on crossing by motor vehicle at places determined by the Interior Ministry.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 ods. 1 zákona č. 404/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Government may, in accordance with the special regulation (Schengen Borders Code), provide by government regulation that internal border control is temporarily reintroduced, \"v rozsahu a spôsobom, ktorý zodpovedá danej situácii\".",
+   "notes": "Covers § 1(1). Whether it covers the delegation to the Ministry in § 1(2) is addressed in the finding."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 2",
+   "regulation_quote": "vnútorné hranice Slovenskej republiky s Maďarskom a Rakúskou republikou nesmú motorovými vozidlami prekračovať na miestach, ktoré určí Ministerstvo vnútra Slovenskej republiky",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 13 ods. 1 zákona č. 404/2011 Z. z.",
+   "delegation_quote": "Vláda Slovenskej republiky môže v súlade s osobitným predpisom31) nariadením vlády ustanoviť, že sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach, a to v rozsahu a spôsobom, ktorý zodpovedá danej situácii.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation lets the Government set, by government regulation, the reintroduction of control and its extent and manner. § 1(2) adds a prohibition on crossing by motor vehicle but leaves the places where it applies, which is the whole content of the prohibition, to be fixed by the Ministry of the Interior. The regulation names no legal form or publication for that decision, and the supplied delegations give the Ministry no power to issue it (Art. 123, Art. 2(3) and Art. 13(1)(a) of the Constitution). Counter-argument: § 13(2) applies the external-border rules appropriately (\"primerane\"), and the Schengen Borders Code and those rules may already confine crossing to designated crossing points, in which case the ban would have a basis in law and the Ministry's designation would be operational only. That could not be verified from the material.",
+   "practical_consequence": "A driver sanctioned or turned back for crossing at a place the Ministry closed could argue that the ban was not validly determined; the point could be raised in an administrative action or misdemeanour review, with a court referral under Art. 144(2). Likely outcome is uncertain. The regulation's period has expired, so only past cases are affected.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The Schengen Borders Code, the Act's rules on crossing the external border and on offences, and any Ministry announcement of the closed places were not supplied. Compliance with the Code's limits on prolongation was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A118"
+ }
+}
