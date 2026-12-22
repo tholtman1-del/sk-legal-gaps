@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation on applications for import and export licences for agricultural and food products, advance-fixing certificates and refund certificates to the Agricultural Paying Agency, first-application documents and registration, and the form, release and forfeiture transfer of financial securities; implements the EU licence, refund and security rules listed in the annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti pôdohospodárstva",
+   "notes": "General approximation authorisation for the Government in agriculture; covers national implementing rules for the EU licence and security system. Art. 13 ods. 1 of the Constitution allows duties to be imposed by approximation regulations under Art. 120 ods. 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "The listed EU acts and Act No. 543/2007 Coll. (competence of the Paying Agency, cited in footnote 3) were not supplied. The first-application documents and solvency declarations in § 2 ods. 2 are national requirements that the listed EU acts may not themselves prescribe; they are treated here as ordinary procedural implementation (no consequence such as ineligibility is attached to them in the text), so no finding is made. From general knowledge, several listed EU acts (e.g. Regulation (ES) 376/2008, Regulation (EEC) 2454/93) have since been replaced; that concerns whether the regulation is up to date, not its enabling basis, and was not verified against the supplied material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A080"
+ }
+}

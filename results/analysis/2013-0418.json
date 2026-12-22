@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Repeals Government Regulation 336/2011 (lists of active substances for inclusion in biocidal and low-risk biocidal products, as amended) in view of Regulation (EU) No 528/2012. Contains only the repeal, an EU-act clause with annex, and entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany spotrebiteľa",
+   "notes": "Approximation authorisation in the stated field; together with the other cited letters it covers repealing the Government's own approximation regulation on biocidal active substances once Regulation (EU) No 528/2012 applies directly."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti technických predpisov a noriem",
+   "notes": "Approximation authorisation in the stated field; together with the other cited letters it covers repealing the Government's own approximation regulation on biocidal active substances once Regulation (EU) No 528/2012 applies directly. The text of letter h) appears in the supplied enclosing section."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. l) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti životného prostredia",
+   "notes": "Approximation authorisation in the stated field; together with the other cited letters it covers repealing the Government's own approximation regulation on biocidal active substances once Regulation (EU) No 528/2012 applies directly."
+  }
+ ],
+ "findings": [],
+ "limitations": "The repealed regulation and Regulation (EU) No 528/2012 (including its transitional measures) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A080"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government regulation on making pyrotechnic articles available on the market (consolidated version of 1 November 2019, as amended by 326/2019 and aligned with Act No. 56/2018): categories, age limits, duties of manufacturers, importers, distributors and notified bodies, conformity assessment, labelling, registration numbers, market surveillance and transitional rules; transposes Directives 2013/29/EU and 2014/58/EU.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany spotrebiteľa",
+   "notes": "General approximation authorisation for the Government in the stated field; covers transposition of Directive 2013/29/EU and Implementing Directive 2014/58/EU (market access, economic-operator duties, conformity assessment, labelling, traceability, age limits)."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti technických predpisov a noriem",
+   "notes": "General approximation authorisation for the Government in the stated field; covers transposition of Directive 2013/29/EU and Implementing Directive 2014/58/EU (market access, economic-operator duties, conformity assessment, labelling, traceability, age limits). § 2 ods. 2 excludes setting limits of fundamental rights and matters reserved to statute."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 56/2018 Coll. (which supplies the general duties of economic operators and notified bodies, market surveillance and any further power to issue this regulation), Act No. 58/2014 Coll., Directive 2013/29/EU and Implementing Directive 2014/58/EU were not supplied; the comparison with the directives relies on general knowledge. The age limits in § 5 ods. 1 (F1 15, F2 18, F3 21 years) appear higher than the directive's minimum limits (12, 16, 18). The directive is understood to permit this for public-order, safety or health reasons, so no finding is made, although a stricter national choice made in an approximation regulation could be debated under § 2 ods. 2 of Act 19/2002. Drafting defect outside the question of statutory basis: § 25 defers the effect of '§ 6 písm. q) až s), § 7, § 10 ods. 2 písm. k) až m) a § 19 ods. 14 až 17', several of which no longer exist in the consolidated numbering; the date (17 October 2016) has passed, so no practical effect is apparent.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A080"
+ }
+}
