@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation extinguishing, on 1 October 2016, unpaid VAT-related penalties recorded as of 30 September 2016 that were imposed on a creditor of a claim established in restructuring proceedings against the creditor's debtor, provided the VAT was paid by 31 March 2016.",
+ "basis_assessment": [
+  {
+   "citation": "§ 160 ods. 3 zákona č. 563/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (nariadením)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podmienky zániku daňového nedoplatku a prípady, v ktorých zaniká nedoplatok zodpovedajúci nezaplatenej sankcii, ak je do určeného termínu zaplatená aspoň daň",
+   "notes": "The Government is expressly empowered to choose the cases and the deadline; the regulation requires the tax to be paid, as the Act does."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the delegation in § 160 ods. 3 and § 160 was supplied (not § 84). The class of beneficiaries is very narrow; whether this is compatible with equal treatment or State aid rules is outside the delegation review and was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A145"
+ }
+}

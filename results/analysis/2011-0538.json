@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree, made in agreement with the agriculture, health and economy ministries, on permitted denaturants and their minimum quantities, requirements for denaturing spirit and handling denatured spirit, its properties and intended uses (consolidated text as of 1 September 2020).",
+ "basis_assessment": [
+  {
+   "citation": "§ 47 ods. 2 zákona č. 530/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance) po dohode s MPaRV SR, MZ SR a MH SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "požiadavky na denaturáciu liehu, na manipuláciu s denaturovaným liehom, na jeho vlastnosti, povolené denaturačné prostriedky, ich najmenšie množstvo a určený účel použitia osobitne denaturovaného liehu",
+   "notes": "The opening formulae of the decree and of the amendments 175/2017, 50/2020 and 226/2020 record the required agreement. Equipment, ventilation, container labelling and storage rules in §§ 2 and 3 fall within requirements for denaturation and handling."
+  }
+ ],
+ "findings": [],
+ "limitations": "Footnoted legislation on alcohol production, chemical labelling and metrology was not supplied. The wording of the repealed § 4a referred to in § 5b was not supplied. Whether the denaturants in the annexes comply with EU rules on mutual recognition of denaturing procedures was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A145"
+ }
+}

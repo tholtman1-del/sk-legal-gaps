@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree on the control of production and circulation of spirit: arrangement and sealing of production and processing equipment, control meters and their checks, determining quantities and stocks of spirit, delivery and receipt documents, sampling, and the content and closing of spirit records (consolidated text as amended by 82/2013 and 1/2025).",
+ "basis_assessment": [
+  {
+   "citation": "§ 72 ods. 4 zákona č. 530/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o kontrole množstva liehu, zisťovaní množstva vyrobeného liehu a zásob, požiadavkách na usporiadanie zariadení na výrobu, spracovanie, skladovanie, prepravu, vyskladňovanie a preberanie, použití a zabezpečení kontrolných liehových meradiel a spôsobe vedenia evidencie liehu",
+   "notes": "Valid and broad. Supported by the special references to § 72 ods. 4 in § 44 ods. 6, § 45 ods. 3, 4 and 9, § 46 ods. 7 and § 69 ods. 3 písm. f) (sampling). § 45 ods. 4 expressly covers the manner in which the customs office determines and calculates the quantity produced, which supports the calculation rules in § 12, including the fallback calculation in § 12 ods. 11."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 45 (other than odsek 3, 4 and 9 as quoted) and § 56 of Act 530/2011 were not supplied. It could therefore not be checked whether the rules in § 12 affecting the tax quantity (the larger figure in ods. 8, the customs office's finding prevailing in disputed cases in ods. 10 and 16, the conditions for taking a meter fault into account in ods. 13) or the filing deadlines in § 24 ods. 5 match the Act; they were treated as details of determining quantity and keeping records. Metrology and conformity-assessment legislation was not supplied, so the statements in § 1 that verification of equipment is not required when quantity is determined by weight were not checked against it. Formulas omitted from the text (e.g. § 10 ods. 3) were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A145"
+ }
+}
