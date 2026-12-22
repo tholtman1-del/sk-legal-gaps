@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 162 ods. 2 písm. b) of Act 87/2018 delegates 'podrobnosti o zabezpečení radiačnej ochrany pri prevádzke pracovísk, na ktorých sa vykonáva lekárske ožiarenie'. Intravenous application of a radiopharmaceutical is itself the moment of medical exposure, so limiting it to nuclear-medicine physicians and supervised trainees is arguably a measure against unintended exposure in the operation of the workplace. The decree transposes Directive 2013/59/Euratom (príloha č. 8), and the sentence may restate competences already set by health-profession legislation (footnote 4 points to NV 296/2010) or by the Act's own rules on who may perform medical exposure. Neither was supplied, so the material cannot settle it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "If no Act or health-profession rule imposes the same limit, a nurse, radiology technician or provider faulted for breaching the sentence could argue that professional competence cannot be allocated under a delegation about radiation-protection details. The restriction errs on the side of safety and the practical risk is low.",
+   "human_checks": [
+    "Check Act 87/2018 (provisions on medical exposure, e.g. §§ 111-119) for a rule on who may perform it or administer radiopharmaceuticals.",
+    "Check NV 296/2010 and Act 578/2004 for the competences of nuclear-medicine physicians, nurses and radiology technicians regarding intravenous administration.",
+    "Check Art. 57 of Directive 2013/59/Euratom and how it was transposed (allocation of responsibilities to practitioners and delegation of practical aspects)."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Príloha č. 2 contains the principles of a safe-behaviour regime (§ 9 ods. 13) that the provider hands to the patient as written instructions (§ 9 ods. 9 and 10, including the length of the regime). The decree speaks of 'odporúčaná dĺžka' of that regime, imposes no sanction, and lets the treating physician decide otherwise for the three-day case. Read with § 1 ods. 1 písm. b) bod 1 (conditions of release and instruction) it is medical advice serving radiation protection, not a legal bar on employment. § 162 ods. 2 písm. b) speaks only of the operation of workplaces, so the binding wording of ods. 4 ('môže ... nastúpiť do zamestnania ... po uplynutí') is not fully explained.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Most likely treated as a recommendation forming part of the discharge instructions. The risk is limited to a dispute where an employer or employee relies on ods. 4 as a binding bar on returning to work; temporary-incapacity rules and the treating physician's decision would normally govern.",
+   "human_checks": [
+    "Read § 111 and related provisions of Act 87/2018 for duties of released patients and protection of persons around them.",
+    "Check whether § 162 ods. 1 písm. b) (protection of population and workers) was available as a further basis although not cited.",
+    "Check sickness-insurance and labour rules for how a post-treatment work restriction is normally imposed."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V049"
+ }
+}

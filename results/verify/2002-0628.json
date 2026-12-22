@@ -23,5 +23,9 @@
     "Check whether the founder instructions are meant to cover access by the public or only internal protection and evacuation measures."
    ]
   }
- ]
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V048"
+ }
 }

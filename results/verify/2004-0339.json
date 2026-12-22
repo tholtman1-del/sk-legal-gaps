@@ -34,5 +34,9 @@
     "Check whether the Authority publishes and applies the list of recommended system means and whether it allows alternatives in certificates."
    ]
   }
- ]
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V048"
+ }
 }

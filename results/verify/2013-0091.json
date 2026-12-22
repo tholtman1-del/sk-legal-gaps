@@ -12,5 +12,9 @@
     "Check which instrument now sets the technical parameters for caller identification and location data."
    ]
   }
- ]
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V048"
+ }
 }

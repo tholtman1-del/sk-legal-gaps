@@ -12,5 +12,9 @@
     "Check transitional provisions for pending proceedings in which the Authority may still charge the fee."
    ]
   }
- ]
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V048"
+ }
 }

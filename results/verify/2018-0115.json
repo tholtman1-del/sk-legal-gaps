@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 8 ods. 9 of Act 581/2004 delegates to the government not only 'výšku úhrad za poskytnutú zdravotnú starostlivosť' but also 'spôsob výpočtu a pravidlá výpočtu týchto úhrad'. The Act names two payments but does not say that the care payment must be paid in full on top of the lump sum, which is itself paid 'za poskytovanie zdravotnej starostlivosti' in the same ambulance. § 3 ods. 3 is a calculation rule that keeps both components: the lump-sum share is always paid and the care component equals the amount by which the point-based value exceeds that share. This avoids paying twice for the same care. The counter-argument remains that where the point-based value is below the share, care actually provided brings no separate payment, which may empty the second statutory entitlement.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "An organiser could argue for the point-based payment in addition to the lump sum, but the express delegation of the method and rules of calculation gives the government a strong answer. The exposure of insurers is contingent on a court reading the two statutory payments as strictly cumulative.",
+   "human_checks": [
+    "Read the explanatory memorandum to Act 257/2017 Z. z. on whether the lump sum and the care payment were meant to be cumulative or offset against each other.",
+    "Check § 8 ods. 9 as worded on 15 January 2026 (the text version judged) and today; the supplied versions are 20180101, 20180401 and 20261101.",
+    "Check whether any court decision, Health Care Surveillance Authority position or contract practice addresses the offset.",
+    "Check whether § 4a ods. 3 (limited to 1 June to 31 December 2023) still matters for unsettled claims."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V049"
+ }
+}

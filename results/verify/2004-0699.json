@@ -12,5 +12,9 @@
     "Check whether fines are in practice imposed for breach of these subsections."
    ]
   }
- ]
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V048"
+ }
 }

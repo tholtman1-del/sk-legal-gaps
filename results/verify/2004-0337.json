@@ -12,5 +12,9 @@
     "Check whether the certificate itself lists the final report parameters among its conditions of use."
    ]
   }
- ]
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V048"
+ }
 }
