@@ -1,0 +1,44 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A122"
+ },
+ "regulation_summary": "Ministry of Justice decree 324/2015 (consolidated text of 17 August 2026), the Office Rules for notaries: the notary's office, notice board and administrative journal, employees and written authorisations, specimen signatures and stamps, form and signing of documents, requests between notaries, and the creation, circulation and storage of files.",
+ "basis_assessment": [
+  {
+   "citation": "§ 97a of SNR Act 323/1992 Zb. (Notársky poriadok)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the administration of the notarial office, the form of documents and their signing, and the creation, circulation and disposal of files.",
+   "notes": "Valid and correctly addressed. It covers office and file rules, not rules on civil or labour liability or on who bears the costs of notarial acts."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 9 ods. 5 (second sentence)",
+   "regulation_quote": "Poverený zamestnanec, ktorému bola úradná pečiatka zverená, zodpovedá notárovi za jej stratu, zničenie alebo poškodenie.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 97a of Act 323/1992",
+   "delegation_quote": "Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree establishes a liability of an employee towards the employer for loss, destruction or damage of the official stamp, stated without any requirement of fault or any limit. Liability for damage between employee and employer is a matter of statute (the Labour Code), and an obligation to compensate may be imposed only by statute or on its basis (Art. 13(1)(a) of the Constitution). A power to regulate the details of office administration covers how the stamp is kept and recorded, not the employee's legal liability.",
+   "practical_consequence": "An employee sued or charged by a notary for a lost or damaged stamp could argue that the decree cannot establish liability beyond the Labour Code. The civil court would most likely apply the Labour Code and, under Art. 144(2), could leave the decree aside or refer the matter. Stakes are small because the direct damage is the cost of a stamp, though consequential loss from misuse could be larger.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 21 ods. 3",
+   "regulation_quote": "Trovy, ktoré vznikli dožiadanému notárovi vykonaním dožiadaných úkonov, hradia účastníci.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 97a of Act 323/1992",
+   "delegation_quote": "Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision places a payment duty on private persons (the parties to the notarial act) for the costs of a notary requested by another notary. Who pays costs is not a matter of office administration, document form or files. The other supplied delegation on remuneration, § 95 ods. 4 (\"Výšku odmeny notára a spôsob jej určenia\"), covers the amount of the fee and how it is determined, is not cited, and does not clearly cover who owes it. Obligations may be imposed only by statute or on its basis (Art. 13(1)(a) of the Constitution). The rule could be saved if the Act itself makes the parties liable for these costs.",
+   "practical_consequence": "A party billed separately for the costs of a requested notary could dispute the charge; a civil court could disregard the decree clause under Art. 144(2) or refer it. In most cases the party would owe the notary's fee under the Act or the remuneration decree anyway, so the practical effect is small.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 97a and other enabling clauses of Act 323/1992 were supplied. The substantive provisions on the notary's seat and office, on substitution (§ 17), on employees and their authorisation (including § 25), confidentiality, remuneration and requests between notaries were not. It therefore could not be checked whether § 6 ods. 3 to 5 (which acts administrative staff, trainees and candidates may be authorised to perform, including an independent probate hearing) match the Act; this allocation of notarial powers is not evidently within § 97a and should be checked against the Act. The same applies to the opening hours and the restriction of office closure to serious health or technical reasons (§ 2 ods. 2), the ban on several offices (§ 2 ods. 3), the employee's written pledge (§ 5 ods. 4) and the second finding."
+}

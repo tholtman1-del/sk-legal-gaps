@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A122"
+ },
+ "regulation_summary": "Ministry of Justice decree 147/2025 prescribing the application forms for legal aid under Act 327/2005 (general, cross-border, asylum, expulsion and detention, whistleblowing, debt relief) and listing the documents that prove the facts stated in certain applications.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 of Act 327/2005 Coll.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "a) form and list of supporting documents for applications under § 10 ods. 1; b) the same for cross-border applications under § 18 ods. 1; c) form for transmitting cross-border applications; d) to f) forms only for applications under § 24b ods. 1, § 24c ods. 3 and § 24g ods. 2.",
+   "notes": "A list of supporting documents is delegated expressly only in letters a) and b); letters d), e) and f) delegate the form alone."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 4",
+   "regulation_quote": "Dokladmi preukazujúcimi skutočnosti uvedené v žiadosti o poskytnutie právnej pomoci v azylovej veci podľa § 24b ods. 1 zákona a v žiadosti o poskytnutie právnej pomoci v konaní o administratívnom vyhostení, v konaní o zaistení štátneho príslušníka tretej krajiny alebo v konaní o zaistení žiadateľa o udelenie azylu podľa § 24c ods. 3 zákona, sú obdobné doklady ako doklady uvedené v odseku 1.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 písm. d) and e) of Act 327/2005",
+   "delegation_quote": "d) vzor žiadosti o poskytnutie právnej pomoci v azylovej veci podľa § 24b ods. 1, e) vzor žiadosti o poskytnutie právnej pomoci podľa § 24c ods. 3",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "For asylum and for expulsion and detention applications the Act delegates only the form of the application. Where the legislature also wanted the Ministry to set a list of supporting documents it said so (letters a and b: \"a zoznam dokladov preukazujúcich skutočnosti uvedené v žiadosti\"). The decree nevertheless requires these applicants to prove the stated facts with documents like those for ordinary applications, which adds a burden of proof that letters d) and e) do not cover. The provision could be saved only if §§ 24b or 24c themselves require these documents or apply § 10 to these applications.",
+   "practical_consequence": "Asylum seekers and detained or expelled third-country nationals could be asked for income and property documents they can hardly obtain, and legal aid could be refused or delayed. An applicant could challenge such a refusal in the administrative courts, which could disregard the decree provision or refer it under Art. 144(2); those entitled under Art. 130 could also petition the Constitutional Court. The likely result would be that only the requirements of the Act apply.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 26 of Act 327/2005 was supplied. §§ 10, 18, 23, 24b, 24c and 24h were not, so it could not be checked whether the Act itself requires supporting documents from asylum or detention applicants (which would remove the finding), or whether the duty in § 1 ods. 3 to attach documents required by the other Member State's authority is stated in the Act or in Directive 2003/8/EC. The annexed forms were not reproduced and were not reviewed."
+}
