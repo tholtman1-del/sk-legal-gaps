@@ -1,0 +1,32 @@
+{
+  "regulation_summary": "Decree of the Ministry of the Environment declaring the Slanské vrchy Protected Bird Area (60 247,42 ha, districts Košice-okolie, Prešov, Trebišov and Vranov nad Topľou): purpose and protected species, location and boundaries (annex with boundary description, parcel list and excluded parcels), four activities treated as harmful (forestry near certain nests, damaging trees with nesting cavities and quarry blasting near eagle-owl nests, each if the district office so determines; mowing grassland other than from the centre outwards from 1 May to 30 June on more than 0,5 ha), deposit of maps, effect from 15 May 2010.",
+  "basis_assessment": [
+    {
+      "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of the Environment (ministerstvo)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring the habitats on the approved list as a protected bird area, defining its boundaries, and listing the activities under § 26 ods. 5 including the territorial and temporal limits on carrying them out.",
+      "notes": "In force with the same wording of ods. 6 in both supplied versions (20090101, 20100501). It covers § 1, the list of activities in § 2 and the boundary annex; § 3 (where maps are deposited) is ancillary to the boundary definition."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 2 písm. a), b) and c)",
+      "regulation_quote": "c) realizácia odstrelov v lomoch v blízkosti hniezda výra skalného, ak tak určí obvodný úrad životného prostredia",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+      "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation requires the Ministry itself to set, by generally binding regulation, the prohibited activities and their territorial and temporal limits. Points a) (forestry near nests), b) (removing or damaging trees with nesting cavities) and c) (quarry blasting near eagle-owl nests) each apply only 'ak tak určí obvodný úrad životného prostredia' and none has a time limit; a) and c) describe the place only as 'v blízkosti hniezda' with no distance. The district office, not the decree, decides whether, where and when these bans bind anyone. Neither § 26 ods. 5 nor ods. 6 provides for a determination by a district office, and the decree sets no form, procedure, criteria or publication for it, so part of the content of the ban is passed from the delegated issuer to another body. Counter-argument: a conditional ban restricts less than a blanket one and lets protection follow the actual location of nests, which a court may accept.",
+      "practical_consequence": "Owners, forest managers and other users of the affected land, who are bound by the statutory ban in § 26 ods. 5 once the district office makes its determination (or who cannot tell in advance whether they are). A court reviewing a fine or another decision based on such a determination could disregard the condition or refer the provision to the Constitutional Court under Art. 144(2); a petition could also be brought by an entitled applicant under Art. 130. The likely outcome would be loss of effect of the conditional wording or of the affected points, leaving a gap in nest protection until the decree is amended to fix the territorial and time limits itself. Quarry operators and forest managers are particularly affected.",
+      "harm_potential": "low",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": "The Act's provisions on district environmental office competences (§ 68) and on offences and fines were not supplied in full, so it could not be checked whether another statutory provision empowers the district office to make the determination referred to in § 2. The approved list of bird areas (government resolution) was not supplied, so the species, area and boundaries could not be compared with it. The maps and cadastral data were not available. The long lists of parcel numbers in the annex were screened by script for text other than numbers and were not checked number by number.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A053"
+  }
+}
