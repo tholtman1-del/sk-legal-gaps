@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 28 ods. 1 písm. f) delegates 'spravovanie informačného systému geodézie, kartografie a katastra', which covers what is recorded in the system and how; the decree relies on it. Písm. j) is a later, specific addition for houses and flats and need not narrow the general power over other buildings. § 9a may also only detail data that the cadastre act or act 215/1995 already requires for all buildings and non-residential premises; neither the substantive provisions of act 215/1995 nor the cadastre act were supplied. Against this, reading písm. f) so widely leaves the limits of písm. j) with little work to do, and § 1 písm. k) of the decree itself mirrors the narrower wording.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Could arise only in a dispute over recording such data for a non-residential building or premises, through a referral under Art. 144(2) or an application to the Constitutional Court by an entitled applicant. The entries stand meanwhile and the prospects are uncertain.",
+   "human_checks": [
+    "Identify which amending decree introduced or reworded § 9a and which letters of § 28 ods. 1 its opening formula cites.",
+    "Identify when and by which act § 28 ods. 1 písm. j) was added, and read the explanatory report.",
+    "Check act 162/1995 (cadastre) and act 215/1995 for a statutory list of building and premises data covering non-residential objects."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 24b governs where survey marks are placed, which is part of establishing control points under § 28 ods. 1 písm. b). The clause on agricultural land is most plausibly a restatement, for the reader, of an exemption already laid down by statute: in act 215/1995 (for example § 15 on placing marks, not supplied) or in the legislation on protection of agricultural land (act 220/2004, not supplied). A restatement is non-normative and needs no delegation. The supplied material does not show whether such an exemption exists. If it does not, the decree has no power to disapply another statute's protective regime.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "If no statute contains the exemption, a court in a dispute with a land owner or user could disapply the clause or refer it under Art. 144(2). If a statute does contain it, there is no consequence.",
+   "human_checks": [
+    "Read act 220/2004 on protection and use of agricultural land for an exemption covering survey marks (this decides the finding).",
+    "Read § 15 and related provisions of act 215/1995 on placing survey marks.",
+    "Identify which amending decree inserted § 24b."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V057"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 2 ods. 7 lets the Government set the amount, and a court would read the regulation consistently with the act: 17,10 eura is plainly the price of the only intermediate period between 365 and 10 days, the 30-day one in § 2 ods. 4, so '1 mesiac' is an imprecise label with no independent effect. The regulation also states that it transposes directive 1999/62/ES as amended, which may explain the term 'mesiac', but the directive's text was not supplied and a directive cannot justify departing from the act in a government regulation issued under § 2 ods. 7. The defence limits the consequences but does not remove the mismatch: both supplied versions of the act say 30 days, and the regulation says one month.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Mainly a drafting inconsistency. It could matter only in an edge case about validity on the 31st day or the basis of the charge, for example in an offence proceeding, where the act's 30 days would most likely prevail. No automatic nullity.",
+   "human_checks": [
+    "Check whether § 2 ods. 4 of act 488/2013 was amended, with effect on or after 2025-01-01, to speak of one month (only versions 20240801 and 20250101 were supplied).",
+    "Check how the electronic vignette system computes validity of the product sold at 17,10 eura (30 days or a calendar month).",
+    "Check the validity periods required by directive 1999/62/ES as amended by 2022/362, and whether the act or the regulation is the one out of line with it."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V057"
+ }
+}
