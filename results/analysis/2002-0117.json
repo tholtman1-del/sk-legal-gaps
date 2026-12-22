@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directives 92/91/EEC and 92/104/EEC: minimum occupational safety and health requirements for mining activity and extraction of non-reserved minerals. It sets employer duties (operating documentation, coordination, fire and explosion protection, rescue means, information, health surveillance) and detailed workplace requirements in annex 1, with transitional periods for existing workplaces.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace, within the limits of § 2 ods. 2 (no limits on fundamental rights, state budget, matters reserved to statute, or new state bodies).",
+   "notes": "The whole regulation concerns protection of workers at mining workplaces and transposes the two directives listed in annex 2. Duties on employers and employees in an approximation regulation under Art. 120(2) are consistent with Art. 13(1) of the Constitution. The duty or right to a preventive medical examination (§ 8 ods. 2) and the smoking and tobacco bans (annex 1) are workplace safety measures of the directive type, not treated as a breach of § 2 ods. 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "The texts of Directives 92/91/EEC and 92/104/EEC, Act 330/1996 (health and safety, footnoted for medical examinations and cooperation) and Act 51/1988 were not supplied, so faithfulness of the transposition and consistency with the statutes in force in 2002 were not checked. Act 19/2002 is supplied only in its 2002 version; it is tied to the European Association Agreement, and the effect of accession to the EU on the act was not examined beyond the supplied indication that the provision still exists. Footnoted statutes have since been replaced (e.g. Act 330/1996 by Act 124/2006), which affects references but not the enabling basis as supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A135"
+ }
+}
