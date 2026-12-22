@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "'Spôsob reklamácie' for internet dispensing has to say when and how a medicine or device may physically come back, especially as returns of medicines raise public-health concerns. § 6 uses the permissive 'možno vrátiť' and does not say it replaces statutory liability for defects, so it can be read as a quick return-and-refund route for obvious dispensing errors, alongside the Civil Code and consumer-protection rights. Against this, closed lists of grounds, a seven-day limit and a fixed remedy in § 6 ods. 1 to 3 are substantive conditions rather than a manner of complaint, and can be read as exhaustive.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Statutory rights prevail over the decree in any case. A court would most likely read § 6 as not limiting the consumer's warranty rights under the Civil Code, or disapply it to that extent. The risk is that a pharmacy wrongly refuses a later complaint by relying on the seven-day period.",
+   "human_checks": [
+    "Check Act 362/2011 § 22 and the rules on returning dispensed medicines for a statutory basis or prohibition.",
+    "Check the Civil Code and consumer-protection rules on defects and distance contracts, including any exception for medicines.",
+    "Check how pharmacies and the supervisory authority apply § 6, whether as exhaustive or additional."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V044"}
+}

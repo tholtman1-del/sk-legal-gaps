@@ -1,0 +1,29 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The end-network providers in annex 7 could be read as simply part of the minimum network under § 5 ods. 1, which the Government must still set under ods. 5, and the Government kept § 7 through later amendments. This does not hold well: annex 7 implements a separate category ('koncová sieť') formerly defined in § 5 ods. 4 and named in the delegation. The supplied current § 5 has dropped both the definition and the reference, and ods. 4 now deals with something else. Art. 120(1) does not help where the statute no longer contains the institution. Only an unsupplied transitional provision or another act still using the term could save it.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No automatic loss of effect. § 7 and annex 7 appear obsolete and without effect under the Act; anyone relying on listing there for a special status could be answered that the Act no longer knows that status. The remedy is repeal.",
+   "human_checks": [
+    "Find the amendment that removed 'koncová sieť' from § 5 of Act 578/2004 and check its transitional provisions.",
+    "Check whether Act 581/2004, Act 540/2021 or another act still refers to the koncová sieť.",
+    "Check whether a later amendment of 640/2008 has already deleted § 7 and annex 7."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 6 ods. 2 can be read in conformity with the Act as governing only optional inclusion beyond the providers that § 5 ods. 3 requires insurers to include, which then applies directly and prevails; § 6 ods. 5 and annex 8 also list the urgent-admission providers separately. That reading is possible but goes against the wording, which allows inclusion only of a provider with all the listed departments, including 'urgentný príjem', and makes no exception for the statutory cases. A district fallback provider with only an inpatient emergency service ambulance can never meet it. The defence shows how a court would resolve the conflict (the Act wins), not that there is none.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "In a dispute a court would apply § 5 ods. 3 of the Act over § 6 ods. 2 for providers whose inclusion the Act requires. The practical risk is that an insurer relies on the decree's conditions to refuse a place in the fixed network until § 6 is aligned with the Act.",
+   "human_checks": [
+    "Check when the current wording of § 5 ods. 3 took effect and whether 640/2008 has been amended since 1 January 2025.",
+    "Check the departments that urgentný príjem of type 1 and type 2 require under the categorisation rules, to see whether any mandatory provider fails § 6 ods. 2.",
+    "Identify districts where the statutory fallback provider actually applies."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V044"}
+}

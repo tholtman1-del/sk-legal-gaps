@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 53 písm. a) expressly lets the ministry set 'požiadavky pre zápis akreditovaného laboratória do zoznamu', without limiting the kind of requirement, so long experience with these particular waters is within the subject matter. Specialist experience is rationally linked to reliable analysis where decisions on recognising and protecting healing sources depend on it, and the Act itself (§ 46) reserves these analyses to listed laboratories. Against this, twenty years is not a competence a new entrant can acquire in any reasonable time, goes well beyond accreditation and proficiency testing, and looks like a restriction on doing business that Art. 13 ods. 2 and 4 of the Constitution reserve to statute or require to be proportionate. The material cannot settle proportionality.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "A laboratory refused entry could challenge the refusal in the administrative courts and ask for a referral under Art. 144(2), also arguing EU services and establishment freedoms. The provision applies until set aside, and the outcome is open.",
+   "human_checks": [
+    "Check the current text of § 46 of Act 538/2005: § 46 ods. 3 refers to a list kept by the ministry, while § 53 písm. a) and the decree refer to the Štátna kúpeľná komisia.",
+    "Find out how many laboratories are listed and whether any application has been refused under písm. d).",
+    "Assess proportionality under Art. 35 of the Constitution and Directive 2006/123/EC or Art. 49 and 56 TFEU, including whether experience gained in other Member States counts."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V044"}
+}

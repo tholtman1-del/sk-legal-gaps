@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The ministry could have banned logging in zone II outright as a 'druh zakázanej činnosti' under § 53 písm. f) (and § 26 ods. 5). A ban lifted by the ministry's own consent is a milder measure and tells forest users which activity is prohibited. The Ministry of Health is the central authority for natural mineral sources, and Act 538/2005 may well give it (or its inspectorate) power to give binding opinions on activities in protection zones; those provisions were not supplied and cannot be checked. The remaining weakness is that the decree speaks of approving a logging project, a procedure with no criteria or remedy, which a power to set zones and prohibited activities does not plainly allow.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A person sanctioned for logging without an approved project could argue that the approval requirement lacks a statutory basis and seek a referral under Art. 144(2). If the Act gives the ministry a consent or opinion power in protection zones, the argument fails. The requirement applies unless set aside.",
+   "human_checks": [
+    "Check Act 538/2005 (protection of sources, exemptions and binding opinions, competences of the ministry and the inspectorate) for a basis to approve activities in protection zones.",
+    "Check Act 326/2005 and Act 364/2004 for existing approval of logging projects in water-protection areas.",
+    "Verify the text of Annex 5 bod 10 against the Collection of Laws."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V044"}
+}

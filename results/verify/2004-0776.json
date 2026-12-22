@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The regulation is a government regulation, which under Art. 120(1) needs no specific delegation, only a statute to implement. The Act still empowers the Government, in § 3 ods. 8 of the current version, to issue the list of health procedures by nariadenie ('vcelku alebo čiastkovo'), and still defines the zdravotný výkon in § 2 ods. 2. The power has been renumbered and the instrument renamed and redefined rather than removed. The later amendment 246/2018 was issued on § 2 ods. 2, which shows the Government treats the Catalogue as continuing implementation of the Act. What remains open is that the Catalogue's content (indication and frequency limits by disease under the old annex no. 1) does not match the mandatory content of the current 'Zoznam', and no transitional provision preserving it was supplied.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No automatic loss of effect. At most, a party to a reimbursement dispute could argue that the Catalogue no longer implements the current § 3 and ask a general court to refer it under Art. 144(2). The outcome is uncertain, and the likely remedy is a new regulation under § 3 ods. 8.",
+   "human_checks": [
+    "Check the transitional provisions of the acts that replaced 'Katalóg' with 'Zoznam zdravotných výkonov' in § 3 of Act 576/2004 for a clause keeping 776/2004 in force.",
+    "Check whether a later regulation or act has already repealed or replaced 776/2004 (the metadata 'repealed by 576/2004' conflicts with 'still in force: True').",
+    "Compare the annex text (not supplied) with the current § 3 ods. 1 content requirements."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V044"}
+}
