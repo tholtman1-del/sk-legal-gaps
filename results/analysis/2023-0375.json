@@ -1,0 +1,39 @@
+{
+ "regulation_summary": "Government Regulation 375/2023 declares the Devínska Kobyla nature reserve (651.56 ha, Bratislava IV), divided into zone A (489.18 ha, fifth degree of protection) and zone B (162.38 ha, fourth degree). Prohibitions apply all year and the statutory protective zone under § 17 ods. 7 is disapplied. Annex 1 sets boundaries and parcels, Annex 2 the object of protection. Effective 1 January 2024.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 9 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "The body declaring the protected area (here the Government), acting in the form in which the area is declared",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Providing that the statutory protective zone of a nature reserve under § 17 ods. 7 does not apply.",
+   "notes": "Covers § 3 ods. 5."
+  },
+  {
+   "citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring by regulation a locality (as a rule up to 1 000 ha) with original or little altered habitats as a nature reserve.",
+   "notes": "Covers § 1 ods. 1 and the object of protection in Annex 2."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection, boundaries of the reserve and its protective zone, and details of territorial protection.",
+   "notes": "Covers § 1 ods. 2 to 4 and the outer boundary in Annex 1. The degrees used (fourth and fifth) are those allowed by § 22 ods. 4."
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "The body authorised to declare the protected area (here the Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring zones and subzones, details of their territorial protection and delimitation of their boundaries.",
+   "notes": "Covers § 3 ods. 1 to 4 and the zone boundaries in Annex 1. Zone A with the fifth and zone B with the fourth degree matches § 30 ods. 2; the two areas add up to the total."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the version of Act 543/2002 of 1 December 2022 was supplied, although the regulation was issued on 13 September 2023 and took effect on 1 January 2024; intervening amendments were not checked. §§ 15, 16, 50 and 54 were not supplied, so the declaration procedure and the content of the prohibitions were not reviewed. The map annex and parcel data were not checked, and the factual condition for disapplying the protective zone cannot be assessed. The statement that the 1986 instrument on the earlier state nature reserve loses validity appears in footnote 2 to § 4, not in a normative provision; its legal effect was not assessed, as it does not concern statutory authority."
+}

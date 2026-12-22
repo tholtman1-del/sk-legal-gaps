@@ -1,0 +1,23 @@
+{
+ "regulation_summary": "Government Regulation 125/2023 declares the protected area (chránený areál) Pramenná oblasť Rimavy (2 058.67 ha, cadastral area Tisovec). It fixes the boundary (Annex 1), the object of protection (Annex 2), the purpose, a reference to the management programme, and third-degree protection under § 14 of Act 543/2002 applying all year. Effective 1 May 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring by regulation a locality with habitats of European or national importance, or habitats of such species, whose favourable status depends on human management, as a protected area (as a rule up to 500 ha).",
+   "notes": "The 500 ha figure is qualified by „spravidla“, so the declared area of 2 058.67 ha does not by itself exceed the delegation. Annex 2 lists habitats and species habitats matching § 21 ods. 1."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection, delimitation of the boundaries of the protected area and its protective zone, and details of territorial protection (territorial and temporal scope of prohibitions and restrictions under §§ 13 to 16).",
+   "notes": "Covers §§ 1, 2 and 4 and Annex 1. The third degree is among those allowed by § 21 ods. 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of §§ 13 to 17, § 50 and § 54 of Act 543/2002 was not supplied; the statutory declaration procedure and the content of the third-degree prohibitions were not reviewed. The map annex is not reproduced, and the parcel list and boundary description were not checked against cadastral data. Whether the site factually meets the conditions of § 21 ods. 1 cannot be assessed."
+}

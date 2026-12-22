@@ -1,0 +1,31 @@
+{
+ "regulation_summary": "Government Regulation 380/2023 declares the Stolica protected area (chránený areál, 3 151.805 ha, districts Brezno, Revúca and Rožňava), divided into zone A (949.783 ha, fifth degree of protection) and zone D (2 202.022 ha, second degree). Prohibitions apply all year. Annex 1 sets boundaries and parcels, Annex 2 the object of protection. Effective 1 January 2024.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring by regulation a locality with habitats of European or national importance whose favourable status depends on human management as a protected area (as a rule up to 500 ha).",
+   "notes": "The size limit is qualified by „spravidla“. The area is more than six times the usual size and Annex 2 also names natural processes in zone A as an object of protection, but Annex 2 lists habitats and species habitats within § 21 ods. 1. Whether their favourable status depends on management is a factual question."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection, boundaries of the protected area and its protective zone, and details of territorial protection.",
+   "notes": "Covers §§ 1 and 2 and the outer boundary in Annex 1."
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "The body authorised to declare the protected area (here the Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring zones and subzones, details of their territorial protection and delimitation of their boundaries.",
+   "notes": "Covers § 4 and the zone boundaries in Annex 1. Zone A with the fifth and zone D with the second degree matches § 30 ods. 2, and the two areas add up to the total."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the version of Act 543/2002 of 1 December 2022 was supplied, although the regulation was issued on 13 September 2023 and took effect on 1 January 2024; intervening amendments were not checked. §§ 13, 16, 50 and 54 were not supplied, so the declaration procedure and the content of the prohibitions were not reviewed. The map annex and parcel data were not checked, including whether the forest units Annex 1 adds to zone A match the zone A parcel list. Whether the site factually meets the conditions of § 21 ods. 1 cannot be assessed."
+}
