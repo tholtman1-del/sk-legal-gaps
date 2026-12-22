@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 28 ods. 1 asks the ministry to set the scope of practice of nurses and midwives. Scope of practice cannot be set without saying which group of nurses or midwives may perform which activities, and grading the scope by education, specialisation and experience is an ordinary part of that. The conditions do not decide who is a nurse or midwife or may enter the profession (the matter of § 33 ods. 8 and Government Regulation 296/2010); they only mark out who within the profession has the wider scope. The specialisations they build on are those of the government regulation. The counter-argument remains serious: the decree alone creates the categories 'pokročilá prax' and riadenie praxe with fixed degree and experience thresholds, including for activities such as indicating treatment and suturing, and the material does not show any statute or government regulation that defines them.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A nurse, midwife or employer refused the wider scope could argue that the thresholds lack authority; a court could refer them under Art. 144(2) or an eligible applicant petition under Art. 130. Striking only the conditions would leave the advanced activities without a defined circle of holders, so the Constitutional Court might well read the conditions as inseparable from the scope.",
+   "human_checks": [
+    "Whether Government Regulation 296/2010 (current version) or § 33 of Act 578/2004 recognises 'sestra s pokročilou praxou', 'pôrodná asistentka s pokročilou praxou' or practice-management roles and their conditions.",
+    "Whether § 33 ods. 8 and § 27 of Act 578/2004 treat these as levels of professional qualification.",
+    "Directive 2005/36/EC does not appear to regulate advanced practice; confirm that the transposition clause gives no basis.",
+    "Explanatory report to the decree on the legal basis for the thresholds."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V045"
+ }
+}

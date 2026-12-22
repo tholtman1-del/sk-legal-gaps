@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 7 ods. 6 of Act 578/2004 covers the 'určujúce znaky' of facility types under § 7 ods. 3 and 4. § 17 ods. 2 describes how the in-patient types (§ 7 ods. 4) are internally built up, and the faculty, university and specialised hospital are types or sub-types whose teaching character can be read as one of their defining features; § 7 ods. 8 and 9 themselves tie those names to practical teaching. The 'klinika' rule is permissive ('môže'), imposes no duty, and depends on agreement of both sides, so it is largely a naming convention; § 17 ods. 1 is a descriptive definition. The defence is weaker for the designation procedure involving a university rector and for the cross-cutting status of 'výučbové zdravotnícke zariadenie', which is not one of the types listed in § 7 ods. 3 or 4. No other supplied enabling clause covers them.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. The point is mainly formal: the provisions are descriptive or permissive. Only if a dispute arose over the right to use the designation 'klinika' could a court refer the question (Art. 144(2)) or an eligible applicant petition the Constitutional Court (Art. 130), and the provisions would then lose effect only on a finding of non-conformity.",
+   "human_checks": [
+    "Whether Act 131/2002 Coll. (higher education) or another statute regulates the designation 'klinika' or teaching facilities (not supplied).",
+    "Whether § 7 of Act 578/2004 or § 79 contains any rule on naming departments that § 17 merely restates.",
+    "Whether any statute or decree attaches legal consequences to the status 'výučbové zdravotnícke zariadenie'."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V045"
+ }
+}

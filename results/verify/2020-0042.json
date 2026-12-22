@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The second sentence of § 7 ods. 14 delegates 'podrobnosti o koordinátoroch odberového programu a transplantačného programu', wider than the single coordinator of a transplant centre in the first sentence: a procurement programme necessarily runs through donor hospitals, so the legislature evidently expected coordinators outside transplant centres. § 79 ods. 22 of Act 578/2004 already obliges every in-patient hospital under § 7 ods. 4 písm. a) to report potential organ donors to a transplant centre, so designating a person to do it can be read as organising an existing statutory duty. The Transplantation Act (referred to in the decree, not supplied) may itself require it. Against this, neither sentence of § 7 ods. 14 places a duty to appoint on providers other than transplant centres, 'podrobnosti' does not normally include creating the obligation, and the supplied passages of Act 578/2004 contain no such duty.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic nullity. Unless the Transplantation Act or § 79 ods. 1 imposes the duty, a hospital that is not a transplant centre could contest a sanction based on § 3 ods. 1, and a court could refer the provision under Art. 144(2) or an eligible applicant petition under Art. 130. The donor-reporting duty in § 79 ods. 22 would remain.",
+   "human_checks": [
+    "The transplantation act referred to as 'transplantačný zákon' (in particular § 33 and provider duties in the organ procurement programme): does it require a hospital coordinator?",
+    "All letters of § 79 ods. 1 of Act 578/2004 (including those cited as zm) and ad)) for a duty to designate a coordinator.",
+    "Directive 2010/53/EU transposition and the explanatory report to the decree and to Act 317/2016."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V045"
+ }
+}

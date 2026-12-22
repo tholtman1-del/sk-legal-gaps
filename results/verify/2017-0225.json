@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Point 12 is a bundle of hygiene and equipment rules for waste handling (separate collection 'podľa osobitného predpisu', sharps containers, lockable marked bins), all of which can be read as material-technical conditions of the facility. The last sentence may be read as only restating waste or public-health law on infectious healthcare waste, and it is addressed to treatment units of the prison service, so it operates largely as an internal state standard. The defence is weak on the wording: 'ustanoví minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie' does not naturally cover prescribing a mandatory disposal method for all hazardous waste, and no supplied clause does. Whether another statute already requires incineration cannot be settled from the material.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. If waste or public-health legislation permits another method (e.g. decontamination), the statute and the rules issued under its own delegation would prevail in practice; a court could refer the question under Art. 144(2). The provision loses effect only if the Constitutional Court so finds.",
+   "human_checks": [
+    "Act 79/2015 Coll. on waste and any public-health decree on healthcare waste: do they require or permit incineration, decontamination or other methods?",
+    "The content of footnotes 9 and 10 (not fully shown) and whether the last sentence merely restates them.",
+    "Whether decrees of the Ministry of Health under § 8 ods. 2 contain the same sentence, and whether annexes 1 and 2 (not supplied) repeat it."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V045"
+ }
+}
