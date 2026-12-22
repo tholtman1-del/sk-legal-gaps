@@ -3615,5 +3615,26 @@
   "chars": 268938,
   "approx_tokens": 89646,
   "group": "all"
+ },
+ "V031": {
+  "stage": "verify",
+  "items": [
+   "2009-0439",
+   "2010-0189",
+   "2010-0192"
+  ],
+  "chars": 292367,
+  "approx_tokens": 97455,
+  "group": "all"
+ },
+ "V032": {
+  "stage": "verify",
+  "items": [
+   "2010-0193",
+   "2010-0194"
+  ],
+  "chars": 167389,
+  "approx_tokens": 55796,
+  "group": "all"
  }
 }
