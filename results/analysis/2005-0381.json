@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Raises the dependency contribution (zaopatrovací príspevok) under Act 236/1998 to 900 Sk and 1 180 Sk from 1 September 2005 and repeals 481/2004.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 4 of Act 236/1998",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Increase of the amounts in § 4 ods. 1 as of 1 September of a calendar year",
+   "notes": "The wording 'môže k 1. septembru kalendárneho roka zvýšiť' is an express power; the automatic check's note that it has no enabling language is not correct. Effective date and subject match."
+  }
+ ],
+ "findings": [],
+ "limitations": "The act sets no index or ceiling for the increase in the material supplied. The act was repealed as of 31 December 2005, so the regulation is a spent adjustment. The text of 481/2004 was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A129"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Renames Šutovce to Šútovce and Sliače to Liptovské Sliače with effect from 1 July 2001 and amends the list of municipalities in 258/1996 accordingly.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 2 of Act 221/1996",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Determining or changing the name of a municipality; a change requires the municipality's consent",
+   "notes": "Covers Čl. I § 1."
+  },
+  {
+   "citation": "§ 10 of Act 221/1996",
+   "is_valid_delegation": true,
+   "addressee": "Government (nariadenie vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List of municipalities and military districts forming the individual districts",
+   "notes": "Valid in the versions supplied; covers the amendment of the annex to 258/1996."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the municipalities consented to the renaming, as § 4 ods. 2 requires, cannot be checked from the material supplied. The regulation is a spent one-off change; the later rewriting of § 4 does not affect its validity when issued.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A129"
+ }
+}

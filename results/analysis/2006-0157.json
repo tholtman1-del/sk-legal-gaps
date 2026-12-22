@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Changes the boundaries of the Lešť and Valaškovce Military Districts (consolidated version of 1 April 2015): removes listed parcels and assigns them to neighbouring municipalities' cadastral territories.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 of Act 281/1997",
+   "is_valid_delegation": true,
+   "addressee": "Government, on a proposal of the Ministry of Defence, by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Changing military district boundaries (ods. 1) and deciding to which municipality or municipalities the released territory falls (ods. 2); § 3 applies equally",
+   "notes": "Covers §§ 1, 1a and 2 and the parcel annexes; § 1a was added by 56/2015 under the same provision."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether the Ministry of Defence proposed the changes and the receiving municipalities consented (required through the reference to § 3) cannot be verified from the material. The map annex 1b is not reproduced, and parcel-level entries were not checked against cadastral data; the area totals for §§ 1 and 2 are consistent. The whole-act reference to 222/1996 in the citation is part of the title of Act 281/1997.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A129"
+ }
+}

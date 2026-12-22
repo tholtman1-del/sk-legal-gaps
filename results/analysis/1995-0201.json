@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Declares the Štiavnické Bane monument reservation, defines its boundaries (annex 1), states the purpose and objects of protection and sets conditions for construction and economic activity (annex 2).",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 ods. 1 of Act 27/1987",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Socialist Republic (now Government of the Slovak Republic), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a territory as a monument reservation and setting conditions for its protection, extendable to the necessary degree to immovables that are not cultural monuments",
+   "notes": "Covers §§ 1 and 2 and both annexes, including conditions applying to objects that are not cultural monuments."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 closes by stating that no separate protective zone is delimited and that the zone of the Banská Štiavnica reservation and nearby monuments will serve that function. The body of § 17 of Act 27/1987 (who delimits protective zones) was not supplied, so it could not be decided whether this statement has any normative effect outside § 5 ods. 1; it delimits no new area and was not flagged. § 1 ods. 3 (marking the boundaries in the cadastre, deposit of maps) was treated as ancillary. The act was repealed by 49/2002, which keeps the reservation by a transitional clause.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A129"
+ }
+}
