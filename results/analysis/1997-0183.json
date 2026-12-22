@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A134"
+ },
+ "regulation_summary": "Government regulation 183/1997 sets the percentage (36 %) by which the comparable earnings are increased for the last year of payment of a partial invalidity pension, for assessing a substantial drop in earnings between 1 July 1997 and 30 June 1998.",
+ "basis_assessment": [
+  {
+   "citation": "§ 37 ods. 7 zákona č. 100/1988 Zb. v znení zákona č. 308/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The percentage by which comparable earnings are increased for the last year of payment of the partial invalidity pension, to be set by regulation as at 1 July of the current year.",
+   "notes": "The prompt's cited-provision block shows § 37 ods. 6, but the regulation cites ods. 7, whose last sentence contains the delegation: 'za posledný rok o percento, ktoré ustanoví vláda Slovenskej republiky nariadením k 1. júlu bežného roka'. The citation in the opening formula is correct."
+  }
+ ],
+ "findings": [],
+ "limitations": "Amending history of § 37 before 1 January 1997 was not supplied; whether the 36 % figure matches actual wage development is not a question of statutory authority and was not assessed. The regulation is time-limited by its title (to 30 June 1998) and the parent act was repealed by 461/2003, so it is spent."
+}

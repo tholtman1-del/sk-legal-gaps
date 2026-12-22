@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A134"
+ },
+ "regulation_summary": "Decree of the Ministry of Labour, Social Affairs and Family establishing the model form of the record of a registered occupational accident (set out in the annex).",
+ "basis_assessment": [
+  {
+   "citation": "§ 30 ods. 2 zákona č. 124/2006 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Labour, Social Affairs and Family, in agreement with the Statistical Office of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The model record of a registered occupational accident, containing classification elements under the special regulation.",
+   "notes": "The opening formula cites the delegation and records the agreement with the Statistical Office ('po dohode so Štatistickým úradom Slovenskej republiky')."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the model form is only referenced by a download link ('Prevziať prílohu') and was not supplied, so it could not be checked whether the form collects data or imposes duties going beyond the delegation (for example personal data or instructions for employers), or whether it contains the required classification elements."
+}

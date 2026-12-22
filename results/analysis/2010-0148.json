@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A134"
+ },
+ "regulation_summary": "Ministry of Health decree on details of the purpose, content and framework programmes of reconditioning stays for employees, with three programmes by exposure factor in the annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 30 ods. 3 písm. c) zákona č. 124/2006 Z. z. v znení zákona č. 132/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the purpose, content and framework programmes of a reconditioning stay.",
+   "notes": "The provision is absent from the 20080501 version and present in the 20100501 version; the decree was signed on 26 March 2010 and takes effect on 1 May 2010, evidently together with the amending Act 132/2010, so the delegation exists when the decree takes effect. In the current version the delegation survives, reworded as the whole of § 30 ods. 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 132/2010 itself was not supplied, so its promulgation date (that it was already published when the decree was signed on 26 March 2010) and its effective date (1 May 2010) are inferred from its number and the consolidated versions. The statutory provision governing entitlement to reconditioning stays was not supplied; the decree was read as not defining who is entitled."
+}

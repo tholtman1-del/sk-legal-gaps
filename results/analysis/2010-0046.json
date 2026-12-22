@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A134"
+ },
+ "regulation_summary": "Ministry of Labour decree with details for occupational safety in forestry work (technology protocol, chainsaw work, felling, skidding, timber handling, haulage and seed collection) and details on professional competence for operating chainsaws and collecting seeds with climbing technique.",
+ "basis_assessment": [
+  {
+   "citation": "§ 30 ods. 1 písm. a) zákona č. 124/2006 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Labour, Social Affairs and Family of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details for ensuring occupational safety and health, and details of professional competence for certain work activities and operation of certain technical equipment.",
+   "notes": "Covers both the safety rules (§§ 1-2, 4-9, annexes 1-5) and the competence requirements (§ 3). The second limb of the delegation is reflected in the title."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 5, 6 and 16 of Act 124/2006 and the rules on work forbidden to juveniles were not supplied, so it was not verified whether the exception in § 3 ods. 1 (pupils aged 16 operating a chainsaw under supervision without a card) is consistent with the statutory age and card requirements. Annex 1 bod 2.2 ties inspection intervals to a Slovak technical standard (STN 33 1600, footnote 4) that was not supplied; making a voluntary standard binding this way was not treated as a gap in statutory authority."
+}

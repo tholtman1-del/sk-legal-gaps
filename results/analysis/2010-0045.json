@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A134"
+ },
+ "regulation_summary": "Ministry of Labour decree with details for occupational safety in agricultural work: use of work equipment in crop growing and animal husbandry, handling of livestock (horses, stallions, cattle, breeding bulls, sheep, goats, pigs) and a condition on women working with male breeding animals.",
+ "basis_assessment": [
+  {
+   "citation": "§ 30 ods. 1 písm. a) zákona č. 124/2006 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Labour, Social Affairs and Family of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details for ensuring occupational safety and health, and details of professional competence for certain work activities and operation of certain technical equipment.",
+   "notes": "Broad technical delegation. It covers the equipment and animal-handling rules in §§ 1-2 and annexes 1-3."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3",
+   "regulation_quote": "Ženy môžu vykonávať činnosti pri chove plemenných žrebcov, plemenných býkov, plemenných kancov, plemenných baranov a plemenných capov len po posúdení charakteru, stupňa a trvania špecifického rizika práce, najmä vo vzťahu k ich fertilite.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 30 ods. 1 písm. a) zákona č. 124/2006 Z. z.",
+   "delegation_quote": "podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision makes access to certain work conditional for all women, not only pregnant or breastfeeding ones, by requiring a prior sex-specific risk assessment. The delegation covers 'details' of safety at work and says nothing about special conditions for women or about restricting who may do a job. A differential condition of this kind touches the right to work and equal treatment (Art. 12, 13 ods. 2 and 35 of the Constitution), and Art. 38 ods. 3 leaves the details of women's special working conditions to statute. The counter-argument is substantial: a risk assessment before assigning work can be read as a detail of the employer's general safety duty, and Art. 38 ods. 1 guarantees women increased health protection at work.",
+   "practical_consequence": "Women employed or seeking work in livestock breeding could be refused or delayed assignment to male breeding animals. An affected employee could rely on the point in an anti-discrimination or labour dispute, where a court could refer it under Art. 144 ods. 2, or those entitled under Art. 130 could petition the Constitutional Court. The likely result at most would be loss of effect of § 3, with the employer's general risk-assessment duty remaining.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The Labour Code, any government regulation listing work forbidden to women, and §§ 5-8 of Act 124/2006 were not supplied. A statutory basis for a sex-specific risk assessment may exist there, which would remove the finding on § 3. The STN standard mentioned in a footnote and Government Regulation 387/2006 were not reviewed."
+}

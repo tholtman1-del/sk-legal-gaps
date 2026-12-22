@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A134"
+ },
+ "regulation_summary": "Ministry of Labour decree (consolidated version as amended by 66/2023) on requirements and scope of occupational safety training: general and specific content of training activities (annexes 1-11), group size limits, teaching forms, final verification of knowledge, examination committee, written examination record and the record book kept for each training activity.",
+ "basis_assessment": [
+  {
+   "citation": "§ 30 ods. 1 písm. b) zákona č. 124/2006 Z. z. v znení zákona č. 309/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Labour, Social Affairs and Family of the SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the requirements and scope of training activity, the training project, keeping of prescribed documentation and verification of participants' knowledge.",
+   "notes": "The amending decree 66/2023 relies on the same provision. The delegation is valid in the versions supplied, including the current one."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 16, § 27 and annex 2 of Act 124/2006 were not supplied, so it could not be checked whether the statute sets training hours, the list of training activities, the forms of certificates, record-book contents or retention periods that the decree might contradict. The group-size caps (§ 2 ods. 1), the 75 % pass mark and three-member committee (§ 3) and the record book with personal data kept for ten years (§ 4) were treated as details of 'požiadavky', 'overovanie vedomostí' and 'vedenie predpísanej dokumentácie'. The retention period and the personal data fields could be questioned under data protection law if the Act contains no corresponding basis, which could not be verified."
+}
