@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Labour, Social Affairs and Family on detailed rules for dual display, conversion and rounding at the euro changeover for wages, travel expenses, employment services, social insurance and old-age pension saving, social benefits, assistance in material need, social assistance and child protection measures of a financial nature.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 10 písm. a) tretí bod zákona č. 659/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Labour, Social Affairs and Family",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Methods and further detailed rules of dual display and of conversion and rounding, the scope of amounts subject to dual display, special decimal places and exceptional exemptions, and other details, for wages and remuneration, travel expenses, employment services, social insurance and old-age pension saving, social benefits, social assistance, material need, other social support and social services.",
+   "notes": "The scope in §§ 1 and 2, the rounding rules in §§ 3 to 47 and the exemptions for input data in § 24 ods. 2 and § 25 ods. 3 fall within the delegation and the ministry's areas."
+  }
+ ],
+ "findings": [],
+ "limitations": "The general rounding and conversion rules of Act 659/2007 (outside §§ 18, 24 and the other enabling clauses supplied), including the principles in § 2 and any sector-specific statutory rounding rules for wages, pensions and benefits, were not supplied, so contradiction of individual rounding directions with the Act could not be tested. §§ 29, 35 and 43 require dual display of amounts in administrative decisions, while § 18 ods. 7 of the Act excludes operative parts (výroky) of decisions; the decree can be read as referring to other parts of decisions and was not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A074"
+ }
+}

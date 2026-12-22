@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation repealing the COVID-19 regulation 115/2020 on social-legal protection of children, with transitional rules on extended deadlines, preliminary psychological assessments, extended residential stays, proof of accreditation conditions and waiver of missed deadlines; effective 1 July 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 96d ods. 1 zákona č. 305/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Deadlines (extension, shortening, waiver, suspension), proof of psychological competence, extension of residential measures, centre structure, professional competence and accreditation conditions, conditions for performing measures, during or immediately after an extraordinary situation.",
+   "notes": "The repeal and transitional provisions fall within letters a), b), c), e) and f); the delegation expressly reaches the period immediately following the extraordinary situation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of the repealed regulation 115/2020 was not supplied, so the transitional references to its §§ 2, 3, 4 and 7 were assessed from the wording of § 2 of this regulation only. Whether the extraordinary situation was still declared at the time of issue was not supplied; the delegation also covers the period immediately after it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A074"
+ }
+}

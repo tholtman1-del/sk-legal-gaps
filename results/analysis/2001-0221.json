@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport (in agreement with the Ministry of the Interior) on measures to be taken on Slovak-flagged seagoing ships at a birth, death, disappearance or fall overboard: log entries, written records and their contents, child's name and surname in the record, securing property, storage of the body and burial at sea.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 5 zákona č. 435/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport, Posts and Telecommunications in agreement with the Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the measures to be taken at the birth of a child, death, disappearance and a person falling overboard on a seagoing ship.",
+   "notes": "Valid delegation. According to the automatic check the delegation has since moved to § 31 ods. 6 with identical wording."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 11 ods. 6",
+   "regulation_quote": "Ak námorná loď nemôže do 48 hodín od úmrtia doplávať do najbližšieho prístavu a mŕtvy nie je uložený v chladiarenskom priestore, ale v inom vyhradenom priestore, veliteľ námornej lode po uplynutí tohto času zabezpečí pochovanie mŕtveho do mora.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 31 ods. 5 zákona č. 435/2000 Z. z., read with § 31 ods. 2",
+   "delegation_quote": "veliteľ námornej lode rozhodne o spôsobe dopravy mŕtveho do najbližšieho prístavu alebo o jeho pochovaní do mora",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 31(2) of the Act leaves it to the master to decide whether the body is carried to the nearest port or buried at sea, after consulting a doctor where possible. § 11(6) of the decree removes that choice: once 48 hours pass without cold storage and without reaching port, the master must bury the body at sea. A delegation for 'details' of the measures does not obviously allow the ministry to pre-decide a question the statute assigns to the master's decision. The contrary reading is that this is a hygienic detail structuring the master's discretion, which is why confidence is low.",
+   "practical_consequence": "Relatives of the deceased lose the possibility of repatriation where port could be reached shortly after 48 hours, and a post-mortem examination becomes impossible. It could be raised by relatives in a damages or personality-protection action, where the court could disapply the rule or refer it under Art. 144(2). The situation is very rare for Slovak-flagged ships.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Family-law and registry legislation (surname of the child, matriculation) was not supplied; § 4 was treated as restating it. Public-health rules on handling human remains and any international maritime obligations were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A074"
+ }
+}

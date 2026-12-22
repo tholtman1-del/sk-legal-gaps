@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "COVID-19 government regulation on subsidies of the Ministry of Labour: deems attendance condition for school-meal subsidies met, creates a monthly humanitarian subsidy for individuals who lost income, a subsidy for premises for homeless people, waives certain eligibility conditions, sets evaluation and assessment procedure for humanitarian subsidy applications, website publication, accounting rules and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15a zákona č. 544/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "For the extraordinary situation or the period immediately after it: the amount of the subsidies in § 2 of the Act, their purpose, method of provision, possibility of repeated provision in a budget year and procedure for accounting; only the provisions of Act 544/2010 governing these matters apply with deviations.",
+   "notes": "§§ 2, 3 ods. 1, 3 and 6, § 4, § 8, § 10 and § 11 ods. 1 can be attached to amount, purpose, method of provision or accounting. The delegation does not mention eligibility conditions laid down in other acts or the evaluation and assessment procedure."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 2 druhá veta and § 5",
+   "regulation_quote": "Podmienka, že žiadateľ nemá evidované nedoplatky na poistnom na sociálne poistenie a zdravotná poisťovňa neeviduje voči nemu pohľadávky po splatnosti, a podmienka, že žiadateľ má vysporiadané finančné vzťahy so štátnym rozpočtom voči daňovému úradu a colnému úradu, ustanovené osobitným predpisom2) sa na účel poskytnutia dotácie podľa odseku 1 považujú za splnené.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 15a zákona č. 544/2010 Z. z.",
+   "delegation_quote": "sumu dotácie uvedenej v § 2, jej účel, spôsob jej poskytnutia, možnosť jej opakovaného poskytnutia v rozpočtovom roku a postup pri jej zúčtovaní. Ustanovenia zákona, ktoré upravujú právne skutočnosti uvedené v prvej vete, sa uplatňujú s odchýlkami",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 3(2) and § 5 declare statutory eligibility conditions of another act (§ 8a ods. 4 of Act 523/2004 on budgetary rules: no insurance or tax arrears, no illegal employment, no bankruptcy or restructuring) to be fulfilled. § 15a allows the Government to deviate only from provisions of Act 544/2010 ('zákona') that concern amount, purpose, method of provision, repetition and accounting. Waiving eligibility conditions of the budgetary rules act by regulation is outside that list and overrides a statute. § 5 also imposes a duty to return the subsidy if the applicant does not later prove the conditions.",
+   "practical_consequence": "Recipients are favoured, so a challenge is unlikely from them. The Supreme Audit Office or a public prosecutor could question payments to applicants who did not meet the statutory conditions, and a recipient ordered to repay under § 5 could contest the basis in court, where the court could refer the provision under Art. 144(2). The measure concerns a closed crisis period, so the remaining exposure is mainly to audit of past payments.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 6 and § 7",
+   "regulation_quote": "Všeobecne záväzný právny predpis vydaný ministerstvom podľa § 12 ods. 4 zákona sa uplatňuje s odchýlkami ustanovenými v odsekoch 1 až 7.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 15a zákona č. 544/2010 Z. z.; the evaluation procedure is delegated to the ministry by § 12 ods. 4 and ods. 7",
+   "delegation_quote": "Spôsob hodnotenia, postup posudzovania a schvaľovania žiadosti o dotáciu na podporu humanitárnej pomoci podľa § 9 ods. 3 a 4 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§§ 6 and 7 set the formal and expert evaluation, the evaluator, deadlines, the commission's assessment and approval, and expressly modify the ministry's decree. § 15a lists amount, purpose, method of provision, repetition and accounting, not the method of evaluating and approving applications, which the Act assigns to a ministry decree. Unless 'spôsob jej poskytnutia' is read to include the whole evaluation procedure, the Government lacks authority for these rules.",
+   "practical_consequence": "A rejected applicant could complain about the simplified assessment (single evaluator), but there is no legal entitlement to a subsidy, so litigation and a referral to the Constitutional Court are unlikely. The effect is confined to the COVID-19 crisis period.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The full text of Act 544/2010 (§§ 4, 8 to 12) and Act 523/2004 § 8a, and any other COVID-19 statute that might itself have relaxed the § 8a conditions, were not supplied. The annex (application form) was not reproduced in the material. § 9 (website publication) and § 11 ods. 2 (submission without qualified electronic signature) were not raised as separate findings because the underlying statutory rules were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A074"
+ }
+}

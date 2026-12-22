@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance on the marking of packages of tobacco control stamps, the data on used stamps reported by stamp purchasers, reporting deadlines, the data published for verification and the timing of publication.",
+ "basis_assessment": [
+  {
+   "citation": "§ 9b ods. 13 zákona č. 106/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Structure and manner of the marking of stamp packages and outer packaging, scope of reported data, data necessary for verification to be published, reporting deadlines, publication deadline and manner of reporting.",
+   "notes": "The provision is not found in the 1 March 2014 version and appears in the version effective 1 October 2014, the day the decree takes effect. The decree was issued on 18 September 2014, during what was presumably the vacatio legis of the amending act; this is accepted practice and was not treated as a gap. §§ 1 to 5 correspond to letters a) to f). § 1 ods. 3 and 4 add product data (price, tax-rate sign, quantity, length, request date) to the package marking; this was read as part of its 'štruktúra'."
+  }
+ ],
+ "findings": [],
+ "limitations": "The amending act that inserted § 9b ods. 13 and its date of promulgation were not supplied. § 5 names the electronic control-stamp system as the channel of publication while the Act refers to the Financial Directorate's website; it was not flagged because the relationship between the two was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A074"
+ }
+}

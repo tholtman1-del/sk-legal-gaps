@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation providing, during the crisis caused by the arrival of foreigners from Ukraine, an extraordinary supplementary payment of the school-meal subsidy for children who are, or whose parent is, a person under special protection, with deadlines and periods for its payment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15a zákona č. 544/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "For the extraordinary situation or the period immediately after it: amount, purpose, method of provision, repeated provision and accounting of subsidies listed in § 2 of the Act.",
+   "notes": "The supplementary payment, its timing and period fall within the method of provision, amount and repeated provision of the school-meal subsidy."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 4 of Act 544/2010 (ods. 3 and 10) was not supplied, so the categories of eligibility and notification of changes referred to could not be compared with the statute.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A074"
+ }
+}

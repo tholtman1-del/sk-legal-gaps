@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation that only repeals government regulation 349/2010 on technical requirements and conformity assessment for amusement devices, playground equipment and sports-recreational facilities; effective 2 April 2019.",
+ "basis_assessment": [
+  {
+   "citation": "Zákon č. 56/2018 Z. z. (no specific provision cited: 'na vykonanie zákona')",
+   "is_valid_delegation": true,
+   "addressee": "Government (Art. 120 ods. 1 Constitution, implementation of a statute)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Implementation of the Act on conformity assessment of products.",
+   "notes": "The Government may repeal its own earlier regulation; the regulation imposes no duties and contains only repeal and entry-into-force clauses."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of Act 56/2018 and of the repealed regulation 349/2010 was not supplied, so whether the repeal leaves any statutory mandate to regulate these products unfulfilled was not examined.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A074"
+ }
+}

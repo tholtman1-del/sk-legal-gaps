@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport and Construction on the amount of the contribution for insulating family houses and on the content and annexes of applications for that contribution and for the contribution for a nearly zero-energy family house; repeals decree 342/2015.",
+ "basis_assessment": [
+  {
+   "citation": "§ 9 ods. 4 zákona č. 555/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport, Construction and Regional Development",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the amount of the contribution and the content of the application including the list of annexes.",
+   "notes": "Covers § 2 (unit rates, ceilings), §§ 3 and 4 and the application forms in the annexes. The ministry is the same central body under its then name."
+  },
+  {
+   "citation": "§ 9f ods. 6 zákona č. 555/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum scope of annexes of an application filed before the insulation works are carried out.",
+   "notes": "Covers § 3 ods. 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 9c, 9d and 9e of Act 555/2005 were not supplied, so the unit rates, the 7 000 eur and 40 % ceilings in § 2 could not be checked against the statutory maxima, nor the co-owner consent and power-of-attorney annexes in §§ 3 and 4 against the statutory conditions. The application forms in annexes 1 and 2 were not reproduced. The metadata marks the decree as still in force but also 'repealed by 555/2005', which was not resolved.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A074"
+ }
+}

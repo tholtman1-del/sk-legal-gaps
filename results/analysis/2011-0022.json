@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Labour, Social Affairs and Family implementing Act 544/2010 on subsidies: formal and expert evaluation of subsidy applications, expert evaluators, selection of commission members, commission procedure, assessment and approval of applications, and a transitional rule for 2011.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 ods. 4 zákona č. 544/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Labour, Social Affairs and Family",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of evaluating subsidy applications under § 12 ods. 1, procedure for assessing and approving them, procedure of the commission's activity and method of selecting commission members.",
+   "notes": "All provisions fall within these four matters. § 6 refers the commission's procedure partly to its Rokovací poriadok (an internal act) although the delegation requires a generally binding regulation; §§ 6 and 7 still lay down the basis and output of the commission's work, so this was noted as a drafting weakness and not raised as a gap."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 10 of the Act (application contents and attachments) and the commission's Rokovací poriadok were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A074"
+ }
+}
