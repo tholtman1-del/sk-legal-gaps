@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation extinguishing on 1 January 2007 arrears of penalties, fines, surcharges and sanction interest on inheritance, gift and real-estate transfer taxes for liabilities arising up to 2003 or 2004, where the tax was paid by 30 September 2006.",
+ "basis_assessment": [
+  {
+   "citation": "§ 103 ods. 9 zákona SNR č. 511/1992 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Extinction of sanction arrears for taxpayers who have paid at least the tax by a date set by the regulation; further conditions.",
+   "notes": "Express optional delegation; the regulation sets the payment deadline and date of extinction. Act repealed with effect from 1 January 2012."
+  }
+ ],
+ "findings": [],
+ "limitations": "The repeal of Act 511/1992 is not reported as a finding because the regulation's one-off effect (extinction on 1 January 2007) was exhausted long before; only its formal survival remains.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A144"
+ }
+}

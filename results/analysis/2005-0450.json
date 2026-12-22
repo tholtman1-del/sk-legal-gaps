@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation extinguishing arrears of unpaid penalties, fines and surcharges relating to employment-income tax paid by 31 December 2004, where the tax debt had been recorded against state health-care facilities (including ones transferred to local government or transformed into non-profit organisations).",
+ "basis_assessment": [
+  {
+   "citation": "§ 103 ods. 9 zákona SNR č. 511/1992 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Extinction of sanction arrears for taxpayers who have paid at least the tax by a date set by the regulation; further conditions of extinction.",
+   "notes": "Express optional delegation ('môže vydať nariadenie'), although the automatic check did not recognise it as enabling language. Act repealed with effect from 1 January 2012."
+  }
+ ],
+ "findings": [],
+ "limitations": "The restriction in § 2 to debts recorded against state health-care facilities was treated as a 'ďalšia podmienka' allowed by the second sentence of § 103 ods. 9; whether such selectivity is compatible with equal treatment or state-aid rules is not a question of statutory authority and was not assessed. The repeal of Act 511/1992 is not reported because the regulation's one-off effect was exhausted long before.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A144"
+ }
+}

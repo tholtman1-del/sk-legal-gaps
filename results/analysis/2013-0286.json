@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree on the scope, structure, manner, deadline and place of submission of data on fees for natural persons-non-entrepreneurs that large retail banks and foreign bank branches must report to the Ministry.",
+ "basis_assessment": [
+  {
+   "citation": "§ 37 ods. 22 zákona č. 483/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope and structure of fee data, manner, deadline and place of submission.",
+   "notes": "Now § 37 ods. 18 with identical wording according to the automatic check; the delegation survives. The reporting duty and the 2 % threshold are set by the act itself."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex (report template with explanatory notes), which defines the scope and structure of the data, was not reproduced, so it could not be checked for items going beyond fees listed in price lists for natural persons-non-entrepreneurs. § 3 (data for 2012 due by 15 December 2013) is a deadline within the delegation and matches the statutory rule of reporting in the year following the threshold year.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A144"
+ }
+}

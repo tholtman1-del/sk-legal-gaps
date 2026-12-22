@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree listing the banking services included in the basic banking product and setting its fee at 0 euro per month; repeals decree 247/2012.",
+ "basis_assessment": [
+  {
+   "citation": "§ 27c ods. 10 zákona č. 483/2001 Z. z. v znení zákona č. 405/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope and manner of banking services within the basic banking product and the maximum fee for it.",
+   "notes": "The material displays ods. 11 as the cited unit, but the printed citation (ods. 10, as amended by 405/2015, effective 1 January 2016) is the delegation; the same delegation was ods. 9 on the date of issue."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 2 states that the fee 'je 0 eur mesačne' although the act speaks of a maximum fee; a maximum of zero and a fixed fee of zero have the same effect, so this was not treated as exceeding the delegation. Whether a free product is a proportionate burden on banks is a question about the delegation itself and was not assessed. § 5 of Act 483/2001 (definition of payment operations) was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A144"
+ }
+}
