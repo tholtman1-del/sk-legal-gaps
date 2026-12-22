@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health issuing the list of risk substances (new psychoactive substances) in an annex, as consolidated on 1 November 2018 (amended by 21/2018 and 294/2018).",
+ "basis_assessment": [
+  {"citation": "§ 16a ods. 4 zákona č. 139/1998 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zdravotníctva SR (ministerstvo)", "addressee_matches_issuer": true, "delegated_subject_matter": "The list of risk substances.", "notes": "Exists in all supplied versions, including the version effective 15 November 2026. The decree contains only the list and formal clauses, which the delegation covers."}
+ ],
+ "findings": [],
+ "limitations": "Versions of § 16a ods. 2 and 3 up to 2015 limited listing to three years (removal if the narcotic or psychotropic character was not proved in time); the version effective 15 November 2026 has no such limit. The date of that change was not supplied, and the dates on which the individual entries were listed cannot be established from the consolidated text, so compliance with the former time limit in earlier periods was not assessed; under the law in force today it raises no defect. Whether any listed substance has since been moved to Annex 1 of Act 139/1998 (and should be removed) could not be checked because that annex was not supplied.",
+ "_meta": {"mode": "session", "batch": "A089"}
+}

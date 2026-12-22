@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Government regulation transposing Directive 90/269/EEC on minimum safety and health requirements for manual handling of loads: definitions, guideline weight values by age and sex (annex 2), employer duties on avoidance, risk assessment, health surveillance, information and training, and reporting to the Commission.",
+ "basis_assessment": [
+  {"citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.", "is_valid_delegation": true, "addressee": "Vláda Slovenskej republiky", "addressee_matches_issuer": true, "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace, within the limits of § 2 ods. 2.", "notes": "The content, including the national weight values in annex 2 that go into more detail than the directive, is worker health and safety. Employer duties may be imposed by an approximation regulation (Art. 13 ods. 1 and Art. 120 ods. 2 of the Constitution)."}
+ ],
+ "findings": [],
+ "limitations": "Acts 124/2006 Z. z. (employer duties, health surveillance, special groups of employees) and 126/2006 Z. z. were not supplied. Annex 2 calls the values 'smerné' but its notes state that the maxima may not be exceeded under any circumstances; this internal inconsistency is a matter of legal certainty, not of statutory authority. The age- and sex-differentiated limits were not assessed for equal-treatment or EU-law conformity.",
+ "_meta": {"mode": "session", "batch": "A089"}
+}

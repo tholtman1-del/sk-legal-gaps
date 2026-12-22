@@ -1,0 +1,9 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health (consolidated on 1 January 2025) setting procedure, methods, reporting units, deadlines and characteristics for reports on events characterising the health of the population (12 reports, from hospital admission and births to drug treatment and pathological gambling), and repealing decree 763/2004.",
+ "basis_assessment": [
+  {"citation": "§ 14 ods. 1 písm. c) zákona č. 153/2013 Z. z.", "is_valid_delegation": true, "addressee": "Ministerstvo zdravotníctva SR", "addressee_matches_issuer": true, "delegated_subject_matter": "Details of procedure, methods, reporting units and deadlines of reports when ascertaining events characterising the health of the population, and their characteristics.", "notes": "Identical wording in the versions effective 1 January 2014 and 1 August 2026."}
+ ],
+ "findings": [],
+ "limitations": "§ 10 ods. 1 of Act 153/2013, which § 1 of the decree refers to (písm. b) to e) and g) to n)) and which defines the events to be ascertained and may fix who reports and what data, was not supplied. It therefore could not be verified that each of the 12 reports (in particular the reports on pathological gambling in points 11 and 12, and the reporting units in points 5 and 8) corresponds to a statutory event or stays within the statutory data scope.",
+ "_meta": {"mode": "session", "batch": "A089"}
+}
