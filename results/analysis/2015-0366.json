@@ -1,0 +1,75 @@
+{
+ "regulation_summary": "Decree 366/2015 on record-keeping and reporting duties under the Waste Act 79/2015. It sets the forms, contents, deadlines, recipients and retention periods for records and reports of waste holders, brokers and dealers, recovery and disposal facilities, landfills, mercury storage, metal waste collectors, hazardous waste transport, producers and producer responsibility organisations for reserved products, and processors of batteries, e-waste and end-of-life vehicles, with transitional, transposition and commencement provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 105 ods. 3 písm. c) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content and manner of keeping and retaining waste records and reporting data from them (holders, senders, recipients and carriers of hazardous waste, facility operators, collectors and purchasers), and details of reporting to the coordination centre.",
+   "notes": "The main basis: §§ 1 to 7, 9, 11, 21(6) and 22."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. d) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of waste management, including details of the notification on collection or purchase of waste from natural persons.",
+   "notes": "Covers § 10."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. f) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of landfills, including record-keeping, reporting and retention duties.",
+   "notes": "Covers § 7, including retention for 30 years after closure."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. g) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Temporary mercury storage, including content, keeping, reporting and retention of records and the container certificate.",
+   "notes": "Covers § 8."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. i) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Record-keeping and reporting duties of producers of reserved products, records of production volume, cross-border shipment and import, retention time, and reporting under § 125 ods. 7 písm. a).",
+   "notes": "Covers §§ 12 to 18 as far as they concern producers. Organisations of producer responsibility and third parties fulfil producers' reserved duties and their reporting is referred to in the Act (e.g. § 105 ods. 2 písm. r)). The wording names only the producer, but the duties themselves appear to rest on the statute."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. k) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Electrical equipment and e-waste, including processors' record-keeping and reporting duties.",
+   "notes": "Covers § 20."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. l) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Batteries and accumulators, including processors' record-keeping and reporting duties and proof of recycling efficiency.",
+   "notes": "Covers § 19."
+  },
+  {
+   "citation": "§ 105 ods. 3 písm. n) zákona č. 79/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Environment of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "End-of-life vehicles, including processors' record-keeping and reporting duties and the model certificate of acceptance.",
+   "notes": "Covers § 21 and annex forms; the supplied text of this letter is truncated at its end."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes (forms Nos. 1 to 23 and the transposition annex No. 24) were not supplied, so it could not be checked whether any form requires data or imposes duties beyond the delegations. The substantive provisions of Act 79/2015 that the decree refers to (§§ 14, 16, 17, 19, 21, 26, 27, 28, 39, 41, 44, 50, 51, 58, 65, 71, 82 and 125) were not supplied. The assessment therefore assumes that they impose the underlying duties on the persons named, in particular on brokers and dealers (§§ 2 and 3), tyre distributors (§ 4), importers of 'určené výrobky' (§ 12), producer responsibility organisations and third parties (§§ 13 to 18). It also could not be checked whether the statute fixes the thresholds, deadlines or recipients in §§ 3, 9 and 13 to 21. Parts of § 105 ods. 3 were truncated. The metadata says both that the decree is still in force and that it was repealed by 89/2024. Footnote 5 cites Directive (EU) 2015/1535 of 9 September 2015, which postdates the decree's issue date, so the supplied text is probably a later consolidated version; amending decrees and their enabling formulas were not reviewed separately.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A069"
+ }
+}
