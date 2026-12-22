@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree detailing the scope and content of the occupational health service (pracovná zdravotná služba), the composition of its expert team and their competence.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. w) zákona č. 355/2007 Z. z. (v znení zákona č. 204/2014 Z. z.; dnes § 62 ods. 1 písm. t))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o rozsahu a náplni výkonu pracovnej zdravotnej služby, o zložení tímu odborníkov, ktorí ju vykonávajú, a o požiadavkách na ich odbornú spôsobilosť",
+   "notes": "In force from 1.8.2014 together with the decree; renumbered in the current Act but materially identical. §§ 1-7 each fall within scope/content of the service, team composition or competence."
+  }
+ ],
+ "findings": [],
+ "limitations": "The statutory rules on the occupational health service (§§ 30a-30d of Act 355/2007) were not supplied. In particular, § 4 ods. 1 písm. e) has the service give public health authorities information 'vrátane výsledkov individuálneho a kolektívneho posúdenia zdravotného stavu zamestnancov'. Disclosure of individual health data needs a statutory basis (čl. 13 and čl. 19 ods. 3 Ústavy; čl. 9 GDPR); a 'podrobnosti o rozsahu a náplni' power alone would be a thin basis. Whether the Act itself provides for this disclosure could not be checked, so it is not raised as a finding and should be verified. § 5 refers to § 30c ods. 1 písm. f) of the Act, also not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A096"
+ }
+}

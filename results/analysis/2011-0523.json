@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree on the material and spatial equipment of optician shops (očné optiky).",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 1 písm. i) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "požiadavky na materiálne a priestorové vybavenie očných optík",
+   "notes": "Valid 'požiadavky' delegation addressed to the issuer; §§ 1-2 are exactly premises and equipment requirements."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provisions of Act 362/2011 on the permit for and operation of optician shops (including who may fit contact lenses) were not supplied; the decree only sets equipment and premises requirements conditional on those activities being performed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A096"
+ }
+}

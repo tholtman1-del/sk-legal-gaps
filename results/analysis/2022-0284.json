@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree setting the key performance indicators of the National Institute for Value and Technology in Healthcare, their calculation, target values and weights.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 5 zákona č. 358/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "kľúčové ukazovatele výkonnosti inštitútu, spôsob ich výpočtu, ich cieľové hodnoty a prislúchajúce percento ich významnosti",
+   "notes": "Valid, addressed to the issuer and matching the four elements the decree regulates one to one."
+  }
+ ],
+ "findings": [],
+ "limitations": "The rest of Act 358/2021 (notably §§ 2, 3 and the provision using the indicators to evaluate the director) was not supplied. The weights in § 4 add up to 50 %; what that share refers to depends on provisions not supplied, and it was not treated as an authority problem.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A096"
+ }
+}

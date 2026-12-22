@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Health Ministry decree on details of protection of health against heat and cold stress at work: work classes, microclimate values, employer's protective measures, surface temperatures, drinking regime, risk assessment and operating rules (consolidated text as amended by 227/2019, 381/2022 and 323/2026).",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. r) zákona č. 355/2007 Z. z. (dnes § 62 ods. 1 písm. r))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti ochrane zdravia pred záťažou teplom a chladom pri práci",
+   "notes": "Valid at issue and survives in the current Act with identical wording; the amending decrees cite the same power."
+  },
+  {
+   "citation": "§ 62 ods. 1 písm. r) zákona č. 355/2007 Z. z. (cited by amending decrees 381/2022 and 323/2026)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti ochrane zdravia pred záťažou teplom a chladom pri práci",
+   "notes": "Same delegation under its current number."
+  }
+ ],
+ "findings": [],
+ "limitations": "The statutory provisions on employers' duties regarding heat and cold stress and operating rules (e.g. §§ 30, 36-38 of Act 355/2007, including § 37 ods. 4 and § 30 ods. 1 písm. f) referred to in the decree) were not supplied. The employer duties and costs imposed (protective clothing, warming rooms, breaks, drinks at the employer's expense in § 7) were treated as details of statutory protection duties; that assumption could not be checked against the text. Annexes 1-4 are not reproduced in the material and were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A096"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree on requirements for bathing water (transposing Directive 2006/7/EC): indicators, monitoring, assessment, classification, profiles, management measures and public information; consolidated text as amended by 397/2013.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. z) zákona č. 355/2007 Z. z. (dnes § 62 ods. 1 písm. v))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "požiadavky na vodu určenú na kúpanie",
+   "notes": "Inserted with effect from 15.10.2012 (306/2012), the decree's own effective date; renumbered but identical in the current Act, so the basis survives. Broad 'požiadavky' delegation. The amending decree 397/2013 cites the same power."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 5, § 6 ods. 3, § 12 and § 19 of Act 355/2007, to which the decree repeatedly refers for the tasks of the Public Health Office and regional offices (monitoring, management measures, bathing bans, profiles, public information), were not supplied. The provisions assigning these tasks (e.g. § 6 ods. 3-4 on permanent bathing bans, § 7 ods. 1 cooperation with the water authority, § 9 information duties) were treated as operationalising statutory competences and Directive 2006/7/EC, which could not be verified against the statutory text. The amending decree's text was only available as merged into the consolidation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A096"
+ }
+}

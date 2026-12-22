@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree on details of public health impact assessment: when the need for it is assessed, its levels and stages, the report's content and its use.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. x) zákona č. 355/2007 Z. z. (v znení zákona č. 204/2014 Z. z.; dnes § 62 ods. 1 písm. u))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o hodnotení vplyvov na verejné zdravie",
+   "notes": "In force from 1.8.2014, before the decree's effective date; renumbered but the delegation survives. §§ 1-5 and the annex concern procedure, stages and content of the assessment."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 5, § 6, § 13 and § 52 of Act 355/2007, to which the decree refers (competences to require an assessment, the duty of the person submitting a proposal, the binding opinion), were not supplied. § 3 ods. 6 (monitoring of the effectiveness of proposed measures if the report so concludes) and § 4 ods. 1 (submission of the report to the authority) were treated as details of the assessment resting on statutory duties in § 52, which could not be verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A096"
+ }
+}

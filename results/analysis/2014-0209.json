@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Health Ministry decree on the scope of professional training and required knowledge for public-health competence examinations, examination commissions, the examination itself and refresher training (consolidated text as amended by 222/2018 and 295/2026).",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. c) zákona č. 355/2007 Z. z. (v znení zákona č. 204/2014 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "rozsah odbornej prípravy, rozsah požadovaných vedomostí pre skúšky odbornej spôsobilosti, podrobnosti o zriaďovaní a činnosti komisií, podrobnosti o skúške pred komisiou, obsah osvedčenia o odbornej spôsobilosti a rozsah aktualizačnej odbornej prípravy",
+   "notes": "In force from 1.8.2014 together with the decree; today § 62 ods. 1 písm. c) with identical wording, so the basis survives."
+  },
+  {
+   "citation": "§ 62 ods. 1 písm. c) zákona č. 355/2007 Z. z. (cited by amending decree 295/2026)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "the same subject matter",
+   "notes": "Current numbering of the same delegation; also covers the changes made by 222/2018."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 15 and 16 of Act 355/2007 (types of activities requiring a competence certificate, conditions of the examination and of repeating it) were not supplied, so it could not be checked whether each Annex 1 category (including funeral-service categories XIV-XVI) matches a statutory activity, or whether the retake window in § 4 ods. 8 and the leaving of evaluation criteria to the commission's examination rules in § 4 ods. 7 agree with the Act; both were treated as details of the examination. Annex 2 (specimen minutes) is not reproduced. The amending decrees' texts were only available as merged into the consolidation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A096"
+ }
+}

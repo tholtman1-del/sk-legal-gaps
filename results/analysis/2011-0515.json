@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree on details of per-item records of medicines, medical devices and dietetic foods kept by pharmacy-care licence holders (receipt, storage, dispensing, exchange and resale).",
+ "basis_assessment": [
+  {
+   "citation": "§ 141 ods. 1 písm. j) zákona č. 362/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o kusovej evidencii liekov, zdravotníckych pomôcok a dietetických potravín",
+   "notes": "Valid and addressed to the issuer; all §§ 1-6 specify the content and functions of the per-item records."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provision of Act 362/2011 imposing the duty on pharmacy-care licence holders to keep per-item records, and the provisions permitting exchange and resale between pharmacies and wholesalers (to which § 1 ods. 1 písm. b) and c) and §§ 5-6 relate), were not supplied; the decree only prescribes what is recorded. § 6 lists 'kód pridelený štátnym ústavom' twice (písm. b) and c)), a drafting error that does not raise an authority question.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A096"
+ }
+}
