@@ -1,0 +1,34 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 26 ods. 5 of Act 543/2002 tests the effect of an activity ('môžu mať negatívny vplyv na predmet jeho ochrany'), not whether the text names only protected species. Cavity trees of woodpeckers, including the unlisted ďateľ prostredný, can serve listed secondary cavity nesters (krutihlav hnedý, muchárik bielokrký, muchárik červenohrdlý), and the unlisted kuvik species do not excavate cavities but typically use those of woodpeckers, several of which are listed. Forestry near stork, eagle or owl nests would typically take place in mature forest that is also habitat of listed species such as woodpeckers and tetrov hlucháň, so keeping it away can protect the area's own object. Both bans apply only if the district office so determines. The defence is clearly weaker for point b): it is defined by nests of bocian čierny, orol krikľavý, orol skalný and sova dlhochvostá, none of which is in § 1 ods. 1, and so is aimed at species that the decree itself does not make objects of protection. Nothing supplied gives another basis for that.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; the decree applies until the Constitutional Court finds non-conformity (Art. 125). A forest owner or manager restricted or sanctioned because of a nest of an unlisted species could raise the point in offence or administrative court proceedings, with a referral under Art. 144(2), or an Art. 130 petitioner could bring it. The likely worst outcome is loss of effect of the references to unlisted species, mainly in point b); the designation, the bans serving listed species and any general species protection in the Act would remain.",
+   "human_checks": [
+    "Check the Government-approved national list of bird areas and the justification for Poľana: which species are objects of protection there, and whether § 1 ods. 1 omitted bocian čierny, the eagles, the owls or ďateľ prostredný.",
+    "Obtain ornithological evidence on whether cavity trees and nest surroundings of the unlisted species are functionally habitat of listed species.",
+    "Check § 35 of Act 543/2002 (2008 wording; not supplied) on the ban on damaging nests and dwellings of protected animals, to measure what the decree adds.",
+    "Check later amendments to § 1 ods. 1 and § 2 ods. 1 of decree 24/2008."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 26 ods. 5 of Act 543/2002 already bans every activity that may harm the object of protection, and ods. 6 has the ministry list such activities with territorial and temporal limits. The ministry names the conduct in points a), b) and g) and, for g), the period from 1 May to 31 July, so an unconditional ban would plainly be allowed. 'Ak tak určí obvodný úrad životného prostredia' creates no new ban; it narrows a listed one to where the harm is real, since nest trees, raptor nests and corncrake breeding sites move from year to year and cannot sensibly be fixed in a decree. A nature protection authority identifying them is applying the rule, not making it. Residual doubt: the office decides whether the ban binds at all, 'v blízkosti' has no distance, points a) and b) have no period, and the decree gives no criteria, form, procedure or publication; the supplied provisions give the office no such competence.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; the decree applies until the Constitutional Court finds non-conformity. A forest user or farmer restricted or sanctioned on the basis of a district office determination could challenge that measure in administrative and court proceedings, and the court could refer the points under Art. 144(2). A court may well accept a permissible narrowing of the ban; otherwise only the conditional wording or points would be affected, and the general prohibition in § 26 ods. 5 would remain.",
+   "human_checks": [
+    "Whether Act 543/2002 (2008 wording, including § 68 and the procedural provisions) gives the district office a power and procedure to make and notify such determinations.",
+    "How district offices have made these determinations for Poľana and whether any has been challenged.",
+    "Assess together with the same clause in other bird-area decrees (e.g. 17/2008, 18/2008, 21/2008 to 23/2008, 25/2008) so they are treated consistently.",
+    "Whether 24/2008 has since been amended or replaced."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V027"
+ }
+}
