@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A103"},
+ "regulation_summary": "Government regulation on which professional titles and abbreviations health professionals use according to their basic, specialised and certified professional competence, including rules for persons holding several titles.",
+ "basis_assessment": [
+  {
+   "citation": "§ 37b ods. 1 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The use of professional titles and their abbreviations tied to professional competence to practise a health profession.",
+   "notes": "Covers §§ 2 to 23, including the placement of titles, the abbreviations and the rule on concurrent titles in § 23."
+  }
+ ],
+ "findings": [],
+ "limitations": "Government regulation 296/2010 on professional competence, to which the titles are tied, was not supplied, so it was not checked whether each title corresponds to an existing competence. § 23 ods. 1 (only one of several professional titles may be used) restricts title holders but was read as a rule on the use of titles within the delegation."
+}

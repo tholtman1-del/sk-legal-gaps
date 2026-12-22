@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A103"},
+ "regulation_summary": "Health Ministry decree setting how much health professionals pay for further education (specialisation, certification, continuing education, preparation for work), as percentages of economically justified costs with caps.",
+ "basis_assessment": [
+  {
+   "citation": "§ 39a ods. 3 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The amount of payments by health professionals who take part in further education (§ 39a ods. 1 písm. d)).",
+   "notes": "Covers §§ 1 to 3, including the definition of economically justified costs needed to calculate the amounts."
+  }
+ ],
+ "findings": [],
+ "limitations": "Government regulation 743/2004 (study at the participant's own cost, referred to in § 2) was not supplied. § 2 sets the payment for self-funded specialisation study only as the price of the study; this was read as a permissible way of setting the amount, not flagged. Later statutory changes to the financing rules beyond the continued existence of § 39a ods. 3 could not be checked."
+}

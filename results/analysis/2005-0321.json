@@ -1,0 +1,53 @@
+{
+ "_meta": {"mode": "session", "batch": "A103"},
+ "regulation_summary": "Health Ministry decree (consolidated, many amendments) setting the scope of practice of a range of health professions, mainly in emergency medical services and in allied professions, with transitional retraining rules for health care assistants.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 2 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of practice in health professions other than those in § 28 ods. 1 (nurse and midwife).",
+   "notes": "Covers the professions listed in § 1 other than the nurse. The nurse's scope of practice falls under § 28 ods. 1, which is not cited. It gives no power over further education or employer duties."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 (with § 1 ods. 1 písm. a) as regards the nurse)",
+   "regulation_quote": "Rozsah praxe sestry v ambulancii záchrannej zdravotnej služby",
+   "gap_type": "MISCITED_BASIS",
+   "closest_delegation": "§ 28 ods. 2 zákona č. 578/2004 Z. z.",
+   "delegation_quote": "rozsah praxe aj v iných zdravotníckych povolaniach, ako je uvedené v odseku 1",
+   "uncited_basis_that_would_cover_it": "§ 28 ods. 1 zákona č. 578/2004 Z. z. (scope of nursing practice, same ministry)",
+   "explanation": "The only cited delegation expressly excludes the professions of § 28 ods. 1, which include the nurse. § 4 sets which activities specialised nurses may perform independently in ambulances. That is covered by § 28 ods. 1, which neither the decree nor any amending decree cites.",
+   "practical_consequence": "Formal defect only: the same ministry holds the delegation, so a court would hardly treat § 4 as invalid.",
+   "harm_potential": "low",
+   "confidence": "high"
+  },
+  {
+   "provision": "§ 4d and § 4e",
+   "regulation_quote": "ich môže vykonávať po preškolení, ktoré zabezpečí zamestnávateľ v spolupráci s príslušnou strednou zdravotníckou školou [...] Preškolenie musí trvať najmenej 40 hodín [...] O preškolení sa vyhotoví záznam, ktorý zašle zamestnávateľ komore",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 28 ods. 2 zákona č. 578/2004 Z. z.",
+   "delegation_quote": "ustanoví rozsah praxe",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "A power to set the scope of practice does not extend to creating a retraining course, requiring the employer to provide it with a secondary medical school, fixing its minimum length and obliging the employer to send a record to the professional chamber. The Act entrusts the method of further education to a government regulation (§ 39 ods. 3). The duties on employers have no basis in the cited delegation (Art. 13 ods. 1 and Art. 123 of the Constitution).",
+   "practical_consequence": "An employer could refuse to organise or report the retraining, or an assistant could dispute the restriction of activities; a court would likely disapply the employer duties. The group affected (assistants qualified before 2008 or 2013) is shrinking.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 4cl ods. 5",
+   "regulation_quote": "na základe odporúčania lekára, ak Štandardné preventívne, diagnostické a terapeutické postupy, ktoré vydáva Ministerstvo zdravotníctva Slovenskej republiky a zverejňuje na svojom webovom sídle, neustanovujú inak",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 28 ods. 2 zákona č. 578/2004 Z. z.",
+   "delegation_quote": "môže vydať všeobecne záväzný právny predpis, ktorým ustanoví rozsah praxe",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The Act requires the scope of practice to be set by a generally binding legal regulation. The decree lets standard procedures published on the ministry's website override its own condition of a doctor's recommendation, so the scope of physiotherapists' practice can be changed by a document that is not a legal regulation and is not published in the Collection of Laws.",
+   "practical_consequence": "In a liability or supervision case (e.g. before the Health Care Surveillance Authority) a physiotherapist or provider relying on a standard procedure could be told that it cannot widen the statutory scope of practice; a court could disregard the reference.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The annex (model authorisation), Act 576/2004 (status of standard procedures), government regulation 296/2010 on professional qualification and Act 579/2004 were not supplied. A statutory status of the ministry's standard procedures could weaken the finding on § 4cl ods. 5."
+}

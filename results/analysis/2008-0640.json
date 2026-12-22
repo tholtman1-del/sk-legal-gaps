@@ -1,0 +1,41 @@
+{
+ "_meta": {"mode": "session", "batch": "A103"},
+ "regulation_summary": "Government regulation setting the public minimum network of health care providers: normatives for ambulatory, dialysis, home nursing, inpatient, hospice and other care, the fixed network (conditions and listed hospitals) and the terminal network.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 ods. 5 zákona č. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The minimum network under § 5 ods. 1 and 3 (fixed network); in the earlier wording also ods. 4 (terminal network).",
+   "notes": "Covers the normatives and the fixed network. The current wording no longer refers to a terminal network, and § 5 ods. 3 now prescribes itself which providers insurers must include in the fixed network."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 7 and príloha č. 7 (and the words 'koncovú sieť poskytovateľov' in § 1 ods. 1)",
+   "regulation_quote": "Koncová sieť poskytovateľov je uvedená v prílohe č. 7.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 5 ods. 5 zákona č. 578/2004 Z. z.",
+   "delegation_quote": "Minimálnu sieť podľa odsekov 1 a 3 ustanoví nariadenie vlády Slovenskej republiky.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The terminal network was defined in the former § 5 ods. 4 and the delegation covered 'odsekov 1, 3 a 4'. In the current Act § 5 ods. 4 deals with treating Bratislava and Košice as single districts, the delegation covers only ods. 1 and 3, and the supplied wording of § 5 no longer contains a terminal network. § 7 with its annex has lost both the institution it implements and its delegation.",
+   "practical_consequence": "Providers listed or omitted in annex 7 might still be treated as having a special status by insurers or in disputes. A court would likely regard the provision as obsolete and apply the Act; the annex should be repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 6 ods. 2 (with ods. 4)",
+   "regulation_quote": "poskytovateľ, ktorý poskytuje ústavnú zdravotnú starostlivosť, môže byť zaradený do pevnej siete, ak poskytuje zdravotnú starostlivosť najmenej v rozsahu týchto špecializovaných pracovísk",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 5 ods. 5 in connection with § 5 ods. 3 zákona č. 578/2004 Z. z.",
+   "delegation_quote": "Zdravotné poisťovne zaradia do pevnej siete každého poskytovateľa ústavnej zdravotnej starostlivosti, ktorý poskytuje urgentnú starostlivosť na urgentnom príjme 1. typu alebo na urgentnom príjme 2. typu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The current § 5 ods. 3 itself requires insurers to include every provider with an urgent admission of type 1 or 2 and, in a district without one (also not covered from a neighbouring district as the Act requires), a provider running only an inpatient emergency service ambulance. § 6 ods. 2 allows inclusion only of a provider with all nine listed departments, starting with 'urgentný príjem'. The statutory fallback provider would not meet that condition, so the two rules cannot both be applied.",
+   "practical_consequence": "A health insurer could rely on § 6 ods. 2 to refuse a hospital a place in the fixed network, with effect on contracting and on access to emergency care in the district. The hospital or the Health Care Surveillance Authority would rely on the Act, and a court would give the Act priority.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Transitional provisions of Act 578/2004 were not supplied. This matters especially for the current § 5 ods. 2, which excludes primary specialised gynaecological ambulatory care and specialised ambulatory care in ambulances listed in annex 1a from the minimum network, while § 2 ods. 1 and 2 and annexes 2 and 3 still set minimum-network normatives for gynaecological and specialised ambulatory care. Unless a transitional rule keeps the old network for these until the optimal network takes over, those normatives would have lost their basis; this was not flagged for lack of the transitional text. Tables were partly shortened and annex 10 was not supplied."
+}
