@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree declaring the wells B-5 (Budiš) and MP-1 (Trenčianske Mitice) natural mineral table water sources, with a classification annex.",
+ "basis_assessment": [
+  {
+   "citation": "§ 65 ods. 13 zákona NR SR č. 277/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of a natural source as a natural healing source or a natural mineral table water source and of its protection zone, or cancellation of that declaration (\"ktorým sa vyhlasuje prírodný zdroj ... a ochranné pásmo tohto zdroja\").",
+   "notes": "Valid at issue and effective date (version of 1 August 1998). The classification annex is part of identifying the declared source."
+  }
+ ],
+ "findings": [],
+ "limitations": "The classification annex content was not reproduced. The factual conditions of § 65 ods. 3, 5 and 10 cannot be verified. Act 277/1994 was repealed by Act 538/2005; according to the automatic check the latter's transitional provision (§ 50) preserves earlier declarations, but it was supplied only in part.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A091"
+ }
+}

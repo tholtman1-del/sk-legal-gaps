@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation on distributing exceptional EU support (Commission Implementing Regulation (EU) 2026/1100) to milk and pig producers: 60 % EU and 40 % state co-financing, eligibility conditions, unit rates and caps, application procedure with the Agricultural Paying Agency.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of agriculture (\"pôdohospodárstva\"), within the limits of § 2 ods. 2.",
+   "notes": "The wording still refers to the Europe Association Agreement and certain international treaties; it is used in constant government practice as the basis for implementing EU agricultural measures, and Art. 120(1) of the Constitution gives a further route to implement the statute on agricultural support (footnote 11, Act 280/2017)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Commission Implementing Regulation (EU) 2026/1100 and Act 280/2017 Z. z. were not supplied, so it could not be checked whether the eligibility conditions in § 1 ods. 2, the 40 % national co-financing, the unit rates and the caps match the EU act and the statute. § 2 ods. 2 of Act 19/2002 bars approximation regulations from regulating the state budget and limits of fundamental rights; § 1 ods. 1 písm. b) only draws on funds already earmarked for co-financing and § 1 ods. 2 sets conditions of a benefit, so neither was flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A091"
+ }
+}

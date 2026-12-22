@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree specifying the data that operators and others provide for strategic noise maps: road, railway, industrial-site and airport data.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 5 zákona č. 2/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the required data (\"Podrobnosti o požadovaných údajoch\") that § 6 requires to be supplied for noise maps and action plans.",
+   "notes": "The details of the noise maps and action plans themselves are delegated separately to the Government by § 4 ods. 4."
+  }
+ ],
+ "findings": [],
+ "limitations": "The rest of Act 2/2005 (in particular § 5, § 9 and the annexes) and the Government regulation under § 4 ods. 4 were not supplied. The modelling sentence in § 4 ods. 4 (industrial site modelled as area sources) and the raster format in § 5 ods. 3 lie at the border with the Government's power over noise-map details; they were read as describing the form of the data and not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A091"
+ }
+}

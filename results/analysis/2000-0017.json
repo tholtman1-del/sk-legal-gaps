@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Health Ministry decree declaring the protection zones of the natural healing sources (degrees I to III) in Brusno: territory, boundary description, hydrogeological structure and places where the maps are deposited. It sets no prohibitions or duties of its own.",
+ "basis_assessment": [
+  {
+   "citation": "§ 65 ods. 13 zákona NR SR č. 277/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of a natural source as a natural healing source or a natural mineral table water source and of its protection zone, or cancellation of that declaration (\"ktorým sa vyhlasuje prírodný zdroj ... a ochranné pásmo tohto zdroja\").",
+   "notes": "Covers declaring the protection zone of a source; the decree does no more than delimit it."
+  }
+ ],
+ "findings": [],
+ "limitations": "Maps and boundary-description annexes were not reproduced. The legal effects of the zones (restrictions on land use) follow from provisions not supplied. Act 277/1994 was repealed by Act 538/2005; according to the automatic check the latter's transitional provision (§ 50) preserves earlier declarations, but it was supplied only in part.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A091"
+ }
+}
