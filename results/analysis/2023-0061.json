@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation listing which foreign investments are critical under Act 497/2022: investments in target entities that manufacture specified or defence products or dual-use items, work in health biotechnology, operate critical infrastructure or essential services, provide cloud services, deal with national cryptographic means, hold certain broadcasting authorisations, or are content-sharing platforms (turnover above EUR 2 million), periodical publishers, news portals or news agencies.",
+ "basis_assessment": [
+  {
+   "citation": "§ 68 ods. 1 zákona č. 497/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Determining by regulation the critical foreign investments.",
+   "notes": "Express, very broadly worded mandate, in force in the supplied and current versions. § 1 only defines categories of target entities whose investments count as critical, which is the delegated subject; duties and procedure follow from the act. § 2 is entry into force."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 3 and the other substantive provisions of Act 497/2022 (the concept and consequences of a critical foreign investment, any criteria limiting the Government's choice) were not supplied, so consistency of the categories and of the turnover threshold in § 1 písm. j) with those provisions could not be checked. Whether the open-ended delegation in § 68 ods. 1 itself satisfies Art. 13 and Art. 20 of the Constitution is a question about the statute, outside this review. Footnote 3 refers to Regulation (EC) No 428/2009, which to general knowledge (not verified here) had been replaced by Regulation (EU) 2021/821 before this regulation was issued; footnotes are not normative, so it is not reported as a finding.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A131"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Decree of the Government Office (consolidated as of 1 October 2012, amended by 281/2012) on the composition, decision-making, organisation and procedure of the commission evaluating applications for grants of the Government Office, and on the evaluation criteria: establishment, membership, terms and removal, members' duties, tasks of the guarantor department, meetings, quorum, voting, and a reference of the criteria to a binding methodology forming part of each call.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 3 zákona č. 524/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad vlády Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the composition and decision-making of the commission, organisation of work, its procedure in evaluating applications, and the criteria for evaluating applications.",
+   "notes": "Valid and in force in the current act. §§ 2-6 concern composition, organisation, procedure and decision-making; § 7 is meant to use the 'kritériá' head but sets no criteria."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 7 ods. 1 (v spojení s § 1)",
+   "regulation_quote": "Kritériá pre vyhodnocovanie žiadostí o poskytnutie dotácie obsahuje záväzná metodika, ktorá je neoddeliteľnou súčasťou výzvy na predkladanie žiadosti o poskytnutie dotácie.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 7 ods. 3 zákona č. 524/2010 Z. z.",
+   "delegation_quote": "kritériá pre vyhodnocovanie žiadostí ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad vlády",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The act requires the evaluation criteria to be laid down in a generally binding legal regulation issued by the Government Office. The decree, although § 1 says it lays down the 'kritériá pre vyhodnocovanie žiadostí', contains none and passes them to a 'záväzná metodika' attached to each call, an act that is not a generally binding regulation, is not published in the Collection of Laws and can change from call to call. This is a sub-delegation that the statute does not allow and leaves part of the mandate unimplemented. Counter-argument: § 7 ods. 2 of the act says the commission evaluates 'podľa kritérií uvedených vo výzve na predkladanie žiadostí', so the call may state or specify criteria; that does not release the Office from setting them in the decree under § 7 ods. 3.",
+   "practical_consequence": "Grant applicants are affected: the Office can shape the criteria for each call without the form and publication guarantees of a regulation. An unsuccessful applicant or a supervisory body (e.g. the Supreme Audit Office, the prosecutor) could raise it; a court could disapply the decree's provision, or a petition under Art. 125(1)(b) with standing under Art. 130 could be brought. Because the act itself refers to criteria in the call and there is generally no legal entitlement to a grant, annulment of individual award decisions is unlikely.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 4 písm. h) (v spojení s § 3 ods. 4 písm. d))",
+   "regulation_quote": "zachováva mlčanlivosť o všetkých skutočnostiach, o ktorých sa dozvedel pri výkone funkcie člena alebo v súvislosti s ňou a ktoré v záujme činnosti komisie nemožno oznamovať iným osobám",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 7 ods. 3 zákona č. 524/2010 Z. z.",
+   "delegation_quote": "Podrobnosti o zložení, rozhodovaní komisie, organizácii práce, postupe komisie pri vyhodnocovaní žiadostí",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree places a duty of confidentiality on all members, who may be any natural person ('akákoľvek fyzická osoba', § 3 ods. 5), and makes its breach a ground for removal. The delegation covers composition, decision-making, organisation and procedure; the supplied text of § 7 contains no duty of confidentiality. A duty restricting what a person may disclose (Art. 13 ods. 1 and Art. 26 of the Constitution) needs a statutory basis. The duty is also open-ended. Counter-argument: membership is voluntary and the rule can be read as an internal condition of work in an advisory body.",
+   "practical_consequence": "Mainly external members. A removed member could contest the removal or the duty, but the only consequence in the decree is loss of membership; no penalty follows from the decree. Civil servants are bound by their own statutory secrecy rules in any event.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only §§ 6a and 7 of Act 524/2010 were supplied; it could not be checked whether other provisions impose confidentiality, or regulate the guarantor's tasks and the publication of results. § 5 (e.g. písm. f), i), j): contract preparation, overview of earlier grants, state aid statement) goes beyond the commission's work, but concerns internal tasks of the issuing office and is not reported. The content of the calls and methodologies was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A131"
+ }
+}

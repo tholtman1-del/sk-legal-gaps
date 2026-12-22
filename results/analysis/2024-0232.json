@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation setting, from 1 January 2025, the price of the motorway vignette for vehicles up to 3.5 t and M1 vehicles and for certain vehicle-trailer combinations, for one year, one month, ten days and one day; repeals regulation 410/2014.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 7 zákona č. 488/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The amount of the vignette payment for the use of the specified motorway sections.",
+   "notes": "Valid and in force (versions 20240801, 20250101 and current). § 1 sets amounts and therefore falls within it; the period labels must follow § 2 ods. 4 of the act. §§ 2-4 are transposition, repeal and entry into force."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 1 písm. b) a § 1 ods. 2 písm. b)",
+   "regulation_quote": "b) 17,10 eura na 1 mesiac",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 2 ods. 7 v spojení s § 2 ods. 4 zákona č. 488/2013 Z. z.",
+   "delegation_quote": "Úhrada diaľničnej známky sa platí na 365 dní, na 30 dní, na 10 dní alebo na jeden deň bez ohľadu na počet vykonaných jázd.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The act fixes the periods for which the vignette is paid, including a period of 30 days. The delegation lets the Government set only the amount. The regulation instead prices a period of '1 mesiac' (17,10 euro, also for combinations: '17,10 eura na 1 mesiac za prípojné vozidlá kategórií O1 a O2'). A calendar month runs 28 to 31 days, so the regulation names a period the act does not provide and, read literally, sets no price for the statutory 30-day vignette. The other three periods match the act. Both supplied versions of § 2 ods. 4 (before and at the effective date) say 30 days.",
+   "practical_consequence": "Users of the monthly or 30-day vignette could be affected, for instance in a dispute about whether a vignette was still valid on the 31st day or about the legal basis of the 17,10 euro charge (e.g. in a toll-offence case, where a court could apply the statute directly or refer under Art. 144(2)). In practice the statute's 30 days would most likely prevail and the price be read as applying to it, so the effect is mainly a drafting inconsistency.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The finding rests on the supplied wording of § 2 ods. 4 of Act 488/2013 and of § 1 of the regulation; other provisions of the act (e.g. on the validity period of the vignette) and any corrigendum of the regulation were not supplied. Directive 1999/62/EC was not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A131"
+ }
+}

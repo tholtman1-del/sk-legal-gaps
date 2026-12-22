@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation fixing, for the 2020 contribution to recognised sports, the methodology for determining the values and parameters of the statutory formula (annex 1), the three weights (40 % sporting success, 70 % domestic interest, 30 % foreign interest) and the methodology for calculating the contribution, including maximum year-on-year change, maximum share and minimum value (annex 2). Effective 30 September 2019.",
+ "basis_assessment": [
+  {
+   "citation": "§ 68 ods. 4 zákona č. 440/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "For the contribution for the given year: (a) methodology for determining values and parameters of the formula in annex 3 of the act, (b) the weights of sporting success, domestic and foreign interest, (c) methodology for calculating the contribution incl. maximum year-on-year decrease and increase, maximum percentage share and minimum value.",
+   "notes": "Express mandate to the Government, present in the supplied version 20190901 and in the current act. § 1 ods. 1-3 follow letters a), b) and c) one to one; § 2 is the entry-into-force clause."
+  }
+ ],
+ "findings": [],
+ "limitations": "The texts of annexes 1 and 2 (both methodologies) are only download links and were not supplied, so it could not be checked whether they stay within § 68 ods. 4 (e.g. impose duties on sports federations, add eligibility conditions or set all limits required by letter c)). Annex 3 to Act 440/2015 (the formula) was not supplied either, so the consistency of the weights with the formula was not verified. The findings cover only the body of the regulation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A131"
+ }
+}
