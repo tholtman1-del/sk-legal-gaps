@@ -1,0 +1,51 @@
+{
+ "regulation_summary": "Government regulation declaring the Plavno national nature reserve (52.5879 ha, Šalková cadastre) with zone A (5th protection level) and zone B (4th level), boundaries and purpose of protection; the protective belt follows § 17(7) of the act.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": false,
+   "addressee": "",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "",
+   "notes": "Substantive statutory rule on the default 100 m protective belt with the 3rd protection level, not a delegation; § 1(5) only refers to it."
+  },
+  {
+   "citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a site a nature reserve by government regulation.",
+   "notes": "Supports the declaration together with ods. 2."
+  },
+  {
+   "citation": "§ 22 ods. 2 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a nature reserve a national nature reserve.",
+   "notes": "Covers § 1(1)."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection level, boundaries of the reserve and its belt, details of territorial protection.",
+   "notes": "Covers boundaries, area and protection regime (§ 1-2, annexes)."
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of zones and subzones, details of their protection and their boundaries, by the body authorised to declare the protected area.",
+   "notes": "Government is that body for national nature reserves; covers § 3 and zone descriptions."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 543/2002 was supplied only in the version effective 1.1.2021. The cadastral description and map were not checked against the cadastre. Footnote 2 states that a provision of the 1988 decree (výnos č. 1160/1988-32) ceases to have effect; it is only a footnote, not an operative repeal clause, and that decree was not supplied; this is a drafting matter, not a gap in statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A064"
+ }
+}

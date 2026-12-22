@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Government regulation declaring the sites listed in its annex as nature reserves (Pralesy Slovenska), with the 5th protection level and disapplication of the statutory 100 m protective belts.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 9 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Providing, in the manner in which the area is declared, that the statutory protective belt of § 17 ods. 7 or 8 does not apply.",
+   "notes": "Covers § 3 ods. 2."
+  },
+  {
+   "citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a site a nature reserve by government regulation.",
+   "notes": "Covers § 1 ods. 1."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection level, boundaries and details of territorial protection.",
+   "notes": "Covers § 1 ods. 2 and 3, § 2 and § 3 ods. 1; the 5th level is permitted by § 22 ods. 4."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex (list of reserves, areas, boundaries, objects of protection) was not supplied; the text shows only 'Prevziať prílohu - Príloha'. It could therefore not be checked whether each site meets § 22 ods. 1 or whether the annex contains further normative content. Whether a protective belt is really not in the interest of the reserves (§ 17 ods. 9) is a factual question. Act No. 543/2002 was supplied only in the version effective 1.9.2021.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A064"
+ }
+}

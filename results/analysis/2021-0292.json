@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government regulation declaring the Laborec protected site (chránený areál, 24.96 ha, cadastres Čertižné, Habura and Borov), with boundaries, purpose of protection and the 3rd protection level.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring a site with habitats of European or national importance dependent on human management a protected site.",
+   "notes": "Covers § 1(1); the area (24.96 ha) is within the usual limit of up to 500 ha."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection level, boundaries of the site and its protective belt, details of territorial protection.",
+   "notes": "Covers boundaries, purpose and the 3rd level, which is among the levels allowed by § 21 ods. 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 543/2002 was supplied only in the version effective 1.1.2021. Whether the site's habitats in fact depend on human management (§ 21 ods. 1) is a factual question that cannot be assessed from the material. The cadastral delimitation was not checked. No protective belt is declared, which § 17 ods. 3 makes optional.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A064"
+ }
+}
