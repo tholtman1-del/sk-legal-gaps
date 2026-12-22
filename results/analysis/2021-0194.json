@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A063"
+ },
+ "regulation_summary": "Declares the protected area Kulháň (128.9765 ha, cadastral territories Prašice and Zlatníky), including SKUEV0134, sets its boundary and purpose, and divides it into zones B (4th degree), C (3rd degree) and D (2nd degree). In force from 1 June 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring, by government regulation, a locality (usually up to 500 ha) with habitats of European or national significance, or habitat of such species, whose favourable state depends on human management, as a protected area (chránený areál).",
+   "notes": "Covers the declaration and the purpose and subject of protection."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection of the protected area, delimitation of its borders and of its protection zone, and details of territorial protection, in the declaring regulation.",
+   "notes": "Covers boundaries and, together with § 30, the degrees of protection."
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of zones and subzones of protected areas, details of their territorial protection and delimitation of their borders, by the body competent to declare the protected area.",
+   "notes": "Cited. The Government is competent to declare a protected area under § 21, so it is also competent to declare its zones. The degrees assigned to zones B, C and D in § 3 match § 30 ods. 2; under § 30 ods. 6 zone degrees replace a general degree of protection."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (boundaries of the area and zones) was not supplied. Footnote 2 states that certain earlier declaring instruments (regional office decrees and a 1972 Ministry of Culture measure) cease to be valid on the effective date; the statutory rule behind that statement was not supplied. The footnote is informative and contains no operative repeal clause of the regulation, so it was not treated as a finding. §§ 13-15 of the Act were not supplied in text."
+}

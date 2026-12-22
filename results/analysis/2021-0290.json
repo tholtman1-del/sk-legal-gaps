@@ -1,0 +1,43 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A063"
+ },
+ "regulation_summary": "Declares the nature reserve Pokoradzské jazierka (64.43 ha, cadastral territories Dražice, Nižná Pokoradz and Vyšná Pokoradz), including SKUEV0364, disapplies the statutory protection zone, and divides the reserve into zone A (5th degree) and zone B (4th degree), with an additional purpose for zone A. In force from 1 August 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 9 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Providing, in the manner in which the protected area is declared, that the statutory protection zone under § 17 ods. 7 or 8 does not apply, where no zone was declared under § 17 ods. 3 and none is in the interest of the area.",
+   "notes": "Cited; covers § 1 ods. 5."
+  },
+  {
+   "citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring, by government regulation, a locality (usually up to 1,000 ha) representing original or little altered habitats as a nature reserve.",
+   "notes": "Covers § 1 ods. 1 and § 2 ods. 1."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection, delimitation of borders of the reserve and of its protection zone, and details of territorial protection (degrees under § 14 to 16).",
+   "notes": "Covers boundaries, degrees of protection and details of territorial protection."
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of zones and subzones of protected areas, details of their territorial protection and delimitation of their borders, by the body competent to declare the protected area.",
+   "notes": "The Government is competent to declare the reserve and therefore its zones. The degrees in § 3 match § 30 ods. 2 and are within § 22 ods. 4. The additional purpose of zone A (§ 2 ods. 2 and annex 2) is descriptive and imposes no further duties."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 15, 16 and 54 ods. 5 of the Act were not supplied in text. Whether the conditions of § 17 ods. 9 and § 30 ods. 1 are factually met was not assessed, nor was the accuracy of the boundary description and parcel lists."
+}

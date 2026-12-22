@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A063"
+ },
+ "regulation_summary": "Declares the nature reserve Brezové (16.8493 ha, cadastral territory Štrba), including SKUEV0196, sets its boundary, purpose and protected features, states that the protection zone is that laid down in § 17 ods. 7 of the Act and applies the 4th degree of protection under § 15. In force from 1 August 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring, by government regulation, a locality (usually up to 1,000 ha) representing original or little altered habitats as a nature reserve.",
+   "notes": "Covers § 1 ods. 1 and § 2."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection, delimitation of borders of the reserve and of its protection zone, and details of territorial protection (degrees under § 14 to 16).",
+   "notes": "Covers the boundary (annex 1) and § 3 (4th degree, allowed by § 22 ods. 4). § 1 ods. 5 only refers to the statutory protection zone of § 17 ods. 7 (100 m, 3rd degree)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 15 and 54 ods. 5 of the Act and the text of § 17 ods. 7 were not included in this prompt (§ 17 was supplied elsewhere in the same batch). The note in annex 2 refers to a plant of national significance although the annex lists it as of European significance; this looks like a drafting inconsistency without effect on the statutory basis. The factual accuracy of the boundary description was not assessed."
+}

@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A063"
+ },
+ "regulation_summary": "Declares the natural monument Brezovská dolina (3.5921 ha, cadastral territory Červený Kameň), including SKUEV0368 and SKUEV2368, sets its boundary, purpose and protected features and applies the 4th degree of protection under § 15. In force from 1 June 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 23 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring, by government regulation, small-scale ecosystems or their elements (usually up to 50 ha) of scientific, cultural, ecological, aesthetic or landscape value as a natural monument.",
+   "notes": "Covers § 1 and § 2; the area is well within the size guideline."
+  },
+  {
+   "citation": "§ 23 ods. 5 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection, delimitation of borders of the monument and its protection zone, and details of territorial protection (degrees under § 14 to 16).",
+   "notes": "Covers the boundary and § 3 (4th degree). No provision on a protection zone is made."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (boundary delimitation) was not supplied. § 15 and § 54 ods. 5 of the Act were not supplied in text. Footnote 2 on earlier instruments ceasing to be valid is informative; the statutory rule behind it was not supplied."
+}

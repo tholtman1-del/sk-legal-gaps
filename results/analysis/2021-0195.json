@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A063"
+ },
+ "regulation_summary": "Declares the nature reserve Záhradská (8.7323 ha, cadastral territory Lubina), including SKUEV0374, sets its boundary, purpose and protected features, applies the 4th degree of protection under § 15 and provides that no protection zone is declared and that the statutory zone under § 17 ods. 7 does not apply. In force from 1 June 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring, by government regulation, a locality (usually up to 1,000 ha) representing original or little altered habitats as a nature reserve.",
+   "notes": "Covers § 1 and § 2."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection, delimitation of borders of the reserve and of its protection zone, and details of territorial protection (degrees under § 14 to 16).",
+   "notes": "Covers the boundary and § 3 ods. 1 (4th degree). § 3 ods. 2 (disapplying the statutory protection zone) is expressly permitted by § 17 ods. 9 ('spôsobom, akým sa chránené územie vyhlasuje'), i.e. through this same declaring regulation. § 17 ods. 9 is not in the opening formula, but the provision itself refers to § 17 ods. 7; this is not treated as a defect."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (boundary delimitation) was not supplied. § 17 ods. 7 and 9 are not in the material of this prompt; the reading of § 17 ods. 9 rests on the text of § 17 as supplied elsewhere in the same batch (same consolidated version). Whether the conditions of § 17 ods. 9 (no conservation interest in a protection zone) are factually met was not assessed. Footnote 2 on earlier instruments ceasing to be valid is informative; the statutory rule behind it was not supplied."
+}

@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A063"
+ },
+ "regulation_summary": "Declares the protected area Rimava (4.072 ha, cadastral territories Tisovec and Rimavská Píla), including SKUEV0003, sets its boundary, purpose and protected features (habitats of species of European significance) and applies the 4th degree of protection under § 15. In force from 1 June 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring, by government regulation, a locality (usually up to 500 ha) with habitats of European or national significance, or habitat of such species, whose favourable state depends on human management, as a protected area (chránený areál).",
+   "notes": "Covers § 1 and § 2; § 21 ods. 1 includes localities that are habitat of species of European significance."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection of the protected area, delimitation of its borders and of its protection zone, and details of territorial protection, in the declaring regulation.",
+   "notes": "Covers the boundary and § 3 (4th degree, allowed by § 21 ods. 3)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (boundary delimitation) was not supplied. § 15 and § 54 ods. 5 of the Act were not supplied in text. Whether the site factually depends on human management (§ 21 ods. 1) was not assessed."
+}

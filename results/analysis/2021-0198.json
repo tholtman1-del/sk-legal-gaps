@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A063"
+ },
+ "regulation_summary": "Declares the protected area Temešská skala (165.9153 ha, cadastral territories Čavoj and Temeš), including SKUEV0127, sets its boundary and purpose and divides it into zones A (5th degree), C (3rd degree) and D (2nd degree). In force from 1 June 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring, by government regulation, a locality (usually up to 500 ha) with habitats of European or national significance, or habitat of such species, whose favourable state depends on human management, as a protected area (chránený areál).",
+   "notes": "Covers the declaration and the purpose and subject of protection."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection of the protected area, delimitation of its borders and of its protection zone, and details of territorial protection, in the declaring regulation.",
+   "notes": "Covers boundaries and, together with § 30, the degrees of protection."
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of zones and subzones of protected areas, details of their territorial protection and delimitation of their borders, by the body competent to declare the protected area.",
+   "notes": "The Government, competent to declare the protected area under § 21, is also competent to declare its zones. The degrees in zones A, C and D match § 30 ods. 2; the 5th degree is also within the range allowed for a protected area by § 21 ods. 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (boundaries of the area and zones) was not supplied. §§ 13, 14 and 16 and § 54 ods. 5 of the Act were not supplied in text. Footnote 2 on an earlier 1986 Ministry of Culture measure ceasing to be valid is informative; the statutory rule behind it was not supplied."
+}

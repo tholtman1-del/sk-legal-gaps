@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A063"
+ },
+ "regulation_summary": "Declares the protected area (chránený areál) Hradná dolina (14.3264 ha, cadastral territory Bojná), including SKUEV0024, sets its boundary (annex 1), purpose and protected features (annex 2) and applies the third degree of protection under § 14 of Act 543/2002. In force from 1 June 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring, by government regulation, a locality (usually up to 500 ha) with habitats of European or national significance, or habitat of such species, whose favourable state depends on human management, as a protected area (chránený areál).",
+   "notes": "Covers the declaration (§ 1 ods. 1) and, with § 21 ods. 2 where relevant, the purpose and subject of protection (§ 2, annex 2)."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic (vláda)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection of the protected area, delimitation of its borders and of its protection zone, and details of territorial protection, in the declaring regulation.",
+   "notes": "Covers boundary (§ 1 ods. 2-3, annex 1) and degree of protection (§ 3); the third degree is among those allowed by § 21 ods. 3. No protection zone is set, so no provision on it needs a basis. § 1 ods. 4 only refers to the programme of care under § 54 ods. 5."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 (boundary delimitation) was not supplied (only a placeholder), so it was not checked. § 14 and § 54 ods. 5 of the Act were not supplied in text. Whether the site factually meets the conditions of § 21 ods. 1 (including dependence on human management) is a matter of fact that was not assessed."
+}
