@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Industrial Property Office implementing the Utility Models Act (517/2007): content and form of utility model applications, priority, translations, requests and motions before the Office, register entries and Bulletin publication (consolidated text in force 1 Sep 2025).",
+ "basis_assessment": [
+  {
+   "citation": "§ 59 zákona č. 517/2007 Z. z. (písm. a) až k) v aktuálnom znení)",
+   "is_valid_delegation": true,
+   "addressee": "Úrad priemyselného vlastníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the requisites of the application and of listed requests and motions, priority, translation of international applications, form of filings and delivery, data entered in the register and published",
+   "notes": "Valid Art. 123 delegation addressed to the issuer. The amending decree 222/2025 cites písm. a), b), f) to h) and j); the other items are in the same section and were cited by the original opening formula."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 20a ods. 4",
+   "regulation_quote": "Ak došlo k výkonu exekúcie podľa osobitného predpisu,3b) správny poplatok za žiadosť o ukončenie zápisu exekúcie podľa osobitného predpisu3c) žiadateľ neplatí.",
+   "gap_type": "NO_STATUTORY_BASIS",
+   "closest_delegation": "§ 59 písm. h) zákona č. 517/2007 Z. z.",
+   "delegation_quote": "h) spôsobe podania a náležitostiach žiadosti o zápis práva, žiadosti o zápis súdneho sporu do registra a žiadosti o zápis prevodu alebo prechodu práv z prihlášky do registra",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence decides who does not have to pay an administrative fee. No item of § 59 delegates anything about fees; administrative fees and exemptions from them are a matter for statute (Act 145/1995 and its tariff, cited in footnote 3c). Unless the tariff or the Execution Code already contains the same exemption (in which case the sentence only restates it), the Office has no power to grant it by decree.",
+   "practical_consequence": "Affects only applicants asking to end an execution entry after the execution has been carried out; the effect is favourable to them and concerns a small fee. It could matter in a financial control of fee collection; a court would apply Act 145/1995 and disregard the decree (Art. 144(2) referral is possible).",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The text of Act 517/2007 apart from § 59 and § 31(1), Act 145/1995 (item 221 of the tariff) and the Execution Code were not supplied. It could therefore not be checked whether the fee exemption in § 20a(4) is already statutory, or whether § 12(1) (who may file a renewal request) only restates the statute; the delegation in § 59 písm. f) covers only the requisites of that request. § 20a(1) to (3) (request to register an execution) is not expressly listed in § 59; it was treated as arguably covered by 'žiadosti o zápis práva' in písm. h) and not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A125"
+ }
+}

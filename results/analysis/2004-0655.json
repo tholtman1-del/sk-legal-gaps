@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Ministry of Justice decree on advocates' fees and reimbursements (consolidated text in force 1 January 2024): contractual and tariff fees, acts of legal service, flat fees paid by the Legal Aid Centre and in debt-relief cases, out-of-pocket expenses, compensation for lost time, and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 83 zákona č. 586/2003 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o výške odmeny advokátov a spôsobe jej určenia, o podmienkach na poskytnutie právnych služieb v mimosúdnom konaní za zníženú odmenu alebo bezplatne, o podmienkach na určenie náhrady hotových výdavkov a náhrady za stratu času",
+   "notes": "Valid delegation to the issuer. It covers the tariff, the forms and limits of the contractual fee (including the 20 % ceiling on the share-based fee, as a rule on the amount and method of determining the fee), expenses and time compensation."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 18 ods. 1 a 2; § 19 ods. 3 druhá veta",
+   "regulation_quote": "Advokát upozorní klienta pri rokovaní o zmluvnej odmene na to, že pri určení trov konania, ktorých náhrada sa priznáva proti inej fyzickej osobe alebo právnickej osobe, sa odmena advokáta určí podľa ustanovení tejto vyhlášky o tarifnej odmene.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 83 zákona č. 586/2003 Z. z.",
+   "delegation_quote": "Podrobnosti o výške odmeny advokátov a spôsobe jej určenia, o podmienkach na poskytnutie právnych služieb v mimosúdnom konaní za zníženú odmenu alebo bezplatne, o podmienkach na určenie náhrady hotových výdavkov a náhrady za stratu času",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "These sentences impose on advocates a duty to warn the client. The delegation concerns the amount of the fee, the method of determining it and the conditions of reimbursements; it says nothing about advocates' information duties toward clients, which belong to the statutory rules on practising advocacy. It can be argued that the warning is incidental to agreeing a contractual fee.",
+   "practical_consequence": "An advocate disciplined or sued for failing to give the warning could argue that the decree cannot create the duty (Art. 13(1)(a), Art. 123). In practice the statutory duty of care and information toward the client would probably lead to the same result.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 13a ods. 1 písm. d)",
+   "regulation_quote": "d) predžalobná výzva ako súčasť nároku na náhradu trov konania,",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 83 zákona č. 586/2003 Z. z.",
+   "delegation_quote": "Podrobnosti o výške odmeny advokátov a spôsobe jej určenia, o podmienkach na poskytnutie právnych služieb v mimosúdnom konaní za zníženú odmenu alebo bezplatne, o podmienkach na určenie náhrady hotových výdavkov a náhrady za stratu času",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Setting the fee for a pre-action notice is within the delegation. The words 'ako súčasť nároku na náhradu trov konania' go further: they say that this fee forms part of the claim for costs of proceedings, that is, part of what the losing party must pay. What counts as recoverable costs of proceedings is a matter of the procedural codes, not of the advocates' fee delegation.",
+   "practical_consequence": "A losing party ordered to pay the fee for a pre-action notice could argue that the decree cannot widen recoverable costs beyond the Civil Dispute Procedure Code; the court would decide this under the Code and could disregard the decree (Art. 144(2)). The amount at stake is one tariff unit per case, but the point can recur in many disputes.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 586/2003 other than § 83 and the Civil Dispute Procedure Code (act 160/2015) were not supplied. It could not be checked whether the Act itself contains the information duty, or how the Code treats pre-action costs.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A125"
+ }
+}

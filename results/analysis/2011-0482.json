@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree on publishing court decisions: which versions are published, anonymisation procedure and categories of data removed, and submission for publication.",
+ "basis_assessment": [
+  {
+   "citation": "§ 92 ods. 2 písm. f) zákona č. 757/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the categories of data removed from court decisions and the procedure for publishing them",
+   "notes": "Valid delegation to the issuer; covers the anonymisation categories (§ 5) and the publication procedure (§§ 3, 4, 6, 7)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 82a of Act 757/2004, which defines the decisions to be published and the deadline, was not supplied. It could therefore not be checked whether the definitions in § 2 ods. 1 písm. c) and d) (in particular 'právoplatné' meaning final in all operative parts) and the exclusion of later costs decisions in § 2 ods. 2 narrow or widen the statutory duty; these would be worth comparing with § 82a. The user manual referred to in § 8 was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A125"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Nuclear Regulatory Authority decree on nuclear safety requirements (consolidated text of 1 March 2016): categorisation of selected equipment into safety classes, siting requirements and exclusion criteria, design requirements (Annex 3) and requirements for construction, commissioning, operation, decommissioning and repository closure (Annex 4), including licence-holder reporting.",
+ "basis_assessment": [
+  {
+   "citation": "§ 23 ods. 5 zákona č. 541/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad jadrového dozoru SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of technical, organisational, administrative, financial and personnel nuclear safety requirements from siting to repository closure; categorisation criteria for selected equipment; evaluation of changes; feedback; scope and content of probabilistic safety assessment and monitored indicators",
+   "notes": "Valid and broad delegation to the issuer. It covers §§ 1 to 6 and the four annexes, including the design, operating, documentation and reporting requirements placed on licence-holders, who are bound by nuclear safety requirements under § 23 ods. 1 and 2."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha č. 4, časť I písm. I (Uplatňovanie spätnej väzby); § 3 ods. 7",
+   "regulation_quote": "sa primerane použijú ustanovenia § 10 ods. 1 písm. r) a § 23 ods. 2 písm. n) až s) zákona",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 23 ods. 5 písm. d) zákona č. 541/2004 Z. z.",
+   "delegation_quote": "d) podrobnosti o vyhodnocovaní, dokumentovaní, rozsahu spätnej väzby,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers feedback, but the decree works by cross-reference to lettered duties of the Act that have since been re-lettered. In the 2011/2012 wording, § 23(2) n) to s) were the operating-experience feedback duties. In the later wording supplied (version 20260701) they are p) to w), while n) and o) concern assessment of changes and emergency procedures. The same applies to § 3(7), which refers to changes under '§ 2 písm. v) a w) zákona', whereas the current § 23(2) refers to those changes as § 2 písm. w) and x). Read literally today, the decree extends the wrong statutory duties to decommissioning and repository closure and leaves out part of the feedback duties (t) to w)).",
+   "practical_consequence": "A licence-holder or the Authority applying the decree has to read the references as historical; an inspection finding or sanction based on the literal reference could be contested for legal uncertainty. The statutory duties themselves still bind operators directly, so the practical risk is small. The Authority should update the references.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 23 and the enabling clauses of Act 541/2004 were supplied; the definitions in § 2 (including 'jadrová bezpečnosť') and § 10 were not, so the reference to § 10 ods. 1 písm. r) and the current lettering of § 2 could not be checked directly. Some siting exclusion criteria in Annex 2 (noise and vibration, spa and water protection zones) reach beyond nuclear safety in a narrow sense but were treated as reflecting limits set by other statutes and not flagged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A125"
+ }
+}

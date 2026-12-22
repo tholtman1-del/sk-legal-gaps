@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree on the internal audit (vnútorná revízia) of courts: audit departments, start of an audit, impartiality objections, access to files, audit report, its discussion and deadlines (consolidated text of 15 February 2021).",
+ "basis_assessment": [
+  {
+   "citation": "§ 92 ods. 2 písm. a) zákona č. 757/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo spravodlivosti SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of the internal audit of courts",
+   "notes": "Valid delegation to the issuer. It covers the procedural rules of the audit, including objections, file access, the report and deadlines."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provisions of Act 757/2004 on internal audit (around §§ 54 to 57) and the annexed forms were not supplied. It could not be checked whether § 2 ods. 1 (departments at regional courts and both supreme courts) and the rules on access to files only restate the Act; they were read as consistent with it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A125"
+ }
+}
