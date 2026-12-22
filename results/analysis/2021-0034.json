@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Government regulation 34/2021 declares the chránený areál Ostrovné lúčky (674,39 ha, Bratislava V, cadastral areas Čunovo and Rusovce), covering SKUEV0269, SKUEV1269 and SKUEV2269. It delimits the boundaries, states the purpose and objects of protection, and divides the area into zones A (5th level), B (4th), C (3rd) and D (2nd), effective 1 March 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (Government), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring by government regulation a locality (as a rule up to 500 ha) with habitats of European or national importance, or habitats of species of such importance, whose favourable state depends on human management, as a chránený areál.",
+   "notes": "Covers § 1(1) and § 2(1). The area exceeds 500 ha, but the statute says 'spravidla', which admits exceptions."
+  },
+  {
+   "citation": "§ 21 ods. 4 act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (Government), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Level of protection, delimitation of the boundaries of the chránený areál and its buffer zone, and details of territorial protection, in the regulation declaring the area.",
+   "notes": "Covers boundaries and protection levels (§ 1(2)-(3), § 3, Annex 1). No buffer zone is declared."
+  },
+  {
+   "citation": "§ 30 ods. 7 act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (Government), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of individual zones and subzones of protected areas, details of their territorial protection and delimitation of their boundaries, by the body authorised to declare the protected area.",
+   "notes": "The Government is the body authorised to declare this area, so it may declare its zones. § 30(1)-(2) allow up to four zones with levels 5 to 2 in zones A to D, which § 3 follows."
+  }
+ ],
+ "findings": [],
+ "limitations": "The map annex and the national list of sites of European importance were not supplied, so parcel lists and the correspondence of boundaries and protected habitats could not be checked. The factual conditions of § 21(1) (dependence on human management, including for the strictly protected zone A) and the statutory declaration procedure (§ 50) cannot be assessed. § 54(5), referred to in § 1(4), was not supplied. Footnote 2 records that Vyhláška KÚŽP Bratislava č. 4/2007 (prírodná rezervácia Dunajské ostrovy) ceases to be valid. It is treated as an informative note on supersession by a higher-ranking act; its text and territorial overlap were not supplied. Drafting slip, not an authority gap: § 3(1) refers to 'Hranice zón prírodnej rezervácie' although the area is a chránený areál.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A061"
+ }
+}

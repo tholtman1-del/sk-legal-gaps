@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government regulation 35/2021 declares the chránený areál Široká (203,57 ha, Malacky district, cadastral area Bažantnica, within the Záhorie military district), covering SKUEV0119. It delimits the boundaries, states the purpose and objects of protection and applies the 2nd level of protection, effective 1 March 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (Government), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring by government regulation a locality (as a rule up to 500 ha) with habitats of European or national importance, or habitats of species of such importance, whose favourable state depends on human management, as a chránený areál.",
+   "notes": "Covers § 1(1) and § 2. The area of 203,57 ha is within the usual limit."
+  },
+  {
+   "citation": "§ 21 ods. 4 act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (Government), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Level of protection, delimitation of the boundaries of the chránený areál and its buffer zone, and details of territorial protection, in the regulation declaring the area.",
+   "notes": "Covers boundaries (§ 1(2)-(3), Annex 1) and the protection level (§ 3). § 21(3) permits levels 2 to 5. No buffer zone is declared."
+  }
+ ],
+ "findings": [],
+ "limitations": "The map annex and the national list of sites of European importance were not supplied. The factual conditions of § 21(1) and the statutory declaration procedure, including any consultation on land in the military district, cannot be assessed. § 54(5), referred to in § 1(4), was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A061"
+ }
+}
