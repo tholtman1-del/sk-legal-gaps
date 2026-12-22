@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government Regulation 77/2016 Z. z. (consolidated as of 1 November 2019, amended by 329/2019) transposes Directive 2013/53/EU on recreational craft and personal watercraft. It sets essential requirements (design, construction, exhaust and noise emissions), duties of manufacturers, authorised representatives, importers, distributors and private importers (largely by reference to Act 56/2018), conformity assessment procedures including post-construction assessment, the EU declaration of conformity, CE marking, duties of notified bodies, market surveillance by reference to the Act, and transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. g) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of consumer protection (\"ochrany spotrebiteľa\").",
+   "notes": "Valid power for approximation regulations, limited by § 2 ods. 2 (no limits of fundamental rights, state budget or other matters reserved to statute; no new state body). Covers the safety and information requirements and the related duties of economic operators."
+  },
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of technical regulations and standards (\"technických predpisov a noriem\").",
+   "notes": "Valid power for approximation regulations, limited by § 2 ods. 2 (no limits of fundamental rights, state budget or other matters reserved to statute; no new state body). Covers the essential requirements, conformity assessment, declaration of conformity and CE marking; also cited by the amending regulation 329/2019."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 56/2018 Z. z. was not supplied. The many cross-references to it (§ 5 to § 8, § 12, § 13, § 17 to § 19), including the statements that duties are set in accordance with § 5 ods. 1 písm. r), § 6 ods. 5, § 7 ods. 2 písm. l) and § 8 ods. 2 písm. g) of the Act, and the allocation of market surveillance in § 19, could not be checked against the statute. The text of Directive 2013/53/EU was not supplied, so fidelity of transposition was not verified; in particular it could not be checked whether the ban in § 10 ods. 4 on a private importer using (\"alebo ho používať\") a non-compliant product has a counterpart in the directive or the Act. It was not treated as a finding because it is tied to the product's non-compliance. § 7 písm. a) and Annex 9 refer to \"§ 5 písm.\" without the paragraph number and § 10 ods. 1 písm. b) contains a garbled reference; these are drafting errors, not defects of authority. Table 3 of Annex 1 part B (limits for spark-ignition engines) is not reproduced in the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A082"
+ }
+}

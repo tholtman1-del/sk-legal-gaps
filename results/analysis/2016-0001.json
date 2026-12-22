@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government Regulation 1/2016 Z. z. (consolidated as of 30 May 2026, amended by 97/2026) transposes Directive 2014/68/EU on pressure equipment, as amended by Directive (EU) 2024/2749. It sets essential safety requirements, duties of manufacturers, importers, distributors and authorised representatives, fluid classification, conformity assessment modules, European material approvals, CE marking, authorisation and notification of conformity assessment bodies and their duties, internal market emergency procedures (§ 23a), transitional provisions and technical annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of technical regulations and standards (\"technických predpisov a noriem\"), subject to § 2 ods. 2 (no limits of fundamental rights, state budget or other matters reserved to statute; no new state body).",
+   "notes": "Transposition of a product harmonisation directive falls within technical regulations and standards. The same power is cited by the amending regulation 97/2026, which covers § 23a. No new state body is created; tasks are given to the existing Úrad pre normalizáciu, metrológiu a skúšobníctvo SR."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 56/2018 Z. z. on conformity assessment (authorisation and notification, market surveillance, the exemption decision under § 4b referred to in § 23a ods. 2 písm. b)) was not supplied. It could therefore not be checked whether the authorisation requirements, confidentiality and insurance conditions (§ 19) and the duties of notified bodies (§ 21, § 22) are consistent with, or merely complement, the statutory regime; these provisions touch conditions of business activity, which § 2 ods. 2 of Act 19/2002 and Art. 35 ods. 2 of the Constitution reserve in part to statute. The text of Directives 2014/68/EU and (EU) 2024/2749 was not supplied, so fidelity of transposition was not verified. The classification charts in Annex 2 are not reproduced in the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A082"
+ }
+}
