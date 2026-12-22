@@ -47,3 +47,17 @@ The verifier judged these on the 2021 text of the Act. Re-checked against the Ac
 - Decree §§ 12(1), 14(1), 22(9) and 32(2) still contain the challenged sentences.
 - No paragraph of the Act mentions expropriation ("vyvlastn"), so no exception for § 22(9) was found in the Act itself.
 - Not checked: other acts (building, expropriation, hunting) that might supply a basis.
+
+## National park zoning and the "three quarters" goal (apply one standard)
+
+Act 543/2002 § 19(2) and § 30(4) set a goal of natural processes on three quarters of a national park, § 30(4) "spravidla" (as a rule). Analysts treated shortfalls differently:
+
+| Declaration | Share in zones A+B (as reported by the analyst) | Recorded as a finding |
+|---|---|---|
+| 191/2026 Poloniny | about 24 % | yes (confidence low) |
+| 386/2023 Slovak Karst | about 27.5 % | no |
+| 190/2026 Malá Fatra | about 38 % | no |
+| 427/2023 Veľká Fatra | about 53 % | no |
+| 189/2026 Nízke Tatry | about 64 % | no |
+
+At the final re-check, judge these together. The act's transitional provisions were not supplied to the analyst of 191/2026.
