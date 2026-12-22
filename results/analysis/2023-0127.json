@@ -1,0 +1,31 @@
+{
+ "regulation_summary": "Government Regulation 127/2023 declares the Homoľa nature reserve (22.1888 ha, cadastral area Telgárt). It sets fourth-degree protection under § 15 of Act 543/2002 applying all year, disapplies the statutory 100 m protective zone under § 17 ods. 7, and fixes the boundary (Annex 1) and object of protection (Annex 2). Effective 1 May 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 ods. 9 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "The body declaring the protected area (here the Government), acting in the form in which the area is declared",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Providing that the statutory protective zone under § 17 ods. 7 or 8 does not apply where no zone was declared under ods. 3 and it is not in the interest of the protected area.",
+   "notes": "Covers § 4 ods. 3."
+  },
+  {
+   "citation": "§ 22 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring by regulation a locality (as a rule up to 1 000 ha) with original or little altered habitats of European or national importance or of such species as a nature reserve.",
+   "notes": "Covers § 1 and the object of protection in Annex 2."
+  },
+  {
+   "citation": "§ 22 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection, boundaries of the reserve and its protective zone, and details of territorial protection including the territorial and temporal scope of prohibitions and restrictions.",
+   "notes": "Covers §§ 2 and 4 ods. 1 and 2 and Annex 1. The fourth degree is permitted by § 22 ods. 4."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of §§ 15, 50 and 54 of Act 543/2002 was not supplied; the declaration procedure and the content of the fourth-degree prohibitions were not reviewed. Whether disapplying the protective zone is in the interest of the reserve (the factual condition of § 17 ods. 9) cannot be assessed. The map annex and cadastral data were not checked."
+}

@@ -1,0 +1,31 @@
+{
+ "regulation_summary": "Government Regulation 126/2023 declares the protected area (chránený areál) Tisovský kras (1 558.16 ha, cadastral areas Klenovec and Tisovec). It divides it into zone A (37.72 ha, fifth degree), zone C (368.03 ha, third degree) and zone D (1 152.41 ha, second degree), applies the prohibitions all year, and sets out boundaries (Annex 1) and the object of protection (Annex 2). Effective 1 May 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring by regulation a locality with habitats of European or national importance whose favourable status depends on human management as a protected area (as a rule up to 500 ha).",
+   "notes": "The size limit is qualified by „spravidla“, so 1 558.16 ha does not by itself exceed the delegation."
+  },
+  {
+   "citation": "§ 21 ods. 4 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Degree of protection, boundaries of the protected area and its protective zone, and details of territorial protection.",
+   "notes": "Covers the declaration and boundaries. The degrees of protection are set zone by zone, and the three zone areas add up to the total area."
+  },
+  {
+   "citation": "§ 30 ods. 7 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "The body authorised to declare the protected area (here the Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring zones and subzones, details of their territorial protection and delimitation of their boundaries.",
+   "notes": "Zones A, C and D carry the fifth, third and second degree, matching § 30 ods. 2; the limit of four zones in § 30 ods. 1 is respected. Covers § 4 and the zone descriptions in Annex 1."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of §§ 13 to 16, § 50 and § 54 of Act 543/2002 was not supplied; the declaration procedure and the content of the prohibitions were not reviewed. The map annex is not reproduced and parcel lists were not checked. Outside the question of statutory authority: the supplied text places the statement that earlier protection instruments (on Hlboký jarok, Suché doly and point 23 of decree č. 6/2003) lose validity in footnote 3 attached to § 5, not in a normative provision. Whether those instruments cease by operation of a statutory rule not supplied, or remain formally in force because a footnote has no normative effect, was not assessed."
+}
