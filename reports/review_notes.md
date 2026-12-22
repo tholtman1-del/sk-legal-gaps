@@ -83,3 +83,12 @@ finding with the latest consolidated version (`python3 -m sklegal.currency`). Of
 - Unchanged wording (41).
 
 Coverage gap: provisions added by later amendments have not been analysed.
+
+## Open points left for lack of statute text (re-check at the end)
+
+Analysts noted these in `limitations` and did not raise findings because the relevant sections were not supplied.
+
+- 75/2023 § 7(3): ban on selling listed goods in school buffets and vending machines, and on bringing in food. Check against § 24 of Act 355/2007.
+- 208/2014 § 4(1)(e): individual employees' health results passed to public health authorities. Check against §§ 30a to 30d of Act 355/2007.
+
+This is a common pattern, not limited to these two: the end re-check should go through the `limitations` of analyses without findings and supply the missing sections.
