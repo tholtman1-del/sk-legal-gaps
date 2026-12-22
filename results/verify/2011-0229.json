@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "'Postup pri posudzovaní' includes when an assessment may be carried out. A minimum retest interval has a recognised methodological rationale for standardised psychological tests (practice effects) and prevents shopping for a favourable report, which serves the purpose of §§ 17 and 20. It is not absolute: it does not apply to an examination needed in the remedy procedure under the health-care act (§ 17 of Act 576/2004, footnote 10). Against this, a 12-month bar on proving a statutory condition for a licence is a substantive restriction that neither § 20 nor any supplied section provides for.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A person refused an earlier re-examination could argue the bar lacks statutory basis in licence proceedings or before the administrative court, which could disregard it (Art. 144(1)). Success is uncertain; the remedy request under Act 576/2004 remains available. No automatic nullity.",
+   "human_checks": [
+    "Check Act 190/2003 and its amending acts (incl. Act 128/2011) and explanatory memoranda for any mention of a waiting period.",
+    "Check whether there is case law on the 12-month interval.",
+    "Check whether a professional methodological standard supports a 12-month retest interval."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 20 ods. 4 covers conditions that 'vylučujú alebo obmedzujú' holding a weapon; a Part II contraindication is exactly such a limiting condition known to the assessing doctor, and § 20 ods. 6 then obliges the holder to appear at the doctor's call within a set time. The sentence largely restates that statutory duty for conditionally fit holders, with 'primerane' application of § 20 ods. 4 to 7; the follow-up is also a proportionate condition of certifying such a person as fit at all. Against this, ods. 4 and 6 are framed around a newly arising suspicion, not a standing programme of periodic check-ups after a positive report.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A holder reported to the police for missing a follow-up could contest the duty in the licence proceedings; a court could well read § 20 ods. 4 and 6 as already covering it. The statutory routes under § 20 ods. 4, 6 and 7 remain available.",
+   "human_checks": [
+    "Check whether police treat a missed follow-up under § 2 ods. 9 as a case under § 20 ods. 6.",
+    "Check the wording of § 2 ods. 9 as amended by 267/2026 and the explanatory note.",
+    "Check the explanatory memorandum to § 20 ods. 4 and 6 on conditionally fit holders."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 20 ods. 2 requires a doctor who provides general outpatient care, and under the health-care legislation such care is provided to a person on the basis of an agreement. § 20 ods. 4 speaks of the assessing doctor 'ktorý je príslušný na vydanie lekárskeho posudku', so the Act itself presupposes that a particular doctor is competent for a given holder; § 20 ods. 8 lets the decree set the procedure that identifies this doctor. The assessment also depends on the applicant's medical records kept by that doctor (§ 2 ods. 5).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No realistic invalidity risk; the contracted general practitioner is the natural reading of the statute's 'príslušný' assessing doctor.",
+   "human_checks": [
+    "Check the wording of § 20 ods. 2 and § 2 ods. 3 after any recent amendments for applicants without a general-care agreement (e.g. foreigners)."
+   ]
+  },
+  {
+   "finding_index": 3,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The Act itself presupposes that the implementing regulation under § 20 ods. 8 determines the contraindications: § 17 ods. 2 písm. b) says reduced hearing is disregarded 'podľa vykonávacieho predpisu vydaného podľa § 20 ods. 8' and that this does not affect 'posudzovanie ostatných kontraindikácií zdravotnej spôsobilosti'; § 22 ods. 1 repeats the reference. A procedure for assessing fitness also cannot work without criteria, and § 20 ods. 1 gives the statutory standard the annexes specify.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No realistic ground to disregard the annexes; the legislature has relied on them expressly.",
+   "human_checks": [
+    "Check that the annexes (especially psychological contraindications) stay within the definitions in § 20 ods. 1."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V041"
+ }
+}
