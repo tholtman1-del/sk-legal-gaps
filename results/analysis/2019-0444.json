@@ -1,0 +1,29 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 444/2019 Z. z. setting minimum requirements for the internal patient-safety assessment system of inpatient, outpatient and emergency medical service providers, mostly as written procedures for listed areas.",
+ "basis_assessment": [
+  {
+   "citation": "§ 9b ods. 4 of Act No. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum requirements for the internal patient-safety assessment system, defined by § 9b ods. 3 as a system for identifying, analysing, managing and preventing adverse events.",
+   "notes": "The delegation is cited correctly and covers the bulk of §§ 1 to 4. Its limits follow from the statutory definitions of patient safety and adverse event in § 9b ods. 2 and 3."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 12 písm. c) and § 3 ods. 6 písm. c)",
+   "regulation_quote": "bezpečnej úschovy a uloženia cenných predmetov pacientov",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 9b ods. 4 of Act No. 578/2004 Z. z., read with § 9b ods. 2 and 3",
+   "delegation_quote": "Bezpečnosťou pacienta podľa odseku 1 sa rozumie predchádzanie nežiaducej udalosti pri poskytovaní zdravotnej starostlivosti.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute limits patient safety to preventing adverse events, which § 9b ods. 2 ties to harm to health or wrong clinical procedures. Safekeeping of patients' valuables protects property, not health, yet the decree makes a procedure for it a condition of meeting the minimum requirements, which outpatient and inpatient providers are audited against. No other supplied enabling clause covers it.",
+   "practical_consequence": "A provider found non-compliant in a clinical audit only for lacking a valuables procedure (which is published and denies the certificate) could contest the finding; a court could refer the provision under Art. 144(2) or an eligible applicant petition under Art. 130. The provision would then lose effect, without affecting the safety requirements.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Requirements such as patient-satisfaction monitoring (§ 2 ods. 13, § 3 ods. 7) and the office-hours and staff-name information procedure (§ 3 ods. 8) are also only loosely connected with adverse events but were not flagged, since a link to identifying events or to continuity of care is arguable. Act No. 576/2004 (patients' rights) was not supplied.",
+ "_meta": {"mode": "session", "batch": "A104"}
+}

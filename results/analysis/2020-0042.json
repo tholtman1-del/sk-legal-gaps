@@ -1,0 +1,29 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 42/2020 Z. z. on the coordinators of the organ procurement and transplantation programmes: qualifications and tasks of the chief, regional and hospital coordinators and the territorial allocation of hospitals to four centres.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 14 of Act No. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details about the coordinators of the procurement programme and the transplantation programme.",
+   "notes": "The delegation covers the qualifications, tasks and territorial organisation of coordinators. The only duty to appoint a coordinator stated in § 7 ods. 14 itself is that of a transplant centre."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 1",
+   "regulation_quote": "Poskytovateľ, ktorý poskytuje ústavnú zdravotnú starostlivosť v špecializačnom odbore anestéziológia a intenzívna medicína, má určeného nemocničného koordinátora.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 7 ods. 14 of Act No. 578/2004 Z. z.",
+   "delegation_quote": "Transplantačné centrum podľa odseku 13 si určí transplantačného koordinátora. Podrobnosti o koordinátoroch odberového programu a transplantačného programu určí ministerstvo zdravotníctva všeobecne záväzným právnym predpisom.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute places the duty to appoint a coordinator on transplant centres and delegates only details about coordinators. The decree extends a duty to designate a hospital coordinator to every inpatient provider with anaesthesiology and intensive medicine, whether or not it is a transplant centre. Deciding which providers must have a coordinator creates an obligation (Art. 13 ods. 1 písm. a) of the Constitution) rather than a detail, unless another statutory provision (for example in § 79 of the Act or in the Transplantation Act) already imposes it; neither was supplied.",
+   "practical_consequence": "A hospital that is not a transplant centre could refuse to designate or pay a coordinator, or contest a sanction for not doing so; a court could refer the question under Art. 144(2). If the duty fell, identification and reporting of potential organ donors could suffer.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act No. 317/2016 Z. z. (the Transplantation Act, including § 33, cited in § 1 ods. 2) and § 79 ods. 1 písm. ad) and zm) of Act No. 578/2004 (cited in §§ 1 and 2) were not supplied. If either obliges providers to have a hospital coordinator or to run donor identification through one, the finding falls away.",
+ "_meta": {"mode": "session", "batch": "A104"}
+}

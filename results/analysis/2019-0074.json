@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 74/2019 Z. z. on the criteria and method of evaluating continuing education of health-care workers: credit thresholds per five-year period, crediting rules and a table of credits for individual activities.",
+ "basis_assessment": [
+  {
+   "citation": "§ 42 ods. 6 of Act No. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Criteria and method of evaluating the continuing education of a health-care worker under § 42 ods. 3.",
+   "notes": "The credit thresholds, evaluation period, crediting and carry-over rules, verification with organisers and the credit table are all criteria or method of evaluation. Credits for publishing, teaching or research were treated as evaluation criteria that widen what counts in the worker's favour, not as a new duty."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 42 of Act No. 578/2004 was supplied for substance; Government Regulation No. 296/2010 cited in a footnote was not. Outside the question of authority, § 4 applies the decree to periods started before 28 February 2019 while it took effect on 15 March 2019.",
+ "_meta": {"mode": "session", "batch": "A104"}
+}
