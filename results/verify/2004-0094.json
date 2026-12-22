@@ -1,0 +1,44 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The delegations in § 4 písm. k) and § 14 ods. 1 písm. a) cover the whole content of fire-safety requirements for design, construction and use of buildings. Whoever sets a requirement may also set the conditions under which it does not apply; § 99 is such a built-in exception for atypical buildings, it operates in favour of the builder and the ministry is itself the supreme fire-supervision body (§ 26 ods. 1 allows it to reserve particular buildings). Exceptions from technical building requirements are also a familiar institution of building law, which may give a further basis. Against this, §§ 25 to 28, now supplied, contain no power to consent to departures, the delegation speaks of requirements laid down by a generally binding regulation and not by individual consent, and § 99 gives no criteria beyond 'v odôvodnených prípadoch' and no procedure.",
+   "revised_gap_type": "NO_STATUTORY_BASIS",
+   "revised_practical_consequence": "If the Building Act or Act 314/2001 gives no basis, the consent competence is open to challenge: a court could disapply § 99 (Art. 144(1)) or a qualified applicant could bring it before the Constitutional Court (Arts. 125 and 130). The strict requirements of §§ 6, 40, 87 and 88 would then apply without derogation. No automatic nullity; consents already relied on are not affected by themselves.",
+   "human_checks": [
+    "Check the Building Act (50/1976 Zb. and its successor 25/2025 Z. z.) for a provision allowing exceptions from technical requirements laid down by implementing regulations.",
+    "Check § 17 and § 24 of Act 314/2001 (not supplied) for a ministerial power to permit departures.",
+    "Establish how § 99 consents are issued in practice (procedure, appeal, criteria)."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 100 is itself a requirement with objective triggers (random fire load above 180, 100 or 80 kg.m-2 depending on the construction type), within the delegation on building fire-safety requirements. It is applied through competences the act does give: under § 25 ods. 1 písm. b) the supervision authorities (§§ 26 to 28, to which footnote 26 points) assess projects and issue binding statements, and under § 5 písm. a) and § 14 ods. 1 písm. c) owners must obtain fire equipment suited to the fire hazard. The decree only says when the authority may insist on more. The remaining weakness is the open discretion ('môže požadovať') over unspecified 'opatrenia'; none of §§ 25 to 28 confers a free-standing power to impose them.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A builder could contest a demand under § 100 in the building or administrative proceedings, mainly on proportionality and lack of criteria; success on the pure competence point is doubtful where the demand is made as a condition in a binding statement under § 25.",
+   "human_checks": [
+    "Check whether demands under § 100 are made only through binding statements or also by separate orders on existing buildings.",
+    "Check § 24 and § 29 of Act 314/2001 and § 5 písm. a) for the powers of the supervision authorities to impose measures.",
+    "Look for case law of the administrative courts on § 100."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Reference to technical standards for engineering parameters is settled drafting practice; the decree itself states that the requirement applies and only takes the values from identified standards, so the ministry has incorporated them by reference in a promulgated regulation. A regulation referring to an STN can make it binding where the law so provides, and the technical standardisation legislation (not supplied) contemplates such references. The concern that remains: the standards are identified largely through footnotes, are not published in the Zbierka zákonov, are not freely available, and for some matters (§ 4 ods. 1, § 80 ods. 1) carry the whole substance of the requirement.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "A sanctioned builder or owner could argue that a value found only in an STN is not a validly published binding rule; the argument is system-wide and uncertain. Courts would more likely apply the referenced standard as the technical benchmark than strike down the reference. Worth specialist review rather than publication as a gap in authority.",
+   "human_checks": [
+    "Check Act 60/2018 Z. z. on technical standardisation on whether and when a reference in legislation makes an STN binding, and on access to referenced standards.",
+    "Check Slovak Constitutional Court and Supreme Court case law on references to STN in decrees.",
+    "Verify whether the referenced standards are dated or undated references and whether they are accessible free of charge."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V041"
+ }
+}

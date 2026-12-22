@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "'Postup komisie' and 'organizácia práce' can be read to include informing a person who filed a submission, and the sentences are permissive, burden nobody and serve the purpose of § 26a. That covers 'usmernenie' and information about associations, but not free legal aid to consumers and legal aid to associations: these are new public services and competences that § 26a ods. 1 and 2 (requesting terms, submissions to associations and authorities) do not contain. Moreover, the material shows that Act 250/2007, including § 26a, was repealed by Act 108/2024 (last day in force 30 June 2024), so today no supplied delegation supports the provision at all.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Unless Act 108/2024 keeps the commission and this decree in force by a transitional or new enabling provision, the decree (including the legal-aid sentences) has lost its statutory basis and is obsolete; it should not be applied and calls for express repeal. Before the repeal of Act 250/2007, the legal-aid sentences exceeded the delegation. Little practical harm, since no duty is imposed on private persons.",
+   "human_checks": [
+    "Check Act 108/2024 Z. z. (repealing and transitional provisions, any provision on the commission) and whether it repealed Decree 406/2008 or gave it a new basis.",
+    "Check in Slov-Lex whether Decree 406/2008 is still formally in force and whether the commission still operates.",
+    "If the commission continues under a new act, check whether that act provides for legal aid to consumers and associations."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V041"
+ }
+}

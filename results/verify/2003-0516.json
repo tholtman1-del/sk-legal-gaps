@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The reference is a drafting leftover, not an absence or excess of authority: § 35 ods. 5 of Act 190/2003 fully covers the subject. § 5 ods. 1 písm. f) still states the substantive duty ('zaslepí sa'), and § 2 ods. 1 as amended by 187/2016 sends the reader to the technical specifications of Annex I to Regulation (EU) 2015/2403, which deal with rendering revolver chambers unusable; the reference can be read purposively as pointing to those specifications. Against this, § 2 ods. 1 has no písm. c) at all, and the EU regulation is written for deactivation, not for cutaway models, so the method for the uncut chambers is only reachable by interpretation.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "A technical defect (dead cross-reference) to be corrected by the Office by amendment. The duty to plug the uncut chambers remains; a gunsmith can follow the EU deactivation specification. Sanctioning someone only for the chosen plugging method would be doubtful, but no constitutional or authority issue arises.",
+   "human_checks": [
+    "Check in Slov-Lex that 187/2016 removed písmená a) to c) from § 2 ods. 1 while leaving § 5 ods. 1 písm. f) unchanged.",
+    "Check what Annex I to Regulation (EU) 2015/2403 (as amended by 2018/337) prescribes for revolver chambers.",
+    "Check for any later amendment of the decree or of § 35 of Act 190/2003 (or a replacement firearms act) affecting this provision."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V041"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 9 ods. 12 of Act 469/2002 still delegates the details 'o určovaní a platení úhrad, o ich možnom znížení', and the decree was intra vires when issued in 2003, when § 9 fixed only ranges and a reduction of the application fee 'až o 25 % najmä' in named cases. § 6 ods. 1 and 2 can be read harmoniously (the ministry and the contract merely state the statutory amount). This rescues § 6, but not § 5: the later wording of § 9 ods. 4-10 fixes the application fee at 165 eur, the annual fee at 400/200/100 eur and lists the reductions of the application fee exhaustively (15 %). Discretionary criteria for setting the amount, a 'minimálna výška úhrady', 25 % reductions for developing countries and a 15 % annual reduction for EMS organisations cannot coexist with that. A power to regulate details of reductions cannot add reductions to statutory fixed sums.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "The statute prevails as the higher norm (and the later one): § 5 ods. 1-4 are obsolete and should not be applied; § 6 ods. 1-2 are largely harmless if read as referring to the statutory sums. A licensee claiming a decree reduction would probably be refused; a court could disapply the provision or, under Art. 144(2), refer it to the Constitutional Court. No automatic nullity. Low financial stakes; main effect is legal uncertainty.",
+   "human_checks": [
+    "Confirm the current consolidated wording of § 9 ods. 4-10 of Act 469/2002 and the date it changed to fixed sums.",
+    "Check whether transitional provisions of the amending act keep the old fee rules for contracts or applications predating it.",
+    "Confirm the decree has not been amended or repealed after the 20070601 version.",
+    "Check § 5 ods. 5 and § 6 ods. 4 (EU ecolabel fees) against Regulation (EC) No 66/2010, which now governs those fees."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V041"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 20 ods. 5 delegates both the 'rozsah' of the costs and their calculation, and 'zahŕňajú' could be read as naming a minimum rather than a closed list. The fixed component of the heat price covers the supplier's fixed costs planned for the whole year; when a customer leaves, those costs are stranded and would otherwise move to the remaining customers, so the regulator may see them as arising directly from the disconnection. The defence is not persuasive enough: the second sentence defines the heads as costs arising directly from the physical disconnection (meter removal, blanking, rebalancing, as in § 2 ods. 1) and unamortised assets (already covered by § 2 ods. 3 to 5). The whole year's fixed payment with reasonable profit is neither, is charged regardless of the date of disconnection, and the decree's own label cannot bring it within the statutory words.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The exit payment under § 20 ods. 3 is raised by an item the Act does not provide. A customer could dispute it with the supplier in civil proceedings, where the court may disapply the rule or refer it (Art. 144), and entitled applicants could petition the Constitutional Court (Arts. 125 and 130), which could declare § 2 ods. 2 non-conforming. Until then the provision applies.",
+   "human_checks": [
+    "Check the current consolidated text of § 20 ods. 5 of Act 657/2004 and the explanatory memorandum to the amendment that added the second sentence, especially whether the fixed price component was contemplated.",
+    "Check whether predecessor Decree 283/2010 contained the same item and whether any court or the prosecutor challenged it.",
+    "Check the price-regulation decree 312/2022 (or successor) on how the fixed component for the year of disconnection is otherwise billed, to assess double payment with § 2 ods. 3 and with the ordinary heat invoice.",
+    "Check whether the Office's reading of 'zahŕňajú' as non-exhaustive has any support."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V041"
+ }
+}
