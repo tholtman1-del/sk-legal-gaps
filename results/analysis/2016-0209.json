@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation government regulation (consolidated as of 24 November 2020) transposing Directive 2013/35/EU: exposure limit and action values for electromagnetic fields, permitted derogations, risk assessment, preventive measures, information and training, health surveillance, operating rules and reporting.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany pracovníkov na pracovisku",
+   "notes": "Valid power addressed to the Government; subject matter is worker protection and transposition of Directive 2013/35/EU. § 2 ods. 2 of Act 19/2002 excludes limits of fundamental rights and matters reserved to statute. Amendment 334/2020 cites the same power."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 124/2006 and Act 355/2007 (including §§ 15 and 16 on competence certificates, which footnote 6 invokes for the restriction in § 4 ods. 4 on who may assess or measure exposure) were not supplied. That restriction and the operating-rules duty in § 9 are national additions that appear to rest on those Acts; this could not be verified. § 3 ods. 6 písm. c) provides that a temporary exceedance may be permitted without naming the permitting body, a drafting weakness rather than a gap of authority. Prílohy č. 1 to č. 3 (limit and action values) were not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A136"
+ }
+}

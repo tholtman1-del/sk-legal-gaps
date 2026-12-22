@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the National Security Authority (consolidated as of 1 April 2016) on cryptographic protection of information: certification of cipher devices, approval for operation, use and transport, registration, use of cipher materials, proof of professional competence, register of cipher personnel, and establishment and dissolution of departmental cipher bodies.",
+ "basis_assessment": [
+  {
+   "citation": "§ 69 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o certifikácii a schvaľovaní do prevádzky systémov a prostriedkov šifrovej ochrany informácií, ich použití, nasadení, preprave a evidencii, používaní šifrových materiálov, evidenciách zamestnancov, overovaní ich odbornej spôsobilosti a zriaďovaní rezortného šifrového orgánu",
+   "notes": "Valid and still existing delegation addressed to the issuer; it covers nearly all of the decree. Amendment 136/2016 cites the same provision."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 4",
+   "regulation_quote": "Za prenos utajovaných skutočností technickými prostriedkami6) sa nepovažuje prenos vnútri chráneného priestoru.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 69 zákona č. 215/2004 Z. z.",
+   "delegation_quote": "podrobnosti o certifikácii a schvaľovaní do prevádzky systémov a prostriedkov šifrovej ochrany informácií, ich použití, nasadení, preprave a evidencii, používaní šifrových materiálov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence is not a detail of how cipher devices are certified, used, transported or recorded. It determines what does not count as transmission of classified information by technical means, a concept which footnote 6 attributes to § 6 ods. 3 of the Act. Its effect is to take transmission inside a protected area outside that statutory concept and therefore outside whatever protection the Act attaches to it. No delegation in the supplied list empowers the Authority to narrow a statutory term. The finding depends on the wording of § 6 ods. 3, which was not supplied: if the Act itself limits the rule to transmission outside protected areas, the sentence merely restates it.",
+   "practical_consequence": "Bodies handling classified information could send it unencrypted inside a protected area in reliance on the decree. A person sanctioned for, or harmed by, such transmission could argue that the carve-out is ultra vires; a court would have to apply the Act (Art. 144(2) of the Constitution allows a referral to the Constitutional Court), and a petition under Art. 130 could seek loss of effect of the sentence.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 6 ods. 3, § 60, §§ 66 to 68 and § 70 of Act 215/2004 were not supplied, so the statutory meaning of transmission by technical means, the allocation of certification competence between the Authority and departmental cipher bodies (§ 2 ods. 2, 3, 19, 21) and the data listed for the personnel register (§ 8 ods. 3, including rodné číslo, a matter normally requiring a statutory basis) could not be checked. § 10 on dissolving a departmental cipher body is not expressly within 'zriaďovaní'; it was not flagged because it is an internal organisational counterpart of establishment. § 9 ods. 5 on registering classified documents would also fit the uncited administrative-security delegation in § 6 ods. 10.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A136"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation government regulation (consolidated as of 15 July 2026) transposing Directive 2004/37/EC as amended and Directive (EU) 2024/869: protection of employees against carcinogenic, mutagenic and reprotoxic agents, risk assessment, substitution and exposure reduction, limit values, approval of activities, protective measures, information, health surveillance, records and retention.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany pracovníkov na pracovisku",
+   "notes": "Valid power addressed to the Government; subject matter is worker protection and transposition of EU directives. § 2 ods. 2 of Act 19/2002 excludes limits of fundamental rights and matters reserved to statute. Amendment 186/2026 cites the same power."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 355/2007, Act 124/2006 and the Labour Code were not supplied. National additions rest, according to the footnotes, on statute: the approval of activities in § 6 on § 13 ods. 4 písm. f) of Act 355/2007 and the medical examinations on §§ 30a and 30e. The bans in § 3 ods. 4 (persons under 18; pregnant, post-partum and breastfeeding women) restate or parallel the prohibited-work rules made under the Labour Code (cf. NV 272/2004), which was not checked in detail. The ban in § 3 ods. 5 on using these agents in teaching at primary and secondary schools, and the approval condition for research and development certificate holders, go beyond Directive 2004/37/EC and partly beyond employee protection (pupils); they were not flagged because the ban also protects school staff and a basis in Act 355/2007 could not be excluded on the material supplied, but the point is worth checking. Footnote 2 still refers to NV 253/2006 on asbestos, apparently replaced by NV 185/2026. Prílohy č. 2 and č. 3 (limit values and exposure equivalents) were not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A136"
+ }
+}

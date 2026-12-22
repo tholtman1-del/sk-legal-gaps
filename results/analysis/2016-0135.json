@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Decree of the National Security Authority (consolidated as of 1 July 2025) on the examination of security officers: scope and conduct of the exam, pass mark, five-year validity of the confirmation and its extension by periodic training, notification of appointments, special rules for intelligence services and police, and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 9 ods. 2 zákona č. 215/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národný bezpečnostný úrad",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o skúške bezpečnostného zamestnanca",
+   "notes": "Valid and still existing delegation addressed to the issuer. It is limited to details of the examination; § 9 ods. 1 makes the confirmation of having passed it a precondition for the function without any time limit. Amendment 127/2025 cites the same provision."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 4, § 3 ods. 1 až 3, § 5 ods. 3 a § 5a",
+   "regulation_quote": "vykonal skúšku úspešne a úrad vydá potvrdenie, ktorého platnosť je päť rokov.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 9 ods. 2 zákona č. 215/2004 Z. z.",
+   "delegation_quote": "Úrad ustanoví všeobecne záväzným právnym predpisom podrobnosti o skúške bezpečnostného zamestnanca.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 9 ods. 1 of the Act requires only a 'potvrdenie úradu o absolvovaní skúšky bezpečnostného zamestnanca' as a precondition for performing the function; it sets no expiry and no continuing-training condition. The decree limits the confirmation to five years, makes its extension depend on training 'každé dva roky' (§ 3 ods. 1), required holders of earlier confirmations to retrain (§ 5 ods. 3) and requires holders of confirmations issued before 1 July 2025 to sit a new examination by 31 December 2026 (§ 5a). These are conditions for keeping eligibility for the function, not details of how the examination is held.",
+   "practical_consequence": "A security officer or staff member of a special unit whose confirmation expires under the decree, and who is therefore removed or not appointed, could argue in a labour or service dispute that the statute imposes no expiry; the court could disapply the rule or refer it (Art. 144(2)), and a petition under Art. 130 could seek loss of effect. Employers, public and private, handling classified information are affected.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 2 ods. 8",
+   "regulation_quote": "Vedúci oznamuje úradu prostredníctvom špecializovaného portálu najneskôr do siedmich dní písomné poverenie zamestnanca na plnenie úloh vyplývajúcich zo zákona",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 9 ods. 2 zákona č. 215/2004 Z. z.",
+   "delegation_quote": "Úrad ustanoví všeobecne záväzným právnym predpisom podrobnosti o skúške bezpečnostného zamestnanca.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision imposes on the head of a body, which by § 1 ods. 3 includes the statutory organ of a private legal person, a duty with a seven-day deadline to notify the Office of the appointment of a security officer and of its change or end. It does not concern the examination, and neither § 9 ods. 2 nor the other delegations supplied cover a reporting duty (§ 6 ods. 10 is not cited and covers only 'podrobnosti' of the security areas).",
+   "practical_consequence": "A head of a body or a company's statutory organ sanctioned for failing to notify could contest the duty as lacking a statutory basis (Art. 2(3) and Art. 13(1)(a) of the Constitution), unless the Act itself contains it.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 9 of Act 215/2004 and the list of its delegations were supplied. If another provision of the Act (for example the duties of the head of a body) sets the validity of the confirmation or a duty to notify appointments, the findings fall away; this should be checked. After amendment 127/2025 inserted industrial security as § 1 ods. 2 písm. e), § 5 ods. 2 still converts earlier cryptography certificates into confirmations for 'písm. e)', although cryptography is now písm. f), an apparent drafting error (NBÚ decree 340/2004 § 7 footnote 8a repeats the old letter).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A136"
+ }
+}

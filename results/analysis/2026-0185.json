@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation government regulation transposing Directive 2009/148/EC as amended by Directive (EU) 2023/2668: protection of employees against asbestos, risk assessment and exposure limits, notification, prohibitions, exposure reduction, measurement, demolition and removal work, training, information, health surveillance and registers.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Aproximačné nariadenia v oblasti ochrany pracovníkov na pracovisku",
+   "notes": "Valid power addressed to the Government; subject matter is worker protection and transposition of the asbestos directive. § 2 ods. 2 of Act 19/2002 excludes limits of fundamental rights and matters reserved to statute."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 355/2007 (in particular § 41 on authorisations, notification and training, to which footnotes 8 to 11 refer), Act 124/2006 and the text of Directive 2009/148/EC were not supplied. The authorisation requirement and notification duty are tied by footnote to § 41 of Act 355/2007; whether every item listed in § 3 ods. 1 (including the responsible person's permanent address) matches the statute could not be checked. Point outside statutory authority but worth an EU-law check: § 5 ods. 3 and § 10 ods. 4 switch off the protective measures of § 5 ods. 2 and the information on measurement results and limit exceedances for sporadic low-intensity work; from general knowledge of the Directive (not supplied, to be verified) its derogation for such work covers only notification, health surveillance and registers. § 4 ods. 2 is also drafted so widely that it lifts all the prohibitions of § 4 ods. 1 for demolition and removal work.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A136"
+ }
+}
