@@ -1,0 +1,52 @@
+{
+ "regulation_summary": "Ministry decree implementing the Water Act: identification of surface and groundwater bodies, monitoring programmes, monitoring and assessment of water quantity, quality and status, water balance, reporting of data on abstractions and discharges, water records; 14 annexes (lists of water bodies and types, status classification, mapping, EU transposition).",
+ "basis_assessment": [
+  {
+   "citation": "§ 81 ods. 2 písm. a) zákona č. 364/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry responsible under the Water Act (the issuer)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of detecting, monitoring and assessing quantity, quality and regime of surface and ground water, water balance, assessment of impacts on water quality, water records (§ 4 až 4c, § 6 a 29)",
+   "notes": "Covers the bulk of the decree (§§ 2 to 19, 21, 23 to 25). It gives details of assessment, but the classification of good status/potential and the criteria for groundwater status are separately reserved to the Government by § 81 ods. 1 písm. f) to i). Parts on heavily modified and artificial water bodies and environmental objectives (§ 2 ods. 6, § 11 ods. 1, príloha č. 3) sit at least as close to the uncited § 81 ods. 2 písm. b); not flagged because characterisation of water bodies can reasonably be read into písm. a)."
+  },
+  {
+   "citation": "§ 81 ods. 2 písm. c) zákona č. 364/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry responsible under the Water Act (the issuer)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "method and scope of reporting data on abstractions of surface, ground and special water and on discharges of waste water (§ 6)",
+   "notes": "Covers §§ 20 and 22. Reporting of discovered groundwater sources (§ 21) and of reservoir data (§ 20 ods. 5) is also supported by písm. a) (records and water balance, § 6)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 16 ods. 4, 5, 8 a 9",
+   "regulation_quote": "Dobrý chemický stav je stav, keď chemické zloženie útvaru podzemnej vody spĺňa tieto požiadavky",
+   "gap_type": "WRONG_ISSUER",
+   "closest_delegation": "§ 81 ods. 2 písm. a) zákona č. 364/2004 Z. z.",
+   "delegation_quote": "Nariadenie, ktoré vydá vláda, ustanoví ... h) kritériá hodnotenia kvantitatívneho stavu útvaru podzemných vôd a klasifikáciu kvantitatívneho stavu útvaru podzemných vôd (§ 4c ods. 7), i) kritériá hodnotenia chemického stavu útvaru podzemných vôd a klasifikáciu chemického stavu podzemných vôd (§ 4c ods. 10)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 16 itself divides quantitative and chemical status of groundwater bodies into 'dobrý' and 'nevyhovujúci' and lays down the conditions a body must meet to be in good status. These are the classification and assessment criteria that § 81 ods. 1 písm. h) and i) reserve to a Government regulation. The ministry's power in § 81 ods. 2 písm. a) covers only details of detection, monitoring and assessment and cannot displace the specific allocation to the Government. Government Regulation 416/2011 later defined the assessment of chemical status but refers back (footnote 1) to § 16 ods. 9 of this decree for the requirements of good chemical status, so the substantive definition still rests on the decree.",
+   "practical_consequence": "Affects water abstractors and polluters where a permit decision, programme of measures or river basin plan relies on a body being classified as in poor status. A party to such proceedings could argue in an administrative action that the criteria come from the wrong issuer; the court could refer the question under Art. 144(2), and the provisions could lose effect under Art. 125. The criteria largely mirror Directives 2000/60/EC and 2006/118/EC, so the substance would probably be re-enacted by the Government with little change.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 10 ods. 5, § 11 ods. 6, prílohy č. 10 a 12",
+   "regulation_quote": "Definovanie klasifikácie ekologického stavu útvarov povrchovej vody je uvedené v prílohe č. 10.",
+   "gap_type": "WRONG_ISSUER",
+   "closest_delegation": "§ 81 ods. 2 písm. a) zákona č. 364/2004 Z. z.",
+   "delegation_quote": "Nariadenie, ktoré vydá vláda, ustanoví ... f) klasifikáciu dobrého ekologického stavu a dobrého chemického stavu povrchových vôd (§ 4a ods. 6), g) klasifikáciu dobrého ekologického potenciálu povrchových vôd (§ 4a ods. 8)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Annexes 10 and 12 define what counts as very good, good and moderate ecological status and maximum, good and moderate ecological potential (annex 10 also sets a procedure with safety factors for deriving environmental quality standards). Classification of good status and good potential is expressly assigned to a Government regulation. The counter-argument is that the annexes only give assessment details under § 81 ods. 2 písm. a) and reproduce Annex V of Directive 2000/60/EC alongside the Government's classification in Regulation 269/2010, to which § 10 ods. 4 refers.",
+   "practical_consequence": "Relevant to operators whose water permits depend on the status of a water body. The defect could be raised in an administrative action against such a decision with a referral under Art. 144(2). The likely practical effect is small, because the Government regulation and EU law would still supply the classification.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The text of §§ 4 to 4c, 6, 11 and 29 of Act 364/2004 was not supplied (only § 4c ods. 14 and 20 and § 4b ods. 4). If § 4a or § 4c itself defines good status in the same words, the decree would merely restate the statute and the findings would fall away. Government Regulation 269/2010 was not supplied. Large parts of the table in annex 2 (list of water bodies) were shortened in the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A042"
+ }
+}

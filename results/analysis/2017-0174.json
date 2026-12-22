@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation designating all surface water bodies in Slovakia as sensitive areas and agricultural land in listed municipalities as vulnerable areas; repeals Regulation 617/2004; transposes Directive 91/676/EEC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 81 ods. 1 písm. b) zákona č. 364/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "sensitive areas and vulnerable areas (§ 33 a 34)",
+   "notes": "§ 1 and § 2 do exactly what is delegated: designate sensitive areas (§ 33) and vulnerable areas (§ 34). The consequences for dischargers and farmers follow from the statute and other regulations, not from new duties in this text."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 33 and 34 of Act 364/2004 were not supplied, so the statutory criteria for designation (including whether all surface water bodies may be designated) could not be checked. The list of municipalities (annex 1) and the map (annex 2) are not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A042"
+ }
+}

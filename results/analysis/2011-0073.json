@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Environment decree on identifying significant and sustained upward trends in pollutant concentrations in groundwater and the procedure for reversing them (data, statistical method, starting point for reversal at 75 % of quality standards and threshold values); transposes Directive 2006/118/EC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 81 ods. 2 písm. m) zákona č. 364/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry (here the Ministry of Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of determining significant and sustained upward trends of pollutant concentrations in groundwater and procedures for their reversal (§ 4c ods. 20)",
+   "notes": "Matches § 4c ods. 20, which expressly leaves both the determination of trends and the reversal procedures to this decree. All of §§ 2 to 4 fall within it, including the monitoring design requirement in § 2 ods. 2 and the reversal starting point in § 4."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 15 and annex 1a of Act 364/2004 and Government Regulation 282/2010 were not supplied in full.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A042"
+ }
+}
