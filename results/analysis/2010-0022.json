@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Decree of the Geodesy, Cartography and Cadastre Authority issuing office rules for cadastral offices and cadastral administrations: receipt and registration of submissions, registers, files, reconstruction of lost files, dispatch, archiving and access to stored files.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16 ods. 4 zákona NR SR č. 162/1995 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Úrad geodézie, kartografie a katastra Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on the organisation of work and on the keeping and handling of files at cadastral offices and cadastral administrations.",
+   "notes": "Valid when issued and effective. According to the automatic check the delegation now sits, reworded, in § 80 ods. 1, so the basis survives."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 ods. 3 druhá veta",
+   "regulation_quote": "Tlačová podoba podania podľa odseku 1 doručeného po pracovnom čase, v sobotu, nedeľu alebo v deň pracovného pokoja sa označí odtlačkom prezentačnej pečiatky s dátumom nasledujúceho pracovného dňa.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 16 ods. 4 zákona č. 162/1995 Z. z.",
+   "delegation_quote": "Podrobnosti o organizácii práce a o úschove spisov a manipulácii s nimi na katastrálnych úradoch a správach katastra ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The stamp date is the date entered as 'Doručené' in the registers (§ 12 ods. 2). The rule therefore moves the officially recorded date of receipt of a fax submission to the next working day, which can bear on whether a statutory time limit was met and on the order of submissions. Organisation of work and file handling do not include determining when a submission counts as delivered.",
+   "practical_consequence": "A person whose fax filing made after office hours on the last day of a time limit is treated as late could challenge the decision before the administrative court, which would apply the statutory rules on time limits and could refer the sentence under Art. 144 ods. 2. Fax filing is now marginal.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 20 ods. 4",
+   "regulation_quote": "katastrálny úrad alebo správa katastra vykoná potrebné zistenia na rekonštrukciu obsahu výrokovej časti rozhodnutia; najmä vypočuje svedkov, znalcov, prípadne vykoná iné dôkazy",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 16 ods. 4 zákona č. 162/1995 Z. z.",
+   "delegation_quote": "Podrobnosti o organizácii práce a o úschove spisov a manipulácii s nimi na katastrálnych úradoch a správach katastra ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Physical reconstruction of a lost file from registers and copies is file handling. Establishing the content of the operative part of a lost decision by hearing witnesses and experts and taking other evidence is an evidentiary procedure capable of affecting parties' property rights, with no provision for their participation or remedy, and goes beyond keeping and handling files.",
+   "practical_consequence": "A party disputing a reconstructed ruling could argue in administrative-court proceedings that the reconstruction has no statutory procedure and does not bind them; the court could disregard it or refer the provision under Art. 144 ods. 2. Cases are likely very rare.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only the 2009 wording of the cited act was supplied; the current § 80 ods. 1 was not, so whether it still covers the whole subject matter was not checked. The decree addresses katastrálne úrady and správy katastra, which to my knowledge were since abolished and their tasks moved to district offices; the legislation doing so was not supplied, so obsolescence is not reported as a finding. The Administrative Procedure Code (71/1967), which may govern the matters in § 5 ods. 3, § 20 and the form of the decision counterpart in § 23, and the rest of Act 162/1995 (e.g. return of attachments, § 17 ods. 6) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A126"
+ }
+}

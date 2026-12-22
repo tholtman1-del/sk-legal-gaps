@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation of December 1998 repealing Government Regulation 3/1998 on the qualitative indicators, adequacy of wage growth, levy amount and related details of wage regulation for 1998.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17a ods. 6 zákona č. 1/1992 Zb. v znení zákona č. 248/1997 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Qualitative indicators, adequacy of wage growth, levy amount, data for its calculation, due date, payment method and assessed periods.",
+   "notes": "The power to regulate these matters includes repealing the regulation that did so. The regulation contains only a repeal and an entry-into-force clause."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether repeal without replacement, near the end of 1998, was compatible with the mandatory wording of § 17a ods. 6 ('ustanoví') while § 17a ods. 1 still imposed the levy duty depends on later amendments of Act 1/1992 that were not supplied. It is a repeal in favour of employers and is spent; Act 1/1992 was repealed by 311/2001, which does not create a current gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A126"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree laying down the material and technical conditions for using technical monitoring devices (personal identification device, presence control, location, proximity warning, alcohol monitoring and voice verification equipment) under Act 78/2015.",
+ "basis_assessment": [
+  {
+   "citation": "§ 12 ods. 1 zákona č. 78/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Materiálno-technické podmienky použitia technických prostriedkov.",
+   "notes": "§§ 2–7 each only list technical conditions (power, network, satellite signal, connectivity, placement, attachment to the body) for one type of device, squarely within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 78/2015 §§ 4–11 (device definitions) were not supplied; nothing in the decree appears to depend on them beyond naming the devices.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A126"
+ }
+}

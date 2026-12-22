@@ -1,0 +1,60 @@
+{
+ "regulation_summary": "Ministry of Justice Office Rules for insolvency administrators (správcovia): organisation, marking and opening hours of the office, receipt and service of documents, administrators' written instruments, the electronic case file and auxiliary records, inspection of the file and transitional rules (consolidated version of 1 October 2025).",
+ "basis_assessment": [
+  {
+   "citation": "§ 38 písm. a) zákona č. 8/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "podrobnosti o náležitostiach a vedení spisu, registrov a ďalších evidenčných pomôcok, spisového prehľadu, o vedení kancelárie správcu a o jej označení a technickom vybavení",
+   "notes": "Covers the bulk of the decree (office, files, registers)."
+  },
+  {
+   "citation": "§ 38 písm. c) zákona č. 8/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Ďalšie podrobnosti o údajoch zapisovaných do zoznamu správcov.",
+   "notes": "Covers § 2 ods. 4 and notification of changes to listed data."
+  },
+  {
+   "citation": "§ 38 písm. d) zákona č. 8/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o používaní programových a technických prostriedkov určených ministerstvom.",
+   "notes": "Cited by amendment 204/2022."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 prvá veta",
+   "regulation_quote": "Ak sa má ministerstvu oznámiť určitá skutočnosť alebo urobiť voči nemu iný úkon, urobí sa tak do troch dní, odkedy nastala skutočnosť, ktorá je toho dôvodom, ibaže všeobecne záväzný právny predpis ustanovuje alebo ministerstvo určilo inú lehotu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 38 písm. a) and c) zákona č. 8/2005 Z. z.",
+   "delegation_quote": "ďalšie podrobnosti o údajoch zapisovaných do zoznamu správcov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence sets a general three-day time limit for every notification or other act vis-à-vis the Ministry, not only those concerning the office, files, registers or data in the list of administrators, and lets the Ministry set another limit individually. No clause of § 38 delegates general procedural deadlines for administrators' dealings with the Ministry. Applied to list data and office matters (second sentence) it is covered; the residual general rule goes beyond.",
+   "practical_consequence": "An administrator sanctioned in supervisory or disciplinary proceedings for missing the three-day limit on a matter unrelated to the office or the list could challenge it in the administrative court, which could refer the provision to the Constitutional Court (Art. 144 ods. 2). The likely effect is limited to disregarding the default deadline.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 25",
+   "regulation_quote": "Správca vydá na požiadanie tomu, kto to potrebuje na uplatnenie alebo bránenie práva, výpis alebo potvrdenie o skutočnostiach známych zo spisu, ak to nepoškodí oprávnené záujmy dlžníka (úpadcu) alebo účastníkov konania, a ak takýto výpis alebo potvrdenie nemožno získať v insolvenčnom registri.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 38 písm. a) zákona č. 8/2005 Z. z.",
+   "delegation_quote": "podrobnosti o náležitostiach a vedení spisu, registrov a ďalších evidenčných pomôcok, spisového prehľadu, o vedení kancelárie správcu a o jej označení a technickom vybavení",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision gives any person who needs it to assert or defend a right a claim to an extract or certificate from the administrator's file and imposes a matching duty, with a balancing test against the interests of the debtor and parties. This governs third parties' access to information, not the particulars or keeping of the file or the running of the office.",
+   "practical_consequence": "A debtor whose data were disclosed, or a person refused a certificate, could contest the decree as a basis for the right or duty before an ordinary or administrative court, which could refer it under Art. 144 ods. 2. A court may well read it as an incident of file keeping or find a basis in Act 7/2005.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 8/2005 (other than § 38) and Act 7/2005 were not supplied; either may contain a statutory basis for the duty in § 25, a notification deadline (§ 3), or the rules on the number of offices and opening hours in § 2 ods. 2 (in particular that a natural-person administrator may have one office), and on depositing cash of the estate (§ 9). § 2 ods. 2 and § 9 were not flagged for that reason. §§ 7 and 7a referred to in § 29a are not in the consolidated text supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A126"
+ }
+}

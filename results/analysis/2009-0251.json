@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation providing one-off extraordinary compensation for injury or death suffered in connection with assistance given to the Police Force: EUR 1,660–35,000 to the injured person and up to EUR 35,000 to persons dependent on a deceased helper.",
+ "basis_assessment": [
+  {
+   "citation": "§ 78 ods. 2 zákona NR SR č. 171/1993 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "In which cases and to what extent the injured person gets a one-off extraordinary compensation beside labour-law claims, and the survivors' one-off compensation is increased, including when it may be granted to persons dependent on the victim for maintenance.",
+   "notes": "§ 1 falls under písm. a); § 2 under písm. b)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Labour-law compensation rules referred to by § 78 ods. 2 were not supplied; they do not appear necessary for this assessment.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A126"
+ }
+}
