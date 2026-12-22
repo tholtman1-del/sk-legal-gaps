@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "mode": "session",
+    "batch": "A041"
+  },
+  "regulation_summary": "Government regulation setting threshold values for groundwater pollutants and pollution indicators for assessing the chemical status of groundwater bodies, and the list of groundwater bodies (quaternary, pre-quaternary and geothermal).",
+  "basis_assessment": [
+    {
+      "citation": "§ 81 ods. 1 písm. k) zákona č. 364/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Government of the Slovak Republic ('vláda')",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "'hodnoty prahových hodnôt a zoznam útvarov podzemných vôd (§ 4c ods. 12)'.",
+      "notes": "Covers § 1 and both annexes. According to the automatic check, the delegation is now § 81 ods. 1 písm. j) (98 % identical), so the basis survives."
+    }
+  ],
+  "findings": [],
+  "limitations": "The text of § 4c ods. 12 of Act No. 364/2004 was not supplied. § 4c ods. 14 says the ministry 'ustanoví' threshold values while the list is laid down by a regulation under § 81 ods. 1 písm. k), which is addressed to the government; the government regulation matches that enabling clause, so no issuer defect was flagged. Parts of the annex tables are omitted in the supplied text; numerical values were not checked."
+}

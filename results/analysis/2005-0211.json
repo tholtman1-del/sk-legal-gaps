@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "mode": "session",
+    "batch": "A041"
+  },
+  "regulation_summary": "Decree of the Ministry of the Environment listing water-management-significant watercourses (Annex 1) and water-supply watercourses (Annex 2), with inclusion criteria and the rules defining the start, end and catchment of a water-supply watercourse.",
+  "basis_assessment": [
+    {
+      "citation": "§ 81 ods. 3 zákona č. 364/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of the Environment of the Slovak Republic ('ministerstvo')",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "'Zoznam vodohospodársky významných vodných tokov a vodárenských vodných tokov' (§ 44).",
+      "notes": "Covers both annexes; the criteria in § 1(2) and the delimitation in § 2(2)-(3) are ancillary to drawing up and reading the list."
+    }
+  ],
+  "findings": [],
+  "limitations": "The text of § 44 (and of provisions such as § 31 that may attach restrictions to catchments of water-supply watercourses) of Act No. 364/2004 was not supplied, so it could not be checked whether the inclusion criteria in § 1(2) and the definition of the catchment ('povodie vodárenského vodného toku') in § 2(3) match the act. Most rows of both annex tables are omitted in the supplied text and were not reviewed."
+}

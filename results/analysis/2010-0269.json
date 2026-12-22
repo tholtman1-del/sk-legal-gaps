@@ -1,0 +1,64 @@
+{
+  "_meta": {
+    "mode": "session",
+    "batch": "A041"
+  },
+  "regulation_summary": "Government regulation on requirements for achieving good water status: surface-water quality requirements and objectives, classification of good ecological and chemical status and ecological potential, pollution limit values for sewage, municipal, special and industrial waste water, requirements for discharges from storm overflows and surface runoff, sampling and compliance assessment, with annexes.",
+  "basis_assessment": [
+    {
+      "citation": "§ 81 ods. 1 písm. a) zákona č. 364/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Government of the Slovak Republic ('vláda')",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Requirements and quality objectives for surface water intended for drinking-water abstraction, irrigation and fish life, and the extent of monitoring.",
+      "notes": "Covers §§ 2-3 and Annexes 1-3."
+    },
+    {
+      "citation": "§ 81 ods. 1 písm. c) zákona č. 364/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Government of the Slovak Republic ('vláda')",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Limit values for sewage, municipal waste water and special waters discharged to surface or ground water, and requirements for discharges from overflow structures and surface runoff.",
+      "notes": "Covers §§ 5, 6 and 9 and related annexes."
+    },
+    {
+      "citation": "§ 81 ods. 1 písm. d) zákona č. 364/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Government of the Slovak Republic ('vláda')",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Limit values for industrial waste water with harmful, especially harmful, priority and hazardous substances discharged to surface water.",
+      "notes": "Covers §§ 5, 7, 8 and Annexes 6, 9-11 as far as they concern limit values and their assessment."
+    },
+    {
+      "citation": "§ 81 ods. 1 písm. f) zákona č. 364/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Government of the Slovak Republic ('vláda')",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Classification of good ecological and good chemical status of surface water (§ 4a ods. 6).",
+      "notes": "Covers § 4 and Annexes 12 and 14."
+    },
+    {
+      "citation": "§ 81 ods. 1 písm. g) zákona č. 364/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Government of the Slovak Republic ('vláda')",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Classification of good ecological potential of surface water (§ 4a ods. 8).",
+      "notes": "Covers § 4 and Annex 13."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 5 ods. 23, third and fourth sentences",
+      "regulation_quote": "Pri prekročení indikatívnej hodnoty ekotoxicity ten, kto vypúšťa priemyselné odpadové vody a osobitné vody, zabezpečí identifikáciu látok spôsobujúcich prekročenie indikatívnej hodnoty ekotoxicity.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 81 ods. 1 písm. d) zákona č. 364/2004 Z. z.",
+      "delegation_quote": "limitné hodnoty znečistenia priemyselných odpadových vôd s obsahom škodlivých látok, obzvlášť škodlivých látok, prioritných látok a rizikových látok vypúšťaných do povrchových vôd",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The cited delegations (písm. c) and d)) authorise limit values (and, for overflows and runoff, discharge requirements). § 5(23) calls the ecotoxicity value only indicative and attaches to its exceedance an independent duty on the discharger to find out which substances caused it. That is an investigative duty, not a limit value. It could still be an implementation of a statutory monitoring or discharger duty under Art. 120(1) of the Constitution, but no such provision was supplied.",
+      "practical_consequence": "A discharger of industrial waste water required or sanctioned for failing to identify the substances (a potentially costly laboratory exercise, in force from 1 January 2011) could object that the duty has no statutory footing (Art. 13(1)(a) Constitution), and a court could refer the question under Art. 125(1)(b) / Art. 144(2). Emission limits set in permits would remain unaffected.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "The substantive provisions of Act No. 364/2004 on discharges (§§ 6, 36-38 and related) were not supplied. They decide whether the duty in § 5(23), the measurement duty in § 5(21) (certified meter), the discharger's minimum sampling frequency in § 5(19), the separate treatment at source in § 5(7) and the authority's power to set stricter values in § 5(4) implement statutory rules; apart from § 5(23) these were treated as such and not flagged. Most annex tables (Annexes 1-3, 5, 6, 10, 12, 13) are not reproduced ('Prevziať prílohu') and were not reviewed."
+}

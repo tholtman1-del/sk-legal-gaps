@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "mode": "session",
+    "batch": "A041"
+  },
+  "regulation_summary": "Decree of the Ministry of the Environment with details on the use of the hydropower potential of watercourses: purpose and scope, definitions, planning of its use, binding conditions under § 26(2) of the Water Act and criteria for assessing water structures with energy use.",
+  "basis_assessment": [
+    {
+      "citation": "§ 81 ods. 2 písm. d) zákona č. 364/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of the Environment of the Slovak Republic ('ministerstvo')",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of 'využívaní hydroenergetického potenciálu vodných tokov (§ 21 ods. 1 písm. a) tretí bod)'.",
+      "notes": "Covers §§ 1-3: definitions, planning, conditions of use and assessment criteria all concern the use of hydropower potential. The provision reads the same in the versions of 2005-07-01 and 2005-11-01."
+    }
+  ],
+  "findings": [],
+  "limitations": "The texts of §§ 21 and 26 of Act No. 364/2004 were not supplied, so it could not be verified that § 2(6) accurately restates the binding conditions of § 26(2) (the list includes 'podmienky využívania hydroenergetického potenciálu') or that the definitions in § 2 are consistent with the act. The decree imposes no evident new duties of its own."
+}

@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "mode": "session",
+    "batch": "A041"
+  },
+  "regulation_summary": "Decree of the Ministry of the Environment on the particulars of the operating rules (manipulačný poriadok) of a water structure: content and purpose, a model in the annex, and when and by whom the rules are drawn up and updated.",
+  "basis_assessment": [
+    {
+      "citation": "§ 81 ods. 2 písm. j) zákona č. 364/2004 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministry of the Environment of the Slovak Republic ('ministerstvo')",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details of 'náležitostiach manipulačného poriadku'.",
+      "notes": "Covers the content of the operating rules (§ 1(1) and the model in the annex). By its wording it does not extend to who must draw them up and when."
+    }
+  ],
+  "findings": [
+    {
+      "provision": "§ 1 ods. 4 až 6 (and the drawing-up and approval rule in § 1 ods. 7)",
+      "regulation_quote": "Vlastník vodnej stavby vypracuje manipulačný poriadok, aj ak a) sa s vodou manipuluje už počas realizácie vodnej stavby, ... d) sa vodná stavba uvedie do predčasného užívania ... Vlastník vodnej stavby zabezpečuje aktualizáciu manipulačného poriadku po ukončení realizácie vodnej stavby, ako aj po ukončení skúšobnej prevádzky vodnej stavby.",
+      "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "closest_delegation": "§ 81 ods. 2 písm. j) zákona č. 364/2004 Z. z.",
+      "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví podrobnosti o ... j) náležitostiach manipulačného poriadku",
+      "uncited_basis_that_would_cover_it": "",
+      "explanation": "The delegation concerns the 'náležitosti' (required particulars, content and form) of the operating rules. § 1(4)-(6) instead determine who must draw them up (the owner of the water structure), in which situations (including during construction, trial operation, early use, partial commissioning) and when they must be updated; § 1(7) adds that they are drawn up and approved in parts. These are duties and procedure, not particulars of the document. The finding holds only to the extent these triggers are not already laid down in Act No. 364/2004 itself: provisions of the act on the duties of owners of water structures were not supplied.",
+      "practical_consequence": "An owner of a water structure sanctioned or ordered to draw up or update operating rules in one of the situations listed only in the decree could argue that the duty lacks a statutory footing (Art. 13(1) and Art. 123 Constitution); a court could refer the question under Art. 144(2). If the act already imposes a general duty to have approved operating rules, a court would likely read § 1(4)-(7) as specifying it, so the practical effect is small.",
+      "harm_potential": "low",
+      "confidence": "low"
+    }
+  ],
+  "limitations": "The provisions of Act No. 364/2004 imposing duties on owners of water structures and on approval of operating rules were not supplied; they are decisive for the finding. The annex (model operating rules) is not reproduced in the supplied text ('Prevziať prílohu - Vzor'), so it was not reviewed; footnotes 1 and 2 apparently belong to it."
+}
