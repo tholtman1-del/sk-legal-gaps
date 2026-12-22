@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation setting the salary tariff scales of members of the Fire and Rescue Corps and the Mountain Rescue Service from 1 January 2023 and from 1 September 2023, and repealing regulation 229/2022.",
+ "basis_assessment": [
+  {
+   "citation": "§ 131 ods. 3 zákona č. 315/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "'Zvýšenú stupnicu platových taríf a termín jej účinnosti podľa odsekov 1 a 2'",
+   "notes": "Covers both scales and their effective dates. Application of the first scale from 1 January 2023, before publication, is in favour of the members and lies within the delegated 'termín jej účinnosti'."
+  }
+ ],
+ "findings": [],
+ "limitations": "The salary tables (annexes 1 and 2) were not reproduced and the collective agreement or state budget figures were not supplied, so conformity of the amounts with the agreed increase was not checked. § 111 ods. 4 requires the reduced limit of the personal allowance to be set in the regulation that raises the scale; the regulation contains no such provision. This would be an omission rather than a lack of authority, and whether the statutory 35 % floor had already been reached (making it moot) cannot be determined from the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A130"
+ }
+}

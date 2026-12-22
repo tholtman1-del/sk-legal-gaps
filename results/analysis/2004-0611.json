@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Industrial Property Office (consolidated as of 1 June 2023, amended by 169/2023) on the course of the professional examination and the aptitude test of patent agents, including remote examination, and on how patent agents' remuneration, out-of-pocket expenses and compensation for lost time are determined.",
+ "basis_assessment": [
+  {
+   "citation": "§ 61 zákona č. 344/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "úrad (Úrad priemyselného vlastníctva SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the course of the professional examination (§ 6) and of the aptitude test (§ 7); the manner of determining patent agents' remuneration (§ 23 ods. 1); conditions for determining reimbursement of cash expenses and compensation for lost time (§ 23 ods. 2).",
+   "notes": "Valid delegation in force at issue and at the date of the consolidated version, addressed to the issuer. It covers the examination rules and the fee-determination rules; it does not mention duties of patent agents towards clients."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 16",
+   "regulation_quote": "Ak sa patentový zástupca dohodne s klientom na hodinovej odmene, je povinný a) informovať ho o predpokladanom časovom rozsahu prác, b) vopred ho písomne upozorniť na prekročenie pôvodne predpokladaného časového rozsahu služby patentového zástupcu; inak nemá právo na zaplatenie vzniknutého rozdielu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 61 zákona č. 344/2004 Z. z. (spôsob určenia odmeny podľa § 23 ods. 1)",
+   "delegation_quote": "spôsob určenia odmeny patentových zástupcov podľa § 23 ods. 1",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns how the remuneration is determined. § 16 instead imposes on patent agents pre-contractual information and written-warning duties towards clients and attaches forfeiture of the fee for the excess hours ('inak nemá právo na zaplatenie vzniknutého rozdielu'). A duty backed by loss of a contractual claim is a limit on a property and contractual right that under Art. 13(1) and Art. 123 of the Constitution needs a statutory basis; 'spôsob určenia odmeny' does not clearly extend to it. The counter-argument is that the rule only determines what hourly fee is payable when the estimate is exceeded. § 23 of the Act was not supplied and may itself contain such duties.",
+   "practical_consequence": "Relevant only in a fee dispute between a patent agent and a client: a court could be asked by the agent to disapply § 16 písm. b) or refer it to the Constitutional Court under Art. 144(2). The effect would be confined to recovery of fees for hours beyond the estimate.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 6, § 7 and § 23 of Act 344/2004 were not supplied. It therefore could not be verified whether the application deadline and required documents (§ 2 ods. 2-3, § 8), the pass threshold (§ 5 ods. 3) and exclusion rule (§ 4 ods. 6) restate or fit within the statutory rules on the examinations, or whether § 23 of the Act supports the client-protection rules in § 15 ods. 3, § 16, § 18 and § 23 ods. 2 of the decree. § 21 (fixed hourly base rate for cost awards by the Office or other authorities) was treated as within 'spôsob určenia odmeny', which is open to argument.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A130"
+ }
+}

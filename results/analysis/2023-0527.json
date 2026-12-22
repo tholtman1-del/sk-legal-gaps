@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation delimiting the boundaries of ten protected water-management areas (§ 1, annexes 1-10), with a map published on the Ministry of Environment website, and repealing two 1978/1987 regulations of the government of the Slovak Socialist Republic.",
+ "basis_assessment": [
+  {
+   "citation": "§ 19 zákona č. 305/2018 Z. z. v znení zákona č. 517/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "'vymedzenie hraníc chránených vodohospodárskych oblastí'",
+   "notes": "Exactly matches § 1. The title speaks of 'chránených oblastí prirodzenej akumulácie vôd' while the delegation and § 1 use 'chránené vodohospodárske oblasti'; this is terminology only. § 2 repeals earlier government regulations on the same subject."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes delimiting the boundaries are attachments not reproduced, so their content (for example whether they contain anything beyond boundary delimitation) could not be checked. The rest of Act 305/2018 and the repealed regulations 46/1978 Zb. and 13/1987 Zb. were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A130"
+ }
+}
