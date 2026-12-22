@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government regulation (consolidated as of 1 June 2006, amended by 326/2006) on one-off extraordinary compensation for harm to health or death in connection with help given in civil protection tasks: eligible persons and cases, amount (50 000 - 250 000 Sk), doubled one-off compensation for the surviving spouse and children (in justified cases parents), and discretionary payment up to 50 000 Sk to dependants.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 zákona č. 42/1994 Z. z. (nariadenie, 1994)",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "In which cases and to what extent one-off extraordinary compensation belongs to the injured person and survivors, and when the employment-law one-off compensation is increased and may be granted to dependants and parents.",
+   "notes": "Covers § 1 and § 2 as originally issued."
+  },
+  {
+   "citation": "§ 28 ods. 1 zákona č. 42/1994 Z. z. v znení zákona č. 568/2005 Z. z. (amending regulation 326/2006)",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The same, with 'osobitné predpisy' in place of employment-law rules.",
+   "notes": "§ 1 defines cases and amounts (písm. a); § 2 increases compensation and allows awards to parents and dependants (písm. b)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 27 and other substantive provisions of Act 42/1994 (which may define 'poškodený' or eligible persons) were not supplied, so consistency of the circle of eligible persons and of the disability categories in § 1 ods. 1 with the statute was not checked. Those categories ('so zmenenou pracovnou schopnosťou, čiastočne invalidnými') and the amounts in Sk appear dated compared with current social-insurance law; this is a matter of obsolescence, not of statutory authority, and was not assessed further.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A130"
+ }
+}

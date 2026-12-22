@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation (consolidated as of 15 March 2018, amended by 71/2018) setting the system for exercising the central coordination body's powers under § 6 ods. 2 písm. i)-k) of Act 292/2014: approval of binding plans of operational programmes (content, criteria, deadlines, evaluation), prior approval of calls (assessment criteria, opinions, deemed approval) and crisis management of an operational programme.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 4 zákona č. 292/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "'Systém uplatňovania právomocí podľa odseku 2 písm. i) až k)': approval of the binding plan, approval of calls, and crisis management of an operational programme.",
+   "notes": "Valid delegation; § 1, § 2 and § 3 map one-to-one onto písm. i), j) and k). Procedural duties are addressed to managing authorities and other public-administration bodies within the fund management system."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 292/2014's general definitions were not supplied, so it could not be checked whether 'operačný program' in § 6 ods. 2 písm. i)-k) also includes the rural development programme and the cross-border programmes, as § 1 ods. 1 assumes (§ 6 ods. 2 elsewhere names 'operačných programov a programu rozvoja vidieka' separately). The deemed approval of later local action group calls conforming to the first approved template (§ 2 ods. 11) and deemed approval by silence (§ 2 ods. 7-8) were treated as part of the 'system' of exercising the approval power, although § 6 ods. 2 písm. j) speaks of approval before announcement. The annex (binding plan template) was not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A130"
+ }
+}

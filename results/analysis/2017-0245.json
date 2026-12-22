@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation laying down, for 2018, the methodology for determining values and parameters for the formula in annex 3 of the Sports Act (annex 1), the weights A = 40 %, B = 70 %, C = 30 %, and the methodology for calculating the contribution to a recognised sport including annual change limits, ceiling and floor (annex 2).",
+ "basis_assessment": [
+  {
+   "citation": "§ 68 ods. 4 zákona č. 440/2015 Z. z. v znení zákona č. 354/2016 Z. z. (znenie k 1. januáru 2017)",
+   "is_valid_delegation": true,
+   "addressee": "vláda",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "For the relevant year: (a) methodology for determining values and parameters for the annex 3 formula, (b) values of the weights A, B, C, (c) methodology for calculating the contribution including maximum annual decrease and increase, maximum percentage share and minimum value.",
+   "notes": "§ 1 ods. 1-3 correspond one-to-one to písm. a)-c)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 and 2, which contain the substantive methodology, were not reproduced, and annex 3 of the Act was not supplied; whether the annexes stay within § 68 ods. 4 and are consistent with the statutory formula could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A130"
+ }
+}

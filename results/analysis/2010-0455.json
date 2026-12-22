@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation abolishing the Javorina military district as of 1 January 2011 and dividing its territory among neighbouring municipalities (§ 1-3, with parcel-level annex and a graphic annex).",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 2 zákona č. 281/1997 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda (Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "On abolishing a military district or changing its boundaries by regulation, deciding into which municipality or municipalities the territory falls; § 3 applies equally.",
+   "notes": "The provision presupposes abolition by government regulation ('Ak vláda nariadením zruší vojenský obvod'), mirroring the establishment power in § 3 ods. 1. It covers both § 1 and the allocation in § 2 and § 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 3 (applied by § 4 ods. 2) requires a proposal of the Ministry of Defence and the consent of the affected municipalities; whether these procedural conditions were met cannot be checked from the text. The annex tables are heavily shortened in the supplied material and annex 2 (graphics) is not reproduced, so parcel lists, area totals and their consistency with § 2 were not verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A130"
+ }
+}

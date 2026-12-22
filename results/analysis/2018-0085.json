@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Office of the Deputy Prime Minister for Investments and Informatisation on the manner of producing, and the particulars of, a paper counterpart (listinný rovnopis) of an electronic official document: transformation into paper form plus an authorisation clause, automated production by the electronic delivery module administrator, contents of the counterpart and clause, and publication of the clause template.",
+ "basis_assessment": [
+  {
+   "citation": "§ 59 ods. 1 písm. d) zákona č. 305/2013 Z. z. (v znení zákona č. 238/2017 Z. z.)",
+   "is_valid_delegation": true,
+   "addressee": "úrad podpredsedu vlády",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "'podrobnosti o spôsobe vyhotovenia a náležitostiach rovnopisu podľa § 31a ods. 2'",
+   "notes": "Valid delegation in force both at issue and on effect; all of § 1 and § 2 concerns the manner of production or the particulars of the counterpart."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 31a of Act 305/2013 was not supplied, so it could not be verified that § 1 (in particular automated production without fixed binding and only from validly authorised documents, § 1 ods. 2-3) and the clause particulars in § 2 are consistent with the statute. Footnoted provisions of Act 395/2002 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A130"
+ }
+}

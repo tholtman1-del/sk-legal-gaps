@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government regulation laying down, for 2017, the methodology for determining values and parameters used to compute the percentage share of recognised sports (sporting success formulas, weights of sports branches and categories), the weights A, B and C, and formulas for recalculating shares and the money amount of the contribution (annual change limits, 25 % ceiling, 5 000 EUR floor, redistribution).",
+ "basis_assessment": [
+  {
+   "citation": "§ 68 ods. 4 zákona č. 440/2015 Z. z. (znenie účinné od 1. januára 2016)",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "'Metodiku zisťovania hodnôt a parametrov na výpočet percentuálneho podielu uznaného športu podľa vzorca'",
+   "notes": "Valid delegation covering the methodology of values and parameters (formulas č. 1-17 and, as parameters, plausibly the weights in č. 18-20). Its wording does not reach the rules converting the share into a money contribution."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha, vzorce č. 21a-21d, 22a-22c a 23",
+   "regulation_quote": "PP = min(P, (S2016 ÷ CS2016 × 100 % ) × 125 %), ak P > 125 % × (S2016 ÷ CS2016 × 100 %) ... S2017 = 25 % × CS2017, ak S2017 > 25 % × CS2017, ... S2017 = 5 000 eur, ak S2017 < 5 000 eur",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 68 ods. 4 zákona č. 440/2015 Z. z.",
+   "delegation_quote": "Metodiku zisťovania hodnôt a parametrov na výpočet percentuálneho podielu uznaného športu podľa vzorca ustanoví vláda nariadením.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation is limited to how values and parameters for computing the percentage share are determined. Formulas 21-23 go further: they correct the computed share against the 2016 subsidy (upper bound 125 %, lower bound 90 %) and set the money contribution, with a 25 % ceiling, a 5 000 EUR floor and redistribution of the remainder. These rules decide how much each national sports federation receives, although § 68 ods. 2 ties the contribution to added value and to the formula in annex 3 of the Act. The later wording of § 68 ods. 4 (supplied for 2017, amended by Act 354/2016) delegates such limits separately in písm. c), which suggests they were not within the 2016 wording. Annex 3 and any transitional provisions of the Act as in force in 2016 were not supplied; if they already contain these limits, the formulas merely restate the statute and there is no gap.",
+   "practical_consequence": "A national sports federation whose 2017 contribution was reduced by the ceiling or the annual-change limit could have challenged the allocation and argued for disapplication or referral under Art. 144(2). The regulation concerns only the 2017 allocation, which has been paid out, so practical consequences today are very limited.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Annex 3 (the statutory formula) and the transitional provisions of Act 440/2015 as in force in September 2016 were not supplied; the finding depends on them. Graphic formulas and explanatory parts A-F of the annex are partly garbled or missing in the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A130"
+ }
+}
