@@ -92,3 +92,4 @@ Analysts noted these in `limitations` and did not raise findings because the rel
 - 208/2014 § 4(1)(e): individual employees' health results passed to public health authorities. Check against §§ 30a to 30d of Act 355/2007.
 
 This is a common pattern, not limited to these two: the end re-check should go through the `limitations` of analyses without findings and supply the missing sections.
+- 422/2011 § 1 ods. 3, 6 and 7 (comparator rules); 280/2022 § 4 ods. 2 and § 6 ods. 6-7; 298/2022 § 2c ods. 2 (new reference GDP applied to earlier applications); 183/2025 § 3 ods. 4 and § 4 ods. 6 (psychological fitness for § 52 applicants). Added after batch A098.
