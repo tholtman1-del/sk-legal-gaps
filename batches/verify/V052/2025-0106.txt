@@ -1,0 +1,63 @@
+<regulation>
+id: 106/2025 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2025-05-07 (zo 7. mája 2025,)
+effective from: 2025-05-08
+still in force: True
+title: ktorým sa predlžuje dočasné obnovenie kontroly hraníc na vnútorných hraniciach Slovenskej republiky s Maďarskom a Rakúskou republikou
+opening formula: Vláda Slovenskej republiky podľa § 13 ods. 1 zákona č. 404/2011 Z. z. o pobyte cudzincov a o zmene a doplnení niektorých zákonov nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 13 ods. 1 of act 404/2011 (printed as „§ 13 ods. 1 zákona č. 404/2011 Z. z.“)
+[version 20241215] cited unit:
+  (1) Vláda Slovenskej republiky môže v súlade s osobitným predpisom31) nariadením vlády ustanoviť, že sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach, a to v rozsahu a spôsobom, ktorý zodpovedá danej situácii.
+[version 20241215] enclosing section:
+  § 13
+  Kontrola vnútorných hraníc
+    (1) Vláda Slovenskej republiky môže v súlade s osobitným predpisom31) nariadením vlády ustanoviť, že sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach, a to v rozsahu a spôsobom, ktorý zodpovedá danej situácii.
+    (2) Počas dočasného obnovenia kontroly hraníc na vnútorných hraniciach sa primerane uplatňujú ustanovenia tohto zákona upravujúce kontrolu hraníc na vonkajšej hranici.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 404/2011 o pobyte cudzincov a o zmene a doplnení niektorých zákonov (version(s): 20241215)
+- [paragraf-6.odsek-3] 
+  (3) Ministerstvo vnútra podľa osobitného predpisu21) vydá všeobecne záväzný právny predpis, v ktorom určí sumu finančných prostriedkov potrebných na pokrytie nákladov spojených s pobytom štátneho príslušníka tretej krajiny na území Slovenskej republiky.
+- [paragraf-13.odsek-1] Kontrola vnútorných hraníc
+  (1) Vláda Slovenskej republiky môže v súlade s osobitným predpisom31) nariadením vlády ustanoviť, že sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach, a to v rozsahu a spôsobom, ktorý zodpovedá danej situácii.
+- [paragraf-91.odsek-4] Stravovanie zaisteného štátneho príslušníka tretej krajiny
+  (4) Hornú hranicu výdavkov na stravovanie vrátane použitého materiálu, ktoré znáša štát, a ďalšie podrobnosti o stravovaní vrátane spôsobu zabezpečovania stravovania ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.
+- [paragraf-124.odsek-2] Verejné zdravie
+  (2) Podrobnosti o vydávaní lekárskeho posudku podľa odseku 1 a zoznam chorôb ohrozujúcich verejné zdravie ustanoví všeobecne záväzný právny predpis, ktorý vydá Ministerstvo zdravotníctva Slovenskej republiky.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Od 8. mája 2025 do 7. júla 2025 sa predlžuje obnovenie kontroly hraníc na vnútorných hraniciach Slovenskej republiky s Maďarskom a Rakúskou republikou.
+    (2) Počas trvania dočasného obnovenia kontroly hraníc podľa odseku 1 sa vnútorné hranice Slovenskej republiky s Maďarskom a Rakúskou republikou nesmú motorovými vozidlami prekračovať na miestach, ktoré určí Ministerstvo vnútra Slovenskej republiky.
+  § 2
+    Toto nariadenie vlády nadobúda účinnosť 8. mája 2025.
+Robert Fico v. r.
+</regulation_text>
+
+<candidate_findings>
+### Finding 0
+{
+ "provision": "§ 1 ods. 2",
+ "regulation_quote": "vnútorné hranice Slovenskej republiky s Maďarskom a Rakúskou republikou nesmú motorovými vozidlami prekračovať na miestach, ktoré určí Ministerstvo vnútra Slovenskej republiky",
+ "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+ "closest_delegation": "§ 13 ods. 1 zákona č. 404/2011 Z. z.",
+ "delegation_quote": "Vláda Slovenskej republiky môže v súlade s osobitným predpisom31) nariadením vlády ustanoviť, že sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach, a to v rozsahu a spôsobom, ktorý zodpovedá danej situácii.",
+ "uncited_basis_that_would_cover_it": "",
+ "explanation": "The delegation lets the Government set, by government regulation, the reintroduction of control and its extent and manner. § 1(2) adds a prohibition on crossing by motor vehicle but leaves the places where it applies, which is the whole content of the prohibition, to be fixed by the Ministry of the Interior. The regulation names no legal form or publication for that decision, and the supplied delegations give the Ministry no power to issue it (Art. 123, Art. 2(3) and Art. 13(1)(a) of the Constitution). Counter-argument: § 13(2) applies the external-border rules appropriately (\"primerane\"), and the Schengen Borders Code and those rules may already confine crossing to designated crossing points, in which case the ban would have a basis in law and the Ministry's designation would be operational only. That could not be verified from the material.",
+ "practical_consequence": "A driver sanctioned or turned back for crossing at a place the Ministry closed could argue that the ban was not validly determined; the point could be raised in an administrative action or misdemeanour review, with a court referral under Art. 144(2). Likely outcome is uncertain. The regulation's period has expired, so only past cases are affected.",
+ "harm_potential": "low",
+ "confidence": "low"
+}
+</candidate_findings>
+
+Return one verdict per finding, using its index.
