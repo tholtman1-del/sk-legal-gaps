@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation temporarily reintroducing control at the internal border with Hungary from 24 November to 23 December 2023 and repealing three earlier regulations on the same matter.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 ods. 1 zákona č. 404/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Government may, in accordance with the special regulation (Schengen Borders Code), provide by government regulation that internal border control is temporarily reintroduced, \"v rozsahu a spôsobom, ktorý zodpovedá danej situácii\".",
+   "notes": "Covers the reintroduction. Repeal of the Government's own earlier regulations (§ 2) needs no separate power."
+  }
+ ],
+ "findings": [],
+ "limitations": "The Schengen Borders Code (time limits, notification, necessity and proportionality) was not supplied; compliance with it and the factual justification were not assessed. The regulation's period has expired.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A118"
+ }
+}

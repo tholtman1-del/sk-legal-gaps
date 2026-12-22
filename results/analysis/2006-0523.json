@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Interior Ministry decree (consolidated as of 1 October 2007) on rescue work and the organisation of civil protection units: who carries out rescue work, command and orders, command posts, support, structure and formation of units, tasks of staff and units, documentation, and annexes on types of emergencies, activities, recommended structure and equipment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 36 ods. 3 písm. d) zákona NR SR č. 42/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details for ensuring rescue work (\"podrobnosti na zabezpečenie ... záchranných prác\").",
+   "notes": "Exists in the 2006 and 2025 versions. Covers §§ 1 to 5 and annexes 1 to 4."
+  },
+  {
+   "citation": "§ 36 ods. 3 písm. e) zákona NR SR č. 42/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details for ensuring the organisation of civil protection units (\"podrobnosti na zabezpečenie ... organizovania jednotiek civilnej ochrany\").",
+   "notes": "Covers §§ 6 to 12 and annexes 5 and 6."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 42/1994 (duties of municipalities, legal persons and entrepreneurs to form, equip and document units, powers of the district office, who may be assigned to units) and Act 129/2002 were not supplied, so §§ 7, 8 and 12 were treated as detail of statutory duties. § 5(2), which says holders of an entitlement voucher may use tax-advantaged mineral oil to run technical equipment, concerns excise-duty relief that only tax law can grant. It was read as a pointer to § 7 of Act 98/2004 (footnote 4), which was not supplied; if that Act does not allow this use, the provision would exceed the delegation. § 7(2) (units may include persons subject to military service duty in peacetime) was likewise not checked against the statute. 30 rows of the annex 6 table were shortened.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A118"
+ }
+}
