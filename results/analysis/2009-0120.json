@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation (consolidated, as amended by 68/2010) on the analytical, pharmaco-toxicological and clinical standards and the dossier format for marketing authorisation of human medicines, transposing Annex I to Directive 2001/83/EC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of technical regulations and standards.",
+   "notes": "Dossier standards for medicines are technical requirements; duties on applicants and marketing authorisation holders are allowed by Art. 13(1)(c) of the Constitution."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 2001/83/EC and Acts No. 140/1998 Z. z. and No. 362/2011 Z. z. were not supplied. § 1 and § 2 ods. 1 and 4 make Annex I of the directive 'v platnom znení' and Commission and EMA guidance relevant to applicants by dynamic reference instead of transposing the content; this raises a legal-certainty and publication question but appears to follow the directive's own wording and was not treated as a gap in statutory authority. Footnotes still refer to Act No. 140/1998 Z. z., which, from general knowledge, has since been replaced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A090"
+ }
+}

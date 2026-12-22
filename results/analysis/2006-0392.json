@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation setting minimum safety and health requirements for the use of work equipment, including temporary work at height; transposes Directive 89/655/EEC as amended by 95/63/EC and 2001/45/EC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace (within the limits of § 2 ods. 2).",
+   "notes": "All provisions impose worker-protection duties on employers, allowed by Art. 13(1)(c) with Art. 120(2) of the Constitution."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 89/655/EEC (as amended), Act No. 124/2006 Z. z. and § 39 of the Labour Code were not supplied, so transposition fidelity was not checked point by point.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A090"
+ }
+}

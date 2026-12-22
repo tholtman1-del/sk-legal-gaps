@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation (consolidated, as amended by 104/2015) setting minimum requirements for safety and health signs at work, transposing Directive 92/58/EEC and Directive 2014/27/EU.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace (within the limits of § 2 ods. 2).",
+   "notes": "Art. 120(2) with Art. 13(1)(c) of the Constitution allows such a regulation to impose duties (here on employers)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act No. 124/2006 Z. z. on safety and health at work and Directives 92/58/EEC and 2014/27/EU were not supplied, so the transposition was not checked point by point. Sign drawings, verbal-command and hand-signal tables in the annexes are omitted from the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A090"
+ }
+}

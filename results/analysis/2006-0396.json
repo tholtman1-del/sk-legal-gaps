@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Approximation regulation (consolidated, as amended by 469/2022) on minimum safety and health requirements for construction sites, transposing Directive 92/57/EEC: duties of the client, coordinators, employers and self-employed persons.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of protection of workers at the workplace (within the limits of § 2 ods. 2).",
+   "notes": "Duties on the client (stavebník), coordinators and self-employed persons follow the structure of the construction-sites directive; Art. 13(1)(c) with Art. 120(2) of the Constitution allows duties to be imposed by such a regulation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 92/57/EEC, Act No. 124/2006 Z. z. and the Building Act were not supplied. § 6 ods. 1 limits who may act as safety coordinator and bars a site manager from coordinating on their own site; conditions for exercising an activity are reserved to statute (Art. 35 ods. 2), but this was treated as a definition of the directive-based coordinator function and not reported; whether an Act sets the same conditions could not be checked. Annex 1 (notification form) was not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A090"
+ }
+}
