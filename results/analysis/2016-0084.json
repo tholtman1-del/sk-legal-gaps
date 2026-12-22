@@ -1,0 +1,30 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 84/2016 Z. z. (consolidated text) laying down the defining features of the individual types of health-care facilities (outpatient and inpatient), with an annex describing the specialised outpatient clinics.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 6 of Act No. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Defining features (určujúce znaky) of the individual types of health-care facilities under § 7 ods. 3 and 4.",
+   "notes": "Cited by the original decree and by the amending decrees. The delegation covers §§ 1 to 16a and Annex 1, which describe the facility types listed in § 7 ods. 3 and 4."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 17 ods. 1 and § 17 ods. 2 second sentence",
+   "regulation_quote": "Oddelenie univerzitnej nemocnice, oddelenie fakultnej nemocnice alebo oddelenie špecializovanej nemocnice sa po dohode štatutárneho orgánu zdravotníckeho zariadenia s príslušným rektorom vysokej školy môže označiť ako klinika vrátane spojenia označenia s označením príslušnej vzdelávacej inštitúcie.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 7 ods. 6 of Act No. 578/2004 Z. z.",
+   "delegation_quote": "Určujúce znaky jednotlivých druhov zdravotníckych zariadení podľa odsekov 3 a 4 ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation is limited to the defining features of the facility types listed in § 7 ods. 3 and 4. A 'výučbové zdravotnícke zariadenie' (§ 17 ods. 1) is not one of those types but a cross-cutting status tied to teaching. The rule that a department of a university, faculty or specialised hospital may be designated a 'klinika', on agreement between the facility's statutory body and a university rector, governs the naming of internal organisational units and a procedure for it, not the features of a type of facility. No other supplied enabling clause covers either rule.",
+   "practical_consequence": "Effect is mainly on hospitals and medical faculties using the designation 'klinika' or the status of a teaching facility. A dispute over the right to use the name could lead a court to refer the question under Art. 144(2), or an eligible applicant could petition under Art. 130; the provisions would lose effect but no patient-safety or financial harm is apparent.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Annex 1a of Act No. 578/2004 (the statutory list of specialised outpatient clinics) was not supplied, so it could not be verified that every clinic described in Annex 1 of the decree appears on that list. Acts on higher education and on health care, which might regulate teaching facilities or the designation 'klinika', were not supplied."
+,
+ "_meta": {"mode": "session", "batch": "A104"}
+}

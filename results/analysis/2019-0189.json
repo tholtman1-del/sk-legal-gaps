@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 189/2019 Z. z. setting minimum staffing and equipment requirements for patient-transport ambulances and their dispatch centre, the marking of the vehicles and staff protective clothing, and the transport request form.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8 ods. 5 of Act No. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum staffing and material-technical requirements for transport-service ambulances and dispatch, details of marking the ambulances and staff protective clothing, and the specimen transport request.",
+   "notes": "Each of §§ 1 to 5 and the corresponding annex matches one item of the delegation. The vehicle equipment variants, the minimum 80 % share of fully equipped type A vehicles, and the driver and crew requirements are minimum equipment or staffing conditions."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes No. 3 (marking of the ambulance) and No. 5 (specimen transport request) appear only as download links and were not analysed; in particular it could not be checked whether the form requires data beyond what a statute allows to be processed.",
+ "_meta": {"mode": "session", "batch": "A104"}
+}

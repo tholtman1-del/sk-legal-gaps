@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 349/2017 Z. z. on the particulars of applications for a permit to operate a fixed ambulatory emergency service clinic (proof of staffing and equipment, operating project, binding of the file) and on the scoring of applications, including tie-breaks.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14a ods. 14 of Act No. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the particulars of applications, the criteria for evaluating applications and the evaluation of applications for a permit to operate a fixed ambulatory emergency service clinic.",
+   "notes": "§ 1 falls under the particulars of applications and § 2 under their evaluation; the scoring respects the statutory weights in § 14a ods. 11."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 13 ods. 9 of Act No. 578/2004 (documents to be attached to the application) was not supplied, so consistency of the documentary requirements in § 1 with it could not be checked. Outside the question of authority, § 2 ods. 3 sets a maximum of 8 points per member although § 1 ods. 3 lists seven project parts (a) to g)); this looks like a drafting inconsistency.",
+ "_meta": {"mode": "session", "batch": "A104"}
+}

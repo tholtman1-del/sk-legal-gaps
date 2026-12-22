@@ -1,0 +1,29 @@
+{
+ "regulation_summary": "Decree of the Ministry of Justice No. 225/2017 Z. z. setting minimum staffing and material-technical equipment requirements for health-care facilities under the Ministry of Justice (outpatient facilities, the prison hospital in Trenčín and in-prison treatment units), with transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8 ods. 4 third sentence of Act No. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice of the Slovak Republic, in agreement with the Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum requirements for staffing and material-technical equipment of health-care facilities under the Ministry of Justice.",
+   "notes": "The opening formula records agreement with the Ministry of Health. The delegation covers §§ 1 to 3 and the requirements in the annexes."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha č. 3, Všeobecné ustanovenia, bod 12 (last sentence)",
+   "regulation_quote": "Nebezpečný odpad sa musí zneškodňovať spaľovaním v spaľovni určenej na tento účel.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 8 ods. 4 third sentence of Act No. 578/2004 Z. z.",
+   "delegation_quote": "Minimálne požiadavky na personálne zabezpečenie a materiálno-technické vybavenie zdravotníckych zariadení v pôsobnosti Ministerstva spravodlivosti Slovenskej republiky",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns staffing and material-technical equipment. Prescribing that all hazardous waste must be disposed of by incineration regulates the method of waste disposal, which is a matter of waste-management law, not a requirement on the facility's personnel or equipment. Separate collection containers and storage could be read as equipment requirements; the mandatory disposal method cannot. No other supplied enabling clause covers it.",
+   "practical_consequence": "The addressees are treatment units run by the prison service, so the effect is largely internal to the state. It could matter in an inspection or a procurement dispute if waste legislation allowed another method such as decontamination; a court would then give the statute precedence or refer the question under Art. 144(2).",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Annexes No. 1 and No. 2 (requirements for outpatient facilities and the hospital) appear in the supplied text only as download links and were not analysed. Waste-management legislation was not supplied, so it was not possible to check whether the incineration rule conflicts with it or merely restates it.",
+ "_meta": {"mode": "session", "batch": "A104"}
+}

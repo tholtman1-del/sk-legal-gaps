@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 182/2020 Z. z. setting minimum staffing and material-technical equipment requirements for epidemiological outpatient clinics for adults and for children and adolescents, including a separate entrance and waiting room.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8 ods. 2 of Act No. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum staffing and material-technical equipment requirements for the types of health-care facility under § 7 ods. 3 písm. a) points 1 to 3 and 5 to 7, písm. b) to i) and ods. 4 písm. a) to d) and g).",
+   "notes": "The epidemiological clinic falls among the ambulance types covered (the points added in 2020). The separate entrance and structurally separated waiting room in § 1 ods. 2 are spatial equipment requirements within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The wording of § 7 ods. 3 of Act No. 578/2004 as in force in June 2020 was not supplied; it was assumed from the wording of § 8 ods. 2 and the later consolidated text that the epidemiological clinic is one of the listed points. § 8c of Act No. 576/2004 (physician titles) was not supplied. Point for follow-up, not reported as a finding because the current wording of the Act was not part of this prompt: the later consolidated text supplied with other prompts of this batch numbers the epidemiological clinic as § 7 ods. 3 písm. a) point 8 (after a primary gynaecology clinic was inserted as point 2), while § 8 ods. 2 still lists points 1 to 3 and 5 to 7. If that reading is correct, the current delegation no longer reaches the epidemiological clinic, apparently through an unadjusted cross-reference.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A104"
+ }
+}

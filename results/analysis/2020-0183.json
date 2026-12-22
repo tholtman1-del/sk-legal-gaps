@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 183/2020 Z. z. (consolidated) setting minimum staffing and material-technical equipment requirements for mobile sampling sites for COVID-19 RT-PCR and antigen testing.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8 ods. 2 of Act No. 578/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum staffing and material-technical equipment requirements for the listed types of health-care facility, including the listed points of § 7 ods. 3 písm. a).",
+   "notes": "Cited by the original and all amending decrees. In the current consolidated text the mobile sampling site is § 7 ods. 3 písm. a) point 7, which § 8 ods. 2 covers. Staffing, premises, labelling and equipment fall within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The wording of § 7 ods. 3 as in force in June 2020 was not supplied. The clause that biological waste must be disposed of daily (part B point 2 q) and part D point 2 h)) is an operating rule attached to the required container; it was treated as ancillary to the equipment requirement and waste legislation was not supplied to compare it.",
+ "_meta": {"mode": "session", "batch": "A104"}
+}
