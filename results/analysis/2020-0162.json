@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Government regulation declaring the Mostová protected area (23,5548 ha, Komárno district), divided into zone B (protection level 4) and zone C (level 3); annexes give boundaries and subject of protection.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Government (vláda), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of a locality, as a rule up to 500 ha, as a protected area (chránený areál).",
+   "notes": "Covers § 1 (declaration) and § 2 (purpose)."
+  },
+  {
+   "citation": "§ 21 ods. 4 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Government (vláda), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection level of the protected area, delimitation of its boundaries and those of its buffer zone, and details of territorial protection.",
+   "notes": "Covers boundaries (§ 1 ods. 3, Annex 1)."
+  },
+  {
+   "citation": "§ 30 ods. 7 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Government (vláda), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of zones and subzones of protected areas, details of their protection and delimitation of their boundaries, by the body empowered to declare the area.",
+   "notes": "Covers § 3 (zones B and C); protection levels 4 and 3 correspond to § 30 ods. 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the version of Act 543/2002 effective 20200415 was supplied. The maps and parcel-list attachments are not included in the text, and the statutory declaration procedure (§ 50), the factual conditions for protection and the cadastral delimitation cannot be assessed. § 3 ods. 1 refers to the 'zóny prírodnej rezervácie' although the site is declared a chránený areál; this appears to be a drafting error, not a defect of statutory authority. The older regional acts listed in footnote 2 were not supplied or assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A059"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Government regulation declaring the Nesvadské piesky protected area (35,316 ha, Komárno district), comprising two sites of European importance, divided into zone C (protection level 3) and zone D (level 2); annexes give boundaries, subject of protection and zone parcels.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Government (vláda), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of a locality, as a rule up to 500 ha, as a protected area (chránený areál).",
+   "notes": "Covers § 1 (declaration) and § 2 (purpose)."
+  },
+  {
+   "citation": "§ 21 ods. 4 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Government (vláda), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection level of the protected area, delimitation of its boundaries and those of its buffer zone, and details of territorial protection.",
+   "notes": "Covers boundaries (§ 1 ods. 3, Annex 1). Does not expressly mention zones, which are governed by § 30 ods. 7 (not cited)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 and príloha č. 3 (zones C and D)",
+   "regulation_quote": "V chránenom areáli sa vyhlasujú zóny C a D. Hranice zón chráneného areálu sú vymedzené v prílohe č. 3.",
+   "gap_type": "MISCITED_BASIS",
+   "closest_delegation": "§ 21 ods. 4 of act 543/2002",
+   "delegation_quote": "Stupeň ochrany chráneného areálu, vymedzenie jeho hraníc a hraníc jeho ochranného pásma a podrobnosti o územnej ochrane chráneného areálu a jeho ochranného pásma ustanoví vláda nariadením",
+   "uncited_basis_that_would_cover_it": "§ 30 ods. 7 of act 543/2002: „Vyhlásenie jednotlivých zón a podzón chránených území, podrobnosti o ich územnej ochrane a vymedzenie ich hraníc ustanoví všeobecne záväzným právnym predpisom orgán oprávnený podľa tohto zákona na vyhlásenie chráneného územia.“",
+   "explanation": "The regulation declares zones with differing protection levels but cites only § 21 ods. 1 and 4, which concern declaring the protected area, its protection level, boundaries and details of protection. The declaration of zones has its own delegation in § 30 ods. 7, addressed to the body empowered to declare the area, here the Government. The zones are therefore covered by a valid but uncited delegation (the sister regulation 162/2020 cites it). It could be argued that § 21 ods. 4 already covers differentiated protection levels, so the point is formal at most.",
+   "practical_consequence": "A landowner or user affected by the zone C restrictions could point to the omission, but since the Slovak Constitution has no express duty to cite and the Government holds the delegation in § 30 ods. 7, a referral (Art. 144(2)) or petition (Art. 130) would very likely not lead to the zones losing effect.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only the version of Act 543/2002 effective 20200415 was supplied. The maps and parcel-list attachments are not included in the text, and the statutory declaration procedure (§ 50), the factual conditions for protection and the cadastral delimitation cannot be assessed. The footnote 2 list of older regional acts ceasing to have effect was not assessed (those acts were not supplied).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A059"
+ }
+}

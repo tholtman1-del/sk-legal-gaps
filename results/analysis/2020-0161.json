@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Government regulation declaring the Bradlo protected area, two underground old mine workings in Revúca district important for bats, with protection level 5; annexes give boundaries and protected species.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 ods. 1 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Government (vláda), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaration of a locality, as a rule up to 500 ha, as a protected area (chránený areál).",
+   "notes": "Covers § 1 (declaration) and § 2. § 21 ods. 2 (uncited) additionally allows areas with permanent occurrence of protected animals to be declared protected areas."
+  },
+  {
+   "citation": "§ 21 ods. 4 of act 543/2002",
+   "is_valid_delegation": true,
+   "addressee": "Government (vláda), by nariadenie",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Protection level of the protected area, delimitation of its boundaries and those of its buffer zone, and details of territorial protection.",
+   "notes": "Covers boundaries (§ 1 ods. 3, Annex 1) and the protection level (§ 3); level 5 is permitted by § 21 ods. 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the version of Act 543/2002 effective 20200415 was supplied. The maps and parcel-list attachments are not included in the text, and the statutory declaration procedure (§ 50), the factual conditions for protection and the cadastral delimitation cannot be assessed. Whether the favourable state of the bat habitats depends on human management (§ 21 ods. 1) is a factual question; § 21 ods. 2 would in any case appear to permit declaration of a site with permanent occurrence of protected animals.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A059"
+ }
+}
