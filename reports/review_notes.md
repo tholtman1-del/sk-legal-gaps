@@ -107,3 +107,8 @@ The amounts include harmless material such as signatures and map captions.
 
 776/2004 (Slov-Lex lists 576/2004 as repealing it) and 237/2010 (304/2026) are counted as in force,
 so their findings may be moot.
+
+## Verdicts resting on material that was not supplied
+
+67/2025 and 106/2025 were weakened partly with a Schengen Borders Code defence from the verifier's own
+knowledge: check it against the Code.

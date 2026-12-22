@@ -558,6 +558,24 @@
   "version": "20041001"
  },
  {
+  "id": "492/2004",
+  "index": 0,
+  "provision": "Príloha č. 3, časť C (rozpočtový ukazovateľ) a časť D (koeficient polohovej diferenciácie kPD stavieb)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20170901"
+ },
+ {
+  "id": "492/2004",
+  "index": 1,
+  "provision": "Príloha č. 7, druhý odsek",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20170901"
+ },
+ {
   "id": "534/2004",
   "index": 0,
   "provision": "§ 8 ods. 7 druhá veta",
@@ -753,10 +771,19 @@
   "version": "20051201"
  },
  {
+  "id": "619/2005",
+  "index": 0,
+  "provision": "§ 4 ods. 2 (in particular písm. a) and d))",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20060101"
+ },
+ {
   "id": "634/2005",
   "index": 0,
   "provision": "§ 2 ods. 3",
-  "verdict": "unverified",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20240101"
@@ -765,7 +792,7 @@
   "id": "634/2005",
   "index": 1,
   "provision": "§ 4 ods. 5 prvá a druhá veta",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20240101"
@@ -774,7 +801,7 @@
   "id": "634/2005",
   "index": 2,
   "provision": "§ 20 ods. 1 písm. e)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20240101"
@@ -902,6 +929,24 @@
   "status": "unchanged",
   "differing": [],
   "version": "20060501"
+ },
+ {
+  "id": "437/2006",
+  "index": 0,
+  "provision": "§ 17a",
+  "verdict": "REBUTTED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260701"
+ },
+ {
+  "id": "437/2006",
+  "index": 1,
+  "provision": "§ 32 ods. 3 and príloha č. 1a",
+  "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260701"
  },
  {
   "id": "447/2006",
@@ -1093,7 +1138,7 @@
   "id": "570/2007",
   "index": 0,
   "provision": "§ 3a ods. 3, § 4 (a § 2 ods. 6)",
-  "verdict": "unverified",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20260801"
@@ -1102,7 +1147,7 @@
   "id": "570/2007",
   "index": 1,
   "provision": "§ 2 ods. 2 tretia veta",
-  "verdict": "unverified",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20260801"
@@ -1706,7 +1751,7 @@
   "id": "7/2012",
   "index": 0,
   "provision": "§ 4 ods. 8",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20120201"
@@ -1977,6 +2022,24 @@
   "version": "20151201"
  },
  {
+  "id": "324/2015",
+  "index": 0,
+  "provision": "§ 9 ods. 5 (second sentence)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260817"
+ },
+ {
+  "id": "324/2015",
+  "index": 1,
+  "provision": "§ 21 ods. 3",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260817"
+ },
+ {
   "id": "371/2015",
   "index": 0,
   "provision": "§ 41 (ods. 1 to 5) and Príloha č. 20",
@@ -2038,7 +2101,7 @@
   "id": "97/2016",
   "index": 0,
   "provision": "§ 4",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20260801"
@@ -2100,6 +2163,15 @@
   "version": "20170101"
  },
  {
+  "id": "322/2016",
+  "index": 0,
+  "provision": "§ 3 ods. 4 písm. g) (in conjunction with § 2 ods. 4)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20240608"
+ },
+ {
   "id": "225/2017",
   "index": 0,
   "provision": "Príloha č. 3, Všeobecné ustanovenia, bod 12 (last sentence)",
@@ -2107,6 +2179,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20180101"
+ },
+ {
+  "id": "301/2017",
+  "index": 0,
+  "provision": "§ 2 ods. 3 písm. g) (in conjunction with § 1 ods. 4)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20211215"
  },
  {
   "id": "30/2018",
@@ -2465,6 +2546,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20241001"
+ },
+ {
+  "id": "275/2022",
+  "index": 0,
+  "provision": "§ 1 písm. q) and r)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20220815"
  },
  {
   "id": "291/2022",
@@ -2929,7 +3019,7 @@
   "id": "67/2025",
   "index": 0,
   "provision": "§ 1 ods. 2",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250408"
@@ -2938,10 +3028,19 @@
   "id": "106/2025",
   "index": 0,
   "provision": "§ 1 ods. 2",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250508"
+ },
+ {
+  "id": "147/2025",
+  "index": 0,
+  "provision": "§ 2 ods. 4",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250701"
  },
  {
   "id": "236/2025",
@@ -3022,6 +3121,33 @@
   "index": 0,
   "provision": "§ 2 písm. c)",
   "verdict": "CONFIRMED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260701"
+ },
+ {
+  "id": "171/2026",
+  "index": 0,
+  "provision": "§ 7 ods. 3 and § 9 ods. 6",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260701"
+ },
+ {
+  "id": "171/2026",
+  "index": 1,
+  "provision": "§ 11 and § 12 (as regards sentenced persons)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260701"
+ },
+ {
+  "id": "171/2026",
+  "index": 2,
+  "provision": "§ 6 ods. 1 písm. g)",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20260701"

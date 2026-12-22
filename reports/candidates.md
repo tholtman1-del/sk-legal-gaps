@@ -3,9 +3,9 @@
 **Machine-generated candidates for expert review. None of these is a legal conclusion.** See `docs/LEGAL_BACKGROUND.md` for the legal test and `DISCLOSURE.md` before sharing.
 
 * Regulations screened by lint: 6042; with at least one lint flag (score > 0): 340
-* Regulations analysed by the model: 1051
-* Candidate findings: 327 (CONFIRMED: 70, REBUTTED: 33, WEAKENED: 215, unverified: 9)
-* Shown below: 292; withheld for private disclosure (high harm potential): 2
+* Regulations analysed by the model: 1079
+* Candidate findings: 341 (CONFIRMED: 74, REBUTTED: 34, WEAKENED: 227, unverified: 6)
+* Shown below: 305; withheld for private disclosure (high harm potential): 2
 
 ## By area
 
@@ -25,8 +25,8 @@ Primary area per regulation; a regulation may carry several tags (see `sklegal/a
 | Životné prostredie (environment) | 477 | 23 | 178 | 57 |
 | Stavebníctvo a regionálny rozvoj (construction and regional development) | 93 | 1 | 26 | 5 |
 | Školstvo a veda (education and research) | 274 | 9 | 44 | 19 |
-| Justícia a trestné právo (courts and criminal law) | 275 | 30 | 3 | 3 |
-| Vnútro a verejná správa (interior and public administration) | 207 | 4 | 43 | 21 |
+| Justícia a trestné právo (courts and criminal law) | 275 | 30 | 27 | 16 |
+| Vnútro a verejná správa (interior and public administration) | 207 | 4 | 47 | 21 |
 | Obrana (defence) | 13 | 3 | 6 | 0 |
 | Kultúra a šport (culture and sport) | 25 | 0 | 12 | 1 |
 | Informatizácia a elektronické komunikácie (digital government, telecoms) | 72 | 0 | 33 | 5 |
@@ -5902,7 +5902,32 @@ In force: True · Lint score: 4 · Analyst confidence: medium · Harm potential:
 
 ### Justícia a trestné právo (courts and criminal law)
 
-#### 263. 31/1993 Z. z.: § 19 ods. 2 (with § 9 ods. 1 písm. b) and § 18 ods. 1 písm. b)) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 263. 437/2006 Z. z.: § 32 ods. 3 and príloha č. 1a (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa vydáva Poriadok výkonu väzby*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2006/437/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: CONFIRMED**
+
+> Kritériá a podmienky prevádzkovania ústavnej predajne podľa osobitného predpisu7a) sú uvedené v prílohe č. 1a.
+
+**Closest delegation:** § 66 ods. 1 písm. c) zákona č. 221/2006 Z. z.: „podrobnosti o … c) zabezpečovaní práv obvinených“
+
+**Analysis:** Annex 1a governs the choice of a private shop operator by public commercial tender, evaluation criteria (rent and mark-up), a maximum contract term of five years, inspection duties of the operator ('Prevádzkovateľ je povinný … umožniť kontrolu') and contractual sanctions. Details of securing the rights of the accused do not extend to the selection of, and obligations on, a commercial operator. The wording and footnote 7a indicate that the real basis is § 67b ods. 3 of Act 4/2001, which no opening formula of the decree or its amendments cites. If that provision does not delegate this to the Ministry, the annex would lack a statutory basis altogether.
+
+**Uncited basis that might cover it:** § 67b ods. 3 zákona č. 4/2001 Z. z. (named in footnote 7a; text not supplied, so its content and addressee are unverified)
+
+**Practical consequence:** No automatic invalidity. The footnoted § 67b ods. 3 of Act 4/2001 does not cure the defect, so it is more than a miscitation. A tender participant or the operator could raise it in civil proceedings about a selection or contractual sanction, and the court could refer annex 1a under Art. 144(2). Terms repeated in the signed contract would still bind as contract terms.
+
+**Strongest defence (verifier):** § 66 ods. 1 písm. c) covers securing the rights of the accused, and annex 1a says the shop serves their right to buy goods (§ 25 of the Act), so price and mark-up rules are linked to that right. The operator takes on the duties and sanctions voluntarily by contract. The minister, who signs the decree, also has power under § 67b ods. 3 of Act 4/2001 to determine details of shop operation. The defence fails for the core of the annex: tender selection, evaluation criteria, contract term, operator inspection duties and contractual sanctions are not details of securing the rights of the accused. § 67b ods. 3 says "Podrobnosti v súvislosti s prevádzkou predajní určí minister", which is a power to decide internally, not an express power for the Ministry to issue a generally binding regulation (Art. 123).
+
+**Human checks before publication:**
+- [ ] Check which amendment inserted annex 1a (possibly 409/2023, which cited only § 66 ods. 1 písm. c)) and read its explanatory report.
+- [ ] Check the wording of § 67b ods. 3 of Act 4/2001 at that date.
+- [ ] Check § 25 of Act 221/2006 on the right to buy goods and whether it supports rules on operator selection.
+- [ ] Check whether the ministry treats § 67b ods. 3 as a basis for a decree rather than an internal act.
+
+#### 264. 31/1993 Z. z.: § 19 ods. 2 (with § 9 ods. 1 písm. b) and § 18 ods. 1 písm. b)) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmenách a náhradách notárov*  
 Areas: justice  
@@ -5924,7 +5949,7 @@ In force: True · Lint score: 1 · Analyst confidence: medium · Harm potential:
 - [ ] Check the current consolidated text of vyhláška 31/1993 Z. z.: whether § 19 (and § 9, § 18) still exist in this form or were re-enacted after a widened delegation.
 - [ ] Check Slovak case law or commentary on whether 'odmena' in § 95 ods. 3 is read broadly to include náhrady.
 
-#### 264. 423/2002 Z. z.: Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 265. 423/2002 Z. z.: Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmene Notárskej komore Slovenskej republiky a o zmene a doplnení vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 31/1993 Z. z. o odmenách a náhradách notárov v znení vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 209/1994 Z. z.*  
 Areas: justice  
@@ -5946,7 +5971,143 @@ In force: True · Lint score: 1 · Analyst confidence: medium · Harm potential:
 - [ ] Check the current consolidated text of vyhláška 31/1993 Z. z. (§ 19) and whether the rate was later re-enacted under a widened delegation.
 - [ ] Check Slovak case law or commentary on whether 'odmena' in § 95 ods. 3 is read broadly.
 
-#### 265. 135/1994 Z. z.: whole decree (§ 1–8) (BASIS_LATER_REPEALED, formal)
+#### 266. 171/2026 Z. z.: § 7 ods. 3 and § 9 ods. 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu trov výkonu trestu odňatia slobody a výšky zvýšených trov výkonu väzby a zvýšených trov výkonu trestu odňatia slobody*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2026/171/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Po uplynutí jedného roka sa peňažné prostriedky prevedú na príjmový účet ústavu. (§ 7 ods. 3); … po jeho uplynutí sa prevedú na príjmový účet ústavu. (§ 9 ods. 6)
+
+**Closest delegation:** § 102 ods. 1 písm. q) a r) zákona č. 475/2005 Z. z. a § 66 ods. 1 písm. l) zákona č. 221/2006 Z. z.: „podrobnosti o … q) … zrážkach z čistej pracovnej odmeny, nemocenských dávok a úrazových dávok, r) postupe ústavu s čistou pracovnou odmenou, nemocenskými dávkami a úrazovými dávkami odsúdeného v prípadoch, ak tieto nepodliehajú zrážkam“
+
+**Analysis:** Money that could not be delivered is, after one year, moved to the institution's revenue account. Under § 7 ods. 3 this is the released person's own remaining pay; under § 9 ods. 6 it is sums already deducted for creditors, including maintenance for children. The person entitled thereby loses the money to the state. Details of making deductions and of the institution's handling of pay do not include a rule ending a property claim or vesting private money in the state (Art. 13 ods. 1 and Art. 20 of the Constitution). No other supplied enabling clause covers it.
+
+**Practical consequence:** No automatic invalidity, and the claim is not expressly extinguished. A released person or creditor refused payment after a year could sue the state; the court would likely treat the claim as subsisting until limitation and could disregard any contrary reading of the decree or refer it (Art. 144(2)).
+
+**Strongest defence (verifier):** § 7 ods. 3 and § 9 ods. 6 only say the money is transferred to the institution revenue account after a year. They do not say the claim lapses, and where lapse is meant the Acts use other words ("stanú nenávratnými"). The rule can be read as accounting treatment of undeliverable money, part of the institution handling of pay (§ 102 ods. 1 písm. q) and r), § 66 ods. 1 písm. l)), with the claim surviving until statute-barred and perhaps resting on general budget rules. Against this, the decree gives no route to payment after the year, it moves private and creditor money into state revenue, and no supplied provision authorises that transfer.
+
+**Human checks before publication:**
+- [ ] Check budget and state property rules (Acts 523/2004 and 278/1993) on unclaimed money held for private persons.
+- [ ] Check how the prison service treats requests made after the year.
+- [ ] Check §§ 32 and 45 of the two Acts and Act 4/2001 for any rule on unclaimed money.
+- [ ] Compare with § 7 and § 9 of the repealed decree 274/2018.
+
+#### 267. 171/2026 Z. z.: § 11 and § 12 (as regards sentenced persons) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu trov výkonu trestu odňatia slobody a výšky zvýšených trov výkonu väzby a zvýšených trov výkonu trestu odňatia slobody*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2026/171/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Výška zvýšených trov výkonu trestu odsúdeného na úteku podľa § 92 ods. 3 písm. a) zákona o výkone trestu odňatia slobody je dvadsaťnásobok sumy ustanovenej podľa § 54 ods. 2 zákona o výkone väzby
+
+**Closest delegation:** § 102 ods. 1 písm. o) zákona č. 475/2005 Z. z.: „podrobnosti o … o) určení zrážok na úhradu zvýšených trov výkonu trestu odsúdených“
+
+**Analysis:** §§ 11 and 12 fix how much a sentenced person owes as increased costs (flat multiples of twenty or five times a daily sum for escape or absence, the cost of toxicology tests, transport shares). The delegation for sentenced persons speaks only of determining the deductions made to pay those costs. The parallel delegation for remand prisoners is expressly wider, '§ 66 ods. 1 písm. o) určení výšky a zrážkach na úhradu zvýšených trov', which shows that the legislature distinguishes the amount from the deductions. On that reading the amount for sentenced persons is not delegated. The counter-argument is that § 92 of Act 475/2005 (not supplied) may itself fix the basis of the amount, or that 'určenie zrážok' includes quantifying what is to be deducted.
+
+**Practical consequence:** No automatic invalidity. A sentenced person ordered to pay increased costs could contest the amount on judicial review of the decision, and the court could refer §§ 11 and 12 as applied to sentenced persons (Art. 144(2)). Amounts fixed by § 92 itself, if any, would be unaffected.
+
+**Strongest defence (verifier):** "Určenie zrážok na úhradu zvýšených trov" (§ 102 ods. 1 písm. o)) can be read to include working out the sum to be deducted, which is impossible without an amount. § 92 of Act 475/2005, which was not supplied, may itself fix the method or ceiling, or contain its own delegation. Against this, the parallel clause for remand prisoners expressly says "určení výšky a zrážkach", and for culpably caused costs the Act fixes the amount itself (§ 91 ods. 3) while § 102 ods. 1 písm. n) speaks only of deductions. That strongly suggests the amount is not delegated here, but it cannot be settled without § 92.
+
+**Human checks before publication:**
+- [ ] Read § 92 of Act 475/2005 in the current version and see whether it fixes the amount, its method or a delegation.
+- [ ] Read § 97a of Act 475/2005 on decisions imposing increased costs.
+- [ ] Check the explanatory report to the Act amendment that shaped § 102 ods. 1 písm. o) and whether earlier wording said "určení výšky".
+
+#### 268. 171/2026 Z. z.: § 6 ods. 1 písm. g) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu trov výkonu trestu odňatia slobody a výšky zvýšených trov výkonu väzby a zvýšených trov výkonu trestu odňatia slobody*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2026/171/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> vzniknutej pohľadávky nezaplatenej úhrady za poskytovanú starostlivosť v zariadení sociálnoprávnej ochrany detí a sociálnej kurately podľa osobitného predpisu19), nezaplatenej úhrady za poskytovanú sociálnu službu alebo jej časti
+
+**Closest delegation:** § 102 ods. 1 písm. q) zákona č. 475/2005 Z. z.: „podrobnosti o … zrážkach z čistej pracovnej odmeny, nemocenských dávok a úrazových dávok“
+
+**Analysis:** Every other category in § 6 ods. 1 requires an enforcement order, a final and enforceable decision or a comparable official act. Letter g) allows deductions from a convicted person's pay on a claim that has merely arisen, for example an unpaid social-service fee claimed by a provider, with no title. Details of deductions cannot create a power to take property without an enforceable title. This holds unless § 45 of Act 475/2005 (not supplied) itself permits deductions for such claims without a title.
+
+**Practical consequence:** No automatic invalidity. A sentenced person whose pay was reduced without a title could complain to the supervising prosecutor or sue for unjust enrichment; a civil court could read § 6 ods. 1 písm. g) as requiring a title, disregard it, or refer it (Art. 144(2)).
+
+**Strongest defence (verifier):** § 45 ods. 2 písm. d) of Act 475/2005 covers "pohľadávok ostatných oprávnených vedených voči odsúdenému" without requiring an enforceable title, so letter g) can be read as naming which claims the institution keeps on record. The claims in letter g) come from social legislation that may itself permit deductions or require a prior decision, notably for benefit overpayments. Against this, every other letter of § 6 ods. 1 requires an official title, § 45 ods. 5 ranks these claims by delivery of an enforcement order, and a decree on details of deductions cannot by itself allow property to be taken on an unadjudicated claim.
+
+**Human checks before publication:**
+- [ ] Check Act 448/2008, Act 305/2005 § 45 and the social assistance and disability contribution Acts for any power to make deductions without a title.
+- [ ] Check how the institutions apply letter g) and whether they require a decision or the prisoner consent.
+- [ ] Check whether § 28 ods. 8 or § 45 of Act 475/2005 is applied only to enforceable claims.
+
+#### 269. 275/2022 Z. z.: § 1 písm. q) and r) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva vnútra Slovenskej republiky o rozsahu vykonávania rozhodnutí, opatrení a úkonov trestného konania vo vyšetrovaní alebo skrátenom vyšetrovaní*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2022/275/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> q) prijať trestné oznámenie podľa § 196 ods. 1 Trestného poriadku, r) vykonať výsluch osoby podľa § 196 ods. 2 Trestného poriadku
+
+**Closest delegation:** § 10 ods. 9 of Act No. 301/2005 Coll.: „v rozsahu určenom všeobecne záväzným právnym predpisom, ktorý vydá Ministerstvo vnútra Slovenskej republiky na vykonávanie rozhodnutí, opatrení a úkonov trestného konania vo vyšetrovaní alebo v skrátenom vyšetrovaní“
+
+**Analysis:** The delegation concerns acts performed in investigation or summary investigation. Receiving a criminal complaint and hearing a person under § 196 belong to the procedure before criminal prosecution is commenced, that is, before any investigation exists; § 10 ods. 14 places the start of pre-trial proceedings at the commencement of prosecution. The counter-argument, which may well prevail, is that the phrase is meant to cover all pre-trial police activity leading to and including investigation, and that receiving a complaint is a basic police task.
+
+**Practical consequence:** No automatic invalidity. A defendant could argue that a complaint was received or a person heard by someone who was not a "policajt" for that step. Courts would be unlikely to exclude evidence or invalidate the start of prosecution on this ground alone, though a court could refer § 1 písm. q) and r) under Art. 144(2).
+
+**Strongest defence (verifier):** § 10 ods. 9 defines who is a "policajt" for the purposes of the whole Code, and the steps in § 196 are the entry to investigation and summary investigation: they exist to decide whether to commence prosecution, which opens that stage. "Úkony trestného konania vo vyšetrovaní alebo v skrátenom vyšetrovaní" can therefore be read functionally as police work of the investigating bodies, including the steps leading to it, especially as trestné konanie covers all proceedings under the Code (§ 10 ods. 14). Receiving complaints is also a basic police task. Against this, § 10 ods. 14 places pre-trial proceedings from the commencement of prosecution, and the delegation names only the investigation stages, not the procedure before prosecution.
+
+**Human checks before publication:**
+- [ ] Read §§ 196 to 199 of the Code and check whether they or § 10 treat steps before commencement as part of investigation or summary investigation.
+- [ ] Check whether the Police Corps Act (171/1993) independently obliges any officer to receive criminal complaints.
+- [ ] Search case law on challenges to steps taken under this decree or its predecessor 192/2017.
+- [ ] Check the explanatory report to § 10 ods. 9.
+
+#### 270. 301/2017 Z. z.: § 2 ods. 3 písm. g) (in conjunction with § 1 ods. 4) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zložení, organizácii práce a postupe hodnotiacej komisie*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2017/301/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> zachováva mlčanlivosť o všetkých skutočnostiach, o ktorých sa dozvedel pri výkone funkcie člena komisie alebo v súvislosti s ňou a ktoré v záujme činnosti komisie nemožno oznamovať iným osobám
+
+**Closest delegation:** § 34 ods. 3 of Act No. 274/2017 Coll.: „Zloženie, organizáciu práce a postup hodnotiacej komisie ustanoví všeobecne záväzný právny predpis“
+
+**Analysis:** The decree imposes on commission members, at least half of whom must be representatives of civil society who are not civil servants, an open-ended duty of confidentiality and makes its breach a ground for compulsory removal (§ 1 ods. 4). A duty of silence restricts the freedom to impart information (Art. 26 of the Constitution), which may be limited only by statute, and obligations may be imposed only by statute or on its basis (Art. 13). A power to regulate the composition, organisation of work and procedure of a commission does not clearly extend to a personal secrecy duty, and no supplied provision of the Act establishes one. The counter-argument is that membership is voluntary and the clause is an internal rule inherent in the commission's procedure.
+
+**Practical consequence:** No automatic invalidity. Only a member removed for disclosure could realistically raise it, and a challenge to removal from an appointive advisory office has uncertain judicial access. A court hearing such a case could refer § 2 ods. 3 písm. g) under Art. 144(2).
+
+**Strongest defence (verifier):** Membership is voluntary: the minister appoints and a member accepts the office with its rules, so the clause is a condition of an advisory function rather than an obligation imposed on the public. Confidentiality of closed deliberations (§ 3 ods. 3) is inherent in "organizáciu práce a postup" under § 34 ods. 3, and the duty is narrow, covering only matters that in the interest of the commission cannot be disclosed. Much of what members learn is already protected by data protection law and, for civil servants, by civil service confidentiality. Removal adds little, since the minister appoints and dismisses members. Against this, no supplied statute imposes secrecy on civil society members, and Art. 26 ods. 4 requires restrictions on expression to be set by statute.
+
+**Human checks before publication:**
+- [ ] Check whether another statute imposes confidentiality on members of advisory or evaluation commissions.
+- [ ] Check whether members sign a separate confidentiality undertaking.
+- [ ] Check case law on whether secrecy duties accepted with a voluntary public function need a statutory basis.
+- [ ] Check the wording of § 2 ods. 3 after 471/2021.
+
+#### 271. 619/2005 Z. z.: § 4 ods. 2 (in particular písm. a) and d)) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o podmienkach a postupe prokurátora pri konaní o dohode o uznaní viny a prijatí trestu*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2005/619/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Podmienkou na uzavretie dohody o vine a treste je, aby sa obvinený priznal a uznal vinu zo spáchania skutku, ktorý a) je najzávažnejší z tých, ktoré sú doteraz získanými dôkazmi už preukázateľné, [...] d) nemá nepriaznivý vplyv na trestné stíhanie iných osôb.
+
+**Closest delegation:** § 561 ods. 2 of Act No. 301/2005 Coll.: „Podrobnosti o podmienkach a postupe prokurátora pri konaní o dohode o vine a treste“
+
+**Analysis:** The decree states mandatory preconditions for concluding a plea agreement, among them that the admitted act be the most serious one provable and that the agreement have no adverse effect on the prosecution of other persons. A power to set out details of the statutory conditions does not clearly allow a ministry to add independent conditions that narrow when a criminal case may be resolved by agreement; criminal procedure is to be laid down by statute (Art. 17 ods. 2 of the Constitution). The statutory conditions (§ 232 of the Code) were not supplied, so it rests on the understanding that they do not contain these two requirements. The counter-argument is that the prosecutor has discretion whether to conclude an agreement and these are guidance on exercising it.
+
+**Practical consequence:** No automatic invalidity. The conditions mainly bind prosecutors; an accused has no right to an agreement and so little route to challenge a refusal. A court approving an agreement could refer § 4 ods. 2 under Art. 144(2) only if it had to apply it, which is unlikely.
+
+**Strongest defence (verifier):** § 561 ods. 2 of Act 301/2005 delegates details on the "podmienkach a postupe prokurátora" in plea-agreement proceedings, so conditions are expressly within the subject matter. § 232 ods. 1 as supplied leaves it to discretion ("môže prokurátor začať konanie"), and the decree structures that discretion for prosecutors. Point b) restates the statutory requirement that evidence support the truth of the confession, c) and a) follow from the duty to qualify the act correctly and prosecute the whole crime proven (principle of legality), and d) matches the statutory care for persons not party to the agreement (§ 232 ods. 8 písm. b)). Against this, the text says "Podmienkou na uzavretie dohody" and a) and d) do not appear in § 232, which makes them read as additional hard conditions rather than details.
+
+**Human checks before publication:**
+- [ ] Compare § 232 and §§ 233 to 236 of Act 301/2005 in the version effective 1 January 2006 (only the 2026 text of § 232 was supplied).
+- [ ] Check whether courts or the General Prosecutor treat § 4 ods. 2 as binding conditions or as criteria for discretion.
+- [ ] Check whether § 2 ods. 5 or another provision of the Code already implies the requirements in points a) and d).
+- [ ] Check whether the decree has been amended since 2006.
+
+#### 272. 135/1994 Z. z.: whole decree (§ 1–8) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o vyhosťovaní osôb, ktorým bol súdom uložený trest vyhostenia*  
 Areas: justice  
@@ -5968,9 +6129,167 @@ In force: True · Lint score: 2 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether Act 301/2005 Z. z. (e.g. §§ 441 ff. on execution of expulsion, § 568 and other transitional and final provisions) contains a delegation or a clause keeping earlier implementing decrees in force.
 - [ ] Check in Slov-Lex whether vyhláška 135/1994 Z. z. was expressly repealed after 2006.
 
+#### 273. 147/2025 Z. z.: § 2 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa ustanovujú vzory žiadostí o poskytnutie právnej pomoci*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2025/147/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
+
+> Dokladmi preukazujúcimi skutočnosti uvedené v žiadosti o poskytnutie právnej pomoci v azylovej veci podľa § 24b ods. 1 zákona a v žiadosti o poskytnutie právnej pomoci v konaní o administratívnom vyhostení, v konaní o zaistení štátneho príslušníka tretej krajiny alebo v konaní o zaistení žiadateľa o udelenie azylu podľa § 24c ods. 3 zákona, sú obdobné doklady ako doklady uvedené v odseku 1.
+
+**Closest delegation:** § 26 písm. d) and e) of Act 327/2005: „d) vzor žiadosti o poskytnutie právnej pomoci v azylovej veci podľa § 24b ods. 1, e) vzor žiadosti o poskytnutie právnej pomoci podľa § 24c ods. 3“
+
+**Analysis:** For asylum and for expulsion and detention applications the Act delegates only the form of the application. Where the legislature also wanted the Ministry to set a list of supporting documents it said so (letters a and b: "a zoznam dokladov preukazujúcich skutočnosti uvedené v žiadosti"). The decree nevertheless requires these applicants to prove the stated facts with documents like those for ordinary applications, which adds a burden of proof that letters d) and e) do not cover. The provision could be saved only if §§ 24b or 24c themselves require these documents or apply § 10 to these applications.
+
+**Practical consequence:** Asylum seekers and detained or expelled third-country nationals could be asked for income and property documents they can hardly obtain, and legal aid could be refused or delayed. An applicant could challenge such a refusal in the administrative courts, which could disregard the decree provision or refer it under Art. 144(2); those entitled under Art. 130 could also petition the Constitutional Court. The likely result would be that only the requirements of the Act apply.
+
+#### 274. 324/2015 Z. z.: § 9 ods. 5 (second sentence) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre notárov*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2015/324/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
+
+> Poverený zamestnanec, ktorému bola úradná pečiatka zverená, zodpovedá notárovi za jej stratu, zničenie alebo poškodenie.
+
+**Closest delegation:** § 97a of Act 323/1992: „Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok“
+
+**Analysis:** The decree establishes a liability of an employee towards the employer for loss, destruction or damage of the official stamp, stated without any requirement of fault or any limit. Liability for damage between employee and employer is a matter of statute (the Labour Code), and an obligation to compensate may be imposed only by statute or on its basis (Art. 13(1)(a) of the Constitution). A power to regulate the details of office administration covers how the stamp is kept and recorded, not the employee's legal liability.
+
+**Practical consequence:** An employee sued or charged by a notary for a lost or damaged stamp could argue that the decree cannot establish liability beyond the Labour Code. The civil court would most likely apply the Labour Code and, under Art. 144(2), could leave the decree aside or refer the matter. Stakes are small because the direct damage is the cost of a stamp, though consequential loss from misuse could be larger.
+
+#### 275. 322/2016 Z. z.: § 3 ods. 4 písm. g) (in conjunction with § 2 ods. 4) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zložení, rozhodovaní, organizácii práce a postupe komisie pri vyhodnocovaní žiadostí o poskytnutie dotácie a o kritériách pre vyhodnocovanie žiadostí o poskytnutie dotácie*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2016/322/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> zachováva mlčanlivosť o všetkých skutočnostiach, o ktorých sa dozvedel pri výkone funkcie člena komisie alebo v súvislosti s ňou a ktoré v záujme činnosti komisie nemožno oznamovať iným osobám
+
+**Closest delegation:** § 6 ods. 5 of Act 302/2016 Coll.: „Zloženie, rozhodovanie, organizáciu práce a postup komisie pri vyhodnocovaní žiadosti a kritériá pre vyhodnocovanie žiadosti ustanoví všeobecne záväzný právny predpis“
+
+**Analysis:** The decree imposes on commission members, who include outside experts as well as ministry and other public representatives, an open-ended duty of confidentiality and makes its breach a ground for compulsory removal (§ 2 ods. 4). A duty of silence restricts the freedom to impart information (Art. 26 of the Constitution), which may be limited only by statute, and obligations may be imposed only by statute or on its basis (Art. 13). A power to regulate composition, decision-making, organisation of work, procedure and criteria does not clearly extend to a personal secrecy duty, and no supplied provision of the Act establishes one. The counter-argument is that membership is voluntary and the clause is an internal working rule of the commission.
+
+**Practical consequence:** Only a commission member could realistically be affected, for example an outside expert removed for disclosing how applications were assessed, who could argue that the ground for removal lacks a statutory basis. A court could refer the question under Art. 144(2), or those entitled under Art. 130 could petition the Constitutional Court. The effect would be limited to this clause and the related removal ground.
+
+#### 276. 324/2015 Z. z.: § 21 ods. 3 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre notárov*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2015/324/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> Trovy, ktoré vznikli dožiadanému notárovi vykonaním dožiadaných úkonov, hradia účastníci.
+
+**Closest delegation:** § 97a of Act 323/1992: „Podrobnosti o správe notárskeho úradu, o úprave listín a ich podpisovaní, o tvorbe a obehu spisov a ich vyraďovaní upraví kancelársky poriadok“
+
+**Analysis:** The provision places a payment duty on private persons (the parties to the notarial act) for the costs of a notary requested by another notary. Who pays costs is not a matter of office administration, document form or files. The other supplied delegation on remuneration, § 95 ods. 4 ("Výšku odmeny notára a spôsob jej určenia"), covers the amount of the fee and how it is determined, is not cited, and does not clearly cover who owes it. Obligations may be imposed only by statute or on its basis (Art. 13(1)(a) of the Constitution). The rule could be saved if the Act itself makes the parties liable for these costs.
+
+**Practical consequence:** A party billed separately for the costs of a requested notary could dispute the charge; a civil court could disregard the decree clause under Art. 144(2) or refer it. In most cases the party would owe the notary's fee under the Act or the remuneration decree anyway, so the practical effect is small.
+
+#### 277. 492/2004 Z. z.: Príloha č. 7, druhý odsek (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o stanovení všeobecnej hodnoty majetku*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2004/492/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+
+> Všeobecnú hodnotu podielových cenných papierov a vkladov v podnikoch s podielom na základnom imaní alebo na riadení spoločnosti vyšším ako 20 % stanovuje znalec právnická osoba.
+
+**Closest delegation:** § 33 písm. d) zákona č. 382/2004 Z. z.: „podrobnosti o ustanovení metód znaleckého určenia hodnoty majetku a postupov“
+
+**Analysis:** The provision is not a method or procedure. It reserves a class of valuations (holdings above 20 %) to legal-person experts and so excludes natural-person experts registered in the relevant field from part of their professional activity. § 33 písm. d) gives no power to decide who may perform expert work. § 33 písm. f) (determination of expert fields) does not concern the natural/legal person distinction, and § 7 ods. 3 of the Act only regulates when an expert organisation entitled to value whole enterprises is entered in the list, without reserving such valuations to it. A limit on the exercise of a profession requires a statutory basis (Art. 13 and Art. 35 ods. 2 of the Constitution).
+
+**Practical consequence:** Natural-person experts are the persons affected; a client or party could also attack or defend an opinion on a holding above 20 % depending on who signed it. The defect could be raised in a dispute over the validity or usability of an opinion, with a court referral under Art. 144(2). A court would most likely disapply or the Constitutional Court annul the reservation; effects are limited to the allocation of work among experts.
+
+#### 278. 492/2004 Z. z.: Príloha č. 3, časť C (rozpočtový ukazovateľ) a časť D (koeficient polohovej diferenciácie kPD stavieb) (OTHER, formal)
+
+*Vyhláška Ministerstva spravodlivosti Slovenskej republiky o stanovení všeobecnej hodnoty majetku*  
+Areas: justice  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2004/492/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: not run**
+
+> jednotkovou hodnotou určenou podľa verejne publikovaných katalógov určených ministerstvom [...] kPD – koeficient polohovej diferenciácie vyjadrujúci vplyv polohy a ostatných faktorov vplývajúcich na všeobecnú hodnotu v mieste a čase [–] podľa metodiky určenej ministerstvom.
+
+**Closest delegation:** § 33 písm. d) zákona č. 382/2004 Z. z.: „Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví [...] podrobnosti o ustanovení metód znaleckého určenia hodnoty majetku a postupov“
+
+**Analysis:** Unauthorised sub-delegation. The statute requires the details of valuation methods to be laid down by a generally binding legal regulation of the ministry. For buildings, the decree instead leaves two elements that largely determine the result (the source catalogues of construction cost indicators and the methodology for the position-differentiation coefficient) to whatever the ministry later 'determines' outside a legal regulation. Such a designation is not promulgated in the Zbierka zákonov and can be changed at will, yet the decree makes it mandatory for experts. Nothing in the delegation permits the ministry to move part of the regulated subject matter into an internal act. The counter-argument is that these are technical reference sources, comparable to the Statistical Office price indices used elsewhere in the same annex, which is why confidence is not high.
+
+**Practical consequence:** A party to enforcement, auction, expropriation, tax or civil proceedings whose building was valued under the ministry-designated catalogue or methodology could argue that these are not binding law and that the valuation may depart from them. A general court is not bound by an internal methodology and could accept a differently reasoned expert opinion; it could also refer the wording to the Constitutional Court under Art. 144(2), where the likely target would be only the words referring to the ministry's determination.
+
 ### Vnútro a verejná správa (interior and public administration)
 
-#### 266. 302/1994 Z. z.: § 36 ods. 2 tretia veta (CONTRA_LEGEM, material)
+#### 279. 570/2007 Z. z.: § 3a ods. 3, § 4 (a § 2 ods. 6) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovuje minimálny rozsah a požiadavky horských aktivít, obsah tém a rozsah vstupného testu, osobitnej odbornej prípravy, podrobnosti o vykonaní skúšky odbornej spôsobilosti a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti*  
+Areas: interior  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2007/570/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: CONFIRMED**
+
+> Témy ďalšej osobitnej odbornej prípravy určuje asociácia a zverejňujú sa na webovom sídle asociácie.
+
+**Closest delegation:** § 11a ods. 10 of act 544/2002: „Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** The statute requires the content of further special training and of the examinations to be laid down by a generally binding regulation of the ministry. The decree instead leaves the topics of further training to the guides' association, to be published on its website, and § 4 refers details on the entrance test, the content and course of further training and re-examination and the assessment of applicants to the association's examination order; § 2 ods. 6 likewise binds special training to the association's methodology. A delegated power cannot be passed on to a private body in a non-binding, unpublished-in-the-Collection form (Art. 123).
+
+**Practical consequence:** No automatic invalidity. A guide who loses the qualification after re-examination, or a failed applicant, could challenge the outcome in court and argue that the content and criteria lack a lawful normative basis; the court could refer § 3a ods. 3 and § 4 (Art. 144(2)). The likely remedy is to put the topics and assessment rules into the decree. The methodology under § 2 ods. 6 has its own basis in § 2c písm. l).
+
+**Strongest defence (verifier):** The Act makes the association the body that carries out training (§ 2c písm. b)) and empowers it to issue a methodology for obtaining the qualification (§ 2c písm. l)), which largely covers § 2 ods. 6. The decree itself fixes the three-day duration and general aim of further training (§ 3a ods. 1 and 2) and applies § 3 to re-examination, so only particulars are left to the association. The defence does not save § 3a ods. 3 or § 4: § 11a ods. 10 requires the ministry to lay down the content of the entrance test, training, examination, further training and re-examination by a generally binding regulation. The decree instead leaves the topics of further training, and details of content and assessment, to the association website and examination order. A methodology power is not a power to set what the statute reserves to the decree.
+
+**Human checks before publication:**
+- [ ] Check whether § 2c or another provision of Act 544/2002 provides for an examination order (skúšobný poriadok) of the association.
+- [ ] Check the versions of §§ 2c and 11a in force when § 3a and § 4 were inserted (205/2019, 197/2026).
+- [ ] Check the parallel position of the mountain leaders association under § 11a ods. 9.
+- [ ] Check whether decisions on examination results are reviewable by a court.
+
+#### 280. 570/2007 Z. z.: § 2 ods. 2 tretia veta (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovuje minimálny rozsah a požiadavky horských aktivít, obsah tém a rozsah vstupného testu, osobitnej odbornej prípravy, podrobnosti o vykonaní skúšky odbornej spôsobilosti a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti*  
+Areas: interior  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2007/570/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: CONFIRMED**
+
+> školiace stredisko asociácie môže na základe aplikačnej praxe určiť aj nadstavbový obsah a rozsah tém a hodnotenia, avšak maximálne 20 % nad ustanovený obsah a rozsah tém a hodnotenia
+
+**Closest delegation:** § 11a ods. 10 of act 544/2002: „Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** The delegation requires the ministry itself to set the content and scope of special training. Allowing the association's training centre to add up to 20 % more content and assessment transfers that power to a private body and lets it raise the requirements for entering the profession and the cost of the paid training (§ 11a ods. 8).
+
+**Practical consequence:** No automatic invalidity. An applicant required to complete or pay for added content, or failed on it, could challenge this in court, which could refer the sentence under Art. 144(2). The effect is limited to the added share.
+
+**Strongest defence (verifier):** The decree itself fixes the content and hours in annex 3 and caps any addition at 20 per cent, so the essential scope is set by the ministry. The margin lets the training centre keep up with practice and the international standard (§ 5 ods. 2), and the association carries out training under § 2c písm. b) and issues the methodology under § 2c písm. l). The defence is weak: in § 11a ods. 10 the word "Minimálny" attaches to mountain activities, while the content and scope of special training are to be laid down by the ministry. The decree therefore lets a private body raise the requirements for entry to the profession, at the applicant cost under § 11a ods. 8.
+
+**Human checks before publication:**
+- [ ] Check whether the training centre has in fact set added content and whether it is compulsory and assessed.
+- [ ] Read annex 3, which is not reproduced, to see how hours and topics are fixed.
+- [ ] Check whether "minimálny" is read in practice to govern training content as well.
+- [ ] Check which amending decree inserted the 20 per cent clause.
+
+#### 281. 634/2005 Z. z.: § 2 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v oblasti súkromnej bezpečnosti a o zmene a doplnení niektorých zákonov (zákon o súkromnej bezpečnosti)*  
+Areas: interior  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2005/634/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: CONFIRMED**
+
+> Na uchádzača o kvalifikačnú skúšku, ktorý sa na kvalifikačnú skúšku nedostavil bez riadneho a včasného ospravedlnenia, sa hľadí ako na uchádzača o kvalifikačnú skúšku, ktorý na kvalifikačnej skúške nevyhovel.
+
+**Closest delegation:** § 18 ods. 4 of act 473/2005: „Podrobnosti o obsahu a priebehu kvalifikačnej skúšky a o činnosti skúšobnej komisie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** The decree creates a legal fiction that an unexcused no-show is a failed examination. Because § 18 ods. 3 allows the examination to be repeated only once and only after a year („Kvalifikačnú skúšku možno opakovať len raz, a to najskôr po uplynutí jedného roka.“), the fiction consumes an attempt and can permanently bar access to the qualification. That is a substantive consequence, not a detail of the content or course of an examination the person never sat.
+
+**Practical consequence:** No automatic invalidity. A candidate refused a further attempt after two counted failures, at least one of them a no-show, could challenge the refusal before an administrative court, which could refer § 2 ods. 3 to the Constitutional Court (Art. 144(2)). Few people are likely to be affected.
+
+**Strongest defence (verifier):** § 18 ods. 4 delegates "obsahu a priebehu kvalifikačnej skúšky a o činnosti skúšobnej komisie", and a court could treat the effect of non-attendance as part of how the examination runs, much as exclusion for cheating is. The rule also protects an excused candidate, who gets a substitute date (§ 2 ods. 2). The defence fails because an unexcused no-show is not part of the course of an examination that did not take place, and the fiction uses up an attempt under the statutory limit in § 18 ods. 3 ("možno opakovať len raz"). No other supplied delegation covers it.
+
+**Human checks before publication:**
+- [ ] Check the whole of §§ 17 and 18 of Act 473/2005 and its transitional provisions for any rule on non-attendance.
+- [ ] Check whether § 2 ods. 3 was in the original decree or added later, and which delegation the amending decree cited.
+- [ ] Check how the ministry counts a no-show against the one permitted repeat.
+
+#### 282. 302/1994 Z. z.: § 36 ods. 2 tretia veta (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona Národnej rady Slovenskej republiky o matrikách*  
 Areas: interior  
@@ -5992,7 +6311,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the current consolidated wording of § 36 ods. 2 and the amendment that inserted the third sentence.
 - [ ] Ask how registry offices apply the sentence to foster parents, relatives and public authorities.
 
-#### 267. 91/2013 Z. z.: the decree as a whole (§ 1 to § 7 and the annex) (BASIS_LATER_REPEALED, formal)
+#### 283. 91/2013 Z. z.: the decree as a whole (§ 1 to § 7 and the annex) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov*  
 Areas: interior  
@@ -6014,7 +6333,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether a later decree or an amendment of Act No. 452/2021 Coll. repealed, replaced or revived Decree No. 91/2013 Coll.
 - [ ] Check which instrument now sets the technical parameters for caller identification and location data.
 
-#### 268. 301/2013 Z. z.: § 2 ods. 8 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 284. 301/2013 Z. z.: § 2 ods. 8 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Národného bezpečnostného úradu o priemyselnej bezpečnosti a o bezpečnostnom projekte podnikateľa*  
 Areas: interior  
@@ -6035,7 +6354,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check Act No. 215/2004 Coll. for a bar on repeated applications and for whether the general Administrative Procedure Code (including its rules on pending proceedings) applies to clearance proceedings.
 - [ ] Check which amendment inserted § 2 ods. 8 and what its explanatory report says.
 
-#### 269. 302/1994 Z. z.: § 28a (EXCEEDS_DELEGATED_SCOPE, material)
+#### 285. 302/1994 Z. z.: § 28a (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona Národnej rady Slovenskej republiky o matrikách*  
 Areas: interior  
@@ -6057,7 +6376,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check Act No. 154/1994 Coll. in full for an express power or duty of the registry office to report to the child-protection authority.
 - [ ] Identify which amending decree inserted § 28a and what legal basis its explanatory report relies on.
 
-#### 270. 339/2004 Z. z.: § 11 ods. 2, druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 286. 339/2004 Z. z.: § 11 ods. 2, druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Národného bezpečnostného úradu o bezpečnosti technických prostriedkov*  
 Areas: interior  
@@ -6078,7 +6397,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the Authority's competences in Act No. 215/2004 Coll. for an express power to approve security projects for technical means.
 - [ ] Check how the Authority handles projects for equipment certified by an authorised person.
 
-#### 271. 699/2004 Z. z.: § 9 ods. 5 a 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 287. 699/2004 Z. z.: § 9 ods. 5 a 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o zabezpečení stavieb vodou na hasenie požiarov*  
 Areas: interior  
@@ -6100,7 +6419,30 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check which provisions of the decree Act No. 562/2005 Coll. itself amended and whether § 9 ods. 5 or 6 were inserted or worded by that Act.
 - [ ] Check whether fines are in practice imposed for breach of these subsections.
 
-#### 272. 301/2013 Z. z.: § 2 ods. 1 a 2 (also § 5 ods. 1 and 3, application sentences) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 288. 106/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa predlžuje dočasné obnovenie kontroly hraníc na vnútorných hraniciach Slovenskej republiky s Maďarskom a Rakúskou republikou*  
+Areas: interior  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2025/106/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> vnútorné hranice Slovenskej republiky s Maďarskom a Rakúskou republikou nesmú motorovými vozidlami prekračovať na miestach, ktoré určí Ministerstvo vnútra Slovenskej republiky
+
+**Closest delegation:** § 13 ods. 1 zákona č. 404/2011 Z. z.: „Vláda Slovenskej republiky môže v súlade s osobitným predpisom31) nariadením vlády ustanoviť, že sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach, a to v rozsahu a spôsobom, ktorý zodpovedá danej situácii.“
+
+**Analysis:** The delegation lets the Government set, by government regulation, the reintroduction of control and its extent and manner. § 1(2) adds a prohibition on crossing by motor vehicle but leaves the places where it applies, which is the whole content of the prohibition, to be fixed by the Ministry of the Interior. The regulation names no legal form or publication for that decision, and the supplied delegations give the Ministry no power to issue it (Art. 123, Art. 2(3) and Art. 13(1)(a) of the Constitution). Counter-argument: § 13(2) applies the external-border rules appropriately ("primerane"), and the Schengen Borders Code and those rules may already confine crossing to designated crossing points, in which case the ban would have a basis in law and the Ministry's designation would be operational only. That could not be verified from the material.
+
+**Practical consequence:** No automatic invalidity. A driver sanctioned for crossing at a closed place could argue the ban was not validly determined or published, in a misdemeanour review or administrative action, with a possible referral (Art. 144(2)). Physical closures and Code rules would still support enforcement. The period has expired, so only past cases are affected.
+
+**Strongest defence (verifier):** § 13 ods. 1 lets the Government set the reintroduction of control "v rozsahu a spôsobom, ktorý zodpovedá danej situácii", which covers limiting where the border may be crossed. § 13 ods. 2 applies the external border provisions of the Act appropriately, and the Schengen Borders Code (Regulation (EU) 2016/399, Art. 32 read with Art. 5) applies the external border rules mutatis mutandis during reintroduced control, including crossing at designated points. The ban therefore has a basis in statute and directly applicable EU law, and the Ministry choice of places is an operational implementation. The footnoted text of Art. 32 and the external border provisions of the Act were not supplied. Against the defence, § 1 ods. 2 frames a prohibition whose places the Ministry fixes in no stated legal form or publication.
+
+**Human checks before publication:**
+- [ ] Verify Arts. 5 and 32 of Regulation (EU) 2016/399 in the version then in force, including changes made by Regulation (EU) 2024/1717.
+- [ ] Read the external border provisions of Act 404/2011 and Act 171/1993 on restricting crossing and designating places.
+- [ ] Check how and where the Ministry published the places and whether any sanction attaches to breach.
+- [ ] Check whether later extension regulations repeat the same wording.
+
+#### 289. 301/2013 Z. z.: § 2 ods. 1 a 2 (also § 5 ods. 1 and 3, application sentences) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Národného bezpečnostného úradu o priemyselnej bezpečnosti a o bezpečnostnom projekte podnikateľa*  
 Areas: interior  
@@ -6121,7 +6463,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the version of Act No. 215/2004 Coll. in force from 2025-08-01 and today for a duty to file through a specialised portal.
 - [ ] Check whether Act No. 305/2013 Coll. or another statute obliges entrepreneurs to file electronically in these proceedings.
 
-#### 273. 337/2004 Z. z.: § 5 písm. c) (in part also písm. b)) (CONTRA_LEGEM, material)
+#### 290. 337/2004 Z. z.: § 5 písm. c) (in part also písm. b)) (CONTRA_LEGEM, material)
 
 *Vyhláška Národného bezpečnostného úradu, ktorou sa upravujú podrobnosti o certifikácii mechanických zábranných prostriedkov a technických zabezpečovacích prostriedkov a o ich používaní*  
 Areas: interior  
@@ -6143,7 +6485,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how the Authority handles a device that no longer meets the parameters: by a formal cancellation or by treating the certificate as lapsed.
 - [ ] Check whether the certificate itself lists the final report parameters among its conditions of use.
 
-#### 274. 339/2004 Z. z.: § 9 ods. 1 (CONTRA_LEGEM, material)
+#### 291. 339/2004 Z. z.: § 9 ods. 1 (CONTRA_LEGEM, material)
 
 *Vyhláška Národného bezpečnostného úradu o bezpečnosti technických prostriedkov*  
 Areas: interior  
@@ -6164,7 +6506,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the current wording of § 58 ods. 3 of Act No. 215/2004 Coll.
 - [ ] Check whether the Authority publishes and applies the list of recommended system means and whether it allows alternatives in certificates.
 
-#### 275. 38/2026 Z. z.: § 64 ods. 3 až 6 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 292. 38/2026 Z. z.: § 64 ods. 3 až 6 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o protipožiarnej bezpečnosti pri používaní horľavých kvapalín*  
 Areas: interior  
@@ -6187,7 +6529,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read the explanatory report to 38/2026 and the legislative-council comments on § 64.
 - [ ] Check whether § 4 písm. i) and § 14 ods. 1 písm. a), j) and k) as in force on 1 April 2026 differ from the supplied 20250401 version.
 
-#### 276. 628/2002 Z. z.: § 14b (EXCEEDS_DELEGATED_SCOPE, material)
+#### 293. 628/2002 Z. z.: § 14b (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona o archívoch a registratúrach a o doplnení niektorých zákonov*  
 Areas: interior  
@@ -6209,7 +6551,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Check whether § 14b applies to privately owned or deposited documents or only to documents the archive holds as state property.
 - [ ] Check the explanatory report of the amending decree that inserted § 14b.
 
-#### 277. 628/2002 Z. z.: § 40 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 294. 628/2002 Z. z.: § 40 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona o archívoch a registratúrach a o doplnení niektorých zákonov*  
 Areas: interior  
@@ -6230,72 +6572,12 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether Act No. 395/2002 Coll. or crisis legislation authorises founders to restrict access to archives during a declared emergency.
 - [ ] Check whether the founder instructions are meant to cover access by the public or only internal protection and evacuation measures.
 
-#### 278. 570/2007 Z. z.: § 3a ods. 3, § 4 (a § 2 ods. 6) (EXCEEDS_DELEGATED_SCOPE, material)
-
-*Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovuje minimálny rozsah a požiadavky horských aktivít, obsah tém a rozsah vstupného testu, osobitnej odbornej prípravy, podrobnosti o vykonaní skúšky odbornej spôsobilosti a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti*  
-Areas: interior  
-Source: https://static.slov-lex.sk/static/SK/ZZ/2007/570/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: not run**
-
-> Témy ďalšej osobitnej odbornej prípravy určuje asociácia a zverejňujú sa na webovom sídle asociácie.
-
-**Closest delegation:** § 11a ods. 10 of act 544/2002: „Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
-
-**Analysis:** The statute requires the content of further special training and of the examinations to be laid down by a generally binding regulation of the ministry. The decree instead leaves the topics of further training to the guides' association, to be published on its website, and § 4 refers details on the entrance test, the content and course of further training and re-examination and the assessment of applicants to the association's examination order; § 2 ods. 6 likewise binds special training to the association's methodology. A delegated power cannot be passed on to a private body in a non-binding, unpublished-in-the-Collection form (Art. 123).
-
-**Practical consequence:** A guide who loses the qualification after failing re-examination (§ 11a ods. 7), or an applicant failed under the association's rules, could contest the decision in court and argue that the content and criteria have no lawful normative basis; the court could disregard the internal rules or refer the decree (Art. 144(2)).
-
-#### 279. 570/2007 Z. z.: § 2 ods. 2 tretia veta (EXCEEDS_DELEGATED_SCOPE, material)
-
-*Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovuje minimálny rozsah a požiadavky horských aktivít, obsah tém a rozsah vstupného testu, osobitnej odbornej prípravy, podrobnosti o vykonaní skúšky odbornej spôsobilosti a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti*  
-Areas: interior  
-Source: https://static.slov-lex.sk/static/SK/ZZ/2007/570/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
-
-> školiace stredisko asociácie môže na základe aplikačnej praxe určiť aj nadstavbový obsah a rozsah tém a hodnotenia, avšak maximálne 20 % nad ustanovený obsah a rozsah tém a hodnotenia
-
-**Closest delegation:** § 11a ods. 10 of act 544/2002: „Minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti a horskej sprievodcovskej činnosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
-
-**Analysis:** The delegation requires the ministry itself to set the content and scope of special training. Allowing the association's training centre to add up to 20 % more content and assessment transfers that power to a private body and lets it raise the requirements for entering the profession and the cost of the paid training (§ 11a ods. 8).
-
-**Practical consequence:** Applicants required to complete or pay for added content, or failed on it, could challenge this in court as a requirement with no statutory basis (Art. 13(1), Art. 35).
-
-#### 280. 634/2005 Z. z.: § 2 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 295. 634/2005 Z. z.: § 4 ods. 5 prvá a druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v oblasti súkromnej bezpečnosti a o zmene a doplnení niektorých zákonov (zákon o súkromnej bezpečnosti)*  
 Areas: interior  
 Source: https://static.slov-lex.sk/static/SK/ZZ/2005/634/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
-
-> Na uchádzača o kvalifikačnú skúšku, ktorý sa na kvalifikačnú skúšku nedostavil bez riadneho a včasného ospravedlnenia, sa hľadí ako na uchádzača o kvalifikačnú skúšku, ktorý na kvalifikačnej skúške nevyhovel.
-
-**Closest delegation:** § 18 ods. 4 of act 473/2005: „Podrobnosti o obsahu a priebehu kvalifikačnej skúšky a o činnosti skúšobnej komisie ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
-
-**Analysis:** The decree creates a legal fiction that an unexcused no-show is a failed examination. Because § 18 ods. 3 allows the examination to be repeated only once and only after a year („Kvalifikačnú skúšku možno opakovať len raz, a to najskôr po uplynutí jedného roka.“), the fiction consumes an attempt and can permanently bar access to the qualification. That is a substantive consequence, not a detail of the content or course of an examination the person never sat.
-
-**Practical consequence:** A candidate treated as failed could challenge the refusal of a further examination or of the certificate before an administrative court, which could disapply or refer the provision (Art. 144(2)); it touches the right to choose a profession (Art. 35).
-
-#### 281. 106/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
-
-*Nariadenie vlády Slovenskej republiky, ktorým sa predlžuje dočasné obnovenie kontroly hraníc na vnútorných hraniciach Slovenskej republiky s Maďarskom a Rakúskou republikou*  
-Areas: interior  
-Source: https://static.slov-lex.sk/static/SK/ZZ/2025/106/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
-
-> vnútorné hranice Slovenskej republiky s Maďarskom a Rakúskou republikou nesmú motorovými vozidlami prekračovať na miestach, ktoré určí Ministerstvo vnútra Slovenskej republiky
-
-**Closest delegation:** § 13 ods. 1 zákona č. 404/2011 Z. z.: „Vláda Slovenskej republiky môže v súlade s osobitným predpisom31) nariadením vlády ustanoviť, že sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach, a to v rozsahu a spôsobom, ktorý zodpovedá danej situácii.“
-
-**Analysis:** The delegation lets the Government set, by government regulation, the reintroduction of control and its extent and manner. § 1(2) adds a prohibition on crossing by motor vehicle but leaves the places where it applies, which is the whole content of the prohibition, to be fixed by the Ministry of the Interior. The regulation names no legal form or publication for that decision, and the supplied delegations give the Ministry no power to issue it (Art. 123, Art. 2(3) and Art. 13(1)(a) of the Constitution). Counter-argument: § 13(2) applies the external-border rules appropriately ("primerane"), and the Schengen Borders Code and those rules may already confine crossing to designated crossing points, in which case the ban would have a basis in law and the Ministry's designation would be operational only. That could not be verified from the material.
-
-**Practical consequence:** A driver sanctioned or turned back for crossing at a place the Ministry closed could argue that the ban was not validly determined; the point could be raised in an administrative action or misdemeanour review, with a court referral under Art. 144(2). Likely outcome is uncertain. The regulation's period has expired, so only past cases are affected.
-
-#### 282. 634/2005 Z. z.: § 4 ods. 5 prvá a druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
-
-*Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v oblasti súkromnej bezpečnosti a o zmene a doplnení niektorých zákonov (zákon o súkromnej bezpečnosti)*  
-Areas: interior  
-Source: https://static.slov-lex.sk/static/SK/ZZ/2005/634/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
 
 > Odbornú prípravu možno vykonávať v skupine s celkovým počtom najviac 30 účastníkov.
 
@@ -6303,14 +6585,21 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 **Analysis:** The delegation covers the content of professional training, not its organisation as a business activity. A cap of 30 participants per group restricts how accredited persons may provide training; neither § 81 ods. 2 písm. c) (content of the training concept and curriculum) nor § 83 ods. 5 (details of the training register) empowers the ministry to set it.
 
-**Practical consequence:** An accredited training provider sanctioned or refused for larger groups could argue the cap is an obligation without statutory basis (Art. 13(1), Art. 35) in administrative court proceedings.
+**Practical consequence:** No automatic invalidity. An accredited training provider sanctioned for a larger group could challenge the sanction in administrative court and ask for a referral. The finding cannot be confirmed until § 80 has been read.
 
-#### 283. 634/2005 Z. z.: § 20 ods. 1 písm. e) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+**Strongest defence (verifier):** A group-size cap can be read as a condition for delivering the statutory content of training properly (§ 19 ods. 12, now ods. 11, "o obsahu odbornej prípravy"), and § 83 ods. 2 itself assumes training in groups. The provisions on the forms and delivery of training and on accreditation (§§ 79 to 83, in particular § 80) were not supplied in full and may set the limit or authorise it. On the supplied delegations alone, content, curriculum and register powers do not naturally extend to capping the number of participants.
+
+**Human checks before publication:**
+- [ ] Read §§ 79 to 83 of Act 473/2005, especially § 80, in the current version and the version in force when the cap was introduced.
+- [ ] Identify which decree inserted the 30-participant sentence and which delegation it relied on.
+- [ ] Check whether breach of the cap carries an administrative sanction or affects accreditation.
+
+#### 296. 634/2005 Z. z.: § 20 ods. 1 písm. e) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v oblasti súkromnej bezpečnosti a o zmene a doplnení niektorých zákonov (zákon o súkromnej bezpečnosti)*  
 Areas: interior  
 Source: https://static.slov-lex.sk/static/SK/ZZ/2005/634/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: not run**
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
 
 > priezvisko, meno, titul, rodné číslo a adresu trvalého pobytu osoby, proti ktorej bol zásah vedený, ak táto osoba bola zistená
 
@@ -6318,14 +6607,22 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 
 **Analysis:** The decree determines which personal data private operators record about third persons subjected to an intervention, including the birth number. The statute orders a register of interventions but, on the supplied text, does not set the scope of data about the person concerned, whereas for the register of the operator's own guards it lists the data itself (§ 56 ods. 1 písm. c) includes rodné číslo). A power to lay down details of keeping a register is a doubtful basis for defining the scope of personal data processed (Art. 19(3), Art. 13(2), Art. 22 of the Constitution and data protection law).
 
-**Practical consequence:** Operators are required to collect and keep birth numbers of persons they intervened against; an affected person could complain to the data protection authority or a court, which could refer the provision to the Constitutional Court.
+**Practical consequence:** No automatic invalidity. An affected person could complain to the Office for Personal Data Protection or a court, which could refer the provision (Art. 144(2)). The likely issue is whether collecting the birth number is necessary and has a statutory basis, not whether the person may be identified at all.
 
-#### 284. 67/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+**Strongest defence (verifier):** § 56 ods. 8 and § 58 ods. 2 expressly delegate "Podrobnosti o vedení evidencií, zázname o zásahu a inšpekčnej knihe dozoru", and the statute itself requires a register and a signed record of each intervention. A record of an intervention that does not identify the person affected would defeat supervision and protect nobody, so listing that identity is a natural detail. The general data protection legislation permits use of the birth number where needed for identification, and the Act may contain further data provisions that were not supplied. Against this, the statute lists the data for the guard register itself (§ 56 ods. 1 písm. c)) but not for third persons, and a birth number is more than a detail of record keeping.
+
+**Human checks before publication:**
+- [ ] Check Act 473/2005 for provisions on processing personal data of third persons, including §§ 48 to 57 and the current text on the record of intervention.
+- [ ] Check the rules on birth number processing in Act 18/2018 (§ 78) and the GDPR basis for private security operators.
+- [ ] Check whether operators have any statutory power to obtain the birth number from the person concerned.
+- [ ] Check whether § 20 ods. 1 písm. e) was amended to allow a date of birth instead.
+
+#### 297. 67/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach Slovenskej republiky s Maďarskom a Rakúskou republikou*  
 Areas: interior  
 Source: https://static.slov-lex.sk/static/SK/ZZ/2025/67/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
 
 > vnútorné hranice Slovenskej republiky s Maďarskom a Rakúskou republikou nesmú motorovými vozidlami prekračovať na miestach, ktoré určí Ministerstvo vnútra Slovenskej republiky
 
@@ -6333,14 +6630,22 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 **Analysis:** The delegation lets the Government set, by government regulation, the reintroduction of control and its extent and manner. § 1(2) adds a prohibition on crossing by motor vehicle but leaves the places where it applies, which is the whole content of the prohibition, to be fixed by the Ministry of the Interior. The regulation names no legal form or publication for that decision, and the supplied delegations give the Ministry no power to issue it (Art. 123, Art. 2(3) and Art. 13(1)(a) of the Constitution). Counter-argument: § 13(2) applies the external-border rules appropriately ("primerane"), and the Schengen Borders Code and those rules may already confine crossing to designated crossing points, in which case the ban would have a basis in law and the Ministry's designation would be operational only. That could not be verified from the material.
 
-**Practical consequence:** A driver sanctioned or turned back for crossing at a place the Ministry closed could argue that the ban was not validly determined; the point could be raised in an administrative action or misdemeanour review, with a court referral under Art. 144(2). Likely outcome is uncertain. The regulation's period has expired, so only past cases are affected.
+**Practical consequence:** No automatic invalidity. A driver sanctioned for crossing at a closed place could argue the ban was not validly determined or published, in a misdemeanour review or administrative action, with a possible referral (Art. 144(2)). Physical closures and Code rules would still support enforcement. The period has expired, so only past cases are affected.
 
-#### 285. 97/2016 Z. z.: § 4 (EXCEEDS_DELEGATED_SCOPE, material)
+**Strongest defence (verifier):** § 13 ods. 1 lets the Government set the reintroduction of control "v rozsahu a spôsobom, ktorý zodpovedá danej situácii", which covers limiting where the border may be crossed. § 13 ods. 2 applies the external border provisions of the Act appropriately, and the Schengen Borders Code (Regulation (EU) 2016/399, Art. 32 read with Art. 5) applies the external border rules mutatis mutandis during reintroduced control, including crossing at designated points. The ban therefore has a basis in statute and directly applicable EU law, and the Ministry choice of places is an operational implementation. The footnoted text of Art. 32 and the external border provisions of the Act were not supplied. Against the defence, § 1 ods. 2 frames a prohibition whose places the Ministry fixes in no stated legal form or publication.
+
+**Human checks before publication:**
+- [ ] Verify Arts. 5 and 32 of Regulation (EU) 2016/399 in the version then in force, including changes made by Regulation (EU) 2024/1717.
+- [ ] Read the external border provisions of Act 404/2011 and Act 171/1993 on restricting crossing and designating places.
+- [ ] Check how and where the Ministry published the places and whether any sanction attaches to breach.
+- [ ] Check whether later extension regulations repeat the same wording.
+
+#### 298. 97/2016 Z. z.: § 4 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej sprievodcovskej činnosti*  
 Areas: interior  
 Source: https://static.slov-lex.sk/static/SK/ZZ/2016/97/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
 
 > Podrobnosti o priebehu vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a o hodnotení žiadateľa ustanovuje skúšobný poriadok asociácie.
 
@@ -6348,14 +6653,22 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 **Analysis:** The delegation covers content and scope, not the course of tests and training or the assessment of applicants. The decree nevertheless confers on the guides' association, a private body, the power to regulate these, including how applicants are assessed, by its own examination order outside any generally binding regulation. The ministry cannot pass on or create rule-making power that the delegation does not give it.
 
-**Practical consequence:** An applicant failed or a guide losing the qualification on the basis of the association's assessment rules could challenge their legal basis in court, which could disregard them or refer the provision (Art. 144(2)).
+**Practical consequence:** No automatic invalidity. An applicant failed, or a guide losing the qualification on the basis of the examination order, could argue that the order does not bind them as law; the court could disregard it and assess the decision for arbitrariness, or refer § 4 (Art. 144(2)).
 
-#### 286. 7/2012 Z. z.: § 4 ods. 8 (OTHER, formal)
+**Strongest defence (verifier):** § 11a ods. 10 covers content and scope, not the course of tests and training or the method of assessment, which the Act leaves to those who carry them out: the guides association trains (§ 2f písm. b)), the examination is before a commission of its members (§ 11a ods. 2 and 9) and it issues the certificate. The decree itself fixes content and scope in its annexes and the grading rule in § 3, so § 4 can be read as merely recording that the association organises procedure, which creates no new power. Against this, § 4 gives a private body power to set rules on "hodnotení žiadateľa" that no supplied statutory provision confers; the methodology power in § 2c písm. l) is given only to the mountain leaders association and has no counterpart in § 2f.
+
+**Human checks before publication:**
+- [ ] Check whether Act 544/2002 provides elsewhere for a skúšobný poriadok of the guides association or applies § 2c písm. l) to it through § 11a ods. 9.
+- [ ] Check whether the examination order contains thresholds or conditions that change the statutory or decree requirements.
+- [ ] Read annexes 3 and 4, which are not reproduced, to see how far content and assessment are already fixed.
+- [ ] Check the change made to § 4 by 199/2026.
+
+#### 299. 7/2012 Z. z.: § 4 ods. 8 (OTHER, formal)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú podrobnosti o odbornej spôsobilosti na úseku civilnej ochrany obyvateľstva*  
 Areas: interior  
 Source: https://static.slov-lex.sk/static/SK/ZZ/2012/7/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: not run**
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
 
 > Priebeh skúšky, opravnej skúšky a preskúšania vrátane kritérií ich hodnotenia sa riadi skúšobným poriadkom ministerstva.
 
@@ -6363,11 +6676,18 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 **Analysis:** The statute requires the details of professional qualification to be laid down by a generally binding legal regulation. The decree passes the conduct of the examinations and the criteria for assessing them on to an examination order of the ministry, an internal act that is not a generally binding regulation. The criteria that decide whether an applicant acquires or loses the qualification (§ 18a ods. 2 and 6) are therefore set outside the form the statute and Art. 123 require. This is an impermissible sub-delegation at least as regards the assessment criteria.
 
-**Practical consequence:** An applicant who fails the examination or retraining test (and may thereby lose the qualification) could argue that the criteria applied have no published legal basis, in a challenge to the refusal to issue a certificate before an administrative court, which could disregard the internal order or refer the decree under Art. 144(2).
+**Practical consequence:** No automatic invalidity. A failed applicant could argue before an administrative court that unpublished criteria cannot justify the refusal of a certificate; the court could disregard the internal order as not binding on the applicant and assess the decision for arbitrariness, or refer § 4 ods. 8 (Art. 144(2)).
+
+**Strongest defence (verifier):** § 18a ods. 9 delegates only "Podrobnosti o odbornej spôsobilosti", which leaves the ministry latitude on how far to go. The decree itself fixes the content and minimum hours of training, the two parts of the examination, the pass or fail grades, the requirement to pass both and the re-sit intervals. A skúšobný poriadok can be read as organising expert assessment within that frame, as examination bodies commonly do. Against this, § 4 ods. 8 expressly leaves the assessment criteria to an internal act that is not a generally binding regulation, and the decree states no criterion of its own, although the result decides whether a person gains or loses the qualification.
+
+**Human checks before publication:**
+- [ ] Check whether the examination order exists, is published and contains thresholds that affect outcomes.
+- [ ] Check whether § 18a of Act 42/1994 or another provision refers to a skúšobný poriadok.
+- [ ] Check whether courts review the examination result or only procedure.
 
 ### Kultúra a šport (culture and sport)
 
-#### 287. 253/2010 Z. z.: § 3 ods. 3 and ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 300. 253/2010 Z. z.: § 3 ods. 3 and ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva kultúry Slovenskej republiky, ktorou sa vykonáva zákon č. 49/2002 Z. z. o ochrane pamiatkového fondu v znení neskorších predpisov*  
 Areas: culture_sport  
@@ -6392,7 +6712,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 
 ### Informatizácia a elektronické komunikácie (digital government, telecoms)
 
-#### 288. 291/2022 Z. z.: § 8 (first sentence) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 301. 291/2022 Z. z.: § 8 (first sentence) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb, ktorou sa ustanovujú prevádzkové podmienky pre amatérske stanice*  
 Areas: digital  
@@ -6414,7 +6734,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether Decree 283/2022 under § 52 ods. 7 repeats the conditions, and on what basis.
 - [ ] Check whether an international instrument binding Slovakia (ITU Radio Regulations Art. 25, CEPT recommendations) requires prior experience; CEPT recommendations alone would not be a statutory basis.
 
-#### 289. 368/2022 Z. z.: § 3 ods. 4 and 5, § 4 ods. 2, § 6 ods. 2 (category-based preferences) (CONTRA_LEGEM, material)
+#### 302. 368/2022 Z. z.: § 3 ods. 4 and 5, § 4 ods. 2, § 6 ods. 2 (category-based preferences) (CONTRA_LEGEM, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o zozname telefónnych čísel na vyjadrenie nesúhlasu s volaním na priamy marketing*  
 Areas: digital  
@@ -6437,7 +6757,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the explanatory memorandum and the Authority's published guidance on whether a partially listed number may be called in non-selected categories.
 - [ ] Check the Authority's sanction practice and any court decision on calls to partially listed numbers.
 
-#### 290. 474/2022 Z. z.: § 2 ods. 1 písm. c) (with § 1 písm. c)) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 303. 474/2022 Z. z.: § 2 ods. 1 písm. c) (with § 1 písm. c)) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb, ktorou sa ustanovuje minimálna rýchlosť prenosu dát v oboch smeroch*  
 Areas: digital  
@@ -6460,7 +6780,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether § 96 ods. 4 or decree 474/2022 has since been amended.
 - [ ] Check Directive (EU) 2018/1972 Art. 84 and its transposition for quality parameters beyond bandwidth.
 
-#### 291. 431/2022 Z. z.: § 7 ods. 3 (CONTRA_LEGEM, material)
+#### 304. 431/2022 Z. z.: § 7 ods. 3 (CONTRA_LEGEM, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o podrobnostiach prenositeľnosti čísla*  
 Areas: digital  
@@ -6483,7 +6803,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the Authority's practice on who must pay where the donor caused the delay.
 - [ ] Check whether decree 431/2022 has been amended.
 
-#### 292. 368/2022 Z. z.: § 5 ods. 2 second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 305. 368/2022 Z. z.: § 5 ods. 2 second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o zozname telefónnych čísel na vyjadrenie nesúhlasu s volaním na priamy marketing*  
 Areas: digital  
