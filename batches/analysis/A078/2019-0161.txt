@@ -9,6 +9,13 @@ title: o meradlách a metrologickej kontrole
 opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky (ďalej len „úrad“) podľa § 59 písm. b) až l) a n) zákona č. 157/2018 Z. z. o metrológii a o zmene a doplnení niektorých zákonov (ďalej len „zákon“) ustanovuje:
 </regulation>
 
+<text_version>
+The regulation text below is the consolidated version in force on 20230401, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 346/2022 (VYHLÁŠKA): Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky podľa § 59 písm. b) až l), n) a o) zákona č. 157/2018 Z. z. o metrológii a o zmene a doplnení niektorých zákonov v znení zákona č. 58/2022 Z. z. ustanovuje:
+</text_version>
+
 <cited_provisions>
 ## § 59 ods. 1 písm. b) of act 157/2018 (printed as „§ 59 písm. b) až l)“)
 [version 20180701] cited unit:
@@ -45,6 +52,28 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
       l) najväčšiu dovolenú chybu v používaní pre jednotlivé druhy určených meradiel,
       m) podrobnosti o spotrebiteľskom balení, požiadavky na určité výrobky v spotrebiteľskom balení a pre ne ustanovené hodnoty menovitého množstva, požiadavky na kontrolu množstva výrobku v spotrebiteľskom balení a referenčnú metódu štatistickej kontroly skutočného obsahu, tvar značky „e“, podrobnosti o fľaši ako odmernej nádobe, požiadavky na kontrolu skutočného objemu fľaše ako odmernej nádoby a referenčné metódy kontroly skutočného objemu fľaše ako odmernej nádoby a
       n) vzor preukazu inšpektora.
+[version 20250101] lead-in of enclosing unit: Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví
+[version 20250101] cited unit:
+  b) podrobnosti o rozvoji, uchovávaní a používaní národného etalónu a vykonávaní dohľadu nad národným etalónom,
+[version 20250101] enclosing section:
+  § 59
+  Splnomocňovacie ustanovenie
+    Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví
+      a) definíciu základnej jednotky, spôsob tvorby odvodenej jednotky od základnej jednotky, násobku základnej jednotky, násobku odvodenej jednotky od základnej jednotky, inej povolenej jednotky, ako je uvedená v § 7 písm. a) až c), ako aj zloženej jednotky a symbol jednotky,
+      b) podrobnosti o rozvoji, uchovávaní a používaní národného etalónu a vykonávaní dohľadu nad národným etalónom,
+      c) podrobnosti o certifikácii referenčného materiálu a uznávaní referenčného materiálu certifikovanom v inom štáte,
+      d) druhy určených meradiel a oblasť ich použitia,
+      e) podrobnosti o spôsobe metrologickej kontroly,
+      f) podrobnosti o technických požiadavkách a metrologických požiadavkách na jednotlivé druhy určených meradiel vrátane metód ich technických skúšok a podrobnosti o postupe pri schvaľovaní typu a postupe pri overovaní určených meradiel,
+      g) značku schváleného typu a osobitnú značku podľa § 12 a spôsob ich umiestnenia,
+      h) čas platnosti overenia jednotlivých druhov určených meradiel a spôsob počítania času platnosti overenia,
+      i) spôsob vykonania prvotného overenia podľa § 26 ods. 13,
+      j) podrobnosti o lehote podľa § 26 ods. 14,
+      k) overovaciu značku a spôsob jej umiestnenia,
+      l) najväčšiu dovolenú chybu v používaní pre jednotlivé druhy určených meradiel,
+      m) podrobnosti o spotrebiteľskom balení, požiadavky na určité výrobky v spotrebiteľskom balení a pre ne ustanovené hodnoty menovitého množstva, požiadavky na kontrolu množstva výrobku v spotrebiteľskom balení a referenčnú metódu štatistickej kontroly skutočného obsahu, tvar značky „e“, podrobnosti o fľaši ako odmernej nádobe, požiadavky na kontrolu skutočného objemu fľaše ako odmernej nádoby a referenčné metódy kontroly skutočného objemu fľaše ako odmernej nádoby,
+      n) vzor preukazu inšpektora a
+      o) podrobnosti o štatistickej kontrole, druhy určených meradiel na štatistickú kontrolu, náležitosti žiadosti o vykonanie štatistickej kontroly, kritériá určenia základného súboru, rozsahu výberu a náhradného výberu, požiadavky na manipuláciu, skladovanie a prepravu určených meradiel, podrobnosti o kontrole úplnosti a stavu výberu, požiadavky na štatistickú výberovú skúšku a vyhodnotenie, náležitosti záznamu výsledkov štatistickej výberovej skúšky, podrobnosti o štatistickej výberovej skúške, náležitosti dokladu o predĺžení platnosti overenia, čas predĺženia času platnosti overenia a náležitosti zamietacieho listu.
 [current version of the act] provision still exists: True
 
 ## § 59 ods. 1 písm. n) of act 157/2018 (printed as „n) zákona č. 157/2018 Z. z.“)
@@ -69,12 +98,25 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
       l) najväčšiu dovolenú chybu v používaní pre jednotlivé druhy určených meradiel,
       m) podrobnosti o spotrebiteľskom balení, požiadavky na určité výrobky v spotrebiteľskom balení a pre ne ustanovené hodnoty menovitého množstva, požiadavky na kontrolu množstva výrobku v spotrebiteľskom balení a referenčnú metódu štatistickej kontroly skutočného obsahu, tvar značky „e“, podrobnosti o fľaši ako odmernej nádobe, požiadavky na kontrolu skutočného objemu fľaše ako odmernej nádoby a referenčné metódy kontroly skutočného objemu fľaše ako odmernej nádoby a
       n) vzor preukazu inšpektora.
+[version 20250101] lead-in of enclosing unit: Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví
+[version 20250101] cited unit:
+  n) vzor preukazu inšpektora a
+[version 20250101] enclosing section:
+[the same section as shown above for act 157/2018]
+[current version of the act] provision still exists: True
+
+## § 59 ods. 1 písm. o) of act 157/2018 (printed as „o) zákona č. 157/2018 Z. z. [cited by the amending instrument 346/2022]“)
+[version 20250101] lead-in of enclosing unit: Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví
+[version 20250101] cited unit:
+  o) podrobnosti o štatistickej kontrole, druhy určených meradiel na štatistickú kontrolu, náležitosti žiadosti o vykonanie štatistickej kontroly, kritériá určenia základného súboru, rozsahu výberu a náhradného výberu, požiadavky na manipuláciu, skladovanie a prepravu určených meradiel, podrobnosti o kontrole úplnosti a stavu výberu, požiadavky na štatistickú výberovú skúšku a vyhodnotenie, náležitosti záznamu výsledkov štatistickej výberovej skúšky, podrobnosti o štatistickej výberovej skúške, náležitosti dokladu o predĺžení platnosti overenia, čas predĺženia času platnosti overenia a náležitosti zamietacieho listu.
+[version 20250101] enclosing section:
+[the same section as shown above for act 157/2018]
 [current version of the act] provision still exists: True
 
 </cited_provisions>
 
 <other_enabling_clauses_in_cited_acts>
-## Act 157/2018 o metrológii a o zmene a doplnení niektorých zákonov (version(s): 20180701)
+## Act 157/2018 o metrológii a o zmene a doplnení niektorých zákonov (version(s): 20180701, 20250101)
 - [paragraf-59.odsek-1] Splnomocňovacie ustanovenie
   Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví
     a) definíciu základnej jednotky, spôsob tvorby odvodenej jednotky od základnej jednotky, násobku základnej jednotky, násobku odvodenej jednotky od základnej jednotky, inej povolenej jednotky, ako je uvedená v § 7 písm. a) až c), ako aj zloženej jednotky a symbol jednotky,
@@ -91,6 +133,23 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
     l) najväčšiu dovolenú chybu v používaní pre jednotlivé druhy určených meradiel,
     m) podrobnosti o spotrebiteľskom balení, požiadavky na určité výrobky v spotrebiteľskom balení a pre ne ustanovené hodnoty menovitého množstva, požiadavky na kontrolu množstva výrobku v spotrebiteľskom balení a referenčnú metódu štatistickej kontroly skutočného obsahu, tvar značky „e“, podrobnosti o fľaši ako odmernej nádobe, požiadavky na kontrolu skutočného objemu fľaše ako odmernej nádoby a referenčné metódy kontroly skutočného objemu fľaše ako odmernej nádoby a
     n) vzor preukazu inšpektora.
+- [paragraf-59.odsek-1] Splnomocňovacie ustanovenie
+  Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví
+    a) definíciu základnej jednotky, spôsob tvorby odvodenej jednotky od základnej jednotky, násobku základnej jednotky, násobku odvodenej jednotky od základnej jednotky, inej povolenej jednotky, ako je uvedená v § 7 písm. a) až c), ako aj zloženej jednotky a symbol jednotky,
+    b) podrobnosti o rozvoji, uchovávaní a používaní národného etalónu a vykonávaní dohľadu nad národným etalónom,
+    c) podrobnosti o certifikácii referenčného materiálu a uznávaní referenčného materiálu certifikovanom v inom štáte,
+    d) druhy určených meradiel a oblasť ich použitia,
+    e) podrobnosti o spôsobe metrologickej kontroly,
+    f) podrobnosti o technických požiadavkách a metrologických požiadavkách na jednotlivé druhy určených meradiel vrátane metód ich technických skúšok a podrobnosti o postupe pri schvaľovaní typu a postupe pri overovaní určených meradiel,
+    g) značku schváleného typu a osobitnú značku podľa § 12 a spôsob ich umiestnenia,
+    h) čas platnosti overenia jednotlivých druhov určených meradiel a spôsob počítania času platnosti overenia,
+    i) spôsob vykonania prvotného overenia podľa § 26 ods. 13,
+    j) podrobnosti o lehote podľa § 26 ods. 14,
+    k) overovaciu značku a spôsob jej umiestnenia,
+    l) najväčšiu dovolenú chybu v používaní pre jednotlivé druhy určených meradiel,
+    m) podrobnosti o spotrebiteľskom balení, požiadavky na určité výrobky v spotrebiteľskom balení a pre ne ustanovené hodnoty menovitého množstva, požiadavky na kontrolu množstva výrobku v spotrebiteľskom balení a referenčnú metódu štatistickej kontroly skutočného obsahu, tvar značky „e“, podrobnosti o fľaši ako odmernej nádobe, požiadavky na kontrolu skutočného objemu fľaše ako odmernej nádoby a referenčné metódy kontroly skutočného objemu fľaše ako odmernej nádoby,
+    n) vzor preukazu inšpektora a
+    o) podrobnosti o štatistickej kontrole, druhy určených meradiel na štatistickú kontrolu, náležitosti žiadosti o vykonanie štatistickej kontroly, kritériá určenia základného súboru, rozsahu výberu a náhradného výberu, požiadavky na manipuláciu, skladovanie a prepravu určených meradiel, podrobnosti o kontrole úplnosti a stavu výberu, požiadavky na štatistickú výberovú skúšku a vyhodnotenie, náležitosti záznamu výsledkov štatistickej výberovej skúšky, podrobnosti o štatistickej výberovej skúške, náležitosti dokladu o predĺžení platnosti overenia, čas predĺženia času platnosti overenia a náležitosti zamietacieho listu.
 
 </other_enabling_clauses_in_cited_acts>
 
@@ -108,7 +167,16 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
       h) overovaciu značku a spôsob jej umiestnenia,
       i) najväčšiu dovolenú chybu v používaní pre jednotlivé druhy určených meradiel,
       j) čas platnosti overenia jednotlivých druhov určených meradiel a spôsob počítania času platnosti overenia a
-      k) vzor preukazu inšpektora.
+      k) vzor preukazu inšpektora,
+      l) náležitosti žiadosti o vykonanie štatistickej kontroly,
+      m) kritériá určenia základného súboru, rozsahu výberu a náhradného výberu,
+      n) požiadavky na manipuláciu, skladovanie a prepravu určených meradiel, ktoré tvoria výber a náhradný výber,
+      o) podrobnosti o kontrole úplnosti a stavu výberu,
+      p) požiadavky na štatistickú výberovú skúšku a na vyhodnotenie štatistickej výberovej skúšky,
+      q) náležitosti záznamu výsledkov štatistickej výberovej skúšky,
+      r) podrobnosti o štatistickej výberovej skúške,
+      s) náležitosti dokladu o predĺžení času platnosti overenia a
+      t) náležitosti zamietacieho listu.
   § 2
   Podrobnosti o vykonávaní dohľadu nad národným etalónom
     (1) Pri dohľade nad národným etalónom podľa § 9 ods. 12 zákona sa posudzujú najmä:
@@ -170,6 +238,106 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
     (3) Podrobnosti o technických požiadavkách, metrologických požiadavkách, metódy technických skúšok pri schvaľovaní typu a metódy skúšania pri overovaní druhov určených meradiel sú uvedené v prílohách č. 3 až 65.
     (4) Ak podrobnosti o technických požiadavkách, metrologických požiadavkách, metódy technických skúšok pri schvaľovaní typu a metódy skúšania pri overovaní druhov určených meradiel nie sú uvedené v prílohách č. 3 až 65, vzťahuje sa na druh určeného meradla technická norma alebo iná obdobná technická špecifikácia s porovnateľnými alebo prísnejšími požiadavkami.
     (5) Najväčšia dovolená chyba v používaní je dvojnásobok najväčšej dovolenej chyby pri overení, ak prílohy č. 3 až 65 neustanovujú inak.
+  § 4a
+  Štatistická kontrola
+    Štatistická kontrola sa môže vykonať pri druhoch určených meradiel, ktoré sú uvedené v prílohe č. 1 časti B.
+  § 4b
+  Žiadosť o vykonanie štatistickej kontroly
+    Žiadosť o vykonanie štatistickej kontroly obsahuje
+      a) obchodné meno a sídlo žiadateľa o štatistickú kontrolu, ktorým je právnická osoba, alebo obchodné meno a miesto podnikania žiadateľa o štatistickú kontrolu, ktorým je fyzická osoba – podnikateľ,
+      b) typ určeného meradla a základné technické charakteristiky a metrologické charakteristiky, ktoré sa vzťahujú k danému typu určeného meradla,
+      c) značku schváleného typu, číslo certifikátu ES (EÚ) skúšky typu alebo číslo certifikátu ES (EÚ) preskúmania návrhu,
+      d) rok posledného overenia určených meradiel alebo rok posúdenia zhody určených meradiel zo základného súboru,
+      e) informáciu o adrese súčasného umiestnenia určených meradiel zo základného súboru,
+      f) počet kusov a zoznam výrobných čísel určených meradiel v základnom súbore,
+      g) predbežný termín kontroly výberu, ak je dohodnutý,
+      h) čestné vyhlásenie, že základný súbor ani jeho časť neboli podrobené štatistickej kontrole s negatívnym výsledkom,
+      i) čestné vyhlásenie, že určené meradlá zo základného súboru neboli podrobené štatistickej výberovej skúške v inom základnom súbore.
+  § 4c
+  Kritériá určenia základného súboru, rozsahu výberu a náhradného výberu
+    (1) Základný súbor tvoria určené meradlá od jedného výrobcu, rovnakého typu s rovnakými technickými charakteristikami a metrologickými charakteristikami.
+    (2) Určené meradlo, ktoré je zaradené do jedného základného súboru, nie je možné zaradiť do iného základného súboru.
+    (3) Rok posledného overenia určených meradiel alebo rok posúdenia zhody určených meradiel zo základného súboru sa môže líšiť najviac o jeden rok.
+    (4) Základný súbor obsahuje najmenej 500 kusov určených meradiel.
+    (5) Počet určených meradiel, ktoré tvoria výber a náhradný výber, sa určuje podľa veľkosti základného súboru.
+    (6) Určené meradlá, ktoré tvoria výber a náhradný výber, sa určia prostredníctvom náhodných poradových čísel.
+  § 4d
+  Požiadavky na manipuláciu, skladovanie a prepravu určených meradiel, ktoré tvoria výber a náhradný výber
+    (1) Pri určených meradlách, ktoré tvoria výber a náhradný výber, počas skladovania, prepravy alebo inej manipulácie
+      a) nie je možné vykonať zásah do určených meradiel, ktorým je najmä oprava, údržba a nastavenie,
+      b) je potrebné zamedziť preklopeniu, nárazu, pádu a neprimeraným otrasom určených meradiel.
+    (2) Určené meradlá, ktoré tvoria výber a náhradný výber, je možné dodať na štatistickú kontrolu len spoločne.
+    (3) Dodací list určených meradiel, ktoré tvoria výber a náhradný výber, obsahuje
+      a) obchodné meno a sídlo žiadateľa o štatistickú kontrolu, ktorým je právnická osoba, alebo obchodné meno a miesto podnikania žiadateľa o štatistickú kontrolu, ktorým je fyzická osoba – podnikateľ,
+      b) typ dodaného určeného meradla, základné technické charakteristiky a metrologické charakteristiky, ktoré sa vzťahujú k danému typu určeného meradla a počet určených meradiel,
+      c) dátum expedície určených meradiel, ktoré tvoria výber a náhradný výber,
+      d) zoznam určených meradiel, ktoré tvoria výber a náhradný výber, ktorý obsahuje najmä výrobné čísla určených meradiel, rok posledného overenia určených meradiel alebo rok posúdenia zhody určených meradiel a stav počítadla, kde posledná číslica počítadla je informatívna.
+    (4) Výber a náhradný výber sa označujú viditeľne nápisom „určené meradlá na štatistickú kontrolu“.
+  § 4e
+  Kontrola úplnosti a stavu výberu
+    (1) Určené meradlo sa vyradí z výberu, ak
+      a) je poškodené tak, že je predpoklad, že nemá niektorú technickú charakteristiku alebo metrologickú charakteristiku, ktorá je rozhodujúca pre overenie určeného meradla,
+      b) je zjavné, že nemá požadované technické charakteristiky alebo metrologické charakteristiky, aj keď nie je porušená overovacia značka alebo zabezpečovacia značka, alebo
+      c) má poškodenú, porušenú, nečitateľnú, sfalšovanú alebo chýbajúcu overovaciu značku alebo zabezpečovaciu značku alebo má odstránené, porušené alebo nečitateľné označenie zhody, doplnkové metrologické značenie a číslo notifikovanej osoby alebo zabezpečovaciu značku výrobcu.
+    (2) O vyradení určeného meradla z výberu podľa odseku 1 písm. c) sa vyhotoví zápis.
+    (3) Vyradené určené meradlo z výberu alebo určené meradlo, ktoré nie je dodané, sa nahradí určeným meradlom z náhradného výberu.
+    (4) Ak je celkový počet určených meradiel vo výbere, ktoré nie sú dodané alebo ktoré sú vyradené podľa odseku 1, vyšší ako počet určených meradiel v náhradnom výbere, štatistická kontrola sa ukončí ako nevyhovujúca.
+  § 4f
+  Požiadavky na štatistickú výberovú skúšku a na vyhodnotenie štatistickej výberovej skúšky
+    (1) Štatistická výberová skúška pozostáva zo skúšky určeného meradla z výberu, potvrdenia zhody určeného meradla z výberu so schváleným typom a zhody určeného meradla z výberu s technickými požiadavkami a metrologickými požiadavkami na druh určeného meradla na základe preberacieho plánu štatistickej výberovej skúšky.
+    (2) Určené meradlá z výberu, ktoré vyhoveli štatistickej výberovej skúške, sa považujú za vyhovujúce.
+    (3) Štatistická výberová skúška je vyhovujúca, ak určené meradlá z výberu, ktoré vyhoveli, spĺňajú kritérium prijatia podľa preberacieho plánu štatistickej výberovej skúšky pre daný druh určeného meradla.
+    (4) Ak sa štatistická výberová skúška považuje za vyhovujúcu, určené meradlá zo základného súboru sa považujú za vyhovujúce okrem určených meradiel z výberu, ktoré sú na základe štatistickej výberovej skúšky nevyhovujúce alebo sú vyradené podľa § 4e ods.1.
+  § 4g
+  Náležitosti záznamu výsledkov štatistickej výberovej skúšky
+    Výsledky štatistickej výberovej skúšky sa zaznamenajú do skúšobného protokolu, ktorý obsahuje
+      a) evidenčné číslo skúšobného protokolu a dátum jeho vystavenia,
+      b) identifikačné údaje žiadateľa o štatistickú kontrolu,
+      c) údaje o druhu a type určeného meradla,
+      d) výrobné číslo a rok výroby určeného meradla,
+      e) rok posledného overenia určených meradiel alebo rok, v ktorom je vykonané posúdenie zhody určených meradiel,
+      f) informáciu o použitom etalóne,
+      g) miesto vykonania štatistickej výberovej skúšky,
+      h) stav počítadla určeného meradla pri začiatku a pri ukončení štatistickej výberovej skúšky,
+      i) hodnotu chyby pri jednotlivých skúškach výberu,
+      j) výsledok štatistickej výberovej skúšky,
+      k) meno a priezvisko zodpovednej osoby za vykonanie štatistickej výberovej skúšky a
+      l) iný údaj, ak je potrebný.
+  § 4h
+  Náležitosti dokladu o predĺžení času platnosti overenia
+    (1) Doklad o predĺžení času platnosti overenia obsahuje
+      a) identifikačné údaje ústavu,
+      b) evidenčné číslo dokladu o predĺžení času platnosti overenia a dátum jeho vystavenia,
+      c) údaje o druhu a type určeného meradla,
+      d) údaje o meracom rozsahu určeného meradla,
+      e) údaj o triede presnosti určeného meradla, ak je tento údaj ustanovený v prílohe č. 26 alebo v prílohe č. 49 alebo osobitným predpisom,2a)
+      f) počet určených meradiel v základnom súbore,
+      g) rok posledného overenia určených meradiel alebo rok posúdenia zhody určených meradiel,
+      h) evidenčné číslo skúšobného protokolu a dátum jeho vystavenia,
+      i) miesto vykonania štatistickej výberovej skúšky,
+      j) meno a priezvisko zodpovednej osoby za vykonanie štatistickej výberovej skúšky,
+      k) výsledok štatistickej kontroly,
+      l) čas, o ktorý sa predĺži čas platnosti overenia,
+      m) odtlačok pečiatky ústavu a meno, priezvisko a podpis povereného zástupcu ústavu,
+      n) iný údaj, ak je potrebný.
+    (2) Prílohou k dokladu o predĺžení času platnosti overenia je zoznam výrobných čísel určených meradiel, ktoré tvoria základný súbor, zoznam určených meradiel, ktoré sú vyradené podľa § 4e ods. 1 alebo ktoré nevyhovujú pri štatistickej výberovej skúške a skúšobný protokol.
+  § 4i
+  Náležitosti zamietacieho listu
+    (1) Zamietací list obsahuje
+      a) identifikačné údaje ústavu,
+      b) evidenčné číslo zamietacieho listu a dátum jeho vystavenia,
+      c) údaje o druhu a type určeného meradla,
+      d) údaje o meracom rozsahu určeného meradla,
+      e) údaj o triede presnosti určeného meradla, ak je tento údaj ustanovený v prílohe č. 26 alebo v prílohe č. 49 alebo osobitným predpisom,2a)
+      f) počet určených meradiel v základnom súbore,
+      g) rok posledného overenia určených meradiel alebo rok posúdenia zhody určených meradiel,
+      h) evidenčné číslo skúšobného protokolu a dátum jeho vystavenia,
+      i) miesto vykonania štatistickej výberovej skúšky,
+      j) meno a priezvisko zodpovednej osoby za vykonanie štatistickej výberovej skúšky,
+      k) výsledok štatistickej kontroly,
+      l) odtlačok pečiatky ústavu a meno, priezvisko a podpis povereného zástupcu ústavu,
+      m) iný údaj, ak je potrebný.
+    (2) Prílohou k zamietaciemu listu je zoznam výrobných čísel určených meradiel, ktorých čas platnosti overenia sa nepredlžuje na základe negatívneho výsledku štatistickej výberovej skúšky, zoznam určených meradiel, ktoré sú vyradené podľa § 4e ods. 1 alebo ktoré nevyhovujú pri štatistickej výberovej skúške a skúšobný protokol.
   § 5
   Podrobnosti o postupe pri schvaľovaní typu určeného meradla a postupe pri overovaní určeného meradla
     (1) Pri schvaľovaní typu sa posudzuje, či žiadosť o schválenie typu obsahuje
@@ -221,22 +389,17 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
     (9) Značku ES pre určené meradlo, ktoré nepodlieha schváleniu typu, tvorí štylizované písmeno „ε“ symetricky otočené okolo zvislej osi. Grafické znázornenie značky ES pre určené meradlo, ktoré nepodlieha schváleniu typu, je uvedené v prílohe č. 2 obrázku č. 4.
   § 7
   Overovacia značka a spôsob jej umiestnenia
-    (1) Národnou overovacou značkou je overovacia značka
-      a) ústavu,
-      b) určenej organizácie alebo
-      c) autorizovanej osoby na výkon overovania určených meradiel (ďalej len „overovacia značka autorizovanej osoby“).
-    (2) Overovaciu značku ústavu a určenej organizácie tvoria dvojkríž a tri vrcholy umiestnené v kruhu s evidenčným číslom
-      a) 0 pre ústav,
-      b) 1, 2, 3, 4 alebo 5 pre určenú organizáciu.
-    (3) Overovacia značka podľa odseku 2 sa používa ako zabezpečovacia značka, ak technické požiadavky na druh určeného meradla neustanovujú inak. Grafické znázornenie overovacej značky ústavu alebo určenej organizácie je uvedené v prílohe č. 2 obrázku č. 5.
+    (1) Národnou overovacou značkou je overovacia značka ústavu alebo overovacia značka autorizovanej osoby na výkon overovania určených meradiel (ďalej len „overovacia značka autorizovanej osoby“).
+    (2) Overovaciu značku ústavu tvoria dvojkríž a tri vrcholy umiestnené v kruhu s evidenčným číslom 0.
+    (3) Overovacia značka podľa odseku 2 sa používa ako zabezpečovacia značka, ak technické požiadavky na druh určeného meradla neustanovujú inak. Grafické znázornenie overovacej značky ústavu je uvedené v prílohe č. 2 obrázku č. 5.
     (4) Overovacia značka autorizovanej osoby tvorí písmeno M a evidenčné číslo autorizovanej osoby umiestnené pod písmenom M, ktoré sú umiestnené v kruhu, ak technické požiadavky na druh určeného meradla neustanovujú inak. Overovacia značka sa používa ako zabezpečovacia značka autorizovanej osoby. Grafické znázornenie značky autorizovanej osoby je uvedené v prílohe č. 2 obrázku č. 7.
     (5) Pri určenom meradle, ktoré podlieha následnému overovaniu, sa národná overovacia značka dopĺňa dátumom overenia určeného meradla alebo posledným dvojčíslom roka, v ktorom je určené meradlo overené, umiestneným v jej blízkosti. Ak je dátum overenia vyjadrený len posledným dvojčíslom roka, vydá sa doklad o overení alebo doklad, v ktorom je uvedený presný dátum overenia.
-    (6) Národnú značku čiastočného overenia tvoria písmená SM doplnené evidenčným číslom ústavu, určenej organizácie alebo autorizovanej osoby. Táto značka sa zároveň používa ako zabezpečovacia značka. Grafické znázornenie národnej značky čiastočného overenia je uvedené v prílohe č. 2 obrázku č. 6.
+    (6) Národnú značku čiastočného overenia tvoria písmená SM doplnené evidenčným číslom ústavu alebo autorizovanej osoby. Táto značka sa zároveň používa ako zabezpečovacia značka. Grafické znázornenie národnej značky čiastočného overenia je uvedené v prílohe č. 2 obrázku č. 6.
     (7) Národnú overovaciu značku je možné doplniť ďalším symbolom, ako je číselný znak pracoviska vykonávajúceho overenie alebo číselný znak zamestnanca vykonávajúceho overenie.
     (8) Značku prvotného overenia ES tvorí
       a) písmeno „e“, ktoré obsahuje v
         1. hornej časti veľké písmeno, ktoré identifikuje štát, v ktorom bolo meradlo overené, a to B pre Belgické kráľovstvo, D pre Nemeckú spolkovú republiku, DK pre Dánske kráľovstvo, E pre Španielske kráľovstvo, F pre Francúzsku republiku, EL pre Grécku republiku, I pre Taliansku republiku, IRL pre Írsko, L pre Luxemburské veľkovojvodstvo, NL pre Holandské kráľovstvo, P pre Portugalskú republiku, UK pre Spojené kráľovstvo Veľkej Británie a Severného Írska, A pre Rakúsku republiku, S pre Švédske kráľovstvo, FI pre Fínsku republiku, CZ pre Českú republiku, EST pre Estónsku republiku, CY pre Cyperskú republiku, LV pre Lotyšskú republiku, LT pre Litovskú republiku, H pre Maďarskú republiku, M pre Maltskú republiku, PL pre Poľskú republiku, SI pre Slovinskú republiku, SK pre Slovenskú republiku, BG pre Bulharskú republiku, RO pre Rumunsko; doplnené jednou číslicou alebo dvoma číslicami, ktoré identifikujú územnú alebo administratívnu časť štátu, ak je to potrebné,
-        2. dolnej časti identifikačné číslo zamestnanca, právnickej osoby alebo fyzickej osoby – podnikateľa, ktorý overenie vykonal, ktoré je autorizovanej osobe pridelené v rozhodnutí o autorizácii; identifikačné číslo ústavu a určenej organizácie je zhodné s evidenčným číslom podľa odseku 2 a
+        2. dolnej časti identifikačné číslo zamestnanca, právnickej osoby alebo fyzickej osoby – podnikateľa, ktorý overenie vykonal, ktoré je autorizovanej osobe pridelené v rozhodnutí o autorizácii; identifikačné číslo ústavu je zhodné s evidenčným číslom podľa odseku 2 a
       b) šesťuholník, v ktorom je umiestnené posledné dvojčíslo roka, v ktorom sa overenie vykonalo, ak technické požiadavky na druh určeného meradla neustanovujú inak.
     (9) Značku čiastočného overenia ES tvorí značka podľa odseku 8 písm. a). Táto značka sa zároveň používa ako zabezpečovacia značka.
     (10) Grafické znázornenie značky prvotného overenia ES je uvedené v prílohe č. 2 obrázkoch č. 14 a 15.
@@ -272,9 +435,9 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
   Účinnosť
     Táto vyhláška nadobúda účinnosť 1. augusta 2019.
   Príloha č. 1 k vyhláške č. 161/2019 Z. z.
-  Prevziať prílohu - DRUHY URČENÝCH MERADIEL
+  Prevziať prílohu - Príloha č. 1 k vyhláške č. 161/2019 Z. z.
   Príloha č. 2 k vyhláške č. 161/2019 Z. z.
-  Prevziať prílohu - GRAFICKÉ ZNÁZORNENIE ZNAČIEK A VZOR PREUKAZU INŠPEKTORA
+  Prevziať prílohu - Príloha č. 2 k vyhláške č. 161/2019 Z. z.
   Príloha č. 3 k vyhláške č. 161/2019 Z. z.
   Prevziať prílohu - MATERIALIZOVANÉ DĹŽKOVÉ MIERY
   Príloha č. 4 k vyhláške č. 161/2019 Z. z.
@@ -333,7 +496,7 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
   Príloha č. 25 k vyhláške č. 161/2019 Z. z.
   Prevziať prílohu - PREPRAVNÉ SUDY A PREPRAVNÉ TANKY
   Príloha č. 26 k vyhláške č. 161/2019 Z. z.
-  Prevziať prílohu - PLYNOMERY
+  Prevziať prílohu - Príloha č. 26 k vyhláške č. 161/2019 Z. z.
   Príloha č. 27 k vyhláške č. 161/2019 Z. z.
   Prevziať prílohu - PREPOČÍTAVAČE MNOŽSTVA PLYNU
   Príloha č. 28 k vyhláške č. 161/2019 Z. z.
@@ -341,9 +504,9 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
   Príloha č. 29 k vyhláške č. 161/2019 Z. z.
   Prevziať prílohu - ZÁVAŽIA
   Príloha č. 30 k vyhláške č. 161/2019 Z. z.
-  Prevziať prílohu - VÁHY S NEAUTOMATICKOU ČINNOSŤOU
+  Prevziať prílohu - Príloha č. 30 k vyhláške č. 161/2019 Z. z.
   Príloha č. 31k vyhláške č. 161/2019 Z. z.
-  Prevziať prílohu - VÁHY S AUTOMATICKOU ČINNOSŤOU NA VÁŽENIE CESTNÝCH VOZIDIEL ZA POHYBU A NA MERANIE NÁPRAVOVÉHO ZAŤAŽENIA
+  Prevziať prílohu - Príloha č. 31 k vyhláške č. 161/2019 Z. z.
   Príloha č. 32k vyhláške č. 161/2019 Z. z.
   Prevziať prílohu - VÁHY S AUTOMATICKOU ČINNOSŤOU
   Príloha č. 33k vyhláške č. 161/2019 Z. z.
@@ -351,7 +514,7 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
   Príloha č. 34k vyhláške č 161/2019 Z. z.
   Prevziať prílohu - CESTNÉ RÝCHLOMERY
   Príloha č. 35k vyhláške č. 161/2019 Z. z.
-  Prevziať prílohu - ZÁZNAMOVÉ ZARIADENIA V CESTNEJ DOPRAVE
+  Prevziať prílohu - Príloha č. 35 k vyhláške č. 161/2019 Z. z.
   Príloha č. 36k vyhláške č. 161/2019 Z. z.
   Prevziať prílohu - TLAKOMERY NA MERANIE TLAKU V PNEUMATIKÁCH MOTOROVÝCH VOZIDIEL
   Príloha č. 37k vyhláške č. 161/2019 Z. z.
@@ -379,7 +542,7 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
   Príloha č. 48k vyhláške č. 161/2019 Z. z.
   Prevziať prílohu - KOMBINOVANÉ SNÍMAČE TEPLOTY URČENÉ PRE JADROVÉ ELEKTRÁRNE
   Príloha č. 49k vyhláške č. 161/2019 Z. z.
-  Prevziať prílohu - ELEKTROMERY
+  Prevziať prílohu - Príloha č. 49 k vyhláške č. 161/2019 Z. z.
   Príloha č. 50k vyhláške č. 161/2019 Z. z.
   Prevziať prílohu - MERACIE TRANSFORMÁTORY PRÚDU A NAPÄTIA POUŽÍVANÉ V SPOJENÍ S ELEKTROMERMI
   Príloha č. 51k vyhláške č. 161/2019 Z. z.
@@ -417,6 +580,7 @@ opening formula: Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovensk
 POZNÁMKY POD ČIAROU
   1) § 22 zákona č. 56/2018 Z. z. o posudzovaní zhody výrobku, sprístupňovaní určeného výrobku na trhu a o zmene a doplnení niektorých zákonov.
   2) Napríklad príloha č. 2 modul B nariadenia vlády Slovenskej republiky č. 126/2016 Z. z. o sprístupňovaní váh s neautomatickou činnosťou na trhu, príloha č. 2 moduly B a H1 nariadenia vlády Slovenskej republiky č. 145/2016 Z. z. o sprístupňovaní meradiel na trhu.
+  2a) Nariadenie vlády Slovenskej republiky č. 145/2016 Z. z. o sprístupňovaní meradiel na trhu v znení nariadenia vlády Slovenskej republiky č. 328/2019 Z. z.
   3) Zákon Národnej rady Slovenskej republiky č. 145/1995 Z. z. o správnych poplatkoch v znení neskorších predpisov.
   4) Príloha č. 2 modul B + F, F1 alebo modul G nariadenia vlády Slovenskej republiky č. 145/2016 Z. z.
   5) Príloha č. 2 modul B + F, F1 alebo modul G nariadenia vlády Slovenskej republiky č. 126/2016 Z. z.
