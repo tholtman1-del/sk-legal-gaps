@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation issuing the list of municipalities where citizens belonging to a national minority make up at least 15 % of the population, with the minority-language names of the municipalities and their parts, and repealing regulation 221/1999.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 2 zákona č. 184/1999 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "list of municipalities under § 2 ods. 1 and of the names of those municipalities and their parts in minority languages",
+   "notes": "Valid delegation to the Government. It covers § 1 and the annex, and repealing the previous list follows from issuing a new one."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex (the list itself) was not supplied, so it could not be checked whether the listed municipalities meet the 15 % condition in two consecutive censuses or whether the names are correct.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A127"
+ }
+}

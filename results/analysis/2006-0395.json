@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation (consolidated with amendment 400/2021) on minimum requirements for providing and using personal protective equipment at work, transposing Directive 89/656/EEC as amended by Directive (EU) 2019/1832.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti ochrany pracovníkov na pracovisku",
+   "notes": "Valid authorisation; the original regulation and the amending regulation 400/2021 both rely on it. The core content transposes the PPE directive."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 124/2006 on occupational safety and health was not supplied. § 2 ods. 5 requires employers to provide work clothing and footwear subject to extraordinary wear or soiling, although § 1 ods. 3 písm. a) excludes ordinary work clothing from personal protective equipment, so it does not appear to transpose the directive. It was not flagged because it may restate or implement a duty in Act 124/2006 (Art. 120 ods. 1 of the Constitution). This should be checked against § 6 of that Act. The Annex 3 list of works was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A127"
+ }
+}

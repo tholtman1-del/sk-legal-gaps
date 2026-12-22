@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 1999/92/EC: employer duties to prevent and protect against explosions, assess risk, classify zones, keep an explosion protection document and apply the organisational and technical measures in the annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. e) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "aproximačné nariadenia v oblasti ochrany pracovníkov na pracovisku",
+   "notes": "Valid authorisation for approximation regulations in worker protection, and the regulation transposes Directive 1999/92/EC. § 2 ods. 2 of Act 19/2002 bars regulating limits of fundamental rights and matters reserved to statute. Technical occupational safety duties of employers implementing the directive were not treated as such."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 124/2006 on occupational safety and health (effective the same day) and Act 19/2002's footnote on international treaties were not supplied. Some measures, mainly in Annex 4 (for example the lower explosive limit thresholds, the oxygen minimum and annual training), appear more detailed than the directive's minimum. It could not be checked against the directive or Act 124/2006 whether all rest on the general statutory safety duties, so they were not flagged. Annex 2 part B point 2 refers to zones 'podľa prílohy č. 2', apparently meaning Annex 1 (drafting error).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A127"
+ }
+}

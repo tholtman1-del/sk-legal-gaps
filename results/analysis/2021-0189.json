@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Antimonopoly Office setting the contents of a merger notification, including a short form, documents to attach, language, signature, confidential and non-confidential versions, and forms in the annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 64 písm. b) zákona č. 187/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Protimonopolný úrad Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "particulars (náležitosti) of a concentration notification",
+   "notes": "Valid delegation. The content, supporting documents, language, signature, confidentiality marking, form and short-form notification all concern the particulars of the notification."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 7 and 9 of Act 187/2021 were not supplied. Annexes 1, 2 and 4 (forms) were not supplied. § 2 ods. 1 refers to 'podnikateľa prepojeného podľa § 1 ods. 3 písm. a)', which from the context appears to mean § 1 ods. 2 písm. a). This is a drafting cross-reference error, not a question of statutory authority. The duty in Annex 3 to send a copy of a takeover bid after notification, 'najneskôr pred jej odoslaním akcionárom', was treated as part of the supporting documentation of the notification.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A127"
+ }
+}

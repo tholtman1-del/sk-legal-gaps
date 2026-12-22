@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation (consolidated with later amendments) on strategic noise maps and noise action plans: definitions, noise indicators, contents of maps and plans, action values and harmful-effect methods; transposes Directive 2002/49/EC and its amendments.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 4 zákona č. 2/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of strategic noise maps and action plans",
+   "notes": "Valid delegation, also cited by the amending regulations 258/2008, 150/2018, 250/2021 and 398/2021. Indicators, assessment methods, contents of maps and plans and the action values used in action planning are details of maps and plans."
+  }
+ ],
+ "findings": [],
+ "limitations": "Apart from § 4, the substantive provisions of Act 2/2005 (definitions and the duties of municipalities, road and railway managers and airport operators) were not supplied. § 1 písm. d) describes exceeding an action value as 'dôvodom' for those subjects to adopt noise reduction measures. It was read as a definition linked to statutory action planning, not as an independent duty, but this could not be verified against the Act. Annex 1aa was not supplied. § 3 ods. 3 adopts assessment methods by direct reference to Annex II of Directive 2002/49/EC, a transposition technique that was not treated as a gap in statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A127"
+ }
+}
