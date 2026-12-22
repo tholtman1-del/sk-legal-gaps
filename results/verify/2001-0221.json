@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 31 ods. 5 of Act 435/2000 expressly delegates the details of the 'opatrenia' to be taken on a death at sea, and how long a body may lawfully stay unrefrigerated is such a hygienic detail. § 31 ods. 2 cannot be read as an unbounded discretion: the master's choice between transport to the nearest port and burial at sea is always limited by public health and dignity. The decree first requires refrigeration (§ 11 ods. 1) and allows other dignified storage for operational reasons (§ 11 ods. 4). § 11 ods. 6 applies only if both refrigeration and arrival in port within 48 hours are impossible, so it concretises when transport is no longer a real option. Against this, the statute says 'veliteľ námornej lode rozhodne' (after consulting a doctor where possible), while the decree turns that decision into a mandatory burial after a fixed period. It leaves no room for a port reachable shortly after 48 hours, for another means of transport, or for medical advice that the body can still be kept. The contrast with the permissive wording of § 11 ods. 7 ('môže') shows that ods. 6 is meant to bind.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "The rule is not void automatically. In a concrete case relatives could challenge a burial carried out under § 11 ods. 6 in a civil (damages or personality protection) action, where the court could decline to apply the decree rule or interpret it in line with § 31 ods. 2; review of the decree itself would be for the Constitutional Court under Art. 125(1)(b) on a motion by an entitled applicant. A court might well uphold the rule as a public-health detail. The practical relevance is very small.",
+   "human_checks": [
+    "Check whether § 31 ods. 2 and 5 of Act 435/2000 and § 11 of the decree have been amended since the 2001 versions (only the 20010101 text of the act was supplied).",
+    "Check the explanatory report to § 31 for whether the master's discretion on burial at sea was meant to be open to limitation by the implementing decree.",
+    "Check international maritime health rules binding on Slovakia (WHO International Health Regulations, ILO Maritime Labour Convention) for requirements on keeping or disposing of bodies on board.",
+    "Check whether any public-health or burial statute in force (e.g. on pohrebníctvo) bears on the 48-hour limit."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V038"}
+}
