@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation on assessing the chemical status of groundwater bodies: comparison of annual means with quality standards and threshold values, conditions for good status despite exceedances, mapping, and estimates and evaluations by a legal person authorised by the Ministry of Environment; transposes Directive 2006/118/EC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 81 ods. 1 písm. i) zákona č. 364/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "criteria for assessing the chemical status of groundwater bodies and classification of chemical status (§ 4c ods. 10)",
+   "notes": "§ 1 stays within assessment criteria and classification. Footnotes refer to decree 418/2010 (including § 16 ods. 9 for the requirements of good chemical status); footnotes are not normative, and the question whether those requirements belong in the decree is treated as a matter of that decree. The tasks of the authorised legal person in § 1 ods. 8 and 9 are part of the assessment procedure and impose no duties on the public."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 4c ods. 10 and § 32 of Act 364/2004 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A042"
+ }
+}

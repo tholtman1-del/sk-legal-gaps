@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Environment decree on river basin district delineation, environmental objectives (bodies at risk), economic analysis of water use, river basin and water planning, analysis of human pressures, programme of measures (lists of basic and supplementary measures in annexes) and plan updates; transposes Directives 2000/60/EC, 2006/118/EC and 2014/80/EU.",
+ "basis_assessment": [
+  {
+   "citation": "§ 81 ods. 2 písm. b) zákona č. 364/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry (here the Ministry of Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of river basin district delineation, environmental objectives, economic analysis and water planning (§ 4c ods. 9, § 11, 12, 15, 16 a § 78a ods. 2)",
+   "notes": "Covers §§ 1 to 7 and annexes. The lists of basic and supplementary measures (§ 6 ods. 1, prílohy č. 3 a 4) are also expressly referred to this decree by § 15 ods. 2, despite the Government's role under § 81 ods. 1 písm. j) in declaring the programme of measures in the Water Plan. The risk definitions in § 2 are used for planning; § 6 ods. 2 (only cost-effective measures) is read as a rule on choosing among variants, not as releasing the mandatory basic measures of § 15 ods. 2."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 11, 12, 13, 15 (other than ods. 2), 16, 37 and 78a of Act 364/2004 were not supplied, so it could not be checked whether annex 3 (in particular points J and K on permitting discharges into groundwater) matches the statutory prohibitions and exceptions, or whether § 2 and § 6 ods. 2 match statutory definitions. Annex 1 is not reproduced in the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A042"
+ }
+}

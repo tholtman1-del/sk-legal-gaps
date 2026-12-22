@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Environment decree on technical and safety supervision of water structures: categorisation procedure, supervision stages, scope, measurements, limit and critical values, reports, inspections, examination and certificate of professional competence, state technical and safety oversight, transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 81 ods. 2 písm. h) zákona č. 364/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministry (here the Ministry of Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of expert technical and safety supervision, categorisation of water structures, technical and safety oversight, the competence examination and the certificate of competence (§ 56 až 56d)",
+   "notes": "The subject matter matches all four blocks of the decree (§ 1). Duties placed on owners and builders (§ 2 ods. 1, § 4 ods. 4, § 10 ods. 14, § 12, § 15 ods. 1) are procedural and technical detail of supervision governed by §§ 56 to 56d; transitional rules in § 15 concern categorisation and supervision."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 56 to 56d of Act 364/2004 were not supplied, so it could not be checked whether the statute itself contains the duties and conditions the decree states. In particular: (a) § 13 ods. 2 písm. b) says that competence for category I and II structures may be held only by employees of the authorised organisation, which is an eligibility restriction that needs a basis in §§ 56 to 56d, not merely in the delegation on examinations and certificates; (b) § 13 ods. 3 písm. b) requires a criminal record extract, which presupposes a statutory integrity requirement; (c) the builder's duty in § 4 ods. 4 and the owner's duty to take emergency measures in § 10 ods. 14. A specialist with the statute should check these. Annexes 1 to 7 are not reproduced in the material ('Prevziať prílohu'), so the categorisation criteria in annex 1 and the forms were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A042"
+ }
+}
