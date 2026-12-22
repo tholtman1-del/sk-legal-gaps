@@ -1,0 +1,17 @@
+{
+ "_meta": {"mode": "session", "batch": "V046"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 28 ods. 10 písm. a) empowers the Health Ministry to set the 'index rizika nákladov' for the year. The statute distinguishes insured persons by sex and age (§ 28 ods. 1 písm. a), b) and ods. 3), so the index can only be stated per age band, and an index per band is incomplete without saying from which month a person falls in the next band. § 3 is an application rule of the table in § 1 ('vekovej skupiny podľa § 1'), ancillary to the delegated act, and imposes no duty on anyone. Against this: the same Act gives 'podrobnosti o mesačnom prerozdeľovaní a ročnom prerozdeľovaní' and 'podrobnosti o výpočte indexu rizika nákladov' to a separate decree under § 28 ods. 14 písm. a) and b), issued in agreement with the Finance Ministry, which this decree does not record. The timing of band changes governs how insured persons are counted in redistribution, so it arguably belongs there. The supplied text shows no statutory rule that itself fixes the month of the change (the excerpt of §§ 27 and 27a is shortened).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. Only a health insurer contesting a 2014 redistribution decision of the Úrad pre dohľad nad zdravotnou starostlivosťou could realistically raise it, with the court referring the question under Art. 144(2). The effect is marginal and confined to 2014, and a court would likely treat the rule as ancillary to the index table.",
+   "human_checks": [
+    "Check the version of §§ 27, 27a and 28 of Act 580/2004 in force on 31 December 2013 for a statutory rule on the age taken into account in redistribution.",
+    "Check the redistribution decree then in force under § 28 ods. 14 for an identical or conflicting age-band rule.",
+    "Check whether earlier and later annual index decrees contain the same § 3."
+   ]
+  }
+ ]
+}

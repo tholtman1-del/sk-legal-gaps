@@ -1,0 +1,30 @@
+{
+ "_meta": {"mode": "session", "batch": "V047"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The same ministry holds an uncited power in § 7 ods. 6 of Act 578/2004 to set the 'určujúce znaky jednotlivých druhov zdravotníckych zariadení'. That a paediatric ambulance (odsek (6) of its part) or an ambulance of vascular and non-vascular interventional radiology (odsek (3)) exists only inside a hospital can be read as a defining feature of that type, so the defect would be a missing citation. Under the cited § 8 ods. 2 it can also be argued that hospital back-up, for paediatrics a hospital with inpatient paediatric care, is a shorthand for material and staff conditions these ambulances need. § 2 ods. 1 further lets providers meet the requirements until 30 June 2027 under the previous výnos, which softens immediate effects. Against this: both sentences are worded as limits on where the facility may be set up ('sa zriaďuje len v nemocnici'), not as staffing or equipment minima, and § 7 ods. 6 speaks of features of a type of facility, not of conditions for establishing it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. An applicant refused a permit for such an ambulance outside a hospital could bring an administrative action and ask the court to refer the two sentences under Art. 144(2). The outcome is open: it turns on whether a court accepts them as defining features under § 7 ods. 6. The staffing and equipment standards would stand in any event.",
+   "human_checks": [
+    "Check the decree under § 7 ods. 6 on určujúce znaky for paediatric and interventional radiology ambulances, and whether it already places them in hospitals.",
+    "Check whether the previous výnos č. 09812/2008-OL contained the same two sentences and how permit authorities apply them, including whether § 2 ods. 1 reaches them.",
+    "Check Act 578/2004 (including § 7 and prílohu č. 1a) and Act 540/2021 for a statutory rule tying these ambulances to hospitals.",
+    "Check whether these two ambulance types are specialised ambulances listed in príloha č. 1a."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The cooperation clauses describe how a multidisciplinary day facility is organised. Cooperation with a child or adult psychiatric provider that supplies consultation care is part of securing staff cover under § 8 ods. 2. The other partners can be read as defining features of the facility type under § 7 ods. 6 (same issuer, uncited), and the quality-system power in § 9 ods. 3 is another uncited basis of the same ministry. The wording 'spolupracuje' prescribes no form, contract or result, and the social-service limb applies only 'ak to zdravotný stav pacientov vyžaduje', so no enforceable burden of any weight arises. Against this: cooperation with early-intervention services, counselling and prevention centres, social-service providers or centres for children and families is neither staff nor material-technical equipment, and it is worded as a standing duty of the provider.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Limited. Problems would arise only if a permit or inspection authority demanded proof of cooperation arrangements or sanctioned their absence; the provider could then argue that § 8 ods. 2 does not cover the duty and seek a referral under Art. 144(2). The rest of the standard would be unaffected.",
+   "human_checks": [
+    "Check whether permit or supervisory authorities require written cooperation agreements for these facilities.",
+    "Check the decree under § 7 ods. 6 and any rule under § 9 ods. 3 for these facility types.",
+    "Check Acts governing early intervention, counselling and social services for a statutory duty of cooperation with health facilities."
+   ]
+  }
+ ]
+}

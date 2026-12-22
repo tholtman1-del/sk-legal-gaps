@@ -1,0 +1,17 @@
+{
+ "_meta": {"mode": "session", "batch": "V046"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 19 ods. 6 of Act 580/2004 orders priority among data 'preukazujúce rovnakú skutočnosť', that is, data that actually evidence a fact. A bare statement by the insured that is not substantiated does not evidence anything, so requiring documents is a detail of 'ročnom zúčtovaní poistného a povinnostiach pri ročnom zúčtovaní poistného' within § 19 ods. 23 (now ods. 31). § 10 ods. 1 also uses a different term, 'údaje nahlásené poistencom', which can be read as information the insured supplies for the settlement outside the formal statements and notifications under §§ 20 and 22 to 24. So read, the rule is consistent with § 19 ods. 6 and fills a gap. Against this: where the insured's data are a notification under §§ 22 to 24, § 19 ods. 6 gives them priority over § 29b data with no documentary condition in the supplied text, while the decree reverses that order unless documents are produced. The terminological reading is not compelled by the wording.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "No automatic nullity. An insured person whose properly notified data were displaced by register data could rely on § 19 ods. 6 in a nesúhlasné stanovisko (§ 19 ods. 12) or in námietky against a výkaz nedoplatkov. A court would first read § 10 ods. 1 in conformity with the Act and apply the statutory priority, with a referral under Art. 144(2) unlikely to be needed.",
+   "human_checks": [
+    "Read §§ 22 to 24 of Act 580/2004 to see whether notifications by the insured must already be supported by documents, which would remove the conflict.",
+    "Check whether § 19 ods. 6 and § 10 ods. 1 had this wording at the same time, and which amendment introduced the reference to § 29b ods. 6 až 19 in the decree.",
+    "Check insurers' practice and any Úrad pre dohľad or court decision on what counts as 'údaje nahlásené poistencom'."
+   ]
+  }
+ ]
+}

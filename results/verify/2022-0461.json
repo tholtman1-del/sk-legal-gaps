@@ -1,0 +1,17 @@
+{
+ "_meta": {"mode": "session", "batch": "V046"},
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 1 ods. 4 adds little of its own: § 27d ods. 6 of Act 580/2004 already sets when a diagnosticko-nákladová skupina belongs on the list (F-test at significance 0,01; share of additional costs of at least 0,01 % or average additional costs of at least 15 %), and ods. 4 states the mirror-image removal rule with the same thresholds, referring to § 27d ods. 7. The order of testing and the recalculation of the regression in ods. 5 are 'podrobnosti o výpočte indexu rizika nákladov' under § 28 ods. 16 písm. b). That letter is not cited, but it has the same issuer and the same agreement with the Finance Ministry, which this decree records. Against this: the cited písm. e), in the version supplied for 1 December 2022, speaks only of placing diagnoses into diagnostic groups and changing or removing a diagnostic group, not of the list of diagnostic cost groups, which the Act treats as a separate list (§ 28 ods. 12 písm. d)). The current-version text of § 28 ods. 16 písm. e) quoted in another prompt of this batch (159/2018) adds 'zmenu diagnosticko-nákladovej skupiny a jej zaradenie a vyradenie zo zoznamu diagnosticko-nákladových skupín', which suggests a drafting omission later repaired, but that wording was not shown to be in force in 2022.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Mainly a formal defect: the criteria follow § 27d ods. 6 of the Act and the testing procedure falls under the uncited písm. b). No automatic nullity. A health insurer would gain little by challenging it in redistribution proceedings unless the decree's criteria departed in substance from § 27d ods. 6.",
+   "human_checks": [
+    "Establish when § 28 ods. 16 písm. e) was extended to diagnosticko-nákladové skupiny and whether the decree's provisions are now expressly covered.",
+    "Compare § 1 ods. 4 and 6 with § 27d ods. 6 and § 27e ods. 6: the Act excludes a group that fails the F-test or fails both cost thresholds, while the decree lists the three conditions with commas only; if they are read as cumulative, the decree would be narrower than the Act (a separate CONTRA_LEGEM question).",
+    "Confirm that § 27d had the same wording on 22 December 2022."
+   ]
+  }
+ ]
+}
