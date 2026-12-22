@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health Decree No. 62/2025 (consolidated as of 1 January 2026, amended by 397/2025) defines reimbursement conditions and reimbursement under the DRG classification system for a defined part of the diagnosis-related groups: case flat rate (relative weight times base rate, plus add-on items), length-of-stay adjustments, transfers and merging of cases, the maximum reimbursed production volume and the minimum level at which that maximum must be set.",
+ "basis_assessment": [
+  {
+   "citation": "§ 67a ods. 1 písm. j) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "A generally binding regulation defining the conditions of reimbursement and the reimbursement under the classification system for a defined part of the diagnosis-related groups.",
+   "notes": "The same provision is cited by the amending decree 397/2025 and still exists in the versions supplied. The wording (conditions of reimbursement and reimbursement) is broad enough to cover calculation formulae, base rates, adjustments and volume limits."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 3 (groups, relative weights, multipliers, base rates, add-on items) were not supplied, so it could not be checked whether they contain conditions going beyond reimbursement. The rules published under § 67b ods. 3 písm. e) (transfers, merging of cases), to which § 2 ods. 5 and 6 refer, and the text of § 67b were not supplied. The minimum volume floor in § 4 and the option in § 3 ods. 5 of a lower base rate above that scope were treated as conditions of reimbursement within § 67a ods. 1 písm. j); relations with price regulation legislation (act 18/1996) were not examined because it was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A113"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "regulation_summary": "Ministry of Health Decree No. 64/2025 on the division of public health insurance expenditure by type of health care for 2025: lists the types of care, sets (in annex 1) each insurer's expenditure limit, minimum sums per type, the maximum sum for special-case drug reimbursement and the minimum sum for public-sector providers, lays down the method for computing minimum sums and percentage shares, and the form, scope and deadlines of insurers' expenditure notifications. Repeals Decree 10/2022.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 8 písm. b) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Expenditure limit for health care in the public administration budget for each health insurer.",
+   "notes": "Covers § 1 ods. 2 písm. a)."
+  },
+  {
+   "citation": "§ 15 ods. 8 písm. d) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum expenditure in euros for individual types of care for each insurer.",
+   "notes": "Covers § 1 ods. 2 písm. b) and annex 1."
+  },
+  {
+   "citation": "§ 15 ods. 8 písm. e) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method of determining percentage shares and minimum sums for types of care, with a statutory rule for inpatient care under the classification system.",
+   "notes": "Covers § 2 and § 3; § 3 ods. 3 refers to the statutory rule."
+  },
+  {
+   "citation": "§ 15 ods. 8 písm. f) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Method, scope and deadlines for the insurer's notification of expenditure by type of health care.",
+   "notes": "Covers § 4 as far as it concerns expenditure incurred by type of care; see the finding on § 4 ods. 3."
+  },
+  {
+   "citation": "§ 15 ods. 8 písm. h) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Maximum expenditure for special cases of drug reimbursement for each insurer.",
+   "notes": "Covers § 1 ods. 2 písm. c)."
+  },
+  {
+   "citation": "§ 15 ods. 8 písm. i) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum expenditure for public-administration entities whose care is paid from public health insurance.",
+   "notes": "Covers § 1 ods. 2 písm. d). § 1 ods. 1 (list of types of care) relates to the uncited písm. a) (structure of expenditure) and only points to the structure in another decree."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 3",
+   "regulation_quote": "Oznámenie o odsúhlasenej sume výdavkov za osobitné prípady úhrady liekov3) za príslušný kalendárny mesiac, [...] a oznámenie predpokladanej sumy výdavkov za pokračovanie odsúhlasenej liečby sa predkladajú v elektronickej podobe do troch mesiacov od uplynutia príslušného kalendárneho mesiaca",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 15 ods. 8 písm. f) zákona č. 581/2004 Z. z.",
+   "delegation_quote": "spôsob, rozsah a termíny predkladania oznámenia o výdavkoch podľa typov zdravotnej starostlivosti zdravotnou poisťovňou",
+   "uncited_basis_that_would_cover_it": "Partly § 11 ods. 9 zákona č. 581/2004 Z. z. (further data in reports; decree of the Ministry of Health in agreement with the Ministry of Finance), which is not cited and whose agreement requirement does not appear to be reflected.",
+   "explanation": "Letter f) delegates notifications of expenditure by type of health care. § 4 ods. 3 also requires insurers to report sums merely approved for special-case drug reimbursement and a forecast of expenditure for continuing approved treatment. These are approvals and estimates, not expenditure by type of care. Such further data appear to belong under § 11 ods. 9, which requires agreement with the Ministry of Finance. A counter-argument is that the data serve monitoring of the maximum sum under písm. h) and fall within the drug type of expenditure.",
+   "practical_consequence": "Only health insurers are affected. An insurer, or a court in proceedings on a sanction by the Health Care Surveillance Authority for failure to report, could question the duty and refer it under Art. 144(2); a successful challenge would remove this part of the reporting. A dispute is unlikely in practice.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Annexes 1 to 3 were not supplied. The decree does not appear to set the items in § 15 ods. 8 písm. c) (percentage per type and insurer), g) (spending review measures), j) and k) (minimum sums per category of inpatient provider), although the statute says the annual decree 'ustanoví' them; this was not reported as a finding because it is an omission rather than a provision without authority, and transitional provisions of the act that might defer some letters were not supplied. The decree was issued after the statutory date of 1 February; this was treated as a non-preclusive deadline. Decree 522/2023, referred to in § 1 ods. 1, was not supplied. Whether the Ministry of Finance agreed to the decree cannot be seen from the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A113"
+ }
+}
