@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree listing the required contents of a health insurer's annual activity report.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 4 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Náležitosti správy o činnosti zdravotnej poisťovne [§ 15 ods. 3 písm. c) prvý bod]",
+   "notes": "Not found in the 20041101 version but present in the version effective 1 January 2005, when the decree took effect, and it still exists."
+  }
+ ],
+ "findings": [],
+ "limitations": "The 20041101 version of Act 581/2004 has no § 15 ods. 4 (apparently renumbered by the version effective 2005-01-01); the delegation existed on the effective date and the difference was not treated as a defect. Whether the delegation was already in force on the issue date (15 December 2004), e.g. through an amending act promulgated before then, could not be verified from the material. The reference in § 1 ods. 2 to individual health insurance under Act 95/2002 (since repealed) is an outdated reference, not an authority gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A112"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Health decree setting, for 2022, the percentage of the health care budget to be spent by each health insurer on each type of care, with a permitted deviation of 5 % of the insurer's total actual health care expenditure.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 8 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Rozpočtovanie výdavkov podľa typov zdravotnej starostlivosti, štruktúra výdavkov, percento pre jednotlivé typy z celkovej sumy výdavkov v rozpočte a spôsob určenia percentuálnych podielov pre jednotlivé poisťovne",
+   "notes": "Valid delegation in the 20220101 and 20220115 versions. The same subsection itself lays down the consequence of underspending: the positive differences between budgeted and actual expenditure for each type of care go into the solidarity fund."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 2",
+   "regulation_quote": "prípustná odchýlka pre každý typ zdravotnej starostlivosti je 5 % z celkovej sumy skutočných výdavkov zdravotnej poisťovne na zdravotnú starostlivosť v roku 2022.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 15 ods. 8 zákona č. 581/2004 Z. z.",
+   "delegation_quote": "Ak zdravotná poisťovňa nepoužije výdavky vo výške určenej pre jednotlivé typy zdravotnej starostlivosti podľa prvej vety, je povinná bezodkladne vytvoriť fond a úhrn kladných rozdielov medzi rozpočtovanými výdavkami a skutočnými výdavkami pre každý typ zdravotnej starostlivosti vložiť do tohto fondu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the whole positive difference between budgeted and actual expenditure for each type of care to be put into the solidarity fund and provides for no tolerance. The delegation covers the structure, the percentages and the method of determining them, not a margin within which underspending has no consequence. The margin is measured against total expenditure, so for most types of care it is larger than the allocation itself (e.g. spa care 0,83 %, emergency medical service 2,97 %), which would empty the statutory duty for those types. The same sentence also relates the percentages to 'celkovým skutočným výdavkom', whereas the delegation speaks of the total amount set for health care 'v rozpočte'.",
+   "practical_consequence": "An insurer could rely on the margin to avoid paying underspent amounts into the solidarity fund for 2022, to the detriment of providers in the underfunded types of care and of insured persons. The Ministry, the Health Care Surveillance Authority (which supervises insurers) or a court reviewing a sanction could be faced with the conflict; a court could refer it under Art. 144 ods. 2 and those listed in Art. 130 could petition. The decree concerns the 2022 budget only, so the practical effect is now largely limited to disputes over that year's solidarity fund.",
+   "harm_potential": "high",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The decree was issued on 10 January 2022 although § 15 ods. 8 refers to 31 December; it is unclear from the wording which year's 31 December is meant, so lateness was not flagged. It sets identical percentages for all three insurers and no method reflecting their different portfolios; that is an omission, not an authority gap. Later legislation on the 2022 solidarity fund and whether the insurers' 2022 results were actually assessed with the margin were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A112"
+ }
+}

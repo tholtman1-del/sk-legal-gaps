@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Government regulation (consolidated 2026) setting health insurers' payments for dental emergency service and for fixed and supplementary outpatient emergency service: per-point rates, per-insured payment, monthly lump sums, travel payment and calculation rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 8 ods. 6 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Výška úhrady za zdravotnú starostlivosť poskytovateľovi zubno-lekárskej pohotovostnej služby",
+   "notes": "Valid delegation in all supplied versions."
+  },
+  {
+   "citation": "§ 8 ods. 9 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Výška paušálnej úhrady v pevnej ambulantnej pohotovostnej službe, výška úhrad za poskytnutú starostlivosť v pevnej a doplnkovej službe, spôsob a pravidlá ich výpočtu",
+   "notes": "Valid delegation in the supplied versions; also cited by the amending regulations."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 3 (rovnako § 4a ods. 3)",
+   "regulation_quote": "Ak je podiel zdravotnej poisťovne na paušálnej úhrade podľa odseku 1 nižší ako základ pre výpočet výšky úhrady podľa odseku 2, k podielu zdravotnej poisťovne na paušálnej úhrade sa pripočítava rozdiel medzi základom pre výpočet výšky úhrady podľa odseku 2 a podielom zdravotnej poisťovne na paušálnej úhrade podľa odseku 1.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 8 ods. 9 zákona č. 581/2004 Z. z.",
+   "delegation_quote": "Zdravotná poisťovňa uhrádza organizátorovi mesačne paušálnu úhradu za poskytovanie zdravotnej starostlivosti v ambulancii pevnej ambulantnej pohotovostnej služby ... a úhradu za poskytnutú zdravotnú starostlivosť v ambulancii pevnej ambulantnej pohotovostnej služby a doplnkovej ambulantnej pohotovostnej služby.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute provides two payments side by side for the fixed service: a monthly lump sum and a payment for care actually provided. The regulation pays for care only to the extent that the point-based amount exceeds the insurer's share of the lump sum, so the organiser receives the higher of the two rather than both. Where the point-based amount is lower, the statutory payment for care is in effect absorbed by the lump sum. The counter-argument is that § 8 ods. 9 also delegates the 'spôsob výpočtu a pravidlá výpočtu týchto úhrad', which may permit offsetting.",
+   "practical_consequence": "An organiser of the fixed outpatient emergency service could claim the point-based payment in addition to the lump sum, and a civil court hearing the claim could refer the provision to the Constitutional Court under Art. 144 ods. 2; a petition by those listed in Art. 130 is also possible. If it succeeded, insurers would face additional payments from public health insurance funds.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The annex with point values of health procedures was not reproduced. The history of § 8 ods. 9 between 2018 and today was available only through the supplied versions. §§ 2, 3 ods. 2 and 4 and 4 set only maximum or minimum rates where the delegations speak of the 'výška' of payment; this was treated as a permissible way of setting it, leaving the exact amount to contract. The retroactivity of amendments was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A112"
+ }
+}

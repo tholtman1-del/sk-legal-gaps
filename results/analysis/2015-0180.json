@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree (consolidated 2021) specifying the documents by which the statutory conditions for a licence to operate public health insurance are proven.",
+ "basis_assessment": [
+  {
+   "citation": "§ 34 ods. 3 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Spôsob preukazovania plnenia podmienok podľa § 33 a § 34 ods. 1 a 2",
+   "notes": "Valid delegation, unchanged in the current version; also cited by amendments 174/2018, 166/2019 and 131/2021. It covers proof both for issuing the licence and during its validity."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 33 of Act 581/2004, which sets the conditions being proven, was not supplied, so it could not be verified that each listed document (e.g. the sanctions and licence-refusal information in § 1 ods. 3 písm. g), or the draft internal rules in § 1 ods. 7) corresponds to a statutory condition. § 1 ods. 6 refers to 'odseku 6 písm. c)', which appears to be a drafting error (probably ods. 3 písm. c)); this is not an authority gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A112"
+ }
+}

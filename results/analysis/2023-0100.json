@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree setting, for 2023, the percentages and minimum amounts in euros of each health insurer's budgeted health care expenditure by type of care.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 8 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Štruktúra výdavkov zdravotných poisťovní podľa typov zdravotnej starostlivosti, percento pre jednotlivé typy z celkovej sumy výdavkov v rozpočte a minimálna celková suma v eurách pre jednotlivé typy",
+   "notes": "Valid delegation in the 20230101 version; percentages, minimum sums per insurer and the definition of the percentage in § 1 ods. 2 fall within it."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the percentages and minimum sums was not reproduced, so the structure by type of care and the split between insurers could not be checked. The decree was issued on 28 March 2023, after the statutory date of 15 January; this was treated as non-compliance with a procedural time limit that does not remove the Ministry's power, not as a gap in authority. Its effect on the part of 2023 preceding promulgation and the required consultation with insurers and provider associations could not be assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A112"
+ }
+}
