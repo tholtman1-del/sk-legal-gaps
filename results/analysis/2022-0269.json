@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Government regulation declaring a state interest in granting national visas to intra-company relocated managers and specialists of third countries and their family members: definitions, salary threshold, duration and repeat grants, work restriction, the Ministry of Economy's list with personal data as a precondition, documents, visa content and employment basis.",
+  "basis_assessment": [
+    {
+      "citation": "zákon č. 5/2004 Z. z. (whole act) with čl. 120 ods. 1 Ústavy",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky (power to implement a statute)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Implementation of the Employment Services Act; no specific delegation cited.",
+      "notes": "Employment of holders of the national visa is linked to § 23a ods. 1 písm. ag) tretí bod of the act."
+    },
+    {
+      "citation": "zákon č. 404/2011 Z. z. (whole act) with čl. 120 ods. 1 Ústavy",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky (power to implement a statute)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Implementation of the Aliens Residence Act, here the Government's statement of the state interest for the national visa under § 15 ods. 1 písm. d).",
+      "notes": "No specific provision is cited; whether § 15 refers expressly to a Government decision on the state interest could not be verified."
+    }
+  ],
+  "findings": [],
+  "limitations": "§§ 15, 17 and 23a of the relevant acts and any statutory rules on processing personal data for the national visa were not supplied. Two points could therefore not be decided and are not reported as findings: (1) whether the statute supports the restriction in § 1 ods. 7 and the deemed non-fulfilment of purpose in § 3 (čl. 13 ods. 1 písm. a) of the Constitution); (2) whether the list in § 2, which ministries exchange and which contains names, dates of birth, travel document numbers and agreed salary, has a sufficient statutory basis for that processing (čl. 19 ods. 3 and čl. 13 of the Constitution; art. 6(3) GDPR).",
+  "_meta": {
+    "mode": "session",
+    "batch": "A139"
+  }
+}

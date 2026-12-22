@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Labour publishing the unadjusted general retirement age (64,1098 years) and setting the general retirement age (64 years and one month) for the 1967 birth cohort, effective 1 July 2025.",
+  "basis_assessment": [
+    {
+      "citation": "§ 65 ods. 8 zákona č. 461/2003 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Publication of the unadjusted general retirement age and setting of the general retirement age for one birth cohort per calendar year.",
+      "notes": "Both § 1 and § 2 match the delegation; one cohort only. The rounding down to whole months under § 65 ods. 3 gives 64 years and one month, and issue in 2025 matches the six-year lead time in § 65 ods. 9."
+    }
+  ],
+  "findings": [],
+  "limitations": "The formula in Annex 3c of act 461/2003 and its statistical inputs were not supplied, so the value of the unadjusted general retirement age could not be recomputed.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A139"
+  }
+}

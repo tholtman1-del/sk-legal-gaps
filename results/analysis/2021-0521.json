@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Government regulation declaring a state interest in granting national visas to highly qualified third-country nationals (graduates of defined universities and programmes): categories, annual cap of 3,000, eligibility, purpose and length, a ban on working for another employer or in another job, documents proving the purpose of stay, content of the visa, employment basis and transitional rules.",
+  "basis_assessment": [
+    {
+      "citation": "zákon č. 5/2004 Z. z. (whole act) with čl. 120 ods. 1 Ústavy",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky (power to implement a statute)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Implementation of the Employment Services Act; no specific delegation cited.",
+      "notes": "Employment of holders of the national visa is linked to § 23a ods. 1 písm. ag) tretí bod of the act."
+    },
+    {
+      "citation": "zákon č. 404/2011 Z. z. (whole act) with čl. 120 ods. 1 Ústavy",
+      "is_valid_delegation": true,
+      "addressee": "Vláda Slovenskej republiky (power to implement a statute)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Implementation of the Aliens Residence Act, here the Government's statement of the state interest for the national visa under § 15 ods. 1 písm. d).",
+      "notes": "No specific provision is cited; whether § 15 refers expressly to a Government decision on the state interest could not be verified."
+    }
+  ],
+  "findings": [],
+  "limitations": "§§ 15, 17, 23 and 24 of act 404/2011 and § 23a of act 5/2004 were not supplied, and neither were Annexes 1 and 2. It could not be checked whether the statute lets the Government set eligibility conditions, a cap and visa content, or whether it already ties a national visa to the employer and job for which it was granted. The point to verify is § 1 ods. 6 with § 3: the regulation itself prohibits work for another employer or in another job and declares a breach to be non-fulfilment of the visa purpose under § 17 ods. 8 písm. c). If act 404/2011 or 5/2004 contains no basis for that restriction, it would raise a question under čl. 13 ods. 1 písm. a) and čl. 120 ods. 1 of the Constitution. On the supplied material this cannot be decided, so no finding is made.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A139"
+  }
+}

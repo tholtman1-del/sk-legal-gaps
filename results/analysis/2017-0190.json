@@ -1,0 +1,27 @@
+{
+  "regulation_summary": "Decree of the Ministry of Labour (amended by 337/2025) listing the NACE sections and divisions in which seasonal employment of third-country nationals is possible.",
+  "basis_assessment": [
+    {
+      "citation": "§ 21 ods. 8 zákona č. 5/2004 Z. z. v znení zákona č. 82/2017 Z. z. (now § 21 ods. 5)",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Labour, Social Affairs and Family)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The list of sectors of seasonal employment.",
+      "notes": "The original provision has been renumbered; § 21 ods. 5, cited by 337/2025, contains the same delegation."
+    },
+    {
+      "citation": "§ 21 ods. 5 zákona č. 5/2004 Z. z. (cited by 337/2025)",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Labour, Social Affairs and Family)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "The list of sectors of seasonal employment.",
+      "notes": "§ 1 stays within this subject matter."
+    }
+  ],
+  "findings": [],
+  "limitations": "Whether the inclusion of a whole broad section such as manufacturing (section C) is consistent with the statutory notion of seasonal employment or with EU law on seasonal workers (not supplied) could not be assessed. It is not treated as a gap because the statutory definition of seasonal employment still applies to each individual job and the delegation leaves the choice of sectors to the ministry.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A139"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Labour setting the model pension forecast and details of its content, permitting hyperlinks, referring to parameters and rules for the basic and alternative forecasts and the effect of inflation in annexes, providing for their review at least every three years, and setting how the expected retirement age is determined.",
+  "basis_assessment": [
+    {
+      "citation": "§ 226b ods. 6 zákona č. 461/2003 Z. z. v znení zákona č. 210/2023 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "ministerstvo (Ministry of Labour, Social Affairs and Family)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Model of the pension forecast, details of its content, the method of determining the insured person's expected retirement age, and parameters, assumptions and rules for the basic and alternative forecasts and the effect of inflation.",
+      "notes": "Each operative provision (§ 1 to § 4) falls within one of points a) to d)."
+    }
+  ],
+  "findings": [],
+  "limitations": "Annexes 1 to 4 (model form, parameters and rules, expected retirement ages) were not supplied and could not be checked. The provisions of act 461/2003 on the retirement age and its reduction for raising children (§ 65, § 65a) were not supplied, so the simplified treatment of children in § 4 ods. 3 was assessed only as a forecasting method.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A139"
+  }
+}
