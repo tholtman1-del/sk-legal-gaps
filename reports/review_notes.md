@@ -102,3 +102,8 @@ unfinished prompts have been rebuilt. Finished analyses whose prompt lacked more
 listed in `parser_fix_affected.tsv`: re-check them at the end, starting with those that have findings
 (a finding may rest on an incomplete Act), then those missing the most text (a gap may have been missed).
 The amounts include harmless material such as signatures and map captions.
+
+## Possibly repealed, with findings (check at the end)
+
+776/2004 (Slov-Lex lists 576/2004 as repealing it) and 237/2010 (304/2026) are counted as in force,
+so their findings may be moot.
