@@ -1,0 +1,24 @@
+{
+ "regulation_summary": "Decree 684/2006 of the Ministry of the Environment on details of the technical requirements for the design, project documentation and construction of public water supply systems (including water treatment) and public sewerage (including wastewater treatment), with water demand calculations in annexes and references to Slovak technical standards.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 3 zákona č. 442/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of the Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of technical requirements for the design, project documentation and construction of public water supply systems, including water treatment.",
+   "notes": "Covers § 2 and annexes 1-3, the water supply part of § 4, and the pressure, slope, capacity and reservoir parameters."
+  },
+  {
+   "citation": "§ 11 ods. 3 zákona č. 442/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of the Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of technical requirements for the design, project documentation and construction of public sewerage, including wastewater treatment.",
+   "notes": "Covers § 3 and the sewerage part of § 4."
+  }
+ ],
+ "findings": [],
+ "limitations": "Several provisions (§ 2 ods. 8, 9, 11, 12 and 18; § 3 ods. 2, 6, 7, 8 and 10) require compliance with Slovak technical standards. Whether such references make the standards binding in line with the act on technical standardisation and with legal certainty was not assessed from the supplied material and was not treated as a gap in the delegation. The full text of act 442/2002 and the forms attached as annexes 1 and 3 were not supplied.",
+ "_meta": {"mode": "session", "batch": "A087"}
+}

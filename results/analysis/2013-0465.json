@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree 465/2013 of the Ministry of the Environment on technical requirements for electrical and electronic equipment (RoHS). § 1 states that the requirements are those in Annexes III and IV to Directive 2011/65/EU as amended; § 2 and the annex list the transposed EU acts (updated by later amending decrees).",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 2 zákona č. 346/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Technical requirements for electrical equipment under which the hazardous substances listed in annex 1 of the act may be used in selected equipment.",
+   "notes": "Annexes III and IV of the directive list the applications exempted from the substance restriction and their conditions, which is exactly the delegated subject matter. The provision still exists in the 2026 version."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 1 transposes by a dynamic reference to Annexes III and IV of Directive 2011/65/EU 'v platnom znení' instead of reproducing them. This is a question of transposition technique and legal certainty rather than of statutory authority, and was not flagged. The annexes of the directive and annex 1 of the act were not supplied, and it was not verified that the list of transposed acts is complete.",
+ "_meta": {"mode": "session", "batch": "A087"}
+}

@@ -1,0 +1,45 @@
+{
+ "regulation_summary": "Decree 258/2003 of the Ministry of the Environment implementing act 469/2002 on environmental labelling: proposing product groups and special conditions for the national ecolabel, justified use of the label after the contract ends, and the determination, reduction, payment and use of fees.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 ods. 10 zákona č. 469/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of the Environment)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of determining product groups, subgroups and special conditions for awarding the national ecolabel.",
+   "notes": "Still in the current version. Covers §§ 2-3. Under the current § 5 ods. 9 the groups and conditions themselves are determined by the ministry and published in its Vestník."
+  },
+  {
+   "citation": "§ 8 ods. 11 zákona č. 469/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the conditions of using the national ecolabel, including the justified cases under § 8 ods. 3 písm. c) of use after the contract ends.",
+   "notes": "Covers § 4."
+  },
+  {
+   "citation": "§ 9 ods. 12 zákona č. 469/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of determining and paying fees, of their possible reduction and of the use of fee income.",
+   "notes": "The delegation survives, but in the current version § 9 itself fixes the fee amounts and the reductions, so the room left for §§ 5-6 of the decree has largely disappeared."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 ods. 1 až 4 a § 6 ods. 1 a 2",
+   "regulation_quote": "Ročná úhrada za používanie národnej environmentálnej značky sa zníži o 25 % nadobúdateľovi národnej environmentálnej značky z rozvojovej krajiny. ... Jednorazovú úhradu v sume určenej ministerstvom žiadateľ zaplatí na účet ministerstva pred preverovaním splnenia osobitných podmienok.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 9 ods. 12 zákona č. 469/2002 Z. z.",
+   "delegation_quote": "Podrobnosti o určovaní a platení úhrad, o ich možnom znížení a o používaní prostriedkov z úhrad ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The current § 9 of the act fixes the fees itself: the application fee 'je 165 eur' (ods. 4), 100 eur for a repeat award (ods. 7), and the annual fee 'je 400 eur', 200 eur or 100 eur depending on the size of the licensee (ods. 8-10). The only further reductions are 15 % of the application fee for micro, small and medium businesses (ods. 5) and for EMS or EMAS organisations (ods. 6). The decree still has the ministry set the amount of the one-off fee by discretionary criteria (§ 5 ods. 1, § 6 ods. 1), refers to a 'minimálna výška úhrady' (§ 5 ods. 2), leaves the annual amount to the contract (§ 6 ods. 2), and grants reductions the act does not provide: 25 % for applicants and licensees from developing countries (§ 5 ods. 2-3) and 15 % of the annual fee for EMS organisations subject to additional conditions (§ 5 ods. 4). A power to set details of a 'možné zníženie' cannot override amounts and reductions fixed by the statute. The provisions appear to be left over from the earlier fee system with minimum and maximum rates.",
+   "practical_consequence": "The statute prevails, and the ministry should charge the statutory amounts. An applicant or licensee relying on the decree's reductions could be refused or could dispute the fee under the contract, and a court could disapply the decree or refer it under Art. 144(2). Applying the reductions would lower earmarked fee income. The amounts are small and the affected group is very narrow, so the main effect is legal uncertainty and an obsolete text to be repealed.",
+   "harm_potential": "low",
+   "confidence": "high"
+  }
+ ],
+ "limitations": "The current version of § 9 was taken from the consolidated text effective 20121201 as supplied. §§ 10 and following of the act (EU ecolabel) and the EU rules on ecolabel fees were not supplied, so § 5 ods. 5 and § 6 ods. 4, which extend the decree's fee rules to the European Community ecolabel, could not be assessed; the current § 9 as supplied deals only with the national label.",
+ "_meta": {"mode": "session", "batch": "A087"}
+}
