@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree No. 87/2006 of the Ministry of Health on requirements for climatic conditions suitable for treatment (outdoor climate indicators, air quality, microclimate of natural underground spaces) and on the scope and conditions of their monitoring; repeals Decree 116/1996.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. e) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Requirements for climatic conditions suitable for treatment, scope and conditions of their monitoring.",
+   "notes": "§§ 1 to 5 stay within this subject matter; § 30 ods. 3, 5 and 10 of the Act refer to requirements set by such a decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The provisions of Act 538/2005 on who carries out monitoring and how results are reported (§§ 30 to 32) were not supplied in full; the decree names no addressee for monitoring or the report, so no independent duty could be identified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A099"
+ }
+}

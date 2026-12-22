@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree No. 33/2006 of the Ministry of Health on assessing the health fitness of persons providing private security services: medical examination by a general practitioner, psychological and specialist examinations, list of contraindications (annex 1), model medical opinion (annex 2), outcome of the assessment and a register of issued opinions kept by the doctor.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 4 zákona č. 473/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the assessment of health fitness and the model medical opinion.",
+   "notes": "Contraindications, the examination procedure and the model opinion fall within the delegation, read with the definition of health fitness in § 15 ods. 1."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 3",
+   "regulation_quote": "Všeobecný lekár vedie osobitnú evidenciu o vydaných posudkoch o zdravotnej spôsobilosti, ktorá obsahuje dátum vydania posudku, meno a priezvisko žiadateľa, jeho rodné číslo, evidenčné číslo posudku a výsledok lekárskej prehliadky.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 15 ods. 4 zákona č. 473/2005 Z. z.",
+   "delegation_quote": "Podrobnosti o posudzovaní zdravotnej spôsobilosti a vzor lekárskeho posudku ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns how fitness is assessed and what the opinion looks like. § 3 ods. 3 creates a separate duty for general practitioners to keep a register containing the applicant's birth number and the result of the examination, i.e. a new record-keeping obligation and a new filing system of personal data connected with health. Keeping a register after the opinion has been issued is not a detail of the assessment. Act 473/2005 delegates record-keeping rules expressly and only to 'ministerstvo' (the Ministry of the Interior) for security-service operators, and none of the supplied clauses concerns doctors' registers. This engages Art. 13 ods. 1 písm. a), Art. 19 ods. 3 and Art. 22 of the Constitution.",
+   "practical_consequence": "General practitioners and examined applicants are affected. A doctor sanctioned for not keeping the register, or an applicant objecting to the processing of the birth number and result, could raise the lack of a statutory basis; a court could refer under Art. 144(2) or a petition could be brought under Art. 125(1)(b). The likely result is loss of effect of § 3 ods. 3, with the entry in the medical record under § 2 ods. 3 remaining.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act 576/2004 on health care (medical documentation) and the personal data protection legislation were not supplied; if they required or allowed such a register, the defect would be cured. Annex 2 (model opinion) was not reproduced. § 3 ods. 2 also literally makes any 'poškodenie zdravia' a ground of unfitness, which is wider than § 15 ods. 1 and 3 of the Act; it is not flagged because it can be read in conformity with the Act and with § 2 ods. 1 of the decree (contraindications).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A099"
+ }
+}
