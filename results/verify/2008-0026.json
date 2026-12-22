@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "Act 543/2002 § 68 (district environment office), added by act 145/2010 and present in the consolidated versions from 2010-05-01 (letter j in 2010, letter i later), provides that the office 'určuje územné a časové obmedzenie výkonu činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26 ods. 6'. The determination referred to in § 2 ods. 2 písm. a), c), d), k) therefore has an express statutory basis in the law in force today, for a decree that is still in force. The decree (effective 2008-02-01) predates the provision, which was not in the versions in force up to 2010-04-30; for that earlier period the objection that the office had no statutory power to decide where and when the ban applies remained open. The § 68 text was supplied after the prompt and was not checked against a consolidated version in this review. Also in support: § 26 ods. 6 covers 'územného a časového obmedzenia', and a conditional ban is narrower than the unconditional ban the Ministry could have imposed.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No present gap: since 2010-05-01 the district office's determination rests on § 68 of Act 543/2002, so a referral on this ground against the law now in force would be unlikely to succeed. The doubt is historical, concerning conduct between 2008-02-01 and 2010-04-30. The conditional prohibitions still operate only where the office has made a determination.",
+   "human_checks": [
+    "Confirm the wording of § 68 (act 145/2010) in the current consolidated version of Act 543/2002 and its transitional provisions",
+    "Whether any proceedings concerning conduct between 2008-02-01 and 2010-04-30 under these points are still open",
+    "If the study also reports historical gaps, reassess the period before 2010-05-01"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V028"
+ }
+}
