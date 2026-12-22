@@ -1,0 +1,37 @@
+{
+ "regulation_summary": "Decree 115/2019 of the Ministry of Labour, Social Affairs and Family on service vouchers under Act 112/2018 on the social economy: technical parameters and appearance, use, distribution, sale, redemption, buy-back and exchange of damaged vouchers, and the amounts of the discount for dependent persons (EUR 5) and of the redemption top-up (EUR 3).",
+ "basis_assessment": [
+  {
+   "citation": "§ 22 ods. 5 písm. a) a b) zákona č. 112/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo práce, sociálnych vecí a rodiny SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of the discount from the nominal value of a voucher for a dependent person and amount of the top-up paid on redemption, in relation to the specific service.",
+   "notes": "Covers § 8. The delegation in § 22 ods. 5 is mandatory and also includes písm. c) (maximum number of vouchers for a dependent person per year), which is not cited and which this decree, as supplied, does not set. That is an unfulfilled mandate, not a provision lacking authority."
+  },
+  {
+   "citation": "§ 23 ods. 9 zákona č. 112/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo práce",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Technical parameters, graphic design and appearance of service vouchers, details of the manner of their use and details of the manner of handling them.",
+   "notes": "Covers §§ 1 to 3 and 5 and the procedural rules in §§ 4, 6 and 7. The 50 % threshold for exchanging damaged vouchers in § 7 narrows the unqualified wording of § 23 ods. 6, but can be defended as an anti-fraud detail of what still counts as a damaged voucher; not flagged."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 1 (five-day period for the redemption request)",
+   "regulation_quote": "Žiadosť o odkúpenie prijatých servisných poukážok registrovaného sociálneho podniku sa podáva oprávnenému subjektu, ktorý vykonáva predaj servisných poukážok, do piatich dní od skončenia kalendárneho štvrťroka, v ktorom bola servisná poukážka prijatá.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 23 ods. 9 zákona č. 112/2018 Z. z.",
+   "delegation_quote": "podrobnosti o spôsobe ich použitia a podrobnosti o spôsobe nakladania s nimi",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 22 ods. 4 gives the registered social enterprise a statutory claim to redemption, and § 23 ods. 7 makes redemption depend on a written request with listed content, without any time limit in the supplied text. The decree adds a period of five days after the end of the quarter. A short period that may defeat a statutory money claim is arguably more than a detail of the manner of handling vouchers. The counter-argument is that it is an ordinary administrative timetable: the decree does not say that the claim lapses, and if the period is read as directory only, there is no gap. The 31 January period for buy-back of unused vouchers in § 6 ods. 1 raises a weaker version of the same question (the statute allows validity to be limited in time, § 23 ods. 5).",
+   "practical_consequence": "A social enterprise refused redemption for filing late could challenge the refusal in court; the court could decline to apply the period (Art. 144(1)) or refer the question to the Constitutional Court. The likely stake is individual voucher payments to small enterprises.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 22 and § 23 ods. 9 and enclosing sections of Act 112/2018 were supplied; any general rule elsewhere in the act on time limits for redemption could not be checked. Annexes with the voucher design were not reproduced.",
+ "_meta": {"mode": "session", "batch": "A072"}
+}

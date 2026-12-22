@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Measure 211/2014 extending the 2014–2015 higher-level collective agreement for road passenger transport to employers in NACE group 49.3.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 11 zákona č. 2/1991 Zb. o kolektívnom vyjednávaní",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo práce, sociálnych vecí a rodiny SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Extension, by a generally binding legal regulation, of a higher-level collective agreement and of its addenda, under the conditions of § 7 ods. 1 to 10.",
+   "notes": "§ 1 extends the agreement to a part of a sector, which § 7 ods. 1 allows. The automatic check reports that the provision no longer exists in the current act; the extension was tied to the term of the agreement and is spent, so this is not treated as a finding."
+  }
+ ],
+ "findings": [],
+ "limitations": "The collective agreement, the parties' proposal, the advisory commission's opinion and the employee-number data were not supplied, so compliance with § 7 ods. 1 to 9 (timely proposal, majority condition in ods. 2, publication and comments, and whether the listed classification codes fall within the sector or part of the sector for which the agreement was concluded) could not be checked. In particular, group 49.3 also includes taxi and other passenger transport, while the parties are described as representing public collective road transport.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A072"
+ }
+}

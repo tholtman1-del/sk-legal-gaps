@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree 32/1993 of the Slovak Ministry of Labour implementing Federal Assembly Presidium legal measure 206/1990 on the state compensatory allowance: payment of the allowance, handling of changes of payer, the way payers draw funds from the Ministry's account, the reference month for income, and repeal of two federal decrees.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 zákonného opatrenia č. 206/1990 Zb. v znení zákona NR SR č. 14/1993 Z. z. (supplied as § 10 of act 14/1993)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the payment of the allowance and of the way payers are reimbursed the costs of the allowance.",
+   "notes": "Covers §§ 2 and 3. § 1 and § 4 also concern payment, but parts of them may be substantive entitlement rules that repeat or supplement legal measure 206/1990, whose text was not supplied. The automatic 'basis gone' check compares with the amending act 14/1993 rather than with legal measure 206/1990 itself, so it does not show that the delegation was repealed."
+  }
+ ],
+ "findings": [],
+ "limitations": "Legal measure 206/1990 Zb. was not supplied. It could not be checked whether § 1 ods. 1 (full amount for part of a month), § 1 ods. 3 (no payment of an unpaid allowance after the beneficiary's death) and § 4 (reference month for income, including the exception for January 1993) restate, fill in or depart from the measure. § 1 ods. 3 in particular would need a statutory basis if the measure or general social-security law let the claim pass to survivors. Nor could it be checked whether the delegation or the measure has since been repealed; the automatic triage notes that the allowance scheme has long ended. The § 5 repeal of the federal finance ministry decree 250/1990 could not be checked against the competence rules of 1993.",
+ "_meta": {"mode": "session", "batch": "A072"}
+}
