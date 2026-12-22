@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V037"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 1 ods. 3 ties the boundary to the geometric and positional determination, the simplified survey documentation recorded in the cadastre and the map held in the State List, and Príloha č. 1 also describes the boundaries in words and refers to a map. These place the protective belt outside zone A, so the parcel lists can be read as omitting 'časť' and the true line can be found. The lists themselves are part of the regulation, however, and name 6077/2, 6078/3 and 6104 without qualification both in zone A and in the protective belt, and 6078/1 and 6094 as whole in zone A and partly in the belt. The defence shows how the inconsistency could be resolved, not that there is none.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "A drafting inconsistency, not a missing delegation and not automatic nullity. For the named parcels a person could be unsure whether the fourth or the fifth level of protection applies; authorities and courts would probably resolve it from the map and cadastral records, or in a penalty case apply the more lenient reading or refer the question. An amendment of the parcel lists would cure it.",
+   "human_checks": [
+    "Compare the parcel lists in Príloha č. 1 with the map annex, the geometric plan and the cadastre for parcels 6077/2, 6078/1, 6078/3, 6094 and 6104 in k. ú. Rača.",
+    "Check the official Collection of Laws text (the lists may have been transcribed without 'časť') and any later correction notice or amendment."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "V036"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 105 ods. 3 písm. i) covers 'podrobnosti o výpočte výšky a druhu záruky podľa § 29 ods. 2 písm. g) a jej preukazovaní ministerstvu'. A guarantee bound in favour of the Environmental Fund (§ 8 ods. 4 písm. a)) is by its nature not freely releasable, so the conditions of release can be read as part of the type of guarantee and of proving that it continues to exist; § 29 ods. 2 písm. g) as then worded, which was not supplied, may itself have required the guarantee to last as long as the individual scheme. Against this, consent of the ministry to cancel the guarantee is a separate approval power that the wording of the delegation does not mention. The current text of the act (version 20260101) has no § 29 ods. 2 písm. g); the guarantee appears to have been replaced by the 'finančná garancia' under § 31a, so § 8 looks to have lost its statutory anchor later. That is a separate question from the one raised in this finding.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A producer refused release of a guarantee could argue in the administrative courts that the consent condition has no statutory basis. The practical weight today is likely very small if the guarantee regime of § 29 ods. 2 písm. g) has been removed, leaving at most old guarantees to be released.",
+   "human_checks": [
+    "Read § 29 ods. 2 písm. g) of Act 79/2015 as in force on 2016-01-01 for rules on duration, release or consent.",
+    "Establish when § 29 ods. 2 písm. g) was repealed, any transitional rule on existing guarantees, and whether § 8 of the decree was repealed or left in place (possible BASIS_LATER_REPEALED for § 8 as a whole).",
+    "Check whether § 105 ods. 3 písm. i) still mentions the guarantee."
+   ]
+  }
+ ]
+}
