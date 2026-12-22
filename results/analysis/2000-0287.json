@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Health decree declaring borehole HG-3 in Mníchova Lehota a source of natural mineral table water and establishing protection zones of degrees I and II, with boundary and hydrogeological annexes. The declaration and zones fall squarely within § 65 ods. 14; the stated CO2 content (1494 mg/l) and dissolved solids (1786 mg/l) meet the thresholds of § 65 ods. 5 písm. a). § 2 ods. 5 only records where the maps are deposited.",
+  "basis_assessment": [
+    {
+      "citation": "§ 65 ods. 14 zákona č. 277/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring a natural source a natural medicinal source or a source of natural mineral table water, together with the protection zone of that source, and cancelling such declarations.",
+      "notes": "Present in the supplied version(s) from issue/effect. The act was repealed by 538/2005; the automatic check reports that its § 50 keeps acts under the old rules in effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "Annex content beyond the headings was not reproduced. The text of § 50 of 538/2005 was supplied only as a truncated excerpt, so whether it expressly preserves protection zones could not be checked. Map annexes were not reproduced, so the zone boundaries could not be checked against the maps. The provisions that attach restrictions to protection zones were not supplied; the decree itself imposes none.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A092"
+  }
+}

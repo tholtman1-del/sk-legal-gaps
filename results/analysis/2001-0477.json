@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Ministry of Health decree declaring borehole MH-1 in Mošovce a source of natural mineral table water and establishing protection zones of degrees I and II. Within § 65 ods. 14; the stated CO2 content (1140 mg/l) and dissolved solids (1697 mg/l) meet § 65 ods. 5 písm. a).",
+  "basis_assessment": [
+    {
+      "citation": "§ 65 ods. 14 zákona č. 277/1994 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo zdravotníctva Slovenskej republiky",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Declaring a natural source a natural medicinal source or a source of natural mineral table water, together with the protection zone of that source, and cancelling such declarations.",
+      "notes": "Present in the supplied version(s) from issue/effect. The act was repealed by 538/2005; the automatic check reports that its § 50 keeps acts under the old rules in effect."
+    }
+  ],
+  "findings": [],
+  "limitations": "Compliance with the other statutory conditions (expert opinion, analyses, application) could not be checked. The text of § 50 of 538/2005 was supplied only as a truncated excerpt, so whether it expressly preserves protection zones could not be checked. Map annexes were not reproduced, so the zone boundaries could not be checked against the maps. The provisions that attach restrictions to protection zones were not supplied; the decree itself imposes none.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A092"
+  }
+}
