@@ -1,0 +1,17 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Control over who receives nuclear material is inherent in the requirements for handling it (§ 12 ods. 8): handling is licensed under § 5 ods. 3, the Authority decides who holds material (§ 12 ods. 1), and international safeguards and physical protection obligations require that transfers be controlled. § 19 písm. c) may restate a licence-holder duty or consent requirement found elsewhere in act 541/2004 (for example in the licensing provisions or general duties of licence holders), which were not supplied. On the other side, § 12 ods. 7 shows that the act names prior consent expressly where it wants it, § 12 contains no consent for transfers, and a power to set details of handling requirements does not on its face allow a new consent regime.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic nullity. A licence holder sanctioned for an unconsented transfer could argue that the consent requirement has no statutory basis, and the court could refer the question to the Constitutional Court. This matters only if no provision of act 541/2004 requires such consent and the recipient was otherwise entitled to hold the material.",
+   "human_checks": [
+    "Search the whole of act 541/2004 (version 20120101 and current), in particular §§ 4, 5, 6 and 10, for a consent or licence requirement covering transfer of nuclear material.",
+    "Check whether licence decisions under § 5 ods. 3 písm. g) and n) impose the consent as a licence condition.",
+    "Check Euratom Treaty safeguards rules and the current wording of § 19 písm. c) of the decree."
+   ]
+  }
+ ],
+ "_meta": {"mode": "session", "batch": "V025"}
+}
