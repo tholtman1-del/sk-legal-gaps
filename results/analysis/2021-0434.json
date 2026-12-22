@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Justice decree setting the flat-rate costs of disciplinary proceedings before the Supreme Administrative Court: 120 EUR on a final finding of guilt, 150 EUR more where an expert opinion was obtained on the accused's motion, and 200 EUR for a wholly unsuccessful motion to reopen proceedings.",
+ "basis_assessment": [
+  {
+   "citation": "§ 38 ods. 2 zákona č. 432/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Flat-rate sum of costs of disciplinary proceedings borne by the State, payable by a disciplinary defendant finally found guilty",
+   "notes": "Valid and in force. Covers §§ 1 and 2 (differentiating the lump sum by whether an expert opinion was obtained is part of setting it). It does not mention reopening proceedings (§ 3)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3",
+   "regulation_quote": "Paušálna suma trov disciplinárneho konania, ak bol podaný celkom bezvýsledne návrh na obnovu konania, je 200 eur.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 38 ods. 2 zákona č. 432/2021 Z. z.",
+   "delegation_quote": "Ak bol disciplinárne obvinený právoplatne uznaný za vinného, je povinný štátu nahradiť paušálnou sumou trovy disciplinárneho konania, ktoré znáša štát. Paušálnu sumu trov disciplinárneho konania, ktoré znáša štát, ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo spravodlivosti.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The only duty to pay a lump sum in the supplied costs section arises where the defendant is finally found guilty, and the delegation is to set that sum. § 3 fixes a separate, higher sum for a different event, a wholly unsuccessful motion to reopen, which neither sentence of § 38(2) mentions. A decree cannot create a new ground for charging costs (Art. 13(1)(a) Constitution). The finding falls away if another provision of Act 432/2021, or the Criminal Procedure Code applied subsidiarily, imposes a costs duty on an unsuccessful applicant for reopening and relies on this lump sum.",
+   "practical_consequence": "A person ordered to pay 200 EUR after an unsuccessful reopening motion could challenge the order; the disciplinary panel of the Supreme Administrative Court, bound only by statute (and empowered to refer under Art. 144(2)), could decline to apply § 3 or refer the question. The number of cases and sums involved are very small.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only §§ 10 and 38 of Act 432/2021 were supplied. Its provisions on reopening of proceedings and on subsidiary application of the Criminal Procedure Code were not supplied, and either could give § 3 a statutory footing.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A124"
+ }
+}

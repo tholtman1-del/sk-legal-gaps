@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree setting the fee of a mediator appointed by the Legal Aid Centre for mediation connected with legal aid to persons in material need, and the way it is determined (stage-based amounts, increases, VAT, inclusion of ancillary work).",
+ "basis_assessment": [
+  {
+   "citation": "§ 15a zákona č. 420/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of the mediator's fee for mediation connected with legal aid to persons in material need, and the way it is determined",
+   "notes": "Inserted by Act 332/2011; present on the effective date (2012-01-01) and today. All of § 2, including increases, the Centre's discretionary increase, VAT and the inclusion of ancillary work, concerns the amount or the way it is determined."
+  }
+ ],
+ "findings": [],
+ "limitations": "The supplied material does not show the version of Act 420/2004 in force on the date of issue (2011-10-13); § 15a is absent in the 2010 version and present from 2012-01-01. Issuing a decree after publication of the amending act with effect from the same day as the delegation was treated as unobjectionable. Act 327/2005 was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A124"
+ }
+}

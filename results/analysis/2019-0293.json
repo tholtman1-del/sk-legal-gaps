@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree setting conditions and extent of compensation of increased expenses of guest judges: scope (travel and accommodation), distance rule, conditions of entitlement, monthly lump sums and payment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 43a zákona č. 385/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Conditions and extent of compensation of increased expenses of a guest judge",
+   "notes": "Inserted by Act 282/2019; present when the decree took effect (2019-10-15) and today. §§ 1–4 are conditions and extent."
+  }
+ ],
+ "findings": [],
+ "limitations": "Amending decree 65/2024 assessed only through the consolidated text. The statutory provisions defining the guest judge and the suspension or interruption of office were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A124"
+ }
+}

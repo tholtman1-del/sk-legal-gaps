@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree on the selection procedure for judicial trainees (odborný justičný stážista): announcement, required documents, written test, translation, psychological assessment, oral part, evaluation, minutes, remuneration of non-judge committee members and contents of the trainee's practice record.",
+ "basis_assessment": [
+  {
+   "citation": "§ 149o zákona č. 385/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Letters a)–i): announcement requirements, document list, manner of the selection procedure, details of test/translation/psychological assessment/oral part, evaluation, minutes, remuneration of non-judge committee members, details of final evaluation of trainees, requirements of the practice record",
+   "notes": "Valid and in force. §§ 2–10 fall under letters a)–f), § 11 under g), § 12 under i). § 13 (Judicial Academy supplies login data) is ancillary to the manner of the procedure, referring to Act 548/2003. Letter h) (final evaluation) is not implemented, which is an omission, not an excess."
+  }
+ ],
+ "findings": [],
+ "limitations": "Sections of Act 385/2000 governing the selection of trainees and their statutory preconditions (e.g. health fitness, declaration of close persons, publicity of results) were not supplied. The declaration of close persons in § 3(1)(c) and the public announcement of unsuccessful candidates in §§ 6(4) and 9(4) touch personal data and could not be checked against those provisions; they were not reported. The annexed forms were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A124"
+ }
+}

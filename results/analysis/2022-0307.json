@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree with details of the selection procedure for judges: announcement, documents, admission, written test, case study, translation, drafting of judgments, pass thresholds, supervision, psychological assessment, oral part, evaluation and ranking, minutes, remuneration of non-judge committee members and databases.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28f zákona č. 385/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Announcement requirements, document list, manner of conducting the selection procedure, remuneration of non-judge members, details of the individual parts including psychological assessment and oral part, creation of databases under § 28c(1), evaluation of results, requirements of minutes",
+   "notes": "Valid and in force. §§ 2–3 announcement and documents; §§ 4–16 manner, details of parts and evaluation (including the admission rules, the supervision and zero-point rule in § 11 and the points assigned to judges in § 10); § 17 minutes; § 18 remuneration; § 19 databases, including cooperation duties of courts and the Judicial Academy."
+  }
+ ],
+ "findings": [],
+ "limitations": "Sections 28–28e of Act 385/2000 (admission to and publicity of the procedure, position of judges who take only the oral part, databases) and the statutes governing the Judicial Academy and the Corps of Prison and Court Guard were not supplied, so consistency of §§ 4, 10, 11, 12(1), 17(3) and 19 with them could not be checked. The supervision rules in § 11(2)–(3) (devices, check for prohibited aids, zero points) affect candidates' position and were treated as part of 'spôsob vykonania' and 'spôsob vyhodnotenia'; no express statutory rule on them was in the material. The annex was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A124"
+ }
+}

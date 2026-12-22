@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree setting the remuneration of lay members (prísediaci) of disciplinary panels of the Supreme Administrative Court: 200 EUR monthly, paid in arrears by the Court's Office.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 ods. 8 zákona č. 432/2021 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Justice",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Remuneration of a lay member of a disciplinary panel",
+   "notes": "Valid and in force. The amount is squarely covered; the designation of the paying office and due date are treated as ancillary to setting the remuneration."
+  }
+ ],
+ "findings": [],
+ "limitations": "Provisions on the tasks and budget of the Office of the Supreme Administrative Court were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A124"
+ }
+}

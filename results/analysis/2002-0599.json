@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Justice decree on compensation of lay judges (prísediaci): lost earnings for self-employed or otherwise gainfully active lay judges (with caps and calculation), out-of-pocket expenses by reference to travel-expense law, a flat 5 EUR per hearing day, and a classification of these payments as 'funkčný požitok'.",
+ "basis_assessment": [
+  {
+   "citation": "§ 146 ods. 5 zákona č. 385/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Compensation for performing the office of lay judge (náhrady za výkon funkcie prísediaceho)",
+   "notes": "Valid at issue and still in force (version 20261009). Covers §§ 2–5: amounts, calculation and proof of compensation. § 2 gives the § 146(2) compensation only as proven lost earnings to the gainfully active; read as inherent in the concept of 'náhrada', although the statute grants it to all lay judges not in employment."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 6",
+   "regulation_quote": "Náhrada ušlého zárobku a paušálna náhrada za výkon funkcie prísediaceho je funkčným požitkom.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 146 ods. 5 zákona č. 385/2000 Z. z.",
+   "delegation_quote": "Náhrady za výkon funkcie prísediaceho ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation lets the Ministry determine the compensation itself. § 6 instead assigns the payments a legal category ('funkčný požitok') taken from income-tax law, which governs how they are taxed and possibly how contributions are assessed. Tax characterisation is matter for statute (Art. 59(2) Constitution) and lies outside 'náhrady za výkon funkcie'. If the tax statute of the time already placed such payments in that category, the clause is merely declaratory; that statute's definition was not supplied.",
+   "practical_consequence": "Affects lay judges and the courts paying them. Tax law itself would prevail over the decree, so a tax authority or a general court would apply the statute and could disregard § 6 (Art. 144(1)). The money at stake is very small; a petition to the Constitutional Court is unlikely.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The income-tax acts (366/1999, referenced in footnote 1, and the current 595/2003) were not supplied, so it cannot be checked whether they themselves classify lay judges' compensation as 'funkčný požitok'. Act 283/2002 on travel compensation (§ 4) was not supplied. Whether § 2 unlawfully narrows § 146(2) (no 'náhrada' for lay judges who are neither employed nor gainfully active, e.g. pensioners) was considered and not reported, since compensation can reasonably be read to presuppose a loss and such persons still receive the flat compensation under § 146(4).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A124"
+ }
+}
