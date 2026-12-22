@@ -38,3 +38,12 @@ One finding each (24 decrees): 234/2006, 593/2006, 17, 18, 19, 21, 22, 23, 24, 2
 - 122/2004 § 3: appears to repeal protection of sites unrelated to the decree's
   subject. Repeal clauses are excluded by the analyst instructions, so it was
   not verified.
+
+## 170/2021 (decree implementing Act 543/2002): confirmed findings checked against current text (2026-12-22)
+
+The verifier judged these on the 2021 text of the Act. Re-checked against the Act version of 2026-11-10 and the decree version of 2025-01-01:
+
+- Act §§ 41(7), 42(4), 47(3) and 56(7) are worded the same as in the 2021 version.
+- Decree §§ 12(1), 14(1), 22(9) and 32(2) still contain the challenged sentences.
+- No paragraph of the Act mentions expropriation ("vyvlastn"), so no exception for § 22(9) was found in the Act itself.
+- Not checked: other acts (building, expropriation, hunting) that might supply a basis.
