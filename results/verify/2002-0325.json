@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Even the current § 52 ods. 3 still ends: \"v tomto nariadení sa upraví tiež jednorazové mimoriadne odškodnenie príslušníkovi, zamestnancovi a členovi hasičskej jednotky\". The legislature kept an express instruction covering a príslušník, and the Government reissued amendments (257/2007, 590/2008) under the same delegation. Against this, ods. 4 (\"Odseky 1 až 3 sa nevzťahujú na príslušníka\") is plain and specific and disapplies ods. 3 itself for a príslušník, so the retained words look like a drafting leftover. The supplied material does not show when ods. 4 was inserted, by which act, with what transitional rule, or whether the service legislation for members of the Corps (not supplied) replaces the entitlement. Art. 120(1) would not help against an express statutory exclusion. The textual conflict is real but the statute is internally inconsistent, and earlier claims may still be covered, so the point needs human review.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No automatic nullity. As regards members of the Fire and Rescue Corps, § 2 ods. 1 písm. a) (and derived survivor claims under § 3) may be applied against § 52 ods. 4: a paying body could refuse, and a court hearing a claim could refer the provision to the Constitutional Court or decline to apply it. Claims that arose before ods. 4 took effect are probably unaffected.",
+   "human_checks": [
+    "Find the act that inserted § 52 ods. 4 into Act 314/2001, its effective date and transitional provisions.",
+    "Check whether \"príslušník\" in ods. 4 means a member of the Fire and Rescue Corps and whether the service legislation (e.g. the act on the Corps) now provides the one-off compensation.",
+    "Check whether the current text of § 2 ods. 1 písm. a) still names the príslušník."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V058"
+ }
+}

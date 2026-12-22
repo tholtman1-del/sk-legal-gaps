@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 3 ods. 4 is worded as an exception only to \"práce podľa odseku 3\", that is, to the regulation's own additional prohibition; it does not say it lifts Annex 1 or the statutory bans in § 175 ods. 1, 2 and 4 of the Labour Code, which apply in any case and must be read into it. The regulation also transposes Directive 94/33/EC (§ 5, Annex 2), which as general EU-law background allows a supervised vocational-training derogation, and the conditions in ods. 4 (necessity, expert supervision, protective measures, no carcinogens or mutagens) support reading it as describing work that, with those safeguards, is no longer \"neprimerané, nebezpečné alebo škodlivé\" under § 175 ods. 2. The Directive's text is not supplied, and an approximation regulation cannot derogate from a statute. § 3 ods. 3 písm. a) to c) closely track the statutory standard, and no supplied statutory text contains a training exception, so a real tension remains.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "No automatic nullity. The statutory bans in § 175 of the Labour Code prevail: an employer cannot rely on § 3 ods. 4 to assign work that is in fact unsuitable, dangerous or harmful, or listed in Annex 1. A court would most likely give the provision a statute-conforming reading; loss of effect in the Constitutional Court is possible but less likely.",
+   "human_checks": [
+    "Read the full current text of § 175 and the related Labour Code and occupational-safety provisions for any vocational-training exception.",
+    "Compare § 3 ods. 4 with Art. 7 of Directive 94/33/EC and the conditions it sets.",
+    "Check how Annex 1 and § 3 ods. 3 overlap (e.g. noise, vibration, radiation) and how labour inspection applies the exception."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V058"
+ }
+}

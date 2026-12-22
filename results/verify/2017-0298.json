@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 4a ods. 2 of Act 85/1990 lets a petition system operate only on a \"platného osvedčenia o atestácii ... podľa odseku 1\", so the statute itself assumes the certificate has a period of validity and points to the decree to be issued under ods. 1. Periodic reassessment of security properties fits \"spôsob ich posudzovania\", and the period can be seen as one of the certificate's \"náležitosti\". Against this, \"náležitosti\" ordinarily means contents, § 4 ods. 3 of the decree does not list validity among them, and no provision expressly delegates how long the authorisation lasts. The defence is credible and probably the better reading, but the point is arguable.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. An operator, or a petitioner whose electronic support was disregarded because the certificate had lapsed, could raise the point in court; a court would likely accept the three-year validity as part of the assessment regime, though a referral to the Constitutional Court is possible.",
+   "human_checks": [
+    "Read the explanatory report to Act 29/2015 on the intended validity of the certificate.",
+    "Check how comparable attestation regimes (information systems of public administration) set validity and on what delegation.",
+    "Check whether § 4a has been amended since."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V059"
+ }
+}

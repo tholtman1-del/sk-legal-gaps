@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 10 ods. 4 (later ods. 6) of Act 325/1993 lets the Government set \"výšku regulačného odvodu\" and \"podrobnosti o usmerňovaní mzdovej náročnosti produkcie\"; the amount of a levy could be read to include how it rises when not paid on time, and Art. 120(1) lets a government regulation add enforcement detail. This fails on the statute itself: § 10 ods. 3 ties the levy only to breach of the wage-growth duty in ods. 1, while § 5 ods. 4 adds a sanction of 1 % a day (up to 100 %) for a different breach, late payment. That is a new pecuniary burden under Art. 13(1)(a), not a detail or an amount of the statutory levy. The other supplied delegations (§ 16, § 18a, § 34) concern other matters. A general tax-administration statute on late payment (footnote 10 cites Act 511/1992) was not supplied; if it applied, it would govern lateness itself and would not authorise a separate rate in a regulation.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Not void automatically. An enterprise charged the increase could have challenged it in tax proceedings and administrative court, where the court could refer the question to the Constitutional Court under Art. 144(2). The levy concerned 1994 only, so live disputes are practically excluded and the point is of historical interest.",
+   "human_checks": [
+    "Check whether Act 511/1992 (or Act 325/1993 itself, in full) already provided a penalty or surcharge for late payment of the levy, or authorised one.",
+    "Check whether the 1993 and 1994 amendments to Act 325/1993 changed § 10 so as to cover late-payment increases.",
+    "Check whether § 5 ods. 4 was amended or repealed and whether any case law applied it."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence ends with footnote 8, which refers to Act 286/1992 on income taxes, so it is most naturally a pointer restating that act's list of non-deductible expenses (penalties and levies of a sanction kind). The levy is a sanction for breaching a statutory duty, so non-deductibility would follow from a statute that plainly exists but was not supplied. The supplied material cannot show what Act 286/1992 said; if it did not exclude this levy, § 10 ods. 4 of Act 325/1993 does not let the Government determine the income-tax base.",
+   "revised_gap_type": "NO_STATUTORY_BASIS",
+   "revised_practical_consequence": "If Act 286/1992 already excluded the levy, the sentence has no independent effect. If it did not, a taxpayer refused the deduction could have relied on the statute against the sentence in tax and court proceedings. Only of historical relevance.",
+   "human_checks": [
+    "Read § 24 and § 25 of Act 286/1992 as in force in the second half of 1994 to see whether this levy was a non-deductible expense.",
+    "If it was, treat the finding as rebutted (restatement of the statute)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V058"
+ }
+}
