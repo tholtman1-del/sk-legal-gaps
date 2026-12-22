@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of the Interior decree (consolidated) listing which civil-protection expenditures are paid from the state budget through the Ministry's budget chapter, directly or via district offices, and where municipalities and others file reimbursement claims.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 ods. 3 zákona č. 42/1994 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of civil-protection expenditure from the state budget.",
+   "notes": "Express delegation, still in the current version of the act."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 11, 12, the compensation provisions and the other substantive parts of Act 42/1994 were not supplied, so consistency of the listed items with them (e.g. the damage compensation items in § 1 ods. 2) could not be fully checked. On the supplied material the decree allocates state-budget expenditure and sets the place for claims, which falls within 'podrobnosti o výdavkoch'; no new duties on private persons are imposed. References to the district office (obvodný úrad) appear institutionally outdated, which is not a gap in authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A144"
+ }
+}

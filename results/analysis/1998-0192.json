@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Government regulation granting a ten-period corporate income tax holiday to producers established in 1998 as joint-stock companies with a sole foreign founder that meet investment, export and reinvestment conditions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 91 zákona SNR č. 511/1992 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky (second sentence)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The circle of newly established taxpayers and the more detailed conditions of exemption; the first sentence gives the power to exempt to the Ministry.",
+   "notes": "Valid delegation when issued. The act was repealed by 563/2009 with effect from 1 January 2012; the regulation is spent."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 1 and 4",
+   "regulation_quote": "Daňový subjekt, ktorý vznikol v roku 1998 a ktorého predmetom podnikania je v prevažnej miere výroba tovaru, sa oslobodzuje od dane z príjmov právnických osôb",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 91 zákona č. 511/1992 Zb.",
+   "delegation_quote": "Ministerstvo môže celkom alebo sčasti oslobodiť od daní z príjmov novovzniknuté daňové subjekty ... Okruh daňových subjektov a bližšie podmienky na oslobodenie ustanoví vláda Slovenskej republiky nariadením.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The act leaves the exemption itself to a discretionary decision of the Ministry ('môže ... oslobodiť') and lets the Government set only the circle of eligible subjects and the conditions. The regulation instead grants the exemption by its own force ('sa oslobodzuje') to every subject meeting the conditions, removing the Ministry's discretion. The counter-reading is that fixing circle and conditions may make the exemption automatic, hence low confidence.",
+   "practical_consequence": "Historical only: the holiday concerned companies founded in 1998 and has run out, and the act was repealed in 2011. It could matter only in a surviving dispute about those tax periods, where a court could disapply the regulation or refer it under Art. 144(2); a taxpayer's acquired position would weigh heavily against any retrospective effect.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 4",
+   "regulation_quote": "Sporné prípady, ktoré vzniknú pri uplatňovaní podmienok, ako aj spôsobu uplatňovania tohto nariadenia, rieši Ministerstvo financií Slovenskej republiky.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 91 zákona č. 511/1992 Zb.",
+   "delegation_quote": "Okruh daňových subjektov a bližšie podmienky na oslobodenie ustanoví vláda Slovenskej republiky nariadením.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers who may be exempted and under what conditions. It does not allow the Government to give the Ministry power to resolve disputes about individual taxpayers' entitlement, which changes the allocation of competence in tax proceedings set by statute. None of the other supplied provisions confers such a power for domestic-seated companies.",
+   "practical_consequence": "Largely of historical interest, as the exemption has run out. An affected company could have argued that only the tax authorities and courts, under the statutory procedure, could decide its entitlement; a court could disregard § 4 or refer it.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 91 and other enabling clauses of the 1998 version of Act 511/1992 were supplied, not its provisions on competence of tax authorities or the Ministry, or Act 286/1992 (including § 40k referred to in footnote 6). The repeal of Act 511/1992 is not reported as a separate finding because the regulation is treated as spent (automatic triage).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A144"
+ }
+}

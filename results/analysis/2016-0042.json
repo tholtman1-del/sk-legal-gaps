@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree listing the banking services included in the payment account with basic features (standard account) and capping its monthly fee at 3 euro; transposes Directive 2014/92/EU.",
+ "basis_assessment": [
+  {
+   "citation": "§ 27d ods. 15 zákona č. 483/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope and manner of banking services within the standard account and the maximum fee.",
+   "notes": "Introduced by 405/2015 effective 1 January 2016; the decree was issued on 10 December 2015 (after publication of the amending act, before its effect) and took effect together with it."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 5 písm. ae) of Act 483/2001 and Directive 2014/92/EU were not supplied. § 1 písm. b) limits counter cash withdrawals to Slovakia and card ATM withdrawals to the bank's consolidated group, while § 27d ods. 19 refers to payment operations within member states; whether this is narrower than the act or the Directive requires could not be established and was not reported. The issue of a decree before its enabling provision took effect (same effective date) is common practice and was not treated as a gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A144"
+ }
+}

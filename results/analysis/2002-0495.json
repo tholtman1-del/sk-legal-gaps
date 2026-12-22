@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree setting the particulars and attachments of applications for the Financial Market Authority's prior consent under § 6 ods. 1 of the Stock Exchange Act (acquisition of qualifying holdings, election or appointment of bodies, merger or division, return of the licence, acquisition of holdings by the exchange).",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 5 zákona č. 429/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Finance)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars of the application for prior consent under § 6 ods. 1.",
+   "notes": "Valid when issued and at effect. §§ 1-5 correspond to the letters of § 6 ods. 1; §§ 6-8 govern joint representation, form of documents and reuse of documents already filed, which are particulars of the application. The automatic check says the paragraph no longer reads as an enabling clause today."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the 2002 version of Act 429/2002 was supplied. The automatic check reports that § 6 ods. 5 no longer reads as an enabling clause in the current act and quotes only a fragment of a transitional provision about prior-consent proceedings, which does not show that this decree is preserved or that the delegation was repealed rather than moved (e.g. to Národná banka Slovenska). Whether the decree has lost its basis (BASIS_LATER_REPEALED) or been superseded therefore could not be decided and should be checked against the current act. References to the abolished Úrad pre finančný trh and to Sk are obsolescence, not a gap in authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A144"
+ }
+}

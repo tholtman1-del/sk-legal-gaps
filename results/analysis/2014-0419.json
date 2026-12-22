@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation (consolidated as of 1 April 2023) setting expenditure limits, excluding VAT, for the purchase of passenger cars by state budgetary and contributory organisations according to the category of persons transported, with 50 % higher limits for ecological vehicles.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 11 zákona č. 523/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Expenditure limit for acquiring passenger cars used exclusively to transport persons, and the circle of persons for whose transport cars are acquired up to the limit.",
+   "notes": "Introduced by 374/2014 with effect from 1 January 2015 (the same day as the regulation); still in the current version. The amendments 28/2023 and 84/2023 cite the same provision."
+  }
+ ],
+ "findings": [],
+ "limitations": "The amending regulations' individual changes are not marked in the consolidated text; the whole annex and § 1 were assessed against § 26 ods. 11. Expressing the limits net of VAT and raising them by 50 % for ecological vehicles (defined by reference to Act 214/2021, not supplied) were treated as part of setting the limit.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A144"
+ }
+}
