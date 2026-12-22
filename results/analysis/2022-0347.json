@@ -1,0 +1,24 @@
+{
+ "regulation_summary": "Decree of the Ministry of the Interior No. 347/2022 on the properties, operating conditions, marking and regular inspection of portable and wheeled fire extinguishers, including refilling and repair, certificates and labels, withdrawal from use and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Properties, design, installation, marking and operation of fire equipment and other fire protection means, conditions of their readiness, content and periods of inspection, scope of maintenance, documentation and model documents (duties of legal persons and natural-person entrepreneurs).",
+   "notes": "Covers §§ 3 to 10 and the annexes: repair and refilling fall within maintenance and readiness, and withdrawal from use within conditions of operation."
+  },
+  {
+   "citation": "§ 14 ods. 1 písm. c) zákona č. 314/2001 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Properties and operating conditions of fire equipment and fire protection means, conditions of readiness, content and periods of inspection, scope of maintenance, documentation and model documents (duties of natural persons).",
+   "notes": "Extends the rules to natural persons; marking is covered through § 5 písm. a)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 2 ods. 4, § 11c and other parts of Act 314/2001 on persons with special authorisation were not supplied in full; § 7 and § 9 were assessed as detail of maintenance and inspection. Only the 2020 version of the Act was supplied. The forms in Annexes 2 to 5 are not reproduced. Compatibility of the colour and construction requirements with EU product law was not assessed.",
+ "_meta": {"mode": "session", "batch": "A116"}
+}
