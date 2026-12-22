@@ -1,0 +1,15 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 213/2011 Z. z. establishing protection zones I and II of the natural healing sources in Nimnica and referring to annex 5 for the activities prohibited in them.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.",
+   "notes": "Express delegation; § 26 ods. 5 and § 9 ods. 6 of the act confirm it."
+  }
+ ],
+ "findings": [],
+ "limitations": "The supplied regulation text ends after the heading of annex 2: annexes 3 (boundary description), 4 (hydrogeology) and 5 (prohibited activities) are missing. The prohibitions, which are the only provisions imposing duties, could therefore not be checked against the delegation; the empty findings list covers only § 1 to § 3. Annex 5 should be reviewed from the official publication. The other paragraphs of § 26 of Act 538/2005 were not supplied."
+}

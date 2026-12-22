@@ -1,0 +1,15 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 367/2009 Z. z. establishing protection zones of the natural mineral sources in Kláštor pod Znievom and Socovce, listing prohibited activities (annex 6) and repealing decrees No. 525/2001 and No. 662/2004 Z. z.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.",
+   "notes": "Express delegation; § 26 ods. 5 and § 9 ods. 6 of the act confirm it."
+  }
+ ],
+ "findings": [],
+ "limitations": "The other paragraphs of § 26 of Act 538/2005 and its transitional provisions (status of the earlier recognition of the Socovce source made by decree No. 662/2004, which is repealed here) were not supplied. The maps are not reproduced. In the supplied text of annex 6 the second list (apparently for zone II) has no introductory sentence naming the zone; this is probably a text extraction omission and was not treated as a finding, but should be checked against the official publication."
+}

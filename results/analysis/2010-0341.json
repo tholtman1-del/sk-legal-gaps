@@ -1,0 +1,15 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 341/2010 Z. z., as amended by 265/2018 and 3/2020, establishing protection zones I and II of the natural mineral (originally also natural healing) sources in Martin, listing prohibited activities (annex 5) and repealing decree No. 20/2000 Z. z.",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.",
+   "notes": "Express delegation, still in the act (version 20250401); both amending decrees cite it. § 26 ods. 5 also allows zones to be adjusted when the reasons for them change."
+  }
+ ],
+ "findings": [],
+ "limitations": "The other paragraphs of § 26 of Act 538/2005 were not supplied. The maps are not reproduced, so parcel-level boundaries were not checked. The supplied consolidated text does not show which words each amendment changed. The title still refers to natural healing sources while the body covers only natural mineral sources; this was not treated as a gap."
+}

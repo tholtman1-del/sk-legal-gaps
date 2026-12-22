@@ -1,0 +1,15 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 255/2008 Z. z. declaring protection zones of the natural healing sources in Bojnice (zones I and II, maps, boundary description, hydrogeological description) and listing the activities prohibited in each zone (annex 5).",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.",
+   "notes": "Express delegation; § 26 ods. 5 and § 9 ods. 6 of the act point the same way."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of § 26 of Act 538/2005 (other than ods. 5), including any limits on which activities may be prohibited and any compensation rules, were not supplied. The maps in annexes 1 and 2 are not reproduced and parts of the coordinate tables are shortened, so the boundaries were not checked."
+}

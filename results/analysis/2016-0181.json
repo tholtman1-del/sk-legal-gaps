@@ -1,0 +1,15 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health No. 181/2016 Z. z. establishing protection zones I and II of the natural healing source FPJ-1 in Oravská Polhora and listing the activities prohibited in them (annex 5).",
+ "basis_assessment": [
+  {
+   "citation": "§ 53 písm. f) zákona č. 538/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Ochranné pásma prírodných liečivých zdrojov, prírodných minerálnych zdrojov a klimatických podmienok vhodných na liečenie a druhy zakázaných činností.",
+   "notes": "Express delegation; § 26 ods. 5 and § 9 ods. 6 of the act confirm it."
+  }
+ ],
+ "findings": [],
+ "limitations": "The supplied text of annex 5 part B ends at the introductory sentence for zone II ('zakázaná táto činnosť:'), so the prohibition applying in zone II was not supplied and could not be checked. Annex 4 (hydrogeology) and the maps are not reproduced. The other paragraphs of § 26 of Act 538/2005 and the Waste Act and Geological Act referred to in the prohibitions were not supplied."
+}
