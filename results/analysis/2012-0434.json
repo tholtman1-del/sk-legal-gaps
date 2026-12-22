@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree 434/2012 of the Ministry of Environment declares the Levočské vrchy Special Protection Area (45 597.6347 ha): purpose and protected bird species, cadastral areas and boundaries (§ 1 and annex), four potentially harmful activities with territorial and seasonal limits, three of them applying only if the district environment office so decides (§ 2), deposit of maps and entry in the cadastre (§ 3), and entry into force on 1 January 2013 (§ 4).",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky („ministerstvo“)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring bird habitats from the government-approved list as a protected bird area, defining its boundaries, and listing the activities under § 26 ods. 5 including territorial and temporal limits on carrying them out („zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu“).",
+   "notes": "Covers § 1 (declaration, purpose, location, area, boundaries and annex) and § 2 ods. 1 (list of activities with their limits, including the radius of up to 300 m and the seasonal windows). The condition „ak tak rozhodnutím určí obvodný úrad životného prostredia“ rests on the district office's power in § 68 of Act 543/2002 (in force from 1 May 2010), so it is not a gap. § 2 ods. 2 (annual date and criteria for that determination) is a detail of the temporal limitation. § 3 is administrative and imposes no duty on private persons."
+  }
+ ],
+ "findings": [],
+ "limitations": "The government-approved list of bird areas (resolution) was not supplied, so it could not be checked that the site, its area and the species in § 1 ods. 1 match it. § 68 of Act 543/2002 (district office's power to determine territorial and temporal limits) is relied on as stated in the batch instructions, not as text in the prompt. The cadastral act was not supplied, so the rule on entry in the cadastre (§ 3 ods. 2) was not checked against it. The table of boundary break-point coordinates was not supplied (only „Prevziať prílohu - Tabuľka“); long parcel lists were collapsed to counts when reviewed, checking only the surrounding non-numeric text, so parcels and boundaries were not verified against the cadastre or the stated area. The phrase „v blízkosti hniezda“ in § 2 ods. 1 písm. c) states no distance; this is a question of definiteness left to the district office's decision, not of statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A057"
+ }
+}

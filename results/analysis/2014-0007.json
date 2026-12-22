@@ -1,0 +1,56 @@
+{
+ "regulation_summary": "Government Regulation 7/2014 sets the content of and attachments to an application for financial compensation for restrictions on ordinary land management (§ 1), how that compensation is calculated for agricultural, forest and other land (§§ 2–4, annexes 1–3), how rent and the contractual-care fee are determined (§ 5, annex 4), repeals Government Regulation 438/2005 (§ 6) and takes effect on 1 February 2014 (§ 7).",
+ "basis_assessment": [
+  {
+   "citation": "§ 61 ods. 8 zákona č. 543/2002 Z. z. v znení zákona č. 506/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the content of the compensation application; the method of calculating financial compensation; the method of determining the amount of rent and of the contractual-care fee.",
+   "notes": "Covers § 1 and §§ 2–5 in principle. The delegation is for methods and application content, not for new conditions of entitlement or new heads of payment (see findings). The deduction of rent or the contractual-care fee (§ 2 ods. 3, § 3 ods. 4) is not named in § 61e ods. 2 but was not flagged: § 61 ods. 1 presents lease, contractual care and financial compensation as alternative forms of compensation, so the deduction prevents double payment."
+  }
+ ],
+ "findings": [
+  {
+   "closest_delegation": "§ 61 ods. 8 first sentence, read with the cap in § 61 ods. 7 of Act 543/2002",
+   "delegation_quote": "Maximálna výška nájmu za obdobie dojednanej doby nájmu nesmie byť vyššia, ako by bola výška finančnej náhrady za obdobie dojednanej doby nájmu.",
+   "uncited_basis_that_would_cover_it": "",
+   "provision": "§ 5 ods. 2",
+   "regulation_quote": "určí výška finančnej náhrady ako priemer maximálnej výšky finančnej náhrady na jednotlivých pozemkoch rovnakého druhu. Takto určená výška finančnej náhrady sa považuje za maximálnu výšku nájomného a odplaty za zmluvnú starostlivosť",
+   "gap_type": "CONTRA_LEGEM",
+   "explanation": "§ 61 ods. 7 caps rent at what financial compensation would be for the agreed lease period. A lease concerns particular plots. § 5 ods. 2 instead sets the maximum rent as the average of the maximum compensation of all plots of the same type in an ecological-functional area. Unless all those plots have identical values, the maximum for every below-average plot is higher than the compensation that would be due for it. The counter-argument is that the cap may be read for the area as a whole, where the average balances out; the statutory wording does not say so.",
+   "practical_consequence": "The state could agree, or be asked to agree, rent above the statutory ceiling for below-average plots, while owners of above-average plots are capped below their compensation value and may prefer to claim compensation instead. The point could arise in a dispute over lease terms or in a financial control of nature-protection spending; a court could refuse to apply § 5 ods. 2 or refer it under Art. 144(2). The statutory cap itself remains binding.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "closest_delegation": "§ 61 ods. 8 first sentence (spôsob výpočtu), against § 61 ods. 1 of Act 543/2002",
+   "delegation_quote": "patrí vlastníkovi za podmienok ustanovených týmto zákonom náhrada",
+   "uncited_basis_that_would_cover_it": "",
+   "provision": "§ 3 ods. 1, third sentence",
+   "regulation_quote": "Finančnú náhradu na lesných pozemkoch s predpisom výchovných ťažieb pri bežnom obhospodarovaní možno uplatniť, len ak ide o hmotový predpis ťažby v programe starostlivosti o lesy.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "explanation": "The sentence does not say how compensation is calculated but whether it may be claimed at all: for forest land with tending-felling prescriptions it is available only where the forest management programme prescribes a volume of timber. § 61 ods. 1 gives the owner compensation under the conditions laid down by the Act, and the delegation covers only the method of calculation and the application content. Compensation for restricting ownership is also protected by Art. 20(4) of the Constitution. It can be argued that without a volume prescription no lost timber revenue can be measured, so the sentence only reflects that; but it is worded as an exclusion of the claim.",
+   "practical_consequence": "Forest owners whose tending felling is restricted on stands without a volume prescription may be refused compensation for lost revenue. They could challenge the refusal in the administrative courts, which could refer the sentence to the Constitutional Court or decline to apply it.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "closest_delegation": "§ 61 ods. 8 first sentence (spôsob výpočtu finančnej náhrady), against § 61e ods. 2 of Act 543/2002",
+   "delegation_quote": "Výška finančnej náhrady sa určí z rozdielu nákladov a výnosov vykonávania činností pri bežnom spôsobe obhospodarovania a pri spôsobe obhospodarovania vyplývajúcom zo zákazov a iných podmienok ochrany prírody a krajiny",
+   "uncited_basis_that_would_cover_it": "",
+   "provision": "§ 2 ods. 4 with annex 1 part C; § 3 ods. 5 with annex 2 part F; § 4 ods. 3 with annex 3",
+   "regulation_quote": "K výslednej hodnote sa pripočíta vyúčtovanie nákladov za vypracovanie znaleckého posudku.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "explanation": "The statute defines compensation as the difference in costs and revenues of the management activities. The annexes add the fee for the applicant's expert report (variable Z) on top of that difference. A procedural expense is not part of that difference, and a delegation on the method of calculation does not create an additional payment from public funds. Annex 3 adds Z in both partial formulas, so combining them could count it twice. Only § 61e ods. 2 of § 61e was supplied; another paragraph providing for reimbursement of expert costs would remove this finding.",
+   "practical_consequence": "Nature protection authorities pay expert fees as part of compensation. The affected interest is the state budget; applicants benefit and have no reason to challenge it, so it would surface mainly through financial control or a referral in a dispute about the amount.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 61a to § 61e of Act 543/2002 were not supplied apart from § 61e ods. 2, so the application attachments in § 1 (including the certified powers of attorney), the rules for partial annual payments in § 1 ods. 4 and annex 2, and any statutory conditions of entitlement or rule on expert costs could not be checked. Several formulas in annexes 2 and 4 are missing from the supplied text. Annex 2 part E lets the expert use a different calculation method where it reflects reality more accurately; this leaves the statutory task of setting the method partly open but was not flagged as it is confined to more accurate valuation. The deductions in §§ 2–4 and annexes 1–3 are narrower than § 61e ods. 2 (subsidies from the state budget only, rather than public sources; annex 3 shows no deductions); the statute applies directly, so this was not treated as a separate gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A057"
+ }
+}
