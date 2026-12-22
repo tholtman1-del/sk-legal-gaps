@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree on the factors of work and working environment used to categorise work by health risk (annex 1), a rule that each factor is categorised separately for multiply exposed employees, and the particulars of a proposal to classify, change or remove work in category three or four (annex 2).",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. p) zákona č. 355/2007 Z. z. (now § 62 ods. 1 písm. p))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on work and working-environment factors in relation to the categorisation of work by health risk, and the particulars of a proposal to classify work into categories.",
+   "notes": "Valid at issue (2007 version) and still in force in renumbered form; the later amending decrees cite the same provision."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 and 2, which carry nearly all of the substantive content (factor criteria per category and the particulars of the proposal), were only referenced as downloads and were not supplied, so they were not reviewed. The sections of Act 355/2007 governing categorisation of work were not supplied either.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A094"
+ }
+}

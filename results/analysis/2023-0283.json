@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation implementing the European Accessibility Act (Directive 2019/882) for services: general and additional accessibility requirements for services (annexes 1 and 2), functional performance criteria (annex 3), criteria for assessing a disproportionate burden (annex 4), and a transitional rule allowing until 28 June 2030 the use of non-compliant products lawfully used before 28 June 2025.",
+ "basis_assessment": [
+  {
+   "citation": "§ 11 zákona č. 351/2022 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Accessibility requirements for services under § 4(1), functional performance criteria under § 5(1) and criteria for assessing disproportionate burden under § 7(1)(b).",
+   "notes": "Express delegation; §§ 2 to 4 and annexes 1 to 4 correspond to letters a) to c)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the enabling clauses of Act 351/2022 were supplied, not §§ 2, 4, 5, 7 or its transitional provisions, nor Directive 2019/882. § 5 (transitional use until 28 June 2030 of products that do not meet product accessibility requirements) is not one of the items expressly named in § 11. It was not flagged because it limits the temporal application of the service requirement the Government is empowered to set (annex 1 letter a) and appears to mirror the directive's transitional period; whether the act itself already contains or excludes such a rule could not be checked. Completeness of transposition against the directive was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A094"
+ }
+}

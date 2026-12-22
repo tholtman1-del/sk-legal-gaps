@@ -1,0 +1,40 @@
+{
+ "regulation_summary": "Ministry of Health decree (consolidated, amended by 125/2017, 102/2019 and 82/2023) on hygiene requirements for mass-catering establishments: premises and equipment, storage, sanitary facilities, preparation, storage and serving of food, nutritional value, retention of food samples and staff hygiene.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. k) zákona č. 355/2007 Z. z. (original opening formula of 533/2007)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on requirements for recovery events (\"podrobnosti o požiadavkách na zotavovacie podujatia\").",
+   "notes": "A valid delegation, but on a different subject. The delegation for catering establishments is letter l) of the same section."
+  },
+  {
+   "citation": "§ 62 písm. l) zákona č. 355/2007 Z. z. (cited by 125/2017 and 102/2019; § 62 ods. 1 písm. l), cited by 82/2023)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on requirements for mass-catering establishments (\"podrobnosti o požiadavkách na zariadenia spoločného stravovania\").",
+   "notes": "Covers the decree's subject matter."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Opening formula; provisions of the decree as originally issued (§§ 1 to 13 and annexes)",
+   "regulation_quote": "podľa § 62 písm. k) zákona č. 355/2007 Z. z.",
+   "gap_type": "MISCITED_BASIS",
+   "closest_delegation": "§ 62 písm. k) zákona č. 355/2007 Z. z. (cited)",
+   "delegation_quote": "k) podrobnosti o požiadavkách na zotavovacie podujatia",
+   "uncited_basis_that_would_cover_it": "§ 62 písm. l) zákona č. 355/2007 Z. z. (now § 62 ods. 1 písm. l)): \"podrobnosti o požiadavkách na zariadenia spoločného stravovania\"",
+   "explanation": "The decree regulates mass-catering establishments but its original opening formula cites the delegation for recovery events (letter k), which has its own decree (526/2007). The matching delegation, letter l) of the same section, existed in the 2007 version and is addressed to the same ministry. The later amending decrees cite letter l). The defect is therefore formal.",
+   "practical_consequence": "An operator sanctioned for breaching the decree could point to the wrong citation, but the Slovak Constitution has no express duty to cite and a valid delegation to the same ministry covers the content, so a court referral or petition would very probably not lead to loss of effect. A correction of the citation at the next amendment would suffice.",
+   "harm_potential": "low",
+   "confidence": "high"
+  }
+ ],
+ "limitations": "§ 26 of Act 355/2007 (duties of operators of catering establishments) and Act 152/1995 on foodstuffs were not supplied. It was therefore not checked whether the notification condition for serving raw-meat dishes (§ 9 ods. 6 písm. a)) and the consumer warning on menus (§ 9 ods. 8) have a specific statutory counterpart; they were not flagged. Three rows of annex 2 were omitted from the supplied text. Whether an official correction notice has amended the opening formula is not shown in the material. Consistency with Regulation (EC) No 852/2004 was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A094"
+ }
+}

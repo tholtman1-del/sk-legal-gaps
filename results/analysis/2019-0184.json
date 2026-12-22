@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance setting the criteria for determining the health classification (A, C, D) of citizens and Financial Administration members for performing a function involving an issued firearm: diseases, injuries and related health problems graded by severity (annex), and the rules for deriving the classification from those grades.",
+ "basis_assessment": [
+  {
+   "citation": "§ 271 ods. 8 zákona č. 35/2019 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií SR po dohode s Ministerstvom zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Criteria for determining the health classification under § 271 ods. 2 (A – fit, C – limited fitness, D – unfit for an armed function).",
+   "notes": "In force in the 2019-07-01 version; the 2019-04-01 version supplied does not contain the provision, but the decree was issued on 12 June 2019 and takes effect on 1 July 2019, the date of that version. The opening formula records the required agreement with the Ministry of Health."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with diseases, statistical codes and severity grades is only referenced as a download and was not supplied, so its content was not reviewed. The version of Act 35/2019 in force on the date of issue (12 June 2019) shows the delegating provision only in the 2019-07-01 text; whether § 271 was already part of the act (with deferred effect) on the issue date was not verified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A094"
+ }
+}
