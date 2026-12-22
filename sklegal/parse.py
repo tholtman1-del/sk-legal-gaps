@@ -183,14 +183,44 @@ def _own_text(el) -> str:
     return norm("".join(parts))
 
 
+_INLINE = {"a", "abbr", "b", "br", "em", "font", "i", "small", "span", "strong", "sub", "sup", "u", "var"}
+
+
+def _is_inline(el) -> bool:
+    """Markup inside running text (a link, emphasis, an index), not a structural element."""
+    return (el.tag in _INLINE and not any(c.endswith(("Oznacenie", "Nadpis")) or c in ("text", "NADPIS")
+                                          for c in _classes(el))
+            and next(el.iter("div", "table"), None) is None)
+
+
 def render(el, depth: int = 0) -> list[str]:
-    """Render a Slov-Lex structural element (paragraf, odsek, článok, bod, ...) as indented lines."""
+    """Render a Slov-Lex structural element (paragraf, odsek, článok, bod, ...) as indented lines.
+
+    Text does not only sit in `.text` elements: unlabelled items (`neoznacenaPolozka`, the "–" lines),
+    the closing words after a list (`text2`) and free blocks (`blokTextu`) hold it directly."""
     lines: list[str] = []
     pending_label = ""
     indent = "  " * depth
+    loose = [el.text or ""]
+
+    def flush():
+        nonlocal pending_label
+        t = norm("".join(loose))
+        loose.clear()
+        if t:
+            lines.append(indent + (pending_label + " " if pending_label else "") + t)
+            pending_label = ""
+
     for child in el:
         if not isinstance(child.tag, str):
+            loose.append(child.tail or "")
             continue
+        if _is_inline(child):
+            loose.append(" " if child.tag == "br" else child.text_content())
+            loose.append(child.tail or "")
+            continue
+        flush()
+        loose.append(child.tail or "")
         if child.tag == "table":
             lines += _render_table(child, indent)
             continue
@@ -220,6 +250,7 @@ def render(el, depth: int = 0) -> list[str]:
             continue
         nested = "Skupina" in cls
         lines += render(child, depth + 1 if nested else depth)
+    flush()
     return lines
 
 
@@ -487,6 +518,10 @@ class Delegation:
     text: str
 
 
+_TEXT_HOLDERS = ".//div[" + " or ".join(
+    f'contains(concat(" ", @class, " "), " {c} ")' for c in ("text", "text2", "neoznacenaPolozka")) + "]"
+
+
 def find_delegations(html_text: str) -> list[Delegation]:
     """All smallest units (odsek/písmeno/paragraf text) of a statute that look like enabling clauses."""
     doc = _doc(html_text)
@@ -495,7 +530,7 @@ def find_delegations(html_text: str) -> list[Delegation]:
         return []
     out: list[Delegation] = []
     seen: set[str] = set()
-    for el in root.xpath('.//div[contains(concat(" ", @class, " "), " text ")]'):
+    for el in root.xpath(_TEXT_HOLDERS):
         t = _own_text(el)
         if not t or not is_delegation(t):
             continue
@@ -540,7 +575,7 @@ def find_back_references(html_text: str, anchor: str, limit: int = 6) -> list[tu
     own = anchor.split(".")[0]
     out: list[tuple[str, str]] = []
     seen: set[str] = set()
-    for el in root.xpath('.//div[contains(concat(" ", @class, " "), " text ")]'):
+    for el in root.xpath(_TEXT_HOLDERS):
         if not rx.search(_own_text(el)):
             continue
         unit = el.getparent()

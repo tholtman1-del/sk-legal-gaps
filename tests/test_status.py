@@ -513,3 +513,16 @@ def test_full_sections_restore_powers_listed_late_in_a_long_section():
     out = add_full_sections({"citations": [cite, cite]}, Stub())["citations"]
     assert "b" * 9000 in out[0]["checks"][0]["paragraf_text"]
     assert "same section" in out[1]["checks"][0]["paragraf_text"]
+
+
+def test_text_held_directly_by_an_element_is_rendered():
+    from lxml import html
+    from sklegal import parse as P
+
+    el = html.fromstring(
+        '<div><div class="oznacenaPolozka" id="paragraf-1.odsek-1">'
+        '<div class="text">V pásme II. je zakázané:</div>'
+        '<div class="neoznacenaPolozka">– vykonávanie <a href="#">banskej</a> činnosti<sup>1</sup>.</div>'
+        '<div class="text2">Ministerstvo ustanoví <b>výnimky</b>.</div></div></div>')
+    assert [x.strip() for x in P.render(el)] == [
+        "V pásme II. je zakázané:", "– vykonávanie banskej činnosti1.", "Ministerstvo ustanoví výnimky."]
