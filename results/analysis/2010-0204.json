@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Environment decree (agreed with the Interior Ministry) on performing the flood forecasting service: daily and extraordinary hydrological reporting by the Slovak Hydrometeorological Institute (content, timing, recipients, means) and warnings of flood danger.",
+ "basis_assessment": [
+  {
+   "citation": "§ 50 ods. 1 písm. b) of act 7/2010",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR (po dohode s Ministerstvom vnútra SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of performing the flood forecasting service under § 14",
+   "notes": "The opening formula records the required agreement with the Interior Ministry."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of §§ 14 and 15 of act 7/2010 was not supplied. It could not be verified whether § 3 ods. 1 and 6, which refer to the flood reporting service (hlásna povodňová služba), in particular the mutual notification by phone or e-mail among entities performing it, restate or detail matters the act places within the forecasting service under § 14; if they concern only the reporting service under another section, § 50 ods. 1 písm. b) would not clearly cover § 3 ods. 6.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A068"
+ }
+}

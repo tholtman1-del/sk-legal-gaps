@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Environment decree (agreed with the Interior Ministry) on evaluating expenditure on flood securing and rescue works and flood damage: eligible expenditure, who submits, verifies and summarises the overviews, deadlines, compensation claims, estimation and notification of damage, table forms and repeal of the 2010 decree.",
+ "basis_assessment": [
+  {
+   "citation": "§ 50 ods. 1 písm. d) of act 7/2010",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR (po dohode s Ministerstvom vnútra SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of evaluating expenditure on flood securing works, rescue works and flood damage under §§ 43 and 44",
+   "notes": "Covers the flow of expenditure overviews, verification, damage estimation and the registration of compensation claims under § 44."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of §§ 19, 43 and 44 of act 7/2010 was not supplied. It could not be checked that the definition of eligible expenditure in § 1, the five-working-day deadlines in § 5 písm. a) and § 7 ods. 3 binding private persons (the latter expressly referring to § 19 ods. 6 písm. a) of the act) and the handling of compensation claims in § 6 match the act. § 8 refers to table templates published only on the ministry's website; this was treated as a technical matter of form, not flagged. § 4 ods. 2 refers to '§ 4' within § 4 itself, apparently a drafting error.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A068"
+ }
+}

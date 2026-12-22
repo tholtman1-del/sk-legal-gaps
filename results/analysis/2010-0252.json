@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Environment decree (agreed with the Interior Ministry) on interim reports on the flood situation and summary reports on the course and consequences of floods: structure, content, the subjects filling in particular tables, deadlines, recipients and forms of submission, with table annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 50 ods. 1 písm. c) of act 7/2010",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia SR (po dohode s Ministerstvom vnútra SR)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details of submitting interim flood-situation reports and summary reports on floods, their consequences and measures taken under § 19",
+   "notes": "Content, deadlines and recipients are details of submitting the reports."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 19 of act 7/2010 was not supplied, so it could not be checked that the range of reporting subjects (including owners and users of structures in inundation areas, construction contractors and higher territorial units), the recipients and any deadlines match the duties set by the act. The last rows of one table in annex 2 were shortened.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A068"
+ }
+}
