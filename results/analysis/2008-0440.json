@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of the Environment decree 440/2008 declaring the Dunajské luhy Special Protection Area (16 511,58 ha) for nineteen listed bird species and for migrating or wintering waterbirds (Annex 1): purpose and location (§ 1), prohibited activities for the whole area and for the parts in Annexes 3 to 5 (§ 2), deposit of maps (§ 3), effect from 15 November 2008, boundaries and parcel lists.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the biotopes of bird species in the approved list as a Special Protection Area, delimiting its boundaries, and listing the activities under § 26 ods. 5 (those that may negatively affect the object of protection), including territorial and temporal limits on performing them.",
+   "notes": "In the version of 1 December 2007, the only one supplied; it covers the declaration, the boundaries and the list of prohibited activities with their territorial and temporal limits. The bans on camping and fires, events, temporary installations, access to islands, navigation outside the fairway, fishing and hunting are activities capable of disturbing the protected birds. The species named in § 2 ods. 1 písm. d) are listed in § 1 ods. 1."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 1 písm. d) a f), § 2 ods. 2 písm. b), § 2 ods. 3 písm. b)",
+   "regulation_quote": "d) vykonávanie lesohospodárskej činnosti v blízkosti hniezda orliaka morského, haje tmavej alebo bociana čierneho, ak tak určí obvodný úrad životného prostredia, okrem zabezpečenia ochrany lesa,",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "Ministerstvo všeobecne záväzným právnym predpisom vyhlási [...] za chránené vtáčie územie a ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the Ministry itself to set, by generally binding regulation, the prohibited activities and their territorial and temporal limits. In these points (forestry near nests, ploughing wet depressions, hunting feathered game, hunting or fishing from vessels) the ban applies only \"ak tak určí obvodný úrad životného prostredia\". Point d) describes the place only as \"v blízkosti hniezda\", with no distance or period. Whether, and for nests where, the ban binds anyone is left to a district office, and the decree sets no criteria, form of decision, procedure or publication. Neither § 26 ods. 5 nor ods. 6 provides for such a determination. Counter-argument: a conditional ban is less restrictive than an outright one and lets protection follow actual nests and concentrations of birds, which a court could accept as a permissible limitation, possibly resting on the authority's general powers under the Act.",
+   "practical_consequence": "Forest managers, farmers, hunters and anglers bound by a district office determination, or sanctioned for breaching it, could challenge the act or sanction in administrative proceedings and by administrative action; the court could refer the decree to the Constitutional Court (Art. 144(2)), and eligible petitioners could petition (Art. 130). The likely result would be loss of effect of the conditional wording or the affected points, leaving those activities without a decree-based ban until amendment.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The Government-approved national list of bird areas was not supplied, so the area, size and species, including the open-ended class of migrating waterbirds in § 1 ods. 1 (\"najmä druhov uvedených v prílohe č. 1\"), could not be checked against it. Only listed enabling clauses of Act 543/2002 were supplied: a provision elsewhere in the Act (for example § 4 or § 68) giving district environment offices power to make such determinations could not be checked, and this affects the finding. Drafting defect noted but not flagged as a gap in authority: the headings of Prílohy č. 3 to 5 refer to § 2 ods. 3, 4 and 5, while the operative text assigns those annexes to § 2 ods. 2, 3 and 4; a specialist should check whether this was corrected, as it can cause doubt about which bans apply on which parcels. § 2 ods. 5 says the activity in ods. 1 písm. d) \"je zakázaná, ak je súčasťou lesného hospodárskeho plánu\"; read literally this narrows the ban (probably \"aj ak\" was meant). Part of the table in Príloha č. 1 is omitted from the supplied text. The water, navigation, hunting, fishing and forestry statutes were not supplied. The boundary description was read, but it and the long parcel lists were not checked against maps or for internal accuracy (runs of parcel numbers were collapsed).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A050"
+ }
+}
