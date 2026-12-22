@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation whose only content is the repeal of Government Regulation 7/2023 (as amended) on the amount and conditions of work remuneration of convicted prisoners, effective 2026-07-01.",
+ "basis_assessment": [
+  {
+   "citation": "§ 45 ods. 1 zákona č. 475/2005 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of prisoners' work remuneration and the conditions of its payment (wording until 2026-06-30)",
+   "notes": "The delegation existed when the regulation was issued (2026-06-03). In the wording effective 2026-07-01, the date the regulation took effect, § 45(1) no longer delegates to the Government but refers to a separate instrument ('ustanovuje osobitný predpis'), even though the opening formula cites the act 'v znení zákona č. 327/2025 Z. z.'."
+  }
+ ],
+ "findings": [],
+ "limitations": "The content of footnote 27aa and of Act 327/2025, including any transitional provision, was not supplied. The disappearance of the delegation on the effective date was not reported: the regulation only repeals the Government's own earlier regulation, which the new wording of § 45(1) left without object, and it imposes nothing. Whether a replacement rule on the remuneration was in place from 2026-07-01 is outside this review.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A124"
+ }
+}

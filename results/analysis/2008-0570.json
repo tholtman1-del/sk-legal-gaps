@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Justice decree setting conditions and extent of compensation of increased expenses of judges temporarily assigned, on a study placement (stáž) or transferred to a higher court: distance-based monthly lump sums, reductions, conditions of entitlement and payment.",
+ "basis_assessment": [
+  {
+   "citation": "§ 44 zákona č. 385/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (of Justice)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Conditions and extent of compensation of increased expenses for judges temporarily assigned (§ 12), on stáž (§ 13) or transferred to a higher court",
+   "notes": "Valid at issue, at effect and today. All provisions (scope, distance rules, conditions in § 3, amounts and reductions in § 4, payment in § 5) are 'podmienky a rozsah'. The statutory one-year cap for transferred judges applies directly and the decree does not contradict it."
+  }
+ ],
+ "findings": [],
+ "limitations": "Amending decrees 93/2023 and 64/2024 were assessed only through the consolidated text. §§ 12 and 13 of Act 385/2000 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A124"
+ }
+}

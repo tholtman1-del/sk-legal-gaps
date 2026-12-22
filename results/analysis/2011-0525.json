@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Interior výnos (amended by opatrenie 203/2021) setting standards for electronic records-management systems: entity relationships, access control, audit log, receipt, import, e-mail and scanning, registration, export and destruction, search, display and print, disposal, administration, anonymisation, non-electronic records, workflows, case files, electronic signatures, remote access and security categories, with detailed annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 ods. 2 zákona č. 395/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (of Interior)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Standards for electronic records-management systems, in particular mandatory structured data, authenticity and legibility of electronic records, security of format change (now transformation), formats of electronic archival documents and manner of their transfer",
+   "notes": "Valid and in force; 'najmä' makes the listed topics illustrative. §§ 1–18, § 20 and annex 1 are functional and technical requirements on the systems. § 19 (file documenting the system's life cycle) and § 12(1) (originator keeps the register of paper records in the system) are organisational duties on records originators; they can be read as part of the system standard and, for public bodies, are also within § 33(1)(d)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 395/2002 rules on disposal (vyraďovacie konanie) and on the duties of records originators were not supplied, so it could not be checked whether annex 1 points 19.1–19.4 (configurable deletion or destruction of records outside the normal disposal process, with the consent of the 'schvaľovateľ návrhu na vyradenie') are consistent with the statutory disposal procedure. Annexes 4 and 5 and the figures in annexes 2 and 3 were not supplied. Amendment 203/2021 was assessed only through the consolidated text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A124"
+ }
+}
