@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of the Environment decree declaring the Bukovské vrchy Special Protection Area (40 932,42 ha): species and purpose, cadastral areas and boundaries (Annex 1), a felling ban in parts listed in Annex 2 (3 905,04 ha), further prohibited activities for the whole area (forestry, hunting, mowing, land reclamation, cutting of non-forest woody plants), deposit of maps, effect from 1 February 2008.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the biotopes of bird species in the approved list as a Special Protection Area, delimiting its boundaries, and listing the activities under § 26 ods. 5 (those that may negatively affect the object of protection), including territorial and temporal limits on performing them.",
+   "notes": "Present in the version of 1 December 2007, in force both at issue (7 January 2008) and on the effective date (1 February 2008). § 26 ods. 5 limits the list to activities \"ktoré môžu mať negatívny vplyv na predmet jeho ochrany\"."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 2 písm. a), b), c) a g)",
+   "regulation_quote": "c) vykonávanie práva poľovníctva, okrem práv poľovníckej stráže, v čase hniezdenia a v blízkosti obsadeného hniezda orla krikľavého, včelára lesného, sovy dlhochvostej a bociana čierneho, ak tak určí obvodný úrad životného prostredia",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "Ministerstvo všeobecne záväzným právnym predpisom vyhlási [...] za chránené vtáčie územie a ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the Ministry itself, by generally binding regulation, to list the prohibited activities together with their territorial and temporal limits. In § 2 ods. 2 písm. a), b), c) and g) the prohibition applies only \"ak tak určí obvodný úrad životného prostredia\". Whether, and in practice where and when, the ban binds an owner or user is left to an individual act of a district office, for which the decree sets no criteria, procedure, form or publication. The delegation supplied does not allow the Ministry to pass this decision on. A counter-argument is that a conditional ban is less restrictive than a blanket one the Ministry could have adopted; it does not, however, show any authority for the office to define the content of the obligation (Art. 13 ods. 1 písm. a) and Art. 123 of the Constitution).",
+   "practical_consequence": "Forest owners and managers, farmers or hunters bound by a district environment office's determination, or sanctioned for breaching it, could challenge the determination or the sanction in administrative proceedings and an administrative action; the court could refer the decree to the Constitutional Court (Art. 144(2)), or eligible petitioners could bring a petition (Art. 130). The likely result would be loss of effect of the words that leave the reach of the ban to the office (and possibly of the affected points), leaving those nests and localities without the decree-based ban until it is amended.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The approved national list of bird areas (government resolution) was not supplied, so it could not be checked that the declared species and area match it. Only the listed enabling clauses of Act 543/2002 were supplied: a provision elsewhere in the Act giving district environment offices power to make such determinations could not be checked. Later amendments of the decree or of the Act were not assessed. § 2 (the last paragraph) says the listed activities \"sú zakázané, ak sú súčasťou lesného hospodárskeho plánu\"; read literally this would narrow the ban to planned forestry (probably \"aj ak\" was meant). It is noted as a drafting defect, not as a gap in authority. In the annexes, long runs of parcel and forest-unit numbers were collapsed by script and not checked individually; all other text was read.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A048"
+ }
+}

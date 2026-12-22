@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Ministry of the Environment decree declaring the Poľana Special Protection Area (32 188,38 ha): species and purpose, cadastral areas and boundaries (Annex 1), prohibited activities for the whole area and for parts defined in Annexes 2 and 3, deposit of maps, effect from 1 February 2008.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo životného prostredia Slovenskej republiky (\"ministerstvo\")",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Declaring the biotopes of bird species in the approved list as a Special Protection Area, delimiting its boundaries, and listing the activities under § 26 ods. 5 (those that may negatively affect the object of protection), including territorial and temporal limits on performing them.",
+   "notes": "Present in the version of 1 December 2007, in force both at issue (7 January 2008) and on the effective date (1 February 2008). § 26 ods. 5 limits the list to activities \"ktoré môžu mať negatívny vplyv na predmet jeho ochrany\"."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2 ods. 1 písm. a) a b)",
+   "regulation_quote": "a) odstraňovanie alebo poškodzovanie stromov s hniezdnymi dutinami [...] ďatľa prostredného, [...] kuvika kapcavého, kuvika vrabčieho [...]; b) vykonávanie lesohospodárskej činnosti v blízkosti hniezda bociana čierneho, orla krikľavého, orla skalného, sovy dlhochvostej [...]",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 v spojení s § 26 ods. 5 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "V chránenom vtáčom území sa zakazuje vykonávať činnosti, ktoré môžu mať negatívny vplyv na predmet jeho ochrany.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 1 ods. 1 fixes the object of protection as the biotopes of sixteen named species (ďateľ bielochrbtý, čierny, hnedkavý, trojprstý, chriašteľ poľný, jariabok hôrny, krutihlav hnedý, muchárik bielokrký, muchárik červenohrdlý, prepelica poľná, pŕhľaviar čiernohlavý, strakoš kolesár, škovránok stromový, tetrov hlucháň, včelár lesný, žlna sivá). Point a) also protects cavity trees of ďateľ prostredný, kuvik kapcavý and kuvik vrabčí, and point b) restricts forestry near nests of bocian čierny, orol krikľavý, orol skalný and sova dlhochvostá. None of these seven species is in § 1 ods. 1. The delegation covers only activities that may harm the area's own object of protection, so to the extent the bans serve other species they go beyond it.",
+   "practical_consequence": "Forest owners and managers whose felling or forestry work is stopped, or who are sanctioned, because of nests of these seven species could object that those species are not protected objects of this area, and could claim the restriction lacks a basis. An administrative court could refer the question to the Constitutional Court (Art. 144(2)); eligible petitioners could also petition (Art. 130). The likely result would be loss of effect of the parts referring to the unlisted species, unless the omission from § 1 ods. 1 is corrected by amendment. General species protection under the Act would remain.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 2 ods. 1 písm. a), b) a g)",
+   "regulation_quote": "g) kosenie alebo mulčovanie na hniezdnych lokalitách chriašteľa poľného od 1. mája do 31. júla, ak tak určí obvodný úrad životného prostredia",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "Ministerstvo všeobecne záväzným právnym predpisom vyhlási [...] za chránené vtáčie územie a ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the Ministry itself, by generally binding regulation, to list the prohibited activities together with their territorial and temporal limits. In § 2 ods. 1 písm. a), b) and g) the prohibition applies only \"ak tak určí obvodný úrad životného prostredia\". Whether, and in practice where and when, the ban binds an owner or user is left to an individual act of a district office, for which the decree sets no criteria, procedure, form or publication. The delegation supplied does not allow the Ministry to pass this decision on. A counter-argument is that a conditional ban is less restrictive than a blanket one the Ministry could have adopted; it does not, however, show any authority for the office to define the content of the obligation (Art. 13 ods. 1 písm. a) and Art. 123 of the Constitution).",
+   "practical_consequence": "Forest owners and managers, farmers or hunters bound by a district environment office's determination, or sanctioned for breaching it, could challenge the determination or the sanction in administrative proceedings and an administrative action; the court could refer the decree to the Constitutional Court (Art. 144(2)), or eligible petitioners could bring a petition (Art. 130). The likely result would be loss of effect of the words that leave the reach of the ban to the office (and possibly of the affected points), leaving those nests and localities without the decree-based ban until it is amended.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Whether the seven species named only in § 2 are objects of protection of this area under the approved list could not be verified; if they are, their absence from § 1 ods. 1 is a drafting omission that a court might try to bridge by interpretation. The approved national list of bird areas (government resolution) was not supplied, so it could not be checked that the declared species and area match it. Only the listed enabling clauses of Act 543/2002 were supplied: a provision elsewhere in the Act giving district environment offices power to make such determinations could not be checked. Later amendments of the decree or of the Act were not assessed. § 2 (the last paragraph) says the listed activities \"sú zakázané, ak sú súčasťou lesného hospodárskeho plánu\"; read literally this would narrow the ban to planned forestry (probably \"aj ak\" was meant). It is noted as a drafting defect, not as a gap in authority. In the annexes, long runs of parcel and forest-unit numbers were collapsed by script and not checked individually; all other text was read.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A048"
+ }
+}
