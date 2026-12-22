@@ -112,3 +112,9 @@ so their findings may be moot.
 
 67/2025 and 106/2025 were weakened partly with a Schengen Borders Code defence from the verifier's own
 knowledge: check it against the Code.
+
+## A100 to be run again
+
+Its results (10 regulations, no findings) are on `claude/analysis-A100` but were made on the prompts from
+before the parser fix, so they are deliberately not merged. Run A100 again on the current prompts, with a
+new outcome branch (`claude/analysis-A100b`).
