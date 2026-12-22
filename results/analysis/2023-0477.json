@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Health setting the health care cost risk indices for 2024 used in redistribution of premiums: by sex and age group and payer type, for pharmaceutical cost groups, multi-year cost groups, diagnostic cost groups and medical device cost groups, with two application rules (§ 3 moving to a higher age group, § 5 priority among multi-year groups) and entry into force on 31 December 2023.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28 ods. 12 písm. a) zákona č. 580/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The cost risk index for the relevant calendar year, by decree issued by 31 December of the preceding year.",
+   "notes": "Covers §§ 1, 2, 4, 6 and 7; issued on 29 November 2023, within the deadline. § 3 and § 5 are rules on which index applies to an insured person; they were treated as ancillary to setting the indices, although rules of this kind could also be placed under § 28 ods. 16 písm. a) or b), which need agreement with the Ministry of Finance."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 11, 27 to 27e of Act 580/2004 were not supplied, so it could not be checked whether § 3 and § 5 restate the statute, or why § 1 refers to § 11 ods. 1 písm. a) to c) and e) while § 28 ods. 1 and 3 mention only letters a) to c). Five rows of the pharmaceutical cost group table were shortened. The numerical correctness of the indices was not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A110"
+ }
+}
