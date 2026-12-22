@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A128"
+ },
+ "regulation_summary": "Government regulation (consolidated as at 13 April 2002) whose annex lists the municipalities and military districts that make up each district of the Slovak Republic, including the city parts of Bratislava and Košice.",
+ "basis_assessment": [
+  {
+   "citation": "§ 10 zákona Národnej rady Slovenskej republiky č. 221/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (nariadením vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The list of municipalities and military districts forming the individual districts",
+   "notes": "Valid and express delegation in all supplied versions; still in force."
+  },
+  {
+   "citation": "§ 3 ods. 1 a § 4 ods. 2 zákona č. 221/1996 Z. z. (cited by amending regulations)",
+   "is_valid_delegation": false,
+   "addressee": "not determinable from the supplied material",
+   "addressee_matches_issuer": false,
+   "delegated_subject_matter": "Not supplied",
+   "notes": "Not found in the 2002 and current versions of the Act. They were relied on by amending regulations for operative changes to municipalities (creation, division, renaming), which are not part of the text reviewed here; no provision of the consolidated list depends on them."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of § 3 and § 4 of Act 221/1996 was not supplied; the amending regulations that cited them are reviewed as separate items where they are in the batch. The list was not checked entry by entry against the municipalities actually existing, or against later legislative changes (including changes to military districts) not reflected in this consolidated version. The Bratislava and Košice city parts listed as units of districts were taken as following the statutory division of those cities, which was not supplied."
+}

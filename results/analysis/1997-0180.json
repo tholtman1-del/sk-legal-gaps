@@ -1,0 +1,35 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A128"
+ },
+ "regulation_summary": "Government regulation dividing four municipalities (Mojmírovce, Topoľčany, Rajec, Kremnica) and adding the new municipalities to the district list in Regulation 258/1996.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 zákona č. 221/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (vláda nariadením vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Creating, dissolving, dividing and merging municipalities",
+   "notes": "Valid and express delegation in the version supplied. No longer exists in the current Act; the division was a one-off change already made."
+  },
+  {
+   "citation": "§ 4 ods. 2 zákona č. 221/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (vláda nariadením vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Determining and changing the name of a municipality",
+   "notes": "Valid delegation, cited although the regulation changes no existing name; naming of the newly created municipalities is at most incidental."
+  },
+  {
+   "citation": "§ 10 zákona č. 221/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (vláda nariadením vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The list of municipalities and military districts forming the districts",
+   "notes": "Covers the consequential amendment of the annex to Regulation 258/1996."
+  }
+ ],
+ "findings": [],
+ "limitations": "The consent of the municipalities and the opinion of the regional office required by § 3 ods. 2 could not be checked from the material. The later repeal of § 3 ods. 1 and § 4 ods. 2 is not reported because the regulation made a one-off change on its effective date."
+}

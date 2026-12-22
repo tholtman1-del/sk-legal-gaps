@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A128"
+ },
+ "regulation_summary": "Government regulation setting the scope and conditions of the State's guarantee for liabilities of state financial institutions under the Banking Act (§ 36(5) of Act 21/1992): amount guaranteed per budget year, conditions (reasoned application, repayment contract with the Ministry of Finance, payment request), a transitional rule and a model contract.",
+ "basis_assessment": [
+  {
+   "citation": "§ 36 ods. 5 zákona č. 21/1992 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (vláda nariadením)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "„rozsah a podmienky tohto ručenia“ of the State for liabilities of state financial institutions",
+   "notes": "Valid and specific delegation when issued. Act 21/1992 was repealed by Act 483/2001 with effect from 1 January 2002."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 21/1992 was repealed by Act 483/2001, so the enabling provision no longer exists. No separate BASIS_LATER_REPEALED finding is made because the regulation is treated as spent: according to the triage note, § 121 of Act 483/2001 converted the state financial institutions into joint-stock companies, preserved the guarantee for liabilities already incurred, and no state financial institutions remain. Act 483/2001 was not supplied, so this and the question whether any guaranteed liability is still outstanding could not be checked. The annexed model contract is not reproduced. § 2 ods. 1 písm. a) to c) make the guarantee depend on acts of the debtor institution; this was treated as within the express power to set 'podmienky'. § 2 ods. 1 písm. b) says that failure to repay 'pôjde o porušenie rozpočtovej disciplíny'; whether this only restates the budgetary rules act then in force (which was not supplied) or adds a new case of breach could not be decided, so it is not reported."
+}

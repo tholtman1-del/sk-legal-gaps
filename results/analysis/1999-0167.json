@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "A128"
+ },
+ "regulation_summary": "Government regulation dividing five municipalities (Pruské, Nové Sady, Štúrovo, Humenné, Medzev) and adding the new municipalities to the district list in Regulation 258/1996.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 1 zákona č. 221/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (vláda nariadením vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Creating, dissolving, dividing and merging municipalities",
+   "notes": "Valid and express delegation in the version supplied. No longer exists in the current Act; the division was a one-off change already made."
+  },
+  {
+   "citation": "§ 10 zákona č. 221/1996 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "the Government (vláda nariadením vlády)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The list of municipalities and military districts forming the districts",
+   "notes": "Covers the consequential amendment of the annex to Regulation 258/1996."
+  }
+ ],
+ "findings": [],
+ "limitations": "The consent of the municipalities and the opinion of the regional office required by § 3 ods. 2 could not be checked. Only the 1996 wording of § 3 was supplied, which has no rule tying a division to the day of general municipal elections (that rule appears in the later version of 31 December 1999), so the effective date of 1 August 1999 is not treated as contrary to the Act. The later repeal of § 3 ods. 1 and § 4 ods. 2 is not reported because the regulation made a one-off change on its effective date."
+}
