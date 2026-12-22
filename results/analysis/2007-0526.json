@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree (consolidated, amended by 513/2023) on recovery events (camps) for children: organisation, the request for assessment, children's and staff health fitness, duties of the camp medic, daily regime, premises and tent camps, catering and prohibited foods, water and waste, cleaning and bed linen, and documentation; annexes with the guardian's declaration, first-aid kit and food restrictions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. k) zákona č. 355/2007 Z. z. (now § 62 ods. 1 písm. k))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on requirements for recovery events (\"podrobnosti o požiadavkách na zotavovacie podujatia\").",
+   "notes": "Valid at issue and still in force in renumbered form; the 2023 amendment cites the current numbering. The decree mostly elaborates the organiser's statutory duties which it references as § 25 ods. 2 písm. a) to m) of the act."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 25 of Act 355/2007 (definition of a recovery event and the organiser's duties) was not supplied. It could therefore not be checked (a) whether extending the term to schools in nature (§ 1 ods. 2) matches the statutory definition, (b) whether the exemption of teaching and health professionals from submitting a health assessment (§ 5 ods. 1) and the qualification rule for the camp medic (§ 5 ods. 2) are consistent with the act, or (c) whether the camp medic's duties in § 6, including reporting and keeping a health diary, have a statutory counterpart. These were not flagged without the text. Annex 1 (form of declaration) is only a download link; three rows of the annex 2 table and possibly details of annex 3 part B were shortened or absent in the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A094"
+ }
+}

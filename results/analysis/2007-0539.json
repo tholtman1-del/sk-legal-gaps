@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Health decree on protecting the population against optical radiation in the environment: definitions, measures for devices emitting optical radiation (lasers in consumer products, advertising and show equipment, intense pulsed light), limit values for obtrusive light from outdoor lighting and how to measure it.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. o) zákona č. 355/2007 Z. z. (now § 62 ods. 1 písm. o))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on limit values of optical radiation and requirements for the objectivisation of optical radiation in the environment.",
+   "notes": "Valid and still in force in renumbered form. Narrower than some sibling letters: it names limit values and objectivisation, not requirements on sources. §§ 5 and 6 fall squarely within it."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 2",
+   "regulation_quote": "Zdroje laserového žiarenia v ukazovadlách a v iných výrobkoch spotrebného priemyslu, ktoré by mohli spôsobiť poškodenie očí alebo pokožky a pri ktorých sa nepredpokladá zaškolenie o bezpečnosti pri používaní, musia spĺňať požiadavky na triedu 1M určené v príslušnej technickej norme,1) pričom na výrobku musí byť varovanie pred možnými rizikami.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 62 písm. o) zákona č. 355/2007 Z. z.",
+   "delegation_quote": "podrobnosti o limitných hodnotách optického žiarenia a požiadavkách na objektivizáciu optického žiarenia v životnom prostredí",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision sets a mandatory safety class for consumer products by reference to a technical standard and requires a warning on the product. The class requirement can partly be read as an emission limit, but the labelling duty, addressed in effect to manufacturers and sellers, is neither a limit value nor a requirement for objectivisation. It is a product requirement imposing an obligation outside the delegated subject (Art. 13(1)(a) and Art. 123 of the Constitution). The outcome depends on whether the act's own provisions on optical radiation impose such a duty, which were not supplied.",
+   "practical_consequence": "A trader sanctioned for selling unlabelled or higher-class laser pointers on the basis of this decree could contest the sanction; an administrative court could refer the provision to the Constitutional Court (Art. 144(2)). General product-safety law would still allow action against dangerous laser products, so the practical harm of losing the provision is limited.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The substantive provisions of Act 355/2007 on optical radiation (duties of users of sources) were not supplied, nor was product-safety legislation. § 3 ods. 1 and 3 and § 4 (protective measures, installation of advertising and show equipment, use of intense pulsed light devices) also go beyond stating limit values, but they were not flagged because they plausibly elaborate statutory duties of operators that could not be checked. The column headings of the table in § 5 ods. 1 appear garbled in the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A094"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree on protecting the population against electromagnetic fields from 0 Hz to 300 GHz: frequency ranges, exposure action values and rules for combined exposure (annex), and the objectivisation (assessment) of population exposure from sources, including before commissioning and at least every three years for sources of 4 W or more.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. n) zákona č. 355/2007 Z. z. (now § 62 ods. 1 písm. n))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on requirements for sources of electromagnetic radiation and on limits of population exposure to electromagnetic radiation in the environment.",
+   "notes": "Valid and still in force in renumbered form. The action values and frequency ranges fall within the exposure limits; periodic assessment of sources can be read as a requirement on sources, although, unlike letters m) and o), letter n) does not expressly mention objectivisation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 355/2007 on electromagnetic radiation sources and the duties of their operators were not supplied. It could not be checked whether the act itself imposes the duty to objectivise exposure that § 4 makes periodic (before commissioning, at least every three years and on changes); § 4 was not flagged for that reason, although letter n) does not expressly mention objectivisation. Point 2.2 of the annex and the formulas in point 2.1 are missing from the supplied text. The decree sets action values rather than using the act's term limits; whether that fully carries out the delegation is a question of under-implementation and was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A094"
+ }
+}

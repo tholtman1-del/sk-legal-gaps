@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Health decree on protecting health against physical load, psychological work load and sensory load at work: workplace and posture requirements, permissible physical and local muscular load, preventive measures, and methods and criteria for assessing psychological and sensory load (annexes 1 to 6).",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. s) zákona č. 355/2007 Z. z. (version 2007)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on health protection against physical load, psychological work load and sensory load at work.",
+   "notes": "Covered all three subjects when the decree was issued. In the current version of § 62 ods. 1 the matter is split: letter s) names only physical load and letter x) psychological work load; sensory load is no longer named."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 písm. i) a j), § 2 ods. 2, § 8, § 9 a príloha č. 6 (senzorická záťaž pri práci)",
+   "regulation_quote": "Na predchádzanie senzorickej záťaži pri práci sa vykonávajú technické, organizačné a iné opatrenia.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 62 ods. 1 písm. x) zákona č. 355/2007 Z. z. (current version)",
+   "delegation_quote": "x) podrobnosti o ochrane zdravia pred psychickou pracovnou záťažou",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The 2007 delegation expressly named \"senzorickou záťažou pri práci\" alongside physical and psychological load. The current § 62 ods. 1 delegates physical load in letter s) (\"podrobnosti o ochrane zdravia pred fyzickou záťažou pri práci\") and psychological work load in letter x); no listed item names sensory load. The decree's own § 2 treats sensory load as one form of psychological load, and annex 6 feeds it into the criteria of increased psychological load, so letter x) may be read to cover it. The deliberate separate naming in the original text, and its disappearance, argue that the self-standing sensory-load rules have lost their enabling basis.",
+   "practical_consequence": "Employers would still be inspected against § 8, § 9 and annex 6. An employer sanctioned on those rules could argue that the basis has fallen away; an administrative court could refer the question to the Constitutional Court (Art. 144(2)) or a qualified petitioner could file under Art. 130. A court might well save the rules as part of psychological work load; otherwise the sensory-load provisions would lose effect while physical and psychological load rules remain.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "This prompt supplies only the 2007 text of § 62 and reports the current one as reworded. The current wording of letters s) and x) of § 62 ods. 1 quoted above was taken from the 2026-08-01 text of Act 355/2007 supplied with other regulations in the same batch. The current text of § 38 of the act (employer duties on load at work) and any transitional provision of the amending act that narrowed the delegation were not supplied; either could preserve the sensory-load rules. Rows of the annex 3 table were omitted, and figures and downloadable forms were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A094"
+ }
+}

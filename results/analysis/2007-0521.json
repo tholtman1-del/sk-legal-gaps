@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree on sandpits for children's play: duties of the operator to clean, turn, rake and water the sand at least every two weeks in the season (1 March to 30 November) and to keep records, and maximum permissible levels of microbial and parasitic indicators in the sand.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. j) zákona č. 355/2007 Z. z. (now § 62 ods. 1 písm. j))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on requirements for sandpits (\"podrobnosti o požiadavkách na pieskoviská\").",
+   "notes": "Valid and renumbered in the current act. Cleaning, maintenance and contamination limits are details of requirements for sandpits."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 355/2007 on operators of sandpits were not supplied, so it could not be checked whether the act itself imposes the duties to maintain the sandpit and keep records that § 2(1) elaborates. The record-keeping duty was not flagged for that reason; it is an incident of the maintenance requirement. Separately, the explanatory cell in the § 3 table contains a drafting error (\"nesmie neobsahovať žiadne baktérie\"), whose intended meaning is clear from \"Negatívny nález\"; it is not an authority gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A094"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Health decree (consolidated, amended by 101/2019) on health requirements for physical-education and sports facilities: lighting, temperature and ventilation, surfaces and acoustics, changing rooms and sanitary facilities, a medical room in newly built specialised sports halls, and the particulars of the facility's operating rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 62 písm. g) zákona č. 355/2007 Z. z. (now § 62 ods. 1 písm. g))",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on requirements for physical-education and sports facilities (\"podrobnosti o požiadavkách na telovýchovno-športové zariadenia\").",
+   "notes": "Valid at issue and still in force in renumbered form; the 2019 amendment cites the same provision. Physical, spatial and hygiene requirements and the particulars of operating rules fall within it."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 3 (staffing of the medical room)",
+   "regulation_quote": "Uvedený priestor musí byť vybavený materiálno-technicky a personálne minimálne v rozsahu ambulancie telovýchovného lekárstva v súlade s osobitným predpisom2)",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 62 písm. g) zákona č. 355/2007 Z. z.",
+   "delegation_quote": "podrobnosti o požiadavkách na telovýchovno-športové zariadenia",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns details of public-health requirements on sports facilities. Requiring a medical room in a new specialised hall can be read as such a requirement, but requiring it to be staffed (with care by a doctor and a nurse) at least at the level of a sports-medicine outpatient clinic imposes on the builder or operator a standing duty to secure health professionals. That is a duty to provide health care rather than a detail of the facility's hygienic properties (Art. 13(1)(a) and Art. 123 of the Constitution). The footnoted Decree 428/2006 governs staffing of health-care facilities and does not itself extend to sports halls.",
+   "practical_consequence": "Operators of new specialised sports halls could contest sanctions or refusal of approval of operation based on the staffing requirement; an administrative court could refer the question to the Constitutional Court (Art. 144(2)) or a qualified petitioner could file under Art. 130. The likely result, if upheld, would be loss of effect of the staffing part only; the room and ventilation requirements would remain.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The substantive sections of Act 355/2007 on sports facilities and on operating rules were not supplied, so it could not be checked whether the act itself provides for medical cover in sports halls or for the operating rules whose particulars § 6 lists. Acts on health care and on sport, which might provide an independent basis for medical supervision, were not supplied either. The reference in § 2(5) to STN EN 12193 was treated as technical detail.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A094"
+ }
+}
