@@ -1,5 +1,14 @@
 [
  {
+  "id": "24/1993",
+  "index": 0,
+  "provision": "§ 2 and § 5",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "19930125"
+ },
+ {
   "id": "31/1993",
   "index": 0,
   "provision": "§ 19 ods. 2 (with § 9 ods. 1 písm. b) and § 18 ods. 1 písm. b))",
@@ -20,6 +29,15 @@
    "paragraf-10"
   ],
   "version": "20260817"
+ },
+ {
+  "id": "55/1993",
+  "index": 0,
+  "provision": "§ 1",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "19930311"
  },
  {
   "id": "76/1993",
@@ -166,6 +184,24 @@
   "status": "unchanged",
   "differing": [],
   "version": "19980401"
+ },
+ {
+  "id": "192/1998",
+  "index": 0,
+  "provision": "§ 1 ods. 1 and 4",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "19980701"
+ },
+ {
+  "id": "192/1998",
+  "index": 1,
+  "provision": "§ 4",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "19980701"
  },
  {
   "id": "366/1998",
@@ -980,6 +1016,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20060301"
+ },
+ {
+  "id": "52/2006",
+  "index": 0,
+  "provision": "§ 12 ods. 3",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20240101"
  },
  {
   "id": "54/2006",
@@ -2645,6 +2690,15 @@
   "version": "20190915"
  },
  {
+  "id": "400/2019",
+  "index": 0,
+  "provision": "§ 8 ods. 4 and 6",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20200101"
+ },
+ {
   "id": "444/2019",
   "index": 0,
   "provision": "§ 2 ods. 12 písm. c) and § 3 ods. 6 písm. c)",
@@ -2677,7 +2731,7 @@
   "id": "76/2020",
   "index": 0,
   "provision": "§ 4",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20210331"
@@ -2706,6 +2760,15 @@
   "version": "20230101"
  },
  {
+  "id": "131/2020",
+  "index": 0,
+  "provision": "§ 1 ods. 1 písm. a)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20220225"
+ },
+ {
   "id": "159/2020",
   "index": 0,
   "provision": "§ 3 and príloha č. 3 (zones C and D)",
@@ -2731,6 +2794,15 @@
   "status": "unchanged",
   "differing": [],
   "version": "20201015"
+ },
+ {
+  "id": "445/2020",
+  "index": 0,
+  "provision": "§ 1 písm. b) in part, § 4, § 5, § 8 (operator's duty to transmit data packages)",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20210701"
  },
  {
   "id": "24/2021",
@@ -3033,7 +3105,7 @@
   "id": "113/2023",
   "index": 0,
   "provision": "§ 1 ods. 3 písm. b)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20260101"
@@ -3042,7 +3114,7 @@
   "id": "113/2023",
   "index": 1,
   "provision": "§ 5 písm. b)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20260101"
@@ -3211,7 +3283,7 @@
   "id": "383/2023",
   "index": 0,
   "provision": "§ 5 písm. b)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20240509"
@@ -3415,7 +3487,7 @@
   "id": "160/2025",
   "index": 0,
   "provision": "§ 5 písm. a) druhý bod",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250701"

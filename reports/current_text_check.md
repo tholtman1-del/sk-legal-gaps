@@ -5,9 +5,9 @@ The analysis read each regulation as originally published. This compares each ch
 | Verdict | unchanged | changed | gone | not located |
 |---|---|---|---|---|
 | CONFIRMED | 73 | 5 | 3 | 0 |
-| WEAKENED | 219 | 36 | 4 | 2 |
+| WEAKENED | 230 | 36 | 4 | 2 |
 | REBUTTED | 32 | 3 | 1 | 0 |
-| unverified | 5 | 0 | 0 | 0 |
+| unverified | 2 | 0 | 0 | 0 |
 
 ## gone (8)
 
