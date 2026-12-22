@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree setting the minimum number of nursing-care beds in social services and child-protection facilities by self-governing region and the method of allocating them among health insurers.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7a ods. 4 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva (po dohode s Ministerstvom práce, sociálnych vecí a rodiny)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimálny počet lôžok na ošetrovateľskú starostlivosť v zariadeniach sociálnej pomoci a výpočet minimálneho počtu lôžok pre zdravotnú poisťovňu podľa podielu jej poistencov v samosprávnom kraji",
+   "notes": "Valid delegation in the version effective 2018-01-01; agreement of the labour ministry is recited in the opening formula. The bed numbers, allocation formula and annual reference date (§ 1 ods. 3) fall within it."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the 20180101 wording of § 7a ods. 4 was supplied for this regulation. The provision has since been reworded (as far as is known from other material, to require the numbers to be set per budget year, with a yearly increase and publication by 30 June), and it was not examined whether transitional provisions or later decrees have superseded this decree, which contains no budget year. The definition of 'zariadenie sociálnej pomoci', on which the decree's reference to social services and child-protection facilities depends, was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A112"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree (consolidated 2008) listing the contents and annexes of applications for prior consent of the Health Care Surveillance Authority (acquisition of holdings in a health insurer, capital reduction, election/appointment of officers, merger, division, return of licence, sale or contribution of the enterprise, loans).",
+ "basis_assessment": [
+  {
+   "citation": "§ 42 ods. 3 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Náležitosti žiadosti o vydanie predchádzajúceho súhlasu úradu podľa § 42 ods. 1",
+   "notes": "Valid delegation to the issuer in all supplied versions; also cited by amendments 560/2005 and 424/2008."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 13 of Act 581/2004 (the list of acts requiring prior consent and the conditions for granting it) was not supplied, so it could not be checked whether individual document requirements (e.g. § 1 ods. 1 písm. b) bod 6, the written undertaking of a foreign supervisory authority, or § 6b on loans) correspond to statutory conditions; they were treated as application contents within § 42 ods. 3. Current § 42 ods. 2 (one application per proposed person) is not contradicted by the generic plural wording of § 3. § 4 ods. 3 písm. g) appears to contain a drafting error, not an authority gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A112"
+ }
+}

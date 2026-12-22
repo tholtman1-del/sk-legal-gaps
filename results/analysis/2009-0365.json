@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Health decree designating which medicines and medical devices a health insurer may procure from manufacturers or wholesalers, including price thresholds.",
+ "basis_assessment": [
+  {
+   "citation": "§ 6 ods. 12 písm. b) zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Lieky (bod 1) a zdravotnícke pomôcky (bod 2), ktoré môže zdravotná poisťovňa obstarať",
+   "notes": "Valid delegation when issued. Renumbered to § 6 ods. 6 písm. b) in the current act; the delegation survives. The price thresholds in §§ 2 and 4 are criteria for designating the medicines and devices and stay within it."
+  }
+ ],
+ "findings": [],
+ "limitations": "The current wording of § 6 ods. 6 písm. b) was available only as extracted enabling clauses in other material; it now refers to human medicines and delivery through a pharmacy care provider, which the decree does not contradict. Acts 140/1998 and 577/2004 (categorisation lists, ministry-authorised unregistered medicines) were not supplied; references to repealed Act 140/1998 are outdated references, not an authority gap. Whether § 1 (\"registrované humánne lieky\" including ministry-permitted medicines) is consistent with current medicines legislation was not examined beyond the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A112"
+ }
+}

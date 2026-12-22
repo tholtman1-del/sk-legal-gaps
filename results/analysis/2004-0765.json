@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Health decree (consolidated 2023) setting the fees for acts of the Health Care Surveillance Authority: insurer licence applications and changes, prior consents, recovery plans, portfolio transfers, replacement decisions, and a fee for a permit to operate an emergency medical service ambulance.",
+ "basis_assessment": [
+  {
+   "citation": "§ 31 ods. 4 zákona č. 581/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo zdravotníctva",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Výšku úhrady za úkony Úradu podľa § 31 ods. 1",
+   "notes": "Valid delegation, limited to the acts listed in § 31 ods. 1; in the current version these are applications/proposals and replacement decisions under Act 581/2004, payable as fixed amounts."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Príloha, Položka 4",
+   "regulation_quote": "Vydanie povolenia na prevádzkovanie ambulancie záchrannej zdravotnej služby....................................................................................98 eur.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 31 ods. 4 v spojení s § 31 ods. 1 zákona č. 581/2004 Z. z.",
+   "delegation_quote": "Výšku úhrady za úkony podľa odseku 1 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva. (§ 31 ods. 1 písm. a): „podanie žiadosti o vydanie povolenia (§ 37)“)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers only the fees for the acts listed in § 31 ods. 1. None of the supplied versions of § 31 ods. 1 (2004, 2005, current) lists a permit to operate an emergency medical service ambulance; the only permit mentioned is the public health insurance licence under § 37 (and its change under § 38). Item 4 is also left out of the replacement-decision item 7 ('podľa položiek 1 až 3, 5 a 6'), which suggests it belongs to a different regime. An intermediate version of § 31 not supplied may have covered it when it was inserted; under the law in force today it has no counterpart in § 31 ods. 1.",
+   "practical_consequence": "If the fee were still demanded, an applicant for an ambulance permit could dispute it (a payment obligation without statutory basis, Art. 13 ods. 1 and Art. 59 ods. 2 Constitution) and a court could refer it under Art. 144 ods. 2. Most likely the item is obsolete and not applied, so the practical effect is negligible and it should be repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Intermediate versions of § 31 ods. 1 of Act 581/2004 (between 2005 and today) and the legislation on emergency medical service permits (Acts 578/2004 and 579/2004, including which body issues them and whether a fee is provided there or in the administrative fees act) were not supplied. No fee item for consents under § 13 ods. 1 písm. g) and h) appears; that is an omission, not an authority gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A112"
+ }
+}
