@@ -34,13 +34,17 @@ def collect(data: Path) -> list[dict]:
         if (data / "lint.json").exists() else {}
     analyses = _load_dir(data / "analysis") if (data / "analysis").exists() else {}
     verifs = _load_dir(data / "verify") if (data / "verify").exists() else {}
+    rechecks = _load_dir(data / "recheck") if (data / "recheck").exists() else {}
     current = _current_text()
     rows = []
     for rid, a in analyses.items():
         if "_error" in a:
             continue
         verdicts = {v["finding_index"]: v for v in verifs.get(rid, {}).get("verdicts", [])}
-        for i, f in enumerate(a.get("findings", [])):
+        # a re-check on the repaired text replaces the verdicts and may add findings (not yet verified)
+        recheck = rechecks.get(rid, {})
+        verdicts.update({v["finding_index"]: v for v in recheck.get("verdicts", [])})
+        for i, f in enumerate(a.get("findings", []) + recheck.get("new_findings", [])):
             v = verdicts.get(i)
             gap = (v or {}).get("revised_gap_type") or f["gap_type"]
             rows.append({

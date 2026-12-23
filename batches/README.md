@@ -8,7 +8,8 @@ file per regulation (`<year>-<number>.txt`, the exact text the API pipeline woul
 ## Protocol for a session working on batch `<ID>`
 
 1. Read `batches/ANALYST.md` (for `A…` batches) or `batches/VERIFIER.md` (for `V…` batches) once.
-   It is the system prompt of that stage and ends with the JSON schema of the answer.
+   For `R…` (re-check) batches it is `batches/RECHECKER.md`. It is the system prompt of that stage
+   and ends with the JSON schema of the answer.
 2. Open `batches/<stage>/<ID>/TASK.md`. For each prompt file, in order:
    * skip it if `results/<stage>/<same name>.json` already exists;
    * read the whole prompt file and do the work it describes, using only the material supplied

@@ -176,6 +176,24 @@ VERIFY_SCHEMA = _obj({
     })},
 })
 
+RECHECKER_SYSTEM = VERIFIER_SYSTEM + """
+# This is a re-check
+
+The first analysis of this regulation saw an incomplete text: the parser had dropped parts of the
+regulation or of the cited acts. The prompt now carries the repaired text. The earlier findings are
+listed without any earlier verdict; judge each one afresh on the full material, as above.
+
+Then look for gaps the first reviewer could have missed because text was missing, and report them in
+`new_findings` (the same standard: precision over recall, usually an empty list). Do not repeat an
+earlier finding there. Say in `limitations` what the material still cannot settle.
+"""
+
+RECHECK_SCHEMA = _obj({
+    "verdicts": VERIFY_SCHEMA["properties"]["verdicts"],
+    "new_findings": ANALYSIS_SCHEMA["properties"]["findings"],
+    "limitations": _STR,
+})
+
 
 # --------------------------------------------------------------------------------------
 # Rendering a record as model input

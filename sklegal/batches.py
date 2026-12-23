@@ -15,6 +15,7 @@ Layout:
 
 from __future__ import annotations
 
+import csv
 import json
 import shutil
 from pathlib import Path
@@ -24,7 +25,8 @@ from .currency import current_record, current_text_stems, wording_note
 from .parse import _doc, container_paragraf, element_text, find_back_references, find_element
 from .slovlex import SlovLex
 
-STAGES = {"analysis": ("A", "ANALYST.md"), "verify": ("V", "VERIFIER.md")}
+STAGES = {"analysis": ("A", "ANALYST.md"), "verify": ("V", "VERIFIER.md"),
+          "recheck": ("R", "RECHECKER.md")}
 
 
 def stem(rid: str) -> str:
@@ -79,8 +81,9 @@ def validate(obj, schema: dict, path: str = "$") -> list[str]:
 
 
 def check_result(stage: str, obj: dict, n_findings: int | None = None) -> list[str]:
-    errs = validate(obj, llm.ANALYSIS_SCHEMA if stage == "analysis" else llm.VERIFY_SCHEMA)
-    if stage == "verify" and not errs and n_findings is not None:
+    schema = {"analysis": llm.ANALYSIS_SCHEMA, "verify": llm.VERIFY_SCHEMA, "recheck": llm.RECHECK_SCHEMA}[stage]
+    errs = validate(obj, schema)
+    if stage != "analysis" and not errs and n_findings is not None:
         got = sorted(v["finding_index"] for v in obj["verdicts"])
         if got != list(range(n_findings)):
             errs.append(f"$.verdicts: finding_index values {got}, expected 0..{n_findings - 1}, one each")
@@ -191,6 +194,31 @@ def make(stage: str, data: Path, root: Path = Path("."), max_chars: int = 900_00
             key = (group != "flagged", -lx.get("score", 0) if group == "flagged" else 0,
                    lx.get("area", "other"), first_act, r["year"], r["num"])
             items.append((key, (s, text, group)))
+    elif stage == "recheck":  # analyses with findings whose prompt lacked text (parser fix)
+        on_current = current_text_stems(root)
+        with (root / "reports" / "parser_fix_affected.tsv").open(encoding="utf-8") as fh:
+            affected = list(csv.DictReader(fh, delimiter="\t"))
+        for row in affected:
+            s = row["regulation"]
+            if s in done or s in queued or not int(row["findings"] or 0) or rid_of(s) not in recs:
+                continue
+            res = json.loads((root / "results" / "analysis" / f"{s}.json").read_text(encoding="utf-8"))
+            findings = res["findings"]
+            rec, note = recs[rid_of(s)], ""
+            if s in on_current:  # same text basis as the analysis being re-checked
+                rec = current_record(rec, sl) or add_full_sections(rec, sl)
+            else:
+                rec = add_full_sections(rec, sl)
+                note = wording_note(sl, *(int(x) for x in s.split("-")), findings)
+            listed = "\n\n".join(f"### Finding {i}\n{json.dumps(f, ensure_ascii=False, indent=1)}"
+                                  for i, f in enumerate(findings))
+            text = (llm.render_record(add_back_references(rec, sl)) + note
+                    + f"\n\n<candidate_findings>\n{listed}\n</candidate_findings>\n\n"
+                    "Return one verdict per earlier finding, using its index, then any new findings.")
+            # statute text missing first, then confirmed findings, then the most text missing
+            key = (int(row["statute_chars_missing"] or 0) <= 40, not int(row["confirmed"] or 0),
+                   -int(row["body_chars_missing"] or 0), s)
+            items.append((key, (s, text, "all")))
     else:  # verify: analyses with findings and no verdicts yet
         ana_dirs = [root / "results" / "analysis", data / "analysis"]
         seen = set()
@@ -274,7 +302,8 @@ file per regulation (`<year>-<number>.txt`, the exact text the API pipeline woul
 ## Protocol for a session working on batch `<ID>`
 
 1. Read `batches/ANALYST.md` (for `A…` batches) or `batches/VERIFIER.md` (for `V…` batches) once.
-   It is the system prompt of that stage and ends with the JSON schema of the answer.
+   For `R…` (re-check) batches it is `batches/RECHECKER.md`. It is the system prompt of that stage
+   and ends with the JSON schema of the answer.
 2. Open `batches/<stage>/<ID>/TASK.md`. For each prompt file, in order:
    * skip it if `results/<stage>/<same name>.json` already exists;
    * read the whole prompt file and do the work it describes, using only the material supplied
@@ -312,6 +341,8 @@ def write_guides(bdir: Path) -> None:
          "Analyse this regulation as instructed and return the JSON result."),
         ("VERIFIER.md", llm.VERIFIER_SYSTEM, llm.VERIFY_SCHEMA,
          "Return one verdict per finding, using its index (`finding_index` 0, 1, …)."),
+        ("RECHECKER.md", llm.RECHECKER_SYSTEM, llm.RECHECK_SCHEMA,
+         "Return one verdict per earlier finding, using its index, then any new findings."),
     ):
         (bdir / name).write_text(
             f"<!-- generated from sklegal/llm.py by `sklegal batches make`; do not edit -->\n\n{system}\n"
@@ -353,7 +384,7 @@ def check(bid: str, root: Path = Path("."), data: Path = Path("data")) -> dict:
         except json.JSONDecodeError as e:
             out["errors"][s] = [f"not valid JSON: {e}"]
             continue
-        errs = check_result(stage, obj, _n_findings(root, data, s) if stage == "verify" else None)
+        errs = check_result(stage, obj, _n_findings(root, data, s) if stage != "analysis" else None)
         if errs:
             out["errors"][s] = errs
         else:
@@ -372,8 +403,8 @@ def status(root: Path = Path("."), data: Path = Path("data")) -> list[tuple[str,
 def import_results(root: Path = Path("."), data: Path = Path("data")) -> dict[str, int]:
     """Copy valid session results into data/<stage>/ (never over an existing API result unless it
     came from a session too)."""
-    counts = {"analysis": 0, "verify": 0, "invalid": 0}
-    for stage in ("analysis", "verify"):
+    counts = {"analysis": 0, "verify": 0, "recheck": 0, "invalid": 0}
+    for stage in STAGES:
         src = root / "results" / stage
         if not src.exists():
             continue
@@ -381,7 +412,7 @@ def import_results(root: Path = Path("."), data: Path = Path("data")) -> dict[st
         dst.mkdir(parents=True, exist_ok=True)
         for p in sorted(src.glob("*.json")):
             obj = json.loads(p.read_text(encoding="utf-8"))
-            n = _n_findings(root, data, p.stem) if stage == "verify" else None
+            n = _n_findings(root, data, p.stem) if stage != "analysis" else None
             if check_result(stage, obj, n):
                 counts["invalid"] += 1
                 continue
