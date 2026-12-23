@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation (consolidated as amended up to 199/2021) transposing Directive 2009/45/EC: safety requirements, sea-area classes, inspections and certificates for passenger ships of 24 m or more and high-speed passenger craft under the Slovak flag on domestic voyages in EU/EEA states.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of transport, within the limits of § 2 ods. 2.",
+   "notes": "Valid approximation power for the original regulation and for amendments 452/2010, 16/2017, 14/2019 and 199/2021, which name the same provision. § 3 ods. 2 of the same act lets the ministry set details by generally binding regulation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 2009/45/EC, Act 435/2000 Z. z. and the international conventions and resolutions incorporated by reference were not supplied. § 5 ods. 3 písm. c) requires existing class C and D ships to meet, where the named instruments do not apply, requirements 'ustanovené' by the transport ministry without naming a legal form. It was read as referring to a generally binding regulation under § 3 ods. 2 of Act 19/2002 (or to flag-state rules as the directive contemplates) and is not reported; if the ministry set such requirements informally, their binding force would be questionable under Art. 123 Constitution. Whether such requirements were ever issued is unknown. The statutory basis for the ministry's inspection, certification and authorisation tasks (§§ 8 and 9) was not checked against Act 435/2000. Act 19/2002 is supplied only in the version of 1 January 2006; its lead-in still refers to the Association Agreement, which affects all approximation regulations of this period alike and was not treated as a gap specific to this one.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A157"
+ }
+}

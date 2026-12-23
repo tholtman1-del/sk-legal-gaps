@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 2007/38/EC: retrofitting of class IV and V mirrors (or equivalent devices) on registered N2 and N3 goods vehicles by 31 March 2009, exemptions, and proof and consequences at roadworthiness tests.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of transport, within the limits of § 2 ods. 2.",
+   "notes": "Valid approximation power (cited as amended by Act 207/2002). Vehicle safety equipment is transport and technical requirements; duties on operators are permitted by Art. 13(1)(c) with Art. 120(2) Constitution."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 725/2004 Z. z., Government regulation 155/2006 Z. z. and Directive 2007/38/EC were not supplied. It was not checked whether the test outcomes set in § 3 ods. 2 and 3 (limited result; 'dočasne spôsobilé') match the evaluation categories of Act 725/2004, or whether the ministry's power to decide on exemptions under § 2 ods. 3 is covered by §§ 99 and 111 of that act as footnote 4 indicates. Act 19/2002 is supplied only in the version of 1 January 2006; its lead-in still refers to the Association Agreement, which affects all approximation regulations of this period alike and was not treated as a gap specific to this one.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A157"
+ }
+}
