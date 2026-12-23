@@ -236,4 +236,4 @@ session than the analyst), then `sklegal report`. `sklegal batches status` shows
 
 ## Public dashboard
 
-`python3 dashboard/export.py <outdir>` writes the dashboard's CSV files from the current results, leaving out findings with high harm potential. `dashboard/page.html` is the page, `dashboard/kluc.csv` the hand-written summaries of the key findings.
+`python3 dashboard/export.py <outdir>` writes the dashboard's CSV files and `zistenia.xml` (every finding with its details) from the current results, leaving out findings with high harm potential. `dashboard/page.html` is the page, `dashboard/harky.json` the hand-written Slovak sheets for the findings offered to a reviewer. The export stops if the sheets no longer match that short list.

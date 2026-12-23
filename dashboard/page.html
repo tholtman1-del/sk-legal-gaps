@@ -25,9 +25,6 @@
   .sk-hrow { display: grid; grid-template-columns: minmax(0, 1fr) 3em; gap: var(--cds-gap-xs) var(--cds-gap-sm); align-items: center; }
   .sk-hrow .sk-hlabel { grid-column: 1 / -1; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
   .sk-hrow .sk-hcount { text-align: right; font-variant-numeric: tabular-nums; }
-  .sk-key { display: grid; gap: var(--cds-gap-md); min-height: 200px; }
-  .sk-key-head { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-sm); align-items: baseline; margin-bottom: var(--cds-gap-xs); }
-  .sk-key-id { font-weight: var(--cds-font-weight-medium); }
   .sk-pill { display: inline-block; font-size: var(--cds-font-size-caption); padding: 1px 8px; border-radius: 999px; border: 1px solid var(--color-border-line); white-space: nowrap; }
   .sk-pill[data-v="Potvrdené"] { color: var(--color-bad); border-color: var(--color-bad); }
   .sk-pill[data-v="Oslabené"] { color: var(--color-warn); border-color: var(--color-warn); }
@@ -44,6 +41,12 @@
   .sk a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
   .sk-links { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-sm); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-xs); }
   .sk-srccell { display: grid; gap: 2px; min-width: 150px; }
+  .sk-sheets { display: grid; gap: var(--cds-gap-sm); min-height: 200px; }
+  .sk-sheet > summary { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-sm); align-items: baseline; }
+  .sk-sheet h4 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-md) 0 var(--cds-gap-xs); }
+  .sk-sheet blockquote { margin: 0 0 var(--cds-gap-xs); padding: var(--cds-pad-xs) 0 var(--cds-pad-xs) var(--cds-pad-md); border-left: 3px solid var(--color-border-line); line-height: 1.55; }
+  .sk-sheet ul { margin: 0; padding-left: 1.3em; line-height: 1.55; }
+  .sk-note-small { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
 </style>
 
 <div class="sk" data-read lang="sk">
@@ -51,6 +54,29 @@
     <h1>Medzery v zákonnom základe slovenských vykonávacích predpisov</h1>
     <p class="sk-lead">Analýza modelom je hotová pre <b class="sk-num" data-draw="lead-hotovo" data-source="postup" data-field="hotovo" data-where="krok=4. Analýza modelom">—</b> z <b class="sk-num" data-draw="lead-spolu" data-source="postup" data-field="spolu" data-where="krok=4. Analýza modelom">—</b> predpisov v platnosti (bez novelizácií). Z <b class="sk-num" data-draw="lead-zistenia" data-source="pocet_zisteni">—</b> doterajších zistení obstálo po kritickom overení <b class="sk-num" data-draw="lead-potvrdene" data-source="verdikty" data-field="pocet" data-where="verdikt=Potvrdené">—</b>.</p>
   </header>
+
+  <section id="pre-recenzenta">
+    <h2>Pre recenzenta</h2>
+    <div class="sk-card">
+      <p>Prosíme o odborné posúdenie zistení vo výbere nižšie. Pri každom stačí odpoveď <b>áno</b> (medzera existuje), <b>nie</b> (s dôvodom) alebo <b>neviem</b> (čo na posúdenie chýba).</p>
+      <ul class="sk-steps">
+        <li>Všetko vytvoril model AI. Žiadne zistenie zatiaľ neposúdil človek a nevieme, aký podiel je chybný.</li>
+        <li>„Potvrdené“ znamená, že zistenie obstálo proti obrane, ktorú zostavila druhá relácia toho istého modelu. Nie je to nezávislá kontrola.</li>
+        <li>Výber: potvrdené, stredná možná škoda, predpis v platnosti, dotknuté znenie sa nezmenilo. Je to filter, nie poradie dôležitosti.</li>
+        <li>Model mal len podklady zo Slov-Lexu, ktoré dostal. Právo EÚ, niektoré ustanovenia zákonov a mnohé prílohy chýbali.</li>
+        <li>Zistenia s vysokou možnou škodou tu ani v súbore nie sú; patria najprv súkromne príslušnému orgánu.</li>
+      </ul>
+      <p style="margin-top:var(--cds-gap-md)">Súbor XML obsahuje všetky zistenia s podrobnosťami: citáty, rozbor, obranu, body na overenie, odkazy a prázdne pole na váš posudok. Rozbor a obrana sú v ňom v angličtine, hárky výberu aj po slovensky.</p>
+      <div data-draw="stiahnut" data-source="xml"></div>
+      <p class="sk-muted">Ak nevidíte údaje alebo tlačidlo, prihláste sa do claude.ai.</p>
+    </div>
+  </section>
+
+  <section id="vyber">
+    <h2>Výber na posúdenie</h2>
+    <p class="sk-muted">Kliknutím hárok rozbalíte. Citáty sú zo Slov-Lexu, miestami skrátené. Pred použitím si ich overte na odkazoch.</p>
+    <div class="sk-sheets" data-draw="harky" data-source="harky"></div>
+  </section>
 
   <section id="o-projekte">
     <h2>O čo ide</h2>
@@ -114,12 +140,6 @@
     </div>
   </section>
 
-  <section id="hlavne-zistenia">
-    <h2>Hlavné zistenia</h2>
-    <p class="sk-muted">Stručné zhrnutia najzávažnejších zistení. Nie sú to právne závery: pred zverejnením ich musí posúdiť odborník na verejné právo.</p>
-    <div class="sk-key" data-draw="kluc" data-source="kluc"></div>
-  </section>
-
   <section id="vsetky-zistenia">
     <h2>Všetky zistenia</h2>
     <div class="sk-filter">
@@ -133,7 +153,7 @@
       </select>
       <span class="sk-muted">Zobrazené: <span class="sk-num" data-draw="zobrazene">—</span></span>
     </div>
-    <p class="sk-muted">Číslo predpisu vedie na vyhlásené znenie, ktoré sa analyzovalo. „Posledné znenie“ je najnovšia konsolidovaná verzia. Odkazy so znakom § vedú na splnomocnenie citované v predpise, v znení platnom pri jeho vydaní.</p>
+    <p class="sk-muted">Číslo predpisu vedie na vyhlásené znenie, „posledné znenie“ na najnovšiu konsolidovanú verziu. Staršie analýzy čítali vyhlásené znenie, neskoršie konsolidované. Odkazy so znakom § vedú na splnomocnenie citované v predpise, v znení platnom pri jeho vydaní.</p>
     <div class="sk-tablewrap">
       <table class="sk-table" data-source="zistenia" data-row-key="id">
         <thead><tr>
@@ -290,38 +310,74 @@
 </script>
 
 <script>
-  // Key findings cards
-  dash.draw('kluc', (el) => {
-    const d = dash.data('kluc');
+  // Sheets for the reviewer; keep the open ones open across redraws
+  window.skOpen = window.skOpen || new Set();
+  dash.draw('harky', (el) => {
+    const d = dash.data('harky');
     el.replaceChildren();
-    if (d.status === 'error') { const p = document.createElement('p'); p.className = 'sk-error'; p.textContent = 'Hlavné zistenia sa nepodarilo načítať.'; el.append(p); return; }
+    if (d.status === 'error') { const p = document.createElement('p'); p.className = 'sk-error'; p.textContent = 'Hárky sa nepodarilo načítať.'; el.append(p); return; }
     if (d.status !== 'ok') return;
     d.data.forEach((r, i) => {
-      const card = document.createElement('article'); card.className = 'sk-card';
-      const head = document.createElement('div'); head.className = 'sk-key-head';
-      const id = document.createElement('span'); id.className = 'sk-key-id';
-      id.dataset.source = 'kluc'; id.dataset.field = 'predpis'; id.dataset.row = String(i); id.textContent = r.predpis;
-      const prov = document.createElement('span'); prov.className = 'sk-muted';
-      prov.dataset.source = 'kluc'; prov.dataset.field = 'ustanovenie'; prov.dataset.row = String(i); prov.textContent = r.ustanovenie;
-      const pill = document.createElement('span'); pill.className = 'sk-pill'; pill.dataset.v = r.verdikt;
-      pill.dataset.source = 'kluc'; pill.dataset.field = 'verdikt'; pill.dataset.row = String(i); pill.textContent = r.verdikt;
-      const typ = document.createElement('span'); typ.className = 'sk-pill';
-      typ.dataset.source = 'kluc'; typ.dataset.field = 'typ'; typ.dataset.row = String(i); typ.textContent = r.typ;
-      head.append(id, prov, pill, typ);
-      const name = document.createElement('div'); name.className = 'sk-muted'; name.style.marginBottom = 'var(--cds-gap-xs)';
-      name.dataset.source = 'kluc'; name.dataset.field = 'nazov'; name.dataset.row = String(i); name.textContent = r.nazov;
-      const txt = document.createElement('p'); txt.style.margin = '0';
-      txt.dataset.source = 'kluc'; txt.dataset.field = 'popis'; txt.dataset.row = String(i); txt.textContent = r.popis;
-      card.append(head, name, txt);
-      if (r.dodatok) {
-        const more = document.createElement('p'); more.style.margin = 'var(--cds-gap-xs) 0 0';
-        more.dataset.source = 'kluc'; more.dataset.field = 'dodatok'; more.dataset.row = String(i); more.textContent = r.dodatok;
-        card.append(more);
-      }
+      const card = document.createElement('details'); card.className = 'sk-card sk-sheet';
+      card.open = window.skOpen.has(r.cislo);
+      card.addEventListener('toggle', () => { if (card.open) window.skOpen.add(r.cislo); else window.skOpen.delete(r.cislo); });
+      const mark = (node, field) => { node.dataset.source = 'harky'; node.dataset.field = field; node.dataset.row = String(i); node.textContent = r[field]; return node; };
+      const make = (tag, field, cls) => { const n = document.createElement(tag); if (cls) n.className = cls; return mark(n, field); };
+      const title = (text) => { const h = document.createElement('h4'); h.textContent = text; return h; };
+      const sum = document.createElement('summary');
+      const no = document.createElement('span'); no.textContent = `${r.cislo}.`;
+      sum.append(no, make('span', 'predpis'), make('span', 'kratko'), make('span', 'typ', 'sk-pill'));
+      const prov = document.createElement('p'); prov.className = 'sk-muted'; prov.style.marginTop = 'var(--cds-gap-sm)';
+      prov.append(make('span', 'ustanovenie'), ' · ', make('span', 'nazov'));
+      const list = document.createElement('ul');
+      for (const item of String(r.overit || '').split(' ;; ').filter(Boolean)) { const li = document.createElement('li'); li.textContent = item; list.append(li); }
+      const law = title('Čo hovorí zákon: '); law.append(make('span', 'zakon'));
       const links = document.createElement('div'); links.className = 'sk-links';
       links.append(...window.skLinks(r.odkazy), ...window.skFold(window.skLinks(r.zaklad)));
-      card.append(links); el.append(card);
+      card.append(sum, prov,
+        title('Čo je sporné'), make('p', 'problem'),
+        title('Z predpisu'), make('blockquote', 'predpis_hovori'), make('p', 'znenie', 'sk-muted'),
+        law, make('blockquote', 'zakon_hovori'),
+        title('Najlepšia obrana'), make('p', 'obrana'),
+        title('Čo treba overiť'), list,
+        title('Možný dôsledok'), make('p', 'dosledok'), links);
+      el.append(card);
     });
+  });
+
+  // XML download: the capability takes no .xml, so the file is wrapped in a zip
+  window.skZip = (name, bytes) => {
+    let crc = 0xffffffff;
+    const table = Array.from({length: 256}, (_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; return c >>> 0; });
+    for (const b of bytes) crc = table[(crc ^ b) & 255] ^ (crc >>> 8);
+    crc = (crc ^ 0xffffffff) >>> 0;
+    const file = new TextEncoder().encode(name);
+    const record = (size, fields) => { const v = new DataView(new ArrayBuffer(size)); for (const [at, len, val] of fields) { if (len === 4) v.setUint32(at, val, true); else v.setUint16(at, val, true); } return new Uint8Array(v.buffer); };
+    const n = bytes.length, m = file.length;
+    const local = record(30, [[0,4,0x04034b50],[4,2,20],[12,2,0x21],[14,4,crc],[18,4,n],[22,4,n],[26,2,m]]);
+    const central = record(46, [[0,4,0x02014b50],[4,2,20],[6,2,20],[14,2,0x21],[16,4,crc],[20,4,n],[24,4,n],[28,2,m]]);
+    const end = record(22, [[0,4,0x06054b50],[8,2,1],[10,2,1],[12,4,46 + m],[16,4,30 + m + n]]);
+    return new Blob([local, file, bytes, central, file, end]);
+  };
+  dash.draw('stiahnut', (el) => {
+    const d = dash.data('xml');
+    el.replaceChildren();
+    const button = document.createElement('button'); button.type = 'button'; button.className = 'dash-select';
+    const msg = document.createElement('span'); msg.className = 'sk-muted'; msg.style.marginLeft = 'var(--cds-gap-sm)';
+    const ready = d.status === 'ok' && typeof d.data === 'string';
+    button.disabled = !ready;
+    button.textContent = ready ? 'Stiahnuť XML (v ZIP)' : d.status === 'loading' ? 'Súbor sa pripravuje…' : 'Súbor nie je dostupný';
+    button.onclick = async () => {
+      msg.textContent = '';
+      const downloads = await claude.use('downloads');
+      if (!downloads) { msg.textContent = 'V tomto zobrazení sa sťahovať nedá.'; return; }
+      try {
+        await downloads.save({filename: 'zistenia-xml.zip', data: window.skZip('zistenia.xml', new TextEncoder().encode(d.data))});
+      } catch (e) {
+        if (e.code !== 'declined') msg.textContent = 'Sťahovanie sa nepodarilo, skúste to znova.';
+      }
+    };
+    el.append(button, msg);
   });
 
   // All findings table
@@ -349,7 +405,8 @@
       src.append(...window.skFold(window.skLinks(r.zaklad)));
       tr.insertCell().append(src);
       tr.insertCell().textContent = r.oblast;
-      tr.insertCell().textContent = r.ustanovenie;
+      const cp = tr.insertCell(); cp.textContent = r.ustanovenie;
+      if (r.poznamka) { const n = document.createElement('div'); n.className = 'sk-note-small'; n.textContent = r.poznamka; cp.append(n); }
       tr.insertCell().textContent = r.typ;
       const cv = tr.insertCell(); cv.className = 'sk-nw';
       const pill = document.createElement('span'); pill.className = 'sk-pill'; pill.dataset.v = r.verdikt; pill.textContent = r.verdikt; cv.append(pill);
