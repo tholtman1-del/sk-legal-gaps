@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R035"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 6 ods. 8 a 9",
+   "regulation_quote": "vyplatená kompenzačná platba sa uhradí príslušnému regulovanému subjektu tým regulovaným subjektom, ktorý nedodržanie štandardu kvality zapríčiní. ... Náhradu nákladov za vyplatenú kompenzačnú platbu podľa odseku 8 je možné si uplatniť do 30 dní od jej vyplatenia.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 40 ods. 2 písm. g) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "g) spôsob a podmienky vyplatenia kompenzačnej platby.",
+   "uncited_basis_that_would_cover_it": "None found in the supplied material. § 22 of Act 250/2012, which is not supplied, could contain a right of recourse between regulated entities.",
+   "explanation": "The delegation covers quality standards, their level, and the amount and payment of the compensation due for not meeting them. § 6 ods. 8 goes further: it creates a separate reimbursement claim between two undertakings (a heat supplier and a regulated entity in electricity, gas or water that bought the heat), with an invoice due within 30 days, and § 6 ods. 9 allows the claim to be made only within 30 days of payment. That is a private-law recourse obligation and a short time limit for asserting a claim, neither of which is a way or condition of paying the compensation to the customer.",
+   "practical_consequence": "A regulated entity can be billed for another undertaking's compensation payments on the basis of the decree alone, and an entity that paid may be told its claim is lost after 30 days.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "NOT READ: annexes 1, 2 and 3 (recording tables, calculation of the achieved level, overview of payments) are only \"Prevziať prílohu\" placeholders. § 22 of Act 250/2012, Act 657/2004, decree 152/2005 and the Commercial Code were not supplied. It therefore cannot be verified whether § 22 already provides for recourse between regulated entities (which would remove the finding), lists the exemptions in § 4 of the decree, or imposes the reporting to the Office in § 8 ods. 6; whether the 30-day limit in § 6 ods. 9 conflicts with a statutory limitation period; or whether the duty in § 3 písm. a) to pass on notices of water, electricity and gas interruptions fits a heat quality standard. The last three were not reported."
+}

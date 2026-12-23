@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R033"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the two passages that the prompt itself marks as omitted (\"TEXT SKRÁTENÝ\": 8624 characters inside § 9 of Act 106/2004, version 20140301, and the following versions; 17919 characters inside the text of Act 381/2013), because they were not supplied. The version of § 9 ods. 14 and § 9b in force on 1 December 2024 (when § 3b took effect) was not supplied; § 3b was assessed as a rule on stamp dimensions under \"rozmer\". The texts of amending decrees 77/2017, 130/2019, 443/2020 and 267/2024 were not supplied separately. The last sentence of § 1 ods. 3 (identification number or 2D code must stay intact after the pack is opened) also affects how stamps are affixed; it was read as a permissible stamp-design requirement under \"náležitosti ... a vyhotovenie\" read with § 9 ods. 9, but a specialist could argue it goes beyond the statute, which for opening protects only the part showing the cigarette price."
+}

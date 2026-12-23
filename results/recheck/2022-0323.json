@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R034"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: 209 rows of the table of technical service lives in annex 1, which the prompt marks \"TABUĽKA SKRÁTENÁ\"; annexes 2 to 14 and 16 to 19, which appear only as \"Prevziať prílohu\" placeholders (no annex 15 is listed); and several formulas that are missing from the prompt after \"podľa vzorca\" (§ 5 ods. 2 and 3, § 8 to § 11). Act 250/2012 § 11, § 14 and § 17 and Act 442/2002 were not supplied, so it cannot be verified (a) that connection to the public sewer (§ 12) is a regulated activity under the Act, (b) whether the Act itself provides for continued use of earlier prices until a new decision (§ 17 ods. 2 of the decree), or (c) whether it limits the refund period, meter reading or municipal attachments in § 13 and § 14 ods. 4; these were treated as covered by § 40 ods. 1 písm. a), c), d), i) and k). Footnotes 22a and 22b have no visible reference in the supplied text. § 4 ods. 8 refers to a non-existent § 4 ods. 1 písm. k) (drafting defect, not reported as a competence gap)."
+}

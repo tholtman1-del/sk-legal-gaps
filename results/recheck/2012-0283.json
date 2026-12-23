@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R034"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the formula in § 8 ods. 1 for CEt is missing from the prompt (the text runs \"vypočíta podľa vzorca kde\"), so only its listed variables could be checked. Only § 40 of Act 250/2012 and a few other clauses were supplied; § 2 písm. l), § 11 to § 14 of that Act and Act 251/2012 were not, so it cannot be verified whether the definition of a small enterprise in § 7 ods. 2 (30 000 kWh, year t-2) repeats or departs from a statutory one, or whether the Act regulates the content of a price proposal in a way that bears on § 5 ods. 1 písm. g) (proof of approval by the highest company organ). That requirement was treated as covered by § 40 ods. 1 písm. i). The references in § 8 ods. 2 and 3 to \"sadzby podľa § 5\" appear to mean § 6 (drafting error, not a competence gap)."
+}

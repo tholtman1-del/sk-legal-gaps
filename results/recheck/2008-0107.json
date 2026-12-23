@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R035"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: 23 rows of the table of flat rates in annex 1, which the prompt marks \"TABUĽKA SKRÁTENÁ\", and 12506 characters of one other enabling clause of Act 39/2007 marked \"TEXT SKRÁTENÝ\". The hourly-rate items in annex 2 list activities without the headings of parts A, B and C that § 3 ods. 2 refers to, so their grouping could not be checked. The regulation was read as setting only the amount and components of the payment, which is what § 13 ods. 3 of Act 39/2007 delegates; § 10 of the Act and Act 283/2002 were not supplied."
+}
