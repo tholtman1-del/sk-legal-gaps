@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R044"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 6",
+   "regulation_quote": "Žiadateľ predloží údaje z účtovných výkazov a tabuliek uvedených v prílohách č. 1, 4, 5 tejto vyhlášky v písomnej forme, ako aj v elektronickej forme na disketách 3,5\" vo formáte dbf alebo txt (formátovaný ASCII súbor).",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 6 ods. 3 zákona č. 211/1997 Z. z.",
+   "delegation_quote": "Podrobnosti o obsahu revitalizačného projektu ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers only details of the content of the revitalisation project. Requiring the applicant to file the data also on 3.5\" diskettes in dbf or txt format regulates the form and medium of submission, not content.",
+   "practical_consequence": "An applicant who filed only on paper could be asked to add diskettes, or have the application treated as incomplete, on a requirement resting on the decree alone. The scheme is closed, so there is no present effect.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: prílohy č. 1–5 (table templates, placeholders only). The operative text was read. The rest of Act 211/1997 (in particular the provisions on filing the application) is not supplied, so it cannot be checked whether the Act itself provides for electronic filing. The automated note says the revitalisation scheme is spent (substantive part ended 1 January 2000)."
+}

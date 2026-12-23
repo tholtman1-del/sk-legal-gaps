@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R042"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 6 ods. 8 a 9",
+   "regulation_quote": "takto vyplatené kompenzačné platby sa uhradia regulovanému subjektu tým regulovaným subjektom, ktorý nedodržanie štandardu kvality zapríčiní … Náhradu nákladov na vyplatené kompenzačné platby je možné uplatniť do 30 dní od ich úhrady.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 40 ods. 2 písm. f) a g) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "výšku kompenzačnej platby a spôsob výpočtu kompenzačnej platby za nedodržanie štandardov kvality, g) spôsob a podmienky vyplatenia kompenzačnej platby",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers the amount, calculation and manner of paying the compensation owed for breach of a quality standard. § 6 ods. 8 and 9 create a separate reimbursement claim between two regulated entities (water operator and an electricity, gas or heat undertaking), with a 30-day invoice due date and a 30-day time limit for asserting the claim. That is a new monetary obligation and a limitation of a claim, not a way of paying the compensation to the customer. No supplied clause of § 40 delegates it.",
+   "practical_consequence": "A regulated water undertaking invoiced for another undertaking's compensation payments could refuse to pay and challenge the provision in civil proceedings, where the court could refer it under Art. 144(2). The other side could lose a claim because of the 30-day limit and raise the same point. General liability for damage under statute would remain available.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: prílohy č. 1 až 4 – their content is not in the prompt (only the download placeholders 'Prevziať prílohu'), so the evaluation tables and the compensation overview form could not be checked. §§ 22 and 29 and any provision of Act 250/2012 on compensation payments, exclusions of liability or recourse between regulated entities were not supplied; if the Act itself provides for the recourse in § 6 ods. 8 and 9, the finding falls away. The opening formulas of 235/2016 and 316/2024 do not show which paragraphs each amendment worded."
+}

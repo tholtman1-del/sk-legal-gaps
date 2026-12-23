@@ -1,0 +1,34 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R043"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 1 ods. 1 písm. c) a § 5",
+   "regulation_quote": "a žiadosť o súhlas s návrhom na povolenie dobývania ložiska, ak sa dotýkajú lesných pozemkov alebo môžu ovplyvniť funkcie lesov,obsahujú",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 66 písm. a) zákona č. 326/2005 Z. z.",
+   "delegation_quote": "a) spôsobe predkladania a náležitostiach žiadosti o vyňatie a obmedzenie využívania, náležitostiach žiadosti o súhlas s návrhom územnoplánovacej dokumentácie, náležitostiach žiadosti o súhlas s návrhom na určenie chráneného ložiskového územia a s návrhom na určenie a rozšírenie dobývacích priestorov (§ 5 až 7),",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation enumerates the consent applications whose content the ministry may set: planning documentation, a protected deposit area, and the determination and extension of mining areas. The decree adds a further application, for consent to a proposal for permission to extract a deposit (relevant to non-reserved minerals), which the enumeration does not name.",
+   "practical_consequence": "An applicant seeking consent in connection with an extraction permit must supply the map drawings and particulars the decree lists, although the delegation does not name this application.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 7 ods. 4",
+   "regulation_quote": "Na vydanie záväzného stanoviska15) sa náležitosti podľa § 4 použijú primerane.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 66 písm. a) zákona č. 326/2005 Z. z.",
+   "delegation_quote": "a) spôsobe predkladania a náležitostiach žiadosti o vyňatie a obmedzenie využívania, náležitostiach žiadosti o súhlas s návrhom územnoplánovacej dokumentácie, náležitostiach žiadosti o súhlas s návrhom na určenie chráneného ložiskového územia a s návrhom na určenie a rozšírenie dobývacích priestorov (§ 5 až 7),",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree extends the content requirements for planning-documentation consent applications to requests for a binding opinion (footnote 15: § 6 ods. 3 of the Act and § 37 ods. 1 of the Building Act). The delegation speaks only of applications for withdrawal or restriction and for consent, not of requests for a binding opinion.",
+   "practical_consequence": "A party needing the forest authority's binding opinion in land-use proceedings can be asked for the particulars listed in § 4, so far as appropriate.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The whole decree, its annex and the supplied provisions were read. § 6 ods. 2 and 3 of Act 326/2005 are not supplied: if they list the extraction permit and the binding opinion alongside the other consents, the content of those applications is still not named in § 66 písm. a), but a court might read the delegation (which refers to §§ 5 to 7) broadly enough to cover them."
+}

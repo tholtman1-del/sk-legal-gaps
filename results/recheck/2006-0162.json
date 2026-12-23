@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R043"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 8 ods. 1 a § 3 ods. 4",
+   "regulation_quote": "K vecnému prostriedku prikladá výrobca základné technické údaje a návod na používanie, ošetrovanie a skúšanie v štátnom jazyku Slovenskej republiky.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 5 písm. a) zákona č. 314/2001 Z. z.",
+   "delegation_quote": "vlastnosti, konkrétne podmienky prevádzkovania a zabezpečenie pravidelnej kontroly týchto zariadení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation sits within the duties of legal persons and entrepreneurs who procure and run fire equipment, and covers its properties, operating conditions and regular inspection. The decree places a supply duty on manufacturers (documentation in Slovak with each item, and documentation as part of each delivery of new or substantially rebuilt fire technology). The supplied clauses of Act 314/2001 give no power to impose duties on manufacturers or suppliers; a court might still treat accompanying documentation as a required property of the equipment.",
+   "practical_consequence": "Manufacturers and suppliers of fire equipment are required by ministry decree to deliver Slovak-language documentation and could dispute that requirement as lacking a statutory basis.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The whole decree with annexes 1–6 and the supplied provisions were read. § 11 ods. 3 says the decree does not apply (except § 3 ods. 4) to equipment already in use or being procured, while § 3 ods. 2 and § 11 ods. 1 set requirements for such equipment; this internal conflict is a drafting problem and is not reported as a delegation gap. The duty in § 11 ods. 1 on the founder of a fire unit (which may be a municipality) has possible uncited support in § 35 ods. 2 of Act 314/2001 (keeping units ready for action) and was not reported. Whether making technical standards mandatory (§ 3 ods. 1 písm. a)) complies with Act 264/1999 cannot be settled because that act is not supplied."
+}

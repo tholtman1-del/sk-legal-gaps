@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R043"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "The whole supplied text was read. The annex names Commission Decision 91/398/EEC, which the regulation says it transposes; the decision's own text is not supplied, so completeness or excess against it cannot be checked. Act 488/2002 is no longer in force, but the regulation also rests on § 2 ods. 1 písm. k) of Act 19/2002, shown as still enabling."
+}
