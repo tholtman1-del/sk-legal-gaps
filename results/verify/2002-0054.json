@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The grades are cumulative: grade A needs a grade B card and B needs a grade C card, so every A or B applicant has passed the practical examination (§ 4 ods. 3 písm. a), § 9), whose skills (§ 9 ods. 4) are not tied to a sea area, and has logged 2 000 or 5 000 nautical miles. The delegation on details of competence (§ 56 ods. 8) allows the ministry to determine how the practical examination is met. Against this, § 56 ods. 2 písm. d) says 'teoretickú a praktickú skúšku ... pre danú oblasť plavby', and no practical examination for areas A or B exists.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Arguable inconsistency with § 56 ods. 2 písm. d) rather than a clear contradiction. A court would probably try to read the decree in conformity with the Act; no card is automatically invalid.",
+   "human_checks": [
+    "Check the administrative practice and whether the ministry treats the grade C practical examination as carried over to A and B.",
+    "Check the travaux préparatoires of § 56 ods. 2 písm. d) on whether an area-specific practical examination was intended.",
+    "Check later amendments of the decree after 2008."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "'Podrobnosti o odbornej spôsobilosti' could be read to include the way competence is acquired, and a course before the entry-level examination is customary. But § 56 ods. 2 of Act 435/2000 lists the conditions for the card (age, practice, health, theoretical and practical examination, radio certificate) and contains no training; the decree adds a compulsory course of at least 36 hours and creates an authorisation regime for providers. No supplied delegation covers either (§ 56 ods. 8 in the 2001 text only allowed entrusting verification of competence and keeping records, not training).",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "The course condition is open to challenge: an applicant refused for not attending it could bring an administrative action and the court could refer the provision (Art. 144(2)). It applies until then.",
+   "human_checks": [
+    "Check whether another provision of Act 435/2000 or a later amendment mentions qualification courses for recreational vessel masters.",
+    "Check whether an international standard binding on Slovakia requires training for the certificate."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A time limit on the usability of a passed theoretical examination ensures that the verified knowledge is current when the card is issued and is a normal detail of examination arrangements within 'podrobnosti o odbornej spôsobilosti'. The 18 months are generous and the applicant controls compliance. The Act sets no such limit, so the point remains arguable.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Low: a court would likely treat it as a permissible detail of the examination; a late applicant has an uncertain challenge.",
+   "human_checks": [
+    "Check practice on validity periods for examination results under other Slovak competence regimes and any Constitutional Court case law on them."
+   ]
+  },
+  {
+   "finding_index": 3,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The documents to accompany an application for the international certificate can partly rest on the uncited delegation on documents of recreational vessels (§ 58 ods. 3, now ods. 2) and on the register rules (§ 52 ods. 2); category 7 and the customs document reflect duties that arise from customs legislation itself, which the decree merely records. Neither delegation clearly allows a customs condition for issue or a territorial limit on validity, and § 58 ods. 1 is not supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Limited: since EU accession customs status is governed by directly applicable Union law; an owner refused a certificate for want of the document could contest it, with an uncertain outcome.",
+   "human_checks": [
+    "Read § 52 and § 58 of Act 435/2000 to see whether proof of customs clearance or territorial validity is addressed.",
+    "Check whether § 13 ods. 1 písm. f) and category 7 were amended or are still applied after 1 May 2004."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V067"
+ }
+}

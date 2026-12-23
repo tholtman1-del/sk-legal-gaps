@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The European classification of waterways, which § 3 ods. 3 of Act 338/2000 tells the ministry to apply, is defined partly by clearance parameters (the annex lists 'Najmenšia výška pod mostom'), so bridge clearance and fairway width (§ 4 ods. 4-5) can be read as class parameters, and line heights as measures preserving the class. That reading does not reach ods. 1-3, 6 and 7: siting of cableways, power and communication lines and product pipelines, the ban on overhead routes above locks and weirs, and trench depth, stone cover and marking in the riverbed are construction conditions for third parties' installations, neither classification nor designation of monitored waterways. No other enabling clause listed for the 2001 version covers them: § 22 ods. 7 concerns safety rules for operating vessels. § 4 of the Act as supplied (version 2026) regulates activity on the waterway by consent of the Transport Authority and contains no delegation.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The conditions in § 4 ods. 1-3, 6 and 7 are open to challenge under Art. 123 and Art. 13(1)(a) of the Constitution, for example by a builder in administrative review of a refusal or permit condition, with a referral under Art. 144(2). They are not void until the Constitutional Court finds non-conformity. Ods. 4-5 are defensible as class parameters and should not be counted.",
+   "human_checks": [
+    "Check the original 2001 wording of § 4 of Act 338/2000 and of the building legislation for a delegation on technical requirements for crossings of waterways, and who could issue under it.",
+    "Check whether an international instrument (AGN, ECMT classification) published in the Collection of Laws prescribes these clearances for lines and riverbed installations.",
+    "Confirm the decree has not been amended or replaced in the parts concerned."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A ferry and its guide cables are part of operating a vessel on the waterway; the heights of the upper conductor, the rule that the lower cable must not endanger other vessels and the marking of the ferry's location are rules for safe operation, for which § 22 ods. 7 of Act 338/2000 (not cited) empowers the same ministry. The defence is weaker for the cable heights as installation parameters and for the duty of the ferry's správca to mark the location.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "At most a formal defect for the operational safety rules; the cable height parameters and the marking duty remain arguable. A sanctioned ferry operator would have limited prospects.",
+   "human_checks": [
+    "Check the 2001 wording and scope of § 22 ods. 7 of Act 338/2000 and the safety decree issued under it.",
+    "Check whether the statute defines a ferry and its cable as part of the vessel or as a structure on the waterway."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V067"
+ }
+}

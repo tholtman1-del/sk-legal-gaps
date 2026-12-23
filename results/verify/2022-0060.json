@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The best defence is that the exemption itself is set by regulation as § 7 písm. c) of Act 213/2019 requires, and the government resolution only records when the emergency situation that justifies it has ended. The text does not tie the resolution to any criterion or to the end of the emergency: the Government 'rozhodne' on ending the exemption. That changes which flights are exempt, which the Act reserves to a regulation, and no supplied provision allows it to be done by resolution.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Charges claimed after the exemption was ended only by resolution could be disputed; sums and the number of flights are small.",
+   "human_checks": [
+    "Check whether any government resolution ending the exemption has been adopted and how it was published.",
+    "Check Act 42/1994 and the asylum or foreigners legislation on how the emergency situation is ended and whether that automatically ends the exemption."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V070"
+ }
+}

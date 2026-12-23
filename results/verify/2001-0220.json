@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 7 ods. 8 of Act 435/2000 gives a broad delegation on the use of the state flag and other flags on a sea ship, and § 7 ods. 5 can be read as authorising the state flag to be used for greeting, honours and mourning, leaving the decree to say when and how; the indicative wording reflects maritime flag etiquette that a master is expected to follow (etiquette not supplied, so it cannot be relied on as law). § 6 ods. 2 can be read systematically with § 7 ods. 5 and § 6 ods. 3 as referring to the death of a crew member. The textual tension remains: the Act says 'možno', the decree uses the mandatory indicative, and § 6 ods. 2 on its wording covers any death on board.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "A court would probably read the decree in conformity with § 7 ods. 5 (optional gestures, prescribed manner). A master sanctioned for omitting a salute could rely on the statutory 'možno'; no wider effect, and nothing is void automatically.",
+   "human_checks": [
+    "Check whether § 7 ods. 5 of Act 435/2000 has been amended since 2001.",
+    "Check whether any sanction provision of the Act attaches to breach of the flag decree.",
+    "Check whether a binding international rule or custom requires these flag gestures."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V067"
+ }
+}

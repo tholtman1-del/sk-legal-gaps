@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Act 514/2009 § 36 ods. 1 lets the ministry authorise 'vzdelávacie zariadenia' as training centres for engine drivers without saying they must be legal persons, and § 13a ods. 3 písm. j) refers to driver certification; this can support natural-person training centres for drivers only. For training and competence verification of operators' staff in general, § 102 ods. 1 písm. q) prvý bod of Act 513/2009 authorises only 'právnické osoby', and the delegation in § 102 ods. 2 písm. d) speaks of 'požiadavky na poverovanie právnických osôb podľa odseku 1 písm. q) prvého a druhého bodu'. No supplied provision extends this to fyzické osoby - podnikatelia.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Authorisation of a natural-person entrepreneur for training and verification of operators' staff under § 13a ods. 3 (outside engine-driver training centres) could be challenged and the decree part disapplied or referred (Art. 144(2)). Effect is limited to the authorisation procedure.",
+   "human_checks": [
+    "Check the rest of Act 513/2009 (especially § 31 and § 32) and Act 514/2009 for any power to authorise natural-person entrepreneurs as 'vzdelávacie zariadenie'.",
+    "Check the list of authorised training bodies for natural persons.",
+    "Check transitional provisions preserving older authorisations."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "For písm. f) the defence succeeds: § 33 ods. 4 of Act 513/2009 itself obliges the employer to provide professional psychological care to an employee who took part in a traumatising event, so the decree restates a statutory duty (its wording 'ovplyvnená nehodou' is somewhat looser). For písm. g), five-yearly preventive counselling of tram and trolleybus drivers can only be attached loosely to 'druhy ... psychologických vyšetrení' or to requirements of psychological fitness; no supplied provision imposes it.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Only písm. g) remains doubtful: an operator could refuse to arrange or pay for the preventive counselling. Písm. f) should be dropped from the finding.",
+   "human_checks": [
+    "Check §§ 31 to 33 of Act 513/2009 and Act 124/2006 for a basis for preventive psychological counselling.",
+    "Check whether any sanction has been based on § 12 písm. g)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V067"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree was issued expressly under § 2 ods. 3 of Act 669/2007, so it can and should be read as governing only the documentation attached to building permit applications for the constructions within that Act; a decree implementing a statute applies within the statute's scope unless it says otherwise. The wording and title nevertheless reach all motorway and expressway constructions and contain no such limit. Whether the building or road legislation (footnotes cite Act 135/1961) gives a further delegation cannot be settled from the material.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A court or building authority would most likely apply the decree only to Act 669/2007 constructions; for others the content requirements largely reflect ordinary building documentation. Little practical effect.",
+   "human_checks": [
+    "Check the list of constructions covered by Act 669/2007 and whether authorities apply the decree beyond it.",
+    "Check Act 135/1961 and Act 50/1976 for delegations on project documentation of roads.",
+    "Check the current wording of § 2 ods. 3, which still refers to a 'stavebné povolenie podľa odseku 1' although odsek 1 now concerns the stavebný zámer."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V067"
+ }
+}

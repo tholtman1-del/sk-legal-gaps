@@ -1,0 +1,43 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A level crossing and its approaches are part of the track (§ 11, príloha č. 2 písm. c)) and its operational fitness is within § 102 ods. 2 písm. a) of Act 513/2009 ('prevádzku'). § 14 ods. 6 of the Act already makes the road administrator co-responsible for the crossing (road warning signs), so the sentence can be read as organising a joint inspection by persons who have their own statutory competence over the crossing, without creating a new sanctionable duty. Against this: the delegation is technical, § 14 does not mention municipalities, regions or the Police Force, and no supplied provision obliges any of them to attend. The road, police and local self-government statutes that might do so are not supplied, so the material cannot settle it.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "The sentence is unlikely to be enforceable on its own against municipalities, regions or the Police Force; in practice it operates as an instruction to the track operator to invite them. No penalty for non-attendance appears in the supplied material.",
+   "human_checks": [
+    "Check the road act (135/1961 Zb.) and its implementing decree for a duty of road administrators or road administrative authorities to take part in level-crossing inspections.",
+    "Check the Police Force Act and the road traffic act for a corresponding police competence.",
+    "Check Art. 67 of the Constitution case law on duties placed on municipalities and self-governing regions by ministerial decree."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Protective screens against electric shock fixed on a bridge are physically part of that structure, so saying its owner administers them arguably only states which person maintains a component of the structure, a detail of the technical requirements for operating an electrified line (§ 102 ods. 2 písm. a)). Against this: the sentence expressly allocates legal responsibility, possibly to owners outside the rail regime, which is not a stavebno-technická požiadavka or parameter. No supplied provision of Act 513/2009 allocates it; the Civil Code, road act and building legislation on owners' maintenance duties are not supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A bridge owner unconnected with the railway could dispute that the decree alone makes them responsible; liability would then be decided on general statutory rules on ownership and maintenance, which may lead to the same result.",
+   "human_checks": [
+    "Check Act 513/2009 provisions on duties of owners of structures over or near the track (ochranné pásmo, obvod dráhy) that are not among the supplied sections.",
+    "Check the road act on who maintains protective devices on road bridges over electrified lines.",
+    "Check whether the Building Act already puts maintenance of all parts of a structure on its owner."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence can be read as a declaratory cross-reference: the measurements are performed 'podľa osobitných predpisov', and if Act 215/1995 already counts such control measurements of structures among vybrané geodetické činnosti, the decree adds nothing. Act 215/1995 is not supplied, so this cannot be verified. If the Act does not cover them, the technical-requirements delegation gives the transport ministry no power to classify activities under geodesy law.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Effect is narrow: at most the restriction of who may perform cableway geodetic measurements would rest on the geodesy statute alone and not on this sentence.",
+   "human_checks": [
+    "Read the definition and list of vybrané geodetické a kartografické činnosti in Act 215/1995 (and its implementing decree) to see whether cableway control measurements are already included.",
+    "Check whether the geodesy authority may extend that list and whether the transport ministry may."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V068"
+ }
+}
