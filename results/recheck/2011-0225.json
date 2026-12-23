@@ -1,0 +1,53 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 12 ods. 10 lets the Office's decree set the tariff, the method of calculating it and the conditions of applying it (písm. a) and b)) and also the scope of eligible costs and the manner of their reimbursement (písm. c) 'spôsob ich úhrady'). The system operation tariff is the device for reimbursing support and market costs, and § 1 písm. g) ties it to final electricity consumption, which includes self-supplied and direct-line consumption; a base limited to metered network flows would let part of consumption escape a cost that serves the whole system. The market rules (government regulation 317/2007) or the energy and support acts, none of which is supplied, may already place the payment on all final consumption. Against this, neither the supplied price delegations nor § 12 ods. 1 (which does not list 'system operation' as a regulated activity) says who must pay for electricity that never enters a regulated system, so the concern is not removed.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Self-generators and direct-line or local-system customers could contest tariff amounts charged on own consumption; the outcome depends on whether a statute or the market rules independently put the payment on all final consumption. The decree has lapsed, so only past payments are affected.",
+   "human_checks": [
+    "Check government regulation 317/2007 (as amended to 2011) and acts 656/2004 and 309/2009 for a provision defining the system operation tariff and its payers, including self-consumption.",
+    "Check whether courts dealt with tariff claims on self-consumed electricity under this decree."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 37 ods. 5 is a default rule only ('ak sa žiadateľ s prevádzkovateľom sústavy nedohodne inak'): the parties can exclude the reduction, the reduction stops at the capacity actually used and at most halves it, and the original capacity is returned free on request within two years. Reserved capacity and the connection price are subjects of price regulation (§ 12 ods. 1 písm. c) and d)), § 12 ods. 10 písm. b) and h) reaches the procedure and conditions of applying prices and of the matters regulated under § 3, and § 5 ods. 1 písm. c) gives the Office the task of determining the manner, procedures and conditions of connection and access. Whether that task may be exercised in this decree, and what § 3 covers, cannot be settled because § 3 was not supplied and § 5 ods. 1 písm. c) is not an express power to legislate.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A connected party that had not agreed otherwise and missed the two-year restoration window could dispute the loss of reserved capacity or a new connection charge; the default character and free restoration limit the number of cases.",
+   "human_checks": [
+    "Read § 3 of act 276/2001 to see whether conditions of connection, including capacity allocation, are a subject of regulation reachable through § 12 ods. 10 písm. h).",
+    "Check act 656/2004 and government regulation 317/2007 for rules on unused reserved capacity."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The rule is a condition of applying the household price (§ 12 ods. 10 písm. b)), which needs a criterion for what is supply to households. It applies only where the manager or owners' association proves that the common parts serve exclusively households, so the consumption is in substance household consumption bought collectively; it does not add a new regulated activity to § 12 ods. 1. The statutory definition of a household customer was not supplied; if it is limited to natural persons buying for their own household, the deeming rule would go beyond it, so the point is not closed.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A supplier or distributor could argue that a collective purchaser for common parts is not a household customer; the practical exposure is small and affects the price protection of apartment owners.",
+   "human_checks": [
+    "Compare the definition of 'odberateľ elektriny v domácnosti' in act 656/2004 as in force in 2011 with § 47 ods. 3."
+   ]
+  },
+  {
+   "finding_index": 3,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree itself fixes the method: ods. 8 and 9 (also in the current wording, which only adds §§ 11a and 11b to the cross-references) set the thresholds and percentage reductions, and the reference investment cost is an empirical benchmark of current equipment prices, comparable to other external data fed into the formula and applied in an individual price decision that can be appealed and reviewed. § 3 ods. 2 bounds part of the WACC parameters. The weakness remains that the decree gives no criteria or data source for the reference values, although § 12 ods. 10 písm. a) requires the calculation method to be laid down in a generally binding regulation and these values can remove the price entirely.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A producer whose price was reduced could attack the price decision if the Office cannot justify the published reference value on evidence; success is more likely on lack of reasons in the individual decision than on invalidity of the decree.",
+   "human_checks": [
+    "Check whether the Office published the reference values for the relevant years and with what method and data.",
+    "Look for administrative court rulings on reductions for reconstructed or modernised installations under § 6 ods. 8 or 9."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Judged from the supplied material only. Not supplied: § 3 and the truncated end of § 5 ods. 1 of act 276/2001, act 656/2004, government regulation 317/2007, and other provisions of act 309/2009 (including § 4, § 6 and § 18b). Some annex tables are abridged and most formulas are not reproduced, so formula content was not checked. Findings were judged against the current wording note; only § 6 ods. 8 and 9 were shown as differing.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R017"
+ }
+}

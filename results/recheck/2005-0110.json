@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The finding is rebutted only because the challenged rule is no longer in the current wording: in the version of 20250801, § 11 ods. 3 lists the cases in which marking is not carried out and contains no requirement of a DNA profile (it corresponds to the former ods. 5). For the original wording the point would have been arguable: § 15 ods. 5 písm. f) covers 'podrobnosti ... o nezameniteľnom označení', while § 15 ods. 2 písm. l) treats a DNA test as something the ministry may order case by case, and § 13 of the Act, which could settle the matter, was not supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "None for the current wording of § 11 ods. 3. The original rule could matter only for sanctions or costs from the period when it applied.",
+   "human_checks": [
+    "Check in the consolidated text of 20250801 that the DNA-profile requirement was not moved to another provision of the decree; if it was, assess it there.",
+    "Establish when the requirement was repealed and whether any proceedings based on it are still open."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Apart from the challenged unit, the decree text supplied is the original 2005 publication, and only the 2005 version of § 15 of Act 15/2005 was supplied in full. § 3, 4, 6, 8, 12 and 13 of the Act were not supplied, so it cannot be settled whether the documents demanded for the list of scientists (§ 5 ods. 3, including a criminal-record extract) and the exemptions from the possession ban in § 7 ods. 2 have a statutory counterpart. Annexes 2, 4, 5, 7 and 8 are forms that are not reproduced and part of the table in Annex 6 is abridged. Regulations (EC) 338/97 and 1808/2001 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R016"
+ }
+}

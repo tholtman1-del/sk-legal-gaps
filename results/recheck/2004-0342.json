@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree is an approximation regulation under § 2 ods. 1 písm. k) of Act 19/2002 (agriculture) transposing Directive 90/428/EEC, so it rests on Art. 120(2) of the Constitution and needs no specific delegation. § 4 ods. 3 and 4 concern a share set aside from prize money for breeding; a competitor acquires a claim to a prize only on the terms of the competition, so a disclosed deduction of at most 20 % limits no existing property right, and the wording 'je oprávnená' imposes no charge by itself. Against this, the provision gives a private federation a unilateral power over sums due at every competition, which no supplied statute provides for, and § 2 ods. 2 of Act 19/2002 keeps limits of fundamental rights and matters reserved to statute out of approximation regulations.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic nullity. A competitor or organiser affected by a deduction could contest it in civil proceedings, where the court could refer § 4 ods. 4 (Art. 144(2)). Success is uncertain and the sums are likely to be modest.",
+   "human_checks": [
+    "Read Art. 4 of Directive 90/428/EEC to see what it allows Member States to authorise and in whose favour.",
+    "Check whether the breeding act (194/1998 or its successor) or sports legislation gives the federation a basis for such a deduction.",
+    "Establish whether the federation actually deducts a share and on what terms competitors accept it."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Directive 90/428/EEC, the Europe Agreement and the legislation in the footnotes were not supplied, so fidelity of the transposition and any statutory status of the Slovenská jazdecká federácia cannot be checked. Act 488/2002 was supplied only as to § 3 and its enabling clauses; § 3 ods. 2 concerns veterinary requirements and no longer exists in the current version, which does not matter while Act 19/2002 or a successor basis carries the regulation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R016"
+ }
+}

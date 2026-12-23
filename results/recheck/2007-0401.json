@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 4 písm. m) delegates technical conditions and fire-safety requirements for installing and operating appliances. Which appliance may be installed is such a condition: an appliance outside the certified-product regimes can be admitted only if there is some proof that it meets safety requirements. Read in context, § 3 ods. 2 is a condition of installation that repeats conformity duties from product legislation for regulated products and fills the remaining gap with a manufacturer's document, much as the decree requires installation according to the manufacturer's documentation. The defence does not fully answer the point, because the second sentence is worded as a direct duty of the manufacturer to issue a declaration according to technical standards, which no supplied statute imposes.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An installer or user faced with a fire-supervision measure or fine because an appliance lacks a declaration of conformity could argue that a decree cannot impose that declaration duty on manufacturers. A court would probably either read the sentence as a condition of installation or leave the declaration duty unapplied, while the other installation requirements stay.",
+   "human_checks": [
+    "Check whether act 264/1999 or the general product safety legislation in force requires a manufacturer's declaration for appliances that are not specified or construction products.",
+    "Check whether the decree was amended after the change of the product-conformity acts cited in footnotes 5 and 6.",
+    "Check enforcement practice of the fire supervision bodies on appliances without a declaration."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The report is tied to the inspections whose intervals and fire-safety requirements the decree may regulate. It is made only where a defect directly endangers fire safety or life, and it serves the ban on using the chimney in the same sentence. It can be read as part of the fire-safety requirements for carrying out inspections and using chimneys, and a similar duty to report fire hazards may follow from the act or from the rules on the chimney sweeping trade that the decree refers to. The wording of § 4 písm. m) still speaks of technical conditions, requirements and intervals, not of duties to inform authorities, so the defence is only partial.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A chimney sweep or technician sanctioned only for not reporting could challenge the duty as lacking a statutory basis. The ban on using a dangerous chimney and the owner's duties would not be affected, and in practice a dispute is unlikely.",
+   "human_checks": [
+    "Check the general duties of natural persons, entrepreneurs and legal persons in act 314/2001 for a duty to report fire hazards.",
+    "Check act 161/1998 on the Chamber of Chimney Sweeps and its successors for a reporting duty.",
+    "Check whether any provision of act 314/2001 makes breach of the decree's reporting duty punishable."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only § 4 of act 314/2001 and its enabling clauses were supplied, not the duties of natural persons (§ 14), the offence provisions or the product-conformity and chimney sweep legislation. It therefore cannot be settled whether the decree's application to private households, the notification to the municipality before chimney burning (§ 22 ods. 1) or the reporting duty have a statutory counterpart. The drawings in the annexes and the certificate templates were not reproduced.",
+ "_meta": {"mode": "session", "batch": "R018"}
+}

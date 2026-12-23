@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 62 (now § 62 ods. 1) písm. b) lets the ministry set 'podrobnosti o požiadavkách na prevádzku zdravotníckych zariadení z hľadiska ochrany zdravia'. Who directs sterilisation and answers for its quality is a classic operating requirement with a direct link to preventing nosocomial infection. § 12 ods. 3 and 4 do not regulate how a qualification is obtained or create a new profession; they use specialisations and certifications that exist under other legislation (footnote 8) and assign them to a function in the facility. Against this, the delegation speaks of requirements from the health-protection point of view and says nothing about reserving roles to particular categories of health professionals, which limits who may perform the work.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A provider sanctioned for staffing sterilisation differently could raise the point before an administrative court, which could refer it (Art. 144(2)). A court would quite possibly accept the requirement as part of health-protection operating conditions.",
+   "human_checks": [
+    "Check the minimum staffing requirements issued under Act 578/2004 and the rules on competences of health professions for the same allocation of sterilisation roles.",
+    "Check whether Act 355/2007 lays down any operating or staffing requirement for health facilities that § 12 ods. 3 and 4 elaborate."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Of Act 355/2007 only § 62 and a few other enabling clauses were supplied. It cannot be settled whether the Act covers the public health authority's assessment and operating decision for laundries (§ 8 ods. 10 písm. c) and d)), the order for compulsory pest control (§ 12 ods. 10), the conditions set by the authority for other sterilisation methods (Annex 3) or the reporting duty for nosocomial infections (§ 13 ods. 4 and 5). Legislation on waste, water, health professions and the technical standards referred to were not supplied. The form in Annex 6 is not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R016"
+ }
+}

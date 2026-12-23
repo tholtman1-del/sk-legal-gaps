@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 29 ods. 4 and 9 leave the whole method of calculating unmetered runoff to the Ministry, and a method must say what happens when an input is unavailable. The calculation needs the size and surface type of the areas, which only the producer reliably knows. If the producer withholds them, the operator can still charge only on an estimate, and applying category A gives the producer a reason to supply the data. The presumption is not final, because the producer can have the calculation corrected by supplying the data, and the method must also appear in the discharge contract under § 29 ods. 4. The defence does not fully explain why partly or fully permeable surfaces may be treated as impermeable even where their character is visible.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A property owner charged on the whole area in category A could argue in a civil dispute over the charge that the default rule goes beyond a method of calculation, or could simply prove the actual surfaces. The effect is limited to recalculating charges for non-cooperating producers.",
+   "human_checks": [
+    "Check whether the current consolidated annex no. 2 still contains explanation no. 6 with the category A default; the supplied current wording breaks off before annex no. 2.",
+    "Check whether any amendment of act 442/2002 now provides for the operator's estimate when a producer does not supply data.",
+    "Check civil case law on charges for runoff computed under this default."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The current wording supplied (version 20140101) is cut off within annex no. 1, so it cannot be settled whether the challenged sentence in annex no. 2 is still in force in the same form; the verdict judges the text as published. Act 442/2002 was supplied only as of 20021101, and §§ 30 and 31, to which the decree refers, were not supplied. The specimen form itself was not reproduced.",
+ "_meta": {"mode": "session", "batch": "R018"}
+}

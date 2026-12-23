@@ -1,0 +1,33 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 62 (now § 62 ods. 1) písm. a) empowers the ministry to set 'podrobnosti o prevencii a kontrole prenosných ochorení'. § 20 ods. 2 can be read as spelling out, for carriers, duties that follow from the Act's own rules on prevention of communicable disease: to undergo measures, medical supervision and examinations, and not to endanger others. Act 355/2007 very probably contains duties of natural persons and powers to order measures against carriers, but those provisions were not supplied, so this cannot be verified. Against the defence, the paragraph is drafted as a self-standing ban and self-standing duties (including disclosure of carrier status and of employment data), and a delegation for 'details' cannot create duties that the Act does not itself impose.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic nullity. A carrier sanctioned for breaching § 20 ods. 2 could argue before an administrative court that the particular duty has no statutory counterpart; the court could refer the provision (Art. 144(2)). The point has weight only for those limbs that Act 355/2007 does not itself impose, most likely the disclosure duties in písm. c) to e).",
+   "human_checks": [
+    "Compare each limb of § 20 ods. 2 with the duties of natural persons and the measures against carriers in Act 355/2007 (in particular § 12, § 48 and the provisions on duties of natural persons), in the current wording.",
+    "Check whether breach of § 20 ods. 2 is sanctionable under the offence provisions of Act 355/2007.",
+    "Check whether Act 576/2004 or another statute already obliges a patient to disclose carrier status to health and social care providers."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree itself lays down the schedules for compulsory and recommended vaccination in Annex 2 (points 1 to 8) and Annex 2a; point 9 is a residual clause on medical technique for at-risk groups, which the Public Health Authority, as the body that plans and coordinates the immunisation programme (§ 15), can settle by professional guidance without binding legal force. On that reading it creates no duty and delegates no law-making. The wording 'určuje úrad' nevertheless hands the determination of vaccination and revaccination procedures to an authority without form, criteria or publication, although the delegation asks the ministry to set the details in a generally binding regulation.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A procedure fixed only by the authority would probably be treated as non-binding professional guidance. It could not by itself found a sanction for refusing vaccination. The schedules in the decree are unaffected.",
+   "human_checks": [
+    "Check whether Act 355/2007 gives the Public Health Authority its own power to determine vaccination procedures or issue professional guidance.",
+    "Check whether the authority has in fact issued procedures under point 9, in what form, and whether they are treated as binding."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only § 62 and a few other enabling clauses of Act 355/2007 were supplied; its substantive provisions on vaccination, duties of natural persons and of providers, measures of the public health authorities and professional competence were not. It therefore cannot be settled whether the reporting duties with personal data (§ 13 ods. 3 and 5, § 14 ods. 1, Annex 5), the duty in § 22 ods. 3 or the waiver of professional competence in § 22 ods. 5 have a statutory counterpart. Act 362/2011 § 23 ods. 15 (vaccination in pharmacies) and the EU decisions referred to were not supplied. Part of the table in Annex 3 is abridged and the forms and tables attached to Annexes 2a and 4 are not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R016"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The panic and emergency hardware on escape-route doors is a condition of the fire safety of buildings in use: § 4 písm. k) of act 314/2001, a delegation to the same ministry, lets it lay down the fire safety requirements that must be observed when buildings are used, and § 4 písm. i) covers the time limits for checking technical equipment and the removal of defects. Section 5 písm. a) also reaches fire-protection means kept operable, and the duties to keep escape routes free (§ 5 písm. b)) show the act treats escape doors as part of fire protection. The opening formula cites neither § 4 písm. k) nor § 5 písm. b), and § 5 písm. b) contains no delegation, so the rules on non-fire-rated doors fit the cited provisions poorly.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A person sanctioned for breaching the duties for hardware on ordinary escape doors could point to the cited delegations, but would probably meet the answer that § 4 písm. k) covers the same subject; the practical risk is small.",
+   "human_checks": [
+    "Check whether another decree (e.g. 94/2004) already imposes these duties and whether courts accept an uncited delegation from the same act as sufficient."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The rule defines when a closure counts as operable during an outage that cannot be removed without undue delay, which is part of the 'concrete conditions of operation' under § 5 písm. a). It applies only if the defect is logged and the obliged person has demonstrably started the procedure to restore operability, and it does not lift the separate duty in § 9 ods. 6 písm. c) to repair without undue delay (nor § 4 písm. i) of the act on removing detected defects). The statutory duty to keep equipment operable cannot require the impossible, so the safe harbour covers only the unavoidable repair period and does not permit leaving equipment defective.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "No material consequence: a person who delays repair breaches § 9 ods. 6 písm. c) and cannot rely on the deeming rule for that delay.",
+   "human_checks": [
+    "Check how fire supervision authorities apply § 10 ods. 2 písm. a) to long repair periods."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The duties attach to owners, administrators and tenants of property where a fire closure is installed, and they can be read in conformity with the act as addressing those the act already obliges: legal persons and entrepreneurs under §§ 4 and 5, and apartment-building owners, owners' associations and managers, to whom § 6a ods. 1 extends § 5 písm. a). Those are the usual holders of buildings with fire closures. The wording is not limited to them, and a private natural person outside these groups is not shown by the supplied provisions to be covered.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Only a private owner or tenant outside the groups obliged by the act would have an argument; a court would likely read the decree restrictively.",
+   "human_checks": [
+    "Read § 14 of act 314/2001 (duties of natural persons) for a duty covering fire closures.",
+    "Check whether private family houses are required to have fire closures at all."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Judged from the supplied material only. Of act 314/2001 only §§ 4 and 5, § 6a ods. 1 and a list of delegation clauses were supplied; §§ 9, 14 and the penalty provisions were not. The STN standards, decree 94/2004 and act 90/1998 were not supplied. One annex table is abridged and drawings and formulas are not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R017"
+ }
+}
