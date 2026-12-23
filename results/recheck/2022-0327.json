@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The challenged rule is no longer in the current wording: in the version of 20260401, § 3 ods. 4 does not allow the Agency to impose a loss of ranking because of high demand for three- or four-room flats and household income. It now contains only the loss of ranking for applicants who own a family house or flat in the district, a criterion laid down by the Government itself and applied without Agency discretion. The finding therefore describes no present gap in that provision.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No continuing consequence from the challenged wording of § 3 ods. 4. Only applicants who lost their ranking while the earlier wording was in force could still raise the point in a dispute about that period.",
+   "human_checks": [
+    "Check the full consolidated text in force to confirm that the Agency's discretionary loss of ranking was not moved to another paragraph.",
+    "Check whether the Agency applied the earlier § 3 ods. 4 and whether any dispute about it is pending."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only the current wording of the challenged unit was supplied, not the whole consolidated text, so it cannot be settled whether the former rule was moved elsewhere or whether other provisions (such as the Agency's setting of the registration procedure in § 3 ods. 2 or the employers' influence on allocation) still read as originally published. The annex with the rent calculation rules was not reproduced, and act 222/2022 was supplied only as of 20220701.",
+ "_meta": {"mode": "session", "batch": "R018"}
+}

@@ -1,0 +1,29 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A crisis plan is kept current data: rules on when it must be updated are part of how its content is maintained. It is processed in the information system, whose maintenance and use (letter c) and the manner and periodicity of updating data documents and information (letter d) the decree may regulate, and much of the plan consists of such information. § 9 also refers to several provisions of the act (§ 7 ods. 9, § 19 ods. 6 písm. b) and others) under which subjects already have to prepare the plan, so the decree may only be fixing details of a statutory duty. The defence is incomplete for the 90-day, two-year and 48-hour periods for the plan itself, since letter e) mentions only structure and content and the act treats the plan separately from data documents.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A subject faced with a sanction solely for missing a period set only in the decree could argue that the period goes beyond § 40 ods. 1. The duty to have a plan would remain, and a court might read the periods as details of updating under letters c) and d). The practical effect is minor.",
+   "human_checks": [
+    "Check § 7 ods. 9, § 19 ods. 6 and the duties of subjects in act 179/2011 for deadlines or for an express reference to time limits set by the implementing regulation.",
+    "Check whether the act's offence provisions penalise late preparation or updating of the crisis plan."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Using the information system necessarily includes rules on access rights and on who may see data entered by a subject, which letter c) covers. § 9 ods. 6 limits disclosure: without the subject's written consent the data go only to users with access rights or to persons named in § 39 ods. 1 and 2 of the act, so it mainly protects the subject and follows the act. The statement that the data belong to the subject adds little. The defence is weaker for the first sentence of ods. 7, which lets a state authority receive data with only the Ministry's consent and does not expressly tie that to § 39 of the act.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A subject or a person named in the data could object to access granted to a state authority on the Ministry's consent alone if the act gives no such access. A court would probably apply the act's own access rules, so the likely effect is confined to the first sentence of § 9 ods. 7.",
+   "human_checks": [
+    "Check § 39 of act 179/2011 for rules on ownership of data, access by state authorities and protection of personal data.",
+    "Check whether § 7 ods. 10 of the act limits who may receive the personal data of employees held in the system."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only § 40 and the other enabling clauses of act 179/2011 were supplied. §§ 6, 7, 19 and 39 of the act, to which the decree repeatedly refers, were not, so it cannot be settled whether the deadlines, access rules or data duties already follow from the act.",
+ "_meta": {"mode": "session", "batch": "R018"}
+}

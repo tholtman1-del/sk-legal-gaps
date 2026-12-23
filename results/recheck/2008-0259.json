@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The outdoor area meant for the children's stay is part of the preschool as a facility for children and youth, and § 62 written as letter i) of act 355/2007 lets the Ministry set details of the requirements for such facilities. Keeping that area sunlit is a health requirement of the facility's environment, so the problem would be largely an incomplete opening formula. § 5 as a whole also regulates siting of buildings so that sunlight is preserved, which is closely tied to the indoor environment under letter f). The defence is incomplete: § 62 písm. i) is not cited, and ods. 4 limits what neighbouring new buildings may do, which is more than a requirement placed on the preschool or on an indoor environment.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A neighbouring builder whose project is refused because it would leave less than 50 % of the preschool's outdoor area sunlit could argue that § 5 ods. 4 goes beyond § 62 písm. f) and ask the administrative court to refer it under Art. 144(2). The argument is weakened by § 62 písm. i) and by any shading rules in building law or technical standards, so the practical effect is small.",
+   "human_checks": [
+    "Check whether § 13 of act 355/2007 or building law makes compliance with this decree a condition for the public health authority's binding opinion on neighbouring construction.",
+    "Check whether the building regulations or STN 73 4301 contain the same 50 % sunlight rule for preschool outdoor areas with their own binding force.",
+    "Check case law on whether a decree may rest on an enabling letter not named in its opening formula."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only § 62 and § 21 of act 355/2007 were supplied; the act's provisions on the public health authority's role in zoning and construction proceedings, building law and the technical standards referred to were not. Table no. 5 in annex 2 is truncated in the supplied text (17 rows omitted), so those rows were not reviewed.",
+ "_meta": {"mode": "session", "batch": "R018"}
+}

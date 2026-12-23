@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The Ministry of Economy may have taken over the Slovak Mining Office's rule-making power before September 1993. The decree itself points that way: § 8 repeals the Mining Office's decree no. 104/1989 Zb. on the same subject, and footnote 4 refers to a Ministry of Economy measure of July 1993 (no. 1/1993) on mine surveying documentation, a matter that § 20 ods. 2 of the supplied act also assigns to the Mining Office. This fits a general transfer by a competence statute or an amendment that the opening formula does not mention. No such transferring provision is supplied, and the supplied wording of § 5 ods. 3 plainly names the Mining Office, so the defence stays an inference.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "Unless a transfer of the Mining Office's power to the Ministry is shown, the decree was issued by a body not named in the delegation and could be challenged under Art. 125 or set aside for referral under Art. 144(2). A documented transfer would remove the defect, leaving only an incomplete opening formula. The internal evidence makes such a transfer likely enough that the practical risk is low.",
+   "human_checks": [
+    "Check the 1993 wording of act 347/1990 on the organisation of ministries and other central bodies, and its amendments, for a transfer of the Slovak Mining Office's competences (including rule-making) to the Ministry of Economy.",
+    "Check whether act 51/1988 was amended between 1992 and September 1993 so that § 5 ods. 3 named the Ministry.",
+    "Check whether decree 208/1993 has since been superseded in practice by rules under the current mining legislation."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "No competence statute and no version of act 51/1988 between 1992 and the decree's issue was supplied, so whether the Ministry held the power cannot be settled. The annex (certificate template) was not reproduced. §§ 6 ods. 4 and 5 of the act, referred to in the decree, were not supplied, so the district mining office's statutory role in examinations and exemptions could not be checked.",
+ "_meta": {"mode": "session", "batch": "R018"}
+}
