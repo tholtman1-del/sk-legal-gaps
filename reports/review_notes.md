@@ -141,3 +141,8 @@ formulas to cite § 17h(2) of Act 566/1992 and §§ 5(3) / 4(11) of Act 659/2007
 
 ## Re-analyses that did not read the whole text
 - R024: the annexes of 221/2016 and 367/2007 were read only in part. Read them in full.
+
+## Open points from the re-analysis (R027, R047)
+
+- 288/2022: the 155 annexes (frequency use plan) are download-only, so only §§ 1-3 were reviewed.
+- 2005-0380 (drug precursors): a re-check session reports that amendment 390/2025 was issued by the Ministry of Economy, while the Act as of 1 January 2026 gives the power to the Ministry of Health. If the competence moved before 390/2025 was issued, this would be a wrong-issuer defect. The prompt did not give the date of the move; not checked yet.
