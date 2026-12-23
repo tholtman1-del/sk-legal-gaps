@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The best answers are that § 2 was validly made under § 29 písm. b) as it stood, that a repeal of an enabling clause does not by itself remove a regulation from the legal order, and that a transitional provision of the amending Act (not supplied) may keep the former rule for projects already under way. The Act may also now regulate the exemption itself, which would make § 2 redundant. None of this gives § 2 a basis for new projects on the supplied material: § 29 in the version of 30. 6. 2026 delegates only 'kritériá ... na určenie ako strategickej investície', the lists of enabling clauses show no other delegation in Act 142/2024, and § 2 is about who evaluates a feasibility study, not about designation criteria. Art. 120(2) requires a statutory empowerment for a government regulation that goes beyond the general power to implement a statute within its limits, and an exemption from the Ministry of Finance's evaluation under another statute is not shown to fit that power. The amending Act was not supplied, so any transitional saving clause remains to be checked.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "For projects not covered by any transitional clause, a decision to proceed without the Ministry of Finance's evaluation in reliance on § 2 could be challenged by those with standing; a court could decline to apply § 2 or refer the question under Art. 144(2). If the Act now contains its own rule, that rule prevails and § 2 should simply be repealed.",
+   "human_checks": [
+    "Find the Act that amended § 29 of Act 142/2024 before 30. 6. 2026 and check its transitional provisions and whether it expressly repealed or replaced § 2 of regulation 152/2024.",
+    "Check whether the amended Act 142/2024 or the budget rules now regulate when the Ministry of Finance does not evaluate the feasibility study.",
+    "Check whether a later amendment of regulation 152/2024 has deleted § 2."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V066"
+ }
+}

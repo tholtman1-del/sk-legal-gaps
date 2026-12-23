@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 4 ods. 1 and 2 are expressly tied to § 17b ods. 3 of the Act, which makes banks and NBS exchange damaged and incomplete euro banknotes 'podľa pravidiel platných pre takéto výmeny', and to the eurozone rules (footnote 6, art. 3 of Decision ECB/2003/4). If those rules already set the 'small part' criterion and reserve incomplete notes to the central bank, the decree only restates binding law and creates no new norm. The supplied material does not contain the ECB text, so this cannot be confirmed; no supplied delegation reaches banknote compensation (§ 17b ods. 5 is limited to coins, § 17e ods. 5 to withdrawal procedure, § 17f ods. 10 to processing).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A holder refused by a commercial bank could rely on § 17b ods. 3 and the eurozone rules; a court could disregard the decree wording to the extent it departs from them (Art. 144(2) referral possible). Limited practical effect because NBS exchanges such notes anyway.",
+   "human_checks": [
+    "Compare § 4 ods. 1 and 2 with Decision ECB/2003/4 (and successor ECB/2013/10): is the 10 mm criterion and the reservation to the national central bank there?",
+    "Check whether § 17h or another provision of Act 566/1992 or Act 659/2007 in force in 2009 empowered NBS to regulate banknote compensation.",
+    "Check whether 11/2011 amended § 4 and on what basis."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V062"
+ }
+}

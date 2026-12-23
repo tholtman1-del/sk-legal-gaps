@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The Act itself creates the methodology instrument: § 136 ods. 2 písm. a) point 38 empowers the Ministry to approve and publish the methodologies used in technical inspection (point 39 adds further inspection methodologies), and § 141 ods. 2 makes compliance with 'metodické pokyny ... vydané na základe tohto zákona' an object of expert supervision. § 43 does not invent an instrument; it lays down the scope by inspection type (full or partial scope of the periodic inspection, what is added for dangerous goods and transport permits, the 60-day repeat inspection) and leaves only the itemised check points to the statutory methodology. For periodic inspections the items are also anchored in annex 9, which reproduces the harmonised EU minimum (Directive 2014/45/EU, named in the transposition annex). What remains open: § 136 ods. 3 písm. g) point 24 asks for the 'rozsah technických kontrol' to be laid down in a generally binding regulation, and for ods. 2 to 5 the decisive control items (and, for periodic inspections, anything beyond the annex 9 minimum) sit only in the methodology. The text of § 107 ods. 3, which might mention the methodology, is not in the material.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "The risk is narrow. A challenge would not reach the inspection scheme or the annex 9 items of periodic inspections; it could reach a sanction or an adverse result that rests solely on a check item found only in a Ministry methodology, where the person could argue that the methodology cannot itself extend the obligations set by law (Art. 123 and Art. 2 ods. 3 of the Constitution). A court could set the methodology aside, which is not binding on it as a generally binding regulation.",
+   "human_checks": [
+    "Read § 107 ods. 3 and the other paragraphs of § 107 of Act 106/2018 to see whether the statute itself refers to methodologies for the control items.",
+    "Check § 86 ods. 1 (duties of the authorised inspection operator) for an express statutory duty to follow the methodologies.",
+    "Read annex 9 of the decree and compare it with the current methodologies to identify items that exist only in the methodology, especially for the special, administrative, ADR and transport-permit inspections."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V064"
+ }
+}

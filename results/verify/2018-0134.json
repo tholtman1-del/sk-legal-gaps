@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 36 ods. 3 is a transitional concession attached to the compulsory-equipment rule (§ 25 ods. 1 písm. d) and Príloha č. 2, both within § 136 ods. 3 písm. d) bod 5 and § 44 ods. 14): when the required content of the first-aid kit changed, it lets kits made under the old rules continue to be supplied for that purpose if a first-aid card and manufacturing date are added. It can be read as defining which older kits still satisfy the equipment requirement, and it relaxes rather than restricts. The difficulty remains that its wording ('možno uvádzať na trh') addresses marketing by producers and sellers, which the delegation on vehicle operation does not reach; product-marketing or medical-device legislation that might support it was not supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A seller sanctioned under this sentence could ask a court to disapply it or refer it (Art. 144(2)); vehicle operators are unaffected, and the practical importance has largely lapsed because pre-May-2018 stock is old.",
+   "human_checks": [
+    "Check whether another statute (general product safety, medical devices, technical requirements for products) governed placing first-aid kits on the market and empowered such a rule.",
+    "Check whether the sentence was part of the technical-regulation notification under Directive (EU) 2015/1535 (§ 37) and on what stated basis.",
+    "Check whether any authority has ever enforced it."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V063"
+ }
+}

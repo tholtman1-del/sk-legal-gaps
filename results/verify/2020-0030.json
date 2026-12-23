@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 29 ods. 2 does not hand over the meaning of any sign or signal. It concerns only patterns of variants 'ktoré vyplývajú z ich významu' and are not shown in the decree, plus symbols under § 5 ods. 3 and lines, inscriptions and symbols under § 10 ods. 5, both of which the decree itself permits only where their meaning is sufficiently clear. The sign types, their meanings and their basic depiction are laid down in the decree and its annexes, so the Ministry of Transport's documents can be read as technical drawing standards that add no duty for road users. The defence does not fully answer the point: § 60 ods. 9 (ods. 13 and 9 in other versions) of Act 8/2009 expressly lists 'vyobrazenie' among the matters to be laid down in a generally binding regulation of the Ministry of the Interior, the opening formula and the supplied clauses give no power to pass it to another ministry, and documents published only on a website are not a generally binding regulation. The annexes are not included in the material, so how much of the depiction is left to those documents cannot be judged.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A road user would rarely succeed on the merits, because the obligation follows from the sign's meaning in the decree. The defence that a form was never validly prescribed is realistic only where a variant, symbol or line found solely in the Transport Ministry's documents is unclear or changes what the driver must do; a court could then decline to apply § 29 ods. 2 to that variant.",
+   "human_checks": [
+    "Read annexes 1 to 7 of decree 30/2020 to see which variants are left to the Transport Ministry's documents.",
+    "Identify the documents on the Transport Ministry's website and check whether they only draw variants or also set meanings or placement rules.",
+    "Check whether Act 135/1961 (road act) or the competence act gives the Transport Ministry its own power to approve technical rules on road signs, and note that such rules would still not be a generally binding regulation."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V066"
+ }
+}
