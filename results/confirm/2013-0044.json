@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The examination commission has no legal personality and is set up by the Ministry (§ 8 ods. 7), chaired and staffed for the Ministry's examination (§ 8 ods. 1). When it hands the successful candidate the document, it acts as the Ministry's body, and § 3 ods. 8 can be read consistently with § 8 ods. 6, which has the Ministry issue the document and enter the person in the list within 15 days. § 8 ods. 8 covers details of the commission's activity. The defence is limited by the wording 'vydá mu doklad', which names the commission as issuer, although the commission includes agency staff and representatives of professional associations. The annexed model certificate, which may show the issuer, was not supplied.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "At most the formal issuer of a certificate could be questioned; the entry in the Ministry's list of qualified persons under § 8 ods. 6 is the Ministry's own act and supports the holder's qualification.",
+   "human_checks": [
+    "Check the model certificate in the annex: whether it is headed and signed in the Ministry's name.",
+    "Check how certificates are issued in practice and whether Act 314/2012 was later amended on this point."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C010"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A methodology for drawing up planning documentation has to say how binding rules are formulated so that they can later be applied to building intentions. Explaining how conformity with the binding part is assessed can be read as part of that methodology, and Act 200/2022 may itself provide for the conformity assessment (not supplied). The annex was not supplied, so it may only guide the reading of the regulatives the decree prescribes. The defence is limited because § 4 names the assessment of building intentions as a separate subject beside the drawing up of documentation, and § 39 ods. 1 písm. a) speaks only of drawing up.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A builder or neighbour affected by a conformity opinion that relies on the assessment part of annex 6 could argue that it has no statutory basis; a court could disregard it under Art. 144 ods. 1.",
+   "human_checks": [
+    "Read annex 6 and see whether the assessment part sets binding criteria or only guidance.",
+    "Check Act 200/2022 (binding opinions on conformity with planning documentation) and Act 46/2024 for a basis."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C012"
+ }
+}

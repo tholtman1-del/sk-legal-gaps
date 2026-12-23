@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 87 ods. 1 písm. f) of Act 58/2014 covers 'podmienky ... vykonávania trhacích prác'. Conditions of performing blasting naturally include measures protecting the health of the people who perform it. § 32 ods. 2 is such a measure: it is tied to blasting with particular explosives (nitric acid esters, TNT, picric acid), sits among the duties reserved for large-scale blasting and only applies to persons working with those explosives. It is not a free-standing employee benefit. The decree's other crew-safety rules rest on the same clause. § 87 ods. 1 písm. a) (occupational safety and health in handling explosives) points the same way, although it does not name blasting and is not cited.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The duty can be applied as a safety condition of blasting; no realistic challenge is apparent.",
+   "human_checks": [
+    "Check the legislation on occupational safety and protective drinks (not supplied) for any conflicting rule.",
+    "Check whether the placement of the rule in § 32 (large-scale blasting) limits it to such blasting."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C010"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 8 ods. 8 applies only to an entity with which the gas undertaking has a contract, so to its own contractual counterparty. § 22 ods. 5 obliges a regulated entity to pay its customer compensation in the amount and manner set under § 40 ods. 2. The Office may therefore set an amount for this counterparty measured by what it had to pay out because of the same breach (písm. f)), with invoice period and time limit as 'spôsob a podmienky vyplatenia' (písm. g)). § 4 písm. l) and § 11 písm. e) even treat the 30-day refund as a quality standard under § 40 ods. 2 písm. a). § 40 ods. 1 písm. d) (conditions of carrying out regulated activities), supplied but not cited, is a further possible support. What remains arguable: the provision is drafted as recourse between undertakings on top of the customer compensation, not as the compensation itself, and a preclusive 30-day limit on asserting a money claim is normally a matter for statute.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An undertaking billed for another's compensation payments, or one whose claim is rejected as late under ods. 9, could raise the lack of basis in civil proceedings, where the court may refer the question or decline to apply the provision. Claims for damages under general civil or commercial law are not affected by the decree.",
+   "human_checks": [
+    "Check the current wording of § 22 of Act 250/2012 (only ods. 5 supplied) for any rule on recourse between regulated entities.",
+    "Check which instrument introduced ods. 8 and 9 and its explanatory note.",
+    "Check whether civil courts have treated the 30-day period as preclusive.",
+    "Check whether the contract required by ods. 8 can be one in which the gas undertaking is not the supplier, in which case the defence based on § 22 ods. 5 would not apply."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C010"
+ }
+}

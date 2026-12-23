@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 30 ods. 1 písm. l) covers details of seed zones and transfer, so the decree may set when transfer is allowed. A consent for a riskier transfer (two vegetation levels up) is a normal way of setting such a condition. Act 138/2010 apart from § 30 was not supplied. The decree itself works with a 'súhlas na použitie z obchodnej výmeny' and 'z dovozu' (§ 20 ods. 7 and 12) on a form issued by the Centre, which suggests the Act itself gives the Centre a consent role for traded and imported material. If so, § 16 ods. 8 only points to the technical methodology the Centre applies when it decides. What the defence does not cure: § 16 ods. 8 words the Centre's methodology as the source of binding conditions, although the delegation requires details to be set in a generally binding regulation, and § 16 ods. 11 písm. b) gives no criteria for the consent. Unless the Act provides for both, that is an impermissible sub-delegation.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A forest manager refused a consent, or sanctioned for departing from the Centre's methodology, could argue in an administrative appeal or action that the methodology is not a legal regulation and binds only if the Act says so. A court could decline to apply the reference in § 16 ods. 8. The provision is not void automatically.",
+   "human_checks": [
+    "Read the whole of Act 138/2010 (only § 30 supplied), in particular the provisions on the use of material from trade and import, on the Centre's consents and on any methodology.",
+    "Check whether the Centre's methodology is published and whether it sets obligations beyond the Act.",
+    "Check whether § 16 ods. 8 and ods. 11 are unchanged in the current consolidated text (the text judged is the 20130601 version)."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 30 písm. r) and s) delegate details of the examination and of issuing the certificate. Saying what happens to an application that stays incomplete after a 15-day call to complete it is a procedural detail of both. The applicant may apply again, so no substantive right is lost. The Act (not supplied beyond § 30) or the general rules of administrative procedure may already provide for the same outcome, in which case the decree only repeats it. The weak point: rejecting an application is a decision in proceedings affecting access to a regulated activity, and 'podrobnosti' about an examination do not clearly include grounds for such a decision.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An applicant rejected on this ground could appeal and bring an administrative action. A court might apply the statutory procedural rule in place of the decree if the two differ. Practical harm is small because a new application is possible.",
+   "human_checks": [
+    "Check Act 138/2010 for rules on the application, its completion and rejection, and whether it excludes or applies the Administrative Procedure Code (neither text supplied).",
+    "Compare the outcome under the Administrative Procedure Code for an application not completed in time."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C009"
+ }
+}

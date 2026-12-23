@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 8 is a transitional rule that protects existing contracts for their agreed term. It only prevents prolonging a contract that does not meet the security measures, and a prolongation is in substance a new agreement which the operator must in any event bring into line with § 19 ods. 2 of the Act and the measures under § 20. The content of those measures is what § 32 ods. 1 písm. b) delegates. § 34b ods. 5 of the Act, expressly left untouched and not supplied, may set the same or a similar limit. The defence is limited because the clause speaks directly to the duration of private contracts, which the delegation does not mention.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An operator or supplier prolonging a non-conforming contract could argue that the ban in the decree does not affect the validity of the prolongation; the authority would more safely rely on the statutory duty to have a conforming contract.",
+   "human_checks": [
+    "Check § 34b ods. 5 and § 19 ods. 2 of Act 69/2018 for a statutory deadline or rule on existing contracts.",
+    "Check whether the authority treats a prolongation contrary to § 8 as invalid or only as a breach of security duties."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C012"
+ }
+}

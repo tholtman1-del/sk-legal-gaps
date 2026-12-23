@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 66 písm. f) with § 44 covers principles for keeping and securing the records when the owner changes. A split of a forest unit or a settlement of co-ownership is such a change, and § 11 ods. 5 opens separate records on the basis of exactly the data listed in ods. 4. Písm. a) (area and delimitation of the parts), c) (allocation of measures already carried out) and d) (keeping the earlier records) are needed for that. § 39 ods. 7 and 8 of the Act, to which the provision expressly refers and which was not supplied, may itself require a written agreement with these elements. The weak point is písm. b), and the marking in the terrain in písm. a): dividing the tasks under the management plan is not record-keeping, and a decree on records may not prescribe the content of a private agreement.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A party or authority assessing a settlement agreement that omits these items could not treat it as invalid on the strength of the decree alone. The new holders would still have to keep separate records. A court could decline to apply písm. b) if the Act does not require it.",
+   "human_checks": [
+    "Read § 39 ods. 7 and 8 and § 44 of Act 326/2005 (not supplied) and check whether they require the content listed in § 11 ods. 4.",
+    "Check the consequence anyone attaches to a missing item, for example in the cadastral procedure or in administrative offences."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C009"
+ }
+}

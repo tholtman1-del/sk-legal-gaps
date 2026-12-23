@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 31 ods. 1 písm. b) bod 1 authorises the procedure for calculating energy savings. Who is qualified to make an expert estimate or statistical comparison that enters the calculation is part of a reliable procedure; the rule limits only what counts toward the targets and forbids nobody to give technical advice. § 13 and § 19 of Act 321/2014 (not supplied) govern the persons referred to and may themselves reserve this work to them, which cannot be settled here. The defence is limited because the clause speaks of the calculation procedure and not of the persons entitled to carry it out, and the restriction has an economic effect on other qualified engineers.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An entity whose savings estimate was disregarded because another expert made it could contest that in monitoring proceedings; the effect is confined to counting savings toward the targets.",
+   "human_checks": [
+    "Check § 13 and § 19 of Act 321/2014 for an exclusive authorisation of those persons to make technical estimates.",
+    "Check whether the Act or Directive 2012/27/EU requires estimates to be made by qualified experts.",
+    "Check whether 507/2022 changed these provisions."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C010"
+ }
+}

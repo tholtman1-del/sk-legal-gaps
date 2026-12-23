@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 111 ods. 7 covers data provided 'pri tiesňovej komunikácii'. An emergency often lasts longer than the call, and rescuers may have to find a person who has moved or can no longer be reached. A repeated request by the emergency centre for the same caller is then still part of handling that emergency communication, and the decree limits it to 48 hours and to the centre that received it. Other law on the integrated rescue system or § 117 of Act 452/2021 (neither supplied) may also support it, and § 111 ods. 3 písm. e) allows processing for assistance to authorised state bodies. The defence is limited because the text allows the position at the time of the new request to be determined without consent and without any stated condition that the danger continues.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A person located after an emergency call had ended and no danger remained could complain that the processing lacked a statutory basis; the data protection authority or a court would test it against § 111 ods. 7 and read § 5 ods. 2 as limited to the handling of that emergency.",
+   "human_checks": [
+    "Check Act 129/2002 on the integrated rescue system and § 117 of Act 452/2021 for a power to locate a caller again after the call.",
+    "Check whether § 5 ods. 2 is read in practice as requiring a continuing emergency.",
+    "Check the Union rules on caller location (Art. 109 of the European Electronic Communications Code)."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 111 ods. 7 requires the undertaking to provide the data to the coordination centre or the emergency operating centre. The data travel with the call, so which number format is used and to which centre the call with its data goes is part of the manner of providing them; the decree also uses location data to choose the centre. The network routing number serves to identify the originating network. The defence is limited because § 6 also lays down routing duties for the calls themselves and between networks, which the clause on details of providing data does not mention.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An undertaking could argue that the routing duties go beyond the delegation; in practice they are technical rules it must follow to deliver the data at all, so a dispute is unlikely.",
+   "human_checks": [
+    "Check Act 452/2021 and Act 129/2002 for a statutory duty to route emergency calls and who may set its details.",
+    "Check whether the national numbering plan (vyhláška 286/2022) already sets the dialled number formats."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C012"
+ }
+}

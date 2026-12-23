@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 29 ods. 1 písm. b) and e) give the government the power to set the minimum share of new machinery and the maximum share placed in supplementary sites. The values that bind a recipient come from this regulation, and the decision applies them. The government may therefore change the values and decide in a transitional rule that the changed values also apply to recipients whose duty had not yet fallen due on 12 March 2020. The change only relieves recipients and responds to the pandemic. Act 57/2018 may also contain its own COVID-19 rule on existing decisions (not supplied), which cannot be settled here. The defence is limited because the clauses speak of setting values and not of altering conditions already fixed in issued individual decisions.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Recipients benefit, so a challenge by them is unlikely; the question could arise in state-aid control if an authority found that aid was kept although the conditions written in the decision were not met.",
+   "human_checks": [
+    "Check Act 57/2018 for transitional or COVID-19 provisions on conditions in issued decisions and on changes of decisions.",
+    "Check whether the conditions in § 7 of the Act bind recipients as set at the date of the decision.",
+    "Check which instrument inserted § 11a and its state-aid assessment under EU rules."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C011"
+ }
+}

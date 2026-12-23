@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 40 ods. 2 písm. g) covers the manner and conditions of payment, and the postal money order is one manner of payment. What happens when the entitled person does not collect it after a repeated delivery attempt is a condition of completing that payment. § 7 ods. 9 also lets the person refuse expressly, the fiction sits next to that rule, and the only consequence the decree states is that the refusal is recorded (annex 11). It does not say that the claim is extinguished, so it can be read consistently with the statutory claim under § 22 as a rule for closing and reporting the payment. The defence is limited because calling non-collection a refusal invites the undertaking to treat the claim as given up, which a payment rule cannot do.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A customer who did not collect the money order could still claim the amount in civil proceedings within the general limitation rules, arguing that the decree cannot deem a statutory money claim waived; the court may decline to apply the fiction.",
+   "human_checks": [
+    "Check § 22 of Act 250/2012 and civil-law rules on creditor delay and waiver.",
+    "Check whether undertakings or the Office treat the claim as extinguished after a fictitious refusal.",
+    "Check whether 317/2024 or 348/2026 changed this sentence."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 7 ods. 3 applies only where the other regulated entity has a contract with the undertaking that caused the breach, so it is that undertaking's contractual counterparty. § 22 ods. 5 obliges a regulated entity to pay its customer compensation in the amount and manner set under § 40 ods. 2. The Office may therefore set an amount for that counterparty measured by what it had to pay out because of the same breach (písm. f)), with invoice, documents and time limit as manner and conditions of payment (písm. g)). The decree even treats the 30-day refund as a quality standard under § 3 písm. p). The defence is limited: the provision is drafted as recourse between undertakings on top of customer compensation, the counterparty need not be a 'customer', and a preclusive 30-day limit on a money claim is normally a matter for statute.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An electricity operator billed under ods. 3, or a utility whose claim is rejected as late under ods. 4, could raise the lack of basis in civil proceedings. Claims for damages under general civil or commercial law are not affected.",
+   "human_checks": [
+    "Check § 22 of Act 250/2012 (only ods. 5 is relied on) for any rule on recourse between regulated entities.",
+    "Check § 40 ods. 1 písm. d) as a further possible basis.",
+    "Check whether civil courts treat the 30-day period as preclusive."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C011"
+ }
+}

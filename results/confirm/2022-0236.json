@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Verifying that an applicant for public money is not barred from receiving it is part of administering the support. A legal person acts through its statutory body and representatives, and Act 280/2017 or other law on agricultural support, or the Union rules on protecting the EU budget, may require the integrity of those persons to be checked (none supplied). The provision asks only for identification data, and only where the paying agency does not already have them. The defence is limited because the only related condition in § 4 ods. 17 písm. d) concerns a ban imposed on the applicant, § 4 attaches nothing to the record of the other persons, and § 2 ods. 2 of Act 19/2002 keeps limits of fundamental rights out of approximation regulations.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Board members and representatives could refuse to supply their data and argue that no statute requires it; an applicant whose request is rejected for that reason could challenge the decision in the administrative court.",
+   "human_checks": [
+    "Check Act 280/2017 and Act 330/2007 for a power of the paying agency to obtain extracts for these persons.",
+    "Check whether any eligibility or fraud-prevention rule turns on the record of statutory body members or representatives.",
+    "Check how 314/2023 or 73/2025 changed this point."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C012"
+ }
+}

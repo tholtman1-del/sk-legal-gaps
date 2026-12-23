@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 7 was within § 59 ods. 1 písm. k) piaty bod when issued. The current písm. h) still empowers the ministry to set the content of the record, its template (tretí bod) and how records are sent to the central register (piaty bod). § 7 ods. 3 and 4 fit those points, and the register in ods. 1 and 2 is simply the set of those records from which they are sent. Whether the Act still obliges the converting person to keep its own register, in its substantive provisions on guaranteed conversion or in transitional rules, is not in the supplied material; if it does, a decree on details has a statutory anchor. The defence is limited for the general part with statistics, which the current wording does not mention.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "A converting person faulted for not keeping the register or its general part could argue that the current Act gives no power to prescribe it. The practical effect is small because each record must go to the central register anyway.",
+   "human_checks": [
+    "Check the current §§ 35 to 39 of Act 305/2013 for a duty to keep an own register of conversion records.",
+    "Check the transitional provisions of the Act that moved písm. k) to písm. h), including whether they keep earlier rules on the register in force.",
+    "Check how 63/2024 treated § 7."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C011"
+ }
+}
