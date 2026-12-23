@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 25 ods. 1 sets the rule itself: the reduction follows the directly applicable EU provisions and the criteria of Art. 85 of Regulation (EU) 2021/2116, with the percentage fixed by those provisions and assessed case by case by the paying agency. § 25 ods. 2 only says that the numerical expression of the criteria will be announced ('oznámia'), which can be read as publishing administrative guidance for uniform and transparent application, not as delegating law-making. Act 280/2017, not supplied, may itself provide for such publication in the ministry's journal.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "A farmer disputing a conditionality reduction could argue that the Journal values are not binding law and that the percentage must be justified directly from the EU criteria. A court would probably assess the decision on that basis rather than need the sentence removed; the sentence itself causes harm only if the agency treats the notice as binding.",
+   "human_checks": [
+    "Check Act 280/2017 for a provision on announcing sanction values in the ministry's journal.",
+    "Read the published notice and check whether it fixes percentages that go beyond Regulation (EU) 2022/1172 and whether decisions cite it as the legal basis."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The EU regulations, Act 280/2017, Act 504/2003 and Government Regulations 435/2022, 436/2022 and 3/2023 were not supplied, so it cannot be checked whether the reductions in §§ 6, 9 to 25 follow from them. Annex 1 (attachments) is not reproduced. In particular it cannot be settled whether § 29 ods. 2 only applies a support-application requirement to owners or extends a statutory record-keeping duty under § 14 ods. 2 písm. b) of Act 504/2003 to persons the Act does not cover.",
+ "_meta": {"mode": "session", "batch": "R013"}
+}

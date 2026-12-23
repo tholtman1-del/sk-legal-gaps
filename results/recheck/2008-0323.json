@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree was issued on an express delegation (§ 129 of Act 245/2008) that covered its subject matter. Repeal of the enabling provision does not by itself repeal a decree: it stays in force until repealed or annulled, and a later provision of the Act or a transitional clause, neither of which is supplied, may carry the delegation over wholly or in part. The supplied material shows only that § 129 no longer exists in the current wording of the Act.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "If no successor delegation or transitional clause covers them, the rules on organisation, re-education programmes, methods and groups rest on a repealed authorisation; a court could refer the matter under Art. 144(2) or a petition could be filed under Art. 130. The rules remain formally in force and are applied until then, so there is no immediate loss of protection for children.",
+   "human_checks": [
+    "Read the current wording of §§ 120 to 130 of Act 245/2008 and the amendment that deleted § 129, including its transitional provisions.",
+    "Check whether the ministry has issued or announced a replacement decree.",
+    "If a narrower successor delegation exists, map each section of the decree against it."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "No text of the Act after the deletion of § 129 was supplied (no successor delegation and no transitional clause), so it cannot be settled which parts of the decree still have a basis. §§ 120 to 128 of the Act as in force in 2008 were also not supplied, so it cannot be checked whether the rules on leave and unauthorised absence (§§ 9 and 10), which the list in § 129 does not mention expressly, or the placement into the protective-regime unit (§ 4 ods. 7) follow from the Act itself. Only §§ 3, 4 and 6 were supplied in their later wording.",
+ "_meta": {"mode": "session", "batch": "R013"}
+}

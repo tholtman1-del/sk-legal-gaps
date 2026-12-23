@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 20 ods. 7 as a whole regulates how much a household pays for gas supplied by the supplier of last resort. The 50 % refund in the third sentence is a conditional, retrospective reduction of that regulated price, so it is a condition of applying the price under § 40 ods. 1 písm. c) of Act 250/2012 and a condition of carrying out the regulated activity under písm. d). The yardstick (the later contract price) only measures how large the reduction is, and the rule protects a vulnerable household against a high emergency price.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A supplier of last resort could dispute the refund in a price proceeding or civil dispute and argue that the decree may not tie it to a follow-on contract; a court would have to assess this. The sentence applies until then, and the effect is limited to households that stay with that supplier.",
+   "human_checks": [
+    "Check whether Act 250/2012 (§ 11, § 12, § 14) or Act 251/2012 § 18 contains rules on the price of last-resort supply or refunds.",
+    "Check the explanatory report and whether a comparable clause appears in the electricity price decree and has been disputed."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only § 40 and a few other provisions of Act 250/2012 were supplied; § 11, § 12, § 14 and the price-proceeding provisions, Act 251/2012 and Regulation (EU) 2017/460 were not, so the disapplication of parts of that regulation to non-interconnection points (§ 7 ods. 2) and the household and vulnerable-customer definitions cannot be checked. Formulas rendered only partly and annexes 1 to 18 are not reproduced.",
+ "_meta": {"mode": "session", "batch": "R013"}
+}

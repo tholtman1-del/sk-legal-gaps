@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 8 ods. 2 písm. b) requires the applicant to have 'úspešne vykonal odbornú prípravu', so the statute itself presupposes an assessed course. Laying down the content and scope of training naturally includes how success is verified: an examination, a commission and its composition. Accreditation of the training establishment follows from the adult-education rules of the employment act referred to in footnote 1 (not supplied) rather than from the decree. The weak points are the ministry's power to appoint the commission chair and above all the limit of one repetition in § 4 ods. 4, which restricts access to the licence and is neither 'obsah' nor 'rozsah' of training.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Narrow practical effect, mainly the single-repetition limit: an applicant who failed twice could challenge a refusal to admit them again, and could presumably enrol in a new course in any case. No automatic invalidity.",
+   "human_checks": [
+    "Check the accreditation rules of Act 387/1996 (§ 85 and following) or their successor.",
+    "Check whether the single-repetition rule bars a new enrolment or only a further attempt within the same course."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Nine rows of the annex table were shortened in the supplied text; they appear to list training subjects and hours, but this could not be checked. The employment act referred to for accreditation was not supplied.",
+ "_meta": {"mode": "session", "batch": "R012"}
+}

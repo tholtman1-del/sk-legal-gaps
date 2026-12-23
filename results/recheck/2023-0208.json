@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 40 ods. 4 písm. aa) of Act 250/2012 expressly covers the start and the end of last-resort supply and the procedure of market participants, and písm. ab) the requisites of contracts on the gas market. § 39 ods. 10 governs what happens when last-resort supply ends and protects a household that keeps taking and paying for gas from being treated as an unauthorised consumer. The Civil Code already allows a contract to be concluded by conduct, and Act 251/2012 (its provision on last-resort supply was not supplied) may itself provide for this continuation. The defence is weak in that no quoted delegation speaks of forming a contract by fiction, and the price, product and indefinite term are left to the supplier.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic invalidity. A household disputing the deemed contract could raise the point in civil proceedings; the court could decide on the Civil Code rules on conclusion by conduct or refer the provision to the Constitutional Court (Art. 144(2)).",
+   "human_checks": [
+    "Read § 18 and § 17 of Act 251/2012 for a statutory rule on what follows last-resort supply for households.",
+    "Check whether the household keeps a right to terminate the deemed contract at any time without penalty under the consumer rules of Act 251/2012.",
+    "Check the parallel provision for electricity and the Office's explanatory report."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The credit rating and financial security are conditions of access to the distribution network (§ 40 ods. 4 písm. a)), and an objection to the regulator is a safeguard built into those conditions rather than a new power against the user. The Office has statutory competence to deal with disputes and complaints of market participants under Act 250/2012 and Union law (the dispute provisions §§ 37 and 38 are mentioned in § 39 ods. 2 of the decree but were not supplied), so § 5 ods. 12 can be read as a detail of that competence with shorter time limits. The defence is weak because the provision lets the Office alter the rating and the security amount without referring to any statutory procedure or remedy, and a delegation on access conditions does not itself confer competence.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic invalidity. A user or operator dissatisfied with the Office's handling of an objection could contest its power in court, with a possible referral under Art. 144(2); statutory dispute resolution would remain available.",
+   "human_checks": [
+    "Read §§ 9, 37 and 38 of Act 250/2012 to see whether they give the Office power to review a network operator's credit assessment.",
+    "Check how the Office in practice issues the outcome of an objection (decision, procedure, appeal)."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 251/2012 provisions on last-resort supply, supplier switching (§§ 17d, 17e, 18) and Act 250/2012 §§ 37 and 38 were not supplied. In particular it cannot be settled whether conditioning a supplier switch on the absence of overdue debts above 100 eur (§ 36 ods. 1 and 5) and the proof required of a non-household customer to count as vulnerable (§ 19 ods. 12) rest on the statute. Directly applicable EU network codes referred to in the footnotes were not supplied either.",
+ "_meta": {"mode": "session", "batch": "R012"}
+}

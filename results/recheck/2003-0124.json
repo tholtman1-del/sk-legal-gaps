@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The provision imposes no charge and fixes no amount; it only asks for proof that a payment owed for the examination has been made. The obligation to pay may rest on a statute that was not supplied (the administrative fees act for acts of the ministry) or, where the ministry has the examination run by an authorised legal person under § 6 ods. 8, on the arrangement with that person. Listing the attachments of the application is a detail of verifying qualification. The defence is weak in that the term used is 'úhrada' rather than 'správny poplatok', and § 6 of Act 442/2002, including the delegation in ods. 13, mentions no payment at all.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic invalidity. An applicant not invited to the examination for lack of proof of payment could challenge this before an administrative court, which could disapply or refer the provision; if no statute supports the charge, admission could not be made conditional on it.",
+   "human_checks": [
+    "Check Act 145/1995 Coll. on administrative fees (tariff as in force in 2003) for a fee for this examination.",
+    "Establish whether a legal person was authorised under § 6 ods. 8 and on what legal basis it charges.",
+    "Check whether later versions of Act 442/2002 provide for the payment."
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "§ 2 ods. 6 with príloha č. 1 (I. and II. kategória, water supply and sewerage)",
+   "regulation_quote": "I. kategória (zásobovanie vodou viac ako 50 000 obyvateľov) skončené vysokoškolské vzdelanie II. stupňa príslušného technického zamerania a päťročná odborná prax.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 6 ods. 13 zákona č. 442/2002 Z. z., read with § 6 ods. 6 písm. e), f) and ods. 7",
+   "delegation_quote": "Splnenie požiadaviek podľa odseku 6 písm. e) a f) sa preukazuje dokladom o a) ukončení úplného stredného odborného vzdelania [...] a o vykonaní desaťročnej odbornej praxe, b) [...] pomaturitným štúdiom [...] sedemročnej [...] c) ukončení bakalárskeho štúdia [...] sedemročnej [...] d) ukončení vysokoškolského vzdelania [...] päťročnej odbornej praxe.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The Act itself lists four alternative combinations of education and practice that satisfy the education and practice conditions, without distinguishing between categories I to III. The annex admits only second-degree university graduates (technical field) to category I, and excludes holders of full secondary vocational education with ten years of practice (§ 6 ods. 7 písm. a) from category II. The delegation covers 'podrobnosti o požiadavkách na kvalifikáciu', which allows elaboration but hardly the removal of qualifications the Act accepts. The counter-argument is that the Act distinguishes three categories and leaves the grading of qualification to the decree.",
+   "practical_consequence": "Applicants who meet § 6 ods. 7 of the Act can be refused the examination or certificate for category I or II, which limits their access to this work (Art. 35 Constitution). A refused applicant could challenge the refusal before an administrative court, which could disapply the annex or refer it to the Constitutional Court; no automatic invalidity.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The check shows that § 6 ods. 13 does not exist in the current version of Act 442/2002; whether the delegation was moved or repealed, and whether § 6 ods. 7 was later amended to differentiate by category, cannot be settled because only the version of 2002-11-01 was supplied. The administrative fees act was not supplied. Annexes 3 and 4 (certificate forms) are not reproduced.",
+ "_meta": {"mode": "session", "batch": "R012"}
+}
