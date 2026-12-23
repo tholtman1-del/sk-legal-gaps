@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The regulation was squarely covered by § 1 ods. 4 of Act 240/1998 when issued, in its original and amended (2003) wording. A government regulation needs no specific delegation under Art. 120(1), and Act 473/2003 or an EU pre-accession instrument (SAPARD) might keep it applicable to projects already approved. Act 473/2003 is not supplied, so no transitional clause can be assumed. Art. 120(1) still requires a statute to implement, and on the material that statute ended on 31 December 2003.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Practically nil: the regulation concerns pre-accession programmes. It remains formally in force without an existing enabling statute and should be repealed or declared obsolete. It could matter only in a late dispute over support granted under it, which would be judged under the law applicable at the time. No automatic nullity.",
+   "human_checks": [
+    "Read the transitional and repealing provisions of Act 473/2003 for a clause on this regulation or on running projects.",
+    "Check whether the regulation was formally repealed or made obsolete by a later clean-up instrument.",
+    "Check whether any SAPARD projects or recovery proceedings still depend on it."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 473/2003 and the EU pre-accession rules (SAPARD) are not supplied. The current wording of §§ 7, 9, 10 and 11 is taken as shown in the originally published text, since the current-wording block covers only §§ 1 to 3, 5, 6 and 8, and the quoted § 3 breaks off in letter d)."
+}
