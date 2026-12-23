@@ -18,6 +18,7 @@
   .sk-steps { margin: 0; padding-left: 1.3em; line-height: 1.55; }
   .sk-steps li { margin-bottom: var(--cds-gap-xs); }
   .sk-progress { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  #stav .sk-card { overflow-x: auto; }
   .sk-progress th, .sk-progress td { text-align: left; padding: var(--cds-pad-sm) var(--cds-pad-sm) var(--cds-pad-sm) 0; border-bottom: 1px solid var(--color-border-line); vertical-align: middle; }
   .sk-progress th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
   .sk-progress td.sk-r, .sk-progress th.sk-r { text-align: right; white-space: nowrap; }
@@ -60,12 +61,14 @@
   <section id="upozornenie">
     <div class="sk-card sk-warn">
       <h2>Upozornenie</h2>
-      <p><b>Tieto zistenia vytvoril model AI a neskontroloval ich žiadny právnik ani iný človek.</b> Sú to podnety na preverenie, nie právne závery, a netvrdíme, že niektorý orgán porušil zákon.</p>
+      <p><b>Toto je ukážka postupu, nie tvrdenie, že niektorý predpis je protizákonný.</b> Zistenia vytvoril model AI a neskontroloval ich žiadny právnik ani iný človek. Odborníci ich môžu overiť a na postupe stavať.</p>
       <ul class="sk-steps">
         <li>Časť zistení môže byť nesprávna, neúplná alebo už neaktuálna. Koľko, to nevieme.</li>
         <li>„Potvrdené“ znamená len to, že zistenie obstálo pri kontrole druhou reláciou toho istého modelu.</li>
         <li>Nejde o právne poradenstvo. Nespoliehajte sa na tieto údaje pri rozhodovaní a platné znenie si overte v Slov-Lexe.</li>
+        <li>Možnú škodu odhadol model. Každý predpis platí, kým o ňom nerozhodne Ústavný súd.</li>
         <li>Projekt nie je spojený so žiadnym štátnym orgánom ani so Slov-Lexom.</li>
+        <li>Kód a celý postup: <a href="https://github.com/tholtman1-del/sk-legal-gaps" target="_blank" rel="noopener noreferrer">repozitár na GitHube</a>. Chyby môžete nahlásiť v jeho záložke Issues.</li>
       </ul>
     </div>
   </section>
@@ -77,9 +80,9 @@
       <ul class="sk-steps">
         <li>Všetko vytvoril model AI. Žiadne zistenie zatiaľ neposúdil človek a nevieme, aký podiel je chybný.</li>
         <li>„Potvrdené“ znamená, že zistenie obstálo proti obrane, ktorú zostavila druhá relácia toho istého modelu. Nie je to nezávislá kontrola.</li>
-        <li>Výber: potvrdené, stredná možná škoda, predpis v platnosti, dotknuté znenie sa nezmenilo. Je to filter, nie poradie dôležitosti.</li>
+        <li>Výber: potvrdené, stredná alebo vysoká možná škoda, predpis v platnosti, dotknuté znenie sa nezmenilo. Je to filter, nie poradie dôležitosti.</li>
         <li>Model mal len podklady zo Slov-Lexu, ktoré dostal. Právo EÚ, niektoré ustanovenia zákonov a mnohé prílohy chýbali.</li>
-        <li>Zistenia s vysokou možnou škodou tu ani v súbore nie sú; patria najprv súkromne príslušnému orgánu.</li>
+        <li>Hárky s vysokou možnou škodou sú na konci výberu a sú takto označené.</li>
       </ul>
       <p style="margin-top:var(--cds-gap-md)">Súbor XML obsahuje všetky zistenia s podrobnosťami: citáty, rozbor, obranu, body na overenie, odkazy a prázdne pole na váš posudok. Rozbor a obrana sú v ňom v angličtine, hárky výberu aj po slovensky.</p>
       <div data-draw="stiahnut" data-source="xml"></div>
@@ -184,7 +187,7 @@
     <h2>Dôležité upozornenia</h2>
     <div class="sk-note">
       <p>Všetky výsledky sú strojovo vytvorení kandidáti na odbornú kontrolu, nie právne závery. Model pracoval len s podkladmi zo Slov-Lexu, ktoré dostal; čo v nich chýbalo, uviedol ako obmedzenie. Najmä mnohé prílohy (formuláre, mapy, dlhé tabuľky) v podkladoch neboli.</p>
-      <p>Zistenia s vysokou možnou škodou tu zámerne nie sú uvedené; majú sa najprv oznámiť súkromne príslušnému orgánu.</p>
+      <p>Zverejnené sú všetky zistenia vrátane tých s vysokou možnou škodou. Kto ich chce predkladať ako potvrdené chyby, mal by ich najprv overiť a oznámiť príslušnému orgánu.</p>
       <p>Pri hľadaní predpisov sa ukázali aj chyby v údajoch Slov-Lexu: zrušenia zaznamenané len v texte zrušujúceho predpisu, prekrývajúce sa znenia a predpisy bez dátumu účinnosti. Program ich opravuje.</p>
     </div>
     <details style="margin-top:var(--cds-gap-md)">
@@ -342,6 +345,7 @@
       const sum = document.createElement('summary');
       const no = document.createElement('span'); no.textContent = `${r.cislo}.`;
       sum.append(no, make('span', 'predpis'), make('span', 'kratko'), make('span', 'typ', 'sk-pill'));
+      if (r.skoda) sum.append(make('span', 'skoda', 'sk-pill'));
       const prov = document.createElement('p'); prov.className = 'sk-muted'; prov.style.marginTop = 'var(--cds-gap-sm)';
       prov.append(make('span', 'ustanovenie'), ' · ', make('span', 'nazov'));
       const list = document.createElement('ul');

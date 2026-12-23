@@ -1,5 +1,13 @@
 # Handling findings responsibly
 
+## What this repository publishes
+
+By the owner's decision (December 2026), the public page, the XML file and this repository
+include **every** candidate, including those rated high harm. They are published as a
+demonstration of the process, for experts to check and build on. None has been verified by a
+person, and none is presented as a confirmed legal defect. The steps below are what we
+recommend before anyone presents a candidate as one.
+
 This tool produces **candidates**, not conclusions. A candidate is a provision of Slovak
 secondary legislation that may lack a valid statutory basis. Treat each one as you would a
 software vulnerability report.

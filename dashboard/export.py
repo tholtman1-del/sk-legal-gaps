@@ -1,6 +1,6 @@
 """Export the public dashboard's data files (CSV and XML): python3 dashboard/export.py <outdir>
 
-Findings with high harm potential are left out (DISCLOSURE.md)."""
+All findings are included, those rated high harm too (see "What this repository publishes" in DISCLOSURE.md)."""
 import ast, csv, datetime, json, glob, os, re, sys
 import xml.etree.ElementTree as ET
 from collections import Counter
@@ -89,14 +89,10 @@ def checks(v):
             c = [c]
     return [str(x) for x in c]
 
-high = 0
 rows, seen = [], Counter()
 full = []
 for x in collect(Path("data")):
     f, rid = x["finding"], x["id"]
-    if f["harm_potential"] == "high":
-        high += 1
-        continue
     r = recs[stem(rid)]
     i = seen[rid]; seen[rid] += 1
     cur = r.get("current_version")
@@ -114,14 +110,14 @@ for x in collect(Path("data")):
                  "odkaz": act_url(rid), "odkaz_posledne": act_url(rid, cur) if cur else "",
                  "zaklad": basis(r)})
 order = {"Potvrdené": 0, "Oslabené": 1, "Čaká na overenie": 2, "Vyvrátené": 3}
-rows.sort(key=lambda x: (order[x["verdikt"]], {"stredná": 1, "nízka": 2}.get(x["skoda"], 3), x["predpis"]))
+rows.sort(key=lambda x: (order[x["verdikt"]], {"vysoká": 0, "stredná": 1, "nízka": 2}.get(x["skoda"], 3), x["predpis"]))
 with open(OUT / "zistenia.csv", "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 
-# ---- sheets: the short list for a reviewer (confirmed, medium harm, in force, wording unchanged)
-short = [t for t in full if t[3] == "Potvrdené" and t[0]["finding"]["harm_potential"] == "medium"
+# ---- sheets: the short list for a reviewer (confirmed, medium or high harm, in force, wording unchanged)
+short = [t for t in full if t[3] == "Potvrdené" and t[0]["finding"]["harm_potential"] in ("medium", "high")
          and t[1]["in_force"] and t[0]["current"] == "unchanged"]
-short.sort(key=lambda t: (t[1]["year"], int(t[1]["num"])))
+short.sort(key=lambda t: (t[0]["finding"]["harm_potential"] == "high", t[1]["year"], int(t[1]["num"])))
 
 def sheet_for(rid, provision):
     mine = [s for s in SHEETS if s["predpis"] == rid]
@@ -143,6 +139,7 @@ for n, (x, r, key, verdict, note) in enumerate(short, 1):
                                                     "zakon", "zakon_hovori", "obrana", "dosledok")},
                    "overit": " ;; ".join(s["overit"]), "nazov": r["index_title"],
                    "typ": GAP.get(x["gap"], x["gap"]),
+                   "skoda": "vysoká možná škoda" if x["finding"]["harm_potential"] == "high" else "",
                    "znenie": "Citované z aktuálneho konsolidovaného znenia." if stem(x["id"]) in ON_CURRENT
                              else "Citované z vyhláseného znenia.",
                    "odkazy": " ;; ".join(links), "zaklad": basis(r)})
@@ -162,11 +159,12 @@ def el(parent, tag, text=None, **attrs):
 root = ET.Element("zistenia", {"vytvorene": datetime.date.today().isoformat(), "pocet": str(len(full))})
 info = el(root, "o_subore")
 el(info, "popis", "Kandidáti na medzery v zákonnom základe slovenských vykonávacích predpisov, vytvorení modelom AI. "
-                  "Žiadne zistenie zatiaľ neposúdil človek. Nie sú to právne závery.")
+                  "Žiadne zistenie zatiaľ neposúdil človek. Nie sú to právne závery. "
+                  "Ide o ukážku postupu, ktorý možno odborne overiť a ďalej rozvíjať.")
 el(info, "verdikt", "Potvrdené / Oslabené / Vyvrátené: výsledok druhej relácie modelu, ktorá hájila vydavateľa predpisu.")
 el(info, "jazyk", "Citáty sú v slovenčine. Rozbor, dôsledok, obrana a body na overenie sú v angličtine (xml:lang=en). "
                   "Prvky slovensky_harok majú zistenia vo výbere na posúdenie.")
-el(info, "vynechane", "Zistenia s vysokou možnou škodou tu nie sú.")
+el(info, "mozna_skoda", "Nízka / stredná / vysoká je odhad modelu, ktorý nikto neoveril.")
 el(info, "posudok", "Do prvku posudok možno zapísať: ano / nie / neviem a komentár.")
 order_x = {"Potvrdené": 0, "Oslabené": 1, "Vyvrátené": 3}
 for x, r, key, verdict, note in sorted(full, key=lambda t: (t[2] not in numbers, numbers.get(t[2], (0,))[0],
@@ -251,4 +249,4 @@ c = Counter(v["verdict"] for v in triage.values())
 with open(OUT / "posudenie.csv", "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=["vysledok", "pocet"]); w.writeheader()
     for k, n in c.most_common(): w.writerow({"vysledok": TR[k], "pocet": n})
-print(len(sheets), "sheets;", len(rows), "findings shown;", high, "withheld;", prog, corp)
+print(len(sheets), "sheets;", len(rows), "findings shown;", prog, corp)

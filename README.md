@@ -1,5 +1,9 @@
 # sk-legal-gaps
 
+> **Unverified.** Every finding here was produced by an AI model and no lawyer or other person has
+> checked it. This is a demonstration of a process for experts to check and build on, not a claim
+> that any regulation is unlawful, and not legal advice. Please report mistakes under Issues.
+
 Screen Slovak secondary legislation (government regulations, ministerial decrees) for
 provisions that may lack a valid statutory basis. This is a Slovak replication of Felix Ringe
 and Linus Folkerts' **"Legal Exploits"** (Oct 2026), which used LLMs to find German regulations
@@ -236,4 +240,6 @@ session than the analyst), then `sklegal report`. `sklegal batches status` shows
 
 ## Public dashboard
 
-`python3 dashboard/export.py <outdir>` writes the dashboard's CSV files and `zistenia.xml` (every finding with its details) from the current results, leaving out findings with high harm potential. `dashboard/page.html` is the page, `dashboard/harky.json` the hand-written Slovak sheets for the findings offered to a reviewer. The export stops if the sheets no longer match that short list.
+`python3 dashboard/export.py <outdir>` writes the dashboard's CSV files and `zistenia.xml` (every finding with its details) from the current results, including those rated high harm (see `DISCLOSURE.md`). `dashboard/page.html` is the page, `dashboard/harky.json` the hand-written Slovak sheets for the findings offered to a reviewer. The export stops if the sheets no longer match that short list.
+
+`python3 dashboard/static.py` builds the same page as a standalone site in `docs/` (`index.html` and `zistenia.xml`), readable without any sign-in, for example with GitHub Pages.
