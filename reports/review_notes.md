@@ -146,3 +146,7 @@ formulas to cite § 17h(2) of Act 566/1992 and §§ 5(3) / 4(11) of Act 659/2007
 
 - 288/2022: the 155 annexes (frequency use plan) are download-only, so only §§ 1-3 were reviewed.
 - 2005-0380 (drug precursors): a re-check session reports that amendment 390/2025 was issued by the Ministry of Economy, while the Act as of 1 January 2026 gives the power to the Ministry of Health. If the competence moved before 390/2025 was issued, this would be a wrong-issuer defect. The prompt did not give the date of the move; not checked yet.
+
+## Coverage of the re-analysis (R019-R054)
+
+ of the 313 re-analyses name parts in their `limitations` with "NOT READ:". Mostly these are annexes or table rows that were not in the supplied text at all (download-only forms, maps, standards, shortened tables). Sessions before R029 did not have to use that marker, so the count is a lower bound. A finding, or the absence of one, says nothing about those parts.
