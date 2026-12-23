@@ -1,0 +1,104 @@
+{
+ "regulation_summary": "Decree 351/2010 on the transport rules for railways (dopravný poriadok dráh), as consolidated on 2024-11-01 (amended by 12/2012, 254/2020, 273/2024): signalling and operation of mainline, special, tram, trolleybus and cable-car lines, operation of rail transport and vehicles, technical-safety tests and inspections, timetables, licence particulars, and the application for and content of permits to operate a railway.",
+ "basis_assessment": [
+  {
+   "citation": "§ 102 ods. 2 písm. b) zákona č. 513/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (transport ministry)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on operating the types of railways and their parts, rail transport, rail vehicles, technical-safety tests, technical inspections and timetable compilation; the current wording adds vehicle type approval, its substantial change, and issue and withdrawal of the vehicle technical licence.",
+   "notes": "Valid delegation that covers the great majority of the decree, including §§ 89-93."
+  },
+  {
+   "citation": "§ 102 ods. 2 písm. e) zákona č. 513/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (transport ministry)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the application for a permit to operate a railway and the particulars of that permit.",
+   "notes": "Valid; covers §§ 102-103 only as far as they concern particulars of the application and permit."
+  },
+  {
+   "citation": "§ 36 ods. 2 písm. a) zákona č. 514/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (transport ministry)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "2010 wording: compilation and content of the timetable in public passenger transport. Current wording: particulars of the licence.",
+   "notes": "The timetable delegation is no longer in § 36(2) in the current version supplied. The compilation of timetables stays covered by § 102(2)(b) of Act 513/2009; see limitations on the content of timetables (§ 85)."
+  },
+  {
+   "citation": "§ 36 ods. 2 písm. b) zákona č. 514/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (transport ministry)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "2010 wording: particulars of the licence (now letter a). Current letter b) concerns staff training and authorisation of training entities.",
+   "notes": "Licence particulars (§ 101) remain covered by current § 36(2)(a), cited by amendment 273/2024."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 103 ods. 6",
+   "regulation_quote": "Pre rušňové depá a opravovne vozňov, ktorých zaústenie do železničnej stanice je kryté odvratnou výhybkou, alebo výkoľajkou ovládanou železničnou stanicou, sa povolenie na prevádzkovanie dráhy nevyžaduje.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 102 ods. 2 písm. e) zákona č. 513/2009 Z. z.",
+   "delegation_quote": "podrobnosti o náležitostiach žiadosti na začatie konania o povolenie na prevádzkovanie dráhy a náležitosti povolenia na prevádzkovanie dráhy",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns what the application and the permit must contain. It does not allow the ministry to decide who needs a permit. § 103(6) exempts a category of track (in locomotive depots and wagon repair shops protected by a catch point or derailer) from the statutory permit requirement. § 102(2)(b), on details of operating railways, does not cover an exemption from authorisation either. No supplied provision allows such an exemption.",
+   "practical_consequence": "Operators of depot and repair-shop tracks rely on the exemption and run them without a permit, outside the conditions that a permit can carry. A supervisory authority or a court (Art. 144(2)) could disregard the exemption and require a permit; it could also be raised in a petition to the Constitutional Court under Art. 130, for instance by the Public Prosecutor General.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 101 ods. 5 and § 102 ods. 10",
+   "regulation_quote": "držiteľ licencie predloží licenčnému orgánu príslušné doklady preukazujúce zmenu podmienok do 15 dní od tejto zmeny",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 36 ods. 2 zákona č. 514/2009 Z. z. (licence particulars); § 102 ods. 2 písm. e) zákona č. 513/2009 Z. z.",
+   "delegation_quote": "o náležitostiach licencie",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Both provisions impose a continuing duty on holders after the licence or permit has been granted: to document changes within 15 days (§ 102(10) says the same for the holder of an operating permit towards the regulatory authority). Delegations about the particulars of a licence, application or permit do not extend to post-grant notification duties with deadlines (Art. 13(1)(a) Constitution). If the Acts themselves impose the same duty and deadline, the provisions only restate it; the material supplied does not show this.",
+   "practical_consequence": "A holder fined or threatened with withdrawal for missing the 15-day deadline based only on the decree could challenge it in administrative court proceedings, where the court could refer the question under Art. 144(2). The likely result is that the decree deadline cannot support a sanction.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 30 ods. 7 and 8 (similarly § 6 ods. 9)",
+   "regulation_quote": "Prevádzkovateľ dráhy alebo dopravný podnik môže v prevádzkových predpisoch ustanoviť ďalšie návesti, návestidlá, svetelné signály a značky po ich schválení príslušným vyšším územným celkom.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 102 ods. 2 písm. b) zákona č. 513/2009 Z. z.",
+   "delegation_quote": "podrobnosti o prevádzkovaní jednotlivých druhov dráh a ich súčastí, o prevádzkovaní dopravy na dráhach",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree makes additional tram and trolleybus signals, and under § 30(8) the design and placement of signal devices (\"ich vyhotovenie a umiestnenie sa schváli príslušným vyšším územným celkom\"), subject to approval by the self-governing region. § 6(9) similarly requires ministry approval for new railway signals. A delegation for operating details does not authorise creating approval competences for public authorities (Art. 2(2) Constitution; tasks of state administration pass to regions only by statute, Art. 71(1)). The regions have statutory competences over municipal railways, but the supplied material does not show one for approving signals.",
+   "practical_consequence": "A tram operator refused approval could argue in the administrative courts that the region has no statutory power to approve or refuse, with a possible referral under Art. 144(2). The practical effect is limited to that approval step.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 54 ods. 5",
+   "regulation_quote": "Reklamy a iné touto vyhláškou neustanovené nápisy, oznamy a symboly na vlaku a vo vlaku je možné umiestniť len na vyhradených miestach schválených objednávateľom",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 102 ods. 2 písm. b) zákona č. 513/2009 Z. z.",
+   "delegation_quote": "o prevádzke dráhových vozidiel",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Limits that protect operational safety (the driver's view, vehicle marking and number) are details of vehicle operation. Allowing advertising only in places approved by the party ordering the transport service (objednávateľ) is a commercial and contractual restriction on the carrier's property and business (Art. 13(2), Art. 20 and Art. 35 Constitution), and it gives the ordering party a veto that no supplied statute provides.",
+   "practical_consequence": "A carrier or advertising company whose placement is refused, or which is penalised for unapproved advertising, could contest the approval requirement; a court could refer it under Art. 144(2). The safety-related limits in letters a) to e) would likely stand.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 93 ods. 3",
+   "regulation_quote": "zodpovedá právnická osoba so sídlom v Slovenskej republike zodpovedná za údržbu dráhového vozidla",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 102 ods. 2 písm. b) zákona č. 513/2009 Z. z.",
+   "delegation_quote": "o technických prehliadkach dráhových vozidiel",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision places responsibility for inspections on a legal person with its seat in the Slovak Republic. A requirement on the legal form and seat of the entity responsible for maintenance is not a detail of how inspections are carried out; it restricts who may take that role and would sit uneasily with EU freedom of establishment and services for entities in charge of maintenance. No supplied delegation covers a seat requirement.",
+   "practical_consequence": "A vehicle keeper or maintenance entity established in another Member State could challenge an enforcement measure based on the seat requirement; a court would probably disapply it under EU law or refer it under Art. 144(2).",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only the cited provisions, § 102 of Act 513/2009 and § 36 of Act 514/2009 and the other enabling clauses supplied were available. The substantive provisions of both Acts (permit requirement and any exemptions, notification duties of holders, competences of the self-governing regions, the safety authority and authorised entities, technical inspections, replacement transport) were not supplied, so each finding could be answered by a statutory provision not seen. Not flagged but worth a check: (1) the content and publication of timetables (§§ 84-85) lost the express delegation in the old § 36(2)(a) of Act 514/2009 and now rest on 'zostavovanie cestovného poriadku' and 'prevádzkovanie dopravy' in § 102(2)(b) of Act 513/2009; (2) § 34a(3)-(4) (duty to provide replacement transport during closures) and § 91(6) (suspension of a vehicle's operating permit by the safety authority) depend on provisions of the Acts that were not supplied. Some annex tables (Annexes 2 and 3) were shortened in the material and the downloadable forms in Annex 4 were not included. The amendment that inserted each provision is not identified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A162"
+ }
+}
