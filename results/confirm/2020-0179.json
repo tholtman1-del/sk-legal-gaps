@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The measure is addressed to the employer and the third party, who must ensure that staff and contractors are instructed about a duty of silence. Personnel security, including confidentiality undertakings, is a normal part of the content of security measures (§ 31 písm. i)). The duty itself can rest on other sources (labour law, personal data law, the cyber security Act 69/2018 referred to in the decree, contracts with suppliers), none of which was supplied, and §§ 18 to 23 of Act 95/2019 may also contain it. Read in the context of information technology security, 'all facts' means those met through access to these systems, and statutory rights and duties to disclose prevail. The defence is limited: the sentence 'Mlčanlivosť je generálna a trvalá' does more than organise instruction, because it defines the subject and duration of a personal duty with no exceptions.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "An employee or contractor sanctioned for a disclosure could argue that the decree cannot create or widen a duty of silence; a court would apply the statutory and contractual duties only. The decree has been repealed by 184/2026, so the issue concerns past conduct.",
+   "human_checks": [
+    "Check §§ 18 to 23 of Act 95/2019 and Act 69/2018 for a statutory confidentiality duty and its exceptions.",
+    "Check the labour law and personal data law confidentiality rules.",
+    "Check whether 184/2026 or the repealing instrument carries the same wording."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C011"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree itself fixes the core of the examination: the subject matter (§ 10b ods. 3), a written and an oral part, the grades 'vyhovel' and 'nevyhovel', the rule that both parts must be passed and the repeat period, and the examination order is published on the Directorate's website (ods. 1 písm. d), so it can be read as an internal organisational document only. The defence fails on the wording of ods. 8: it expressly leaves the course of the examination 'vrátane kritérií jej hodnotenia', which decide whether a candidate passes, to the Directorate's own order. § 87b ods. 7 requires the further details of the examination to be laid down by a generally binding regulation issued by the ministry and gives the Directorate no rule-making power. Publication on a website does not make the order such a regulation. Practical importance is modest.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An unsuccessful candidate could argue that assessment criteria found only in the Directorate's examination order have no binding force, and challenge the result of the examination on that ground, to the extent the decision turned on them.",
+   "human_checks": [
+    "Check the content of the Directorate's examination order: whether it sets pass thresholds or only organisational steps.",
+    "Check whether any other provision of Act 199/2004 or of the Act on financial administration authorises the Directorate to issue an examination order.",
+    "Check whether the notification of an unsuccessful result is reviewable by a court."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C011"
+ }
+}

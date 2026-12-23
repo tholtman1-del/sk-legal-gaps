@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The duplication is real in the text: 1511 is listed in zones C and D, and 1518 and 1572/2 in zones B and D, all without 'časť'. But § 3 ods. 1 refers to annex 1 as a whole, which also has verbal descriptions of the boundaries of zones B and C, states that zones B, C and A lie in the middle of zone D, and refers to a zone map. Read together, the more specific listing and description of zones B and C prevail and the entry in zone D is a drafting error (or a missing 'časť') that the map resolves. The defence is limited because the parcel list alone gives two protection levels for the same parcel and the map is not part of the supplied text.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "The boundary description and the zone map will usually settle which level applies; where they do not, an owner could argue for the lower level in a consent or penalty proceeding. A corrective amendment is the natural remedy.",
+   "human_checks": [
+    "Compare the zone map and the cadastral records for parcels 1511, 1518 and 1572/2 in k. ú. Čunovo to see whether they are split between zones.",
+    "Check whether a corrigendum or amendment has corrected the lists."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C011"
+ }
+}
