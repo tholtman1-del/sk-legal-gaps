@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 39 ods. 8 of Act 140/1998 delegates 'podrobnosti o vyhotovení dokumentu liekovej knižky'. The booklet is a document with a rodné číslo, a barcode and a diffractive element, so conditions that secure its production against forgery can be read as details of how it is made; § 1 ods. 1 sets technical capabilities of the producer, not a licence or authorisation, and any person meeting them may produce it, the health insurer remaining free to choose. Against this, the clause speaks of the document, its graphics, data and extent of introduction, not of who may carry on the printing business, and conditions for carrying on an activity are reserved to law (Art. 13 ods. 2, Art. 35 ods. 2 of the Constitution). The defence is credible but not conclusive.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A printer without the listed equipment could argue that the decree restricts access to orders for the booklets without statutory authority; the likely dispute is narrow, since security printing conditions are closely tied to making the document.",
+   "human_checks": [
+    "Whether any other act (not supplied) regulates production of protected documents and could support the conditions in § 1 ods. 1.",
+    "Whether courts or the prosecutor's office have treated 'vyhotovenie' delegations as allowing qualification conditions for producers."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C006"
+ }
+}

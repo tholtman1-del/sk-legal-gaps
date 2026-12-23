@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The zone size is an emergency planning measure: § 28 ods. 26 also delegates 'podrobnosti o ... opatreniach, postupoch a činnostiach', and the same úrad holds § 23 ods. 5 písm. a) (details of technical and organisational nuclear safety requirements for siting, design, operation and decommissioning), under which a minimum protective zone for a power reactor can be set; at most the citation would then be incomplete. The úrad also approves the zone itself under § 28 ods. 8, so a published minimum is a disclosed approval criterion, and § 18 ods. 1 lets smaller zones be justified for other facility types. Against this, § 28 speaks on zone size only of the documents supporting the application and the filing time, and it is not obvious that 'nuclear safety requirements' in § 23 reach off-site emergency zones.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An applicant for a power reactor wishing to show that a zone smaller than 5 km suffices could argue that the floor lacks an express basis; success is doubtful because § 23 ods. 5 and the úrad's approval power give a plausible footing.",
+   "human_checks": [
+    "Wording of § 28 ods. 8 and of príloha č. 1 to Act 541/2004 (siting documents), and whether § 23 or the decree on nuclear safety requirements (430/2011) regulates emergency zones.",
+    "Which instrument inserted or changed § 18 ods. 1 and which delegation its opening formula named."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C006"
+ }
+}

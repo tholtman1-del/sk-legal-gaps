@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence transposes Directive 2003/85/EC (príloha č. 17) on national antigen and vaccine banks, a measure on veterinary emergency stocks within 'pôdohospodárstvo' (§ 2 ods. 1 písm. k) of Act 19/2002). It concerns state-held stock data of bioterrorism relevance, not a citizen's duty, and the general free-access-to-information statute (Act 211/2000, not supplied) has its own exemptions on which a refusal could independently rest. Against this, neither cited delegation gives a power to declare information secret: § 3 ods. 2 of Act 488/2002 covers information supplied to Member State authorities and the Commission, and § 2 ods. 2 of Act 19/2002 bars approximation regulations from limiting fundamental rights, while Art. 26 ods. 4 of the Constitution reserves limits on access to information to statute. The defence through unsupplied legislation keeps the point arguable.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A refusal of information that relies only on § 74 ods. 4 could be challenged in an administrative court, which may set the regulation aside for the case or refer it under Art. 144(2) and Art. 125; the refusal would stand if Act 211/2000 or another statute independently covers it.",
+   "human_checks": [
+    "Whether Act 211/2000 (in the version in force) or Act 488/2002 contains a ground for withholding these stock data.",
+    "Text of the Directive 2003/85/EC article on the confidentiality of antigen bank data."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C006"
+ }
+}

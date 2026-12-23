@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 5 písm. a) of Act 314/2001 delegates the 'vlastnosti' and 'konkrétne podmienky prevádzkovania' of fire equipment. Equipment can only be operated (§ 9 ods. 1: only as its accompanying documentation says) and inspected if instructions exist in Slovak, so accompanying documentation can be read as a required property of the item. State-language instructions for machinery and other products are also required by product and labour-safety legislation (the decree refers to Act 330/1996 and government regulation 310/2004), whose text was not supplied. Against this, the delegation sits among duties of the users of equipment and gives no express power to impose a supply duty on manufacturers.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A manufacturer could argue that the decree itself cannot oblige it to supply Slovak documentation; in practice the buyer's specification and product-safety rules would require it anyway, so little turns on it.",
+   "human_checks": [
+    "Whether Act 264/1999, government regulation 310/2004 or Act 330/1996 (not supplied) already require Slovak instructions for this equipment."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C006"
+ }
+}

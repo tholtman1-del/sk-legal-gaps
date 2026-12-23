@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 17 písm. b) delegates 'analytické metódy skúšania hnojív', and vegetation and microbiological tests are methods of testing fertilisers, so §§ 7 and 8 can be read as part of that subject. In any event the same ministry holds § 17 písm. a) ('podrobnosti o certifikácii hnojív a uznávaní výsledkov laboratórnych a vegetačných skúšok'), which covers the documentation duty in § 7 ods. 6; the opening formula is not a constitutional condition of validity, so at most the citation is incomplete. The decree itself (§ 1 písm. c)) does distinguish analytical methods from vegetation tests, which keeps the citation point arguable.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Formal incompleteness of the opening formula only; an applicant for certification would not be likely to succeed in setting aside §§ 7 and 8, because § 17 písm. a) covers them.",
+   "human_checks": [
+    "Text of § 5 of Act 136/2000 (not supplied): whether it already imposes the applicant's duty to document the tests."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C006"
+ }
+}
