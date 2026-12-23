@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Details of support from the State Housing Development Fund (consolidated text): loan amounts, maturity and interest rates by purpose and applicant, partial forgiveness, general conditions, content and attachments of the application, proof of repayment ability and security, and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 zákona č. 150/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry competent for housing (at present Ministry of Transport)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of (a) amount of support, annual interest rate and maturity by purpose and applicant, (b) partial forgiveness under § 13(4) and general conditions of support, (c) content of the application and form of its submission",
+   "notes": "§ 2 and § 2a fall under (a) and, for § 2 ods. 25, (b); § 3 under (b); §§ 4 to 8 under (b) and (c); §§ 8a to 8c are transitional rules accompanying amendments."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 21 and § 10 ods. 9 písm. d) of act 150/2013 were supplied. §§ 6 to 15 (purposes, applicants, statutory conditions, forgiveness, security) were not, so it could not be verified that each amount, rate, maturity and forgiveness percentage stays within statutory ceilings, or that each attachment or declaration (e.g. § 6 ods. 2 písm. p) and v), § 7 ods. 7 písm. b)) corresponds to a statutory condition. Amending instruments were not supplied separately; only the consolidated text was judged.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A156"
+ }
+}

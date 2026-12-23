@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Content and attachments of applications concerning the aircraft register (entry, change, deletion, provisional registration mark), form of attachments and translations, and format of registration marks and special registration marks.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 14 zákona č. 143/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars of applications for entry, change, deletion and provisional mark, and details of assigning registration marks and special registration marks",
+   "notes": "Covers all provisions; attachments and their form are treated as part of 'náležitosti žiadosti'."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 25 (conditions of registration) and the e-Government Act were not supplied, so it was not checked whether each required attachment (e.g. insurance proof, frequency licence) corresponds to a statutory condition of registration. The delegation no longer mentions the manner of proving the conditions of entry; the attachments and the rules on certified copies and translations in § 1 ods. 2 and § 5 were nevertheless regarded as ordinary particulars of an application.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A156"
+ }
+}

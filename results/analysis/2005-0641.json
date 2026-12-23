@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 96/67/EC: access to the ground-handling market at public airports, limitation of the number of handlers, separation of accounts and audit, self-handling, access to airport infrastructure, tender procedure and transitional rule.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of transport, within the limits of § 2 ods. 2 (no regulation of limits of fundamental rights, the state budget or matters reserved to statute)",
+   "notes": "Ground handling falls within transport. Duties imposed by an approximation regulation are permitted by Art. 13 ods. 1 of the Constitution; limits of fundamental rights are not."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 3 ods. 2 and § 5 ods. 2 (with § 7)",
+   "regulation_quote": "Počet poskytovateľov služieb pozemnej obsluhy na letisku pri poskytovaní vybraných kategórií služieb pozemnej obsluhy môže byť obmedzený minimálne na dvoch.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 2 ods. 1 písm. j) and ods. 2 zákona č. 19/2002 Z. z.",
+   "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The regulation lets the airport operator cap the number of ground handlers, and of self-handling users, for the selected categories at two; further undertakings are then excluded from that business except by winning a tender for a contract of at most seven years. This is a limitation on the freedom to conduct business (Art. 35 of the Constitution, which reserves conditions and limitations of activities to statute), and § 2 ods. 2 of act 19/2002 expressly keeps limits of fundamental rights out of approximation regulations. Against the finding: the regulation on the whole opens the market, the cap is an option provided for by Directive 96/67/EC, and act 143/1998 (not supplied) may itself give a statutory footing for restrictions on ground handling.",
+   "practical_consequence": "A ground handler or airline refused access because of a cap or a lost tender could challenge the refusal in civil or competition proceedings and ask the court to refer § 3 ods. 2 or § 5 ods. 2 (Art. 144(2)) or petition through an entitled body (Art. 130). If the Constitutional Court upheld the objection the cap would lose effect and access would be open to all authorised providers; the practical stakes are limited to airports large enough for the regime.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 143/1998 (in particular § 45 on authorisation of ground handling) and footnote 2 of § 2 ods. 1 of act 19/2002 (which treaties an approximation regulation may implement after EU accession) were not supplied, nor was Directive 96/67/EC. It could therefore not be verified whether a statute already allows the number of handlers to be limited. § 8, which keeps earlier handling contracts in force only until 30 June 2006, and the access duties in § 6 raise related but weaker questions.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A156"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "Sets minimum liability insurance cover in civil aviation (carriage contract liability and third-party operator liability), adds required content of carriers' conditions of carriage, an aggregate-policy rule and a transitional rule.",
+ "basis_assessment": [
+  {
+   "citation": "§ 41 ods. 13 zákona č. 143/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport, Posts and Telecommunications",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of content, approval and issue of timetables, conditions of carriage and related matters",
+   "notes": "Covers § 3 (content of conditions of carriage)."
+  },
+  {
+   "citation": "§ 13 ods. 2 zákona č. 143/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport, Posts and Telecommunications in agreement with the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum insurance cover and other particulars of the operator liability insurance contract",
+   "notes": "Covers §§ 2, 4 and 5; agreement recited."
+  },
+  {
+   "citation": "§ 42 ods. 3 zákona č. 143/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport, Posts and Telecommunications in agreement with the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum cover of carriage-contract liability insurance",
+   "notes": "Covers §§ 1, 4 and 5."
+  }
+ ],
+ "findings": [],
+ "limitations": "EC regulations and the Europe Agreement referred to in § 3(c)-(d) and footnote 4 were not supplied; whether the reference to them for the maturity and minimum amount of the advance payment is precise enough was not assessed (the subject matter itself falls under 'obsah prepravných podmienok' and the advance-payment duty is in § 41 ods. 1 písm. g)). § 2(1) has no category for non-carrier aircraft above 20 000 kg MTOM; this is an incompleteness in implementing § 13 ods. 2, not an excess of authority, and is not reported as a finding.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A156"
+ }
+}

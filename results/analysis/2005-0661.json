@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 2003/42/EC: mandatory and voluntary reporting of civil aviation occurrences, internal reporting systems, protection of reporters, processing, confidentiality, access to and publication of data, and follow-up by the ministry.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of transport, within the limits of § 2 ods. 2",
+   "notes": "Occurrence reporting is aviation safety within transport. Reporting duties on persons may be imposed by an approximation regulation (Art. 13 ods. 1 of the Constitution)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 143/1998 (in particular §§ 18, 51 and 54, to which § 2 and § 6 refer), footnote 2 of § 2 ods. 1 of act 19/2002 and Directive 2003/42/EC were not supplied; whether § 6 extends statutory supervisory measures beyond what §§ 51 and 54 allow, and whether access for a person showing a legal interest (§ 5 ods. 3) is consistent with the directive, was not verified. The annex with the report form was not supplied. Whether later directly applicable EU law has superseded this regulation was not assessed; that would not be a question of its original statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A156"
+ }
+}

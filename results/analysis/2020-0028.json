@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Technical parameters of special aerodromes (runway, strip, taxiway, obstacle limitation surfaces and protection zones, visual aids, equipment, operating manual), special rules for hang-glider and paraglider sites, and transitional rules for former aerodromes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 33 ods. 5 zákona č. 143/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport and Construction",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of technical parameters of a special aerodrome, its protection zones and the use of special aerodromes",
+   "notes": "Valid at issue; according to the automatic check the delegation was later renumbered to § 33 ods. 11 with identical text, so the basis persists."
+  }
+ ],
+ "findings": [],
+ "limitations": "The statutory transitional provisions on aerodromes without a permit under § 32 ods. 1 (deemed special aerodromes until 31 December 2020) were not supplied. It could therefore not be checked whether § 20 ods. 11 (keeping the existing protection zones, with their restrictions on third parties, until new zones are determined) and § 20 ods. 10 (deeming certain areas compliant) restate or are consistent with the act. Outside a statutory transitional rule, § 20 ods. 11 would deserve a check against § 33 ods. 4, under which zones are determined by the Transport Authority. The graphic annexes were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A156"
+ }
+}

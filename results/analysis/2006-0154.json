@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 92/6/EEC as amended: obligation to fit and use speed limitation devices on certain M2, M3, N2 and N3 vehicles, speed values, technical requirements, exemptions and who may install the devices (consolidated text).",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of transport, within the limits of § 2 ods. 2",
+   "notes": "Road transport safety equipment falls within transport; duties on vehicle operators may be imposed by an approximation regulation (Art. 13 ods. 1 of the Constitution)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 106/2018 (in particular § 7, referred to in § 6) was not supplied. § 6 allows only holders of a manufacturer's or manufacturer's representative's certificate to install speed limiters; because this is a condition on carrying out an activity, it should be checked that act 106/2018 itself provides for it (§ 2 ods. 2 of act 19/2002). This could not be determined and is not reported as a finding. Directive 92/6/EEC, UNECE Regulation No. 89 and footnote 2 of § 2 ods. 1 of act 19/2002 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A156"
+ }
+}
