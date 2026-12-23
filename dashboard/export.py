@@ -1,6 +1,6 @@
 """Export the public dashboard's data files (CSV and XML): python3 dashboard/export.py <outdir>
 
-All findings are included, those rated high harm too (see "What this repository publishes" in DISCLOSURE.md)."""
+All findings are included, those rated high harm too (see "Čo tento repozitár zverejňuje" in DISCLOSURE.md)."""
 import ast, csv, datetime, json, glob, os, re, sys
 import xml.etree.ElementTree as ET
 from collections import Counter

@@ -1,152 +1,177 @@
-# Notes for human review
+# Poznámky na posúdenie človekom
 
-Checks made by the coordinating session against cached statute text. They are not
-verifier verdicts, and each was a targeted search, not a full reading of the act.
+Kontroly, ktoré koordinujúca relácia urobila oproti uloženým textom zákonov. Nie sú to verdikty
+overovateľa a každá bola cieleným vyhľadávaním, nie úplným prečítaním zákona.
 
-## 418/2010 § 16 (verdict CONFIRMED, wrong issuer)
+## 418/2010 § 16 (verdikt CONFIRMED, nesprávny vydavateľ)
 
-Act 364/2004, version 2010-12-31. § 4c ods. 5 and 10 refer the criteria and
-classification of groundwater status to the regulation under § 81 ods. 1 písm.
-h) and i), which the government issues.
+Zákon 364/2004, znenie k 31. 12. 2010. § 4c ods. 5 a 10 odkazuje kritériá a klasifikáciu stavu
+podzemných vôd na predpis podľa § 81 ods. 1 písm. h) a i), ktorý vydáva vláda.
 
-- The decree's § 16 ods. 5 (good quantitative status) largely repeats § 4c ods. 7
-  of the act, so that part of the finding is weak.
-- For § 16 ods. 4, 8 and 9 (the two classes, conditions for good chemical status)
-  no matching wording was found in the act.
-- § 2 of the act was not checked.
+- § 16 ods. 5 vyhlášky (dobrý kvantitatívny stav) prevažne opakuje § 4c ods. 7 zákona, takže táto
+  časť zistenia je slabá.
+- Pre § 16 ods. 4, 8 a 9 (dve triedy, podmienky dobrého chemického stavu) sa v zákone nenašla
+  zodpovedajúca formulácia.
+- § 2 zákona sa nekontroloval.
 
-## District office clause in bird-area decrees ("ak tak určí obvodný úrad")
+## Doložka o okresnom úrade vo vyhláškach o vtáčích územiach („ak tak určí obvodný úrad“)
 
-**The finding does not hold under the law in force today.** Act 543/2002 § 68
-gives the district office the power "určuje územné a časové obmedzenie výkonu
-činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26
-ods. 6". It was added by act 145/2010, in force from 2010-05-01. It is absent
-from the version in force 2009-01-01 to 2010-04-30 and from earlier ones.
+**Zistenie podľa dnes platného práva neobstojí.** § 68 zákona 543/2002 dáva okresnému úradu
+právomoc „určuje územné a časové obmedzenie výkonu činností uvedených vo všeobecne záväznom
+právnom predpise vydanom podľa § 26 ods. 6“. Doplnil ju zákon 145/2010 s účinnosťou od
+1. mája 2010. V znení platnom od 1. januára 2009 do 30. apríla 2010 ani v skorších zneniach nie je.
 
-The decrees listed below were analysed without § 68, so treat the finding as
-rebutted whatever the recorded verdict says. What remains is historical: the
-affected decrees were issued before the power existed. An earlier version of this
-note said no such provision had been found; that search read only the 2006 and
-2007 versions and was too narrow.
+Nižšie uvedené vyhlášky sa analyzovali bez § 68, preto zistenie považujte za vyvrátené bez ohľadu
+na zaznamenaný verdikt. Zostáva len historická otázka: dotknuté vyhlášky boli vydané skôr, než
+právomoc existovala. Staršia verzia tejto poznámky uvádzala, že takéto ustanovenie sa nenašlo; to
+vyhľadávanie čítalo len znenia z rokov 2006 a 2007 a bolo príliš úzke.
 
-One finding each (24 decrees): 234/2006, 593/2006, 17, 18, 19, 21, 22, 23, 24, 25,
-26, 27, 30, 31, 437 and 440/2008, 434, 436, 438 and 439/2009, 189, 192, 193 and
-194/2010. The other finding on 24/2008 (species not named in § 1) is not affected.
+Po jednom zistení (24 vyhlášok): 234/2006, 593/2006, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 30,
+31, 437 a 440/2008, 434, 436, 438 a 439/2009, 189, 192, 193 a 194/2010. Druhé zistenie pri 24/2008
+(druhy neuvedené v § 1) tým nie je dotknuté.
 
-## Not recorded as findings
+## Nezaznamenané ako zistenia
 
-- 122/2004 § 3: appears to repeal protection of sites unrelated to the decree's
-  subject. Repeal clauses are excluded by the analyst instructions, so it was
-  not verified.
+- 122/2004 § 3: zdá sa, že ruší ochranu lokalít nesúvisiacich s predmetom vyhlášky. Zrušovacie
+  ustanovenia pokyny pre analytika vylučujú, preto sa neoverovalo.
 
-## 170/2021 (decree implementing Act 543/2002): confirmed findings checked against current text (2026-12-22)
+## 170/2021 (vyhláška vykonávajúca zákon 543/2002): potvrdené zistenia overené oproti aktuálnemu textu (22. 12. 2026)
 
-The verifier judged these on the 2021 text of the Act. Re-checked against the Act version of 2026-11-10 and the decree version of 2025-01-01:
+Overovateľ ich posudzoval podľa znenia zákona z roku 2021. Znovu skontrolované oproti zneniu zákona
+z 10. 11. 2026 a zneniu vyhlášky z 1. 1. 2025:
 
-- Act §§ 41(7), 42(4), 47(3) and 56(7) are worded the same as in the 2021 version.
-- Decree §§ 12(1), 14(1), 22(9) and 32(2) still contain the challenged sentences.
-- No paragraph of the Act mentions expropriation ("vyvlastn"), so no exception for § 22(9) was found in the Act itself.
-- Not checked: other acts (building, expropriation, hunting) that might supply a basis.
+- § 41 ods. 7, § 42 ods. 4, § 47 ods. 3 a § 56 ods. 7 zákona znejú rovnako ako v roku 2021.
+- § 12 ods. 1, § 14 ods. 1, § 22 ods. 9 a § 32 ods. 2 vyhlášky stále obsahujú napadnuté vety.
+- Žiadny odsek zákona nespomína vyvlastnenie („vyvlastn“), takže v samom zákone sa nenašla výnimka
+  pre § 22 ods. 9.
+- Nekontrolované: iné zákony (stavebný, o vyvlastnení, poľovnícky), ktoré by mohli poskytnúť základ.
 
-## National park zoning and the "three quarters" goal (apply one standard)
+## Zonácia národných parkov a cieľ „troch štvrtín“ (uplatniť jedno meradlo)
 
-Act 543/2002 § 19(2) and § 30(4) set a goal of natural processes on three quarters of a national park, § 30(4) "spravidla" (as a rule). Analysts treated shortfalls differently:
+§ 19 ods. 2 a § 30 ods. 4 zákona 543/2002 určujú cieľ prírodných procesov na troch štvrtinách
+národného parku, § 30 ods. 4 „spravidla“. Analytici posudzovali nedosiahnutie cieľa rozdielne:
 
-| Declaration | Share in zones A+B (as reported by the analyst) | Recorded as a finding |
+| Vyhlásenie | Podiel v zónach A+B (podľa analytika) | Zaznamenané ako zistenie |
 |---|---|---|
-| 191/2026 Poloniny | about 24 % | yes (confidence low) |
-| 386/2023 Slovak Karst | about 27.5 % | no |
-| 190/2026 Malá Fatra | about 38 % | no |
-| 427/2023 Veľká Fatra | about 53 % | no |
-| 189/2026 Nízke Tatry | about 64 % | no |
+| 191/2026 Poloniny | asi 24 % | áno (nízka istota) |
+| 386/2023 Slovenský kras | asi 27,5 % | nie |
+| 190/2026 Malá Fatra | asi 38 % | nie |
+| 427/2023 Veľká Fatra | asi 53 % | nie |
+| 189/2026 Nízke Tatry | asi 64 % | nie |
 
-At the final re-check, judge these together. The act's transitional provisions were not supplied to the analyst of 191/2026.
+Pri záverečnej kontrole ich posúdiť spoločne. Analytik 191/2026 nedostal prechodné ustanovenia
+zákona.
 
-## Long statute sections were cut off (fixed 2026-12-22)
+## Dlhé ustanovenia zákonov boli skrátené (opravené 22. 12. 2026)
 
-Cited sections longer than 12,000 characters were shortened, which could hide powers listed late in them.
-43 unfinished prompts were rebuilt with the full text. These 11 analyses were made with shortened
-statute text and need re-checking at the end:
+Citované paragrafy dlhšie ako 12 000 znakov sa skracovali, čo mohlo skryť právomoci uvedené ku
+koncu. 43 nedokončených zadaní sa zostavilo nanovo s plným textom. Týchto 11 analýz vzniklo so
+skráteným textom zákona a na konci ich treba skontrolovať znovu:
 
-2003-0059, 2008-0075, 2013-0337, 2014-0127, 2014-0254, 2015-0365, 2015-0366, 2015-0371, 2021-0170, 2021-0538, 2023-0250
+2003-0059, 2008-0075, 2013-0337, 2014-0127, 2014-0254, 2015-0365, 2015-0366, 2015-0371, 2021-0170,
+2021-0538, 2023-0250
 
-## The analysis read original texts, not current ones (found 2026-12-22)
+## Analýza čítala pôvodné, nie aktuálne texty (zistené 22. 12. 2026)
 
-Every regulation was analysed as originally published. `reports/current_text_check.md` compares each
-finding with the latest consolidated version (`python3 -m sklegal.currency`). Of 49 confirmed findings:
+Každý predpis sa analyzoval v podobe, v akej bol vyhlásený. `reports/current_text_check.md`
+porovnáva každé zistenie s najnovším konsolidovaným znením (`python3 -m sklegal.currency`). Zo 49
+potvrdených zistení:
 
-- No longer apply (4): 665/2005 (§§ 36, 47, 48 wording removed), 231/2009 § 3 ods. 10 (removed),
-  207/2016 § 3 ods. 5 (removed, version of 2023-11-01), 224/2022 § 32 ods. 1 (the words about school
-  holidays were deleted, version of 2024-10-01).
-- Partly reworded or annex changed, need reading (4): 206/2007 § 7 ods. 1, 418/2010 § 16 ods. 9,
-  371/2015 (annexes), 154/2024 (annexes).
-- Unchanged wording (41).
+- Už neplatia (4): 665/2005 (vypustené znenie §§ 36, 47, 48), 231/2009 § 3 ods. 10 (vypustené),
+  207/2016 § 3 ods. 5 (vypustené, znenie z 1. 11. 2023), 224/2022 § 32 ods. 1 (slová o školských
+  prázdninách boli vypustené, znenie z 1. 10. 2024).
+- Čiastočne preformulované alebo zmenená príloha, treba prečítať (4): 206/2007 § 7 ods. 1,
+  418/2010 § 16 ods. 9, 371/2015 (prílohy), 154/2024 (prílohy).
+- Nezmenené znenie (41).
 
-Coverage gap: provisions added by later amendments have not been analysed.
+Medzera v pokrytí: ustanovenia doplnené neskoršími novelami sa neanalyzovali.
 
-## Open points left for lack of statute text (re-check at the end)
+## Otvorené body pre chýbajúci text zákona (skontrolovať na konci)
 
-Analysts noted these in `limitations` and did not raise findings because the relevant sections were not supplied.
+Analytici ich uviedli v `limitations` a zistenia nevzniesli, lebo príslušné paragrafy nedostali.
 
-- 75/2023 § 7(3): ban on selling listed goods in school buffets and vending machines, and on bringing in food. Check against § 24 of Act 355/2007.
-- 208/2014 § 4(1)(e): individual employees' health results passed to public health authorities. Check against §§ 30a to 30d of Act 355/2007.
+- 75/2023 § 7 ods. 3: zákaz predaja uvedených výrobkov v školských bufetoch a automatoch a zákaz
+  nosenia potravín. Overiť oproti § 24 zákona 355/2007.
+- 208/2014 § 4 ods. 1 písm. e): zdravotné výsledky jednotlivých zamestnancov odovzdávané orgánom
+  verejného zdravotníctva. Overiť oproti §§ 30a až 30d zákona 355/2007.
 
-This is a common pattern, not limited to these two: the end re-check should go through the `limitations` of analyses without findings and supply the missing sections.
-- 422/2011 § 1 ods. 3, 6 and 7 (comparator rules); 280/2022 § 4 ods. 2 and § 6 ods. 6-7; 298/2022 § 2c ods. 2 (new reference GDP applied to earlier applications); 183/2025 § 3 ods. 4 and § 4 ods. 6 (psychological fitness for § 52 applicants). Added after batch A098.
+Ide o bežný jav, nie len o tieto dva prípady: záverečná kontrola by mala prejsť `limitations`
+analýz bez zistení a doplniť chýbajúce paragrafy.
+- 422/2011 § 1 ods. 3, 6 a 7 (pravidlá o komparátoroch); 280/2022 § 4 ods. 2 a § 6 ods. 6 – 7;
+  298/2022 § 2c ods. 2 (nové referenčné HDP uplatnené na skoršie žiadosti); 183/2025 § 3 ods. 4 a
+  § 4 ods. 6 (psychická spôsobilosť pri žiadateľoch podľa § 52). Doplnené po dávke A098.
 
-## Text dropped by the parser (fixed 2026-12-22)
+## Text vypustený parserom (opravené 22. 12. 2026)
 
-Until this fix the renderer dropped unlabelled list items (the dash lines), the closing words after a
-list and free text blocks, in regulations and in the statutes they are checked against. Records and all
-unfinished prompts have been rebuilt. Finished analyses whose prompt lacked more than 40 characters are
-listed in `parser_fix_affected.tsv`: re-check them at the end, starting with those that have findings
-(a finding may rest on an incomplete Act), then those missing the most text (a gap may have been missed).
-The amounts include harmless material such as signatures and map captions.
+Do tejto opravy sa pri zobrazovaní vypúšťali neoznačené položky zoznamov (riadky s pomlčkou),
+záverečné slová za zoznamom a voľné bloky textu, v predpisoch aj v zákonoch, oproti ktorým sa
+kontrolujú. Záznamy a všetky nedokončené zadania sa zostavili nanovo. Dokončené analýzy, ktorých
+zadaniu chýbalo viac ako 40 znakov, sú v `parser_fix_affected.tsv`: skontrolovať ich na konci,
+najprv tie so zisteniami (zistenie sa môže opierať o neúplný zákon), potom tie s najväčším
+chýbajúcim textom (medzera mohla uniknúť). Do počtov patrí aj neškodný materiál, napríklad podpisy
+a popisy máp.
 
-## Possibly repealed, with findings (check at the end)
+## Možno zrušené, so zisteniami (skontrolovať na konci)
 
-776/2004 (Slov-Lex lists 576/2004 as repealing it) and 237/2010 (304/2026) are counted as in force,
-so their findings may be moot.
+776/2004 (Slov-Lex uvádza 576/2004 ako zrušujúci) a 237/2010 (304/2026) sa počítajú ako platné,
+takže ich zistenia môžu byť bezpredmetné.
 
-## Verdicts resting on material that was not supplied
+## Verdikty opreté o materiál, ktorý nebol dodaný
 
-67/2025 and 106/2025 were weakened partly with a Schengen Borders Code defence from the verifier's own
-knowledge: check it against the Code.
+67/2025 a 106/2025 boli oslabené čiastočne obranou z Kódexu schengenských hraníc z vlastných
+vedomostí overovateľa: overiť oproti kódexu.
 
-## Annexes with prohibitions that could not be reviewed
+## Prílohy so zákazmi, ktoré sa nedali posúdiť
 
-213/2011 (text ends after the headings of annexes 1-2) and 114/2019 (annex 4 is only a placeholder). Their
-prohibited activities were not checked: they are likely only in the PDF of the Collection.
+213/2011 (text končí po nadpisoch príloh 1 – 2) a 114/2019 (príloha 4 je len zástupný text). Ich
+zakázané činnosti sa neskontrolovali: pravdepodobne sú len v PDF Zbierky zákonov.
 
-## Basis possibly gone (screen at the end)
+## Základ možno zanikol (preveriť na konci)
 
-22/2010: the supplied data show that § 16(4) of Act 162/1995, its basis, no longer exists.
+22/2010: z dodaných údajov vyplýva, že § 16 ods. 4 zákona 162/1995, jeho základ, už neexistuje.
 
-## Misleading BASIS_REBASED flags (check at the end)
+## Zavádzajúce príznaky BASIS_REBASED (skontrolovať na konci)
 
-456/2001, 464/2001, 465/2001: flagged as rebased to § 17b(5) of Act 566/1992, but 607/2008 rewrote their
-formulas to cite § 17h(2) of Act 566/1992 and §§ 5(3) / 4(11) of Act 659/2007, which those prompts did not carry.
+456/2001, 464/2001, 465/2001: označené ako preukotvené na § 17b ods. 5 zákona 566/1992, ale
+607/2008 prepísala ich úvodné vety na § 17h ods. 2 zákona 566/1992 a § 5 ods. 3 / § 4 ods. 11
+zákona 659/2007, ktoré zadania neobsahovali.
 
-## Last analysis batches: checks needing statute text (A164, A165)
-- 45/2016: only § 21 of Act 93/2005 was supplied. Check § 13 (instructor authorisation groups) first, then the § 8(1) 12-month course cap, § 7(3), § 9(4) and § 17(2).
-- 9/2009: §§ 79-81 of Act 8/2009 were not supplied. Check § 17(2), § 22(4)-(9) and § 25c(2). The § 35(6), (7), (10) reference to § 123(18) looks stale (now § 123(16)).
+## Posledné analytické dávky: kontroly vyžadujúce text zákona (A164, A165)
 
-## Confirmed verdicts with a stated gap in the material (V062-V070)
-- 351/2010 § 103(6): check the definitions in Act 513/2009 (not supplied) before relying on the verdict.
-- 423/2021 § 14(2): the current § 31 of Act 338/2000 was partly cut off.
-- 152/2024 § 2: check the amending Act for a transitional saving clause.
+- 45/2016: dodaný bol len § 21 zákona 93/2005. Overiť najprv § 13 (skupiny inštruktorských
+  oprávnení), potom 12-mesačný strop kurzu v § 8 ods. 1, § 7 ods. 3, § 9 ods. 4 a § 17 ods. 2.
+- 9/2009: §§ 79 – 81 zákona 8/2009 neboli dodané. Overiť § 17 ods. 2, § 22 ods. 4 – 9 a § 25c
+  ods. 2. Odkaz v § 35 ods. 6, 7, 10 na § 123 ods. 18 vyzerá zastarane (dnes § 123 ods. 16).
 
-## Re-check rebuttals that rest on changed wording (not on a legal defence)
-- 278/2003 § 20(5), 143/2012 § 4(5), 55/2007 § 3(3)-(4) and annex 3: rebutted because the rule is no longer in that unit of the current text. The original wording may still matter for past decisions. For 143/2012 and 55/2007, check whether the rule moved elsewhere.
+## Potvrdené verdikty s uvedenou medzerou v materiáli (V062 – V070)
 
-## Re-analyses that did not read the whole text
-- R024: the annexes of 221/2016 and 367/2007 were read only in part. Read them in full.
+- 351/2010 § 103 ods. 6: pred spoľahnutím sa na verdikt overiť definície v zákone 513/2009
+  (neboli dodané).
+- 423/2021 § 14 ods. 2: aktuálny § 31 zákona 338/2000 bol čiastočne odrezaný.
+- 152/2024 § 2: overiť, či novelizujúci zákon nemá prechodné zachovávacie ustanovenie.
 
-## Open points from the re-analysis (R027, R047)
+## Vyvrátenia pri opakovanej kontrole, ktoré stoja na zmenenom znení (nie na právnej obrane)
 
-- 288/2022: the 155 annexes (frequency use plan) are download-only, so only §§ 1-3 were reviewed.
-- 2005-0380 (drug precursors): a re-check session reports that amendment 390/2025 was issued by the Ministry of Economy, while the Act as of 1 January 2026 gives the power to the Ministry of Health. If the competence moved before 390/2025 was issued, this would be a wrong-issuer defect. The prompt did not give the date of the move; not checked yet.
+- 278/2003 § 20 ods. 5, 143/2012 § 4 ods. 5, 55/2007 § 3 ods. 3 – 4 a príloha 3: vyvrátené, lebo
+  pravidlo už v tejto časti aktuálneho textu nie je. Pôvodné znenie môže byť stále podstatné pre
+  minulé rozhodnutia. Pri 143/2012 a 55/2007 overiť, či sa pravidlo nepresunulo inam.
 
-## Coverage of the re-analysis (R019-R054)
+## Opakované analýzy, ktoré neprečítali celý text
 
-130 of the 313 re-analyses name parts in their `limitations` with "NOT READ:". Mostly these are annexes or table rows that were not in the supplied text at all (download-only forms, maps, standards, shortened tables). Sessions before R029 did not have to use that marker, so the count is a lower bound. A finding, or the absence of one, says nothing about those parts.
+- R024: prílohy 221/2016 a 367/2007 sa prečítali len čiastočne. Prečítať ich celé.
+
+## Otvorené body z opakovanej analýzy (R027, R047)
+
+- 288/2022: 155 príloh (plán využitia frekvencií) je len na stiahnutie, preto sa posúdili len
+  §§ 1 – 3.
+- 2005-0380 (drogové prekurzory): relácia opakovanej kontroly uvádza, že novelu 390/2025 vydalo
+  Ministerstvo hospodárstva, hoci zákon k 1. januáru 2026 dáva právomoc Ministerstvu
+  zdravotníctva. Ak sa pôsobnosť presunula pred vydaním 390/2025, šlo by o chybu nesprávneho
+  vydavateľa. Zadanie neuvádzalo dátum presunu; zatiaľ neoverené.
+
+## Pokrytie opakovanej analýzy (R019 – R054)
+
+130 z 313 opakovaných analýz uvádza v `limitations` časti označené „NOT READ:“. Väčšinou ide o
+prílohy alebo riadky tabuliek, ktoré v dodanom texte vôbec neboli (formuláre na stiahnutie, mapy,
+normy, skrátené tabuľky). Relácie pred R029 túto značku používať nemuseli, takže počet je dolná
+hranica. Zistenie ani jeho absencia o týchto častiach nič nehovoria.
