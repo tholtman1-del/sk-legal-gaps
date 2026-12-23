@@ -1,0 +1,56 @@
+{
+ "regulation_summary": "Ministry of transport decree 350/2010 (as amended up to 272/2024) on the construction and technical rules of railways and other rail tracks: technical-safety tests of structures, design, construction and operating requirements and technical parameters for railways, special, tram, trolleybus and cable tracks, including inspections, documentation and transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 102 ods. 2 písm. a) zákona č. 513/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of transport (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Construction and technical rules of rail tracks: details of construction-technical requirements for design, construction and operation, technical parameters, and technical-safety tests of structures.",
+   "notes": "Valid and still in force. The 2010 wording also covered trial operation and mutual contact of rail tracks; the current wording does not. The bulk of the decree and its annexes is technical detail within this delegation."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 26 ods. 2 druhá veta",
+   "regulation_quote": "Prehliadka železničných priecestí sa vykonáva za účasti správcu ciest, zástupcov cestného správneho orgánu, obce alebo samosprávneho kraja a príslušníkov Policajného zboru.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 102 ods. 2 písm. a) zákona č. 513/2009 Z. z.",
+   "delegation_quote": "podrobnosti o stavebno-technických požiadavkách na projektovanie dráh a na ich výstavbu a prevádzku, o technických parametroch dráh a o technicko-bezpečnostnej skúške stavieb",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The sentence requires road administrators, road administrative authorities, municipalities or self-governing regions and the Police Force to take part in level-crossing inspections. A delegation on technical requirements and parameters of rail tracks does not let the transport ministry assign tasks to bodies outside the rail regime. For municipalities and regions, Art. 67 of the Constitution reserves the imposition of duties in self-government to statute or international treaty. No supplied delegation covers this; a duty to cooperate in the road or police legislation (not supplied) could give it an anchor.",
+   "practical_consequence": "A municipality, road administrator or police unit could decline to attend without legal sanction; an inspection held without them could be disputed (e.g. in liability proceedings after a level-crossing accident). A court could disapply the sentence (Art. 144(2)) or a petition under Art. 130 could be brought.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 25 ods. 4 druhá veta",
+   "regulation_quote": "Správcom ochranných zariadení umiestnených na mostoch a konštrukciách mostom podobným nad vrchným trolejovým vedením, ktoré slúžia ako ochrana pred zásahom elektrickým prúdom je vlastník stavby, na ktorom sú ochranné zariadenia umiestnené.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 102 ods. 2 písm. a) zákona č. 513/2009 Z. z.",
+   "delegation_quote": "podrobnosti o stavebno-technických požiadavkách na projektovanie dráh a na ich výstavbu a prevádzku, o technických parametroch dráh a o technicko-bezpečnostnej skúške stavieb",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "This is not a technical requirement or parameter. It allocates legal responsibility for administering (and hence maintaining and paying for) electrical protection devices to the owner of the bridge or similar structure, who may be a road owner or municipality unconnected with the railway, although the devices protect against the railway's catenary.",
+   "practical_consequence": "A bridge owner asked to maintain the devices, or facing liability after an electric-shock injury, could object that a decree cannot place this duty on them; a court would decide responsibility under the statutes and could disapply the sentence. Unclear responsibility creates a safety and cost risk.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 73 ods. 5",
+   "regulation_quote": "Geodetické kontrolné merania podľa predchádzajúcich odsekov sa považujú za vybrané geodetické činnosti, ktoré sa vykonávajú podľa osobitných predpisov.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 102 ods. 2 písm. a) zákona č. 513/2009 Z. z.",
+   "delegation_quote": "podrobnosti o stavebno-technických požiadavkách na projektovanie dráh a na ich výstavbu a prevádzku, o technických parametroch dráh a o technicko-bezpečnostnej skúške stavieb",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree deems cable-way control measurements to be 'vybrané geodetické činnosti', a legal category of the geodesy and cartography legislation (footnote 51, Act 215/1995) that carries special qualification requirements on who may perform them. A rail construction delegation does not let the transport ministry classify activities under another statute and thereby restrict who may carry them out, unless that statute already includes these measurements.",
+   "practical_consequence": "A surveyor or cableway operator without the special authorisation could argue the restriction has no basis if penalised or if measurements were rejected. The practical effect is narrow.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 215/1995 on geodesy and cartography, the road and police legislation and the substantive provisions of Act 513/2009 (in particular § 14 on crossings and the rules on administration of rail-track structures) were not supplied; they could support or restate the flagged provisions. Without § 14 it could not be checked whether Annex 8 points 3 and 4 (conditions under which an exemption for level crossings may be granted) narrow the statutory exemption, or whether § 43 ods. 7 (departures from tram clearance parameters approved by the rail administrative authority) is consistent with the ministry's exemption power in § 102 ods. 1 písm. z). Annexes 16 and 17 are only referenced, and part of Annex 22 was shortened. The widespread binding references to STN technical standards were not treated as a gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A161"
+ }
+}

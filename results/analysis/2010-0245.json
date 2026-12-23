@@ -1,0 +1,68 @@
+{
+ "regulation_summary": "Ministry of transport decree 245/2010 (as amended by 6/2012, 81/2014, 108/2016 and 312/2023) on professional, medical and psychological fitness of persons operating railways and rail transport: training, examinations and examination boards, driver requirements, preventive medical and psychological examinations, medical opinions, and documents to be submitted by applicants for ministerial authorisation to assess fitness or to train and examine staff.",
+ "basis_assessment": [
+  {
+   "citation": "§ 102 ods. 2 písm. d) zákona č. 513/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of transport (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope and types of preventive medical and psychological examinations; details of training, verification of competence, examination board and types of exams; requirements on professional, medical and psychological fitness; in the current version also requirements for authorising legal persons under § 102 ods. 1 písm. q) points 1 and 2.",
+   "notes": "Valid and current. The wording on authorisation of legal persons appears in the 20250401 version and not in the 20100101 version; it covers § 13a in the law as it stands, for legal persons only."
+  },
+  {
+   "citation": "§ 36 ods. 2 písm. d) zákona č. 514/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of transport (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the extent of training and verification of professional competence of rail transport employees (now letter b), which also covers authorisation of legal persons).",
+   "notes": "Renumbered and reworded; the delegation survives."
+  },
+  {
+   "citation": "§ 36 ods. 3 zákona č. 514/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of transport (ministerstvo), in agreement with the Ministry of Health",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of obtaining medical and psychological fitness opinions of rail transport employees.",
+   "notes": "The opening formula records the required agreement."
+  },
+  {
+   "citation": "§ 36 ods. 2 písm. c) zákona č. 514/2009 Z. z. (cited by amendments 81/2014, 108/2016, 312/2023)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of transport (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Presumably the training and competence-verification delegation as lettered in the intermediate versions of the Act.",
+   "notes": "Text of the intermediate version was not supplied; in the 2010 version letter c) concerned reporting of transport performance and in the 2026 version it no longer exists. Treated as renumbering, not as a defect."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 13a ods. 3 (and § 1 písm. g))",
+   "regulation_quote": "Právnická osoba alebo fyzická osoba - podnikateľ, ktorá žiada o poverenie na vzdelávanie a overovanie odbornej spôsobilosti osôb prevádzkovateľov dráh a dráhových podnikov",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 102 ods. 2 písm. d) in conjunction with § 102 ods. 1 písm. q) prvý bod zákona č. 513/2009 Z. z.",
+   "delegation_quote": "požiadavky na poverovanie právnických osôb podľa odseku 1 písm. q) prvého a druhého bodu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The Act lets the ministry authorise only legal persons for training and competence verification of operators' staff (§ 102 ods. 1: 'q) poveruje právnické osoby 1. vzdelávaním a overovaním odbornej spôsobilosti ...'), and the delegation speaks only of 'požiadavky na poverovanie právnických osôb'. § 1 písm. g) and § 13a ods. 3 extend the authorisation to natural-person entrepreneurs, a category of addressee the Act does not provide for. § 36 ods. 2 of Act 514/2009 likewise refers only to authorising legal persons.",
+   "practical_consequence": "A natural-person entrepreneur could apply relying on the decree, or a competitor or a candidate could contest an authorisation given to one; certificates issued by a body authorised without statutory power could be questioned. A court would disapply that part of the decree (Art. 144(2)) or refer it; a petition under Art. 130 is possible. Practical effect is limited to the authorisation procedure.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 12 písm. f) and g)",
+   "regulation_quote": "odborná psychologická starostlivosť, ktorú zabezpečí zamestnávateľ osobe, ktorá počas výkonu pracovnej činnosti bola ovplyvnená nehodou; osoba môže starostlivosť odmietnuť, g) preventívne psychologické poradenstvo, ktoré sa poskytne vodičom na električkovej dráhe a trolejbusovej dráhe každých päť rokov",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 102 ods. 2 písm. d) zákona č. 513/2009 Z. z.",
+   "delegation_quote": "rozsah a druhy lekárskych preventívnych prehliadok a psychologických vyšetrení",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Post-accident psychological care and five-yearly psychological counselling are neither preventive medical examinations nor psychological examinations, and are not requirements on a person's fitness. Listing them among the 'druhy' of examinations nevertheless places a duty on employers to arrange and bear a service. None of the supplied delegations (including § 36 ods. 3 of Act 514/2009 on obtaining fitness opinions) covers care or counselling. §§ 32 and 33 of Act 513/2009 were not supplied and could contain a statutory anchor.",
+   "practical_consequence": "An employer (railway or tram/trolleybus operator) could refuse to arrange or pay for the care or counselling and raise the defect if sanctioned or sued by an employee; a court could disapply these letters. Staff protection would rest only on general occupational safety law.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The substantive provisions of Act 513/2009 on fitness and competence (in particular §§ 24-26, 32 and 33) and Annex 2 to Act 514/2009 were not supplied. It therefore could not be checked whether the exemptions from medical and psychological fitness requirements in § 10 ods. 2, the licence specimens and contents in § 4a and Annexes 3-3c, the periodicities in § 12 or the care and counselling in § 12 písm. f) and g) have a further statutory basis or conflict with the Act. Intermediate versions of § 102 of Act 513/2009 and § 36 of Act 514/2009 (in force when the amendments were issued, including when § 13a was inserted) were not supplied. Annexes 10-12 are only referenced, and parts of the Annex 1 tables were shortened.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A161"
+ }
+}
