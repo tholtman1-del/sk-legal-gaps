@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R042"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: prílohy č. 1 až 5 – the form templates are not in the prompt (only the 'Prevziať prílohu' placeholders). § 68 ods. 2 písm. a) to e) covers exactly the five forms, but whether the forms demand information or declarations going beyond what Act 497/2022 requires cannot be checked; the substantive sections of the Act (e.g. §§ 27 and 29) were not supplied."
+}
