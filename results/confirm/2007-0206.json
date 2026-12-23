@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 7 ods. 5 delegates 'podrobnosti o klasifikácii jatočne opracovaných tiel'. Cleanliness affects visual grading and hygienic dressing, and 12 hours without feed standardises the weight that § 1 ods. 5 and 6 measure and convert, so the sentence can be read as a technical precondition of comparable classification; no sanction is attached. Veterinary or food-hygiene rules (the decree footnotes Act 39/2007; EU hygiene law is also likely relevant but was not supplied) may already require the same. The difficulty is that the duty falls on suppliers and governs live animals before slaughter, outside classification as defined in § 7 ods. 2.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "At most the sentence could not by itself support refusal or disadvantage of a delivery; it carries no sanction in the decree, so disputes are unlikely. No automatic nullity.",
+   "human_checks": [
+    "Check Act 39/2007 and Regulation (EC) No 853/2004 for requirements that animals be delivered clean and fasted.",
+    "Check whether EU carcass classification rules make pre-slaughter fasting relevant to the weight or price reporting."
+   ]
+  }
+ ]
+}

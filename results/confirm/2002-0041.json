@@ -1,0 +1,40 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The ministry would say § 13 ods. 3 only spells out what a 'miesto na vykonanie kontroly' must offer, within § 5 ods. 9 ('miesta na vykonanie kontroly … vybavenie na vykonanie rastlinolekárskej kontroly'), and that an operator who wants inspections at its premises must meet that standard. The wording does not support this: it addresses the owner or operator and says 'poskytne kontrolnému ústavu' premises, ramp or siding, laboratory space, water and rest rooms. A power to set places and equipment is not a power to burden third parties' property (Art. 13 ods. 1, Art. 123), and no supplied provision of Act 285/1995 imposes that duty. The act was not supplied in full.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "While Act 285/1995 was in force, an owner or operator could have refused or sought compensation, and a court could have declined to apply § 13 ods. 3 or referred the question to the Constitutional Court. Act 285/1995 was repealed by 193/2005, so the point is now mainly historical. No automatic nullity.",
+   "human_checks": [
+    "Read § 3, § 5 and any duty-of-cooperation provisions of Act 285/1995 (as amended by 471/2001) for a statutory duty to provide premises.",
+    "Check the customs and border-crossing legislation for a parallel statutory duty of operators to provide inspection premises."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 4 ods. 4 lets the ministry set phytosanitary conditions for import, and § 4a ods. 1 písm. b) and ods. 3 ban shipments that miss special quarantine requirements; origin is the usual measure of phytosanitary risk, and § 4 ods. 5 leaves 'malé množstvo' undefined. The difficulty remains that § 4 ods. 5 exempts small personal-use quantities from the certificate of § 4 ods. 1 whatever their origin, while § 6 ods. 4 písm. a) removes the whole exemption for non-European goods, including goods with no special requirement, and no clause delegates a definition of the exemption.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "While the act was in force, a traveller whose small personal-use goods from outside Europe were held for lack of a certificate could have relied on § 4 ods. 5. Historical: Act 285/1995 was repealed by 193/2005. No automatic nullity.",
+   "human_checks": [
+    "Check § 4 ods. 5 in the 2004-05-01 version of Act 285/1995 for any origin condition or delegation added at EU accession.",
+    "Check whether Directive 2000/29/EC as then transposed limited the small-quantity exemption by origin and on which statutory basis."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The task material states that § 4 ods. 1 is no longer in the regulation in its version of 1 May 2004, and the current wording is what must be judged. The challenged duty to register, as quoted from the original text, is therefore not part of the current regulation.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No current consequence; at most a historical question about the wording in force before 1 May 2004.",
+   "human_checks": [
+    "If the historical wording is of interest, read § 3a ods. 2 and 3 of Act 285/1995 on the registration of importers and exporters, and identify the amendment that removed § 4 ods. 1."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Loss of § 20 ods. 3 is shown by the material, but the successor Act 362/2011 plainly exists and was not supplied. It may preserve the decree by a transitional provision, contain an equivalent delegation or regulate the whole matter so that the decree is impliedly obsolete or was expressly repealed (which would make the 'still in force' flag a data error). The material cannot settle any of these; what it does show is that the only delegation cited is gone and no replacement appears.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "If 362/2011 does not preserve the decree, it is an obsolete regulation without an enabling provision; authorities and insurers would apply the newer statute. The risk is confusion over procedure and applicants. No automatic nullity; a formal repeal or confirmation is the remedy.",
+   "human_checks": [
+    "Read the transitional and repealing provisions of Act 362/2011 (and Annex of repealed acts) for Decree 507/2005.",
+    "Check in Slov-Lex whether the decree is in fact still in force and whether a new delegation or decree covers unregistered medicines."
+   ]
+  }
+ ]
+}

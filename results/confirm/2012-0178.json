@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence is an explanatory note under a model document, without a matching *** marker in the form as supplied, and is garbled; it is better read as a reminder of rules found elsewhere (the hunting act 274/2009, which is footnoted in the decree and was not supplied) than as an independent prohibition. § 3 ods. 6 itself refers to moving farmed game to a 'zvernica', which shows the decree does not itself ban all hunting-related use. The difficulty: it is worded as a rule ('sa nevypúšťa'), sits in an annex of a binding decree, and § 53 písm. g) covers only identification and registration.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Unless a statute contains the release ban, the footnote could not by itself support a sanction or refusal. No automatic nullity; practical effect slight.",
+   "human_checks": [
+    "Read Act 274/2009 (and nature protection law) for a ban on releasing or hunting farmed game.",
+    "Check the official Zbierka text of príloha č. 1 for the placement of the *** note."
+   ]
+  }
+ ]
+}

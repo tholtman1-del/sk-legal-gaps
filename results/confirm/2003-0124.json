@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 6 ods. 1 of Act 442/2002 ties competence to the 'príslušná kategória', ods. 3 to 5 create three categories, and ods. 13 delegates 'podrobnosti o požiadavkách na kvalifikáciu', so ods. 7 could be read as the floor, with the decree grading it for larger systems. But ods. 6 and 7 set the education and practice conditions for every certificate 'podľa tohto zákona' as four alternatives, with no category distinction and no power to narrow them. The annex admits only technical second-degree graduates to category I (the Act accepts 'technického alebo prírodovedného zamerania' and lower levels with longer practice) and drops secondary vocational education with ten years of practice from category II. That removes statutory routes; it is not a detail of them.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "An applicant who meets § 6 ods. 7 but is refused the examination or certificate for category I or II could challenge the refusal before an administrative court, which could disapply the annex or refer the question to the Constitutional Court. No automatic nullity. The task material shows § 6 ods. 13 no longer exists in the current Act, so current effect must be checked.",
+   "human_checks": [
+    "Check later amendments of § 6 of Act 442/2002: whether category-specific qualification was put into the statute or § 6 was replaced, and whether the decree is still applied.",
+    "Check the dôvodová správa to Act 442/2002 § 6 ods. 7 for an intention to set only minimum qualifications.",
+    "Confirm the annex text in the consolidated version."
+   ]
+  }
+ ]
+}

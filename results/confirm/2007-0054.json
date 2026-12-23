@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The footnoted Act 597/2006 is the competence statute for the control institute in marketing of propagating material (§ 4 písm. h) keeps the supplier register that this regulation relies on) and was not supplied; it may well empower the institute to ban marketing or activity, in which case § 15 ods. 3 restates it. The ban is also limited to the scope of the supplier's authorisation, follows only an uncured breach, and matches the supervision measures of Directive 92/33/EEC that the regulation transposes. The difficulty: § 2 ods. 2 of Act 19/2002 forbids approximation regulations to set limits on fundamental rights, and no supplied statute gives the power to ban a supplier's activity.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "If no statute gives the power, a banned supplier could contest the decision in administrative court, which could disapply § 15 ods. 3 or refer it under Art. 144 ods. 2; the marketing ban for defective material is more defensible than the ban on activity. No automatic nullity.",
+   "human_checks": [
+    "Read Act 597/2006 (supplier registration, supervision and sanction powers of the control institute) as in force on 2007-02-01 and now.",
+    "Check the supervision article of Directive 92/33/EEC and the transposition table for the basis of the activity ban."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 4 ods. 7 of Act 70/1998 attaches the words 'v príslušnom energetickom odvetví' only to the text of písm. d); písm. a) to c) require five or three years of 'odborná prax' without naming a sector. § 4 ods. 8 expressly delegates 'podrobnosti o kvalifikačných predpokladoch', so the ministry could say what practice counts when one certificate covers several sectors. § 1 ods. 2 only concerns multi-sector applications; education, training and the examination in the sector still apply. The contrary reading: the closing words of písm. d) qualify the whole list, and § 4 ods. 1 písm. d) and ods. 2 písm. b) require competence 'v príslušnom energetickom odvetví', so practice in one sector cannot support certification for another.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "If the sector qualifier governs all of § 4 ods. 7, a certificate could cover a sector without the required practice. Raising it would need a concrete licensing or certificate dispute in administrative court; no automatic nullity. Historical: Act 70/1998 was repealed from 2005-01-01.",
+   "human_checks": [
+    "Check the official Zbierka layout of § 4 ods. 7 to see whether 'v príslušnom energetickom odvetví' is a closing clause for písm. a) to d) or part of písm. d) only.",
+    "Check the dôvodová správa to Act 70/1998 on multi-sector certificates.",
+    "Check later amendments of § 4 ods. 7 and of the decree before the 2004 repeal."
+   ]
+  }
+ ]
+}
