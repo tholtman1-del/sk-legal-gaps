@@ -138,3 +138,6 @@ formulas to cite § 17h(2) of Act 566/1992 and §§ 5(3) / 4(11) of Act 659/2007
 
 ## Re-check rebuttals that rest on changed wording (not on a legal defence)
 - 278/2003 § 20(5), 143/2012 § 4(5), 55/2007 § 3(3)-(4) and annex 3: rebutted because the rule is no longer in that unit of the current text. The original wording may still matter for past decisions. For 143/2012 and 55/2007, check whether the rule moved elsewhere.
+
+## Re-analyses that did not read the whole text
+- R024: the annexes of 221/2016 and 367/2007 were read only in part. Read them in full.
