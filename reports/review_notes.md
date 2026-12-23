@@ -149,4 +149,4 @@ formulas to cite § 17h(2) of Act 566/1992 and §§ 5(3) / 4(11) of Act 659/2007
 
 ## Coverage of the re-analysis (R019-R054)
 
- of the 313 re-analyses name parts in their `limitations` with "NOT READ:". Mostly these are annexes or table rows that were not in the supplied text at all (download-only forms, maps, standards, shortened tables). Sessions before R029 did not have to use that marker, so the count is a lower bound. A finding, or the absence of one, says nothing about those parts.
+130 of the 313 re-analyses name parts in their `limitations` with "NOT READ:". Mostly these are annexes or table rows that were not in the supplied text at all (download-only forms, maps, standards, shortened tables). Sessions before R029 did not have to use that marker, so the count is a lower bound. A finding, or the absence of one, says nothing about those parts.
