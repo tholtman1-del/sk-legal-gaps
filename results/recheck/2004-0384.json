@@ -1,0 +1,22 @@
+{
+  "verdicts": [
+    {
+      "finding_index": 0,
+      "verdict": "WEAKENED",
+      "strongest_defence": "Art. 13 ods. 1 písm. c) of the Constitution allows obligations to be imposed by a government regulation under Art. 120 ods. 2, and the duty of a dealer to have the guide available free of charge at the point of sale is exactly what consumer-protection approximation (§ 2 ods. 1 písm. g) of Act 19/2002) covers. Buying the guide at one's own cost is an expense of meeting that duty, not a tax or charge. The task of the Trade Inspection to produce the guide is an implementation of the directive within its consumer-protection field, and its statute (Act 128/2002, not supplied) may already allow it.",
+      "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "revised_practical_consequence": "The stronger point is narrower: a regulation gives a state body a new non-supervisory task and makes dealers obtain the guide from that body at their own cost, without a price rule. A dealer sanctioned for not having the guide could raise this, but the information duties themselves would stand.",
+      "human_checks": [
+        "Check the scope of the Slovak Trade Inspection's tasks under Act 128/2002 in the 2004 wording and whether it covers producing and distributing publications for payment.",
+        "Check whether the Inspection actually charged dealers for the guide and on what price rule.",
+        "Check Directive 1999/94/EC, Art. 4, on who must produce the guide and whether it has to be free to dealers."
+      ]
+    }
+  ],
+  "new_findings": [],
+  "limitations": "Directive 1999/94/EC, Act 128/2002 on internal market control and the price rules for the guide were not supplied, so neither the Inspection's existing powers nor the terms on which dealers acquire the guide can be settled.",
+  "_meta": {
+    "mode": "session",
+    "batch": "R011"
+  }
+}

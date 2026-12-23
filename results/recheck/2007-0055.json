@@ -1,0 +1,22 @@
+{
+  "verdicts": [
+    {
+      "finding_index": 0,
+      "verdict": "REBUTTED",
+      "strongest_defence": "In the current wording (version of 1 August 2020) shown in the prompt, § 3 ods. 3 and 4 no longer create a closed seed-potato area or ban anyone from growing or handling potatoes: ods. 3 limits the number of generations that may be produced and ods. 4 says which generation seed is deemed to be if the label states none. Both are ordinary marketing and production rules for seed potatoes, within approximation in agriculture (§ 2 ods. 1 písm. k) of Act 19/2002). Príloha č. 3 is now a list of districts for producing pre-basic and basic seed, not of municipalities subject to the former bans.",
+      "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "revised_practical_consequence": "No current consequence under § 3 ods. 3 and 4. The objection to the cultivation bans would matter only for measures taken while the original wording applied, or if a comparable ban survives in another unit of the current regulation.",
+      "human_checks": [
+        "Read the whole consolidated regulation as of 1 August 2020 and later to see whether any unit still bans growing or handling potatoes in the districts listed in príloha č. 3, and what legal effect that list now has.",
+        "Check whether any sanction or order under the former § 3 ods. 4 is still open to challenge.",
+        "Check whether Act 597/2006 or plant-health legislation empowers the designation of closed seed-potato areas."
+      ]
+    }
+  ],
+  "new_findings": [],
+  "limitations": "Judged on the current wording of the challenged units as the prompt instructs. The rest of the current consolidated regulation and the text of the current annexes (replaced by 'Prevziať prílohu') were not supplied, so it cannot be seen whether a restriction tied to the listed districts survives elsewhere. Act 597/2006 and plant-health legislation were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "R011"
+  }
+}

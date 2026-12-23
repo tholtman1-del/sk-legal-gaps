@@ -1,0 +1,21 @@
+{
+  "verdicts": [
+    {
+      "finding_index": 0,
+      "verdict": "REBUTTED",
+      "strongest_defence": "The prompt's current-wording note says § 20 ods. 5 is no longer in the regulation as of 1 May 2004, consistent with § 22, under which § 1 to 5 and § 7 to 21 ceased on accession to the EU. There is therefore no rule in the current wording that orders killing without compensation.",
+      "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+      "revised_practical_consequence": "No current consequence: the provision applied only from 1 August 2003 to 30 April 2004. On the original text the objection had substance (no supplied statute provided for killing unidentified animals or excluding compensation, and § 2 ods. 2 of Act 19/2002 bars approximation regulations from limiting fundamental rights), so it matters only for a decision actually taken in that window.",
+      "human_checks": [
+        "Check whether any killing order under § 20 ods. 5 was issued between 1 August 2003 and 30 April 2004 and is still open to challenge or compensation claims.",
+        "Check Act 488/2002 as a whole (not supplied) for a power to order the killing of unidentified animals."
+      ]
+    }
+  ],
+  "new_findings": [],
+  "limitations": "Judged on the current wording as the prompt instructs: under § 22 only § 6, § 22 and possibly the annexes survive accession, and no new finding is made on them. Act 488/2002 was supplied only in part, and the EU regulations the decree transposes were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "R011"
+  }
+}
