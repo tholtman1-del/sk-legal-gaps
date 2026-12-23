@@ -1,0 +1,44 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 4 písm. k) zákona č. 314/2001 Z. z. leaves the content of the fire-safety requirements to the ministry. A requirement may be framed with an exception built into it, and § 99 only relaxes three specific rules (separate compartments under príloha č. 1, equipment under §§ 40, 87 and 88, joining of two storeys under § 6 ods. 8) with the consent of the same ministry that sets them. It imposes no duty on anyone. The building legislation (footnoted as Act 50/1976) may provide for exceptions from technical requirements for construction, but that text was not supplied. Against this: no supplied clause of Act 314/2001 gives the ministry a power of individual dispensation, and § 99 sets no criteria beyond „v odôvodnených prípadoch“ and no procedure.",
+   "revised_gap_type": "NO_STATUTORY_BASIS",
+   "revised_practical_consequence": "No automatic nullity. A neighbour, user or investor affected by a consent or refusal could argue in review proceedings that § 99 creates a dispensing competence without statutory basis (čl. 2 ods. 2 Ústavy); a court could disapply it (čl. 144 ods. 1) and the strict requirements would then apply.",
+   "human_checks": [
+    "Check whether Act 50/1976 Zb. (as in force, and its successor) authorises exceptions from fire-safety technical requirements and who may grant them.",
+    "Check whether any provision of Act 314/2001 outside the supplied extracts (e.g. state administration powers of the ministry) covers consents to derogations.",
+    "Check how § 99 consents are issued in practice (form, review)."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 100 can be read as a conditional building requirement: above the stated fire loads, equipment and risk-reducing measures may be required. The act obliges legal persons to procure fire equipment with regard to the fire danger (§ 5 písm. a)) and state fire supervision exists under §§ 25 to 28, to which footnote 26 refers and whose text on the authority's powers was not supplied; § 25 ods. 5 also lets the ministry lay down details of the supervision. If those sections let the authority impose measures, § 100 only specifies the threshold. The delegations actually cited do not themselves confer a discretionary power on an authority.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "An owner or investor ordered to install equipment solely under § 100 could contest the measure administratively and before the administrative court; the outcome depends on whether §§ 25 to 28 of the act carry a corresponding power.",
+   "human_checks": [
+    "Read §§ 25 to 28 of Act 314/2001 for the supervision authority's power to require equipment or measures at project or use stage.",
+    "Check whether § 100 is applied through binding opinions in building proceedings."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree itself sets the requirement (compartments within the permitted area, structures separated by at least the separation distance) and uses technical standards for values and calculation methods. Incorporation of STN by reference is a long-standing technique in technical regulation, the decree was adopted under the EU notification procedure for technical regulations (§ 102b), and the legislation on technical standardisation, not supplied, may govern the effect of referenced standards. Still, several provisions (e.g. § 1a, § 4 ods. 1, § 47b) leave the whole content to a standard that is not published in the Zbierka zákonov.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "A person sanctioned for departing from a value found only in an STN could argue that no binding rule was validly enacted and published; a court could refer the question (čl. 144 ods. 2). Success is uncertain and would affect only the referenced values, not the decree as a whole.",
+   "human_checks": [
+    "Check the status of referenced STN under the technical standardisation act in force (binding force, access, dating of references).",
+    "Check Slovak case law on incorporation of STN by reference in generally binding regulations."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Príloha č. 2 and č. 8 appear only as download placeholders and príloha č. 10 has a heading only, so their content (including the permitted evacuation times) was not checked. §§ 25 to 28 of Act 314/2001, the Building Act and the technical standardisation act were not supplied. The regulation text is the version of 1 January 2019, while the current wording of the act is dated 2025.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R014"
+ }
+}
