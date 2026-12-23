@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 8 ods. 8 and 9",
+   "regulation_quote": "vyplatená kompenzačná platba sa uhradí príslušnému regulovanému subjektu tým regulovaným subjektom, ktorý nedodržanie štandardu kvality zapríčiní. ... Náhradu nákladov na vyplatenú kompenzačnú platbu podľa odseku 8 je možné si uplatniť do 30 dní od jej úhrady.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 40 ods. 2 písm. f) and g) of Act 250/2012",
+   "delegation_quote": "f) výšku kompenzačnej platby a spôsob výpočtu kompenzačnej platby za nedodržanie štandardov kvality, g) spôsob a podmienky vyplatenia kompenzačnej platby.",
+   "uncited_basis_that_would_cover_it": "§ 22 of Act 250/2012 might regulate recourse, but its text was not supplied.",
+   "explanation": "The supplied delegation covers the amount of the compensation and how and on what conditions it is paid out for breach of a quality standard. § 8 ods. 8 and 9 go further: they create a recourse claim between regulated entities, including entities in electricity, heat and water management, require the invoice to be settled within 30 days, and limit the time for asserting the claim to 30 days.",
+   "practical_consequence": "A regulated entity that paid compensation because of a gas distributor's failure could lose its reimbursement claim if it does not assert it within 30 days, and the distributor is bound to refund on the basis of the decree alone.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: annexes 1 to 9 (evaluation and compensation report forms), which appear only as 'Prevziať prílohu' placeholders; several formulas in § 13 ods. 4 to 6 are also missing from the supplied text. § 22 of Act 250/2012, to which the delegation in § 40 ods. 2 písm. a) refers, was not supplied, so it cannot be settled whether it covers the exemptions in § 6, the deemed refusal of a compensation payment in § 8 ods. 7 or the recourse between regulated entities in § 8 ods. 8 and 9.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R037"
+ }
+}

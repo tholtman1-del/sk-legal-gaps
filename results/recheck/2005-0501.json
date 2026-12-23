@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 1 ods. 1",
+   "regulation_quote": "Liekovú knižku pacienta (ďalej len „lieková knižka“) môže vyhotoviť fyzická osoba alebo právnická osoba, ktorá má a) technické vybavenie na tlač dokumentov zabezpečených pred sfalšovaním, pozmeňovaním a iným zneužitím, ...",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 39 ods. 8 of Act 140/1998",
+   "delegation_quote": "Podrobnosti o vyhotovení dokumentu liekovej knižky pacienta podľa odseku 7, o grafických prvkoch a údajoch tohto dokumentu a o rozsahu zavedenia zdravotnými poisťovňami ustanoví všeobecne záväzný právny predpis",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns how the booklet is made, its graphic elements and data, and how far insurers introduce it. § 1 ods. 1 instead limits who may produce it to persons meeting equipment, storage, premises protection and security technology conditions, which restricts access to a business activity. A broad reading of 'details of making the document' could cover this as a security printing standard.",
+   "practical_consequence": "A printer lacking the listed equipment or premises security is excluded from supplying medication booklets to health insurers on the basis of the decree.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 140/1998 was repealed by 362/2011; according to the automatic check the decree is kept in force only until regulations under 362/2011 take effect. Act 362/2011 was not supplied, so it cannot be settled whether the decree has since been replaced or whether the present law covers it. The two model pages of the booklet in the annex ('Prevziať prílohu', vzor 01 and 02) are graphics that were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R037"
+ }
+}
