@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry decree (as amended by 130/2020) implementing Act 280/2006 on compulsory initial qualification and periodic training of certain drivers: course documentation, course conduct, examination commission and exemptions, examination and retakes, classrooms, training vehicles, the inspector's card, forms and certificates, and transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 11h zákona č. 280/2006 Z. z. (písm. a) až n))",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (dopravy)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of course documentation and conduct, examinations, composition of examination commissions, classrooms and training vehicles; the inspector's card; specimens of records, certificates and applications; details of recognising school study fields",
+   "notes": "§§ 1-5 fall under písm. a), § 6 under písm. b) and j), § 7 under písm. e), c) and n), §§ 8-12 under písm. c) and d), § 13 under písm. f), § 14 under písm. g), § 15 under písm. h) and i), § 16 under písm. k) to m). The provision did not exist in the 2014 version but existed when the decree was issued and took effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 11h of Act 280/2006 was supplied, not §§ 4-7 on training centres, courses, examinations and exemptions, and the annexes were not reproduced. It was therefore not checked whether the following are also laid down in the Act or conflict with it: the single retake and the duty to repeat the whole course after a second failure (§ 12 ods. 1 and 3), the grounds for non-admission that count as a failed attempt (§ 9 ods. 4, § 10 ods. 2 and 3), and the requirement that the classroom and vehicle be owned or leased by the training centre (§ 13 ods. 1 písm. c), § 14 ods. 1 písm. c)). If the Act is silent on the limit of attempts, § 12 would merit review as going beyond 'podrobnosti o skúškach'.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A158"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Ministry decree (as amended by 12/2019) setting the minimum content of continuing professional education for administrators of residential buildings and the application forms for entry in the list of administrators (natural-person entrepreneurs and legal persons).",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 písm. a) zákona č. 246/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (dopravy, výstavby a regionálneho rozvoja)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum content and details of continuing professional education",
+   "notes": "Covers § 1 ods. 1 and príloha č. 1. The issuing ministry is the one responsible for the area."
+  },
+  {
+   "citation": "§ 21 písm. b) zákona č. 246/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (dopravy, výstavby a regionálneho rozvoja)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Application forms for entry in the list",
+   "notes": "Covers § 1 ods. 2 and prílohy č. 2 and 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "The application forms (prílohy č. 2 and 3) were not reproduced and 52 rows of the table in príloha č. 1 were omitted, so it could not be checked whether the forms require data or attachments beyond those the Act provides for. The rest of Act 246/2015 was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A158"
+ }
+}

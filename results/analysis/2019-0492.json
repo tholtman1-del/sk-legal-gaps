@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation repealing Government Regulation No. 266/2006 Coll. on the safety of third-country aircraft using airports in Slovakia (as amended by No. 530/2008), with a reference to Regulation (EU) 2018/1139. Effective 1 January 2020.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of transport (dopravy)",
+   "notes": "Aviation safety falls within transport. The power to adopt an approximation regulation includes repealing one that EU law has made redundant."
+  }
+ ],
+ "findings": [],
+ "limitations": "The repealed Regulation 266/2006, Regulation (EU) 2018/1139 and the implementing EU acts were not supplied, so it was not checked whether every matter of the repealed regulation is now governed by directly applicable EU law or by statute. § 2 speaks of 'implementing' a directly applicable EU regulation by a bare repeal; this is a drafting matter and does not affect the authority to repeal.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A158"
+ }
+}

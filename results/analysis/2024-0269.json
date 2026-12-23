@@ -1,0 +1,91 @@
+{
+ "regulation_summary": "Ministry of Transport decree (as amended by 164/2026 and 289/2026) implementing Act 332/2023 on public passenger transport: timetables, passenger information, marking of vehicles and stops, stop names, transport service plans and standards, operational data, tariff groups and discounts, contents of the transport rules, ticketing standards, minimum quality and safety standards, minimum equipment of bus stations, the inspector's card and transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 43 písm. a) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the content, compilation and publication of timetables",
+   "notes": "Covers §§ 1-5 and § 28 ods. 1."
+  },
+  {
+   "citation": "§ 43 písm. b) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of passenger information and of the marking of vehicles, stations, stops and landing stages",
+   "notes": "Covers §§ 6-14, supplemented by písm. k) for the operating and equipment rules in §§ 11 and 12."
+  },
+  {
+   "citation": "§ 43 písm. d) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content, minimum scope and rules for the transport service plan and service standards",
+   "notes": "Covers §§ 15-20 and príloha č. 4."
+  },
+  {
+   "citation": "§ 43 písm. e) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of operational data on public-interest services and frequency of provision",
+   "notes": "Covers § 21."
+  },
+  {
+   "citation": "§ 43 písm. f) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model transport rules, structure of basic tariff groups including scope of discounts, minimum ways of proving membership",
+   "notes": "Covers §§ 23, 24 and § 28 ods. 5."
+  },
+  {
+   "citation": "§ 43 písm. g) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Standards of technical arrangements for issuing and checking tickets",
+   "notes": "Covers § 25."
+  },
+  {
+   "citation": "§ 43 písm. i) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Structure, machine-readable format and code lists of operational data under § 25 ods. 2",
+   "notes": "Covers § 22."
+  },
+  {
+   "citation": "§ 43 písm. k) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum quality and safety standards in regular transport, including for persons with disabilities and reduced mobility",
+   "notes": "Covers § 26 and equipment or operating rules such as § 11 ods. 7-9 and § 12 ods. 3-4."
+  },
+  {
+   "citation": "§ 43 písm. l) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Specimen of the card of an authorised employee carrying out supervision",
+   "notes": "Covers § 27 and príloha č. 5."
+  },
+  {
+   "citation": "§ 43 písm. o) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of minimum equipment standards of bus stations",
+   "notes": "Cited by amending decree 164/2026. Covers § 26a and § 28a ods. 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 43 and the listed enabling clauses of Act 332/2023 were supplied, not its substantive provisions (including §§ 12, 16, 23, 25, 32-36), and the annexes other than part of príloha č. 2a were not reproduced. Points considered but not flagged: (i) § 8 ods. 4 (services run according to the announced planned change until its announced end) goes beyond passenger information but can be tied to timetable rules under písm. a) or reliability under písm. k); (ii) § 21 ods. 1 prescribes file formats although písm. e) speaks of scope and frequency, a minor technical detail; (iii) § 6 ods. 5 and § 7 ods. 6 (position-monitoring devices) and § 24 ods. 1 (the customer of the service sets the carrier's transport rules) may rest on duties in the Act that could not be checked; (iv) the trip-level passenger data in § 21 ods. 2 should be checked against the data-protection basis in the Act. It was also not possible to verify from the supplied versions (20240101, 20261201) that § 43 písm. o) was already in force when § 26a took effect.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A158"
+ }
+}

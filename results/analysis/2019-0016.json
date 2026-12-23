@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation repealing Government Regulation No. 581/2006 Coll. on mandatory surveys of ro-ro ferries and high-speed passenger craft in regular service (as amended by No. 364/2010), and stating that it transposes Directive (EU) 2017/2110 (annex). Effective 21 December 2019.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the field of transport (dopravy)",
+   "notes": "The subject (safety inspection of passenger ships) falls within transport. A power to adopt an approximation regulation carries the power to repeal one."
+  }
+ ],
+ "findings": [],
+ "limitations": "The repealed Regulation 581/2006, Directive (EU) 2017/2110 and any statute or regulation that took over the inspection regime were not supplied, so it was not checked whether the Directive is fully transposed elsewhere once 581/2006 is repealed; that would be a question of EU transposition, not of statutory authority for this regulation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A158"
+ }
+}

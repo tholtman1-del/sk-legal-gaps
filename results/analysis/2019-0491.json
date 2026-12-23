@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation (consolidated as of 1 January 2026, amended by 280/2024, 416/2024 and 407/2025) on determining and calculating air navigation service charges and on charging zones: eligible terminal costs, the terminal unit rate, discounts, risk sharing and inflation adjustments, the terminal charge, consultations and consultation materials, en-route and terminal charging zones, the special reference period 2026-2029, publication and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5 ods. 8 zákona č. 213/2019 Z. z. (wording in force, version 20250715)",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure for determining and calculating the amount of the air navigation service charge, conditions for discounts on the terminal unit rate, details of the scope and manner of consultations, consultation materials, and charging zones",
+   "notes": "Valid delegation to the Government. It covers §§ 1-4a (including the discount in § 3 ods. 7), § 5, §§ 5a-5b, § 6 and §§ 6a-7b. The original narrower wording (version 20190801) was widened before consultations and discounts appear to have been regulated in the consolidated text."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 5 and listed enabling clauses of Act 213/2019 were supplied, not the rest of the Act, Act 402/2013 or Implementing Regulation (EU) 2019/317; the annex forms and formulas (prílohy č. 1-4 and 7-9) were not reproduced. Points not flagged but not fully verifiable: (i) §§ 4 and 4a make certain adjustments conditional on the consent of the Transport Authority ('na základe súhlasu Dopravného úradu'), and it could not be checked whether an Act or EU law gives the Authority that competence; (ii) § 5 ods. 4 (payment on the basis of an invoice) and § 7 (publication of information) go slightly beyond the determination and calculation of the charge, but may restate provisions of the Act or EU law not supplied and are of an ancillary technical nature.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A158"
+ }
+}

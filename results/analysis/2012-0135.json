@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry decree (as amended by 255/2022) on the professional training, examination and activity records of road safety auditors, the applications for entry in the lists of auditors and of accredited training institutions, and the specimen certificate and official stamp.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14 písm. b) zákona č. 249/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (dopravy)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Content and annexes of applications for entry in both lists, manner of proving the conditions for entry, content, scope and manner of the auditor's training and examination, content and specimen of the certificate, specimen of the official stamp, details of keeping activity records",
+   "notes": "Covers §§ 2-8: the application contents and attachments, training scope and content, examination structure, scoring and commission procedure, records and specimens."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 14 of Act 249/2011 was supplied, not the conditions for entry (§§ 5-10), so it could not be checked whether the attachments in § 6 ods. 2 (including the criminal-record extract) and the three-month wait before a repeat examination in § 5 ods. 4 match the Act, or how Act 177/2018 (anti-bureaucracy) affects the required attachments. The waiting period was not flagged because it can reasonably be read as part of the 'spôsob' of the examination. The specimens in prílohy č. 1-3 were not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A158"
+ }
+}

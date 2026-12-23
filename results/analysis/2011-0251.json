@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry decree (as amended by 254/2022) laying down details of road safety management: road safety impact assessment procedure and elements, road safety audit elements, network-wide safety classification, classification of safety deficits, inspection procedure, targeted road safety inspection elements and remedial measures; transposes Directive 2008/96/EC as amended by (EU) 2019/1936.",
+ "basis_assessment": [
+  {
+   "citation": "§ 14 písm. a) zákona č. 249/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (dopravy)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of road safety management, impact assessment procedure and elements, audit elements, network safety classification procedure, classification of safety deficits, inspection procedure, targeted inspection elements, remedial measures, and the content of the related reports",
+   "notes": "Every part of the decree (§§ 1-7) corresponds to a listed item of the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The body of Act 249/2011 (definitions and duties) was not supplied, so it could not be checked whether definitions such as that of a vulnerable road user in § 3 písm. o) match the Act. The decree appears not to set out the content of the reports that § 14 písm. a) also delegates; an unused part of a delegation is not a defect of authority and was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A158"
+ }
+}
