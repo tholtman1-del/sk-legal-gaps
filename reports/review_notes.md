@@ -121,3 +121,8 @@ prohibited activities were not checked: they are likely only in the PDF of the C
 ## Basis possibly gone (screen at the end)
 
 22/2010: the supplied data show that § 16(4) of Act 162/1995, its basis, no longer exists.
+
+## Misleading BASIS_REBASED flags (check at the end)
+
+456/2001, 464/2001, 465/2001: flagged as rebased to § 17b(5) of Act 566/1992, but 607/2008 rewrote their
+formulas to cite § 17h(2) of Act 566/1992 and §§ 5(3) / 4(11) of Act 659/2007, which those prompts did not carry.
