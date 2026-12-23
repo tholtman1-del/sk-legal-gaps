@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 32 ods. 2",
+   "regulation_quote": "Pri trhacích prácach, pri ktorých sa použijú výbušniny s obsahom esterov kyseliny dusičnej, sa osobám, ktoré s výbušninou pracujú, poskytuje aspoň dvakrát za zmenu teplá zrnková káva, pri práci s výbušninami s obsahom tritolu alebo kyseliny pikrovej sa poskytuje mlieko.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 87 ods. 1 písm. f) of Act 58/2014",
+   "delegation_quote": "f) podmienky používania výbušnín na trhacie práce a vykonávania trhacích prác,",
+   "uncited_basis_that_would_cover_it": "§ 87 ods. 1 písm. a) covers occupational safety and health for research, production, storage and similar activities with explosives but does not name blasting; occupational health legislation on protective drinks might cover it but was not supplied.",
+   "explanation": "The delegation covers conditions for using explosives and carrying out blasting. A duty to supply coffee or milk to workers a set number of times per shift is an employee health benefit at the employer's expense rather than a condition of how blasting is carried out, unless one reads 'conditions of performing blasting' to include health protection of the crew.",
+   "practical_consequence": "Employers carrying out blasting must provide the drinks on the basis of this decree and can be found in breach if they do not.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: the distance tables of annex 1 and annex 2 and the list in annex 5 (only the headings and, for annex 1, the accompanying text appear), annex 3 ('Prevziať prílohu' placeholder) and the 583 characters marked as omitted in the list of enabling clauses of Act 58/2014. Apart from § 87, the substantive provisions of Act 58/2014 were not supplied. Several provisions concern matters that § 87 ods. 1 places under letters not cited in the opening formula (for example the pyrovoz in § 82 and transport of loaded perforators in § 99 under letter h), premises for loading perforators in § 94 under letter i), storage in § 98 under letter j)); they were not reported because they can be read as conditions of performing blasting under letter f) and the uncited letters belong to the same ministry and procedure.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R038"
+ }
+}
