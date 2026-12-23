@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 53 ods. 1 písm. b) of Act 39/2007 covers details on 'požiadavkách na odchyt túlavých zvierat', which can reasonably include requirements on who may carry out the capture. The Act itself already requires capture through a professionally competent person (§ 11 ods. 1 refers to § 22 ods. 13) and provides for training at the Institute (§ 15a písm. d), cited in § 11 ods. 2 písm. d)). The decree may thus only define how that competence is shown; § 22 or other provisions of the Act, not supplied, may set the health, integrity or education conditions.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A person refused a certificate on integrity or education grounds, or whose earlier certificate lapsed under § 17, could challenge this in administrative court and argue that the condition lacks a statutory basis (Art. 13 and Art. 35 ods. 2). The provisions stay applicable until a court finds otherwise; the practical effect is narrow.",
+   "human_checks": [
+    "Read § 22 ods. 13 and § 15a písm. d) of Act 39/2007 for conditions on the competent person (integrity, education, validity of the certificate).",
+    "Check whether the Act or the earlier regulation already set the five-year validity and whether the transition in § 17 ods. 2 and 3 shortened existing certificates."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "§ 6, § 8, § 15a, § 22 and § 37 of Act 39/2007 were not supplied, so it cannot be checked whether the Act itself provides for the two-month proof condition in § 2 ods. 2, the record-keeping duty in § 3 ods. 2 and 3, the seven-day limit in § 10 ods. 5 or the conditions and attachments for approval in §§ 11 and 12. Annexes 1, 2 and 7 to 9 (forms) are not reproduced.",
+ "_meta": {"mode": "session", "batch": "R013"}
+}

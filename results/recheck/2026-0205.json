@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 144 písm. b) bod 2 lets the ministry set the manner of entry into the register of study programmes and the 'lehota na ich zápis a aktualizáciu'. A rule that a request must reach the ministry within 120 days of the programme's approval is a time limit for entry, expressed as a consequence of missing it, and keeps the register current. § 135 of the Act (cited in § 14 ods. 2, not supplied) may itself set such a limit or condition. The weakness is that the provision is drafted as a bar to registration rather than as a duty to apply within a period.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Limited: a university refused registration for lateness could contest the refusal before an administrative court, which could disapply or refer the provision; the programme can normally be approved again. No automatic invalidity.",
+   "human_checks": [
+    "Read § 135 ods. 5 and the related provisions of Act 300/2025 for a statutory time limit or condition for registration.",
+    "Check whether the earlier decree or act contained the same 120-day rule and how courts or the explanatory report treated it."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only § 144 of Act 300/2025 was supplied among its substantive provisions, so it cannot be checked whether the rules on social scholarships (amount, income threshold, jointly assessed persons, duration), the habilitation and inauguration procedure or the digital and green skills clause (§ 31 ods. 3) stay within the Act. Annexes 2 to 4 are not reproduced (download links only).",
+ "_meta": {"mode": "session", "batch": "R013"}
+}
