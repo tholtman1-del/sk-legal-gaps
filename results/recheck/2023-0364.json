@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R019"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 56 ods. 1 písm. a) expressly allows a ban „na ochranu obchodnopolitických alebo iných dôležitých záujmov“, so domestic statutory authority exists. EU-law incompatibility is a different defect from a missing delegation, and the ministry could argue that a national prohibition is justified on grounds of public health or public security, the narrow derogations Union law leaves to Member States; the four listed commodities are explicitly not seed. Whether that justification holds cannot be decided from the supplied material, and a ban motivated by market protection would be very hard to defend.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "The decree is shown as still in force. If no EU-law derogation applies, customs authorities and courts must disapply the ban (Art. 7(2) of the Constitution); an importer could raise this against a refusal of release or a sanction, a court could make a preliminary reference, and the Commission could bring infringement proceedings. It is not a lack of authority under Slovak statute.",
+   "human_checks": [
+    "Establish the officially stated ground of the ban",
+    "Verify the state of EU trade measures for Ukrainian goods after 15 September 2023 and any Commission position or infringement steps",
+    "Check whether the decree is still applied in customs practice"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The power of the former federal ministry of foreign trade passed by constitutional and competence succession to the Slovak Ministry of Economy, the central body for foreign trade. § 56 ods. 1 písm. a) still exists in the current version of the act. Applying a federal enabling clause through succession is ordinary; the opening formula need not cite the succession rules.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "No realistic consequence.",
+   "human_checks": [
+    "Confirm the succession chain from the federal ministry to the Ministry of Economy (kompetenčný zákon)"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The competence act, succession legislation, EU trade instruments and the explanatory memorandum were not supplied, so compatibility with EU law and the ground for the ban cannot be settled. No further gap was found: the prohibitions on entry and on release to the listed customs procedures, the transit exception and the annex stay within the power to restrict or prohibit."
+}

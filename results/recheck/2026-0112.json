@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R019"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "This is not a question of statutory authority: fixing the scope of the labelling duty is squarely within „Podrobnosti o … označovaní výrobkov“ in § 12, and § 2 ods. 9 of Act 83/2025 makes the trader's duty depend on the decree. The decree declares in § 5 that it transposes EU acts. The footnote shows that REACH repealed Directive 76/769/EHS, so the carve-out most likely carries over an exclusion of footwear covered by the former restriction directive into its successor. The wording „požiadavky na označovanie podľa osobitného predpisu“ also reaches only labelling requirements, not information duties such as REACH Art. 33, so the literal reading the finding fears is not the natural one.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No realistic consequence; at most a drafting point to be read in conformity with the directive.",
+   "human_checks": [
+    "Compare the exclusion with Article 1 of Directive 94/11/EC, in particular whether it excluded footwear covered by Directive 76/769/EHS"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The texts of Directive 94/11/EC and of annexes č. 1 and č. 2 (pictograms and wording, only „Prevziať prílohu“) were not supplied, so their faithfulness to the directive cannot be checked. No other gap was found: scope, definitions, labelling rules, repeal of decree 84/2008 (consistent with § 13 ods. 4 of the act) and entry into force are within § 12 or are technical."
+}

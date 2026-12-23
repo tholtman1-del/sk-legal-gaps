@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R019"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The national delegation is on its face sufficient: § 56 ods. 1 allows the ministry to „obmedziť alebo zakázať“ foreign economic activities or the movement of goods to protect trade-policy or „iných dôležitých záujmov“, and an import and release-for-free-circulation ban is exactly that. A conflict with EU law is not a lack of statutory authority. Union law leaves Member States a narrow power to prohibit imports on grounds such as public health or public security, so if the April 2023 ban responded to a health or safety concern (contaminated grain) it could be defended as such a measure. The supplied material does not state the decree's motive, and the decree has since been repealed by 167/2023.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "The point is one of compatibility with EU law (exclusive competence in the common commercial policy, customs union), not of the statutory basis. If no EU-law derogation applied, authorities and courts had to disapply the ban under Art. 7(2) of the Constitution; importers refused clearance while it was in force could raise this in administrative proceedings or a damages claim. The decree is repealed, so the practical effect is limited to past cases.",
+   "human_checks": [
+    "Establish the officially stated ground of the ban (health, safety or market protection)",
+    "Verify the EU import regime for Ukrainian goods in April 2023 and whether any Union act empowered national prohibitions",
+    "Check whether any import was refused or sanctioned under this decree"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The power of the former federal ministry of foreign trade passed by constitutional and competence succession to the corresponding Slovak central authority; the Ministry of Economy is the body responsible for foreign trade. Art. 123 requires a statutory delegation, which § 56 ods. 1 písm. a) is; reading the addressee through competence legislation is the ordinary way of applying pre-1993 federal statutes and the opening formula need not cite it. No separate defect remains.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "No realistic consequence.",
+   "human_checks": [
+    "Confirm the succession chain from the federal ministry to the Ministry of Economy (kompetenčný zákon)"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The competence act, the succession legislation, the EU instruments on trade with Ukraine and any explanatory memorandum were not supplied, so the EU-law question and the ground for the ban cannot be settled. Five rows of the annex are omitted in the prompt (table shortened); they list goods by tariff heading only and do not affect the legal basis. No further gap was found: § 1 to § 3 stay within the power to restrict or prohibit under § 56 ods. 1 písm. a)."
+}
