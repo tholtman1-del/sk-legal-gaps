@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Transport decree prescribing, in an annex, the form of the application for a grant for acquiring a rental flat for social housing and technical infrastructure, and repealing the earlier ministry measure on application forms.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 2 zákona č. 443/2010 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model of the application form; the supporting documents are those listed in the form",
+   "notes": "In the version effective 1 January 2026, the decree's effective date, the act empowers the ministry to set the form by generally binding legal regulation. When the decree was issued (6 October 2025) the earlier wording provided for a ministry measure (opatrenie); a decree issued under an already promulgated amendment and taking effect with it is regular."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the application form was not supplied, so it could not be checked whether the form requires data, declarations or documents going beyond the conditions of Act 443/2010. The amending act that reworded § 15 ods. 2, and its promulgation date, were not supplied; it is assumed to have been promulgated before 6 October 2025.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A160"
+ }
+}

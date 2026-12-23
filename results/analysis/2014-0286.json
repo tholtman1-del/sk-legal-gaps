@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Transport decree on the technical fitness of sea yachts and the professional competence of sea yacht crew members: competence certificate and its application, functions and qualification requirements, sea service, safety training, navigation areas and mandatory equipment, certificate template.",
+ "basis_assessment": [
+  {
+   "citation": "§ 13 ods. 17 zákona č. 435/2000 Z. z. v znení zákona č. 152/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the technical fitness of a sea yacht and of the professional competence of sea yacht crew members",
+   "notes": "Valid delegation in force at issue and effect. It later moved to § 13 ods. 18 (renumbering only). § 41 ods. 19 (details of obtaining professional competence of a ship crew member) is a further, uncited, delegation."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 11",
+   "regulation_quote": "Školenie bezpečnosti a ochrany zdravia pri práci člena posádky námornej jachty zabezpečuje vlastník námornej jachty alebo jej prevádzkovateľ a obsahuje",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 13 ods. 17 zákona č. 435/2000 Z. z.",
+   "delegation_quote": "Podrobnosti o technickej spôsobilosti námornej jachty a odbornej spôsobilosti členov posádky námornej jachty",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 11 places a duty on the yacht owner or operator to provide occupational safety and health training (basic training before first boarding and safety-rules training after boarding). That concerns OSH duties of the person running the vessel, not the technical fitness of the yacht or the professional competence of crew members as a qualification (which § 5-9 regulate, including separate safety courses). Neither the cited delegation nor the other enabling clauses supplied cover OSH training or new duties of owners and operators. The counter-argument is that safety training forms part of crew competence, or merely mirrors employer duties already imposed by OSH legislation or by Act 435/2000; where the crew are employees, those statutes would apply anyway.",
+   "practical_consequence": "An owner or operator sanctioned or sued over missing training under § 11 could argue that the decree cannot itself impose the duty (Art. 13(1)(a), Art. 123); a court could refer the question under Art. 144(2). Practical effect is very limited, since employers have statutory OSH training duties independently.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 13 of Act 435/2000 and the list of enabling clauses were supplied. The statute's provisions on crew duties, OSH and the owner's or operator's obligations (e.g. § 40-41) and Act 124/2006 were not supplied, so a statutory source of the training duty cannot be excluded. The certificate template annex was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A160"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Ministry of Transport decree implementing the toll collection act: scope of necessary costs of toll collection on II and III class roads, the insurance limit proving financial capacity, and the details and models of the inspector's card and the authorised control person's card.",
+ "basis_assessment": [
+  {
+   "citation": "§ 35 ods. 2 písm. b) zákona č. 474/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of necessary costs connected with toll collection on II and III class roads",
+   "notes": "Covers § 2."
+  },
+  {
+   "citation": "§ 35 ods. 2 písm. c) zákona č. 474/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the insurance benefit limit under § 14 ods. 3",
+   "notes": "Covers § 3."
+  },
+  {
+   "citation": "§ 35 ods. 2 písm. d) zákona č. 474/2013 Z. z. (also cited by 267/2019)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details and model of the card of the person authorised to carry out control",
+   "notes": "Covers § 5 and annex 2."
+  },
+  {
+   "citation": "§ 35 ods. 2 písm. e) zákona č. 474/2013 Z. z. (also cited by 267/2019)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details and model of the inspector's card",
+   "notes": "Covers § 4 and annex 1. Letter a) (road sections with toll) is not cited and not regulated here; the automatic label referring to písm. a) is a parsing artefact."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 14 ods. 3, § 2 ods. 6, § 24 and § 25 of Act 474/2013 were not supplied, so the consistency of the insurance-limit formula and its EUR 20 million floor with any statutory parameters could not be checked. The annex card models were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A160"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation setting the method of calculating toll, toll rates by vehicle category and emission class, the method of determining CO2 and EURO emission classes, and the system of rate discounts by distance driven, with a transitional clause and transposition of Directive 1999/62/EC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 35 ods. 1 zákona č. 474/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government (vláda Slovenskej republiky), by regulation",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "In the version effective 1 July 2025: method of toll calculation, toll rates per km and method of determining the vehicle emission class (mandatory); system of discounts from toll rates (optional)",
+   "notes": "The wording in force when the regulation was issued (18 December 2024) did not mention emission class determination; the wording effective on the regulation's effective date does. § 1-3 and annexes 1-7 fall under letter a), § 4, 5 and annex 8 under letter b)."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 7 (emission limits, charges, calculation method, rates) were not supplied. § 4, 9 and 12 of Act 474/2013 and Regulation (EU) 2019/1242 were not supplied, so the non-refund rule in § 2 ods. 3, the data and change-notification conditions for discounts in § 4 ods. 1 and the thresholds could not be checked against them; they appear ancillary to the delegated method of determining the emission class and to the discount system. The amending act that reworded § 35 ods. 1 is assumed to have been promulgated before the regulation was issued.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A160"
+ }
+}

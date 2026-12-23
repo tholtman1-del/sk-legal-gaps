@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Ministry of Transport decree (consolidated) setting the amounts of housing development grants (building modification for a rental flat and technical infrastructure) and the maximum acquisition costs per m2 of rental flats, with transitional and repeal provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 23 ods. 2 zákona č. 443/2010 Z. z. (now § 23; amendments cite § 23)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Amount of grant for the purposes of § 4 ods. 1 písm. e) and § 5, and amount of acquisition costs for § 4 ods. 1 písm. a) to d) and f)",
+   "notes": "Valid and in force today as the single subsection of § 23. The older reference to § 6 (systemic failure) has dropped out of the delegation and the decree's grant provisions no longer set such an amount."
+  },
+  {
+   "citation": "§ 8 ods. 10 zákona č. 443/2010 Z. z. (uncited)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Further related costs excluded from acquisition costs",
+   "notes": "Additionally supports rules on what counts in the cost base."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only the delegation provisions of Act 443/2010 were supplied, not § 4, 5 and 8 which fix any statutory ceilings or percentages for grants; consistency of the amounts and percentage caps in § 2, § 3 and the annexes with those provisions could not be checked. The text is judged as supplied (consolidated as of 1 January 2026, with a later amendment 313/2026 listed).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A160"
+ }
+}
