@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 14 ods. 7 does not confer power to issue generally binding rules (Art. 123 would require a statute for that). It lets the competent veterinary authority specify, in the administration of a surveillance network, the rights and duties of its participants, and § 14 ods. 8 and 10 fix the content in the Government regulation itself (contract with an approved veterinarian, notification, isolation, veterinarians' qualifications, database fields). The authority only has to ensure that those duties are included. This transposes the surveillance network rules of Directive 64/432/EEC listed in príloha č. 1, and § 3 ods. 2 zákona č. 488/2002 Z. z. asked the Government for detailed veterinary requirements on control of animal diseases and on movement of animals (§ 3 ods. 1 písm. a)). The network is also optional (§ 14 ods. 1). The current wording of ods. 8 keeps the same structure.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic invalidity. The point matters only if a surveillance network was introduced and the authority imposed duties going beyond § 14 ods. 8 by its own general act. A farmer or veterinarian sanctioned on that footing could challenge the decision, and the court could refer the provision under Art. 144(2). A decision staying within ods. 8 would very probably be upheld.",
+   "human_checks": [
+    "Whether a surveillance network under § 14 was ever introduced, and by what form of act",
+    "Whether Act č. 488/2002 Z. z. or its successor č. 39/2007 Z. z. gives the veterinary authority its own power to impose these duties by decision",
+    "Whether the duty to contract an approved veterinarian has a statutory anchor, given the limit in § 2 ods. 2 zákona č. 19/2002 Z. z. on touching fundamental rights",
+    "Whether the regulation is treated as still applicable after the repeal of Act č. 488/2002 Z. z. (transitional provisions of the successor act)"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act č. 39/2007 Z. z. (successor of Act č. 488/2002 Z. z.) and its transitional provisions were not supplied, so the present footing of the regulation after the repeal of § 3 ods. 2 zákona č. 488/2002 Z. z. cannot be settled; the approximation power in § 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. is shown as still existing. Other provisions of Act č. 488/2002 Z. z. (for example § 6, § 41, § 43 to 45) and of Act č. 19/2002 Z. z. were not supplied in full. Only some challenged units are shown in the current wording (version 20160101). Directive 64/432/EEC was not supplied. The certificate forms in príloha č. 7 are not reproduced. § 4 ods. 3 and § 11 ods. 6 also leave rules to the veterinary authority; whether these amount to norm-making powers depends on statute not supplied.",
+ "_meta": {"mode": "session", "batch": "R010"}
+}

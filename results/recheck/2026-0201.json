@@ -1,0 +1,33 @@
+{
+  "verdicts": [
+    {
+      "finding_index": 0,
+      "verdict": "WEAKENED",
+      "strongest_defence": "§ 12 ods. 16 lets the ministry set the kinds of rescue activity and the content and scope of the entrance test and specialised training. Defining kinds of activity includes arranging them in levels: § 12 ods. 1 defines competence as the knowledge and skills needed for proper performance, and the earlier qualification stands for knowledge the specialised training builds on (compare § 3 ods. 6 and 7, under which the broader qualifications include narrower ones). The rule fixes the order of training and excludes nobody who completes the prior level.",
+      "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "revised_practical_consequence": "An applicant refused the entrance test for lacking the prior qualification could argue that the decree adds an entry condition not found in § 12 ods. 2 and 4. A court may well read the grading of qualifications as part of their content and scope, so success is uncertain.",
+      "human_checks": [
+        "Check the explanatory report to Act 544/2002 and its amendments for whether the legislature meant qualifications to be graded and built on one another.",
+        "Check whether the repealed decree 23/2006 contained the same prerequisites and whether they were ever contested.",
+        "Check how the rescuers' association can provide the prerequisite qualification (§ 1 ods. 1 písm. e) for those applying under § 12 ods. 14."
+      ]
+    },
+    {
+      "finding_index": 1,
+      "verdict": "WEAKENED",
+      "strongest_defence": "§ 4 ods. 1 itself sets the parts of the examination, the grades and the pass condition. The examination order can then be read as governing only the organisation of an examination held before a commission appointed by the director of the Service (§ 12 ods. 2), which an examining body may regulate internally without a delegation; § 4 ods. 2 merely refers to that order.",
+      "revised_gap_type": "NO_STATUTORY_BASIS",
+      "revised_practical_consequence": "The defect bites only if the examination order adds rules that affect the result (grading thresholds within a part, exclusion, deadlines, review). A failed applicant could then argue that such rules are not generally binding and cannot justify the refusal of a certificate.",
+      "human_checks": [
+        "Obtain the examination order of the Mountain Rescue Service and check whether it sets substantive grading or exclusion rules applying to persons outside the Service.",
+        "Check whether any provision of Act 544/2002 gives the Service power to issue an examination order."
+      ]
+    }
+  ],
+  "new_findings": [],
+  "limitations": "Act 544/2002 was supplied only as § 12 and the delegation clauses; § 2a, the repealed decree 23/2006 and the examination order were not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "R011"
+  }
+}

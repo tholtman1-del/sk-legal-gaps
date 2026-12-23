@@ -1,0 +1,20 @@
+{
+  "verdicts": [
+    {
+      "finding_index": 0,
+      "verdict": "CONFIRMED",
+      "strongest_defence": "§ 7 is an ancillary step of zoning: once the park is zoned, § 23 ods. 3 of Act 543/2002 itself requires the Ministry to revoke the national natural monument status of a monument that becomes part of the zones, so the power and the duty exist whatever the opening formula cites. That removes any question of competence but not the omission of the citation.",
+      "revised_gap_type": "MISCITED_BASIS",
+      "revised_practical_consequence": "A formal defect only: the Ministry had the power and, if Aksamitka lies within the zoned park, the duty to revoke the status. No practical effect on the validity of the repeal or on the protection of the site is to be expected.",
+      "human_checks": [
+        "Check that Aksamitka lies within the territory of Pieninský národný park and so within the declared zones (the annex does not name it), which § 23 ods. 3 presupposes."
+      ]
+    }
+  ],
+  "new_findings": [],
+  "limitations": "Government regulation 47/1997 delimiting the park, the maps under § 6 and the repealed instrument of 1979 were not supplied, so it cannot be checked that Aksamitka lies within the park or that the parcel descriptions match the areas stated.",
+  "_meta": {
+    "mode": "session",
+    "batch": "R011"
+  }
+}

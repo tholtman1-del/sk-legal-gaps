@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The act itself gives the district level a role in exactly this. § 68 písm. i) of the current version of Act č. 543/2002 Z. z. says the okresný úrad „určuje územné a časové obmedzenie výkonu činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26 ods. 6“. Read with that, § 26 ods. 6 lets the decree list the activities and state their limitation as „ak tak určí obvodný úrad“, with the office fixing place and time case by case around actual nest sites. A conditional ban also restricts owners less than a blanket one and is proportionate to protect the listed species. The defence is not conclusive: the supplied 2009 wording of the act does not show the corresponding letter of § 68 for the obvodný úrad životného prostredia, and § 26 ods. 6 addresses the territorial and temporal limitation to the Ministry.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "If § 68 of the act already contained this power on 1 November 2009, points a) and b) would very probably be upheld and the point would fall away. If not, an owner restricted or sanctioned on the basis of a district office determination could challenge the measure and ask for a referral under Art. 144(2). The provisions remain effective unless the Constitutional Court rules otherwise.",
+   "human_checks": [
+    "Wording of § 68 (and § 28 or § 26) of Act č. 543/2002 Z. z. as in force on 1 November 2009: did the obvodný úrad životného prostredia already have power to determine territorial and temporal limits of activities listed in a § 26 ods. 6 decree, and when was § 68 písm. i) introduced",
+    "In what legal form and procedure the district office makes the determination and how affected owners learn of it",
+    "Constitutional Court or Supreme Court case law on conditional prohibitions in bird protection area decrees"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only § 26 of Act č. 543/2002 Z. z. and the listed enabling clauses were supplied for the 2009 version; § 68 písm. i) is quoted from the current version only, so it cannot be settled whether the district office's power existed when the decree took effect. The government resolution approving the list of bird areas and the maps under § 3 were not supplied, so species, boundaries and area could not be checked.",
+ "_meta": {"mode": "session", "batch": "R010"}
+}

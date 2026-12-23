@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Body 3 to 5 of § 7 are housekeeping that follows from declaring the zones: the listed sites are absorbed into zones with the fifth or fourth degree of protection (Spálený grúnik in zone A, Jelešňa in zone B). Under § 30 ods. 1 the degree fixed by the zones takes precedence over the earlier declaring acts, and § 30 ods. 2 empowers the Ministry, as the body entitled to declare the CHKO under § 18 ods. 1, to declare the zones. § 104 ods. 18 keeps the old degrees of protection in force only until a body of nature protection provides otherwise by generally binding regulation, and the Ministry is such a body. § 22 ods. 3 even requires the Ministry to revoke national reserve status where a site joins the zones. The repealed acts were central-level acts (a Ministry of Environment decree and acts of a Ministry of Culture as predecessor), so a central body removing them follows the contrarius actus logic.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "Protection of the sites continues through the zones, so little turns on the point. It could be raised in proceedings about activities on these sites (referral under Art. 144(2)) or by a petition under Art. 130. If body 3 to 5 lost effect, the old site protection would revive alongside the zones; the provisions are not automatically void.",
+   "human_checks": [
+    "Which category under Act č. 543/2002 Z. z. the reserve in bod 41 of vyhláška č. 83/1993 Z. z. and the two protected finds (Spálený grúnik, Jelešňa) had on 1 November 2003, and whether any is a national reserve covered by § 22 ods. 3",
+    "Whether § 50 or another provision of Act č. 543/2002 Z. z. says which body may abolish a protected area and by what procedure",
+    "Whether the repealed protection covered any land outside zones A and B, which would mean an actual loss of protection",
+    "Whether the Constitutional Court or general courts accept § 104 ods. 18 (orgán ochrany prírody) as letting the Ministry change protection that § 22 ods. 6 assigns to the krajský úrad"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The procedural provisions of Act č. 543/2002 Z. z. (notably § 50) were not supplied. The wording of vyhláška č. 83/1993 Z. z. bod 41, of the Ministry of Culture acts of 1981 and 1988 and of the items of vyhláška č. 17/2003 Z. z. was not supplied, so the category and extent of the repealed sites cannot be checked. The maps referred to in § 6 were not available, so the parcel descriptions could not be tested against the areas.",
+ "_meta": {"mode": "session", "batch": "R010"}
+}

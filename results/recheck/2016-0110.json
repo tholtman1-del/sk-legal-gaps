@@ -1,0 +1,22 @@
+{
+  "verdicts": [
+    {
+      "finding_index": 0,
+      "verdict": "WEAKENED",
+      "strongest_defence": "§ 100 ods. 1 písm. f) lets the ministry set what education and competence a coach at each level must have, and § 5 ods. 4 can be read as saying which earlier qualifications are taken to meet those requirements. The annexes make a lower level a condition of the next one (e.g. tréner II needs tréner I), so some equivalence rule is needed to apply them, and the rule favours holders by keeping their qualifications usable. The act's own transitional provisions, not supplied, may preserve earlier qualifications and leave the matching of levels to the implementing decree.",
+      "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "revised_practical_consequence": "The risk is confined to a holder of an older qualification who disputes the level assigned to it (for example tréner I. triedy without the university degree treated as level III). The equivalence itself is not expressly covered by letters f) to h), but whether it conflicts with or merely applies the act cannot be decided on the supplied text.",
+      "human_checks": [
+        "Read the transitional provisions of Act 440/2015 (from § 101 onwards) on qualifications acquired before 2016 and whether they preserve, convert or delegate their conversion.",
+        "Check the earlier rules on qualification in physical culture to see whether any holder is placed lower than the scope of activity they had before.",
+        "Check whether a later amendment of the act or a later decree replaced § 5 ods. 4, since § 100 ods. 1 písm. f) no longer exists in the current act."
+      ]
+    }
+  ],
+  "new_findings": [],
+  "limitations": "The act's transitional provisions, §§ 83 and 84 and the provisions on sport organisations' own rules were not supplied, so it cannot be settled whether § 5 ods. 4 repeats the act or whether the references to levels and results fixed by sport federations (§ 3 ods. 1 písm. b), § 3 ods. 5, prílohy č. 2) rest on a statutory power of the federations; no finding is made on the latter.",
+  "_meta": {
+    "mode": "session",
+    "batch": "R011"
+  }
+}

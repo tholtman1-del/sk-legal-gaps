@@ -1,0 +1,23 @@
+{
+  "verdicts": [
+    {
+      "finding_index": 0,
+      "verdict": "CONFIRMED",
+      "strongest_defence": "The Government itself fixes the formula (§ 52 ods. 3), the values for extent, duration and severity (príloha č. 14), the repetition coefficient 1,2 and the permitted range and steps of the weighting coefficient (§ 52 ods. 4); the ministry only places each condition within that range, a technical choice within a penalty system required by EU law, and a reduction of support is a condition of a grant rather than a sanction. The defence does not cure the gap: the choice within 0,1 to 1 can change the reduction tenfold, the values are not in the regulation or any generally binding act of the ministry, and publication in the Vestník is not the form that § 3 ods. 2 of Act 19/2002 or Art. 123 of the Constitution provide for.",
+      "revised_gap_type": "OTHER",
+      "revised_practical_consequence": "A beneficiary whose support is reduced under § 52 ods. 3 could challenge the decision of the paying agency on the ground that a decisive factor of the calculation is not laid down by any generally binding rule. A court would be likely to examine whether the published coefficient can bind the beneficiary; the likely effect is on individual reductions, with recalculation and legal uncertainty.",
+      "human_checks": [
+        "Check whether Act 280/2017 (on support in agriculture) authorises the ministry to publish parameters such as weighting coefficients, or regulates reductions of support itself.",
+        "Check the applicable EU rules on penalties for rural-development commitments for who must set the weighting and in what form.",
+        "Check the current wording of § 52 ods. 4 and whether the coefficients have since been moved into the regulation.",
+        "Check whether the coefficients were published in the Vestník before the commitment period to which they were applied."
+      ]
+    }
+  ],
+  "new_findings": [],
+  "limitations": "The EU regulations, the Strategic Plan, Act 280/2017, the combination table (príloha č. 1), the forms and the limit-value annexes (prílohy č. 4, 5, 8 and 11) and part of príloha č. 13 were not supplied. The regulation also leaves selection criteria, unit support amounts, lists of localities and lists of substances to publication in the ministry's Vestník; these are not raised as separate findings, since they are the same technique as in finding 0 and the unit amounts and criteria may rest on the EU Strategic Plan, which cannot be checked here.",
+  "_meta": {
+    "mode": "session",
+    "batch": "R011"
+  }
+}

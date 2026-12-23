@@ -1,0 +1,21 @@
+{
+  "verdicts": [
+    {
+      "finding_index": 0,
+      "verdict": "REBUTTED",
+      "strongest_defence": "In the current wording (version of 1 March 2020) shown in the prompt, § 4 ods. 5 no longer contains the age condition; it requires a space and equipment for restraining the animal for veterinary work. That is a technical facility requirement squarely within 'podrobnosti o chove nebezpečných živočíchov' (§ 53 písm. f) of Act 39/2007). The challenged rule therefore does not stand where it was challenged.",
+      "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+      "revised_practical_consequence": "No current consequence under § 4 ods. 5. The objection to an age bar set only by decree would matter for decisions taken while the original wording applied, or if the same bar now appears in another unit of the decree or has moved into the act.",
+      "human_checks": [
+        "Read the consolidated wording of the decree as of 1 March 2020 and later to see whether the 18-year age limit was deleted or only renumbered or moved within § 4 or elsewhere.",
+        "Check whether the current Act 39/2007 itself sets an age or other personal condition for keepers of dangerous animals."
+      ]
+    }
+  ],
+  "new_findings": [],
+  "limitations": "Judged on the current wording of the challenged unit as the prompt instructs; the rest of the current consolidated decree was not supplied, so it cannot be seen whether the age limit survives elsewhere. Act 39/2007 was supplied only in its delegation clauses, so it cannot be settled whether the act itself provides the approval regime that § 6 of the decree details. The application form in príloha č. 2 was not supplied.",
+  "_meta": {
+    "mode": "session",
+    "batch": "R011"
+  }
+}

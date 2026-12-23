@@ -1,0 +1,54 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The delegation in § 53 ods. 11 covers the difficulty levels of the state language examinations, and a court could read eligibility by age and prior examination as part of defining those levels (the examinations are pitched at B2 to C2 and build on each other) and of organising them. § 53 ods. 3 only says that a person who never studied at the school may also sit the examination; it does not say that anyone of any age may. The director may admit a younger candidate to the basic and general examinations, and may waive the university qualification for the special one. The weak point is that the words organizáciu a postup in ods. 11 are attached to obtaining the authorisation, not clearly to the examinations.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A younger candidate refused registration could challenge the refusal; a court could decline to apply the age rule (Art. 144(1)) or a petitioner under Art. 130 could take it to the Constitutional Court. The exception in § 7 ods. 5 makes a dispute unlikely.",
+   "human_checks": [
+    "Whether Slovak courts read stupne náročnosti or organisation to include admission conditions for examinations",
+    "Whether the earlier language school legislation or zákon č. 245/2008 Z. z. elsewhere provides an age condition",
+    "Whether the decree has been amended on the age limits"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The fee is the price of an examination service and the refund terms are conditions of registration belonging to the organisation of the examinations. The 5 % deduction reflects registration costs, a full refund less 5 % favours the candidate, and forfeiture applies only to an unexcused absence, with a free replacement date for serious reasons. The defence does not find these money consequences in § 53 ods. 11, which mentions neither payments nor refunds, while the act itself regulates refunds for courses (§ 53 ods. 8 and 9) and leaves only the amount of the examination fee to the director (ods. 10). The annex repeats the 5 % deduction in Čl. 7 bod 3 and adds nothing to its basis.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A candidate refused money back could claim it, and the court could refuse to apply the decree rule (Art. 144(1)). The provisions stay in force until a competent court decides otherwise, and the sums involved are small.",
+   "human_checks": [
+    "Whether general civil law would give the same result (contractual cancellation terms set by the school or its school rules)",
+    "Whether another act on school fees or the founders' generally binding regulations governs refunds of examination fees"
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 6 ods. 6 imposes no duty on anyone: a person who wants a certificate of the level of a course may voluntarily ask a school that is already authorised to hold state examinations, and pays for that service. It is not a tax or fee within Art. 59(2) of the Constitution. It belongs to the assessment of study results and to the content of education (§ 53 ods. 2 and 11), and § 53 ods. 2 lets graduates obtain education from programmes of the school. The doubtful part is offering an examination to persons who do not study at the school and charging for it, which the act mentions only for the state language examination.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A dispute over the payment is improbable. If raised, the question would be whether the school may offer and price this examination at all; the likely outcome is treatment as a voluntary paid service.",
+   "human_checks": [
+    "Whether language schools' founding rules or zákon č. 596/2003 Z. z. or financing legislation allow paid ancillary services",
+    "Whether schools in practice issue such certificates to external persons and charge for them"
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "Príloha (skúšobný poriadok), Spoločné ustanovenia, Čl. 8 bod 18",
+   "regulation_quote": "Pri opakovaní časti skúšky účastník musí zaplatiť polovicu úhrady, ktorá je ustanovená pre vykonávanú skúšku.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 53 ods. 10 and 11 zákona č. 245/2008 Z. z.",
+   "delegation_quote": "Výšku úhrady za vykonanie štátnych jazykových skúšok určí riaditeľ jazykovej školy po prerokovaní so zriaďovateľom.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The act leaves the amount of the payment for the state language examination to the school director after discussion with the founder. The annex fixes the payment for repeating the oral part at half of the examination fee, so the director cannot set it otherwise, and § 53 ods. 11 gives the Ministry no power over amounts. § 10 ods. 8 of the decree also says only that the candidate pays the set payment (určenú úhradu), which sits uneasily with the fixed half. A defence is that the director still sets the base amount and the decree only apportions it for a partial repetition, which favours the candidate.",
+   "practical_consequence": "A school that wished to charge a different amount for a repeated oral part, or a candidate charged the full fee, could dispute the rule; a court could decline to apply the annex rule (Art. 144(1)). The provision stays in force until then and the sums are small.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Zákon č. 596/2003 Z. z. (school inspection, network of schools, referred to in footnotes) and zákon č. 245/2008 Z. z. beyond § 53 and the listed enabling clauses were not supplied. Only the 20080901 wording of § 53 is shown, so later amendments of the act or of the decree cannot be assessed. Whether § 10 ods. 9 (control by the school inspection) and the conditions in § 11 have a basis depends partly on that other legislation.",
+ "_meta": {"mode": "session", "batch": "R010"}
+}

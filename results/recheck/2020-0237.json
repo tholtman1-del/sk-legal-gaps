@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 22 ods. 6 zákona č. 543/2002 Z. z. empowers the Government to fix the degree of protection, the boundaries and „podrobnosti o územnej ochrane“, and § 30 ods. 7 does the same for zones. The sentence on the territorial and temporal scope of prohibitions says these details are fixed najmä by that, so the list is not exhaustive. A rule on structures and on the manner of felling in a fourth-degree zone of a World Heritage beech forest can be read as a detail of its territorial protection, and § 28b ods. 3 requires a regime that secures the international commitments. The fourth degree under § 15 may itself already bar building and restrict felling, in which case § 2 ods. 4 would mostly restate or set out exceptions; § 15 was not supplied. The weak point remains that the decree-level text adds a closed building ban and a consent of a state organisation that the delegation does not mention.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An owner or manager refused consent to fell or prevented from building in zone B could challenge the decision in an administrative court, which could refer the question under Art. 144(2); a petition under Art. 130 is also possible. The provision applies until the Constitutional Court decides. If it fell, the statutory fourth-degree regime would still protect zone B.",
+   "human_checks": [
+    "Wording of § 15 and § 65a ods. 2 písm. i) zákona č. 543/2002 Z. z. as of 15 September 2020: whether building, felling and a consent of the nature protection organisation are already provided for",
+    "Whether another provision (§ 50 procedure, § 14 to 16) allows a declaring regulation to add prohibitions or consent requirements",
+    "Ownership of zone B parcels and whether compensation under § 61 ff. is available",
+    "Whether the consent of the organisation is a binding decision that can be reviewed"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "§ 14 to 16, § 50 and § 65a zákona č. 543/2002 Z. z. were not supplied, so the content of the statutory fourth-degree regime and of the consent competence cannot be settled. The parcel maps referred to as annex downloads were not available. In príloha č. 2 the Snina parcels of zone A are numbered 5956/1, 5956/4 and 5957/3, whereas príloha č. 1 and the zone B list give 5696/1, 5696/4 and 5697/3; this looks like a drafting error to verify against the official gazette and the cadastre, not an authority gap. Footnote 1 lists earlier acts that lose validity; whether that follows from a statutory transitional rule cannot be checked on the material supplied.",
+ "_meta": {"mode": "session", "batch": "R010"}
+}

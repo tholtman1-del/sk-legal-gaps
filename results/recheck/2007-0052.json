@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 4 sits inside a marketing scheme transposing Directive 66/401/EHS and related acts, adopted under § 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. (agriculture). Official control of seed presupposes identified and registered suppliers with the equipment to do the work, and § 3 písm. p) only defines a supplier by that registration. The conditions are modest and ordinary for a regulated trade, and they limit the exercise of business rather than take away the right. A specific act on the placing of propagating material on the market (zákon č. 597/2006 Z. z. appears to be that act, though it was not supplied and is not cited in the text supplied) may itself provide for supplier registration and professional competence, in which case § 4 would restate it. Without that act the defence is weak, because § 2 ods. 2 zákona č. 19/2002 Z. z. bars approximation regulations from setting limits of fundamental rights, and conditions of education or practice and a commercial register entry for carrying on a business fall under Art. 35 ods. 2 of the Constitution.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "If no statute carries these conditions, an applicant refused the certificate could challenge the refusal in an administrative court, which could refer § 4 to the Constitutional Court (Art. 144(2)); a petition under Art. 130 is also possible. The provision applies until the Constitutional Court finds it non-conforming. If a statute does carry them, § 4 is a harmless restatement or at most a citation defect.",
+   "human_checks": [
+    "Whether zákon č. 597/2006 Z. z. (as in force on 1 February 2007 and now) lays down the conditions for the supplier's certificate of professional competence and registration, and whether § 4 matches them",
+    "Whether Directive 66/401/EHS or other listed acts require any supplier qualification beyond registration",
+    "Whether § 4, which speaks of množiteľský materiál rather than osivo krmovín, is applied by the control institute to forage seed suppliers",
+    "Whether § 4 has been amended or superseded in later consolidated versions"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Zákon č. 597/2006 Z. z. and the EU directives listed in príloha č. 5 were not supplied, so neither a statutory anchor for supplier certification nor the extent of transposition can be settled. The tables of príloha č. 2 are not reproduced and part of the table in príloha č. 3 is omitted. Zákon č. 19/2002 Z. z. was supplied only in its 20060101 wording.",
+ "_meta": {"mode": "session", "batch": "R010"}
+}
