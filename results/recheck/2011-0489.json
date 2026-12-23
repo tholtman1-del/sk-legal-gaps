@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R034"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the forms in annexes 1, 2 and 4 are not in the prompt, which shows only \"Prevziať prílohu - Tlačivo 01/02/03\", so their contents (which may ask for further data or declarations) were not reviewed. § 30 and § 6 of Act 405/2011 and Directive 2009/128/EC were not supplied. § 1 ods. 4 puts a duty on the manufacturer, seller or distributor to include a copy of the registration certificate in the documentation delivered to the owner or holder of the equipment; this is a duty on third parties that is hard to read as \"podmienky a postupy pri evidencii\" unless § 30 of the Act itself imposes it. It was not flagged because § 30 could not be read and should be checked."
+}

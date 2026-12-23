@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R034"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 9 ods. 5 (druhá veta) a § 10 ods. 3 (druhá veta)",
+   "regulation_quote": "Po podpise záznamu o odbere vzorky nemožno vzniesť dodatočné námietky. … Proti dohodnutému postupu nemožno vzniesť dodatočné námietky.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. (cited), limited by § 2 ods. 2 of that Act",
+   "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd, štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The regulation precludes the controlled feed business from raising any later objection against the official sampling once the sampling record is signed (and, in disputes, against the agreed procedure). That is a procedural preclusion affecting how the business can contest evidence on which special measures, cost orders and penalties may rest. It is not a rule on how controls are technically carried out, no transposed EU provision requiring it is identified in the regulation, and an approximation regulation may not set limits on fundamental rights (here the right to legal protection and to be heard). No supplied statute contains such a preclusion.",
+   "practical_consequence": "A feed business sanctioned on the basis of a sample could argue in the administrative proceedings or before an administrative court that the preclusion cannot bind it; the court could disapply it or refer the matter to the Constitutional Court under Art. 144 ods. 2. The likely effect is that late objections to sampling must be examined despite the text; the rest of the control rules would be unaffected.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: the model control document in annex 1 part A is not in the prompt, which shows only \"Prevziať prílohu - Vzor 01\"; part B (instructions) and annexes 2 and 3 were read. Act 271/2005 on feed (§ 8 to § 11, cited throughout the footnotes), Regulations (EC) 882/2004, 183/2005 and 152/2009 and Directive 98/68/EC were not supplied. It could therefore not be settled: whether Act 271/2005 or the EU rules already contain the preclusion in § 9 ods. 5 and § 10 ods. 3 (which would remove the finding); whether § 8 ods. 5, which lets the control institute determine by website the manner, time, place and reasons of a mandatory notification, is backed by § 10 ods. 3 of Act 271/2005 cited in footnote 23 (if not, it is an impermissible handing of rule-making to an administrative body); and whether the fees in § 14, including fees for controls on mere suspicion under § 4 ods. 1 písm. b), stay within Art. 26 to 28 of Regulation 882/2004 and satisfy Art. 59 ods. 2 of the Constitution."
+}

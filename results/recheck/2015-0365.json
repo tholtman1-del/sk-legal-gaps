@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R034"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: annex 1, the list of wastes (the main content of the Waste Catalogue), is not contained in the prompt, which shows only \"Prevziať prílohu - Príloha č. 1 k vyhláške č. 365/2015 Z. z.\", so no entry, code or N/O classification in it was checked. NOT READ: the passages of § 105 of Act 79/2015 that the prompt itself marks as omitted (\"TEXT SKRÁTENÝ\": 5444, 2767 and 5164 characters), because they were not supplied. Commission Regulation (EU) 1357/2014, Regulations (EC) 1272/2008, 440/2008 and 850/2004 and § 2 ods. 9 of the Act were not supplied. The text of amending decree 320/2017 was not supplied separately. The prompt has no version of § 105 ods. 3 písm. b) as worded at the date of the 2017 amendment other than the two shown; nothing turned on it."
+}
