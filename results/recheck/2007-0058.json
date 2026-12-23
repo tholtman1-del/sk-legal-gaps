@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "The text supplied was read in full, including annexes. NOT READ: the 15 rows cut from the table in annex 2 point 3 and the 15 rows cut from the table in annex 3 point 3 (marked 'TABUĽKA SKRÁTENÁ'); they are not contained in the prompt. No gap found: the decree is an approximation regulation in the field of agriculture (§ 2 ods. 1 písm. k) of act 19/2002) transposing Directive 2002/55/ES and the later directives listed in annex 4; duties of suppliers and samplers and the control institute's powers follow the directive scheme. Acts 597/2006 (competences of the control institute, registration of suppliers, sampling authorisation) and the directives themselves were not supplied, so it could not be checked whether every power given to the control institute (for example the marketing ban in § 17 ods. 4) has a statutory counterpart, or whether any point exceeds what transposition requires within the limits of § 2 ods. 2 of act 19/2002. The continued use of act 19/2002, which refers to the Association Agreement, after accession is a general question outside this decree.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R029"
+ }
+}

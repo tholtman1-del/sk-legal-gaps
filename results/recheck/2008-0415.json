@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 13",
+   "regulation_quote": "Výstupy z oddelenej evidencie za sledovaný rok sa v plnom rozsahu predkladajú úradu elektronicky a jedenkrát v písomnom vyhotovení s výnimkou evidencie prevádzkových aktív po jednotlivých položkách do 15 dní po schválení účtovnej závierky, najneskôr však do 30. júna nasledujúceho roka.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 19 ods. 8 of act 656/2004, read with § 19 ods. 4",
+   "delegation_quote": "§ 19 ods. 4: „... samostatný prehľad aktív a pasív a predložiť ich úradu v lehote do 30. júna kalendárneho roka.“; § 19 ods. 8: „formu a termíny predkladania výstupov z oddelenej evidencie na účely tohto zákona ustanoví ... úrad“",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute itself gives the regulated undertakings until 30 June to file the separate profit and loss statements and the overview of assets and liabilities. § 13 makes all outputs, those statements included, due 15 days after the accounts are approved, which for accounts approved early in the year falls well before 30 June. The power to set 'termíny' is defensible for further outputs, but hardly for shortening a period the statute fixes. The defence that § 19 ods. 8 expressly delegates the dates, and that 30 June in ods. 4 is only an outer limit, is arguable.",
+   "practical_consequence": "An electricity or gas undertaking filing after the 15 days but by 30 June could contest a sanction by relying on § 19 ods. 4; a court would apply the statute or refer the question (Art. 144 ods. 2). Act 656/2004 has been replaced by act 251/2012, so the point matters only so far as the decree is still applied under the transitional clause, where the newer act's own deadlines would have to be checked.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The text supplied was read in full. NOT READ: the content of tables 1 to 64 in annexes 1 to 11; the prompt gives only their numbers and titles ('Prevziať prílohu'), so it could not be checked whether any table asks for data outside separate accounting. The act 251/2012 (successor of act 656/2004), its transitional clause and the current statutory deadline for filing the outputs were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R029"
+ }
+}
