@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree 55/2008 of the Ministry of Transport, Posts and Telecommunications sets the content of project documentation for motorway and expressway constructions (accompanying report, site plan, drawings, construction organisation, tunnel safety, traffic signs, environmental measures and monitoring), with a possible reduction for simple and temporary structures.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 3 zákona č. 669/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport, Posts and Telecommunications",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the project documentation attached to a building permit application under § 2(1) of Act 669/2007.",
+   "notes": "Valid express delegation to the issuer. It is tied to permit applications under this special Act, which by its title concerns only certain ('niektorých') motorway and expressway constructions."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 1 ods. 1 úvodná veta",
+   "regulation_quote": "Projektová dokumentácia na stavby diaľnic a ciest pre motorové vozidlá vrátane ich súčastí a vyvolaných úprav obsahuje",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 2 ods. 3 zákona č. 669/2007 Z. z.",
+   "delegation_quote": "Podrobnosti o projektovej dokumentácii prikladanej k žiadosti o stavebné povolenie podľa odseku 1",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers only documentation attached to a building permit application under § 2(1) of Act 669/2007, a one-off special act for certain motorway and expressway constructions. Neither § 1 nor any other provision of the decree limits it to those constructions or to that permit procedure: its wording and title reach all motorway and expressway constructions. For constructions outside the Act's scope the supplied material shows no delegation. The content requirements themselves fall within 'podrobnosti'.",
+   "practical_consequence": "Builders and designers of motorways and expressways not covered by Act 669/2007 (and building authorities) would face content requirements without a shown basis if the decree were applied to them. A court or authority would most likely read the decree in conformity with its delegation and limit it to the Act's constructions; a builder whose application was suspended for incomplete documentation could raise this in administrative court proceedings. The requirements largely mirror ordinary building documentation, so practical harm is small.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 2 of Act 669/2007 was supplied, not the provision defining which constructions it covers; the limitation to certain constructions is inferred from the Act's title. It could not be checked whether another act (e.g. the Road Act 135/1961 or the Building Act 50/1976) empowers the Ministry to regulate project documentation for other motorway constructions.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A163"
+ }
+}
