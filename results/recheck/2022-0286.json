@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: annexes 1 and 3 to 9, which appear only as 'Prevziať prílohu' placeholders (including annex 3, the allocation of E.164 number ranges, and annex 4, the list of special-numbering services), and the two rows of the annex 2 table omitted by the supplied text. Considered and not flagged: § 17 ods. 7 allows smaller per-request blocks to mobile providers without their own network (10 000) than to network operators (100 000), against the equal-treatment clause in § 54 ods. 4; it limits one request only and may be objectively justified, which the material cannot settle.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R036"
+ }
+}
