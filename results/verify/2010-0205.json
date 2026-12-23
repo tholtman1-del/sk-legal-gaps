@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The clause is a transitional rule of the 2020 amendment: § 102 ods. 2 písm. c) lets the transport ministry specify designated technical equipment, so it may remove items and say until when the old checks run. Saying that they then count as reserved equipment 'podľa osobitného predpisu' can be read as merely informative: once equipment stops being designated railway equipment, the occupational safety rules (decree 508/2009, footnote 11g) would apply by their own definitions. Whether they do cannot be settled from the material, because decree 508/2009 and Act 124/2006 are not supplied. If they do not capture an item, the transport ministry has no power to extend that regime.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "Arguable: an operator sanctioned under the occupational safety regime only because of § 33a ods. 3 could contest it. If decree 508/2009 itself covers the listed items, there is no practical consequence.",
+   "human_checks": [
+    "Check the scope provisions and annexes of decree 508/2009 (and any amendment made alongside 180/2020) for each item listed in § 33a ods. 3.",
+    "Check the delegation under Act 124/2006 for defining reserved technical equipment."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V067"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 28a ods. 5 and 6 of Act 435/2000 make lawfulness of a discharge depend on 'požiadavky' set by the decree under ods. 7, and an approval of the substance used to combat pollution is such a requirement; it narrows the exception rather than widening it, and the second approval by the coastal state's authority remains. The provision transposes the MARPOL exceptions referred to by Directive 2005/35/ES (their text is not supplied). Weak point: the delegation on discharge rules does not itself allow entrusting a private classification society with approval, and no provision of the Act doing so is supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The doubt concerns who may approve, not the discharge ban. A master relying on an approval could face a dispute over its legal force; occurrence is very unlikely.",
+   "human_checks": [
+    "Check whether Act 435/2000 has a provision on the powers of recognised classification societies authorised by the ministry.",
+    "Compare § 6 písm. c) with the MARPOL Annex I and II exception (approval by the Administration) and Art. 5 of Directive 2005/35/ES."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V067"
+ }
+}
