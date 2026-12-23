@@ -135,3 +135,6 @@ formulas to cite § 17h(2) of Act 566/1992 and §§ 5(3) / 4(11) of Act 659/2007
 - 351/2010 § 103(6): check the definitions in Act 513/2009 (not supplied) before relying on the verdict.
 - 423/2021 § 14(2): the current § 31 of Act 338/2000 was partly cut off.
 - 152/2024 § 2: check the amending Act for a transitional saving clause.
+
+## Re-check rebuttals that rest on changed wording (not on a legal defence)
+- 278/2003 § 20(5), 143/2012 § 4(5), 55/2007 § 3(3)-(4) and annex 3: rebutted because the rule is no longer in that unit of the current text. The original wording may still matter for past decisions. For 143/2012 and 55/2007, check whether the rule moved elsewhere.
