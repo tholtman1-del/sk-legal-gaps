@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "All three challenged units (§ 36 ods. 2, § 47 ods. 4, § 48 ods. 3) are no longer in the regulation in the version of 20251001, so the current wording charges nothing under them. For the original wording one could also argue that reimbursing 'vecné náklady' of a page of an extract is part of running the administrator's office (§ 38 písm. a) of Act 8/2005), though that defence was thin.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No current consequence: the charging sentences are gone. At most a historical question about sums of 20 Sk per page charged while they applied.",
+   "human_checks": [
+    "Identify the amending decree that removed the provisions and the date.",
+    "Check whether a charge for extracts now appears elsewhere (for example in the administrators' office rules or in a statute)."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 204 písm. c) lets the ministry fix the amount of costs decisive for discontinuing for lack of assets, and saying what is set against that amount is needed to apply it. § 9 ods. 3 begins with 'najmä', leaves the evaluation to the court, and counting property removed by voidable acts reflects that such property can return to the estate, which § 20 and § 21 of Act 7/2005 (not supplied) may already require. Against this, the delegation concerns an amount ('výšku nákladov'), not how a court weighs evidence or what counts as the debtor's assets.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A party could argue the second sentence of § 9 ods. 3 does not bind the court, which could disregard it or refer it under Art. 144 ods. 2. If Act 7/2005 yields the same rule, outcomes would not change.",
+   "human_checks": [
+    "Compare § 20 and § 21 of Act 7/2005, in the version effective 2006 and now, on assessing assets and voidable acts.",
+    "Check whether § 9 is still applied after later amendments of the discontinuance rules."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "§§ 20 to 32, 123 and 124 of Act 7/2005 are not supplied, so it cannot be verified whether the statute itself provides for disregarding a claim when the copies filed with the court and with the administrator differ (§ 30 ods. 1) or in the other cases of §§ 26 and 29, or for reducing an administrator's remuneration for late reports (§§ 11, 12, 24). These should be checked against the act. The annexes with the forms are only download links. The current wording is given only for the units of finding 0.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R009"
+ }
+}

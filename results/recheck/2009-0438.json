@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The current § 68 písm. i) of Act 543/2002, supplied with the prompt, expressly gives the district office the task of determining the territorial and temporal limitation of activities listed in the regulation issued under § 26 ods. 6 ('určuje územné a časové obmedzenie výkonu činností'). The clause 'ak tak určí obvodný úrad životného prostredia' in § 2 písm. a), b), c) and e) therefore relies on a power the statute itself provides: the ministry lists the activities and the district office fixes where and when they are restricted. A conditional ban also restricts less than a blanket one. The earlier finding did not take § 68 písm. i) into account.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No challenge to the competence of the district office would be expected under the law now in force. Individual determinations remain open to ordinary review for definiteness and procedure.",
+   "human_checks": [
+    "Establish when § 68 písm. i) (or its equivalent for the obvodný úrad životného prostredia) took effect and whether it existed on 1 November 2009; if not, check the position for earlier determinations.",
+    "Check whether the district office's determination of 'whether' the ban applies stays within determining its territorial and temporal limits.",
+    "Check how determinations are issued and published."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The statute version effective when the decree was issued is supplied only for § 26 and the enabling clauses, so it cannot be verified whether the district office already had the power in 2009. The boundary maps referred to in § 3 are not supplied. The annex (boundary description and parcel lists) was reviewed only for normative content; its geographic accuracy cannot be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R009"
+ }
+}

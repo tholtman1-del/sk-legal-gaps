@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree was validly issued under § 132 ods. 6 and has not been expressly repealed; a transitional clause not supplied might keep it applicable, and EU market abuse rules that apply directly leave it little or no field of application. The supplied material nevertheless states that the delegating provision no longer exists in the current act, and no other supplied clause gives the ministry power to set criteria for accepted market practices.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Practical harm is minimal; the decree appears to be a leftover to be formally repealed. There is no automatic nullity established by this check.",
+   "human_checks": [
+    "Identify the act that removed § 132, its date and any transitional provision on implementing decrees.",
+    "Confirm that no surviving provision (for example § 135a) continues the delegation.",
+    "Confirm the relationship with Regulation (EU) No 596/2014 and its delegated acts, which are not supplied."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The current text of Act 566/2001, the repealing amendment and the EU market abuse regulation are not supplied; the finding rests on the statement that § 132 no longer exists.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R009"
+ }
+}

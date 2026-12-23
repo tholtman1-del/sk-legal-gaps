@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§§ 10 to 10c of Act 136/2000, which are not supplied, govern farming in vulnerable zones and may contain the same irrigation limits, which the decree would then only restate; the rules also protect water in line with the nitrates regime. On the supplied material, § 17 písm. d) is a closed list without irrigation, písm. c) concerns fertilisers only and is not cited, and even § 1 of the decree does not name irrigation among its subjects.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Farmers could contest a sanction or control finding based on § 7 ods. 2 and 3; whether the rules stand depends on what the act itself provides on irrigation.",
+   "human_checks": [
+    "Read §§ 10 to 10c and the annexes of Act 136/2000 for irrigation rules.",
+    "Read annex 5 of the decree (only a download link here).",
+    "Check EU Directive 91/676/EEC and its transposition for an obligation to regulate irrigation and the legal instrument used."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Annexes 1 to 5 are download links. §§ 10 to 10c and 13a of Act 136/2000 are not supplied, so it cannot be verified whether the 15-day reporting duty in § 4 ods. 4 has its own statutory basis; it is not reported as a new finding for that reason.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R009"
+ }
+}
