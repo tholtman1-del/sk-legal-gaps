@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 6 ods. 2 písm. b) a c) a ods. 3 písm. b) a c)",
+   "regulation_quote": "meno, priezvisko, adresu trvalého pobytu a rodné číslo, ak ide o fyzickú osobu",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 53 písm. g) of Act 39/2007",
+   "delegation_quote": "podrobnosti o identifikácii a registrácii hospodárskych zvierat a spoločenských zvierat podľa § 19.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree fixes which personal data go into the central register, including the birth number of keepers and the dates of birth and addresses of statutory body members and contact persons. A power to set details of animal identification and registration does not clearly cover fixing the scope of personal data processed, which the Constitution (Art. 19 ods. 3, Art. 13) leaves to law unless the Act itself provides for it.",
+   "practical_consequence": "Poultry and ratite keepers and hatchery operators must give birth numbers and other personal data to the operator of the central database on the strength of a decree.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: annexes 1 to 6 (download links only, content not supplied). § 19 of Act 39/2007, apart from its odsek 8, was not supplied. It may itself list the data kept in the central register, define who must register and impose the reporting duties; if it lists the data, the finding falls away, and whether the thresholds in § 1 ods. 1 agree with the Act cannot be settled.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R041"
+ }
+}

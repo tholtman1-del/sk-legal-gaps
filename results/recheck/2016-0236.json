@@ -1,0 +1,34 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 7 ods. 9 druhá veta",
+   "regulation_quote": "Za odmietnutie kompenzačnej platby oprávnenou osobou sa považuje aj neuplatnenie si finančného nároku z poštovej poukážky po prvom opakovanom pokuse o doručenie tejto poštovej poukážky",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 40 ods. 2 písm. g) of Act 250/2012",
+   "delegation_quote": "spôsob a podmienky vyplatenia kompenzačnej platby.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree creates a legal fiction that an entitled person has refused the compensation when a postal money order goes uncollected. This ends a money claim by inaction. A power to set the manner and conditions of payment does not clearly cover deeming the claim waived.",
+   "practical_consequence": "A customer who does not collect the money order is recorded as having refused the payment and may be denied it afterwards.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 7 ods. 3 a 4",
+   "regulation_quote": "vyplatená kompenzačná platba sa uhradí príslušnému regulovanému subjektu tým regulovaným subjektom, ktorý zapríčiní nedodržanie štandardu kvality",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 40 ods. 2 písm. f) and g) of Act 250/2012",
+   "delegation_quote": "výšku kompenzačnej platby a spôsob výpočtu kompenzačnej platby za nedodržanie štandardov kvality,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns the amount of the compensation payment and how it is paid to the entitled person. The decree also creates a right of recourse between regulated entities, including entities in gas, heat and water, and limits it to 30 days from payment. That is a private-law obligation with its own time bar.",
+   "practical_consequence": "An electricity operator can be billed for compensation paid by another utility, and the paying utility loses the claim under the decree if it does not raise it within 30 days.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: annexes 1 to 11 including 3a (download links only, content not supplied) and the compensation formulas in § 8 ods. 1 and § 9 ods. 2, which are images not reproduced in the text. § 22 of Act 250/2012 was not supplied; it may itself provide for recourse between regulated entities, for the lapse of unclaimed compensation, for the circumstances excluding a breach (§ 5) and for reporting to the Office (§ 11 ods. 3, 5 and 6). If it does, the findings fall away.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R041"
+ }
+}

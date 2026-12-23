@@ -1,0 +1,46 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 7a ods. 3 a príloha č. 8",
+   "regulation_quote": "Požiadavky na označovanie a balenie množiteľského materiálu určitých druhov pestovaných rastlín ktorých odrody sa dobrovoľne registrujú, sú uvedené v prílohe č. 8.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 10 písm. d) of Act 597/2006",
+   "delegation_quote": "podrobnosti o ... vykonávaní uznávania a skúšania množiteľského materiálu pestovaných rastlín,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegations relied on cover carrying out recognition and testing, supplier records and certificates, and training and examination. None covers requirements for packaging and labelling material placed on the market. Annex 8 nevertheless requires sealed packaging closed under the control institute's supervision and prescribes the content, size and colour of labels, including for genetically modified and chemically treated seed.",
+   "practical_consequence": "Suppliers of voluntarily registered species must package and label their goods as a ministry decree requires, although the power cited does not reach marketing requirements.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "príloha č. 3",
+   "regulation_quote": "zároveň sa zaväzujem oznámiť každú zmenu údajov uvedených v tejto žiadosti do 30 dní odo dňa jej vzniku.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 10 písm. e) of Act 597/2006",
+   "delegation_quote": "podrobnosti o ... evidencii dodávateľov a o vydávaní osvedčení o odbornej spôsobilosti dodávateľov,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The application form prescribed by the decree makes the applicant undertake to report every change of the data within 30 days. This creates a continuing reporting duty with a deadline through a form declaration. No supplied provision of the decree or the Act imposes it.",
+   "practical_consequence": "A supplier cannot file the prescribed application without accepting a 30-day notification duty.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 7 ods. 1",
+   "regulation_quote": "Odborná príprava sa ukončuje odbornou skúškou zloženou z písomnej časti a praktickej časti, vykonanou podľa skúšobného poriadku, ktorý vydá kontrolný ústav.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 10 písm. f) of Act 597/2006",
+   "delegation_quote": "odbornej príprave a odbornej skúške podľa § 4 písm. i).",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The ministry is to lay down the details of the training and examination in a generally binding regulation. The decree gives the examination rules to be made to the control institute in an internal exam order. No supplied provision authorises the institute to issue them.",
+   "practical_consequence": "Applicants for authorisation to inspect fields, sample or test are examined under rules that are not published as law.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: annexes 1, 2, 4 and 5 (download links only, content not supplied) and the table rows of annexes 6 and 7 omitted as [TABUĽKA SKRÁTENÁ] (blocks of 29, 195, 55, 29, 117 and 5 rows). The substantive provisions of Act 597/2006 (including § 4) were not supplied; they may impose the duties discussed in the findings. The EU directives, the government regulations on marketing seed and the STN and ISTA documents that § 5 makes binding were not supplied; making those documents binding by reference was treated as a detail of testing.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R041"
+ }
+}
