@@ -1,0 +1,115 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 22 ods. 9 only dispenses with attaching documents, and footnote 10 points to special statutes (roads, aviation, significant investments, railways) under which expropriable constructions may allow felling without the owner's consent; the decree may merely reflect them. But the footnote gives examples only, the sentence is general, and § 47 ods. 3 as supplied makes owner consent a condition of the felling consent.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "A felling consent could be issued without the owner's consent for any structure for which expropriation is possible; the owner could challenge it in administrative court, which may refer the question under Art. 144(2).",
+   "human_checks": [
+    "Text of § 17a of Act 135/1961, § 31 of Act 143/1998, § 4a of Act 175/1999 and § 11 of Act 513/2009",
+    "Whether another provision of Act 543/2002 relaxes owner consent for expropriable structures",
+    "Practice of authorities under § 22 ods. 9"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 42 ods. 14 excludes specimens whose origin is proved under a separate act (footnote 68b), which may cover some species, and temporary patients of rescue stations are not held for disposal. But annex 6 and hunting-law birds are excluded generically, § 42 ods. 4 imposes the certificate duty on holders of all live protected reptiles, birds and mammals without exception, and § 42 ods. 15 covers only content, template and procedure.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Holders of the listed birds and rescue facilities are told no certificate is needed although the statute requires one; enforcement of § 42 becomes uncertain. A court could disapply the sentence or refer it under Art. 144(2).",
+   "human_checks": [
+    "Which act footnote 68b of Act 543/2002 refers to and whether it covers the annex 6 species",
+    "Whether hunting-law birds are within 'chránené živočíchy' for § 42 purposes",
+    "Powers and duties of rescue stations under § 45"
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 41 ods. 1 excludes records kept under a separate act, which can cover game birds, and § 41 ods. 6 shows that some animals have no records under ods. 5. But § 41 ods. 7 requires species cards for all live birds held, and the delegation on details of record keeping gives no power to exempt annex 6 species.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Holders of the listed birds keep no species card and report no annual changes; a court could disapply the sentence in offence or inspection proceedings or refer it under Art. 144(2).",
+   "human_checks": [
+    "Which act footnote 68b of Act 543/2002 refers to",
+    "Whether hunting legislation imposes equivalent records for the excluded birds"
+   ]
+  },
+  {
+   "finding_index": 3,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 24 ods. 15 says consent 'možno' be granted, leaving discretion, and ods. 22 delegates details on opening caves; almost any public visit can be framed as educational presentation of natural values, and freely accessible caves are dealt with separately in ods. 18. Still, § 24 ods. 5 písm. b) names 'iné verejné sprístupnenie', which the decree condition leaves out.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "An applicant with another public-access purpose could be refused on the decree alone and could challenge the refusal in administrative court.",
+   "human_checks": [
+    "Whether any application for a purpose other than education or therapy has been refused",
+    "How 'iné verejné sprístupnenie' is understood"
+   ]
+  },
+  {
+   "finding_index": 4,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The payment is an optional form of performing the measures, used in accordance with the consent decision, spent by the state nature protection organisation on those measures and published; this can be read as a detail of 'opatrenia podľa odseku 3' that benefits the applicant. Against this, § 6 ods. 3 speaks of imposing performance of measures and the statute provides no payment, amount rules or enforcement.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Money may replace restoration without statutory rules; an applicant or participating environmental association could contest such a decision in administrative court.",
+   "human_checks": [
+    "Whether a later or other provision of Act 543/2002 provides for financial compensation of habitat damage",
+    "Whether decisions impose payment without the applicant's request",
+    "Public-finance basis for the organisation receiving the payments"
+   ]
+  },
+  {
+   "finding_index": 5,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The paragraph names no addressee and carries no sanction; it can be read as describing how species protection is carried out around the statutory bans on destroying breeding and resting places (§ 35 ods. 2), with the report prepared by the protection organisation itself, within 'podrobnosti o druhovej ochrane'. If read as a precondition for building works it would be a new duty without a clear basis.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Builders may be asked for a report; a person held up for lack of one could argue there is no statutory duty. The statutory bans apply regardless.",
+   "human_checks": [
+    "Whether building authorities or nature protection authorities require the report as a condition",
+    "Special legislation referred to in § 35 ods. 8 (footnote 67)"
+   ]
+  },
+  {
+   "finding_index": 6,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The template delegation (§ 56 ods. 7) naturally includes the electronic format of the report in the organisation's information system, a modest technical rule addressed to qualified persons. But § 56 ods. 3 sets no form for the report while expressly allowing paper for the notification.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A researcher submitting on paper could hardly be sanctioned on the decree alone.",
+   "human_checks": [
+    "Whether § 56 ods. 3 was meant to allow paper reports",
+    "Effect of e-government legislation on submission form"
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "§ 22 ods. 7",
+   "regulation_quote": "Pod bezprostredným ohrozením zdravia alebo života človeka alebo pod bezprostrednou hrozbou vzniku značnej škody na majetku sa rozumie taký stav, ktorý je vyvolaný najmä nepredvídateľnou alebo neodvrátiteľnou udalosťou nezávislou od ľudskej vôle",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 47 ods. 13 of Act 543/2002",
+   "delegation_quote": "Podrobnosti o ochrane, ošetrovaní a udržiavaní drevín, o podmienkach vydávania súhlasu na výrub drevín, o náležitostiach oznámenia podľa odseku 7 a spôsob vyznačovania výrubu drevín",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 47 ods. 4 písm. d) exempts from the consent requirement any felling in immediate danger to life or health or immediate threat of significant damage. The decree defines that statutory condition by reference mainly to unforeseeable or unavoidable events independent of human will. No item of the delegation covers defining the statutory exceptions, and the definition can exclude dangers arising from disease, neglect or human interference. The defence is that the definition belongs to 'podrobnosti o ochrane' and that 'najmä' leaves room for other causes.",
+   "practical_consequence": "A person who felled a dangerous tree relying on the statute could be fined if the authority applies the narrower definition; in the offence or administrative court proceedings the court could disregard it or refer it under Art. 144(2).",
+   "harm_potential": "medium",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 10 ods. 8 (handover duties)",
+   "regulation_quote": "Pri každej zmene držiteľa chráneného nerastu a chránenej skameneliny sa originál potvrdenia odovzdá novému držiteľovi. Ak ide o trvalý vývoz chráneného nerastu a chránenej skameneliny, originál potvrdenia o oznámení nálezu sa odovzdá ministerstvu.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 38 ods. 10 of Act 543/2002",
+   "delegation_quote": "Podrobnosti o ochrane a odbere chránených nerastov a chránených skamenelín a o ich spoločenskom ohodnocovaní",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 38 ods. 4 provides only that the finder receives a confirmation on request. The decree obliges every holder to pass the original on with each change of holder and to surrender it to the ministry on permanent export. For protected animals the legislator regulated the parallel duty and the public-instrument status in the statute itself (§ 42 ods. 12 and 13). The defence is that traceability of specimens is a detail of their protection.",
+   "practical_consequence": "Holders are given document duties with no statutory footing; non-compliance could hardly be sanctioned on the decree alone.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "§ 28a (authorised persons, cited ods. 9) and § 51 ods. 10 were not among the cited provisions; only the 1 January 2021 version was supplied, while §§ 21 and 23 took effect on 1 September 2021, so § 21 could not be tested against its delegation. Annexes 1, 4, 5, 7–11, 13, 14, 19 and 31–38 are only download references, so species lists, the conditions in annex 7, values and templates could not be checked. The special statutes in the footnotes, §§ 45, 48, 61a, 68 and footnote 68b of Act 543/2002, and the EU directives listed in annex 40 were not supplied."
+}

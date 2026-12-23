@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 10 ods. 8 obliges every licence holder to submit documents and give requested information to authorised ministry staff, § 10 ods. 2 subjects all licence holders to state regulation, and heat producers commonly also distribute heat. But ods. 8 concerns requests during on-site regulation, not a periodic annual filing, and ods. 9 písm. e) names only 'výrobu tepla', although it distinguishes production and distribution for electricity and gas. The delegation covers details for the holders listed, not new addressees.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Holders licensed only for heat distribution were given an annual reporting duty the statute does not impose; they could contest its enforcement (Art. 144(2) referral). Practically historical since Act 70/1998 was repealed.",
+   "human_checks": [
+    "Whether the act as amended by 1 December 1998 or later extended § 10 ods. 9 písm. e) to heat distribution",
+    "Whether heat licences under § 3 were issued for production and distribution as a single subject of business"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree may have ceased to apply together with its enabling act, or Act 656/2004 (not supplied) may contain a transitional or repeal clause dealing with implementing decrees. The duty it details no longer exists, so there is no live obligation to complain of.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Obsolete decree still shown as in force; no realistic enforcement. It should be expressly repealed. No automatic nullity is claimed.",
+   "human_checks": [
+    "Transitional and repealing provisions of Act 656/2004",
+    "How the Slov-Lex register and Slovak doctrine treat implementing decrees after repeal of the enabling act"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Annexes 1–20 are only references to downloadable forms, so the data they require could not be checked. § 3 of Act 70/1998 (licences) and Act 656/2004 were not supplied. Only the 1 July 1998 version of the act was available."
+}

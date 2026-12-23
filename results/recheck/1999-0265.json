@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R003"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "'Podmienky dodávok a merania plynu podrobnejšie' covers the handover of a supply point, and the rule can be read as a way of allocating unmetered consumption when the new customer fails to report the meter reading, which that customer can easily avoid. Against this, it makes a person liable for another's consumption, which goes beyond supply detail.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A new customer billed for a predecessor's gas could contest it before a civil court, which could refuse to apply the rule or refer it under Art. 144(2). Regime superseded since 2005.",
+   "human_checks": [
+    "Whether the Civil Code or § 25–30 of Act 70/1998 provide a basis for this liability",
+    "Case law on supplier billing after change of customer"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree may be regarded as ceasing to apply with its enabling act, or Act 656/2004 (not supplied) may repeal or preserve it in transitional provisions.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Mostly obsolete; a party might still cite it in a billing dispute, where a court would likely apply current law. It should be repealed.",
+   "human_checks": [
+    "Transitional and repealing provisions of Act 656/2004",
+    "Whether later secondary legislation repealed Decree 265/1999"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The annex forms are download references. Act 656/2004, the rest of Act 70/1998 and the Civil Code were not supplied."
+}

@@ -1,0 +1,31 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R003"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The current rate of 10 eur per half hour was set by a later amendment whose enabling clause is not shown; § 95 may have been widened to cover compensation for loss of time, and § 95 ods. 1 grants the entitlement itself. On the supplied 1993 text § 95 ods. 3 and § 374a cover only the fee, and § 374a has since been repealed.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "If no current delegation covers the rate, a client or heir could contest it and a court could refer it under Art. 144(2); the statutory entitlement would remain.",
+   "human_checks": [
+    "Current wording of § 95 of Act 323/1992",
+    "Which amending decree set the euro rate and on what basis"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "REBUTTED",
+   "strongest_defence": "According to the current-wording note § 10 is no longer in the regulation, so there is no present provision conferring a power on the Presidium of the Notarial Chamber.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "None for the current text; only possible past disputes under the original wording.",
+   "human_checks": [
+    "Date and instrument by which § 10 was removed"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only the original text was supplied in full; the current wording is given only for the challenged units, and the current Notarial Code was not supplied, so other provisions could not be judged in their present form."
+}

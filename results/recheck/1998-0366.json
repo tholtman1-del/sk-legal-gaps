@@ -1,0 +1,56 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 4 ods. 8 lets the ministry set details on the 'rozsah skúšky', and persons with higher academic degrees or long practice are plainly qualified. But § 4 ods. 7 makes successful completion of the examination and the education and practice requirement conditions of the certificate with no exception; a scope delegation cannot remove the examination.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Certificates issued without the statutory examination could underpin energy licences; challengeable in administrative court with an Art. 144(2) referral. Largely historical after repeal of Act 70/1998.",
+   "human_checks": [
+    "Whether any other or transitional provision of Act 70/1998 allowed recognition without examination",
+    "Whether § 4 ods. 7 was amended while the decree applied"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "'Podrobnosti ... o osvedčeniach' can reasonably include their period of validity, and periodic renewal of technical competence is a common feature of such certificates. Against this, the statute sets no time limit and no renewal procedure, and expiry restricts the pursuit of business (Art. 13(2), Art. 35(2)).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A holder whose certificate expired could contest loss of the basis for a licence; regime now repealed.",
+   "human_checks": [
+    "Whether §§ 5–9 of Act 70/1998 deal with validity or withdrawal of certificates",
+    "Whether validity periods set by decree were accepted by Slovak courts at the time"
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree may be regarded as impliedly ceasing to apply with its enabling act, or Act 656/2004 (not supplied) or later energy legislation may deal with it in transitional provisions.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Obsolete decree still shown as in force; low risk, should be expressly repealed.",
+   "human_checks": [
+    "Transitional and repealing provisions of Act 656/2004 and later energy acts",
+    "Whether certificates issued under the decree were preserved by reference to it"
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "§ 1 ods. 2",
+   "regulation_quote": "Ak sa žiada o vydanie osvedčenia o odbornej spôsobilosti na podnikanie v dvoch alebo vo viacerých energetických odvetviach, postačí, ak žiadateľ spĺňa podmienku odbornej praxe aspoň v jednom energetickom odvetví.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 4 ods. 7 and ods. 8 of Act 70/1998",
+   "delegation_quote": "o vykonaní štvorročnej odbornej praxe v príslušnom energetickom odvetví",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires professional practice as a condition of the certificate and speaks of competence 'v príslušnom energetickom odvetví' (§ 4 ods. 1 písm. d), ods. 2 písm. b), ods. 7). The decree lets practice in one sector count for certificates in the others, so a person may be certified for gas or electricity with practice only in heat. The counter-argument is that the words 'v príslušnom energetickom odvetví' stand grammatically only at the end of § 4 ods. 7 písm. d).",
+   "practical_consequence": "Responsible representatives could be certified without the sector practice the statute appears to require; a competitor or party to licensing proceedings could raise it in administrative court. Historical since the repeal of the act.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 4 of Act 70/1998 and the enabling clauses of other sections were supplied, so transitional exemptions and rules on certificate withdrawal could not be checked. Act 656/2004 was not supplied."
+}

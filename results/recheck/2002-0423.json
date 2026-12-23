@@ -1,0 +1,21 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R003"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 95 ods. 1 itself grants the compensation for loss of time and ods. 3 lets the ministry set the fee and the method of determining it, which could be read to cover ancillary tariffs. But ods. 1 names the fee, expenses and loss-of-time compensation as separate items and ods. 3, like § 374a OSP, delegates only the fee.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Clients and heirs could dispute the raised tariff for travel time and a court could refer it under Art. 144(2); the statutory entitlement itself remains.",
+   "human_checks": [
+    "Whether another provision of Act 323/1992 as then in force delegated the compensation rate",
+    "Current wording of § 95"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Parts of the annex tariff are shortened. Only the cited and enabling provisions of Act 323/1992 (version 1 January 2002) were supplied."
+}

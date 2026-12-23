@@ -1,0 +1,21 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R003"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Act 140/1998 was repealed by Act 362/2011, but that act may keep implementing regulations in force by a transitional clause, and the decree transposes Directives 2005/61/EC and 2005/62/EC, which still require such rules. The asserted replacement measure and lapse in 2016 cannot be verified on the material supplied.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "If the decree has lapsed or been displaced, users could rely on outdated forms; the record should be checked and the decree expressly repealed if replaced. The content overlaps, so the substantive harm is small.",
+   "human_checks": [
+    "§ 143 of Act 362/2011 (transitional provisions)",
+    "Whether a measure published as 73/2016 replaced the decree and from when"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 362/2011 and any replacement measure were not supplied. Annexes 3 and 4 are only download references. The EU directives in annex 5 were not supplied."
+}
