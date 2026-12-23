@@ -1,0 +1,39 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The challenged § 1 ods. 5 is no longer in the regulation in the version of 2024-03-09 supplied as current wording, so there is no provision in force whose authority could be questioned. Even as originally published it concerned only the internal form of documents a state watercourse administrator submits to the ministry to draw state budget money, which is close to internal administrative management rather than a rule binding the public.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "None for the current wording. At most a historical point for reimbursement periods during which the original text applied.",
+   "human_checks": [
+    "Confirm when and by which amendment § 1 ods. 5 was removed, and whether the sub-delegation to the ministry's bulletin was moved elsewhere in the regulation."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The challenged § 14 ods. 2 is no longer in the regulation in the version of 2024-03-09 supplied as current wording, so the penalty is not imposed by the current text of this provision. The finding is an artefact of judging the original wording.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "None for the current wording. Penalties charged while the original text applied could still be disputed in pending proceedings, subject to what §§ 78 and 79 of Act 364/2004 provided at that time.",
+   "human_checks": [
+    "Confirm the date of removal and whether a late-payment penalty now rests in Act 364/2004 itself or in another provision of the regulation.",
+    "For past penalties, read § 79 of Act 364/2004 as then in force."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 81 ods. 1 písm. e) covers 'podrobnosti súvisiace so spoplatnením užívania vôd', and the terms on which a back-payment of a reduced fee is settled are such details. The sentence only allows a concession on request, so it burdens nobody, and §§ 78 and 79 of the Act, which were not supplied, may themselves give the ministry this relief power. The weakness is that the regulation gives a state body an individual decision-making power with no criteria, which a delegation on fee details does not clearly carry (Art. 2 ods. 2 of the Constitution).",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Little practical effect: a polluter granted relief has no reason to challenge it. A refused applicant or an audit of unequal treatment could raise the lack of statutory criteria; no automatic invalidity.",
+   "human_checks": [
+    "Read § 79 of Act 364/2004 for any power to grant deferral or instalments.",
+    "Check that § 9 ods. 12 still has this wording in the current version."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "§§ 78 and 79 of Act 364/2004 were not supplied except ods. 4 of § 79, so the statutory footing of the 50 % fee reduction (§ 9 ods. 7), the monitoring duties (§ 10) and the allocation of reference laboratory costs (§ 13 ods. 5) cannot be settled. The current wording is described only for the challenged units, so later changes to other provisions are unknown. The heading of annex 2 refers to groundwater although § 9 applies it to surface water; this needs checking against the Collection of Laws. The forms in annexes 1, 4 and 5 are not reproduced.",
+ "_meta": {"mode": "session", "batch": "R012"}
+}

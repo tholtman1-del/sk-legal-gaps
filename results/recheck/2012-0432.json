@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The regulation is a government regulation, so Art. 120(1) and (2) of the Constitution apply, not Art. 123. Art. 4(4) of Regulation 1099/2009 exempts religious slaughter from stunning only in a slaughterhouse, and Art. 26(2)(c) expressly lets Member States adopt stricter national rules for exactly this case, so the stunning condition is a use of a Union-law option inside an approximation regulation (area 'pôdohospodárstva', § 2 ods. 1 písm. k) of Act 19/2002). The permit requirement is not created by the regulation: § 2 ods. 1 refers to § 6 ods. 5 písm. k) of Act 39/2007, a statute that plainly exists but was not supplied; if that Act also lays down the stunning condition or enough of the permit conditions, § 2 ods. 2 to 4 only restate or implement it under Art. 120(1). The one-year term and the content of the application are largely procedural. The defence does not reach the post-cut stunning duty on its own: Union law permits it but does not say which national instrument must adopt it, and § 2 ods. 2 of Act 19/2002 bars approximation regulations from setting limits of fundamental rights.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic invalidity. A church or religious society refused a permit or sanctioned for slaughter without the required stunning could challenge the decision in an administrative court, which could refer § 2 ods. 2 to the Constitutional Court (Art. 144(2)); the bodies listed in Art. 130 could also petition. Only a finding of non-conformity (Art. 125) would end the provision's effect, leaving Art. 4(4) of Regulation 1099/2009 to apply unless a statute restores the condition.",
+   "human_checks": [
+    "Read Act 39/2007 (in particular § 6 ods. 5 and its provisions on animal protection at killing) for any statutory stunning requirement or permit conditions for ritual slaughter.",
+    "Check whether the post-cut stunning rule existed in the repealed regulation 315/2003 and was maintained and notified under Art. 26(1) of Regulation 1099/2009.",
+    "Check CJEU and Constitutional Court case law on national stunning conditions for religious slaughter.",
+    "Assess whether the condition is a 'limit' of Art. 24 rights within Art. 13(2) and Art. 24(4) of the Constitution."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 39/2007, Act 308/1991, Regulation 1099/2009 and the repealed regulation 315/2003 were not supplied, so it cannot be settled whether the ritual-slaughter conditions, the fish-handling rules of § 5 (largely outside the Regulation 1099/2009 regime) or the stricter method and timing rules of Annexes 2 and 3 have a statutory or Union-law footing. § 11 points 2 and 3 repeal two unrelated direct-payment government regulations, which is a drafting oddity not assessed as a gap. The application form in Annex 1 is not reproduced.",
+ "_meta": {"mode": "session", "batch": "R012"}
+}

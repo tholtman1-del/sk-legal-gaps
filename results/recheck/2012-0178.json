@@ -1,0 +1,44 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 53 písm. c) of Act 39/2007 empowers the same ministry to set details on the protection of free-living animals and requirements for the housing of free-living animals. Housing requirements can only concern animals kept by people, so game (wild species) held on farms falls naturally within it, and fencing, space, feeding, watering and handling rules are its ordinary content. The decree cites only písm. g), which would then be a formal miscitation for §§ 5 to 8. The counter-argument is that the decree itself treats identified breeding game as farm animals (§ 3 ods. 5), and that some duties (qualified staff, exclusion of unauthorised persons) go beyond housing.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "If písm. c) covers the rules, the defect is formal and the duties remain enforceable. Only if a court held farmed game not to be 'voľne žijúce zvieratá' could a sanctioned operator have §§ 5 to 8 disapplied or referred to the Constitutional Court.",
+   "human_checks": [
+    "Check the definition of 'voľne žijúce zviera' and 'hospodárske zviera' in Act 39/2007.",
+    "Check the explanatory report and whether Government Regulation 322/2003 or the Act already covers farmed game.",
+    "Check whether a later amendment widened the citation."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Killing methods and the sparing of suffering are matters of animal protection that § 53 písm. c) (protection of free-living animals, uncited) can carry. Regulation (EC) No 1099/2009, cited in § 9 ods. 2, applies directly and its Art. 26 allows stricter national rules for farmed game, and the EU hygiene rules referred to in § 10 ods. 2 (not supplied) make on-farm slaughter of farmed game subject to the competent authority's authorisation. The request and notification in § 9 ods. 3 can be read as the procedure for that. The approved ballistic expertise and the reporting of persons are not clearly covered by either route.",
+   "revised_gap_type": "NO_STATUTORY_BASIS",
+   "revised_practical_consequence": "The authorisation of on-farm slaughter would likely survive on Union law. An operator could realistically contest only the purely national conditions (ballistic expertise, list of persons) when refused or sanctioned, seeking disapplication or a referral under Art. 144(2).",
+   "human_checks": [
+    "Read Regulation (EC) No 853/2004, Annex III, Section III, on on-farm slaughter of farmed game.",
+    "Check whether Act 39/2007 elsewhere (e.g. competences of the veterinary authorities) provides for these approvals.",
+    "Check whether § 53 písm. c) extends to killing of farmed game."
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "Príloha č. 1, footnote *** of the model document on receipt and release of game",
+   "regulation_quote": "*** Zver z farmového chovu sa nevypúšťa do voľnej prírody a využívať na poľovnícke účely.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 53 písm. g) zákona č. 39/2007 Z. z.",
+   "delegation_quote": "identifikácii a registrácii hospodárskych zvierat a spoločenských zvierat podľa § 19",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "A footnote under a form contains a prohibition on releasing farmed game into the wild and, as the garbled sentence appears to mean, on using it for hunting. Neither identification and registration nor any other supplied delegation covers such a ban on the use of the animals. It also sits uneasily with § 2 písm. c), which allows farming for sporting or other use. The hunting act (274/2009), not supplied, may itself contain a release ban, in which case the footnote only restates it.",
+   "practical_consequence": "An operator sanctioned or refused on the strength of the footnote could argue that a note in a model form cannot create a prohibition and that the decree had no power to do so; unless a statute contains the ban, it would be unenforceable on this basis.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 274/2009 on hunting, Government Regulation 322/2003, Regulations (EC) No 1099/2009 and 853/2004 and the definitions in Act 39/2007 were not supplied. The wording of the annex footnote is grammatically defective and should be checked against the Collection of Laws.",
+ "_meta": {"mode": "session", "batch": "R012"}
+}

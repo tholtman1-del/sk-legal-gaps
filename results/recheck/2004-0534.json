@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence transposes the sanction clause of Directive 97/78/EC and can be read as pointing to the sanctions Act 488/2002 already provides: the regulation elsewhere sends fines to §§ 43 and 45 of that Act (§ 12 ods. 14, § 16 ods. 6, footnotes 28). Read in conformity with the Constitution, 'uložiť pokuty' only allows fines that the statute makes available, with the statutory offences and ranges. Withdrawal of the approval of an establishment is a condition of an authorisation the veterinary authority itself grants under the veterinary requirements that § 3 ods. 2 of Act 488/2002 lets the Government detail. The weakness is that this sentence, unlike the others, contains no reference to the statute and states its own criterion for the fine.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "No automatic invalidity. A fine resting on this sentence alone would be open to annulment in an administrative court for lack of a statutory offence and range (or referral under Art. 144(2)); a fine imposed under §§ 43 or 45 of Act 488/2002 would not be affected.",
+   "human_checks": [
+    "Read §§ 43 and 45 of Act 488/2002 (with later amendments) to see whether failure of an approved destination establishment to meet notification duties is a punishable offence.",
+    "Check whether the current veterinary act and official-controls law have superseded the regulation in practice."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Sections 43 and 45 of Act 488/2002 and Directive 97/78/EC were not supplied. The current version of Act 488/2002 no longer contains § 3 ods. 2 (the Act appears to have been replaced), but the regulation also relies on approximation power under Act 19/2002, and whether a successor statute carries the basis cannot be settled from the material. Sanction and cost rules elsewhere in the regulation refer to 'osobitný predpis' that was not supplied.",
+ "_meta": {"mode": "session", "batch": "R012"}
+}
