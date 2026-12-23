@@ -1,0 +1,131 @@
+{
+ "regulation_summary": "Decree 9/2009 of the Ministry of Interior implementing the Road Traffic Act 8/2009. The consolidated text in force (§§ 15-43 and annexes) governs driving competence exams and examiners, medical and psychological fitness, addiction-related review, counselling, re-testing and rehabilitation programmes, driving licences and international licences, registration plates, special-plate forms and the national distinguishing sign, plus transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 85 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details and scope of the competence exam and special exam; forms for exam and licence applications and the exam record; examiner exam, repeat exam, extension and widening of the card, preparatory and regular training, control and evaluation of examiners, examiner card model.",
+   "notes": "Covers §§ 15-27 (ch. on exams and examiners) and annexes 2-4. The list in letters a) to j) replaced the narrower 2009 wording."
+  },
+  {
+   "citation": "§ 77 ods. 8 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of granting driving authorisation and the model certificate of grant.",
+   "notes": "Cited by later amendments; supports the licence-application documents in § 15(3) and annexes 2b and 2d."
+  },
+  {
+   "citation": "§ 86 ods. 6 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR po dohode s Ministerstvom zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum medical fitness requirements and details of its assessment, exclusion and conditioning.",
+   "notes": "Covers § 28, annex 5 and, together with § 89(4), the validity rules in § 31(2)."
+  },
+  {
+   "citation": "§ 87 ods. 11 zákona č. 8/2009 Z. z. (formerly ods. 6 and 10)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR po dohode s Ministerstvom zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of carrying out the medical examination.",
+   "notes": "Covers § 29 and annex 6."
+  },
+  {
+   "citation": "§ 88 ods. 9 zákona č. 8/2009 Z. z. (formerly ods. 7)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR po dohode s Ministerstvom zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Minimum psychological fitness requirements and details of its assessment.",
+   "notes": "Covers § 30 and annexes 10 and 11."
+  },
+  {
+   "citation": "§ 89 ods. 4 zákona č. 8/2009 Z. z. (formerly ods. 2)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR po dohode s Ministerstvom zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars, content and models of fitness documents.",
+   "notes": "Covers § 31 and annexes 7, 8, 12 and 13."
+  },
+  {
+   "citation": "§ 91 ods. 14 a 15 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR po dohode s Ministerstvom zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope, content and details of expert counselling and of the addiction-related fitness review; particulars and models of the related documents.",
+   "notes": "Covers §§ 29a, 31a, 31b and annexes 5a, 7a, 13a, 13b."
+  },
+  {
+   "citation": "§ 91 ods. 19 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of re-testing competence and the model application.",
+   "notes": "Covers § 31c and annex 13c."
+  },
+  {
+   "citation": "§ 91b ods. 3 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR po dohode s Ministerstvom zdravotníctva SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope, content and details of the drivers' rehabilitation programme; particulars and model of its certificate.",
+   "notes": "Covers § 31d and annexes 13d and 13e."
+  },
+  {
+   "citation": "§ 94 ods. 8 zákona č. 8/2009 Z. z. (formerly ods. 4)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Depiction and model of the driving licence, authorisation codes and the way data are recorded.",
+   "notes": "Covers § 32 and annexes 9 and 14."
+  },
+  {
+   "citation": "§ 101 ods. 8 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model of the international driving licence.",
+   "notes": "Covers §§ 33, 34 and annexes 15 and 16."
+  },
+  {
+   "citation": "§ 123 ods. 18 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Plate models, dimensions, fixing position, make, data shown and vehicles eligible.",
+   "notes": "Covers § 35 and annex 17."
+  },
+  {
+   "citation": "§ 128 ods. 2 zákona č. 8/2009 Z. z. (formerly ods. 3)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Models of the forms and certificate for special plates.",
+   "notes": "Covers § 38 and annex 19."
+  },
+  {
+   "citation": "§ 133 ods. 3 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Model and dimensions of the Slovak distinguishing sign.",
+   "notes": "Covers § 39 and annex 20."
+  },
+  {
+   "citation": "§ 34 ods. 6, § 44 ods. 9, § 51 ods. 5, § 58 ods. 2, § 60 ods. 13, § 62 ods. 3, § 63 ods. 3, § 125 ods. 4, § 140 ods. 8 zákona č. 8/2009 Z. z. (opening formula of 2009)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo vnútra SR",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Towing, special vehicle marking, load marking, marking of road workers, traffic signs, police signals, stopping vehicles, CD/CC marks, exceptions.",
+   "notes": "Valid when issued. The provisions that rested on them are no longer in the supplied consolidated text. § 60(13) no longer exists and § 125(4) and § 140(8) now have a different content."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 79, 80, 81 and 83 of Act 8/2009 were not supplied, so three points could not be decided and are not reported: (1) § 17(2) of the decree limits repeat exams to three and requires a new driving course after failure to pass within six months; (2) § 22(4)-(9) restricts the authorisation to automatic-transmission vehicles after a test on such a vehicle and sets how the restriction is lifted; (3) § 25c(2) requires an examiner found deficient to pass an extraordinary exam within 60 days. Each needs checking against the statute, because a delegation for exam details alone may not carry a substantive condition or duty of this kind. The same applies to the earliest age for sitting the exam in § 15(10). The automatic check CARRY_OVER_EXPIRED (132/2018, until 2020-05-20) could not be verified: the carrying-over provision was not supplied and it is not known which part of the decree it concerns; the decree has been amended repeatedly since. Drafting defects outside the question of authority: § 35(6), (7) and (10) refer to vehicles under '§ 123 ods. 18 zákona', which is now the delegation itself (electric and hydrogen vehicles are in § 123(16)); § 35(6) still describes luminous polycarbonate-polyester plates that the current § 123(3) no longer lists as a material for new plates; § 41a(1) and § 41d are spent. Annex forms referred to as downloads were not supplied. Whether the agreement of the Ministry of Health was obtained for every amendment touching health matters could not be checked. Act 93/2005 on driving schools and the Administrative Code (relevant to § 31c(3), under which an incomplete re-testing application is not accepted) were not analysed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A164"
+ }
+}
