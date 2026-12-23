@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R026"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 5 ods. 1",
+   "regulation_quote": "Ak stravovanie detí a žiakov nemožno zabezpečiť prostredníctvom zariadenia školského stravovania, môžu tieto služby poskytovať školské bufety na základe zmluvy uzatvorenej medzi zriaďovateľom školy alebo školského zariadenia a prevádzkovateľom školského bufetu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 142 zákona č. 245/2008 Z. z.",
+   "delegation_quote": "Ministerstvo školstva ustanoví všeobecne záväzným právnym predpisom spôsob organizácie a prevádzky zariadenia školského stravovania, určovania počtov zamestnancov, kontroly kvality podávaných jedál, materiálno-technické zabezpečenie školských jedální, podrobnosti o predaji doplnkových jedál v školských bufetoch.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "For school snack bars the delegation covers only details of the sale of supplementary food. § 5 ods. 1 goes further and sets the precondition for a snack bar to provide these services at all: only where catering cannot be provided by a school catering facility, and on a contract with the founder. That is a restriction on who may carry on the activity, not a detail of the sale. The finding falls away if act 245/2008 itself (§§ 139-141, not supplied) sets the same condition.",
+   "practical_consequence": "A founder could not contract a snack bar, and an operator could not run one to provide these services, where a school canteen is able to provide the meals, although no supplied statutory provision imposes that condition.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Judged in the consolidated version of 2022. Only the delegation in § 142 of act 245/2008 was supplied in full; §§ 139-141 of the act (kinds of school catering facilities, entitlement to meals, contributions) were not, so it cannot be settled whether they already contain the condition for school snack bars in § 5(1) or the circle of persons catered for in § 2(1). No § 9 appears in the supplied text. The staffing tables are expressly recommendations and were not treated as obligations. Food hygiene and occupational safety law referred to or affected (act 355/2007, protective work equipment in annex 7) was not supplied."
+}
