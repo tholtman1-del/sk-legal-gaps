@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 3 ods. 8",
+   "regulation_quote": "Ak komisia vyhodnotí, že uchádzač úspešne vykonal skúšku, vydá mu doklad o vykonaní skúšky",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 8 ods. 8 of Act 314/2012 (details of the scope and course of the examination and of the activity and composition of the commission), read with § 8 ods. 6",
+   "delegation_quote": "Ministerstvo vydá doklad o vykonaní skúšky a zapíše odborne spôsobilú osobu do zoznamu odborne spôsobilých osôb najneskôr do 15 dní odo dňa úspešného vykonania skúšky.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute assigns the issue of the certificate to the Ministry (§ 8 ods. 6). The decree makes the examination commission, which also includes staff of the innovation and energy agency and representatives of professional associations (§ 1 ods. 2), the body that issues it. A delegation on the activity of the commission cannot move a competence the Act gives to the Ministry. The defence that the commission is set up by the Ministry and only hands over the Ministry's certificate is possible but is not reflected in the wording.",
+   "practical_consequence": "A holder or an authority could question the validity of a certificate issued in the commission's name rather than by the Ministry; this would arise in trade-licensing or supervision proceedings, where a court could disapply the decree rule in favour of § 8 ods. 6 (Art. 144 ods. 1) or refer it under Art. 144 ods. 2. In practice the likely outcome is that the certificate is treated as the Ministry's act.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: the content of the annex (model certificate of the examination) is not in the prompt, only its heading. Decree 422/2012 referred to in footnote 1 was not supplied. Whether the examination commission can be regarded as acting for the Ministry when it issues the certificate (§ 3 ods. 8) depends on internal arrangements not visible in the material. The duplicate certificate (§ 4) and the certificate model are treated as incidental to the course of the examination.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R051"
+ }
+}
