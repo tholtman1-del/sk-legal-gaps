@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 39b of act 39/2007 (footnote 10), by which the collection and transport documents are issued, may itself require the commercial document and leave its form to the ministry; directly applicable Regulation (EU) No 142/2011 already requires the document, so the decree only supplies a national template. § 1 písm. i) ties the documents to the decree's subject, and §§ 12 ods. 5 and 6 are true derogations. Neither § 39b nor the Regulation's annex was supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The national format and copy rule for documents under the ordinary regime falls outside 'derogations' in § 53 písm. d) unless § 39b or EU law gives it a basis; the EU duty to issue commercial documents is unaffected.",
+   "human_checks": [
+    "Check § 39b of act 39/2007 (version 20111101) for a delegation or reference covering the form of the commercial document.",
+    "Check what Annex VIII to Regulation (EU) No 142/2011 leaves to member states on the model document."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "§§ 8, 12, 14 and 39a to 41 of act 39/2007 and Regulations (EC) No 1069/2009 and (EU) No 142/2011 were not supplied, so it cannot be settled whether the burial and burning conditions stay within EU derogations or whether § 39b covers the documents. The annex forms are not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R015"
+ }
+}

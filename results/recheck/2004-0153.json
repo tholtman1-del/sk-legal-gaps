@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A government regulation needs no express delegation (Art. 120 ods. 1): it may implement any statute in force. The targets transpose Directive 2000/53/ES, and whatever act replaced act 223/2001 may require the same targets or keep earlier implementing rules in force by a transitional clause, so the regulation would still have a statute to implement. No successor act was supplied; the material shows only that § 50 ods. 1 no longer exists in the current version of act 223/2001.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "The provision the regulation was made under no longer exists, so the regulation appears redundant or without its original statutory anchor; it is relied on only if a successor act supports it.",
+   "human_checks": [
+    "Check the successor waste act (the finding names act 79/2015) for its repeal and transitional provisions concerning 153/2004 Z. z.",
+    "Check whether the successor act sets the same reuse, recovery and recycling targets itself."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "No successor waste act or repealing provision was supplied, so it cannot be settled whether 153/2004 Z. z. was repealed, preserved or duplicated; the current-text claim about act 79/2015 could not be verified. Directive 2000/53/ES was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R015"
+ }
+}
