@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport 45/2016 implementing Act 93/2005 on driving schools (consolidated text, amended by 154/2020). It regulates premises, simulators, training grounds and training vehicles and their marking, course structure and content, instructor and examiner exams and cards, electronic course documentation, certificates, identification devices, data transmission to the road transport information system and compatibility testing.",
+ "basis_assessment": [
+  {
+   "citation": "§ 21 zákona č. 93/2005 Z. z. v znení zákona č. 387/2015 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo (transport ministry) in ods. 1; Ministerstvo zdravotníctva in ods. 2",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Ods. 1 písm. a) technical base of driving schools, its verification and marking of training vehicles; b) minimum requirements on duration, structure and content of courses; c) details of instructor exams and related exams; d) details of course documentation, model documents and certificates; e) model instructor card; f) technical requirements for identification devices, sending records to the information system and compatibility testing.",
+   "notes": "Valid express delegation; the decree relies on ods. 1 only. Písm. f) is in the version effective 1 January 2016, the same day the decree took effect, although not in the version in force on the issue date."
+  },
+  {
+   "citation": "§ 21 ods. 1 zákona č. 93/2005 Z. z. (cited by amending decree 154/2020)",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "As in the current wording: písm. a) to f) as above, extended to examiner-card exams and their renewal (c), content of course and training certificates (d), and a model examiner card (g).",
+   "notes": "Covers § 14a, annexes 2a and 2b and the documentation and certificate provisions."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 21 of Act 93/2005 was supplied, not its substantive provisions, so it could not be checked whether several decree rules merely restate the Act or conflict with it. This matters most for: § 13 (grouping of instructor authorisation and which course categories each group may teach), which no item of § 21 ods. 1 visibly covers and which would lack a basis if the Act does not itself set it; § 8 ods. 1, second sentence (maximum course length of 12 months), and the daily maxima, set under a power worded as 'minimálne požiadavky'; § 7 ods. 3 (course price and terms agreed before the course); § 9 ods. 4 (who may attend a driver refresher course); and § 17 ods. 2 (personal data of course participants, including the duty to use glasses or other medical aids), whose scope would be expected to have a statutory basis. The current wording of § 21 ods. 1 písm. c) no longer mentions exams for renewing instructor cards; whether the post-refresher-course exam in § 14 ods. 7 still exists under § 11 ods. 1 písm. b) of the Act could not be verified. Annexes 2a, 2b and 3 (model forms) are not reproduced in the text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A165"
+ }
+}
