@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree 138/2018 Z. z. of the Ministry of Transport (consolidated version) on emissions inspection of vehicles: applications and checks by the technical service for emissions inspection, document forms, stamps and emission stickers, the national information system, premises, equipment and quality requirements of inspection workplaces, technicians' knowledge, training and exams, fuel and emission-system categories, emission limits, scope, intervals and evaluation of inspections, documents and transitional rules, with annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 136 ods. 3 písm. h) zákona č. 106/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of emissions inspection in 32 enumerated points (technical service applications and activities, national information system, equipment, forms and stickers, workplaces, record keeping, technicians, training and exams, fuel categories, limits, scope, intervals, evaluation, documents and marking of results).",
+   "notes": "The decree was issued on 27 April 2018, before Act 106/2018 took effect, and takes effect on 20 May 2018, the date from which the supplied versions contain the provision; this is not treated as a missing basis. The amending decrees (122/2019, 425/2019, 404/2020, 463/2021, 157/2026) rely on the same point h). The decree's sections follow the points of the delegation and the individual enabling clauses (§ 75 ods. 2, § 87 ods. 3, § 90 ods. 3, § 92 ods. 15, § 93 ods. 11, § 113 ods. 4, § 115-120)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 10 ods. 2",
+   "regulation_quote": "Informácie o predaji emisných plakiet sa zverejňujú na webovom sídle technickej služby v rozsahu a) identifikačné údaje vozidla ... 4. identifikačné číslo vozidla VIN, 5. evidenčné číslo vozidla a štát evidencie vozidla",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 136 ods. 3 písm. h) druhý bod in conjunction with § 75 ods. 2 zákona č. 106/2018 Z. z.",
+   "delegation_quote": "Podrobnosti o postupe zabezpečovania činností podľa odseku 1 písm. a) a b), písm. d), písm. h), písm. j) druhého až siedmeho bodu technickou službou emisnej kontroly ustanoví vykonávací právny predpis podľa § 136 ods. 3 písm. h).",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree orders public website disclosure, for each sold emission sticker, of the vehicle's VIN, registration number, state of registration, date of first registration, sticker series and number, date of issue and method of delivery. VIN and registration number can be linked to the keeper, so this is publication of personal data (Art. 19(3) Constitution), which needs a statutory basis (Art. 13(2)). The delegation covers only details of how the technical service carries out its activities; no supplied provision authorises disclosure to the public. The finding falls away if § 75 ods. 1 písm. j) šiesty bod or another provision of the Act (not supplied) itself orders publication of these data.",
+   "practical_consequence": "Vehicle keepers who bought a sticker could object to the technical service or the Office for Personal Data Protection; a court hearing such a case could disapply the decree provision or the Constitutional Court could be asked to review it (Art. 125(1)(b), on referral or on petition of an entitled applicant under Art. 130). The likely result would be that publication is stopped or restricted; sticker sales and inspections would be unaffected. Under § 60 ods. 10 sales start only after the first low-emission zone is declared, so the practical effect may so far be nil.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The text of the substantive provisions of Act 106/2018 (e.g. §§ 45, 71-87, 116-120) was not supplied beyond the enabling sentences, and parts of the delegation listings are truncated. Three points therefore could not be decided and are not reported: (1) § 46 ods. 3 ('Vozidlo so zážihovým motorom mazané zmesou paliva a mazacieho oleja nepodlieha emisnej kontrole') exempts a vehicle group, which the power on 'členenie' of fuels and emission systems (§ 113 ods. 4) would not carry unless the Act itself provides or permits the exemption; (2) § 55 ods. 3 písm. c) and § 13 ods. 4 písm. m) (unfitness for lack of compulsory motor insurance) are assumed to mirror § 119 ods. 5 písm. b) of the Act, to which § 48 ods. 5 and § 23 ods. 7 refer; (3) the 60-day periods in § 48 ods. 5 and § 57 ods. 4 are assumed to have a basis in the Act. Act 137/2010 on low-emission zones was not supplied, so the eligibility rules for stickers in § 9 ods. 3 could not be compared with it. Most annexes (1, 2, 4, 6-12) are only downloadable attachments whose content was not available.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A153"
+ }
+}
