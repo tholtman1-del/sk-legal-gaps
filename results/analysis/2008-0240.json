@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "NBS decree fixing the number of decimal places for rounding when converting the nominal value of equity securities (other than fund units) and debt securities from koruna to euro.",
+ "basis_assessment": [
+  {
+   "citation": "§ 15 ods. 9 zákona č. 659/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska after consultation with the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Detailed rules and procedure for converting the nominal value of securities to euro, including the number of decimal places for rounding, preserving price neutrality",
+   "notes": "Express delegation for exactly this matter; the opening formula records the consultation."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 2 of Act 659/2007 (the principles, including price neutrality, the decree must respect) and the definitions in § 1 ods. 2 were not supplied; on their face the rounding rules are a technical determination within the delegation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A147"
+ }
+}

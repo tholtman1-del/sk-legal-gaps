@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "NBS decree repealing, as of euro adoption on 1 January 2009, 102 earlier NBS decrees on the issue, withdrawal and validity of koruna banknotes and coins.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 11 zákona č. 659/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Rules on withdrawal and exchange of koruna money, and (second sentence) a mandatory regulation repealing, as of the euro adoption date, the implementing regulations on banknotes and coins issued before that date",
+   "notes": "The second sentence expressly orders exactly this repealing decree; effect on 1 January 2009 matches the euro adoption date."
+  }
+ ],
+ "findings": [],
+ "limitations": "The repealed decrees themselves were not supplied; their titles indicate that all concern koruna banknotes and coins. Whether any contained provisions outside that subject, or whether some were left unrepealed, could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A147"
+ }
+}

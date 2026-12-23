@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "NBS decree with dual-display and rounding rules for the financial market (banking, capital market, insurance, pension saving): permitted forms of dual display, distance communication, six-decimal display of pension units and fund shares, nominal values of securities, account statements, other registers, ATMs and various documents.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 10 písm. a) bod 2 zákona č. 659/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska after consultation with the Ministry of Finance",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Methods and detailed rules of dual display, conversion and rounding, the range of values subject to it, special numbers of decimal places and exceptional exemptions, for the financial market",
+   "notes": "Broad delegation that expressly includes special decimal places and exemptions; § 18 ods. 5 and 7 also contemplate special methods and exemptions by implementing rules. The opening formula records the required consultation."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 2 of Act 659/2007 (principles the decree must respect) and the sectoral financial acts referred to were not supplied. The dual-display period has ended, so the rules have no current practical effect.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A147"
+ }
+}

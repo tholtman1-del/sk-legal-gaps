@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "NBS decree ending on 30 September 2000 the legal-tender status of commemorative silver coins of the Czechoslovak currency issued between 21 August 1954 and 31 December 1992, setting exchange periods (banks and NBS until 30 June 2001, then NBS only until 30 June 2006) and repealing 80 earlier issuing decrees.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 zákona č. 566/1992 Zb. o Národnej banke Slovenska",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details related to the issue (emisia) of banknotes and coins",
+   "notes": "Ending the validity of coins and arranging their exchange is a matter related to their issue. The repeal of the earlier issuing decrees (of the finance ministries and the State Bank of Czechoslovakia) is a repeal clause concerning the same subject matter."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 566/1992 on legal tender, withdrawal and exchange of money were not supplied, so the statutory footing of the banks' exchange duty and the exchange time limits in § 2 could not be checked against them. The automatic check reports the current delegation moved to § 17f ods. 10; this concerns a later renumbering and does not affect the basis at issue. Exchange periods have expired.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A147"
+ }
+}
