@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Ministry of Transport decree (consolidated) on designated technical equipment on railways and other tracks: specification of the equipment, safety requirements and technical documentation, verification and approval of fitness for operation, tests and revisions, authorisations for designated activities, professional competence of persons, authorisation of legal persons, and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 102 ods. 2 písm. c) zákona č. 513/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Specification of designated technical equipment; details of verification and approval of fitness for operation on the track, of safety requirements for operation and handling, of obtaining professional competence and of performing designated activities; requirements for authorising legal persons under § 16 ods. 3, § 17 ods. 3 and § 18 ods. 2",
+   "notes": "Valid and in force; the current wording (and the amending decree 180/2020) covers the authorisation requirements in § 32a. It does not extend to equipment regulated under occupational safety legislation."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 33a ods. 3",
+   "regulation_quote": "Určené technické zariadenia: a) pohyblivé schody a pohyblivé chodníky, b) osobné výťahy, […] sa po uplynutí ich lehôt na vykonanie úradných skúšok, revízií alebo revíznych skúšok považujú za vyhradené technické zariadenia podľa osobitného predpisu11g).",
+   "gap_type": "WRONG_ISSUER",
+   "closest_delegation": "§ 102 ods. 2 písm. c) zákona č. 513/2009 Z. z.",
+   "delegation_quote": "špecifikáciu určených technických zariadení",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation lets the transport ministry specify which equipment is designated railway technical equipment, and so also remove items from that list and regulate the transition out of it. § 33a ods. 3 goes further: it declares that the removed lifts, escalators, gas pipelines, boiler rooms, pressure parts and other items are deemed 'vyhradené technické zariadenia' under the labour ministry's decree No. 508/2009 Z. z. (footnote 11g), an occupational safety regime resting on a different act. Which equipment is reserved technical equipment, with the resulting duties on operators, is not a matter of Act 513/2009 and was not delegated to the transport ministry. The counter-argument is that decree 508/2009 itself already captures such equipment once it ceases to be designated railway equipment, in which case the clause is only informative; that decree and Act 124/2006 were not supplied.",
+   "practical_consequence": "Operators of the listed equipment move to the inspection, certification and competence duties of the occupational safety regime. An operator sanctioned by a labour inspectorate for equipment that falls under 508/2009 only by virtue of § 33a ods. 3 could argue the transport decree cannot extend that regime; a court could refer under Art. 144(2). If the clause fell and 508/2009 did not itself cover an item, there would be uncertainty over which safety inspection regime applies to it.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 16-18 and § 107 of Act 513/2009 were not supplied. Several provisions could not be verified against them and may only restate the act or may go beyond the delegation: the validity period (max. three years) and lapse grounds of authorisations for designated activities and the 15-day change notification (§ 20 ods. 4-5), validity of certificates (§ 29a ods. 3, § 31 ods. 6, § 32 ods. 12), validity of authorisations of legal persons (§ 32a ods. 4), and the power of the supervising official to order a repeat revision by another technician (§ 12 ods. 6). Act 124/2006 and decree 508/2009 were not supplied. Annexes 1 and 4 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A160"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Transport decree (consolidated) defining the sections of motorways, I class roads and II class roads subject to toll, with a transposition clause and repeal of the previous decree.",
+ "basis_assessment": [
+  {
+   "citation": "§ 35 ods. 2 písm. a) zákona č. 474/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Definition of road sections subject to toll",
+   "notes": "Valid, in force today and also cited by all amending decrees; covers § 1, § 2 and annex 1."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annex 1 with the list of sections was not supplied, so it could not be checked whether it includes only road categories the act permits to be tolled.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A160"
+ }
+}

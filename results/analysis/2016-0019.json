@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Ministry of Transport decree (consolidated) on the motorway vignette act: road signs marking motorway sections that are or are not subject to the vignette, list of free sections, and the description and model of the authorised control person's card, with transitional and repeal provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 7 zákona č. 488/2013 Z. z. (now § 2 ods. 8; cited as such by 165/2024)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (ministerstvo)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Today: marking by road signs of sections subject and not subject to the vignette, and the list of sections usable without it",
+   "notes": "The original ods. 7 covered only the marking of charged sections; the current ods. 8 letters a) to c) cover § 1 and annex 1."
+  },
+  {
+   "citation": "§ 9 ods. 3 zákona č. 488/2013 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details and model of the card of the person authorised to carry out control",
+   "notes": "Covers § 2, annex 2 and the transitional rule in § 3."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex 1 table is shortened in the supplied text and the annex 2 card model was not supplied. The consolidated text supplied is dated 1 August 2024, while the act versions run to 1 January 2025; it was judged against the current delegation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A160"
+ }
+}
