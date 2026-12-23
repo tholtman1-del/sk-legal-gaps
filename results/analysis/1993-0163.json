@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "National Bank of Slovakia decree withdrawing 1-haler and 5-haler coins from circulation on 31 July 1993, ending their legal tender status and allowing exchange from 1 August to 31 October 1993 in amounts that are multiples of 10 halers.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 zákona NR SR č. 566/1992 Zb. o Národnej banke Slovenska",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "details connected with the issue of banknotes and coins",
+   "notes": "Valid delegation to the National Bank in the version in force at issue. Withdrawal of banknotes and coins from circulation and their exchange is read as part of the details 'súvisiace s emisiou', which is wider than the act of putting money into circulation. According to the automatic check, § 17 now holds other text and the delegation has moved, reworded, to § 17f ods. 10; the withdrawal and exchange are completed, so this is not treated as a live defect. The requirement in § 2 to exchange in multiples of 10 halers is a technical modality with negligible effect."
+  }
+ ],
+ "findings": [],
+ "limitations": "§§ 15, 16 and other provisions of Act 566/1992 on issue, legal tender and withdrawal were not supplied, so it could not be checked whether the statute itself regulates withdrawal or the exchange period. If it does not, the time-limited exchange (which affects property under Art. 20 of the Constitution) would rest only on a broad reading of 'súvisiace s emisiou'. Currency-separation legislation of 1993 was not supplied either.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A146"
+ }
+}

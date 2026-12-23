@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation (tax amnesty): waiver of fines and late-payment interest, or extinction of the corresponding arrears, if tax arrears recorded on 30 September 2025 are paid in the first half of 2026, and waiver of specified fines and interest for late tax returns and additional returns filed and paid in that period; not applicable where a municipality administers the tax.",
+ "basis_assessment": [
+  {
+   "citation": "§ 160 ods. 3 zákona č. 563/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "conditions for extinction of tax arrears corresponding to an unpaid sanction, or for waiving the imposition of a fine or late-payment interest under the Tax Code or special regulations",
+   "notes": "Valid delegation in the version supplied (1 January 2025). § 1 and § 2 set conditions for waiver and extinction within its wording; § 3 narrows the scope, which the power to set conditions allows."
+  }
+ ],
+ "findings": [],
+ "limitations": "The sanction provisions of the Tax Code (§§ 154 to 156) were not supplied. The version of the act supplied is dated 1 January 2025; later amendments before issue or effect, if any, were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A146"
+ }
+}

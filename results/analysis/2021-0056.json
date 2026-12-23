@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation waiving the fine for late filing of the 2021 returns and partial returns for real-estate tax, dog tax, vending-machine tax and non-winning gaming-machine tax if filed by 15 March 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 160 ods. 3 zákona č. 563/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "conditions for extinction of tax arrears corresponding to an unpaid sanction, or for waiving the imposition of a fine or late-payment interest under the Tax Code or special regulations",
+   "notes": "Valid delegation in the version in force at issue (6 February 2021). It expressly covers conditions for waiving fines, including under special regulations."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 160 of Act 563/2009 and its enabling clauses were supplied; the fine provisions of the Tax Code and the local taxes act were not. Effect on municipal revenue and self-government (Art. 65 Constitution) concerns the statute's authorisation and was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A146"
+ }
+}

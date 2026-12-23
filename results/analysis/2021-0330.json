@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation extinguishing on 1 September 2021 the arrears of late-payment interest on employment-income tax for tax year 2010 assessed to health-care providers, where the tax was paid by 1 January 2021.",
+ "basis_assessment": [
+  {
+   "citation": "§ 160 ods. 3 zákona č. 563/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "conditions for extinction of tax arrears corresponding to an unpaid sanction, or for waiving the imposition of a fine or late-payment interest under the Tax Code or special regulations",
+   "notes": "Valid delegation in the version in force at issue. Late-payment interest is a 'sankcia' and § 1 sets conditions for extinction of the corresponding arrears."
+  }
+ ],
+ "findings": [],
+ "limitations": "The sanction provisions of the Tax Code were not supplied. The narrow personal and temporal scope (health-care providers, 2010) could raise equal-treatment or State-aid questions, which are outside the authority-gap review and cannot be assessed from the material supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A146"
+ }
+}

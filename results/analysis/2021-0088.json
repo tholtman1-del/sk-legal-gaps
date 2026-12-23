@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation waiving late-payment interest and fines for certain tax obligations falling due or due for filing between 12 March and 31 December 2020 if performed by 30 June 2021 (local taxes excluded), and waiving the fine for overstating an income-tax overpayment if the difference is returned.",
+ "basis_assessment": [
+  {
+   "citation": "§ 160 ods. 3 zákona č. 563/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "conditions for extinction of tax arrears corresponding to an unpaid sanction, or for waiving the imposition of a fine or late-payment interest under the Tax Code or special regulations",
+   "notes": "Valid delegation in the version in force at issue. §§ 1 to 3 each set conditions for waiving interest or a fine, which is within its wording."
+  }
+ ],
+ "findings": [],
+ "limitations": "The sanction provisions of the Tax Code (§§ 155, 156) were not supplied. Whether COVID-19 special legislation separately regulated the same periods was not checked, as it was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A146"
+ }
+}

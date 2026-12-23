@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation (consolidated) setting the criteria and method for distributing personal income tax revenue among municipalities and self-governing regions: weighted population, size, altitude, pupil and age criteria for municipalities; population, age, density, road length and area criteria and a corrective coefficient for regions; a 2013 transitional data rule; formulas and coefficient annexes.",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 1 zákona č. 564/2004 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Government of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "criteria for distributing and remitting the tax revenue under §§ 2 and 3 of the act to municipalities and regions, and the method of distribution and remittance",
+   "notes": "Valid delegation in both supplied versions (2005 and 2026). §§ 2 to 4a and the annexes are criteria or method of distribution. § 1 merely delimits the subject. The statute requires proposed changes to be agreed with municipal associations and regional representatives; compliance cannot be checked from the text."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex 1 table is truncated in the supplied text, and the formulas in annexes 4 and 5 are not reproduced (only the variable legends), so their consistency with §§ 2 and 3 was not checked. §§ 2 and 3 of Act 564/2004 were supplied only in part. The list of amendments includes 307/2026 although the consolidated text is dated 1 January 2026; it was not possible to verify what it changes. Compliance with the agreement procedure under § 4(1) could not be assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A146"
+ }
+}

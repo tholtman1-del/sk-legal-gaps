@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Finance listing the criteria for determining the tax reliability index (filing, correct declaration, payment, cooperation in tax audit, cash register, accounting, cash-payment limit and excise obligations).",
+ "basis_assessment": [
+  {
+   "citation": "§ 53d ods. 4 zákona č. 563/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Finance of the Slovak Republic",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "criteria for determining the tax reliability index",
+   "notes": "The provision is in the version effective 1 January 2022 and absent from the 1 August 2021 version. The decree was issued on 21 December 2021, evidently after promulgation of amending Act 408/2021 (cited in the opening formula), and takes effect on 1 January 2022, the same day as the delegation. Issuing implementing rules between promulgation and effect, with no earlier effect, is not treated as a defect. § 1 only lists criteria, which is within the delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 408/2021 itself was not supplied, so its promulgation date and transitional provisions could not be verified. The statute leaves details of indicators, principles and method to publication on the Financial Directorate's website; that concerns the constitutionality of the statute, not the decree's authority, and was not assessed. The acts referred to in the footnotes were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A146"
+ }
+}
