@@ -1,0 +1,21 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R003"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Act 193/2005 (not supplied) may contain a transitional or repeal clause for decrees under Act 285/1995, and after EU accession directly applicable plant health law displaces the national import controls in any case.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No practical application is expected; the obsolete list of inspection points should be expressly repealed.",
+   "human_checks": [
+    "Transitional and repealing provisions of Act 193/2005",
+    "Whether a later decree repealed Decree 13/1997"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Annex 1 is a download reference and part of annex 3 is shortened. Act 193/2005 and EU plant health law were not supplied."
+}

@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R003"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Repeal of the enabling act does not by itself remove the decree from the legal order; Act 277/1994 or the later food legislation may have preserved or repealed it, and neither was supplied. Where directly applicable EU rules cover the same substances they simply take precedence.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Outdated national limits and the § 7 exemption procedure may still appear to apply; EU law prevails where it covers the matter. The decree should be expressly repealed.",
+   "human_checks": [
+    "Transitional provisions of Act 277/1994 and Act 152/1995",
+    "Whether any later regulation or the Food Codex repealed Decree 2/1994",
+    "Which parts are displaced by EU regulations on contaminants, additives and residues"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The tables in annex 2 are shortened and annexes 1 and 3 are download references, so limits were not checked. Act 277/1994, Act 152/1995 and EU food law were not supplied."
+}

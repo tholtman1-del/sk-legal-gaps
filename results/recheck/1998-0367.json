@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R003"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree may be regarded as ceasing to apply with its enabling act, or Act 656/2004 (not supplied) may deal with implementing decrees in transitional provisions.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Obsolete decree still shown as in force; should be expressly repealed.",
+   "human_checks": [
+    "Transitional and repealing provisions of Act 656/2004"
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "§ 1 ods. 6 (and annex 10)",
+   "regulation_quote": "Vzor tlačiva žiadosti o zrušenie licencie na podnikanie v energetických odvetviach podľa § 8 ods. 3 zákona je uvedený v prílohe č. 10.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 6 ods. 6 of Act 70/1998",
+   "delegation_quote": "Podrobnosti o náležitostiach žiadosti o udelenie licencie na podnikanie v energetických odvetviach ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers only the particulars of an application for the grant of a licence. § 1 ods. 6 prescribes the form of an application to cancel a licence under § 8 ods. 3, and none of the enabling clauses of the act supplied covers that. The defence is that a form is a technical aid closely tied to licensing.",
+   "practical_consequence": "A licence holder could apply for cancellation in any written form meeting the statute; refusal for not using the form would lack a basis. Historical since the act was repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "§ 8 of Act 70/1998 (cancellation of licences) and Act 656/2004 were not supplied. The annex forms are download references, so the data they require could not be checked."
+}

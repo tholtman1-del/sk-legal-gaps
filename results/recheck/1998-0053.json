@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R003"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Act 488/2002 (not supplied) or later veterinary legislation may preserve, repeal or replace implementing decrees of Act 115/1995 in its transitional provisions.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Practically obsolete; should be expressly repealed.",
+   "human_checks": [
+    "Transitional and repealing provisions of Act 488/2002",
+    "Whether a later decree repealed Decree 53/1998"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "Bearing the cost of one's own qualification could be called a detail of the training, and an unsupplied section of Act 115/1995 might deal with costs. But a delegation on details of training does not authorise a new duty to pay the district office in an amount it sets itself (Art. 13(1)(a)).",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A candidate charged or excluded for non-payment could challenge it in administrative court with an Art. 144(2) referral; historical.",
+   "human_checks": [
+    "Whether the provisions of Act 115/1995 on inspectors regulate the costs of training",
+    "Whether administrative fee legislation covered the payments"
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only § 37 of Act 115/1995 was supplied, so the act's rules on inspectors' qualification, powers and certificates, which bear on §§ 3 and 8, could not be checked. Act 488/2002 was not supplied."
+}
