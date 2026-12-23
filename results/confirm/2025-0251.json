@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 25 ods. 5 covers details of performing state fire supervision, and that includes what the supervisory authority checks and against which criteria: § 5 is worded as verification ('sa preveruje'), and § 5 ods. 9 makes the water values apply only until lower needs are shown in later proceedings. In any case § 4 písm. k) of Act 314/2001 expressly lets the same ministry lay down fire-safety requirements for the design of buildings, and Slovak law has no express duty to cite. The defence is not complete because ods. 7, 8 and 10 read as minimum design parameters, which are more than a manner of supervision, and § 4 písm. k) is not cited.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "At most a formal defect. An applicant for siting a nuclear installation who received a negative opinion based on these values could argue that a supervision decree cannot set them, but would probably fail because § 4 písm. k) empowers the same ministry. No automatic invalidity.",
+   "human_checks": [
+    "Check that § 4 písm. k) reaches requirements applied at the siting stage, before the design of the building.",
+    "Check whether the procedure in § 5 (územné konanie o umiestnení) still has a basis under current construction law and § 25 ods. 1.",
+    "Check whether vyhláška 94/2004 or nuclear legislation already sets the same water and access values."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C012"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 1 ods. 1 písm. b) does not regulate the state budget as such. It names the sources of one support scheme and caps the national part at 200 % of the EU allocation; the money is still spent only within the budget approved by law. National top-up is an ordinary element of implementing an EU emergency support measure in agriculture (§ 2 ods. 1 písm. k)), and Act 280/2017 may give a further basis (not supplied). The defence is limited because § 2 ods. 2 of Act 19/2002 excludes the state budget from approximation regulations, and the opening formula relies on that Act only, while the provision commits national funds beyond the EU money.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A farmer has no reason to challenge the payment. The point could arise only in an audit or in an abstract review by those entitled to bring one.",
+   "human_checks": [
+    "Check Implementing Regulation (EU) 2023/1343 for whether and how far national co-financing is permitted.",
+    "Check Act 280/2017 for a power to set national co-financing by government regulation.",
+    "Check how the national part was provided for in the state budget."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C012"
+ }
+}

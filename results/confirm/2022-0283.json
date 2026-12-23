@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "§ 52 ods. 7 delegates details about selected radio equipment, and § 52 ods. 6 already says which devices are selected. § 1 ods. 1 and 2 of the decree only describe the technical nature and parts of such a device. The sentence stands in a decree whose subject is the equipment listed in the Act, and it must be read with § 52 ods. 6. No duty attaches to the decree's description: the certificate requirement in § 52 ods. 1 refers to the statutory category. A conforming reading is straightforward, so there is at most imprecise drafting.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "None expected: the duty to hold a certificate follows the list in § 52 ods. 6.",
+   "human_checks": [
+    "Check that no penalty or other provision applies the decree's description independently of § 52 ods. 6."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C012"
+ }
+}
