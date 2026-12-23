@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the model application form in annex 1 ('Vzor 01'), which is not contained in the prompt (only the placeholder 'Prevziať prílohu'). The rest, both annexes included, was read in full. No gap reported. § 5 of act 136/2000, which the delegation refers to, was not supplied, so two points are unsettled: whether it covers the range of products subject to certification (§ 1 ods. 1, including soil improvers and growing substrates), and whether it supports the documents demanded in annex 1 from named institutions (health safety, flammability and bee-harm tests), which the ministry could not require on its own if the act did not provide for them.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R030"
+ }
+}

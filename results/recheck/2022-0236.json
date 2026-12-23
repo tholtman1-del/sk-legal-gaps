@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 6 ods. 5 písm. d)",
+   "regulation_quote": "údaje, ktoré musí obsahovať žiadosť o výpis z registra trestov45) žiadateľa, všetkých členov jeho štatutárneho orgánu a všetkých osôb, ktoré sú oprávnené konať v mene a na účet žiadateľa ako prijímateľa podpory, ak tieto údaje už nie sú platobnej agentúre poskytnuté",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 2 ods. 1 písm. k) of act 19/2002",
+   "delegation_quote": "Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia ... v oblasti ... k) pôdohospodárstva",
+   "uncited_basis_that_would_cover_it": "Act 280/2017 on support in agriculture, or act 330/2007 on the criminal record, if either authorises the paying agency to check the criminal record of these persons; neither is supplied.",
+   "explanation": "The eligibility condition in § 4 ods. 17 písm. d) concerns only a ban on receiving subsidies imposed on the applicant, yet the data needed for a criminal record extract are demanded of every member of the statutory body and every person authorised to act for the applicant. Processing criminal record data of natural persons interferes with privacy and personal data (Art. 19 and 22), which § 2 ods. 2 of act 19/2002 keeps out of approximation regulations.",
+   "practical_consequence": "Those persons must hand over identification data for a criminal record check as a condition of the applicant's payment, although no condition in the regulation turns on their record; they could object unless a statute provides for it.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Read in full, both annexes and footnotes included, in the consolidated version of 15 April 2025. The EU regulations listed in annex 2 and acts 280/2017, 330/2007 and 313/2009 were not supplied, so the eligibility conditions (§ 4 ods. 17), the deadlines for filing financial statements (§ 5 ods. 11, 12, 15, 16), the sums in annex 1 and the priority weights (§ 7) could not be checked against them; they were not reported.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R030"
+ }
+}

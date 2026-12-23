@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "The text supplied was read in full. NOT READ: the rows cut from the annex tables, marked 'TABUĽKA SKRÁTENÁ' (21 and 30 rows in annex 1, 22 rows in part A and 186 rows in part B of annex 2); they are not contained in the prompt. No gap found: the lists rest on § 68 ods. 7 and 8 of act 287/1994, and the declaration of national natural monuments also on § 18 ods. 2 with § 19 ods. 4 (not cited as a power in its own right). The decree was issued in September 1996, apparently after the one-year period set in § 68 ods. 7 and 8 (the act's commencement date is not stated in the material); this is treated as an instructive time limit that did not extinguish the power. Whether the listed sites were in fact protected under earlier rules could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R029"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 60b ods. 13",
+   "regulation_quote": "Úrad nezodpovedá za výsledok služby sledovanie zmien v prípade nepresne uvedeného vyhľadávacieho kritéria v objednávke ani za priradenie údajov k osobe, pri ktorej nebolo vyhľadávacím kritériom rodné číslo fyzickej osoby alebo identifikačné číslo organizácie",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 80 ods. 1 písm. g) of act 162/1995",
+   "delegation_quote": "Úrad ustanoví všeobecne záväzným právnym predpisom podrobnosti o ... g) vyhotovovaní potvrdených výpisov alebo kópií a identifikácií parciel (verejných listín), vyhotovovaní odpisov a kópií z katastrálneho operátu, ktoré nie sú verejnými listinami, ako aj poskytovaní iných údajov,",
+   "uncited_basis_that_would_cover_it": "A liability clause in act 162/1995 (for example § 69) or in the act on liability for damage caused by the exercise of public authority; none is supplied.",
+   "explanation": "A power to lay down details on providing data does not cover excluding the office's liability. Liability of a public authority and its limits are matters for statute. The only statutory exclusion shown (§ 68 ods. 5) concerns damage from a third party's processing of cadastre data.",
+   "practical_consequence": "A user harmed by wrong monitoring output could be met with the decree's disclaimer; a court would not be bound by it (Art. 144 ods. 2). Part of the clause only restates that the service follows the criteria the user entered.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 61 ods. 1 druhá veta",
+   "regulation_quote": "Na vyhotovenie kópie z katastrálneho operátu v elektronickej podobe sa nevzťahuje osobitný predpis.1e)",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 80 ods. 1 písm. g) of act 162/1995",
+   "delegation_quote": "Úrad ustanoví všeobecne záväzným právnym predpisom podrobnosti o ... g) vyhotovovaní potvrdených výpisov alebo kópií a identifikácií parciel (verejných listín), vyhotovovaní odpisov a kópií z katastrálneho operátu, ktoré nie sú verejnými listinami, ako aj poskytovaní iných údajov,",
+   "uncited_basis_that_would_cover_it": "An exception in act 305/2013 itself or in act 162/1995; neither text is supplied.",
+   "explanation": "Footnote 1e is act 305/2013 on e-Government. A ministry-level decree purports to switch off that act for electronic copies, which a power to regulate details of making copies does not allow; only a statute can exclude another statute.",
+   "practical_consequence": "Informative electronic copies are issued without the authorisation and formal requirements of act 305/2013; a recipient could dispute whether the decree can dispense with them.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: 16 rows cut from the table in annex 2 and 4 rows cut from the table in annex 3 ('TABUĽKA SKRÁTENÁ'; not contained in the prompt). The rest of the prompt was read in full. The act is supplied only as its enabling provisions, so these could not be checked against it: the owners' duty and 30-day deadline to mark boundary points (§ 46 ods. 1 a 2; possibly § 19 of the act), the limit to internal use and the source clause for data supplied under contract (§ 60 ods. 9; § 69 ods. 11), the conditions for disclosing price data (§ 60 ods. 6), the change-monitoring service and its free provision to listed bodies (§ 60b) and the recording of property prices (§ 13a). Several provisions still name the abolished katastrálny úrad (§ 39, § 40), a drafting matter not reported.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R030"
+ }
+}

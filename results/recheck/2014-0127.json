@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: 120 rows cut from the annex table ('TABUĽKA SKRÁTENÁ'; not contained in the prompt, which shows rows 1–23 only). The rest was read in full. No gap found in what was read: the decree fixes the diseases, examination frequency and providers, which is what the delegation asks for, and § 1 ods. 2 only identifies the providers by specialisation. The automatic check BASIS_NO_LONGER_ENABLING appears to be a false positive: the clause once numbered § 6 ods. 12 of act 581/2004 appears word for word as § 6 ods. 5 in the version of 1 November 2026. Whether that later renumbering left the insurer's inclusion procedure or the decree affected was not otherwise examined.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R030"
+ }
+}
