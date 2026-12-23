@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 9 písm. e), g) a h)",
+   "regulation_quote": "g) môže poskytnúť informácie o odrodách získané počas konania o registráciu len žiadateľovi o registráciu, žiadateľovi o predĺženie doby registrácie odrody a ich splnomocnenému zástupcovi",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z., limited by § 2 ods. 2",
+   "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "Act 211/2000 Z. z. (trade secret and confidentiality exceptions), or a confidentiality clause in Act 597/2006 Z. z., could cover part of this; neither is supplied.",
+   "explanation": "A government approximation regulation restricts who may receive information held by a public authority: information obtained in the registration procedure may go only to the applicant and its representative, information received from member states or the Commission is declared confidential (písm. e), and some test results are not to be published (písm. h). Under Art. 26 ods. 4 of the Constitution the right to information may be limited only by statute, and § 2 ods. 2 of Act 19/2002 keeps such limits outside approximation regulations.",
+   "practical_consequence": "The testing institute can rely on § 9 to refuse a request under the free-access-to-information act for data on registered or refused varieties, including from competitors, growers or the public, without a statutory ground.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Consolidated text read to the end, but several tables in prílohy č. 1 to 3 are truncated in the supplied text (marked TABUĽKA SKRÁTENÁ) and were not reviewed. The payment duties (§ 3 ods. 7 písm. e), § 4 ods. 5 'poplatky') and the duties to supply material free of charge and to maintain the variety may rest on Act 597/2006, Act 145/1995 on administrative fees or Act 202/2009, none of which is supplied; they were not flagged, also because Art. 13 ods. 1 písm. c) of the Constitution allows duties in regulations under Art. 120 ods. 2. Directives 2002/53/ES and 2002/55/ES are not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R022"
+ }
+}
