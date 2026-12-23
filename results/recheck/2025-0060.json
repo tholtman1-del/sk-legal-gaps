@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The Office runs the information system in which these acts are created and stored, so § 39 ods. 1 písm. c) of Act 200/2022 (structure and operation of the system) and the uncited písm. e) (templates of forms used by the system) could be read to let it standardise their data fields. § 83 písm. b) of Act 25/2025 covers construction documentation, whose documentary part may include the statements and clauses, and much of §§ 8 to 22 may only repeat what the Building Act and § 47 of the Administrative Procedure Code already require. This does not hold for the whole. §§ 8 to 22 set the mandatory content of administrative acts and statements. These are not submissions, which § 2 ods. 1 of the decree itself defines as filings to the authorities, and they are not form templates. A power over the operation of a system does not extend to what a decision must contain, and none of the supplied clauses in § 83 or § 39 ods. 1 covers it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Building offices, affected bodies and network operators follow these content lists, and a party could argue in an appeal or administrative action about a requirement that comes only from the decree. A court would disapply such a requirement or refer it under Art. 144(2), and a petition under Art. 130 is possible; nothing lapses automatically. Where the Building Act or the Administrative Procedure Code requires the same element, the decision is unaffected, so the practical harm is low.",
+   "human_checks": [
+    "Compare each item in §§ 8 to 22, especially § 10 písm. b) to d), § 16 písm. j) and § 17 písm. e), with the Building Act provisions on the same act.",
+    "Check whether any provision of Act 25/2025 outside § 83 delegates the content of these acts to the Office.",
+    "Check the definition of construction documentation and its documentary part in Act 25/2025."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The 24 annexes (form templates, content of documentation, file naming) are only links and were not reviewed. The substantive provisions of Act 25/2025 and §§ 24, 24a and 24b of Act 200/2022 are not supplied, so it cannot be settled which items in §§ 8 to 22 merely repeat statutory requirements, or whether the 15-day notification duty in § 16 písm. j) and § 17 písm. e) has its own statutory source.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R007"
+ }
+}

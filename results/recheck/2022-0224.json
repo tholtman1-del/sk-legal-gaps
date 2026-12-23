@@ -1,0 +1,45 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The current wording of § 32 ods. 1 (version of 1 October 2024) pays the social scholarship \"v období školského vyučovania\" only; the words \"a v období školských prázdnin\" have been removed. This matches § 149 ods. 2 of Act 245/2008 as supplied, so the current text no longer conflicts with the statute. The finding is accurate only for the original wording, which did extend payment to school holidays against § 149 ods. 2 as then in force.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "No continuing defect. The original wording could matter only for payments for holiday periods made between 1 July 2022 and the amendment; recipients relied on a published decree and recovery from them is unlikely.",
+   "human_checks": [
+    "Identify the amending decree and the date from which the holiday wording was removed.",
+    "Check whether § 149 ods. 2 was amended in the meantime to allow or forbid payment during holidays, which would change the assessment of either wording.",
+    "Check whether any financial control questioned holiday payments made under the original wording."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The extraordinary scholarship is discretionary (§ 149 ods. 1 \"možno poskytnúť\"), is decided by the director (§ 149 ods. 6) and is paid only from donations to the school. The ministry has set the binding minimum conditions itself (overall result \"prospel\" and average up to 1,50) and leaves schools only to narrow the circle of recipients according to local conditions, which a director exercising discretion would do anyway. Against this, § 149 ods. 10 entrusts the criteria to a generally binding regulation of the ministry, the decree passes part of that task to each school without any limit, and no authority to sub-delegate is shown.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A refused pupil could argue that a school-made criterion has no basis, and a court could disregard point c) or refer it under Art. 144(2). The stakes are limited: a discretionary benefit from donations. The school's criteria must in any event respect equal treatment under the act.",
+   "human_checks": [
+    "Check whether another provision of Act 245/2008 or of the law on school self-government lets schools set scholarship criteria.",
+    "Check how schools publish and apply these additional criteria.",
+    "Check the Constitutional Court's approach to sub-delegation of criteria to individual institutions."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 149 ods. 10 lets the decree determine \"druhoch štipendií\", and the source of funding can be seen as part of what distinguishes the two kinds. The statement that the social scholarship comes from the state budget probably only restates school financing legislation that is not supplied. Limiting the extraordinary scholarship and non-cash benefits to donations protects the public budget. Against this, financing is not among the listed subjects of the delegation, and confining two benefits to donations restricts what a school or founder may do with other resources, without a basis in § 149 as shown.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A founder or school wishing to fund extraordinary scholarships or non-cash benefits from other own resources could argue that the restriction goes beyond the delegation; in practice it would arise in financial control. A court could disapply the clause. A petition by a pupil is unlikely.",
+   "human_checks": [
+    "Check Act 597/2003 on school financing or its successor for provisions on the funding of pupils' scholarships.",
+    "Check whether budgetary rules already restrict the use of other school resources for scholarships."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The act is supplied only in the cited provisions and enabling clauses (version of 1 June 2022). Table rows of annex 2 are shortened in the prompt. The current wording is given only for § 32 ods. 1. It cannot be settled from the material whether §§ 6 ods. 2 (no external study in certain schools), 7 ods. 5 (two years in one school year only once) and 19 ods. 3 (unified final-exam assignments set by chambers in fields listed on the ministry's website) restate or are covered by substantive provisions of the act or of the vocational education act; they were not raised as findings for that reason.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R007"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A noise protection zone is declared by an individual decision under the Building Act (footnote 6, § 32 of Act 50/1976), in which the conditions for that territory are set, typically after a binding opinion of the health authority. § 4 ods. 2 can be read as a referring rule that leaves such site-specific conditions where the legislation on the zone and on binding opinions puts them, and so as a detail of which permissible values apply where (§ 62 písm. m)). Against this, the decree itself says the values in the opinion \"platia\" and gives no criteria, ceiling or floor, although the delegation asks the ministry to set the details of permissible values in a generally binding regulation. The substantive provisions of Act 355/2007 on the regional office's binding opinions are not supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A resident or operator in a protective zone could challenge a decision applying individually fixed values and argue that they have no general basis; a court could disapply § 4 ods. 2 and apply the table values, or refer it under Art. 144(2). The outcome depends on what Act 355/2007 and the Building Act say about conditions in such zones.",
+   "human_checks": [
+    "Read the provisions of Act 355/2007 on binding opinions of regional public health offices and on noise (including §§ 13 and 27) for a power to fix limits in protective zones.",
+    "Read the Building Act rules on protective zones (§ 32 and following of Act 50/1976) and the current building legislation.",
+    "Check how values in existing noise protection zones, for instance around airports, have actually been set."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence is part of the definition of the permissible value itself: where air routes are fixed under aviation rules, the limit for the agreed territory may be 5 dB higher, subject to a permit of the health authority. The excess is capped, tied to a stated precondition and limited to two area categories, which is a detail of permissible values. The act may also give the health authority power to permit excess noise; its § 27, to which footnote 12 refers in another context, is not supplied. Against this, creating a discretionary power for a state authority goes beyond setting values, and Art. 2 ods. 2 of the Constitution requires a statutory competence; no criteria or procedure are given.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Residents under the flight paths could attack a permit issued on this basis in administrative court proceedings, with a possible referral under Art. 144(2). If the act itself provides for permits to exceed noise limits, the sentence would be valid as a restatement or at most miscited.",
+   "human_checks": [
+    "Read § 27 and the competence provisions of Act 355/2007, as in force in 2007 and today, for a power to permit exceeding noise limits.",
+    "Check EU rules on noise-related operating restrictions at airports and their transposition.",
+    "Check whether any permit under point 1.6 has been issued."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The substantive provisions of Act 355/2007 and the Building Act are not supplied. Formulas in § 2 are lost in the text. Point 1.9 of the annex (siting of new buildings in areas over the limit on the opinion of a health authority) raises a similar question of fit with the delegation; it was not raised as a new finding because it can be read as a condition on which values apply.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R007"
+ }
+}

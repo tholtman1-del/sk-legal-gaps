@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The sentence enforces the efficiency requirement of § 3 ods. 1, which transposes Directive 78/170/EEC: a source that fails the check may not simply go into permanent operation, and the ministry's decision is a safety valve that softens an outright ban. § 2 ods. 1 písm. h) of Act 19/2002 covers technical regulations, and Act 264/1999 on technical requirements (cited in footnote 3, not supplied) might give the ministry related powers. Against this, no supplied provision confers such a decision-making power, the regulation sets no criteria or procedure, state bodies may act only as statute provides (Art. 2 ods. 2), and § 2 ods. 2 of Act 19/2002 keeps matters reserved to statute out of approximation regulations. Transposing the directive does not require this particular power as far as the material shows.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "An operator refused permanent operation could challenge the ministry's decision in administrative court and argue that no statute confers the power; the court could disapply the sentence or refer it under Art. 144(2). No automatic nullity. Few cases are likely.",
+   "human_checks": [
+    "Check Act 264/1999 and the energy and building legislation for a statutory power of the ministry to decide on putting non-compliant heat sources into operation.",
+    "Check the text of Directive 78/170/EEC as amended for what it requires, and whether it was repealed.",
+    "Check whether the regulation was later amended or superseded and whether the ministry has ever issued such a decision."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Directive 78/170/EEC, Act 264/1999 and Government Regulation 433/2000 are not supplied. § 3 ods. 8 reserves the efficiency check to a contributory organisation of the ministry; whether this exclusive designation is compatible with § 2 ods. 2 of Act 19/2002 and Art. 35 of the Constitution depends on the statutes on authorised persons and was not raised as a finding.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R007"
+ }
+}
