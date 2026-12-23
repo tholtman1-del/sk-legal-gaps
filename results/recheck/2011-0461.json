@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R028"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "The maps replaced by points 64 to 66 are not reproduced in the supplied text, and neither the original regulation declaring the binding part of KURS 2001 nor the government-approved documentation was supplied, so it cannot be checked that the declared changes match what was approved. Act 50/1976 was repealed by Act 200/2022 (not supplied); according to the supplied automatic check, § 40b of that Act continues to apply the binding parts, which could not be verified here."
+}

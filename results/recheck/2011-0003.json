@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R028"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 2 ods. 1 a 2",
+   "regulation_quote": "ak tak určí obvodný úrad životného prostredia",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 zákona č. 543/2002 Z. z.",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the Ministry to lay down, by generally binding regulation, the activities and their territorial and temporal restriction. The decree names the activities and date windows but makes the restriction apply only if, and where, the district environment office so determines each year (or later on new facts). The decree states no legal form, procedure or publication for that determination and only the vague territorial criterion 'near a nest'.",
+   "practical_consequence": "A forest owner or manager bound by a district office determination could argue that the prohibition under § 26 ods. 5 was not laid down by the Ministry as the statute requires and that the office's determination lacks a statutory power and form.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The annex table of boundary coordinates is shortened in the supplied text (689 rows omitted), so the boundary description, coordinates and area could not be checked against each other. The government-approved list of bird areas was not supplied, so it cannot be verified that the species and territory match it. Section 68 powers of the district environment office are only partly shown; whether another provision of Act 543/2002 lets it determine such restrictions cannot be settled."
+}
