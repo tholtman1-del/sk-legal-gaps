@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R044"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: 5 rows cut from the building-system table in príloha č. 2 písm. c) (marked TABUĽKA SKRÁTENÁ). NOT READ: the formulas in § 3 ods. 4–6, which are not reproduced in the prompt. All other supplied text was read. The fixed cost amounts and their yearly indexation (§ 7 ods. 2 and 3, príloha č. 3) were treated as within „rozsah ekonomicky oprávnených nákladov“ in § 25 ods. 5 (now ods. 6) of Act 657/2004; a narrower reading of „rozsah“ (which cost items, not how much) is arguable but was not reported."
+}
