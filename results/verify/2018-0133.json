@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The supplied § 40 ods. 4 písm. b) of Act 106/2018 (version 20261201) expressly obliges issuing authorities and persons to protect the blank certificate forms against destruction, damage, loss, theft or misuse 'v rozsahu ustanovenom vykonávacím právnym predpisom podľa § 136 ods. 3 písm. c)'. § 7 ods. 8, which begins 'Na účely ochrany tlačív ... pred zničením, poškodením, stratou, odcudzením alebo zneužitím', sets exactly that extent. The duty and the delegation are both in the Act.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No gap: a sanctioned issuer could not argue that the storage requirements lack a statutory basis.",
+   "human_checks": [
+    "Confirm that § 40 ods. 4 písm. b) read the same way when § 7 ods. 8 was adopted (2018 or by amendment)."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 42 ods. 4 písm. b) already obliges permit holders to keep separate records of production and handling, and § 42 ods. 3 lets the ministry set further conditions in the individual permit; § 7 ods. 7 could be read as merely specifying that duty. But § 42 contains no reference to an implementing regulation, and § 136 ods. 3 písm. c) delegates only 'v tomto rozsahu' with items 6 and 7 tied to § 40 ods. 4, which concerns issuers, not manufacturers. The individual-permit power does not authorise a generally binding rule, so the extension of the record book and ten-year retention to manufacturers lacks a delegation.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Only authorised manufacturers of the blank forms are affected. In a permit-withdrawal or supervision case they could argue that the decree's specific record and retention duties bind them only if included in the permit; a court could disregard § 7 ods. 7 or refer it (Art. 144(2)). The statutory duty under § 42 ods. 4 písm. b) is unaffected.",
+   "human_checks": [
+    "Check whether permits under § 42 ods. 3 already impose the same duties.",
+    "Check whether any other provision of Act 106/2018 or another statute (archiving rules) imposes the ten-year retention.",
+    "Check whether an amendment has since added a delegation referring to § 42."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V062"
+ }
+}

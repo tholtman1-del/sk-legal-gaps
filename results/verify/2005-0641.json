@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The regulation on balance opens a market: it transposes Directive 96/67/EC (Príloha č. 2, § 9), which itself provides the option of limiting providers of the selected categories to no fewer than two, and Art. 35 ods. 2 rights are already exercised here only under a statutory permit regime (the supplied § 45 ods. 3 of Act 143/1998, 2026 version, lets the authority set the scope and conditions). Capacity limits on shared airport infrastructure are a condition of access rather than a new restriction of a previously free activity. The defence is not complete, because § 2 ods. 2 of Act 19/2002 keeps limits of fundamental rights out of approximation regulations and no supplied statute authorises the cap or the tender itself.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "An excluded handler or self-handling airline could challenge the refusal and seek a referral under Art. 144(2); the outcome is uncertain, and EU law would in any case support a cap that respects the Directive's conditions. Relevant only at airports above the traffic thresholds.",
+   "human_checks": [
+    "Check the text of Act 143/1998 and Act 136/2004 as in force on 1 January 2006 for any statutory basis for limiting ground handlers.",
+    "Verify the cap and tender rules against Directive 96/67/EC (not supplied).",
+    "Check Constitutional Court case law on approximation regulations and Art. 35 after accession, and whether Act 19/2002 could still support a regulation issued in December 2005.",
+    "Check whether any Slovak airport has reached the thresholds in § 3 ods. 1 and § 5 ods. 1."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V062"
+ }
+}

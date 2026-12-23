@@ -1,0 +1,33 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The two sentences of § 91 must be read together: the Ministry 'môže' exempt, but the Government determines the circle of subjects and the detailed conditions of the exemption, so a regulation under which a subject meeting those conditions is exempt can be read as fixing the conditions under which the statutory power is exercised, and giving equal and predictable treatment instead of case-by-case grace. The text of § 91 nevertheless allocates the act of exempting to the Ministry, and 'sa oslobodzuje' removes that discretion; neither Art. 120(1) nor the other clauses of Act 511/1992 supplied answer this.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Historical only. A surviving dispute over the 1998 cohort's tax periods is the only setting; a court could refer the provision under Art. 144(2), but acquired rights of taxpayers who relied on the holiday make any retrospective disadvantage very unlikely.",
+   "human_checks": [
+    "Check the legislative history and wording of § 91 of Act 511/1992 at 1 July 1998, and whether the Ministry in practice issued individual decisions.",
+    "Check whether § 40k of Act 286/1992 (cited in footnote 6, not supplied) provides a statutory exemption or other basis.",
+    "Check case law on exemptions granted directly by government regulation under § 91.",
+    "Confirm why the regulation is shown as in force although § 91 was repealed, and whether any open tax period remains."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The first sentence of § 91 gives the power to exempt to the Ministry itself, so letting the Ministry of Finance settle disputed cases about whether the conditions are met largely restates its statutory role over the exemption; § 4 can also be read as the Ministry giving a unifying position on application, without replacing the tax office's assessment or judicial review. It remains doubtful because the clause delegated to the Government covers only the circle of subjects and conditions, not a dispute-resolution competence in tax proceedings, and it sits uneasily with the finding that the regulation grants exemption automatically.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Historical only. An affected company could at most argue that the Ministry had no power to decide its entitlement with binding effect outside the procedure of Act 511/1992; a court could disregard § 4 while the rest of the regulation stands.",
+   "human_checks": [
+    "Check whether another statute (competence act, Act 511/1992 appeal and supervision rules) gave the Ministry power to decide such disputes.",
+    "Check whether § 4 was ever applied as a binding individual decision competence.",
+    "Check the relation between this finding and finding 0: the answer to whether the Ministry keeps the decision power under § 91 governs both."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V062"
+ }
+}

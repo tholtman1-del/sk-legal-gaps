@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 37 ods. 12 covers details 'o udeľovaní licencií', and the Act plainly contemplates fixed-term, extendable licences with conditions for keeping them (§ 37 ods. 8 písm. d) and e); § 37 ods. 5 písm. a) mentions 'predĺženie udelenej licencie'), so setting a uniform first term and renewal ceiling structures the Ministry's own discretion; § 56 ods. 3 (implementation of international treaties and standards) is a possible uncited support. The weaker part is renewal on quality and user-interest criteria that § 37 does not contain, which go beyond procedural detail; the defence that they are only further conditions of the kind § 37 ods. 8 písm. e) allows in the individual decision is arguable, not decisive.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A carrier refused renewal or limited to one year could contest the decision in the administrative courts, which could refer § 6 under Art. 144(2); there is no automatic nullity. Current relevance is likely small if directly applicable EU licensing law now governs the carrier concerned.",
+   "human_checks": [
+    "Check the version of § 37 and § 56 of Act 143/1998 in force on 1 July 2002 and later amendments.",
+    "Check whether the one-year and five-year terms and renewal criteria implement an EU or international instrument (e.g. Regulation (EEC) No 2407/92 approximation; not supplied).",
+    "Check the extent to which Regulation (EC) No 1008/2008 has displaced § 6, and which carriers remain under national licensing.",
+    "Check Constitutional Court case law on time limits for business authorisations set by decree."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V062"
+ }
+}
