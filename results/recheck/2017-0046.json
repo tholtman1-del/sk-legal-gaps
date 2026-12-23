@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "No candidate findings; no gap. The whole text was read; fixing the start and end of summer time for 2017 to 2021 matches the authorisation in § 1 of Act 54/1946. Directive 2000/84/ES was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R047"
+ }
+}
