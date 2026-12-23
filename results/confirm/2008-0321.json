@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 53 ods. 10 leaves the director to set the 'výšku úhrady za vykonanie štátnych jazykových skúšok', and the director still does so: čl. 8 bod 18 only apportions that amount for a repetition of one part, which is not a new full examination, and protects the candidate from paying twice in full. § 10 ods. 8 ('určenú úhradu') can be read with it as referring to the fee so determined. The difficulty is that § 53 ods. 11 gives the ministry no power over payments, and the fixed half prevents the director from pricing a repetition differently.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "A school wishing to charge a different repetition fee, or a candidate charged otherwise than half, could dispute the rule; a court could decline to apply it (Art. 144 ods. 1). The sums are small and there is no automatic nullity.",
+   "human_checks": [
+    "Check whether later amendments of § 53 of Act 245/2008 changed who sets the examination fee or added a delegation on repetition.",
+    "Check school practice and any founder rules on repetition fees."
+   ]
+  }
+ ]
+}

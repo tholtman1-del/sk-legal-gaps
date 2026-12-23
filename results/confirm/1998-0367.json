@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C001"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 1 ods. 6 only says where a specimen form for the cancellation application under § 8 ods. 3 is found ('Vzor tlačiva … je uvedený v prílohe č. 10'). It does not say the holder must use it and creates no condition for cancellation, so it can be read as a non-binding technical aid attached to licensing. The difficulty: § 6 ods. 6 reaches only 'náležitosti žiadosti o udelenie licencie', no other supplied clause covers cancellation applications, and in a binding decree a prescribed form is readily read as mandatory.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "At most the form is a non-binding specimen; an application for cancellation meeting the statute could not be refused for not using it. Historical: Act 70/1998 was repealed from 2005-01-01. No automatic nullity.",
+   "human_checks": [
+    "Read § 8 ods. 3 of Act 70/1998 (not supplied) for any delegation or content requirements for cancellation applications.",
+    "Check the annex 10 form for any mandatory language or required particulars or attachments."
+   ]
+  }
+ ]
+}
