@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 18 ods. 1",
+   "regulation_quote": "Najmenšia možná veľkosť oblasti ohrozenia jadrového zariadenia podľa § 2 písm. f) prvého a piateho bodu zákona žiadateľa o vydanie povolenia podľa § 5 ods. 3 písm. a), b) a o) zákona je kruh s polomerom 5 km od uvažovaného stredu jadrového zariadenia",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 28 ods. 26 of act 541/2004 (previously § 28 ods. 21)",
+   "delegation_quote": "podrobnosti o náležitostiach podkladov potrebných k žiadosti o schválenie veľkosti oblasti ohrozenia, veľkosti spoločnej oblasti ohrozenia vrátane termínu predloženia žiadosti",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "On the size of the emergency planning zone the delegation covers only the documents supporting the application and the time for filing it. § 18 ods. 1 sets a substantive minimum (a circle of 5 km radius) that binds the applicant and the úrad's approval under § 28 and thereby determines which municipalities fall into the zone. Defence: the delegation also covers 'podrobnosti o ... opatreniach, postupoch a činnostiach', and nuclear safety requirements for siting could be laid down under the § 23 delegations, although neither names the size of the zone and § 23 is not among the decree's cited bases.",
+   "practical_consequence": "An applicant who shows by analysis that a smaller zone is enough for a power reactor or the facility in the fifth point of § 2 písm. f) could challenge a refusal to approve it, arguing that the 5 km floor has no statutory basis.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annexes 2 and 4 do not appear in the supplied consolidated text (presumably repealed). Act 87/2018, Act 42/1994 and the decrees referred to in footnotes were not supplied, so consistency of §§ 13 to 16 with them was not checked. The § 17a ods. 4 cited by amending decree 310/2022 was not found in the supplied version of the Act; which provisions of this decree that amendment changed is not identified, so its basis could not be traced. § 22 ods. 4 does not mention the Interior Ministry statement required by § 28 ods. 16 of the Act; this is an omission, not treated as a gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R032"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "Príloha č. 2 bod 3 písm. c) (osobitné podmienky pre osivo repy, zóny bez výskytu rizománie)",
+   "regulation_quote": "Osivo repy sa nesmie introdukovať do oblastí známych ako „zóny bez výskytu rhizomanie“, ak hmotnostné percento inertného materiálu neprekračuje 0,5.",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 2 ods. 1 písm. k) of act 19/2002",
+   "delegation_quote": "Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "On its face the condition is inverted: it bars from rhizomania-free zones exactly the seed with little inert matter (not above 0,5 %) and leaves seed with more inert matter unrestricted. The rest of point 3 písm. b) treats inert matter as a defect to be capped (1,0 % and 0,5 %), so the evident intent was to bar seed exceeding 0,5 %. An approximation regulation that states the opposite of the protective condition cannot be a faithful transposition. The directive itself was not supplied, so this rests on the internal logic of the text. It is a transposition or drafting error rather than a lack of delegation.",
+   "practical_consequence": "A supplier or grower could rely on the wording, or be sanctioned under it for supplying compliant seed; the control institute would have no ground in this text to stop seed with more inert matter from entering a disease-free zone. Courts would probably try a purposive or directive-conforming reading, but that cannot safely support a sanction against the literal text. It should be corrected by amendment.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Directive 2002/54/EC and Act 597/2006 (which governs seed marketing, supervision and sanctions) were not supplied, so the transposition could not be compared with the source and it cannot be checked whether duties such as sending the multiplication contract (§ 2 písm. a) tretí bod) or the resale ban (§ 6 ods. 8) duplicate or conflict with that Act. Whether any 'rhizomania-free zone' exists in or affects Slovakia today was not checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R031"
+ }
+}

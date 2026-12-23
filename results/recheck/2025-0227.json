@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 8 (prechodné ustanovenie o zmluvách podľa § 19 ods. 2 zákona)",
+   "regulation_quote": "Zmluva podľa § 19 ods. 2 zákona uzatvorená do 31. augusta 2025 ostáva v platnosti najneskôr do doby pôvodne v nej dohodnutej; túto dobu nemožno po 31. auguste 2025 predĺžiť, ak už uzatvorená zmluva nie je v súlade s bezpečnostnými opatreniami podľa § 3 až 7.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 32 ods. 1 písm. b) of act 69/2018",
+   "delegation_quote": "obsah bezpečnostných opatrení, obsah a štruktúru bezpečnostnej dokumentácie a rozsah všeobecných bezpečnostných opatrení (§ 20)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers what security measures and documentation contain. § 8 instead rules on how long existing private-law contracts between operators and third parties stay in force ('najneskôr do doby pôvodne v nej dohodnutej') and forbids the parties to extend them. That limits contractual freedom and the duration of rights under existing contracts, which needs a statutory basis (Art. 13 ods. 1 and 2). Defence: it is a transitional rule tied to the new content requirements of § 7 ods. 2, and it expressly leaves § 34b ods. 5 of the Act untouched; if that or another statutory provision already imposes the same limit, § 8 merely restates it.",
+   "practical_consequence": "An operator or supplier wishing to extend a non-conforming contract could argue that the ban in the decree does not bind them; a court may disregard it (Art. 144 ods. 1), and the úrad would have difficulty basing a sanction on it. Petition to the Constitutional Court is open to those entitled under Art. 130.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: annex 1 (scope of security measures for the areas under § 20 ods. 2) is only a placeholder ('Prevziať prílohu') and is not in the supplied text; it is the main operative part and could not be reviewed. §§ 19, 20 and 34b of Act 69/2018 were not supplied, so it cannot be checked whether the Act already prescribes the contract content in § 7 ods. 2 or the limit in § 8. § 5 ods. 1 písm. c) makes operators with their own methodology map risk levels to the structure in a methodology published on the úrad's website; this incorporation of an unpromulgated document was not flagged because its basis in the Act could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R032"
+ }
+}

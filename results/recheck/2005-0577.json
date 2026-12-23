@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 7 (and § 8), vegetation (biological) and microbiological tests, incl. § 7 ods. 6",
+   "regulation_quote": "Žiadateľ o certifikáciu hnojiva poskytne kontrolnému ústavu na objektívne posúdenie kompletnú dokumentáciu o metódach a spôsobe testovania a vyhodnotenia výsledkov overovacích testov.",
+   "gap_type": "MISCITED_BASIS",
+   "closest_delegation": "§ 17 písm. b) of act 136/2000",
+   "delegation_quote": "typy hnojív, zloženie, balenie, označovanie, analytické metódy skúšania hnojív",
+   "uncited_basis_that_would_cover_it": "§ 17 písm. a) zákona č. 136/2000 Z. z. (podrobnosti o certifikácii hnojív a uznávaní výsledkov laboratórnych a vegetačných skúšok hnojív podľa § 5)",
+   "explanation": "The only cited clause delegates 'analytické metódy' of testing. The decree itself (§ 1 písm. c)) lists 'vegetačné (biologické) skúšky' separately from analytical methods, and § 7 ods. 6 puts a documentation duty on certification applicants. That matter belongs to the certification and test-recognition clause in § 17 písm. a), which the opening formula does not cite.",
+   "practical_consequence": "Formal defect only: an applicant for certification could raise it, but a court would very likely treat the provisions as covered by § 17 písm. a).",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Annexes 1 and 2 (types of fertilisers and quality values) are only placeholders ('Prevziať prílohu') and are not in the supplied text, so they could not be reviewed. Act 136/2000 is supplied only as §§ 2(5) and 17. It cannot be checked whether the Act's substantive provisions also cover limits for 'rizikové látky' and human pathogens (§ 3 ods. 3 and 4, príloha č. 4), which are not 'rizikové prvky' in the wording of § 17 písm. b). They were not flagged because 'zloženie' can reasonably carry contaminant limits. EU Regulation 2003/2003, cited for tolerances, sampling and methods, was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R031"
+ }
+}
