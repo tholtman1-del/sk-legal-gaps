@@ -4,17 +4,17 @@ The analysis read each regulation as originally published. This compares each ch
 
 | Verdict | unchanged | changed | gone | not located |
 |---|---|---|---|---|
-| CONFIRMED | 85 | 6 | 2 | 1 |
-| WEAKENED | 266 | 27 | 1 | 1 |
-| REBUTTED | 24 | 11 | 5 | 0 |
-| unverified | 15 | 2 | 1 | 0 |
+| CONFIRMED | 87 | 7 | 2 | 1 |
+| WEAKENED | 279 | 28 | 1 | 1 |
+| REBUTTED | 24 | 11 | 6 | 0 |
+| unverified | 0 | 0 | 0 | 0 |
 
 ## gone (9)
 
 | Regulation | Provision | Verdict | Compared with |
 |---|---|---|---|
 | 31/1993 | § 10 druhá veta | REBUTTED | 20260817 |
-| 41/2002 | § 4 ods. 1 | unverified | 20040501 |
+| 41/2002 | § 4 ods. 1 | REBUTTED | 20040501 |
 | 278/2003 | § 20 ods. 5 | REBUTTED | 20040501 |
 | 755/2004 | § 1 ods. 5 | REBUTTED | 20240309 |
 | 755/2004 | § 14 ods. 2 | REBUTTED | 20240309 |
@@ -34,7 +34,7 @@ The analysis read each regulation as originally published. This compares each ch
 | 42/2002 | Whole regulation (§§ 1 to 5) | WEAKENED | 20070501 |
 | 121/2002 | § 10 | REBUTTED | 20150901 |
 | 121/2002 | § 12 ods. 2 | WEAKENED | 20150901 |
-| 124/2003 | § 2 ods. 6 with príloha č. 1 (I. and II. kategória, water supply and sewerage) | unverified | 20030415 |
+| 124/2003 | § 2 ods. 6 with príloha č. 1 (I. and II. kategória, water supply and sewerage) | CONFIRMED | 20030415 |
 | 280/2003 | § 14 ods. 7 a 8 | WEAKENED | 20160101 |
 | 397/2003 | Príloha č. 2, vysvetlivky k formuláru, bod 6 (second sentence) | WEAKENED | 20140101 |
 | 110/2005 | § 11 ods. 3 | REBUTTED | 20250801 |
@@ -67,7 +67,7 @@ The analysis read each regulation as originally published. This compares each ch
 | 207/2023 | § 7 ods. 7 až 11 | WEAKENED | 20260701 |
 | 207/2023 | § 26 ods. 1 a 5 | REBUTTED | 20260701 |
 | 207/2023 | § 52 ods. 1 a 2, § 53 ods. 1 a 8, § 54 ods. 1 | WEAKENED | 20260701 |
-| 207/2023 | Príloha č. 1, úvodná časť ods. 6 (obchodné podmienky rámcovej distribučnej zmluvy) | unverified | 20260701 |
+| 207/2023 | Príloha č. 1, úvodná časť ods. 6 (obchodné podmienky rámcovej distribučnej zmluvy) | WEAKENED | 20260701 |
 | 425/2023 | § 1 ods. 7 | WEAKENED | 20260101 |
 | 154/2024 | § 31 ods. 5 | REBUTTED | 20260701 |
 | 154/2024 | § 8 ods. 2, 7 a 9 (with príloha č. 3 a č. 4) | CONFIRMED | 20260701 |

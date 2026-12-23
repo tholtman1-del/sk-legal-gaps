@@ -234,7 +234,7 @@
   "id": "366/1998",
   "index": 3,
   "provision": "§ 1 ods. 2",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "19981201"
@@ -252,7 +252,7 @@
   "id": "367/1998",
   "index": 1,
   "provision": "§ 1 ods. 6 (and annex 10)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "19981201"
@@ -396,7 +396,7 @@
   "id": "41/2002",
   "index": 1,
   "provision": "§ 13 ods. 3",
-  "verdict": "unverified",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20040501"
@@ -405,7 +405,7 @@
   "id": "41/2002",
   "index": 2,
   "provision": "§ 6 ods. 4 písm. a)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20040501"
@@ -414,7 +414,7 @@
   "id": "41/2002",
   "index": 3,
   "provision": "§ 4 ods. 1",
-  "verdict": "unverified",
+  "verdict": "REBUTTED",
   "status": "gone",
   "differing": [
    "paragraf-4.odsek-1"
@@ -593,7 +593,7 @@
   "id": "124/2003",
   "index": 1,
   "provision": "§ 2 ods. 6 with príloha č. 1 (I. and II. kategória, water supply and sewerage)",
-  "verdict": "unverified",
+  "verdict": "CONFIRMED",
   "status": "changed",
   "differing": [
    "prilohy"
@@ -1048,7 +1048,7 @@
   "id": "507/2005",
   "index": 2,
   "provision": "whole decree (§ 1-7)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20051201"
@@ -1361,7 +1361,7 @@
   "id": "54/2007",
   "index": 1,
   "provision": "§ 15 ods. 3",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250601"
@@ -1412,7 +1412,7 @@
   "id": "206/2007",
   "index": 1,
   "provision": "§ 2 ods. 6",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20070901"
@@ -1700,7 +1700,7 @@
   "id": "321/2008",
   "index": 3,
   "provision": "Príloha (skúšobný poriadok), Spoločné ustanovenia, Čl. 8 bod 18",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20080901"
@@ -2367,7 +2367,7 @@
   "id": "13/2012",
   "index": 1,
   "provision": "§ 2",
-  "verdict": "unverified",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20120201"
@@ -2450,7 +2450,7 @@
   "id": "178/2012",
   "index": 2,
   "provision": "Príloha č. 1, footnote *** of the model document on receipt and release of game",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20120701"
@@ -2706,7 +2706,7 @@
   "id": "371/2015",
   "index": 1,
   "provision": "§ 53 ods. 1",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20260101"
@@ -3016,7 +3016,7 @@
   "id": "228/2018",
   "index": 2,
   "provision": "§ 5 ods. 13",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20260501"
@@ -3307,7 +3307,7 @@
   "id": "170/2021",
   "index": 7,
   "provision": "§ 22 ods. 7",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250101"
@@ -3316,7 +3316,7 @@
   "id": "170/2021",
   "index": 8,
   "provision": "§ 10 ods. 8 (handover duties)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250101"
@@ -3446,7 +3446,7 @@
   "id": "291/2022",
   "index": 1,
   "provision": "§ 3 ods. 5",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20220901"
@@ -3710,7 +3710,7 @@
   "id": "207/2023",
   "index": 5,
   "provision": "Príloha č. 1, úvodná časť ods. 6 (obchodné podmienky rámcovej distribučnej zmluvy)",
-  "verdict": "unverified",
+  "verdict": "WEAKENED",
   "status": "changed",
   "differing": [
    "prilohy"
