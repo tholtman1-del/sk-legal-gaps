@@ -23,3 +23,13 @@ def test_report_takes_recheck_verdicts_and_new_findings(tmp_path):
         (tmp_path / stage / "2000-0001.json").write_text(json.dumps(obj), encoding="utf-8")
     got = {r["finding"]["provision"]: r["verdict"] for r in report.collect(tmp_path)}
     assert got == {"§ 1": "REBUTTED", "§ 2": None}
+
+
+def test_report_applies_confirm_verdicts_to_the_added_findings(tmp_path):
+    for stage, obj in (("analysis", {"findings": [FINDING]}),
+                       ("recheck", {"verdicts": [VERDICT], "new_findings": [FINDING | {"provision": "§ 2"}]}),
+                       ("confirm", {"verdicts": [VERDICT | {"verdict": "CONFIRMED"}]})):
+        (tmp_path / stage).mkdir()
+        (tmp_path / stage / "2000-0001.json").write_text(json.dumps(obj), encoding="utf-8")
+    got = {r["finding"]["provision"]: r["verdict"] for r in report.collect(tmp_path)}
+    assert got == {"§ 1": "REBUTTED", "§ 2": "CONFIRMED"}

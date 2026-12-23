@@ -272,7 +272,7 @@ def main(argv=None):
 
     c = sub.add_parser("batches", help="work packets for running analyze/verify in Claude Code sessions")
     c.add_argument("action", choices=["make", "check", "status", "import"])
-    c.add_argument("stage", nargs="?", help="make: analysis|verify|recheck; check: a batch id such as A001")
+    c.add_argument("stage", nargs="?", help="make: analysis|verify|recheck|confirm; check: a batch id such as A001")
     c.add_argument("--max-chars", type=int, default=900_000, help="prompt characters per batch (~3 per token)")
     c.add_argument("--max-items", type=int, default=30)
     c.add_argument("--include-repealed", action="store_true")

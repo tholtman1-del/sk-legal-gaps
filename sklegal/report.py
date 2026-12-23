@@ -35,16 +35,20 @@ def collect(data: Path) -> list[dict]:
     analyses = _load_dir(data / "analysis") if (data / "analysis").exists() else {}
     verifs = _load_dir(data / "verify") if (data / "verify").exists() else {}
     rechecks = _load_dir(data / "recheck") if (data / "recheck").exists() else {}
+    confirms = _load_dir(data / "confirm") if (data / "confirm").exists() else {}
     current = _current_text()
     rows = []
     for rid, a in analyses.items():
         if "_error" in a:
             continue
         verdicts = {v["finding_index"]: v for v in verifs.get(rid, {}).get("verdicts", [])}
-        # a re-check on the repaired text replaces the verdicts and may add findings (not yet verified)
+        # a re-check on the repaired text replaces the verdicts and may add findings, verified separately
         recheck = rechecks.get(rid, {})
         verdicts.update({v["finding_index"]: v for v in recheck.get("verdicts", [])})
-        for i, f in enumerate(a.get("findings", []) + recheck.get("new_findings", [])):
+        old = a.get("findings", [])
+        verdicts.update({len(old) + v["finding_index"]: v | {"finding_index": len(old) + v["finding_index"]}
+                         for v in confirms.get(rid, {}).get("verdicts", [])})
+        for i, f in enumerate(old + recheck.get("new_findings", [])):
             v = verdicts.get(i)
             gap = (v or {}).get("revised_gap_type") or f["gap_type"]
             rows.append({

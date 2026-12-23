@@ -262,18 +262,23 @@ def check(data: Path = Path("data"), root: Path = Path("."), today: str | None =
     rows = []
     for path in sorted((root / "results" / "analysis").glob("*.json")):
         res = json.loads(path.read_text(encoding="utf-8"))
-        if not res.get("findings"):
+        if not res.get("findings") and not (root / "results" / "recheck" / path.name).exists():
             continue
         year, num = (int(x) for x in path.stem.split("-"))
         version, original, current = versions(sl, year, num, today)
         if path.stem in on_current:
             original = current
-        verdicts = {}
-        vpath = root / "results" / "verify" / path.name
-        if vpath.exists():
-            verdicts = {v["finding_index"]: v["verdict"]
-                        for v in json.loads(vpath.read_text(encoding="utf-8")).get("verdicts", [])}
-        for i, f in enumerate(res["findings"]):
+        def load(stage):
+            p = root / "results" / stage / path.name
+            return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+        # same overlay as the report: re-check verdicts replace, its new findings follow the old ones
+        recheck = load("recheck")
+        verdicts = {v["finding_index"]: v["verdict"]
+                    for d in (load("verify"), recheck) for v in d.get("verdicts", [])}
+        verdicts |= {len(res["findings"]) + v["finding_index"]: v["verdict"]
+                     for v in load("confirm").get("verdicts", [])}
+        for i, f in enumerate(res["findings"] + recheck.get("new_findings", [])):
             status, differing = (compare(original, current, f.get("provision", ""))
                                  if original and current else (UNKNOWN, []))
             rows.append({"id": f"{num}/{year}", "index": i, "provision": f.get("provision", ""),
