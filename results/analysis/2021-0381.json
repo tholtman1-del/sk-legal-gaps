@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport and Construction No. 381/2021 Coll. (as amended by 135/2022) transposing Directive (EU) 2017/2397 and Delegated Directive (EU) 2020/12: qualification prerequisites, competence requirements, examinations, simulator requirements, sections with specific risk and medical fitness criteria for crew of vessels on inland waterways connected to the navigable network of other Member States, and for passenger and LNG experts.",
+ "basis_assessment": [
+  {
+   "citation": "§ 30 ods. 29 zákona č. 338/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of qualification prerequisites, competence and age requirements and verification of competence of crew on connected waterways, passenger experts and LNG experts; simulator requirements; list of sections with specific risk",
+   "notes": "Covers §§ 1-21 and annexes 1-3. Not present in the 20200425 version; present in the version of 17 January 2022, when the decree took effect."
+  },
+  {
+   "citation": "§ 31a ods. 10 zákona č. 338/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Medical fitness criteria for crew members on connected waterways",
+   "notes": "Covers § 22."
+  }
+ ],
+ "findings": [],
+ "limitations": "Delegated Directive (EU) 2020/12, to whose annexes §§ 7-10, 13-19, 21 and 22 refer for the substantive content, was not supplied, so those references could not be verified; transposing by reference to directive annexes raises a question of transposition technique, not of statutory authority. §§ 29, 30a and the truncated part of § 30 of Act 338/2000 were not fully available, so the consistency of the scope rules in § 2 with the statute could not be checked. The template for the basic safety training confirmation (§ 3 ods. 2, annex 2) and the recognition of other Member States' practical exam confirmations (§ 20 ods. 3) were treated as details of verification of competence. The content added specifically by amendment 135/2022 is not identified in the supplied text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A159"
+ }
+}

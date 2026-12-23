@@ -1,0 +1,76 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport, Posts and Telecommunications No. 54/2002 Coll. (consolidated text as amended by 407/2008) on the technical fitness of recreational sea vessels and the competence of their masters: grades and navigation areas, conditions for the competence card, theoretical and practical examinations, qualification course, approval of technical fitness, the international certificate of a recreational vessel, mandatory equipment and exchange of documents.",
+ "basis_assessment": [
+  {
+   "citation": "§ 56 ods. 9 zákona č. 435/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the technical fitness of a recreational vessel and of the competence of its master",
+   "notes": "Original basis; now § 56 ods. 8 with identical wording, so the delegation survives."
+  },
+  {
+   "citation": "§ 56 ods. 8 zákona č. 435/2000 Z. z. (cited by amendment 407/2008)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the technical fitness of a recreational vessel and of the competence of its master",
+   "notes": "Basis of the 2008 amendment."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 1 písm. c) and ods. 2 písm. c)",
+   "regulation_quote": "c) úspešne vykonal teoretickú skúšku odbornej spôsobilosti (ďalej len „teoretická skúška\") na stupeň A pred komisiou určenou alebo uznanou ministerstvom",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 56 ods. 8 (formerly ods. 9) zákona č. 435/2000 Z. z.",
+   "delegation_quote": "Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 56 ods. 2 písm. d) of the Act requires for the master's card that the applicant 'vykonal teoretickú a praktickú skúšku odbornej spôsobilosti pre danú oblasť plavby'. For grades A (unlimited ocean) and B (up to 200 nautical miles) the decree requires only a theoretical examination, the only practical examination being for grade C (§ 4 ods. 3, up to 12 nautical miles). The counter-argument is that A and B applicants must hold the lower card and log sea miles, so the earlier practical exam carries over; but it was not an exam for the area concerned.",
+   "practical_consequence": "Ocean and offshore master cards are issued without the practical examination the Act requires for that area. A prosecutor or court reviewing a card could treat the decree as contrary to the Act; safety at sea and recognition of Slovak cards abroad are the interests affected.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 10 ods. 1 to 3",
+   "regulation_quote": "Uchádzač o vydanie preukazu odbornej spôsobilosti veliteľa rekreačného plavidla na stupeň C musí pred teoretickou skúškou a praktickou skúškou absolvovať kvalifikačný kurz.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 56 ods. 8 (formerly ods. 9) zákona č. 435/2000 Z. z.",
+   "delegation_quote": "Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 56 ods. 2 of the Act lists the conditions for the card (age, practice, health, theoretical and practical exam, radio operator certificate) and contains no compulsory training. 'Podrobnosti o odbornej spôsobilosti' allows the Ministry to specify these conditions, not to add a compulsory (paid) course of at least 36 hours given by providers authorised under a licensing and notification regime that the decree itself creates.",
+   "practical_consequence": "An applicant refused a card or exam for not attending the course could challenge the refusal before an administrative court, which could disregard the condition or refer it (Art. 144(2)); course providers' authorisation regime would lose its basis.",
+   "harm_potential": "low",
+   "confidence": "high"
+  },
+  {
+   "provision": "§ 4 ods. 6",
+   "regulation_quote": "Ak žiadateľ v tejto lehote o vydanie preukazu odbornej spôsobilosti veliteľa rekreačného plavidla nepožiada, po jej uplynutí musí vykonať novú teoretickú skúšku.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 56 ods. 8 (formerly ods. 9) zákona č. 435/2000 Z. z.",
+   "delegation_quote": "Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The Act grants the card to an applicant who has passed the examinations and sets no period within which it must be requested. The 18-month forfeiture of a passed examination is an additional limit on the statutory claim to the card. It can be defended as ensuring that verified knowledge is current, i.e. a detail of competence.",
+   "practical_consequence": "An applicant applying late could contest the refusal; the outcome is uncertain.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 13 ods. 1 písm. f) and ods. 2 písm. b) bod 5",
+   "regulation_quote": "f) doklad o úhrade colného dlhu,3) ak bolo rekreačné plavidlo dovezené do Slovenskej republiky ... číslo 7 znamená rekreačné plavidlo, ktorého medzinárodné osvedčenie neplatí na území Slovenskej republiky a pri vstupe na územie Slovenskej republiky sa musí jeho dovoz prejednať podľa colných predpisov",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 56 ods. 8 (formerly ods. 9) zákona č. 435/2000 Z. z.",
+   "delegation_quote": "Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "Partly § 58 (documents of a recreational vessel) and § 52 ods. 2 (register) zákona č. 435/2000 Z. z., not cited and covering only details of keeping documents and the register",
+   "explanation": "Making issue of the international certificate conditional on proof that a customs debt was paid, and creating a category of certificate not valid in Slovakia for customs reasons, concern customs enforcement and registration, not technical fitness or the master's competence. No supplied delegation covers a customs-related condition or a territorial limit on a certificate's validity.",
+   "practical_consequence": "An owner refused a certificate for want of the customs document, or holding a category 7 certificate, could challenge it; since accession to the EU customs union the practical relevance is limited.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The provisions of Act 435/2000 on recreational vessels (registration, international certificate, approval of technical fitness, §§ 50-55 and 58) were not supplied. In particular it could not be checked whether the Act allows technical fitness approval to be entrusted to legal persons other than classification societies (§ 11 ods. 1), a power a decree could not create itself. The 2001 text of § 56 allowed verification of competence to be entrusted only to a specified nationwide recognised legal person, and the current text no longer contains that power, while § 5 ods. 1 lets 'právnická alebo fyzická osoba poverená ministerstvom' organise theoretical exams before a ministry-designated commission; this was read as organisational support only. The wind-force limit for grade C (§ 3 ods. 3) was treated as part of the scope of competence. It is not identified which passages amendment 407/2008 changed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A159"
+ }
+}
