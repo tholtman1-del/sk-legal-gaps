@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The Act itself gives this power to the district office. § 68 písm. i) of Act 543/2002, shown in the prompt from the current version, says the Okresný úrad 'určuje územné a časové obmedzenie výkonu činností uvedených vo všeobecne záväznom právnom predpise vydanom podľa § 26 ods. 6'. The decree does what § 26 ods. 6 requires: it lists the activities and sets their territorial criterion (near a nest, within the protected area) and date windows. The yearly decision on where the restriction applies is the statutory power of the office under § 68 písm. i), so the decree does not delegate anything on its own. The words 'ak tak určí obvodný úrad životného prostredia' only reflect that statutory scheme.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "None of substance. A person bound by a district office determination could challenge that determination itself (vague area, notification), but not the decree for lack of a statutory basis.",
+   "human_checks": [
+    "Check the wording of § 68 písm. i) as in force on 15 January 2011 (then the obvodný úrad životného prostredia); the prompt shows the current version only.",
+    "Check in what form the office adopts the determination and how affected owners and users are notified."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C009"
+ }
+}

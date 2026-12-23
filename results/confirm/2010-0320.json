@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 5 ods. 1 creates no new source of authority. The first half expressly refers the head's power to the founding contract, founding deed or 'zákon'. The second half lets other employees act only where their job description so provides or where it is usual for their position, which reads as a restatement of the general private-law rule on who may act for a legal person. A statute of that kind plainly exists (the Civil or Commercial Code), so the sentence adds nothing, imposes no duty on third parties and limits no right. As part of § 5, on the responsibilities of facility management, it belongs to the organisation of GLP work, which the regulation transposes within písm. h) and l) of § 2 ods. 1 of Act 19/2002. What remains arguable: representation in legal acts is not a GLP matter, the sentence extends it to the 'testovacie miesto' and ties customary authority to GLP principles, and the general statute was not supplied, so it cannot be confirmed that the wording only repeats it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Minor. A court deciding whether an employee's act binds the facility operator would apply the general civil or commercial law rules and could disregard § 5 ods. 1 where it differs (general courts may do so for a regulation that conflicts with a statute only by referral or by declining to apply a sub-statutory rule under Art. 144). A Constitutional Court challenge is unlikely.",
+   "human_checks": [
+    "Compare § 5 ods. 1 with § 20 of the Civil Code and § 13 to § 15 of the Commercial Code (texts not supplied) to see whether it only restates them.",
+    "Check whether Directive 2004/9/ES or 2004/10/ES contains any rule on representation of a test facility (directive texts not supplied).",
+    "Check whether § 5 ods. 1 is still in the current consolidated wording (the text judged is the 20120315 version)."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C009"
+ }
+}
