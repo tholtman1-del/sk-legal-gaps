@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 10b ods. 8",
+   "regulation_quote": "Priebeh skúšky vrátane kritérií jej hodnotenia sa riadi skúšobným poriadkom finančného riaditeľstva.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 87b ods. 7 of Act 199/2004",
+   "delegation_quote": "Rozsah a obsah skúšky, obsah dokumentácie o skúške, podrobnosti o činnosti a zložení skúšobnej komisie, ďalšie podrobnosti o skúške a vzor osvedčenia podľa odseku 6 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The Act requires the ministry to lay down the further details of the exam in a generally binding regulation. The decree instead leaves the conduct of the exam, including the criteria by which candidates are assessed, to an internal exam order of the Financial Directorate. No supplied provision authorises the Directorate to make such rules.",
+   "practical_consequence": "A candidate who fails is assessed against criteria that the Directorate can set and change itself, outside the Collection of Laws.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: annexes 2, 3, 8, 9, 10, 11 and 13 (download links only, content not supplied) and the rows of the príloha č. 6 tables omitted as [TABUĽKA SKRÁTENÁ] (4 rows in the part A1/A2 table, 1 row in the part B table). Príloha č. 6 requires the birth number (rodné číslo) of non-entrepreneur natural persons as an identifier; whether Act 199/2004 itself authorises processing it cannot be settled because that part of the Act was not supplied, so it is not reported. The EU regulations that príloha č. 6 supplements were not supplied. The 30-day waiting period before re-applying for the exam (§ 10b ods. 7) was treated as an exam detail under § 87b ods. 7.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R040"
+ }
+}

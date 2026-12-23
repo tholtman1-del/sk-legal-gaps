@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 2 ods. 1 písm. a) až c) a ods. 2",
+   "regulation_quote": "Za činnosti, ktoré môžu mať negatívny vplyv na predmet ochrany chráneného vtáčieho územia, sa považuje ... ak tak určí obvodný úrad životného prostredia",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 26 ods. 6 of Act 543/2002",
+   "delegation_quote": "ustanoví vymedzenie hraníc chráneného vtáčieho územia a zoznam činností podľa odseku 5 vrátane územného a časového obmedzenia ich výkonu.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The Act requires the ministry to set, in the generally binding regulation, the list of forbidden activities including their territorial and time limits. For three activities the decree makes the prohibition apply only if the district office so determines each year, leaving the office to decide where and whether the statutory ban operates. The delegation does not provide for passing this on. The decree names no procedure or form for the determination.",
+   "practical_consequence": "Whether a forest manager or hunting ground user is bound near a particular nest depends on an office determination that the decree does not require to be published or served.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: the 621 rows of the boundary-point coordinate table in príloha č. 1 omitted as [TABUĽKA SKRÁTENÁ]. The parcel lists were read as text only; their agreement with the stated areas, the coordinates and the government-approved list of bird areas was not and cannot be checked. Whether district environmental offices have a statutory competence elsewhere in Act 543/2002 to issue the annual determination under § 2 ods. 2 cannot be settled (§ 68 was supplied only in part).",
+ "_meta": {
+  "mode": "session",
+  "batch": "R041"
+ }
+}
