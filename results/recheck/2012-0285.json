@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 5 ods. 1 písm. g)",
+   "regulation_quote": "doklad preukazujúci schválenie návrhu ceny najvyšším orgánom obchodnej spoločnosti alebo družstva alebo spoločníkmi verejnej obchodnej spoločnosti, alebo spoločníkmi komanditnej spoločnosti regulovaného subjektu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 40 ods. 1 písm. i) of Act 250/2012",
+   "delegation_quote": "i) podklady návrhu ceny a spôsob predkladania návrhu ceny,",
+   "uncited_basis_that_would_cover_it": "Act 250/2012 might itself require this approval in its provisions on price proposals, which were not supplied.",
+   "explanation": "The delegation covers the supporting documents of a price proposal. Requiring proof that the supreme body of the company or cooperative (or all partners) approved the proposal presupposes a substantive duty to obtain that approval, which moves a pricing decision into the competence of the general meeting, a matter of company law.",
+   "practical_consequence": "A gas supplier must convene its general meeting or obtain the partners' approval before filing, and a proposal without that proof may be treated as incomplete.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: annexes 1 to 4 (data tables of the price proposal), which appear only as 'Prevziať prílohu' placeholders; the formulas in § 7 ods. 4 and 5 are also missing from the supplied text. Apart from § 40, the provisions of Act 250/2012 (including the definition of a vulnerable customer and small business in § 2 and the rules on price proposals) were not supplied, so it cannot be settled whether the act itself contains the 100 000 kWh threshold in § 6 ods. 1 or the approval requirement in § 5 ods. 1 písm. g).",
+ "_meta": {
+  "mode": "session",
+  "batch": "R038"
+ }
+}

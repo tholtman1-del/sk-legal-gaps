@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 29 ods. 3",
+   "regulation_quote": "náklady na túto kapacitu sa zahŕňajú do ceny za distribúciu plynu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 12a ods. 5 of Act 276/2001 (content of market rules in § 12a ods. 1 to 4)",
+   "delegation_quote": "Pravidlá trhu podľa odsekov 1 až 4 na návrh úradu ustanoví vláda nariadením",
+   "uncited_basis_that_would_cover_it": "§ 12 ods. 10 of Act 276/2001 entrusts the scope and structure of eligible costs to a regulation of the Regulatory Office, not to the government; no provision supplied gives the government that power.",
+   "explanation": "The market rules cover rights and duties of market participants and balancing. Deciding that the cost of reserved storage capacity is included in the regulated distribution price is a price regulation decision on eligible costs, which the Act assigns to the Office.",
+   "practical_consequence": "Distribution system users pay for reserved storage capacity through the distribution tariff on the strength of the government regulation.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The whole supplied consolidated text was read. Act 250/2012, which repealed Act 276/2001 and according to the automatic check keeps this regulation in force by a transitional clause, Act 656/2004 and the EU gas rules were not supplied, and 1067 characters of § 5 of Act 276/2001 were marked as omitted. The charges fixed in § 11 with annex 1, § 31 ods. 3 and § 34 ods. 8 with annex 3 were treated as covered by the conditions for settling imbalances and commercial conditions under § 12a ods. 2 and 4, although price regulation otherwise belongs to the Regulatory Office. The approval of the profile model by the Office in § 32 ods. 5 might rest on a competence in the omitted part of § 5 and was not reported.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R038"
+ }
+}

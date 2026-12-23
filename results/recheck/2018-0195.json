@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 11a ods. 1",
+   "regulation_quote": "Ak prijímateľ investičnej pomoci nebol podľa rozhodnutia o poskytnutí investičnej pomoci vydaného do 31. decembra 2020 povinný do 12. marca 2020 splniť podmienku ... sa táto podmienka znižuje o 10 %, ... sa táto podmienka zvyšuje na 40 % obstarávacej ceny",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 29 ods. 1 písm. b) and e) of Act 57/2018",
+   "delegation_quote": "b) minimálnu výšku podielu nových strojov, prístrojov a zariadení podľa § 7 ods. 1 písm. c), ... e) maximálny podiel obstaraných strojov, prístrojov a zariadení podľa § 7 ods. 1 písm. e), ktoré môžu byť umiestnené v doplnkových miestach realizácie investičného zámeru,",
+   "uncited_basis_that_would_cover_it": "A transitional or COVID-19 provision of Act 57/2018 could cover it, but no such text was supplied.",
+   "explanation": "The delegation lets the government set the values of the aid conditions. § 11a ods. 1 goes further and changes, by regulation, conditions already fixed for recipients in individual aid decisions issued up to 31 December 2020. Nothing in the supplied delegation speaks of altering issued decisions.",
+   "practical_consequence": "Recipients may meet lower conditions than those in their aid decisions without any amendment of the decision, so the state aid can be kept on the basis of the government regulation alone.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: annexes 1 to 8 and 10 to 15 (all values of the investment aid conditions, intensities, amounts and the lists of priority areas, key components and clean technology products), which appear only as 'Prevziať prílohu' placeholders. No annex 9 is listed. Act 57/2018 was supplied only as § 29, so it cannot be settled whether other provisions of the act authorise the raising of extraordinary aid to the level of a third-country subsidy (§ 10a ods. 6, § 10b ods. 5), the retroactive COVID-19 relaxation in § 11a ods. 1, or the treatment of Prievidza and Partizánske as zone D (§ 11b, § 11d, § 11g).",
+ "_meta": {
+  "mode": "session",
+  "batch": "R037"
+ }
+}

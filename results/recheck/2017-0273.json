@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "The whole supplied text was read. The EU regulations implemented (1308/2013, 2017/891, 2017/892) and Act 491/2001 (recognition of producer organisations) were not supplied, so it cannot be settled whether the national thresholds and duties in §§ 2 and 3 go beyond what EU law leaves to member states. Whether Act 19/2002, which refers to the European Association Agreement, can still carry an approximation regulation implementing EU regulations after accession was not treated as a gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R038"
+ }
+}

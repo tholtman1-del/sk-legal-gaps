@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: annexes 1 to 3, 7 to 24 (all report and record forms and the list of transposed acts), which appear only as 'Prevziať prílohu' placeholders, and the parts of the repeated § 105 text that the prompt marks as shortened ('TEXT SKRÁTENÝ'). Data fields required by the forms therefore could not be checked against the delegations. The substantive duty provisions of Act 79/2015 (§§ 14, 17, 19, 21, 26 to 28, 41, 44, 50, 51, 65) were not supplied; in particular § 2 ods. 1 and § 3 put record and reporting duties on brokers (sprostredkovateľ) and dealers (obchodník), whom § 105 ods. 3 písm. c) does not name, and they were not flagged on the assumption that § 14 of the act imposes those duties. The regulation was repealed by 89/2024 according to the metadata, although the metadata also marks it as in force.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R037"
+ }
+}
