@@ -126,3 +126,7 @@ prohibited activities were not checked: they are likely only in the PDF of the C
 
 456/2001, 464/2001, 465/2001: flagged as rebased to § 17b(5) of Act 566/1992, but 607/2008 rewrote their
 formulas to cite § 17h(2) of Act 566/1992 and §§ 5(3) / 4(11) of Act 659/2007, which those prompts did not carry.
+
+## Last analysis batches: checks needing statute text (A164, A165)
+- 45/2016: only § 21 of Act 93/2005 was supplied. Check § 13 (instructor authorisation groups) first, then the § 8(1) 12-month course cap, § 7(3), § 9(4) and § 17(2).
+- 9/2009: §§ 79-81 of Act 8/2009 were not supplied. Check § 17(2), § 22(4)-(9) and § 25c(2). The § 35(6), (7), (10) reference to § 123(18) looks stale (now § 123(16)).
