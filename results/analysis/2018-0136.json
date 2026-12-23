@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport and Construction No. 136/2018 Z. z. on details of the technical verification service (technická služba overovania): § 1 lists the contents and attachments of an application for authorisation to act as such a service; § 2 defines its testing, conformity verification and individual vehicle examination activities, the contents, language, number of copies and ten-year retention of the resulting reports, and recommendations on exemptions and alternative technical requirements.",
+ "basis_assessment": [
+  {
+   "citation": "§ 136 ods. 3 písm. f) zákona č. 106/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy (Ministerstvo dopravy a výstavby Slovenskej republiky)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the technical verification service: (1) requisites of the application for authorisation [§ 71 ods. 2]; (2) details of the service's activity [§ 73 ods. 1 písm. a) a b) a ods. 2], the latter concerning the procedure for carrying out those activities.",
+   "notes": "§ 1 of the decree corresponds to point 1 and § 2 to point 2. § 73 ods. 2 also refers to this delegation. The supplied version of 13 April 2018 shows the provision as not found, while the version of 20 May 2018 contains it. The decree was issued on 27 April 2018 and took effect on 20 May 2018, the same day as that version, so this is not treated as a missing basis."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of §§ 71, 73 and 163 to 167 of Act 106/2018 was not supplied; only the delegating sentences are available. It could therefore not be verified (a) that every attachment required by § 1, in particular the declaration of not being in bankruptcy or restructuring (§ 1 ods. 1 písm. k)) and the liability insurance contract (písm. h)), corresponds to a condition laid down in the Act, (b) whether the ten-year retention of reports and their production to state supervision bodies (§ 2 ods. 16) restates or details a duty in § 73 ods. 1 (a narrow reading of the delegation, limited to písm. a) a b), would make this the point to check), or (c) whether the statement that the applicant submits a sufficient number of vehicles (§ 2 ods. 5) rests on a statutory duty. These were not flagged, as they are on their face connected with the delegated application requisites and testing procedure.",
+ "_meta": {"mode": "session", "batch": "A151"}
+}

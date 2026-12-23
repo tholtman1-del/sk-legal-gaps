@@ -1,0 +1,16 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport and Construction No. 135/2018 Z. z., as consolidated on 27 September 2022 (amended by 424/2019 and 80/2022), on details of roadside technical inspection of commercial vehicles (transposing Directive 2014/47/EU): risk rating of undertakings, selection of vehicles, content and methods of initial and more detailed inspections, control equipment, list of defects, inspection report, reporting to the European Commission, cargo securing, weight declaration and maximum load, the nationwide information system, and applications, training and examinations of roadside inspection technicians.",
+ "basis_assessment": [
+  {
+   "citation": "§ 136 ods. 3 písm. e) zákona č. 106/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy (Ministerstvo dopravy a výstavby Slovenskej republiky)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of roadside technical inspection in 13 listed points: risk rating system; selection of vehicles; content and methods; control equipment; list of defects and severity; inspection report; reporting of information; cargo securing and its inspection; weight declaration and maximum load; nationwide information system; technician certificate applications; training applications, scope and certificates; examination applications, conduct, records and examination commission.",
+   "notes": "Every section of the decree is headed by the provision of the Act it implements and matches one of the 13 points (§ 1 to point 1, § 2 to 2, §§ 3-4 to 3, § 5 to 4, § 6 to 5, § 7 to 6, § 8 to 7, § 9 to 8, §§ 10-11 to 9, §§ 12-13 to 10, § 14 to 11, §§ 15-17 to 12, §§ 18-21 to 13). The supplied version of 13 April 2018 shows the provision as not found, while the version of 20 May 2018 contains it. The decree was issued on 27 April 2018 and took effect on 20 May 2018, the same day as the version containing the delegation, so this is not treated as a missing basis. The amendments 424/2019 and 80/2022 cite the same provision, which still exists."
+  }
+ ],
+ "findings": [],
+ "limitations": "Annexes 1 to 5 (list of defects, cargo securing principles, risk rating elements, report form, reporting form) are not reproduced and could not be checked. The substantive provisions of Act 106/2018 implemented by the decree are known only through the delegating sentences; in particular the full text of §§ 67, 69, 74(8), 100, 102 and 103 was not supplied. It was therefore not possible to verify (a) that the driving-licence copy required with training and examination applications (§ 15 ods. 1 písm. d), § 18 písm. e)) and the attachments listed in § 14 reflect conditions laid down in the Act, (b) that the personal data listed in Annex 6 (driver and vehicle holder data) have a sufficient statutory processing basis in the Act beyond the delegation on the nationwide information system, or (c) whether the reference to the 'nakladajúca organizácia' in § 10 písm. a) still matches the Act's current terminology (the current § 44 ods. 13 speaks of the 'odosielateľ').",
+ "_meta": {"mode": "session", "batch": "A151"}
+}
