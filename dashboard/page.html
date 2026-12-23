@@ -1,0 +1,365 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+  .sk { font-family: var(--font-anthropic-sans); color: var(--color-fg); max-width: 1100px; }
+  .sk h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); line-height: 1.2; }
+  .sk h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-xl) 0 var(--cds-gap-sm); }
+  .sk p { line-height: 1.55; margin: 0 0 var(--cds-gap-sm); }
+  .sk-lead { font-size: var(--cds-font-size-heading); line-height: 1.45; max-width: 60ch; }
+  .sk-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .sk-num { font-variant-numeric: tabular-nums; }
+  .sk-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+  .sk-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--cds-gap-md); }
+  .sk-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-md); }
+  .sk-tile-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-bottom: var(--cds-gap-xs); }
+  .sk-tile-value { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; min-height: 1.2em; }
+  .sk-steps { margin: 0; padding-left: 1.3em; line-height: 1.55; }
+  .sk-steps li { margin-bottom: var(--cds-gap-xs); }
+  .sk-progress { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .sk-progress th, .sk-progress td { text-align: left; padding: var(--cds-pad-sm) var(--cds-pad-sm) var(--cds-pad-sm) 0; border-bottom: 1px solid var(--color-border-line); vertical-align: middle; }
+  .sk-progress th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .sk-progress td.sk-r, .sk-progress th.sk-r { text-align: right; white-space: nowrap; }
+  .sk-bar { height: 10px; border-radius: 5px; background: var(--cds-chart-grid); overflow: hidden; min-width: 80px; }
+  .sk-bar > span { display: block; height: 100%; border-radius: 5px; }
+  .sk-hbars { display: grid; gap: var(--cds-gap-sm); min-height: 120px; }
+  .sk-hrow { display: grid; grid-template-columns: minmax(0, 1fr) 3em; gap: var(--cds-gap-xs) var(--cds-gap-sm); align-items: center; }
+  .sk-hrow .sk-hlabel { grid-column: 1 / -1; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .sk-hrow .sk-hcount { text-align: right; font-variant-numeric: tabular-nums; }
+  .sk-key { display: grid; gap: var(--cds-gap-md); min-height: 200px; }
+  .sk-key-head { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-sm); align-items: baseline; margin-bottom: var(--cds-gap-xs); }
+  .sk-key-id { font-weight: var(--cds-font-weight-medium); }
+  .sk-pill { display: inline-block; font-size: var(--cds-font-size-caption); padding: 1px 8px; border-radius: 999px; border: 1px solid var(--color-border-line); white-space: nowrap; }
+  .sk-pill[data-v="Potvrdené"] { color: var(--color-bad); border-color: var(--color-bad); }
+  .sk-pill[data-v="Oslabené"] { color: var(--color-warn); border-color: var(--color-warn); }
+  .sk-pill[data-v="Vyvrátené"] { color: var(--color-ok); border-color: var(--color-ok); }
+  .sk-tablewrap { overflow-x: auto; }
+  .sk-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); }
+  .sk-table th, .sk-table td { text-align: left; padding: var(--cds-pad-xs) var(--cds-pad-sm) var(--cds-pad-xs) 0; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+  .sk-table th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); white-space: nowrap; }
+  .sk-table td.sk-nw { white-space: nowrap; }
+  .sk-filter { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin-bottom: var(--cds-gap-sm); }
+  .sk-note { border-left: 3px solid var(--color-warn); padding: var(--cds-pad-sm) var(--cds-pad-md); background: var(--color-panel); border-radius: var(--cds-radius); }
+  .sk details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .sk-error { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+  .sk a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+  .sk-links { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-sm); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-xs); }
+  .sk-srccell { display: grid; gap: 2px; min-width: 150px; }
+</style>
+
+<div class="sk" data-read lang="sk">
+  <header id="hlavicka">
+    <h1>Medzery v zákonnom základe slovenských vykonávacích predpisov</h1>
+    <p class="sk-lead">Analýza modelom je hotová pre <b class="sk-num" data-draw="lead-hotovo" data-source="postup" data-field="hotovo" data-where="krok=4. Analýza modelom">—</b> z <b class="sk-num" data-draw="lead-spolu" data-source="postup" data-field="spolu" data-where="krok=4. Analýza modelom">—</b> predpisov v platnosti (bez novelizácií). Z <b class="sk-num" data-draw="lead-zistenia" data-source="pocet_zisteni">—</b> doterajších zistení obstálo po kritickom overení <b class="sk-num" data-draw="lead-potvrdene" data-source="verdikty" data-field="pocet" data-where="verdikt=Potvrdené">—</b>.</p>
+  </header>
+
+  <section id="o-projekte">
+    <h2>O čo ide</h2>
+    <div class="sk-cols">
+      <div class="sk-card">
+        <p>Nemecká štúdia Ringe a Folkertsa „Legal Exploits“ (2026) ukázala, že jazykové modely dokážu nájsť vykonávacie predpisy, ktoré nemajú oporu v zákone, na ktorý sa odvolávajú. Tento projekt robí to isté pre slovenské právo: pre vyhlášky, výnosy, opatrenia a nariadenia vlády vydané v rokoch 1993 až 2026.</p>
+        <p>Medzera môže mať viac podôb: ministerstvo upraví niečo, na čo ho zákon nesplnomocnil, predpis odporuje zákonu, ukladá povinnosti bez zákona, alebo zákon, na ktorého základe vznikol, medzitým zanikol, a predpis je stále vedený ako platný.</p>
+        <p class="sk-muted">Zdroje: <a href="https://www.theregister.com/ai-and-ml/2026/11/02/ai-could-break-legal-systems-by-finding-previously-hidden-loopholes/5307066" target="_blank" rel="noopener noreferrer">článok The Register o štúdii</a> · <a href="https://www.slov-lex.sk/" target="_blank" rel="noopener noreferrer">Slov-Lex</a>, právny a informačný portál, z ktorého sú texty predpisov. Pri každom zistení sú odkazy na predpis a na ustanovenia zákonov, ktorých sa dovoláva.</p>
+      </div>
+      <div class="sk-card">
+        <p><b>Právny rámec.</b> Ministerstvo môže vydať vyhlášku len na základe a v medziach zákona, ak ho zákon výslovne splnomocní (čl. 123 Ústavy). Vláda vydáva nariadenia na vykonanie zákona (čl. 120 ods. 1). Povinnosti možno ukladať len zákonom alebo na jeho základe a základné práva obmedziť len zákonom (čl. 13).</p>
+        <p>Chybný predpis neprestáva platiť sám od seba. O jeho nesúlade rozhoduje Ústavný súd (čl. 125); návrh môže podať napríklad súd, ktorý by ho mal použiť.</p>
+      </div>
+    </div>
+
+    <h2>Ako postupujeme</h2>
+    <div class="sk-card">
+      <ol class="sk-steps">
+        <li><b>Stiahnutie.</b> Z portálu Slov-Lex sa stiahnu všetky predpisy a historické znenia zákonov, na ktoré sa odvolávajú, platné v deň ich vydania.</li>
+        <li><b>Automatická kontrola.</b> Program overí, či citované ustanovenie existuje, či ešte platí, či zákon nebol zrušený a či ho nezachováva prechodné ustanovenie.</li>
+        <li><b>Ručné posúdenie.</b> Predpisy, ktoré kontrola označila, sa posúdia jednotlivo.</li>
+        <li><b>Analýza modelom.</b> Model Claude prejde predpis ustanovenie po ustanovení a porovná ho so splnomocnením. Práca je rozdelená do dávok, ktoré spracúvajú samostatné relácie Claude Code. Predpisy, ktorým pri prvej analýze chýbala časť textu, sme analyzovali znova.</li>
+        <li><b>Kritické overenie.</b> Iná relácia hájí ministerstvo a hľadá najlepšiu obranu. Ostáva len to, čo obranu vydrží.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="stav">
+    <h2>Ako ďaleko sme</h2>
+    <div class="sk-card">
+      <table class="sk-progress" data-source="postup" data-row-key="krok">
+        <thead><tr><th data-field="krok">Krok</th><th>Priebeh</th><th class="sk-r" data-field="hotovo">Hotovo</th><th class="sk-r" data-field="spolu">Spolu</th><th data-field="jednotka">Jednotka</th></tr></thead>
+        <tbody data-draw="postup"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="korpus">
+    <h2>Rozsah</h2>
+    <div class="sk-grid">
+      <div class="sk-card" id="k-korpus" data-embeddable><div class="sk-tile-label">Predpisy v korpuse (1993–2026)</div><div class="sk-tile-value dash-skeleton" data-draw="k1" data-source="korpus" data-field="pocet" data-where="ukazovatel=Predpisy v korpuse">—</div></div>
+      <div class="sk-card" id="k-platne"><div class="sk-tile-label">Z toho dnes v platnosti</div><div class="sk-tile-value dash-skeleton" data-draw="k2" data-source="korpus" data-field="pocet" data-where="ukazovatel=Z toho v platnosti">—</div></div>
+      <div class="sk-card" id="k-zaklad"><div class="sk-tile-label">V platnosti, bez novelizačných predpisov (analyzujú sa)</div><div class="sk-tile-value dash-skeleton" data-draw="k3" data-source="korpus" data-field="pocet" data-where="ukazovatel=V platnosti, okrem novelizácií">—</div></div>
+      <div class="sk-card" id="k-oznacene"><div class="sk-tile-label">Z nich označené automatickou kontrolou</div><div class="sk-tile-value dash-skeleton" data-draw="k4" data-source="korpus" data-field="pocet" data-where="ukazovatel=Z nich označené automatickou kontrolou">—</div></div>
+    </div>
+  </section>
+
+  <section id="vysledky">
+    <h2>Výsledky</h2>
+    <div class="sk-cols">
+      <div class="sk-card" id="verdikty-karta" data-embeddable>
+        <h3 style="margin:0 0 var(--cds-gap-xs);font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)">Zistenia modelu po kritickom overení</h3>
+        <p class="sk-muted">Potvrdené: zistenie obstálo aj proti najlepšej obrane. Oslabené: obrana je dôveryhodná, vec je sporná a patrí odborníkovi. Vyvrátené: obrana uspela alebo išlo o chybu v údajoch.</p>
+        <div class="sk-hbars" data-draw="verdikty" data-source="verdikty"></div>
+      </div>
+      <div class="sk-card" id="posudenie-karta" data-embeddable>
+        <h3 style="margin:0 0 var(--cds-gap-xs);font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)">Ručné posúdenie predpisov označených kontrolou</h3>
+        <p class="sk-muted">Väčšina „stratených“ základov nemá praktický účinok: predpis je vedený ako platný, ale vec dnes upravuje iný predpis alebo právo EÚ.</p>
+        <div class="sk-hbars" data-draw="posudenie" data-source="posudenie"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hlavne-zistenia">
+    <h2>Hlavné zistenia</h2>
+    <p class="sk-muted">Stručné zhrnutia najzávažnejších zistení. Nie sú to právne závery: pred zverejnením ich musí posúdiť odborník na verejné právo.</p>
+    <div class="sk-key" data-draw="kluc" data-source="kluc"></div>
+  </section>
+
+  <section id="vsetky-zistenia">
+    <h2>Všetky zistenia</h2>
+    <div class="sk-filter">
+      <label for="sk-verdikt-filter" class="sk-muted">Verdikt</label>
+      <select id="sk-verdikt-filter" class="dash-select" aria-label="Filtrovať podľa verdiktu">
+        <option value="">Všetky</option>
+        <option value="Potvrdené">Potvrdené</option>
+        <option value="Oslabené">Oslabené</option>
+        <option value="Čaká na overenie">Čaká na overenie</option>
+        <option value="Vyvrátené">Vyvrátené</option>
+      </select>
+      <span class="sk-muted">Zobrazené: <span class="sk-num" data-draw="zobrazene">—</span></span>
+    </div>
+    <p class="sk-muted">Číslo predpisu vedie na vyhlásené znenie, ktoré sa analyzovalo. „Posledné znenie“ je najnovšia konsolidovaná verzia. Odkazy so znakom § vedú na splnomocnenie citované v predpise, v znení platnom pri jeho vydaní.</p>
+    <div class="sk-tablewrap">
+      <table class="sk-table" data-source="zistenia" data-row-key="id">
+        <thead><tr>
+          <th data-field="predpis">Predpis</th><th data-field="zaklad">Zdroje (Slov-Lex)</th><th data-field="oblast">Oblasť</th><th data-field="ustanovenie">Ustanovenie</th>
+          <th data-field="typ">Typ medzery</th><th data-field="verdikt">Verdikt</th><th data-field="skoda">Možná škoda</th><th data-field="istota">Istota</th><th data-field="v_platnosti">V platnosti</th>
+        </tr></thead>
+        <tbody data-draw="zistenia"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="poznamky">
+    <h2>Dôležité upozornenia</h2>
+    <div class="sk-note">
+      <p>Všetky výsledky sú strojovo vytvorení kandidáti na odbornú kontrolu, nie právne závery. Model pracoval len s podkladmi zo Slov-Lexu, ktoré dostal; čo v nich chýbalo, uviedol ako obmedzenie. Najmä mnohé prílohy (formuláre, mapy, dlhé tabuľky) v podkladoch neboli.</p>
+      <p>Zistenia s vysokou možnou škodou tu zámerne nie sú uvedené; majú sa najprv oznámiť súkromne príslušnému orgánu.</p>
+      <p>Pri hľadaní predpisov sa ukázali aj chyby v údajoch Slov-Lexu: zrušenia zaznamenané len v texte zrušujúceho predpisu, prekrývajúce sa znenia a predpisy bez dátumu účinnosti. Program ich opravuje.</p>
+    </div>
+    <details style="margin-top:var(--cds-gap-md)">
+      <summary>Čo znamenajú stĺpce v tabuľke</summary>
+      <p class="sk-muted" style="margin-top:var(--cds-gap-sm)"><b>Možná škoda</b> je odhad, aká škoda by mohla vzniknúť, keby niekto medzeru využil skôr, než ju niekto opraví. <b>Istota</b> je to, ako veľmi si bol model istý pri prvej analýze. <b>Čaká na overenie</b> znamená, že kritické overenie ešte neprebehlo.</p>
+    </details>
+  </section>
+</div>
+
+<script>
+  dash.calc('verdikty', {
+    title: 'Zistenia podľa verdiktu',
+    description: 'Počet zistení modelu podľa výsledku kritického overenia.',
+    inputs: ['zistenia'],
+    fn: (zistenia) => {
+      const order = ['Potvrdené', 'Oslabené', 'Čaká na overenie', 'Vyvrátené'];
+      const n = {};
+      for (const r of zistenia) n[r.verdikt] = (n[r.verdikt] || 0) + 1;
+      return order.map((verdikt) => ({verdikt, pocet: n[verdikt] || 0}));
+    },
+  });
+  dash.calc('pocet_zisteni', {
+    title: 'Počet zistení',
+    description: 'Všetky zistenia modelu, so všetkými verdiktmi.',
+    inputs: ['zistenia'],
+    fn: (zistenia) => zistenia.length,
+  });
+
+  window.skFmt = (v) => {
+    const x = Number(v);
+    return Number.isFinite(x) ? x.toLocaleString('sk-SK') : '—';
+  };
+  window.skKey = (s) => String(s).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D').replace(/,/g, '%2C');
+  window.skFilter = '';
+  // long lists of enabling provisions fold away after the first two
+  window.skFold = (nodes) => {
+    if (nodes.length <= 3) return nodes;
+    const more = document.createElement('details');
+    const sum = document.createElement('summary'); sum.textContent = `ďalšie (${nodes.length - 2})`;
+    const box = document.createElement('div'); box.className = 'sk-srccell'; box.append(...nodes.slice(2));
+    more.append(sum, box);
+    return [...nodes.slice(0, 2), more];
+  };
+  window.skLink = (text, url) => {
+    if (!String(url || '').startsWith('https://')) return document.createTextNode(text);
+    const a = document.createElement('a');
+    a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = text;
+    return a;
+  };
+  window.skLinks = (list) => String(list || '').split(' ;; ').filter(Boolean).map((item) => {
+    const cut = item.lastIndexOf('|');
+    return window.skLink(item.slice(0, cut), item.slice(cut + 1));
+  });
+
+  for (const sel of document.querySelectorAll('#sk-verdikt-filter')) {
+    sel.addEventListener('change', () => {
+      window.skFilter = sel.value;
+      dash.draw('zistenia');
+      dash.draw('zobrazene');
+    });
+  }
+</script>
+
+<script>
+  // Single numbers in sentences and tiles
+  const one = (name, id, pick) => dash.draw(name, (el) => {
+    const d = dash.data(id);
+    el.classList.remove('dash-skeleton');
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const v = pick(d.data);
+    el.textContent = v == null ? '—' : window.skFmt(v);
+  });
+  const row = (rows, col, val) => (Array.isArray(rows) ? rows.find((r) => r[col] === val) : null);
+  one('lead-hotovo', 'postup', (rows) => row(rows, 'krok', '4. Analýza modelom')?.hotovo);
+  one('lead-spolu', 'postup', (rows) => row(rows, 'krok', '4. Analýza modelom')?.spolu);
+  one('lead-zistenia', 'pocet_zisteni', (v) => v);
+  one('lead-potvrdene', 'verdikty', (rows) => row(rows, 'verdikt', 'Potvrdené')?.pocet);
+  one('k1', 'korpus', (rows) => row(rows, 'ukazovatel', 'Predpisy v korpuse')?.pocet);
+  one('k2', 'korpus', (rows) => row(rows, 'ukazovatel', 'Z toho v platnosti')?.pocet);
+  one('k3', 'korpus', (rows) => row(rows, 'ukazovatel', 'V platnosti, okrem novelizácií')?.pocet);
+  one('k4', 'korpus', (rows) => row(rows, 'ukazovatel', 'Z nich označené automatickou kontrolou')?.pocet);
+</script>
+
+<script>
+  // Progress table
+  dash.draw('postup', (tbody) => {
+    const d = dash.data('postup');
+    tbody.replaceChildren();
+    if (d.status === 'error') {
+      const tr = tbody.insertRow(); const td = tr.insertCell(); td.colSpan = 5; td.className = 'sk-error'; td.textContent = 'Údaje o priebehu sa nepodarilo načítať.';
+      return;
+    }
+    if (d.status !== 'ok') return;
+    for (const r of d.data) {
+      const done = Number(r.hotovo), total = Number(r.spolu);
+      const tr = tbody.insertRow();
+      tr.dataset.key = window.skKey(r.krok);
+      tr.insertCell().textContent = r.krok;
+      const barCell = tr.insertCell();
+      barCell.style.width = '35%';
+      const bar = document.createElement('div'); bar.className = 'sk-bar';
+      bar.setAttribute('role', 'img');
+      bar.setAttribute('aria-label', `${r.krok}: ${window.skFmt(done)} z ${window.skFmt(total)}`);
+      const fill = document.createElement('span');
+      fill.style.width = total > 0 ? `${Math.min(100, (done / total) * 100)}%` : '0%';
+      fill.style.background = done >= total ? 'var(--color-ok)' : dash.colors[0];
+      bar.append(fill); barCell.append(bar);
+      const c1 = tr.insertCell(); c1.className = 'sk-r'; c1.textContent = window.skFmt(done);
+      const c2 = tr.insertCell(); c2.className = 'sk-r'; c2.textContent = window.skFmt(total);
+      tr.insertCell().textContent = r.jednotka;
+    }
+  });
+
+  // Horizontal bars: label, bar, count
+  const hbars = (name, id, labelCol, valueCol, colorOf) => dash.draw(name, (el) => {
+    const d = dash.data(id);
+    el.replaceChildren();
+    if (d.status === 'error') { const p = document.createElement('p'); p.className = 'sk-error'; p.textContent = 'Údaje sa nepodarilo načítať.'; el.append(p); return; }
+    if (d.status !== 'ok' || !Array.isArray(d.data)) return;
+    const max = Math.max(1, ...d.data.map((r) => Number(r[valueCol]) || 0));
+    for (const r of d.data) {
+      const v = Number(r[valueCol]) || 0;
+      const wrap = document.createElement('div'); wrap.className = 'sk-hrow';
+      const lab = document.createElement('div'); lab.className = 'sk-hlabel'; lab.textContent = r[labelCol];
+      const bar = document.createElement('div'); bar.className = 'sk-bar';
+      bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', `${r[labelCol]}: ${v}`);
+      const fill = document.createElement('span'); fill.style.width = `${(v / max) * 100}%`; fill.style.background = colorOf(r);
+      bar.append(fill);
+      const cnt = document.createElement('div'); cnt.className = 'sk-hcount';
+      cnt.dataset.source = id; cnt.dataset.field = valueCol; cnt.dataset.where = `${labelCol}=${window.skKey(r[labelCol])}`;
+      cnt.textContent = window.skFmt(v);
+      wrap.append(lab, bar, cnt); el.append(wrap);
+    }
+  });
+  const VCOL = {'Potvrdené': 'var(--color-bad)', 'Oslabené': 'var(--color-warn)', 'Vyvrátené': 'var(--color-ok)'};
+  hbars('verdikty', 'verdikty', 'verdikt', 'pocet', (r) => VCOL[r.verdikt] || 'var(--cds-chart-muted)');
+  hbars('posudenie', 'posudenie', 'vysledok', 'pocet', () => dash.colors[0]);
+</script>
+
+<script>
+  // Key findings cards
+  dash.draw('kluc', (el) => {
+    const d = dash.data('kluc');
+    el.replaceChildren();
+    if (d.status === 'error') { const p = document.createElement('p'); p.className = 'sk-error'; p.textContent = 'Hlavné zistenia sa nepodarilo načítať.'; el.append(p); return; }
+    if (d.status !== 'ok') return;
+    d.data.forEach((r, i) => {
+      const card = document.createElement('article'); card.className = 'sk-card';
+      const head = document.createElement('div'); head.className = 'sk-key-head';
+      const id = document.createElement('span'); id.className = 'sk-key-id';
+      id.dataset.source = 'kluc'; id.dataset.field = 'predpis'; id.dataset.row = String(i); id.textContent = r.predpis;
+      const prov = document.createElement('span'); prov.className = 'sk-muted';
+      prov.dataset.source = 'kluc'; prov.dataset.field = 'ustanovenie'; prov.dataset.row = String(i); prov.textContent = r.ustanovenie;
+      const pill = document.createElement('span'); pill.className = 'sk-pill'; pill.dataset.v = r.verdikt;
+      pill.dataset.source = 'kluc'; pill.dataset.field = 'verdikt'; pill.dataset.row = String(i); pill.textContent = r.verdikt;
+      const typ = document.createElement('span'); typ.className = 'sk-pill';
+      typ.dataset.source = 'kluc'; typ.dataset.field = 'typ'; typ.dataset.row = String(i); typ.textContent = r.typ;
+      head.append(id, prov, pill, typ);
+      const name = document.createElement('div'); name.className = 'sk-muted'; name.style.marginBottom = 'var(--cds-gap-xs)';
+      name.dataset.source = 'kluc'; name.dataset.field = 'nazov'; name.dataset.row = String(i); name.textContent = r.nazov;
+      const txt = document.createElement('p'); txt.style.margin = '0';
+      txt.dataset.source = 'kluc'; txt.dataset.field = 'popis'; txt.dataset.row = String(i); txt.textContent = r.popis;
+      card.append(head, name, txt);
+      if (r.dodatok) {
+        const more = document.createElement('p'); more.style.margin = 'var(--cds-gap-xs) 0 0';
+        more.dataset.source = 'kluc'; more.dataset.field = 'dodatok'; more.dataset.row = String(i); more.textContent = r.dodatok;
+        card.append(more);
+      }
+      const links = document.createElement('div'); links.className = 'sk-links';
+      links.append(...window.skLinks(r.odkazy), ...window.skFold(window.skLinks(r.zaklad)));
+      card.append(links); el.append(card);
+    });
+  });
+
+  // All findings table
+  const visibleRows = () => {
+    const d = dash.data('zistenia');
+    if (d.status !== 'ok') return null;
+    return window.skFilter ? d.data.filter((r) => r.verdikt === window.skFilter) : d.data;
+  };
+  dash.draw('zistenia', (tbody) => {
+    const d = dash.data('zistenia');
+    tbody.replaceChildren();
+    if (d.status === 'error') {
+      const tr = tbody.insertRow(); const td = tr.insertCell(); td.colSpan = 9; td.className = 'sk-error'; td.textContent = 'Zistenia sa nepodarilo načítať.';
+      return;
+    }
+    const rows = visibleRows();
+    if (!rows) return;
+    for (const r of rows) {
+      const tr = tbody.insertRow();
+      tr.dataset.key = window.skKey(r.id);
+      const c0 = tr.insertCell(); c0.className = 'sk-nw'; c0.title = r.nazov || '';
+      c0.append(window.skLink(r.predpis, r.odkaz));
+      const src = document.createElement('div'); src.className = 'sk-srccell';
+      if (r.odkaz_posledne) src.append(window.skLink('posledné znenie', r.odkaz_posledne));
+      src.append(...window.skFold(window.skLinks(r.zaklad)));
+      tr.insertCell().append(src);
+      tr.insertCell().textContent = r.oblast;
+      tr.insertCell().textContent = r.ustanovenie;
+      tr.insertCell().textContent = r.typ;
+      const cv = tr.insertCell(); cv.className = 'sk-nw';
+      const pill = document.createElement('span'); pill.className = 'sk-pill'; pill.dataset.v = r.verdikt; pill.textContent = r.verdikt; cv.append(pill);
+      tr.insertCell().textContent = r.skoda;
+      tr.insertCell().textContent = r.istota;
+      tr.insertCell().textContent = r.v_platnosti;
+    }
+  });
+  dash.draw('zobrazene', (el) => {
+    const rows = visibleRows();
+    el.textContent = rows ? window.skFmt(rows.length) : '—';
+  });
+</script>

@@ -233,3 +233,7 @@ session than the analyst), then `sklegal report`. `sklegal batches status` shows
   renumbered.
 * **The legal framing** in `docs/LEGAL_BACKGROUND.md` marks its open points **[verify]**.
   The prompts depend on it.
+
+## Public dashboard
+
+`python3 dashboard/export.py <outdir>` writes the dashboard's CSV files from the current results, leaving out findings with high harm potential. `dashboard/page.html` is the page, `dashboard/kluc.csv` the hand-written summaries of the key findings.
