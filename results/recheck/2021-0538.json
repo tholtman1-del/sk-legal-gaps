@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "The annex (the actual list of procedures for the DRG system) is not in the supplied text; the prompt only carries a download link, so it could not be checked whether the annex contains anything beyond a list (e.g. reporting, coding or reimbursement rules that would belong under § 79 ods. 12 or other statutes). The body (§ 1 to § 3) is covered by § 79 ods. 10 of Act 578/2004 as in force on 2021-09-01 and 2022-01-01. The automatic check says that § 79 ods. 10 no longer reads as an enabling clause in the version of 2026-11-01 and that its former text was not found elsewhere; the current wording is not supplied, so whether the delegation was renumbered, moved or repealed (BASIS_LATER_REPEALED) cannot be settled and should be checked by a human.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R023"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 16 ods. 8 a ods. 11 písm. b)",
+   "regulation_quote": "je možné použiť lesný reprodukčný materiál z obchodnej výmeny alebo z dovozu za podmienok uvedených v Metodike na použitie lesného reprodukčného materiálu na obnovu lesa a zalesňovanie z obchodnej výmeny alebo z dovozu vydanej centrom. […] používa na území s lesným vegetačným stupňom o dva stupne vyšším lesným vegetačným stupňom, ako je výškový pôvod lesného reprodukčného materiálu, len so súhlasom centra",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 30 písm. l) zákona č. 138/2010 Z. z. (since 2021 § 30 ods. 1 písm. l))",
+   "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví podrobnosti o … l) semenárskych oblastiach a prenose lesného reprodukčného materiálu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The ministry is to set the details of transfer in a generally binding regulation. In § 16 ods. 8 it instead makes the conditions for using traded or imported material depend on a methodology issued by the Národné lesnícke centrum, which is not a legal regulation and is not published as one; § 16 ods. 11 písm. b) adds a consent of the Centre with no criteria. Both hand part of the delegated rule-making or a decision power to a body that the delegation does not name.",
+   "practical_consequence": "A forest manager refused a consent or sanctioned for not following the Centre's methodology could argue that neither binds them; a court could disregard the reference and, on referral under Art. 144(2) or 125, the Constitutional Court could strike it. The transfer limits would then be hard to enforce for the affected material, with a risk to the genetic suitability of new stands. If the Act itself provides for these consents and the methodology, the finding falls.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 21 ods. 4 a § 22 ods. 6",
+   "regulation_quote": "Ak žiadateľ o vykonanie odbornej skúšky v lehote podľa odseku 3 požadované náležitosti nedoplní, žiadosť o vykonanie odbornej skúšky sa zamietne. […] Ak žiadateľ o vydanie osvedčenia v lehote podľa odseku 5 požadované náležitosti nedoplní, žiadosť o vydanie osvedčenia sa zamietne.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 30 písm. r) a s) zákona č. 138/2010 Z. z.",
+   "delegation_quote": "r) odbornej skúške a zložení skúšobnej komisie, s) vydávaní osvedčenia",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Details of the examination and of issuing the certificate do not clearly include a ground for refusing an application because of a formal defect. This is a procedural decision affecting access to a regulated activity; the general rules of administrative procedure (not supplied; as generally understood, discontinuation rather than refusal) or the Act itself would have to provide it.",
+   "practical_consequence": "An applicant refused on this ground could appeal and bring an administrative action; a court would likely apply the general procedural rule instead of the decree. The applicant can apply again, so the harm is small.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 138/2010 is supplied only in § 30, so it cannot be checked whether the Act itself provides for the Centre's consent and methodology (§ 16 ods. 8 and 11), the refusal of applications (§ 21 and § 22) or the confinement of growing to nurseries (§ 18 ods. 1). The Administrative Procedure Act (71/1967) is not supplied. § 17 ods. 5 and § 18 ods. 3 refer to STN 48 2211 for quality requirements instead of setting them; whether that reference is binding depends on the law on technical standards, not supplied. Forms in prílohy č. 2 to 6, 8, 9 and 17 to 25 are download links and were not reviewed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R023"
+ }
+}

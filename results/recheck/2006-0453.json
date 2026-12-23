@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 17 ods. 6 (druhá časť prvej vety)",
+   "regulation_quote": "Ak lesy osobitného určenia neboli vyhlásené do predloženia správy o hospodárení a o určení zásad na vyhotovenie programu starostlivosti (ďalej len „správa o hospodárení“), v konaní o vyhotovení programu starostlivosti sa navrhovaná kategória lesa nezohľadňuje a konanie o ich vyhlásení sa zastaví.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 66 písm. b) zákona č. 326/2005 Z. z. (also písm. e) on the procedure for preparing the forest management programme)",
+   "delegation_quote": "kritériách a podmienkach na ich vyhlásenie, zásadách určovania, spôsobe predkladania návrhov na vyhlasovanie ochranných lesov a lesov osobitného určenia (§ 13, 14 a 16)",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers criteria, principles of designation and the way proposals are submitted; point e) covers the procedure for the management programme, so disregarding the proposed category there can be defended. Ordering that the separate administrative proceeding on declaring special-purpose forests be discontinued is a rule on how an administrative proceeding ends, which decides the applicant's procedural position and is not a detail of how proposals are submitted. The text of § 16 of the Act is not supplied; if the Act itself provides for discontinuation, the decree only restates it.",
+   "practical_consequence": "A forest owner or manager whose proceeding is discontinued on this ground could appeal and seek administrative-court review, where the court may set the decree aside for the case or refer it to the Constitutional Court under Art. 144(2). The applicant can propose the category again through a request to change the programme, so the harm is limited to delay and a period without compensation-relevant status.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The text of Act 326/2005 §§ 13 to 47 is not supplied (only § 66), so it cannot be checked whether the Act itself carries: the discontinuation rule in § 17 ods. 6; the size limits of regeneration cuts in § 20 ods. 1 and § 24a; the deadline for processing wind-thrown wood in § 43 ods. 3; or the rule in § 46a that the content and preparation of the forest-land care project are set by the 'metódy a postupy' under § 38 ods. 2 písm. a) (§ 66 does not mention that project, and a decree may not by itself pass rule-making to a non-regulatory document). Tables in prílohy č. 2 and 3 are shortened and prílohy č. 4a and 5 are download links.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R023"
+ }
+}
