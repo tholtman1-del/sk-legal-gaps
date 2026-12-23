@@ -1,0 +1,55 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree was validly based when issued: all six cited delegations of Act No. 285/1995 Coll. exist in the version of 1 January 2002. One could argue that Act No. 193/2005 Coll. (not supplied) preserved it transitionally, or that an implementing decree lapses with its parent act so that only the database flag is stale. Neither argument supplies a present enabling provision: the material shows every cited provision repealed, last day in force 31 May 2005, and no successor delegation.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Mainly legal clean-up. The decree is obsolete or formally surviving without a basis; duties it imposes (registration, sample transport and plant passport costs) could not be enforced on the strength of a repealed act. No automatic nullity; actual enforcement is improbable.",
+   "human_checks": [
+    "Check the transitional and repealing provisions of Act No. 193/2005 Coll. and of later plant health acts.",
+    "Check in Slov-Lex whether Decree No. 41/2002 Coll. has been expressly repealed or replaced.",
+    "Check which national and directly applicable EU rules govern the same matters today."
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "§ 13 ods. 3",
+   "regulation_quote": "Vlastník alebo prevádzkovateľ priestorov na hraničných priechodoch, vyclievacích poštách, letiskách a v prístavoch, na ktorých sa vykonáva rastlinolekárska kontrola, poskytne kontrolnému ústavu vhodné priestory na jej vykonanie",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 5 ods. 9 zákona č. 285/1995 Z. z.",
+   "delegation_quote": "ustanoví miesta na vykonanie kontroly podľa odseku 1, vybavenie na vykonanie rastlinolekárskej kontroly a prípady, v ktorých sa môže rastlinolekárska kontrola vykonať na iných miestach",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree obliges owners and operators of premises at border crossings, post offices, airports and ports to provide the control institute with premises, including a ramp or siding, laboratory and storage space, water connection and staff rest rooms. A power to determine the places of inspection and the equipment needed does not extend to imposing a duty on third parties to make their property available. No statutory duty of this kind appears in the supplied provisions (Art. 13 ods. 1 and Art. 20 ods. 4 of the Constitution).",
+   "practical_consequence": "While the act was in force, an owner or operator could have refused or claimed compensation and a court could have disapplied or referred the provision. Today the point is largely historical because the parent act is repealed.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 6 ods. 4 písm. a)",
+   "regulation_quote": "Za malé množstvo rastlín a rastlinných produktov podľa odseku 3 sa považujú rastliny, rastlinné produkty a iné predmety, ktoré a) sa dovážajú z krajín Európy",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 4 ods. 4 zákona č. 285/1995 Z. z.",
+   "delegation_quote": "fytosanitárne podmienky na povolenie dovozu, vývozu a prevozu rastlín, rastlinných produktov, ako aj predmetov, ktoré môžu byť nositeľmi škodlivých organizmov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 4 ods. 5 of the act (version of 1 January 2002) exempts from the phytocertificate requirement the import and transit of small quantities intended exclusively for personal use, without regard to the country of origin. The decree restricts the exemption to goods imported from European countries, so that a small quantity for personal use from another continent loses the statutory exemption. The counter-argument is that origin is a phytosanitary condition under § 4 ods. 4.",
+   "practical_consequence": "While the act was in force, a traveller whose goods were held for lack of a certificate could have relied on § 4 ods. 5 directly. Today the point is historical because the parent act is repealed.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 4 ods. 1",
+   "regulation_quote": "a vývozcovia a dovozcovia rastlín, rastlinných produktov a iných predmetov uvedených v prílohách č. 2 a 5 (ďalej len „žiadateľ\") požiadajú kontrolný ústav o registráciu",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 3a ods. 10 v spojení s § 3a ods. 1 zákona č. 285/1995 Z. z.",
+   "delegation_quote": "ustanoví zoznam rastlín, rastlinných produktov, ako aj predmetov, ktoré môžu byť nositeľmi škodlivých organizmov, ktoré podľa odseku 1 podliehajú sústavnej rastlinolekárskej kontrole",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute ties the duty to register to goods subject to continuous plant health inspection, which the decree lists in Príloha č. 1. The decree extends the duty to exporters and importers of anything in Prílohy č. 2 and 5, which are broader lists for border inspection. The delegation on the content, scope and manner of registration does not evidently allow the circle of obliged persons to be widened. § 3a ods. 2 mentions importers and exporters, and § 3a ods. 3, which is not reproduced, could affect the result.",
+   "practical_consequence": "While the act was in force, an importer or exporter outside Príloha č. 1 could have contested the registration duty. Today the point is historical because the parent act is repealed.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act No. 193/2005 Coll. and later plant health legislation are not supplied, so transitional survival of the decree cannot be excluded. § 3a ods. 3 of Act No. 285/1995 Coll. is missing from the supplied text, which matters for registration and plant passports (§ 15 and 16). The current wording block (version of 1 May 2004) is truncated, so later changes to the units discussed could not be compared; the new findings are assessed on the text as published. Several annex tables are shortened and the annexed forms are not reproduced. Cost burdens in § 1 ods. 4, § 8 ods. 15 and § 16 ods. 15 and the two-season movement ban in § 8 ods. 5 may also merit a human check against the full act."
+}

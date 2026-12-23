@@ -1,0 +1,43 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 20 ods. 3 names applicants in the alternative (\"ktorá bude lieky používať alebo ktorá liečbu indikuje\") and leaves the \"podrobnosti o povoľovaní\" to the ministry. The decree covers only therapeutic use, which presupposes a medical indication; the person who uses a medicine in treatment can reasonably be read as the health-care provider that administers it, and the research, scientific and control applicants of § 20 ods. 2 písm. a) are outside therapeutic use. § 2 ods. 1 and § 3 ods. 2 also do not say that nobody else may apply, so an application under the statute by another person is not excluded in terms. The defence is credible but not complete: the decree defines \"žiadateľ\" solely as the indicating provider and all content requirements (statements under § 2 ods. 3 and 4) are built on that.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Limited. A person who is not the indicating provider (for example a patient) could invoke § 20 ods. 3 of the act directly; the statute would prevail over a restrictive reading of the decree. A court would probably prefer an interpretation in conformity with the statute to any finding of nonconformity.",
+   "human_checks": [
+    "Check the explanatory report and ministry practice on whether applications by patients or other users were accepted.",
+    "Check whether 'ktorá bude lieky používať' in § 20 ods. 3 was understood to include patients.",
+    "Check later amendments to § 20 of Act No. 140/1998 Coll. and the successor provision of Act No. 362/2011 Coll."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 3 ods. 1 speaks of permitting the use of a \"neregistrovaný liek\", and a registration is tied to approved indications, so a medicine used for another indication can be argued to be unregistered for that use; regulating it through a permit is stricter than leaving off-label use unregulated and protects patients. § 3 ods. 1 písm. b) also requires the indication to meet the urgency condition of písm. a). The textual counter-argument remains strong: § 20 ods. 3 refers only to medicines under § 20 ods. 2 písm. a) and b), which concern medicines registered in another state, not medicines registered in Slovakia.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Historical in the main, since Act No. 140/1998 Coll. was repealed in 2011. For permits and reimbursements under the decree while the act was in force, a party to a reimbursement dispute could ask a court to disapply or refer § 3 ods. 1 písm. b); no automatic nullity. A challenge is unlikely, as the provision benefits patients.",
+   "human_checks": [
+    "Check whether Act No. 140/1998 Coll. (including § 39 ods. 6, not reproduced in the material) or the health-insurance statutes (Acts No. 577/2004 and 581/2004 Coll.) allowed off-label use or its reimbursement.",
+    "Check whether § 3 ods. 1 písm. a) and b) were meant cumulatively or alternatively.",
+    "Check whether group permits for off-label use were issued in practice."
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "whole decree (§ 1-7)",
+   "regulation_quote": "Ministerstvo zdravotníctva Slovenskej republiky (ďalej len „ministerstvo“) podľa § 20 ods. 3 zákona č. 140/1998 Z. z. o liekoch a zdravotníckych pomôckach ... ustanovuje:",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 20 ods. 3 zákona č. 140/1998 Z. z. (repealed by 362/2011 Z. z.)",
+   "delegation_quote": "Podrobnosti o povoľovaní terapeutického použitia hromadne vyrábaných liekov, ktoré nepodliehajú registrácii, a podrobnosti o ich úhrade na základe verejného zdravotného poistenia ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo zdravotníctva.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree is still recorded as in force, but the supplied status line shows that Act No. 140/1998 Coll., which contained its only delegation, was repealed by Act No. 362/2011 Coll. (last day in force 30 November 2011). The material shows no successor delegation or transitional provision preserving the decree.",
+   "practical_consequence": "The decree remains formally on the books without a demonstrated enabling provision. Permits and reimbursement of unregistered medicines are presumably governed by the newer act and its implementing rules, so the decree is most likely obsolete; the residual risk is confusion about which procedure and applicant rules apply. It should be formally repealed or checked against transitional provisions.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Act No. 362/2011 Coll. is not supplied, so its transitional provisions and any successor delegation cannot be assessed. The health-insurance statutes governing reimbursement and § 39 ods. 6 of Act No. 140/1998 Coll. are not reproduced, so the statutory position of off-label use cannot be settled. Acts No. 455/1991 Zb. and 220/1996 Z. z. are referred to only in the title of the cited act."
+}

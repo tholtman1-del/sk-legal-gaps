@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The opening formula cites § 105 ods. 3 písm. s), \"podrobnosti o obsahu žiadostí o vydanie rozhodnutia a vyjadrenia orgánu štátnej správy odpadového hospodárstva\", which can carry the content, form and attachments of the application in § 41 ods. 1 to 4. It does not reach the amount of the contribution in § 41 ods. 5, which is named only in the uncited písm. n) (\"podrobnosti o výške príspevku do Environmentálneho fondu\"); písm. n) is also the more specific basis for the vehicle application. No other cited letter covers the amount, so the citation defect remains, at least for ods. 5. It is a formal defect only, because the valid delegation exists and is addressed to the same ministry.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "No change to the obligation is to be expected. A payer of the 500 EUR contribution could point to the omitted letter, but the Slovak Constitution imposes no express duty to cite, and a court would treat § 105 ods. 3 písm. n) as sufficient. The formula can be corrected by amendment.",
+   "human_checks": [
+    "Check in Slov-Lex that the opening formula as published (and in any corrigendum) omits písm. n).",
+    "Check that § 68 ods. 2 of Act No. 79/2015 Coll. provides for the contribution and that the current § 41 is unchanged."
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "§ 53 ods. 1",
+   "regulation_quote": "sa môže žiadateľ zúčastniť na skúške najskôr po uplynutí dvoch rokov odo dňa nadobudnutia účinnosti zmeny alebo zrušenia pôvodného osvedčenia o odbornej posudkovej spôsobilosti",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 105 ods. 3 písm. v) zákona č. 79/2015 Z. z.",
+   "delegation_quote": "podrobnosti o postupe pri ustanovovaní oprávnených osôb, náležitosti odborného posudku, podrobnosti o podmienkach výkonu posudkovej činnosti",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The decree bars a person whose expert-assessor certificate was changed or cancelled from sitting the examination for two years. This is a substantive waiting period restricting access to a regulated activity, not a detail of procedure or of the conditions for performing assessments. The delegation shown does not mention it. The provision could be a restatement of a rule in § 100 or § 102 of the act, which are not supplied; the finding stands only if the act contains no such bar.",
+   "practical_consequence": "If the act has no corresponding bar, an affected applicant refused admission to the examination within two years could challenge the refusal in the administrative courts, which could disapply or refer the provision under Art. 144(2). No automatic nullity.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§§ 68, 100 and 102 of Act No. 79/2015 Coll. are not supplied, so it cannot be verified whether the two-year waiting period in § 53 ods. 1 or the one-retake rule in § 46 ods. 5 and § 53 ods. 5 has a statutory counterpart, or what § 68 ods. 2 says about the contribution. The annexed forms (Prílohy č. 6 to 8, 14 to 18 and 20) are not reproduced. The current wording supplied covers only Prílohy č. 1 and 4, which are not the units challenged in finding 0. Part of the list of delegations in the act is truncated, though § 105 ods. 3 is shown in full elsewhere."
+}

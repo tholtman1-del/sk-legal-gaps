@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 9 ods. 12 still delegates \"Podrobnosti o určovaní a platení úhrad, o ich možnom znížení a o používaní prostriedkov z úhrad\", so payment to the ministry's account (§ 6) and the earmarked use of income remain covered, and the provisions were lawful against the original § 9, which set minimum and maximum rates and left room for further reductions (\"najmä\"). Against the current text the defence fails for the substance: ods. 4 and 7 to 10 fix the amounts and ods. 5 and 6 fix the reductions, leaving no amount for the ministry to determine and no minimum rate, and a delegation of details cannot add the developing-country reductions or a further annual reduction. The defence does save the parts of § 6 that only govern the account and timing of payment and the use of income.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "The statutory amounts and reductions prevail over § 5 ods. 1 to 4 and the words on a ministry-determined amount in § 6 ods. 1. A fee payer or the ministry relying on the decree could be corrected in a contract or fee dispute; a court would disapply or refer the provision under Art. 144(2). No automatic nullity. The practical effect is small: obsolete text that should be repealed or amended.",
+   "human_checks": [
+    "Identify the act that introduced the fixed fees in § 9 and check its transitional provisions and any repeal of parts of this decree.",
+    "Check whether Decree No. 258/2003 Coll. was amended or repealed after the consolidated version of 1 June 2007.",
+    "Check how the ministry applies reductions for applicants from developing countries today."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The amendments of Act No. 469/2002 Coll. that introduced fixed fees are not supplied in full, only the consolidated wording of 1 December 2012. The provisions of the act on the EU ecolabel (§ 10 and following) and the EU Ecolabel Regulation are not supplied, so it cannot be settled whether § 5 ods. 5 and § 6 ods. 4 (extension of the fee rules to the European label; the current § 9 as shown speaks only of the national label) still have a basis or are compatible with EU fee rules. A human reader should check this."
+}

@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The regulation was validly made: § 12 ods. 5 of Act No. 307/1992 Coll. expressly empowered the Government to set \"Podmienky a spôsob poskytovania prostriedkov fondu\", and § 1-5 stay within that subject. After the act was repealed by Act No. 220/2004 Coll., one can argue that an implementing regulation lapses together with its parent act (so that its 'in force' flag is only a database or clean-up matter), or that a transitional provision of Act No. 220/2004 (not supplied) preserves it for old contracts. Neither argument restores an enabling provision: the supplied material shows the basis gone and no successor, so the finding holds as a statement about the legal basis, with minimal substance.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Legal clean-up only. The fund rested on the repealed act, so no new resources can be granted or claimed under the regulation. Depending on the view taken, the regulation is either obsolete (lapsed in substance with its parent act) or formally surviving without a basis; a Constitutional Court challenge is very unlikely for want of a live dispute. Old loan or repayment claims would turn on the contracts and on any transitional rules.",
+   "human_checks": [
+    "Check the transitional and repealing provisions of Act No. 220/2004 Coll. for any saving of this regulation or of claims of the fund.",
+    "Check in Slov-Lex whether Government Regulation No. 76/1993 Coll. has been expressly repealed by a later act or regulation.",
+    "Check when and how the Fund was wound up and who took over its receivables."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act No. 220/2004 Coll. is not supplied, so transitional rules preserving the regulation or claims under it, and the fate of the Fund, cannot be settled. Act No. 567/1992 Coll. (penalty referred to in § 4 ods. 5) is not supplied either; the clause refers to a statutory penalty and does not itself create one."
+}
