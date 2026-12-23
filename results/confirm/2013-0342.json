@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 53 písm. g) authorises details of identification and registration under § 19, and the content of the register entry is a typical detail of registration: a keeper cannot be registered without being identified. § 19 of Act 39/2007 (only ods. 8 supplied) may itself establish the central register and the duty to register, or other provisions of the Act may list the data, including the birth number; whether they do cannot be settled from the supplied material. § 6 ods. 2 and 3 describe the register's content and do not on their face create a separate duty to hand over data, although the forms under § 1 ods. 2 collect them. The defence is limited because a bare power to set details does not itself say which personal data, in particular the rodné číslo, may be processed, a matter Art. 19 ods. 3 and Art. 13 reserve to a statutory basis.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A keeper or hatchery operator could object to giving the birth number or other data not listed by any statute, or complain to the data protection authority; registration of the holding itself remains required.",
+   "human_checks": [
+    "Check § 19 and the other provisions of Act 39/2007 for a list of data kept in the central register and an authorisation to process the birth number.",
+    "Check the legislation on birth numbers and personal data protection in force today (including the GDPR) for a sufficient basis.",
+    "Check whether 103/2017 changed § 6."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C010"
+ }
+}

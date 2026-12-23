@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 40 ods. 1 písm. i) authorises the Office to set the supporting documents of a price proposal and how it is submitted. A document showing that the proposal was approved inside the undertaking is such a document: it verifies that the filing expresses the undertaking's will and commits its owners, and it regulates neither the price nor the validity of any corporate act. The Act's own provisions on price proposals (not supplied) may require the same approval, in which case the decree only asks for proof of it; this cannot be settled here. The defence is limited because the proof can exist only if the general meeting or the partners actually approve, which adds a company-law step the delegation does not mention.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A supplier whose proposal was treated as incomplete for lack of the approval document could contest the price decision or the discontinuance of the proceedings. The practical effect is now slight: § 2 písm. a) and § 8 limit the decree to price proceedings for 2013.",
+   "human_checks": [
+    "Check § 14 and the other provisions of Act 250/2012 on the content of a price proposal for a requirement of approval by the company's supreme body.",
+    "Check whether the Commercial Code allows the general meeting to be given this competence by secondary legislation.",
+    "Check whether the decree is spent in practice although still formally in force."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C010"
+ }
+}
