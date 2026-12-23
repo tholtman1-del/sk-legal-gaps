@@ -1,0 +1,52 @@
+{
+ "regulation_summary": "Ministry of Transport decree 124/2012 (consolidated text as amended up to 154/2026) implementing Act 56/2012 on road transport: proof of financial standing, professional competence exams, vehicle marking, technical base, taxi driver card and taxi vehicle certificate, dangerous goods roadside checks, risk categories and report forms, ADR annual report and ADR authorisations, inspector card, applications for driver attestations, transitional and transposition provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 41 ods. 2 zákona č. 56/2012 Z. z. (current letters a) to l))",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport (the Ministry competent under § 41 of Act 56/2012)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of financial standing, competence exams, vehicle marking and technical base, taxi driver card, ADR roadside checks and record model, risk categories, report and inspector card models, applications, ADR annual report, ADR authorisation conditions and scope, model of taxi vehicle certificate.",
+   "notes": "Valid delegation addressed to the issuer. The current letters match the subject list in § 1. Letter l) delegates only a model ('vzor'), not 'podrobnosti'."
+  },
+  {
+   "citation": "§ 41 ods. 2 písm. a), c), d) až f), e), f), l) (cited by amending instruments 75/2019, 243/2021, 154/2026)",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport (the Ministry competent under § 41 of Act 56/2012)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "The individual letters listed above.",
+   "notes": "The amending instruments' citations point to existing letters of the current act. No finding turns on which letter an amendment cited."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 5 ods. 2 prvá veta",
+   "regulation_quote": "Súčasťou označenia je adresa sídla dopravcu.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 41 ods. 2 písm. c) zákona č. 56/2012 Z. z. (písm. d) in the 2012 version)",
+   "delegation_quote": "podrobnosti o označovaní vozidiel obchodným menom a o vybavenosti technickej základne prevádzkovateľa cestnej dopravy",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns the details of marking vehicles with the business name. The decree additionally requires the address of the carrier's registered office to be part of the marking, i.e. a further piece of information that is not the business name and that every operator of a bus, taxi or goods vehicle must display. 'Podrobnosti' would cover form, size, place and technique, but arguably not a new content element. Confidence is low because the statutory provision imposing the marking duty was not supplied; if it also requires the address, the sentence merely restates it, and a court could also treat the address as an ordinary detail of identifying the carrier.",
+   "practical_consequence": "Affects road carriers and taxi operators. A carrier fined in supervision for a marking lacking the address could challenge the fine in the administrative court, which could refer the question under Art. 144(2). The likely result would at most be that the address requirement is not applied; marking with the business name would remain.",
+   "harm_potential": "low",
+   "confidence": "low"
+  },
+  {
+   "provision": "§ 12a ods. 4",
+   "regulation_quote": "Osvedčenie vozidla taxislužby sa umiestňuje vo vnútri vozidla na viditeľnom mieste v blízkosti čelného skla",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 41 ods. 2 písm. l) zákona č. 56/2012 Z. z.",
+   "delegation_quote": "vzor osvedčenia vozidla taxislužby",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Letter l), the only letter cited by 243/2021, empowers the Ministry to set the model of the taxi vehicle certificate. Paragraph 4 is not part of the model: it is a rule of conduct on where the certificate must be placed in the vehicle, with a fallback that it must not obstruct the driver's view. No other supplied letter covers it (letter d) concerns the taxi driver card only). Confidence is low because the taxi provisions of the Act were not supplied; if the Act itself requires visible placement, the decree only specifies a statutory duty and the defect is largely formal.",
+   "practical_consequence": "Affects taxi operators and drivers. A person sanctioned for placing the certificate elsewhere could contest the decree rule in administrative court proceedings (Art. 144(2) referral). A sanction based on a statutory duty to display the certificate would not be affected; only the decree's specific location requirement would be at risk.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 41 of Act 56/2012 was supplied. The substantive provisions imposing the duties that the decree details (financial standing, exams, vehicle marking, taxi documents, safety adviser's annual report in § 36, driver attestation) were not available. In particular it could not be checked whether the Act provides the exception in § 11a ods. 2 (no annual report where no orange plates are required); if the statutory duty is unconditional, that exception would exceed 'podrobnosti o výročnej správe'. The annexes (models) were not reproduced. Drafting defect noted, not treated as a gap in authority: § 11b ods. 1 refers to '§ 41 ods. 1 písm. v)' and § 13 ods. 1 to '§ 41 ods. 1 písm. m)', whereas in the supplied current text authorisations are in písm. r) and driver attestations in písm. j). Consistency of the exam rules and financial standing rules with Regulation (EC) 1071/2009 was not assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A163"
+ }
+}
