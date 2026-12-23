@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "No candidate findings; no gap. The provisions fall within § 14 ods. 4 of Act 504/2003 (method and extent of the tenant's records and of providing them, and determination of the usual rent); the fallback of § 5 ods. 4 (2 % of the value of arable land) is read as part of that method. NOT READ: the models in Prílohy č. 1 to 3 are not contained in the prompt, and the formula in § 5 ods. 3 is missing from the text (only its variables are explained). §§ 1, 12 to 13 of the Act were not supplied, so it cannot be checked whether the Act itself limits how the usual rent is set.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R046"
+ }
+}
