@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Only § 8 ods. 8 is still live; ods. 9 is no longer in the current wording (version 20231201), so that limb of the finding has fallen away. For ods. 8 the ministry would say that § 50 ods. 2 písm. b) covers details of map-making, of payment of expenditure and of proposing and showing the inundation area on maps 'podľa § 6, 7 a 20'; an inundation-area map is prepared with the same data and methods as a hazard map, and § 20 of the Act (not supplied) may itself say who bears the cost of a proposal made on someone's initiative, which ods. 8 would merely restate. On the wording supplied, however, the payment limb of the delegation refers to 'ich' (the flood hazard and risk maps) and the inundation limb only to proposing and depicting, while ods. 8 puts a payment duty on initiators and planning procurers.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A builder, person or municipality invoiced under § 8 ods. 8 could dispute the claim, and the court could refer the provision (Art. 144(2)). The outcome turns on § 20 of Act 7/2010: if the Act allocates these costs, the finding falls.",
+   "human_checks": [
+    "Read § 20 of Act 7/2010 (and § 6 and 7) in the current wording for a rule on who bears the cost of an inundation-area proposal.",
+    "Check whether § 50 ods. 2 písm. b) or § 20 has been amended since 2010.",
+    "Check whether Act 364/2004 or the building and planning legislation already places these costs on the initiator or procurer."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "§ 5, 6, 7 and 20 of Act 7/2010, on which the decree builds, were not supplied, so the allocation of costs and the content rules referred to in § 5 cannot be checked. The delegation was supplied only in the version of 20100201, while the current wording of the decree (20231201) may rest on a later amendment whose opening formula was not supplied. The EU directives listed in the annex were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R016"
+ }
+}

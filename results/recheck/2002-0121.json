@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The finding is rebutted mainly because the challenged rule is no longer in the current wording: in the version of 20150901, § 10 is headed 'Podrobnosti o opatreniach v súvislosti s ochranou lesa pred požiarmi' and no longer provides that every 'vlastník lesných pozemkov' carries out listed measures; it sets the content of map materials, the forms of patrol duty, tool quantities and special measures. The current Act also now addresses forest owners, managers and users itself (§ 6b, referred to in another supplied unit of Act 314/2001), so the current § 10 reads as detail of statutory duties. For the 2002 wording the point was arguable, because the cited § 4 písm. b) spoke only of legal persons and entrepreneurs.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "None for the current wording on the material supplied. The original personal scope could matter only for sanctions imposed while it applied.",
+   "human_checks": [
+    "Read § 6b of Act 314/2001 and the delegation attached to it, and compare them with the whole current § 10 (the supplied excerpt is cut off).",
+    "Establish from which date the 2002 wording of § 10 was replaced."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "In the current wording (20150901) § 12 ods. 2 no longer creates its own assessment by the district directorate: the written proposal of measures 'sa posudzuje v rámci vydávania súhlasu na usporiadanie podujatí, na ktorých sa zúčastňuje väčší počet osôb', that is, within a consent procedure that exists elsewhere, probably in the Act as amended (not supplied). The written proposal itself is a fire-protection measure for events with many people, which § 4 písm. b) lets the ministry determine. What remains open is that the decree still says such an event may be held in a non-designated building 'len' on that basis, and it rests on the consent procedure having a statutory foundation that cannot be verified here.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An organiser sanctioned for holding an event without the proposal could contest the sanction and seek an Art. 144(2) referral. The point largely falls away if the Act itself requires consent for such events.",
+   "human_checks": [
+    "Find the statutory source of the 'súhlas na usporiadanie podujatí' in the current Act 314/2001 or another act, and check which persons and events it covers.",
+    "Check whether it applies to organisers who are not legal persons or entrepreneurs and how it relates to the law on assemblies and public cultural events."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 314/2001 was supplied mainly in the version of 20020401, while the current wording of the two challenged units dates from 20150901; the current delegations, § 6b and any consent procedure were not supplied, and the current § 10 is shown only in part. None of the supplied enabling clauses names the municipal preventive fire inspections regulated in § 42 and 43; whether they fall under § 25 ods. 5 (state fire supervision exercised by municipalities) or another provision of the Act cannot be settled. The forms in Annexes 1 to 5 are not reproduced and the other decrees referred to were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R016"
+ }
+}
