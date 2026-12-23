@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R028"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "Príloha č. 2, podmienky schválenia tímu na odber ... a prepravu embryí, bod 1 písm. m)",
+   "regulation_quote": "hlavný veterinárny lekár určí v súlade s požiadavkami Európskych spoločenstiev a Európskej únie podmienky na schválenie tekutín na oplachovanie a premývanie embryí, premývacej techniky a enzymatického ošetrenia, rovnako ako konzervačné médiá schválené na prepravu",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 3 ods. 2 zákona č. 19/2002 Z. z.",
+   "delegation_quote": "Podrobnosti o veciach upravených aproximačným nariadením môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo, iný ústredný orgán štátnej správy5) alebo Národná banka Slovenska.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The regulation hands to the chief veterinary officer the setting of generally applicable conditions for fluids, washing technique, enzymatic treatment and transport media that collection teams must meet. The statute lets only a ministry, another central state administration body or the National Bank lay down details, and by generally binding regulation; no form or publication is prescribed here.",
+   "practical_consequence": "A team refused approval or sanctioned for using a medium not meeting conditions set by the chief veterinary officer could argue that those conditions bind no one.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The text of Act 488/2002 apart from the sections shown, Act 39/2007, Directive 89/556/EEC and the certificate templates (annexes 4 and 5, shown only as download links) were not supplied. The duty in § 13(1) of persons concerned to give European Commission veterinary experts assistance and access to premises and vehicles, read with § 2 ods. 2 of Act 19/2002, follows the transposed directive and may have a parallel statutory anchor in Act 488/2002 or 39/2007; it was not reported. § 3 ods. 2 of Act 488/2002 has since ceased to exist, but § 2 ods. 1 písm. k) of Act 19/2002 remains. § 4 písm. e) and § 6 ods. 1 refer to different certificate templates (annex 4 or 5); this is a drafting problem, not treated as a gap."
+}

@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R028"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 1 ods. 1",
+   "regulation_quote": "Vybraným rádiovým zariadením je technické zariadenie určené na prenos správ a informácií slovom, obrazom a inými signálmi, ktoré pracuje na princípe vyžarovania elektromagnetických vĺn.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 52 ods. 7 zákona č. 452/2021 Z. z.",
+   "delegation_quote": "Podrobnosti o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o prílohách k žiadosti podľa odseku 3, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 52 ods. 6 of the Act exhaustively lists the selected radio equipment (aircraft, aeronautical, ship, coast, amateur and short-wave stations). The decree defines the same term as any device that transmits information by electromagnetic waves, with no reference to that list, so on its wording it covers any radio device. The delegation allows details, not a redefinition of the statutory term.",
+   "practical_consequence": "A person prosecuted for operating an ordinary radio device without the special competence certificate could not be held to the decree's wider definition; the statutory list in § 52 ods. 6 would prevail.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 145/1995 on administrative fees, the act on personal data, the Radio Regulations and the rest of Act 452/2021 were not supplied, so the fee confirmations in § 4 ods. 1 to 3 cannot be checked. The one-year practice and 500 contacts required for amateur class E (annex, part J) were not reported because § 52 ods. 1 includes practical experience in the competence; the photograph rule in § 7 ods. 9 (no head covering, no exception stated) was treated as a technical detail of the certificate, although a religious-freedom objection is conceivable."
+}
