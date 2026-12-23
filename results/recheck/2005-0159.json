@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The delegation covers the required knowledge and the operation of the examination commissions, and an examination cannot be run without rules on resits; the one-month interval in the first sentence fits that. The one-year bar on filing a new application after a failed resit is, however, a condition of access to the certificate and so to licensed business, which neither § 4 ods. 1 to 5 nor the delegation provides.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A candidate refused admission within the year could challenge the refusal and seek referral of the second sentence. The first sentence is more defensible as examination organisation.",
+   "human_checks": [
+    "Check the current text of § 4 of Act 657/2004 and later amendments for any rule on resits.",
+    "Check whether § 2 ods. 4 has been amended since 2005."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The later versions of Act 657/2004 are not supplied. The annex with the certificate specimen is not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R009"
+ }
+}

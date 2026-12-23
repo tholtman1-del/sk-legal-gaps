@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 3 ods. 1 písm. d) of Act 152/1995 ('označovanie potravín') was in force when the decree was issued, the 2018 amending decree cites it, the content transposes and implements EU labelling law, and there is no express constitutional duty to cite. The number '2' looks like a slip. This limits the defect to a wrong citation but does not remove it: § 3 ods. 2 písm. d) concerns microbiological requirements set by the health ministry.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Formal defect only; the rules rest materially on § 3 ods. 1 písm. d) and would very likely be upheld.",
+   "human_checks": [
+    "Check the opening formula in the Collection of Laws to exclude an error in the consolidated text.",
+    "Check for any corrigendum or later amendment of the opening formula."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The EU regulations and directive referred to are not supplied, so it cannot be checked how far individual rules merely implement them.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R009"
+ }
+}

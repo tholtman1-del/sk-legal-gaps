@@ -1,0 +1,35 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 53 písm. e) covers details of the exams, of record-keeping and of required reports, and one could say the register of certificates is part of record-keeping and deletion merely keeps it accurate. EU Regulation 853/2004, referred to in the decree, presupposes trained persons, and the act (not supplied, for example on the tasks of the State Veterinary and Food Administration) might govern withdrawal. None of this supports automatic deletion for failing to file a record or for any breach of 'osobitné predpisy' named only by example.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A person struck from the register could challenge the deletion, or a refusal to accept their examination, before an administrative court and seek referral under Art. 144 ods. 2. Until then the provision remains in force.",
+   "human_checks": [
+    "Check Act 39/2007 (especially § 6 and § 37) for any rule on withdrawing the certificate of a trained person.",
+    "Check whether EU law on trained hunters provides for withdrawal of recognition and who must regulate it.",
+    "Check later amendments of § 7 ods. 4."
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "§ 2",
+   "regulation_quote": "sa môže zúčastniť osoba s platným poľovným lístkom,3) ktorá získala najmenej stredoškolské vzdelanie.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 53 písm. e) zákona č. 39/2007 Z. z.",
+   "delegation_quote": "e) skúškach poľovníkov o hygiene a ochrane zdravia osôb, o vedení evidencie a o požadovaných hláseniach,",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Through § 3 ods. 1 and 6 the training is the route to being allowed to perform the initial examination of game. § 2 admits only persons with at least secondary education. That is a condition of access to the activity, not a detail of the exam or of record-keeping, and nothing supplied from the act provides it.",
+   "practical_consequence": "A hunter without secondary education who is refused admission could challenge the refusal and argue that the condition lacks a statutory basis.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only § 53 of Act 39/2007 is supplied; §§ 6, 10 and 37 are not. The annexes are download links. The five-year validity of the certificate (§ 6 ods. 6) may raise a similar question to the new finding, but it can be read as a detail of the examination, so it is not reported separately. EU texts cited in the footnotes are not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R009"
+ }
+}

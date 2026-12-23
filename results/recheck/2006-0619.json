@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree was validly issued under § 44 ods. 19 and was never expressly repealed; a transitional provision not supplied could keep the form alive, for example for past periods. The supplied material states that the provision no longer exists in the current act and shows no other clause giving a basis for this form.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Little practical effect; the decree appears obsolete and should be repealed expressly. No automatic nullity is established by this check.",
+   "human_checks": [
+    "Verify the act that removed § 44 ods. 18 and 19 (the earlier analysis names Act 52/2009, which is not supplied), its effective date and transitional clause.",
+    "Check whether the successor excise act keeps any reporting duty that still relies on this form."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The repealing act, its transitional provisions and the current excise legislation are not supplied; statements about them in the earlier finding could not be verified. The form itself is only a download link.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R009"
+ }
+}
