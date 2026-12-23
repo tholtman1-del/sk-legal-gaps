@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the annex with the list of health procedures, which is only a download reference (\"Prevziať prílohu\") and is not in the supplied text. The automatic check says § 79 ods. 10 of Act 578/2004 as in force on 20261101 no longer reads as an enabling clause and the former wording was not found elsewhere, but the current wording of § 79 and any transitional provision are not supplied. Whether the basis was repealed (possible BASIS_LATER_REPEALED) or only renumbered or reworded needs to be checked against the current act. The delegation as cited was valid and addressed to the issuer when the decree was made.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R039"
+ }
+}

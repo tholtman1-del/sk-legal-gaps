@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 4 (with príloha č. 6)",
+   "regulation_quote": "Metodika na spracovanie územnoplánovacej dokumentácie a územnoplánovacích podkladov a posudzovanie súladu stavebného zámeru so záväznou časťou územnoplánovacej dokumentácie je uvedená v prílohe č. 6.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 39 ods. 1 písm. a) of Act 200/2022",
+   "delegation_quote": "štandardy a metodiku spracovania územnoplánovacej dokumentácie a územnoplánovacích podkladov",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers standards and a methodology for drawing up planning documentation and planning materials. § 4 also prescribes, in a binding decree, a methodology for assessing whether a building intention conforms to the binding part of the planning documentation. That is how the documentation is applied to individual projects, not how it is drawn up. None of the other powers in § 39 ods. 1 supplied (content and manner of drawing up, general land-use requirements, technical building requirements, register, forms) mentions this assessment. The annex itself was not supplied, so how far it binds authorities or builders is not known.",
+   "practical_consequence": "Builders, neighbours and municipalities could be affected where a conformity opinion on a building project relies on the annex. An affected party could object in the building or administrative court proceedings, where the court may disregard the sub-statutory rule or refer it to the Constitutional Court (Art. 144 ods. 2); the decree is not void until then.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: annexes č. 1 to 7, which are only download references (\"Prevziať prílohu\") and are not in the supplied text. The rest of Act 200/2022 (in particular the provisions on assessing whether a building intention conforms to the planning documentation and on the standardised parts of that documentation) was not supplied. Príloha č. 7 (\"prípustné skupiny stavieb podľa účelu ich užívania\", § 5) may contain general land-use requirements that fall under § 39 ods. 1 písm. b), which the opening formula does not cite; this cannot be judged without the annex.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R039"
+ }
+}
