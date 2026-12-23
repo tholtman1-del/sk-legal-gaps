@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The finding's premise that no supplied provision authorises disclosure to the public is wrong. § 75 ods. 1 písm. h) of Act 106/2018 (version 20261201) covers data 'o vydaných emisných plaketách pre konkrétne vozidlo' held in the national emission inspection information system and says that the technical service 'so súhlasom ministerstva dopravy môže zverejňovať tieto údaje ... na svojom webovom sídle alebo poskytovať tretím osobám v elektronickej podobe'. § 75 ods. 2 delegates the details of the procedure under písm. h) and under písm. j) points 2 to 7 (which includes sticker sales) to the decree under § 136 ods. 3 písm. h). Sticker sale data are recorded in that system (§ 11 of the decree), and the Ministry that must consent is the issuer of the decree, so § 10 ods. 2 can be read as that consent together with a definition of the published fields. What remains: the statute frames publication as optional ('môže'), while the decree states it in mandatory form ('sa zverejňujú') and lists fields, such as the method of delivery, that are not obviously part of the data on issued stickers.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A blanket challenge to publishing sticker data is unlikely to succeed. A vehicle keeper could still argue that the decree turns a discretionary publication into a compulsory one, or publishes more than 'údaje o vydaných emisných plaketách' (for example the delivery method), and a court could then disapply that part; proportionality of publishing VIN and registration number is a separate question under data protection law. Sticker sales and inspections would be unaffected, and as sales start only after a first low-emission zone is declared (§ 60 ods. 10 of the decree) the effect may so far be nil.",
+   "human_checks": [
+    "Check when the words on issued emission stickers and publication with the Ministry's consent were inserted into § 75 ods. 1 písm. h) and whether § 10 ods. 2 of the decree predates them.",
+    "Check § 75 ods. 5 and the omitted part of § 75 of Act 106/2018 for limits on the processing and publication of personal data.",
+    "Check whether the technical service actually publishes per-vehicle sticker sale data and whether a low-emission zone has been declared."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V065"
+ }
+}
