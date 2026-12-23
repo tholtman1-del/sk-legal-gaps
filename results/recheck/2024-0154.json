@@ -1,0 +1,44 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The finding is directed at a rule that the current wording (version 20260701) no longer contains. § 31 ods. 5 now deals only with a reduction requested by the applicant (\"Ak žiadateľ o pripojenie požiada ... o zníženie maximálnej rezervovanej kapacity\"): no price is paid for the reduction, technical conditions are set for it, and a later increase is charged the connection price. The automatic and unilateral reductions are gone. What remains is a price rule on connection, covered by § 40 ods. 1 písm. b) and c) of Act 250/2012 and consistent with § 31 ods. 4 and 7.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No consequence for the current wording. Only reductions made under the originally published wording (in force from 1 July 2024 until it was amended) could still raise the question in an individual dispute, where § 40 ods. 1 písm. d) and the uncited § 40 ods. 4 písm. c) would be the defence.",
+   "human_checks": [
+    "Identify the amending decree and the date from which the new § 31 ods. 5 applies, and its transitional rules for capacity already reduced.",
+    "Check whether any reductions were carried out under the original wording and are disputed.",
+    "Check whether § 22 ods. 2 písm. f) and § 25 ods. 3, which refer to § 31 ods. 5, were adjusted."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 40 ods. 1 písm. n), which is cited, covers 'podrobnosti o uplatňovaní ... individuálnych sadzbách tarify ... za prevádzkovanie systému', which can be read to include eligibility for the individual rate, and the Slovak Constitution has no express duty to cite. But písm. o) specifically assigns the list of eligible industries, the required electricity intensity and the scope and structure of the report, and the opening formula ('a) až i) a l) až n)') leaves it out. The content is therefore authorised; only the citation is incomplete.",
+   "revised_gap_type": "MISCITED_BASIS",
+   "revised_practical_consequence": "Formal defect only. A valid delegation to the same authority exists, so a customer refused the individual rate would be very unlikely to succeed on the missing citation.",
+   "human_checks": [
+    "Check whether an amendment has since added písm. o) to the opening formula.",
+    "Compare príloha č. 3 and § 8 with § 12 ods. 7 and 8 of Act 250/2012 (not supplied)."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The fuel certificate substantiates which fuel-based price category of § 47 ods. 2, 4 and 6 applies, and the origin certificate is itself a basis for the price decision (§ 43 ods. 16), so it can be read as a supporting document under § 40 ods. 1 písm. i) ('podklady návrhu ceny') or a condition of the regulated activity under písm. d). § 8 of Act 309/2009, of which only odsek 4 appears, may require fuel data in the application. Against this, the decree attaches the document and the accredited-laboratory test to the application for the certificate of origin, not to the price proposal, and none of the cited letters of § 19 ods. 2 of Act 309/2009 deals with that application.",
+   "revised_gap_type": "NO_STATUTORY_BASIS",
+   "revised_practical_consequence": "A producer refused a certificate or price category for lack of the fuel document could argue in administrative court that the decree cannot add to the statutory application. The outcome is uncertain and turns on § 8 of Act 309/2009; the harm is limited to testing costs and documentation.",
+   "human_checks": [
+    "Read § 8 of Act 309/2009 on the content and attachments of the application for a CHP certificate of origin and who decides on it.",
+    "Check whether another statute or decree already requires proof of fuel origin and accredited testing."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The price tables of § 47 ods. 1 to 6 are missing from the supplied text (the lead-ins end with 'takto:'), as are many formulas; annexes other than príloha č. 3 appear only as download links, so they were not reviewed. §§ 2, 11 to 14 of Act 250/2012 and §§ 3d, 4, 5 and 8 of Act 309/2009 are not supplied in substance, so the deeming rule for apartment-building common areas in § 36 (against the statutory definition of a vulnerable customer), the repayment of uninvested repair costs in § 45 ods. 5 and the other conditions for price decisions could be checked only against the delegation clauses. The current wording is given only for § 31 ods. 5 and the annexes; other amendments cannot be assessed, nor can the date of the § 31 ods. 5 amendment. § 35 ods. 8 refers to odseky 9 and 10, which the supplied § 35 does not contain (apparently a drafting error, not a question of authority).",
+ "_meta": {
+  "mode": "session",
+  "batch": "R008"
+ }
+}
