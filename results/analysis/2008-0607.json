@@ -1,0 +1,48 @@
+{
+ "regulation_summary": "NBS decree on details of cash circulation after euro adoption (definitions, processing and packing of euro cash, seizure of counterfeit money and the confirmation form, compensation for damaged euro cash, processor licence applications and technical conditions), also amending decrees 456/2001, 464/2001 and 465/2001 (consolidated as amended by 11/2011).",
+ "basis_assessment": [
+  {
+   "citation": "§ 17b ods. 5 zákona č. 566/1992 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Authenticity checking, testing and sorting of euro coins, handling of unfit euro coins, determination and provision of compensation for damaged euro coins, withdrawal of damaged and counterfeit euro coins",
+   "notes": "Expressly limited to euromince; it does not extend to euro banknotes."
+  },
+  {
+   "citation": "§ 17e ods. 5 zákona č. 566/1992 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Procedure of authorised persons when seizing counterfeit and non-reimbursable money and the particulars of the related documents",
+   "notes": "Covers § 3 including the personal data on the confirmation."
+  },
+  {
+   "citation": "§ 17f ods. 10 zákona č. 566/1992 Zb.",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Detailed rules on processing banknotes and coins for others, procedure and material and technical equipment, particulars of the licence application",
+   "notes": "Covers §§ 2, 10 and 11."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "Čl. I § 4 ods. 1 a 2",
+   "regulation_quote": "Nepatrnou časťou sa rozumie časť, ktorá zmenší dĺžku alebo šírku eurobankovky o maximálne 10 mm ... Za necelé eurobankovky poskytuje podľa § 17b ods. 3 zákona náhradu len Národná banka Slovenska",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 17b ods. 5 zákona č. 566/1992 Zb.",
+   "delegation_quote": "zisťovanie a vyčísľovanie výšky náhrad a postup pri poskytovaní náhrad za poškodené euromince ich výmenou za nepoškodené euromince",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The only cited power on compensation is confined to euro coins. § 4 ods. 1 and 2 regulate compensation for damaged euro banknotes: they define when a missing part is negligible (10 mm) and reserve the exchange of incomplete banknotes to NBS. § 17e ods. 5 and § 17f ods. 10 do not concern damaged banknote exchange, and no other supplied clause does. § 17b ods. 2 and 3 refer to the eurozone rules directly and do not delegate. § 4 ods. 2 also sits uneasily with § 17b ods. 3, which obliges 'Národná banka Slovenska a banky' to exchange 'necelých' euro banknotes under the applicable rules; this is justified only if the eurozone rules themselves reserve such exchange to the central bank.",
+   "practical_consequence": "A holder of an incomplete euro banknote refused by a commercial bank could rely on § 17b ods. 3 of the Act; a court could disregard or refer the decree provision (Art. 144(2)). The practical effect is limited because NBS still exchanges such notes and ECB rules apply in any case.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The ECB decisions on banknote exchange, and EU rules on euro coins were not supplied; whether the 10 mm tolerance and NBS-only rule merely restate eurozone rules could not be checked. § 4 ods. 4 (no compensation for incomplete euro coins) also depends on those rules and was not flagged. Čl. II-IV amend decrees 456/2001, 464/2001 and 465/2001, whose own bases (including Act 659/2007 §§ 4 ods. 11 and 5 ods. 3, which concern only Slovak koruna money) are not cited in this decree's opening formula; this was not flagged. §§ 5-9 do not appear in the supplied consolidated text.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A147"
+ }
+}

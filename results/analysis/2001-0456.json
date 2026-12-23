@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "NBS decree setting the conditions under which reproductions and imitations of Slovak banknotes, coins, trade coins and NBS securities, including electronic records of them, may be made and used (consolidated as amended by 607/2008).",
+ "basis_assessment": [
+  {
+   "citation": "§ 17h ods. 1 písm. f) zákona č. 566/1992 Zb. (version 2001)",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the conditions for making and using reproductions of banknotes, coins, trade coins and NBS securities and of imitating objects, including electronic records",
+   "notes": "Valid at issue; covers the size, format, material and marking conditions in §§ 1-2."
+  },
+  {
+   "citation": "§ 5 ods. 3 zákona č. 659/2007 Z. z. and § 17h ods. 2 písm. f) zákona č. 566/1992 Zb. (cited by the amended opening formula, see 607/2008 Čl. II bod 1)",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "§ 5 ods. 3: detailed rules for making and using reproductions of Slovak banknotes, coins, trade coins and documentary securities issued by NBS and of imitating objects, including electronic records",
+   "notes": "607/2008 Čl. II point 1 rewrote the opening formula to cite these. § 5 ods. 3 covers the subject matter of the decree as amended. The text of this subsection is not in this prompt; it was taken from the Act 659/2007 enabling clauses supplied with other prompts of batch A147 (version 2008-2009)."
+  },
+  {
+   "citation": "§ 17b ods. 5, § 17e ods. 5, § 17f ods. 10 zákona č. 566/1992 Zb. (formula of amending decree 607/2008)",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Euro coin authenticity and damage handling; seizure of counterfeits; processing of banknotes and coins",
+   "notes": "None of these concerns reproductions; they are not the basis of this decree."
+  }
+ ],
+ "findings": [],
+ "limitations": "The current wording of § 17h of Act 566/1992 and any later change to § 5 ods. 3 of Act 659/2007 were not supplied. The text of this subsection is not in this prompt; it was taken from the Act 659/2007 enabling clauses supplied with other prompts of batch A147 (version 2008-2009). The automatic check's suggestion that the decree was re-based to § 17b ods. 5 is not correct on the text of 607/2008.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A147"
+ }
+}

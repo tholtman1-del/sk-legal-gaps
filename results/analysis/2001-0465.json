@@ -1,0 +1,35 @@
+{
+ "regulation_summary": "NBS decree on the handling of Slovak koruna money: seizure of counterfeits (by reference to the euro procedure), measuring the remaining area of damaged banknotes, exchange of damaged banknotes and coins, and discretionary compensation by NBS (consolidated as amended by 607/2008).",
+ "basis_assessment": [
+  {
+   "citation": "§ 17h ods. 1 písm. c) a d) zákona č. 566/1992 Zb. (version 2001)",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of accepting and handling legal tender, seizure of counterfeit and non-reimbursable money and related documents; details of assessing and providing compensation for damaged money",
+   "notes": "Valid at issue; covers §§ 2-4."
+  },
+  {
+   "citation": "§ 17b ods. 2 zákona č. 566/1992 Zb. (version 2001, not cited)",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Exceptional compensation by NBS where the act otherwise excludes it, if a generally binding regulation so provides",
+   "notes": "Supports the discretionary compensation in § 5; same act, not separately cited, at most a formal point."
+  },
+  {
+   "citation": "§ 4 ods. 11 zákona č. 659/2007 Z. z. and § 17h ods. 2 písm. c) a d) zákona č. 566/1992 Zb. (cited by the amended opening formula, see 607/2008 Čl. IV bod 1)",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "§ 4 ods. 11: exchange of Slovak banknotes and coins for euro, assessment and provision of compensation for damaged ones, seizure of non-reimbursable and counterfeit ones presented for exchange",
+   "notes": "607/2008 Čl. IV point 1 rewrote the formula to cite these; § 4 ods. 11 covers §§ 3-5 and, with § 17e ods. 5 of Act 566/1992, § 2. The text of this subsection is not in this prompt; it was taken from the Act 659/2007 enabling clauses supplied with other prompts of batch A147 (version 2008-2009)."
+  }
+ ],
+ "findings": [],
+ "limitations": "§ 3 ods. 8 and § 4 ods. 5 and 6 of Act 659/2007, which set the exchange periods and exclusions, were not supplied in full, so whether the duty on banks in § 4 is still consistent with those time limits could not be checked; it is likely superseded for the periods that have expired. The text of this subsection is not in this prompt; it was taken from the Act 659/2007 enabling clauses supplied with other prompts of batch A147 (version 2008-2009).",
+ "_meta": {
+  "mode": "session",
+  "batch": "A147"
+ }
+}

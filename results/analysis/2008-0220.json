@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Ministry of Finance decree setting, for gambling, which amounts (ticket prices, stakes, minimum and maximum stakes, possible winnings, jackpots) are dual-displayed during the euro changeover and where.",
+ "basis_assessment": [
+  {
+   "citation": "§ 18 ods. 10 písm. a) bod 5 zákona č. 659/2007 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo financií Slovenskej republiky (area of gambling)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Methods and detailed rules of dual display, the range of prices, payments and other values subject to it and exceptions, in the gambling area",
+   "notes": "Valid and addressed to the issuer; covers both the range of values and the manner of display."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 171/2005 on gambling was not supplied, so the game categories and the maximum values referred to could not be compared with it. The mandatory dual-display period has ended, so the decree has no current practical effect.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A147"
+ }
+}

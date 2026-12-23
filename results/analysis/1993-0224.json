@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "NBS decree withdrawing the 2 Kčs (patterns 1972, 1991) and 5 Kčs (1966, 1991) coins from circulation on 30 November 1993, ending their legal-tender status and providing for their exchange by NBS and banks until 28 February 1994.",
+ "basis_assessment": [
+  {
+   "citation": "§ 17 zákona č. 566/1992 Zb. o Národnej banke Slovenska",
+   "is_valid_delegation": true,
+   "addressee": "Národná banka Slovenska",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details related to the issue (emisia) of banknotes and coins",
+   "notes": "'Podrobnosti súvisiace s emisiou' is broad enough on its face to cover withdrawal of particular coins and the arrangements for exchanging them, as withdrawal is the counterpart of issue."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 17 and the other enabling clauses of Act 566/1992 were supplied, not its substantive provisions on issue, legal tender, withdrawal and exchange of money (around §§ 13-16). Whether the Act itself authorises NBS to withdraw coins and places the exchange duty on banks (§ 2) and the time limit could therefore not be checked; on the assumption that it does, no gap is identified. If it did not, the exchange duty on banks and the cut-off of 28 February 1994 would need a second look under Art. 13(1)(a) and (2) of the Constitution. The exchange period has long expired.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A147"
+ }
+}
