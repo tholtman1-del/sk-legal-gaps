@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole prompt. The application form in the annex is only a download reference and was not supplied, so the data it asks for could not be checked. § 15 ods. 10 of Act 561/2007 (which reports the recipient must file) was not supplied, so it cannot be tested whether every item or attachment in §§ 3-5 (auditor's opinion, expert opinion, labour office statement) goes beyond 'podrobnosti a náležitosti na predkladanie správ'. Act 561/2007 was repealed by 57/2018; the automatic triage records the decree as spent, so the repeal is not reported as a new gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R048"
+ }
+}

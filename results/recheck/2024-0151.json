@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole prompt. The monthly caps per dwelling in § 1 ods. 2 were treated as part of 'výšku jednotlivých príspevkov' (§ 36a ods. 6 and 18 písm. a)). § 3 (payment to an account or in cash) is outside the two heads of § 36a ods. 18 but was not reported, because a government regulation may rest on Art. 120 ods. 1 to implement § 36a ods. 11 and 15 and it imposes no duty. Act 480/2002 was repealed by 69/2026, which per the automatic check keeps the regulation in force by a transitional clause; 69/2026 was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R048"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole prompt. Delegated Regulation (EU) 2022/467 (its annex and the permitted national co-financing) was not supplied, so the sector amounts and the 200 % ceiling could not be checked against it. An arguable point left for a human, not reported as a gap: the national top-up from the state budget in § 1 ods. 1 písm. b) sits in an approximation regulation, while § 2 ods. 2 of Act 19/2002 bars such regulations from regulating the state budget; setting aid conditions within budget appropriations is normally not regarded as regulating the budget, and Art. 120(1) read with Act 280/2017 (not supplied) may also support it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R048"
+ }
+}

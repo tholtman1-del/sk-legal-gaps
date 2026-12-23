@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole supplied prompt. NOT READ: the rows of the two allergenic-fragrance tables in annex 1 písm. a) and b) that the prompt marks as shortened (34 and 47 rows), which were not supplied. The supplied content (chemical requirements in annex 1, warnings and precautions in annex 2) falls within § 27a písm. a) and b) of Act 78/2012. Directive 2009/48/EC and the amending directives were not supplied, so limit values were not checked against them; the warning graphic in annex 2 point 1 is an image that was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R049"
+ }
+}

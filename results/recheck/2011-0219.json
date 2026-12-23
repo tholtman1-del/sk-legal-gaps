@@ -1,0 +1,6 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole prompt. Price formulas in §§ 2 and 4 appear as images or are garbled, and the annexes are only download references (Tlačivo 01-18), so neither could be checked. The automatic check states that Act 250/2012 kept this decree in force only until 2013-12-31, so it has lapsed although Slov-Lex shows no end date; the transitional provision of 250/2012 was not supplied. Because of that, the repeal of Act 276/2001 is not reported as a live BASIS_LATER_REPEALED gap. Within § 12 ods. 10 and § 14 ods. 3 of Act 276/2001 the consolidated provisions (costs, profit, price application, price proposal, settlement, transitional rules) appear covered; § 6 (carry-over of the previous year's price) was treated as a condition of price application under § 12 ods. 10 písm. a) and b).",
+ "_meta": {"mode": "session", "batch": "R048"}
+}

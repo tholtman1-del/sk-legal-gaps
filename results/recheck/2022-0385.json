@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole supplied prompt. The annex with the container data elements is a download reference only and was not supplied. Decree 78/2020 § 11 písm. g) (Sk-Talk) and §§ 5 ods. 5, 10 and 30 of Act 305/2013 were not supplied. All provisions describe the format of electronic messages and delivery receipts (§ 59 písm. a)).",
+ "_meta": {
+  "mode": "session",
+  "batch": "R050"
+ }
+}
