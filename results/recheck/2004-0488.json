@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "No candidate findings. NOT READ: Prílohy č. 2 and č. 4 of 488/2004 are not contained in the prompt (only 'Prevziať prílohu' placeholders), so the medicines lists and check-list annexes could not be checked. Act 435/2000 on maritime navigation (state supervision, duties of owner, operator and master) and Directive 92/29/EHS are not supplied, so it cannot be verified that § 7 (radio medical consultations, confidential records), § 8 (annual inspection by the transport ministry) and § 9 ods. 2 stay within the statute or directive; nothing on the supplied text shows otherwise. The 2021 amendment still relies on § 2 ods. 1 písm. e) of Act 19/2002, whose lead-in refers to the Europe Agreement; this systemic point was not treated as a gap. § 9 ods. 1 says 'Týmto zákonom' instead of 'Týmto nariadením' (drafting error, not an authority gap).",
+ "_meta": {
+  "mode": "session",
+  "batch": "R045"
+ }
+}

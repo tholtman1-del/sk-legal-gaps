@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "No candidate findings; no gap visible in the text supplied: §§ 1 and 2 match § 68 ods. 4 písm. a) to c) of Act 440/2015. NOT READ: Príloha č. 1 (method for determining values and parameters) and Príloha č. 2 (method for calculating the contribution), which carry almost all the content, are not contained in the prompt (only 'Prevziať prílohu'), so it cannot be checked whether they change the statutory formula of Príloha č. 3 of the Act, which is also not supplied, or add conditions of entitlement.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R047"
+ }
+}

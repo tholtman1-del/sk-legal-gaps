@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 1 ods. 1 písm. b)",
+   "regulation_quote": "Podpora podľa osobitného predpisu1) (ďalej len „podpora“) sa poskytuje z finančných prostriedkov ... b) štátneho rozpočtu do výšky 200 % sumy podľa písmena a).",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 2 ods. 1 písm. k) and § 2 ods. 2 of Act 19/2002",
+   "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "Possibly Act 280/2017 on support in agriculture, which is cited only in footnotes and was not supplied, not in the opening formula.",
+   "explanation": "The regulation is issued only as an approximation regulation under Act 19/2002, which bars such regulations from regulating the state budget. § 1 ods. 1 písm. b) provides for national co-financing from the state budget of up to 200 % of the EU allocation. The defence is that the EU implementing regulation itself permits national top-up up to that level and that the provision only allocates payments within the budget approved by law, without changing the budget act; on that reading there is no breach.",
+   "practical_consequence": "The national part of the support rests on a doubtful basis. A farmer is unlikely to challenge a payment in their favour, so the point would mainly arise in an audit or in a review by the prosecutor or the Constitutional Court.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "No candidate findings. Implementing Regulation (EU) 2023/1343, Act 280/2017 and government regulation 120/2023 are not supplied, so it cannot be checked whether another statute empowers the government to set the national co-financing, or whether the eligibility condition in § 1 ods. 2 písm. b) and the rates in § 2 stay within the EU act. The whole supplied text was read.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R047"
+ }
+}

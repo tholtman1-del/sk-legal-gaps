@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "No candidate findings; no gap. The whole text was read; §§ 1 to 3 concern interoperability of car radios and digital television equipment under § 95 ods. 2 of Act 452/2021. Directive (EU) 2018/1972 was not supplied, so it cannot be verified whether requiring analogue as well as digital radio reception (§ 1 ods. 1) goes further than the Directive; that would be a matter of EU conformity rather than of the national delegation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R046"
+ }
+}

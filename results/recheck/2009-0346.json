@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 2 ods. 1",
+   "regulation_quote": "Spisová dokumentácia musí byť v súlade s požiadavkami ustanovenými v tomto nariadení vlády, osobitným predpisom2) a s vedeckými usmerneniami, ktoré uverejnila Európska komisia.",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 2 ods. 1 písm. h) and § 3 ods. 3 of Act 19/2002 (approximation regulation; taking over of annexes of legally binding EU acts by reference)",
+   "delegation_quote": "Aproximačným nariadením možno prevziať texty príloh právne záväzných aktov Európskych spoločenstiev a Európskej únie odkazom na právne záväzné akty",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 2 ods. 1 makes compliance with scientific guidelines of the European Commission mandatory for the dossier. Guidelines are not legally binding EU acts, are not published in the Collection of Laws and change over time; the dynamic reference turns them into binding requirements. The statute allows a reference only to legally binding acts, and § 2 ods. 2 itself uses the weaker 'musia byť zohľadnené' for similar guidance. The defence is that the Directive's Annex I, which was not supplied, may itself require applicants to follow such guidelines; how strictly it does so decides the point.",
+   "practical_consequence": "An applicant whose veterinary medicine dossier is refused for departing from a guideline could argue in the administrative action that the guideline cannot bind, and the court could disapply the requirement or refer it under Art. 144(2). The practical weight is small, particularly if the field is now governed by directly applicable EU law, which was not checked.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "No candidate findings. Directive 2001/82/ES, whose Annex I titles I to IV § 1 makes applicable by reference and which footnote-type incorporation depends on, is not supplied, so neither the incorporated content nor the Directive's wording on scientific guidelines could be checked. Whether the Directive has since been replaced by Regulation (EU) 2019/6, leaving this regulation without an object, should be checked by a specialist; no supplied material settles it. The whole supplied text of the regulation was read.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R047"
+ }
+}
