@@ -14,5 +14,9 @@
   }
  ],
  "new_findings": [],
- "limitations": "Act 461/2003 and § 8a of Act 100/1988 are not supplied, so it cannot be settled whether the certification mechanism survives through transitional rules."
+ "limitations": "Act 461/2003 and § 8a of Act 100/1988 are not supplied, so it cannot be settled whether the certification mechanism survives through transitional rules.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
 }

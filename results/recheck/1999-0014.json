@@ -14,5 +14,9 @@
   }
  ],
  "new_findings": [],
- "limitations": "Act 656/2004 and Act 251/2012 are not supplied; the finding's statement that they contain no such delegation cannot be verified here."
+ "limitations": "Act 656/2004 and Act 251/2012 are not supplied; the finding's statement that they contain no such delegation cannot be verified here.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
 }

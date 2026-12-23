@@ -13,5 +13,9 @@
   }
  ],
  "new_findings": [],
- "limitations": "Act 553/2003 is not supplied; the finding's statement that it has no equivalent rule or carry-over clause cannot be verified here."
+ "limitations": "Act 553/2003 is not supplied; the finding's statement that it has no equivalent rule or carry-over clause cannot be verified here.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
 }

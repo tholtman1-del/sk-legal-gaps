@@ -14,5 +14,9 @@
   }
  ],
  "new_findings": [],
- "limitations": "Act 473/2003 and the EU pre-accession rules (SAPARD) are not supplied. The current wording of §§ 7, 9, 10 and 11 is taken as shown in the originally published text, since the current-wording block covers only §§ 1 to 3, 5, 6 and 8, and the quoted § 3 breaks off in letter d)."
+ "limitations": "Act 473/2003 and the EU pre-accession rules (SAPARD) are not supplied. The current wording of §§ 7, 9, 10 and 11 is taken as shown in the originally published text, since the current-wording block covers only §§ 1 to 3, 5, 6 and 8, and the quoted § 3 breaks off in letter d).",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
 }

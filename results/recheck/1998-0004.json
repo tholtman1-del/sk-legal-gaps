@@ -13,5 +13,9 @@
   }
  ],
  "new_findings": [],
- "limitations": "Act 238/2001 and the later EU customs rules are not supplied. Whether exempting in-kind contributions of foreign investors falls within \"konečné použitie\" and \"všeobecný záujem\" in § 20 ods. 1 is a question of interpretation that was not treated as a gap, since the exemption favours the persons concerned and is tied to use in production."
+ "limitations": "Act 238/2001 and the later EU customs rules are not supplied. Whether exempting in-kind contributions of foreign investors falls within \"konečné použitie\" and \"všeobecný záujem\" in § 20 ods. 1 is a question of interpretation that was not treated as a gap, since the exemption favours the persons concerned and is tied to use in production.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
 }
