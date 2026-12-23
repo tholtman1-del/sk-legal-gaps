@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole prompt. The regulation only repeals government regulation 199/2002 in connection with a directly applicable delegated EU regulation; no gap found. The automatic check states it was carried over by Act 56/2018 only until 2022-05-25 and has since lapsed; 56/2018 and the delegated EU regulation were not supplied. A repeal takes full effect once, so the later lapse of Act 264/1999 has no practical effect.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R048"
+ }
+}
