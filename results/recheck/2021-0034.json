@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 3 ods. 3 až 5 v spojení s prílohou č. 1 (zoznam parciel zón B, C a D, k. ú. Čunovo)",
+   "regulation_quote": "Katastrálne územie Čunovo: 1510 – časť, 1511 (podľa registra „C“ katastra nehnuteľností so stavom k 30. júnu 2020).",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 30 ods. 7 zákona č. 543/2002 Z. z. (s § 21 ods. 4)",
+   "delegation_quote": "Vyhlásenie jednotlivých zón a podzón chránených území, podrobnosti o ich územnej ochrane a vymedzenie ich hraníc ustanoví všeobecne záväzným právnym predpisom orgán oprávnený podľa tohto zákona na vyhlásenie chráneného územia.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Internal contradiction in the parcel lists of annex 1. Parcel 1511 (k. ú. Čunovo) is listed whole both in zone C and in zone D; parcels 1518 and 1572/2 are listed whole both in zone B and in zone D. None of these entries is marked 'časť', unlike other parcels split between zones (1395, 1510, 1576, 1301). Each zone carries a different level of protection (§ 3 ods. 3 to 5: fourth, third, second), so the text assigns the same parcel two incompatible sets of prohibitions. The delegation requires the zone boundaries to be determined; for these parcels the text does not do so unambiguously.",
+   "practical_consequence": "Owners and users of the three parcels, and the nature protection authority, cannot tell from the parcel list which prohibitions apply. In a penalty or consent proceeding the affected person could argue for the lower (second) level; a court could resolve it from the map and verbal boundary description, or refer the provision under Art. 144(2). The likely fix is a corrective amendment.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Read the whole prompt, including the parcel lists. The downloadable boundary and zone maps were not supplied; they may show that parcels 1511, 1518 and 1572/2 are in fact split between zones, which would reduce the finding to a missing 'časť' marking. § 3 ods. 1 speaks of 'Hranice zón prírodnej rezervácie' although a chránený areál is declared; treated as a drafting slip. The 674,39 ha area exceeds 500 ha, permitted by 'spravidla' in § 21 ods. 1. The lapse of the regional office decree č. 4/2007 is stated only in footnote 2; the statutory provision producing that effect, if any, was not supplied. Parcel 1297/2 is listed twice within zone D (harmless).",
+ "_meta": {
+  "mode": "session",
+  "batch": "R049"
+ }
+}

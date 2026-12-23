@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole prompt, including the annex. § 1 of Act 54/1946 (written in Czech: 'Vláda se zmocňuje') is a valid delegation to introduce summer time and set its start and end; the automatic flag CITED_PROVISION_NOT_ENABLING is a false positive. Directive 2000/84/EC was not supplied, so the dates were not checked against it.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R049"
+ }
+}
