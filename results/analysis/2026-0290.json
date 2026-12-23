@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A155"},
+ "regulation_summary": "Decree 290/2026 Z. z. of the Ministry of Transport on the operation of fully automated vehicles: particulars of the test-operation report (§ 1), technical and organisational requirements for the control centre (§ 2), details of technical supervision (§ 3) and particulars of the operational safety report (§ 4); effective 1 December 2026.",
+ "basis_assessment": [
+  {
+   "citation": "§ 136 ods. 3 písm. l) zákona č. 106/2018 Z. z. v znení zákona č. 248/2026 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy (Ministry of Transport)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on the operation of fully automated vehicles: (1) particulars of the report on test operation under § 48a, (2) technical and organisational requirements for the control centre, (3) details of technical supervision, (4) particulars of the operational safety report.",
+   "notes": "Inserted with effect from 1 December 2026. The decree was issued on 23 November 2026, after the amending act was adopted but before the delegation took effect, and itself takes effect on the same day as the delegation, which is ordinary practice for implementing rules."
+  }
+ ],
+ "findings": [],
+ "limitations": "The substantive provisions of Act 106/2018 on fully automated vehicles (§ 48a and the provisions on the control centre, technical supervision, operator licence and safety report, as inserted by Act 248/2026) were not supplied. It was therefore not possible to check whether the duties placed on the licence holder in § 3 ods. 2 and 3, the logging duties in § 2 ods. 3, or the extra content of the safety report for critical infrastructure (§ 4 ods. 2) are consistent with the Act. On their face each section falls within the corresponding item of the delegation."
+}

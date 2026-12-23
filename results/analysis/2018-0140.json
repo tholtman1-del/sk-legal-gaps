@@ -1,0 +1,29 @@
+{
+ "_meta": {"mode": "session", "batch": "A155"},
+ "regulation_summary": "Decree 140/2018 Z. z. of the Ministry of Transport and Construction (consolidated version of 2021-03-01, amended by decree 85/2021) on the installation of gas equipment in vehicles: technical service designation and checks, records of forms and stamps, the national information system, workplace premises and equipment, technician qualification, training and exams, installation protocols, and periodic inspection of gas tanks.",
+ "basis_assessment": [
+  {
+   "citation": "§ 136 ods. 3 písm. j) zákona č. 106/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy (Ministry of Transport)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on installation of gas equipment in an enumerated scope of 28 items (designation applications, technical service activities, information system, forms and labels, premises and technology, records, technician qualification, training and exams, stamps, marking of installation results, document specimens, gas tank inspections).",
+   "notes": "Valid and specific enumerated delegation, also named by the amending decree 85/2021. Each section of the decree is tagged with the statutory provision it implements and nearly all match an enumerated item."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 29 ods. 7 a 8",
+   "regulation_quote": "Plynovú nádrž možno vymeniť len za plynovú nádrž rovnakého tvaru, rovnakého materiálu, rovnakého druhu paliva a s objemom pôvodnej plynovej nádrže alebo menším.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 136 ods. 3 písm. j) bod 18 zákona č. 106/2018 Z. z.",
+   "delegation_quote": "18. vyznačovanie výsledku montáže plynových zariadení [§ 132 ods. 3]",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 29 is headed as implementing § 132 ods. 3 (marking the result of installation). Paragraphs 1 to 6 concern what is entered into the installation protocol and its copies. Paragraphs 7 and 8 instead regulate the replacement of expired or defective components: they list who may replace a tank, filter or gas hose (an authorised installer or, for unregistered installations, an authorised repair shop), require a confirmation to be issued, and permit replacement of a tank only by one of the same shape, material and fuel type and of equal or smaller volume, meeting UN ECE Regulations 67 or 110. These are substantive conditions on vehicle repair and on who may perform it. None of the 28 items of letter j), and no other delegation supplied, covers replacement of gas system components.",
+   "practical_consequence": "Vehicle operators and repair shops bound by the like-for-like rule, or a repairer excluded from the listed persons, could challenge it in administrative proceedings or an action where it is applied (e.g. a penalty or refusal to recognise a replacement); the court could refer it under Art. 144(2), or it could be raised by a petition under Art. 130. If set aside, the national limits on replacement would fall, though the UN ECE type-approval requirements would still apply under their own force.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The text of §§ 77, 89, 130 to 134 of Act 106/2018 itself was not supplied (only the delegation list and the delegating sentences), so it could not be checked whether the Act regulates replacement of gas tanks and components, which would make § 29 ods. 7 and 8 a mere restatement. It also could not be checked whether the recipients of data in § 4 ods. 3 and 4, the five-year retention of protocol copies (§ 29 ods. 4, § 37 ods. 7) and the rule that a vehicle with an unfit tank is unfit for road traffic (§ 35 ods. 3; possibly covered by § 136 ods. 3 písm. d) bod 1) follow from the Act. Parts of the supplied statutory excerpts are truncated, and annexes 3 to 11 are graphical and not reproduced."
+}

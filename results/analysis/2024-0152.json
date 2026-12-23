@@ -1,0 +1,29 @@
+{
+ "_meta": {"mode": "session", "batch": "A155"},
+ "regulation_summary": "Government Regulation 152/2024 Z. z. (consolidated version of 2024-12-28) implementing Act 142/2024 on extraordinary measures for strategic investments: criteria for designating an investment project as strategic (§ 1) and the condition under which the Ministry of Finance does not evaluate the feasibility study (§ 2).",
+ "basis_assessment": [
+  {
+   "citation": "§ 29 zákona č. 142/2024 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky (Government)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "As issued (version 20240627): (a) criteria for evaluating whether an investment project meets the conditions of § 3 for designation as a strategic investment and (b) conditions under which it may be determined by decision that the Ministry of Finance will not evaluate the feasibility study. In the later version (20260630) only the criteria of former letter (a) remain.",
+   "notes": "The delegation still exists for § 1 of the regulation. The part that supported § 2 (former letter b) is no longer in the later consolidated version supplied."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 2",
+   "regulation_quote": "Hodnotenie štúdie uskutočniteľnosti podľa osobitného predpisu nevykoná Ministerstvo financií Slovenskej republiky, ak ministerstvo, ktoré vykonáva štátnu správu v oblasti, v ktorej sa investičný projekt má realizovať, má analytickú jednotku alebo má systém a analytické nástroje na hodnotenie a posudzovanie stratégií, verejných politík a investičných projektov.",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 29 zákona č. 142/2024 Z. z. (current wording)",
+   "delegation_quote": "Vláda nariadením ustanoví kritériá, na základe ktorých bude príslušné ministerstvo vyhodnocovať, či predložený investičný projekt spĺňa podmienky podľa § 3 na určenie ako strategickej investície.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 2 rested on former § 29 písm. b) (\"podmienky, na základe ktorých môže rozhodnutím určiť, že hodnotenie štúdie uskutočniteľnosti nevykoná Ministerstvo financií Slovenskej republiky\"). The later version of § 29 supplied (20260630) contains only the power to set designation criteria. § 2 nevertheless remains in the regulation in force and sets an exception from the Ministry of Finance's evaluation of feasibility studies under another statute. The remaining delegation does not cover it. Even as issued, § 2 was worded as an automatic exclusion, whereas the delegation referred to conditions for a decision.",
+   "practical_consequence": "A ministry with its own analytical unit could rely on § 2 to take a strategic investment project forward without the Ministry of Finance's evaluation of the feasibility study. The legality of that step could be disputed by the Ministry of Finance, the Supreme Audit Office, a prosecutor or affected parties; a court hearing a related administrative action could refuse to apply § 2 or refer the question under Art. 144(2), and eligible petitioners under Art. 130 could bring it to the Constitutional Court. If the amended Act now regulates the matter itself, § 2 is obsolete and should be formally repealed.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The act amending § 29 of Act 142/2024, its transitional provisions and the current wording of the rest of the Act (including § 3 and any provision on feasibility-study evaluation) were not supplied. It is therefore not known whether a transitional clause keeps § 2 applicable to pending projects or whether the Act itself now contains an equivalent exception."
+}
