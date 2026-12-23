@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree 137/2018 Z. z. of the Ministry of Transport (consolidated text) sets the details of periodic technical inspection of vehicles: applications and verifications by the technical service, equipment and premises of inspection stations, calibration, record keeping, training and exams of technicians, inspection scope, intervals, defect evaluation, inspection documents and transitional rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 136 ods. 3 písm. g) zákona č. 106/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of technical inspection in 32 enumerated areas: technical service, national information system, equipment and calibration, forms, station permits and authorisations, premises and quality management, records, technician qualification, training and exams, stamps, station types, scope, intervals and cases of inspections, evaluation of technical condition, documents and marking of results.",
+   "notes": "Not found in the 13 April 2018 version but present from 20 May 2018, the date the decree took effect. The amending decrees cite the same provision. The later wording drops control stickers from points 6, 13, 14 and 32. The section headings of the decree map closely onto the enumerated points."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 43 ods. 1 až 5 a 8 (rozsah technických kontrol)",
+   "regulation_quote": "Technická kontrola pravidelná sa vykonáva v rozsahu kontrolných položiek určených metodickými pokynmi ministerstva dopravy [§ 136 ods. 2 písm. a) tridsiaty ôsmy bod zákona]",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 136 ods. 3 písm. g) bod 24 v spojení s § 107 ods. 3 zákona č. 106/2018 Z. z.",
+   "delegation_quote": "Ministerstvo dopravy ustanoví všeobecne záväzným právnym predpisom ... 24. rozsah technických kontrol [§ 107 ods. 3]",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The statute requires the scope of technical inspections to be laid down in a generally binding regulation. The decree instead passes the determination of the control items on to the Ministry's methodological instructions, which are not a generally binding regulation under Art. 123 of the Constitution. For periodic inspections it adds that the scope 'vychádza z harmonizovaných minimálnych požiadaviek ... uvedených v prílohe č. 9', which anchors only a minimum. For special, administrative, dangerous-goods and transport-permit inspections (ods. 2 to 5) the items are those 'určených metodikou'. This is an onward delegation of delegated norm-making to an internal act. The counter-argument is that § 136 ods. 2 písm. a) point 38 expressly lets the Ministry approve and publish inspection methodologies, so a court could treat them as permissible technical detail.",
+   "practical_consequence": "A vehicle operator or inspection operator sanctioned or refused a positive result because of an item found only in the methodology could argue that it was never validly prescribed. A court could disregard the methodology or, as to § 43, refer the question under Art. 144(2); a petition under Art. 130 is also possible. The likely outcome is limited, since annex 9 and EU Directive 2014/45 support the core items of periodic inspection and the statute acknowledges methodologies.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Only the enabling clauses of Act 106/2018 were supplied, not the substantive provisions (for example §§ 26, 71, 74, 83, 84, 86, 90, 92, 95, 107 to 111). It could therefore not be checked whether application requirements (§§ 1, 18, 22, 29), record-keeping and retention duties (§§ 8, 26, 53 ods. 12), the 60-day validity in § 53 ods. 4 or the methodology reference in § 43 are already provided for in the statute. The insurance ground of unfitness (§ 9 ods. 4 písm. m), § 50 ods. 3 písm. d)) was not flagged: the decree's references to § 110 ods. 5 písm. b) suggest the statute itself provides for it, but that text was not supplied. The annexes (nos. 1 to 13) were not reproduced and were not reviewed. The text of Directive 2014/45/EU was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A152"
+ }
+}
