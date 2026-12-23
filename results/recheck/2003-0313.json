@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R027"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 21 a § 22 (obdobne § 6 ods. 5)",
+   "regulation_quote": "§ 21: „Štátna veterinárna a potravinová správa vydá v súlade s požiadavkami Európskej únie vzory certifikátov a podmienky zdravia zvierat, ktoré sú určené na obchod s členskými štátmi, spermy, oocytov a embryí iných, než sú uvedené v § 5 až 11.“ § 22: „Štátna veterinárna a potravinová správa môže v súlade s požiadavkami Európskej únie určiť pre pohyb cirkusových zvierat a zvierat z trhov a na obchody zvierat, spermy, oocytov a embryí určených pre zoologickú záhradu osobitné požiadavky iné, ako sú uvedené v § 6 ods. 2 písm. e) a v § 3 až 15.“",
+   "gap_type": "OTHER",
+   "closest_delegation": "§ 3 ods. 2 zákona č. 19/2002 Z. z. (sub-delegation under an approximation regulation); § 3 ods. 2 zákona č. 488/2002 Z. z. (as supplied)",
+   "delegation_quote": "„Podrobnosti o veciach upravených aproximačným nariadením môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo, iný ústredný orgán štátnej správy5) alebo Národná banka Slovenska.“ „Nariadenie vlády Slovenskej republiky ustanoví ... podrobnejšiu úpravu veterinárnych požiadaviek uvedených v odseku 1“",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Both delegations put the content of veterinary requirements in the hands of the Government (with details possibly left to a generally binding regulation of a ministry or other central body). §§ 21 and 22 instead let the State Veterinary and Food Administration, which is not shown to be a central state administration body, set animal health conditions for further species and requirements that differ from those of the regulation itself (§§ 3 to 15), without prescribing any legal form, publication or criteria beyond conformity with EU requirements. § 6 ods. 5 similarly lets it determine test requirements and herd status. The clauses can be read as empowering only individual decisions or the implementation of Commission acts, which is why confidence is low.",
+   "practical_consequence": "Keepers and traders of zoo, circus and other animals could be bound by requirements not contained in any published legal regulation. A person challenging a refusal or penalty based on such requirements could argue they are not binding (Art. 13 and Art. 123 of the Constitution); a court could disapply them or refer the question to the Constitutional Court under Art. 144(2). The rest of the regulation is unaffected.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Judged in the consolidated version of December 2014. The text transposes Council Directive 92/65/EEC within agriculture under § 2 ods. 1 písm. k) of Act 19/2002; § 3 ods. 2 of Act 488/2002 no longer exists. Act 39/2007 (cited in the footnotes, including the powers of the State Veterinary and Food Administration under its § 6) was not supplied: if it empowers that body to set such conditions in a binding form, the finding on §§ 21 and 22 falls away. Príloha č. 2 and č. 6 are download placeholders and part of the table in príloha č. 5 is omitted. Fidelity to the listed EU acts cannot be checked."
+}
