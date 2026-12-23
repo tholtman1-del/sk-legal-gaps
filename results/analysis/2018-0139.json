@@ -1,0 +1,19 @@
+{
+  "regulation_summary": "Decree of the Ministry of Transport and Construction No. 139/2018 Z. z. (consolidated as of 31 December 2021, amended by 426/2019, 169/2021 and 464/2021) laying down details of vehicle originality inspections: applications for authorisations and approvals, activity of the technical service (initial and continuous verification, registers, evidence of forms and stamps), the national information system, premises, equipment and quality management of inspection workplaces, training and examinations of technicians, scope, documents, evaluation and results of inspections, VIN marking protocols, and annexes on data scope, equipment requirements and specimen forms.",
+  "basis_assessment": [
+    {
+      "citation": "§ 136 ods. 3 písm. i) zákona č. 106/2018 Z. z.",
+      "is_valid_delegation": true,
+      "addressee": "Ministerstvo dopravy (Ministry of Transport and Construction of the Slovak Republic)",
+      "addressee_matches_issuer": true,
+      "delegated_subject_matter": "Details on originality inspections in an itemised list of about thirty matters: contents of applications and registrations; details of the technical service's activity under § 76; requirements on the national information system; equipment lists and approval; document forms; premises, equipment and quality management of workplaces; provision of data, marking and evidence by authorised persons; training and examinations; stamp; division of workplaces; scope, non-performance, documents, ordering, evaluation, conclusions, data recording, result marking; VIN marking documents and protocol specimens.",
+      "notes": "An express, detailed delegation addressed to the issuer. The version of 13 April 2018 is shown as 'PROVISION NOT FOUND', but the provision exists in the version of 20 May 2018 (the day the decree took effect) and in the current version. The wording current at 1 December 2026 drops control stickers and the sticker placement item; the consolidated decree text supplied (31 December 2021) likewise has no § 44."
+    }
+  ],
+  "findings": [],
+  "limitations": "No finding is made, but several points turn on provisions of Act 106/2018 that were not supplied and could not be verified: (1) § 20 ods. 1 písm. o) and § 3 ods. 2 písm. i) require a certified anti-corruption management system (the decree cites STN ISO 37001). The delegation for § 84 ods. 2 covers only the contents of the application, so this is lawful only if § 84 ods. 1 písm. c) itself makes such a system a condition of authorisation; the full text of § 84 ods. 1 was not supplied. (2) § 6 ods. 2 to 4 and § 49a ods. 2 define the data that third parties under § 48 ods. 3 send to the register of operating records, who receives them and a transitional date. The cited items cover the technical service's activity under § 76 ods. 1 písm. h); whether § 48 itself fixes the senders' duties and the data scope could not be checked. (3) The cap of two inspection lines per workplace (§ 18 ods. 3) was treated as part of the division of workplaces by number of lines (§ 122 ods. 2) and their equipment; § 122 ods. 1 was not supplied. (4) The 30-day window for a repeat inspection (§ 34 ods. 5), the six-month maximum age of the examination record (§ 24 ods. 1 písm. i)), the five-year retention of inspection reports (§ 43 ods. 4), the power of the approval authority to set conditions for oversized vehicles (§ 37 ods. 2) and the personal data listed in Annex 1 could not be compared with §§ 90, 124, 125 and related provisions. (5) Annexes 3 to 6, 8 and 9 (specimens of the workplace sign, stamp and forms) appear only as download placeholders and were not reviewed.",
+  "_meta": {
+    "mode": "session",
+    "batch": "A154"
+  }
+}
