@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation 59/2012 lists the non-self-governing territories that act independently in international relations and are treated as a 'štát dohovoru' (party to the Geneva or Vienna Road Traffic Convention), so that their driving licences are recognised in Slovakia. The annex contains one entry: Taiwan.",
+ "basis_assessment": [
+  {
+   "citation": "§ 102 ods. 1 písm. b) zákona č. 8/2009 Z. z. v znení zákona č. 313/2011 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "List, by government regulation, of non-self-governing territories that act independently in international relations and will be considered a convention state for recognition of driving licences.",
+   "notes": "Express delegation ('vláda Slovenskej republiky môže nariadením ustanoviť zoznam ...'). The regulation's title, § 1 and annex follow its wording and subject matter exactly. The automatic check reports that the delegation text was later moved, identically, to § 102 ods. 1 písm. c); this is a renumbering, not a repeal."
+  }
+ ],
+ "findings": [],
+ "limitations": "Whether Taiwan meets the statutory description 'nesamosprávne územie, ktoré v medzinárodných vzťahoch vystupuje samostatne' is a question of fact and foreign-policy assessment that cannot be tested on the supplied material. The wording of the later, renumbered § 102 ods. 1 písm. c) was not supplied; the statement that it is identical rests on the automatic check.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A165"
+ }
+}
