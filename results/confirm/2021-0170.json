@@ -1,0 +1,30 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C003"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 47 ods. 13 zákona č. 543/2002 splnomocňuje na „podrobnosti o ochrane ... drevín“ a „o podmienkach vydávania súhlasu na výrub drevín“; vymedzenie, kedy súhlas pre bezprostredné ohrozenie netreba [§ 47 ods. 4 písm. d)], možno obhajovať ako takýto detail. Samotný text § 22 ods. 7 hovorí o stave vyvolanom „najmä“ nepredvídateľnou alebo neodvrátiteľnou udalosťou, takže iné príčiny (choroba, zásah človeka) nevylučuje a výpočet príkladov len ilustruje slová zákona „bezprostrednom ohrození“ a „bezprostrednej hrozbe“. Pri chorých drevinách zákon sám počíta s rozhodnutím orgánu (§ 47 ods. 2). Slabina obrany: žiadne splnomocnenie výslovne nedovoľuje definovať zákonnú výnimku a dôraz na udalosti nezávislé od ľudskej vôle ju môže v praxi zužovať.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A person who felled a tree in real immediate danger can rely directly on § 47 ods. 4 písm. d); the word 'najmä' means an authority cannot lawfully reject a danger only because it arose from disease or human interference. The risk is a narrow reading in enforcement, which a court can correct by interpretation. No automatic nullity.",
+   "human_checks": [
+    "Check how inspection authorities and courts apply § 22 ods. 7 of decree 170/2021 to dangers caused by disease, neglect or human activity.",
+    "Check the explanatory report to the decree or to § 47 ods. 4 písm. d) of the act for the intended scope of 'bezprostredné ohrozenie'."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Vyhláška uvádza pri § 10 aj § 33 ods. 2 a 5 zákona: nerasty a skameneliny sa považujú za chránené „v rozsahu ustanovenom“ predpisom, ktorým sa vydáva ich zoznam (§ 33 ods. 5), a § 38 ods. 10 splnomocňuje na podrobnosti o ich ochrane. Zákon vyžaduje súhlas na zber, spracúvanie a obchodovanie (§ 38 ods. 2) a oznámenie nálezu s potvrdením (§ 38 ods. 3 a 4); prechod potvrdenia s vecou zabezpečuje sledovateľnosť, teda ochranu pred nepovoleným nakladaním. Slabina obrany: ide o nové povinnosti každého držiteľa (čl. 2 ods. 3 a čl. 13 ods. 1 ústavy) a pri živočíchoch zákonodarca obdobnú povinnosť upravil priamo v zákone (§ 42 ods. 12).",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A holder could argue that the duty to pass on or surrender the original confirmation has no express statutory footing; the authority would rely on §§ 33 ods. 5 and 38 ods. 10. Sanctioning non-compliance on the decree alone would be difficult unless an offence in the act covers it. No automatic nullity.",
+   "human_checks": [
+    "Read the offence and administrative delict provisions of act 543/2002 (§§ 90 and 92) for any sanction tied to failure to hand over the confirmation.",
+    "Check act 543/2002 and any act on export of cultural or natural objects for a statutory duty to surrender the confirmation on permanent export."
+   ]
+  }
+ ]
+}

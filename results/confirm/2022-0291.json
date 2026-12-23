@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C003"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 52 ods. 9 zákona č. 452/2021 Z. z. splnomocňuje na „technické a prevádzkové podmienky amatérskej stanice“. Vetu možno čítať ako obmedzujúcu prevádzkovú podmienku („len v rámci frekvenčných pásiem vyhradených pre amatérsku službu“) pre zariadenie, ktoré ešte len má byť prestavané a nie je amatérskou stanicou v zmysle § 2 písm. c), takže § 3 ods. 1 sa naň nemusí vzťahovať. § 35 zákona, na ktorý § 3 ods. 1 odkazuje, nie je v podkladoch; ak on alebo všeobecné povolenie takú prevádzku bez individuálneho povolenia pripúšťa, veta ho len opakuje. Slabina obrany: slová „Bez povolenia možno prevádzkovať“ sú formulované ako výnimka a podľa § 2 písm. p) prevádzkovanie zahŕňa aj vysielanie.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A hobbyist who relies on the sentence to transmit without a permit may still be in breach of the act's frequency authorisation rules if the act gives no such exemption; a court would apply the act. The practical effect is legal uncertainty, not automatic nullity of the provision.",
+   "human_checks": [
+    "Read § 35 of act 452/2021 (and the related provisions on general authorisations for spectrum use) to see whether a station under conversion may be operated without an individual permit.",
+    "Check whether the Office has issued a general authorisation covering such equipment.",
+    "Clarify whether 'prevádzkovať' in § 3 ods. 5 is meant to include transmission or only reception and testing."
+   ]
+  }
+ ]
+}
