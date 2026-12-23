@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 2004/54/EC: minimum safety requirements for road tunnels over 500 m on motorways, expressways and class I roads; duties of tunnel administrators, safety officer, inspections, approval of tunnel opening by road authorities, reporting to the Commission, and technical and operational requirements in Annexes 2 and 3.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of transport, within the limits of § 2 ods. 2 (no limits of fundamental rights, state budget, statutory matters or new state bodies).",
+   "notes": "Valid approximation power (Art. 120(2) Constitution). Road tunnel safety falls within transport. Art. 13(1)(c) allows duties to be imposed by such a regulation."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 2004/54/EC, Act 135/1961 Zb. (road administrators and road authorities), Act 50/1976 Zb. and Act 315/1996 Z. z. (road traffic) were not supplied. Therefore not checked: whether the duties on road users in Annex 2 point 3.9 (two-second distance, double for heavy goods vehicles, 5 m when stopped) are consistent with the road traffic statute; whether the decision powers given to road authorities (§ 4 ods. 6, § 6 ods. 2, § 13) match their statutory competence; and whether applying the regime to class I road tunnels outside the trans-European network goes further than the directive requires (treated as permissible under minimum harmonisation, not as a gap). Drafting defects noted but not affecting authority: § 6 ods. 2 lacks a subject, Annex 2 point 1.2.1 refers to § 8 instead of § 9 for exemptions, and several internal cross-references (§ 12, bod 3.7 prílohy I) look wrong. The summary table in Annex 2 point 2.19 is not reproduced. Act 19/2002 is supplied only in the version of 1 January 2006; its lead-in still refers to the Association Agreement, which affects all approximation regulations of this period alike and was not treated as a gap specific to this one.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A157"
+ }
+}

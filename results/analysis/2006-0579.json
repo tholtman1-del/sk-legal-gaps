@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation transposing Directive 2001/96/EC (as amended by 2002/84/EC): requirements and procedures for safe loading and unloading of Slovak-flagged bulk carriers at terminals in EU coastal states; duties of the master and terminal representative, loading plan, safety checklist and repair of damage.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of transport, within the limits of § 2 ods. 2.",
+   "notes": "Valid approximation power; maritime bulk loading safety is transport. Art. 13(1)(c) with Art. 120(2) Constitution allows the duties imposed on masters of Slovak-flagged ships. § 1 ods. 2 limits the scope to such ships."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directive 2001/96/EC, Act 435/2000 Z. z. on maritime navigation and the SOLAS rules referred to were not supplied. The duties the regulation words as binding the terminal representative (§ 3 ods. 4 to 10, § 4 ods. 2) concern terminals located in other states; a Slovak regulation cannot by itself bind them, which is a question of territorial reach and effectiveness rather than of the statutory basis, and is not reported as a finding. Act 19/2002 is supplied only in the version of 1 January 2006; its lead-in still refers to the Association Agreement, which affects all approximation regulations of this period alike and was not treated as a gap specific to this one.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A157"
+ }
+}

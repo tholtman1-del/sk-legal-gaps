@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation (consolidated as amended by 15/2019) transposing Directive 2009/18/EC: principles and procedures for investigating marine casualties and incidents, powers and duties of the investigator or investigation commission, cooperation with other states, reports, safety recommendations and notifications to the European Commission.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of transport, within the limits of § 2 ods. 2 (no limits of fundamental rights, statutory matters or new state bodies).",
+   "notes": "Valid approximation power for the original regulation and amendment 15/2019. Maritime casualty investigation is transport. Whether the investigator's access powers in § 5 stay within § 2 ods. 2 depends on Act 435/2000 Z. z., which was not supplied."
+  }
+ ],
+ "findings": [],
+ "limitations": "Act 435/2000 Z. z. on maritime navigation (§ 28, as amended by Act 440/2010 Z. z., footnoted for the definitions) and Directive 2009/18/EC were not supplied. This matters for § 5 ods. 1 and 4: the investigator is given free access to places, ships, wrecks, recorded data, results of post-mortem and other examinations of persons and samples, may hear witnesses without certain persons present and obtain records from private owners. Such interference with privacy and property may only be laid down by statute (Art. 13 ods. 2 Constitution; § 2 ods. 2 of Act 19/2002). If Act 435/2000 itself confers these powers and establishes the investigator, the regulation merely elaborates them; if it does not, § 5 ods. 1 would lack a sufficient basis. This could not be decided and is not reported as a finding; it should be checked against the act. § 10 ods. 2 (the investigator is to ensure that addressees comply with safety recommendations) reads more strongly than a non-binding recommendation but provides no sanction or enforcement power; it too should be read against the act and Art. 17 of the directive. Act 19/2002 is supplied only in the version of 1 January 2006; its lead-in still refers to the Association Agreement, which affects all approximation regulations of this period alike and was not treated as a gap specific to this one.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A157"
+ }
+}

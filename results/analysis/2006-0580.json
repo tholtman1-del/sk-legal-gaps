@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government approximation regulation (consolidated as amended by 13/2019 and 83/2024) transposing Directive 2003/25/EC as amended: specific stability requirements for Slovak-flagged ro-ro passenger ships in regular international service, stability certificate issued by the transport ministry, model tests and notification duties of owners and operators.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of transport, within the limits of § 2 ods. 2.",
+   "notes": "Valid approximation power for the original regulation and for the amendments 13/2019 and 83/2024, which name the same provision. Maritime passenger ship safety is transport; duties on owners and operators are permitted by Art. 13(1)(c) with Art. 120(2) Constitution."
+  }
+ ],
+ "findings": [],
+ "limitations": "Directives 2003/25/EC, 2017/2110 and 2023/946, Act 435/2000 Z. z. on maritime navigation and the SOLAS rules were not supplied; accuracy of transposition and the ministry's statutory competence to certify ships and approve model tests (§ 7) were not verified against them. Technical requirements are incorporated by reference to directive annexes, which is a drafting and publication question rather than a gap in authority. Footnotes 4 and 5 label the SOLAS Convention as 'STCW 1974', an apparent editorial error. Act 19/2002 is supplied only in the version of 1 January 2006; its lead-in still refers to the Association Agreement, which affects all approximation regulations of this period alike and was not treated as a gap specific to this one.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A157"
+ }
+}

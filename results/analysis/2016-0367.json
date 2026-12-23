@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Government regulation repealing Government regulation 370/2006 Z. z. (as amended) on emissions from combustion engines in non-road mobile machinery, in connection with Regulation (EU) 2016/1628, which applies from 1 January 2017.",
+ "basis_assessment": [
+  {
+   "citation": "§ 2 ods. 1 písm. j) zákona č. 19/2002 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Vláda Slovenskej republiky",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Approximation regulations in the area of transport, within the limits of § 2 ods. 2.",
+   "notes": "Valid approximation power. Emissions of non-road mobile machinery fit more naturally under technical regulations (písm. h) or environment (písm. l), though the engines covered include some used in transport. All are areas of the same subsection and the same addressee, and the regulation only repeals the Government's own regulation, so the choice of letter is not reported as a defect."
+  }
+ ],
+ "findings": [],
+ "limitations": "Government regulation 370/2006 Z. z. with its amendments, its original enabling provision, and Regulation (EU) 2016/1628 were not supplied; whether any part of the repealed rules still needed a national basis for implementing the EU regulation was not checked. Act 19/2002 is supplied only in the version of 1 January 2006; its lead-in still refers to the Association Agreement, which affects all approximation regulations of this period alike and was not treated as a gap specific to this one.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A157"
+ }
+}
