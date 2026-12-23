@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree was validly issued under § 31 ods. 4 of Act 414/2002 and was never expressly repealed, so it enjoys a presumption of validity. A successor statute (Act 179/2011 or a later one) might contain a clause keeping it in force or a new delegation on the same subject; neither is supplied, so neither can be assumed. On the material, the enabling provision ceased to exist on 31 July 2011 and nothing shown replaces it. The list of privileged users and the references to Act 195/2000 also point to an obsolete instrument. The finding's statements about Act 179/2011 and § 94 of Act 452/2021 rest on a triage note, not on text supplied here.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "The decree stays formally listed as in force but has no existing enabling provision on the material supplied. A provider sanctioned or directed under § 3 could contest this in court (Art. 144(2) referral), and a court or the Constitutional Court could treat the decree as having lapsed with its parent act or find it non-conforming. No automatic nullity follows from the finding itself; the practical remedy is repeal and replacement.",
+   "human_checks": [
+    "Read the transitional and repealing provisions of Act 179/2011 for a clause keeping Decree No. 164/2003 in force.",
+    "Check whether Act 179/2011, Act 452/2021 or another act contains a current delegation on priority connections in crisis situations, and whether it has been used.",
+    "Check the prevailing Slovak view on whether an implementing decree lapses automatically when its enabling act is repealed."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 179/2011, Act 452/2021 and Act 195/2000 are not supplied. The annex (request form) is not reproduced. It cannot be settled whether the duties in § 3 ods. 4 (free priority connection) and ods. 5 (annual overview to the ministry) had a sufficient basis in the substantive provisions of Act 414/2002 or Act 195/2000 while the decree's delegation existed; a human reader may wish to check this, since § 31 ods. 4 itself speaks only of details of the organisation of telecommunication services.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
+}

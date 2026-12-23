@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree winds down a support scheme: it repeals Decree No. 136/1985 and preserves its effects for construction already under way. §§ 2 ods. 3 and 3 state the conditions on which state budget money is granted and must be returned to the budget, which can be read as details of \"hospodárení s prostriedkami štátneho rozpočtu\". § 36 ods. 1 of Act 567/1992 expressly charges the Ministry of Finance with implementing § 9 ods. 3. If the repayment conditions already bound recipients under Decree 136/1985 or their contracts, the provisions only carry them over. Against this, the wording of § 9 ods. 3 concerns management of budget funds and deviations from their timing and purpose, not repayment duties of private cooperatives enforced by administrative decision, and Decree 136/1985 is not supplied to confirm that the duties are old ones.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A cooperative ordered to repay under § 3 could challenge the decision in court and ask for a referral under Art. 144(2); no automatic nullity. The scheme's deadlines ran out in 1994 and Act 567/1992 was repealed at the end of 1995, so live disputes are very unlikely. The realistic remedy is formal repeal.",
+   "human_checks": [
+    "Read Decree No. 136/1985 as amended to see whether the duties to bear cost increases and repay contributions already existed, and on what statutory basis.",
+    "Check the statutory basis of the 1985 scheme and whether a statute of 1992 or 1993 governed the repayment of state housing contributions.",
+    "Check whether any repayment proceedings or contracts under § 3 or § 5 are still open."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Decree No. 136/1985 and its statutory basis are not supplied. The enabling Act 567/1992 was repealed by Act 303/1995 on the material, so the decree as a whole is also formally without an existing enabling provision; the first reviewer mentioned this within finding 0, and it is not listed again as a new finding. §§ 4 to 6 mainly carry over earlier rules for transitional cases and were not treated as separate gaps.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
+}

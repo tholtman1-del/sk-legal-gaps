@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 28 is expressly headed \"(k § 46d zákona)\", so the duty to keep the building log evidently rests on the statute, and the decree only details what goes into it. If § 46d itself already names the entries, § 28 is largely restatement and non-normative. The log is also part of the construction documentation and is presented at the occupancy hearing (§ 18 ods. 1 písm. g)), so it can loosely be linked to the \"rozsahu a obsahu prikladanej dokumentácie\" in § 143 ods. 1 písm. c). The weak point is that § 143 ods. 1 písm. c) is tied to decisions, applications for them, their annexed documentation and notifications, and none of písm. a) to d) mentions the building log. No other enabling clause supplied covers it. A log kept on site throughout construction is not documentation annexed to an application.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A builder or site manager penalised for a missing entry that only § 28 ods. 2 requires (for example temperature or weather) could argue in administrative-court review that the decree has no delegation for it; the court could disapply it or refer it under Art. 144(2). No automatic nullity. The effect is small and confined to proceedings still governed by the old Building Act, which was repealed with effect from 1 April 2025.",
+   "human_checks": [
+    "Read § 46d of Act 50/1976 in the version effective on 1 January 2001: does it itself prescribe the content of the building log or contain a delegation?",
+    "Check whether any other provision of Act 50/1976 as amended by Act 237/2000 delegates rules on construction management documentation.",
+    "Check for how long Decree No. 453/2000 still applies under the transitional rules of Act 200/2022 and its successors."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "§ 46d and the other substantive provisions of Act 50/1976 that the decree refers to (§ 35 to 39d, 66, 68, 71, 72, 82, 88, 90, 94, 95, 104, 112 to 116) are not supplied, so it cannot be settled how far §§ 26, 28 and 29 merely restate the statute. § 29 (content of as-built documentation ordered by the building office) sits at the edge of § 143 ods. 1 písm. c) but is arguably covered through the application for its verification (§ 2 písm. j)). The act is shown only in the version of 1 August 2000.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 3 limits the decree to goods imported up to 31 December 1999, so it is a spent, time-limited instrument. It was fully covered by § 20 ods. 1 of Act 180/1996 for the whole period in which it could apply, and customs debts and conditions arising then are judged under the law in force at the time. A rule that can no longer apply creates no present gap in authority. Against this, it is still listed as in force while its enabling act was repealed (by Act 238/2001 with effect from 1 July 2001 on the material), so the formal description is accurate.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "None in practice. The point is one of clearing the statute book: the decree could be formally repealed or declared obsolete. No proceedings in which it could now be challenged are realistically foreseeable.",
+   "human_checks": [
+    "Check the transitional and repealing provisions of Act 238/2001 for the fate of implementing decrees under Act 180/1996.",
+    "Check whether the decree was formally repealed or whether any post-clearance proceedings under it are still open."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 238/2001 and the later EU customs rules are not supplied. Whether exempting in-kind contributions of foreign investors falls within \"konečné použitie\" and \"všeobecný záujem\" in § 20 ods. 1 is a question of interpretation that was not treated as a gap, since the exemption favours the persons concerned and is tied to use in production.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
+}

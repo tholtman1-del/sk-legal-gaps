@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree was validly issued under § 162a ods. 3 of Act 100/1988 and has not been expressly repealed. Act 461/2003, which repealed that act, may preserve the crediting of § 8a periods and the certification bodies through transitional provisions, or keep the implementing rule applicable to old claims; its text is not supplied. On the material, the enabling provision has not existed since 1 January 2004, so the defence does not remove the gap, only its practical weight.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Little practical effect: the decree only designates certifying bodies and imposes no duty on individuals. It remains formally in force without an existing enabling provision; certificates issued by the successor units would still serve as evidence. It should be repealed or re-enacted. No automatic nullity.",
+   "human_checks": [
+    "Read the transitional and repealing provisions of Act 461/2003 concerning § 8a periods and certificates, and any clause keeping Decree No. 266/1994 in force.",
+    "Check which units of the two ministries issue these certificates today.",
+    "Check whether § 8a periods can still be relevant in pending or future pension claims."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 461/2003 and § 8a of Act 100/1988 are not supplied, so it cannot be settled whether the certification mechanism survives through transitional rules.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
+}

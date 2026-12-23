@@ -1,0 +1,22 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "One could say the examination commission only hands over the certificate on behalf of the ministry, under the ministry's authorisation of the training body, and that § 7 ods. 7 of the act lets the decree set details of the certificate. The text does not support this: § 7 ods. 5 says the certificate is \"vydaného ministerstvom\", § 7 ods. 7 entrusts the authorised legal person only with training, and § 6 ods. 1 of the decree says the commission \"vydá\" the certificate with no reference to the ministry. A delegation of details cannot move a statutory competence.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "A certificate issued by the commission could be challenged as issued without competence, for instance by a supplier disputing a classification that determines the price; a court could disapply § 6 ods. 1 or refer it under Art. 144(2). No automatic nullity of past classifications. The remedy is to have the ministry issue certificates and to amend the decree.",
+   "human_checks": [
+    "Check the certificate model in annex 6 to see whether it is issued and signed on behalf of the ministry.",
+    "Check the actual practice of issuing certificates.",
+    "Check later amendments of Act 491/2001 and of the decree on who issues the certificate."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Annexes 3 to 6 (stamp, protocol, application and certificate models) and the figures are not reproduced, and part of the first formula in annex 2 is lost. Directly applicable EU rules on pig carcass classification are not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R007"
+ }
+}

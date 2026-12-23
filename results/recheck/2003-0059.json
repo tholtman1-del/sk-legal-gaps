@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree matched § 19 ods. 19 of Act 313/2001 exactly when issued and imposes no duties. Act 553/2003 could keep it applicable through a transitional clause, or contain a corresponding delegation; its text is not supplied, so neither can be assumed. On the material the enabling provision ended on 31 December 2003.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No apparent effect on current pay, which is set under later legislation. The decree remains formally in force without an existing enabling provision and should be repealed. It could matter only for old pay claims for 2003, which the decree covers validly. No automatic nullity.",
+   "human_checks": [
+    "Read the transitional and repealing provisions of Act 553/2003 for a clause keeping Decree No. 59/2003 in force, and check whether it has a comparable delegation.",
+    "Check whether the decree was later repealed or declared obsolete."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 553/2003 is not supplied; the finding's statement that it has no equivalent rule or carry-over clause cannot be verified here.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R004"
+ }
+}

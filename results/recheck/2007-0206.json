@@ -1,0 +1,35 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The current wording (1 September 2007) corrects the drafting error: the certificate is now for bovine or ovine carcasses, so that part of the finding falls away. As to the issuer, one could say that the examination commission merely hands over the certificate on the ministry's behalf, under the ministry's authorisation of the training body, and that § 7 ods. 7 lets the decree regulate the details of the certificate. That reading is strained: § 7 ods. 5 says the certificate is \"vydaného ministerstvom\", § 7 ods. 7 entrusts the authorised legal person only with training, and § 7 ods. 1 of the decree says the commission \"vydá\" the certificate without any reference to the ministry. A delegation of details cannot move a statutory competence.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "A certificate issued by the commission rather than the ministry could be challenged as issued without competence, for instance by a party disputing a classification that determines the price paid; a court could disapply § 7 ods. 1 of the decree or refer it under Art. 144(2). No automatic nullity of past classifications. The remedy is to have the ministry issue the certificates and to amend the decree. The practical impact is limited.",
+   "human_checks": [
+    "Check the certificate models in annexes 8 and 9 to see whether they are issued and signed on behalf of the ministry.",
+    "Check the actual practice of issuing certificates and whether the ministry has delegated this by another instrument.",
+    "Check whether later amendments of Act 491/2001 or of the decree changed who issues the certificate."
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "§ 2 ods. 6",
+   "regulation_quote": "Jatočný hovädzí dobytok a jatočné ovce sa dodávajú na bitúnok čisté a pred dodaním na bitúnok sa 12 hodín nekŕmia.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 7 ods. 5 zákona č. 491/2001 Z. z.",
+   "delegation_quote": "Podrobnosti o klasifikácii jatočne opracovaných tiel ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision imposes on suppliers of live animals a duty to deliver them clean and unfed for 12 hours. It governs the handling of live animals before slaughter, not the assessment and grading of carcasses, which § 7 ods. 2 defines as the subject of classification. A link through carcass weight is conceivable but indirect. Veterinary or animal welfare legislation not supplied may contain a similar duty, in which case the sentence only restates it.",
+   "practical_consequence": "A supplier refused or disadvantaged at a slaughterhouse for delivering fed or soiled animals could argue that the decree cannot impose this duty; a court could disapply the sentence. No sanction is attached in the decree, so disputes are unlikely.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Annexes 3 to 9 (stamp, protocol, application and certificate models) are not reproduced. Directly applicable EU rules on the classification of bovine and ovine carcasses are not supplied, so it cannot be settled whether parts of §§ 1 to 4 restate or depart from them.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R007"
+ }
+}
