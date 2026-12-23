@@ -130,3 +130,8 @@ formulas to cite § 17h(2) of Act 566/1992 and §§ 5(3) / 4(11) of Act 659/2007
 ## Last analysis batches: checks needing statute text (A164, A165)
 - 45/2016: only § 21 of Act 93/2005 was supplied. Check § 13 (instructor authorisation groups) first, then the § 8(1) 12-month course cap, § 7(3), § 9(4) and § 17(2).
 - 9/2009: §§ 79-81 of Act 8/2009 were not supplied. Check § 17(2), § 22(4)-(9) and § 25c(2). The § 35(6), (7), (10) reference to § 123(18) looks stale (now § 123(16)).
+
+## Confirmed verdicts with a stated gap in the material (V062-V070)
+- 351/2010 § 103(6): check the definitions in Act 513/2009 (not supplied) before relying on the verdict.
+- 423/2021 § 14(2): the current § 31 of Act 338/2000 was partly cut off.
+- 152/2024 § 2: check the amending Act for a transitional saving clause.
