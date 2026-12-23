@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 3 body 2 až 5",
+   "regulation_quote": "Zrušujú sa: 1. vyhláška Slovenskej komisie pre životné prostredie č. 278/1990 Zb. o Chránenej krajinnej oblasti Latorica. 2. úprava Ministerstva kultúry Slovenskej socialistickej republiky č. 9152/1979-OP z 30. novembra 1979 o vyhlásení chráneného náleziska Mútňanská Píla (...) 3. (...) štátnej prírodnej rezervácie Klenovský Vepor (...) 4. (...) chráneného náleziska Rudné (...) 5. chránené náleziská Gajc a Beňadovské rašelinisko",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 18 ods. 1 and 3 of Act 543/2002 (declaring a protected landscape area, its boundary and details of its protection)",
+   "delegation_quote": "Podrobnosti o územnej ochrane chránenej krajinnej oblasti vrátane ich územnej a časovej doby platnosti a vymedzenie jej hraníc ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "Points 2 to 5 end the earlier declarations of protected sites and a state nature reserve that, judging by their names, have nothing to do with the Latorica area. The cited delegation covers only the protected landscape area. Under the version of the Act supplied, protection conditions of nature reserves and natural monuments are set by the regional environment office (§ 22 ods. 6, § 23 ods. 5), and § 104 ods. 18 keeps earlier protection in force until the competent nature protection authority provides otherwise by a regulation. Unless the repealed acts were already replaced or concern only objects for which the Ministry is competent, the Ministry removed protection without a cited power. The defence is that the Ministry, as successor to the authority that issued the úpravy, may repeal obsolete acts whose sites are protected anew elsewhere.",
+   "practical_consequence": "A landowner or an authority in proceedings about one of those sites, or the prosecutor, could raise whether the earlier protection really ended; a court could disapply the repeal (Art. 144 ods. 1) or refer it under Art. 144 ods. 2 and Art. 125 ods. 1 písm. b). If the sites were protected anew in the meantime, there is no practical effect.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The maps referred to in § 2 are not part of the text. The five repealed acts (§ 3) were not supplied, so it could not be checked where the sites in points 2 to 5 lie, what protection they then had under § 104 ods. 18 of Act 543/2002, whether that protection had already been replaced by another regulation, or whether any of them is a national nature reserve (for which the Ministry had its own power under § 22 ods. 3). Whether the national list of sites of Community importance or § 50 consultation affects the boundary was not checked. The whole boundary description in the annex was read but not verified against maps.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R052"
+ }
+}

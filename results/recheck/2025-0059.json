@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the annex with the classification of buildings (types, divisions, groups and classes) is not in the prompt, only a download placeholder, so nothing in it could be checked against § 83 písm. a) of Act 25/2025.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R053"
+ }
+}

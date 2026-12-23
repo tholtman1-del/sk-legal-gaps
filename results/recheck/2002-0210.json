@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "The automatic check states that the regulation, carried over by Act 56/2018 only until 25 May 2022, has lapsed by statute although Slov-Lex shows no end date; the transitional clause of Act 56/2018 was not supplied to verify this, and it is not treated as a finding of a gap. Directives 92/75/EEC and 96/60/EC, any later directly applicable EU labelling rules and Regulation 177/2002 (noise) were not supplied, so fidelity of the transposition was not checked. The heading of the second table in annex 4 (washing performance class) repeats the energy-consumption wording of the first table although the rows give a performance index P; this looks like a drafting error, not a question of statutory authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R052"
+ }
+}

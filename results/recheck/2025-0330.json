@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the annex (the national frequency allocation table itself) is not contained in the prompt, only a download placeholder, so no part of the substantive content of the regulation could be checked against § 33 ods. 2 of Act 452/2021 (for instance whether the table contains conditions of use or obligations beyond allocating bands to radiocommunication services). Only §§ 1 to 3 were analysed; they are covered by the specific delegation to the Government. The metadata mark the regulation as repealed by 274/2026.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R051"
+ }
+}

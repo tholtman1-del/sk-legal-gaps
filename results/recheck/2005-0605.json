@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the data tables of annexes 1 to 3 (tables 01 to 03) are not in the prompt, only download placeholders and the identification headers, so whether every item requested falls within data from the property and operating records or data needed for the situation reports (§ 15 ods. 6 and § 16 ods. 6 of Act 442/2002), including any personal data, could not be checked. Decrees 315/2004 and 636/2004 referred to in footnote 1 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R052"
+ }
+}

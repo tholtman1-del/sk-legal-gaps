@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the annex (model structures of the e-mails) is not in the prompt, only a download placeholder, so data fields or duties set there could not be checked. §§ 25, 84, 86, 87, 88 and 10 of Act 452/2021 were not supplied. It therefore cannot be settled (i) whether the Act authorises providers to collect the birth number that § 4 ods. 2 písm. a) requires in the switching request, (ii) whether the refusal ground for the receiving undertaking in § 4 ods. 6 and the grounds in § 4 ods. 10 match § 86 and the portability rules applied through § 89 ods. 6, and (iii) the content of the compensation right in § 88 ods. 14 which § 89 ods. 6 extends to switching. § 2 ods. 1 (one provider per subscriber line on a shared access network) and § 4 ods. 12 (when the switching contract takes effect) were treated as details of switching and of the switching contract; they are arguable but not reported.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R052"
+ }
+}

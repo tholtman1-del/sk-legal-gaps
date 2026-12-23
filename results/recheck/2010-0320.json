@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 5 ods. 1",
+   "regulation_quote": "Vedúci testovacieho pracoviska vykonáva právne úkony vo všetkých veciach testovacieho pracoviska na základe zmluvy o zriadení testovacieho pracoviska, zakladajúcej listiny alebo zákona; za testovacie pracovisko môžu robiť úkony uvedené v prvej časti vety aj iní zamestnanci testovacieho pracoviska",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 2 ods. 1 písm. g), h) a l) a ods. 2 zákona č. 19/2002 Z. z.",
+   "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The provision sets who may perform legal acts for a test facility, including when other employees may do so because it is usual for their position. This is a rule of representation in private law, which statutes (civil, commercial and labour law) govern, and it does not concern consumer protection, technical standards or the environment. The words 'on the basis of ... a statute' soften it, but the second half of the sentence gives employees authority of its own. The supplied material does not show a statute that provides for this.",
+   "practical_consequence": "A dispute over whether an act by a facility head or employee binds the operator of the facility could turn on a government regulation that may not lawfully set rules of representation.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: the model application and its attachment in annex 1 and the model certificate in annex 2 are not in the prompt, only download placeholders. Act 67/2010 (chemical act), to which the footnotes refer, was not supplied, so it could not be checked whether it already contains, or authorises, the duty of staff to report illness (§ 6 ods. 1 písm. h)), the power of the accrediting body to exclude a test facility from the national programme or a register (§ 12 ods. 4 písm. c)) and the other duties placed on facilities and staff; because these appear to follow the good laboratory practice principles of Directives 2004/9/EC and 2004/10/EC (not supplied either), no finding was reported for them. Amending regulation 92/2012 was not supplied separately.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R054"
+ }
+}

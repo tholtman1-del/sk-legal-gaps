@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the annex (model report on capital adequacy) is not in the prompt, only a download placeholder. The text judged is the consolidated version of 1 July 2009. § 33 ods. 6 of Act 650/2004 now empowers Národná banka Slovenska to act by 'opatrenie', so the automatic check that it no longer reads as an enabling clause appears mistaken; § 55 ods. 1 no longer enables, but § 7 only refers to decree 246/2009, which was not supplied, so no provision was found to rest solely on it. Whether any later NBS measure has superseded this decree could not be checked.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R053"
+ }
+}

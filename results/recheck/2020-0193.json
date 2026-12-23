@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the annex (model list of company assets referred to in § 15 ods. 7) is not in the prompt, only a download placeholder. Under § 75a ods. 1 of the Commercial Code a liquidator appointed by the members is paid according to contract and a court-appointed one according to a special regulation; the decree does not say which group its remuneration rules bind (§ 18 refers to all liquidators registered from 1 October 2020). Whether they are meant only for court-appointed liquidators or as default rules, and so do not override § 75a ods. 1, depends on the special regulation and explanatory materials, which were not supplied. No statute supplied covers the VAT increase in § 17 expressly; it was treated as a detail of determining the remuneration.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R052"
+ }
+}
