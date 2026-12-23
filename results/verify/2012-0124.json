@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The best defence is that the registered-office address is an ordinary detail of identifying the carrier under § 41 ods. 2 písm. c) ('podrobnosti o označovaní vozidiel obchodným menom'). It fails on the wording: the delegation is tied to marking with the business name, and an address is not part of that name. The statutory marking duties supplied (§ 7 písm. b), § 29 ods. 1 písm. d), § 30 ods. 5 písm. i) of Act 56/2012) mention only the business name, and no other letter of § 41 ods. 2 covers added content. No EU basis appears in the material.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A carrier fined only for a missing address could challenge the fine; a court could disregard the address requirement (Art. 144(2)), while marking with the business name stays binding.",
+   "human_checks": [
+    "Check Act 56/2012 as a whole for any provision requiring the address on vehicles.",
+    "Check whether an EU regulation or international agreement requires the address on the vehicle.",
+    "Ask whether supervision bodies actually sanction a missing address."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A rule on where the certificate is placed can be read as implementing the statutory duty to have it in every taxi vehicle (§ 29 ods. 1 písm. h)) and may belong to its model. The text of § 27 ods. 18 onwards is cut off in the supplied material and may itself require visible placement. The defence is incomplete because § 41 ods. 2 písm. l) covers only the model of the certificate and no supplied provision states a placement duty.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Only the location requirement is at risk; the statutory duty to carry the certificate is unaffected.",
+   "human_checks": [
+    "Read the omitted part of § 27 ods. 18 and the following paragraphs of Act 56/2012 for a duty to display the certificate.",
+    "Check the sanction provisions for taxi operators to see whether placement is punishable."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V070"
+ }
+}

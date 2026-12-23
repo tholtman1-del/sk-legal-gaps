@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Safety training can be seen as part of crew members' professional competence under § 13 ods. 17 of Act 435/2000, and where crew are employees the owner or operator already owes occupational safety training under general occupational safety legislation (not supplied), so § 11 would restate a statutory duty. That does not clearly cover crew who are not employees on a non-commercial yacht, and the delegation does not mention duties of owners or operators. The supplied material cannot settle it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Practical effect is limited to crew not covered by statutory employer training duties; an owner of a non-commercial yacht could contest the decree-only duty.",
+   "human_checks": [
+    "Check Act 124/2006 and Act 435/2000 § 41 and § 44 for a statutory training duty covering yacht crews.",
+    "Check whether the STCW Convention or another binding treaty requires this training for yacht crew.",
+    "Check whether any sanction is attached to § 11."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V070"
+ }
+}

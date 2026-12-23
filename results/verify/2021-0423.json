@@ -1,0 +1,44 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The best defence is that captains have already passed a more demanding examination, so their competence is verified and the decree only regulates how it is verified (§ 31 ods. 19). But § 31 ods. 14 makes issue of the small-craft card conditional on passing the examination for that card, with no exception or power to grant one, and the version in force when the decree was made is supplied in full. The current version of § 31 is partly cut off, so a later statutory exemption cannot be excluded.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Category A and B cards issued to captains without examination rest on an exemption the Act does not provide and could be challenged; safety risk is low.",
+   "human_checks": [
+    "Read the omitted paragraphs of the current § 31 of Act 338/2000 for an exemption for captains.",
+    "Check whether UNECE Resolution No. 40 or another binding instrument allows recognition of professional qualifications instead of the examination.",
+    "Check how the Transport Authority treats such applications."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 30 ods. 7 speaks of cases where competence is conditional on an examination, which implies that some competences are not, and ods. 30 lets the Ministry set the qualification requirements and the verification of competence, so it can arguably decide which functions need an examination. Against this, § 30 ods. 16 issues the documents under ods. 4 on proof by a certificate of a passed examination, without exception. The two readings are both arguable.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "Cards issued without examination to boatmen or ship engineers could be questioned because of the wording of § 30 ods. 16; an amendment of the Act or the decree would remove the conflict.",
+   "human_checks": [
+    "Check the current wording of § 30 ods. 16 (cut off in the supplied material) and the explanatory memorandum.",
+    "Check § 29 of Act 338/2000 for competences obtained without examination.",
+    "Check the Transport Authority's practice on issuing documents without an examination certificate."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The expiry date may follow from a change of the statutory rules on small-craft cards, with exchange being only an administrative replacement, and the amending Act may contain its own transitional provision; only a selection of transitional provisions is supplied. No supplied delegation allows the Ministry to limit the validity of cards already issued, so the concern stands if no statutory basis is found.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A holder of an old A or D card sanctioned after 30 June 2023 could contest the expiry if the Act contains no transitional provision on it.",
+   "human_checks": [
+    "Check all transitional provisions of Act 338/2000, especially those added by amendments effective around 2021-2022.",
+    "Check whether the decree it replaced (12/2005) gave the old cards a limited validity.",
+    "Check whether exchange requires any new examination or condition."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V070"
+ }
+}
