@@ -1,0 +1,66 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The best defence is that tracks inside a locomotive depot or wagon repair shop, cut off from the station by a catch point or derailer, are internal works premises rather than a 'dráha' whose operation needs a permit, so § 103 ods. 6 only states the obvious. The wording does not support this: it says a permit 'sa nevyžaduje', that is, it lifts a requirement that would otherwise apply. § 29 ods. 1 písm. a) of Act 513/2009 requires a permit without any exception, and the cited delegation (§ 102 ods. 2 písm. e)) covers only the particulars of the application and the permit. The delegation on operating details (písm. b)) does not extend to deciding who needs an authorisation. The Act's definitional sections are not supplied and remain to be checked.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The exemption can be disregarded by the regulatory authority or a court (Art. 144(2)); depot and repair-shop track operators relying on it could be found to operate without the permit required by § 29.",
+   "human_checks": [
+    "Check the definitions and scope provisions of Act 513/2009 (what counts as dráha and vlečka) and its transitional provisions for a statutory exclusion of depot and workshop tracks.",
+    "Check § 29 and the permit provisions of the 2010 version of the Act for any exemption.",
+    "Ask the Transport Authority how it treats such tracks in practice."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "For permit holders § 30 ods. 1 písm. m) of Act 513/2009 already requires them to give the regulatory authority the information needed to check that the permit conditions still hold, and § 29 ods. 8 písm. a) allows revocation if they cease to, so § 102 ods. 10 largely specifies how that statutory duty is met. For licence holders Act 514/2009 may contain the same duty, but its licence sections are not supplied. The defence does not fully cover the fixed 15-day deadline and the proactive form of the duty, which are more than 'náležitosti' of a licence or permit.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A sanction resting only on the decree's 15-day deadline would be open to challenge; the underlying duty to inform is probably statutory, at least for permit holders.",
+   "human_checks": [
+    "Check the licence provisions of Act 514/2009 (conditions, holder's duties, withdrawal) for a notification duty and deadline.",
+    "Check whether EU rules on licensing of railway undertakings impose the notification duty directly.",
+    "Check whether any sanction provision attaches to failure to notify."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The rule lets operators add signals beyond the statutory signal system only after approval, which is a relaxation of a uniform, safety-critical system set under the operating-details delegation (§ 102 ods. 2 písm. b)), rather than a free-standing new competence. The self-governing region is the state administration authority for municipal railways, and its statutory list of powers (not supplied) may include or support this approval. The same reasoning applies to ministry approval of new railway signals in § 6 ods. 9. The supplied material shows no statutory approval power, so the point is arguable.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Limited to the approval step: an operator refused approval could contest the region's competence; it would not thereby gain a right to use unapproved signals.",
+   "human_checks": [
+    "Check § 105 of Act 513/2009 and the competence-transfer legislation for powers of self-governing regions over municipal railway operating rules and signals.",
+    "Check whether § 102 ods. 1 of the Act or another provision supports ministry approval of new signals."
+   ]
+  },
+  {
+   "finding_index": 3,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Marking and what may be placed on a vehicle are details of 'prevádzka dráhových vozidiel' (§ 102 ods. 2 písm. b)), and the provision mainly protects visibility and identification (letters a) to f)). Where transport is ordered by a public authority, that authority's approval of advertising places can rest on the public service contract. The veto of the objednávateľ itself has no safety content and is imposed by decree on the carrier's property and business without any supplied statutory basis, so the defence is incomplete.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A carrier could dispute the approval requirement, particularly outside a public service contract; the safety-related limits in letters a) to f) would likely stand.",
+   "human_checks": [
+    "Check Act 514/2009 on public service contracts and the rights of the ordering party regarding vehicle appearance and advertising.",
+    "Check whether any sanction is attached to breach of § 54 ods. 5."
+   ]
+  },
+  {
+   "finding_index": 4,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Saying who answers for inspections being carried out in the prescribed scope is a detail of the inspection regime (§ 102 ods. 2 písm. b)), and § 24 of Act 513/2009, to which § 93 ods. 2 refers, or the Act's provisions on entities in charge of maintenance (none supplied) may already tie that role to a domestic entity. The seat requirement as such is not a detail of how inspections are done, no supplied provision imposes it, and it sits uneasily with § 93 ods. 5, which itself contemplates vehicles registered in other Member States.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A maintenance entity or keeper established elsewhere could resist enforcement based on the seat requirement, relying on the absence of a statutory basis and on EU law.",
+   "human_checks": [
+    "Check § 24 and the provisions on entities responsible for maintenance in Act 513/2009 for a seat requirement.",
+    "Check EU rules on entities in charge of maintenance and freedom of establishment.",
+    "Check whether an amendment introduced the seat wording and on what stated basis."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V069"
+ }
+}
