@@ -1,0 +1,96 @@
+{
+ "regulation_summary": "Road traffic signs, markings, traffic devices, light signals and police instructions; stopping vehicles; marking of tow links, vehicles, protruding loads and road workers; vehicles eligible for sign exemptions; testing, sub-reference to technical rules and transitional provisions (consolidated text).",
+ "basis_assessment": [
+  {
+   "citation": "§ 4 ods. 2 zákona č. 184/1999 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "A road sign for informative marking of municipalities in minority languages",
+   "notes": "Covers the minority-language sign in the annex."
+  },
+  {
+   "citation": "§ 34 ods. 6 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Marking and length of the tow link",
+   "notes": "Covers § 24."
+  },
+  {
+   "citation": "§ 44 ods. 9 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Depiction and placement of special vehicle markings",
+   "notes": "Covers § 25."
+  },
+  {
+   "citation": "§ 51 ods. 5 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Conditions and manner of marking protruding loads",
+   "notes": "Covers § 26."
+  },
+  {
+   "citation": "§ 58 ods. 2 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Marking of persons working on the road",
+   "notes": "Covers § 27."
+  },
+  {
+   "citation": "§ 60 ods. 9 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of traffic signs and devices, their depiction, meaning and placement",
+   "notes": "Printed as ods. 9; covers §§ 1 to 14, 29 and the transitional rules."
+  },
+  {
+   "citation": "§ 62 ods. 3 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of light signals and of police and military instructions in directing traffic, and their meaning",
+   "notes": "Covers §§ 15 to 22 and the signal rules in §§ 30 and 30a."
+  },
+  {
+   "citation": "§ 63 ods. 3 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of stopping vehicles",
+   "notes": "Covers § 23."
+  },
+  {
+   "citation": "§ 140 ods. 8 zákona č. 8/2009 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of the Interior",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Range of vehicles and persons eligible for an exemption under § 140 ods. 1 písm. b)",
+   "notes": "Covers § 28. According to the automatic check the delegation is now § 140 ods. 10 with identical text."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 29 ods. 2",
+   "regulation_quote": "sú uvedené v predpisoch schválených Ministerstvom dopravy a výstavby Slovenskej republiky a zverejnených na jeho webovom sídle",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 60 ods. 9 zákona č. 8/2009 Z. z.",
+   "delegation_quote": "Podrobnosti o dopravných značkách a dopravných zariadeniach, ich vyobrazenie, význam a umiestňovanie na ceste a na mieste pri ceste ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The act requires the depiction of signs and devices to be laid down in a generally binding regulation issued by the Ministry of the Interior. § 29 ods. 2 instead refers the patterns of variants of signs and light signals not shown in the decree, of additional symbols (§ 5 ods. 3), of further lines, inscriptions and symbols (§ 10 ods. 5) and of device variants to 'predpisy' approved by another ministry and published only on its website. These are not generally binding legal regulations, so part of the delegated matter is passed on to a different body and form without statutory authority to sub-delegate (Art. 123 of the Constitution). Against the finding: the reference is limited to variants that follow from meanings the decree itself fixes, and it can be read as pointing to technical drawing standards.",
+   "practical_consequence": "A road user sanctioned for disregarding a sign or symbol variant that appears only in the Transport Ministry's technical rules could argue that its form was not laid down in a binding regulation; a court reviewing the fine could disapply § 29 ods. 2 or refer it under Art. 144(2). In most cases the meaning is evident from the decree, so the challenge would rarely succeed in substance.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The annexes with depictions and meanings of signs, symbols, markings and devices, and the graphics in §§ 15 to 23 and 25, were not supplied. § 29 ods. 1 (temporary use of signs and devices not contained in the decree 'na testovacie účely', without saying who may use them or whether they bind road users) deserves a look, but whether such test signs are meant to create duties could not be determined. The act in force from 1 December 2026 no longer lists a police-authorised person in § 63 ods. 2 písm. e) (that letter now reads 'iné osoby') and adds statutory exemptions in § 140 ods. 8; in the supplied consolidated text § 23 ods. 5 and 6 still regulate the 'poverená osoba' and § 28 still lists some vehicles now exempt by law. An amendment of the decree adapting to this, if any, was not supplied; this is obsolescence rather than a lack of authority and is not reported as a finding.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A156"
+ }
+}

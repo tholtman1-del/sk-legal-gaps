@@ -1,0 +1,43 @@
+{
+ "regulation_summary": "Implements act 183/2023 on transport equipment for perishable foodstuffs: scope of data and documents in the registers of test reports and of issued certification documents, details of the certification application, and the inspector's card.",
+ "basis_assessment": [
+  {
+   "citation": "§ 16 písm. a) zákona č. 183/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of data and documents in the register of test reports (§ 5 ods. 1 písm. c))",
+   "notes": "Covers § 2."
+  },
+  {
+   "citation": "§ 16 písm. b) zákona č. 183/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Scope of data and documents in the register of issued documents (§ 5 ods. 1 písm. f))",
+   "notes": "Covers § 3."
+  },
+  {
+   "citation": "§ 16 písm. c) zákona č. 183/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the application for certification (§ 6 ods. 2)",
+   "notes": "Covers § 4."
+  },
+  {
+   "citation": "§ 16 písm. d) zákona č. 183/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details and specimen of the inspector's card (§ 9 ods. 5)",
+   "notes": "Covers § 5 and the annex."
+  }
+ ],
+ "findings": [],
+ "limitations": "Only § 16 of act 183/2023 was supplied. The wording of §§ 5, 6, 7, 9 and 15 (including which documents the act itself requires with the application, and the scope of 'identifikačné údaje') and the graphic annex with the card specimen were not available.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A156"
+ }
+}
