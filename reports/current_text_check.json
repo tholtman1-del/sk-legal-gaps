@@ -61,7 +61,7 @@
   "id": "208/1993",
   "index": 0,
   "provision": "celá vyhláška (úvodná veta a § 1 až § 8)",
-  "verdict": "REBUTTED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "19931101"
@@ -117,7 +117,7 @@
   "id": "266/1994",
   "index": 0,
   "provision": "§ 1 and § 2 (whole decree)",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "19940930"
@@ -180,7 +180,7 @@
   "id": "53/1998",
   "index": 1,
   "provision": "§ 2 ods. 4",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "19980401"
@@ -231,6 +231,15 @@
   "version": "19981201"
  },
  {
+  "id": "366/1998",
+  "index": 3,
+  "provision": "§ 1 ods. 2",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "19981201"
+ },
+ {
   "id": "367/1998",
   "index": 0,
   "provision": "whole decree",
@@ -240,10 +249,19 @@
   "version": "19981201"
  },
  {
+  "id": "367/1998",
+  "index": 1,
+  "provision": "§ 1 ods. 6 (and annex 10)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "19981201"
+ },
+ {
   "id": "368/1998",
   "index": 0,
   "provision": "§ 1 ods. 5",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "19981201"
@@ -252,7 +270,7 @@
   "id": "368/1998",
   "index": 1,
   "provision": "whole decree (§ 1, § 2)",
-  "verdict": "CONFIRMED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "19981201"
@@ -270,7 +288,7 @@
   "id": "14/1999",
   "index": 0,
   "provision": "§ 1",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "19990201"
@@ -351,7 +369,7 @@
   "id": "316/2001",
   "index": 0,
   "provision": "whole regulation (§ 1-11)",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "changed",
   "differing": [
    "paragraf-1",
@@ -367,10 +385,39 @@
   "id": "41/2002",
   "index": 0,
   "provision": "whole decree",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "changed",
   "differing": [
    "predpis"
+  ],
+  "version": "20040501"
+ },
+ {
+  "id": "41/2002",
+  "index": 1,
+  "provision": "§ 13 ods. 3",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20040501"
+ },
+ {
+  "id": "41/2002",
+  "index": 2,
+  "provision": "§ 6 ods. 4 písm. a)",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20040501"
+ },
+ {
+  "id": "41/2002",
+  "index": 3,
+  "provision": "§ 4 ods. 1",
+  "verdict": "unverified",
+  "status": "gone",
+  "differing": [
+   "paragraf-4.odsek-1"
   ],
   "version": "20040501"
  },
@@ -474,7 +521,7 @@
   "id": "423/2002",
   "index": 0,
   "provision": "Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.)",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "not located",
   "differing": [],
   "version": "20090101"
@@ -528,7 +575,7 @@
   "id": "59/2003",
   "index": 0,
   "provision": "§ 1 and § 2",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20030301"
@@ -543,10 +590,21 @@
   "version": "20030415"
  },
  {
+  "id": "124/2003",
+  "index": 1,
+  "provision": "§ 2 ods. 6 with príloha č. 1 (I. and II. kategória, water supply and sewerage)",
+  "verdict": "unverified",
+  "status": "changed",
+  "differing": [
+   "prilohy"
+  ],
+  "version": "20030415"
+ },
+ {
   "id": "164/2003",
   "index": 0,
   "provision": "whole decree (§ 1–3)",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20030601"
@@ -564,7 +622,7 @@
   "id": "278/2003",
   "index": 0,
   "provision": "§ 20 ods. 5",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "gone",
   "differing": [
    "paragraf-20.odsek-5"
@@ -597,7 +655,7 @@
   "id": "420/2003",
   "index": 0,
   "provision": "§ 7 body 3, 4 a 5",
-  "verdict": "REBUTTED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20031101"
@@ -642,7 +700,7 @@
   "id": "153/2004",
   "index": 0,
   "provision": "§ 1 and annex 1",
-  "verdict": "REBUTTED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20040401"
@@ -660,7 +718,7 @@
   "id": "319/2004",
   "index": 0,
   "provision": "§ 7",
-  "verdict": "REBUTTED",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20040601"
@@ -714,7 +772,7 @@
   "id": "342/2004",
   "index": 0,
   "provision": "§ 4 ods. 4",
-  "verdict": "REBUTTED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20040601"
@@ -750,7 +808,7 @@
   "id": "534/2004",
   "index": 0,
   "provision": "§ 8 ods. 7 druhá veta",
-  "verdict": "REBUTTED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20060101"
@@ -813,7 +871,7 @@
   "id": "755/2004",
   "index": 0,
   "provision": "§ 1 ods. 5",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "gone",
   "differing": [
    "paragraf-1.odsek-5"
@@ -824,7 +882,7 @@
   "id": "755/2004",
   "index": 1,
   "provision": "§ 14 ods. 2",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "gone",
   "differing": [
    "paragraf-14.odsek-2"
@@ -862,7 +920,7 @@
   "id": "110/2005",
   "index": 0,
   "provision": "§ 11 ods. 3",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "changed",
   "differing": [
    "paragraf-11.odsek-3"
@@ -981,7 +1039,16 @@
   "id": "507/2005",
   "index": 1,
   "provision": "§ 3 ods. 1 písm. b)",
-  "verdict": "CONFIRMED",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20051201"
+ },
+ {
+  "id": "507/2005",
+  "index": 2,
+  "provision": "whole decree (§ 1-7)",
+  "verdict": "unverified",
   "status": "unchanged",
   "differing": [],
   "version": "20051201"
@@ -1035,7 +1102,7 @@
   "id": "665/2005",
   "index": 0,
   "provision": "§ 36 ods. 2 štvrtá veta, § 47 ods. 4 a § 48 ods. 3 (úhrada vecných nákladov za výpis)",
-  "verdict": "CONFIRMED",
+  "verdict": "REBUTTED",
   "status": "gone",
   "differing": [
    "paragraf-36.odsek-2",
@@ -1213,7 +1280,7 @@
   "id": "487/2006",
   "index": 0,
   "provision": "celá vyhláška (§ 1 až § 3)",
-  "verdict": "REBUTTED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20060831"
@@ -1291,10 +1358,19 @@
   "version": "20250601"
  },
  {
+  "id": "54/2007",
+  "index": 1,
+  "provision": "§ 15 ods. 3",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250601"
+ },
+ {
   "id": "55/2007",
   "index": 0,
   "provision": "§ 3 ods. 3 a 4 a príloha č. 3",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "changed",
   "differing": [
    "paragraf-3.odsek-3",
@@ -1330,6 +1406,15 @@
   "differing": [
    "paragraf-7.odsek-1"
   ],
+  "version": "20070901"
+ },
+ {
+  "id": "206/2007",
+  "index": 1,
+  "provision": "§ 2 ods. 6",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
   "version": "20070901"
  },
  {
@@ -1381,7 +1466,7 @@
   "id": "542/2007",
   "index": 0,
   "provision": "§ 1 písm. i) a j), § 2 ods. 2, § 8, § 9 a príloha č. 6 (senzorická záťaž pri práci)",
-  "verdict": "REBUTTED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20071201"
@@ -1399,7 +1484,7 @@
   "id": "549/2007",
   "index": 1,
   "provision": "Príloha bod 1.6, druhá veta",
-  "verdict": "CONFIRMED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20090701"
@@ -1597,7 +1682,7 @@
   "id": "321/2008",
   "index": 1,
   "provision": "§ 8 ods. 6 and ods. 7",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20080901"
@@ -1607,6 +1692,15 @@
   "index": 2,
   "provision": "§ 6 ods. 6",
   "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20080901"
+ },
+ {
+  "id": "321/2008",
+  "index": 3,
+  "provision": "Príloha (skúšobný poriadok), Spoločné ustanovenia, Čl. 8 bod 18",
+  "verdict": "unverified",
   "status": "unchanged",
   "differing": [],
   "version": "20080901"
@@ -1678,7 +1772,7 @@
   "id": "478/2008",
   "index": 1,
   "provision": "§ 10 ods. 2 písm. a)",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "unchanged",
   "differing": [],
   "version": "20090101"
@@ -1828,7 +1922,7 @@
   "id": "439/2009",
   "index": 0,
   "provision": "§ 2 písm. a) and b)",
-  "verdict": "REBUTTED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20091101"
@@ -2270,6 +2364,15 @@
   "version": "20120201"
  },
  {
+  "id": "13/2012",
+  "index": 1,
+  "provision": "§ 2",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20120201"
+ },
+ {
   "id": "21/2012",
   "index": 0,
   "provision": "§ 6 ods. 1 až 3",
@@ -2309,7 +2412,7 @@
   "id": "143/2012",
   "index": 0,
   "provision": "§ 4 ods. 5",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "changed",
   "differing": [
    "paragraf-4.odsek-5"
@@ -2339,6 +2442,15 @@
   "index": 1,
   "provision": "§ 9 ods. 3 to 7",
   "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20120701"
+ },
+ {
+  "id": "178/2012",
+  "index": 2,
+  "provision": "Príloha č. 1, footnote *** of the model document on receipt and release of game",
+  "verdict": "unverified",
   "status": "unchanged",
   "differing": [],
   "version": "20120701"
@@ -2591,6 +2703,15 @@
   "version": "20260101"
  },
  {
+  "id": "371/2015",
+  "index": 1,
+  "provision": "§ 53 ods. 1",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260101"
+ },
+ {
   "id": "373/2015",
   "index": 0,
   "provision": "§ 8 ods. 5",
@@ -2706,7 +2827,7 @@
   "id": "215/2016",
   "index": 0,
   "provision": "§ 7 ods. 2 a 3 a príloha č. 5",
-  "verdict": "CONFIRMED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250401"
@@ -2887,6 +3008,15 @@
   "index": 1,
   "provision": "§ 12 ods. 8 (with § 14 ods. 3 písm. b)) and § 5 ods. 4",
   "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20260501"
+ },
+ {
+  "id": "228/2018",
+  "index": 2,
+  "provision": "§ 5 ods. 13",
+  "verdict": "unverified",
   "status": "unchanged",
   "differing": [],
   "version": "20260501"
@@ -3078,7 +3208,7 @@
   "id": "237/2020",
   "index": 0,
   "provision": "§ 2 ods. 4",
-  "verdict": "REBUTTED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20200915"
@@ -3114,7 +3244,7 @@
   "id": "170/2021",
   "index": 0,
   "provision": "§ 22 ods. 9",
-  "verdict": "CONFIRMED",
+  "verdict": "WEAKENED",
   "status": "unchanged",
   "differing": [],
   "version": "20250101"
@@ -3168,7 +3298,25 @@
   "id": "170/2021",
   "index": 6,
   "provision": "§ 32 ods. 2 druhá veta",
-  "verdict": "CONFIRMED",
+  "verdict": "WEAKENED",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250101"
+ },
+ {
+  "id": "170/2021",
+  "index": 7,
+  "provision": "§ 22 ods. 7",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20250101"
+ },
+ {
+  "id": "170/2021",
+  "index": 8,
+  "provision": "§ 10 ods. 8 (handover duties)",
+  "verdict": "unverified",
   "status": "unchanged",
   "differing": [],
   "version": "20250101"
@@ -3251,7 +3399,7 @@
   "id": "224/2022",
   "index": 0,
   "provision": "§ 32 ods. 1 (social scholarship during school holidays)",
-  "verdict": "CONFIRMED",
+  "verdict": "REBUTTED",
   "status": "changed",
   "differing": [
    "paragraf-32.odsek-1"
@@ -3295,10 +3443,19 @@
   "version": "20220901"
  },
  {
+  "id": "291/2022",
+  "index": 1,
+  "provision": "§ 3 ods. 5",
+  "verdict": "unverified",
+  "status": "unchanged",
+  "differing": [],
+  "version": "20220901"
+ },
+ {
   "id": "327/2022",
   "index": 0,
   "provision": "§ 3 ods. 4",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "changed",
   "differing": [
    "paragraf-3.odsek-4"
@@ -3384,7 +3541,7 @@
   "id": "3/2023",
   "index": 0,
   "provision": "§ 52 ods. 3 a 4",
-  "verdict": "WEAKENED",
+  "verdict": "CONFIRMED",
   "status": "unchanged",
   "differing": [],
   "version": "20260101"
@@ -3492,7 +3649,7 @@
   "id": "207/2023",
   "index": 0,
   "provision": "§ 10 ods. 1 až 3",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "changed",
   "differing": [
    "paragraf-10.odsek-1",
@@ -3528,7 +3685,7 @@
   "id": "207/2023",
   "index": 3,
   "provision": "§ 26 ods. 1 a 5",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "changed",
   "differing": [
    "paragraf-26.odsek-1",
@@ -3546,6 +3703,17 @@
    "paragraf-52.odsek-1",
    "paragraf-52.odsek-2",
    "paragraf-53.odsek-1"
+  ],
+  "version": "20260701"
+ },
+ {
+  "id": "207/2023",
+  "index": 5,
+  "provision": "Príloha č. 1, úvodná časť ods. 6 (obchodné podmienky rámcovej distribučnej zmluvy)",
+  "verdict": "unverified",
+  "status": "changed",
+  "differing": [
+   "prilohy"
   ],
   "version": "20260701"
  },
@@ -3690,7 +3858,7 @@
   "id": "154/2024",
   "index": 0,
   "provision": "§ 31 ods. 5",
-  "verdict": "WEAKENED",
+  "verdict": "REBUTTED",
   "status": "changed",
   "differing": [
    "paragraf-31.odsek-5"

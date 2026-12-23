@@ -4331,5 +4331,52 @@
   "chars": 308268,
   "approx_tokens": 102756,
   "group": "all"
+ },
+ "C001": {
+  "stage": "confirm",
+  "items": [
+   "1998-0366",
+   "1998-0367",
+   "2002-0041",
+   "2003-0124",
+   "2005-0507",
+   "2007-0054",
+   "2007-0206",
+   "2008-0321",
+   "2012-0013",
+   "2012-0178"
+  ],
+  "chars": 459194,
+  "approx_tokens": 153064,
+  "group": "all"
+ },
+ "C002": {
+  "stage": "confirm",
+  "items": [
+   "2015-0371",
+   "2018-0228"
+  ],
+  "chars": 258921,
+  "approx_tokens": 86307,
+  "group": "all"
+ },
+ "C003": {
+  "stage": "confirm",
+  "items": [
+   "2021-0170",
+   "2022-0291"
+  ],
+  "chars": 320499,
+  "approx_tokens": 106833,
+  "group": "all"
+ },
+ "C004": {
+  "stage": "confirm",
+  "items": [
+   "2023-0207"
+  ],
+  "chars": 530219,
+  "approx_tokens": 176739,
+  "group": "all"
  }
 }
