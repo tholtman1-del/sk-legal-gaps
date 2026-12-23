@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Bod 1 písm. m) concerns technical approval of flushing fluids, washing technique and transport media, bound to EC requirements; it can be read as an administrative, case-related approval competence of the veterinary authority taken over from the directive rather than a power to make generally binding law, and the veterinary act (now 39/2007, not supplied) may itself vest such technical determinations in the chief veterinary officer. Against this, the text speaks of determining 'podmienky' that every collection team must meet, and the supplied delegations (§ 3 ods. 2 of Act 19/2002; § 3 ods. 2 of Act 488/2002) name other bodies and forms.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic nullity. A team refused approval could argue that unpublished conditions set by the chief veterinary officer do not bind it beyond what EU law itself requires; an administrative court would likely test them against the EU requirements.",
+   "human_checks": [
+    "Check the powers of the chief veterinary officer under Act 39/2007",
+    "Check whether any conditions under písm. m) were ever issued and how they were published",
+    "Compare with Annex A of Directive 89/556/EEC on approval of fluids and media"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C005"
+ }
+}

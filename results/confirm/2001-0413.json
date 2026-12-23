@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "The decree was validly made when delegations for both certificates existed (569/2004 cites § 11 ods. 1), and § 28b ods. 2 keeps earlier implementing regulations in the system by moving competence to the National Bank of Slovakia. That transfer is expressly limited to 'rozsah ustanovený týmto zákonom', and in the supplied current text § 11 ods. 1 only orders the insurer to issue a green card; the sole surviving delegation (§ 16 ods. 4) concerns the border-insurance certificate. No defence restores a basis for § 1 and príloha č. 1. The finding is confined to § 1; § 2 remains covered by § 16 ods. 4.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "Obsolete text rather than an enforceable burden: the Act now requires a green card, so § 1 has no object (and may be regarded as impliedly repealed). Harm is limited to legal uncertainty; the remedy is formal repeal by the National Bank of Slovakia.",
+   "human_checks": [
+    "Check the amending act that changed § 11 ods. 1 for a transitional clause keeping the certificate or the decree",
+    "Check whether another provision of the current Act 381/2001 still refers to a 'potvrdenie o poistení zodpovednosti'",
+    "Check in Slov-Lex whether an NBS measure has already replaced or repealed Decree 413/2001"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C005"
+ }
+}

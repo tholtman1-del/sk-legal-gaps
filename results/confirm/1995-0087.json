@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A government regulation needs no specific delegation (Art. 120 ods. 1); it may make the open standard 'primerané náklady' in § 449 ods. 2 concrete, and a reference to the sibling social-insurance rules is a systemically consistent yardstick rather than a new limit. The opening formula (also of 11/2025) names § 449 ods. 2. The counter-argument is that § 449 ods. 2, unlike §§ 434, 517, 53b, 53c and 687, contains no reference to an implementing regulation and leaves reasonableness to the court. Whether § 2 actually narrows the claim depends on § 101 of Act 461/2003, which was not supplied, so this cannot be settled here.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. If the referenced social-insurance rules are narrower than what a court would find 'primerané', a survivor could ask a general court to decide under § 449 ods. 2 itself (Art. 144 ods. 1) or to refer § 2 to the Constitutional Court; otherwise the provision only guides quantification.",
+   "human_checks": [
+    "Read § 101 ods. 2 až 5 of Act 461/2003 and see whether it caps or excludes items (e.g. monument, mourning clothes, travel)",
+    "Read the text of § 2 before and after 11/2025 and the explanatory report",
+    "Check case law on whether courts treat § 2 as binding when quantifying funeral costs under § 449 ods. 2"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C005"
+ }
+}

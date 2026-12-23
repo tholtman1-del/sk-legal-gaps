@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Bod 4.14 as a whole is a spatial limit for tourist centres in national parks (no extension of built-up area, no more beds, regulated growth of flats). Distinguishing housing for permanent residents from second homes is a distinction between functional uses of territory, and the residence clause relaxes a restriction rather than creating one. It remains arguable because the text makes the exception turn on who the occupant is, and neither § 29 ods. 1 nor any supplied provision speaks of personal status.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A refused owner could challenge the planning or building decision in administrative courts, which could refer the regulative (Art. 144 ods. 2) under Art. 13 and 20 of the Constitution; success is uncertain, and § 29 of Act 50/1976 has since been repealed.",
+   "human_checks": [
+    "Check the transitional provisions of Act 200/2022",
+    "Check the nature and landscape protection act in force in 1998 for a restriction on construction in national parks",
+    "Check whether bod 4.14.3 was amended later and how building authorities applied it"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C005"
+ }
+}

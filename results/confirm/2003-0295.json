@@ -1,0 +1,31 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "'Príslušný orgán … v súlade s požiadavkami Európskych spoločenstiev' follows the directive's scheme, where the criteria are fixed at Community level, so the authority only applies them; where national detail is needed it can be issued as a generally binding regulation under § 3 ods. 2 of Act 19/2002, and recognition of breeding organisations may also rest on the breeding act 194/1998 (footnote 1, not supplied). The text itself nevertheless says the authority 'určí' criteria without prescribing any legal form, and footnote 2 points to a veterinary-act authority.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; a breeder or organisation affected by unpublished criteria could contest their binding force in administrative proceedings, with the Community criteria applying in any event.",
+   "human_checks": [
+    "Check which body § 6 of Act 488/2002 designates and what Act 194/1998 says on recognition of breeding organisations",
+    "Check whether the criteria were issued as a generally binding regulation",
+    "Check which directly applicable EU rules now govern recognition of breeding organisations"
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The power to supplement or adjust the identification-document data is confined to 'súlad s požiadavkami Európskych spoločenstiev' and can be read conformably as exercisable by a generally binding regulation of the competent central authority under § 3 ods. 2 of Act 19/2002; príloha č. 2 fixes only a minimum. 'Upraviť' still lets an authority alter the content of an annex to a government regulation without a prescribed form, so the defence depends on that conforming reading.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; a change made otherwise than by published regulation could be challenged as non-binding, except where EU law itself requires the data.",
+   "human_checks": [
+    "Check whether directly applicable EU law on equine identification documents now displaces § 8 ods. 1 and príloha č. 2",
+    "Check whether the authority ever changed the data set and in what form"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C005"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§§ 21 and 22 (and § 6 ods. 5) are bound to EU requirements and, read conformably, let the veterinary authority apply Commission-level certificate models and conditions, by individual measures or by a generally binding regulation under § 3 ods. 2 of Act 19/2002 if the State Veterinary and Food Administration counts as a central state administration body; the veterinary act 39/2007 (not supplied) may also give it that power. The remaining weakness is that § 22 lets the authority set requirements 'iné, ako' those in §§ 3 až 15 of the government regulation, with no prescribed legal form or publication.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic nullity; a keeper or trader refused or penalised under an unpublished requirement could argue it is not binding beyond what EU law requires, and a court could disapply that requirement or refer the question.",
+   "human_checks": [
+    "Check the legal status and rule-making powers of the State Veterinary and Food Administration under Acts 488/2002 and 39/2007",
+    "Check whether any conditions or certificate models were issued under §§ 21 and 22 and how they were published",
+    "Compare with the corresponding articles of Directive 92/65/EEC"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C005"
+ }
+}

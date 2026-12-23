@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Bod 1.9 is one regulative on military installations: keeping existing objects and protective zones is plainly a spatial limit, and the replacement clause protects the continuity of that functional use when an object is given up, so it can be read as a condition of changing the use of the territory (§ 29 ods. 1 limity využitia) rather than a property-law rule; it names no addressee and a spatial plan binds only planning and permitting decisions. The wording 'pri majetkovom prevode … poskytovať … rovnocennú náhradu' nevertheless attaches a consideration to a transfer of property, which is not a spatial regulative, and no supplied provision supports it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; § 29 of Act 50/1976 was repealed by 200/2022, so the continuing effect of the binding part depends on transitional law not supplied. A party from whom replacement is demanded could argue that a spatial regulative cannot found a property duty and ask a court to disregard or refer it.",
+   "human_checks": [
+    "Check the transitional provisions of Act 200/2022 on binding parts of regional plans",
+    "Check whether a statute on state property or defence supports replacement for transferred military property",
+    "Check whether the clause was ever applied, and whether later amendments of the regulation changed bod 1.9 (the text supplied shows none)"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C005"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Stating in which form and on which medium the tables forming part of the project are to be handed in is an ancillary technical detail of the content requirement; the applicant seeks a benefit voluntarily and the burden is trivial. The narrow wording 'podrobnosti o obsahu' still does not naturally reach the medium of filing, so the point is arguable but minor.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Practically none today: § 6 ods. 3 of Act 211/1997 no longer exists in the current version and the diskette format is obsolete. No automatic nullity; it could at most have been raised by an applicant whose project was treated as incomplete.",
+   "human_checks": [
+    "Check whether another provision of Act 211/1997 (full text not supplied) regulates the form of filing",
+    "Confirm the status of Act 211/1997 and whether any revitalisation proceedings are still open"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C005"
+ }
+}

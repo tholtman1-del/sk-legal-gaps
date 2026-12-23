@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The underground-siting rule and its exceptions are technical requirements within § 143 písm. d), and point e) only widens the exceptions: without it no above-ground line would be possible in those cases at all. Municipal consent can be read as an expression of the municipality's role as territorially affected authority in siting proceedings. The counter-argument is that a consent without criteria is a competence and procedure rule, not a technical requirement, and gives the municipality a veto where underground laying is impossible.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity; an operator refused a siting decision for lack of consent could challenge it in administrative courts, which could disapply or refer the consent condition. Act 50/1976 was repealed by 200/2022, so relevance depends on transitional law.",
+   "human_checks": [
+    "Check whether the Building Act or the energy/electronic-communications acts already give the municipality a consent right over overhead lines",
+    "Check the transitional rules of 200/2022 on the continued application of Decree 532/2002",
+    "Read the explanatory report to 34/2020"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C005"
+ }
+}

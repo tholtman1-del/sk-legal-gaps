@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Repeal clauses that tidy up obsolete instruments are a normal part of a decree; the Ministry of Environment is successor to the Ministry of Culture in nature protection and itself holds powers over national nature reserves (§ 22 ods. 2, § 104 ods. 20), and the listed sites may already have been protected anew by later regulations, leaving the repeal without substance. Against this, § 18 ods. 1 and 3 cover only the Latorica area, the sites appear unrelated to it, and § 104 ods. 18 keeps earlier protection in force until the competent nature-protection authority provides otherwise, which for reserves and monuments is the regional office. Whether the sites were re-protected cannot be settled from the material.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. If a listed site was not protected anew, an affected party or prosecutor could argue the repeal is unauthorised and a court could disapply it or refer it; if it was, there is no practical effect.",
+   "human_checks": [
+    "Check the State list of protected areas for Mútňanská Píla, Klenovský Vepor, Rudné, Gajc and Beňadovské rašelinisko and the instruments that protect them now",
+    "Check that none of them lies within or relates to the Latorica area",
+    "Check the printed Collection text of 122/2004 § 3 and any corrigendum"
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C005"
+ }
+}
