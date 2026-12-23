@@ -1,0 +1,143 @@
+<regulation>
+id: 385/2022 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva investícií, regionálneho rozvoja a informatizácie Slovenskej republiky
+issued: 2022-11-14 (zo 14. novembra 2022)
+effective from: 2022-12-01
+still in force: True
+title: o jednotnom formáte elektronickej správy a elektronickej doručenky
+opening formula: Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky (ďalej len „ministerstvo“) podľa § 59 písm. a) zákona č. 305/2013 Z. z. o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente) v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 59 ods. 1 písm. a) of act 305/2013 (printed as „§ 59 písm. a) zákona č. 305/2013 Z. z.“)
+[version 20221101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+[version 20221101] cited unit:
+  a) jednotný formát elektronických správ podľa § 5 ods. 5 písm. a) a elektronickej doručenky podľa § 30 ods. 1,
+[version 20221101] enclosing section:
+  § 59
+  Splnomocňovacie ustanovenia
+    Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+      a) jednotný formát elektronických správ podľa § 5 ods. 5 písm. a) a elektronickej doručenky podľa § 30 ods. 1,
+      b) podrobnosti o spôsobe plnenia povinností orgánov verejnej moci podľa § 6 ods. 3,
+      c) sadzobník úhrad za činnosť ústredného portálu a spoločných modulov podľa § 6 ods. 5,
+      d) funkcionality ústredného portálu a spoločných modulov nad rámec funkcionalít ustanovených zákonom,
+      e) podrobnosti o technických podmienkach a bezpečnostných zásadách prístupu do elektronickej schránky,
+      f) podrobnosti o úložnej kapacite elektronickej schránky podľa § 16 ods. 3 písm. a) a o postupe pri odstraňovaní elektronických správ pri naplnení úložnej kapacity elektronickej schránky podľa § 16 ods. 3 písm. b),
+      g) podrobnosti o spôsobe vyhotovenia a náležitostiach rovnopisu a formáty elektronických dokumentov príloh, z ktorých je možné vyhotoviť rovnopis podľa § 31a ods. 2,
+      h) na účely zaručenej konverzie
+        1. formáty elektronických dokumentov, ktoré je možné použiť na účely zaručenej konverzie,
+        2. podrobnosti o spôsobe posudzovania úrovne záruk poskytnutých bezpečnostnými prvkami,
+        3. rozsah údajov iných ako osobné údaje v zázname o vykonanej zaručenej konverzii, vzor záznamu o vykonanej zaručenej konverzii, vzor osvedčovacej doložky a podrobnosti o spôsobe ich vyhotovenia,
+        4. podrobnosti o spôsobe vyžiadania a o prideľovaní evidenčného čísla záznamu o vykonanej zaručenej konverzii a údajov na vytvorenie osvedčovacej doložky,
+        5. podrobnosti o obsahu, forme a spôsobe vedenia centrálnej evidencie záznamov a o spôsobe zasielania záznamu o vykonanej zaručenej konverzii do centrálnej evidencie záznamov,
+        6. podrobnosti o osvedčení zhody postupov, technických prostriedkov a programových prostriedkov vykonávania zaručenej konverzie s podmienkami vykonania zaručenej konverzie podľa § 36 ods. 1,
+        7. sadzobník úhrad za zaručenú konverziu,
+      i) rozsah údajov podľa § 9a ods. 3 a podrobnosti o integrácii podľa § 9a ods. 3,
+      j) uznané spôsoby autorizácie podľa § 23 ods. 2.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 305/2013 o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente) (version(s): 20221101)
+- [paragraf-34.odsek-2.pismeno-a] Elektronická úradná tabuľa
+  a) elektronický úradný dokument, ktorý je podľa tohto zákona z hľadiska právnych účinkov totožný s takým dokumentom v listinnej podobe, o ktorom osobitné predpisy ustanovujú, že sa doručuje vyvesením na úradnej tabuli orgánu verejnej moci, verejnou vyhláškou alebo iným obdobným spôsobom zverejnenia pre neurčitý okruh osôb; ustanovenia osobitných predpisov o doručovaní tým nie sú dotknuté,
+- [paragraf-34.odsek-2.pismeno-b] Elektronická úradná tabuľa
+  b) iný elektronický dokument než podľa písmena a), o ktorom osobitný predpis21a) ustanovuje, že sa zverejňuje alebo vyvesuje na úradnej tabuli, verejnou vyhláškou alebo iným obdobným spôsobom zverejnenia pre neurčitý okruh osôb.
+- [paragraf-37.odsek-4] Osvedčovacia doložka
+  (4) Vzor osvedčovacej doložky ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo investícií.
+- [paragraf-59.odsek-1] Splnomocňovacie ustanovenia
+  Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+    a) jednotný formát elektronických správ podľa § 5 ods. 5 písm. a) a elektronickej doručenky podľa § 30 ods. 1,
+    b) podrobnosti o spôsobe plnenia povinností orgánov verejnej moci podľa § 6 ods. 3,
+    c) sadzobník úhrad za činnosť ústredného portálu a spoločných modulov podľa § 6 ods. 5,
+    d) funkcionality ústredného portálu a spoločných modulov nad rámec funkcionalít ustanovených zákonom,
+    e) podrobnosti o technických podmienkach a bezpečnostných zásadách prístupu do elektronickej schránky,
+    f) podrobnosti o úložnej kapacite elektronickej schránky podľa § 16 ods. 3 písm. a) a o postupe pri odstraňovaní elektronických správ pri naplnení úložnej kapacity elektronickej schránky podľa § 16 ods. 3 písm. b),
+    g) podrobnosti o spôsobe vyhotovenia a náležitostiach rovnopisu a formáty elektronických dokumentov príloh, z ktorých je možné vyhotoviť rovnopis podľa § 31a ods. 2,
+    h) na účely zaručenej konverzie
+      1. formáty elektronických dokumentov, ktoré je možné použiť na účely zaručenej konverzie,
+      2. podrobnosti o spôsobe posudzovania úrovne záruk poskytnutých bezpečnostnými prvkami,
+      3. rozsah údajov iných ako osobné údaje v zázname o vykonanej zaručenej konverzii, vzor záznamu o vykonanej zaručenej konverzii, vzor osvedčovacej doložky a podrobnosti o spôsobe ich vyhotovenia,
+      4. podrobnosti o spôsobe vyžiadania a o prideľovaní evidenčného čísla záznamu o vykonanej zaručenej konverzii a údajov na vytvorenie osvedčovacej doložky,
+      5. podrobnosti o obsahu, forme a spôsobe vedenia centrálnej evidencie záznamov a o spôsobe zasielania záznamu o vykonanej zaručenej konverzii do centrálnej evidencie záznamov,
+      6. podrobnosti o osvedčení zhody postupov, technických prostriedkov a programových prostriedkov vykonávania zaručenej konverzie s podmienkami vykonania zaručenej konverzie podľa § 36 ods. 1,
+      7. sadzobník úhrad za zaručenú konverziu,
+    i) rozsah údajov podľa § 9a ods. 3 a podrobnosti o integrácii podľa § 9a ods. 3,
+    j) uznané spôsoby autorizácie podľa § 23 ods. 2.
+- [paragraf-4a.odsek-4] Zaručená elektronická pečať
+  (4) Formát a spôsob vyhotovenia zaručenej elektronickej pečate ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“.
+- [paragraf-5~1.odsek-9] Používanie elektronického podpisu a elektronickej pečate
+  (9) Podrobnosti o podmienkach platnosti pre zaručený elektronický podpis a zaručenú elektronickú pečať, postup pri overovaní a podmienky overenia zaručeného elektronického podpisu a zaručenej elektronickej pečate ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“.
+- [predpis.clanok-3.bod-16] 
+  16. Za § 10 sa vkladajú § 10a a 10b, ktoré vrátane nadpisov znejú:
+    „§ 10a
+    Zoznam oprávnení
+      (1) Zoznam oprávnení je informačný systém verejnej správy,1) ktorého správcom je úrad.
+      (2) Zoznam oprávnení obsahuje
+        a) označenie oprávnenia mandatára podľa § 7 ods. 4,
+        b) ku každému označeniu oprávnenia podľa písmena a) zoznam dokladov, ktorými sa toto oprávnenie preukazuje.
+      (3) Označenie oprávnenia podľa odseku 2 písm. a) musí byť totožné s názvom, aký pre dané oprávnenie ustanovujú všeobecne záväzné právne predpisy, a ak to nie je možné, musí byť totožné s názvom, ktorý pre dané oprávnenie určuje platný interný predpis orgánu verejnej moci alebo inej osoby, za ktorú alebo v mene ktorej sa oprávnenie vykonáva.
+      (4) Doklady podľa odseku 2 písm. b) musia byť totožné s dokladmi, na základe ktorých vzniká podľa všeobecne záväzných právnych predpisov dané oprávnenie. Ak oprávnenie vyplýva zo zápisu v zákonom ustanovenej evidencii, dokladom je vždy výpis z tejto evidencie vydaný orgánom verejnej moci, ktorý ju vedie.
+      (5) Úrad zapíše údaje podľa odseku 2 do zoznamu oprávnení a aktualizuje ich. Na účely plnenia povinnosti úradu podľa prvej vety sú ústredné orgány štátnej správy povinné bezodkladne oznamovať úradu existujúce oprávnenia podľa § 7 ods. 4, ktoré upravujú všeobecne záväzné právne predpisy v oblasti, v ktorej vykonávajú ústrednú štátnu správu, ako aj každú ich zmenu.
+      (6) Úrad sprístupňuje zoznam oprávnení akreditovanej certifikačnej autorite na účely plnenia povinnosti podľa § 14 ods. 3 písm. e). Úrad zverejňuje zoznam oprávnení na svojom webovom sídle.
+    § 10b
+    Register systémových certifikátov
+      (1) Register systémových certifikátov je informačným systémom verejnej správy,1) ktorého správcom je úrad.
+      (2) V registri systémových certifikátov vedie úrad zoznam kvalifikovaných systémových certifikátov, ktoré boli vydané orgánu verejnej moci, ako aj údaj o tom, že takýto kvalifikovaný systémový certifikát bol zrušený.
+      (3) Úrad zapíše do registra systémových certifikátov kvalifikovaný systémový certifikát na žiadosť orgánu verejnej moci, ktorému bol vydaný. Orgán verejnej moci, ktorému bol vydaný kvalifikovaný systémový certifikát zapísaný v registri systémových certifikátov, je povinný oznámiť úradu zrušenie tohto certifikátu bezodkladne potom, ako k zrušeniu dôjde.
+      (4) Úrad je povinný každý deň vydať zoznam platných kvalifikovaných systémových certifikátov podľa odseku 2 a zverejniť ho na svojom webovom sídle.
+      (5) Zoznam platných kvalifikovaných systémových certifikátov podľa odseku 4 platí 24 hodín od jeho vydania a kvalifikovaný systémový certifikát uvedený v zozname sa považuje za platný počas celej doby platnosti zoznamu, ak sa nepreukáže opak.
+      (6) Ak je kvalifikovaný systémový certifikát zrušený, úrad to bezodkladne oznámi správcovi alebo prevádzkovateľovi modulu úradnej komunikácie,2a) ktorý je bezodkladne povinný zabezpečiť, aby elektronická komunikácia, pri ktorej je použitý zrušený kvalifikovaný systémový certifikát, bola modulom úradnej komunikácie zablokovaná.“.
+- [paragraf-10a.odsek-3] Zoznam oprávnení
+  (3) Označenie oprávnenia podľa odseku 2 písm. a) musí byť totožné s názvom, aký pre dané oprávnenie ustanovujú všeobecne záväzné právne predpisy, a ak to nie je možné, musí byť totožné s názvom, ktorý pre dané oprávnenie určuje platný interný predpis orgánu verejnej moci alebo inej osoby, za ktorú alebo v mene ktorej sa oprávnenie vykonáva.
+- [paragraf-24~1.odsek-17] Požiadavky na produkty
+  (17) Požiadavky na produkty pre elektronický podpis, elektronickú pečať a časovú pečiatku ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.“.
+- [paragraf-27~1] Splnomocňovacie ustanovenie
+  „§ 27
+  Splnomocňovacie ustanovenie
+  Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti o
+    a) spôsobe a postupe používania elektronického podpisu a elektronickej pečate v obchodnom a administratívnom styku,
+    b) postupe úradu pri zápise kvalifikovaných systémových certifikátov do registra systémových certifikátov a o žiadosti o tento zápis podľa § 10b ods. 3.“.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Predmet úpravy
+    Táto vyhláška ustanovuje formát
+      a) elektronickej správy vytváranej a odosielanej prostredníctvom ústredného portálu verejnej správy a špecializovaného portálu,
+      b) elektronickej doručenky.
+  § 2
+  Formát elektronickej správy
+    (1) Formát elektronickej správy zahŕňa schému elektronickej správy, spôsob identifikácie odosielateľa elektronickej správy (ďalej len „odosielateľ“) a adresáta elektronickej správy a spôsob vytvárania a odosielania elektronických správ.
+    (2) Formát elektronickej správy je založený na schéme elektronickej správy, ktorá je štandardom middleware protokolov sieťovej komunikácie podľa osobitného predpisu1) (ďalej len „Sk-Talk“).
+    (3) Elektronická správa sa prenáša s použitím Sk-Talk.
+    (4) Identifikácia odosielateľa, adresáta elektronickej správy alebo osoby, ktorej možno doručovať elektronickú správu namiesto adresáta elektronickej správy (ďalej len „prijímateľ“) podľa osobitných predpisov, sa vykoná prostredníctvom identifikátora elektronickej schránky.
+    (5) Identifikátorom elektronickej schránky je kombinácia znakov generovaných na základe identifikátora osoby podľa § 3 písm. n) zákona v komunikačnej časti autentifikačného modulu podľa § 10 ods. 5 zákona.
+  § 3
+  Formát vytvárania a odosielania elektronickej správy
+    (1) Ak odsek 2 neustanovuje inak, elektronická správa sa vytvára a odosiela tak, že
+      a) dátové prvky kontajnera elektronickej správy, ich štruktúra a spôsob použitia sú vytvorené podľa prílohy a
+      b) každá elektronická správa obsahuje len jeden kontajner elektronickej správy.
+    (2) Ak ide o elektronickú správu, ktorá nie je elektronickou úradnou správou a vytvára sa automatizovane, prostredníctvom spoločného modulu podľa § 10 zákona, štruktúra údajov a dátové prvky podľa odseku 1 písm. a) sa nemusia použiť, ak je dodržaná štruktúra údajov Sk-Talk.
+  § 4
+  Formát elektronickej doručenky
+    (1) Elektronická doručenka sa vytvára vo formáte umožňujúcom automatizované spracovanie údajov a prostredníctvom na to určeného elektronického formulára, ktorý je zverejnený v module elektronických formulárov podľa § 10 ods. 3 písm. e) zákona.
+    (2) Moment elektronického doručenia sa identifikuje uvedením údaja o dni, hodine, minúte a sekunde elektronického doručenia v časovom pásme platnom pre Slovenskú republiku.
+    (3) Na identifikáciu odosielateľa a prijímateľa sa uvedie identifikátor elektronickej schránky.
+  § 5
+  Zrušovacie ustanovenie
+    Zrušuje sa vyhláška Ministerstva investícií, regionálneho rozvoja a informatizácie Slovenskej republiky č. 225/2022 Z. z. o jednotnom formáte elektronických správ.
+  § 6
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. decembra 2022.
+Veronika Remišová v. r.
+  Príloha k vyhláške č. 385/2022 Z. z.
+  Prevziať prílohu - Dátové prvky kontajnera elektronickej správy, ich štruktúra a spôsob použitia
+POZNÁMKY POD ČIAROU
+  1) § 11 písm. g) vyhlášky Úradu podpredsedu vlády Slovenskej republiky pre investície a informatizáciu č. 78/2020 Z. z. o štandardoch pre informačné technológie verejnej správy.
+</regulation_text>
+
+There are no earlier findings: return an empty `verdicts` list and put any gap in `new_findings`.

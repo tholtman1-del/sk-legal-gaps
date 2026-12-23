@@ -252,7 +252,7 @@ def current_record(r: dict, sl, today: str | None = None) -> dict | None:
 
 def current_text_stems(root: Path = Path(".")) -> set[str]:
     """Regulations whose analysis prompt already carries the current text."""
-    return {p.stem for p in (root / "batches" / "analysis").glob("*/*.txt")
+    return {p.stem for stage in ("analysis", "recheck") for p in (root / "batches" / stage).glob("*/*.txt")
             if "\n<text_version>" in p.read_text(encoding="utf-8")}
 
 

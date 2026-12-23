@@ -1,0 +1,75 @@
+<regulation>
+id: 176/2012 Z. z.
+type: NARIADENIE VLÁDY (nariadenie)
+issuer: Slovenskej republiky
+issued: 2012-06-13 (z 13. júna 2012,)
+effective from: 2013-01-01
+still in force: True
+title: ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 231/2003 Z. z., ktorým sa ustanovujú podrobnosti označovania klimatizačných jednotiek pre domácnosť energetickým štítkom
+opening formula: Vláda Slovenskej republiky podľa § 2 ods. 1 písm. h) zákona č. 19/2002 Z. z., ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky v znení zákona č. 607/2004 Z. z. nariaďuje:
+</regulation>
+
+<cited_provisions>
+## § 2 ods. 1 písm. h) of act 19/2002 (printed as „§ 2 ods. 1 písm. h) zákona č. 19/2002 Z. z.“)
+[version 20060101] lead-in of enclosing unit: Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+[version 20060101] cited unit:
+  h) technických predpisov a noriem,
+[version 20060101] enclosing section:
+  § 2
+  Vymedzenie oblastí
+    (1) Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+      a) colného práva,
+      b) bankového práva,
+      c) vedenia účtov a daní obchodných spoločností,
+      d) duševného vlastníctva,
+      e) ochrany pracovníkov na pracovisku,
+      f) finančných služieb,
+      g) ochrany spotrebiteľa,
+      h) technických predpisov a noriem,
+      i) využitia jadrovej energie,
+      j) dopravy,
+      k) pôdohospodárstva,
+      l) životného prostredia,
+      m) voľného pohybu pracovníkov.
+    (2) Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony. Aproximačné nariadenie nemožno vydať ani vtedy, ak by sa jeho prijatím mal vytvoriť nový štátny orgán.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 19/2002 ktorým sa ustanovujú podmienky vydávania aproximačných nariadení vlády Slovenskej republiky (version(s): 20060101)
+- [paragraf-1.odsek-1] Predmet zákona
+  Tento zákon ustanovuje oblasti, v ktorých je vláda Slovenskej republiky oprávnená vydávať nariadenia vlády Slovenskej republiky na vykonanie Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej1) a na vykonanie niektorých medzinárodných zmlúv2) (ďalej len „aproximačné nariadenie"). Zákon ustanovuje aj niektoré osobitné podmienky vydávania aproximačných nariadení.
+- [paragraf-2.odsek-1] Vymedzenie oblastí
+  (1) Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení uzatvorenej medzi Európskymi spoločenstvami a ich členskými štátmi na strane jednej a Slovenskou republikou na strane druhej a na vykonanie niektorých medzinárodných zmlúv2) v oblasti
+    a) colného práva,
+    b) bankového práva,
+    c) vedenia účtov a daní obchodných spoločností,
+    d) duševného vlastníctva,
+    e) ochrany pracovníkov na pracovisku,
+    f) finančných služieb,
+    g) ochrany spotrebiteľa,
+    h) technických predpisov a noriem,
+    i) využitia jadrovej energie,
+    j) dopravy,
+    k) pôdohospodárstva,
+    l) životného prostredia,
+    m) voľného pohybu pracovníkov.
+- [paragraf-3.odsek-2] 
+  (2) Podrobnosti o veciach upravených aproximačným nariadením môže ustanoviť všeobecne záväzný právny predpis, ktorý vydá ministerstvo, iný ústredný orgán štátnej správy5) alebo Národná banka Slovenska.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    Zrušuje sa nariadenie vlády Slovenskej republiky č. 231/2003 Z. z., ktorým sa ustanovujú podrobnosti označovania klimatizačných jednotiek pre domácnosť energetickým štítkom.
+  § 2
+    Týmto nariadením vlády sa vykonávajú právne záväzné akty Európskej únie uvedené v prílohe.
+  § 3
+    Toto nariadenie vlády nadobúda účinnosť 1. januára 2013.
+Robert Fico v. r.
+  Príloha k nariadeniu vlády č. 176/2012 Z. z.
+      Delegované nariadenie Komisie (EÚ) č. 626/2011 zo 4. mája 2011, ktorým sa dopĺňa smernica Európskeho parlamentu a Rady 2010/30/EÚ, pokiaľ ide o označovanie klimatizátorov energetickými štítkami (Ú. v. EÚ L 178, 6. 7. 2011).
+</regulation_text>
+
+There are no earlier findings: return an empty `verdicts` list and put any gap in `new_findings`.

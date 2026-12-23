@@ -1,0 +1,227 @@
+<regulation>
+id: 137/2024 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Úradu pre reguláciu elektronických komunikácií a poštových služieb
+issued: 2024-06-17 (zo 17. júna 2024)
+effective from: 2025-01-01
+still in force: True
+title: o podrobnostiach týkajúcich sa zmeny podniku poskytujúceho službu prístupu k internetu
+opening formula: Úrad pre reguláciu elektronických komunikácií a poštových služieb (ďalej len „úrad“) podľa § 89 ods. 8 zákona č. 452/2021 Z. z. o elektronických komunikáciách v znení zákona č. 287/2023 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 89 ods. 8 of act 452/2021 (printed as „§ 89 ods. 8 zákona č. 452/2021 Z. z.“)
+[version 20240401] cited unit:
+  (8) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) zmeny podniku poskytujúceho služby prístupu k internetu,
+    b) požiadaviek na postup prevádzkovateľov, ktorých prístupové siete alebo zariadenia používa odovzdávajúci alebo prijímajúci podnik, pri zmene podniku poskytujúceho službu prístupu k internetu, najmä na účely predídenia nedostupnosti služby, ktorou by sa oneskoril proces zmeny podniku poskytujúceho službu prístupu k internetu,
+    c) zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu,
+    d) administratívneho postupu pri zmene podniku poskytujúceho službu prístupu k internetu ,
+    e) kompenzácie pri oneskorenej zmene podniku poskytujúceho službu prístupu k internetu alebo zmene vykonanej proti vôli účastníka, pri zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu.
+[version 20240401] enclosing section:
+  § 89
+  Zmena podniku poskytujúceho službu prístupu k internetu
+    (1) Odovzdávajúcim podnikom na účely tohto paragrafu je podnik, ktorý účastník prostredníctvom prijímajúceho podniku požiadal o uskutočnenie zmeny podniku poskytujúceho službu prístupu k internetu.
+    (2) Prijímajúcim podnikom na účely tohto paragrafu je podnik, s ktorým koncový užívateľ uzatvoril zmluvu o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu.
+    (3) V prípade zmeny podniku poskytujúceho službu prístupu k internetu na iný podnik sú odovzdávajúci podnik aj prijímajúci podnik povinné spolupracovať a poskytnúť účastníkovi odovzdávajúceho podniku, ktorý uzavrel s prijímajúcim podnikom zmluvu o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu, primerané informácie pred zmenou a počas nej tak, aby nedošlo k prerušeniu poskytovania služby prístupu k internetu, ak je to technicky uskutočniteľné.
+    (4) Prerušenie poskytovania služby počas procesu zmeny podniku nesmie trvať dlhšie ako jeden pracovný deň.
+    (5) Prijímajúci podnik zabezpečí poskytovanie služby prístupu k internetu účastníkovi, ktorý s ním uzatvoril zmluvu o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu v čo najkratšom možnom čase k dátumu uvedenému v zmluve o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu. Odovzdávajúci podnik poskytuje účastníkovi službu prístupu k internetu za rovnakých podmienok, za akých službu prístupu k internetu účastníkovi poskytoval na základe zmluvy platnej v deň uzatvorenia zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu s prijímajúcim podnikom až do dňa nasledujúceho po dni, v ktorom službu prístupu k internetu začne účastníkovi poskytovať prijímajúci podnik.
+    (6) Povinnosti podnikov a práva koncových užívateľov a podmienky podľa § 88 ods. 6, 7, 11 a 13 až 15 sa pri procese zmeny podniku poskytujúceho služby prístupu k internetu použijú primerane.
+    (7) Prevádzkovatelia, ktorých prístupové siete alebo zariadenia používa odovzdávajúci alebo prijímajúci podnik, sú povinní zabezpečiť, aby nedošlo k nedostupnosti služby, ktorou by sa oneskoril proces zmeny podniku poskytujúceho službu prístupu k internetu.
+    (8) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+      a) zmeny podniku poskytujúceho služby prístupu k internetu,
+      b) požiadaviek na postup prevádzkovateľov, ktorých prístupové siete alebo zariadenia používa odovzdávajúci alebo prijímajúci podnik, pri zmene podniku poskytujúceho službu prístupu k internetu, najmä na účely predídenia nedostupnosti služby, ktorou by sa oneskoril proces zmeny podniku poskytujúceho službu prístupu k internetu,
+      c) zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu,
+      d) administratívneho postupu pri zmene podniku poskytujúceho službu prístupu k internetu ,
+      e) kompenzácie pri oneskorenej zmene podniku poskytujúceho službu prístupu k internetu alebo zmene vykonanej proti vôli účastníka, pri zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu.
+[version 20250101] cited unit:
+  (8) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) zmeny podniku poskytujúceho služby prístupu k internetu,
+    b) požiadaviek na postup prevádzkovateľov, ktorých prístupové siete alebo zariadenia používa odovzdávajúci alebo prijímajúci podnik, pri zmene podniku poskytujúceho službu prístupu k internetu, najmä na účely predídenia nedostupnosti služby, ktorou by sa oneskoril proces zmeny podniku poskytujúceho službu prístupu k internetu,
+    c) zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu,
+    d) administratívneho postupu pri zmene podniku poskytujúceho službu prístupu k internetu ,
+    e) kompenzácie pri oneskorenej zmene podniku poskytujúceho službu prístupu k internetu alebo zmene vykonanej proti vôli účastníka, pri zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu.
+[version 20250101] enclosing section:
+  § 89
+  Zmena podniku poskytujúceho službu prístupu k internetu
+    (1) Odovzdávajúcim podnikom na účely tohto paragrafu je podnik, ktorý účastník prostredníctvom prijímajúceho podniku požiadal o uskutočnenie zmeny podniku poskytujúceho službu prístupu k internetu.
+    (2) Prijímajúcim podnikom na účely tohto paragrafu je podnik, s ktorým koncový užívateľ uzatvoril zmluvu o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu.
+    (3) V prípade zmeny podniku poskytujúceho službu prístupu k internetu na iný podnik sú odovzdávajúci podnik aj prijímajúci podnik povinné spolupracovať a poskytnúť účastníkovi odovzdávajúceho podniku, ktorý uzavrel s prijímajúcim podnikom zmluvu o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu, primerané informácie pred zmenou a počas nej tak, aby nedošlo k prerušeniu poskytovania služby prístupu k internetu, ak je to technicky uskutočniteľné.
+    (4) Prerušenie poskytovania služby počas procesu zmeny podniku nesmie trvať dlhšie ako jeden pracovný deň.
+    (5) Prijímajúci podnik zabezpečí poskytovanie služby prístupu k internetu účastníkovi, ktorý s ním uzatvoril zmluvu o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu v čo najkratšom možnom čase k dátumu uvedenému v zmluve o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu. Odovzdávajúci podnik poskytuje účastníkovi službu prístupu k internetu za rovnakých podmienok, za akých službu prístupu k internetu účastníkovi poskytoval na základe zmluvy platnej v deň uzatvorenia zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu s prijímajúcim podnikom až do dňa nasledujúceho po dni, v ktorom službu prístupu k internetu začne účastníkovi poskytovať prijímajúci podnik.
+    (6) Povinnosti podnikov a práva koncových užívateľov a podmienky podľa § 88 ods. 6, 7, 11 a 13 až 15 sa pri procese zmeny podniku poskytujúceho služby prístupu k internetu použijú primerane.
+    (7) Prevádzkovatelia, ktorých prístupové siete alebo zariadenia používa odovzdávajúci alebo prijímajúci podnik, sú povinní zabezpečiť, aby nedošlo k nedostupnosti služby, ktorou by sa oneskoril proces zmeny podniku poskytujúceho službu prístupu k internetu.
+    (8) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+      a) zmeny podniku poskytujúceho služby prístupu k internetu,
+      b) požiadaviek na postup prevádzkovateľov, ktorých prístupové siete alebo zariadenia používa odovzdávajúci alebo prijímajúci podnik, pri zmene podniku poskytujúceho službu prístupu k internetu, najmä na účely predídenia nedostupnosti služby, ktorou by sa oneskoril proces zmeny podniku poskytujúceho službu prístupu k internetu,
+      c) zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu,
+      d) administratívneho postupu pri zmene podniku poskytujúceho službu prístupu k internetu ,
+      e) kompenzácie pri oneskorenej zmene podniku poskytujúceho službu prístupu k internetu alebo zmene vykonanej proti vôli účastníka, pri zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 452/2021 o elektronických komunikáciách (version(s): 20240401, 20250101)
+- [paragraf-4.odsek-3] 
+  (3) Ministerstvo dopravy ustanoví všeobecne záväzným právnym predpisom náležitosti žiadosti podľa odseku 2 písm. e) druhého a tretieho bodu, podrobnosti o podmienkach týkajúcich sa prístupu a používania verejnej regulovanej služby, vývoja a výroby zariadení pre prevádzku a používanie verejnej regulovanej služby a vývozu zariadení a programového vybavenia pre verejnú regulovanú službu mimo územia Európskej únie v súlade s osobitným predpisom.18)
+- [paragraf-7.odsek-1.pismeno-f] Zásady a princípy regulácie
+  f) zverejňuje všetky svoje rozhodnutia, všeobecne záväzné právne predpisy a informácie, ktoré prispejú k otvorenému a funkčne konkurenčnému trhu v zrozumiteľnej, ľahko dostupnej forme na svojom webovom sídle, a ak tak ustanovuje tento zákon, aj vo vestníku, pričom tieto údaje priebežne aktualizuje.
+- [paragraf-25.odsek-7] Prístup k informáciám na účely budovania vysokorýchlostných sietí
+  (7) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.64) Podrobnosti o rozsahu, štruktúre, forme a spôsobe poskytovania informácií podľa odseku 2 jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-31.odsek-4] Geografický prieskum pokrytia územia sieťami
+  (4) Podrobnosti týkajúce sa rozsahu, štruktúry, formy a spôsobu poskytovania informácií podľa odsekov 1 a 2 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-33.odsek-2] 
+  (2) Medzirezortná komisia sa podieľa na príprave návrhu národnej tabuľky frekvenčného spektra, ktorá obsahuje najmä frekvenčné pásma vymedzené pre jednotlivé rádiokomunikačné služby na civilné účely a vojenské účely. Národnú tabuľku frekvenčného spektra ustanoví vláda nariadením a ministerstvo dopravy ju zverejní na svojom webovom sídle.
+- [paragraf-33.odsek-3] 
+  (3) Úrad na základe národnej tabuľky frekvenčného spektra vydáva plán využívania frekvenčného spektra s prihliadnutím na potrebu európskej harmonizácie, stupeň technického rozvoja rádiových zariadení a poskytovania služieb v konkrétnom frekvenčnom pásme, dosiahnutie výhod pre koncových užívateľov a zabezpečenie obrany a bezpečnosti štátu. Plán využívania frekvenčného spektra ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-47.odsek-3] Úhrady za právo používať frekvencie alebo identifikačné znaky
+  (3) Úhradu za právo používať frekvenciu alebo identifikačný znak podľa odseku 2 písm. c) a d) úrad určuje podľa sadzobníka úhrad. Sadzobník úhrad za právo používať frekvenciu alebo identifikačný znak ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-7] Osobitná odborná spôsobilosť
+  (7) Podrobnosti o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o prílohách k žiadosti podľa odseku 3, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-9] Osobitná odborná spôsobilosť
+  (9) Technické a prevádzkové podmienky amatérskej stanice ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52a.odsek-1] 
+  (1) Fyzická osoba, ktorá bude obsluhovať vybrané rádiové zariadenie vybavené zariadeniami GMDSS na lodiach, ktoré nie sú povinne týmito zariadeniami vybavené, je povinná pred vykonaním skúšky absolvovať praktický výcvik v školiacom stredisku uznanom úradom (ďalej len „školiace stredisko“). Podrobnosti o postupe a spôsobe uznávania školiaceho strediska podľa prvej vety, rozsah povinného technického vybavenia školiaceho strediska a náležitosti popisu priebehu plánu praktického výcviku (ďalej len „plán praktického výcviku“) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-53.odsek-3] Budovanie a prevádzka bezdrôtových prístupových bodov s malým dosahom
+  (3) Podrobnosti týkajúce sa rozsahu infraštruktúry vhodnej pre umiestnenie bezdrôtových prístupových bodov s malým dosahom, technických a obchodných podmienok prístupu a spôsobu poskytnutia podmienok prístupu jednotnému informačnému miestu ustanoví všeobecne záväzný predpis, ktorý vydá úrad.
+- [paragraf-54.odsek-14] 
+  (14) Národný číslovací plán ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad. Národný číslovací plán a jeho zmeny úrad zverejňuje na svojom webovom sídle.
+- [paragraf-55.odsek-15] Individuálne povolenie na používanie čísel
+  (15) Držiteľ individuálneho povolenia na používanie čísel je povinný platiť za každé pridelené číslo opakovanú úhradu podľa sadzobníka úhrad. Výška opakovanej úhrady musí byť určená v súlade s cieľmi, zásadami a princípmi podľa § 1 a 7. Sadzobník úhrad za pridelené čísla ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-69.odsek-1] Povinnosť vedenia oddelenej evidencie v účtovníctve
+  (1) Úrad môže rozhodnutím podľa § 66 uložiť podniku s významným vplyvom povinnosť viesť v účtovníctve oddelene evidenciu každej špecifikovanej činnosti týkajúcej sa prístupu alebo prepojenia. Úrad môže v súlade s povinnosťou nediskriminácie vyžadovať od vertikálne integrovaného podniku, aby úradu prehľadným spôsobom predkladal štruktúru jeho veľkoobchodných cien, ako aj vnútropodnikových cien v záujme overenia a zabezpečenia povinnosti podľa § 68. Ak úrad podniku s významným vplyvom uloží povinnosť nediskriminácie podľa § 68 alebo z dôvodu, aby zabránil zvýhodňovaniu alebo znevýhodňovaniu niektorých služieb prerozdeľovaním nákladov a výnosov z iných služieb alebo medzi službami navzájom, môže určiť v rozhodnutí podľa § 66 štruktúru a metodiku vedenia oddelenej evidencie účtovníctva, pričom sa táto povinnosť môže vzťahovať aj na trhy, na ktorých podnik nebol určený za podnik s významným vplyvom.
+- [paragraf-82.odsek-5] 
+  (5) Podrobnosti o požiadavkách, ktoré má splniť podnik na to, aby sa pre koncových užívateľov so zdravotným postihnutím zabezpečil rovnocenný prístup k službám podľa odseku 4 a možnosť využitia výberu podnikov a služieb, ktoré sú dostupné väčšine koncových užívateľov, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-83.odsek-10] Transparentnosť a uverejňovanie informácií pre užívateľa
+  (10) Ak podnik poskytuje informácie podľa odsekov 8 a 9 formou služby SMS, poskytuje ich za úhradu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá úrad. Úhrada podľa predchádzajúcej vety zahŕňa cenu za jednu odoslanú SMS správu, ktorá je určená užívateľovi interpersonálnej komunikačnej služby na základe špecifikácie ministerstva vnútra a úhradu nákladov spojených s bezodkladným odoslaním informácie podľa odseku 9. Informácie podľa prvej vety poskytuje ministerstvo vnútra podniku v štandardizovanom formáte. Ak ministerstvo vnútra žiada o poskytnutie informácie podľa odsekov 8 a 9 na základe žiadosti iného orgánu štátnej správy, cenu za odoslané SMS hradí žiadajúci orgán štátnej správy.
+- [paragraf-84.odsek-10] Zmluva o poskytovaní služieb
+  (10) Podrobnosti o požiadavkách týkajúcich sa obsahu, formy a spôsobu zverejňovania a monitorovania informácií podľa osobitného predpisu94) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-84.odsek-13] Zmluva o poskytovaní služieb
+  (13) Podrobnosti o limitoch spotreby podľa odseku 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-85.odsek-5] 
+  (5) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o
+    a) kvalitatívnych ukazovateľoch služieb a požiadavkách na informovanie o rýchlostiach služby prístupu k internetu zverejňovaných podľa osobitného predpisu26) a spôsobe a forme zverejňovania týchto informácií,
+    b) špecifikácii kvalitatívnych ukazovateľov služieb a metóde merania zverejnených údajov,
+    c) opatreniach prijatých na zabezpečenie rovnakého prístupu koncovým používateľom so zdravotným postihnutím,
+    d) vonkajších faktoroch, od ktorých závisí kvalita služieb podľa odseku 3.
+- [paragraf-88.odsek-17] Prenositeľnosť čísla
+  (17) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) prenositeľnosti čísla,
+    b) zmluvy o prenesení čísla,
+    c) administratívneho postupu prenášania čísla,
+    d) informácií, ktoré musí podnik poskytnúť koncovému užívateľovi,
+    e) požiadaviek na prenesenie čísla a na realizáciu prenesenia čísla spôsobom umožňujúcim vzdialený prístup, ak koncový užívateľ nepožaduje inak a ak je to technicky uskutočniteľné,
+    f) informácií poskytovaných podľa odseku 10,
+    g) kompenzácie podľa odseku 14.
+- [paragraf-89.odsek-8] Zmena podniku poskytujúceho službu prístupu k internetu
+  (8) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) zmeny podniku poskytujúceho služby prístupu k internetu,
+    b) požiadaviek na postup prevádzkovateľov, ktorých prístupové siete alebo zariadenia používa odovzdávajúci alebo prijímajúci podnik, pri zmene podniku poskytujúceho službu prístupu k internetu, najmä na účely predídenia nedostupnosti služby, ktorou by sa oneskoril proces zmeny podniku poskytujúceho službu prístupu k internetu,
+    c) zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu,
+    d) administratívneho postupu pri zmene podniku poskytujúceho službu prístupu k internetu ,
+    e) kompenzácie pri oneskorenej zmene podniku poskytujúceho službu prístupu k internetu alebo zmene vykonanej proti vôli účastníka, pri zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu.
+- [paragraf-94.odsek-1] 
+  (1) Podnik, ktorý poskytuje hlasovú komunikačnú službu, je povinný zabezpečiť v nevyhnutnom rozsahu prioritné spojenie pre orgány krízového riadenia110) a pre ostatných účastníkov zaradených do systému prioritného spojenia. Prioritným spojením sa na účely tohto zákona rozumie prioritné využívanie verejných služieb na riešenie mimoriadnej udalosti111) alebo krízovej situácie.108) Podrobnosti o prioritnom spojení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.
+- [paragraf-95.odsek-2] Prevádzkovanie koncových zariadení
+  (2) Podrobnosti o interoperabilite autorádií a koncových zariadení určených na príjem digitálneho televízneho signálu ustanoví vláda nariadením.
+- [paragraf-96.odsek-4] 
+  (4) Úrad ustanoví všeobecne záväzným právnym predpisom minimálnu rýchlosť prenosu dát v oboch smeroch, ktorú zabezpečia podniky poskytujúce službu primeraného širokopásmového prístupu k internetu podľa odseku 3. Pri ustanovení minimálnej rýchlosti prenosu dát úrad zohľadní minimálnu šírku pásma využívanú väčšinou spotrebiteľov na území Slovenskej republiky a správu orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely vymedzenia služby primeraného širokopásmového prístupu k internetu. Minimálnu rýchlosť prenosu úrad prehodnocuje na základe aktualizovanej správy orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely podpory vymedzenia služby primeraného širokopásmového prístupu k internetu.
+- [paragraf-102.odsek-3] Financovanie povinnosti poskytovať univerzálnu službu
+  (3) Ak je osobitný účet zriadený, podnik musí na požiadanie každoročne oznámiť úradu výšku svojich výnosov, ak ide o podnik účtujúci v sústave podvojného účtovníctva, alebo príjmov, ak ide o podnik účtujúci v sústave jednoduchého účtovníctva z poskytovania verejnej hlasovej služby a služby prístupu k internetu dosiahnutých na území Slovenskej republiky v príslušnom kalendárnom roku za každú z týchto služieb samostatne, a to aj za predchádzajúce kalendárne roky špecifikované úradom. Na tento účel môže úrad sám alebo prostredníctvom ním poverenej odborne spôsobilej a nezávislej osoby nahliadnuť do účtovných kníh a účtovných dokladov podniku, a ak podnik výšku výnosov alebo príjmov úradu neoznámi, úrad výšku výnosov alebo príjmov takéhoto podniku určí odhadom.
+- [paragraf-102.odsek-6] Financovanie povinnosti poskytovať univerzálnu službu
+  (6) Podrobnosti o úhrade čistých nákladov, o postupe pri posudzovaní neprimeraného zaťaženia a o zriadení a spravovaní osobitného účtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-111.odsek-10] 
+  (10) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.
+- [paragraf-116.odsek-11] Nevyžiadaná komunikácia
+  (11) Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o
+    a) prevádzkových a technických parametroch zoznamu,
+    b) rozsahu informácií vedených v zozname,
+    c) spôsobe poskytnutia údajov zo zoznamu osobám podľa odseku 10, vrátane parametrov aplikačného rozhrania zoznamu umožňujúceho automatizované hromadné overovanie skupiny čísel,
+    d) notifikácii uvedenia telefónneho čísla v zozname,
+    e) spôsobe aktualizácie dátumu uvedenia telefónneho čísla v zozname podľa odseku 9,
+    f) výške, spôsobe výpočtu a platobných podmienkach úhrady podľa odseku 10,
+    g) iných skutočnostiach potrebných pre zabezpečenie funkčnosti zoznamu.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Na webovom sídle podniku poskytujúceho službu prístupu k internetu a úradu sa zverejňuje adresa elektronickej pošty odovzdávajúceho podniku alebo adresa automatizovanej platformy1) a verejný šifrovací kľúč. Tieto údaje sú určené na komunikáciu medzi podnikmi pri zmene podniku poskytujúceho službu prístupu k internetu.
+    (2) Zmenu podniku poskytujúceho službu prístupu k internetu je možné uskutočniť iba na základe zmluvy podľa § 89 ods. 2 zákona. Žiadosť o zmenu podniku poskytujúceho službu prístupu k internetu (ďalej len „žiadosť“) je prijatá a bezodkladne spracovaná prijímajúcim podnikom a bezodkladne sa zasiela odovzdávajúcemu podniku.
+    (3) Služba prístupu k internetu sa môže účastníkovi zriadiť a poskytovať prostredníctvom infraštruktúry prístupovej siete, ktorej prostredníctvom je realizovaná služba prístupu k internetu (ďalej len „infraštruktúra“) iného podniku na základe veľkoobchodnej zmluvy uzavretej medzi podnikom poskytujúcim službu prístupu k internetu a prevádzkovateľom tejto siete podľa § 25 ods. 1 písm. a) zákona (ďalej len „prevádzkovateľ siete“) (ďalej len „veľkoobchodná zmluva“), v ktorej sa na tento účel dohodne spôsob komunikácie medzi zmluvnými stranami.
+  § 2
+    (1) Ak je rovnaká časť siete zahŕňajúca sieťové prvky a rozhrania, ktoré poskytujú prenosové spôsobilosti a základnú transportnú prepojiteľnosť internetovým protokolom medzi koncovým zariadením a uzlom chrbticovej siete na poskytovanie služby prístupu k internetu a prípadne ďalších služieb (ďalej len „prístupová sieť“) zdieľaná odovzdávajúcim podnikom a prijímajúcim podnikom, môžu byť na jednej účastníckej prípojke poskytované služby prístupu k internetu len od jedného podniku.
+    (2) Bez ohľadu na to, aké boli parametre služby prístupu k internetu poskytovanej účastníkovi odovzdávajúcim podnikom, po zmene podniku poskytujúceho službu prístupu k internetu sa účastníkovi poskytne služba prístupu k internetu s takými parametrami, ktoré má prijímajúci podnik vo svojej produktovej ponuke.
+    (3) Za evidenciu koncových bodov prístupu k internetu zodpovedá ten, kto poskytuje infraštruktúru, ktorej prostredníctvom je služba prístupu k internetu realizovaná.
+    (4) Prevádzkovateľ siete, ktorý nie je prijímajúcim podnikom a prostredníctvom ktorého infraštruktúry je poskytovaná služba prístupu k internetu na základe uzavretej veľkoobchodnej zmluvy, zabezpečí potrebnú a nediskriminačnú súčinnosť s prijímajúcim podnikom a odovzdávajúcim podnikom a môže účtovať poplatky prijímajúcemu podniku pri zabezpečovaní zmeny podniku poskytujúceho službu prístupu k internetu podľa § 88 ods. 6 zákona, pričom účtované poplatky sú nákladovo orientované. Náklady na zriadenie a poskytovanie služby prístupu k internetu prostredníctvom infraštruktúry prevádzkovateľa siete sú účtované podľa uzavretej veľkoobchodnej zmluvy.
+    (5) Na účely zmeny podniku poskytujúceho službu prístupu k internetu je služba prístupu k internetu jednoznačne identifikovaná jedinečným identifikátorom určeným odovzdávajúcim podnikom. Jedinečný identifikátor služby prístupu k internetu sa uvádza na faktúre za poskytovanie tejto služby.
+  § 3
+    (1) Komunikácia medzi podnikmi súvisiaca so zmenou podniku poskytujúceho službu prístupu k internetu sa uskutočňuje elektronickou poštou v štruktúre a formáte vhodnom pre automatizované spracovanie podľa prílohy alebo vo forme automatizovanej komunikácie spĺňajúcej požiadavky podľa prílohy.
+    (2) Komunikáciou podľa odseku 1 sa vymieňajú informácie o
+      a) identifikačnom kóde žiadosti podľa § 4 ods. 3,
+      b) žiadateľovi,
+      c) identifikátore služby prístupu k internetu podľa § 2 ods. 5,
+      d) odovzdávajúcom podniku podľa § 89 ods. 1 zákona,
+      e) prijímajúcom podniku podľa § 89 ods. 2 zákona,
+      f) prevádzkovateľovi siete, prostredníctvom infraštruktúry ktorého je alebo má byť služba prístupu k internetu poskytovaná,
+      g) identifikácii prístupu k internetu v infraštruktúre prevádzkovateľa siete,
+      h) evidovaní novej žiadosti prijímajúcim podnikom,
+      i) dni a časovom úseku, v ktorom sa uskutoční zmena podniku poskytujúceho službu prístupu k internetu,
+      j) výsledku overenia žiadosti odovzdávajúcim podnikom,
+      k) zrušení alebo stornovaní žiadosti,
+      l) aktivácii služby prijímajúcim podnikom,
+      m) ďalších doplňujúcich informáciách, na ktorých sa podniky dohodnú.
+  § 4
+    (1) Prijatie žiadosti prijímajúcim podnikom sa bezodkladne preukázateľne potvrdí žiadateľovi.
+    (2) Žiadosť obsahuje
+      a) údaje žiadateľa v rozsahu meno, priezvisko a rodné číslo, ak ide o fyzickú osobu, obchodné meno a identifikačné číslo organizácie, ak ide o fyzickú osobu – podnikateľa alebo o právnickú osobu,
+      b) identifikátor služby prístupu k internetu podľa § 2 ods. 5,
+      c) názov odovzdávajúceho podniku a prijímajúceho podniku,
+    (3) Po prijatí žiadosti prijímajúcim podnikom sa jej pridelí identifikačný kód, ktorý pozostáva zo štyroch alfanumerických znakov identifikujúcich podnik, dvoch číslic určujúcich rok a šiestich číslic určujúcich poradie žiadosti. Tento kód slúži na jednoznačnú identifikáciu žiadosti v ďalšom postupe zmeny podniku poskytujúceho službu prístupu k internetu.
+    (4) V deň prijatia žiadosti prijímajúcim podnikom sa žiadosť bezodkladne doručí odovzdávajúcemu podniku. Ak je žiadosť prijatá prijímajúcim podnikom mimo pracovný deň, za deň jej prijatia sa považuje najbližší nasledujúci pracovný deň.
+    (5) Lehota na uskutočnenie všetkých administratívnych a technických činností potrebných na uskutočnenie zmeny podniku poskytujúceho službu prístupu k internetu je tri pracovné dni. Lehota podľa prvej vety začína plynúť odo dňa doručenia žiadosti odovzdávajúcemu podniku. Ak služba prístupu k internetu má byť zriadená a poskytovaná prostredníctvom infraštruktúry prevádzkovateľa siete, lehota podľa prvej vety sa predlžuje o jeden pracovný deň. Administratívne a technické činnosti zahŕňajú činnosti uvedené v odsekoch 6 až 11 a ďalšie činnosti, ktoré je potrebné vykonať pred samotnou realizáciou procesu zmeny podniku poskytujúceho službu prístupu k internetu.
+    (6) Prijímajúci podnik môže žiadosť odmietnuť na základe niektorého z dôvodov podľa § 86 ods. 1 písm. c) zákona.
+    (7) Po prijatí žiadosti od prijímajúceho podniku sa bezodkladne potvrdí prijímajúcemu podniku jej prijatie a bezodkladne sa oznámia účastníkovi dohodnutým spôsobom, a to telefonicky, krátkou textovou správou alebo e-mailom, ak týmito údajmi odovzdávajúci podnik disponuje, podmienky ukončenia zmluvy o poskytovaní služieb vrátane sankcií súvisiacich s nedodržaním záväzku plnenia zmluvy účastníkom počas doby viazanosti podľa § 87 ods. 1 zákona.
+    (8) Uzavretím zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu na základe žiadosti žiadateľa podanej prijímajúcemu podniku sa začína proces zmeny podniku poskytujúceho službu prístupu k internetu. Po uzavretí zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu je odovzdávajúci podnik, ak služba prístupu k internetu má byť zriadená a poskytovaná prostredníctvom infraštruktúry prevádzkovateľa siete, aj prevádzkovateľ siete bezodkladne informovaný o dohodnutom dátume podľa § 89 ods. 5 zákona. Ak nie je pre odovzdávajúci podnik alebo pre prevádzkovateľa siete zmena podniku poskytujúceho službu prístupu k internetu uskutočniteľná v určenom termíne, prijímajúci podnik je o tejto skutočnosti informovaný aj s uvedením dôvodu do jedného pracovného dňa od prijatia informácie podľa druhej vety a zmena podniku poskytujúceho službu prístupu k internetu sa vykoná bezodkladne po tom, ako sa zmena stane uskutočniteľnou.
+    (9) Ak nastanú okolnosti podľa odseku 8 tretej vety, medzi prijímajúcim podnikom a žiadateľom sa spôsobom určeným v zmluve o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu bezodkladne dohodne nový dátum podľa § 89 ods. 5 zákona. Nový dátum sa môže určiť aj vtedy, ak sa na ňom dohodnú žiadateľ s prijímajúcim podnikom, následne je odovzdávajúci podnik a v prípade splnenia podmienky podľa odseku 5 tretej vety aj prevádzkovateľ siete bezodkladne informovaný o dohodnutom novom dátume podľa § 89 ods. 5 zákona.
+    (10) Žiadosť prijatá od prijímajúceho podniku sa overí odovzdávajúcim podnikom a potvrdí prijímajúcemu podniku a účastníkovi dohodnutým spôsobom spolu s informáciou, že neexistujú dôvody na jej odmietnutie, alebo sa im oznámi jej odmietnutie s uvedením dôvodu odmietnutia žiadosti. Žiadosť môže odovzdávajúci podnik odmietnuť, ak
+      a) je v súvislosti s prijatou žiadosťou evidovaná iná neukončená žiadosť na uskutočnenie zmeny podniku poskytujúceho službu prístupu k internetu,
+      b) služba prístupu k internetu s daným identifikátorom nie je zriadená v sieti odovzdávajúceho podniku, je zrušená alebo nie je poskytovaná; dôvodom na odmietnutie podľa tohto písmena nie je prerušenie alebo obmedzenie poskytovania služby prístupu k internetu,
+      c) je uskutočnenie zmeny podniku poskytujúceho službu prístupu k internetu uvedenej v žiadosti v rozpore so zákonom alebo s touto vyhláškou,
+      d) je žiadosť podľa odseku 2 neúplná alebo identifikačné údaje v nej sa nezhodujú s údajmi evidovanými odovzdávajúcim podnikom,
+      e) je žiadosť prijatá od subjektu, ktorý nesplnil oznamovaciu povinnosť na poskytovanie služby prístupu k internetu podľa § 10 zákona, alebo z adresy elektronickej pošty, ktorá nebola zriadená s cieľom komunikácie medzi podnikmi vo veci zmeny podniku poskytujúceho službu prístupu k internetu podľa § 1 ods. 1, alebo správa nebola zašifrovaná v súlade s § 1 ods. 1.
+    (11) Podľa konkrétneho technického riešenia sa prijímajúcemu podniku poskytne informácia odovzdávajúcim podnikom, ak je známa, o prevádzkovateľovi siete, ako aj o vlastníkovi siete, prostredníctvom infraštruktúry ktorého je realizovaná služba prístupu k internetu poskytovaná odovzdávajúcim podnikom.
+    (12) Ak sa potvrdí prijímajúcemu podniku a účastníkovi, že neexistujú dôvody na odmietnutie žiadosti, zmluva o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu sa stáva účinnou, ak sa žiadateľ s prijímajúcim podnikom nedohodnú inak.
+    (13) Ak sa prístup k internetu zriaďuje prostredníctvom infraštruktúry prevádzkovateľa siete, podmienky jeho zriadenia sú určené zmluvou uzavretou medzi prijímajúcim podnikom a prevádzkovateľom siete, prostredníctvom infraštruktúry ktorého má byť poskytovaná služba prístupu k internetu.
+    (14) Služba prístupu k internetu je aktivovaná v sieti prijímajúceho podniku alebo prostredníctvom infraštruktúry prevádzkovateľa siete v čo najkratšom možnom čase k dátumu uvedenému v zmluve o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu. Ak v zmluve o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu nie je dohodnutý dátum aktivácie, služba prístupu k internetu je aktivovaná účastníkovi v čo najkratšom čase odo dňa, kedy zmluva o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu nadobudla účinnosť. Účastník sa preukázateľne a bezodkladne informuje vopred dohodnutým spôsobom o dátume úspešnej aktivácie služby prístupu k internetu. Úspešnou aktiváciou služby prístupu k internetu u prijímajúceho podniku sa končí proces zmeny podniku poskytujúceho službu prístupu k internetu.
+    (15) Ak je rovnaká prístupová sieť zdieľaná odovzdávajúcim podnikom a prijímajúcim podnikom, je zmena podniku poskytujúceho službu prístupu k internetu realizovaná migráciou služby prístupu k internetu podniku poskytujúceho službu prístupu k internetu v rámci tejto siete využívanej prijímajúcim podnikom aj odovzdávajúcim podnikom (ďalej len „migrácia“). Požiadavka na migráciu sa odosiela prevádzkovateľovi siete najneskôr do jedného pracovného dňa odo dňa nadobudnutia účinnosti zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu, a to spôsobom dohodnutým medzi prijímajúcim podnikom a prevádzkovateľom siete v rámci veľkoobchodných vzťahov. Migrácia je uskutočnená prevádzkovateľom siete najneskôr do siedmich pracovných dní odo dňa prijatia požiadavky prijímajúceho podniku alebo k dátumu dohodnutému medzi prijímajúcim podnikom a účastníkom v zmluve o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu podľa toho, ktorá skutočnosť nastane neskôr. Informácia o realizovanej alebo zamietnutej migrácii sa bezodkladne zasiela prijímajúcemu podniku a prostredníctvom prijímajúceho podniku aj odovzdávaciemu podniku a účastníkovi. Zamietnutie migrácie prevádzkovateľom siete môže nastať z dôvodu technickej neuskutočniteľnosti.
+    (16) Ak je z dôvodu zmeny podniku poskytujúceho službu prístupu k internetu nevyhnutná výmena koncového zariadenia a za aktiváciu tohto zariadenia zodpovedá prijímajúci podnik, doručenie koncového zariadenia účastníkovi a jeho aktivácia sa zabezpečuje prijímajúcim podnikom pri aktivácii služby prístupu k internetu v sieti prijímajúceho podniku. Ak účastník neposkytne súčinnosť pri doručení koncového zariadenia a jeho aktivácii, termín aktivácie služby prístupu k internetu nemusí byť prijímajúcim podnikom dodržaný a s účastníkom sa dohodne nový termín aktivácie, pričom je o tejto skutočnosti informovaný odovzdávajúci podnik, prípadne prevádzkovateľ siete; ustanovenie odseku 9 sa použije primerane. Ak zmena podniku poskytujúceho službu prístupu k internetu bola realizovaná migráciou, je aktivácia koncového zariadenia prijímajúcim podnikom možná až po úspešnom uskutočnení migrácie pri dodržaní lehoty podľa § 89 ods. 4 zákona.
+    (17) Ak je z dôvodu zmeny podniku poskytujúceho službu prístupu k internetu nevyhnutná výmena koncového zariadenia a za aktiváciu tohto zariadenia ako súčasti veľkoobchodnej služby zodpovedá prevádzkovateľ siete, doručenie koncového zariadenia a jeho aktivácia prevádzkovateľom siete sa uskutočňuje v priebehu migrácie. Ak účastník neposkytne súčinnosť pri doručení koncového zariadenia a jeho aktivácii, prijímajúci podnik je bezodkladne informovaný o tejto skutočnosti prevádzkovateľom siete a termín migrácie nemusí byť prevádzkovateľom siete dodržaný. Medzi prijímajúcim podnikom a účastníkom sa dohodne nový termín aktivácie.
+    (18) Ak je z dôvodu zmeny podniku poskytujúceho službu prístupu k internetu nevyhnutná výmena koncového zariadenia, ktorého aktiváciu uskutoční účastník sám, koncové zariadenie sa doručí prijímajúcim podnikom alebo prevádzkovateľom siete účastníkovi v dostatočnom predstihu pred termínom aktivácie služby prístupu k internetu v sieti prijímajúceho podniku alebo prostredníctvom infraštruktúry prevádzkovateľa siete alebo pred termínom migrácie v prístupovej sieti prevádzkovateľa siete.
+    (19) Ak z dôvodu zmeny podniku poskytujúceho službu prístupu k internetu nie je nevyhnutná výmena koncového zariadenia alebo jeho aktiváciu po výmene uskutoční účastník sám, proces zmeny podniku poskytujúceho službu prístupu k internetu sa končí úspešnou aktiváciou služby prístupu k internetu v sieti prijímajúceho podniku alebo prostredníctvom infraštruktúry prevádzkovateľa siete podľa odseku 14 alebo úspešným uskutočnením migrácie prevádzkovateľom siete podľa odseku 15. Ak je z dôvodu zmeny podniku poskytujúceho službu prístupu k internetu nevyhnutná výmena a aktivácia koncového zariadenia prijímajúcim podnikom alebo prevádzkovateľom siete, proces zmeny podniku poskytujúceho službu prístupu k internetu sa končí výmenou a aktiváciou koncového zariadenia podľa odsekov 16 a 17.
+    (20) Ak je to technicky možné a účastník nepožaduje inak, aktivácia koncového zariadenia pri zmene podniku poskytujúceho službu prístupu k internetu môže byť uskutočnená prijímajúcim podnikom alebo prevádzkovateľom siete s využitím vzdialeného prístupu preprogramovaním nastavení koncového zariadenia u účastníka bez nutnosti fyzického prístupu k tomuto zariadeniu.
+    (21) Ak sa preukáže, že zmena podniku poskytujúceho službu prístupu k internetu sa uskutočnila proti vôli účastníka, táto skutočnosť sa bezodkladne overí podnikmi zúčastnenými na procese zmeny podniku poskytujúceho službu prístupu k internetu a ak sa uvedená skutočnosť potvrdí, dotknuté podniky zabezpečia, že poskytovanie služby prístupu k internetu sa bezodkladne vráti odovzdávajúcemu podniku, v ktorého sieti sa služba prístupu k internetu aktivuje, a o tejto skutočnosti sa informuje účastník.
+    (22) Ak žiadateľ žiada o prenesenie čísla podľa osobitného predpisu2) a súčasne o uskutočnenie zmeny podniku poskytujúceho službu prístupu k internetu na tom istom koncovom bode, uplatňujú sa lehoty podľa tejto vyhlášky.
+  § 5
+    (1) Kompenzácia účastníkovi za každý aj začatý deň je pri
+      a) oneskorenom ukončení procesu zmeny podniku poskytujúceho službu prístupu k internetu od dátumu podľa § 4 ods. 14 tretej vety 10 eur a po uplynutí šiesteho dňa oneskorenia, ak proces zmeny podniku poskytujúceho službu prístupu k internetu stále nie je ukončený, 20 eur, najviac však 150 eur celkom,
+      b) uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu proti vôli účastníka 30 eur, najviac však 300 eur celkom,
+      c) zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu 30 eur.
+    (2) Ukončenie procesu zmeny podniku poskytujúceho službu prístupu k internetu je oneskorené, ak nie je dodržaná niektorá z lehôt podľa § 4 ods. 14, § 4 ods. 15 alebo § 89 ods. 4 zákona. Za prvý deň oneskorenia ukončenia procesu zmeny podniku poskytujúceho službu prístupu k internetu sa považuje deň nasledujúci po dni, v ktorom uplynula niektorá z lehôt podľa prvej vety.
+    (3) Ak účastník požiada podnik o kompenzáciu, podniky alebo prevádzkovatelia siete, ktoré sa zúčastnili na procese zmeny podniku poskytujúceho službu prístupu k internetu, sa bezodkladne vzájomne informujú o žiadosti o kompenzáciu a spolupracujú pri jej vybavení.
+    (4) Ak sa podnik dohodne s účastníkom, môže kompenzáciu poskytnúť aj v nepeňažnej forme, ktorej hodnota zodpovedá výške kompenzácie podľa odseku 1.
+    (5) Ak dôjde k oneskorenému ukončeniu procesu zmeny podniku poskytujúceho službu prístupu k internetu alebo k prerušeniu poskytovania služby prístupu k internetu počas procesu zmeny podniku poskytujúceho službu prístupu k internetu, ktoré trvalo dlhšie ako jeden pracovný deň, účastník môže požiadať o kompenzáciu prijímajúci podnik. Podnik alebo prevádzkovateľ siete, ktorý počas procesu zmeny podniku poskytujúceho službu prístupu k internetu spôsobil, že zmena podniku poskytujúceho službu prístupu k internetu bola uskutočnená oneskorene alebo prerušenie poskytovania služby prístupu k internetu počas procesu zmeny podniku poskytujúceho službu prístupu k internetu trvalo viac ako jeden pracovný deň, poskytne účastníkovi kompenzáciu do 60 dní od doručenia žiadosti o kompenzáciu, ktorú vyplatí účastníkovi prijímajúci podnik spôsobom uvedeným v žiadosti.
+    (6) Ak dôjde k zmene podniku poskytujúceho službu prístupu k internetu na iný podnik proti vôli účastníka bez toho, že s týmto podnikom uzatvoril zmluvu o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu, účastník môže o kompenzáciu požiadať podnik, v sieti ktorého bola služba prístupu k internetu zriadená proti jeho vôli. Podniky sa vzájomne informujú o žiadosti o kompenzáciu pri jej vybavení. Podnik alebo prevádzkovateľ siete, ktorý spôsobil zmenu podniku poskytujúceho službu prístupu k internetu na iný podnik proti vôli účastníka bez toho, že s týmto podnikom uzatvoril zmluvu o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu, poskytne účastníkovi kompenzáciu do 60 dní od doručenia žiadosti o kompenzáciu spôsobom uvedeným v žiadosti.
+    (7) Ak dôjde k zneužitiu procesu zmeny a nedodržaniu podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu, účastník môže o kompenzáciu požiadať prijímajúci podnik. Podnik, ktorý zneužil proces zmeny a nedodržal podmienky súvisiace so zmenou podniku poskytujúceho službu prístupu k internetu, poskytne kompenzáciu v primeranej lehote tak, aby mohla byť vyplatená účastníkovi prijímajúcim podnikom do 60 dní od doručenia žiadosti o kompenzáciu spôsobom uvedeným v žiadosti.
+  § 6
+    Táto vyhláška nadobúda účinnosť 1. januára 2025.
+Ivan Marták v. r.
+  Príloha k vyhláške č. 137/2024 Z. z.
+  Prevziať prílohu - VZORY ŠTRUKTÚRY E-MAILOV
+POZNÁMKY POD ČIAROU
+  1) IETF RFC 5322: Internet Message Format - kapitola 3.4.
+  2) § 4 ods. 1 a 2 vyhlášky Úradu pre reguláciu elektronických komunikácií a poštových služieb č. 431/2022 Z. z. o podrobnostiach prenositeľnosti čísla.
+</regulation_text>
+
+There are no earlier findings: return an empty `verdicts` list and put any gap in `new_findings`.

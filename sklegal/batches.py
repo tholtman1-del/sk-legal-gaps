@@ -210,22 +210,30 @@ def make(stage: str, data: Path, root: Path = Path("."), max_chars: int = 900_00
             key = (group != "flagged", -lx.get("score", 0) if group == "flagged" else 0,
                    lx.get("area", "other"), first_act, r["year"], r["num"])
             items.append((key, (s, text, group)))
-    elif stage == "recheck":  # analyses with findings whose prompt lacked text (parser fix)
+    elif stage == "recheck":  # analyses whose prompt lacked text (parser fix) or annexes
         on_current = current_text_stems(root)
-        with (root / "reports" / "parser_fix_affected.tsv").open(encoding="utf-8") as fh:
-            affected = list(csv.DictReader(fh, delimiter="\t"))
-        for row in affected:
-            s = row["regulation"]
-            if s in done or s in queued or not int(row["findings"] or 0) or rid_of(s) not in recs:
+        missing: dict[str, int] = {}
+        for name, cols in (("parser_fix_affected.tsv", ("body_chars_missing", "statute_chars_missing")),
+                           ("annexes_missing.tsv", ("annex_characters",))):
+            lines = (root / "reports" / name).read_text(encoding="utf-8").splitlines()
+            for row in csv.DictReader([ln for ln in lines if not ln.startswith("#")], delimiter="\t"):
+                missing[row["regulation"]] = missing.get(row["regulation"], 0) + sum(int(row[c] or 0) for c in cols)
+        for s, chars in missing.items():
+            if s in done or s in queued or rid_of(s) not in recs:
                 continue
             res = json.loads((root / "results" / "analysis" / f"{s}.json").read_text(encoding="utf-8"))
-            text = _findings_prompt(recs[rid_of(s)], sl, s, res["findings"], on_current,
-                                    "Return one verdict per earlier finding, using its index, "
-                                    "then any new findings.")
-            # statute text missing first, then confirmed findings, then the most text missing
-            key = (int(row["statute_chars_missing"] or 0) <= 40, not int(row["confirmed"] or 0),
-                   -int(row["body_chars_missing"] or 0), s)
-            items.append((key, (s, text, "all")))
+            r = recs[rid_of(s)]
+            if res["findings"]:
+                text = _findings_prompt(r, sl, s, res["findings"], on_current,
+                                        "Return one verdict per earlier finding, using its index, "
+                                        "then any new findings.")
+            else:  # nothing to re-judge: analyse afresh, on the current text like the later analyses
+                flags = list(lint.get(r["id"], {}).get("flags", []))
+                text = (llm.render_record(current_record(r, sl) or add_full_sections(r, sl), flags)
+                        + "\n\nThere are no earlier findings: return an empty `verdicts` list and put any "
+                          "gap in `new_findings`.")
+            # findings to re-judge first, then the most text missing
+            items.append(((not res["findings"], -chars, s), (s, text, "all")))
     elif stage == "confirm":  # findings added by a re-check, not yet verified
         on_current = current_text_stems(root)
         for p in sorted((root / "results" / "recheck").glob("*.json")):

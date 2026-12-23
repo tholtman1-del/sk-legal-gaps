@@ -1,0 +1,308 @@
+<regulation>
+id: 547/2021 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva investícií, regionálneho rozvoja a informatizácie Slovenskej republiky
+issued: 2021-12-10 (z 10. decembra 2021)
+effective from: 2022-01-01
+still in force: True
+title: o elektronizácii agendy verejnej správy
+opening formula: Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky podľa § 31 písm. c) a j) zákona č. 95/2019 Z. z. o informačných technológiách vo verejnej správe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 31 ods. 1 písm. c) of act 95/2019 (printed as „§ 31 písm. c)“)
+[version 20211105] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+[version 20211105] cited unit:
+  c) podrobnosti o zabezpečení organizačných podmienok a procesných podmienok podľa § 14 ods. 5,
+[version 20211105] enclosing section:
+  § 31
+    Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+      a) jednotlivé kategórie informačných technológií verejnej správy a podrobnosti o spôsobe zaraďovania do týchto kategórií s použitím klasifikácie informácií a kategorizácie sietí a informačných systémov podľa osobitného predpisu na účely podľa § 11 ods. 4,
+      b) najvyššiu celkovú cenu a najdlhšiu lehotu dodania na účely podľa § 11 ods. 6,
+      c) podrobnosti o zabezpečení organizačných podmienok a procesných podmienok podľa § 14 ods. 5,
+      d) podrobnosti o riadení projektov podľa § 15 ods. 4 a najvyššiu cenu čiastkového plnenia a najdlhšiu lehotu dodania čiastkového plnenia podľa § 15 ods. 4 písm. d) tretieho bodu a štvrtého bodu,
+      e) úrovne servisných požiadaviek a incidentov a podrobnosti o spôsobe a rozsahu ich riešenia podľa § 16 ods. 3 písm. a),
+      f) kritériá na určenie úrovne kontinuity podľa § 16 ods. 4 písm. a),
+      g) rozsah a oblasti zberu údajov podľa § 17 ods. 2 písm. c),
+      h) rozsah a spôsob plnenia povinností podľa § 14 až 17, iných ako podľa písmen c) až g), v závislosti od klasifikácie informácií a kategorizácie sietí a informačných systémov,
+      i) podrobnosti o bezpečnosti informačných technológií verejnej správy podľa § 18 až 23, obsahu bezpečnostných opatrení, obsahu a štruktúre bezpečnostného projektu a rozsah bezpečnostných opatrení v závislosti od klasifikácie informácií a od kategorizácie sietí a informačných systémov,
+      j) spôsob a postupy pri elektronizácii agendy verejnej správy orgánu riadenia na účely zabezpečenia riadneho výkonu poskytovania služieb verejnej správy, služieb vo verejnom záujme a verejných služieb a zabezpečenia riadnej prevádzky informačných technológií verejnej správy,
+      k) štandardy podľa § 24.
+[current version of the act] provision still exists: True
+
+## § 31 ods. 1 písm. j) of act 95/2019 (printed as „j) zákona č. 95/2019 Z. z.“)
+[version 20211105] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+[version 20211105] cited unit:
+  j) spôsob a postupy pri elektronizácii agendy verejnej správy orgánu riadenia na účely zabezpečenia riadneho výkonu poskytovania služieb verejnej správy, služieb vo verejnom záujme a verejných služieb a zabezpečenia riadnej prevádzky informačných technológií verejnej správy,
+[version 20211105] enclosing section:
+  § 31
+    Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+      a) jednotlivé kategórie informačných technológií verejnej správy a podrobnosti o spôsobe zaraďovania do týchto kategórií s použitím klasifikácie informácií a kategorizácie sietí a informačných systémov podľa osobitného predpisu na účely podľa § 11 ods. 4,
+      b) najvyššiu celkovú cenu a najdlhšiu lehotu dodania na účely podľa § 11 ods. 6,
+      c) podrobnosti o zabezpečení organizačných podmienok a procesných podmienok podľa § 14 ods. 5,
+      d) podrobnosti o riadení projektov podľa § 15 ods. 4 a najvyššiu cenu čiastkového plnenia a najdlhšiu lehotu dodania čiastkového plnenia podľa § 15 ods. 4 písm. d) tretieho bodu a štvrtého bodu,
+      e) úrovne servisných požiadaviek a incidentov a podrobnosti o spôsobe a rozsahu ich riešenia podľa § 16 ods. 3 písm. a),
+      f) kritériá na určenie úrovne kontinuity podľa § 16 ods. 4 písm. a),
+      g) rozsah a oblasti zberu údajov podľa § 17 ods. 2 písm. c),
+      h) rozsah a spôsob plnenia povinností podľa § 14 až 17, iných ako podľa písmen c) až g), v závislosti od klasifikácie informácií a kategorizácie sietí a informačných systémov,
+      i) podrobnosti o bezpečnosti informačných technológií verejnej správy podľa § 18 až 23, obsahu bezpečnostných opatrení, obsahu a štruktúre bezpečnostného projektu a rozsah bezpečnostných opatrení v závislosti od klasifikácie informácií a od kategorizácie sietí a informačných systémov,
+      j) spôsob a postupy pri elektronizácii agendy verejnej správy orgánu riadenia na účely zabezpečenia riadneho výkonu poskytovania služieb verejnej správy, služieb vo verejnom záujme a verejných služieb a zabezpečenia riadnej prevádzky informačných technológií verejnej správy,
+      k) štandardy podľa § 24.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 95/2019 o informačných technológiách vo verejnej správe a o zmene a doplnení niektorých zákonov (version(s): 20211105)
+- [paragraf-11.odsek-6] Základné ustanovenia
+  (6) Projekt informačných technológií verejnej správy, zmenová požiadavka a servisná požiadavka sa na účely tohto zákona považujú za veľké, ak ich celková cena alebo lehota dodania presahuje cenu alebo lehotu dodania ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií.
+- [paragraf-15.odsek-4.pismeno-d.bod-3] Obstarávanie a implementácia informačných technológií verejnej správy
+  3. cena jedného čiastkového plnenia nesmie presiahnuť sumu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií, a
+- [paragraf-15.odsek-4.pismeno-d.bod-4] Obstarávanie a implementácia informačných technológií verejnej správy
+  4. lehota dodania každého čiastkového plnenia nesmie presiahnuť lehotu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií,
+- [paragraf-16.odsek-3.pismeno-a] Prevádzka, servis a podpora informačných technológií verejnej správy
+  a) umožniť pre každý informačný systém verejnej správy vo svojej správe nahlasovanie servisných požiadaviek a prevádzkových incidentov a zabezpečiť ich riešenie a uzavretie spôsobom a v rozsahu v závislosti od jednotlivých úrovní servisných požiadaviek a prevádzkových incidentov ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií,
+- [paragraf-16.odsek-4.pismeno-a] Prevádzka, servis a podpora informačných technológií verejnej správy
+  a) úroveň kontinuity pre služby verejnej správy, služby vo verejnom záujme, verejné služby, ďalšie služby informačných technológií a pre prevádzku aktív v informačných technológiách verejnej správy podľa kritérií ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií,
+- [paragraf-17.odsek-2.pismeno-c] Monitoring a hodnotenie informačných technológií verejnej správy
+  c) zabezpečuje zber monitorovaných údajov a ich oznamovanie orgánu vedenia v oblastiach a v rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií.
+- [paragraf-24.odsek-3] Štandardy a výkladové stanoviská
+  (3) Výkladové stanoviská vydáva orgán vedenia k ustanoveniam tohto zákona, ustanoveniam všeobecne záväzných právnych predpisov vydaných na jeho vykonanie a k štandardom, najmä ak ide o dôležité otázky alebo ak výkon správy informačných technológií nie je jednotný.
+- [paragraf-28.odsek-2] 
+  (2) Ak je to dôvodné a ak tým nedôjde k ohrozeniu plynulosti, bezpečnosti, prístupnosti a spoľahlivosti prevádzky informačných technológií verejnej správy, za orgán riadenia podľa § 5 ods. 2 písm. e) môže plniť povinnosti podľa tohto zákona, všeobecne záväzných právnych predpisov vydaných na jeho vykonanie alebo štandardov ten orgán riadenia, ktorý voči nemu vykonáva zriaďovateľskú pôsobnosť alebo zakladateľskú pôsobnosť. Orgán riadenia, ktorý vykonáva zriaďovateľskú pôsobnosť alebo zakladateľskú pôsobnosť, môže postupovať podľa prvej vety, len ak to vopred písomne oznámi orgánu vedenia a orgán vedenia do 60 dní odo dňa doručenia oznámenia nevysloví s takýmto postupom nesúhlas. Nesúhlas orgánu riadenia môže byť odôvodnený len ohrozením plynulosti, bezpečnosti, prístupnosti a spoľahlivosti prevádzky informačných technológií verejnej správy, musí byť písomný a doručuje sa orgánu riadenia, ktorý písomné oznámenie orgánu vedenia doručil. Každý prípad postupu podľa prvej vety je orgán riadenia, ktorý vykonáva zriaďovateľskú pôsobnosť alebo zakladateľskú pôsobnosť, povinný zverejniť v centrálnom metainformačnom systéme verejnej správy, inak orgán riadenia takto postupovať nemôže; informáciu o postupe zverejní aj na ústrednom portáli a odkaz na toto zverejnenie aj na svojom webovom sídle.
+- [paragraf-31.odsek-1] 
+  Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+    a) jednotlivé kategórie informačných technológií verejnej správy a podrobnosti o spôsobe zaraďovania do týchto kategórií s použitím klasifikácie informácií a kategorizácie sietí a informačných systémov podľa osobitného predpisu na účely podľa § 11 ods. 4,
+    b) najvyššiu celkovú cenu a najdlhšiu lehotu dodania na účely podľa § 11 ods. 6,
+    c) podrobnosti o zabezpečení organizačných podmienok a procesných podmienok podľa § 14 ods. 5,
+    d) podrobnosti o riadení projektov podľa § 15 ods. 4 a najvyššiu cenu čiastkového plnenia a najdlhšiu lehotu dodania čiastkového plnenia podľa § 15 ods. 4 písm. d) tretieho bodu a štvrtého bodu,
+    e) úrovne servisných požiadaviek a incidentov a podrobnosti o spôsobe a rozsahu ich riešenia podľa § 16 ods. 3 písm. a),
+    f) kritériá na určenie úrovne kontinuity podľa § 16 ods. 4 písm. a),
+    g) rozsah a oblasti zberu údajov podľa § 17 ods. 2 písm. c),
+    h) rozsah a spôsob plnenia povinností podľa § 14 až 17, iných ako podľa písmen c) až g), v závislosti od klasifikácie informácií a kategorizácie sietí a informačných systémov,
+    i) podrobnosti o bezpečnosti informačných technológií verejnej správy podľa § 18 až 23, obsahu bezpečnostných opatrení, obsahu a štruktúre bezpečnostného projektu a rozsah bezpečnostných opatrení v závislosti od klasifikácie informácií a od kategorizácie sietí a informačných systémov,
+    j) spôsob a postupy pri elektronizácii agendy verejnej správy orgánu riadenia na účely zabezpečenia riadneho výkonu poskytovania služieb verejnej správy, služieb vo verejnom záujme a verejných služieb a zabezpečenia riadnej prevádzky informačných technológií verejnej správy,
+    k) štandardy podľa § 24.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+  Úvodné ustanovenia
+    (1) Táto vyhláška ustanovuje
+      a) podrobnosti o zabezpečení organizačných podmienok a procesných podmienok na zabezpečenie riadneho výkonu povinností pri elektronizácii agendy verejnej správy,
+      b) spôsob a postup orgánu riadenia pri elektronizácii agendy verejnej správy na zabezpečenie riadneho výkonu poskytovania služieb verejnej správy, služieb vo verejnom záujme a verejných služieb.
+    (2) Táto vyhláška sa vzťahuje na vytváranie a zmenu elektronických služieb verejnej správy druhej až piatej úrovne elektronizácie podľa osobitného predpisu1) (ďalej len „elektronická služba“), ktoré sú určené pre koncového používateľa a vytváranie a zmenu ich používateľského rozhrania.
+  § 2
+  Základné pojmy
+    Na účely tejto vyhlášky sa rozumie
+      a) koncovým používateľom fyzická osoba, ktorá používa alebo požaduje poskytnutie elektronickej služby,
+      b) komponentom funkčná časť používateľského rozhrania s určenými vlastnosťami, a to najmä vizuálnymi vlastnosťami, štruktúrou, zobrazením na rôznych zariadeniach a technologických platformách,
+      c) používateľským rozhraním časť elektronickej služby, ktorá slúži na komunikáciu koncového používateľa pri používaní elektronickej služby,
+      d) grafickým používateľským rozhraním používateľské rozhranie zobrazované koncovému používateľovi vo forme vizuálnych komponentov alebo zvukových komponentov,
+      e) používateľskou skúsenosťou skúsenosť koncového používateľa dosiahnutá pri interakciách s elektronickou službou alebo používateľským rozhraním.
+  § 3
+  Základné zásady elektronizácie agendy verejnej správy, vytvárania elektronických služieb a používateľského rozhrania
+    (1) Pri elektronizácii agendy verejnej správy a pri vytváraní elektronických služieb pre koncového používateľa, vrátane ich používateľských rozhraní, ako aj pri ich zmenách a úpravách sa postupuje podľa základných zásad tvorby a rozvoja elektronických služieb, ktorými sú
+      a) užitočnosť,
+      b) stabilita a otvorenosť,
+      c) reálnosť,
+      d) jednoduchosť,
+      e) agilný prístup,
+      f) prístupnosť,
+      g) zohľadnenie kontextu,
+      h) holistický pohľad,
+      i) konzistentnosť a
+      j) otvorenosť.
+    (2) Zásada užitočnosti je dodržaná, ak sú elektronické služby vytvárané alebo menené na základe identifikovaných potrieb koncových používateľov a umožňujú plniť povinnosti podľa všeobecne záväzných právnych predpisov.
+    (3) Zásada stability a otvorenosti je dodržaná, ak sa na poskytovanie elektronickej služby použijú také prostriedky, ktoré vytvoria stabilný a funkčný celok na ich poskytovanie a použitie, a zároveň umožnia zdieľanie a opätovné použitie jednotlivých prostriedkov v budúcnosti alebo pre potreby iných správcov a prevádzkovateľov.
+    (4) Zásada reálnosti je dodržaná, ak sa pri vytváraní alebo zmene elektronických služieb vychádza z obvyklých spôsobov ich používania koncovými používateľmi, ich sprístupneniu koncovému používateľovi predchádza primerané testovanie so skutočnými koncovými používateľmi, a zohľadní sa používateľská skúsenosť, pričom sa vynakladá primerané úsilie, vrátane opakovaného oslovenia, na zabezpečenie získania vhodnej reprezentatívnej vzorky koncových používateľov.
+    (5) Zásada jednoduchosti je dodržaná, ak je výsledkom vytvorenia alebo zmeny elektronickej služby zjednodušenie prístupu koncového používateľa k výkonu agendy verejnej správy oproti postupu podľa existujúceho stavu, vrátane poskytovania služby verejnej správy v inej než elektronickej podobe.
+    (6) Zásada agilného prístupu je dodržaná, ak sú vytvorenie alebo zmena elektronickej služby vykonané v prvom rade spôsobom, ktorý je založený na sprístupňovaní menších funkčných celkov a ich následnej úprave a rozvoji na základe získaných informácií o používateľskej skúsenosti, najmä ak projekt pozostáva z viacerých celkov.
+    (7) Zásada prístupnosti je dodržaná, ak je použitie elektronickej služby zrozumiteľné a jednoduché pre bežného koncového používateľa, nároky na použitie elektronickej služby nevylučujú z jej použitia žiadnu zo skupín koncových používateľov a testovanie so skutočnými koncovými používateľmi zahŕňalo aj osoby zo znevýhodnených skupín koncových používateľov, pričom sa vynaložilo primerané úsilie vrátane opakovaného oslovenia, na zabezpečenie získania vhodnej reprezentatívnej vzorky koncových používateľov.
+    (8) Zásada zohľadnenia kontextu je dodržaná, ak sa pri vytváraní a zmene elektronickej služby zohľadnia okolnosti, v ktorých koncový používateľ elektronickú službu bežne používa a elektronická služba je poskytovaná spôsobom, ktorý zohľadňuje čas, miesto a technické zariadenia, ktoré sú na jej využívanie používané.
+    (9) Zásada holistického pohľadu je dodržaná, ak je elektronická služba vytvorená so zohľadnením súvisu a nadväznosti s inými elektronickými službami a možnosťami prístupu k nej, a využitia jej výsledkov rôznymi spôsobmi vrátane spôsobov poskytovania služby verejnej správy v inej než elektronickej podobe.
+    (10) Zásada konzistentnosti je dodržaná, ak elektronické služby používajú jednotný jazyk, jednotný spôsob označovania prvkov, sú vnútorne bezrozporné a prezentované jednotným spôsobom v súlade s ustanoveniami osobitného predpisu o štandardoch grafických používateľských rozhraní elektronických služieb.2)
+    (11) Zásada otvorenosti je dodržaná, ak je do vytvárania a zmeny elektronických služieb vhodným spôsobom zapojená aj odborná verejnosť a koncoví používatelia, zohľadňujú sa ich podnety a poznatky, a v rozsahu ustanovenom zákonom sú sprístupňované skúsenosti z procesu vytvárania a zmeny elektronických služieb, ako aj vytvorené zdrojové kódy.
+  § 4
+  Postupy elektronizácie agendy verejnej správy
+    (1) Postupmi elektronizácie agendy verejnej správy sú
+      a) používateľský prieskum,
+      b) návrh a mapovanie používateľskej cesty,
+      c) tvorba informačnej architektúry elektronickej služby,
+      d) príprava a testovanie prototypu používateľského rozhrania, aplikačného rozhrania3) a iniciálneho grafického návrhu,
+      e) používateľské testy funkčného používateľského rozhrania,
+      f) vytváranie a testovanie aplikačných rozhraní elektronickej služby,
+      g) zber a vyhodnotenie spätnej väzby k elektronickej službe.
+    (2) Pri elektronizácii agendy verejnej správy sa postupuje tak, že elektronická služba
+      a) je použiteľná najmenej v rozsahu, ktorý umožňuje určenej skupine koncových používateľov dosiahnuť určené ciele efektívne, účinne a so splnenými očakávaniami pri vykonávaní úloh v špecifikovanom kontexte používania,
+      b) zabezpečí postup pri získavaní úradných dokumentov, údajov alebo skutočností podľa osobitných predpisov4) pri vyžadovaní údajov od koncového používateľa.
+    (3) Pri vytváraní alebo zmene elektronickej služby sa postupuje tak, že elektronické služby v rámci jednej životnej situácie
+      a) informujú koncového používateľa aj o postupoch, potrebnej dokumentácii, lehotách a ďalších dôležitých skutočnostiach potrebných na poskytnutie nadväzujúcej elektronickej služby,
+      b) majú používateľské rozhrania, ktoré na seba nadväzujú a vytvárajú pre koncového používateľa plynulú používateľskú cestu.
+    (4) Ak jedna životná situácia obsahuje nadväzujúce elektronické služby viacerých správcov, koordináciu na vytvorenie alebo zmenu týchto elektronických služieb v súlade so zákonom a touto vyhláškou vykonáva orgán vedenia podľa § 9 ods. 1 písm. e) zákona.
+    (5) Pred vytvorením alebo zmenou elektronickej služby pre koncového používateľa vrátane používateľského rozhrania sa
+      a) určí v rámci orgánu riadenia vlastník agendy verejnej správy, zodpovedného za elektronizáciu príslušnej agendy verejnej správy,
+      b) opíše agenda verejnej správy, ktorá má byť elektronizovaná, a
+      c) identifikujú informačné technológie verejnej správy potrebné na zabezpečenie elektronizácie agendy verejnej správy.
+    (6) Pri vytvorení alebo zmene používateľského rozhrania sa zohľadnia elektronické služby, ako aj iné služby, ktoré sú prostredníctvom používateľského rozhrania poskytované tak, že sú zmenené elektronické služby používateľského rozhrania príslušnej agendy verejnej správy, ak to dovoľujú technické a technologické možnosti orgánu riadenia.
+    (7) Ak správca poskytuje používateľské rozhranie k elektronickej službe pri vytvorení alebo zmene elektronickej služby zabezpečí prednostne vytvorenie aplikačného rozhrania spôsobom podľa prílohy č. 1, ktoré umožní použiť službu aj bez grafického používateľského rozhrania.
+    (8) Zmenou elektronickej služby je zmena jej používateľského rozhrania, najmä zmena typografie, farby a rozloženia prvkov päty služby alebo iná zásadná zmena používateľského rozhrania, ktorá
+      a) je súčasťou projektu, zmenovej požiadavky, alebo zmeny v projekte podľa osobitného predpisu5) okrem malého projektu,6) malej zmenovej požiadavky7) alebo malej zmeny v projekte,8)
+      b) je určená koncovému používateľovi, ktorý nie je orgánom riadenia ani nekoná za orgán riadenia alebo v jeho mene,
+      c) má grafické používateľské rozhranie, alebo
+      d) má aplikačné rozhranie, ktoré umožňuje službu použiť aj bez grafického používateľského rozhrania.
+    (9) Ak je vytvorenie alebo zmena elektronickej služby súčasťou projektu alebo zmenovej požiadavky, jednotlivé postupy a spôsoby sa vykonávajú v projektových fázach podľa osobitného predpisu.5)
+    (10) Ak je súčasťou vytvorenia alebo zmeny elektronickej služby vytvorenie nevizuálnych komponentov slúžiacich koncovým používateľom na používanie systému alebo elektronickej služby prostredníctvom verejne dostupného aplikačného rozhrania, v rámci projektu sú realizované aj aktivity podľa odseku 1 písm. a) až d) a f).
+    (11) Spôsoby a postupy podľa odseku 1 písm. a) až f) sa nevzťahujú na postup správcu pri vytvorení alebo zmene elektronickej služby, ktorá je súčasťou zmenovej požiadavky vyplývajúcej zo zákona prijatého v skrátenom legislatívnom konaní.9)
+  § 5
+  Používateľský prieskum
+    (1) Používateľským prieskumom sa na účely tejto vyhlášky rozumie aktivita, ktorou sa overuje zamýšľaný koncept elektronizácie agendy verejnej správy, zbierajú a dopĺňajú potreby a očakávania koncových používateľov v oblasti danej elektronickej služby a analyzuje sa ich motivácia, problémy, znalosti a potreby.
+    (2) Používateľský prieskum sa spravidla vykonáva metódou kvalitatívneho prieskumu oslovením všetkých relevantných skupín koncových používateľov, pričom správca vynaloží primerané úsilie vrátane opakovaného oslovenia, na zabezpečenie aktívnej účasti reprezentatívnej vzorky koncových používateľov. Závery používateľského prieskumu môžu byť overené kvantitatívnym prieskumom, ktorého výstupmi sú
+      a) požiadavky skupín koncových používateľov na prínos elektronickej služby,
+      b) opis požiadaviek na používateľské rozhranie, najmä na štruktúru a zobrazovanie informácií,
+      c) požiadavky na následnosť krokov, ktoré má koncový používateľ vykonať pri používaní elektronickej služby, a
+      d) opis toho, ako používateľské rozhranie zohľadňuje zdokumentované potreby skupín koncových používateľov.
+    (3) Pre každú elektronickú službu sa podľa potrieb používateľského prieskumu určí počet používateľských skupín, vždy aspoň jedna. Počet používateľských skupín podľa prvej vety je súčasťou projektového zámeru10) alebo projektového iniciálneho dokumentu.11)
+    (4) Výsledkom používateľského prieskumu je správa z používateľského prieskumu, ktorá obsahuje najmä
+      a) opis cieľových skupín koncových používateľov vrátane sociodemografických charakteristík cieľových skupín alebo účastníkov používateľského prieskumu,
+      b) použitú metódu používateľského prieskumu,
+      c) použitý scenár používateľského prieskumu,
+      d) metódu priorizácie požiadaviek skupiny koncových používateľov podľa odseku 2 písm. a),
+      e) zoznam priorizovaných požiadaviek skupiny koncových používateľov podľa odseku 2 písm. a),
+      f) dátum a čas vykonania používateľského prieskumu.
+    (5) Výstup záverov používateľského prieskumu podľa odseku 2 písm. a) je súčasťou projektového zámeru alebo projektového iniciálneho dokumentu. Výstup záverov používateľského prieskumu podľa odseku 2 písm. b) až d) je súčasťou detailného návrhu riešenia.12)
+  § 6
+  Návrh a mapovanie používateľskej cesty
+    (1) Používateľskou cestou sa na účely tejto vyhlášky rozumie postup koncového používateľa pri použití elektronickej služby, ktorý začína potrebou koncového používateľa elektronickú službu využiť a končí jej poskytnutím koncovému používateľovi.
+    (2) Mapovaním používateľskej cesty sa na účely tejto vyhlášky rozumie proces zachytenia jednotlivých krokov, ktoré má koncový používateľ vykonať. Mapovaním používateľskej cesty sa v jednotlivých krokoch zaznamenajú dokumenty, doklady, informácie a ďalšie nevyhnutné náležitosti, ktoré koncový používateľ v každom kroku potrebuje, ak má elektronickú službu použiť. Cieľom mapovania používateľskej cesty je identifikovať kroky používateľa, ktoré vykoná na úspešné použitie elektronickej služby.
+    (3) Mapovanie používateľskej cesty sa uskutočňuje obvykle v súčinnosti s koncovými používateľmi, pričom správca vynaloží primerané úsilie vrátane opakovaného oslovenia, na zabezpečenie získania vhodnej reprezentatívnej vzorky koncových používateľov na mapovanie používateľskej cesty. Ak pre danú agendu nie je vytvorená elektronická služba alebo služba verejnej správy, vytvorí sa mapa používateľskej cesty podľa predpokladaného procesu.
+    (4) Mapa používateľskej cesty so zaznamenanými náležitosťami podľa odsekov 1 až 3 je súčasťou detailného návrhu riešenia.
+  § 7
+  Tvorba informačnej architektúry elektronickej služby
+    (1) Informačnou architektúrou elektronickej služby sa na účely tejto vyhlášky rozumie návrh štruktúry, obsahu a pomenovania elektronických služieb, webových sídiel, aplikačných rozhraní a iných používateľských rozhraní s cieľom podporiť čo najlepšiu použiteľnosť a zrozumiteľnosť elektronickej služby a navrhnúť navigáciu koncového používateľa v používateľskom rozhraní tak, že je jednoduchá a intuitívna.
+    (2) Informačná architektúra elektronickej služby zobrazuje model informácií a ich toku, ktoré sa zobrazujú koncovým používateľom pri interakcii s používateľským rozhraním a vychádza z osobitných predpisov, ktoré upravujú elektronickú službu alebo službu verejnej správy a zo vstupov získaných používateľským prieskumom.
+    (3) Informačná architektúra elektronickej služby je overovaná používateľským testovaním pri testovaní prototypu používateľského rozhrania, aplikačného rozhrania a pri testovaní funkčného používateľského rozhrania; výsledky z týchto testovaní sú následne použité na zlepšenie informačnej architektúry elektronickej služby.
+    (4) Informačná architektúra elektronickej služby je súčasťou detailného návrhu riešenia.
+  § 8
+  Príprava a testovanie prototypu používateľského rozhrania, aplikačného rozhrania a iniciálneho grafického návrhu
+    (1) Iniciálnym grafickým návrhom sa na účely tejto vyhlášky rozumie návrh základných obrazoviek a vypĺňania formulárov a údajov používateľského prostredia elektronickej služby na preukázanie súladu navrhovanej elektronickej služby s odôvodnením projektu.
+    (2) Prototypom používateľského rozhrania sa na účely tejto vyhlášky rozumie návrh používateľského rozhrania určený na používateľské testovanie a na včasnú identifikáciu chýb a nedostatkov pred tvorbou funkčného používateľského rozhrania. Prototyp používateľského rozhrania sa vyhotovuje formou grafického zobrazenia používateľského rozhrania v podobe zobrazujúcej skutočné používateľské rozhranie, aby následnosť krokov, ktoré musí koncový používateľ vykonať na úspešné použitie elektronickej služby zodpovedala mape používateľskej cesty. S prototypom používateľského rozhrania sa pripravuje aj prototyp aplikačného rozhrania, ktorý poskytuje služby a dáta pre pripravované používateľské rozhranie alebo inú aplikáciu.
+    (3) Testovanie prototypu používateľského rozhrania sa vykonáva opakovane. Poznatky získané z predošlých testovaní sú zapracované do ďalšej verzie prototypu používateľského rozhrania, ktorý je znova testovaný koncovými používateľmi.
+    (4) Testovanie prototypu používateľského rozhrania sa vykonáva na vzorke aspoň šiestich koncových používateľov pre každú cieľovú skupinu koncových používateľov, pričom správca vynaloží primerané úsilie vrátane opakovaného oslovenia, na zabezpečenie získania vhodnej reprezentatívnej vzorky koncových používateľov a opakuje sa do odstránenia vážnych nedostatkov zistených pri testovaní.
+    (5) Výstupom testovania prototypu používateľského rozhrania je testovací protokol prototypu používateľského rozhrania, ktorý obsahuje
+      a) počet koncových používateľov jednotlivých testovaní a čas testovania,
+      b) sociodemografické a iné charakteristiky zúčastnených koncových používateľov pre každú cieľovú skupinu a každé testovanie,
+      c) zoznam identifikovaných problémov použiteľnosti podľa frekvencie a závažnosti pre každé testovanie a
+      d) návrh riešení identifikovaných problémov použiteľnosti a plán zapracovania týchto riešení do nového prototypu používateľského rozhrania do nasledujúceho testovania.
+    (6) Testovací protokol prototypu používateľského rozhrania je súčasťou detailného návrhu riešenia.
+  § 9
+  Používateľské testy funkčného používateľského rozhrania
+    (1) Po vypracovaní návrhu prvej verzie funkčného používateľského rozhrania zabezpečí správca testovanie použiteľnosti funkčného používateľského rozhrania každou používateľskou skupinou, pričom vynaloží primerané úsilie vrátane opakovaného oslovenia, na zabezpečenie získania vhodnej reprezentatívnej vzorky koncových používateľov.
+    (2) Výstupom testovania použiteľnosti funkčného používateľského rozhrania je testovací protokol použiteľnosti funkčného používateľského rozhrania, ktorý obsahuje
+      a) sociodemografické a iné charakteristiky zúčastnených používateľských skupín,
+      b) dátum vykonania testovania,
+      c) opis spôsobu testovania a scenár testovania v podobe súboru úloh a otázok zadávaných koncovým užívateľom,
+      d) zoznam identifikovaných problémov použiteľnosti, zoradených v poradí podľa frekvencie a závažnosti,
+      e) dokumentáciu meraných metrík pre kľúčové prípady použitia, ktorými sú čas úlohy, chybovosť úlohy, efektivita úlohy a
+      f) výsledok merania na škále použiteľnosti (ďalej len „skóre“), ktorý sa vypracuje podľa prílohy č. 2.
+    (3) Funkčné používateľské rozhranie v testoch použiteľnosti má dosahovať aspoň tieto hodnoty:
+      a) namerané skóre je vyššie ako 50 bodov,
+      b) miera dokončenia kľúčových úloh, ktoré sú potrebné na úspešné použitie služby je vyššia ako 80 % a
+      c) chybovosť kľúčových úloh je nižšia ako 30 %.
+    (4) Ak použiteľnosť funkčného používateľského rozhrania nedosahuje hodnoty podľa odseku 3, správca zabezpečí úpravu funkčného používateľského rozhrania, najmä odstránenie identifikovaných problémov použiteľnosti a postup podľa odsekov 1 až 3 zopakuje.
+    (5) Na plnenie úloh podľa § 7 a § 9 ods. 1 písm. e) zákona sa testovania funkčného používateľského rozhrania môže zúčastniť osoba určená orgánom vedenia; na tento účel správca oznamuje orgánu vedenia dátum plánovaného testovania aspoň päť pracovných dní vopred. Ak sa testovania funkčného používateľského rozhrania zúčastní osoba poverená orgánom vedenia, vyhotoví správu o priebehu testovania, ktorá sa zverejňuje v centrálnom metainformačnom systéme verejnej správy.
+    (6) Testovací protokol funkčného používateľského rozhrania je súčasťou plánu testov.13)
+  § 10
+  Vytváranie a testovanie aplikačného rozhrania
+    (1) Aplikačné rozhranie sa vytvára spôsobom podľa prílohy č. 1.
+    (2) Pri testovaní aplikačného rozhrania sa vykonajú aspoň tieto testovania:
+      a) funkčnosti zodpovedajúce scenárom pre používateľské testy funkčného používateľského rozhrania podľa § 9 ods. 2 písm. c),
+      b) funkčnosti zodpovedajúce scenárom pre použitie aplikačného rozhrania inými aplikáciami,
+      c) hraničných podmienok aplikačného rozhrania a ošetrenia chybných vstupov a
+      d) funkčnosti riadenia prístupov a oprávnení k aplikačnému rozhraniu.
+    (3) Integračné testovanie aplikačného rozhrania a grafického používateľského rozhrania sa vykoná pre prípady uvedené v odseku 2.
+    (4) Výstupom testovania je správa z funkčného a integračného testovania aplikačného rozhrania, ktorá je súčasťou plánu testov a obsahuje
+      a) dátum vykonania testovania,
+      b) opis spôsobu testovania,
+      c) scenár testovania a
+      d) zoznam a dokumentáciu vykonaných testov, výsledky testovania a plán odstránenia identifikovaných problémov.
+    (5) Ak funkčné testovanie aplikačného rozhrania odhalí chybu, ktorá znemožňuje použitie rozhrania a služby alebo pri integračnom testovaní znemožňuje realizovať používateľské testy funkčného používateľského rozhrania, zabezpečí sa odstránenie identifikovanej chyby a postup podľa odsekov 2 až 4 zopakuje.
+    (6) Testovací protokol aplikačného rozhrania je súčasťou plánu testov.
+  § 11
+  Zber a vyhodnotenie spätnej väzby k elektronickej službe
+    (1) Po dokončení procesu použitia elektronickej služby sa koncovému používateľovi zobrazí možnosť hodnotiť spokojnosť s elektronickou službou a zanechať spätnú väzbu spôsobom podľa prílohy č. 3.
+    (2) Pre elektronické služby zverejnené na ústrednom portáli verejnej správy alebo špecializovanom portáli získava spätnú väzbu na ich zohľadnenie pri používateľskom prieskume správca ústredného portálu verejnej správy alebo správca špecializovaného portálu.
+    (3) Údaje získané postupom podľa odsekov 1 a 2 sa poskytnú na vyžiadanie orgánu vedenia aspoň za posledných 12 mesiacov vo formáte .csv alebo v inom vhodnom formáte podľa dohody. Ak je elektronická služba zverejnená prostredníctvom ústredného portálu, poskytne správca ústredného portálu údaje orgánu vedenia aj orgánu riadenia, ktorý elektronickú službu vytvorí.
+  § 12
+  Organizačné a procesné zabezpečenie elektronizácie agendy verejnej správy
+    (1) Ak je veľkosť informačných technológií v správe jedného orgánu riadenia taká, že sa na ich údržbu, prevádzku, alebo rozvoj rozpočtujú ročne bežné výdavky14) v sume najmenej 2 000 000 eur, správca vo vzťahu k nim plní povinnosti podľa § 14 ods. 5 zákona tak, že pre elektronické služby s grafickým používateľským rozhraním sú určené
+      a) osoba, ktorá v oblasti zlepšovania používateľskej skúsenosti informačných technológií verejnej správy
+        1. identifikuje používateľské problémy informačných technológií verejnej správy a navrhuje riešenie týchto problémov formou cieľov na zlepšenie používateľskej skúsenosti prostredníctvom požiadaviek na rozvoj, zmenu, vývoj alebo dodanie informačného systému verejnej správy,
+        2. vypracúva plán postupu pre naplnenie požiadaviek na zlepšovanie používateľskej skúsenosti a dohliada na ich dodržiavanie,
+      b) prostriedky na zabezpečenie implementácie a riadneho fungovania používateľskej skúsenosti,
+      c) postupy systematického zberu a vyhodnocovania spätnej väzby od koncových používateľov v oblasti používateľskej skúsenosti,
+      d) podrobnosti o postupoch používateľského prieskumu,
+      e) postup, akým sa na základe vyhodnotenia spätnej väzby od koncových používateľov a realizovaných používateľských prieskumov pravidelne identifikujú prioritné oblasti zlepšenia v plánovaní a organizácii informačných technológií verejnej správy na nasledujúce obdobie na základe používateľskej skúsenosti,
+      f) činitele ovplyvňujúce používateľskú skúsenosť elektronických služieb orgánu riadenia, ktoré sa zohľadňujú v procese elektronizácie agendy verejnej správy, pričom týmito činiteľmi sú najmenej
+        1. prístup k elektronickej službe a používateľská cesta k elektronickej službe,
+        2. spôsob autentifikácie, ak si to elektronická služba vyžaduje,
+        3. spôsob autorizácie elektronických podaní,
+        4. časová odozva elektronickej služby,
+        5. dostupnosť elektronickej služby medzi rôznymi operačnými systémami, webovými prehliadačmi a zariadeniami,
+        6. používanie súborov a elektronických dokumentov, možnosť výstupných formátov, prenositeľnosti súborov a zdieľania súborov a elektronických dokumentov do iných elektronických služieb,
+        7. rýchlosť vybavenia elektronického podania prostredníctvom elektronickej služby alebo minimalizácia počtu krokov potrebných na vybavenie služby,
+        8. presnosť, úplnosť a zrozumiteľnosť informácií poskytovaných pri využívaní elektronickej služby vrátane informácií o službe na ústrednom portáli verejnej správy,15)
+        9. dostupnosť elektronickej služby pre cudzincov a v inej jazykovej mutácii,
+        10. transparentnosť pri zbere a spracúvaní osobných údajov a
+        11. technická a procesná podpora poskytnutá telefonicky, prostredníctvom elektronickej komunikácie alebo osobne.
+    (2) Správca informačných technológií podľa odseku 1 vo vzťahu k nim plní povinnosti podľa § 14 ods. 5 zákona tak, že pre elektronické služby s grafickým používateľským rozhraním je zabezpečené
+      a) vyhodnotenie stavu používateľskej skúsenosti informačných technológií verejnej správy najmenej jedenkrát do roka vo forme správy a predloženie tejto správy orgánu vedenia do 31. januára za predchádzajúci rok,
+      b) plánovanie, koordinácia a vyhodnotenie činností súvisiacich s riadením používateľskej skúsenosti informačných technológií verejnej správy,
+      c) koordinácia zberu a vyhodnotenie spätnej väzby od koncových používateľov a z používateľského prieskumu,
+      d) zapracovanie poznatkov získaných z používateľského prieskumu a spätnej väzby od koncových používateľov do koncepcie rozvoja informačných technológií verejnej správy podľa § 13 zákona,
+      e) implementácia a realizácia plánu zlepšenia používateľskej skúsenosti s prihliadnutím na rozpočtové možnosti správcu, prioritne, ak ide o zlepšenia používateľskej skúsenosti informačných technológií verejnej správy, ktoré slúžia na komunikáciu s koncovými používateľmi.
+  § 13
+  Prechodné ustanovenia
+    (1) Správca zabezpečí splnenie organizačných a procesných požiadaviek podľa § 12 ods. 1 do 31. decembra 2022.
+    (2) Elektronické služby a webové sídla, ktorých vytvorenie alebo zmena sú súčasťou projektu alebo zmenovej požiadavky začatých do 31. decembra 2021, v ktorých
+      a) je uzatvorená zmluva alebo v ktorých je vystavená objednávka na základe existujúcej zmluvy alebo rámcovej dohody, sa dokončia podľa tejto zmluvy alebo rámcovej dohody,
+      b) nie je uzatvorená zmluva alebo v ktorých nie je vystavená objednávka na základe existujúcej zmluvy alebo rámcovej dohody, sa dokončia podľa tejto vyhlášky.
+  § 14
+  Účinnosť
+    Táto vyhláška nadobúda účinnosť 1. januára 2022.
+v z. Dušan Velič v. r.
+  Príloha č. 1 k vyhláške č. 547/2021 Z. z.
+      1. Súčasťou dokumentácie aplikačného rozhrania sú aj príklady volaní, ktoré poskytujú návod, ako môžu vývojári dané aplikačné rozhranie využívať.
+      2. Súčasťou dokumentácie aplikačného rozhrania sú konfigurácie testovacích prípadov pre štandardné použitie aplikačného rozhrania ako aj konfigurácie testovacích prípadov na overenie ošetrenia chybných volaní, predpripravené pre jednoduché otestovanie funkčnosti aplikačného rozhrania potenciálnym používateľom.
+      3. Publikované aplikačné rozhranie je možné testovať v testovacom prostredí poskytujúceho systému, kde je vylúčená interakcia s produkčnými systémami a produkčnými dátami. Testovacie prostredie musí obsahovať sadu testovacích údajov na overenie funkčnosti aplikačného rozhrania pre prípady použitia uvedené v dokumentácii.
+      4. Aplikačné rozhranie poskytuje možnosť zvoliť národný jazyk, v ktorom sa uskutočňuje komunikácia (najmenej pre jazyky slovenčina a angličtina).
+      5. Pre špeciálne číselníky, ktoré nie sú zverejnené v centrálnom metainformačnom systéme, poskytuje správca číselníka aplikačné rozhranie služby na získanie týchto špeciálnych číselníkových údajov.
+      6. Kde je to aplikovateľné, poskytuje aplikačné rozhranie možnosť filtrovania a stránkovania odpovedí systému.
+      7. Aplikačné rozhranie musí mať čo najmenší dopad na systémy, ktoré už dané aplikačné rozhranie využívajú alebo je správcovi systému využívajúcemu aplikačné rozhranie poskytnutý dostatočný čas na prispôsobenie jeho systému na novú verziu aplikačného rozhrania.
+      8. Na zabezpečenie správy zmien aplikačných rozhraní sa používa verziovanie zmien aplikačného rozhrania a označenie verzie rozhrania je zakomponované do adresy volania služby.
+      9. Aplikačné rozhrania komunikujú úspešnosť volania rozhrania a zaslanie odpovede aj pomocou špeciálnych stavových a chybových kódov. Opis stavových a chybových kódov a odporúčaný spôsob reakcie na kód odpovede je súčasť dokumentácie rozhrania.
+      10. Aplikačné rozhranie poskytuje služby umožňujúce iným aplikáciám, monitorovacím nástrojom a nástrojom na vyrovnávanie záťaže automatizovane zisťovať stav rozhrania.
+  Príloha č. 2 k vyhláške č. 547/2021 Z. z.
+  Prevziať prílohu - Spôsob výpočtu skóre
+  Príloha č. 3 k vyhláške č. 547/2021 Z. z.
+  Prevziať prílohu - Hodnotenie spokojnosti a spätná väzba
+POZNÁMKY POD ČIAROU
+  1) § 34 písm. a) tretí až šiesty bod vyhlášky Ministerstva investícií, regionálneho rozvoja a informatizácie Slovenskej republiky č. 78/2020 Z. z. o štandardoch pre informačné technológie verejnej správy v znení vyhlášky č. 546/2021 Z. z.
+  2) § 17 ods. 2 vyhlášky č. 78/2020 Z. z. v znení vyhlášky č. 546/2021 Z. z.
+  3) § 2 písm. b) vyhlášky č. 78/2020 Z. z. v znení vyhlášky č. 546/2021 Z. z.
+  4) § 17 ods. 6 zákona č. 305/2013 Z. z. o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente) v znení neskorších predpisov. § 1 zákona č. 177/2018 Z. z. o niektorých opatreniach na znižovanie administratívnej záťaže využívaním informačných systémov verejnej správy a o zmene a doplnení niektorých zákonov (zákon proti byrokracii) v znení neskorších predpisov.
+  5) Vyhláška č. 85/2020 Z. z. o riadení projektov.
+  6) § 2 ods. 1 písm. c) vyhlášky č. 85/2020 Z. z. v znení vyhlášky č. 545/2021 Z. z.
+  7) § 2 ods. 1 písm. f) vyhlášky č. 85/2020 Z. z. v znení vyhlášky č. 545/2021 Z. z.
+  8) § 2 ods. 1 písm. i) vyhlášky č. 85/2020 Z. z. v znení vyhlášky č. 545/2021 Z. z.
+  9) § 89 zákona Národnej rady Slovenskej republiky č. 350/1996 Z. z. o rokovacom poriadku Národnej rady Slovenskej republiky v znení neskorších predpisov.
+  10) § 7 ods. 3 písm. a) vyhlášky č. 85/2020 Z. z. v znení vyhlášky č. 545/2021 Z. z.
+  11) § 8 ods. 1 vyhlášky č. 85/2020 Z. z. v znení vyhlášky č. 545/2021 Z. z.
+  12) § 8 ods. 6 písm. a) prvý bod vyhlášky č. 85/2020 Z. z.
+  13) § 8 ods. 6 písm. a) druhý bod vyhlášky č. 85/2020 Z. z.
+  14) § 8 ods. 4 zákona č. 523/2004 Z. z. o rozpočtových pravidlách verejnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+  15) § 6 zákona č. 305/2013 Z. z. v znení neskorších predpisov.
+</regulation_text>
+
+There are no earlier findings: return an empty `verdicts` list and put any gap in `new_findings`.

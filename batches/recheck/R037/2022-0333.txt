@@ -1,0 +1,108 @@
+<regulation>
+id: 333/2022 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva investícií, regionálneho rozvoja a informatizácie Slovenskej republiky
+issued: 2022-09-28 (z 28. septembra 2022)
+effective from: 2022-11-01
+still in force: True
+title: o sadzobníku úhrad za činnosť osvedčujúcej osoby
+opening formula: Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky podľa § 31 písm. n) zákona č. 95/2019 Z. z. o informačných technológiách vo verejnej správe a o zmene a doplnení niektorých zákonov v znení zákona č. 325/2022 Z. z. (ďalej len „zákon“) ustanovuje:
+</regulation>
+
+<cited_provisions>
+## § 31 ods. 1 písm. n) of act 95/2019 (printed as „§ 31 písm. n) zákona č. 95/2019 Z. z.“)
+[version 20220801: PROVISION NOT FOUND]
+[version 20221101] lead-in of enclosing unit: Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+[version 20221101] cited unit:
+  n) sadzobník úhrad podľa § 26 ods. 9.
+[version 20221101] enclosing section:
+  § 31
+    Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+      a) jednotlivé kategórie informačných technológií verejnej správy a podrobnosti o spôsobe zaraďovania do týchto kategórií s použitím klasifikácie informácií a kategorizácie sietí a informačných systémov podľa osobitného predpisu na účely podľa § 11 ods. 4,
+      b) najvyššiu celkovú cenu a najdlhšiu lehotu dodania na účely podľa § 11 ods. 6,
+      c) podrobnosti o zmluve v prevádzke, najvyššiu celkovú cenu na účely § 11 ods. 7 a spôsob jej určenia,
+      d) podrobnosti o zabezpečení organizačných podmienok a procesných podmienok podľa § 14 ods. 5,
+      e) podrobnosti o riadení projektov podľa § 15 ods. 4 a najvyššiu cenu čiastkového plnenia a najdlhšiu lehotu dodania čiastkového plnenia podľa § 15 ods. 4 písm. d) tretieho bodu a štvrtého bodu,
+      f) úrovne prevádzkových problémov a prevádzkových incidentov podľa § 16 ods. 3 písm. b) a kritériá na určenie úrovne kontinuity podľa § 16 ods. 4 písm. a),
+      g) podrobnosti o
+        1. nastavení riadenia prevádzky informačných technológií verejnej správy podľa § 16 ods. 2,
+        2. zabezpečení riadenia prevádzky informačných technológií verejnej správy vrátane zmenových požiadaviek v prevádzke, servisných požiadaviek, zmlúv v prevádzke, správy prevádzkových problémov, prevádzkových incidentov podľa § 16 ods. 3 a
+        3. zabezpečení riadenia kontinuity prevádzky informačných technológií verejnej správy podľa § 16 ods. 4,
+      h) rozsah a oblasti zberu údajov podľa § 17 ods. 2 písm. c),
+      i) rozsah a spôsob plnenia povinností podľa § 14 až 17, iných ako podľa písmen c) až g), v závislosti od klasifikácie informácií a kategorizácie sietí a informačných systémov,
+      j) podrobnosti o bezpečnosti informačných technológií verejnej správy podľa § 18 až 23, obsahu bezpečnostných opatrení, obsahu a štruktúre bezpečnostného projektu a rozsah bezpečnostných opatrení v závislosti od klasifikácie informácií a od kategorizácie sietí a informačných systémov,
+      k) spôsob a postupy pri elektronizácii agendy verejnej správy orgánu riadenia na účely zabezpečenia riadneho výkonu poskytovania služieb verejnej správy, služieb vo verejnom záujme a verejných služieb a zabezpečenia riadnej prevádzky informačných technológií verejnej správy,
+      l) štandardy podľa § 24,
+      m) cenník úhrad za používanie Govnetu podľa § 24b ods. 5, rozsah elektronických komunikačných služieb Govnetu a bezpečnostné a technické pravidlá prevádzky Govnetu,
+      n) sadzobník úhrad podľa § 26 ods. 9.
+[current version of the act] provision still exists: False
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 95/2019 o informačných technológiách vo verejnej správe a o zmene a doplnení niektorých zákonov (version(s): 20220801, 20221101)
+- [paragraf-11.odsek-6] Základné ustanovenia
+  (6) Projekt informačných technológií verejnej správy a zmenová požiadavka v projekte sa na účely tohto zákona považujú za veľké, ak ich celková cena alebo lehota dodania presahuje cenu alebo lehotu dodania ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií.
+- [paragraf-11.odsek-7] Základné ustanovenia
+  (7) Právny vzťah, ktorého predmetom je činnosť potrebná na zabezpečenie prevádzky informačnej technológie verejnej správy, riešenia servisných požiadaviek, alebo činnosť spočívajúca v riešení zmenových požiadaviek v prevádzke vrátane úpravy, rozvoja, opravy informačnej technológie verejnej správy alebo odstránenia prevádzkového incidentu na informačnej technológii verejnej správy (ďalej len „zmluva v prevádzke“), sa na účely tohto zákona považuje za veľký, ak celková cena presahuje cenu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií. Celková cena na účely podľa prvej vety sa určuje aj ako súčet opakovaných finančných plnení alebo najvyššia dojednaná hodnota všetkých plnení zo zmluvy v prevádzke, alebo ako jednorazové plnenie zo zmluvy v prevádzke. Ak je uzatvorených viac zmlúv v prevádzke, na účely celkovej ceny sa posudzujú spoločne.
+- [paragraf-15.odsek-4.pismeno-d.bod-3] Obstarávanie a implementácia informačných technológií verejnej správy
+  3. cena jedného čiastkového plnenia nesmie presiahnuť sumu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií, a
+- [paragraf-15.odsek-4.pismeno-d.bod-4] Obstarávanie a implementácia informačných technológií verejnej správy
+  4. lehota dodania každého čiastkového plnenia nesmie presiahnuť lehotu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií,
+- [paragraf-16.odsek-3.pismeno-b] Prevádzka, servis a podpora informačných technológií verejnej správy
+  b) zabezpečiť riešenie a uzavretie servisných požiadaviek, prevádzkových problémov a prevádzkových incidentov spôsobom a v rozsahu v závislosti od ich úrovne ustanovenej všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií,
+- [paragraf-16.odsek-4.pismeno-a] Prevádzka, servis a podpora informačných technológií verejnej správy
+  a) úroveň kontinuity pre služby verejnej správy, služby vo verejnom záujme, verejné služby, ďalšie služby informačných technológií a pre prevádzku aktív v informačných technológiách verejnej správy podľa kritérií ustanovených všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií,
+- [paragraf-17.odsek-2.pismeno-c] Monitoring a hodnotenie informačných technológií verejnej správy
+  c) zabezpečuje zber monitorovaných údajov a ich oznamovanie orgánu vedenia v oblastiach a v rozsahu ustanovenom všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií.
+- [paragraf-24.odsek-3] Štandardy a výkladové stanoviská
+  (3) Výkladové stanoviská vydáva orgán vedenia k ustanoveniam tohto zákona, ustanoveniam všeobecne záväzných právnych predpisov vydaných na jeho vykonanie a k štandardom, najmä ak ide o dôležité otázky alebo ak výkon správy informačných technológií nie je jednotný.
+- [paragraf-26.odsek-9] Vydávanie elektronického odpisu a výstupu z informačného systému verejnej správy
+  (9) Poštový podnik podľa odseku 2 má za činnosť osvedčujúcej osoby nárok na úhradu podľa sadzobníka úhrad ustanoveného všeobecne záväzným právnym predpisom, ktorý vydá ministerstvo investícií.
+- [paragraf-28.odsek-2] 
+  (2) Ak je to dôvodné a ak tým nedôjde k ohrozeniu plynulosti, bezpečnosti, prístupnosti a spoľahlivosti prevádzky informačných technológií verejnej správy, za orgán riadenia podľa § 5 ods. 2 písm. e) môže plniť povinnosti podľa tohto zákona, všeobecne záväzných právnych predpisov vydaných na jeho vykonanie alebo štandardov ten orgán riadenia, ktorý voči nemu vykonáva zriaďovateľskú pôsobnosť alebo zakladateľskú pôsobnosť. Orgán riadenia, ktorý vykonáva zriaďovateľskú pôsobnosť alebo zakladateľskú pôsobnosť, môže postupovať podľa prvej vety, len ak to vopred písomne oznámi orgánu vedenia a orgán vedenia do 60 dní odo dňa doručenia oznámenia nevysloví s takýmto postupom nesúhlas. Nesúhlas orgánu riadenia môže byť odôvodnený len ohrozením plynulosti, bezpečnosti, prístupnosti a spoľahlivosti prevádzky informačných technológií verejnej správy, musí byť písomný a doručuje sa orgánu riadenia, ktorý písomné oznámenie orgánu vedenia doručil. Každý prípad postupu podľa prvej vety je orgán riadenia, ktorý vykonáva zriaďovateľskú pôsobnosť alebo zakladateľskú pôsobnosť, povinný zverejniť v centrálnom metainformačnom systéme verejnej správy, inak orgán riadenia takto postupovať nemôže; informáciu o postupe zverejní aj na ústrednom portáli a odkaz na toto zverejnenie aj na svojom webovom sídle.
+- [paragraf-31.odsek-1] 
+  Všeobecne záväzný právny predpis, ktorý sa v Zbierke zákonov Slovenskej republiky vyhlasuje uverejnením úplného znenia a ktorý vydá ministerstvo investícií, ustanoví
+    a) jednotlivé kategórie informačných technológií verejnej správy a podrobnosti o spôsobe zaraďovania do týchto kategórií s použitím klasifikácie informácií a kategorizácie sietí a informačných systémov podľa osobitného predpisu na účely podľa § 11 ods. 4,
+    b) najvyššiu celkovú cenu a najdlhšiu lehotu dodania na účely podľa § 11 ods. 6,
+    c) podrobnosti o zmluve v prevádzke, najvyššiu celkovú cenu na účely § 11 ods. 7 a spôsob jej určenia,
+    d) podrobnosti o zabezpečení organizačných podmienok a procesných podmienok podľa § 14 ods. 5,
+    e) podrobnosti o riadení projektov podľa § 15 ods. 4 a najvyššiu cenu čiastkového plnenia a najdlhšiu lehotu dodania čiastkového plnenia podľa § 15 ods. 4 písm. d) tretieho bodu a štvrtého bodu,
+    f) úrovne prevádzkových problémov a prevádzkových incidentov podľa § 16 ods. 3 písm. b) a kritériá na určenie úrovne kontinuity podľa § 16 ods. 4 písm. a),
+    g) podrobnosti o
+      1. nastavení riadenia prevádzky informačných technológií verejnej správy podľa § 16 ods. 2,
+      2. zabezpečení riadenia prevádzky informačných technológií verejnej správy vrátane zmenových požiadaviek v prevádzke, servisných požiadaviek, zmlúv v prevádzke, správy prevádzkových problémov, prevádzkových incidentov podľa § 16 ods. 3 a
+      3. zabezpečení riadenia kontinuity prevádzky informačných technológií verejnej správy podľa § 16 ods. 4,
+    h) rozsah a oblasti zberu údajov podľa § 17 ods. 2 písm. c),
+    i) rozsah a spôsob plnenia povinností podľa § 14 až 17, iných ako podľa písmen c) až g), v závislosti od klasifikácie informácií a kategorizácie sietí a informačných systémov,
+    j) podrobnosti o bezpečnosti informačných technológií verejnej správy podľa § 18 až 23, obsahu bezpečnostných opatrení, obsahu a štruktúre bezpečnostného projektu a rozsah bezpečnostných opatrení v závislosti od klasifikácie informácií a od kategorizácie sietí a informačných systémov,
+    k) spôsob a postupy pri elektronizácii agendy verejnej správy orgánu riadenia na účely zabezpečenia riadneho výkonu poskytovania služieb verejnej správy, služieb vo verejnom záujme a verejných služieb a zabezpečenia riadnej prevádzky informačných technológií verejnej správy,
+    l) štandardy podľa § 24,
+    m) cenník úhrad za používanie Govnetu podľa § 24b ods. 5, rozsah elektronických komunikačných služieb Govnetu a bezpečnostné a technické pravidlá prevádzky Govnetu,
+    n) sadzobník úhrad podľa § 26 ods. 9.
+
+</other_enabling_clauses_in_cited_acts>
+
+<automatic_checks>
+- BASIS_RENUMBERED (info): § 31 ods. 1 písm. n) (95/2019) is now § 31 ods. 1 písm. m) (96% identical) in the version in force today; the delegation survives
+</automatic_checks>
+
+<regulation_text>
+§ 1
+    Sadzobník úhrad za činnosť osvedčujúcej osoby podľa § 26 ods. 9 zákona je uvedený v prílohe.
+  § 2
+    Táto vyhláška nadobúda účinnosť 1. novembra 2022.
+Veronika Remišová v. r.
+  Príloha k vyhláške č. 333/2022 Z. z.
+    SADZOBNÍK ÚHRAD ZA ČINNOSŤ OSVEDČUJÚCEJ OSOBY 
+      | Služba | Sadzba |
+      | Vydanie elektronického výpisu z registra trestov, vydanie výpisu z registra trestov obsahujúceho informáciu o odsúdení v inom štáte Európskej únie fyzickej osobe (aj negatívne) a vyhotovenie jednej zaručenej konverzie elektronického výpisu z registra trestov alebo výpisu z registra trestov obsahujúceho informáciu o odsúdení v inom štáte Európskej únie fyzickej osobe (aj negatívne) do listinnej podoby. | 1,90 eura |
+      | Vydanie elektronického výpisu z obchodného registra a vyhotovenie jednej zaručenej konverzie elektronického výpisu z obchodného registra do listinnej podoby. | 4,50 eura |
+      | Vydanie elektronického výpisu z katastra nehnuteľností, za každých aj začatých 20 parciel, 20 stavieb, 20 bytov alebo nebytových priestorov v rámci jedného výpisu a vyhotovenie jednej zaručenej konverzie výpisu z katastra nehnuteľností do listinnej podoby. | 3,90 eura |
+      | Vydanie elektronického odpisu z informačného systému verejnej správy, pre ktorého vydanie nie je ustanovená iná sadzba úhrady a vyhotovenie jednej zaručenej konverzie do listinnej podoby. | Najviac 50 % zo základnej sadzby poplatku ustanoveného v sadzobníku správnych poplatkov, sadzobníku súdnych poplatkov alebo poplatku za výpis z registra trestov, najmenej však 1,50 eura a najviac 70 eur. |
+      Vysvetlivky:
+      1) Sadzba úhrady je uvedená vrátane dane z pridanej hodnoty, ak je osvedčujúca osoba platiteľom tejto dane.
+      2) Ak je vydanie elektronického odpisu alebo iného výstupu z informačného systému verejnej správy spojené aj s povinnosťou zaplatiť správny poplatok podľa osobitného predpisu alebo súdny poplatok, alebo poplatok za výpis z registra trestov podľa osobitného predpisu, uhrádza sa osvedčujúcej osobe suma, ktorá je súčtom úhrady za činnosť osvedčujúcej osoby a tohto poplatku.
+</regulation_text>
+
+There are no earlier findings: return an empty `verdicts` list and put any gap in `new_findings`.
