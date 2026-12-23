@@ -1,0 +1,23 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree was validly made: § 193 ods. 2 of act 618/1992 lets the ministry, in agreement with the foreign ministry, fix by decree the cases and conditions of end-use exemption, and the formula cites it. A later repeal of the parent act does not by itself remove the decree from the legal order, and it remains the rule for imports made while the basis existed. Act 180/1996, which repealed 618/1992, was not supplied; it may contain a transitional clause or a successor delegation preserving implementing decrees. The decree is also time-limited and spent: in the current wording § 4 confines it to goods imported by 31 December 1997. Against this, the supplied status shows 618/1992 ceased to have effect on 30 June 1996, before that end date, so for imports between 1 July 1996 and 31 December 1997 the decree was on its face still offering an exemption without the cited basis, unless act 180/1996 saved it.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "The finding's premise that the decree ran out on 31 December 1995 is wrong: the current § 4 covers imports up to 31 December 1997, about 18 months beyond the repeal of act 618/1992 on 30 June 1996. Any live question concerns exemptions claimed for imports in that window, or later enforcement of the two-year use condition in § 2 ods. 1 písm. b). Those are most likely closed by time limits. Today the decree is spent and is only a matter for formal repeal; a defect would not make it automatically void.",
+   "human_checks": [
+    "Read the transitional, repealing and enabling provisions of act 180/1996 to see whether decree 261/1993 was preserved, replaced or given a successor delegation.",
+    "Identify the amending decree that moved the date in § 4 to 31 December 1997 (version of 22 December 1995) and confirm its basis and wording.",
+    "Check whether any later decree under act 180/1996 expressly repealed or superseded decree 261/1993 and whether the database status 'in force' is correct.",
+    "Check whether any customs proceedings on imports between July 1996 and December 1997 relied on the decree."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 180/1996 and the amending decree behind the current § 4 were not supplied, so survival of the decree after 30 June 1996 cannot be settled. Act 618/1992 is supplied in its 19930801 version only. § 3 (local competence of the customs office) sits more naturally under § 59 ods. 2 of act 618/1992, which is listed but not cited; this is at most a minor formal point in a spent decree and is not raised as a separate finding.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R005"
+ }
+}
