@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R033"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "The implemented EU regulations (notably 376/2008, 612/2009, 578/2010, 1306/2013, 907/2014 and 908/2014) and Act 543/2007 were not supplied, so it cannot be verified whether the national choices (documents required at first application and registration in § 2, the limitation of securities to bank transfer or bank guarantee in § 3 ods. 2) stay within the options EU law leaves to Member States. Whether the implemented EU regulations are still applicable, and whether later EU acts have superseded parts of this regulation, could not be settled from the material."
+}

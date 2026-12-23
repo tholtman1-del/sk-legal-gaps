@@ -1,0 +1,9 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R033"
+ },
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: annex 2 (list of regulated professions with coordination of training) is not contained in the prompt, which shows only the placeholder \"Prevziať prílohu - Príloha č. 2 k vyhláške č. 16/2016 Z. z.\", so its content was not reviewed. Directive 2005/36/EC was not supplied, so the lists in the annexes could not be compared with it."
+}
