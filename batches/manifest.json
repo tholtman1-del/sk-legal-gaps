@@ -3995,5 +3995,56 @@
   "chars": 44227,
   "approx_tokens": 14742,
   "group": "all"
+ },
+ "V062": {
+  "stage": "verify",
+  "items": [
+   "1998-0192",
+   "2002-0274",
+   "2005-0641",
+   "2008-0607",
+   "2018-0133"
+  ],
+  "chars": 291710,
+  "approx_tokens": 97236,
+  "group": "all"
+ },
+ "V063": {
+  "stage": "verify",
+  "items": [
+   "2018-0134"
+  ],
+  "chars": 282944,
+  "approx_tokens": 94314,
+  "group": "all"
+ },
+ "V064": {
+  "stage": "verify",
+  "items": [
+   "2018-0137"
+  ],
+  "chars": 246861,
+  "approx_tokens": 82287,
+  "group": "all"
+ },
+ "V065": {
+  "stage": "verify",
+  "items": [
+   "2018-0138"
+  ],
+  "chars": 281043,
+  "approx_tokens": 93681,
+  "group": "all"
+ },
+ "V066": {
+  "stage": "verify",
+  "items": [
+   "2018-0140",
+   "2020-0030",
+   "2024-0152"
+  ],
+  "chars": 349663,
+  "approx_tokens": 116554,
+  "group": "all"
  }
 }
