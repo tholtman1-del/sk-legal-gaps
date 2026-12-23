@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Component replacement is closely tied to the installation regime the Act does delegate: § 29 is framed as implementing § 132 ods. 3 (marking the result of installation), and ods. 7 records replacements in the installation protocol of the national information system or in a confirmation. The text of § 132 (and of §§ 131 to 134 generally) of Act 106/2018 is not supplied; if the Act itself regulates who may replace an expired tank, filter or hose, or the like-for-like condition, ods. 7 and 8 would only restate it. The requirement to meet UN ECE Regulations 67 or 110 binds under those instruments independently of the decree. What remains: none of the 28 items of § 136 ods. 3 písm. j) names replacement of gas system components, the decree's opening formula relies on písm. j) alone, and ods. 8 ('len za plynovú nádrž rovnakého tvaru, rovnakého materiálu ...') is a substantive restriction that goes beyond marking the result of an installation. The material cannot settle whether another provision of the Act carries it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "If the Act contains no matching rule, a vehicle operator or repairer refused a replacement, or sanctioned for a non-identical tank or for doing the work without being one of the listed persons, could ask a court to disapply ods. 7 or 8. The UN ECE type-approval requirements and the statutory rules on modifications of vehicles (conversions need approval) would still apply, so the practical effect of setting the paragraphs aside is limited to the shape, material and volume condition and the list of persons.",
+   "human_checks": [
+    "Read § 132 (all paragraphs) and §§ 129 to 131 and 133 of Act 106/2018 for any rule on replacing expired tanks, filters or hoses, and any enabling words beyond ods. 3 and 4.",
+    "Check amending decree 85/2021 and its explanatory report to see when ods. 7 and 8 were inserted or changed and on what basis.",
+    "Check the Act's rules on vehicle modifications (§§ 35 to 36) and on authorised repair shops for an independent basis for the like-for-like condition."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "V066"
+ }
+}
