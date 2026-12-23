@@ -1,0 +1,21 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C004"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Vyhláška sa opiera o § 40 ods. 4 zákona č. 250/2012 Z. z., ktorý úradu ukladá ustanoviť „podmienky a) prístupu do sústavy a siete“, „e) distribúcie elektriny a plynu“ a „ab) náležitostí zmlúv uzatváraných na trhu s elektrinou“. Podmienka účinnosti rámcovej distribučnej zmluvy viazaná na úhradu dlhov je textovo podmienkou prístupu do sústavy; ustanovenie je len oprávnením („môže“), dlh môže uhradiť aj sám dlžník a časť o prepojenej osobe možno vysvetliť ako zábranu proti obchádzaniu cez spriaznenú spoločnosť. Príbuzný mechanizmus vyhláška pozná v § 26 ods. 1 a 5 (nezaplatené pohľadávky bránia zmene dodávateľa). Táto obrana je dôveryhodná pre vlastné dlhy žiadateľa, podstatne slabšia pre dlhy inej, prepojenej osoby: žiadne z dodaných ustanovení zákonov č. 250/2012 a č. 251/2012 Z. z. neumožňuje podmieniť prístup úhradou cudzieho dlhu a § 40 ods. 4 písm. z) sa týka len zábezpeky subjektu zúčtovania. Obchodné podmienky podľa § 19 ods. 7 zákona č. 251/2012 Z. z. určuje prevádzkovateľ sústavy a § 95 ods. 2 písm. k) dáva úradu len ich rozsah. Odkaz na „§ 7 ods. 7 alebo ods. 8“ je chybný: tieto odseky upravujú technickú špecifikáciu na výmenu údajov, nie dlhy; § 7 ods. 6 sa týka len pohľadávok z univerzálnej služby. Ustanovenie je aj v aktuálnom znení (20260701). Či široké „podmienky prístupu“ unesú aj ručenie za dlh prepojenej osoby, z dodaného materiálu nemožno spoľahlivo rozhodnúť.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A supplier whose framework distribution contract is held back because of its own or, especially, a linked person's unpaid debts could complain to the Office or sue, arguing that the decree cannot make access depend on paying a third party's debt. The outcome is open: the wording of § 40 ods. 4 on access conditions is broad. The broken cross-reference to § 7 ods. 7/8 adds uncertainty about how the clause is meant to operate. The operator can still use the security rules in §§ 52-54 and ordinary debt recovery.",
+   "human_checks": [
+    "Check whether Act 251/2012 (e.g. §§ 31, 34 and the definition of linked person referred to as § 3 písm. a) second point) or the Commercial Code gives a basis for refusing or conditioning a distribution contract over unpaid debts.",
+    "Check the third-party access and refusal-of-access rules of Directive (EU) 2019/944 (not supplied) against a debt-based condition, particularly one covering a linked person's debts.",
+    "Establish which provision the reference to § 7 ods. 7 or ods. 8 was meant to point to (possibly a predecessor decree), and whether a later amendment or correction fixed it.",
+    "Check whether the Office or a court has dealt with a DSO applying this clause."
+   ]
+  }
+ ]
+}
