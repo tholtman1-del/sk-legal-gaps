@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The delegation in § 10 písm. b) of Act 597/2006 covers 'podrobnosti o vydávaní osvedčení', and the grounds in § 4 ods. 7 písm. b) to d) are the mirror image of the conditions for issuing and holding the certificate (technical equipment, breeding carried on as a business, status of entrepreneur): a certificate whose conditions have lapsed no longer states the truth. Point a) only lets the holder give it up. The Act itself, of which only § 10 was supplied, may set the certificate conditions and their loss. Against this, 'details of issuing' does not naturally extend to withdrawal of a certificate, which a holder needs to carry on the activity.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A breeder whose certificate is cancelled only on a ground stated in the decree could challenge the decision, unless Act 597/2006 itself contains the same condition.",
+   "human_checks": [
+    "Whether another provision of Act 597/2006 (for example the definition of a breeder or the duties of the control institute) states the conditions and cancellation of these certificates."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C007"
+ }
+}

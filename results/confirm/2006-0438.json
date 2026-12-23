@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The Government has its own power under Art. 120 ods. 1 to implement Act 271/2005 (krmivársky zákon), which the regulation refers to for the conditions of placing feed on the market (§ 3 ods. 1, § 6 of that Act) and which was not supplied; an incomplete opening formula does not invalidate the regulation. Feed safety limits for microorganisms, moulds and mycotoxins implement the general requirement that feed must be safe (Regulation (EC) 178/2002 and 183/2005, the latter cited in § 3a ods. 4 for HACCP), and Directive 2002/32/EC allows protective measures. Against this, the opening formula relies only on the approximation power, the listed directives set no microbiological limits, and binding bans built on 'recommended' mycotoxin values are a national choice.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A feed business sanctioned solely for exceeding a recommended mycotoxin value or a limit in príloha č. 3 could contest the basis of the limit; the outcome depends on whether Act 271/2005 carries these requirements.",
+   "human_checks": [
+    "Text of Act 271/2005, in particular § 6 and its enabling clause: whether it authorises or presupposes government limits for microorganisms, moulds and mycotoxins.",
+    "Which amendment inserted § 3a, and whether Commission Recommendation 2006/576/EC is its only source.",
+    "NOT READ: rows of príloha č. 1 and 2 omitted in the supplied table, including part of the mycotoxin values."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C007"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 66 písm. b) delegates the principles of designating protective and special-purpose forests and the way proposals are submitted (§ 13, 14 and 16), and písm. e) the procedure for preparing and approving the management programme. A deadline by which the forest must be declared, and the consequence of missing it, coordinates the declaration proceeding with the programme proceeding; § 16 of Act 326/2005 (not supplied) may itself set the deadline or the discontinuation, and § 17 ods. 6 leaves a later request to change the programme open. Against this, discontinuing an administrative proceeding is a ground of procedural law that belongs to statute, and neither letter mentions it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An applicant whose declaration proceeding is discontinued on this ground could appeal and seek administrative court review, where the court may set the decree aside for the case or refer it (Art. 144 ods. 2); the category can be proposed again through a change of the programme.",
+   "human_checks": [
+    "Text of § 16 of Act 326/2005 in force: deadline for declaring special-purpose forests and grounds for discontinuing the proceeding.",
+    "Whether Act 71/1967 on administrative procedure applies to the declaration proceeding."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C007"
+ }
+}

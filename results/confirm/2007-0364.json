@@ -1,0 +1,40 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Official recognition of propagating material is completed by sealing and labelling under the control institute's supervision, so packaging and labels for recognised material are details of 'vykonávaní uznávania' (§ 10 písm. d) of Act 597/2006); príloha č. 8 is addressed to recognised material ('uznaný množiteľský materiál'). Act 597/2006, of which only § 10 was supplied, may itself require labelling and packaging on marketing. Against this, § 10 písm. d) does not mention marketing, packaging or labelling, which for other species are set by government regulations.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A supplier of voluntarily registered species sanctioned only for breaching príloha č. 8 could contest the basis; the defence that labelling is part of recognition is a serious one.",
+   "human_checks": [
+    "Whether Act 597/2006 (in particular § 4 and the offences provisions) requires packaging and labelling of recognised material.",
+    "Which instrument inserted § 7a and príloha č. 8 and what it relied on."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentence is a declaration in the model application form, not a normative provision of the decree; keeping the supplier records current is part of 'evidencii dodávateľov' (§ 10 písm. e)), and Act 597/2006, whose supplier provisions were not supplied, may itself impose the duty to report changes. Against this, the decree makes filing on this form carry a 30-day undertaking that no supplied provision imposes.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Unless the Act contains the notification duty, a sanction could hardly rest on the signed form alone; a supplier could contest it.",
+   "human_checks": [
+    "Whether Act 597/2006 imposes on suppliers a duty to notify changes, and within what period."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The decree itself fixes the body that trains, the two parts of the training and the written and practical exam (§ 7 ods. 1); the exam order only organises how the institute runs the exam it must hold under § 4 písm. i) of the Act (not supplied), which is an internal procedural rule of the kind public bodies routinely issue. Against this, the delegation asks the ministry itself to lay down details of the exam in a generally binding regulation, and pass conditions left to an unpublished order would be a sub-delegation without a basis.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An applicant refused authorisation on a condition found only in the exam order could challenge the refusal; a merely organisational exam order would cause no defect.",
+   "human_checks": [
+    "Content of the control institute's skúšobný poriadok: whether it sets pass conditions, repeats or fees.",
+    "Wording of § 4 písm. i) of Act 597/2006."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C007"
+ }
+}

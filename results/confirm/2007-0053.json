@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "A court would read príloha č. 2 bod 3 písm. c) purposively and in conformity with Directive 2002/54/EC (its text is not supplied): the rest of bod 3 písm. b) treats inert matter as something to be capped, so the evident meaning is that seed exceeding 0,5 % must not enter rhizomania-free zones. The defence only repairs the error by interpretation: the words 'nesmie ... ak ... neprekračuje 0,5' state the opposite and admit no literal reading that protects the zones. This is a drafting or transposition error, not a lack of delegation.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "No automatic invalidity. A sanction for introducing seed with more than 0,5 % inert matter could not safely rest on this wording, and compliant seed is literally barred; courts would probably read the sentence purposively. It should be corrected by amendment.",
+   "human_checks": [
+    "Text of Annex I of Directive 2002/54/EC on rhizomania-free zones, in the Slovak and another language version.",
+    "Whether another provision (plant health rules) independently protects rhizomania-free zones."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C007"
+ }
+}

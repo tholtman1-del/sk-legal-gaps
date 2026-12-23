@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The provisions define how the control institute handles breeders' test data in the registration procedure and transpose the EU rules on the common catalogue (Directive 2002/53/EC and related, listed in príloha č. 4; their texts are not supplied). Art. 26 ods. 4 allows limits for the protection of rights of others, and the free-access-to-information Act 211/2000 (not supplied) protects trade secrets, intellectual property and confidential information, so most refusals could rest on statute, with § 9 only restating the confidentiality. Against this, § 9 písm. e), g) and h) itself names who may receive information, and § 2 ods. 2 of Act 19/2002 bars an approximation regulation from limiting fundamental rights; neither Act 19/2002 nor, as far as shown, any cited statute gives that power.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A requester refused data only on the basis of § 9 could challenge the refusal under Act 211/2000; a court could disapply the regulation or refer it (Art. 144 ods. 2), while statutory exceptions for trade secrets would still apply.",
+   "human_checks": [
+    "Whether Act 597/2006 or Act 211/2000 contains a ground for these restrictions.",
+    "Confidentiality articles of Directives 2002/53/EC and 2002/55/EC."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C007"
+ }
+}
