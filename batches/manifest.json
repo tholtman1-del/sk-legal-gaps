@@ -4046,5 +4046,50 @@
   "chars": 349663,
   "approx_tokens": 116554,
   "group": "all"
+ },
+ "V067": {
+  "stage": "verify",
+  "items": [
+   "2001-0022",
+   "2001-0220",
+   "2002-0054",
+   "2008-0055",
+   "2008-0438",
+   "2010-0205",
+   "2010-0245"
+  ],
+  "chars": 360907,
+  "approx_tokens": 120302,
+  "group": "all"
+ },
+ "V068": {
+  "stage": "verify",
+  "items": [
+   "2010-0350"
+  ],
+  "chars": 208841,
+  "approx_tokens": 69613,
+  "group": "all"
+ },
+ "V069": {
+  "stage": "verify",
+  "items": [
+   "2010-0351"
+  ],
+  "chars": 342507,
+  "approx_tokens": 114169,
+  "group": "all"
+ },
+ "V070": {
+  "stage": "verify",
+  "items": [
+   "2012-0124",
+   "2014-0286",
+   "2021-0423",
+   "2022-0060"
+  ],
+  "chars": 175703,
+  "approx_tokens": 58567,
+  "group": "all"
  }
 }
