@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "Príloha č. 2, časť C Personálna bezpečnosť, Kategória I písm. c)",
+   "regulation_quote": "Mlčanlivosť je generálna a trvalá a vzťahuje sa tak na čas výkonu činnosti, ako aj po skončení výkonu činnosti.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 31 písm. i) zákona č. 95/2019 Z. z.",
+   "delegation_quote": "podrobnosti o bezpečnosti informačných technológií verejnej správy podľa § 18 až 23, obsahu bezpečnostných opatrení",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The annex requires that every employee and third party be instructed on a duty of silence 'o všetkých skutočnostiach, informáciách a osobných údajoch' and then itself defines that duty as general and permanent, surviving the end of the work. This is not a security-organisation measure but a personal obligation and a restriction on expression and information, unlimited in subject matter and time. Such limits require a statute (Art. 13 ods. 1, Art. 26 ods. 4 of the Constitution); 'details of security' and 'content of security measures' do not carry it. Statutory confidentiality duties (e.g. for personal data) are narrower and would not cover 'all facts'.",
+   "practical_consequence": "An employee or contractor disciplined or sued for disclosing information (including a whistleblower or someone answering a lawful request) could argue that the decree cannot create or widen a duty of silence; a general court would apply the statutory duties only, or refer the point under Art. 144(2). The repeal of the decree in 2026 limits future effect but not disputes about past conduct.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 31 and the other enabling clauses of Act 95/2019 were supplied; the substantive §§ 18 to 23 (security of public-administration IT), to which § 31 písm. i) refers, were not. If one of them imposes a duty of confidentiality of the same breadth, the finding falls. Acts 69/2018, 18/2018 and the labour and civil-service rules on confidentiality were not supplied either. Whether § 3, which assigns categories of measures mainly by type and size of the administering body rather than by classification of information, stays within § 31 písm. a) and i), and whether § 3 ods. 5 is determinate (it names nobody who may extend a category to another state body), were considered arguable drafting points and not flagged. The power behind the repeal of Decree 55/2014 (standards) in § 6 could not be checked against the transitional provisions of Act 95/2019. § 5 ods. 3 refers to a non-existent '§ 1 ods. 4' (drafting error).",
+ "_meta": {
+  "mode": "session",
+  "batch": "R021"
+ }
+}
