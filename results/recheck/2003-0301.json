@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: §§ 5 to 9, which are not contained in the prompt (the text passes from § 4 ods. 7 straight to § 10 with no truncation marker, although § 4 ods. 2 refers to § 7 and § 8). Everything in the prompt, all three annexes and footnotes included, was read. No gap found: an approximation regulation under § 2 ods. 1 písm. k) of act 19/2002, which may impose duties under Art. 120 ods. 2 of the Constitution; § 3 ods. 2 of act 488/2002, the second basis, has since disappeared but the first remains. Not settled: several provisions leave 'podrobné pravidlá', deadlines or conditions to the State Veterinary and Food Administration (§ 3 ods. 3, § 4 ods. 7, § 10 ods. 2, § 11 ods. 4, § 12 ods. 2, § 13 ods. 7, § 15 ods. 4, § 17 ods. 6, § 18, § 20 ods. 1), which would be an impermissible sub-delegation if those rules bound private persons as legal rules, unless act 488/2002 gave that body the power; the same applies to seizure and destruction of consignments (§ 22 ods. 2) as regards a statutory basis in act 488/2002. Neither that act's relevant sections nor act 39/2007, which replaced it, were supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R030"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 5 ods. 2",
+   "regulation_quote": "Lokalizačné údaje podľa § 4 ods. 1 písm. b) sa poskytujú aj na základe ich opätovného vyžiadania strediskom, ak možno lokalizačné údaje v čase opätovného vyžiadania zistiť, najviac však do 48 hodín od uskutočnenia tiesňovej komunikácie.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 111 ods. 10 of act 452/2021",
+   "delegation_quote": "Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.",
+   "uncited_basis_that_would_cover_it": "A power in act 452/2021 or in the act on the integrated rescue system to locate a caller after the emergency communication has ended; § 117 (assistance to authorised state bodies) was not supplied.",
+   "explanation": "§ 111 ods. 7 requires location data to be provided 'pri tiesňovej komunikácii', overriding the user's lack of consent for that purpose. The decree lets the centre have the handset's position determined again, as it is at the time of the new request, for up to 48 hours afterwards. That goes past details of the statutory duty into a further processing of location data without consent, which affects privacy (Art. 16, 19 and 22 of the Constitution) and needs a basis in a statute (Art. 13).",
+   "practical_consequence": "Operators must locate a person's phone up to two days after an emergency call, with no stated condition that the emergency still continues; the data subject could object that the processing has no statutory basis.",
+   "harm_potential": "medium",
+   "confidence": "medium"
+  },
+  {
+   "provision": "§ 6 ods. 1 a 3 a prílohy časti C a D (formát volaného čísla a smerovanie tiesňových volaní)",
+   "regulation_quote": "Smerovanie tiesňových volaní v mobilnej sieti na príslušné stredisko sa zabezpečuje na základe lokalizačných údajov v čase zostavovania tiesňového volania a na základe signalizácie koncového zariadenia podľa prílohy časti D. Tiesňové volanie podľa § 1 ods. 1 písm. e) sa smeruje na stredisko určené ministerstvom.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 111 ods. 10 of act 452/2021",
+   "delegation_quote": "Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.",
+   "uncited_basis_that_would_cover_it": "A provision of act 452/2021 on routing of emergency communications or the national numbering plan (§ 54 ods. 14, issued by the regulator, not the ministry); no such delegation to the ministry appears among the clauses supplied.",
+   "explanation": "The delegation covers details of providing caller identification and location data. How operators format the dialled number and route emergency calls between service centres is a separate duty of network operators, which the clause does not mention, even though routing uses location data.",
+   "practical_consequence": "An operator could argue that the routing obligations are not binding on it because the ministry had no power to set them; in practice the rules are technical and likely followed.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Read in full, annex included, in the consolidated version effective 15 December 2026. Not settled: § 2 ods. 4 excludes subscriber identification for eCall although § 111 ods. 8 of the act appears to require it without exception (it may be technically unavailable for eCall SIM cards, so not reported); § 111 ods. 8 and § 117 and the general provisions of act 452/2021 on emergency communication were supplied only in part or not at all; the act on the integrated rescue system, which may support renewed location requests or routing, was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R030"
+ }
+}
