@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 4 ods. 1 a 2",
+   "regulation_quote": "Objektivizácia expozície obyvateľstva elektromagnetickému poľu od zdrojov sa vykonáva a) pred ich uvedením do prevádzky a najmenej raz za tri roky od ich uvedenia do prevádzky",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 62 písm. n) of Act 355/2007 (now § 62 ods. 1 písm. n))",
+   "delegation_quote": "podrobnosti o požiadavkách na zdroje elektromagnetického žiarenia a na limity expozície obyvateľov elektromagnetickému žiareniu v životnom prostredí",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers details of requirements on sources and of exposure limits. Unlike the neighbouring letters m) (noise) and o) (optical radiation), which expressly include requirements on objectivisation, letter n) does not. The decree nevertheless imposes a recurring duty to have exposure objectivised before commissioning, every three years and after changes. A measurement duty with a fixed interval can only loosely be read as a detail of requirements on sources.",
+   "practical_consequence": "Operators of sources of 4 W and above bear the cost of measurement or calculation before start-up and at least every three years on the strength of the decree.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: the inequalities and formulas in the annex (points 2.1 and 2.2), which are images not reproduced in the supplied text. The substantive provisions of Act 355/2007 on electromagnetic radiation (duties of source operators) were not supplied; if the Act itself imposes the duty to have exposure objectivised, the finding on § 4 falls away.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R040"
+ }
+}
