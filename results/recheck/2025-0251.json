@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R019"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 5 ods. 6 až 10",
+   "regulation_quote": "Zdroj vody podľa odseku 6 musí umožniť odber vody z vonkajšieho požiarneho vodovodu s objemovým prietokom 40 l/s … po dobu najmenej 30 minút. K splneniu požiadaviek uvedených v prvej vete nemôže prispievať verejný vodovod. … vjazdy pre hasičskú techniku musia byť najmenej dva",
+   "gap_type": "MISCITED_BASIS",
+   "closest_delegation": "§ 25 ods. 5 zákona č. 314/2001 Z. z.",
+   "delegation_quote": "Podrobnosti o vykonávaní štátneho požiarneho dozoru ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "§ 4 písm. k) zákona č. 314/2001 Z. z. (požiadavky na protipožiarnu bezpečnosť stavieb pri projektovaní stavieb), prípadne § 14 ods. 1 písm. a)",
+   "explanation": "§ 5 ods. 6 to 10 set substantive fire-safety requirements for siting nuclear facilities: flow, duration and minimum volumes of the firefighting water source, exclusion of the public water main, width, load capacity and clearance of access roads and at least two entrances. These are binding design requirements, not details of how the state fire supervision is carried out (§ 25 ods. 5) and not the content of the fire-safety documentation (§ 9 ods. 3 písm. a)). The ministry does hold a power to lay down fire-safety requirements for the design of buildings in § 4 písm. k), but the opening formula does not cite it.",
+   "practical_consequence": "Mainly a formal defect. A builder of a nuclear facility objecting to a negative statement based on these values could argue that a supervision decree cannot create design requirements; a court would most likely find them covered by § 4 písm. k). No automatic invalidity.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The Building Act(s), Act 541/2004 (atomic act) and transitional provisions of Act 314/2001 were not supplied. A specialist should check whether a territorial (siting) procedure for nuclear facilities still exists: § 5 regulates review in an „územné konanie“, which is not among the forms of supervision listed in § 25 ods. 1, and footnote 1 still refers to § 140b of Act 50/1976. Also not settled: whether the items in § 4 písm. b) second to sixth point are „jednoduché stavby“ within the meaning of the Building Act; whether the „dokladová časť“ in annexes č. 1 and 2 is covered although § 9 ods. 3 písm. a) mentions only the textual and graphic parts (it can probably be supported by § 25 ods. 5); and whether the pasport of a building (§ 1 ods. 7 and 8) counts as as-built documentation."
+}
