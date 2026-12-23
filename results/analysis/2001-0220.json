@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport, Posts and Telecommunications No. 220/2001 Coll. on the use of the Slovak state flag and other flags on seagoing ships: flag sizes, hoisting and lowering, greeting, honours, mourning, foreign and owner's flags and flag dressing.",
+ "basis_assessment": [
+  {
+   "citation": "§ 7 ods. 8 zákona č. 435/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the use of the state flag and other flags on a seagoing ship",
+   "notes": "Covers the subject matter of §§ 2-10; only the mandatory wording noted in the finding goes against § 7 ods. 5."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 ods. 1-2, § 5 and § 6 ods. 2-3",
+   "regulation_quote": "Námorné lode sa pri vzájomnom stretnutí na mori zdravia jedným spustením a opätovným vztýčením štátnej vlajky. ... Pri úmrtí na námornej lodi sa štátna vlajka vztyčuje a spúšťa spôsobom podľa odseku 1, a to najdlhšie tri dni odo dňa úmrtia.",
+   "gap_type": "CONTRA_LEGEM",
+   "closest_delegation": "§ 7 ods. 8 zákona č. 435/2000 Z. z.",
+   "delegation_quote": "Podrobnosti o používaní štátnej vlajky Slovenskej republiky a iných vlajok na námornej lodi ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 7 ods. 5 of the Act makes these uses optional: 'Štátnou vlajkou možno pozdraviť inú námornú loď, vzdávať poctu pri oficiálnej návšteve ..., ako aj prejaviť smútok pri úmrtí člena lodnej posádky.' The decree turns greeting, honours and mourning into duties (indicative 'sa zdravia', 'sa vztyčuje') and extends mourning from the death of a crew member to any death on board. Details of use may regulate how these gestures are made, not convert a statutory discretion into an obligation. The counter-argument is that the decree merely codifies binding maritime flag etiquette.",
+   "practical_consequence": "A master sanctioned for omitting a salute or mourning display could argue that the Act leaves it to their discretion; the sanction would likely not stand. No wider practical effect is expected.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The offence provisions of Act 435/2000 and Act No. 63/1993 Coll. on state symbols were not supplied, so it could not be checked whether breach of these duties is sanctioned or whether the state-symbols legislation independently requires them.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A159"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport, Posts and Telecommunications No. 59/2001 Coll. on details of the gauging (measurement) of inland vessels: purpose and method of gauging, gauging planes, accuracy, computation of displacement, a simplified procedure for vessels not intended to carry goods, gauge marks, gauge signs, load marks and draught scales.",
+ "basis_assessment": [
+  {
+   "citation": "§ 26 ods. 6 zákona č. 338/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry (of Transport, Posts and Telecommunications)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the gauging of vessels subject to gauging",
+   "notes": "The technical content of §§ 2-10 and the annexes falls within this 'podrobnosti' delegation."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annexes showing the load mark and draught scale are drawings not reproduced. § 1 písm. b) announces rules on the range of vessels subject to gauging, although the body sets none beyond the statute (§ 26 ods. 2: displacement over 100 m3), so no gap arises. § 7 lets only the displacement be determined 'namiesto ciachovania' for vessels not intended for goods; this was read as a simplified form of gauging (useful load being irrelevant for such vessels), consistent with the international tonnage measurement convention referred to in § 26 ods. 3, whose text was not supplied. The cross-reference in § 9 ods. 1 to § 10 ods. 1 appears to be a drafting error (the marks are in § 8), which is not a question of authority.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A159"
+ }
+}

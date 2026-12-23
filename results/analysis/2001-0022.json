@@ -1,0 +1,44 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport, Posts and Telecommunications (in agreement with the Ministry of Agriculture) No. 22/2001 Coll. classifying Slovak inland waterways into European classes and designating monitored waterways (§§ 1-3, annex). §§ 4 and 5 additionally set clearances for overhead lines, cableways, pipelines and bridges over waterways, fairway widths under bridges, burial rules for cables and pipelines in the riverbed, and ferry cable rules.",
+ "basis_assessment": [
+  {
+   "citation": "§ 3 ods. 3 zákona č. 338/2000 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport, Posts and Telecommunications, in agreement with the Ministry of Agriculture",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details of the classification of waterways and their sections into European classes, and determination of which waterways are monitored",
+   "notes": "Covers §§ 1-3 and the annex. The delegation later moved to § 3 ods. 4 (renumbering only)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 4 (in particular ods. 1-3, 6 and 7)",
+   "regulation_quote": "Na vodných cestách klasifikačných tried IV a Va možno zriaďovať lanové dráhy, oznamovacie vedenia a produktovody umiestnené najmenej 10 m nad najvyššou plavebnou hladinou ... Do dna sledovanej vodnej cesty možno vložiť káblové vedenia iba v ryhe chránenej záhadzkou ... Umiestnenie potrubia a káblového vedenia musí byť označené.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 3 ods. 3 zákona č. 338/2000 Z. z.",
+   "delegation_quote": "Podrobnosti o zaradení vodných ciest a ich jednotlivých úsekov do príslušných tried podľa klasifikácie európskych vodných ciest, ako aj určenie, ktoré vodné cesty sa sledujú",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns only assigning waterways to classes and deciding which are monitored. Minimum heights of cableways, communication, power and product lines, the ban on overhead routes above locks and weirs, and the depth, stone cover and marking of cables and pipelines in the riverbed are construction and siting conditions binding owners and builders of those installations; they are neither classification nor designation. Bridge clearance and fairway width under bridges (ods. 4-5) could arguably be read as parameters of a class (the annex lists a minimum height under bridges), the other paragraphs cannot. None of the other supplied delegations of Act 338/2000 covers them: § 22 ods. 7 concerns rules for safe operation of vessels, not the placement of installations.",
+   "practical_consequence": "Builders or operators of lines, pipelines and bridges could argue that these conditions have no statutory basis (Art. 123 and Art. 13(1)(a) Constitution), e.g. in administrative court review of a permit decision; the court could refer the provision to the Constitutional Court (Art. 144(2)), which could find it non-conforming. Navigation clearances would then depend on other legislation or case-by-case permit conditions.",
+   "harm_potential": "medium",
+   "confidence": "high"
+  },
+  {
+   "provision": "§ 5",
+   "regulation_quote": "Horný vodič prievoznej lode na sledovaných vodných cestách je umiestnený najmenej 12 m nad najvyššou plavebnou hladinou vodnej cesty, na nesledovaných vodných cestách najmenej 6 m. ... Umiestnenie prievoznej lode označuje správca prievoznej lode podľa pokynov Štátnej plavebnej správy.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 3 ods. 3 zákona č. 338/2000 Z. z.",
+   "delegation_quote": "Podrobnosti o zaradení vodných ciest a ich jednotlivých úsekov do príslušných tried podľa klasifikácie európskych vodných ciest, ako aj určenie, ktoré vodné cesty sa sledujú",
+   "uncited_basis_that_would_cover_it": "Partly § 22 ods. 7 zákona č. 338/2000 Z. z. (rules for safe operation of vessels), which is not cited",
+   "explanation": "Ferry cable heights, marking of the lower cable and the duty of the ferry operator to mark the ferry's location have nothing to do with classification or designation of waterways. The operational rule that the lower cable must not endanger other vessels could fall under the safety rules of § 22 ods. 7, but the cable installation parameters and marking duty are at best loosely connected with it.",
+   "practical_consequence": "A ferry operator sanctioned for breach could contest the basis of the duty; the likely outcome is at most non-application or annulment of these technical conditions, with general navigation safety rules remaining.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only Act 338/2000 (version 2001-01-01) provisions were supplied. Construction, water, energy and telecommunications legislation that may independently govern line and bridge clearances was not supplied. Any later amendments of the decree or later statutory delegations were not examined.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A159"
+ }
+}

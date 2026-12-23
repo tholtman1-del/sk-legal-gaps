@@ -1,0 +1,27 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport, Construction and Regional Development No. 80/2014 Coll. on training and examination of dangerous goods safety advisers and ADN experts for inland waterway transport and on the activity of the examination boards.",
+ "basis_assessment": [
+  {
+   "citation": "§ 5a ods. 10 zákona č. 338/2000 Z. z. v znení zákona č. 35/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars of the applications for training and for the exam, details of training and examination and of the activity of the examination board (safety adviser)",
+   "notes": "Not found in the version of 1 January 2014; inserted by Act No. 35/2014 Coll. and present in the version of 1 April 2014, the date the decree took effect. The decree was issued on 11 March 2014 against the amended act, which is ordinary practice where the decree does not take effect before the enabling provision."
+  },
+  {
+   "citation": "§ 5b ods. 5 zákona č. 338/2000 Z. z. v znení zákona č. 35/2014 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Particulars of the applications for training and for the exam, details of training and examination and of the activity of the examination board (expert on board)",
+   "notes": "Not found in the version of 1 January 2014; inserted by Act No. 35/2014 Coll. and present in the version of 1 April 2014, the date the decree took effect. The decree was issued on 11 March 2014 against the amended act, which is ordinary practice where the decree does not take effect before the enabling provision."
+  }
+ ],
+ "findings": [],
+ "limitations": "ADN (referred to for the scope and conduct of training and exams) and the text of Act No. 35/2014 Coll. with its publication and effect dates were not supplied, so consistency of the pass marks, time limits and retake rules with ADN could not be checked. The advance-payment condition for training costs (§ 2 ods. 2, last clause), the limit of one resit without new training (§ 3 ods. 6) and the examination in the state language (§ 4 ods. 1) were treated as details of training and examination (the last also reflecting the state-language legislation); the first is the most arguable.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A159"
+ }
+}

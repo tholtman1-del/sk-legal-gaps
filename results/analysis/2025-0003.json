@@ -1,0 +1,19 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport No. 3/2025 Coll. on fare regulation in rail transport: § 1 refers to an annex setting maximum basic and special fares for domestic rail services provided under public service contracts; § 2 repeals two measures (výnosy) of the former Railway Regulatory Office; § 3 sets entry into force.",
+ "basis_assessment": [
+  {
+   "citation": "§ 43 písm. m) zákona č. 332/2023 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry of Transport",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Regulation of fares in rail and water transport and details of the procedure for fare regulation",
+   "notes": "The delegation covers the fare regulation itself (reguláciu cestovného), so setting maximum fares by decree falls squarely within it."
+  }
+ ],
+ "findings": [],
+ "limitations": "The annex with the maximum fares is not reproduced, so its content (for example any conditions, discounts or duties added in notes to the table) could not be checked. The title also announces details of the procedure for fare regulation, but the supplied body contains none; this is not a lack of authority. Act 332/2023 provisions other than § 43 (including the substantive rules on fare regulation and any transitional rule on the repealed Railway Regulatory Office measures) were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A159"
+ }
+}

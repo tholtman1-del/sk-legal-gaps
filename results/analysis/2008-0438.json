@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree of the Ministry of Transport, Posts and Telecommunications No. 438/2008 Coll. laying down the conditions under which oil, oily mixtures and noxious liquid substances may be discharged from seagoing ships, the special-area rules and the exceptions, transposing Directive 2005/35/EC.",
+ "basis_assessment": [
+  {
+   "citation": "§ 28a ods. 7 zákona č. 435/2000 Z. z. v znení zákona č. 395/2008 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministry",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Rules for discharging polluting substances from seagoing ships into the sea (the requirements that, under § 28a ods. 5 and 6, take a discharge out of the statutory ban)",
+   "notes": "A broad delegation that expressly lets the decree define the permitted discharges; §§ 1-6 fall within it, subject to the finding on § 6 písm. c)."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 6 písm. c)",
+   "regulation_quote": "c) schválené uznanou klasifikačnou spoločnosťou poverenou ministerstvom, ak sa používa na účely boja proti určitým prípadom znečistenia, aby sa tak minimalizovala škoda zo znečistenia",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 28a ods. 7 zákona č. 435/2000 Z. z.",
+   "delegation_quote": "Pravidlá vypúšťania znečisťujúcich látok z námorných lodí do mora ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "A provision of Act 435/2000 on the powers of authorised classification societies, if one exists (not supplied)",
+   "explanation": "Rules of discharge may set the conditions for a lawful discharge; they do not by themselves allow the Ministry to vest in a private classification society the power to approve a discharge that lifts the statutory ban of § 28a ods. 3. In the MARPOL exception this mirrors, the approval is given by the flag State Administration, which is a public authority function.",
+   "practical_consequence": "An approval given by a classification society could be questioned in proceedings on unlawful discharge; a master relying on it might not be protected if the society's power has no statutory basis. Practical occurrence is very unlikely for the small Slovak-flag fleet.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "MARPOL 73/78 and Directive 2005/35/EC, on which the content rests, were not supplied, nor were the other provisions of Act 435/2000 (including any on authorisation of classification societies and on sanctions). § 6 applies the safety and damage exceptions in all sea areas, whereas § 28a ods. 6 speaks of non-liability only in areas under ods. 3 písm. c) to e); whether this departs from the Directive's narrower scope for damage-related discharges was not assessed as a finding because § 28a ods. 5 refers to the decree's requirements for all areas. The equipment duty for small non-tankers (§ 2 ods. 2) was treated as a condition of lawful discharge.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A159"
+ }
+}
