@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 1 applies Annex I of Directive 2001/82/EC by reference, and that annex (not supplied) may itself require dossiers to follow Commission guidelines, in which case § 2 ods. 1 only restates an EU obligation in a technical dossier rule within 'technických predpisov a noriem'. Matters may now also be governed by directly applicable EU law on veterinary medicines. Against this, the provision makes non-binding, changing guidelines mandatory ('musí byť v súlade'), while § 2 ods. 2 uses the softer 'musia byť zohľadnené'.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "An applicant refused only for departing from a guideline could argue that the guideline cannot bind; a court would probably read the sentence in conformity with the Directive. The practical weight is small.",
+   "human_checks": [
+    "Wording of Annex I to Directive 2001/82/EC on Commission scientific guidelines.",
+    "Whether Regulation (EU) 2019/6 has superseded this regulation in practice."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C008"
+ }
+}

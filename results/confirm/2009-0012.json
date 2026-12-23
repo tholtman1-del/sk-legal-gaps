@@ -1,0 +1,28 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "An extraction permit for a non-reserved deposit is the functional counterpart of determining a mining area (footnote 4 refers to § 27 ods. 5 of the Mining Act and NV 520/1991), so it falls within 'určenie ... dobývacích priestorov (§ 5 až 7)'; §§ 5 to 7 of Act 326/2005 (not supplied) may name this application among those needing consent. Against this, § 66 písm. a) lists the applications one by one and omits it.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An applicant could contest a refusal based only on missing particulars for this application, if the Act does not require consent for it; the burden is limited to map drawings and listed particulars.",
+   "human_checks": [
+    "Wording of § 6 of Act 326/2005: which proposals need consent of the forest authority."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The binding opinion under § 6 ods. 3 of the Act (not supplied) is the form consent takes in land-use proceedings, so applying the content rules of consent applications 'primerane' is a technical analogy within 'náležitostiach žiadosti o súhlas'; an authority needs these particulars to give any opinion. Against this, the delegation names consent applications only, and requests for a binding opinion are not among them.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A party asked for § 4 particulars could object only so far as they exceed what the authority needs; the consequence is minor.",
+   "human_checks": [
+    "Wording of § 6 ods. 3 of Act 326/2005."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C008"
+ }
+}

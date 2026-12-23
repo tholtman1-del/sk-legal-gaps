@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Market rules under § 12a ods. 1 to 3 cover access to storage, balancing and the conditions of distribution, so § 29 ods. 3 may state that the reserved storage capacity used for balancing is a cost of distribution, leaving the amount and price to the Office under § 12 (footnote 20 itself refers to the Office's decision on reserving storage capacity, § 5 ods. 1 písm. h)). Against this, including a cost in the regulated price is a price-regulation matter that § 12 ods. 10 gives to the Office's regulation.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A network user could challenge the pass-through only through the Office's price decisions, which would normally include the cost on their own basis; the practical effect of the sentence is very small, and Act 276/2001 was repealed by Act 250/2012.",
+   "human_checks": [
+    "Whether the Office's price decree or decisions independently include reserved storage capacity among eligible distribution costs.",
+    "Whether NV 409/2007 is still applied after repeal of Act 276/2001 by Act 250/2012 and Regulation (EU) 312/2014 on balancing."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C008"
+ }
+}

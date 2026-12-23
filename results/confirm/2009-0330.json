@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 142 of Act 245/2008 delegates 'podrobnosti o predaji doplnkových jedál v školských bufetoch', and the scheme of §§ 139 to 141 (not supplied), under which pupils are catered by school catering facilities, may already make snack bars a subsidiary solution, so that § 5 ods. 1 only describes it; the contract with the founder follows from the use of school premises and general law. Against this, the sentence sets a precondition for providing these services, which is more than a detail of the sale.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A founder or operator prevented from running a snack bar alongside a school canteen could argue that the precondition has no statutory basis; enforcement against it would be open to challenge.",
+   "human_checks": [
+    "Wording of §§ 139 to 142 of Act 245/2008 (current version) on who may provide catering services to pupils and on school snack bars.",
+    "Whether authorities in practice read § 5 ods. 1 as a prohibition."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C008"
+ }
+}

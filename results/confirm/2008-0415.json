@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 19 ods. 8 expressly delegates the form and 'termíny predkladania výstupov z oddelenej evidencie', and 30 June in § 19 ods. 4 can be read as the latest date, which § 13 keeps ('najneskôr však do 30. júna'), tying earlier filing to approval of the accounts. Against this, ods. 4 gives the undertakings a period running to 30 June for the statements, and § 13 can shorten it for undertakings whose accounts are approved early.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "An undertaking filing the § 19 ods. 4 statements after the 15 days but by 30 June could contest a sanction; the point matters only while the decree is still applied after replacement of Act 656/2004.",
+   "human_checks": [
+    "Whether Decree 415/2008 is still applied under the transitional provisions of Act 251/2012 or has been superseded.",
+    "Whether the outputs under § 13 include the statements under § 19 ods. 4 or only further data."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C008"
+ }
+}

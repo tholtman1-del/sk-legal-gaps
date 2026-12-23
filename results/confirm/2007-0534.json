@@ -1,0 +1,18 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 28 ods. 1 of Act 355/2007 (current version, shown in the prompt) refers to objectivisation of exposure 'vykonávanej v súlade s požiadavkami vykonávacieho predpisu podľa § 62 písm. n)', so the Act itself reads letter n) as covering objectivisation requirements despite the narrower wording compared with letters m) and o); measurement is the means of showing that the limit values are kept, which operators must ensure under the same subsection. Against this, § 28 ods. 1 does not expressly impose a three-yearly objectivisation on every operator, and the version of § 28 in force in 2007 was not supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An operator sanctioned only for missing the three-yearly interval could argue that the duty has no statutory footing, but would face the reference in § 28 ods. 1; success is unlikely.",
+   "human_checks": [
+    "Wording of § 28 (and the sanction provisions) of Act 355/2007 as in force on 1 December 2007 and today: whether the Act itself imposes the duty to objectivise."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C008"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 80 ods. 1 písm. g) covers 'poskytovaní iných údajov', and § 60b ods. 13 largely describes the limits of the monitoring service: results depend on the search criteria the user enters, and matches without a birth number or organisation number cannot be guaranteed, so that no liability would arise under general causation rules anyway; users also accept the service by order or contract. Against this, the sentence is worded as an exclusion of a public authority's liability, which a decree may not provide without statutory authority.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A user harmed by wrong monitoring output could be met with the disclaimer; a court would decide liability under statute (including Act 514/2003 where applicable) and disregard the decree so far as it goes beyond it.",
+   "human_checks": [
+    "Whether Act 162/1995 (§ 69 and related provisions) contains a corresponding exclusion of liability for the monitoring service.",
+    "Whether the service is exercise of public authority covered by Act 514/2003 or a contractual service."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The informative copies under § 61 ods. 1 are provided for a fee by a legal person set up by the Office, are not public documents and are not acts in the exercise of public authority, so Act 305/2013 (not supplied) may not apply to them at all, or may itself except them; the sentence would then only clarify this. Against this, it is worded as the decree switching off a statute, which the power on details of making copies does not allow.",
+   "revised_gap_type": "CONTRA_LEGEM",
+   "revised_practical_consequence": "A recipient could dispute the missing authorisation of an electronic copy, but since the copy is only informative the practical effect is very small.",
+   "human_checks": [
+    "Scope provisions and exceptions of Act 305/2013 (in particular § 1 and § 17 to § 23) as regards informative copies of cadastral data.",
+    "Any special provision of Act 162/1995 on the form of electronic copies."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C008"
+ }
+}

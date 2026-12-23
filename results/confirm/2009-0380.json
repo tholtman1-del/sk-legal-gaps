@@ -1,0 +1,20 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The sentences are ordinary procedural rules on official sampling within 'pôdohospodárstva': the business may record objections in the sampling record (§ 9 ods. 5) and both disputing parties agree the procedure in advance (§ 10 ods. 3), so only belated objections to sampling technique are excluded; the right to a supplementary expert opinion under Regulation (EC) 882/2004 and judicial review remain, and Act 271/2005 (not supplied) may frame the same rule. Against this, a preclusion on contesting evidence goes beyond technique, and § 2 ods. 2 of Act 19/2002 bars limiting fundamental rights.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A sanctioned feed business could argue that late objections must still be examined; an authority or court would likely have to consider them on the merits despite the text, leaving the other control rules unaffected.",
+   "human_checks": [
+    "Whether Act 271/2005 (in particular § 10) contains a comparable preclusion or a basis for it.",
+    "Art. 11 of Regulation (EC) 882/2004 and, today, Regulation (EU) 2017/625 on the right to a second expert opinion.",
+    "Whether NV 380/2009 is still applied since Regulation (EU) 2017/625 applies."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C008"
+ }
+}

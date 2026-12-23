@@ -1,0 +1,19 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 8 ods. 5 expressly ties the annexes to 'vinárskych produktov podliehajúcich certifikácii (§ 26 ods. 2 zákona)'; that provision (not supplied) may itself call for the requirements to be set by implementing decree, and criteria assessed in certification can be seen as part of 'postupe certifikácie podľa § 26', reflecting EU rules and the protected wines' specifications. Against this, neither cited power mentions product standards, and minimum alcohol, acidity and extract values are substantive conditions rather than procedure.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A producer refused certification on an annex value could challenge the refusal and argue that the standard lacks a basis; success depends on the wording of § 26 and on whether the value also follows from EU law or the product specification.",
+   "human_checks": [
+    "Wording of § 26 of Act 313/2009 (all versions since 2009), in particular whether it refers to requirements set by implementing legislation.",
+    "Which annex values merely repeat Regulation (EU) 1308/2013 or registered product specifications."
+   ]
+  }
+ ],
+ "_meta": {
+  "mode": "session",
+  "batch": "C008"
+ }
+}
