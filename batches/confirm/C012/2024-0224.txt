@@ -1,0 +1,330 @@
+<regulation>
+id: 224/2024 Z. z.
+type: VYHLÁŠKA (vyhlaska)
+issuer: Ministerstva vnútra Slovenskej republiky
+issued: 2024-08-15 (z 15. augusta 2024,)
+effective from: 2024-09-01
+still in force: True
+title: ktorou sa ustanovujú podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov
+opening formula: Ministerstvo vnútra Slovenskej republiky (ďalej len „ministerstvo“) podľa § 111 ods. 10 zákona č. 452/2021 Z. z. o elektronických komunikáciách (ďalej len „zákon“) po dohode s Ministerstvom dopravy Slovenskej republiky ustanovuje:
+</regulation>
+
+<text_version>
+The regulation text below is the consolidated version in force on 20261215, not the text as published. Judge that text and the law in force today.
+Provisions added or changed by an amendment may rest on powers named in the amending instrument's opening formula; those powers are included under cited_provisions. A provision inserted or worded by an Act (zákon) itself needs no delegation and must not be reported.
+Amended by:
+- 303/2026 (VYHLÁŠKA): Ministerstvo vnútra Slovenskej republiky podľa § 111 ods. 10 zákona č. 452/2021 Z. z. o elektronických komunikáciách po dohode s Ministerstvom dopravy Slovenskej republiky ustanovuje:
+</text_version>
+
+<cited_provisions>
+## § 111 ods. 10 of act 452/2021 (printed as „§ 111 ods. 10 zákona č. 452/2021 Z. z.“)
+[version 20240701] cited unit:
+  (10) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.
+[version 20240701] enclosing section:
+  § 111
+    (1) Prevádzkové údaje týkajúce sa účastníkov a užívateľov sa nesmú uchovávať a podnik je povinný ich po skončení prenosu správy bezodkladne zlikvidovať alebo anonymizovať okrem prípadov uvedených v tomto zákone. Uchovávanie údajov podľa § 112 ods. 2 nie je týmto dotknuté.
+    (2) Ak je to potrebné na fakturáciu služieb účastníkom a platieb za prepojenie sietí, podnik uchováva prevádzkové údaje až do uplynutia lehoty, počas ktorej možno faktúru právne napadnúť alebo uplatniť nárok na platbu. Podnik je povinný poskytnúť prevádzkové údaje v prípade sporu medzi podnikmi, alebo medzi podnikom a účastníkom, úradu alebo súdu. V prípade začatia reklamácie, alternatívneho riešenia sporu podľa § 126, mimosúdneho riešenia sporu podľa § 127 alebo súdneho konania, najmä sporov týkajúcich sa prepojenia sietí alebo fakturácie, musí podnik uchovávať prevádzkové údaje až do uplynutia lehoty, v ktorej je možné využiť všetky zákonné prostriedky, a to až do ich ukončenia. Rozsah uchovaných prevádzkových údajov sa musí obmedziť na nevyhnutnú mieru.
+    (3) Podnik je ďalej oprávnený spracúvať prevádzkové údaje a lokalizačné údaje v nevyhnutnom rozsahu aj bez súhlasu užívateľa na účely
+      a) prevádzky siete, služby alebo siete a služby,
+      b) vyúčtovania poskytnutej služby, fakturácie a preukázania nároku na úhradu za poskytnutú službu pri vymáhaní pohľadávok,
+      c) vybavovania otázok, sťažností a reklamácií užívateľov,
+      d) prevencie a odhaľovania bezpečnostných incidentov a protiprávnych konaní,
+      e) poskytovania súčinnosti oprávneným orgánom štátu podľa § 117.
+    (4) Poskytovateľ verejne dostupnej služby môže spracúvať prevádzkové údaje účastníka alebo užívateľa na účely marketingu služieb alebo na účely zabezpečenia služieb s pridanou hodnotou len s jeho predchádzajúcim súhlasom a len v rozsahu a počas doby potrebnej na marketing služieb a zabezpečenie služieb s pridanou hodnotou. Podnik je povinný informovať účastníka alebo užívateľa pred získaním jeho súhlasu o druhu prevádzkových údajov, účele spracúvania prevádzkových údajov a o čase spracúvania týchto údajov. Účastník alebo užívateľ môže kedykoľvek odvolať svoj súhlas, ktorý dal na spracúvanie prevádzkových údajov na účely marketingu alebo na zabezpečenie služieb s pridanou hodnotou.
+    (5) Ak účastník alebo užívateľ súhlasil so spracovaním lokalizačných údajov iných ako prevádzkových na poskytovanie služby s pridanou hodnotou, podnik je mu povinný umožniť, aby pri každom pripojení k sieti alebo pri každom prenose správy mohol jednoduchým spôsobom a bezplatne dočasne odmietnuť spracúvanie takých lokalizačných údajov.
+    (6) Spracúvanie lokalizačných údajov podľa § 109 ods. 3 a podľa odseku 5 sa obmedzí na osoby konajúce z poverenia podniku, ktorý poskytuje verejné siete alebo verejne dostupné služby, alebo na osoby tretej strany poskytujúcej službu s pridanou hodnotou a musí sa obmedziť na nevyhnutné účely poskytovania služby s pridanou hodnotou.
+    (7) Pri tiesňovej komunikácii s použitím jednotného európskeho čísla tiesňového volania „112“ a čísel tiesňového volania určených národným číslovacím plánom podnik môže získavať a spracovávať a je povinný bezplatne poskytovať koordinačnému stredisku integrovaného záchranného systému alebo operačnému stredisku tiesňového volania identifikáciu volajúceho alebo odosielateľa SMS, ich lokalizačné údaje a údaje, ktoré označujú geografickú polohu ich koncového zariadenia získané prostredníctvom funkcionality koncového zariadenia, ak ich má podnik k dispozícii, a to aj vtedy, ak volajúci alebo odosielateľ SMS využíva službu zamedzenie prezentácie identifikácie volajúceho alebo odosielateľa SMS alebo nedal súhlas na spracovanie lokalizačných údajov; ak dotknutým užívateľom je Slovenská informačná služba, podnik o poskytnutí takýchto údajov bezodkladne informuje Slovenskú informačnú službu. Koordinačné stredisko integrovaného záchranného systému a operačné stredisko tiesňového volania od okamihu, keď mu boli poskytnuté žiadané údaje, zodpovedá za škodu spôsobenú zneužitím poskytnutých informácií o osobných údajoch a lokalizačných údajoch.
+    (8) Podnik je povinný pri tiesňovej komunikácii s použitím jednotného európskeho čísla tiesňového volania „112“ a čísel tiesňového volania určených národným číslovacím plánom poskytnúť identifikáciu volajúceho a pri SMS prijatých na jednotné európske číslo tiesňového volania „112“ poskytnúť identifikáciu jej odosielateľa
+      a) zobrazením telefónneho čísla,
+      b) zobrazením mena, priezviska a adresy trvalého pobytu alebo obchodného mena a sídla alebo miesta podnikania účastníka.
+    (9) Ak ide o volanie z mobilnej telefónnej siete, pri ktorom číslo volajúceho nie je k dispozícii, podnik poskytne zobrazenie medzinárodného označenia mobilného koncového zariadenia (IMEI); IMEI je jedinečné označenie mobilného koncového zariadenia slúžiace ako kontrolné technické opatrenie na označenie tovaru.
+    (10) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.
+    (11) Na účely poskytovania informácií účastníkom vo verejnom záujme na základe § 83 ods. 9 môže podnik po prijatí zodpovedajúcich technických a organizačných opatrení na ochranu súkromia a osobných údajov v nevyhnutnom rozsahu a na nevyhnutný čas spracúvať lokalizačné údaje účastníkov aj bez súhlasu dotknutého účastníka.
+[version 20260818] cited unit:
+  (10) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.
+[version 20260818] enclosing section:
+  § 111
+    (1) Prevádzkové údaje týkajúce sa účastníkov a užívateľov sa nesmú uchovávať a podnik je povinný ich po skončení prenosu správy bezodkladne zlikvidovať alebo anonymizovať okrem prípadov uvedených v tomto zákone. Uchovávanie údajov podľa § 112 ods. 2 nie je týmto dotknuté.
+    (2) Ak je to potrebné na fakturáciu služieb účastníkom a platieb za prepojenie sietí, podnik uchováva prevádzkové údaje až do uplynutia lehoty, počas ktorej možno faktúru právne napadnúť alebo uplatniť nárok na platbu. Podnik je povinný poskytnúť prevádzkové údaje v prípade sporu medzi podnikmi, alebo medzi podnikom a účastníkom, úradu alebo súdu. V prípade začatia reklamácie, alternatívneho riešenia sporu podľa § 126, mimosúdneho riešenia sporu podľa § 127 alebo súdneho konania, najmä sporov týkajúcich sa prepojenia sietí alebo fakturácie, musí podnik uchovávať prevádzkové údaje až do uplynutia lehoty, v ktorej je možné využiť všetky zákonné prostriedky, a to až do ich ukončenia. Rozsah uchovaných prevádzkových údajov sa musí obmedziť na nevyhnutnú mieru.
+    (3) Podnik je ďalej oprávnený spracúvať prevádzkové údaje a lokalizačné údaje v nevyhnutnom rozsahu aj bez súhlasu užívateľa na účely
+      a) prevádzky siete, služby alebo siete a služby,
+      b) vyúčtovania poskytnutej služby, fakturácie a preukázania nároku na úhradu za poskytnutú službu pri vymáhaní pohľadávok,
+      c) vybavovania otázok, sťažností a reklamácií užívateľov,
+      d) prevencie a odhaľovania bezpečnostných incidentov a protiprávnych konaní,
+      e) poskytovania súčinnosti oprávneným orgánom štátu podľa § 117,
+      f) predchádzania bezpečnostným hrozbám, ochrany užívateľov pred podvodnými volaniami a overovania čísel volajúceho,
+      g) vykonávania opatrení na ochranu bezpečnosti a integrity sietí a služieb a opatrení na zabránenie ukončenia alebo tranzitu volaní smerovaných do siete podniku z iných sietí, ak identifikácia čísla volajúceho odovzdaná v bode prepojenia je nesprávna.
+    (4) Poskytovateľ verejne dostupnej služby môže spracúvať prevádzkové údaje účastníka alebo užívateľa na účely marketingu služieb alebo na účely zabezpečenia služieb s pridanou hodnotou len s jeho predchádzajúcim súhlasom a len v rozsahu a počas doby potrebnej na marketing služieb a zabezpečenie služieb s pridanou hodnotou. Podnik je povinný informovať účastníka alebo užívateľa pred získaním jeho súhlasu o druhu prevádzkových údajov, účele spracúvania prevádzkových údajov a o čase spracúvania týchto údajov. Účastník alebo užívateľ môže kedykoľvek odvolať svoj súhlas, ktorý dal na spracúvanie prevádzkových údajov na účely marketingu alebo na zabezpečenie služieb s pridanou hodnotou.
+    (5) Ak účastník alebo užívateľ súhlasil so spracovaním lokalizačných údajov iných ako prevádzkových na poskytovanie služby s pridanou hodnotou, podnik je mu povinný umožniť, aby pri každom pripojení k sieti alebo pri každom prenose správy mohol jednoduchým spôsobom a bezplatne dočasne odmietnuť spracúvanie takých lokalizačných údajov.
+    (6) Spracúvanie lokalizačných údajov podľa § 109 ods. 3 a podľa odseku 5 sa obmedzí na osoby konajúce z poverenia podniku, ktorý poskytuje verejné siete alebo verejne dostupné služby, alebo na osoby tretej strany poskytujúcej službu s pridanou hodnotou a musí sa obmedziť na nevyhnutné účely poskytovania služby s pridanou hodnotou.
+    (7) Pri tiesňovej komunikácii s použitím jednotného európskeho čísla tiesňového volania „112“ a čísel tiesňového volania určených národným číslovacím plánom podnik môže získavať a spracovávať a je povinný bezplatne poskytovať koordinačnému stredisku integrovaného záchranného systému alebo operačnému stredisku tiesňového volania identifikáciu volajúceho alebo odosielateľa SMS, ich lokalizačné údaje a údaje, ktoré označujú geografickú polohu ich koncového zariadenia získané prostredníctvom funkcionality koncového zariadenia, ak ich má podnik k dispozícii, a to aj vtedy, ak volajúci alebo odosielateľ SMS využíva službu zamedzenie prezentácie identifikácie volajúceho alebo odosielateľa SMS alebo nedal súhlas na spracovanie lokalizačných údajov; ak dotknutým užívateľom je Slovenská informačná služba, podnik o poskytnutí takýchto údajov bezodkladne informuje Slovenskú informačnú službu. Koordinačné stredisko integrovaného záchranného systému a operačné stredisko tiesňového volania od okamihu, keď mu boli poskytnuté žiadané údaje, zodpovedá za škodu spôsobenú zneužitím poskytnutých informácií o osobných údajoch a lokalizačných údajoch.
+    (8) Podnik je povinný pri tiesňovej komunikácii s použitím jednotného európskeho čísla tiesňového volania „112“ a čísel tiesňového volania určených národným číslovacím plánom poskytnúť identifikáciu volajúceho a pri SMS prijatých na jednotné európske číslo tiesňového volania „112“ poskytnúť identifikáciu jej odosielateľa
+      a) zobrazením telefónneho čísla,
+      b) zobrazením mena, priezviska a adresy trvalého pobytu alebo obchodného mena a sídla alebo miesta podnikania účastníka.
+    (9) Ak ide o volanie z mobilnej telefónnej siete, pri ktorom číslo volajúceho nie je k dispozícii, podnik poskytne zobrazenie medzinárodného označenia mobilného koncového zariadenia (IMEI); IMEI je jedinečné označenie mobilného koncového zariadenia slúžiace ako kontrolné technické opatrenie na označenie tovaru.
+    (10) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.
+    (11) Na účely poskytovania informácií účastníkom vo verejnom záujme na základe § 83 ods. 10 môže podnik po prijatí zodpovedajúcich technických a organizačných opatrení na ochranu súkromia a osobných údajov v nevyhnutnom rozsahu a na nevyhnutný čas spracúvať lokalizačné údaje účastníkov aj bez súhlasu dotknutého účastníka.
+[current version of the act] provision still exists: True
+
+</cited_provisions>
+
+<other_enabling_clauses_in_cited_acts>
+## Act 452/2021 o elektronických komunikáciách (version(s): 20240701, 20260818)
+- [paragraf-4.odsek-3] 
+  (3) Ministerstvo dopravy ustanoví všeobecne záväzným právnym predpisom náležitosti žiadosti podľa odseku 2 písm. e) druhého a tretieho bodu, podrobnosti o podmienkach týkajúcich sa prístupu a používania verejnej regulovanej služby, vývoja a výroby zariadení pre prevádzku a používanie verejnej regulovanej služby a vývozu zariadení a programového vybavenia pre verejnú regulovanú službu mimo územia Európskej únie v súlade s osobitným predpisom.18)
+- [paragraf-7.odsek-1.pismeno-f] Zásady a princípy regulácie
+  f) zverejňuje všetky svoje rozhodnutia, všeobecne záväzné právne predpisy a informácie, ktoré prispejú k otvorenému a funkčne konkurenčnému trhu v zrozumiteľnej, ľahko dostupnej forme na svojom webovom sídle, a ak tak ustanovuje tento zákon, aj vo vestníku, pričom tieto údaje priebežne aktualizuje.
+- [paragraf-25.odsek-7] Prístup k informáciám na účely budovania vysokorýchlostných sietí
+  (7) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.64) Podrobnosti o rozsahu, štruktúre, forme a spôsobe poskytovania informácií podľa odseku 2 jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-31.odsek-4] Geografický prieskum pokrytia územia sieťami
+  (4) Podrobnosti týkajúce sa rozsahu, štruktúry, formy a spôsobu poskytovania informácií podľa odsekov 1 a 2 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-33.odsek-2] 
+  (2) Medzirezortná komisia sa podieľa na príprave návrhu národnej tabuľky frekvenčného spektra, ktorá obsahuje najmä frekvenčné pásma vymedzené pre jednotlivé rádiokomunikačné služby na civilné účely a vojenské účely. Národnú tabuľku frekvenčného spektra ustanoví vláda nariadením a ministerstvo dopravy ju zverejní na svojom webovom sídle.
+- [paragraf-33.odsek-3] 
+  (3) Úrad na základe národnej tabuľky frekvenčného spektra vydáva plán využívania frekvenčného spektra s prihliadnutím na potrebu európskej harmonizácie, stupeň technického rozvoja rádiových zariadení a poskytovania služieb v konkrétnom frekvenčnom pásme, dosiahnutie výhod pre koncových užívateľov a zabezpečenie obrany a bezpečnosti štátu. Plán využívania frekvenčného spektra ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-47.odsek-3] Úhrady za právo používať frekvencie alebo identifikačné znaky
+  (3) Úhradu za právo používať frekvenciu alebo identifikačný znak podľa odseku 2 písm. c) a d) úrad určuje podľa sadzobníka úhrad. Sadzobník úhrad za právo používať frekvenciu alebo identifikačný znak ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-7] Osobitná odborná spôsobilosť
+  (7) Podrobnosti o vybraných rádiových zariadeniach, o zriaďovaní skúšobnej komisie, o prílohách k žiadosti podľa odseku 3, o obsahu, rozsahu a priebehu skúšky a o osvedčeniach osobitnej odbornej spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-8] Osobitná odborná spôsobilosť
+  (8) Fyzická osoba, ktorá bude obsluhovať vybrané rádiové zariadenie na lodiach povinne vybavených zariadeniami globálneho námorného tiesňového a bezpečnostného systému (GMDSS), je povinná pred vykonaním skúšky absolvovať praktický výcvik v školiacom stredisku uznanom medzinárodnou námornou organizáciou. Fyzická osoba, ktorá bude obsluhovať vybrané rádiové zariadenie vybavené zariadeniami GMDSS na lodiach, ktoré nie sú povinne týmito zariadeniami vybavené, je povinná pred vykonaním skúšky absolvovať praktický výcvik v školiacom stredisku uznanom úradom. Podrobnosti o postupe a spôsobe uznávania školiaceho strediska podľa druhej vety a o požiadavkách, ktoré musí školiace stredisko spĺňať, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52.odsek-9] Osobitná odborná spôsobilosť
+  (9) Technické a prevádzkové podmienky amatérskej stanice ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-53.odsek-3] Budovanie a prevádzka bezdrôtových prístupových bodov s malým dosahom
+  (3) Podrobnosti týkajúce sa rozsahu infraštruktúry vhodnej pre umiestnenie bezdrôtových prístupových bodov s malým dosahom, technických a obchodných podmienok prístupu a spôsobu poskytnutia podmienok prístupu jednotnému informačnému miestu ustanoví všeobecne záväzný predpis, ktorý vydá úrad.
+- [paragraf-54.odsek-14] 
+  (14) Národný číslovací plán ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad. Národný číslovací plán a jeho zmeny úrad zverejňuje na svojom webovom sídle.
+- [paragraf-55.odsek-15] Individuálne povolenie na používanie čísel
+  (15) Držiteľ individuálneho povolenia na používanie čísel je povinný platiť za každé pridelené číslo opakovanú úhradu podľa sadzobníka úhrad. Výška opakovanej úhrady musí byť určená v súlade s cieľmi, zásadami a princípmi podľa § 1 a 7. Sadzobník úhrad za pridelené čísla ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-69.odsek-1] Povinnosť vedenia oddelenej evidencie v účtovníctve
+  (1) Úrad môže rozhodnutím podľa § 66 uložiť podniku s významným vplyvom povinnosť viesť v účtovníctve oddelene evidenciu každej špecifikovanej činnosti týkajúcej sa prístupu alebo prepojenia. Úrad môže v súlade s povinnosťou nediskriminácie vyžadovať od vertikálne integrovaného podniku, aby úradu prehľadným spôsobom predkladal štruktúru jeho veľkoobchodných cien, ako aj vnútropodnikových cien v záujme overenia a zabezpečenia povinnosti podľa § 68. Ak úrad podniku s významným vplyvom uloží povinnosť nediskriminácie podľa § 68 alebo z dôvodu, aby zabránil zvýhodňovaniu alebo znevýhodňovaniu niektorých služieb prerozdeľovaním nákladov a výnosov z iných služieb alebo medzi službami navzájom, môže určiť v rozhodnutí podľa § 66 štruktúru a metodiku vedenia oddelenej evidencie účtovníctva, pričom sa táto povinnosť môže vzťahovať aj na trhy, na ktorých podnik nebol určený za podnik s významným vplyvom.
+- [paragraf-82.odsek-5] 
+  (5) Podrobnosti o požiadavkách, ktoré má splniť podnik na to, aby sa pre koncových užívateľov so zdravotným postihnutím zabezpečil rovnocenný prístup k službám podľa odseku 4 a možnosť využitia výberu podnikov a služieb, ktoré sú dostupné väčšine koncových užívateľov, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-83.odsek-10] Transparentnosť a uverejňovanie informácií pre užívateľa
+  (10) Ak podnik poskytuje informácie podľa odsekov 8 a 9 formou služby SMS, poskytuje ich za úhradu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá úrad. Úhrada podľa predchádzajúcej vety zahŕňa cenu za jednu odoslanú SMS správu, ktorá je určená užívateľovi interpersonálnej komunikačnej služby na základe špecifikácie ministerstva vnútra a úhradu nákladov spojených s bezodkladným odoslaním informácie podľa odseku 9. Informácie podľa prvej vety poskytuje ministerstvo vnútra podniku v štandardizovanom formáte. Ak ministerstvo vnútra žiada o poskytnutie informácie podľa odsekov 8 a 9 na základe žiadosti iného orgánu štátnej správy, cenu za odoslané SMS hradí žiadajúci orgán štátnej správy.
+- [paragraf-84.odsek-10] Zmluva o poskytovaní služieb
+  (10) Podrobnosti o požiadavkách týkajúcich sa obsahu, formy a spôsobu zverejňovania a monitorovania informácií podľa osobitného predpisu94) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-84.odsek-13] Zmluva o poskytovaní služieb
+  (13) Podrobnosti o limitoch spotreby podľa odseku 12 ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-85.odsek-5] 
+  (5) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti o
+    a) kvalitatívnych ukazovateľoch služieb a požiadavkách na informovanie o rýchlostiach služby prístupu k internetu zverejňovaných podľa osobitného predpisu26) a spôsobe a forme zverejňovania týchto informácií,
+    b) špecifikácii kvalitatívnych ukazovateľov služieb a metóde merania zverejnených údajov,
+    c) opatreniach prijatých na zabezpečenie rovnakého prístupu koncovým používateľom so zdravotným postihnutím,
+    d) vonkajších faktoroch, od ktorých závisí kvalita služieb podľa odseku 3.
+- [paragraf-88.odsek-17] Prenositeľnosť čísla
+  (17) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) prenositeľnosti čísla,
+    b) zmluvy o prenesení čísla,
+    c) administratívneho postupu prenášania čísla,
+    d) informácií, ktoré musí podnik poskytnúť koncovému užívateľovi,
+    e) požiadaviek na prenesenie čísla a na realizáciu prenesenia čísla spôsobom umožňujúcim vzdialený prístup, ak koncový užívateľ nepožaduje inak a ak je to technicky uskutočniteľné,
+    f) informácií poskytovaných podľa odseku 10,
+    g) kompenzácie podľa odseku 14.
+- [paragraf-89.odsek-8] Zmena podniku poskytujúceho službu prístupu k internetu
+  (8) Všeobecne záväzný právny predpis, ktorý vydá úrad, ustanoví podrobnosti týkajúce sa
+    a) zmeny podniku poskytujúceho služby prístupu k internetu,
+    b) požiadaviek na postup prevádzkovateľov, ktorých prístupové siete alebo zariadenia používa odovzdávajúci alebo prijímajúci podnik, pri zmene podniku poskytujúceho službu prístupu k internetu, najmä na účely predídenia nedostupnosti služby, ktorou by sa oneskoril proces zmeny podniku poskytujúceho službu prístupu k internetu,
+    c) zmluvy o uskutočnení zmeny podniku poskytujúceho službu prístupu k internetu,
+    d) administratívneho postupu pri zmene podniku poskytujúceho službu prístupu k internetu ,
+    e) kompenzácie pri oneskorenej zmene podniku poskytujúceho službu prístupu k internetu alebo zmene vykonanej proti vôli účastníka, pri zneužití procesu zmeny a nedodržaní podmienok súvisiacich so zmenou podniku poskytujúceho službu prístupu k internetu.
+- [paragraf-94.odsek-1] 
+  (1) Podnik, ktorý poskytuje hlasovú komunikačnú službu, je povinný zabezpečiť v nevyhnutnom rozsahu prioritné spojenie pre orgány krízového riadenia110) a pre ostatných účastníkov zaradených do systému prioritného spojenia. Prioritným spojením sa na účely tohto zákona rozumie prioritné využívanie verejných služieb na riešenie mimoriadnej udalosti111) alebo krízovej situácie.108) Podrobnosti o prioritnom spojení ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra.
+- [paragraf-95.odsek-2] Prevádzkovanie koncových zariadení
+  (2) Podrobnosti o interoperabilite autorádií a koncových zariadení určených na príjem digitálneho televízneho signálu ustanoví vláda nariadením.
+- [paragraf-96.odsek-4] 
+  (4) Úrad ustanoví všeobecne záväzným právnym predpisom minimálnu rýchlosť prenosu dát v oboch smeroch, ktorú zabezpečia podniky poskytujúce službu primeraného širokopásmového prístupu k internetu podľa odseku 3. Pri ustanovení minimálnej rýchlosti prenosu dát úrad zohľadní minimálnu šírku pásma využívanú väčšinou spotrebiteľov na území Slovenskej republiky a správu orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely vymedzenia služby primeraného širokopásmového prístupu k internetu. Minimálnu rýchlosť prenosu úrad prehodnocuje na základe aktualizovanej správy orgánu európskych regulátorov o najlepších postupoch členských štátov zverejnenú na účely podpory vymedzenia služby primeraného širokopásmového prístupu k internetu.
+- [paragraf-102.odsek-3] Financovanie povinnosti poskytovať univerzálnu službu
+  (3) Ak je osobitný účet zriadený, podnik musí na požiadanie každoročne oznámiť úradu výšku svojich výnosov, ak ide o podnik účtujúci v sústave podvojného účtovníctva, alebo príjmov, ak ide o podnik účtujúci v sústave jednoduchého účtovníctva z poskytovania verejnej hlasovej služby a služby prístupu k internetu dosiahnutých na území Slovenskej republiky v príslušnom kalendárnom roku za každú z týchto služieb samostatne, a to aj za predchádzajúce kalendárne roky špecifikované úradom. Na tento účel môže úrad sám alebo prostredníctvom ním poverenej odborne spôsobilej a nezávislej osoby nahliadnuť do účtovných kníh a účtovných dokladov podniku, a ak podnik výšku výnosov alebo príjmov úradu neoznámi, úrad výšku výnosov alebo príjmov takéhoto podniku určí odhadom.
+- [paragraf-102.odsek-6] Financovanie povinnosti poskytovať univerzálnu službu
+  (6) Podrobnosti o úhrade čistých nákladov, o postupe pri posudzovaní neprimeraného zaťaženia a o zriadení a spravovaní osobitného účtu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-107.odsek-1] 
+  (1) Úrad vydá všeobecne záväzný právny predpis, ktorý ustanoví podrobnosti týkajúce sa primeraných technických a organizačných opatrení podľa § 103 ods. 3, kritérií posudzovania bezpečnostného incidentu podľa § 104 ods. 2, oznamovania bezpečnostných incidentov a zverejňovania informácií o bezpečnostných incidentoch podľa § 104 a výkonu bezpečnostného auditu podľa § 106.
+- [paragraf-111.odsek-10] 
+  (10) Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.
+- [paragraf-116.odsek-11] Nevyžiadaná komunikácia
+  (11) Úrad vydá všeobecne záväzný právny predpis, v ktorom ustanoví podrobnosti o
+    a) prevádzkových a technických parametroch zoznamu,
+    b) rozsahu informácií vedených v zozname,
+    c) spôsobe poskytnutia údajov zo zoznamu osobám podľa odseku 10, vrátane parametrov aplikačného rozhrania zoznamu umožňujúceho automatizované hromadné overovanie skupiny čísel,
+    d) notifikácii uvedenia telefónneho čísla v zozname,
+    e) spôsobe aktualizácie dátumu uvedenia telefónneho čísla v zozname podľa odseku 9,
+    f) výške, spôsobe výpočtu a platobných podmienkach úhrady podľa odseku 10,
+    g) iných skutočnostiach potrebných pre zabezpečenie funkčnosti zoznamu.
+- [paragraf-25.odsek-8] Prístup k informáciám na účely budovania vysokokapacitných sietí
+  (8) Jednotné informačné miesto musí spĺňať požiadavky týkajúce sa informačných technológií verejnej správy podľa osobitného predpisu.66a) Podrobnosti o štruktúre, forme a spôsobe poskytovania informácií týkajúcich sa transparentnosti fyzickej infraštruktúry podľa odseku 1 a plánovaných stavebných prác podľa osobitného predpisu66b) jednotnému informačnému miestu ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-52a.odsek-1] 
+  (1) Fyzická osoba, ktorá bude obsluhovať vybrané rádiové zariadenie vybavené zariadeniami GMDSS na lodiach, ktoré nie sú povinne týmito zariadeniami vybavené, je povinná pred vykonaním skúšky absolvovať praktický výcvik v školiacom stredisku uznanom úradom (ďalej len „školiace stredisko“). Podrobnosti o postupe a spôsobe uznávania školiaceho strediska podľa prvej vety, rozsah povinného technického vybavenia školiaceho strediska a náležitosti popisu priebehu plánu praktického výcviku (ďalej len „plán praktického výcviku“) ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-82.odsek-5] 
+  (5) Podrobnosti o požiadavkách, ktoré má splniť podnik na to, aby sa pre koncových užívateľov so zdravotným postihnutím zabezpečil rovnocenný prístup k službám podľa odseku 4 a možnosť využitia výberu podnikov a služieb, ktoré sú dostupné väčšine koncových užívateľov, ako aj o požiadavkách na prístupnosť služieb pre osoby so zdravotným postihnutím a kritériách neprimeranej záťaže podniku, ustanoví všeobecne záväzný právny predpis, ktorý vydá úrad.
+- [paragraf-83.odsek-11] Transparentnosť a uverejňovanie informácií pre užívateľa
+  (11) Ak podnik poskytuje informácie podľa odsekov 9 a 10 formou služby SMS, poskytuje ich za úhradu ustanovenú všeobecne záväzným právnym predpisom, ktorý vydá úrad. Úhrada podľa predchádzajúcej vety zahŕňa cenu za jednu odoslanú SMS správu, ktorá je určená užívateľovi interpersonálnej komunikačnej služby na základe špecifikácie ministerstva vnútra a úhradu nákladov spojených s bezodkladným odoslaním informácie podľa odseku 10. Informácie podľa prvej vety poskytuje ministerstvo vnútra podniku v štandardizovanom formáte. Ak ministerstvo vnútra žiada o poskytnutie informácie podľa odsekov 9 a 10 na základe žiadosti iného orgánu štátnej správy, cenu za odoslané SMS hradí žiadajúci orgán štátnej správy.
+- [paragraf-83a.odsek-1] Požiadavky na prístupnosť služieb pre osoby so zdravotným postihnutím
+  (1) Poskytovateľ verejne dostupnej služby je povinný poskytovať službu v súlade s požiadavkami na prístupnosť služieb pre osoby so zdravotným postihnutím ustanovenými všeobecne záväzným právnym predpisom, ktorý vydá úrad podľa § 82 ods. 5.
+- [paragraf-83a.odsek-5.pismeno-b] Požiadavky na prístupnosť služieb pre osoby so zdravotným postihnutím
+  b) neprimeranú záťaž pre poskytovateľa verejne dostupnej služby podľa kritérií posúdenia neprimeranej záťaže ustanovených všeobecne záväzným právnym predpisom, ktorý vydá úrad podľa § 82 ods. 5.
+
+</other_enabling_clauses_in_cited_acts>
+
+<regulation_text>
+§ 1
+    (1) Tiesňovou komunikáciou na účely tejto vyhlášky sa rozumie
+      a) tiesňové volanie na čísla tiesňového volania určené národným číslovacím plánom1) uskutočnené prostredníctvom verejne dostupnej interpersonálnej komunikačnej služby založenej na číslach,
+      b) tiesňové volanie z verejnej mobilnej siete, pri ktorom číslo volajúceho nie je k dispozícii,
+      c) SMS2) zaslaná na jednotné európske číslo tiesňového volania „112“,
+      d) tiesňové volanie koncového užívateľa, zákazníka cudzozemského poskytovateľa verejne dostupných mobilných interpersonálnych komunikačných služieb založených na číslach, prihláseného do siete podniku poskytujúceho verejnú mobilnú sieť na základe veľkoobchodnej zmluvy o prístupe k roamingu,
+      e) tiesňové volanie uskutočnené prostredníctvom verejne dostupnej interpersonálnej komunikačnej služby založenej na číslach poskytovanej prostredníctvom pevnej siete, ktorá nie je viazaná na konkrétny koncový bod pevnej siete, alebo prostredníctvom verejne dostupnej interpersonálnej komunikačnej služby založenej na číslach poskytovanej v pevnom umiestnení, ku ktorej možno pristupovať z ktoréhokoľvek miesta v oblasti pokrytia bez možnosti využívania služby počas presunu koncového zariadenia užívateľa.
+    (2) Identifikáciou volajúceho alebo identifikáciou odosielateľa SMS sa rozumie poskytnutie jeho telefónneho čísla,3) poskytnutie identifikácie účastníka podľa § 111 ods. 8 písm. b) zákona a identifikácia siete podniku, v ktorej tiesňová komunikácia vznikla, podľa § 2 ods. 5.
+  § 2
+    (1) Telefónne číslo volajúceho sa poskytuje v tvare podľa prílohy časti A. Pri tiesňovom volaní podľa § 1 ods. 1 písm. b) sa namiesto telefónneho čísla volajúceho poskytuje medzinárodné označenie mobilného koncového zariadenia (IMEI).4)
+    (2) Telefónne číslo volajúceho a IMEI sa na rozhraní medzi podnikom a koordinačným strediskom integrovaného záchranného systému alebo operačným strediskom tiesňového volania (ďalej len „stredisko“) prenášajú signalizačným protokolom SIP takto:
+      a) telefónne číslo volajúceho v záhlaví P-Asserted-Identity a v záhlaví From signalizačnej správy INVITE vo forme SIP URI,
+      b) IMEI v záhlaví From signalizačnej správy INVITE vo forme SIP URI.
+    (3) Identifikačné údaje účastníka podľa § 111 ods. 8 písm. b) zákona sa poskytujú prostredníctvom protokolu Simple Object Access Protocol (SOAP) prostredníctvom webovej služby Web Services Description Language (WSDL) zverejnenej na webovom sídle ministerstva do 15 sekúnd od vyžiadania strediskom.
+    (4) Pri tiesňovom volaní podľa § 1 ods. 1 písm. b) a d) a pri volaní eCall8) sa identifikačné údaje účastníka podľa § 111 ods. 8 písm. b) zákona neposkytujú.
+    (5) Na identifikáciu siete, v ktorej tiesňové volanie vzniklo, sa používa sieťové smerovacie číslo v tvare podľa osobitného predpisu.9)
+    (6) Na prenos sieťového smerovacieho čísla podľa odseku 5 sa využíva identifikátor Request-URI v počiatočnom riadku signalizačnej správy INVITE signalizačného protokolu SIP.
+    (7) Na identifikáciu odosielateľa SMS podľa § 1 ods. 1 písm. c) odoslanej z registrovaného koncového zariadenia prostredníctvom protokolu Short Message Peer-to-Peer Protocol (SMPP verzia 3.4) sa obdobne použijú odseky 1 a 3 a ako identifikácia jej odosielateľa sa vždy použije jeho telefónne číslo.
+  § 3
+    (1) Pri tiesňovom volaní z pevnej siete minimálnym rozsahom lokalizačných údajov je adresa umiestnenia koncového bodu siete určená v zmluve o poskytovaní služieb.
+    (2) Ak sa tiesňové volanie uskutočňuje z pevnej siete podľa § 1 ods. 1 písm. e), poskytne sa o tom informácia spolu s lokalizačnými údajmi podľa odseku 1, ak ich má podnik k dispozícii.
+    (3) Údaje podľa odsekov 1 a 2 sa poskytujú prostredníctvom protokolu SOAP prostredníctvom webovej služby WSDL.
+  § 4
+    (1) Pri tiesňovom volaní z mobilnej siete minimálnym rozsahom lokalizačných údajov sú
+      a) identifikátor sektora základňovej stanice (označenie bunky) siete, v ktorej tiesňové volanie vzniklo,
+      b) údaje potrebné na geografické znázornenie identifikovaného sektora základňovej stanice (označenie bunky) na mapovom podklade.
+    (2) Identifikátor sektora základňovej stanice podľa odseku 1 písm. a) sa poskytuje v tvare podľa prílohy časti B.
+    (3) Údaj podľa odseku 1 písm. a) sa poskytuje v záhlaví P-Access-Network-Info signalizačnej správy INVITE signalizačného protokolu SIP.
+    (4) Údaje podľa odseku 1 písm. b) sa poskytujú z protokolu Mobile Location Protocol (MLP verzia 3.2) alebo Mobile Location Protocol (MLP verzia 3.5) na základe telefónneho čísla volajúceho alebo medzinárodného označenia mobilného účastníka (IMSI),12) pri tiesňovom volaní podľa § 1 ods. 1 písm. b) na základe čísla bunky.
+    (5) Ak lokalizačný údaj podľa odseku 1 nemožno pri poskytovaní siete a služby počas trvania tiesňového volania získať alebo ide o tiesňové volanie podľa § 1 ods. 1 písm. e), namiesto údaja podľa odseku 1 písm. a) sa v poli označenie bunky poskytuje reťazec v tvare sieťové smerovacie číslo a dohodnutý číselný reťazec; údaje podľa odseku 1 písm. b) sa neposkytujú.
+    (6) Pri odoslaní SMS podľa § 1 ods. 1 písm. c) účastníkom minimálnym rozsahom lokalizačných údajov sú údaje podľa odseku 1 písm. b).
+    (7) Pri tiesňovom volaní z verejnej mobilnej siete štvrtej generácie alebo piatej generácie a pri tiesňovej komunikácii prostredníctvom architektúry tiesňovej komunikácie založenej na internetovom protokole (NG112)12a) sa poskytuje aj lokalizačný údaj, ak ho zaslalo koncové zariadenie. Tento údaj sa prenáša signalizačným protokolom SIP tak, že záhlavie Geolocation12b) obsahuje odkaz URI na lokalizačný objekt PIDF-LO,12c) ktorý je vložený do tela signalizačnej správy INVITE.
+  § 5
+    (1) Lokalizačné údaje podľa § 4 ods. 1 písm. a) sa poskytujú v okamihu zostavenia tiesňovej komunikácie. Lokalizačné údaje podľa § 4 ods. 1 písm. b) sa poskytujú do 15 sekúnd od okamihu zostavenia tiesňovej komunikácie a ich vyžiadania strediskom.
+    (2) Lokalizačné údaje podľa § 4 ods. 1 písm. b) sa poskytujú aj na základe ich opätovného vyžiadania strediskom, ak možno lokalizačné údaje v čase opätovného vyžiadania zistiť, najviac však do 48 hodín od uskutočnenia tiesňovej komunikácie. Pri opätovnom vyžiadaní sa lokalizačné údaje poskytujú do 30 sekúnd od ich opätovného vyžiadania.
+    (3) Údaje, ktoré označujú polohu koncového zariadenia účastníka, získané prostredníctvom funkcionality koncového zariadenia, sa prenášajú sieťou podniku do strediska, a to bez zmien, bezodkladne po ich prijatí sieťou podniku z koncového zariadenia. Údajmi podľa prvej vety sú
+      a) údaje rozšírenej mobilnej lokalizácie (AML) prenášané prostredníctvom SMS,12d)
+      b) záhlavie Geolocation a MIME a lokalizačný objekt vo formáte PIDF-LO podľa § 4 ods. 7.
+  § 6
+    (1) Pri zostavovaní tiesňového volania sa používa formát telefónneho čísla volaného ustanovený v prílohe časti C.
+    (2) Tiesňové volania sa zo siete podniku, ktorý nie je poskytovateľom verejnej mobilnej siete, smerujú priamo alebo nepriamo do siete poskytovateľa verejnej mobilnej siete. Údaje podľa tejto vyhlášky týkajúce sa volaní, ktoré vznikli v sieti iného podniku, sa pri prenose tiesňového volania vlastnou sieťou podniku prenášajú bez zmien.
+    (3) Smerovanie tiesňových volaní v mobilnej sieti na príslušné stredisko sa zabezpečuje na základe lokalizačných údajov v čase zostavovania tiesňového volania a na základe signalizácie koncového zariadenia podľa prílohy časti D. Tiesňové volanie podľa § 1 ods. 1 písm. e) sa smeruje na stredisko určené ministerstvom.
+    (4) Údaje podľa tejto vyhlášky sa prenášajú od podniku poskytujúceho verejne dostupnú interpersonálnu komunikačnú službu založenú na číslach, v ktorého sieti tiesňová komunikácia vznikla. Podnik zabezpečuje odovzdanie údajov do strediska v rozsahu, v akom ich získal zo svojej siete, od iného podniku alebo z koncového zariadenia podľa tejto vyhlášky.
+  § 6a
+  Prechodné ustanovenie k úpravám účinným od 15. decembra 2026
+    Do 31. marca 2027 možno pri tiesňovej komunikácii na čísla tiesňového volania 112, 150, 155 a 158 vrátane volania eCall postupovať podľa tejto vyhlášky v znení účinnom do 14. decembra 2026; to neplatí pre tiesňové volanie, ktoré sa podľa prílohy časti D v znení účinnom od 15. decembra 2026 smeruje na číslo tiesňového volania 153.
+  § 7
+    Táto vyhláška nadobúda účinnosť 1. septembra 2024.
+v z. Patrik Krauspe v. r.
+  Príloha k vyhláške č. 224/2024 Z. z.
+      Tvar telefónneho čísla volajúceho a medzinárodné označenie mobilného koncového zariadenia
+        1. Tvar telefónneho čísla volajúceho pri tiesňovom volaní podľa § 1 ods. 1 písm. a) a e)
+        Signalizačný protokol SIP – v záhlaví P-Asserted-Identity a v záhlaví From signalizačnej správy INVITE vo forme SIP URI v medzinárodnom formáte:
+        SIP: kód krajiny (CC = +421) + národný cieľový kód (NDC) + účastnícke číslo (SN)
+        2. Tvar telefónneho čísla volajúceho pri tiesňovom volaní podľa § 1 ods. 1 písm. d)
+        Signalizačný protokol SIP – v záhlaví P-Asserted-Identity a v záhlaví From signalizačnej správy INVITE vo forme SIP URI v medzinárodnom formáte:
+        SIP: kód krajiny (CC) podľa čísla prideleného v domovskej sieti volajúceho + národný cieľový kód (NDC) + účastnícke číslo (SN)
+        3. Medzinárodné označenie mobilného koncového zariadenia pri tiesňovom volaní podľa § 1 ods. 1 písm. b)
+        Signalizačný protokol SIP – v záhlaví From signalizačnej správy INVITE vo forme SIP URI:
+        SIP: +421IMEI
+        Číslice IMEI sa prenášajú ako 15-miestne binárne kódované dekadické číslice v poradí pridelený kód typu (TAC), sériové číslo (SNR), rezervná číslica (SD).
+      Tvar identifikátora sektora základňovej stanice
+        1. Mobilné siete druhej generácie
+          Ako identifikátor sektora základňovej stanice sa používa Cell Global Identification (CGI),13) ktorý sa skladá z týchto častí:
+            a) Mobilný kód krajiny (MCC) identifikuje krajinu, v ktorej sa nachádza verejná pozemná mobilná sieť (PLMN). Mobilný kód krajiny pridelený Slovenskej republike je 231.
+            b) Kód mobilnej siete (MNC) je kód identifikujúci verejnú pozemnú mobilnú sieť (PLMN) v danej krajine. V Slovenskej republike je kód mobilnej siete dvojmiestny.
+            c) Kód lokalizačnej oblasti (LAC) je kód pevnej dĺžky (2 oktety) identifikujúci lokalizačnú oblasť v rámci verejnej pozemnej mobilnej siete (PLMN). Na vyjadrenie úplného rozsahu hodnôt uvedeného parametra v dekadickom formáte je potrebných 5 dekadických číslic.
+            d) Identita bunky (CI) je kód pevnej dĺžky (2 oktety) identifikujúci bunku v rámci lokalizačnej oblasti. Identita bunky musí byť jedinečná v rámci lokalizačnej oblasti. Na vyjadrenie úplného rozsahu hodnôt uvedeného parametra v dekadickom formáte je potrebných 5 dekadických číslic.
+          Dĺžka CGI je 15 dekadických číslic. Ak ide o prenos CGI podľa § 4 ods. 3, jeho hodnoty sa prenášajú v dekadickom formáte alebo v hexadecimálnom formáte.14)
+        2. Mobilné siete štvrtej generácie a mobilné siete piatej generácie v nesamostatnej prevádzke
+          Ako identifikátor sektora základňovej stanice sa používa E-UTRAN Cell Global Identification (ECGI),15) ktorý je vytvorený spojením
+            a) identifikátora verejnej pozemnej mobilnej siete (PLMN-Id) tvoreného mobilným kódom krajiny (MCC) a kódom mobilnej siete (MNC) a
+            b) identity bunky E-UTRAN (ECI), ktorá má pevnú dĺžku 28 bitov.
+          Pri prenose ECGI podľa § 4 ods. 3 sa v parametri utran-cell-id-3gpp záhlavia P-Access-Network-Info prenáša mobilný kód krajiny (MCC) a kód mobilnej siete (MNC) v dekadickom formáte a kód oblasti sledovania (TAC) a identita bunky E-UTRAN (ECI) v hexadecimálnom formáte.14)
+        3. Mobilné siete piatej generácie v samostatnej prevádzke
+          Ako identifikátor sektora základňovej stanice sa používa NR Cell Global Identity (NCGI),16) ktorý je vytvorený spojením identifikátora verejnej pozemnej mobilnej siete (PLMN-Id) a identity bunky NR (NCI), ktorá má pevnú dĺžku 36 bitov. Pri prenose NCGI podľa § 4 ods. 3 sa v parametri utran-cell-id-3gpp záhlavia P-Access-Network-Info prenáša mobilný kód krajiny (MCC) a kód mobilnej siete (MNC) v dekadickom formáte a kód oblasti sledovania (TAC) a identita bunky NR (NCI) v hexadecimálnom formáte.14)
+        Formát telefónneho čísla volaného
+          1. Volania na čísla tiesňových volaní 112, 155 a 153
+          Signalizačný protokol SIP – v identifikátore Request-URI v počiatočnom riadku signalizačnej správy INVITE v medzinárodnom formáte:
+          SIP: kód krajiny (CC = +421) + národný cieľový kód (NDC) + číslo tiesňového volania + sieťové smerovacie číslo (NRN)
+          2. Volania na čísla tiesňových volaní 150 a 158
+          Signalizačný protokol SIP – v identifikátore Request-URI v počiatočnom riadku signalizačnej správy INVITE v medzinárodnom formáte:
+          SIP: kód krajiny (CC = +421) + národný cieľový kód (NDC) + číslo tiesňového volania + číslo atrakčného obvodu v tvare XY podľa zoznamu určeného ministerstvom a zverejneného na webovom sídle ministerstva + sieťové smerovacie číslo (NRN)
+          Pravidlá smerovania tiesňových volaní na základe signalizácie koncového zariadenia mobilnej siete
+            1. Mobilné siete druhej generácie
+              Na základe obsahu oktetu 3 informačného elementu Service Category generovaného koncovým zariadením mobilnej siete v rámci protokolu CC (Call Control)17) sa tiesňové volania smerujú takto:
+            | Oktet 3 informačného elementu Service Category – Emergency Service Category Value |
+            | Hodnota bitov | Smerovanie |
+            | Bit 1 (Police) = 1, ostatné bity = 0 | +421+NDC+158+číslo atrakčného obvodu+NRN |
+            | Bit 2 (Ambulance) = 1, ostatné bity = 0 | +421+NDC+155+NRN |
+            | Bit 3 (Fire Brigade) = 1, ostatné bity = 0 | +421+NDC+150+číslo atrakčného obvodu+NRN |
+            | Bit 4 (Marine Guard) = 1, ostatné bity = 0 | +421+NDC+112+NRN |
+            | Bit 5 (Mountain Rescue) = 1, ostatné bity = 0 | +421+NDC+153+NRN |
+            | Bit 6 (Manually Initiated eCall) = 1, ostatné bity = 0 | +421+NDC+11202+NRN |
+            | Bit 7 (Automatically Initiated eCall) = 1, ostatné bity = 0 | +421+NDC+11201+NRN |
+            | Bit 8 (Spare) = 1, ostatné bity = 0 | +421+NDC+112+NRN |
+            | Všetky bity nastavené na hodnotu 0 | +421+NDC+112+NRN |
+            | Dva a viac bitov nastavených na hodnotu 1, vrátane situácie, keď sú naraz nastavené bity 6 aj 7 na hodnotu 1 | +421+NDC+112+NRN |
+            2. Mobilné siete štvrtej generácie a piatej generácie
+              Na základe obsahu Request-URI prenášaného v počiatočnom riadku signalizačnej správy INVITE signalizačného protokolu SIP generovaného koncovým zariadením mobilnej siete18) sa tiesňové volania smerujú takto:
+            | Request-URI obsahujúci identitu tiesňovej služby |
+            | Jednotný názov zdroja (URN) | Smerovanie |
+            | urn:service:sos | +421+NDC+112+NRN |
+            | urn:service:sos.fire | +421+NDC+150+číslo atrakčného obvodu+NRN |
+            | urn:service:sos.ambulance | +421+NDC+155+NRN |
+            | urn:service:sos.police | +421+NDC+158+číslo atrakčného obvodu+NRN |
+            | urn:service:sos.mountain | +421+NDC+153+NRN |
+            | urn:service:sos.ecall.automatic | +421+NDC+11201+NRN |
+            | urn:service:sos.ecall.manual | +421+NDC+11202+NRN |
+            | urn:service:sos.* (* znamená akýkoľvek iný reťazec vrátane marine) | +421+NDC+112+NRN |
+POZNÁMKY POD ČIAROU
+  1) § 18 ods. 6 vyhlášky Úradu pre reguláciu elektronických komunikácií a poštových služieb č. 286/2022 Z. z. o národnom číslovacom pláne.
+  2) ETSI TS 123 040 (3GPP TS 23.040): Technical realization of the Short Message Service (SMS).
+  3) ITU-T Recommendation E.164: The international public telecommunication numbering plan.
+  4) ETSI TS 123 003 (3GPP TS 23.003): Numbering, addressing and identification, kapitola 6.2.1.
+  8) Čl. 3 ods. 2 nariadenia Európskeho parlamentu a Rady (EÚ) 2015/758 z 29. apríla 2015 o požiadavkách typového schválenia pri zavádzaní palubného systému eCall využívajúceho službu tiesňovej linky 112 a o zmene smernice 2007/46/ES (Ú. v. EÚ L 123, 19. 5. 2015) v platnom znení.
+  9) § 15 vyhlášky č. 286/2022 Z. z.
+  12) ETSI TS 123 003 (3GPP TS 23.003): Numbering, addressing and identification, kapitola 2.2.
+  12a) ETSI TS 103 479: Emergency Communications (EMTEL); Core elements for network independent access to emergency services.
+  12b) IETF RFC 6442: Location Conveyance for the Session Initiation Protocol.
+  12c) IETF RFC 4119: A Presence-based GEOPRIV Location Object Format, IETF RFC 5491: GEOPRIV Presence Information Data Format Location Object (PIDF-LO) Usage Clarification, Considerations, and Recommendations.
+  12d) ETSI TS 103 625: Emergency Communications (EMTEL); Transporting Handset Location to PSAPs for Emergency Communications – Advanced Mobile Location.
+  13) ETSI TS 123 003 (3GPP TS 23.003): Numbering, addressing and identification, kapitola 4.3.1.
+  14) ETSI TS 124 229 (3GPP TS 24.229): IP multimedia call control protocol based on Session Initiation Protocol (SIP) and Session Description Protocol (SDP); Stage 3, kapitola 7.2A.4.3.
+  15) ETSI TS 123 003 (3GPP TS 23.003): Numbering, addressing and identification, kapitola 19.6.
+  16) ETSI TS 123 003 (3GPP TS 23.003): Numbering, addressing and identification, kapitola 19.6A.
+  17) ETSI TS 124 008 (3GPP TS 24.008): Mobile radio interface Layer 3 specification; Core network protocols; Stage 3, kapitola 10.5.4.33.
+  18) ETSI TS 124 229 (3GPP TS 24.229): IP multimedia call control protocol based on Session Initiation Protocol (SIP) and Session Description Protocol (SDP); Stage 3, kapitola 5.1.6.8, IETF RFC 5031: A Uniform Resource Name (URN) for Emergency and Other Well-Known Services.
+</regulation_text>
+
+<candidate_findings>
+### Finding 0
+{
+ "provision": "§ 5 ods. 2",
+ "regulation_quote": "Lokalizačné údaje podľa § 4 ods. 1 písm. b) sa poskytujú aj na základe ich opätovného vyžiadania strediskom, ak možno lokalizačné údaje v čase opätovného vyžiadania zistiť, najviac však do 48 hodín od uskutočnenia tiesňovej komunikácie.",
+ "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+ "closest_delegation": "§ 111 ods. 10 of act 452/2021",
+ "delegation_quote": "Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.",
+ "uncited_basis_that_would_cover_it": "A power in act 452/2021 or in the act on the integrated rescue system to locate a caller after the emergency communication has ended; § 117 (assistance to authorised state bodies) was not supplied.",
+ "explanation": "§ 111 ods. 7 requires location data to be provided 'pri tiesňovej komunikácii', overriding the user's lack of consent for that purpose. The decree lets the centre have the handset's position determined again, as it is at the time of the new request, for up to 48 hours afterwards. That goes past details of the statutory duty into a further processing of location data without consent, which affects privacy (Art. 16, 19 and 22 of the Constitution) and needs a basis in a statute (Art. 13).",
+ "practical_consequence": "Operators must locate a person's phone up to two days after an emergency call, with no stated condition that the emergency still continues; the data subject could object that the processing has no statutory basis.",
+ "harm_potential": "medium",
+ "confidence": "medium"
+}
+
+### Finding 1
+{
+ "provision": "§ 6 ods. 1 a 3 a prílohy časti C a D (formát volaného čísla a smerovanie tiesňových volaní)",
+ "regulation_quote": "Smerovanie tiesňových volaní v mobilnej sieti na príslušné stredisko sa zabezpečuje na základe lokalizačných údajov v čase zostavovania tiesňového volania a na základe signalizácie koncového zariadenia podľa prílohy časti D. Tiesňové volanie podľa § 1 ods. 1 písm. e) sa smeruje na stredisko určené ministerstvom.",
+ "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+ "closest_delegation": "§ 111 ods. 10 of act 452/2021",
+ "delegation_quote": "Podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov podľa odseku 7 ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo vnútra po dohode s ministerstvom dopravy.",
+ "uncited_basis_that_would_cover_it": "A provision of act 452/2021 on routing of emergency communications or the national numbering plan (§ 54 ods. 14, issued by the regulator, not the ministry); no such delegation to the ministry appears among the clauses supplied.",
+ "explanation": "The delegation covers details of providing caller identification and location data. How operators format the dialled number and route emergency calls between service centres is a separate duty of network operators, which the clause does not mention, even though routing uses location data.",
+ "practical_consequence": "An operator could argue that the routing obligations are not binding on it because the ministry had no power to set them; in practice the rules are technical and likely followed.",
+ "harm_potential": "low",
+ "confidence": "low"
+}
+</candidate_findings>
+
+Return one verdict per finding, using its index.
