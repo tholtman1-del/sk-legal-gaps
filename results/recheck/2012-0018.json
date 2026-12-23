@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "The consolidated text jumps from § 6 to § 9; §§ 7 and 8 are not in the supplied text (presumably deleted by an amendment) and could not be reviewed. Annexes 1, 2 and 6 (ear tag, forms, register template) are only placeholders. § 19 of Act 39/2007 is supplied only as ods. 8, so it cannot be checked whether the Act itself provides for the content of the central register in § 6, in particular the 'rodné číslo' of natural-person holders and the data of statutory body members; if it does not, § 6 písm. c) and d) should be checked against personal data protection requirements. Regulation (EC) No 21/2004 and, for today's law, Regulation (EU) 2016/429 and its implementing acts were not supplied, so consistency of the deadlines and identification methods with directly applicable EU law could not be assessed.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R031"
+ }
+}

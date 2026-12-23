@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 2 (primerané náklady spojené s pohrebom, k § 449 ods. 2), as amended by 11/2025",
+   "regulation_quote": "Primerané náklady spojené s pohrebom sa určia podľa všeobecného predpisu o sociálnom poistení upravujúceho náhradu nákladov pri pracovných úrazoch a chorobách z povolania.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 449 ods. 2 of act 40/1964 (not an enabling clause); Art. 120 ods. 1 of the Constitution",
+   "delegation_quote": "Pri usmrtení sa uhradzujú aj primerané náklady spojené s pohrebom, pokiaľ neboli uhradené pohrebným poskytnutým podľa predpisov o nemocenskom poistení.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 449 ods. 2 gives a private-law claim to 'primerané náklady' and contains no reference to an implementing regulation, unlike §§ 434 ods. 1, 517 ods. 2, 53b, 53c and 687 ods. 2. The open standard is for the courts. By tying it to the rules of social insurance for work accidents, which the footnote places in § 101 ods. 2 až 5 of Act 461/2003, the regulation can narrow what a tort victim's survivors may recover from any wrongdoer, including by whatever limits those rules contain. Art. 120 ods. 1 allows a government regulation to implement a statute but not to restrict a claim the statute grants. Defence: a government regulation needs no specific delegation and may make an indeterminate statutory term concrete consistently with another statute.",
+   "practical_consequence": "A claimant for funeral costs could ask the court to disregard § 2 and assess reasonableness under § 449 ods. 2 alone (Art. 144 ods. 1), or the court could refer it to the Constitutional Court. Liable persons and insurers would rely on the regulation.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§ 101 of Act 461/2003 was not supplied, so it cannot be checked whether it limits amounts and how far § 2 therefore narrows the claim. The supplied Civil Code excerpts do not show whether another general clause delegates implementation of § 449. Not flagged but worth a look: §§ 7 and 8 allocate costs, which goes beyond the 'pojem' of minor repairs delegated by § 687 ods. 2 (arguably covered by Art. 120 ods. 1), and § 3a ods. 1 omits the words 'za odplatu' that limit § 53b ods. 1 of the Civil Code. The regulation is scheduled to end with the repeal of Act 40/1964 by 260/2026.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R031"
+ }
+}
