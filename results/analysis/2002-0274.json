@@ -1,0 +1,37 @@
+{
+ "_meta": {"mode": "session", "batch": "A155"},
+ "regulation_summary": "Decree 274/2002 Z. z. of the Ministry of Transport, Posts and Telecommunications on licences of domestic air carriers and permits for foreign air carriers: types of air transport, aircraft categories, licence applications, licence duration, proof of financial capability, duties of licence holders and applications for foreign carrier permits.",
+ "basis_assessment": [
+  {
+   "citation": "§ 37 ods. 12 zákona č. 143/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Transport, Posts and Telecommunications)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on types of air transport activity, categorisation of aircraft, granting of licences, particulars of the application and the manner of proving capability.",
+   "notes": "Valid delegation covering §§ 2 to 5 and 7 of the decree. It does not mention licence duration, renewal criteria or post-grant duties."
+  },
+  {
+   "citation": "§ 39 ods. 7 zákona č. 143/1998 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "ministerstvo (Ministry of Transport, Posts and Telecommunications)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on the granting of permits to foreign air carriers.",
+   "notes": "Valid delegation for § 9 of the decree. The rest of § 39 was not supplied."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 6 ods. 1 a 2",
+   "regulation_quote": "Licencia sa prvýkrát udeľuje na jeden rok.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 37 ods. 12 zákona č. 143/1998 Z. z.",
+   "delegation_quote": "Podrobnosti o druhoch leteckej dopravnej činnosti, kategorizácii lietadiel, udeľovaní licencií, náležitostiach žiadosti o ich vydanie, spôsobe preukazovania spôsobilosti ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "§ 37 of the Act lists the conditions for a licence and leaves the period to the individual decision (ods. 8 písm. d): \"obdobie, na ktoré sa licencia udeľuje\"). It sets no time limit. The decree fixes every first licence at one year, caps renewal at five years and makes renewal depend on further substantive criteria that are not in the Act (\"ak letecký dopravca trvalo dosahuje štandardnú úroveň v kvalite prepravy cestujúcich a nákladu, v oblasti bezpečnosti letovej prevádzky ... prihliada na záujmy používateľov leteckej dopravy\"). \"Details on the granting of licences\" can cover procedure and form, but it is doubtful that it covers a binding limit on the duration of a business authorisation and new, open-ended conditions for keeping it (Art. 13 and Art. 35 of the Constitution).",
+   "practical_consequence": "A carrier given only a one-year licence, or refused renewal on the quality or user-interest criteria, could challenge the decision in the administrative courts, which could refer § 6 under Art. 144(2). In practice the effect is now limited: for carriers covered by Regulation (EC) No 1008/2008, directly applicable EU law governs the validity of operating licences and takes precedence.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only § 37 and the delegating sentences of the other sections of Act 143/1998 (version 20020201) were supplied. The text of §§ 12, 38, 39 and 41 was not available, so it could not be checked whether the Act regulates licence duration, lapse or revocation elsewhere, or the conditions for foreign carrier permits in § 9. Possible further issues not reported for lack of certainty: the 15-day duty to report all changes under §§ 5 and 7 (§ 8 ods. 2, broader than § 37 ods. 10 of the Act), the annual filing of financial statements (§ 7 ods. 5), the use of aircraft not listed in the operator certificate (§ 8 ods. 1, possibly covered by the uncited § 12 ods. 5) and the duties in § 8 ods. 3 and 4. The relationship with later EU law was assessed from general knowledge only."
+}

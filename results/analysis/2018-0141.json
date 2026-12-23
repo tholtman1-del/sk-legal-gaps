@@ -1,0 +1,16 @@
+{
+ "_meta": {"mode": "session", "batch": "A155"},
+ "regulation_summary": "Decree 141/2018 Z. z. of the Ministry of Transport and Construction on state professional supervision and professional supervision by technical services over vehicle operation: inspector's identity card (issue, withdrawal, records, form), written authorisation of invited persons, receipt for documents taken over, inspection protocol, supplement, minutes of discussion and inspection record, with a transitional rule for old cards.",
+ "basis_assessment": [
+  {
+   "citation": "§ 136 ods. 3 písm. k) zákona č. 106/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy (Ministry of Transport)",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Details on state professional supervision and professional supervision of technical services: inspector cards and their issue, withdrawal and records, return on death and reporting of loss; authorisation of invited persons; receipt for documents; inspection protocol, supplement, minutes and record (§ 143).",
+   "notes": "Valid enumerated delegation, supplemented by the specific sentences of § 143 ods. 1, 2, 9, 13 to 15 on particulars and specimens. All sections of the decree correspond to an enumerated item."
+  }
+ ],
+ "findings": [],
+ "limitations": "The text of §§ 142, 145 and most of § 143 of Act 106/2018 was not supplied, so it could not be checked whether the five-year validity of the inspector card (§ 1 ods. 4) and the grounds for withdrawing it (§ 1 ods. 5) mirror the Act's training periods and conditions, or how § 143 applies to technical services; these were treated as details of issuing and withdrawing cards. Annexes 1 to 8 (specimens) are not reproduced."
+}
