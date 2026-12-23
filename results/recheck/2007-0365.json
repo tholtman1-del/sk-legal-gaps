@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R035"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 4 ods. 7",
+   "regulation_quote": "Osvedčenie o šľachtení nových odrôd rastlín alebo osvedčenie o udržiavacom šľachtení odrôd rastlín sa zruší, ak držiteľ ... a) o jeho zrušenie sám písomne požiada, b) už nemá zodpovedajúce technické vybavenie, c) šľachtenie nových odrôd rastlín alebo udržiavacie šľachtenie odrôd rastlín nevykonáva ako podnikanie alebo d) už nie je podnikateľom.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 10 písm. b) of Act 597/2006",
+   "delegation_quote": "Všeobecne záväzný právny predpis, ktorý vydá ministerstvo, ustanoví podrobnosti o ... b) vydávaní osvedčení o šľachtení nových odrôd pestovaných rastlín a osvedčení o udržiavacom šľachtení odrôd pestovaných rastlín",
+   "uncited_basis_that_would_cover_it": "None found in the supplied material.",
+   "explanation": "The delegation is for details of issuing the certificates. The decree sets grounds on which an issued certificate is cancelled, which is a matter of withdrawing an entitlement and not a detail of issuing it. The grounds in points b) to d) are compulsory. Only § 10 of the Act was supplied, so it is possible that another section of the Act already states the same grounds, in which case the decree only repeats them.",
+   "practical_consequence": "A breeder or maintenance breeder can lose the certificate on grounds that appear only in a ministry decree.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "NOT READ: 33 rows of the species list in annex 4, which the prompt marks \"TABUĽKA SKRÁTENÁ\", and the model forms in annexes 1, 2, 3 and 5 to 9, which are only \"Prevziať prílohu\" placeholders. Act 597/2006 was supplied only as § 10 and repeal points of § 11, and government regulation 50/2007 cited in footnotes was not supplied. It therefore cannot be verified whether the Act itself lays down the conditions for issuing and cancelling breeding certificates (education and technical equipment in § 4 ods. 1, 2 and 4, grounds in § 4 ods. 7)."
+}
