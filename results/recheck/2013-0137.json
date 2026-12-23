@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "NOT READ: the model certificate in the annex is not in the prompt (only its heading), so its contents could not be checked. The technical standards referred to in footnote 1 were not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R054"
+ }
+}
