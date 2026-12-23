@@ -1,0 +1,81 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The current § 10 no longer contains the rule the finding mainly attacked, the free installation of type A meters at every replaced or new low-voltage meter and installation on request. Current ods. 1 keeps only high and very high voltage offtake points and ods. 2 points with generation, and ods. 2 now sends a low-voltage replacement by an intelligent metering system to the special regulation, which respects the Ministry's competence under § 95 ods. 1 písm. h) of act 251/2012. What remains is settlement metering, not a roll-out of intelligent metering systems to categories of end customers: interval data with remote reading at large and generating sites is a condition of connection and distribution (§ 40 ods. 4 písm. c) and e) of act 250/2012), of deviation settlement (písm. k) and l)) and of the collection of metered data (písm. y)). The words 'podľa § 95 ods. 1 písm. h)' only point to the meter's characteristics and do not make the installation condition a Ministry matter.",
+   "revised_gap_type": "WRONG_ISSUER",
+   "revised_practical_consequence": "No practical consequence is likely for the current wording. The broader low-voltage rule of the 2023 text matters only for past installations and costs under that text, where the point stays arguable.",
+   "human_checks": [
+    "Confirm which amendment removed the low-voltage roll-out from § 10 and whether any dispute or price decision still rests on the 2023 wording.",
+    "Compare § 10 with the Ministry's decree on intelligent metering systems and with § 40 and § 42 of act 251/2012 (not supplied) for overlap or conflict on who must have interval metering."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "CONFIRMED",
+   "strongest_defence": "§ 40 ods. 4 písm. c) of act 250/2012 lets the Office set the conditions of connection, which can include when a connection ends; § 57 ods. 3 písm. k) and § 59 ods. 3 treat 'zrušenie pripojenia' as contract content; the decree builds in safeguards (36 months' notice, reasons, objections, negotiation, a decision of the regulator). A competence of the Office to decide might also rest on a provision of act 250/2012 or act 251/2012 that was not supplied. None of this gives an express power: conditions of connection do not by themselves authorise a state body to decide to end an existing connection against the user's will, and no supplied clause, including § 95 ods. 2 písm. n) of act 251/2012, does so.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "A user facing cancellation could challenge the Office's decision before the administrative court as lacking statutory competence (Art. 2(2) of the Constitution); the court could refer the provision to the Constitutional Court under Art. 144(2). The decree is not automatically void and applies until then.",
+   "human_checks": [
+    "Check the whole of acts 250/2012 and 251/2012 (in particular the Office's competences and the dispute-resolution provisions, and the duties of system operators regarding connection) for a power to permit cancellation of a connection.",
+    "Check whether the Office has ever decided under § 5 ods. 4 or 5 and on what competence it relied.",
+    "Confirm that § 5 ods. 4 and 5 are unchanged in the current version."
+   ]
+  },
+  {
+   "finding_index": 2,
+   "verdict": "WEAKENED",
+   "strongest_defence": "In the current wording the specification is that of the operator concerned, applies 'ak zákon neustanovuje inak', and communication under it presupposes an access or framework distribution contract, so its binding force on users can be explained by contract. It is a technical data-exchange standard rather than a source of rights and duties; Annex 2 fixes its principles and content; users may comment before changes. § 40 ods. 4 písm. m) and y) of act 250/2012 cover data provision and collection, and the Office may regulate that technical detail is set by operators, as with operating rules. The remaining difficulty is that the decree itself declares the specification binding and the exclusive form of communication without approval by the Office.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "Limited. A market participant harmed by a unilateral change could dispute its binding force, most likely as a contract question; a referral or loss of effect is unlikely. The joint-drafting and unanimity rules quoted by the first reviewer appear to have been replaced in the current text.",
+   "human_checks": [
+    "Read the current § 7 ods. 7 to 9 and Annex 2 in full, including who draws up and changes the specification and whether the Office approves it.",
+    "Check whether operating rules approved by the Office incorporate the specification.",
+    "Check § 41 ods. 9 to 11 (specification of the short-term market operator) in the current version and § 37 of act 251/2012."
+   ]
+  },
+  {
+   "finding_index": 3,
+   "verdict": "REBUTTED",
+   "strongest_defence": "The current § 26 ods. 1 and 5 no longer make unpaid debts to the old supplier a bar to switching or a ground for refusing verification: verification may be refused only because the supply contract has not ended by the date of the technical switch. That is a procedural condition of the switching process within § 40 ods. 4 písm. u) of act 250/2012. The extension by § 32 ods. 1 therefore carries no debt ground either.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "None for the current wording. The debt bar in the 2023 text could matter only for switches refused while it was in force, for example in a damages or complaint case.",
+   "human_checks": [
+    "Find the amendment that removed the debt ground and the date from which it applied, including transitional rules.",
+    "Check that no other current provision, including operating rules or Annex 1, lets a supplier's claim block a switch."
+   ]
+  },
+  {
+   "finding_index": 4,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Payment security is an ordinary, objective condition of access to and distribution in the system, so § 40 ods. 4 písm. a) and e) of act 250/2012 can carry it, and the contract content delegation (písm. ab)) and § 19 ods. 7 of act 251/2012 (scope of commercial terms) support it. Písm. z) specifically concerns balance responsible parties but need not exclude security under the general access and distribution conditions, which apply to users of the distribution system. The obligation is then imposed on the basis of a statute within its limits. The weak points are the depth of the regime (credit groups, high percentages, mandatory termination) and § 52 ods. 6 and 7, which have the Office decide objections to a private operator's rating without an express competence in the supplied clauses.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "A user of a regional distribution system required to give security, or losing its contract, could contest it before the Office or a civil court, with a possible referral. The current wording limits the regime to regional distribution systems and uses different percentages from those the first reviewer quoted (for example 30 % to 90 % for groups A to D and higher for group E). Loss of the security rules in full is unlikely; the objection procedure before the Office is the more exposed part.",
+   "human_checks": [
+    "Read the current § 52 to § 54 in full, including the rate for group N and whether households with their own access contract are covered.",
+    "Check act 250/2012 and act 251/2012 for a competence of the Office to decide the objections in § 52 ods. 6 and 7.",
+    "Check how earlier market rules and court or Office practice treated security demanded from distribution system users."
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "Príloha č. 1, úvodná časť ods. 6 (obchodné podmienky rámcovej distribučnej zmluvy)",
+   "regulation_quote": "ak tento dodávateľ elektriny je s dlžníkom prepojenou osobou podľa § 3 písm. a) druhý bod zákona o energetike, môže prevádzkovateľ distribučnej sústavy podľa § 7 ods. 7 alebo ods. 8 podmieniť nadobudnutie účinnosti zmluvy zaplatením týchto dlhov zo strany žiadateľa alebo dlžníka",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 40 ods. 4 písm. a) a e) zákona č. 250/2012 Z. z.",
+   "delegation_quote": "pravidlá trhu, a to podmienky a) prístupu do sústavy a siete ... e) distribúcie elektriny a plynu",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The clause lets a distribution system operator withhold the effect of a framework distribution contract, and so a supplier's access for its customers, until debts are paid, including debts of another legal person linked to the applicant. Conditions of access can reasonably cover the applicant's own security and payment terms, but making access depend on paying a third party's debt shifts that debt to a person who does not owe it, and no supplied clause mentions this. § 95 ods. 2 písm. k) of act 251/2012 reaches only the scope of commercial terms. The internal reference to '§ 7 ods. 7 alebo ods. 8' does not point to any matching rule in the decree, which suggests a drafting error.",
+   "practical_consequence": "A supplier refused an effective contract because of a linked company's debt could complain to the Office or sue for access, and a court could refer the clause under Art. 144(2). If it lost effect, the operator would still have the security rules of § 52 to § 54 and ordinary debt recovery.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The current wording (version of 1 July 2026) was supplied only for the challenged units. Whether Annex 1 ods. 6 and the other provisions outside those units still read as published cannot be confirmed; the new finding rests on the published text. The current § 7 ods. 8 was not reproduced, although current ods. 9 refers to it as a change procedure, and the current § 53 ods. 1 is cut off at letter f). Acts 250/2012 and 251/2012 were supplied only in part: the Office's decision-making competences, § 17b and § 40 of act 251/2012 and act 309/2009 are missing. This leaves two further points unsettled that are not raised as findings: whether § 8 ods. 7 may treat a non-household customer as not vulnerable until the market operator releases consumption data, and whether § 56 (purchase of producers' electricity by the supplier of last resort) rests on act 309/2009 or only on the wording on the activity of that supplier in § 40 ods. 4 písm. aa).",
+ "_meta": {
+  "mode": "session",
+  "batch": "R006"
+ }
+}
