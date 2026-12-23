@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R025"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 4 ods. 5 písm. e) (as worded by amendment 34/2020)",
+   "regulation_quote": "Nad povrchom zeme možno v zastavanom území obce takéto rozvody a vedenia umiestniť, ak ... e) s tým súhlasí obec, o ktorej zastavané územie ide, ak 1. umiestnenie rozvodov a vedení pod povrch zeme je technicky nemožné ... alebo 2. ide o predĺženie existujúcich nadzemných rozvodov a vedení.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 143 (ods. 1) písm. d) zákona č. 50/1976 Zb.",
+   "delegation_quote": "Podrobnosti o ... všeobecných technických požiadavkách na výstavbu a všeobecných technických požiadavkách na stavby užívané osobami s obmedzenou schopnosťou pohybu a orientácie",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers details of technical requirements for construction. The underground-siting rule and its technical exceptions fall within that. Point (e) goes further: even where laying underground is technically impossible or disproportionate, or the line is a mere extension, an above-ground line is allowed only if the municipality consents. This gives the municipality a discretionary veto with no criteria or procedure, which is a competence rule and not a technical requirement. The defence is that the municipality already takes part in siting proceedings and that the consent only widens an exception to a technical rule.",
+   "practical_consequence": "A network operator refused a siting decision for lack of municipal consent could challenge the refusal in the administrative courts, which could refer the provision to the Constitutional Court (Art. 144(2)) or leave the consent condition unapplied. The effect is limited to overhead utility lines in built-up areas.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Act 50/1976 was repealed by 200/2022 and, per the automatic checks, 25/2025 keeps the decree in force until 2027-03-31; that transitional clause was not supplied. Sections of the building act on siting and on technical requirements (e.g. §§ 37, 47, 48, 140a, 140b) and the sectoral acts on energy and electronic communications networks, asbestos removal and technical standards were not supplied, so the municipal consent in § 4(5)(e), the health authority consent in § 42(2) and the binding effect given to STN standards cannot be tested against them."
+}

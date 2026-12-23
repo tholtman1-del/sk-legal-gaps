@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R025"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 8 ods. 5 and prílohy č. 21 a 22",
+   "regulation_quote": "Základné požiadavky na zmyslové, chemické a fyzikálne vlastnosti vinárskych produktov podliehajúcich certifikácii (§ 26 ods. 2 zákona) sú uvedené v prílohách č. 21 a 22.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 42 ods. 1 zákona č. 313/2009 Z. z. (podrobnosti o postupe certifikácie podľa § 26)",
+   "delegation_quote": "Ministerstvo všeobecne záväzným právnym predpisom ustanoví podrobnosti o ... g) postupe certifikácie podľa § 26",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The only cited power touching certification concerns details of the certification procedure. Annexes 21 and 22 lay down substantive product standards (minimum alcohol, maximum volatile acidity and sugar, minimum sugar-free extract, sensory features, separate values for Tokaj wines) that decide whether a wine can be certified. No enabling clause for such standards appears among those supplied. The defence is that § 26(2) of the Act, to which § 8(5) refers, may itself call for these requirements, or that the assessment criteria are part of the procedure and reflect the protected wines' specifications.",
+   "practical_consequence": "A producer refused certification (and so unable to market wine as a protected-origin wine) because a value in annex 21 or 22 is not met could challenge the refusal in the administrative courts and argue that the standard lacks a basis; the court could refer it under Art. 144(2). If upheld, certification would have to rest on the Act, EU law and the product specifications.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "§§ 7, 9, 11 and 26 of Act 313/2009 were not supplied. In particular it cannot be seen whether § 26(2) itself authorises the decree to set sensory, chemical and physical requirements for certified wines, or what § 9(1)(g) covers (the notification forms and deadlines in § 5). Annexes 3-20 and 23-25 are only referenced as attachments and were not reviewed; product specifications for protected wines and Regulation (EU) 1308/2013 were not supplied."
+}

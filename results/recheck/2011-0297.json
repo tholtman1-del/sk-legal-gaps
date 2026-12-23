@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "R025"
+ },
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 11 ods. 4",
+   "regulation_quote": "Ak sa spoluvlastníci dohodnú na zmene hraníc dielca rozdelením (§ 39 ods. 7 a 8 zákona) alebo na zrušení spoluvlastníctva a vzájomnom vyporiadaní, súčasťou písomnej dohody je a) výmera a plošné vymedzenie častí ... vrátane spôsobu ich vyznačenia v teréne, b) rozdelenie úloh vyplývajúcich z plánu hospodárskych opatrení, c) rozdelenie realizovaných hospodárskych opatrení ..., d) dohoda o uchovávaní evidencie vedenej do vyporiadania spoluvlastníctva.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 66 písm. f) zákona č. 326/2005 Z. z.",
+   "delegation_quote": "zásadách vedenia a zabezpečenia evidencie pri zmene vlastníka",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation covers how forest management records are kept and secured when the owner changes. Point (d), and arguably (c), concern records. Points (a) and (b) prescribe mandatory content of a private agreement between co-owners (area and delimitation of the parts, marking in the terrain, division of tasks under the management plan), which is not record-keeping and affects how co-ownership is settled (§ 141 Civil Code). The defence is that these data are needed to open separate records (§ 11(5)) and that § 39(7)-(8) of the Act, not supplied, may already require them.",
+   "practical_consequence": "Co-owners, or a court or cadastral authority assessing a settlement agreement lacking these items, could be told the decree's content requirements are not met. A court could leave the decree requirement unapplied or refer it under Art. 144(2); the validity of the agreement under the Civil Code should not depend on a decree.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Sections 22, 23, 24, 36, 39 and 44 of Act 326/2005 were not supplied, only § 66. It therefore cannot be settled (a) whether § 39(7)-(8) itself prescribes the content of the co-owners' agreement listed in § 11(4); (b) whether the Act already states the rule in § 2(4) that certain timber does not count against the volume prescribed for felling (if not, it looks more like harvest regulation under § 66 písm. e) than record-keeping under písm. f)); (c) whether the district office assessment in § 3(3)(b)(2) and the exclusively electronic form in § 1(5) have support in the Act. Annexes 1-8 and 10 are only referenced as attachments and were not reviewed."
+}
