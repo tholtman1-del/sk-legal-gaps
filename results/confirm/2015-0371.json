@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C002"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 105 ods. 3 písm. v) zákona č. 79/2015, ktorý vyhláška uvádza, splnomocňuje aj na „podrobnosti o postupe pri ustanovovaní oprávnených osôb“ a o „podmienkach výkonu posudkovej činnosti“. § 53 ods. 1 výslovne nadväzuje na § 102 ods. 1 písm. b), ods. 2, ods. 4 písm. c) až e) a ods. 7 zákona a § 53 ods. 5 na § 100 ods. 3 zákona; text § 100 a § 102 nie je dodaný, takže dvojročná čakacia doba môže len opakovať zákonné pravidlo. Ak v nich takéto pravidlo nie je, obrana je slabá, lebo podrobnosti o postupe neumožňujú ustanoviť novú prekážku prístupu k činnosti.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Open question. If § 100 or § 102 of the act contains no two-year bar, an applicant refused admission to the examination could challenge the refusal before the administrative courts; if the act contains it, there is no gap. No automatic nullity.",
+   "human_checks": [
+    "Read § 100 and § 102 of act 79/2015 (all versions since 2016-01-01) for a waiting period after change or cancellation of the expert-assessor certificate.",
+    "Check whether later amendments changed or removed § 53 ods. 1 of decree 371/2015 or added a statutory basis."
+   ]
+  }
+ ]
+}

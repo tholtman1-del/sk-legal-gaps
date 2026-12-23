@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "mode": "session",
+  "batch": "C002"
+ },
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 33 písm. b) zákona č. 382/2004 splnomocňuje ustanoviť „rozsah, formu a termín výkonu odbornej skúšky“ a „podrobnosti o ďalších podmienkach potrebných na zápis“. Pravidlo o tom, kedy po troch neúspechoch možno skúšku znova vykonať, možno obhajovať ako úpravu termínu a opakovania skúšky, ktorá je podmienkou zápisu; trvalé vylúčenie nezavádza a po troch rokoch sa predchádzajúce pokusy nezohľadňujú. Zákon okrem splnomocnenia a dvoch odkazov nie je dodaný, takže sa nedá vylúčiť, že opakovanie skúšky upravuje sám. Slabina obrany: trojročná prekážka je hmotné obmedzenie prístupu k povolaniu (čl. 35 ods. 2 ústavy), nie iba termín.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An applicant refused admission to the examination within the three years could argue that the decree goes beyond § 33 písm. b); the outcome depends on whether a court reads 'termín' and 'ďalšie podmienky' as covering retake limits, and on whether the act itself addresses repeat attempts. No automatic nullity.",
+   "human_checks": [
+    "Read act 382/2004, in particular §§ 5, 6 and the provisions on the odborná skúška, for any rule on repeat attempts or waiting periods.",
+    "Check whether decree 228/2018 § 5 ods. 13 still applies after later amendments and the change of the act governing experts, interpreters and translators."
+   ]
+  }
+ ]
+}
