@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 1 (náležitosti a vzor potvrdenia o poistení zodpovednosti) a príloha č. 1",
+   "regulation_quote": "Potvrdenie o povinnom zmluvnom poistení zodpovednosti za škodu spôsobenú prevádzkou motorového vozidla (ďalej len „poistenie zodpovednosti“) obsahuje tieto náležitosti:",
+   "gap_type": "BASIS_LATER_REPEALED",
+   "closest_delegation": "§ 11 ods. 1 zákona č. 381/2001 Z. z. (cited by amending decree 569/2004); § 16 ods. 4 covers only the border-insurance certificate",
+   "delegation_quote": "Poisťovateľ je povinný po uzavretí poistnej zmluvy vydať poistníkovi bez zbytočného odkladu zelenú kartu.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "In the current version § 11 ods. 1 contains no delegation: the insurer's duty is now to issue a green card, and the separate national certificate of insurance is not mentioned. The only remaining delegation in the supplied enabling clauses, § 16 ods. 4, concerns 'náležitosti potvrdenia o hraničnom poistení' (and now addresses the National Bank of Slovakia). Nothing supplied still authorises prescribing the content and form of the ordinary insurance certificate, yet the decree is marked as in force.",
+   "practical_consequence": "§ 1 appears to be obsolete text: insurers issue green cards under the Act, so the risk is confusion about which document must be issued or carried rather than any enforceable burden. It should be repealed or formally replaced by the National Bank of Slovakia.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Read the whole prompt. The two annexed specimen forms are download references only and were not supplied. The wording of § 11 ods. 1 as in force in 2001 and 2004, and any transitional provision of the act that removed the insurance certificate (other than § 28b ods. 2), were not supplied, so the point at which the basis for § 1 disappeared cannot be dated. § 16 ods. 4 was judged on the published-text note and the current version. § 2 falls within 'náležitosti potvrdenia o hraničnom poistení'.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R050"
+ }
+}

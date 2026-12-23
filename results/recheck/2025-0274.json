@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole supplied prompt. The annex with the calculation formulas is a download reference only and was not supplied. Act 271/2025 other than § 9 and § 2 písm. a) was not supplied, so it cannot be settled whether the publication date and the period of validity in § 5 ods. 2 ('s platnosťou od 1. januára nasledujúceho roka'), or the choice of the three assessed areas in § 3, follow the Act; a human should compare § 5 ods. 2 with the Act's rules on when the list of priority districts takes effect.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R050"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole supplied prompt. The annex, which contains the entire method for determining the rent, is only a download reference and was not supplied, so its content (including whether it stays within determining the amount of rent under § 22 ods. 9) could not be assessed. The operative sections §§ 1 to 3 are within the delegation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R050"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Read the whole supplied prompt, annexes included. The two boundary maps are download references only and were not supplied, so parcel lists could not be checked against them. The repeal of points 24 and 26 of the regional office decree č. 1/2004 is stated only in footnote 2; any statutory provision producing that effect was not supplied. The declaration, third protection level and boundaries fall within § 21 ods. 1 and 4.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R050"
+ }
+}
