@@ -1,0 +1,9 @@
+{
+ "verdicts": [],
+ "new_findings": [],
+ "limitations": "Government regulation issuing the list of diseases under § 3 ods. 8 of Act 577/2004 (now § 3 ods. 10: 'Zoznam chorôb vydáva vláda Slovenskej republiky nariadením'), which remains an enabling clause, so the issuer and form are right. The automatic check notes that § 3 ods. 8 no longer reads as enabling in the 2026 version; ods. 10 (cited by amendment 247/2018) does. § 3 ods. 9 of the current Act lets the list make health services fully, partly or not reimbursed, and the content of annex 2 (coverage by disease, dental and orthodontic services, IVF limits by age and number of cycles, exclusions) falls within that. Annex 1, the actual list of diseases, is only a download link, so I could not check it against the quotas in § 3 ods. 9 (at least one third of listed diseases fully reimbursed, at most one sixth not reimbursed). Part of the annex 2 dental table was cut in the prompt ('27 rows omitted'). The Catalogue of health services and the special-law lists it refers to are not supplied. No provision was shown to exceed the delegation.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R024"
+ }
+}
