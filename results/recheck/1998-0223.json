@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "Príloha č. 2, časť I, bod 4.14.3",
+   "regulation_quote": "regulovať prírastok bytov, ten povoliť výnimočne pre trvalo bývajúcich obyvateľov s cieľom zlepšiť ich bytovú situáciu a zvýšiť architektonickú úroveň existujúcich budov",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 29 ods. 2 zákona č. 50/1976 Zb. v spojení s § 29 ods. 1",
+   "delegation_quote": "Záväzné sú základné zásady usporiadania územia a limity jeho využitia, ktoré sú určené v regulatívoch funkčného a priestorového usporiadania územia",
+   "uncited_basis_that_would_cover_it": "A provision of the nature and landscape protection act restricting construction in national parks could support a spatial ban, though not necessarily the distinction by residence; it is not supplied.",
+   "explanation": "The delegation covers spatial principles and limits on the use of territory. This regulative makes the permitting of new flats in tourist centres inside four national parks depend on who the applicant is: only as an exception, and only for permanent residents. That is a restriction tied to personal status, which limits the property rights of other owners (Art. 13 and 20 of the Constitution) without a statutory ground among the cited provisions.",
+   "practical_consequence": "A building or planning authority can refuse to permit a new flat in, for example, a tourist centre in the Tatra or Low Tatras national park solely because the owner is not a permanent resident there.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The annex was read to the end; the other regulatives (including the national-park construction and bed-capacity limits in 4.13 and 4.14.1 to 4.14.2, and the rule on small hydro plants in 4.15) were treated as land-use limits or planning directions within § 29 ods. 1 of Act 50/1976. The map in príloha č. 1, the nature-protection statutes and § 108 of Act 50/1976 are not supplied. The repeal of regulation 270/1996 in § 3 is by the same issuer. Whether the binding part still applies after Act 200/2022 rests on the triage note; § 40 of that Act is not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R022"
+ }
+}

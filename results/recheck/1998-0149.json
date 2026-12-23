@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "Príloha č. 2, časť I, bod 1.9 (druhá časť vety)",
+   "regulation_quote": "poskytovať pri majetkovom prevode určitého jestvujúceho vojenského objektu po dohode s Ministerstvom obrany Slovenskej republiky rovnocennú náhradu",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 29 ods. 2 zákona č. 50/1976 Zb. v spojení s § 29 ods. 1",
+   "delegation_quote": "Záväzné sú základné zásady usporiadania územia a limity jeho využitia, ktoré sú určené v regulatívoch funkčného a priestorového usporiadania územia",
+   "uncited_basis_that_would_cover_it": "A provision of the law on management of state property or on defence requiring replacement for transferred military property could cover it; none is supplied.",
+   "explanation": "The Government may declare as binding only principles of spatial arrangement and limits of land use. A rule that an equivalent replacement must be provided, in agreement with the Ministry of Defence, whenever an existing military object is transferred is a property-law consideration for a transfer, not a spatial regulative.",
+   "practical_consequence": "A municipality, region or investor acquiring a military object in the Trenčín region can be required by the Ministry of Defence to supply an equivalent replacement as a condition of the transfer or of planning consent, although no statute cited in the regulation imposes that duty.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The rest of the annex (planning regulatives and the list of public-benefit constructions) was read to the end and treated as covered by § 29 ods. 1 and 2 of Act 50/1976; § 108 of that Act, repeated in the closing sentence, is not supplied. The map in príloha č. 1 is not supplied. Statutes on military property and defence that might ground the compensation rule in point 1.9 are not supplied. Whether the binding part still applies after Act 200/2022 rests on the triage note; § 40 of that Act is not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R022"
+ }
+}

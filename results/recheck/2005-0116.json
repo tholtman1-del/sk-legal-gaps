@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 74 ods. 4, third sentence",
+   "regulation_quote": "Informácie o množstvách a subtypoch antigénov alebo povolených očkovacích látok skladovaných v národnej banke na antigény a očkovacie látky sa považujú za dôverné informácie a nesmú sa zverejňovať.",
+   "gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "closest_delegation": "§ 3 ods. 2 zákona č. 488/2002 Z. z.; § 2 ods. 2 zákona č. 19/2002 Z. z.",
+   "delegation_quote": "Aproximačným nariadením nemožno upravovať medze základných práv a slobôd,3) štátny rozpočet a ďalšie veci, ktoré podľa Ústavy Slovenskej republiky upravujú alebo majú upraviť zákony.",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The regulation itself declares a category of information held by public bodies confidential and forbids its publication. That limits the right to information, which under Art. 26(4) of the Constitution may be restricted only by statute, and § 2 ods. 2 of Act 19/2002 expressly bars an approximation regulation from setting limits of fundamental rights. The veterinary delegation in § 3 ods. 2 of Act 488/2002 covers the scope and manner of giving veterinary information to Member State authorities and the Commission ('úpravu rozsahu a spôsobu poskytovania informácií ... orgánom členských štátov ... a Európskej komisii'), not withholding it from the public. The likely source is Directive 2003/85/EC, but a directive duty of secrecy still needs a statutory footing.",
+   "practical_consequence": "A person refused this information under the free-access-to-information act could challenge the refusal in an administrative court, which could disapply nothing on its own but could refer the provision to the Constitutional Court (Art. 144(2)) or find that no statute supports the refusal. The provision is not void automatically.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "Only the cited provisions and enabling clauses of Acts 19/2002 and 488/2002 were supplied. The substantive disease-control provisions of Act 488/2002 (e.g. § 16, § 17) could not be read, so it cannot be settled whether the statute itself authorises the restrictions on persons in § 5 ods. 1 písm. c) and the ban on gatherings of people in § 22 ods. 1 písm. c) (freedom of movement and assembly), or the culling of animals and its property consequences; these were not flagged. Act 211/2000 (free access to information) and the classified-information legislation were not supplied. Whether an approximation regulation could still rest on the Europe Agreement formula of § 2 ods. 1 of Act 19/2002 after accession on 1 May 2004 was not examined; Art. 120(1) with § 3 ods. 2 of Act 488/2002 was taken to carry the veterinary content.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R021"
+ }
+}
