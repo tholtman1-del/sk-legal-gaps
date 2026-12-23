@@ -3,9 +3,9 @@
 **Machine-generated candidates for expert review. None of these is a legal conclusion.** See `docs/LEGAL_BACKGROUND.md` for the legal test and `DISCLOSURE.md` before sharing.
 
 * Regulations screened by lint: 6042; with at least one lint flag (score > 0): 340
-* Regulations analysed by the model: 1363
-* Candidate findings: 403 (CONFIRMED: 83, REBUTTED: 37, WEAKENED: 282, unverified: 1)
-* Shown below: 364; withheld for private disclosure (high harm potential): 2
+* Regulations analysed by the model: 1389
+* Candidate findings: 429 (CONFIRMED: 90, REBUTTED: 37, WEAKENED: 302)
+* Shown below: 390; withheld for private disclosure (high harm potential): 2
 
 ## By area
 
@@ -21,7 +21,7 @@ Primary area per regulation; a regulation may carry several tags (see `sklegal/a
 | Zdravotníctvo (health) | 658 | 15 | 234 | 46 |
 | Pôdohospodárstvo a potraviny (agriculture and food) | 749 | 114 | 154 | 35 |
 | Energetika a sieťové odvetvia (energy and networks) | 309 | 0 | 94 | 43 |
-| Doprava (transport) | 394 | 10 | 46 | 11 |
+| Doprava (transport) | 394 | 10 | 72 | 37 |
 | Životné prostredie (environment) | 477 | 23 | 178 | 57 |
 | Stavebníctvo a regionálny rozvoj (construction and regional development) | 93 | 1 | 26 | 5 |
 | Školstvo a veda (education and research) | 274 | 9 | 44 | 19 |
@@ -4627,7 +4627,159 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 
 ### Doprava (transport)
 
-#### 206. 133/2018 Z. z.: § 7 ods. 7 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 206. 22/2001 Z. z.: § 4 (in particular ods. 1-3, 6 and 7) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú podrobnosti o zaradení vodných ciest a ich jednotlivých úsekov do príslušných tried podľa klasifikácie európskych vodných ciest*  
+Areas: transport, environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2001/22/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: high · Harm potential: medium · **Verifier: CONFIRMED**
+
+> Na vodných cestách klasifikačných tried IV a Va možno zriaďovať lanové dráhy, oznamovacie vedenia a produktovody umiestnené najmenej 10 m nad najvyššou plavebnou hladinou ... Do dna sledovanej vodnej cesty možno vložiť káblové vedenia iba v ryhe chránenej záhadzkou ... Umiestnenie potrubia a káblového vedenia musí byť označené.
+
+**Closest delegation:** § 3 ods. 3 zákona č. 338/2000 Z. z.: „Podrobnosti o zaradení vodných ciest a ich jednotlivých úsekov do príslušných tried podľa klasifikácie európskych vodných ciest, ako aj určenie, ktoré vodné cesty sa sledujú“
+
+**Analysis:** The delegation concerns only assigning waterways to classes and deciding which are monitored. Minimum heights of cableways, communication, power and product lines, the ban on overhead routes above locks and weirs, and the depth, stone cover and marking of cables and pipelines in the riverbed are construction and siting conditions binding owners and builders of those installations; they are neither classification nor designation. Bridge clearance and fairway width under bridges (ods. 4-5) could arguably be read as parameters of a class (the annex lists a minimum height under bridges), the other paragraphs cannot. None of the other supplied delegations of Act 338/2000 covers them: § 22 ods. 7 concerns rules for safe operation of vessels, not the placement of installations.
+
+**Practical consequence:** The conditions in § 4 ods. 1-3, 6 and 7 are open to challenge under Art. 123 and Art. 13(1)(a) of the Constitution, for example by a builder in administrative review of a refusal or permit condition, with a referral under Art. 144(2). They are not void until the Constitutional Court finds non-conformity. Ods. 4-5 are defensible as class parameters and should not be counted.
+
+**Strongest defence (verifier):** The European classification of waterways, which § 3 ods. 3 of Act 338/2000 tells the ministry to apply, is defined partly by clearance parameters (the annex lists 'Najmenšia výška pod mostom'), so bridge clearance and fairway width (§ 4 ods. 4-5) can be read as class parameters, and line heights as measures preserving the class. That reading does not reach ods. 1-3, 6 and 7: siting of cableways, power and communication lines and product pipelines, the ban on overhead routes above locks and weirs, and trench depth, stone cover and marking in the riverbed are construction conditions for third parties' installations, neither classification nor designation of monitored waterways. No other enabling clause listed for the 2001 version covers them: § 22 ods. 7 concerns safety rules for operating vessels. § 4 of the Act as supplied (version 2026) regulates activity on the waterway by consent of the Transport Authority and contains no delegation.
+
+**Human checks before publication:**
+- [ ] Check the original 2001 wording of § 4 of Act 338/2000 and of the building legislation for a delegation on technical requirements for crossings of waterways, and who could issue under it.
+- [ ] Check whether an international instrument (AGN, ECMT classification) published in the Collection of Laws prescribes these clearances for lines and riverbed installations.
+- [ ] Confirm the decree has not been amended or replaced in the parts concerned.
+
+#### 207. 423/2021 Z. z.: § 14 ods. 2 (CONTRA_LEGEM, material)
+
+*Vyhláška Ministerstva dopravy a výstavby Slovenskej republiky, ktorou sa ustanovujú podrobnosti o kvalifikačných predpokladoch člena posádky plavidla vykonávajúceho plavbu na vnútrozemskej vodnej ceste, ktorá nie je prepojená so splavnou sieťou vodných ciest iného členského štátu a o kvalifikačných predpokladoch vodcu malého plavidla*  
+Areas: transport, environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2021/423/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: high · Harm potential: low · **Verifier: CONFIRMED**
+
+> Na základe písomnej žiadosti je od vykonania skúšky na získanie odbornej spôsobilosti vodcu malého plavidla kategórie A alebo odbornej spôsobilosti vodcu malého plavidla kategórie B oslobodený držiteľ preukazu odbornej spôsobilosti – vnútroštátny lodný kapitán a držiteľ preukazu odbornej spôsobilosti – lodný kapitán Európskej únie.
+
+**Closest delegation:** § 31 ods. 19 zákona č. 338/2000 Z. z.: „Podrobnosti o kvalifikačných predpokladoch a o overovaní odbornej spôsobilosti vodcu malého plavidla a vzor preukazu vodcu malého plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** § 31 ods. 14 of the Act provides without exception: 'Vydanie preukazu odbornej spôsobilosti vodcu malého plavidla je podmienené úspešným vykonaním skúšky pred skúšobnou komisiou vymenovanou predsedom Dopravného úradu alebo ním poverenou osobou.' The decree exempts holders of two kinds of captain's cards from that statutory examination. A power to set details of verification of competence does not include a power to dispense with the verification the statute requires.
+
+**Practical consequence:** Category A and B cards issued to captains without examination rest on an exemption the Act does not provide and could be challenged; safety risk is low.
+
+**Strongest defence (verifier):** The best defence is that captains have already passed a more demanding examination, so their competence is verified and the decree only regulates how it is verified (§ 31 ods. 19). But § 31 ods. 14 makes issue of the small-craft card conditional on passing the examination for that card, with no exception or power to grant one, and the version in force when the decree was made is supplied in full. The current version of § 31 is partly cut off, so a later statutory exemption cannot be excluded.
+
+**Human checks before publication:**
+- [ ] Read the omitted paragraphs of the current § 31 of Act 338/2000 for an exemption for captains.
+- [ ] Check whether UNECE Resolution No. 40 or another binding instrument allows recognition of professional qualifications instead of the examination.
+- [ ] Check how the Transport Authority treats such applications.
+
+#### 208. 54/2002 Z. z.: § 10 ods. 1 to 3 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2002/54/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: high · Harm potential: low · **Verifier: CONFIRMED**
+
+> Uchádzač o vydanie preukazu odbornej spôsobilosti veliteľa rekreačného plavidla na stupeň C musí pred teoretickou skúškou a praktickou skúškou absolvovať kvalifikačný kurz.
+
+**Closest delegation:** § 56 ods. 8 (formerly ods. 9) zákona č. 435/2000 Z. z.: „Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** § 56 ods. 2 of the Act lists the conditions for the card (age, practice, health, theoretical and practical exam, radio operator certificate) and contains no compulsory training. 'Podrobnosti o odbornej spôsobilosti' allows the Ministry to specify these conditions, not to add a compulsory (paid) course of at least 36 hours given by providers authorised under a licensing and notification regime that the decree itself creates.
+
+**Practical consequence:** The course condition is open to challenge: an applicant refused for not attending it could bring an administrative action and the court could refer the provision (Art. 144(2)). It applies until then.
+
+**Strongest defence (verifier):** 'Podrobnosti o odbornej spôsobilosti' could be read to include the way competence is acquired, and a course before the entry-level examination is customary. But § 56 ods. 2 of Act 435/2000 lists the conditions for the card (age, practice, health, theoretical and practical examination, radio certificate) and contains no training; the decree adds a compulsory course of at least 36 hours and creates an authorisation regime for providers. No supplied delegation covers either (§ 56 ods. 8 in the 2001 text only allowed entrusting verification of competence and keeping records, not training).
+
+**Human checks before publication:**
+- [ ] Check whether another provision of Act 435/2000 or a later amendment mentions qualification courses for recreational vessel masters.
+- [ ] Check whether an international standard binding on Slovakia requires training for the certificate.
+
+#### 209. 245/2010 Z. z.: § 13a ods. 3 (and § 1 písm. g)) (CONTRA_LEGEM, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o odbornej spôsobilosti, zdravotnej spôsobilosti a psychickej spôsobilosti osôb pri prevádzkovaní dráhy a dopravy na dráhe*  
+Areas: transport, health  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/245/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: CONFIRMED**
+
+> Právnická osoba alebo fyzická osoba - podnikateľ, ktorá žiada o poverenie na vzdelávanie a overovanie odbornej spôsobilosti osôb prevádzkovateľov dráh a dráhových podnikov
+
+**Closest delegation:** § 102 ods. 2 písm. d) in conjunction with § 102 ods. 1 písm. q) prvý bod zákona č. 513/2009 Z. z.: „požiadavky na poverovanie právnických osôb podľa odseku 1 písm. q) prvého a druhého bodu“
+
+**Analysis:** The Act lets the ministry authorise only legal persons for training and competence verification of operators' staff (§ 102 ods. 1: 'q) poveruje právnické osoby 1. vzdelávaním a overovaním odbornej spôsobilosti ...'), and the delegation speaks only of 'požiadavky na poverovanie právnických osôb'. § 1 písm. g) and § 13a ods. 3 extend the authorisation to natural-person entrepreneurs, a category of addressee the Act does not provide for. § 36 ods. 2 of Act 514/2009 likewise refers only to authorising legal persons.
+
+**Practical consequence:** Authorisation of a natural-person entrepreneur for training and verification of operators' staff under § 13a ods. 3 (outside engine-driver training centres) could be challenged and the decree part disapplied or referred (Art. 144(2)). Effect is limited to the authorisation procedure.
+
+**Strongest defence (verifier):** Act 514/2009 § 36 ods. 1 lets the ministry authorise 'vzdelávacie zariadenia' as training centres for engine drivers without saying they must be legal persons, and § 13a ods. 3 písm. j) refers to driver certification; this can support natural-person training centres for drivers only. For training and competence verification of operators' staff in general, § 102 ods. 1 písm. q) prvý bod of Act 513/2009 authorises only 'právnické osoby', and the delegation in § 102 ods. 2 písm. d) speaks of 'požiadavky na poverovanie právnických osôb podľa odseku 1 písm. q) prvého a druhého bodu'. No supplied provision extends this to fyzické osoby - podnikatelia.
+
+**Human checks before publication:**
+- [ ] Check the rest of Act 513/2009 (especially § 31 and § 32) and Act 514/2009 for any power to authorise natural-person entrepreneurs as 'vzdelávacie zariadenie'.
+- [ ] Check the list of authorised training bodies for natural persons.
+- [ ] Check transitional provisions preserving older authorisations.
+
+#### 210. 351/2010 Z. z.: § 103 ods. 6 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o dopravnom poriadku dráh*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/351/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: CONFIRMED**
+
+> Pre rušňové depá a opravovne vozňov, ktorých zaústenie do železničnej stanice je kryté odvratnou výhybkou, alebo výkoľajkou ovládanou železničnou stanicou, sa povolenie na prevádzkovanie dráhy nevyžaduje.
+
+**Closest delegation:** § 102 ods. 2 písm. e) zákona č. 513/2009 Z. z.: „podrobnosti o náležitostiach žiadosti na začatie konania o povolenie na prevádzkovanie dráhy a náležitosti povolenia na prevádzkovanie dráhy“
+
+**Analysis:** The delegation concerns what the application and the permit must contain. It does not allow the ministry to decide who needs a permit. § 103(6) exempts a category of track (in locomotive depots and wagon repair shops protected by a catch point or derailer) from the statutory permit requirement. § 102(2)(b), on details of operating railways, does not cover an exemption from authorisation either. No supplied provision allows such an exemption.
+
+**Practical consequence:** The exemption can be disregarded by the regulatory authority or a court (Art. 144(2)); depot and repair-shop track operators relying on it could be found to operate without the permit required by § 29.
+
+**Strongest defence (verifier):** The best defence is that tracks inside a locomotive depot or wagon repair shop, cut off from the station by a catch point or derailer, are internal works premises rather than a 'dráha' whose operation needs a permit, so § 103 ods. 6 only states the obvious. The wording does not support this: it says a permit 'sa nevyžaduje', that is, it lifts a requirement that would otherwise apply. § 29 ods. 1 písm. a) of Act 513/2009 requires a permit without any exception, and the cited delegation (§ 102 ods. 2 písm. e)) covers only the particulars of the application and the permit. The delegation on operating details (písm. b)) does not extend to deciding who needs an authorisation. The Act's definitional sections are not supplied and remain to be checked.
+
+**Human checks before publication:**
+- [ ] Check the definitions and scope provisions of Act 513/2009 (what counts as dráha and vlečka) and its transitional provisions for a statutory exclusion of depot and workshop tracks.
+- [ ] Check § 29 and the permit provisions of the 2010 version of the Act for any exemption.
+- [ ] Ask the Transport Authority how it treats such tracks in practice.
+
+#### 211. 60/2022 Z. z.: § 4 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovujú lety oslobodené od odplaty za použitie verejného letiska a za poskytovanie letiskových služieb a lety oslobodené od odplaty za poskytovanie leteckých navigačných služieb*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2022/60/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: CONFIRMED**
+
+> O ukončení oslobodenia letov podľa prvej vety rozhodne vláda Slovenskej republiky uznesením.
+
+**Closest delegation:** § 7 písm. c) zákona č. 213/2019 Z. z.: „ktoré ustanoví vláda Slovenskej republiky nariadením.“
+
+**Analysis:** The Act requires the exempt flights to be set by government regulation. § 4 lets the Government end the exemption, and so change the range of exempt flights and the resulting duty to pay charges, by a resolution (uznesenie). A resolution is an internal act that is not a generally binding regulation and is not promulgated as one in the Collection of Laws. The regulation thereby reserves to a lesser form a normative decision that the Act ties to a regulation, and lets the temporal scope of a generally binding rule be altered outside the legislative procedure for regulations (cf. Art. 13(1)(a) and Art. 120 of the Constitution).
+
+**Practical consequence:** Charges claimed after the exemption was ended only by resolution could be disputed; sums and the number of flights are small.
+
+**Strongest defence (verifier):** The best defence is that the exemption itself is set by regulation as § 7 písm. c) of Act 213/2019 requires, and the government resolution only records when the emergency situation that justifies it has ended. The text does not tie the resolution to any criterion or to the end of the emergency: the Government 'rozhodne' on ending the exemption. That changes which flights are exempt, which the Act reserves to a regulation, and no supplied provision allows it to be done by resolution.
+
+**Human checks before publication:**
+- [ ] Check whether any government resolution ending the exemption has been adopted and how it was published.
+- [ ] Check Act 42/1994 and the asylum or foreigners legislation on how the emergency situation is ended and whether that automatically ends the exemption.
+
+#### 212. 124/2012 Z. z.: § 5 ods. 2 prvá veta (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky, ktorou sa vykonáva zákon č. 56/2012 Z. z. o cestnej doprave*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2012/124/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: CONFIRMED**
+
+> Súčasťou označenia je adresa sídla dopravcu.
+
+**Closest delegation:** § 41 ods. 2 písm. c) zákona č. 56/2012 Z. z. (písm. d) in the 2012 version): „podrobnosti o označovaní vozidiel obchodným menom a o vybavenosti technickej základne prevádzkovateľa cestnej dopravy“
+
+**Analysis:** The delegation concerns the details of marking vehicles with the business name. The decree additionally requires the address of the carrier's registered office to be part of the marking, i.e. a further piece of information that is not the business name and that every operator of a bus, taxi or goods vehicle must display. 'Podrobnosti' would cover form, size, place and technique, but arguably not a new content element. Confidence is low because the statutory provision imposing the marking duty was not supplied; if it also requires the address, the sentence merely restates it, and a court could also treat the address as an ordinary detail of identifying the carrier.
+
+**Practical consequence:** A carrier fined only for a missing address could challenge the fine; a court could disregard the address requirement (Art. 144(2)), while marking with the business name stays binding.
+
+**Strongest defence (verifier):** The best defence is that the registered-office address is an ordinary detail of identifying the carrier under § 41 ods. 2 písm. c) ('podrobnosti o označovaní vozidiel obchodným menom'). It fails on the wording: the delegation is tied to marking with the business name, and an address is not part of that name. The statutory marking duties supplied (§ 7 písm. b), § 29 ods. 1 písm. d), § 30 ods. 5 písm. i) of Act 56/2012) mention only the business name, and no other letter of § 41 ods. 2 covers added content. No EU basis appears in the material.
+
+**Human checks before publication:**
+- [ ] Check Act 56/2012 as a whole for any provision requiring the address on vehicles.
+- [ ] Check whether an EU regulation or international agreement requires the address on the vehicle.
+- [ ] Ask whether supervision bodies actually sanction a missing address.
+
+#### 213. 133/2018 Z. z.: § 7 ods. 7 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva dopravy a výstavby Slovenskej republiky, ktorou sa ustanovujú podrobnosti o dokladoch vozidla*  
 Areas: transport  
@@ -4649,7 +4801,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether any other provision of Act 106/2018 or another statute (archiving rules) imposes the ten-year retention.
 - [ ] Check whether an amendment has since added a delegation referring to § 42.
 
-#### 207. 152/2024 Z. z.: § 2 (BASIS_LATER_REPEALED, formal)
+#### 214. 152/2024 Z. z.: § 2 (BASIS_LATER_REPEALED, formal)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa vykonáva zákon č. 142/2024 Z. z. o mimoriadnych opatreniach pre strategické investície a pre výstavbu transeurópskej dopravnej siete a o zmene a doplnení niektorých zákonov*  
 Areas: transport  
@@ -4671,7 +4823,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether the amended Act 142/2024 or the budget rules now regulate when the Ministry of Finance does not evaluate the feasibility study.
 - [ ] Check whether a later amendment of regulation 152/2024 has deleted § 2.
 
-#### 208. 134/2018 Z. z.: § 36 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 215. 134/2018 Z. z.: § 36 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva dopravy a výstavby Slovenskej republiky, ktorou sa ustanovujú podrobnosti o prevádzke vozidiel v cestnej premávke*  
 Areas: transport  
@@ -4693,7 +4845,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether the sentence was part of the technical-regulation notification under Directive (EU) 2015/1535 (§ 37) and on what stated basis.
 - [ ] Check whether any authority has ever enforced it.
 
-#### 209. 140/2018 Z. z.: § 29 ods. 7 a 8 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 216. 140/2018 Z. z.: § 29 ods. 7 a 8 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva dopravy a výstavby Slovenskej republiky, ktorou sa ustanovujú podrobnosti v oblasti montáže plynových zariadení*  
 Areas: transport, energy  
@@ -4715,7 +4867,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check amending decree 85/2021 and its explanatory report to see when ods. 7 and 8 were inserted or changed and on what basis.
 - [ ] Check the Act's rules on vehicle modifications (§§ 35 to 36) and on authorised repair shops for an independent basis for the like-for-like condition.
 
-#### 210. 274/2002 Z. z.: § 6 ods. 1 a 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 217. 274/2002 Z. z.: § 6 ods. 1 a 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú podrobnosti o licenciách tuzemských leteckých dopravcov a o povoleniach zahraničných leteckých dopravcov*  
 Areas: transport  
@@ -4738,7 +4890,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the extent to which Regulation (EC) No 1008/2008 has displaced § 6, and which carriers remain under national licensing.
 - [ ] Check Constitutional Court case law on time limits for business authorisations set by decree.
 
-#### 211. 30/2020 Z. z.: § 29 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 218. 30/2020 Z. z.: § 29 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o dopravnom značení*  
 Areas: transport  
@@ -4760,7 +4912,117 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Identify the documents on the Transport Ministry's website and check whether they only draw variants or also set meanings or placement rules.
 - [ ] Check whether Act 135/1961 (road act) or the competence act gives the Transport Ministry its own power to approve technical rules on road signs, and note that such rules would still not be a generally binding regulation.
 
-#### 212. 138/2018 Z. z.: § 10 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 219. 350/2010 Z. z.: § 26 ods. 2 druhá veta (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o stavebnom a technickom poriadku dráh*  
+Areas: transport, construction_regional  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/350/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Prehliadka železničných priecestí sa vykonáva za účasti správcu ciest, zástupcov cestného správneho orgánu, obce alebo samosprávneho kraja a príslušníkov Policajného zboru.
+
+**Closest delegation:** § 102 ods. 2 písm. a) zákona č. 513/2009 Z. z.: „podrobnosti o stavebno-technických požiadavkách na projektovanie dráh a na ich výstavbu a prevádzku, o technických parametroch dráh a o technicko-bezpečnostnej skúške stavieb“
+
+**Analysis:** The sentence requires road administrators, road administrative authorities, municipalities or self-governing regions and the Police Force to take part in level-crossing inspections. A delegation on technical requirements and parameters of rail tracks does not let the transport ministry assign tasks to bodies outside the rail regime. For municipalities and regions, Art. 67 of the Constitution reserves the imposition of duties in self-government to statute or international treaty. No supplied delegation covers this; a duty to cooperate in the road or police legislation (not supplied) could give it an anchor.
+
+**Practical consequence:** The sentence is unlikely to be enforceable on its own against municipalities, regions or the Police Force; in practice it operates as an instruction to the track operator to invite them. No penalty for non-attendance appears in the supplied material.
+
+**Strongest defence (verifier):** A level crossing and its approaches are part of the track (§ 11, príloha č. 2 písm. c)) and its operational fitness is within § 102 ods. 2 písm. a) of Act 513/2009 ('prevádzku'). § 14 ods. 6 of the Act already makes the road administrator co-responsible for the crossing (road warning signs), so the sentence can be read as organising a joint inspection by persons who have their own statutory competence over the crossing, without creating a new sanctionable duty. Against this: the delegation is technical, § 14 does not mention municipalities, regions or the Police Force, and no supplied provision obliges any of them to attend. The road, police and local self-government statutes that might do so are not supplied, so the material cannot settle it.
+
+**Human checks before publication:**
+- [ ] Check the road act (135/1961 Zb.) and its implementing decree for a duty of road administrators or road administrative authorities to take part in level-crossing inspections.
+- [ ] Check the Police Force Act and the road traffic act for a corresponding police competence.
+- [ ] Check Art. 67 of the Constitution case law on duties placed on municipalities and self-governing regions by ministerial decree.
+
+#### 220. 423/2021 Z. z.: § 7 ods. 2 and § 8 ods. 2 (CONTRA_LEGEM, material)
+
+*Vyhláška Ministerstva dopravy a výstavby Slovenskej republiky, ktorou sa ustanovujú podrobnosti o kvalifikačných predpokladoch člena posádky plavidla vykonávajúceho plavbu na vnútrozemskej vodnej ceste, ktorá nie je prepojená so splavnou sieťou vodných ciest iného členského štátu a o kvalifikačných predpokladoch vodcu malého plavidla*  
+Areas: transport, environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2021/423/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Skúšku z odbornej spôsobilosti na výkon funkcie vnútroštátny lodník nemusí vykonať uchádzač, ak má a) 180 dní plavby na plavidle najmenej vo funkcii vnútroštátny pomocný lodník, b) 180 dní plavby na námornej lodi v palubnom oddelení a 30 dní plavby na plavidle alebo c) ukončené najmenej stredné odborné vzdelanie v oblasti vodnej dopravy.
+
+**Closest delegation:** § 30 ods. 30 zákona č. 338/2000 Z. z.: „Podrobnosti o kvalifikačných predpokladoch, o overovaní odbornej spôsobilosti člena posádky plavidla vykonávajúceho plavbu na vnútrozemskej vodnej ceste, ktorá nie je prepojená so splavnou sieťou vodných ciest iného členského štátu, lodného strojníka a vedúceho plavby na plavebných komorách Slovenskej republiky a vzory preukazov“
+
+**Analysis:** § 30 ods. 16 of the Act says the Transport Authority issues the documents under ods. 4 (which include those of the ship engineer and national deck crew) if the applicant proves identity 'a odbornú spôsobilosť dokladom o úspešnom vykonaní skúšky'. §§ 7 ods. 2 and 8 ods. 2 let ship engineers and national boatmen obtain the competence without any examination, on the basis of sailing time or schooling. The counter-argument is § 30 ods. 7 ('Ak je získanie odbornej spôsobilosti ... podmienené úspešným vykonaním skúšky'), which contemplates competences not conditional on an examination; ods. 16, however, makes no exception for the documents under ods. 4.
+
+**Practical consequence:** Cards issued without examination to boatmen or ship engineers could be questioned because of the wording of § 30 ods. 16; an amendment of the Act or the decree would remove the conflict.
+
+**Strongest defence (verifier):** § 30 ods. 7 speaks of cases where competence is conditional on an examination, which implies that some competences are not, and ods. 30 lets the Ministry set the qualification requirements and the verification of competence, so it can arguably decide which functions need an examination. Against this, § 30 ods. 16 issues the documents under ods. 4 on proof by a certificate of a passed examination, without exception. The two readings are both arguable.
+
+**Human checks before publication:**
+- [ ] Check the current wording of § 30 ods. 16 (cut off in the supplied material) and the explanatory memorandum.
+- [ ] Check § 29 of Act 338/2000 for competences obtained without examination.
+- [ ] Check the Transport Authority's practice on issuing documents without an examination certificate.
+
+#### 221. 54/2002 Z. z.: § 4 ods. 1 písm. c) and ods. 2 písm. c) (CONTRA_LEGEM, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2002/54/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: medium · **Verifier: WEAKENED**
+
+> c) úspešne vykonal teoretickú skúšku odbornej spôsobilosti (ďalej len „teoretická skúška") na stupeň A pred komisiou určenou alebo uznanou ministerstvom
+
+**Closest delegation:** § 56 ods. 8 (formerly ods. 9) zákona č. 435/2000 Z. z.: „Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** § 56 ods. 2 písm. d) of the Act requires for the master's card that the applicant 'vykonal teoretickú a praktickú skúšku odbornej spôsobilosti pre danú oblasť plavby'. For grades A (unlimited ocean) and B (up to 200 nautical miles) the decree requires only a theoretical examination, the only practical examination being for grade C (§ 4 ods. 3, up to 12 nautical miles). The counter-argument is that A and B applicants must hold the lower card and log sea miles, so the earlier practical exam carries over; but it was not an exam for the area concerned.
+
+**Practical consequence:** Arguable inconsistency with § 56 ods. 2 písm. d) rather than a clear contradiction. A court would probably try to read the decree in conformity with the Act; no card is automatically invalid.
+
+**Strongest defence (verifier):** The grades are cumulative: grade A needs a grade B card and B needs a grade C card, so every A or B applicant has passed the practical examination (§ 4 ods. 3 písm. a), § 9), whose skills (§ 9 ods. 4) are not tied to a sea area, and has logged 2 000 or 5 000 nautical miles. The delegation on details of competence (§ 56 ods. 8) allows the ministry to determine how the practical examination is met. Against this, § 56 ods. 2 písm. d) says 'teoretickú a praktickú skúšku ... pre danú oblasť plavby', and no practical examination for areas A or B exists.
+
+**Human checks before publication:**
+- [ ] Check the administrative practice and whether the ministry treats the grade C practical examination as carried over to A and B.
+- [ ] Check the travaux préparatoires of § 56 ods. 2 písm. d) on whether an area-specific practical examination was intended.
+- [ ] Check later amendments of the decree after 2008.
+
+#### 222. 54/2002 Z. z.: § 13 ods. 1 písm. f) and ods. 2 písm. b) bod 5 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2002/54/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> f) doklad o úhrade colného dlhu,3) ak bolo rekreačné plavidlo dovezené do Slovenskej republiky ... číslo 7 znamená rekreačné plavidlo, ktorého medzinárodné osvedčenie neplatí na území Slovenskej republiky a pri vstupe na územie Slovenskej republiky sa musí jeho dovoz prejednať podľa colných predpisov
+
+**Closest delegation:** § 56 ods. 8 (formerly ods. 9) zákona č. 435/2000 Z. z.: „Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** Making issue of the international certificate conditional on proof that a customs debt was paid, and creating a category of certificate not valid in Slovakia for customs reasons, concern customs enforcement and registration, not technical fitness or the master's competence. No supplied delegation covers a customs-related condition or a territorial limit on a certificate's validity.
+
+**Uncited basis that might cover it:** Partly § 58 (documents of a recreational vessel) and § 52 ods. 2 (register) zákona č. 435/2000 Z. z., not cited and covering only details of keeping documents and the register
+
+**Practical consequence:** Limited: since EU accession customs status is governed by directly applicable Union law; an owner refused a certificate for want of the document could contest it, with an uncertain outcome.
+
+**Strongest defence (verifier):** The documents to accompany an application for the international certificate can partly rest on the uncited delegation on documents of recreational vessels (§ 58 ods. 3, now ods. 2) and on the register rules (§ 52 ods. 2); category 7 and the customs document reflect duties that arise from customs legislation itself, which the decree merely records. Neither delegation clearly allows a customs condition for issue or a territorial limit on validity, and § 58 ods. 1 is not supplied.
+
+**Human checks before publication:**
+- [ ] Read § 52 and § 58 of Act 435/2000 to see whether proof of customs clearance or territorial validity is addressed.
+- [ ] Check whether § 13 ods. 1 písm. f) and category 7 were amended or are still applied after 1 May 2004.
+
+#### 223. 124/2012 Z. z.: § 12a ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky, ktorou sa vykonáva zákon č. 56/2012 Z. z. o cestnej doprave*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2012/124/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Osvedčenie vozidla taxislužby sa umiestňuje vo vnútri vozidla na viditeľnom mieste v blízkosti čelného skla
+
+**Closest delegation:** § 41 ods. 2 písm. l) zákona č. 56/2012 Z. z.: „vzor osvedčenia vozidla taxislužby“
+
+**Analysis:** Letter l), the only letter cited by 243/2021, empowers the Ministry to set the model of the taxi vehicle certificate. Paragraph 4 is not part of the model: it is a rule of conduct on where the certificate must be placed in the vehicle, with a fallback that it must not obstruct the driver's view. No other supplied letter covers it (letter d) concerns the taxi driver card only). Confidence is low because the taxi provisions of the Act were not supplied; if the Act itself requires visible placement, the decree only specifies a statutory duty and the defect is largely formal.
+
+**Practical consequence:** Only the location requirement is at risk; the statutory duty to carry the certificate is unaffected.
+
+**Strongest defence (verifier):** A rule on where the certificate is placed can be read as implementing the statutory duty to have it in every taxi vehicle (§ 29 ods. 1 písm. h)) and may belong to its model. The text of § 27 ods. 18 onwards is cut off in the supplied material and may itself require visible placement. The defence is incomplete because § 41 ods. 2 písm. l) covers only the model of the certificate and no supplied provision states a placement duty.
+
+**Human checks before publication:**
+- [ ] Read the omitted part of § 27 ods. 18 and the following paragraphs of Act 56/2012 for a duty to display the certificate.
+- [ ] Check the sanction provisions for taxi operators to see whether placement is punishable.
+
+#### 224. 138/2018 Z. z.: § 10 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva dopravy a výstavby Slovenskej republiky, ktorou sa ustanovujú podrobnosti v oblasti emisnej kontroly*  
 Areas: transport  
@@ -4782,7 +5044,311 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check § 75 ods. 5 and the omitted part of § 75 of Act 106/2018 for limits on the processing and publication of personal data.
 - [ ] Check whether the technical service actually publishes per-vehicle sticker sale data and whether a low-emission zone has been declared.
 
-#### 213. 641/2005 Z. z.: § 3 ods. 2 and § 5 ods. 2 (with § 7) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 225. 205/2010 Z. z.: § 33a ods. 3 (WRONG_ISSUER, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o určených technických zariadeniach a určených činnostiach a činnostiach na určených technických zariadeniach*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/205/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> Určené technické zariadenia: a) pohyblivé schody a pohyblivé chodníky, b) osobné výťahy, […] sa po uplynutí ich lehôt na vykonanie úradných skúšok, revízií alebo revíznych skúšok považujú za vyhradené technické zariadenia podľa osobitného predpisu11g).
+
+**Closest delegation:** § 102 ods. 2 písm. c) zákona č. 513/2009 Z. z.: „špecifikáciu určených technických zariadení“
+
+**Analysis:** The delegation lets the transport ministry specify which equipment is designated railway technical equipment, and so also remove items from that list and regulate the transition out of it. § 33a ods. 3 goes further: it declares that the removed lifts, escalators, gas pipelines, boiler rooms, pressure parts and other items are deemed 'vyhradené technické zariadenia' under the labour ministry's decree No. 508/2009 Z. z. (footnote 11g), an occupational safety regime resting on a different act. Which equipment is reserved technical equipment, with the resulting duties on operators, is not a matter of Act 513/2009 and was not delegated to the transport ministry. The counter-argument is that decree 508/2009 itself already captures such equipment once it ceases to be designated railway equipment, in which case the clause is only informative; that decree and Act 124/2006 were not supplied.
+
+**Practical consequence:** Arguable: an operator sanctioned under the occupational safety regime only because of § 33a ods. 3 could contest it. If decree 508/2009 itself covers the listed items, there is no practical consequence.
+
+**Strongest defence (verifier):** The clause is a transitional rule of the 2020 amendment: § 102 ods. 2 písm. c) lets the transport ministry specify designated technical equipment, so it may remove items and say until when the old checks run. Saying that they then count as reserved equipment 'podľa osobitného predpisu' can be read as merely informative: once equipment stops being designated railway equipment, the occupational safety rules (decree 508/2009, footnote 11g) would apply by their own definitions. Whether they do cannot be settled from the material, because decree 508/2009 and Act 124/2006 are not supplied. If they do not capture an item, the transport ministry has no power to extend that regime.
+
+**Human checks before publication:**
+- [ ] Check the scope provisions and annexes of decree 508/2009 (and any amendment made alongside 180/2020) for each item listed in § 33a ods. 3.
+- [ ] Check the delegation under Act 124/2006 for defining reserved technical equipment.
+
+#### 226. 220/2001 Z. z.: § 4 ods. 1-2, § 5 and § 6 ods. 2-3 (CONTRA_LEGEM, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú podrobnosti o používaní štátnej vlajky Slovenskej republiky a iných vlajok na námornej lodi*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2001/220/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Námorné lode sa pri vzájomnom stretnutí na mori zdravia jedným spustením a opätovným vztýčením štátnej vlajky. ... Pri úmrtí na námornej lodi sa štátna vlajka vztyčuje a spúšťa spôsobom podľa odseku 1, a to najdlhšie tri dni odo dňa úmrtia.
+
+**Closest delegation:** § 7 ods. 8 zákona č. 435/2000 Z. z.: „Podrobnosti o používaní štátnej vlajky Slovenskej republiky a iných vlajok na námornej lodi ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** § 7 ods. 5 of the Act makes these uses optional: 'Štátnou vlajkou možno pozdraviť inú námornú loď, vzdávať poctu pri oficiálnej návšteve ..., ako aj prejaviť smútok pri úmrtí člena lodnej posádky.' The decree turns greeting, honours and mourning into duties (indicative 'sa zdravia', 'sa vztyčuje') and extends mourning from the death of a crew member to any death on board. Details of use may regulate how these gestures are made, not convert a statutory discretion into an obligation. The counter-argument is that the decree merely codifies binding maritime flag etiquette.
+
+**Practical consequence:** A court would probably read the decree in conformity with § 7 ods. 5 (optional gestures, prescribed manner). A master sanctioned for omitting a salute could rely on the statutory 'možno'; no wider effect, and nothing is void automatically.
+
+**Strongest defence (verifier):** § 7 ods. 8 of Act 435/2000 gives a broad delegation on the use of the state flag and other flags on a sea ship, and § 7 ods. 5 can be read as authorising the state flag to be used for greeting, honours and mourning, leaving the decree to say when and how; the indicative wording reflects maritime flag etiquette that a master is expected to follow (etiquette not supplied, so it cannot be relied on as law). § 6 ods. 2 can be read systematically with § 7 ods. 5 and § 6 ods. 3 as referring to the death of a crew member. The textual tension remains: the Act says 'možno', the decree uses the mandatory indicative, and § 6 ods. 2 on its wording covers any death on board.
+
+**Human checks before publication:**
+- [ ] Check whether § 7 ods. 5 of Act 435/2000 has been amended since 2001.
+- [ ] Check whether any sanction provision of the Act attaches to breach of the flag decree.
+- [ ] Check whether a binding international rule or custom requires these flag gestures.
+
+#### 227. 245/2010 Z. z.: § 12 písm. f) and g) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o odbornej spôsobilosti, zdravotnej spôsobilosti a psychickej spôsobilosti osôb pri prevádzkovaní dráhy a dopravy na dráhe*  
+Areas: transport, health  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/245/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> odborná psychologická starostlivosť, ktorú zabezpečí zamestnávateľ osobe, ktorá počas výkonu pracovnej činnosti bola ovplyvnená nehodou; osoba môže starostlivosť odmietnuť, g) preventívne psychologické poradenstvo, ktoré sa poskytne vodičom na električkovej dráhe a trolejbusovej dráhe každých päť rokov
+
+**Closest delegation:** § 102 ods. 2 písm. d) zákona č. 513/2009 Z. z.: „rozsah a druhy lekárskych preventívnych prehliadok a psychologických vyšetrení“
+
+**Analysis:** Post-accident psychological care and five-yearly psychological counselling are neither preventive medical examinations nor psychological examinations, and are not requirements on a person's fitness. Listing them among the 'druhy' of examinations nevertheless places a duty on employers to arrange and bear a service. None of the supplied delegations (including § 36 ods. 3 of Act 514/2009 on obtaining fitness opinions) covers care or counselling. §§ 32 and 33 of Act 513/2009 were not supplied and could contain a statutory anchor.
+
+**Practical consequence:** Only písm. g) remains doubtful: an operator could refuse to arrange or pay for the preventive counselling. Písm. f) should be dropped from the finding.
+
+**Strongest defence (verifier):** For písm. f) the defence succeeds: § 33 ods. 4 of Act 513/2009 itself obliges the employer to provide professional psychological care to an employee who took part in a traumatising event, so the decree restates a statutory duty (its wording 'ovplyvnená nehodou' is somewhat looser). For písm. g), five-yearly preventive counselling of tram and trolleybus drivers can only be attached loosely to 'druhy ... psychologických vyšetrení' or to requirements of psychological fitness; no supplied provision imposes it.
+
+**Human checks before publication:**
+- [ ] Check §§ 31 to 33 of Act 513/2009 and Act 124/2006 for a basis for preventive psychological counselling.
+- [ ] Check whether any sanction has been based on § 12 písm. g).
+
+#### 228. 286/2014 Z. z.: § 11 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky, ktorou sa ustanovujú podrobnosti o technickej spôsobilosti námornej jachty*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2014/286/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Školenie bezpečnosti a ochrany zdravia pri práci člena posádky námornej jachty zabezpečuje vlastník námornej jachty alebo jej prevádzkovateľ a obsahuje
+
+**Closest delegation:** § 13 ods. 17 zákona č. 435/2000 Z. z.: „Podrobnosti o technickej spôsobilosti námornej jachty a odbornej spôsobilosti členov posádky námornej jachty“
+
+**Analysis:** § 11 places a duty on the yacht owner or operator to provide occupational safety and health training (basic training before first boarding and safety-rules training after boarding). That concerns OSH duties of the person running the vessel, not the technical fitness of the yacht or the professional competence of crew members as a qualification (which § 5-9 regulate, including separate safety courses). Neither the cited delegation nor the other enabling clauses supplied cover OSH training or new duties of owners and operators. The counter-argument is that safety training forms part of crew competence, or merely mirrors employer duties already imposed by OSH legislation or by Act 435/2000; where the crew are employees, those statutes would apply anyway.
+
+**Practical consequence:** Practical effect is limited to crew not covered by statutory employer training duties; an owner of a non-commercial yacht could contest the decree-only duty.
+
+**Strongest defence (verifier):** Safety training can be seen as part of crew members' professional competence under § 13 ods. 17 of Act 435/2000, and where crew are employees the owner or operator already owes occupational safety training under general occupational safety legislation (not supplied), so § 11 would restate a statutory duty. That does not clearly cover crew who are not employees on a non-commercial yacht, and the delegation does not mention duties of owners or operators. The supplied material cannot settle it.
+
+**Human checks before publication:**
+- [ ] Check Act 124/2006 and Act 435/2000 § 41 and § 44 for a statutory training duty covering yacht crews.
+- [ ] Check whether the STCW Convention or another binding treaty requires this training for yacht crew.
+- [ ] Check whether any sanction is attached to § 11.
+
+#### 229. 350/2010 Z. z.: § 25 ods. 4 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o stavebnom a technickom poriadku dráh*  
+Areas: transport, construction_regional  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/350/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> Správcom ochranných zariadení umiestnených na mostoch a konštrukciách mostom podobným nad vrchným trolejovým vedením, ktoré slúžia ako ochrana pred zásahom elektrickým prúdom je vlastník stavby, na ktorom sú ochranné zariadenia umiestnené.
+
+**Closest delegation:** § 102 ods. 2 písm. a) zákona č. 513/2009 Z. z.: „podrobnosti o stavebno-technických požiadavkách na projektovanie dráh a na ich výstavbu a prevádzku, o technických parametroch dráh a o technicko-bezpečnostnej skúške stavieb“
+
+**Analysis:** This is not a technical requirement or parameter. It allocates legal responsibility for administering (and hence maintaining and paying for) electrical protection devices to the owner of the bridge or similar structure, who may be a road owner or municipality unconnected with the railway, although the devices protect against the railway's catenary.
+
+**Practical consequence:** A bridge owner unconnected with the railway could dispute that the decree alone makes them responsible; liability would then be decided on general statutory rules on ownership and maintenance, which may lead to the same result.
+
+**Strongest defence (verifier):** Protective screens against electric shock fixed on a bridge are physically part of that structure, so saying its owner administers them arguably only states which person maintains a component of the structure, a detail of the technical requirements for operating an electrified line (§ 102 ods. 2 písm. a)). Against this: the sentence expressly allocates legal responsibility, possibly to owners outside the rail regime, which is not a stavebno-technická požiadavka or parameter. No supplied provision of Act 513/2009 allocates it; the Civil Code, road act and building legislation on owners' maintenance duties are not supplied.
+
+**Human checks before publication:**
+- [ ] Check Act 513/2009 provisions on duties of owners of structures over or near the track (ochranné pásmo, obvod dráhy) that are not among the supplied sections.
+- [ ] Check the road act on who maintains protective devices on road bridges over electrified lines.
+- [ ] Check whether the Building Act already puts maintenance of all parts of a structure on its owner.
+
+#### 230. 350/2010 Z. z.: § 73 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o stavebnom a technickom poriadku dráh*  
+Areas: transport, construction_regional  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/350/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Geodetické kontrolné merania podľa predchádzajúcich odsekov sa považujú za vybrané geodetické činnosti, ktoré sa vykonávajú podľa osobitných predpisov.
+
+**Closest delegation:** § 102 ods. 2 písm. a) zákona č. 513/2009 Z. z.: „podrobnosti o stavebno-technických požiadavkách na projektovanie dráh a na ich výstavbu a prevádzku, o technických parametroch dráh a o technicko-bezpečnostnej skúške stavieb“
+
+**Analysis:** The decree deems cable-way control measurements to be 'vybrané geodetické činnosti', a legal category of the geodesy and cartography legislation (footnote 51, Act 215/1995) that carries special qualification requirements on who may perform them. A rail construction delegation does not let the transport ministry classify activities under another statute and thereby restrict who may carry them out, unless that statute already includes these measurements.
+
+**Practical consequence:** Effect is narrow: at most the restriction of who may perform cableway geodetic measurements would rest on the geodesy statute alone and not on this sentence.
+
+**Strongest defence (verifier):** The sentence can be read as a declaratory cross-reference: the measurements are performed 'podľa osobitných predpisov', and if Act 215/1995 already counts such control measurements of structures among vybrané geodetické činnosti, the decree adds nothing. Act 215/1995 is not supplied, so this cannot be verified. If the Act does not cover them, the technical-requirements delegation gives the transport ministry no power to classify activities under geodesy law.
+
+**Human checks before publication:**
+- [ ] Read the definition and list of vybrané geodetické a kartografické činnosti in Act 215/1995 (and its implementing decree) to see whether cableway control measurements are already included.
+- [ ] Check whether the geodesy authority may extend that list and whether the transport ministry may.
+
+#### 231. 351/2010 Z. z.: § 101 ods. 5 and § 102 ods. 10 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o dopravnom poriadku dráh*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/351/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> držiteľ licencie predloží licenčnému orgánu príslušné doklady preukazujúce zmenu podmienok do 15 dní od tejto zmeny
+
+**Closest delegation:** § 36 ods. 2 zákona č. 514/2009 Z. z. (licence particulars); § 102 ods. 2 písm. e) zákona č. 513/2009 Z. z.: „o náležitostiach licencie“
+
+**Analysis:** Both provisions impose a continuing duty on holders after the licence or permit has been granted: to document changes within 15 days (§ 102(10) says the same for the holder of an operating permit towards the regulatory authority). Delegations about the particulars of a licence, application or permit do not extend to post-grant notification duties with deadlines (Art. 13(1)(a) Constitution). If the Acts themselves impose the same duty and deadline, the provisions only restate it; the material supplied does not show this.
+
+**Practical consequence:** A sanction resting only on the decree's 15-day deadline would be open to challenge; the underlying duty to inform is probably statutory, at least for permit holders.
+
+**Strongest defence (verifier):** For permit holders § 30 ods. 1 písm. m) of Act 513/2009 already requires them to give the regulatory authority the information needed to check that the permit conditions still hold, and § 29 ods. 8 písm. a) allows revocation if they cease to, so § 102 ods. 10 largely specifies how that statutory duty is met. For licence holders Act 514/2009 may contain the same duty, but its licence sections are not supplied. The defence does not fully cover the fixed 15-day deadline and the proactive form of the duty, which are more than 'náležitosti' of a licence or permit.
+
+**Human checks before publication:**
+- [ ] Check the licence provisions of Act 514/2009 (conditions, holder's duties, withdrawal) for a notification duty and deadline.
+- [ ] Check whether EU rules on licensing of railway undertakings impose the notification duty directly.
+- [ ] Check whether any sanction provision attaches to failure to notify.
+
+#### 232. 351/2010 Z. z.: § 30 ods. 7 and 8 (similarly § 6 ods. 9) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o dopravnom poriadku dráh*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/351/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Prevádzkovateľ dráhy alebo dopravný podnik môže v prevádzkových predpisoch ustanoviť ďalšie návesti, návestidlá, svetelné signály a značky po ich schválení príslušným vyšším územným celkom.
+
+**Closest delegation:** § 102 ods. 2 písm. b) zákona č. 513/2009 Z. z.: „podrobnosti o prevádzkovaní jednotlivých druhov dráh a ich súčastí, o prevádzkovaní dopravy na dráhach“
+
+**Analysis:** The decree makes additional tram and trolleybus signals, and under § 30(8) the design and placement of signal devices ("ich vyhotovenie a umiestnenie sa schváli príslušným vyšším územným celkom"), subject to approval by the self-governing region. § 6(9) similarly requires ministry approval for new railway signals. A delegation for operating details does not authorise creating approval competences for public authorities (Art. 2(2) Constitution; tasks of state administration pass to regions only by statute, Art. 71(1)). The regions have statutory competences over municipal railways, but the supplied material does not show one for approving signals.
+
+**Practical consequence:** Limited to the approval step: an operator refused approval could contest the region's competence; it would not thereby gain a right to use unapproved signals.
+
+**Strongest defence (verifier):** The rule lets operators add signals beyond the statutory signal system only after approval, which is a relaxation of a uniform, safety-critical system set under the operating-details delegation (§ 102 ods. 2 písm. b)), rather than a free-standing new competence. The self-governing region is the state administration authority for municipal railways, and its statutory list of powers (not supplied) may include or support this approval. The same reasoning applies to ministry approval of new railway signals in § 6 ods. 9. The supplied material shows no statutory approval power, so the point is arguable.
+
+**Human checks before publication:**
+- [ ] Check § 105 of Act 513/2009 and the competence-transfer legislation for powers of self-governing regions over municipal railway operating rules and signals.
+- [ ] Check whether § 102 ods. 1 of the Act or another provision supports ministry approval of new signals.
+
+#### 233. 351/2010 Z. z.: § 54 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o dopravnom poriadku dráh*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/351/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Reklamy a iné touto vyhláškou neustanovené nápisy, oznamy a symboly na vlaku a vo vlaku je možné umiestniť len na vyhradených miestach schválených objednávateľom
+
+**Closest delegation:** § 102 ods. 2 písm. b) zákona č. 513/2009 Z. z.: „o prevádzke dráhových vozidiel“
+
+**Analysis:** Limits that protect operational safety (the driver's view, vehicle marking and number) are details of vehicle operation. Allowing advertising only in places approved by the party ordering the transport service (objednávateľ) is a commercial and contractual restriction on the carrier's property and business (Art. 13(2), Art. 20 and Art. 35 Constitution), and it gives the ordering party a veto that no supplied statute provides.
+
+**Practical consequence:** A carrier could dispute the approval requirement, particularly outside a public service contract; the safety-related limits in letters a) to f) would likely stand.
+
+**Strongest defence (verifier):** Marking and what may be placed on a vehicle are details of 'prevádzka dráhových vozidiel' (§ 102 ods. 2 písm. b)), and the provision mainly protects visibility and identification (letters a) to f)). Where transport is ordered by a public authority, that authority's approval of advertising places can rest on the public service contract. The veto of the objednávateľ itself has no safety content and is imposed by decree on the carrier's property and business without any supplied statutory basis, so the defence is incomplete.
+
+**Human checks before publication:**
+- [ ] Check Act 514/2009 on public service contracts and the rights of the ordering party regarding vehicle appearance and advertising.
+- [ ] Check whether any sanction is attached to breach of § 54 ods. 5.
+
+#### 234. 351/2010 Z. z.: § 93 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o dopravnom poriadku dráh*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2010/351/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> zodpovedá právnická osoba so sídlom v Slovenskej republike zodpovedná za údržbu dráhového vozidla
+
+**Closest delegation:** § 102 ods. 2 písm. b) zákona č. 513/2009 Z. z.: „o technických prehliadkach dráhových vozidiel“
+
+**Analysis:** The provision places responsibility for inspections on a legal person with its seat in the Slovak Republic. A requirement on the legal form and seat of the entity responsible for maintenance is not a detail of how inspections are carried out; it restricts who may take that role and would sit uneasily with EU freedom of establishment and services for entities in charge of maintenance. No supplied delegation covers a seat requirement.
+
+**Practical consequence:** A maintenance entity or keeper established elsewhere could resist enforcement based on the seat requirement, relying on the absence of a statutory basis and on EU law.
+
+**Strongest defence (verifier):** Saying who answers for inspections being carried out in the prescribed scope is a detail of the inspection regime (§ 102 ods. 2 písm. b)), and § 24 of Act 513/2009, to which § 93 ods. 2 refers, or the Act's provisions on entities in charge of maintenance (none supplied) may already tie that role to a domestic entity. The seat requirement as such is not a detail of how inspections are done, no supplied provision imposes it, and it sits uneasily with § 93 ods. 5, which itself contemplates vehicles registered in other Member States.
+
+**Human checks before publication:**
+- [ ] Check § 24 and the provisions on entities responsible for maintenance in Act 513/2009 for a seat requirement.
+- [ ] Check EU rules on entities in charge of maintenance and freedom of establishment.
+- [ ] Check whether an amendment introduced the seat wording and on what stated basis.
+
+#### 235. 423/2021 Z. z.: § 23 ods. 1 and 2 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+
+*Vyhláška Ministerstva dopravy a výstavby Slovenskej republiky, ktorou sa ustanovujú podrobnosti o kvalifikačných predpokladoch člena posádky plavidla vykonávajúceho plavbu na vnútrozemskej vodnej ceste, ktorá nie je prepojená so splavnou sieťou vodných ciest iného členského štátu a o kvalifikačných predpokladoch vodcu malého plavidla*  
+Areas: transport, environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2021/423/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: medium · **Verifier: WEAKENED**
+
+> Preukaz odbornej spôsobilosti vodcu malého plavidla kategórie A alebo vodcu malého plavidla kategórie D vydaný do 16. januára 2022 zostáva v platnosti do 30. júna 2023.
+
+**Closest delegation:** § 31 ods. 19 zákona č. 338/2000 Z. z.: „Podrobnosti o kvalifikačných predpokladoch a o overovaní odbornej spôsobilosti vodcu malého plavidla a vzor preukazu vodcu malého plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** The sentence ends the validity of previously issued competence cards and thus removes an existing authorisation unless the holder exchanges the card (ods. 2, including surrender of the old one). The supplied delegations cover details of qualification, verification of competence and the card template; none allows the Ministry to limit the period of validity of cards already issued.
+
+**Uncited basis that might cover it:** A transitional provision of Act 338/2000 itself, if one exists (none was supplied)
+
+**Practical consequence:** A holder of an old A or D card sanctioned after 30 June 2023 could contest the expiry if the Act contains no transitional provision on it.
+
+**Strongest defence (verifier):** The expiry date may follow from a change of the statutory rules on small-craft cards, with exchange being only an administrative replacement, and the amending Act may contain its own transitional provision; only a selection of transitional provisions is supplied. No supplied delegation allows the Ministry to limit the validity of cards already issued, so the concern stands if no statutory basis is found.
+
+**Human checks before publication:**
+- [ ] Check all transitional provisions of Act 338/2000, especially those added by amendments effective around 2021-2022.
+- [ ] Check whether the decree it replaced (12/2005) gave the old cards a limited validity.
+- [ ] Check whether exchange requires any new examination or condition.
+
+#### 236. 438/2008 Z. z.: § 6 písm. c) (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú pravidlá vypúšťania znečisťujúcich látok z námorných lodí do mora*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2008/438/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> c) schválené uznanou klasifikačnou spoločnosťou poverenou ministerstvom, ak sa používa na účely boja proti určitým prípadom znečistenia, aby sa tak minimalizovala škoda zo znečistenia
+
+**Closest delegation:** § 28a ods. 7 zákona č. 435/2000 Z. z.: „Pravidlá vypúšťania znečisťujúcich látok z námorných lodí do mora ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** Rules of discharge may set the conditions for a lawful discharge; they do not by themselves allow the Ministry to vest in a private classification society the power to approve a discharge that lifts the statutory ban of § 28a ods. 3. In the MARPOL exception this mirrors, the approval is given by the flag State Administration, which is a public authority function.
+
+**Uncited basis that might cover it:** A provision of Act 435/2000 on the powers of authorised classification societies, if one exists (not supplied)
+
+**Practical consequence:** The doubt concerns who may approve, not the discharge ban. A master relying on an approval could face a dispute over its legal force; occurrence is very unlikely.
+
+**Strongest defence (verifier):** § 28a ods. 5 and 6 of Act 435/2000 make lawfulness of a discharge depend on 'požiadavky' set by the decree under ods. 7, and an approval of the substance used to combat pollution is such a requirement; it narrows the exception rather than widening it, and the second approval by the coastal state's authority remains. The provision transposes the MARPOL exceptions referred to by Directive 2005/35/ES (their text is not supplied). Weak point: the delegation on discharge rules does not itself allow entrusting a private classification society with approval, and no provision of the Act doing so is supplied.
+
+**Human checks before publication:**
+- [ ] Check whether Act 435/2000 has a provision on the powers of recognised classification societies authorised by the ministry.
+- [ ] Compare § 6 písm. c) with the MARPOL Annex I and II exception (approval by the Administration) and Art. 5 of Directive 2005/35/ES.
+
+#### 237. 54/2002 Z. z.: § 4 ods. 6 (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2002/54/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Ak žiadateľ v tejto lehote o vydanie preukazu odbornej spôsobilosti veliteľa rekreačného plavidla nepožiada, po jej uplynutí musí vykonať novú teoretickú skúšku.
+
+**Closest delegation:** § 56 ods. 8 (formerly ods. 9) zákona č. 435/2000 Z. z.: „Podrobnosti o technickej spôsobilosti rekreačného plavidla a odbornej spôsobilosti veliteľa rekreačného plavidla ustanoví všeobecne záväzný právny predpis, ktorý vydá ministerstvo.“
+
+**Analysis:** The Act grants the card to an applicant who has passed the examinations and sets no period within which it must be requested. The 18-month forfeiture of a passed examination is an additional limit on the statutory claim to the card. It can be defended as ensuring that verified knowledge is current, i.e. a detail of competence.
+
+**Practical consequence:** Low: a court would likely treat it as a permissible detail of the examination; a late applicant has an uncertain challenge.
+
+**Strongest defence (verifier):** A time limit on the usability of a passed theoretical examination ensures that the verified knowledge is current when the card is issued and is a normal detail of examination arrangements within 'podrobnosti o odbornej spôsobilosti'. The 18 months are generous and the applicant controls compliance. The Act sets no such limit, so the point remains arguable.
+
+**Human checks before publication:**
+- [ ] Check practice on validity periods for examination results under other Slovak competence regimes and any Constitutional Court case law on them.
+
+#### 238. 55/2008 Z. z.: § 1 ods. 1 úvodná veta (EXCEEDS_DELEGATED_SCOPE, material)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky o projektovej dokumentácii stavieb diaľnic a ciest pre motorové vozidlá*  
+Areas: transport  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2008/55/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: low · **Verifier: WEAKENED**
+
+> Projektová dokumentácia na stavby diaľnic a ciest pre motorové vozidlá vrátane ich súčastí a vyvolaných úprav obsahuje
+
+**Closest delegation:** § 2 ods. 3 zákona č. 669/2007 Z. z.: „Podrobnosti o projektovej dokumentácii prikladanej k žiadosti o stavebné povolenie podľa odseku 1“
+
+**Analysis:** The delegation covers only documentation attached to a building permit application under § 2(1) of Act 669/2007, a one-off special act for certain motorway and expressway constructions. Neither § 1 nor any other provision of the decree limits it to those constructions or to that permit procedure: its wording and title reach all motorway and expressway constructions. For constructions outside the Act's scope the supplied material shows no delegation. The content requirements themselves fall within 'podrobnosti'.
+
+**Practical consequence:** A court or building authority would most likely apply the decree only to Act 669/2007 constructions; for others the content requirements largely reflect ordinary building documentation. Little practical effect.
+
+**Strongest defence (verifier):** The decree was issued expressly under § 2 ods. 3 of Act 669/2007, so it can and should be read as governing only the documentation attached to building permit applications for the constructions within that Act; a decree implementing a statute applies within the statute's scope unless it says otherwise. The wording and title nevertheless reach all motorway and expressway constructions and contain no such limit. Whether the building or road legislation (footnotes cite Act 135/1961) gives a further delegation cannot be settled from the material.
+
+**Human checks before publication:**
+- [ ] Check the list of constructions covered by Act 669/2007 and whether authorities apply the decree beyond it.
+- [ ] Check Act 135/1961 and Act 50/1976 for delegations on project documentation of roads.
+- [ ] Check the current wording of § 2 ods. 3, which still refers to a 'stavebné povolenie podľa odseku 1' although odsek 1 now concerns the stavebný zámer.
+
+#### 239. 641/2005 Z. z.: § 3 ods. 2 and § 5 ods. 2 (with § 7) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Nariadenie vlády Slovenskej republiky o prístupe na trh služieb na vybavenie cestujúcich a nákladu a pozemnej obsluhy lietadiel*  
 Areas: transport  
@@ -4805,7 +5371,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check Constitutional Court case law on approximation regulations and Art. 35 after accession, and whether Act 19/2002 could still support a regulation issued in December 2005.
 - [ ] Check whether any Slovak airport has reached the thresholds in § 3 ods. 1 and § 5 ods. 1.
 
-#### 214. 164/2003 Z. z.: whole decree (§ 1–3) (BASIS_LATER_REPEALED, formal)
+#### 240. 164/2003 Z. z.: whole decree (§ 1–3) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú podrobnosti o organizácii telekomunikačných služieb na obdobie krízovej situácie*  
 Areas: transport  
@@ -4828,7 +5394,30 @@ In force: True · Lint score: 4 · Analyst confidence: high · Harm potential: m
 - [ ] Check whether the electronic communications acts (610/2003, 351/2011, 452/2021) contain a delegation on priority connections and whether any regulation has been issued under it that implicitly replaces 164/2003.
 - [ ] Check Slov-Lex for the current status of 164/2003 and whether it was repealed by a later decree.
 
-#### 215. 137/2018 Z. z.: § 43 ods. 1 až 5 a 8 (rozsah technických kontrol) (OTHER, formal)
+#### 241. 22/2001 Z. z.: § 5 (MISCITED_BASIS, formal)
+
+*Vyhláška Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky, ktorou sa ustanovujú podrobnosti o zaradení vodných ciest a ich jednotlivých úsekov do príslušných tried podľa klasifikácie európskych vodných ciest*  
+Areas: transport, environment  
+Source: https://static.slov-lex.sk/static/SK/ZZ/2001/22/vyhlasene_znenie.html  
+In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: WEAKENED**
+
+> Horný vodič prievoznej lode na sledovaných vodných cestách je umiestnený najmenej 12 m nad najvyššou plavebnou hladinou vodnej cesty, na nesledovaných vodných cestách najmenej 6 m. ... Umiestnenie prievoznej lode označuje správca prievoznej lode podľa pokynov Štátnej plavebnej správy.
+
+**Closest delegation:** § 3 ods. 3 zákona č. 338/2000 Z. z.: „Podrobnosti o zaradení vodných ciest a ich jednotlivých úsekov do príslušných tried podľa klasifikácie európskych vodných ciest, ako aj určenie, ktoré vodné cesty sa sledujú“
+
+**Analysis:** Ferry cable heights, marking of the lower cable and the duty of the ferry operator to mark the ferry's location have nothing to do with classification or designation of waterways. The operational rule that the lower cable must not endanger other vessels could fall under the safety rules of § 22 ods. 7, but the cable installation parameters and marking duty are at best loosely connected with it.
+
+**Uncited basis that might cover it:** Partly § 22 ods. 7 zákona č. 338/2000 Z. z. (rules for safe operation of vessels), which is not cited
+
+**Practical consequence:** At most a formal defect for the operational safety rules; the cable height parameters and the marking duty remain arguable. A sanctioned ferry operator would have limited prospects.
+
+**Strongest defence (verifier):** A ferry and its guide cables are part of operating a vessel on the waterway; the heights of the upper conductor, the rule that the lower cable must not endanger other vessels and the marking of the ferry's location are rules for safe operation, for which § 22 ods. 7 of Act 338/2000 (not cited) empowers the same ministry. The defence is weaker for the cable heights as installation parameters and for the duty of the ferry's správca to mark the location.
+
+**Human checks before publication:**
+- [ ] Check the 2001 wording and scope of § 22 ods. 7 of Act 338/2000 and the safety decree issued under it.
+- [ ] Check whether the statute defines a ferry and its cable as part of the vessel or as a structure on the waterway.
+
+#### 242. 137/2018 Z. z.: § 43 ods. 1 až 5 a 8 (rozsah technických kontrol) (OTHER, formal)
 
 *Vyhláška Ministerstva dopravy a výstavby Slovenskej republiky, ktorou sa ustanovujú podrobnosti v oblasti technickej kontroly*  
 Areas: transport  
@@ -4850,24 +5439,9 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Check § 86 ods. 1 (duties of the authorised inspection operator) for an express statutory duty to follow the methodologies.
 - [ ] Read annex 9 of the decree and compare it with the current methodologies to identify items that exist only in the methodology, especially for the special, administrative, ADR and transport-permit inspections.
 
-#### 216. 60/2022 Z. z.: § 4 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
-
-*Nariadenie vlády Slovenskej republiky, ktorým sa ustanovujú lety oslobodené od odplaty za použitie verejného letiska a za poskytovanie letiskových služieb a lety oslobodené od odplaty za poskytovanie leteckých navigačných služieb*  
-Areas: transport  
-Source: https://static.slov-lex.sk/static/SK/ZZ/2022/60/vyhlasene_znenie.html  
-In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential: low · **Verifier: not run**
-
-> O ukončení oslobodenia letov podľa prvej vety rozhodne vláda Slovenskej republiky uznesením.
-
-**Closest delegation:** § 7 písm. c) zákona č. 213/2019 Z. z.: „ktoré ustanoví vláda Slovenskej republiky nariadením.“
-
-**Analysis:** The Act requires the exempt flights to be set by government regulation. § 4 lets the Government end the exemption, and so change the range of exempt flights and the resulting duty to pay charges, by a resolution (uznesenie). A resolution is an internal act that is not a generally binding regulation and is not promulgated as one in the Collection of Laws. The regulation thereby reserves to a lesser form a normative decision that the Act ties to a regulation, and lets the temporal scope of a generally binding rule be altered outside the legislative procedure for regulations (cf. Art. 13(1)(a) and Art. 120 of the Constitution).
-
-**Practical consequence:** Operators of the Ukraine-related flights, airport operators and the air navigation service provider could face uncertainty about whether charges are due after such a resolution. An airport user charged after a resolution ended the exemption could dispute the invoice in civil proceedings, where the court could disregard the resolution or refer the provision under Art. 144(2). The likely outcome is that the exemption ends only through an amending regulation. The sums involved are small and the exemption favours its addressees.
-
 ### Životné prostredie (environment)
 
-#### 217. 169/2006 Z. z.: § 16 ods. 8 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 243. 169/2006 Z. z.: § 16 ods. 8 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o konkrétnych vlastnostiach stabilného hasiaceho zariadenia a polostabilného hasiaceho zariadenia a o podmienkach ich prevádzkovania a zabezpečenia ich pravidelnej kontroly*  
 Areas: environment  
@@ -4889,7 +5463,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether the Building Act or vyhláška 94/2004 and their enabling provisions already require fire authority consent for removing such a system.
 - [ ] Check the current consolidated text of § 16 ods. 8 of vyhláška 169/2006.
 
-#### 218. 170/2021 Z. z.: § 22 ods. 9 (CONTRA_LEGEM, material)
+#### 244. 170/2021 Z. z.: § 22 ods. 9 (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov*  
 Areas: environment  
@@ -4911,7 +5485,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the special acts in footnote 10 (and e.g. motorway and significant-investment legislation) for a statutory right to fell without the owner's consent, and how far it overlaps with § 22 ods. 9.
 - [ ] Check later amendments of § 22 ods. 9 of the decree and administrative court practice.
 
-#### 219. 170/2021 Z. z.: § 14 ods. 1 druhá veta (CONTRA_LEGEM, material)
+#### 245. 170/2021 Z. z.: § 14 ods. 1 druhá veta (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov*  
 Areas: environment  
@@ -4933,7 +5507,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check which annex 6 species fall under the separate regime referred to in footnote 68b (Act 15/2005), which would bring them within § 42 ods. 14.
 - [ ] Check what hunting legislation requires as proof of origin and whether any statute displaces § 42 for game.
 
-#### 220. 170/2021 Z. z.: § 12 ods. 1 druhá veta (CONTRA_LEGEM, material)
+#### 246. 170/2021 Z. z.: § 12 ods. 1 druhá veta (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov*  
 Areas: environment  
@@ -4954,7 +5528,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Read current § 41 ods. 1, 6 and 7 for any exception for annex 6 or game birds.
 - [ ] Check whether the species referred to in the hunting decree are recorded under a separate act within the meaning of § 41 ods. 1 (footnote 68b).
 
-#### 221. 170/2021 Z. z.: § 32 ods. 2 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 247. 170/2021 Z. z.: § 32 ods. 2 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov*  
 Areas: environment  
@@ -4975,7 +5549,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Read current § 56 ods. 3 and 7 to see whether electronic submission of the report has since been prescribed by statute.
 - [ ] Check e-government legislation for any duty of electronic submission to the organisation.
 
-#### 222. 33/2015 Z. z.: § 9 ods. 1 and 2 (NO_STATUTORY_BASIS, material)
+#### 248. 33/2015 Z. z.: § 9 ods. 1 and 2 (NO_STATUTORY_BASIS, material)
 
 *Vyhláška, ktorou sa vykonávajú niektoré ustanovenia zákona č. 44/1988 Zb. o ochrane a využití nerastného bohatstva (banský zákon) v znení neskorších predpisov*  
 Areas: environment  
@@ -4997,7 +5571,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether Act 569/2007 (geological act) or another statute empowers the Ministry of Environment to regulate the certificate or the application.
 - [ ] Check whether any later amendment of Act 44/1988 added a delegation.
 
-#### 223. 354/2025 Z. z.: § 1 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 249. 354/2025 Z. z.: § 1 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky o kritériách pre rozvoj veternej energetiky*  
 Areas: environment, energy  
@@ -5020,7 +5594,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the explanatory report to § 64b and to the decree to see whether the legislature intended the methodology to be a separate document.
 - [ ] Establish who is bound by § 1 in practice (only authorities preparing zones, or also developers and other persons).
 
-#### 224. 383/2018 Z. z.: § 4 ods. 3 a 4 (odborne spôsobilá osoba – ichtyológ a zoznam vedený ministerstvom) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 250. 383/2018 Z. z.: § 4 ods. 3 a 4 (odborne spôsobilá osoba – ichtyológ a zoznam vedený ministerstvom) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky o technických podmienkach návrhu rybovodov a monitoringu migračnej priechodnosti rybovodov*  
 Areas: environment  
@@ -5042,7 +5616,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether § 4 ods. 4 is applied in practice as an exclusive condition and whether the ministry keeps the list.
 - [ ] Check later amendments of decree 383/2018.
 
-#### 225. 418/2010 Z. z.: § 16 ods. 4, 5, 8 a 9 (WRONG_ISSUER, material)
+#### 251. 418/2010 Z. z.: § 16 ods. 4, 5, 8 a 9 (WRONG_ISSUER, material)
 
 *Vyhláška Ministerstva pôdohospodárstva, životného prostredia a regionálneho rozvoja Slovenskej republiky o vykonaní niektorých ustanovení vodného zákona*  
 Areas: environment, agriculture_food  
@@ -5064,7 +5638,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Read Government Regulation 416/2011 to see how far it replaced § 16 ods. 4, 5, 8 and 9 and whether the decree provisions still apply.
 - [ ] Check later amendments of decree 418/2010 and of § 81 ods. 1 písm. h) and i).
 
-#### 226. 198/2015 Z. z.: § 19 ods. 1 (also § 19 ods. 2 and § 20 ods. 4) (OTHER, formal)
+#### 252. 198/2015 Z. z.: § 19 ods. 1 (also § 19 ods. 2 and § 20 ods. 4) (OTHER, formal)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 128/2015 Z. z. o prevencii závažných priemyselných havárií a o zmene a doplnení niektorých zákonov*  
 Areas: environment  
@@ -5086,7 +5660,7 @@ In force: True · Lint score: 0 · Analyst confidence: high · Harm potential: l
 - [ ] Check for a corrigendum (redakčné oznámenie o oprave chyby) or a later amendment of decree 198/2015.
 - [ ] Confirm the shift-by-one reading against the draft or explanatory note, and decide whether § 19 ods. 2 and § 20 ods. 4 are really affected.
 
-#### 227. 371/2015 Z. z.: § 41 (ods. 1 to 5) and Príloha č. 20 (MISCITED_BASIS, formal)
+#### 253. 371/2015 Z. z.: § 41 (ods. 1 to 5) and Príloha č. 20 (MISCITED_BASIS, formal)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona o odpadoch*  
 Areas: environment  
@@ -5110,7 +5684,7 @@ In force: True · Lint score: 0 · Analyst confidence: high · Harm potential: l
 - [ ] Check § 68 ods. 1 and 2 of Act 79/2015 (which authority decides, and the statutory duty to pay the contribution).
 - [ ] Check the current lettering of § 105 ods. 3 and whether the delegation for the amount of the contribution still exists.
 
-#### 228. 145/2015 Z. z.: Príloha č. 1 (oblasť Suchohrad and the parcel list of katastrálne územie Suchohrad) (OTHER, formal)
+#### 254. 145/2015 Z. z.: Príloha č. 1 (oblasť Suchohrad and the parcel list of katastrálne územie Suchohrad) (OTHER, formal)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa vyhlasuje Chránené vtáčie územie Záhorské Pomoravie*  
 Areas: environment  
@@ -5133,7 +5707,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Overlay the parcels on the official boundary (geometric plan operat, state nature conservancy GIS) to see whether the farm lies inside or outside.
 - [ ] Check which cadastral register (C or E) the two sets of parcel numbers refer to.
 
-#### 229. 159/2020 Z. z.: § 3 and príloha č. 3 (zones C and D) (MISCITED_BASIS, formal)
+#### 255. 159/2020 Z. z.: § 3 and príloha č. 3 (zones C and D) (MISCITED_BASIS, formal)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa vyhlasuje chránený areál Nesvadské piesky*  
 Areas: environment  
@@ -5157,7 +5731,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether the zoning procedure required by the act (§ 30 and § 50) was followed.
 - [ ] Decide whether uncited-delegation points are worth publishing at all.
 
-#### 230. 19/2022 Z. z.: § 3 ods. 4 and Príloha č. 1 (parcel lists of zone A and of the protective belt, k. ú. Rača) (OTHER, formal)
+#### 256. 19/2022 Z. z.: § 3 ods. 4 and Príloha č. 1 (parcel lists of zone A and of the protective belt, k. ú. Rača) (OTHER, formal)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa vyhlasuje prírodná rezervácia Vydrica a jej ochranné pásmo*  
 Areas: environment  
@@ -5178,7 +5752,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Compare the parcel lists in Príloha č. 1 with the map annex, the geometric plan and the cadastre for parcels 6077/2, 6078/1, 6078/3, 6094 and 6104 in k. ú. Rača.
 - [ ] Check the official Collection of Laws text (the lists may have been transcribed without 'časť') and any later correction notice or amendment.
 
-#### 231. 168/2019 Z. z.: § 7 ods. 10 (CONTRA_LEGEM, material)
+#### 257. 168/2019 Z. z.: § 7 ods. 10 (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva financií Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 35/2019 Z. z. o finančnej správe a o zmene a doplnení niektorých zákonov*  
 Areas: environment  
@@ -5200,7 +5774,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the current wording of § 93 ods. 2 to 5 for later added exceptions.
 - [ ] Check the explanatory note to Decree 168/2019 and the predecessor rule for customs officers.
 
-#### 232. 17/2008 Z. z.: § 2 ods. 2 písm. a) and b) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 258. 17/2008 Z. z.: § 2 ods. 2 písm. a) and b) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Tribeč*  
 Areas: environment  
@@ -5223,7 +5797,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check how district offices make these determinations in practice (individual decision, notice to affected owners and hunting-ground users) and whether courts or the prosecutor have challenged the formula.
 - [ ] Check whether the same formula in other bird-area decrees has been reviewed, so that the points are assessed consistently.
 
-#### 233. 170/2021 Z. z.: § 18 ods. 4 písm. a) (CONTRA_LEGEM, material)
+#### 259. 170/2021 Z. z.: § 18 ods. 4 písm. a) (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov*  
 Areas: environment  
@@ -5244,7 +5818,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check how the ministry applies 'náučná prezentácia' and whether any application was refused on this ground.
 - [ ] Check the history of § 24 ods. 5 písm. b) and ods. 15 of the act.
 
-#### 234. 170/2021 Z. z.: § 1 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 260. 170/2021 Z. z.: § 1 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov*  
 Areas: environment  
@@ -5265,7 +5839,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Read current § 6 ods. 3 and check whether the act now provides for monetary compensation.
 - [ ] Check decision practice: whether payment is only on the applicant's proposal, how the sum is set and how the organisation accounts for it (budgetary rules).
 
-#### 235. 18/2008 Z. z.: § 2 ods. 1 písm. a), d) and h) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 261. 18/2008 Z. z.: § 2 ods. 1 písm. a), d) and h) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Ostrovné lúky*  
 Areas: environment  
@@ -5288,7 +5862,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check how district offices make these determinations in practice (individual decision, notice to affected owners and users) and whether courts or the prosecutor have challenged the formula.
 - [ ] Assess this together with the same formula in other bird-area decrees, so that the points are treated consistently.
 
-#### 236. 19/2008 Z. z.: § 2 ods. 1 písm. a) and b) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 262. 19/2008 Z. z.: § 2 ods. 1 písm. a) and b) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Ondavská rovina*  
 Areas: environment  
@@ -5311,7 +5885,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check how district offices make these determinations in practice (individual decision, notice to affected owners, hunting-ground users and builders) and whether courts or the prosecutor have challenged the formula.
 - [ ] Assess this together with the same formula in other bird-area decrees, so that the points are treated consistently.
 
-#### 237. 21/2008 Z. z.: § 2 ods. 1 písm. c) a § 2 ods. 2 písm. c) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 263. 21/2008 Z. z.: § 2 ods. 1 písm. c) a § 2 ods. 2 písm. c) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Kráľová*  
 Areas: environment  
@@ -5335,7 +5909,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check how hunting and fishing legislation applies on the islands and in the príloha č. 2 area, to measure what the conditional ban adds to the entry bans.
 - [ ] Assess this together with the same formula in other bird-area decrees, so that the points are treated consistently.
 
-#### 238. 22/2008 Z. z.: § 2 ods. 1 písm. a) a § 2 ods. 2 písm. a), b), d) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 264. 22/2008 Z. z.: § 2 ods. 1 písm. a) a § 2 ods. 2 písm. a), b), d) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Košická kotlina*  
 Areas: environment  
@@ -5358,7 +5932,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Whether other bird-area decrees use the same clause and whether the Constitutional Court or the prosecutor has challenged it
 - [ ] Whether 22/2008 has since been amended or replaced
 
-#### 239. 23/2008 Z. z.: § 2 ods. 1 písm. b), § 2 ods. 2 písm. a) (v časti odkazujúcej na ods. 1 písm. b)) a § 2 ods. 3 písm. b) a c) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 265. 23/2008 Z. z.: § 2 ods. 1 písm. b), § 2 ods. 2 písm. a) (v časti odkazujúcej na ods. 1 písm. b)) a § 2 ods. 3 písm. b) a c) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Parížske močiare*  
 Areas: environment  
@@ -5381,7 +5955,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Treat together with the same clause in 22/2008 and other bird-area decrees
 - [ ] Whether 23/2008 has since been amended or replaced
 
-#### 240. 24/2008 Z. z.: § 2 ods. 1 písm. a) a b) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 266. 24/2008 Z. z.: § 2 ods. 1 písm. a) a b) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Poľana*  
 Areas: environment  
@@ -5404,7 +5978,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check § 35 of Act 543/2002 (2008 wording; not supplied) on the ban on damaging nests and dwellings of protected animals, to measure what the decree adds.
 - [ ] Check later amendments to § 1 ods. 1 and § 2 ods. 1 of decree 24/2008.
 
-#### 241. 24/2008 Z. z.: § 2 ods. 1 písm. a), b) a g) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 267. 24/2008 Z. z.: § 2 ods. 1 písm. a), b) a g) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Poľana*  
 Areas: environment  
@@ -5427,7 +6001,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Assess together with the same clause in other bird-area decrees (e.g. 17/2008, 18/2008, 21/2008 to 23/2008, 25/2008) so they are treated consistently.
 - [ ] Whether 24/2008 has since been amended or replaced.
 
-#### 242. 25/2008 Z. z.: § 2 ods. 2 písm. a), b), c) a g) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 268. 25/2008 Z. z.: § 2 ods. 2 písm. a), b), c) a g) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Bukovské vrchy*  
 Areas: environment  
@@ -5450,7 +6024,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] How the district office (Humenné, Snina branch) has made these determinations and whether any has been challenged.
 - [ ] Assess together with the same clause in other bird-area decrees, and check later amendments to 25/2008.
 
-#### 243. 274/2019 Z. z.: § 14 a § 15 ods. 2 a 3 (NO_STATUTORY_BASIS, material)
+#### 269. 274/2019 Z. z.: § 14 a § 15 ods. 2 a 3 (NO_STATUTORY_BASIS, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 151/2002 Z. z. o používaní genetických technológií a geneticky modifikovaných organizmov v znení neskorších predpisov*  
 Areas: environment  
@@ -5472,7 +6046,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether any version of § 39 or § 24 in force in August 2019 delegated the content of the registers.
 - [ ] Check the data protection basis (Art. 6(1)(c) and (3) GDPR) for the telephone number and e-mail of project leaders.
 
-#### 244. 383/2018 Z. z.: § 8 ods. 1 písm. b), ods. 2 a 4, § 9 ods. 1 (dozor stavby, nápravné opatrenia, povinnosti prevádzkovateľa) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 270. 383/2018 Z. z.: § 8 ods. 1 písm. b), ods. 2 a 4, § 9 ods. 1 (dozor stavby, nápravné opatrenia, povinnosti prevádzkovateľa) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky o technických podmienkach návrhu rybovodov a monitoringu migračnej priechodnosti rybovodov*  
 Areas: environment  
@@ -5494,7 +6068,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check § 55 of Act 543/2002 and the nature protection authorities' power to order corrective measures.
 - [ ] Check whether fish pass flow and supervision are in practice fixed in individual permits.
 
-#### 245. 425/2023 Z. z.: § 1 ods. 7 (CONTRA_LEGEM, material)
+#### 271. 425/2023 Z. z.: § 1 ods. 7 (CONTRA_LEGEM, material)
 
 *Vyhláška Štatistického úradu Slovenskej republiky, ktorou sa vydáva Program štátnych štatistických zisťovaní na roky 2024 až 2026*  
 Areas: environment  
@@ -5516,7 +6090,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether Act 540/2001 or another act (e.g. on household surveys) provides a separate collection method for those surveys.
 - [ ] Check later amendments of § 1 ods. 7 and of § 18 ods. 5.
 
-#### 246. 593/2006 Z. z.: § 2 písm. b), c) and g) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 272. 593/2006 Z. z.: § 2 písm. b), c) and g) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Dolné Považie*  
 Areas: environment  
@@ -5538,7 +6112,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check how the determinations are issued and published and whether affected users are heard.
 - [ ] Check later amendments of § 2 písm. b), c) and g) of vyhláška 593/2006.
 
-#### 247. 7/2014 Z. z.: § 5 ods. 2 (CONTRA_LEGEM, material)
+#### 273. 7/2014 Z. z.: § 5 ods. 2 (CONTRA_LEGEM, material)
 
 *Nariadenie vlády Slovenskej republiky o podrobnostiach o obsahu žiadosti o vyplatenie finančnej náhrady, spôsobe výpočtu finančnej náhrady a spôsobe určenia výšky nájomného a výšky odplaty za zmluvnú starostlivosť pri náhradách za obmedzenie bežného obhospodarovania pozemku*  
 Areas: environment, agriculture_food  
@@ -5561,7 +6135,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the explanatory report to reg. 7/2014 for the reason for averaging.
 - [ ] Establish whether the average in § 5 ods. 2 is computed per unit of area and whether leases are concluded per owner or per whole ecological-functional area.
 
-#### 248. 7/2014 Z. z.: § 3 ods. 1, third sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 274. 7/2014 Z. z.: § 3 ods. 1, third sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Nariadenie vlády Slovenskej republiky o podrobnostiach o obsahu žiadosti o vyplatenie finančnej náhrady, spôsobe výpočtu finančnej náhrady a spôsobe určenia výšky nájomného a výšky odplaty za zmluvnú starostlivosť pri náhradách za obmedzenie bežného obhospodarovania pozemku*  
 Areas: environment, agriculture_food  
@@ -5583,7 +6157,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Ask a forestry expert whether stands with area-only tending prescriptions can suffer a measurable loss of timber revenue.
 - [ ] Check case law or ministry practice on refusals under this sentence.
 
-#### 249. 755/2004 Z. z.: § 1 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 275. 755/2004 Z. z.: § 1 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje výška neregulovaných platieb, výška poplatkov a podrobnosti súvisiace so spoplatňovaním užívania vôd*  
 Areas: environment, tax_finance  
@@ -5605,7 +6179,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether the ministry issued the instruction in its vestník and in what form.
 - [ ] Check whether §§ 78 and 79 of Act 364/2004 or the budgetary rules empower the ministry to set the documentation and settlement rules.
 
-#### 250. 11/2016 Z. z.: § 5 ods. 4 (with § 1 ods. 1 to 3) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 276. 11/2016 Z. z.: § 5 ods. 4 (with § 1 ods. 1 to 3) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 39/2013 Z. z. o integrovanej prevencii a kontrole znečisťovania životného prostredia a o zmene a doplnení niektorých zákonov v znení neskorších predpisov*  
 Areas: environment  
@@ -5627,7 +6201,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether the published register on the ministry or agency website actually shows home addresses.
 - [ ] Assess the basis under Act 122/2013 (at adoption) and under GDPR and Act 18/2018 (now).
 
-#### 251. 110/2005 Z. z.: § 11 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 277. 110/2005 Z. z.: § 11 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona o ochrane druhov voľne žijúcich živočíchov a voľne rastúcich rastlín reguláciou obchodu s nimi a o zmene a doplnení niektorých zákonov*  
 Areas: environment  
@@ -5649,7 +6223,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check Art. 36 of Regulation (EC) No 1808/2001 and whether it or a national stricter-measure power covers DNA profiling.
 - [ ] Check whether § 11 ods. 3 was later amended and whether it has been enforced as a holder's duty.
 
-#### 252. 169/2006 Z. z.: § 11 ods. 2, 5, 6, 10; § 12 ods. 2-3; § 13 ods. 1; § 16 ods. 1, 2, 5, 9 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 278. 169/2006 Z. z.: § 11 ods. 2, 5, 6, 10; § 12 ods. 2-3; § 13 ods. 1; § 16 ods. 1, 2, 5, 9 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o konkrétnych vlastnostiach stabilného hasiaceho zariadenia a polostabilného hasiaceho zariadenia a o podmienkach ich prevádzkovania a zabezpečenia ich pravidelnej kontroly*  
 Areas: environment  
@@ -5671,7 +6245,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether § 5 or § 6 of the Act extends the duties to owners of buildings who are not entrepreneurs.
 - [ ] Check whether sanctions under the Act can be imposed on the basis of these decree duties.
 
-#### 253. 170/2021 Z. z.: § 5 ods. 3 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 279. 170/2021 Z. z.: § 5 ods. 3 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov*  
 Areas: environment  
@@ -5692,7 +6266,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether building or nature protection authorities require the report as a condition and on what legal footing.
 - [ ] Check whether the fee for the organisation's opinion is borne by the builder.
 
-#### 254. 191/2026 Z. z.: § 3 ods. 2-6 (extent of zones A-D) (CONTRA_LEGEM, material)
+#### 280. 191/2026 Z. z.: § 3 ods. 2-6 (extent of zones A-D) (CONTRA_LEGEM, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa vyhlasuje Národný park Poloniny, jeho zóny a ochranné pásmo*  
 Areas: environment  
@@ -5715,7 +6289,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Verify the zone areas (the sum of zones A, B, C and D against the total area) and the actual state of the ecosystems in zone C with a nature-conservation expert.
 - [ ] Check the effect of § 3 ods. 4 and § 7 (subzone B1 moving into zone A only from 2056).
 
-#### 255. 234/2006 Z. z.: § 2 ods. 3 písm. a) and b) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 281. 234/2006 Z. z.: § 2 ods. 3 písm. a) and b) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vyhlasuje Chránené vtáčie územie Sysľovské polia*  
 Areas: environment  
@@ -5737,7 +6311,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how district offices issue and publish these determinations (decision, notice or other act) and whether owners are heard.
 - [ ] Check later amendments of vyhláška 234/2006.
 
-#### 256. 269/2010 Z. z.: § 5 ods. 23, third and fourth sentences (EXCEEDS_DELEGATED_SCOPE, material)
+#### 282. 269/2010 Z. z.: § 5 ods. 23, third and fourth sentences (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa ustanovujú požiadavky na dosiahnutie dobrého stavu vôd*  
 Areas: environment  
@@ -5759,7 +6333,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether water-use permits impose the identification duty as a permit condition under the act.
 - [ ] Check later amendments of § 5 ods. 23 and of § 81 ods. 1.
 
-#### 257. 274/2019 Z. z.: § 23 ods. 4 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 283. 274/2019 Z. z.: § 23 ods. 4 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonáva zákon č. 151/2002 Z. z. o používaní genetických technológií a geneticky modifikovaných organizmov v znení neskorších predpisov*  
 Areas: environment  
@@ -5781,7 +6355,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether consent decisions for placing on the market impose this duty as a condition.
 - [ ] Verify the wording of Annex IV of Directive 2001/18/EC on new commercial names.
 
-#### 258. 30/2012 Z. z.: § 19 písm. c) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 284. 30/2012 Z. z.: § 19 písm. c) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Úradu jadrového dozoru Slovenskej republiky, ktorou sa ustanovujú podrobnosti o požiadavkách pri nakladaní s jadrovými materiálmi, rádioaktívnymi odpadmi a vyhoretým jadrovým palivom*  
 Areas: environment  
@@ -5803,7 +6377,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Check whether licence decisions under § 5 ods. 3 písm. g) and n) impose the consent as a licence condition.
 - [ ] Check Euratom Treaty safeguards rules and the current wording of § 19 písm. c) of the decree.
 
-#### 259. 33/2015 Z. z.: § 8 ods. 1 and 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 285. 33/2015 Z. z.: § 8 ods. 1 and 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška, ktorou sa vykonávajú niektoré ustanovenia zákona č. 44/1988 Zb. o ochrane a využití nerastného bohatstva (banský zákon) v znení neskorších predpisov*  
 Areas: environment  
@@ -5825,7 +6399,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether any statutory rule limits re-approval to material changes of reserves.
 - [ ] Check how § 7 ods. 1 recalculations relate to approval under § 14 ods. 3 of the act in practice.
 
-#### 260. 373/2015 Z. z.: § 8 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 286. 373/2015 Z. z.: § 8 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky o rozšírenej zodpovednosti výrobcov vyhradených výrobkov a o nakladaní s vyhradenými prúdmi odpadov*  
 Areas: environment, goods_consumer  
@@ -5847,7 +6421,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Establish when § 29 ods. 2 písm. g) was repealed, any transitional rule on existing guarantees, and whether § 8 of the decree was repealed or left in place (possible BASIS_LATER_REPEALED for § 8 as a whole).
 - [ ] Check whether § 105 ods. 3 písm. i) still mentions the guarantee.
 
-#### 261. 397/2003 Z. z.: Príloha č. 2, vysvetlivky k formuláru, bod 6 (second sentence) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 287. 397/2003 Z. z.: Príloha č. 2, vysvetlivky k formuláru, bod 6 (second sentence) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa ustanovujú podrobnosti o meraní množstva vody dodanej verejným vodovodom a množstva vypúšťaných vôd, o spôsobe výpočtu množstva vypúšťaných odpadových vôd a vôd z povrchového odtoku a o smerných číslach spotreby vody*  
 Areas: environment  
@@ -5869,7 +6443,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether later amendments of Act 442/2002 added a producer duty to supply runoff area data or a statutory fallback.
 - [ ] Look for civil or regulatory case law applying the category A default, and whether a producer may later correct the estimate by supplying data.
 
-#### 262. 418/2010 Z. z.: § 10 ods. 5, § 11 ods. 6, prílohy č. 10 a 12 (WRONG_ISSUER, material)
+#### 288. 418/2010 Z. z.: § 10 ods. 5, § 11 ods. 6, prílohy č. 10 a 12 (WRONG_ISSUER, material)
 
 *Vyhláška Ministerstva pôdohospodárstva, životného prostredia a regionálneho rozvoja Slovenskej republiky o vykonaní niektorých ustanovení vodného zákona*  
 Areas: environment, agriculture_food  
@@ -5891,7 +6465,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read § 4a ods. 6 and 8 of act 364/2004 to see what the classification delegation covers and whether the act already contains these definitions.
 - [ ] Check whether any authority applies the decree annexes independently of the Government regulation.
 
-#### 263. 449/2019 Z. z.: Príloha č. 1, položka „Fallopia sp. (syn. Reynoutria)“ (EXCEEDS_DELEGATED_SCOPE, material)
+#### 289. 449/2019 Z. z.: Príloha č. 1, položka „Fallopia sp. (syn. Reynoutria)“ (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa vydáva zoznam inváznych nepôvodných druhov vzbudzujúcich obavy Slovenskej republiky*  
 Areas: environment  
@@ -5913,7 +6487,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the risk assessment or explanatory note to government regulation 449/2019 for the taxa intended.
 - [ ] Check later amendments of the annex.
 
-#### 264. 457/2005 Z. z.: § 1 ods. 4 až 6 (and the drawing-up and approval rule in § 1 ods. 7) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 290. 457/2005 Z. z.: § 1 ods. 4 až 6 (and the drawing-up and approval rule in § 1 ods. 7) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa ustanovujú podrobnosti o náležitostiach manipulačného poriadku vodnej stavby*  
 Areas: environment  
@@ -5935,7 +6509,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Compare each situation in § 1 ods. 5 and 6 with the statutory duty.
 - [ ] Check the current wording of vyhláška 457/2005 and whether it was replaced.
 
-#### 265. 478/2008 Z. z.: § 10 ods. 2 písm. a) (CONTRA_LEGEM, material)
+#### 291. 478/2008 Z. z.: § 10 ods. 2 písm. a) (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o vlastnostiach, konkrétnych podmienkach prevádzkovania a zabezpečenia pravidelnej kontroly požiarneho uzáveru*  
 Areas: environment  
@@ -5957,7 +6531,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Whether other decrees on fire equipment (e.g. 726/2002, 169/2006) use the same deeming clause
 - [ ] How the fire supervision authorities apply § 10 ods. 2 písm. a) in practice, especially the duration allowed
 
-#### 266. 478/2008 Z. z.: § 8 ods. 3 a 4; § 9 ods. 5 a 6; § 12 ods. 14 a 15 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 292. 478/2008 Z. z.: § 8 ods. 3 a 4; § 9 ods. 5 a 6; § 12 ods. 14 a 15 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o vlastnostiach, konkrétnych podmienkach prevádzkovania a zabezpečenia pravidelnej kontroly požiarneho uzáveru*  
 Areas: environment  
@@ -5979,7 +6553,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Whether any sanction provision of the Act allows a non-entrepreneur natural person to be fined for breaching these decree provisions
 - [ ] Whether later amendments of 478/2008 changed the addressees
 
-#### 267. 7/2014 Z. z.: § 2 ods. 4 with annex 1 part C; § 3 ods. 5 with annex 2 part F; § 4 ods. 3 with annex 3 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 293. 7/2014 Z. z.: § 2 ods. 4 with annex 1 part C; § 3 ods. 5 with annex 2 part F; § 4 ods. 3 with annex 3 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky o podrobnostiach o obsahu žiadosti o vyplatenie finančnej náhrady, spôsobe výpočtu finančnej náhrady a spôsobe určenia výšky nájomného a výšky odplaty za zmluvnú starostlivosť pri náhradách za obmedzenie bežného obhospodarovania pozemku*  
 Areas: environment, agriculture_food  
@@ -6001,7 +6575,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether the expert's fee is reimbursed under another provision or act.
 - [ ] Check how annex 3 is applied when both U1 and U2 are claimed.
 
-#### 268. 755/2004 Z. z.: § 14 ods. 2 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 294. 755/2004 Z. z.: § 14 ods. 2 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje výška neregulovaných platieb, výška poplatkov a podrobnosti súvisiace so spoplatňovaním užívania vôd*  
 Areas: environment, tax_finance  
@@ -6023,7 +6597,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Check Act 587/2004 on the Environmental Fund for a statutory penále on these fees.
 - [ ] Check later amendments of § 14 ods. 2 of nariadenie 755/2004 and whether the regulation was replaced.
 
-#### 269. 755/2004 Z. z.: § 9 ods. 12 (veta štvrtá) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 295. 755/2004 Z. z.: § 9 ods. 12 (veta štvrtá) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje výška neregulovaných platieb, výška poplatkov a podrobnosti súvisiace so spoplatňovaním užívania vôd*  
 Areas: environment, tax_finance  
@@ -6045,7 +6619,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether legislation on state receivables or the Environmental Fund Act 587/2004 governs deferral of these sums.
 - [ ] Check whether the ministry has in practice decided such requests and under which procedure.
 
-#### 270. 252/2023 Z. z.: § 17 ods. 3 (OTHER, formal)
+#### 296. 252/2023 Z. z.: § 17 ods. 3 (OTHER, formal)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky o odbornej spôsobilosti v ochrane ovzdušia, podrobnostiach odborných posudkov a výkone kontroly malých spaľovacích zariadení na tuhé palivo a kvapalné palivo*  
 Areas: environment  
@@ -6067,7 +6641,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Obtain the Ministry's methodological instruction and check whether it contains duties or procedures addressed to owners or inspectors that go beyond the Act and the decree.
 - [ ] Check whether § 17 ods. 3 has been amended or deleted in a later version of the decree.
 
-#### 271. 478/2008 Z. z.: § 12 ods. 12 až 15 a ods. 21 (MISCITED_BASIS, formal)
+#### 297. 478/2008 Z. z.: § 12 ods. 12 až 15 a ods. 21 (MISCITED_BASIS, formal)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o vlastnostiach, konkrétnych podmienkach prevádzkovania a zabezpečenia pravidelnej kontroly požiarneho uzáveru*  
 Areas: environment  
@@ -6092,7 +6666,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Whether § 12 ods. 12 to 15 and 21 were in the original 2008 text in this form and have since been amended
 - [ ] Whether any other delegation (including in Act 90/1998 on construction products) covers the certificate requirement in § 12 ods. 13 písm. a)
 
-#### 272. 85/2014 Z. z.: whole decree (§ 1 and Annex) (BASIS_LATER_REPEALED, formal)
+#### 298. 85/2014 Z. z.: whole decree (§ 1 and Annex) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa ustanovuje celkové množstvo kvót znečisťujúcich látok*  
 Areas: environment  
@@ -6113,7 +6687,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Read the current § 26 of act 414/2012 and the amending act that changed odsek 2 to see whether the delegation was repealed or only moved.
 - [ ] Check the transitional provisions for any rule on decree 85/2014 and whether it was repealed expressly or lapsed.
 
-#### 273. 145/2015 Z. z.: § 2 písm. a) (OTHER, formal)
+#### 299. 145/2015 Z. z.: § 2 písm. a) (OTHER, formal)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa vyhlasuje Chránené vtáčie územie Záhorské Pomoravie*  
 Areas: environment  
@@ -6138,7 +6712,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 
 ### Stavebníctvo a regionálny rozvoj (construction and regional development)
 
-#### 274. 60/2025 Z. z.: § 8 až § 22 (obsah záväzných stanovísk, záväzných vyjadrení, doložiek súladu, overovacích doložiek, rozhodnutí a kolaudačných osvedčení) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 300. 60/2025 Z. z.: § 8 až § 22 (obsah záväzných stanovísk, záväzných vyjadrení, doložiek súladu, overovacích doložiek, rozhodnutí a kolaudačných osvedčení) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre územné plánovanie a výstavbu Slovenskej republiky o štruktúre a prevádzke informačného systému územného plánovania a výstavby, o obsahu podaní a obsahu a rozsahu dokumentácie stavby*  
 Areas: construction_regional  
@@ -6160,7 +6734,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether the 15-day notification duty in § 16 písm. j) and § 17 písm. e) and the network operator's duty to give reasons in § 10 are imposed by the statute itself.
 - [ ] Check for a delegation elsewhere in act 25/2025 or a later amendment (outside § 83) and the decree's explanatory report.
 
-#### 275. 119/1993 Z. z.: § 2 ods. 3 and § 3 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 301. 119/1993 Z. z.: § 2 ods. 3 and § 3 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva financií Slovenskej republiky o niektorých opatreniach na dofinancovanie družstevnej a individuálnej bytovej výstavby*  
 Areas: construction_regional  
@@ -6183,7 +6757,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Confirm when Act 567/1992 was repealed (the finding says end of 1995, the supplied data marks the provision as still existing).
 - [ ] Check whether Decree 119/1993 has been expressly repealed or is only listed as in force.
 
-#### 276. 69/2024 Z. z.: § 15 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 302. 69/2024 Z. z.: § 15 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre územné plánovanie a výstavbu Slovenskej republiky o územnotechnických požiadavkách na výstavbu*  
 Areas: construction_regional, goods_consumer  
@@ -6206,7 +6780,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the explanatory report to the decree and whether an earlier decree or statute contained the same rule.
 - [ ] Check how act 25/2025 (Stavebný zákon) affects the application of § 15 ods. 2.
 
-#### 277. 453/2000 Z. z.: § 28 (Dokumentácia vedenia stavby – stavebný denník) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 303. 453/2000 Z. z.: § 28 (Dokumentácia vedenia stavby – stavebný denník) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva životného prostredia Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia stavebného zákona*  
 Areas: construction_regional, environment  
@@ -6228,7 +6802,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether another provision of Act 50/1976 not listed (for example on documentation presented at occupancy proceedings) covers the log.
 - [ ] Confirm the current status of Decree 453/2000 after the replacement of Act 50/1976.
 
-#### 278. 327/2022 Z. z.: § 3 ods. 4 (OTHER, formal)
+#### 304. 327/2022 Z. z.: § 3 ods. 4 (OTHER, formal)
 
 *Nariadenie vlády Slovenskej republiky o niektorých opatreniach v súvislosti so štátnou podporou nájomného bývania*  
 Areas: construction_regional  
@@ -6253,7 +6827,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 ### Školstvo a veda (education and research)
 
-#### 279. 224/2022 Z. z.: § 32 ods. 1 (social scholarship during school holidays) (CONTRA_LEGEM, material)
+#### 305. 224/2022 Z. z.: § 32 ods. 1 (social scholarship during school holidays) (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o strednej škole*  
 Areas: education  
@@ -6275,7 +6849,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Whether another statute (e.g. on school financing) provides for social scholarships during holidays.
 - [ ] Explanatory report to the decree and the practice under the predecessor decree 65/2015.
 
-#### 280. 231/2009 Z. z.: § 3 ods. 10, first sentence (CONTRA_LEGEM, material)
+#### 306. 231/2009 Z. z.: § 3 ods. 10, first sentence (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva školstva Slovenskej republiky o podrobnostiach o organizácii školského roka na základných školách, na stredných školách, na základných umeleckých školách, na praktických školách, na odborných učilištiach a na jazykových školách*  
 Areas: education  
@@ -6296,7 +6870,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether § 150 ods. 5 of Act 245/2008 was later amended to require consent or whether another statute (e.g. Act 596/2003) does so.
 - [ ] Check when the first sentence of § 3 ods. 10 took effect.
 
-#### 281. 424/2015 Z. z.: § 4 ods. 3, second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 307. 424/2015 Z. z.: § 4 ods. 3, second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o ďalšom vzdelávaní a preskúšaní mediátorov*  
 Areas: education  
@@ -6318,7 +6892,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether the Ministry actually charges mediators anything for re-examination and on what basis.
 - [ ] Check the explanatory memorandum for whether only the mediator's own expenses were meant.
 
-#### 282. 201/2026 Z. z.: § 3 ods. 1 až 5 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 308. 201/2026 Z. z.: § 3 ods. 1 až 5 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú druhy záchranných činností a odborných činností*  
 Areas: education  
@@ -6339,7 +6913,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Read § 2a of zákon č. 544/2002 (not supplied) on who performs which rescue activities and whether it presupposes graded qualifications.
 - [ ] Check whether any other provision of the Act allows entry conditions for specialised training, and how repealed decree č. 23/2006 handled prerequisites.
 
-#### 283. 201/2026 Z. z.: § 4 ods. 2 (NO_STATUTORY_BASIS, material)
+#### 309. 201/2026 Z. z.: § 4 ods. 2 (NO_STATUTORY_BASIS, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú druhy záchranných činností a odborných činností*  
 Areas: education  
@@ -6360,7 +6934,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Obtain the skúšobný poriadok and check whether it sets assessment criteria, deadlines, exclusion grounds or other conditions affecting applicants.
 - [ ] Check whether any provision of zákon č. 544/2002 (e.g. on the status or internal rules of the Service or the examination commission) provides for an examination order.
 
-#### 284. 224/2022 Z. z.: § 30 ods. 2 písm. c) (further criteria set by the school) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 310. 224/2022 Z. z.: § 30 ods. 2 písm. c) (further criteria set by the school) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o strednej škole*  
 Areas: education  
@@ -6381,7 +6955,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Whether Act 245/2008, Act 596/2003 or other statute gives directors power to set scholarship conditions.
 - [ ] Whether proceedings on scholarships are reviewable and whether schools publish their additional criteria.
 
-#### 285. 231/2009 Z. z.: § 3 ods. 8 (with § 3 ods. 9) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 311. 231/2009 Z. z.: § 3 ods. 8 (with § 3 ods. 9) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva školstva Slovenskej republiky o podrobnostiach o organizácii školského roka na základných školách, na stredných školách, na základných umeleckých školách, na praktických školách, na odborných učilištiach a na jazykových školách*  
 Areas: education  
@@ -6403,7 +6977,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check amendments to Act 245/2008 (in particular from 2020 onwards) for an express power of the minister to interrupt or change teaching.
 - [ ] Check powers under Act 355/2007, Act 42/1994 and crisis legislation.
 
-#### 286. 231/2009 Z. z.: § 2 ods. 2, second sentence (CONTRA_LEGEM, material)
+#### 312. 231/2009 Z. z.: § 2 ods. 2, second sentence (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva školstva Slovenskej republiky o podrobnostiach o organizácii školského roka na základných školách, na stredných školách, na základných umeleckých školách, na praktických školách, na odborných učilištiach a na jazykových školách*  
 Areas: education  
@@ -6424,7 +6998,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether § 150 ods. 3 of Act 245/2008 was amended to allow an earlier end of teaching.
 - [ ] Check the current wording of § 2 ods. 2 of the decree.
 
-#### 287. 321/2008 Z. z.: § 7 ods. 5 (related: § 7 ods. 7) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 313. 321/2008 Z. z.: § 7 ods. 5 (related: § 7 ods. 7) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva školstva Slovenskej republiky o jazykovej škole*  
 Areas: education  
@@ -6446,7 +7020,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether the predecessor rules contained the same age limits and on what basis.
 - [ ] Check later amendments of § 53 of Act 245/2008 and of § 7 of the decree.
 
-#### 288. 321/2008 Z. z.: § 8 ods. 6 and ods. 7 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 314. 321/2008 Z. z.: § 8 ods. 6 and ods. 7 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva školstva Slovenskej republiky o jazykovej škole*  
 Areas: education  
@@ -6467,7 +7041,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check how Slovak law characterises the examination fee relationship (private-law or administrative) and whether general rules on refunds would apply.
 - [ ] Check whether Act 596/2003 or another statute regulates school payments and refunds.
 
-#### 289. 110/2016 Z. z.: § 5 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 315. 110/2016 Z. z.: § 5 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o odbornej príprave na nadobudnutie odbornej spôsobilosti v športe*  
 Areas: education  
@@ -6489,7 +7063,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check later amendments of § 100 ods. 1: the supplied data says the cited provision no longer exists in the current version, so check whether the letters were renumbered and whether the decree still has a basis.
 - [ ] Check whether sports federations or the register of persons in sport apply § 5 ods. 4 outside training admission.
 
-#### 290. 205/2026 Z. z.: § 14 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 316. 205/2026 Z. z.: § 14 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva školstva, výskumu, vývoja a mládeže Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia vysokoškolského zákona*  
 Areas: education  
@@ -6510,7 +7084,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read § 135 (especially ods. 5) of zákon č. 300/2025 for a 120-day limit or a rule on when a new programme must be submitted for registration.
 - [ ] Check the other provisions of the Act on the register of study programmes and any transitional rule, and whether the previous legislation had the same limit in statute or decree.
 
-#### 291. 223/2022 Z. z.: § 6 ods. 6 (the accident insurance requirement) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 317. 223/2022 Z. z.: § 6 ods. 6 (the accident insurance requirement) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o základnej škole*  
 Areas: education  
@@ -6532,7 +7106,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Whether the predecessor decree 320/2008 contained the same requirement and whether it was ever questioned (e.g. by the Public Defender of Rights or a prosecutor).
 - [ ] Whether schools or founders in practice pay the insurance, or parents do.
 
-#### 292. 224/2022 Z. z.: § 31 ods. 8 and § 33 ods. 2 (sources of funding) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 318. 224/2022 Z. z.: § 31 ods. 8 and § 33 ods. 2 (sources of funding) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o strednej škole*  
 Areas: education  
@@ -6553,7 +7127,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Act 597/2003 on financing of schools and Act 523/2004 on budgetary rules: funding of school scholarships and permitted sources.
 - [ ] Whether any statute allows founders to fund extraordinary scholarships or benefits from own resources.
 
-#### 293. 228/2018 Z. z.: § 5 ods. 11 and § 14 ods. 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 319. 228/2018 Z. z.: § 5 ods. 11 and § 14 ods. 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa vykonáva zákon č. 382/2004 Z. z. o znalcoch, tlmočníkoch a prekladateľoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov*  
 Areas: education  
@@ -6575,7 +7149,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check what consequence the Act attaches to a failed verification (for example removal from the list) and what remedy lies against that decision.
 - [ ] Check administrative case law on reviewability of examination results of experts, interpreters and translators.
 
-#### 294. 228/2018 Z. z.: § 12 ods. 8 (with § 14 ods. 3 písm. b)) and § 5 ods. 4 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 320. 228/2018 Z. z.: § 12 ods. 8 (with § 14 ods. 3 písm. b)) and § 5 ods. 4 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa vykonáva zákon č. 382/2004 Z. z. o znalcoch, tlmočníkoch a prekladateľoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov*  
 Areas: education  
@@ -6597,7 +7171,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether the Act treats non-payment as failure of verification or attaches sanctions to it.
 - [ ] Check Act 145/1995 on administrative fees for overlapping fees.
 
-#### 295. 30/2018 Z. z.: § 6 ods. 1 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 321. 30/2018 Z. z.: § 6 ods. 1 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva školstva, vedy, výskumu a športu Slovenskej republiky o doplňujúcej skúške*  
 Areas: education  
@@ -6619,7 +7193,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] If the Act is silent, check the explanatory memorandum of the decree for the basis of the refund rule.
 - [ ] Check whether the Act or the decree has since been amended.
 
-#### 296. 321/2008 Z. z.: § 6 ods. 6 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 322. 321/2008 Z. z.: § 6 ods. 6 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva školstva Slovenskej republiky o jazykovej škole*  
 Areas: education  
@@ -6640,7 +7214,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether language schools may charge for such services as supplementary activity under Act 596/2003 or the budgetary rules.
 - [ ] Check whether the examination in § 6 ods. 6 has any separate basis in Act 245/2008.
 
-#### 297. 323/2008 Z. z.: whole decree, in particular § 1–8, § 14 and § 15 (organisation of the educational process, re-education programmes, forms and methods, groups) (BASIS_LATER_REPEALED, formal)
+#### 323. 323/2008 Z. z.: whole decree, in particular § 1–8, § 14 and § 15 (organisation of the educational process, re-education programmes, forms and methods, groups) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva školstva Slovenskej republiky o špeciálnych výchovných zariadeniach*  
 Areas: education  
@@ -6667,7 +7241,7 @@ In force: True · Lint score: 4 · Analyst confidence: medium · Harm potential:
 
 ### Justícia a trestné právo (courts and criminal law)
 
-#### 298. 24/2021 Z. z.: § 1 ods. 4 písm. a) až e) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 324. 24/2021 Z. z.: § 1 ods. 4 písm. a) až e) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o vykonávaní pojednávaní, hlavných pojednávaní a verejných zasadnutí v čase mimoriadnej situácie a núdzového stavu*  
 Areas: justice  
@@ -6689,7 +7263,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the explanatory report to the decree.
 - [ ] Check whether § 1 ods. 4 was ever relied on to restrict access to a hearing and whether an emergency situation still activates it.
 
-#### 299. 437/2006 Z. z.: § 32 ods. 3 and príloha č. 1a (EXCEEDS_DELEGATED_SCOPE, material)
+#### 325. 437/2006 Z. z.: § 32 ods. 3 and príloha č. 1a (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa vydáva Poriadok výkonu väzby*  
 Areas: justice  
@@ -6714,7 +7288,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check § 25 of Act 221/2006 on the right to buy goods and whether it supports rules on operator selection.
 - [ ] Check whether the ministry treats § 67b ods. 3 as a basis for a decree rather than an internal act.
 
-#### 300. 430/2011 Z. z.: Príloha č. 4, časť I písm. I (Uplatňovanie spätnej väzby); § 3 ods. 7 (OTHER, formal)
+#### 326. 430/2011 Z. z.: Príloha č. 4, časť I písm. I (Uplatňovanie spätnej väzby); § 3 ods. 7 (OTHER, formal)
 
 *Vyhláška Úradu jadrového dozoru Slovenskej republiky o požiadavkách na jadrovú bezpečnosť*  
 Areas: justice  
@@ -6736,7 +7310,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Identify the amending Act that re-lettered § 23 ods. 2 and § 2 of Act 541/2004 and whether it contains an interpretive or transitional rule.
 - [ ] Compare § 10 ods. 1 písm. r) of the Act in the 2012 and current versions.
 
-#### 301. 31/1993 Z. z.: § 19 ods. 2 (with § 9 ods. 1 písm. b) and § 18 ods. 1 písm. b)) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 327. 31/1993 Z. z.: § 19 ods. 2 (with § 9 ods. 1 písm. b) and § 18 ods. 1 písm. b)) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmenách a náhradách notárov*  
 Areas: justice  
@@ -6758,7 +7332,7 @@ In force: True · Lint score: 1 · Analyst confidence: medium · Harm potential:
 - [ ] Check the current consolidated text of vyhláška 31/1993 Z. z.: whether § 19 (and § 9, § 18) still exist in this form or were re-enacted after a widened delegation.
 - [ ] Check Slovak case law or commentary on whether 'odmena' in § 95 ods. 3 is read broadly to include náhrady.
 
-#### 302. 423/2002 Z. z.: Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 328. 423/2002 Z. z.: Čl. II bod 8 (§ 19 ods. 2 vyhlášky č. 31/1993 Z. z.) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmene Notárskej komore Slovenskej republiky a o zmene a doplnení vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 31/1993 Z. z. o odmenách a náhradách notárov v znení vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 209/1994 Z. z.*  
 Areas: justice  
@@ -6780,7 +7354,7 @@ In force: True · Lint score: 1 · Analyst confidence: medium · Harm potential:
 - [ ] Check the current consolidated text of vyhláška 31/1993 Z. z. (§ 19) and whether the rate was later re-enacted under a widened delegation.
 - [ ] Check Slovak case law or commentary on whether 'odmena' in § 95 ods. 3 is read broadly.
 
-#### 303. 147/2025 Z. z.: § 2 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 329. 147/2025 Z. z.: § 2 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa ustanovujú vzory žiadostí o poskytnutie právnej pomoci*  
 Areas: justice  
@@ -6803,7 +7377,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Ask the Centre for Legal Aid whether it requests these documents from asylum seekers and detainees in practice.
 - [ ] Check the explanatory report to decree 147/2025 and the earlier rule in decree 544/2005.
 
-#### 304. 324/2015 Z. z.: § 9 ods. 5 (second sentence) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 330. 324/2015 Z. z.: § 9 ods. 5 (second sentence) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre notárov*  
 Areas: justice  
@@ -6825,7 +7399,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether any case law or commentary treats § 9 ods. 5 as an independent ground of liability.
 - [ ] Check that amendment 198/2026 did not change the wording of § 9 ods. 5.
 
-#### 305. 475/2011 Z. z.: § 7 ods. 2 druhá veta (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 331. 475/2011 Z. z.: § 7 ods. 2 druhá veta (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa ustanovujú podrobnosti o výberovom konaní na funkciu predsedu súdu*  
 Areas: justice  
@@ -6847,7 +7421,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether the decree still applies given later changes to the selection procedure for court presidents.
 - [ ] Check case law under Act 211/2000 on evaluation sheets of selection committees.
 
-#### 306. 1/2008 Z. z.: § 20a ods. 4 (NO_STATUTORY_BASIS, material)
+#### 332. 1/2008 Z. z.: § 20a ods. 4 (NO_STATUTORY_BASIS, material)
 
 *Vyhláška Úradu priemyselného vlastníctva Slovenskej republiky, ktorou sa vykonáva zákon č. 517/2007 Z. z. o úžitkových vzoroch a o zmene a doplnení niektorých zákonov*  
 Areas: justice  
@@ -6868,7 +7442,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the notes to item 221 of the tariff in Act 145/1995 and §§ 113 and 113a of Act 233/1995 for the same exemption.
 - [ ] Check which instrument inserted § 20a ods. 4 (the text does not appear to come from any Act, but confirm).
 
-#### 307. 118/2005 Z. z.: § 9 ods. 6 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 333. 118/2005 Z. z.: § 9 ods. 6 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o náležitostiach rozvrhu práce*  
 Areas: justice  
@@ -6890,7 +7464,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Check which amending decree inserted § 9 ods. 6 and its explanatory report.
 - [ ] Check whether the Ministry employee's role is purely technical or allows influence on assignment.
 
-#### 308. 120/2005 Z. z.: § 4 ods. 1 a 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 334. 120/2005 Z. z.: § 4 ods. 1 a 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa ustanovujú podrobnosti o používaní úradného odevu sudcami, prokurátormi a advokátmi v konaní pred súdom*  
 Areas: justice  
@@ -6911,7 +7485,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check Act 586/2003 on substitution of an advocate by a trainee and on the trainee's court duties.
 - [ ] Check whether any statute itself requires trainees to wear the gown.
 
-#### 309. 149/2011 Z. z.: § 14 ods. 7 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 335. 149/2011 Z. z.: § 14 ods. 7 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o pravidlách určovania počtu miest sudcov, zamestnancov súdov, voľných miest sudcov a rozdeľovania zamestnaneckých miest na súdy*  
 Areas: justice, social_labour  
@@ -6932,7 +7506,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how the civil service act in force defines redundancy and abolition of a post, and whether § 14 ods. 7 is consistent with it.
 - [ ] Check whether courts or the Ministry have relied on § 14 ods. 7 in individual staffing decisions.
 
-#### 310. 171/2026 Z. z.: § 7 ods. 3 and § 9 ods. 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 336. 171/2026 Z. z.: § 7 ods. 3 and § 9 ods. 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu trov výkonu trestu odňatia slobody a výšky zvýšených trov výkonu väzby a zvýšených trov výkonu trestu odňatia slobody*  
 Areas: justice  
@@ -6955,7 +7529,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check §§ 32 and 45 of the two Acts and Act 4/2001 for any rule on unclaimed money.
 - [ ] Compare with § 7 and § 9 of the repealed decree 274/2018.
 
-#### 311. 171/2026 Z. z.: § 11 and § 12 (as regards sentenced persons) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 337. 171/2026 Z. z.: § 11 and § 12 (as regards sentenced persons) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu trov výkonu trestu odňatia slobody a výšky zvýšených trov výkonu väzby a zvýšených trov výkonu trestu odňatia slobody*  
 Areas: justice  
@@ -6977,7 +7551,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read § 97a of Act 475/2005 on decisions imposing increased costs.
 - [ ] Check the explanatory report to the Act amendment that shaped § 102 ods. 1 písm. o) and whether earlier wording said "určení výšky".
 
-#### 312. 171/2026 Z. z.: § 6 ods. 1 písm. g) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 338. 171/2026 Z. z.: § 6 ods. 1 písm. g) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zrážkach z čistej pracovnej odmeny obvinených a odsúdených a určení zrážok na úhradu trov výkonu trestu odňatia slobody a výšky zvýšených trov výkonu väzby a zvýšených trov výkonu trestu odňatia slobody*  
 Areas: justice  
@@ -6999,7 +7573,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how the institutions apply letter g) and whether they require a decision or the prisoner consent.
 - [ ] Check whether § 28 ods. 8 or § 45 of Act 475/2005 is applied only to enforceable claims.
 
-#### 313. 275/2022 Z. z.: § 1 písm. q) and r) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 339. 275/2022 Z. z.: § 1 písm. q) and r) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o rozsahu vykonávania rozhodnutí, opatrení a úkonov trestného konania vo vyšetrovaní alebo skrátenom vyšetrovaní*  
 Areas: justice  
@@ -7022,7 +7596,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Search case law on challenges to steps taken under this decree or its predecessor 192/2017.
 - [ ] Check the explanatory report to § 10 ods. 9.
 
-#### 314. 301/2017 Z. z.: § 2 ods. 3 písm. g) (in conjunction with § 1 ods. 4) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 340. 301/2017 Z. z.: § 2 ods. 3 písm. g) (in conjunction with § 1 ods. 4) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zložení, organizácii práce a postupe hodnotiacej komisie*  
 Areas: justice  
@@ -7045,7 +7619,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check case law on whether secrecy duties accepted with a voluntary public function need a statutory basis.
 - [ ] Check the wording of § 2 ods. 3 after 471/2021.
 
-#### 315. 322/2016 Z. z.: § 3 ods. 4 písm. g) (in conjunction with § 2 ods. 4) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 341. 322/2016 Z. z.: § 3 ods. 4 písm. g) (in conjunction with § 2 ods. 4) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zložení, rozhodovaní, organizácii práce a postupe komisie pri vyhodnocovaní žiadostí o poskytnutie dotácie a o kritériách pre vyhodnocovanie žiadostí o poskytnutie dotácie*  
 Areas: justice  
@@ -7067,7 +7641,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether members drawn from ministries are already bound by statutory confidentiality (civil service law, not supplied).
 - [ ] Check whether appointment letters or a commission statute impose the same duty on an accepted, consensual basis.
 
-#### 316. 324/2015 Z. z.: § 21 ods. 3 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 342. 324/2015 Z. z.: § 21 ods. 3 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre notárov*  
 Areas: justice  
@@ -7089,7 +7663,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read decree 31/1993 on notaries' remuneration for a rule on the costs of a requested notary.
 - [ ] Check how 'účastníci' is understood where the applicant for the act and the parties to it differ.
 
-#### 317. 492/2004 Z. z.: Príloha č. 7, druhý odsek (EXCEEDS_DELEGATED_SCOPE, material)
+#### 343. 492/2004 Z. z.: Príloha č. 7, druhý odsek (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o stanovení všeobecnej hodnoty majetku*  
 Areas: justice  
@@ -7112,7 +7686,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read the special laws that require these valuations for any statutory requirement of a legal-person expert.
 - [ ] Check ministry practice and case law on opinions by natural-person experts on holdings above 20 %.
 
-#### 318. 599/2002 Z. z.: § 6 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 344. 599/2002 Z. z.: § 6 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o náhradách za výkon funkcie prísediaceho*  
 Areas: justice  
@@ -7133,7 +7707,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether Act 366/1999 (at issue) classified lay judges' compensation as 'funkčné požitky'.
 - [ ] Check whether the income-tax act now in force still uses that category and covers lay judges' compensation, or whether § 6 is obsolete or contradicts it.
 
-#### 319. 619/2005 Z. z.: § 4 ods. 2 (in particular písm. a) and d)) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 345. 619/2005 Z. z.: § 4 ods. 2 (in particular písm. a) and d)) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o podmienkach a postupe prokurátora pri konaní o dohode o uznaní viny a prijatí trestu*  
 Areas: justice  
@@ -7156,7 +7730,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether § 2 ods. 5 or another provision of the Code already implies the requirements in points a) and d).
 - [ ] Check whether the decree has been amended since 2006.
 
-#### 320. 655/2004 Z. z.: § 18 ods. 1 a 2; § 19 ods. 3 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 346. 655/2004 Z. z.: § 18 ods. 1 a 2; § 19 ods. 3 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmenách a náhradách advokátov za poskytovanie právnych služieb*  
 Areas: justice  
@@ -7177,7 +7751,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read the duties of advocates in Act 586/2003 (in particular the provisions on acting in the client's interest and informing the client) for a basis for the warning.
 - [ ] Check disciplinary practice relying on § 18 ods. 1 or § 19 ods. 3 of the decree alone.
 
-#### 321. 655/2004 Z. z.: § 13a ods. 1 písm. d) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 347. 655/2004 Z. z.: § 13a ods. 1 písm. d) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o odmenách a náhradách advokátov za poskytovanie právnych služieb*  
 Areas: justice  
@@ -7199,7 +7773,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check which amending decree inserted the words and its explanatory report.
 - [ ] Check court practice on awarding the fee for a predžalobná výzva.
 
-#### 322. 666/2005 Z. z.: § 3 prvá veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 348. 666/2005 Z. z.: § 3 prvá veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre správcov*  
 Areas: justice  
@@ -7220,7 +7794,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the notification duties and deadlines in Act 8/2005 (in particular the list-of-administrators and supervision provisions).
 - [ ] Check supervisory practice sanctioning breaches of the three-day limit in § 3.
 
-#### 323. 666/2005 Z. z.: § 25 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 349. 666/2005 Z. z.: § 25 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o Kancelárskom poriadku pre správcov*  
 Areas: justice  
@@ -7241,7 +7815,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check Act 7/2005 and Act 8/2005 for provisions on access to the administrator's file and on issuing extracts or certificates.
 - [ ] Assess § 25 against data protection law.
 
-#### 324. 135/1994 Z. z.: whole decree (§ 1–8) (BASIS_LATER_REPEALED, formal)
+#### 350. 135/1994 Z. z.: whole decree (§ 1–8) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o vyhosťovaní osôb, ktorým bol súdom uložený trest vyhostenia*  
 Areas: justice  
@@ -7263,7 +7837,7 @@ In force: True · Lint score: 2 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether Act 301/2005 Z. z. (e.g. §§ 441 ff. on execution of expulsion, § 568 and other transitional and final provisions) contains a delegation or a clause keeping earlier implementing decrees in force.
 - [ ] Check in Slov-Lex whether vyhláška 135/1994 Z. z. was expressly repealed after 2006.
 
-#### 325. 492/2004 Z. z.: Príloha č. 3, časť C (rozpočtový ukazovateľ) a časť D (koeficient polohovej diferenciácie kPD stavieb) (OTHER, formal)
+#### 351. 492/2004 Z. z.: Príloha č. 3, časť C (rozpočtový ukazovateľ) a časť D (koeficient polohovej diferenciácie kPD stavieb) (OTHER, formal)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky o stanovení všeobecnej hodnoty majetku*  
 Areas: justice  
@@ -7286,7 +7860,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Search Constitutional Court and Supreme Court case law on decree 492/2004 and on references from decrees to ministry-determined methodologies.
 - [ ] Verify against the current text of annex 3 that the wording 'určených ministerstvom' and 'určenej ministerstvom' is unchanged and whether it came from the original decree or an amendment.
 
-#### 326. 434/2021 Z. z.: § 3 (MISCITED_BASIS, formal)
+#### 352. 434/2021 Z. z.: § 3 (MISCITED_BASIS, formal)
 
 *Vyhláška Ministerstva spravodlivosti Slovenskej republiky, ktorou sa ustanovuje paušálna suma trov disciplinárneho konania*  
 Areas: justice  
@@ -7308,7 +7882,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 ### Vnútro a verejná správa (interior and public administration)
 
-#### 327. 570/2007 Z. z.: § 3a ods. 3, § 4 (a § 2 ods. 6) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 353. 570/2007 Z. z.: § 3a ods. 3, § 4 (a § 2 ods. 6) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovuje minimálny rozsah a požiadavky horských aktivít, obsah tém a rozsah vstupného testu, osobitnej odbornej prípravy, podrobnosti o vykonaní skúšky odbornej spôsobilosti a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti*  
 Areas: interior  
@@ -7331,7 +7905,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the parallel position of the mountain leaders association under § 11a ods. 9.
 - [ ] Check whether decisions on examination results are reviewable by a court.
 
-#### 328. 570/2007 Z. z.: § 2 ods. 2 tretia veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 354. 570/2007 Z. z.: § 2 ods. 2 tretia veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovuje minimálny rozsah a požiadavky horských aktivít, obsah tém a rozsah vstupného testu, osobitnej odbornej prípravy, podrobnosti o vykonaní skúšky odbornej spôsobilosti a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej vodcovskej činnosti*  
 Areas: interior  
@@ -7354,7 +7928,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether "minimálny" is read in practice to govern training content as well.
 - [ ] Check which amending decree inserted the 20 per cent clause.
 
-#### 329. 634/2005 Z. z.: § 2 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 355. 634/2005 Z. z.: § 2 ods. 3 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v oblasti súkromnej bezpečnosti a o zmene a doplnení niektorých zákonov (zákon o súkromnej bezpečnosti)*  
 Areas: interior  
@@ -7376,7 +7950,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether § 2 ods. 3 was in the original decree or added later, and which delegation the amending decree cited.
 - [ ] Check how the ministry counts a no-show against the one permitted repeat.
 
-#### 330. 302/1994 Z. z.: § 36 ods. 2 tretia veta (CONTRA_LEGEM, material)
+#### 356. 302/1994 Z. z.: § 36 ods. 2 tretia veta (CONTRA_LEGEM, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona Národnej rady Slovenskej republiky o matrikách*  
 Areas: interior  
@@ -7398,7 +7972,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the current consolidated wording of § 36 ods. 2 and the amendment that inserted the third sentence.
 - [ ] Ask how registry offices apply the sentence to foster parents, relatives and public authorities.
 
-#### 331. 91/2013 Z. z.: the decree as a whole (§ 1 to § 7 and the annex) (BASIS_LATER_REPEALED, formal)
+#### 357. 91/2013 Z. z.: the decree as a whole (§ 1 to § 7 and the annex) (BASIS_LATER_REPEALED, formal)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú podrobnosti o poskytovaní identifikácie volajúceho a o poskytovaní lokalizačných údajov*  
 Areas: interior  
@@ -7420,7 +7994,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether a later decree or an amendment of Act No. 452/2021 Coll. repealed, replaced or revived Decree No. 91/2013 Coll.
 - [ ] Check which instrument now sets the technical parameters for caller identification and location data.
 
-#### 332. 301/2013 Z. z.: § 2 ods. 8 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 358. 301/2013 Z. z.: § 2 ods. 8 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Národného bezpečnostného úradu o priemyselnej bezpečnosti a o bezpečnostnom projekte podnikateľa*  
 Areas: interior  
@@ -7441,7 +8015,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check Act No. 215/2004 Coll. for a bar on repeated applications and for whether the general Administrative Procedure Code (including its rules on pending proceedings) applies to clearance proceedings.
 - [ ] Check which amendment inserted § 2 ods. 8 and what its explanatory report says.
 
-#### 333. 302/1994 Z. z.: § 28a (EXCEEDS_DELEGATED_SCOPE, material)
+#### 359. 302/1994 Z. z.: § 28a (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona Národnej rady Slovenskej republiky o matrikách*  
 Areas: interior  
@@ -7463,7 +8037,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check Act No. 154/1994 Coll. in full for an express power or duty of the registry office to report to the child-protection authority.
 - [ ] Identify which amending decree inserted § 28a and what legal basis its explanatory report relies on.
 
-#### 334. 339/2004 Z. z.: § 11 ods. 2, druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 360. 339/2004 Z. z.: § 11 ods. 2, druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Národného bezpečnostného úradu o bezpečnosti technických prostriedkov*  
 Areas: interior  
@@ -7484,7 +8058,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the Authority's competences in Act No. 215/2004 Coll. for an express power to approve security projects for technical means.
 - [ ] Check how the Authority handles projects for equipment certified by an authorised person.
 
-#### 335. 699/2004 Z. z.: § 9 ods. 5 a 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 361. 699/2004 Z. z.: § 9 ods. 5 a 6 (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o zabezpečení stavieb vodou na hasenie požiarov*  
 Areas: interior  
@@ -7506,7 +8080,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check which provisions of the decree Act No. 562/2005 Coll. itself amended and whether § 9 ods. 5 or 6 were inserted or worded by that Act.
 - [ ] Check whether fines are in practice imposed for breach of these subsections.
 
-#### 336. 106/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 362. 106/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa predlžuje dočasné obnovenie kontroly hraníc na vnútorných hraniciach Slovenskej republiky s Maďarskom a Rakúskou republikou*  
 Areas: interior  
@@ -7529,7 +8103,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how and where the Ministry published the places and whether any sanction attaches to breach.
 - [ ] Check whether later extension regulations repeat the same wording.
 
-#### 337. 301/2013 Z. z.: § 2 ods. 1 a 2 (also § 5 ods. 1 and 3, application sentences) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 363. 301/2013 Z. z.: § 2 ods. 1 a 2 (also § 5 ods. 1 and 3, application sentences) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Národného bezpečnostného úradu o priemyselnej bezpečnosti a o bezpečnostnom projekte podnikateľa*  
 Areas: interior  
@@ -7550,7 +8124,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the version of Act No. 215/2004 Coll. in force from 2025-08-01 and today for a duty to file through a specialised portal.
 - [ ] Check whether Act No. 305/2013 Coll. or another statute obliges entrepreneurs to file electronically in these proceedings.
 
-#### 338. 337/2004 Z. z.: § 5 písm. c) (in part also písm. b)) (CONTRA_LEGEM, material)
+#### 364. 337/2004 Z. z.: § 5 písm. c) (in part also písm. b)) (CONTRA_LEGEM, material)
 
 *Vyhláška Národného bezpečnostného úradu, ktorou sa upravujú podrobnosti o certifikácii mechanických zábranných prostriedkov a technických zabezpečovacích prostriedkov a o ich používaní*  
 Areas: interior  
@@ -7572,7 +8146,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how the Authority handles a device that no longer meets the parameters: by a formal cancellation or by treating the certificate as lapsed.
 - [ ] Check whether the certificate itself lists the final report parameters among its conditions of use.
 
-#### 339. 339/2004 Z. z.: § 9 ods. 1 (CONTRA_LEGEM, material)
+#### 365. 339/2004 Z. z.: § 9 ods. 1 (CONTRA_LEGEM, material)
 
 *Vyhláška Národného bezpečnostného úradu o bezpečnosti technických prostriedkov*  
 Areas: interior  
@@ -7593,7 +8167,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the current wording of § 58 ods. 3 of Act No. 215/2004 Coll.
 - [ ] Check whether the Authority publishes and applies the list of recommended system means and whether it allows alternatives in certificates.
 
-#### 340. 38/2026 Z. z.: § 64 ods. 3 až 6 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 366. 38/2026 Z. z.: § 64 ods. 3 až 6 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky o protipožiarnej bezpečnosti pri používaní horľavých kvapalín*  
 Areas: interior  
@@ -7616,7 +8190,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read the explanatory report to 38/2026 and the legislative-council comments on § 64.
 - [ ] Check whether § 4 písm. i) and § 14 ods. 1 písm. a), j) and k) as in force on 1 April 2026 differ from the supplied 20250401 version.
 
-#### 341. 628/2002 Z. z.: § 14b (EXCEEDS_DELEGATED_SCOPE, material)
+#### 367. 628/2002 Z. z.: § 14b (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona o archívoch a registratúrach a o doplnení niektorých zákonov*  
 Areas: interior  
@@ -7638,7 +8212,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Check whether § 14b applies to privately owned or deposited documents or only to documents the archive holds as state property.
 - [ ] Check the explanatory report of the amending decree that inserted § 14b.
 
-#### 342. 628/2002 Z. z.: § 40 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 368. 628/2002 Z. z.: § 40 ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona o archívoch a registratúrach a o doplnení niektorých zákonov*  
 Areas: interior  
@@ -7659,7 +8233,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether Act No. 395/2002 Coll. or crisis legislation authorises founders to restrict access to archives during a declared emergency.
 - [ ] Check whether the founder instructions are meant to cover access by the public or only internal protection and evacuation measures.
 
-#### 343. 634/2005 Z. z.: § 4 ods. 5 prvá a druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 369. 634/2005 Z. z.: § 4 ods. 5 prvá a druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v oblasti súkromnej bezpečnosti a o zmene a doplnení niektorých zákonov (zákon o súkromnej bezpečnosti)*  
 Areas: interior  
@@ -7681,7 +8255,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Identify which decree inserted the 30-participant sentence and which delegation it relied on.
 - [ ] Check whether breach of the cap carries an administrative sanction or affects accreditation.
 
-#### 344. 634/2005 Z. z.: § 20 ods. 1 písm. e) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 370. 634/2005 Z. z.: § 20 ods. 1 písm. e) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa vykonávajú niektoré ustanovenia zákona č. 473/2005 Z. z. o poskytovaní služieb v oblasti súkromnej bezpečnosti a o zmene a doplnení niektorých zákonov (zákon o súkromnej bezpečnosti)*  
 Areas: interior  
@@ -7704,7 +8278,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: me
 - [ ] Check whether operators have any statutory power to obtain the birth number from the person concerned.
 - [ ] Check whether § 20 ods. 1 písm. e) was amended to allow a date of birth instead.
 
-#### 345. 67/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 371. 67/2025 Z. z.: § 1 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa dočasne obnovuje kontrola hraníc na vnútorných hraniciach Slovenskej republiky s Maďarskom a Rakúskou republikou*  
 Areas: interior  
@@ -7727,7 +8301,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how and where the Ministry published the places and whether any sanction attaches to breach.
 - [ ] Check whether later extension regulations repeat the same wording.
 
-#### 346. 97/2016 Z. z.: § 4 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 372. 97/2016 Z. z.: § 4 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú minimálny rozsah horských aktivít, obsah a rozsah vstupného testu, osobitnej odbornej prípravy, skúšky, ďalšej osobitnej odbornej prípravy, preskúšania a náležitosti osvedčenia o odbornej spôsobilosti na výkon horskej sprievodcovskej činnosti*  
 Areas: interior  
@@ -7750,7 +8324,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read annexes 3 and 4, which are not reproduced, to see how far content and assessment are already fixed.
 - [ ] Check the change made to § 4 by 199/2026.
 
-#### 347. 7/2012 Z. z.: § 4 ods. 8 (OTHER, formal)
+#### 373. 7/2012 Z. z.: § 4 ods. 8 (OTHER, formal)
 
 *Vyhláška Ministerstva vnútra Slovenskej republiky, ktorou sa ustanovujú podrobnosti o odbornej spôsobilosti na úseku civilnej ochrany obyvateľstva*  
 Areas: interior  
@@ -7774,7 +8348,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 ### Kultúra a šport (culture and sport)
 
-#### 348. 253/2010 Z. z.: § 3 ods. 3 and ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 374. 253/2010 Z. z.: § 3 ods. 3 and ods. 5 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Ministerstva kultúry Slovenskej republiky, ktorou sa vykonáva zákon č. 49/2002 Z. z. o ochrane pamiatkového fondu v znení neskorších predpisov*  
 Areas: culture_sport  
@@ -7799,7 +8373,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 
 ### Informatizácia a elektronické komunikácie (digital government, telecoms)
 
-#### 349. 291/2022 Z. z.: § 8 (first sentence) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 375. 291/2022 Z. z.: § 8 (first sentence) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb, ktorou sa ustanovujú prevádzkové podmienky pre amatérske stanice*  
 Areas: digital  
@@ -7821,7 +8395,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether Decree 283/2022 under § 52 ods. 7 repeats the conditions, and on what basis.
 - [ ] Check whether an international instrument binding Slovakia (ITU Radio Regulations Art. 25, CEPT recommendations) requires prior experience; CEPT recommendations alone would not be a statutory basis.
 
-#### 350. 368/2022 Z. z.: § 3 ods. 4 and 5, § 4 ods. 2, § 6 ods. 2 (category-based preferences) (CONTRA_LEGEM, material)
+#### 376. 368/2022 Z. z.: § 3 ods. 4 and 5, § 4 ods. 2, § 6 ods. 2 (category-based preferences) (CONTRA_LEGEM, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o zozname telefónnych čísel na vyjadrenie nesúhlasu s volaním na priamy marketing*  
 Areas: digital  
@@ -7844,7 +8418,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the explanatory memorandum and the Authority's published guidance on whether a partially listed number may be called in non-selected categories.
 - [ ] Check the Authority's sanction practice and any court decision on calls to partially listed numbers.
 
-#### 351. 474/2022 Z. z.: § 2 ods. 1 písm. c) (with § 1 písm. c)) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 377. 474/2022 Z. z.: § 2 ods. 1 písm. c) (with § 1 písm. c)) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb, ktorou sa ustanovuje minimálna rýchlosť prenosu dát v oboch smeroch*  
 Areas: digital  
@@ -7867,7 +8441,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether § 96 ods. 4 or decree 474/2022 has since been amended.
 - [ ] Check Directive (EU) 2018/1972 Art. 84 and its transposition for quality parameters beyond bandwidth.
 
-#### 352. 431/2022 Z. z.: § 7 ods. 3 (CONTRA_LEGEM, material)
+#### 378. 431/2022 Z. z.: § 7 ods. 3 (CONTRA_LEGEM, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o podrobnostiach prenositeľnosti čísla*  
 Areas: digital  
@@ -7890,7 +8464,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check the Authority's practice on who must pay where the donor caused the delay.
 - [ ] Check whether decree 431/2022 has been amended.
 
-#### 353. 368/2022 Z. z.: § 5 ods. 2 second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 379. 368/2022 Z. z.: § 5 ods. 2 second sentence (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Úradu pre reguláciu elektronických komunikácií a poštových služieb o zozname telefónnych čísel na vyjadrenie nesúhlasu s volaním na priamy marketing*  
 Areas: digital  
@@ -7913,7 +8487,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 
 ### Ostatné (other)
 
-#### 354. 21/2011 Z. z.: § 7 ods. 1 (v spojení s § 1) (CONTRA_LEGEM, material)
+#### 380. 21/2011 Z. z.: § 7 ods. 1 (v spojení s § 1) (CONTRA_LEGEM, material)
 
 *Vyhláška Úradu vlády Slovenskej republiky, ktorou sa ustanovujú podrobnosti o zložení, rozhodovaní, organizácii práce a postupe komisie pri vyhodnocovaní žiadostí o poskytovanie dotácií a kritériá pre vyhodnocovanie žiadostí o poskytovanie dotácií v pôsobnosti Úradu vlády Slovenskej republiky*  
 Areas: other  
@@ -7936,7 +8510,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check whether other provisions of act 524/2010 (not supplied) already lay down substantive evaluation criteria.
 - [ ] Check case law on delegations to set criteria that are passed on to a call.
 
-#### 355. 232/2024 Z. z.: § 1 ods. 1 písm. b) a § 1 ods. 2 písm. b) (CONTRA_LEGEM, material)
+#### 381. 232/2024 Z. z.: § 1 ods. 1 písm. b) a § 1 ods. 2 písm. b) (CONTRA_LEGEM, material)
 
 *Nariadenie vlády Slovenskej republiky, ktorým sa ustanovuje výška úhrady diaľničnej známky za užívanie vymedzených úsekov diaľnic*  
 Areas: other  
@@ -7958,7 +8532,7 @@ In force: True · Lint score: 0 · Analyst confidence: medium · Harm potential:
 - [ ] Check how the electronic vignette system computes validity of the product sold at 17,10 eura (30 days or a calendar month).
 - [ ] Check the validity periods required by directive 1999/62/ES as amended by 2022/362, and whether the act or the regulation is the one out of line with it.
 
-#### 356. 21/2011 Z. z.: § 4 písm. h) (v spojení s § 3 ods. 4 písm. d)) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
+#### 382. 21/2011 Z. z.: § 4 písm. h) (v spojení s § 3 ods. 4 písm. d)) (OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW, material)
 
 *Vyhláška Úradu vlády Slovenskej republiky, ktorou sa ustanovujú podrobnosti o zložení, rozhodovaní, organizácii práce a postupe komisie pri vyhodnocovaní žiadostí o poskytovanie dotácií a kritériá pre vyhodnocovanie žiadostí o poskytovanie dotácií v pôsobnosti Úradu vlády Slovenskej republiky*  
 Areas: other  
@@ -7979,7 +8553,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether act 524/2010 or another statute imposes confidentiality on commission members.
 - [ ] Check how external members are engaged (appointment with a signed confidentiality undertaking or contract).
 
-#### 357. 22/2010 Z. z.: § 5 ods. 3 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
+#### 383. 22/2010 Z. z.: § 5 ods. 3 druhá veta (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu geodézie, kartografie a katastra Slovenskej republiky, ktorou sa vydáva Spravovací poriadok pre katastrálne úrady a správy katastra*  
 Areas: other  
@@ -8000,7 +8574,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the Administrative Procedure Code and the Cadastre Act rules on fax submissions and their date of receipt.
 - [ ] Check whether the decree is still applied after the abolition of katastrálne úrady and správy katastra; the supplied data show § 16 ods. 4 no longer exists in the current Act, a separate point worth screening.
 
-#### 358. 22/2010 Z. z.: § 20 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 384. 22/2010 Z. z.: § 20 ods. 4 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu geodézie, kartografie a katastra Slovenskej republiky, ktorou sa vydáva Spravovací poriadok pre katastrálne úrady a správy katastra*  
 Areas: other  
@@ -8021,7 +8595,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether the Administrative Procedure Code or the Cadastre Act regulates reconstruction of files or decisions and parties' participation in it.
 - [ ] Check whether the decree is still applied; § 16 ods. 4 of Act 162/1995 no longer exists according to the supplied data.
 
-#### 359. 261/2016 Z. z.: Príloha, vzorce č. 21a-21d, 22a-22c a 23 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 385. 261/2016 Z. z.: Príloha, vzorce č. 21a-21d, 22a-22c a 23 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Nariadenie vlády Slovenskej republiky o metodike na výpočet podielu uznaného športu na rok 2017*  
 Areas: other  
@@ -8043,7 +8617,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check the wording of § 68 ods. 4 after act 354/2016, which the finding cites but which was not supplied here.
 - [ ] Check the explanatory report to the regulation.
 
-#### 360. 298/2017 Z. z.: § 4 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 386. 298/2017 Z. z.: § 4 ods. 2 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu vlády Slovenskej republiky, ktorou sa ustanovujú požiadavky na petičný systém, spôsob ich posudzovania, spôsob identifikácie petičného systému a náležitosti osvedčenia o atestácii petičného systému*  
 Areas: other  
@@ -8065,7 +8639,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check how comparable attestation regimes (information systems of public administration) set validity and on what delegation.
 - [ ] Check whether § 4a has been amended since.
 
-#### 361. 300/2009 Z. z.: § 9a ods. 1 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 387. 300/2009 Z. z.: § 9a ods. 1 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu geodézie, kartografie a katastra Slovenskej republiky, ktorou sa vykonáva zákon Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii v znení neskorších predpisov*  
 Areas: other  
@@ -8087,7 +8661,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Identify when and by which act § 28 ods. 1 písm. j) was added, and read the explanatory report.
 - [ ] Check act 162/1995 (cadastre) and act 215/1995 for a statutory list of building and premises data covering non-residential objects.
 
-#### 362. 300/2009 Z. z.: § 24b ods. 1 písm. a) (EXCEEDS_DELEGATED_SCOPE, material)
+#### 388. 300/2009 Z. z.: § 24b ods. 1 písm. a) (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu geodézie, kartografie a katastra Slovenskej republiky, ktorou sa vykonáva zákon Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii v znení neskorších predpisov*  
 Areas: other  
@@ -8109,7 +8683,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Read § 15 and related provisions of act 215/1995 on placing survey marks.
 - [ ] Identify which amending decree inserted § 24b.
 
-#### 363. 611/2004 Z. z.: § 16 (EXCEEDS_DELEGATED_SCOPE, material)
+#### 389. 611/2004 Z. z.: § 16 (EXCEEDS_DELEGATED_SCOPE, material)
 
 *Vyhláška Úradu priemyselného vlastníctva Slovenskej republiky, ktorou sa ustanovujú podrobnosti o priebehu odbornej skúšky, podrobnosti o priebehu skúšky spôsobilosti, spôsob určenia odmeny patentových zástupcov, podmienky na určenie náhrady hotových výdavkov a náhrady za stratu času*  
 Areas: other  
@@ -8131,7 +8705,7 @@ In force: True · Lint score: 0 · Analyst confidence: low · Harm potential: lo
 - [ ] Check whether amending decree 169/2023 touched § 16.
 - [ ] Check case law on whether a delegation to set the method of determining remuneration covers conditions for entitlement to it.
 
-#### 364. 403/1998 Z. z.: Čl. II (MISCITED_BASIS, formal)
+#### 390. 403/1998 Z. z.: Čl. II (MISCITED_BASIS, formal)
 
 *Nariadenie vlády Slovenskej republiky o zmene názvu obce Starý Smokovec a o zmene nariadenia vlády Slovenskej republiky č. 258/1996 Z. z., ktorým sa vydáva Zoznam obcí a vojenských obvodov tvoriacich jednotlivé okresy v znení neskorších predpisov*  
 Areas: other  
