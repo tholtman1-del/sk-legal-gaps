@@ -1,0 +1,32 @@
+{
+ "regulation_summary": "Decree 134/2018 Z. z. of the Ministry of Transport (consolidated text as supplied, amended by 308/2019, 499/2019, 21/2023, 391/2024, 302/2026) sets the operating rules for vehicles in road traffic: technical unfitness, maximum dimensions and weights, oversize/overweight transport and escorts, aerodynamic devices and cabs, operating conditions (§ 10-23), consignor's weight declaration, compulsory equipment, amber warning lights and special signals, construction requirements for other road vehicles (horse-drawn carts, bicycles, e-scooters, delivery robots, self-balancing vehicles etc.), and transitional provisions.",
+ "basis_assessment": [
+  {
+   "citation": "§ 136 ods. 3 písm. d) zákona č. 106/2018 Z. z.",
+   "is_valid_delegation": true,
+   "addressee": "Ministerstvo dopravy",
+   "addressee_matches_issuer": true,
+   "delegated_subject_matter": "Podrobnosti o prevádzke vozidiel v cestnej premávke: technical unfitness, maximum dimensions and weights, aerodynamic devices and cabs, operating conditions (§ 44 ods. 11-13), compulsory equipment, vehicles using amber warning lights, requirements on warning lights and sound signals, construction requirements for other road and special vehicles (§ 52).",
+   "notes": "Valid express delegation in all eight items; § 44 ods. 3, 8, 9, 13, 14 and § 51 ods. 2, 3 refer back to it. The provision is reported as not found in the version of 13 April 2018 but exists in the version effective 20 May 2018, the day the decree took effect; issuing the decree on 27 April 2018 after promulgation of the act is not treated as a defect."
+  }
+ ],
+ "findings": [
+  {
+   "provision": "§ 36 ods. 3",
+   "regulation_quote": "Lekárničky vyrobené podľa predpisov účinných do 19. mája 2018 možno uvádzať na trh naďalej, len ak je k nim pripojená karta prvej pomoci a sú označené dátumom výroby.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 136 ods. 3 písm. d) bod 5 zákona č. 106/2018 Z. z. (povinná výbava vozidla, § 44 ods. 14)",
+   "delegation_quote": "podrobnosti o prevádzke vozidiel v cestnej premávke v tomto rozsahu: ... 5. povinná výbava vozidla [§ 44 ods. 14]; § 44 ods. 14: „Vozidlo v cestnej premávke musí byť vybavené povinnou výbavou, ktorú ustanoví vykonávací právny predpis“",
+   "uncited_basis_that_would_cover_it": "",
+   "explanation": "The delegation concerns the operation of vehicles in road traffic and which equipment a vehicle must carry. § 36 ods. 3 instead regulates who may continue to place older first-aid kits on the market and on what conditions (first-aid card attached, date of manufacture marked). That is a product-marketing rule addressed to manufacturers and sellers, not a condition of operating a vehicle or a definition of the vehicle's compulsory equipment. None of the other delegations in § 136 ods. 3 supplied covers the marketing of first-aid kits (písm. b) concerns technical requirements for vehicles, systems, components and separate technical units for approval). The same aim could have been reached within the delegation by regulating which kits may still be carried in a vehicle.",
+   "practical_consequence": "Traders selling old-stock kits without a card or manufacture date could dispute any sanction or measure based on this sentence; a court could refer the question under Art. 144(2) or simply decline to apply the sub-statutory rule. The practical importance has largely faded, as stocks made before May 2018 are now old. Vehicle operators and road safety are not materially affected.",
+   "harm_potential": "low",
+   "confidence": "medium"
+  }
+ ],
+ "limitations": "The text of §§ 44 ods. 11-12 and 52 of Act 106/2018 (other than the enabling sentences and the list in § 136 ods. 3 písm. d)) was not supplied, so it could not be checked whether individual operating rules contradict or merely restate the statute, nor how far § 52 allows operating conditions for other vehicles. On that account the following were considered but not reported: the operating bans in § 34 ods. 1 and ods. 5 (single-axle tractor without trailer; reduced visibility) and the use condition in § 35 ods. 1, which go slightly beyond 'construction requirements'; the pre-market approval of aerodynamic devices longer than 500 mm in § 8 ods. 2, which appears to mirror EU law (Directive 96/53/EC and type-approval rules, not supplied); the recording of amber lights in vehicle documents in § 27 ods. 10-13. Act 8/2009 and the EU acts referred to were not supplied. Annexes 1 and 2 are only download placeholders and could not be reviewed. The consolidated text includes amendment 302/2026; the changes made by each amendment were not separately identified.",
+ "_meta": {
+  "mode": "session",
+  "batch": "A150"
+ }
+}
