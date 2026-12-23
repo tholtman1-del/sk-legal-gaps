@@ -1,0 +1,45 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The clauses only say that there is no ordinary remedy (opravný prostriedok) against an exam or verification result. Such a result is an expert assessment, not by itself an administrative decision, so no appeal would exist without a statutory one; the sentence is declaratory and limits no right. It does not exclude judicial review of the later decision on entry or removal from the list. Act 382/2004 may also contain the same exclusion (its procedural sections were not supplied).",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "The exclusion of a remedy goes beyond 'scope, form and date' of the exam and verification, but it probably has little independent effect; a court asked to review the resulting decision could disregard it.",
+   "human_checks": [
+    "Check act 382/2004 (version 20180701) for rules on remedies against exam and verification results and on the applicability of the Administrative Procedure Code.",
+    "Check how courts treat an exam result: separately reviewable act or a step reviewed with the final decision."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Act 382/2004 may itself provide for competence verification and put its costs on the verified person, and may require applicants to pay the exam costs; the decree would then only set the procedure, which § 33 písm. b) (scope and form of the exam and verification) covers. The relevant sections were not supplied. The delegation alone does not authorise a payment duty, a price set by the organiser or approved by the ministry, or a failed grade for non-payment.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Unless the act imposes these costs, the payment duty and the automatic 'nevyhovel' result for non-payment lack statutory footing and could be contested by the person concerned.",
+   "human_checks": [
+    "Check act 382/2004 for the provisions on verification of professional competence and exam costs.",
+    "Check what consequences the act attaches to a 'nevyhovel' verification result (for example removal from the list)."
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "provision": "§ 5 ods. 13",
+   "regulation_quote": "Žiadateľ, ktorého odborná skúška z rovnakého odboru alebo odvetvia bola trikrát za sebou hodnotená klasifikačným stupňom nevyhovel, je oprávnený vykonať ďalšiu odbornú skúšku z rovnakého odboru alebo odvetvia najskôr po uplynutí troch rokov od vykonania poslednej odbornej skúšky",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 33 písm. b) zákona č. 382/2004 Z. z.",
+   "delegation_quote": "o rozsahu, forme a termíne výkonu odbornej skúšky a overenia odbornej spôsobilosti, podrobnosti o ďalších podmienkach potrebných na zápis",
+   "uncited_basis_that_would_cover_it": "A provision of act 382/2004 limiting repeat attempts, if there is one (not supplied).",
+   "explanation": "A three-year bar on retaking the exam after three failures temporarily shuts a person out of the profession in that field. It is a substantive limit on access (Art. 35), arguably more than the 'termín' of the exam or a detail of further entry conditions. The counter-argument is that setting when the exam may be taken again is part of regulating its date.",
+   "practical_consequence": "An applicant refused admission to the exam during the three-year period could challenge the refusal as based only on a ministerial decree.",
+   "harm_potential": "low",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "The substantive sections of act 382/2004 (entry conditions, exams, verification, supervision, costs, remedies) were not supplied, and the annexes are not reproduced, so it cannot be settled whether the decree only repeats statutory rules.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R015"
+ }
+}

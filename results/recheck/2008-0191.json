@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The finding turns on the circle of civil servants to whom § 57 ods. 9 of Act 326/2005 applies, and that section was not supplied. It may itself name the Ministry of Defence, the forest offices and the other agendas they carry out (hunting, forest reproductive material, land communities and so on), in which case § 1 only repeats it. The list in § 1 is unusually specific and includes the Ministry of Defence, which suggests it follows a statutory text, and footnote 1 refers to § 56 to 62 of the act. Against this, § 66 písm. l) delegates only details, and the title of the decree speaks of forestry administration alone.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. If § 57 ods. 9 does not cover the other agendas, a civil servant handling only those could contest a measure based on the exam requirement; the extension could be disapplied by a court. Low practical risk.",
+   "human_checks": [
+    "Read § 57 ods. 9 (and the rest of § 57) of Act 326/2005 as in force on 1 July 2008 and compare the listed bodies and agendas with § 1.",
+    "Check the acts on plant health care, plant varieties and propagating material for their own qualification requirements."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "§ 57 of Act 326/2005, which defines the special qualification requirement, was not supplied, so the scope question cannot be decided. § 68g ods. 2 písm. d) of the current act mentions an 18-month period to obtain the requirement; its relation to the decree's periods in § 3 ods. 3 and § 4 ods. 10 cannot be assessed without § 57.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R014"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "A government regulation needs no specific delegation when it implements a statute or, under the approximation regime, EU law. The substantive circle of beneficiaries is fixed by the regulation and the instruments it refers to (grower of sugar beet, supply contract for quota beet, eligibility for the single area payment, budgetary-rules conditions, transitional aid under Art. 182 of Regulation 1234/2007), so the bulletin list can be read as an administrative register of those concerned rather than a free choice. The scheme grants a benefit and imposes no duty. The weakness is that § 2 ods. 1 písm. a) makes inclusion in the list a condition of its own and states no criteria or procedure for it.",
+   "revised_gap_type": "OTHER",
+   "revised_practical_consequence": "A grower left off the list could challenge a refusal in administrative proceedings and before the administrative court, asking it to disregard the list condition; no automatic nullity. The practical relevance is small if the aid years have closed.",
+   "human_checks": [
+    "Establish how the list was compiled and whether the criteria follow from Art. 182 of Regulation 1234/2007 or from another statute (Act 523/2004 § 8a, Act 543/2007).",
+    "Check whether the aid scheme is still operated and whether any grower was excluded."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 523/2004, Act 543/2007 and the text of Regulation 1234/2007 were not supplied, so it cannot be settled how eligibility for the list is determined. Príloha č. 1 is a download placeholder. Whether Act 19/2002 (approximation regulations, § 2 ods. 2 excluding the state budget) is the right footing for a national aid scheme, as opposed to Art. 120 ods. 1 implementing a statute, is left to a specialist; it was not treated as a gap.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R014"
+ }
+}

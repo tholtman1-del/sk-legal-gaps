@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 7a can be read as implementing the Food Act (152/1995 Z. z.), to which footnotes 19i to 19k point for registration, food safety and medical fitness; under Art. 120 ods. 1 the government may implement that act without naming it as a delegation, and several duties would then only repeat statutory ones. It also loosens rather than tightens the regime, giving small producers a simplified route that would otherwise require full compliance with general food hygiene rules, which EU hygiene law lets member states adapt. Neither the act nor the EU provisions were supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The annual ceilings and producer duties for processed plant products are not clearly covered by the approximation power invoked; their footing depends on the Food Act or EU flexibility rules.",
+   "human_checks": [
+    "Check §§ 3, 4 and 6 of act 152/1995 Z. z. for a basis for simplified small-quantity production and for the duties in § 7a ods. 4.",
+    "Check Art. 13 of Regulation (EC) No 852/2004 and the notification made for the amendment that inserted § 7a."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 152/1995 Z. z., act 39/2007 Z. z. and Regulations (EC) No 852/2004 and 853/2004 were not supplied, so national flexibility under EU law and statutory duties behind §§ 3 to 7a cannot be verified. The header marks the regulation as no longer in force although a consolidated text dated 20260701 was supplied; this was not resolved.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R015"
+ }
+}

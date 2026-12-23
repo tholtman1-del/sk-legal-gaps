@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The regulation transposes Council Directive 98/56/ES under § 2 ods. 1 písm. k) of act 19/2002, and § 3 ods. 1 to 2 can be presented as the official registration of suppliers that transposition requires. The control institute and its supplier register may rest on a separate agricultural statute (the finding mentions act 597/2006), which could itself set the conditions of professional competence; § 3 would then only repeat them. Neither that statute nor the directive was supplied. As to the qualification conditions in § 3 ods. 3 and 4 the cited act gives no defence: § 2 ods. 2 bars approximation regulations from limiting fundamental rights.",
+   "revised_gap_type": "OBLIGATION_OR_RIGHTS_LIMIT_WITHOUT_LAW",
+   "revised_practical_consequence": "Unless a statute sets the same conditions, a supplier refused the competence certificate (three years' education or practice, register entry, equipment) could challenge the refusal as a limit on the right to conduct business under Art. 35 ods. 2 set only by government regulation.",
+   "human_checks": [
+    "Check act 597/2006 Z. z. (and any seed or propagating-material statute in force on 1 February 2007) for conditions of supplier registration and the certificate of competence.",
+    "Check whether Directive 98/56/ES or its implementing acts require any competence conditions for registration."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 597/2006 Z. z., act 285/1995 Z. z. and Directive 98/56/ES were not supplied, so it cannot be settled whether the registration conditions, the duties in §§ 4 to 6 or the control institute's inspection and prohibition powers in § 9 have their own statutory basis. The annex table (príloha č. 1) is not reproduced.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R015"
+ }
+}

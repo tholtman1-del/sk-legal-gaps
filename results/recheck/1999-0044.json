@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 8 ods. 1 to 3 reproduce limits of the Chemical Weapons Convention (promulgated as 276/1997 Z. z.) on facilities that may produce and use Schedule 1 chemicals. Act 129/1998 implements the Convention and its provisions on permits for high-risk substances (§ 13) may already contain or incorporate these limits, in which case the decree only restates them. None of those provisions was supplied. The delegation itself gives no defence: letter b) covers only the application form and letter j) only export and import restrictions.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The facility, volume and one-facility-nationwide limits on Schedule 1 chemicals rest, on the supplied material, on no express delegation; unless act 129/1998 itself contains them, an operator refused a permit on their basis could contest their validity.",
+   "human_checks": [
+    "Read § 13 and the other substantive sections of act 129/1998 (version 19980701) for limits on who may use and produce high-risk chemicals and in which facilities.",
+    "Check whether the act or the constitutional rules then in force let the Convention's Verification Annex Part VI bind legal persons directly."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "The substantive sections of act 129/1998 (including §§ 8, 13 and 26), the Convention with its Verification Annex, and the annex forms were not supplied, so it cannot be settled whether § 8 of the decree only restates statutory or treaty rules.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R015"
+ }
+}

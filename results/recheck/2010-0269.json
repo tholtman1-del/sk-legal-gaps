@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "§ 81 ods. 1 písm. d) lets the government set limit values for industrial waste water with harmful substances. The ecotoxicity value in príloha č. 6 časť C is such a value, deliberately softer (indicative), and the duty to identify the causing substances is its procedural consequence: without identification no permit limit under the last sentence of § 5 ods. 23 can be set. A milder consequence than a binding limit can be argued to fall within the power to set the limit itself (a maiori ad minus), and a discharger's duty to analyse its own effluent is likely an elaboration of statutory discharger and permit duties under Art. 120 ods. 1. Those provisions were not supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "The duty on an industrial discharger to identify substances causing exceedance of the indicative ecotoxicity value has no express support in the cited delegations; it stands if the Water Act's discharger or permit provisions (not supplied) cover it.",
+   "human_checks": [
+    "Check §§ 36 and 37 and the discharger duties of act 364/2004 (e.g. monitoring and analysis of discharged water) as in force on 1 January 2011.",
+    "Check whether permits under § 21 impose the identification duty individually, which would give it a separate legal basis."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Príloha č. 6 and the other tabular annexes are only referenced, not reproduced, so their content could not be checked. §§ 6, 21, 36 and 37 of act 364/2004, which could support discharger duties (including the measurement duty in § 5 ods. 21), were not supplied, and the transposed directives were not available.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R015"
+ }
+}

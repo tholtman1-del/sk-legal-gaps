@@ -1,0 +1,21 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "Sensory load is treated as one of the forms of psychological load (§ 2 ods. 1 písm. b) bod 3 of the decree) and annex 6 feeds its results into the criteria of increased psychological work load, so a later delegation for psychological work load can carry these rules; the legislature may simply have merged the two. The decree was validly issued under a delegation that expressly named sensory load, and a renumbering of the enabling provision (the flag that písm. s) no longer exists) does not by itself remove the basis. The current wording of § 62 was not supplied, so the disappearance of sensory load from it, on which the finding relies, could not be verified.",
+   "revised_gap_type": "BASIS_LATER_REPEALED",
+   "revised_practical_consequence": "No automatic nullity. At most an employer sanctioned under §§ 8 and 9 or príloha č. 6 could argue that the basis for self-standing sensory-load rules has fallen away; success is doubtful.",
+   "human_checks": [
+    "Read the current § 62 and the current § 38 of Act 355/2007 to see whether sensory load is still named or is included in psychological work load.",
+    "Check transitional provisions of the amending acts for the continued validity of decrees."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Only the 2007 wording of § 62 of Act 355/2007 was supplied; the current wording and § 38 (the substantive duties of employers) were not. One table in príloha č. 3 is truncated and the protocol forms are download placeholders.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R014"
+ }
+}

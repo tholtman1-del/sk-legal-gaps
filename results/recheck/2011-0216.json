@@ -1,0 +1,32 @@
+{
+ "verdicts": [
+  {
+   "finding_index": 0,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The act leaves the actual scope and manner of price regulation to the Regulatory Council, declared by a decree of the Office under § 12 ods. 4; if the approved scope limited household regulation to consumption up to 68 575 kWh, the sentence in § 17 ods. 2 only restates it. It is also expressly a definition for the purposes of this decree, serving the way the price is calculated and applied (§ 12 ods. 10 písm. a), b)). Against this, § 12 ods. 1 písm. l) names household gas supply without a ceiling, the decree cites § 12 ods. 10 rather than ods. 4, and the approved scope was not supplied.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "No automatic nullity. A household above the limit could have argued that the limit was ultra vires in a price dispute. The delegating act was repealed in 2012 and the decree's regulatory period (2012 to 2016) has passed, so the point matters only for past periods.",
+   "human_checks": [
+    "Obtain the scope of price regulation approved by the Regulatory Council and declared under § 12 ods. 4 for the period.",
+    "Check the definition of household gas customer in Act 656/2004."
+   ]
+  },
+  {
+   "finding_index": 1,
+   "verdict": "WEAKENED",
+   "strongest_defence": "The listed documents are fixed by the decree as § 14 ods. 3 písm. c) requires; the closing words only allow the Office to ask for further material needed to assess a particular proposal. Under § 14 ods. 9 the general Administrative Procedure Code applies to price proceedings, apart from stated parts, so the Office can call on a party to supplement evidence in any event. The weakness is that § 14 ods. 4 attaches rejection to an incomplete proposal, so an unspecified requirement can carry a sanction.",
+   "revised_gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "revised_practical_consequence": "An undertaking whose proposal was rejected solely for not supplying an unlisted document could challenge the rejection on appeal and before the administrative court. Listed documents are unaffected.",
+   "human_checks": [
+    "Check whether the Office ever rejected a proposal under § 14 ods. 4 for failure to supply an unlisted document.",
+    "Check the application of the Administrative Procedure Code's evidence rules to price proceedings."
+   ]
+  }
+ ],
+ "new_findings": [],
+ "limitations": "Act 276/2001 was repealed by Act 250/2012 and the decree's regulatory period ended in 2016, although it is marked as in force; whether transitional provisions of Act 250/2012 or a later decree displaced it was not supplied. Several formulas (e.g. in § 3 ods. 4, § 11 and § 13) are missing from the text, apparently images, and the annexes are download placeholders. The approved scope of price regulation was not supplied.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R014"
+ }
+}
