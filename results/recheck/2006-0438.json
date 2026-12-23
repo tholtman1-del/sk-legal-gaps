@@ -1,0 +1,22 @@
+{
+ "verdicts": [],
+ "new_findings": [
+  {
+   "provision": "§ 3a ods. 1 až 4 a § 4 prvá veta s prílohou č. 3",
+   "regulation_quote": "Krmivo obsahujúce mykotoxíny v množstvách presahujúcich najvyššie odporúčané množstvá uvedené v prílohe č. 1 sa nesmie uvádzať na trh. […] Najvyššie prípustné obsahy mikroorganizmov, kvasiniek a plesní v krmivách sa ustanovujú v prílohe č. 3.",
+   "gap_type": "EXCEEDS_DELEGATED_SCOPE",
+   "closest_delegation": "§ 2 ods. 1 písm. k) zákona č. 19/2002 Z. z. (Art. 120 ods. 2 Ústavy)",
+   "delegation_quote": "Vláda Slovenskej republiky je oprávnená vydávať aproximačné nariadenia podľa Európskej dohody o pridružení … a na vykonanie niektorých medzinárodných zmlúv v oblasti … k) pôdohospodárstva",
+   "uncited_basis_that_would_cover_it": "Art. 120 ods. 1 Ústavy with zákon č. 271/2005 Z. z. (krmivársky zákon), if its feed-safety requirements carry these limits; the Act's text is not supplied.",
+   "explanation": "The regulation is issued only as an approximation regulation. None of the directives listed in príloha č. 4 (Directive 2002/32/ES and its amendments) sets microbiological, yeast or mould limits, and that directive's notion of undesirable substance excludes pathogens. The mycotoxin values in question are expressed as 'odporúčané' (they appear to correspond to Commission Recommendation 2006/576/ES, which is not binding and not supplied), yet § 3a turns them into marketing and feeding bans and binding HACCP limits. Power to approximate does not by itself cover purely national prohibitions.",
+   "practical_consequence": "A feed business sanctioned for exceeding a recommended mycotoxin value or a limit in príloha č. 3 could challenge the decision and ask the administrative court to refer the provision to the Constitutional Court (Art. 144 ods. 2). The defence that the government may implement zákon č. 271/2005 under Art. 120 ods. 1 would be decisive; if it failed, these national limits would lose effect while the EU maximum levels stayed.",
+   "harm_potential": "medium",
+   "confidence": "low"
+  }
+ ],
+ "limitations": "Zákon č. 271/2005 Z. z. is not supplied, so it cannot be settled whether it carries the mycotoxin and microbiological limits of § 3a and § 4, the control institute's power in § 3 ods. 10 to lower or newly set maximum levels by a measure published in the ministry's Vestník (footnote 4 points to § 11 of that Act), or the operator's monitoring and notification duty in § 3a ods. 5. Commission Recommendation 2006/576/ES, Directive 2002/32/ES and Regulation (ES) 183/2005 are not supplied. Large parts of prílohy č. 1 and 2 are shortened in the material.",
+ "_meta": {
+  "mode": "session",
+  "batch": "R023"
+ }
+}
